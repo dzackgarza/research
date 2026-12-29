@@ -2,7 +2,7 @@
 
 Fix a commutative ring $R$ and an $R$-module $W$, the *value module*.
 
-::: {.definition #def:form-presheaves title="Bilinear and quadratic form presheaves" defines="$T_R(M)_2$; bil-r-w|$\Bil_{R,W}$; gamma-r-2-m-2|$\Gamma_R^2(M)$; quad-r-w|$\operatorname{Quad}_{R,W}$; gamma-r-2-m|$\Gamma_R^2(M)$"}
+::: {.definition #def:form-presheaves title="Bilinear and quadratic form presheaves" defines="$T_R(M)_2$; bil-r-w|$\Bil_{R,W}$; quad-r-w|$\operatorname{Quad}_{R,W}$; gamma-r-2-m|$\Gamma_R^2(M)$"}
 
 For $M\in R\text{-}\mathbf{Mod}$, write
 $$
@@ -26,7 +26,7 @@ $$
 $$
 is a presheaf.
 
-For $M\in R\text{-}\mathbf{Mod}$, let $\Gamma_R^2(M)$ be the quotient of the @{term:def:free-module/free} $R$-module on symbols $[x]$, $x\in M$, by the relations
+For $M\in R\text{-}\mathbf{Mod}$, let @{term:def:form-presheaves/gamma-r-2-m} be the quotient of the @{term:def:free-module/free} $R$-module on symbols $[x]$, $x\in M$, by the relations
 $$
 \begin{aligned}
 [rx]&=r^2[x],\\
@@ -97,7 +97,7 @@ For nonadditivity, let $A=(\mathbb Z,0,0)$ and $P=(\mathbb Z^2,0,0)$. Maps from 
 :::
 
 ::: {.notation #not:form-diagonal title="Diagonal and switch of a bilinear form" defines="$U$; delta-m|$\Delta_M$; q-b|$q_b$; tau|$\tau$"}
-Let $U\colon R\text{-}\mathbf{Mod}\to\mathbf{Set}$ be the forgetful functor and let $M$ be an $R$-module. The natural diagonal of the underlying sets is
+Let $U\colon R\text{-}\mathbf{Mod}\to\mathbf{Set}$ be the forgetful functor and let $M$ be an $R$-module. The natural diagonal @{term:not:form-diagonal/delta-m} of the underlying sets is
 $$
 \Delta_M\colon U(M)\too U(M\tensor_R M),\qquad x\longmapsto x\tensor x.
 $$
@@ -344,7 +344,7 @@ $$
 \rho_B=(\iota,0)\colon(\radic(B),0,0)\too(M,W,b)
 $$
 in $\mathbf{BilMod}_R$.
-Define
+Define the @{term:def:nondegenerate-reduction/nondegenerate-reduction} @{term:def:nondegenerate-reduction} by
 $$
 B^{\mathrm{nd}}
 \definedas
@@ -460,7 +460,7 @@ $$
 A_{ij}=\frac{2\,b(\alpha_i,\alpha_j)}{b(\alpha_j,\alpha_j)} ,
 $$
 normalized by the second index.
-For the simple roots of a @{term:def:root-system-base/root-system} these entries are the *Cartan integers* [@Hum72, §11.1].
+For the simple roots of a @{term:def:root-system-base/root-system} these entries are the @{term:def:cartan-matrix/cartan-integers}, as in [@Hum72, §11.1].
 
 Write $G=(b(\alpha_i,\alpha_j))_{i,j}$ for the Gram matrix of the family, obtained by pulling $b$ back to $R^\ell$ along $e_i\mapsto\alpha_i$ as in @prop:gram-matrix-free-module. Then
 $$
@@ -487,7 +487,7 @@ Unequal diagonal weights alone do not force nonsymmetry: $G=\operatorname{diag}(
 
 ::: {.definition #def:determinant-class title="The determinant" defines="$R^{\bullet}$; r-bullet-2|$(R^{\bullet})^{2}$; determinant class"}
 
-Let the underlying free module have finite rank. Write $R^{\bullet}$ for the @{term:def:group/group} of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
+Let the underlying free module have finite rank. Write @{term:def:determinant-class} for the @{term:def:group/group} of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
 By @prop:gram-congruence the determinant of a Gram matrix changes by the square of a unit under change of basis (@def:based-module), so a perfect (@def:polarization) form on a free (@def:free-module) module has a well-defined
 $$
 \det(b)\in R^{\bullet}/(R^{\bullet})^{2},
@@ -529,7 +529,7 @@ So @prop:alternating-gram fails without its skew-symmetry hypothesis.
 
 ## Tensor product and twisting {#sec-form-tensor}
 
-::: {.definition #def:form-tensor title="Tensor product of forms" defines="tensor product of forms; eps-symmetric|$\eps$-symmetric; eps--symmetric|$\eps$-symmetric"}
+::: {.definition #def:form-tensor title="Tensor product of forms" defines="tensor product of forms; eps--symmetric|$\eps$-symmetric"}
 
 Let $b_M$ have value module $W_M$ and $b_N$ have value module $W_N$.
 There is exactly one bilinear map
@@ -553,7 +553,7 @@ $$
 after the symmetry @{term:def:isomorphism-of-objects/isomorphism} carrying $(M\tensor_RN)^{\tensor2}$ to $M\tensor_RM\tensor_RN\tensor_RN$ [@MH73, I §5.1].
 For $W_M=W_N=R$ the value module is $R$.
 
-Call a form $\eps$-symmetric when $b(x,y)=\eps\,b(y,x)$, so that $1$-symmetric means symmetric and $(-1)$-symmetric means @{term:def:skew-symmetric-form/skew-symmetric}.
+Call a form @{term:def:form-tensor/eps--symmetric} when $b(x,y)=\eps\,b(y,x)$, so that $1$-symmetric means symmetric and $(-1)$-symmetric means @{term:def:skew-symmetric-form/skew-symmetric}.
 The tensor product of an $\eps$-symmetric and an $\eps'$-symmetric form is $\eps\eps'$-symmetric [@MH73, I §5.2].
 If both forms are perfect (@def:polarization) and both modules are finitely generated projective (@def:finitely-generated-projective-module), the tensor product is perfect [@MH73, I §5.3].
 :::
@@ -597,7 +597,7 @@ $$
 r\definedas\dim_F\radic(V).
 $$
 
-For a @{term:def:operation-axioms/commutative} ring $R$, define the set of real places
+For a @{term:def:operation-axioms/commutative} ring $R$, define the @{term:def:signature/set-of-real-places}
 $$
 \Sigma_\infty(R)
 \definedas
@@ -676,13 +676,13 @@ Then $b$ is
 :::
 
 ::: {#conv:negative-definite-root-lattices .convention defines="negative definite root lattice; negative definite root lattices" title="Sign of the root lattices"}
-Root lattices are taken negative definite (@def:definiteness) here, so the forms on $A_n$, $D_n$ and $E_n$ are negative definite and the hyperbolic (@def:definiteness) signature (@def:signature) is $(1,n-1,0)$.
+We use @{term:conv:negative-definite-root-lattices/negative-definite-root-lattices} (@def:definiteness) here, so the forms on $A_n$, $D_n$ and $E_n$ are negative definite and the hyperbolic (@def:definiteness) signature (@def:signature) is $(1,n-1,0)$.
 :::
 
 ## Isotropy and Witt decomposition {#sec-witt}
 
 ::: {.notation #not:rank-one-form title="Rank-one forms" defines="$\langle u\rangle$"}
-For a unit $u\in R^\times$, write $\langle u\rangle$ for the @{term:def:free-module} of rank $1$ with basis $e$ and bilinear form $b(e,e)=u$.
+For a unit $u\in R^\times$, write @{term:not:rank-one-form} for the @{term:def:free-module} of rank $1$ with basis $e$ and bilinear form $b(e,e)=u$.
 :::
 
 ::: {.proposition #prop:rank-one-isometries title="Isometry of rank-one forms"}
@@ -708,7 +708,7 @@ A perfect @{term:def:form-axioms} $b$ on $M$ is @{term:def:split-form/split} if 
 
 Over a ring whose @{term:def:finitely-generated-projective-module} modules are free and in which $2$ is a unit, a split form is an @{term:def:orthogonal-sum} of @{term:def:hyperbolic-plane/hyperbolic-planes} by @thm:metabolic-is-hyperbolic. This applies to a field of characteristic other than $2$.
 
-::: {.definition #def:witt-index title="Witt index" defines="Witt index; i-v-2|$i(V)$; i-v|$i(V)$"}
+::: {.definition #def:witt-index title="Witt index" defines="Witt index; i-v|$i(V)$"}
 
 The @{term:def:witt-index} $i(V)$ of a perfect (@def:polarization) symmetric form (@def:form-axioms) on a finite-dimensional vector space $V$ over a field is the greatest dimension of a totally @{term:def:orthogonal-complement/isotropic} subspace.
 It satisfies
@@ -753,12 +753,12 @@ For a primitive integral solution of $x^{2}+y^{2}=3z^{2}$, reduction modulo $3$ 
 
 ::: {#not:signature-pair-and-integer .notation title="The signature as a pair and as an integer" defines="signature at the ordering"}
 For a @{term:def:polarization/nondegenerate} symmetric form (@def:form-axioms) over an ordered field $F$, the signature is the pair $(p,q)$ of @def:signature.
-[@MH73, III §2.5] calls the integer $p-q$ the signature at the @{term:def:witt-class}, is additive over @{term:def:orthogonal-sum/orthogonal-sums} and multiplicative over tensor products, and so defines a ring homomorphism $W(F)\to\bZ$ [@MH73, III Lem. 2.6].
+[@MH73, III §2.5] calls the integer $p-q$ the @{term:not:signature-pair-and-integer}. This integer depends only on the @{term:def:witt-class}. It is additive over @{term:def:orthogonal-sum/orthogonal-sums} and multiplicative over tensor products, and so defines a ring homomorphism $W(F)\to\bZ$ [@MH73, III Lem. 2.6].
 :::
 
 ## Diagonal and polarization {#sec-polarization-functors}
 
-::: {.definition #def:polarization-functors title="Diagonal and polarization functors" defines="$\diag$; diagonal functor; polar|$\operatorname{polar}$; polarization functor; symbil-r-w-2|$\Symbil_{R,W}$; symbil-r-w|$\Symbil_{R,W}$"}
+::: {.definition #def:polarization-functors title="Diagonal and polarization functors" defines="$\diag$; diagonal functor; polar|$\operatorname{polar}$; polarization functor; symbil-r-w|$\Symbil_{R,W}$"}
 Diagonal and polarization define natural transformations
 $$
 \diag\colon\Symbil_{R,W}
@@ -773,7 +773,7 @@ $$
 \qquad
 \operatorname{polar}(q)(x,y)=q(x+y)-q(x)-q(y).
 $$
-Here $\Symbil_{R,W}$ is the $R$-submodule-valued presheaf of symmetric bilinear forms.
+Here @{term:def:polarization-functors/symbil-r-w} is the $R$-submodule-valued presheaf of symmetric bilinear forms.
 The composites satisfy
 $$
 \operatorname{polar}(\diag(b))=2b,

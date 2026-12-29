@@ -50,9 +50,9 @@ $$
 $$
 :::
 
-::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral symmetric lattice" defines="spinor kernel of an integral lattice; so-f-l-2|$\SO_F(L)$; theta-f-l|$\Theta_F(L)$; orth-plus-l|$\Orth^+(L)$; so-f-l|$\SO_F(L)$"}
+::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral symmetric lattice" defines="spinor kernel of an integral lattice; theta-f-l|$\Theta_F(L)$; orth-plus-l|$\Orth^+(L)$; so-f-l|$\SO_F(L)$"}
 
-Let $L$ be a finite-rank free integral module with a symmetric pairing nonsingular over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines $\SO_F(L)$ without a nondegeneracy assumption on the reduced form.
+Let $L$ be a finite-rank free integral module with a symmetric pairing nonsingular over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines @{term:def:lattice-spinor-kernels/so-f-l} without a nondegeneracy assumption on the reduced form.
 
 The spinor character is defined here only if $\operatorname{char}F\ne2$ and the scalar-extended symmetric form on $L_F$ is nondegenerate, as required by @def:spinor-norm. Under these hypotheses, put
 $$
@@ -119,7 +119,7 @@ $L=\langle2\rangle\perp\langle6\rangle\perp\langle12\rangle$ at $p=3$. The sign 
 
 ::: {.convention #conv:spinor-positive-subgroup title="Spinor-positive subgroups" defines="spinor-positive subgroup; g-plus|$G^+$; so-plus-l|$\SO^+(L)$; widetilde-orth-plus-l|$\widetilde\Orth^+(L)$; spinor-positive subgroups"}
 
-For a subgroup $G\le\Orth(L)$, define $G^+$ by the pullback
+For a subgroup $G\le\Orth(L)$, define @{term:conv:spinor-positive-subgroup/g-plus} by the pullback
 
 \begin{tikzcd}
 G^+ \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & G \arrow[d] \\
@@ -221,10 +221,10 @@ It equals $+1$ on the diagonal and changes sign when $o'$ is replaced by $-o'$.
 Hence $c=+1$ exactly on the two components of the product that meet the diagonal.
 :::
 
-::: {.definition #def:orientation-classes title="Orientation classes of maximal positive-definite subspaces" defines="positive orientation class; negative orientation class; positive-orientation-classes|positive orientation classes; negative-orientation-classes|negative orientation classes"}
+::: {.definition #def:orientation-classes title="Orientation classes of maximal positive-definite subspaces" defines="positive orientation class; negative orientation class; positive-orientation-classes|positive orientation classes; negative-orientation-classes|negative orientation classes; preserves the positive orientation classes"}
 
 The two components of $\widetilde\Gr^+(V)$ are the @{term:def:orientation-classes/positive-orientation-classes} of $V$.
-An isometry $g\in\Orth(V)$ *preserves the positive orientation classes* when it maps each of them to itself.
+An isometry $g\in\Orth(V)$ @{term:def:orientation-classes/preserves-the-positive-orientation-classes} when it maps each of them to itself.
 The @{term:def:orientation-classes/negative-orientation-classes} of $V$ are the @{term:def:orientation-classes/positive-orientation-classes} of the twist $V(-1)$ of @def:form-twist, under the equality $\Orth(V)=\Orth(V(-1))$.
 :::
 

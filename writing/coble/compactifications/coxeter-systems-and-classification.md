@@ -162,11 +162,11 @@ In (3) the hyperboloid inside the @{term:def:polarization/nondegenerate} space $
 
 ## Subdiagrams and the inheritance of signature
 
-::: {.definition #def:coxeter-subdiagram defines="subdiagram; sigma-i|$\Sigma_I$; rank of a subdiagram; w-i|$W_I$; standard parabolic subgroup; subdiagrams|subdiagrams; standard-parabolic-subgroups|standard parabolic subgroups" title="Subdiagrams of a Coxeter diagram"}
+::: {.definition #def:coxeter-subdiagram defines="subdiagram; sigma-i|$\Sigma_I$; rank of a subdiagram; w-i|$W_I$; standard parabolic subgroup; subdiagrams|subdiagrams; standard-parabolic-subgroups|standard parabolic subgroups; rank" title="Subdiagrams of a Coxeter diagram"}
 
 Let $\Sigma$ be the @{term:def:coxeter-diagram} of the @{term:def:coxeter-group/coxeter-system} $(W,S)$ and let $I\iscontainedin S$.
 The @{term:def:coxeter-subdiagram} $\Sigma_I$ is the induced diagram on $I$, with @{term:def:coxeter-matrix} $M[I,I]$ and @{term:def:coxeter-gram-form} the principal submatrix $G[I,I]$.
-The *rank* of $\Sigma_I$ is the rank of $G[I,I]$.
+The @{term:def:coxeter-subdiagram/rank} of $\Sigma_I$ is the rank of $G[I,I]$.
 The subgroup
 $$
 W_I \definedas \generators{\, s \mid s\in I \,} \leq W
@@ -254,7 +254,7 @@ The cited statements classify the connected Coxeter graphs whose form $B$ is @{t
 
 ::: {#not:dihedral-diagrams .notation title="The diagrams $I_2(p)$" defines="$I_2(p)$"}
 
-$I_2(p)$ denotes the rank-two diagram with $m_{12} = p$, so that $I_2(3)\cong A_2$, $I_2(4)\cong B_2$ and $I_2(6)\cong G_2$.
+@{term:not:dihedral-diagrams} denotes the rank-two diagram with $m_{12} = p$, so that $I_2(3)\cong A_2$, $I_2(4)\cong B_2$ and $I_2(6)\cong G_2$.
 :::
 
 ::: {.proposition #prop:bn-cn-coxeter-system title="$B_n$ and $C_n$ have one Coxeter system"}

@@ -8,7 +8,7 @@ Let $\iota_S:S\hookrightarrow L$ and $\iota_T:T\hookrightarrow L$ be embeddings 
 $$
 j:S\oplus T\longrightarrow L,\qquad (s,t)\longmapsto\iota_S(s)+\iota_T(t).
 $$
-They give an **orthogonal splitting** when this map is an isometry $S\perp T\simeq L$. Equivalently, $j$ is an isomorphism of modules and both mixed pairings $\beta_L(\iota_S S,\iota_T T)$ and $\beta_L(\iota_T T,\iota_S S)$ vanish.
+They give an @{term:def:lattice-split} when this map is an isometry $S\perp T\simeq L$. Equivalently, $j$ is an isomorphism of modules and both mixed pairings $\beta_L(\iota_S S,\iota_T T)$ and $\beta_L(\iota_T T,\iota_S S)$ vanish.
 :::
 
 ::: {.proposition #prop:unimodular-splits title="Unimodular sublattices and their two orthogonal complements"}
@@ -111,9 +111,9 @@ Since $P$ is unimodular, @prop:unimodular-splits gives $L\cong P\oplus P^{\perp 
 
 ## Maximal and split maximal lattices
 
-::: {.definition #def:maximal-lattice title="Maximal lattices" defines="maximal lattice; maximal overlattice"}
+::: {.definition #def:maximal-lattice title="Maximal lattices" defines="maximal lattice; maximal overlattice; maximal"}
 
-An even (@def:even-lattice) lattice $L'$ is *maximal* if $A_{L',q}$ has no nonzero isotropic (@def:orthogonal-complement) quadratic subobject (@def:subobject-relation)
+An even (@def:even-lattice) lattice $L'$ is @{term:def:maximal-lattice/maximal} if $A_{L',q}$ has no nonzero isotropic (@def:orthogonal-complement) quadratic subobject (@def:subobject-relation)
 $(H,0)\injects A_{L',q}$.
 A maximal overlattice (@def:overlattice) of $L$ is an even overlattice morphism
 $\iota\colon L\injects L'$ whose target (@def:codomain-of-a-map) is maximal.
@@ -141,9 +141,9 @@ For a unimodular lattice $A_{L,q}=0$, so the zero subobject is maximal.
 
 ::: {.definition #def:split-maximal title="Maximal lattices with two hyperbolic summands" defines="split maximal; u-oplus2-decomposable|$U^{\oplus2}$-decomposable"}
 
-A maximal (@def:maximal-lattice) lattice $L'$ of signature (@def:signature) $(2,n)$ is *$U^{\oplus2}$-decomposable* if
+A maximal (@def:maximal-lattice) lattice $L'$ of signature (@def:signature) $(2,n)$ is @{term:def:split-maximal/u-oplus2-decomposable} if
 $U^{\oplus2}\oplus L_0\isoto L'$ for some lattice $L_0$.
-Dawes uses the term *split maximal* for this decomposition hypothesis [@Daw22 §3.1].
+Dawes uses the term @{term:def:split-maximal} for this decomposition hypothesis [@Daw22 §3.1].
 :::
 
 ::: {.theorem #thm:maximal-splits-for-large-n title="Maximal lattices of signature $(2,n)$ are $U^{\oplus2}$-decomposable for $n\geq5$"}
@@ -179,9 +179,9 @@ orbit (@def:group-orbit) statement.
 
 ## Primitive isotropic sublattices of odd unimodular lattices
 
-::: {.definition #def:characteristic-vector title="Characteristic vectors" defines="characteristic vector"}
+::: {.definition #def:characteristic-vector title="Characteristic vectors" defines="characteristic vector; characteristic"}
 
-A vector $c$ of a unimodular lattice (@def:unimodular) $L$ is *characteristic* if $c\cdot x\equiv x^2\pmod 2$ for every
+A vector $c$ of a unimodular lattice (@def:unimodular) $L$ is @{term:def:characteristic-vector/characteristic} if $c\cdot x\equiv x^2\pmod 2$ for every
 $x\in L$.
 :::
 
@@ -307,7 +307,7 @@ Scaling the form by $d$ does not change its integral orthogonal group, primitive
 ::: {.proposition #prop:rank-nine-line-transitivity title="Primitive isotropic lines of $\latI_{1,8}$ and of its twist"}
 
 Let $L$ be $\latI_{1,8}$ or its twist $\latI_{1,8}(2)$, of rank $9$ and signature $(1,8)$. Then $\Orth(L)$
-and $\Orth^+(L)$ both act transitively on the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) **lines** of $L$.
+and $\Orth^+(L)$ both act transitively on the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines of $L$.
 :::
 
 ::: {.proof}
@@ -329,7 +329,7 @@ in $\Orth^+(L)$, and $-g$ also carries $\ZZ v$ to $\ZZ v'$. So $\Orth^+(L)$ is t
 ::: {.proposition #prop:rank-nine-vector-transitivity title="Primitive isotropic vectors of $\latI_{1,8}$ and of its twist"}
 
 Let $L$ be $\latI_{1,8}$ or $\latI_{1,8}(2)$, of signature $(1,8)$, and fix a component $C^+$ of the positive cone (@not:reflection-groups-sign-convention) $\theset{x\in L\otimes\bR\st x^2>0}$.
-For a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) $v\in L$ the sign of $\beta_\bR(v,e)$ is independent of the choice of $e\in C^+$, because $\beta_\bR(v,-)$ has no zero on $C^+$ --- a zero would put the isotropic $v$ in the negative definite (@def:definiteness) hyperplane $e^{\perp}$ --- and $C^+$ is connected; call that sign the **side** of $v$.
+For a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) $v\in L$ the sign of $\beta_\bR(v,e)$ is independent of the choice of $e\in C^+$, because $\beta_\bR(v,-)$ has no zero on $C^+$ --- a zero would put the isotropic $v$ in the negative definite (@def:definiteness) hyperplane $e^{\perp}$ --- and $C^+$ is connected; call that sign the side of $v$.
 Then
 
 1. $\Orth(L)$ acts transitively on the primitive isotropic vectors (@def:isotropic-subspace) of $L$;

@@ -29,7 +29,7 @@ A linear system is @{term:def:base-point-free-linear-system/base-point-free} if 
 
 Let $f\colon S\to X$ be a morphism of smooth varieties.
 The inverse image of an invertible sheaf gives a homomorphism $f^*\colon\Pic X\to\Pic S$.
-If $f$ is surjective, the *pullback* $f^*D$ of a divisor $D$ on $X$ is the divisor on $S$ with $f^*\OO_X(D)=\OO_S(f^*D)$ [@Bea96, Fact I.1].
+If $f$ is surjective, the @{term:def:pullback-of-divisor/pullback} $f^*D$ of a divisor $D$ on $X$ is the divisor on $S$ with $f^*\OO_X(D)=\OO_S(f^*D)$ [@Bea96, Fact I.1].
 :::
 
 ::: {.definition #def:degree-line-bundle-curve title="Degree of a line bundle on a proper curve" defines="degree of a line bundle on a proper curve; degree|degree; initial-degree|Degree"}
@@ -82,19 +82,19 @@ Let $P$ be a pencil on a @{term:def:smooth-projective-surface}, that is, a linea
 A @{term:def:resolution-of-base-points-of-a-pencil/resolution-of-the-base-points} of the base points (@def:base-point-linear-system)* of $P$ is a composite $\eta\colon S'\to S$ of finitely many blow-ups at base points, together with a morphism $f\colon S'\to\PP^1$ such that $f=\varphi\circ\eta$ [@Bea96, Thm. II.7].
 :::
 
-::: {.definition #def:degree-of-plane-pencil title="Degree of a pencil of plane curves" defines="degree of a pencil of curves; pencil-of-plane-curves-of-degree-d-2|pencil of plane curves of degree $d$; degree|degree; pencil-of-plane-curves-of-degree-d|pencil of plane curves of degree $d$"}
+::: {.definition #def:degree-of-plane-pencil title="Degree of a pencil of plane curves" defines="degree of a pencil of curves; degree|degree; pencil-of-plane-curves-of-degree-d|pencil of plane curves of degree $d$"}
 
-A *pencil of plane curves of degree $d$* is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of degree $d$; the integer $d$ is its *degree* [@CD89, §5.6, on Halphen pencils].
+A @{term:def:degree-of-plane-pencil/pencil-of-plane-curves-of-degree-d} is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of degree $d$; the integer $d$ is its @{term:def:degree-of-plane-pencil/degree}, as in [@CD89, §5.6, on Halphen pencils].
 :::
 
 ::: {.definition #def:cremona-equivalence-of-sextics title="Cremona equivalence of nodal sextics" defines="Cremona equivalence of plane models; Cremona equivalent; Cremona equivalence class"}
 
-Two irreducible sextic curves $C$ and $C'$ in $\PP^2$ with nodes are *Cremona equivalent* if there is a Cremona transformation $T$ whose fundamental points are among the nodes of $C$ such that $T(C)=C'$ [@MS87, §7].
+Two irreducible sextic curves $C$ and $C'$ in $\PP^2$ with nodes are @{term:def:cremona-equivalence-of-sextics/cremona-equivalent} if there is a Cremona transformation $T$ whose fundamental points are among the nodes of $C$ such that $T(C)=C'$ [@MS87, §7].
 :::
 
 ::: {.definition #def:nodal-k3-surface title="Nodal K3 surface" defines="nodal K3 surface; nodal-k3-surface-2|nodal $K3$ surface; nodal-k3-surfaces|nodal K3 surfaces"}
 
-A @{term:def:nodal-k3-surface} is a @{term:def:k3-surface/k3-surface} having a node, that is, a unique $A_1$ singularity (@def:ordinary-double-point); its desingularization contains the exceptional curve over the node [@Mez21, Rem. 4.3.9 and §4.5].
+A @{term:def:nodal-k3-surface} is a normal surface whose only singularity is an @{term:def:ordinary-double-point} of type $A_1$ and whose minimal resolution is a @{term:def:k3-surface/k3-surface}. The exceptional curve over the node is a smooth rational curve of self-intersection $-2$, as in [@Mez21, Rem. 4.3.9 and §4.5].
 :::
 
 ::: {.definition #def:relatively-minimal-fibration title="Relatively minimal fibration" defines="relatively minimal fibration; relatively-minimal|relatively minimal"}
@@ -109,7 +109,7 @@ A singular fibre $X_s=\sum n_iC_i$ is a @{term:def:multiple-fibre} of multiplici
 Then $X_s=n\cdot F$ for an effective divisor $F$ [@BHPV04, Ch. III, Sect. 8].
 :::
 
-::: {.definition #def:ordinary-double-point title="Ordinary double point" defines="ordinary double point; node of a surface; a-1-singularity-2|$A_1$ singularity; a-1-singularity|$A_1$ singularity; ordinary-double-points|ordinary double points"}
+::: {.definition #def:ordinary-double-point title="Ordinary double point" defines="ordinary double point; node of a surface; a-1-singularity|$A_1$ singularity; ordinary-double-points|ordinary double points"}
 
 An @{term:def:ordinary-double-point} of a surface is the singularity of type $A_1$, with local equation
 $$
@@ -125,23 +125,23 @@ A resolution of singularities $\pi\colon Y\to X$ of a normal surface $X$ is @{te
 
 ::: {.definition #def:degree-of-del-pezzo-surface title="Degree of a del Pezzo surface" defines="degree of a del Pezzo surface; del Pezzo surface; del-pezzo-surfaces|del Pezzo surfaces; degree|degree"}
 
-A *del Pezzo surface* is a normal surface $S$ whose canonical sheaf $\omega_S$ is invertible, with $\omega_S^{-1}$ ample and all singularities rational double points [@Dol12, Def. 8.1.12].
-Its *degree* is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
+A @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} is a normal surface $S$ whose canonical sheaf $\omega_S$ is invertible, with $\omega_S^{-1}$ ample and all singularities rational double points [@Dol12, Def. 8.1.12].
+Its @{term:def:degree-of-del-pezzo-surface/degree} is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
 :::
 
-::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log-del-pezzo-surface-of-index-leq-2|log del Pezzo surface of index $\leq 2$"}
+::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log-del-pezzo-surface-of-index-leq-2|log del Pezzo surface of index $\leq 2$; index"}
 
-A complete algebraic surface $Z$ with log terminal singularities is a @{term:def:index-of-log-del-pezzo-surface/log-del-pezzo-surface} if its anticanonical divisor $-K_Z$ is ample. The *index* of a point $z\in Z$ is the minimal positive integer $i$ for which $iK_Z$ is a Cartier divisor in a neighbourhood of $z$ [@AN06, §0.1]. For a resolution of singularities $\pi\colon Y\to Z$ with $K_Y=\pi^*K_Z+\sum\alpha_iF_i$, the least common multiple of the denominators of the $\alpha_i$ is the *index* of $Z$ [@AN06, §1.1].
+A complete algebraic surface $Z$ with log terminal singularities is a @{term:def:index-of-log-del-pezzo-surface/log-del-pezzo-surface} if its anticanonical divisor $-K_Z$ is ample. The @{term:def:index-of-log-del-pezzo-surface/index} of a point $z\in Z$ is the minimal positive integer $i$ for which $iK_Z$ is a Cartier divisor in a neighbourhood of $z$ [@AN06, §0.1]. For a resolution of singularities $\pi\colon Y\to Z$ with $K_Y=\pi^*K_Z+\sum\alpha_iF_i$, the least common multiple of the denominators of the $\alpha_i$ is the @{term:def:index-of-log-del-pezzo-surface/index} of $Z$ [@AN06, §1.1].
 :::
 
 ::: {.definition #def:log-del-pezzo-pair-index-two title="Log del Pezzo pair of index at most two" defines="log del Pezzo pair of index at most two; log-del-pezzo-pair-of-index-2|log del Pezzo pair of index $2$; del-pezzo-surface-with-boundary-of-index-leq-2|del Pezzo surface with boundary of index $\leq 2$"}
 
-Let $Y$ be a normal projective surface and $C$ a reduced effective Weil divisor. The pair $(Y,C)$ is a @term:def:log-del-pezzo-pair-index-two if it is log canonical and $-2(K_Y+C)$ is an ample Cartier divisor [@AT17, Lem. 2.3 and Def. 3.1]. The phrase *index two* in [@AT17, Def. 3.1] uses this convention; the least Cartier index of $K_Y+C$ may be one. The absolute surface index of @def:index-of-log-del-pezzo-surface concerns $K_Y$ alone.
+Let $Y$ be a normal projective surface and $C$ a reduced effective Weil divisor. The pair $(Y,C)$ is a @term:def:log-del-pezzo-pair-index-two if it is log canonical and $-2(K_Y+C)$ is an ample Cartier divisor [@AT17, Lem. 2.3 and Def. 3.1]. The phrase index two in [@AT17, Def. 3.1] uses this convention; the least Cartier index of $K_Y+C$ may be one. The absolute surface index of @def:index-of-log-del-pezzo-surface concerns $K_Y$ alone.
 :::
 
-::: {.definition #def:index-of-calabi-yau-pair title="Index of a Calabi–Yau pair" defines="index of a Calabi–Yau pair; index of a CY pair; index of an anticanonical pair; calabi-yau-pair|Calabi–Yau pair; CY pair"}
+::: {.definition #def:index-of-calabi-yau-pair title="Index of a Calabi–Yau pair" defines="index of a Calabi–Yau pair; index of a CY pair; index of an anticanonical pair; calabi-yau-pair|Calabi–Yau pair; CY pair; CY; index"}
 
-A projective slc pair (@def:demi-normal-slc) $(X,\Delta)$ is *CY* if $K_X+\Delta\sim_{\mathbb Q}0$. The *index* of a @{term:def:index-of-calabi-yau-pair/cy-pair} $(X,\Delta)$ is the smallest positive integer $N$ such that $N(K_X+\Delta)\sim0$ [@ABB+23, Def. 2.1].
+A projective slc pair (@def:demi-normal-slc) $(X,\Delta)$ is @{term:def:index-of-calabi-yau-pair/cy} if $K_X+\Delta\sim_{\mathbb Q}0$. The @{term:def:index-of-calabi-yau-pair/index} of a @{term:def:index-of-calabi-yau-pair/cy-pair} $(X,\Delta)$ is the smallest positive integer $N$ such that $N(K_X+\Delta)\sim0$ [@ABB+23, Def. 2.1].
 :::
 
 ::: {.definition #def:complete-intersection-variety title="Complete intersection" defines="complete intersection; strict complete intersection"}
@@ -151,7 +151,7 @@ A variety $Y\subset\PP^n$ of dimension $r$ is a (strict) @{term:def:complete-int
 
 ::: {.definition #def:nondegenerate-projective-variety title="Nondegenerate projective variety" defines="nondegenerate projective variety; nondegenerate variety; nondegenerate|nondegenerate"}
 
-A variety $X\subset\PP^n$ is *nondegenerate* if it spans $\PP^n$, that is, if $X$ is contained in no hyperplane [@Har92, Lecture 11].
+A variety $X\subset\PP^n$ is @{term:def:nondegenerate-projective-variety/nondegenerate} if it spans $\PP^n$, that is, if $X$ is contained in no hyperplane [@Har92, Lecture 11].
 :::
 
 ## Kodaira dimension and minimal surfaces
@@ -213,7 +213,7 @@ points. Smoothness is essential to this line count.
 
 ::: {.definition #def:k3-surface title="K3 surface" defines="$K3$ surface; q-x|$q(X)$; k3-surface|K3 surface"}
 
-A *$K3$ surface* is a smooth, projective, geometrically integral surface $X$ over $k = \CC$ such that its canonical bundle is trivial,
+A @{term:def:k3-surface} is a smooth, projective, geometrically integral surface $X$ over $k = \CC$ such that its canonical bundle is trivial,
 $$
 \omega_X \cong \OO_X
 \qquad\text{(equivalently } K_X\sim 0\text{)},
@@ -255,12 +255,12 @@ The classification of indefinite even unimodular lattices gives the displayed de
 
 ::: {#not:k3-lattice-e8-sign .notation title="Sign of $E_8$ in the K3 lattice" defines="$E_8(-1)$"}
 
-If $E_8$ denotes the positive-definite root lattice, the K3 lattice is written $U^3\oplus E_8(-1)^2$.
+If $E_8$ denotes the positive-definite root lattice, write @{term:not:k3-lattice-e8-sign} for its negative. The K3 lattice is then $U^3\oplus E_8(-1)^2$.
 :::
 
 ::: {.definition #def:marked-k3-surface title="Marked K3 surface" defines="marked $K3$ surface"}
 
-A *marked $K3$ surface* is a pair $(X, \varphi)$ of a $K3$ surface $X$ and an isometry
+A @{term:def:marked-k3-surface} is a pair $(X, \varphi)$ of a $K3$ surface $X$ and an isometry
 $$
 \varphi\colon H^2(X; \ZZ) \iso \lkt
 $$
@@ -551,7 +551,7 @@ The canonical class is the nonzero element of the $\ZZ/2$ summand of
 $H^2(Z,\ZZ)$ in @prop:enriques-cohomology, and its reduction remains
 nonzero. Thus $w_2(TZ)\neq0$.
 The signature is $1-9=-8$, so Rokhlin's divisibility-by-$16$
-theorem for closed smooth **spin** four-manifolds does not apply.
+theorem for closed smooth spin four-manifolds does not apply.
 :::
 
 ::: {.proposition #prop:enriques-cover-eigenlattices title="Eigenlattices of an Enriques involution"}
@@ -601,7 +601,7 @@ The root lattices $A_n$, $D_n$ and $E_n$ here are @{term:not:surface-root-lattic
 
 ::: {.definition #def:ade-surface title="ADE surface" defines="$ADE$ surface"}
 
-An *$ADE$ surface* is a normal surface $(Y, C)$ with reduced boundary $C$ given by one of the explicit constructions of [@AT17, Sec. 3, Def. 3.1].
+An @{term:def:ade-surface} is a normal surface $(Y, C)$ with reduced boundary $C$ given by one of the explicit constructions of [@AT17, Sec. 3, Def. 3.1].
 
 1. The $ADE$ surfaces of pure shape are toric. They are defined by the polytopes of [@AT17, Sec. 3A, Def. 3.5, Table 1].
 2. The $ADE$ surfaces of primed shape are obtained from surfaces of pure shape by priming (@def:priming; [@AT17, Sec. 3C, Def. 3.15]).
@@ -628,7 +628,7 @@ A @{term:def:folding-bc} passes from a simply-laced $ADE$ diagram to a non-simpl
 
 ::: {.definition #def:p1xp1 title="The base surface" defines="$Y$; ell-1|$\ell_1$; ell-2|$\ell_2$"}
 
-Let $Y = \PP^1\times\PP^1$ over $\CC$.
+Let @{term:def:p1xp1} be $\PP^1\times\PP^1$ over $\CC$.
 The Picard @{term:def:group/group} $\Pic(Y)\cong\ZZ^2$ is freely generated by the pullbacks of hyperplanes $\ell_1, \ell_2$ from the two factors.
 The intersection numbers are
 $$
@@ -687,7 +687,7 @@ The sections of $-2K_Y$ have bidegree $(4,4)$, and the invariant ones are exactl
 
 ::: {.definition #def:moduli-elliptic-k3 title="The moduli space $F_{\mathrm{ell}}$" defines="$F_{\mathrm{ell}}$; s|$s$; f|$f$"}
 
-The moduli space $F_{\mathrm{ell}}$ is the moduli space of $K3$ surfaces polarized by the @{term:def:hyperbolic-plane} $U = \latII_{1,1}$, with a choice of vectors $s, f\in U$ such that $s^2 = -2$, $f^2 = 0$ and $s\cdot f = 1$.
+The moduli space @{term:def:moduli-elliptic-k3} is the moduli space of $K3$ surfaces polarized by the @{term:def:hyperbolic-plane} $U = \latII_{1,1}$, with a choice of vectors $s, f\in U$ such that $s^2 = -2$, $f^2 = 0$ and $s\cdot f = 1$.
 For a suitable marking these are elliptic surfaces $X\to\PP^1$ with section $s$ and fiber (@def:fiber-over-point) $f$ [@ABE22, Sec. 1].
 :::
 
@@ -712,13 +712,13 @@ Its signature is $(3,19) - (1,1) = (2,18)$, and it is even and unimodular, so it
 
 The ramification and rational-curve divisors give the following compactifications [@ABE22, Sec. 1, Thms. 1.1 and 1.2].
 
-1. **Ramification divisor compactification** $\overline{F}^{\,\operatorname{ram}}$.
+1. Ramification divisor compactification $\overline{F}^{\,\operatorname{ram}}$.
    Alexeev--Brunyate--Engel [@ABE22, §2B, immediately before Def. 2.14] use the pseudoelliptic model $\bar X$ obtained by contracting the section on the Weierstrass model; the finite degree-two map $\bar X\to\PP(1,1,4)$ is the quotient by the elliptic involution. The polarizing divisor is the image $\bar R$ of the nonzero two-torsion trisection, not the full ramification on the uncontracted surface, which also contains $s$. On the smooth minimal resolution put $H=s+2f$, so $H^2=2$ and $H\cdot s=0$; the pullback of $\bar R$ has class $3H$. In the generic smooth Weierstrass case the full ramification has class $s+3H$ and is not nef, since $(s+3H)\cdot s=-2$.
 
    Mayer's fixed-component classification [@May72, Prop. 8 and Scholium, pp. 13--14], specialized to degree two, gives the unigonal case $H=s+2f$ with fixed section $s$. Laza [@Laz16, §1.3, p. 232, case (U), and §4.3, p. 253, eq. (4.8)] gives the quartic-cone map by the base-point-free system $\abs{2H}$, not $\abs H$ as printed before [@ABE22, Def. 2.14]. Indeed $\abs H$ has residual system $\abs{2f}$ mapping to a plane conic. The $\abs{2H}$ map factors through the contracted ADE model $\bar X$ and the finite double cover; it is not finite on the smooth resolution. On the generic locus the finite cover itself is not flat at the vertex: Laza's normal form gives completed rings $\mathbb C[[u,v]]^{\mu_4}\subset\mathbb C[[u,v]]^{\mu_2}$ for scalar actions, with vertex fibre $\mathbb C[x_0,x_1,x_2]/(x_0,x_1,x_2)^2$ of length four (see the [calculation in research#903](https://github.com/dzackgarza/research/issues/903#issuecomment-7463978224)). This distinction does not alter the fan comparison.
    The normalization of $\overline{F}^{\,\operatorname{ram}}$ is the @{term:def:toroidal-compactification} for the $\Gamma$-orbit of one chamber (@cons:chamber-cone), which is the union of $4$ Coxeter chambers.
 
-2. **Rational curve divisor compactification** $\overline{F}^{\,\mathrm{rc}}$.
+2. Rational curve divisor compactification $\overline{F}^{\,\mathrm{rc}}$.
    The polarizing divisor is $R = s + m\Sum_{i=1}^{24} f_i$, where $f_i$ are the $24$ singular fibers (@def:fiber-over-point) counted with multiplicity, and any $m\geq 1$ gives the same result.
    The normalization of $\overline{F}^{\,\mathrm{rc}}$ is the @{term:def:toroidal-compactification} for the $\Gamma$-orbit of a subdivision of the Coxeter chamber into $9$ sub-chambers.
 

@@ -12,9 +12,9 @@ The three embeddings $\mathbb Q[x]/(x^3-2)\to\mathbb C$ send the generic root to
 
 A single value is obtained only by naming a morphism out of the presented object:
 
-- **Stated membership** selects the unique compatible image where one exists — the real cube root is the image of the generic root under the unique embedding into $\mathbb R$.
+- Stated membership selects the unique compatible image where one exists — the real cube root is the image of the generic root under the unique embedding into $\mathbb R$.
 
-- **A convention** such as a principal branch or a sign normalization selects a morphism out of the presented object.
+- A convention such as a principal branch or a sign normalization selects a morphism out of the presented object.
 
 ## Hypotheses {#sec-hypotheses}
 

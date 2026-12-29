@@ -12,7 +12,7 @@ If the wall corresponds to a visible curve, the zero can collapse a path joining
 
 ## The tuple of integral-affine data {#sec-coble-integral-affine-tuple}
 
-::: {.definition #def:coble-integral-affine-tuple title="Marked integral-affine data for the Coble root" defines="$B(\lambda)$; r-ia|$R_{\IA}$; e-ia|$E_{\IA}$; iota-co-ia|$\iota_{\Co,IA}$; iota-d-p-ia|$\iota_{\mathrm{dP,IA}}$"}
+::: {.definition #def:coble-integral-affine-tuple title="Marked integral-affine data for the Coble root" defines="$B(\lambda)$; r-ia|$R_{\IA}$; e-ia|$E_{\IA}$; iota-co-ia|$\iota_{\Co,IA}$; iota-d-p-ia|$\iota_{\mathrm{dP,IA}}$; full lift"}
 
 Fix the K3 lattice $\lkt$, a primitive isotropic vector $e\in\lkt$, a root $\alpha\in e^\perp$ and $\lambda\in(e^\perp/\ZZ e)_\RR$. Write $\bar\alpha$ for the image of $\alpha$. A generic Type III tuple
 $$
@@ -37,7 +37,7 @@ $$
 $$
 using Poincaré duality for $[\omega]$. The class $[\Sigma_\gamma]$ is the visible-surface class modulo $f$ of [@AET23, Construction 2.39 and the paragraph after Example 2.41].
 
-A *full lift* of this datum additionally specifies the closing two-chains in the fibres used to construct $\Sigma_\gamma$ and requires
+A @{term:def:coble-integral-affine-tuple/full-lift} of this datum additionally specifies the closing two-chains in the fibres used to construct $\Sigma_\gamma$ and requires
 $$
 \chi([\Sigma_\gamma]_{\rm full})=\alpha\quad\text{in }\lkt.
 $$
@@ -221,14 +221,14 @@ Construct the marked family with its component periods and gluing, effective pol
 
 ::::
 
-::: {.definition #def:coble-root-specialization-objects title="The root closure, central scheme, divisorial cycle, and component curves"}
+::: {.definition #def:coble-root-specialization-objects title="The root closure, central scheme, divisorial cycle, and component curves" defines="one-dimensional fundamental cycle; pure curve; root-closure|$\mathcal E^{\mathrm{ad}}$; stable-closure|$\mathcal E^{\mathrm{st}}$; pure-fibre|$F^{\mathrm{pur}}$"}
 Assume an actual marked degeneration over a complex DVR $A$ with uniformizer $t$ has been constructed. Fix $\kappa\in\QQ$ with $0<\kappa<1$ and the generic smooth rational root $E_\eta$ of the resolved K3 cover, with $B_\kappa=R+\kappa E$ and $B_\kappa E_\eta=2(1-\kappa)>0$. Let
 $$
 f:\mathcal X^{\mathrm{ad}}\longrightarrow\mathcal X^{\mathrm{st}}
 $$
 be its actual stable contraction from a regular adapted divisor model for a Cartier multiple of $B_\kappa$, an isomorphism on the generic stable pair.
 
-Write $\mathcal E^{\mathrm{ad}}$ and $\mathcal E^{\mathrm{st}}$ for the scheme-theoretic closures of $E_\eta$ in these two total spaces.
+Write @{term:def:coble-root-specialization-objects/root-closure} and $\mathcal E^{\mathrm{st}}$ for the scheme-theoretic closures of $E_\eta$ in these two total spaces.
 
 1. $F^{\mathrm{ad}}=\mathcal E^{\mathrm{ad}}\times_A k$ and $F=\mathcal E^{\mathrm{st}}\times_A k$ are the ordinary scheme fibres.
 2. $Z=[F]_1$ is the one-dimensional fundamental cycle, with multiplicities given by lengths at the generic points of its curve components. It forgets all zero-dimensional embedded structure.

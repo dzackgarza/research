@@ -30,7 +30,7 @@ Two integral Hodge structures are *isogenous* when their rational
 Hodge structures are isomorphic. For a projective K3 surface $X$,
 the first Chern class identifies
 $\operatorname{NS}(X)=H^2(X,\ZZ)\cap H^{1,1}(X)$, and its
-**transcendental lattice** is
+transcendental lattice is
 $T(X)=\operatorname{NS}(X)^\perp\subset H^2(X,\ZZ)$.
 It is an integral Hodge substructure; after tensoring with $\QQ$,
 the polarization splits $H^2(X,\QQ)$ into its algebraic and
@@ -82,7 +82,7 @@ Let $L$ be a nondegenerate (@def:polarization) integral lattice of signature (@d
 =\Omega_L^+\sqcup\Omega_L^-.
 \end{align*}
 
-The superscripts name the two connected components. Choose one, $\Omega_L^+$.
+The superscripts name the two connected components. Choose one, @{term:def:hsd-period-domain/omega-l-plus}.
 :::
 
 :::{.remark #rmk:hsd-oriented-periods title="Oriented positive planes"}
@@ -123,7 +123,7 @@ Some references normalize the spinor norm by $\theta'(r_v)=-\operatorname{sign}(
 :::
 
 :::{.construction #cons:hsd-tube-coordinates title="Tube coordinates for the orthogonal domain" defines="tube coordinates; v|$V$; w-z|$w(z)$"}
-Choose real isotropic (@def:orthogonal-complement) vectors $e,f$ with $(e,f)=1$, and put $V=\langle e,f\rangle^\perp$, of signature (@def:signature) $(1,n-1)$. For $z\in V_{\mathbb C}$ set
+Choose real isotropic (@def:orthogonal-complement) vectors $e,f$ with $(e,f)=1$, and put $V=\langle e,f\rangle^\perp$, of signature (@def:signature) $(1,n-1)$. In @{term:cons:hsd-tube-coordinates}, @{term:cons:hsd-tube-coordinates/w-z} is given, for $z\in V_{\mathbb C}$, by
 
 \begin{align*}
 w(z)&=f+z-\tfrac12(z,z)e.
@@ -187,7 +187,7 @@ Inside a fixed polarized moduli space, a Noether--Lefschetz locus
 records periods with an algebraic class independent of $h$; its
 members have $\rho(X)\geq2$. The condition $\rho(X)\geq1$ is automatic
 for a polarized K3 surface.
-The moduli **stack** retains automorphisms of each polarized pair;
+The moduli stack retains automorphisms of each polarized pair;
 its coarse space retains only isomorphism classes. In characteristic
 zero the stack of primitively polarized K3 surfaces of fixed degree is
 Deligne--Mumford and its coarse space is quasiprojective. The period

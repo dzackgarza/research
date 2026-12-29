@@ -64,7 +64,7 @@ Continue a fundamental system of solutions around a positively oriented loop. At
 
 ::: {.construction #cons:integral-monodromy-by-periods title="Monodromy in an integral basis of cycles" defines="integral monodromy from periods"}
 
-In the family of @cons:pf-from-jacobian, choose a basis $\omega_1,\ldots,\omega_n$ of the full degree-$m$ de Rham cohomology over $\CC(t)$. Fix a base point $t_0$ and a loop $\ell$ along which these classes are a frame. Transport an integral basis $\gamma_1,\ldots,\gamma_n$ of $H_m(X_{t_0},\ZZ)/\mathrm{tors}$ along $\ell$. Write
+To compute @{term:cons:integral-monodromy-by-periods} for the family of @cons:pf-from-jacobian, choose a basis $\omega_1,\ldots,\omega_n$ of the full degree-$m$ de Rham cohomology over $\CC(t)$. Fix a base point $t_0$ and a loop $\ell$ along which these classes are a frame. Transport an integral basis $\gamma_1,\ldots,\gamma_n$ of $H_m(X_{t_0},\ZZ)/\mathrm{tors}$ along $\ell$. Write
 $$
 \nabla_t\omega_i=\sum_k A_{ik}\omega_k,\qquad
 P_{ij}(t)=\int_{\gamma_j(t)}\omega_i(t).
@@ -163,14 +163,14 @@ Fix a projection $x\colon C_t\to\PP^1$ of a family of smooth connected projectiv
 
 ::: {.construction #cons:branch-braid-lift title="Lifting the braid with its action on the sheets" defines="lift of a branch braid"}
 
-Write $C=C_{t_0}$, let $B\subset\PP^1$ be the branch set (including infinity if it is branched), and choose a base point $x_*$ away from the paths of the branch values. Number the $d$ points over $x_*$. Path lifting gives the @{term:def:permutation-representation/permutation-representation} $\theta\colon\pi_1(\PP^1\setminus B,x_*)\to\mathfrak S_d$. An isotopy moving the branch values along the braid and fixing $x_*$ ends at a homeomorphism $h$ of $(\PP^1,B)$. A lift $\widetilde h$ that induces the permutation $\sigma$ over $x_*$ must satisfy
+To construct a @{term:cons:branch-braid-lift}, write $C=C_{t_0}$, let $B\subset\PP^1$ be the branch set (including infinity if it is branched), and choose a base point $x_*$ away from the paths of the branch values. Number the $d$ points over $x_*$. Path lifting gives the @{term:def:permutation-representation/permutation-representation} $\theta\colon\pi_1(\PP^1\setminus B,x_*)\to\mathfrak S_d$. An isotopy moving the branch values along the braid and fixing $x_*$ ends at a homeomorphism $h$ of $(\PP^1,B)$. A lift $\widetilde h$ that induces the permutation $\sigma$ over $x_*$ must satisfy
 $$
 \theta(h_*\gamma)=\sigma\,\theta(\gamma)\,\sigma^{-1}
 \qquad\text{for every }\gamma\in\pi_1(\PP^1\setminus B,x_*).
 $$
 Conversely, when this identity holds, send sheet $i$ to sheet $\sigma(i)$ and lift paths from $x_*$. The identity makes the endpoint independent of the chosen path representing a point upstairs. This gives the unique lift with that action on the sheets [@Hat02, §1.3]. Without $\sigma$, two lifts of the same $h$ can differ by a deck transformation. For a plane equation $f(x,y,t)=0$, take $x_*$ where $f(x_*,y,t)$ has $d$ distinct finite roots throughout the loop. Continuing these roots in $t$ gives $\sigma$. Continuing the roots in $x$ around the individual branch values at fixed $t_0$ gives the permutations defining $\theta$.
 
-For an integral matrix, choose a sheet $i$ and put $H_i=\theta^{-1}(\operatorname{Stab}(i))$. This is the fundamental group of $C\setminus x^{-1}(B)$ based at that sheet. In $H_i^{\mathrm{ab}}$, kill the class of a small positive circle about **each** point of $x^{-1}(B)$ to obtain $H_1(C,\ZZ)$. A cycle of length $e$ in a branch permutation contributes one such circle, obtained by lifting $e$ turns about the corresponding branch value. The lift extends over these punctures and permutes their circles [@Hat02, §1.3; @Hat02, §2.2]. Apply $h_*$ to loops and start their lifts at $\sigma(i)$. A path back to the original base sheet identifies the two fundamental groups up to inner automorphism, which acts trivially after abelianization. Express the resulting classes in an integral basis of the quotient. Their coordinates are the columns of the required matrix.
+For an integral matrix, choose a sheet $i$ and put $H_i=\theta^{-1}(\operatorname{Stab}(i))$. This is the fundamental group of $C\setminus x^{-1}(B)$ based at that sheet. In $H_i^{\mathrm{ab}}$, kill the class of a small positive circle about each point of $x^{-1}(B)$ to obtain $H_1(C,\ZZ)$. A cycle of length $e$ in a branch permutation contributes one such circle, obtained by lifting $e$ turns about the corresponding branch value. The lift extends over these punctures and permutes their circles [@Hat02, §1.3; @Hat02, §2.2]. Apply $h_*$ to loops and start their lifts at $\sigma(i)$. A path back to the original base sheet identifies the two fundamental groups up to inner automorphism, which acts trivially after abelianization. Express the resulting classes in an integral basis of the quotient. Their coordinates are the columns of the required matrix.
 :::
 
 ::: {.example #ex:fixed-branch-values-moving-sheets title="A smooth plane quartic with stationary branch values"}

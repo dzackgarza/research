@@ -3,7 +3,7 @@
 ## Specified factorizations {#sec-specified-factorizations}
 
 ::: {.definition #def:distinguished-factorization title="Factorizations through a category" defines="factorization through a category"}
-A factorization of $F\colon C\to E$ through $D$ consists of functors $H\colon C\to D$ and $G\colon D\to E$ together with an equality $F=G\circ H$ or a specified natural @{term:def:isomorphism-of-objects/isomorphism} $F\Rightarrow G\circ H$.
+For $F\colon C\to E$, a @{term:def:distinguished-factorization} $D$ consists of functors $H\colon C\to D$ and $G\colon D\to E$ together with an equality $F=G\circ H$ or a specified natural @{term:def:isomorphism-of-objects/isomorphism} $F\Rightarrow G\circ H$.
 
 :::
 

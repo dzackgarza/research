@@ -34,7 +34,7 @@ The index calculation in [@Ste91, Remark 2.12] gives $2^7\cdot17\cdot31$.
 
 On a family of smooth Coble covers $(X\to S,\iota)$ the geometric map retains $(X,\iota)$. On its image the inverse takes the relative quotient $X/\langle\iota\rangle$, which commutes with base change (@prop:coble-enriques-maps-and-the-vhs(3)). The period of the cover is the Hodge line of its anti-invariant cohomology, transported using the marking torsor (@thm:coble-period-map-of-the-stack). For the singular-pair problem, taking the quotient after contraction and reconstructing a resolved family from the index-one cover are additional geometric operations. Their compatibility with base change and automorphisms is the equivalence asked for in @prob:cover-singular-equivalence.
 
-On period domains the lattice embedding $\eta$ instead sends a line $[\omega]$ to $[\eta_\CC(\omega)]$ in the mirror of $\delta$. For each Enriques group $\Gamma$ of @def:gamma-co-groups its descent is
+On period domains the lattice embedding @{term:cons:coble-embedding-extensions} instead sends a line $[\omega]$ to $[\eta_\CC(\omega)]$ in the mirror of $\delta$. For each Enriques group $\Gamma$ of @def:gamma-co-groups its descent is
 $$
 f^\Gamma\colon\bD(T_\Co)/R_\Gamma\longrightarrow\bD(\ten)/\Gamma,
 $$

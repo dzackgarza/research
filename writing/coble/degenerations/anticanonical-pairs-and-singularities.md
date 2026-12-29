@@ -2,13 +2,13 @@
 
 ## Anticanonical pairs and their charge
 
-::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair; anticanonical-pairs|anticanonical pairs" title="Anticanonical pairs"}
+::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair; anticanonical-pairs|anticanonical pairs; length; labeled" title="Anticanonical pairs"}
 
 An @{term:def:anticanonical-pair} $(V, D)$ consists of a smooth rational surface $V$ and a divisor $D\in\abs{-K_V}$ that is a reduced cycle of rational curves $D = \sum_{i=1}^r D_i$, with $i$ taken mod $r$, together with an @{term:def:free-module-orientation/orientation} of $D$.
 For $r\geq 2$, each $D_i$ is a smooth rational curve, and $D_i$ meets $D_{i\pm1}$ transversally.
 For $r = 1$, $D = D_1$ is an irreducible nodal (@def:nodal-enriques-surface) curve.
-The integer $r = r(D)$ is the *length* of $D$.
-The pair is *labeled* if the components of $D$ are indexed as above [@Fri15, Sec. 1].
+The integer $r = r(D)$ is the @{term:def:anticanonical-pair/length} of $D$.
+The pair is @{term:def:anticanonical-pair/labeled} if the components of $D$ are indexed as above [@Fri15, Sec. 1].
 :::
 
 ::: {.definition #def:charge defines="charge; q-v-d|$Q(V,D)$; charges|charges" title="Charge of an anticanonical pair"}
@@ -30,9 +30,9 @@ $$
 
 Let $(V, D)$ be an @{term:def:anticanonical-pair} whose divisor $D$ is a cycle of rational curves.
 
-- **Corner blowups**, at nodes of $D$ (points where two components of $D$ meet), preserve the @{term:def:charge}.
+- Corner blowups, at nodes of $D$ (points where two components of $D$ meet), preserve the @{term:def:charge}.
 
-- **Interior blowups**, at smooth points of $D$ (points lying on a single component of $D$), increase the charge by $1$
+- Interior blowups, at smooth points of $D$ (points lying on a single component of $D$), increase the charge by $1$
 
 [@Fri15, Lem. 2.2(iii)].
 Moreover, $Q(V, D)\geq0$, and $Q(V, D) = 0$ if and only if $(V, D)$ is toric [@Fri15, Lem. 2.7].
@@ -130,12 +130,12 @@ $$
 [@KM98, Def. 2.28].
 :::
 
-::: {.definition #def:mmp-singularities defines="terminal pair; canonical pair; kawamata-log-terminal-klt-pair|Kawamata log terminal (klt) pair; purely-log-terminal-plt-pair|purely log terminal (plt) pair; log-canonical-lc-pair|log canonical (lc) pair; canonical|canonical; kawamata-log-terminal-klt|Kawamata log terminal (klt); purely-log-terminal-plt|purely log terminal (plt)" title="Singularities of pairs"}
+::: {.definition #def:mmp-singularities defines="terminal pair; canonical pair; kawamata-log-terminal-klt-pair|Kawamata log terminal (klt) pair; purely-log-terminal-plt-pair|purely log terminal (plt) pair; log-canonical-lc-pair|log canonical (lc) pair; canonical|canonical; kawamata-log-terminal-klt|Kawamata log terminal (klt); purely-log-terminal-plt|purely log terminal (plt); terminal; log-canonical-lc|log canonical (lc)" title="Singularities of pairs"}
 
 With discrepancies as in @def:discrepancy, write $D = \Sum_i a_i D_i$ with distinct prime divisors $D_i$.
 The pair $(X, D)$ is
 
-- *terminal (@def:mmp-singularities)* if $\operatorname{discrep}(X, D) > 0$;
+- @{term:def:mmp-singularities/terminal} if $\operatorname{discrep}(X, D) > 0$;
 
 - @{term:def:mmp-singularities/canonical} if $\operatorname{discrep}(X, D) \geq 0$;
 
@@ -143,7 +143,7 @@ The pair $(X, D)$ is
 
 - @{term:def:mmp-singularities/purely-log-terminal-plt} if $\operatorname{discrep}(X, D) > -1$;
 
-- *log canonical (lc)* if $\operatorname{discrep}(X, D) \geq -1$
+- @{term:def:mmp-singularities/log-canonical-lc} if $\operatorname{discrep}(X, D) \geq -1$
 
 [@KM98, Def. 2.34].
 :::
@@ -160,11 +160,11 @@ The pair $(X, D)$ is @{term:def:divisorial-log-terminal/divisorial-log-terminal}
 [@KM98, Def. 2.37].
 :::
 
-::: {.definition #def:demi-normal-slc defines="demi-normal scheme; semi-log-canonical-slc-pair|semi-log canonical (slc) pair; demi-normal|demi-normal" title="Demi-normality and semi-log-canonicity"}
+::: {.definition #def:demi-normal-slc defines="demi-normal scheme; semi-log-canonical-slc-pair|semi-log canonical (slc) pair; demi-normal|demi-normal; semi-log-canonical-slc|semi-log canonical (slc)" title="Demi-normality and semi-log-canonicity"}
 
 - A @{term:def:scheme-as-lrs/scheme} $X$ is @{term:def:demi-normal-slc/demi-normal} if it satisfies Serre's condition $S_2$ and each of its codimension-$1$ points is a regular (@def:regular-ternary-lattice) point or a node [@Kol23a, Def. 11.10].
 
 - Let $X$ be demi-normal, with normalization $\pi\colon\bar X\to X$ and conductors $\Sigma\subset X$ and $\bar\Sigma\subset\bar X$.
   Let $D$ be an effective $\RR$-divisor on $X$ whose support contains no irreducible component of $\Sigma$, and let $\bar D$ be the divisorial part of $\pi^{-1}(D)$.
-  The pair $(X, D)$ is *semi-log canonical (slc)* if $K_X + D$ is $\RR$-Cartier and $(\bar X, \bar\Sigma + \bar D)$ is log canonical [@Kol23a, Def. 11.11].
+  The pair $(X, D)$ is @{term:def:demi-normal-slc/semi-log-canonical-slc} if $K_X + D$ is $\RR$-Cartier and $(\bar X, \bar\Sigma + \bar D)$ is log canonical [@Kol23a, Def. 11.11].
 :::

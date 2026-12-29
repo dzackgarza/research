@@ -46,7 +46,7 @@ An object of the homotopy fibre is $((N,t),\varphi)$ with $\varphi\colon N\xrigh
 
 ::: {.definition #def:coordinatized-module title="The two morphism conventions" defines="$\operatorname{Coord}_I(R)$"}
 
-Let $\operatorname{Coord}_I(R)$ be the category with the same objects as $\operatorname{GenFrame}_I(R)$ in which a morphism $(M,s)\to(N,t)$ is an arbitrary $R$-linear map $M\to N$.
+Let @{term:def:coordinatized-module} be the category with the same objects as $\operatorname{GenFrame}_I(R)$ in which a morphism $(M,s)\to(N,t)$ is an arbitrary $R$-linear map $M\to N$.
 Its projection to $R\text{-}\mathbf{Mod}$ is fully faithful, so it is an equivalence (@def:equivalence-of-objects) onto the replete full subcategory of modules admitting an $I$-indexed @{term:def:generating-frame/generating-frame}, and by @def:property-structure-stuff it describes a property.
 The identity on objects and the inclusion on morphisms give a faithful functor
 $$
@@ -82,9 +82,9 @@ For the Gram identity, bilinearity gives $b(su(e_i),su(e_j))=\sum_{k,l}P_{ki}G_{
 Generating frames need not lie in one $\Aut_R(R^{(I)})$-orbit: for $R=\bZ$, $I=\{1\}$ and $M=\bZ/5\bZ$, the surjections $s(1)=\bar1$ and $s'(1)=\bar2$ cannot satisfy $s'=su$, since $u=\pm1$.
 :::
 
-::: {.definition #def:cyclic-module title="Cyclic and finitely generated modules" defines="cyclic module; finitely generated module; cyclic-modules|cyclic modules; finitely-generated-modules|finitely generated modules"}
+::: {.definition #def:cyclic-module title="Cyclic and finitely generated modules" defines="cyclic module; finitely generated module; cyclic-modules|cyclic modules; finitely-generated-modules|finitely generated modules; cyclic; finitely generated"}
 
-An $R$-module $M$ is *cyclic* if it admits a @{term:def:generating-frame/generating-frame} indexed by a one-element set, and *finitely generated* if it admits one indexed by a finite set.
+An $R$-module $M$ is @{term:def:cyclic-module/cyclic} if it admits a @{term:def:generating-frame/generating-frame} indexed by a one-element set, and @{term:def:cyclic-module/finitely-generated} if it admits one indexed by a finite set.
 A @{term:def:cyclic-module} is isomorphic to $R/\Ann_R(x)$ for the image $x$ of the standard generator, and the @{term:def:cyclic-module/cyclic-modules} form a @{term:def:property-structure-stuff/replete-full-subcategory} of the @{term:def:module-subcategories} ones.
 Finite generation is the property of @def:module-subcategories that asserts that the set of finite @{term:def:generating-frame/generating-frames} on $M$ is nonempty.
 :::
@@ -109,9 +109,9 @@ It consists of a finite @{term:def:generating-frame/generating-frame} $q_M$ toge
 The module $M$ is @{term:def:finite-presentation/finitely-presented} if it admits a finite presentation.
 :::
 
-::: {.definition #def:presentation-category title="The category of finite presentations" defines="category of finite presentations; fin-pres-r|$\operatorname{FinPres}(R)$; operatorname-finpres-r|$\operatorname{FinPres}(R)$"}
+::: {.definition #def:presentation-category title="The category of finite presentations" defines="category of finite presentations; operatorname-finpres-r|$\operatorname{FinPres}(R)$"}
 
-Let $\operatorname{FinPres}(R)$ be the category whose objects are the finite presentations of @def:finite-presentation and whose morphisms are the commutative diagrams
+Let @{term:def:presentation-category/operatorname-finpres-r} be the category whose objects are the finite presentations of @def:finite-presentation and whose morphisms are the commutative diagrams
 
 \begin{tikzcd}
 R^{m} \arrow[r,"d_M"] \arrow[d,"A_1"'] &
@@ -171,7 +171,7 @@ A chain homotopy $s$ satisfies $f_0-f_0'=d^Q_1s_0$ in degree $0$, because $P_{-1
 
 ::: {.definition #def:fp-n title="Modules of type $FP_n$" defines="type $FP_n$"}
 
-For $n\ge0$, an $R$-module $M$ is of *type $FP_n$* if it admits a projective resolution (@def:resolution)
+For $n\ge0$, an $R$-module $M$ is of @{term:def:fp-n} if it admits a projective resolution (@def:resolution)
 $$
 \cdots\too P_1\too P_0\too M\too0
 $$
@@ -237,9 +237,9 @@ Since $su(a,b)=a=s(a,b)$, the element $u$ fixes $(M,s)$, so the action of @prop:
 
 ## The free module functor {#sec-free-module-functor}
 
-::: {.definition #def:free-module-functor title="Free modules on a set" defines="$R^{(-)}$; eta-i-2|$\eta_I$; eta-i|$\eta_I$"}
+::: {.definition #def:free-module-functor title="Free modules on a set" defines="$R^{(-)}$; eta-i|$\eta_I$"}
 
-Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines a functor $R^{(-)}\colon\mathbf{Set}\to R\text{-}\mathbf{Mod}$, left adjoint to the underlying-set functor $U$:
+Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines the functor @{term:def:free-module-functor} from $\mathbf{Set}$ to $R\text{-}\mathbf{Mod}$. It is left adjoint to the underlying-set functor $U$.
 $$
 \adj{\mathbf{Set}}{R\text{-}\mathbf{Mod}}{R^{(-)}}{U},
 \qquad

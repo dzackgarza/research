@@ -2,7 +2,7 @@
 
 ## Monoidal, braided, and symmetric structures {#sec-monoidal-categories}
 
-::: {.definition #def:monoidal-category title="Monoidal categories" defines="monoidal category; strict monoidal category"}
+::: {.definition #def:monoidal-category title="Monoidal categories" defines="monoidal category; strict monoidal category; strict"}
 
 A @{term:def:monoidal-category} is a tuple $\langle B,\otimes,e,\alpha,\lambda,\varrho\rangle$ consisting of a category $B$, a bifunctor $\tensor\colon B\times B\to B$, an object $e\in B$, and natural isomorphisms (@def:isomorphism-of-objects)
 $$
@@ -19,7 +19,7 @@ $$
 \colon a\tensor(e\tensor c)\too a\tensor c
 $$
 commutes for all $a,c$, and $\lambda_e=\varrho_e$.
-The category is *strict* when $\tensor$ is @{term:def:operation-axioms} and unital on the nose and $\alpha,\lambda,\varrho$ are identities [@Mac98, §VII.1].
+The category is @{term:def:monoidal-category/strict} when $\tensor$ is @{term:def:operation-axioms} and unital on the nose and $\alpha,\lambda,\varrho$ are identities [@Mac98, §VII.1].
 :::
 
 ::: {.theorem #thm:coherence title="Coherence"}
@@ -60,10 +60,10 @@ Applying the construction to $B^{\opop}$ gives the *cocartesian* monoidal struct
 For a commutative ring $R$, tensor product and direct sum give the monoidal structures $(R\text{-}\mathbf{Mod},\tensor_R,R)$ and $(R\text{-}\mathbf{Mod},\oplus,0)$. If $R\neq0$, these have nonisomorphic unit objects and hence are different structures.
 :::
 
-::: {.definition #def:braided-symmetric title="Braided and symmetric structures" defines="braiding; symmetric monoidal category"}
+::: {.definition #def:braided-symmetric title="Braided and symmetric structures" defines="braiding; symmetric monoidal category; symmetric"}
 
 A @{term:def:braided-symmetric} on a @{term:def:monoidal-category} is a natural @{term:def:isomorphism-of-objects/isomorphism} $\gamma_{a,b}\colon a\tensor b\cong b\tensor a$ satisfying the two hexagon conditions relating $\gamma$ to $\alpha$.
-A @{term:def:monoidal-category} is *symmetric* when it is equipped with a braiding satisfying
+A @{term:def:monoidal-category} is @{term:def:braided-symmetric/symmetric} when it is equipped with a braiding satisfying
 $$
 \gamma_{a,b}\circ\gamma_{b,a}=1,
 \qquad
@@ -74,9 +74,9 @@ Two composites of $\alpha,\lambda,\varrho,\gamma$, their inverses and tensor pro
 A cartesian or cocartesian monoidal structure is symmetric, with $\gamma$ the isomorphism commuting with the projections or injections.
 :::
 
-::: {.definition #def:closed-monoidal title="Closed structure and internal hom" defines="closed monoidal category; internal hom; dual object; internal-hom-ce95993|internal Hom"}
+::: {.definition #def:closed-monoidal title="Closed structure and internal hom" defines="closed monoidal category; internal hom; dual object; internal-hom-ce95993|internal Hom; closed"}
 
-A @{term:def:monoidal-category} $V$ is *closed* when it is symmetric and each functor $-\tensor b\colon V\to V$ has a specified right adjoint $[b,-]\colon V\to V$,
+A @{term:def:monoidal-category} $V$ is @{term:def:closed-monoidal/closed} when it is symmetric and each functor $-\tensor b\colon V\to V$ has a specified right adjoint $[b,-]\colon V\to V$,
 $$
 \adj{V}{V}{-\tensor b}{[b,-]},
 \qquad
@@ -91,10 +91,10 @@ The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:
 The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The canonical morphism $a\to[[a,e],e]$ need not be an isomorphism (@def:isomorphism-of-objects).
 :::
 
-::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation"}
+::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation; dual"}
 
 Let $\langle V,\tensor,e\rangle$ be a @{term:def:braided-symmetric/symmetric-monoidal-category}, with $\alpha,\lambda,\varrho$ suppressed from the notation by @thm:coherence.
-An object $a\in V$ is @{term:def:dualizable-object} when there exist an object $a^\vee$, the *dual* of $a$, and morphisms
+An object $a\in V$ is @{term:def:dualizable-object} when there exist an object $a^\vee$, the @{term:def:dualizable-object/dual} of $a$, and morphisms
 $$
 \operatorname{coev}_a\colon e\too a\tensor a^\vee,
 \qquad
@@ -205,7 +205,7 @@ The inverse axiom uses the diagonal, which the cartesian structure supplies; gro
 ## The Grothendieck group of a monoidal structure {#sec-k0}
 
 ::: {.construction #cons:monoidal-localization title="Quillen's symmetric monoidal localization" defines="$C^{-1}C$"}
-Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization $C^{-1}C$ has objects $(x,y)$ with $x,y\in C$. A morphism $(x,y)\to(x',y')$ is represented by an object $t\in C$ and isomorphisms
+Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization @{term:cons:monoidal-localization} has objects $(x,y)$ with $x,y\in C$. A morphism $(x,y)\to(x',y')$ is represented by an object $t\in C$ and isomorphisms
 $$
 f\colon t\tensor x\isoto x',\qquad g\colon t\tensor y\isoto y'.
 $$

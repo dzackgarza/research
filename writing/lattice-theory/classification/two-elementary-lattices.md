@@ -1,6 +1,6 @@
 # Indefinite even $2$-elementary lattices {#sec-indefinite-two-elementary-lattices}
 
-::: {.definition #def:two-elementary-isotropic-types title="Primitive isotropic-vector types" defines="$j_L$; r-l|$r_L$; characteristic isotropic vector; ordinary isotropic vector; odd isotropic vector; even ordinary; even characteristic; characteristic-isotropic-vectors|characteristic isotropic vectors"}
+::: {.definition #def:two-elementary-isotropic-types title="Primitive isotropic-vector types" defines="$j_L$; r-l|$r_L$; characteristic isotropic vector; ordinary isotropic vector; odd isotropic vector; even ordinary; even characteristic; characteristic-isotropic-vectors|characteristic isotropic vectors; characteristic; ordinary; odd"}
 
 Let $L$ be an @{term:def:even-lattice/even} $2$-elementary lattice.
 For every @{term:def:primitive-embedding/primitive} vector, $\divisibility_L(v)\in\theset{1,2}$.
@@ -21,7 +21,7 @@ r_L\colon
 $$
 be the restriction of the canonical quotient $\bQ/2\bZ\to\bQ/\bZ$.
 
-For $v$ with $\divisibility_L(v)=2$, its @{term:def:lattice-discriminant-class/discriminant-class} $[v^*]\in A_L^\sharp$ from @def:lattice-discriminant-class is *characteristic* when
+For $v$ with $\divisibility_L(v)=2$, its @{term:def:lattice-discriminant-class/discriminant-class} $[v^*]\in A_L^\sharp$ from @def:lattice-discriminant-class is @{term:def:two-elementary-isotropic-types/characteristic} when
 $$
 r_L\qty{q_L(x)}
 =
@@ -29,11 +29,11 @@ j_L\qty{\bar{\beta}_L([v^*],x)}
 \qquad
 \text{for every }x\in A_L^\sharp.
 $$
-Otherwise $v^*$ is *ordinary*.
+Otherwise $v^*$ is @{term:def:two-elementary-isotropic-types/ordinary}.
 
 For $e\in L^{\mathrm{prim}}[0]$, define its type by
 
-1. *odd* when $\divisibility_L(e)=1$;
+1. @{term:def:two-elementary-isotropic-types/odd} when $\divisibility_L(e)=1$;
 
 2. @{term:def:two-elementary-isotropic-types/even-ordinary} when $\divisibility_L(e)=2$ and $e^*$ is ordinary;
 

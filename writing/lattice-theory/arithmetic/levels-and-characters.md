@@ -29,7 +29,7 @@ $$
 ::: {.definition #def:modular-lattice-global title="$N$-modular lattices" defines="$N$-modular lattice; n--modular|$N$-modular"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice and $N>0$.
-The lattice is *$N$-modular* when there exists an isometry
+The lattice is @{term:def:modular-lattice-global/n--modular} when there exists an isometry
 $$
 \phi\colon L^\#(N)\isoto L.
 $$
@@ -37,9 +37,9 @@ Equivalently, the rational quadratic space $L_\bQ$ admits a similarity of multip
 For $N=1$ this is unimodularity.
 :::
 
-::: {.definition #def:lattice-bad-primes title="Bad primes of an integral lattice" defines="bad prime; sigma-l-2|$\Sigma_L$; l-b-f-p|$L_{\bF_p}$; bad-primes|bad primes; sigma-l|$\Sigma_L$"}
+::: {.definition #def:lattice-bad-primes title="Bad primes of an integral lattice" defines="bad prime; l-b-f-p|$L_{\bF_p}$; bad-primes|bad primes; sigma-l|$\Sigma_L$"}
 
-For a @{term:def:polarization/nondegenerate} integral lattice $L$, define
+For a @{term:def:polarization/nondegenerate} integral lattice $L$, define the set @{term:def:lattice-bad-primes/sigma-l} of @{term:def:lattice-bad-primes/bad-primes} by
 $$
 \Sigma_L
 \definedas
@@ -52,14 +52,14 @@ $$
 is nondegenerate.
 :::
 
-::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; delta-l|$\Delta_L$; d-l-2|$d_L$; chi-l|$\chi_L$; d-l|$d_L$"}
+::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; delta-l|$\Delta_L$; chi-l|$\chi_L$; d-l|$d_L$"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice of rank $2m$.
 Set
 $$
 \Delta_L\definedas(-1)^m\disc{L}.
 $$
-Let $d_L$ be the fundamental discriminant of $\bQ(\sqrt{\Delta_L})$, with $d_L=1$ when $\Delta_L$ is a square.
+Let @{term:def:lattice-discriminant-character/d-l} be the fundamental discriminant of $\bQ(\sqrt{\Delta_L})$, with $d_L=1$ when $\Delta_L$ is a square.
 Define
 $$
 \chi_L\colon(\bZ/|d_L|\bZ)^\times\too\theset{\pm1},

@@ -1,6 +1,6 @@
 # Stable, Heegner and centralizer groups {#sec-gamma-co-comparison}
 
-The **stable group** is
+The stable group is
 $$
 \widetilde\Orth^+(T_\Co) \definedas \Orth^+(T_\Co)^* = \Orth^+(T_\Co)\intersect\discriminantkernel{T_\Co}.
 $$
@@ -312,8 +312,8 @@ $$
 P \definedas \Orth(q_{U(2)})\times\Orth(q_{E_8(2)}) \leq \Orth(A_{T_\Co}, q_{T_\Co}),
 $$
 made a subgroup of $\Orth(A_{T_\Co},q_{T_\Co})$ by the identity on $\ZZ\tfrac12\zeta$, which every isometry of $q_{T_\Co}$ fixes (@prop:coble-discriminant-group).
-The *congruence group* is $\Gamma^{\mathrm{cong}}_{\Co,2}\definedas\rho_{T_\Co}^{-1}(P)\leq\Orth(T_\Co)$.
-The gluing $\gamma$ of @prop:gamma-en-two-gluing, respectively $\gamma_\Co$ of @prop:theta-co-exists, is *block-compatible* if it maps the $U(2)$ block $A_{U(2)}$ of its source (@def:globular-boundary) onto the $U(2)$ block $A_{U(2)}$ of $A_{T_\Co}$.
+The @{term:def:congruence-group/congruence-group} is $\Gamma^{\mathrm{cong}}_{\Co,2}\definedas\rho_{T_\Co}^{-1}(P)\leq\Orth(T_\Co)$.
+The gluing $\gamma$ of @prop:gamma-en-two-gluing, respectively $\gamma_\Co$ of @prop:theta-co-exists, is @{term:def:congruence-group/block-compatible} if it maps the $U(2)$ block $A_{U(2)}$ of its source (@def:globular-boundary) onto the $U(2)$ block $A_{U(2)}$ of $A_{T_\Co}$.
 :::
 
 ::: {.lemma #lem:coble-discriminant-blocks title="The $U(2)$ block of the Coble discriminant forms"}

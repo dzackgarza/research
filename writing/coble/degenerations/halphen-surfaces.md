@@ -5,7 +5,7 @@ part of the data. A fibration with a section is called Jacobian.
 
 ::: {.proposition #prop:halphen-surface-fibres title="Fibres of Halphen surfaces"}
 
-A relatively minimal @{term:def:halphen-surface-index} $V$ is a **Halphen surface of index $n$** if the class of its fibre is $-nK_V$.
+A relatively minimal @{term:def:halphen-surface-index} $V$ is a Halphen surface of index $n$ if the class of its fibre is $-nK_V$.
 Every relatively minimal rational elliptic surface is a Halphen surface of some index $n$.
 
 1. A Halphen surface of index $1$ is a Jacobian @{term:def:halphen-surface-index}: its fibration has no @{term:def:multiple-fibre/multiple-fibres}, equivalently it has a section.

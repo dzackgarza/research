@@ -3,7 +3,7 @@
 ::: {.convention #conv:discriminant-lattice-notation title="Discriminant-form notation" defines="$A_L$; a-l-q|$A_{L,q}$"}
 
 Throughout, $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
-Write $A_L$ and $A_{L,q}$ for the bilinear and quadratic discriminant objects of @def:discriminant.
+Write @{term:conv:discriminant-lattice-notation} and $A_{L,q}$ for the bilinear and quadratic discriminant objects of @def:discriminant.
 :::
 
 ::: {.definition #def:rank-of-free-module title="Rank of a free module" defines="rank of a free module; rank|rank"}
@@ -58,11 +58,11 @@ For a nonzero polynomial $f=\sum_{i=0}^{n}a_iX^i$ with $a_n\ne0$, the @{term:def
 For an extension field $E$ of a field $F$, the @{term:def:degree-of-field-extension/degree} $[E:F]$ is the dimension of $E$ as a vector space over $F$, possibly infinite [@Lan05, Ch. V, §1].
 :::
 
-::: {.definition #def:primitive-root-of-unity title="Primitive root of unity" defines="primitive root of unity; primitive-m-th-root-of-unity|primitive $m$-th root of unity; m-th-root-of-unity|$m$-th root of unity; primitive-m--th-root-of-unity|primitive $m$-th root of unity"}
+::: {.definition #def:primitive-root-of-unity title="Primitive root of unity" defines="primitive root of unity; m-th-root-of-unity|$m$-th root of unity; primitive-m--th-root-of-unity|primitive $m$-th root of unity"}
 
 Let $k$ be a field.
 An element $\zeta\in k$ with $\zeta^m=1$ for some integer $m\ge1$ is an $m$-th root of unity.
-If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a *primitive $m$-th root of unity*, that is, an $m$-th root of unity of exact multiplicative order $m$ [@Lan05, Ch. VI, §3].
+If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a @{term:def:primitive-root-of-unity/primitive-m--th-root-of-unity}, that is, an $m$-th root of unity of exact multiplicative order $m$ [@Lan05, Ch. VI, §3].
 :::
 
 ::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; k-plus|$K^+$; maximal-real-subfield|maximal real subfield"}
@@ -75,20 +75,20 @@ The subfield of real elements of $K$ is $K^+=\bQ(\zeta_n+\zeta_n^{-1})$, the @{t
 ::: {.definition #def:norm-element title="Norm element of a group ring" defines="norm element of a group ring; norm element"}
 
 Let $G$ be a finite group (@def:group).
-The *norm element* of the group ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
+The @{term:def:norm-element/norm-element} of the group ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
 It is central in $\bZ G$ and satisfies $hN=N=Nh$ for every $h\in G$ [@Wei94, 6.1.8].
 :::
 
-::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices"}
+::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices; nilpotent"}
 
-An element $z$ of a ring is *nilpotent* if $z^t=0$ for some $t\ge1$.
+An element $z$ of a ring is @{term:def:nilpotency-index/nilpotent} if $z^t=0$ for some $t\ge1$.
 The @{term:def:nilpotency-index/index-of-nilpotency} of nilpotency* of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
 For an endomorphism $N$ of a module, this is the least $t$ with $N^t=0$ in the ring of endomorphisms.
 :::
 
 ::: {.definition #def:minimal-prime-ideal title="Minimal prime ideal" defines="minimal prime ideal; minimal-prime-ideals|minimal prime ideals"}
 
-A prime ideal of a @{term:def:operation-axioms/commutative} ring $A$ is a *minimal prime ideal* if it is a minimal element, for inclusion, of the set of prime ideals of $A$.
+A prime ideal of a @{term:def:operation-axioms/commutative} ring $A$ is a @{term:def:minimal-prime-ideal} if it is a minimal element, for inclusion, of the set of prime ideals of $A$.
 If $A\ne0$, this set has minimal elements [@AM18, Ch. 1, Ex. 8].
 :::
 
@@ -175,14 +175,14 @@ $$
 \too
 \mathbb A_{K,f}^{\times}/(\mathbb A_{K,f}^{\times})^2.
 $$
-For spinor genera the adelic spinor kernel is the kernel on the *special* orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor kernel:
+For spinor genera the adelic spinor kernel is the kernel on the special orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor kernel:
 $$
 \Theta_{\mathbb A_f}(V)
 \definedas
 \ker\qty{\spinornorm_{\mathbb A_f}\vert_{\SO(V_{\mathbb A_f})}}.
 $$
 Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
-For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, *Algebraic Number Theory (II)*, Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
+For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, Algebraic Number Theory (II), Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
 Under this identification regard $M$ and $L$ as full lattices in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
 Changing the rational identification of $M\tensor_RK$ with $V$ changes $\alpha$ on the left by an element of $\Orth(V)$.

@@ -73,7 +73,7 @@ Finally $K_S^2=-n$: since $-2K_S=C=C_1+\cdots+C_n$ with $C_i^2=-4$ and $C_i\cdot
 
 ::: {#not:coble-table-invariants .notation title="Coble table invariants" defines="$a$; delta|$\delta$"}
 
-In @tbl-coble-lattices, $a=a(M)$ is the @{term:def:coble-discriminant-forms} of @def:p-elementary and $\delta$ is the coparity $\delta_M$ of @def:p-elementary.
+In @tbl-coble-lattices, $a=a(M)$ is the @{term:def:coble-discriminant-forms} of @def:p-elementary and @{term:not:coble-table-invariants/delta} is the coparity $\delta_M$ of @def:p-elementary.
 In [@CDL25, Table 5.1, p. 553] the number $n$ of components of $C$ is written $k$, the number $\abs{\Sigma}$ of blown-up points is written $N$, and $a(M)$ is written $l$.
 
 :::

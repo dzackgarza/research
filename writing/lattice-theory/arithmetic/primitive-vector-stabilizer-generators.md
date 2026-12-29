@@ -119,13 +119,13 @@ $$
 U_v\definedas\ker\rho_v,\qquad
 \overline G_v\definedas\im\rho_v .
 $$
-An element of $\Stab_{\Orth(L)}(v)$ preserves $M_v$ and the line $\ZZ v\subseteq M_v$, so $\rho_v$ is a well-defined homomorphism of @{term:def:group/groups}.
+An element of $\Stab_{\Orth(L)}(v)$ preserves @{term:not:primitive-vector-stabilizer-data/m-v} and the line $\ZZ v\subseteq M_v$, so $\rho_v$ is a well-defined homomorphism of @{term:def:group/groups}.
 Write $\pi_v\colon M_v\too K_v$ for the projection.
 Since $v$ is primitive in $L$, the quotient $M_v/\ZZ v$ embeds into the free abelian group $L/\ZZ v$. It is therefore free abelian. Lifting a basis of this quotient and adjoining $v$ gives $M_v$ a $\ZZ$-basis
 $$
 m_1\definedas v,\ m_2,\ \dots,\ m_{n-1},
 $$ {#eq-isotropic-complement-basis}
-and the **section** $s\colon K_v\too M_v$ is the splitting of $\pi_v$ with $s(m_i+\ZZ v)=m_i$ for $i\ge2$.
+and the section $s\colon K_v\too M_v$ is the splitting of $\pi_v$ with $s(m_i+\ZZ v)=m_i$ for $i\ge2$.
 Every section differs from $s$ by a homomorphism $\lambda\colon K_v\too\ZZ$, the section $s+\lambda v$ sending $z$ to $s(z)+\lambda(z)v$.
 :::
 
@@ -320,13 +320,13 @@ $$
 dM_v+\ZZ v\subsetneq\tilde P_v ,
 $$ {#eq-isotropic-kernel-growth}
 with quotient of order $[P_v:K_v]$ dividing $d^{n-2}$.
-The weaker-looking condition $dM_v+\ZZ v\ne M_v$ does **not** force growth: @ex:isotropic-kernel-does-not-grow is a lattice with $dM_v+\ZZ v\subsetneq M_v$ and yet $\tilde P_v=dM_v+\ZZ v$, so $P_v=K_v$ there.
+The weaker-looking condition $dM_v+\ZZ v\ne M_v$ does not force growth: @ex:isotropic-kernel-does-not-grow is a lattice with $dM_v+\ZZ v\subsetneq M_v$ and yet $\tilde P_v=dM_v+\ZZ v$, so $P_v=K_v$ there.
 In @ex:isotropic-integrality-pairing, $n=3$, $d=2$ and $[P_v:K_v]=2$, with $t(v,\tfrac12e_3)$ integral although $\tfrac12e_3\notin K_v$. Conversely, @ex:isotropic-naive-conditions-not-sufficient has $(a,L)\subseteq\ZZ$, $da\in L+\QQ v$ and $\tfrac12d(a,a)\in\ZZ$, but $t(v,a)$ is not integral.
 :::
 
 ::: {.notation #not:isotropic-image-section-data title="Section data for the image criterion" defines="$s$; kappa-s|$\kappa_s$; kappa-s-star|$\kappa_s^*$; bar-nu-psi-s|$\bar\nu_{\psi,s}$; phi-s|$\Phi_s$"}
 
-Keep the data of @not:primitive-vector-stabilizer-data, a vector $f\in L$ with $(v,f)=d$, and the section $s$ of @eq-isotropic-complement-basis.
+Keep the data of @not:primitive-vector-stabilizer-data, a vector $f\in L$ with $(v,f)=d$, and the section @{term:not:isotropic-image-section-data} of @eq-isotropic-complement-basis.
 Put
 $$
 \kappa_s\in K_v^*\definedas\Hom(K_v,\ZZ),\qquad \kappa_s(y)\definedas(f,s(y)),
@@ -563,7 +563,7 @@ $$
 H_v\definedas L/(\ZZ v\oplus M_v)
 $$
 be the gluing subobject of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the cokernel of the inclusion $\ZZ v\perp M_v\injects L$; it has finite length.
-Since $v^2\ne0$, $M_v$ is nondegenerate of rank $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
+Since $v^2\ne0$, @{term:not:anisotropic-vector-stabilizer-data} is nondegenerate of rank $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
 Put
 $$
 G_{v,\mathrm{glue}}\definedas\theset{\psi\in\Orth(M_v)\mid(\id_{\ZZ v}\oplus\bar\psi)(H_v)=H_v},

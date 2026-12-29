@@ -29,7 +29,7 @@ The transition maps have locally constant linear parts. Thus $\Lambda_B$ is a lo
 When an application marks *integral points*, it must specify a compatible subset whose chart images lie in $\Lambda$. This is additional data, and its coordinate changes use lattice translations. A lattice of tangent vectors exists even when no such point set has been selected.
 
 ::: {.definition #def:singular-integral-affine-surface title="Singular integral affine surface" defines="singular integral affine surface; essential point; integral affine sphere; integral-affine-spheres|integral affine spheres"}
-A *singular integral affine surface* is a topological surface $B$, a finite subset $\Sigma\subset B$, and an @{term:def:integral-affine-atlas} on $B\setminus\Sigma$. A point of $\Sigma$ is essential when this atlas does not extend across it. An @{term:def:singular-integral-affine-surface/integral-affine-sphere} has $B\simeq S^2$.
+A @{term:def:singular-integral-affine-surface} is a topological surface $B$, a finite subset $\Sigma\subset B$, and an @{term:def:integral-affine-atlas} on $B\setminus\Sigma$. A point of $\Sigma$ is essential when this atlas does not extend across it. An @{term:def:singular-integral-affine-surface/integral-affine-sphere} has $B\simeq S^2$.
 :::
 
 The linear holonomy around a puncture detects many essential singularities. A chosen integral triangulation, polarization, or involution is further structure; none is determined by the topological sphere. In particular, the dual complex of a degeneration determines incidence, while the @{term:def:integral-affine-atlas} is supplied by the anticanonical data [@Eng18, Prop. 3.10; @AEGS25, Thm. 4.4].
@@ -57,7 +57,7 @@ The @{term:def:ias-pseudofan} $\mathcal F(V,D)$ is the cone (@def:closed-cone) o
 The atlas extends over the cone point precisely for a toric pair [@Eng18, Prop. 3.9]. Thus a non-toric pair contributes a singular local model. Corner blowups of the pair subdivide its pseudofan without changing charge. A @{term:def:corner-blowup-class/corner-blowup-equivalence-class} records this choice of toric subdivision; it does not identify every pair with the same boundary cycle [@Eng18, Def. 3.8 and Props. 3.9–3.13].
 
 ::: {.definition #def:corner-blowup-class title="Corner blowup equivalence" defines="corner blowup equivalent; corner blowup equivalence class; cbec"}
-Two @{term:def:ias-pseudofan/pseudofans} are *corner blowup equivalent* when finite sequences of corner blowups and their inverses, with each inverse contracting a boundary $(-1)$-curve, connect them. An equivalence (@def:equivalence-of-objects) class is a *corner blowup equivalence class* (*cbec*). It retains the singular affine germ at the cone (@def:closed-cone) point while changing its triangulated presentation [@Eng18, §3].
+Two @{term:def:ias-pseudofan/pseudofans} are @{term:def:corner-blowup-class} when finite sequences of corner blowups and their inverses, with each inverse contracting a boundary $(-1)$-curve, connect them. An equivalence (@def:equivalence-of-objects) class is a @{term:def:corner-blowup-class/corner-blowup-equivalence-class} (@{term:def:corner-blowup-class/cbec}). It retains the singular affine germ at the cone (@def:closed-cone) point while changing its triangulated presentation [@Eng18, §3].
 :::
 
 ## Type III spheres {#sec-type-iii-ias}

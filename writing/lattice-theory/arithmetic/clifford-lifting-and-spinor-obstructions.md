@@ -140,7 +140,7 @@ Indeed, projection from the pullback has the same kernel as the field Clifford m
 
 ::: {.definition #def:integral-clifford-lifting-subgroup title="Integral Clifford lifting subgroup" defines="integral lifting subgroup; k-lift-r-m|$K_{\mathrm{lift},R}(M)$"}
 
-For the norm-one Clifford map $p\colon G\to O(q)$ over an arbitrary ring, define the *integral lifting subgroup*
+For the norm-one Clifford map $p\colon G\to O(q)$ over an arbitrary ring, define the @{term:def:integral-clifford-lifting-subgroup}
 $$
 K_{\mathrm{lift},R}(M)=\operatorname{im}\qty{G(R)\xrightarrow{p}O(M,q)(R)}.
 $$
@@ -170,7 +170,7 @@ K_R^{\mathrm{ev}}(M)=\operatorname{im}\qty{\operatorname{Spin}(M)(R)\to O(M,q)(R
 $$
 Thus the image of $\operatorname{Spin}$ is the residue-zero subgroup of the full spinor kernel.
 
-::: {.definition #def:generic-spinor-kernel title="Generic spinor kernel" defines="generic spinor kernel; theta-f-m|$\theta_F^M$; k-f-m-2|$K_F(M)$; k-f-m|$K_F(M)$"}
+::: {.definition #def:generic-spinor-kernel title="Generic spinor kernel" defines="generic spinor kernel; theta-f-m|$\theta_F^M$; k-f-m|$K_F(M)$"}
 
 For a domain $R$ with fraction field $F$ of characteristic different from $2$, assume only that $q_F$ is @{term:def:polarization/nondegenerate}. Define
 $$
@@ -178,7 +178,7 @@ $$
 g\mapsto\theta_F(g_F),\qquad
 K_F(M)=\ker\theta_F^M.
 $$
-Then $K_F(M)$ is the image of $E_R^{\mathrm{gen}}$, and @{term:def:module-base-change/base-change} of lifts gives
+Then @{term:def:generic-spinor-kernel/k-f-m} is the image of $E_R^{\mathrm{gen}}$, and @{term:def:module-base-change/base-change} of lifts gives
 $K_{\mathrm{lift},R}(M)\subseteq K_F(M)$.
 :::
 
@@ -435,9 +435,9 @@ For $L=M\oplus\langle2\rangle$, where the last summand has bilinear Gram matrix 
 
 ## Period groups and monodromy applications
 
-::: {.definition #def:vhs-monodromy title="Monodromy of a lattice-valued variation" defines="monodromy of a lattice-valued variation; m-v|$m_{\mathbb V}$; gamma-v|$\Gamma_{\mathbb V}$; gamma-mathbb-v|$\Gamma_{\mathbb V}$"}
+::: {.definition #def:vhs-monodromy title="Monodromy of a lattice-valued variation" defines="monodromy of a lattice-valued variation; m-v|$m_{\mathbb V}$; gamma-mathbb-v|$\Gamma_{\mathbb V}$"}
 
-Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a base point $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its parallel transport (@rmk:calculus-flat-analytic) defines
+Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a base point $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its parallel transport (@rmk:calculus-flat-analytic) defines the representation @{term:def:vhs-monodromy/m-v} and its image @{term:def:vhs-monodromy/gamma-mathbb-v} by
 $$
 m_{\mathbb V}\colon\pi_1(B,b)\longrightarrow O(L),\qquad
 \Gamma_{\mathbb V}=\operatorname{im}m_{\mathbb V}.

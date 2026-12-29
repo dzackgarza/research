@@ -1,13 +1,13 @@
 # Root systems and root lattices {#sec-root-systems}
 
 ::: {.convention #conv:root-sign title="Root-lattice sign convention" defines="$A_n$; d-n|$D_n$; e-n|$E_n$"}
-The symbols $A_n,D_n,E_n$ denote negative-definite root lattices. Coordinate realizations below use the negative standard form $\beta(e_i,e_j)=-\delta_{ij}$ on $\bZ^n$ and $\bQ^n$. Their positive-definite Euclidean realizations are obtained by the twist $(-)(-1)$ of @def:form-twist. This twist preserves the underlying module, so $L[k]=L(-1)[-k]$ as sets of vectors and $\Orth(L)=\Orth(L(-1))$ as subgroups of $\Aut_\bZ(L)$.
+The symbols @{term:conv:root-sign}, @{term:conv:root-sign/d-n} and @{term:conv:root-sign/e-n} denote negative-definite root lattices. Coordinate realizations below use the negative standard form $\beta(e_i,e_j)=-\delta_{ij}$ on $\bZ^n$ and $\bQ^n$. Their positive-definite Euclidean realizations are obtained by the twist $(-)(-1)$ of @def:form-twist. This twist preserves the underlying module, so $L[k]=L(-1)[-k]$ as sets of vectors and $\Orth(L)=\Orth(L(-1))$ as subgroups of $\Aut_\bZ(L)$.
 :::
 
 ## General root lattices
 
-::: {.definition #def:root-lattice title="Simply-laced root lattices" defines="norm-$(-2)$ root; r-l-2|$R(L)$; simple system of a definite root lattice; phi-l-2|$\Phi(L)$; root-span morphism; sigma-l|$\sigma_L$; simply-laced root lattice; r-l|$R(L)$; phi-l|$\Phi(L)$; simply-laced-root-lattices|simply-laced root lattices"}
-Let $L$ be a negative-definite integral lattice. Its *norm-$(-2)$ roots* are $R(L)\definedas L[-2]$ in the norm-shell notation of @not:lattice-basic-invariants. A *simple system* $\Phi(L)$ of $L$ is a @{term:def:based-module} of the rational span of $R(L)$ consisting of roots such that every root is an integral combination of $\Phi(L)$ with coefficients either all nonnegative or all nonpositive. The @{term:def:root-lattice/root-span-morphism} is
+::: {.definition #def:root-lattice title="Simply-laced root lattices" defines="norm-$(-2)$ root; simple system of a definite root lattice; root-span morphism; sigma-l|$\sigma_L$; simply-laced root lattice; r-l|$R(L)$; phi-l|$\Phi(L)$; simply-laced-root-lattices|simply-laced root lattices; norm-2-roots|norm-$(-2)$ roots; simple system"}
+Let $L$ be a negative-definite integral lattice. Its @{term:def:root-lattice/norm-2-roots} are $R(L)\definedas L[-2]$ in the norm-shell notation of @not:lattice-basic-invariants. A @{term:def:root-lattice/simple-system} $\Phi(L)$ of $L$ is a @{term:def:based-module} of the rational span of $R(L)$ consisting of roots such that every root is an integral combination of $\Phi(L)$ with coefficients either all nonnegative or all nonpositive. The @{term:def:root-lattice/root-span-morphism} is
 $$
 \begin{aligned}
 \sigma_L\colon\bZ^{(R(L))}&\longrightarrow L,\\
@@ -118,9 +118,9 @@ $$
 with simple system (@def:root-lattice) $\alpha_i\definedas e_i-e_{i+1}$ for $1\le i\le n$.
 :::
 
-::: {.definition #def:lattice-Dn defines="$\varepsilon_2$; root-lattice-d-n-2|root lattice $D_n$; alpha-i|$\alpha_i$; root-lattice-d-n|root lattice $D_n$" title="The root lattice $D_n$"}
+::: {.definition #def:lattice-Dn defines="$\varepsilon_2$; alpha-i|$\alpha_i$; root-lattice-d-n|root lattice $D_n$" title="The root lattice $D_n$"}
 
-The root lattice $D_n$ is the sublattice of the negative standard lattice $\ZZ^n$ cut out by the even-coordinate-sum condition, i.e. the @{term:def:kernel-cokernel} of the reduction $\varepsilon_2: \ZZ^n \to \ZZ/2\ZZ$, $x\mapsto \Sum_i x_i \bmod 2$:
+The @{term:def:lattice-Dn/root-lattice-d-n} is the sublattice of the negative standard lattice $\ZZ^n$ cut out by the even-coordinate-sum condition, i.e. the @{term:def:kernel-cokernel} of the reduction $\varepsilon_2: \ZZ^n \to \ZZ/2\ZZ$, $x\mapsto \Sum_i x_i \bmod 2$:
 $$
 D_n \definedas \ZZ^n_{\mathrm{ev}}
 = \theset{ x = (x_1,\dots,x_n)\in \ZZ^n \mid \textstyle\Sum_{i=1}^n x_i \equiv 0 \pmod{2} }
@@ -189,7 +189,7 @@ claimed form.
 
 ::: {.definition #def:lattice-En defines="root lattice $E_8$; v-8|$v_8$; root-lattice-e-7|root lattice $E_7$; root-lattice-e-6|root lattice $E_6$" title="The exceptional root lattices"}
 
-The root lattice $E_8$ is realized inside $\QQ^8$ with the negative standard pairing as
+The @{term:def:lattice-En} is realized inside $\QQ^8$ with the negative standard pairing as
 $$
 E_8 \definedas \theset{ x\in \ZZ^8 \union (\ZZ^8 + \tfrac12 v_8) \mid
 \textstyle\Sum_{i=1}^8 x_i \equiv 0 \pmod 2 },
@@ -290,17 +290,17 @@ $$
 :::
 
 ::: {.definition #def:root-system-F4 title="The root system $F_4$" defines="$\alpha_i$"}
-Equip $\bQ^4$ with the negative standard form. The @{term:def:root-system-base/root-system} $F_4$ consists of the $24$ *long roots* (@def:root-system-Bn-Cn)
+Equip $\bQ^4$ with the negative standard form. The @{term:def:root-system-base/root-system} $F_4$ consists of the $24$ long roots (@def:root-system-Bn-Cn)
 $$
 \theset{\pm e_i\pm e_j\st1\le i<j\le4}
 $$
-of square $-2$ and the $24$ *short roots* (@def:root-system-Bn-Cn)
+of square $-2$ and the $24$ short roots (@def:root-system-Bn-Cn)
 $$
 \theset{\pm e_i\st1\le i\le4}
 \cup
 \theset{\tfrac12(\pm e_1\pm e_2\pm e_3\pm e_4)}
 $$
-of square $-1$, with all $16$ sign choices in the latter set. A base (@def:root-system-base) is
+of square $-1$, with all $16$ sign choices in the latter set. The roots @{term:def:root-system-F4} of the following list form a base (@def:root-system-base).
 $$
 \alpha_1=e_2-e_3,\quad
 \alpha_2=e_3-e_4,\quad
@@ -325,13 +325,13 @@ $$
 
 The realization of $E_8$ in the $E_n$ lattice definition (@def:lattice-En) is an instance of a general overlattice construction for the $D_n$ family.
 
-::: {.definition #def:plus-construction title="The plus construction" defines="plus construction; v-plus|$v_+$; v-2|$v_-$; d-n-plus|$D_n^+$; d-n|$D_n^-$; v|$v_+$"}
+::: {.definition #def:plus-construction title="The plus construction" defines="plus construction; v-2|$v_-$; d-n-plus|$D_n^+$; d-n|$D_n^-$; v|$v_+$"}
 For the negative standard lattice $D_n$ of @def:lattice-Dn, put
 $$
 v_+\definedas\tfrac12(1,\ldots,1),
 \qquad v_-\definedas\tfrac12(-1,1,\ldots,1)
 $$
-inside $\bQ^n$. Define the subsets
+inside $\bQ^n$. The @{term:def:plus-construction} defines the subsets
 $$
 D_n^+\definedas D_n\union(v_++D_n),
 \qquad D_n^-\definedas D_n\union(v_-+D_n).

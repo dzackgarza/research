@@ -25,7 +25,7 @@ than a Kulikov-type normal crossings model.
 
 ::: {.definition #def:dlt-involution-pair title="Polarized involution pair" defines="$(K+D)$-trivial polarized involution pair; polarized involution pair; involution pair"}
 
-A *$(K+D)$-trivial polarized involution pair* $(X,D,\iota)$ consists
+A @{term:def:dlt-involution-pair} $(X,D,\iota)$ consists
 of a normal projective surface $X$, a reduced effective divisor $D$,
 and an involution preserving $D$, subject to three conditions:
 

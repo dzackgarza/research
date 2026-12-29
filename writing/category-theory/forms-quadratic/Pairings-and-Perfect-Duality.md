@@ -5,7 +5,7 @@ Fix a commutative ring $R$. The tensor product, @{term:def:closed-monoidal/inter
 ## Pairings of two modules {#sec-general-pairings}
 
 ::: {.definition #def:module-pairing title="Bilinear pairings with general source and value modules" defines="$R$-bilinear pairing; pair-r-w-a-b|$\operatorname{Pair}_{R,W}(A,B)$; category of pairings; pair-r-w|$\mathbf{Pair}_{R,W}$"}
-For $A,B,W\in R\text{-}\mathbf{Mod}$, an *$R$-bilinear pairing* of $A$ and $B$ with values in $W$ is a morphism
+For $A,B,W\in R\text{-}\mathbf{Mod}$, an @{term:def:module-pairing} of $A$ and $B$ with values in $W$ is a morphism
 $$
 b\colon A\tensor_R B\longrightarrow W
 $$
@@ -114,7 +114,7 @@ For an open set $U\subseteq\RR^d$, let $\mathcal D(U)=C_c^\infty(U,\RR)$ with it
 :::
 
 ::: {.construction #cons:kernel-pairing title="The pairing associated to a distributional kernel" defines="pairing associated to a distributional kernel"}
-Write $\mu_\RR\colon\RR\times\RR\to\RR$ for multiplication. For $K\in\mathcal D'(U\times U)$ (@def:distribution-dual), put
+Write $\mu_\RR\colon\RR\times\RR\to\RR$ for multiplication. For $K\in\mathcal D'(U\times U)$ (@def:distribution-dual), define the @{term:cons:kernel-pairing} by
 $$
 b_K(f,g)=K(f\otimes g),\qquad
 (f\otimes g)(x,y)=\mu_\RR(f(x),g(y)),\qquad

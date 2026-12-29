@@ -28,7 +28,7 @@ The toroidal loci are the fan cases of [@AEGS25, Lemmas 5.6 and 5.7].
 
 ::: {.notation #not:sterk-cusp-labels title="Two indexings of the boundary" defines="$i_1\dots i_k$"}
 
-The $0$-cusps carry Sterk's numbering $1,\dots,5$, as in the five-cusp example (@ex:fen2_five_cusps). A $1$-cusp is denoted $i_1\dots i_k$ when its closure contains the $0$-cusps $i_1,\dots,i_k$ [@AEGS25 Not. 3.1]; there are nine of them,
+The $0$-cusps carry Sterk's numbering $1,\dots,5$, as in the five-cusp example (@ex:fen2_five_cusps). A $1$-cusp is denoted @{term:not:sterk-cusp-labels} when its closure contains the $0$-cusps $i_1,\dots,i_k$ [@AEGS25 Not. 3.1]; there are nine of them,
 $$
 12,\quad 13,\quad 14,\quad 15,\quad 245,\quad 34,\quad 35,\quad 45,\quad 55 .
 $$
@@ -94,23 +94,23 @@ These counts are obtained from the numbers $4+4$, $2+8$, $3+15$, $4+12$, $5+17$ 
 Each item gives the topological type of the reduced dual complex $\Gamma(\mcz_0)$ [@AEGS25, Prop. 4.8], the numbers of Type II and Type III rays, and the integral-affine-structure (IAS) involution $\iota_{\En,\IA}$ [@AEGS25, Prop. 4.5].
 The toroidal and semitoroidal cusps are those of @thm:fen2_main(2).
 
-1. **Cusp 1**: Semitoroidal.
+1. Cusp 1: Semitoroidal.
    $\Gamma(\mcz_0) = \RP^2$.
    $2$ Type II rays, $0$ Type III. IAS involution: $180^\circ$ rotation $+$ flip hemispheres.
 
-2. **Cusp 2**: Toroidal.
+2. Cusp 2: Toroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
    $2$ Type II rays, $7$ Type III. IAS involution: vertical flip of both hemispheres.
 
-3. **Cusp 3**: Semitoroidal.
+3. Cusp 3: Semitoroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
    $2$ Type II rays, $7$ Type III. IAS involution: diagonal flip.
 
-4. **Cusp 4**: Toroidal.
+4. Cusp 4: Toroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
    $4$ Type II rays, $7$ Type III. IAS involution: horizontal flip.
 
-5. **Cusp 5**: Semitoroidal.
+5. Cusp 5: Semitoroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
    $3$ Type II rays, $0$ Type III. IAS involution: flip hemispheres.
 :::
@@ -137,7 +137,7 @@ Taking orthogonal complements turns this into the chain $U(2)\hookrightarrow U(2
 
 Let $e\in\ten$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector.
 Let $\overline{T}_{\mathrm{En}} = e^\perp/e$ in $\ten$ and $\overline{T}_{\mathrm{dP}} = e^\perp/e$ in $\tdp$, so that $\overline{T}_{\mathrm{En}}\subset\overline{T}_{\mathrm{dP}}$.
-Let $J = -\overline{I}_{\mathrm{En}}$ be the involution of $\overline{T}_{\mathrm{dP}}$ induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
+Let $J = -\overline{I}_{\mathrm{En}}$ be the involution of @{term:cons:fen2-cusp-involutions/overline-t-d-p} induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
 The five involutions $J$ below are numbered by the $0$-cusps in Sterk's numbering, and the simple roots $\alpha_k$ of the @{term:def:coxeter-vinberg-diagram} $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) are numbered as in [@AEGS25, Fig. 5].
 
 | Cusp | $\overline{T}_{\mathrm{dP}}$ | Involution $J$ | $\overline{T}_{\mathrm{dP}}^{J=1}$ |

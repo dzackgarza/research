@@ -2,7 +2,7 @@
 
 ## Kulikov degenerations
 
-::: {.definition #def:kulikov-model title="Kulikov models" defines="Kulikov model; semistable; k-trivial|$K$-trivial; kulikov-models|Kulikov models; k--trivial|$K$-trivial"}
+::: {.definition #def:kulikov-model title="Kulikov models" defines="Kulikov model; semistable; kulikov-models|Kulikov models; k--trivial|$K$-trivial"}
 
 A @{term:def:kulikov-model} is a degeneration $\mcx \to \Delta$ of K3 surfaces where:
 
@@ -12,7 +12,7 @@ A @{term:def:kulikov-model} is a degeneration $\mcx \to \Delta$ of K3 surfaces w
 
 3. The relative dualizing sheaf is trivial: $\omega_{\mcx/\Delta} \cong \OO_{\mcx}$.
 
-Such a model is @{term:def:kulikov-model/semistable} by conditions (1) and (2) and *$K$-trivial* by condition (3).
+Such a model is @{term:def:kulikov-model/semistable} by conditions (1) and (2) and @{term:def:kulikov-model/k--trivial} by condition (3).
 :::
 
 ::: {.theorem #thm:kulikov-existence title="Existence of $K$-trivial semistable modifications"}
@@ -40,18 +40,18 @@ The theorem produces a semistable modification with trivial total canonical divi
 
 **Correction (2026-12-13).** The Enriques case ($m=2$) of Kulikov's original Theorem I is false, as the translator's note on p. 958 of [@Kul77] explicitly records, citing Persson's flower-pot counterexamples (1977, §3.3 and Appendix 2). The erroneous Enriques conclusion cannot be used to infer the existence of a semistable modification with trivial bicanonical bundle. Alexeev–Engel–Garza–Schaffler [@AEGS25, Proposition 4.8 and Remarks 4.11–4.12] instead treat dlt quotient models. See the [source and provenance correction](https://github.com/dzackgarza/research/issues/950#issuecomment-7673769562) for the distinction and the outstanding Enriques question.
 
-::: {.definition #def:kulikov-types title="Type I, II, III Kulikov degenerations" defines="log monodromy; type-lat-i|Type $\latI$; type-lat-ii|Type $\latII$; type-iii|Type $\mathrm{III}$; type-lati|Type $\latI$; type-latii|Type $\latII$; type-mathrm-iii|Type $\mathrm{III}$"}
+::: {.definition #def:kulikov-types title="Type I, II, III Kulikov degenerations" defines="log monodromy; type-lati|Type $\latI$; type-latii|Type $\latII$; type-mathrm-iii|Type $\mathrm{III}$"}
 
 Let $T$ be the unipotent Picard--Lefschetz monodromy of a @{term:def:kulikov-model} and let $N = \log T$ be the associated @{term:def:kulikov-types} operator, a nilpotent endomorphism.
 Depending on the @{term:def:nilpotency-index} of $N$, @{term:def:kulikov-model/kulikov-models} are classified into three types [@Kul77, Thm. II]:
 
-- *Type $\latI$* ($N = 0$): $\mcx_0$ is a smooth K3 surface.
+- @{term:def:kulikov-types/type-lati} ($N = 0$): $\mcx_0$ is a smooth K3 surface.
 
-- *Type $\latII$* ($N^2 = 0$, $N \neq 0$): $\mcx_0 = V_1 + \cdots + V_n$ is a chain of surfaces glued along elliptic curves $V_i\cap V_{i+1}$.
+- @{term:def:kulikov-types/type-latii} ($N^2 = 0$, $N \neq 0$): $\mcx_0 = V_1 + \cdots + V_n$ is a chain of surfaces glued along elliptic curves $V_i\cap V_{i+1}$.
   The ends $V_1$ and $V_n$ are rational surfaces and $V_2, \dots, V_{n-1}$ are elliptic ruled surfaces.
   The dual complex is an interval.
 
-- *Type $\mathrm{III}$* ($N^3 = 0$, $N^2 \neq 0$): $\mcx_0$ is a union of rational surfaces glued along rational curves, forming an anticanonical cycle on each component.
+- @{term:def:kulikov-types/type-mathrm-iii} ($N^3 = 0$, $N^2 \neq 0$): $\mcx_0$ is a union of rational surfaces glued along rational curves, forming an anticanonical cycle on each component.
   The dual complex is a triangulation of the @{term:def:spheres} $S^2$; the component intersection data give it the structure of an integral affine sphere (@def:singular-integral-affine-surface) [@Eng18, Proposition 3.10; @AEGS25, Theorem 4.4].
 :::
 
@@ -116,7 +116,7 @@ For a normal crossings Type III surface $X_0$, its infinitesimal smoothing sheaf
 $$
 T^1_{X_0}=\mathcal{E}xt^1_{\OO_{X_0}}(\Omega^1_{X_0},\OO_{X_0}),
 $$
-an invertible sheaf on the double locus $(X_0)_{\mathrm{sing}}$. The surface is *$d$-semistable* if $T^1_{X_0}\simeq\OO_{(X_0)_{\mathrm{sing}}}$ [@AET23, §2A].
+an invertible sheaf on the double locus $(X_0)_{\mathrm{sing}}$. The surface is @{term:def:d-semistability} if $T^1_{X_0}\simeq\OO_{(X_0)_{\mathrm{sing}}}$ [@AET23, §2A].
 :::
 
 ::: {.theorem #thm:type-iii-d-semistable-smoothing title="Smoothing a Type III surface"}
@@ -187,10 +187,10 @@ For a one-parameter degeneration of polarized K3 surfaces over a punctured disk,
 
 The boundary components of $\bbcpt{\ftd}$ are classified by the @{term:def:nilpotency-index} of $N$:
 
-- **Type $\latII$ degenerations (1-cusps)**: $N \neq 0$, $N^2 = 0$.
+- Type $\latII$ degenerations (1-cusps): $N \neq 0$, $N^2 = 0$.
   The weight filtration is 3-step ($W_0 \subset W_1 \subset W_2 \subset W_3$), and $\Gr_2^W = I^\perp / I = \overline{T}_I$ has a pure polarized Hodge structure of weight 2.
 
-- **Type $\mathrm{III}$ degenerations (0-cusps)**: $N^2 \neq 0$, $N^3 = 0$.
+- Type $\mathrm{III}$ degenerations (0-cusps): $N^2 \neq 0$, $N^3 = 0$.
   The weight filtration is of maximal length.
   These correspond to normal crossing varieties whose dual complex is a triangulation of $S^2$.
 :::

@@ -8,7 +8,7 @@ belong to $\operatorname{SL}_2(\bZ)\ltimes\RR^2$
 
 ::: {.definition #def:singular_ias title="Integral-affine singularity" defines="integral-affine singularity"}
 
-An *integral-affine singularity* is an integral-affine cone germ modeled
+An @{term:def:singular_ias} is an integral-affine cone germ modeled
 by the pseudofan $\mathcal F(V,D)$ of an anticanonical pair
 (@def:ias-pseudofan), together with the following ray data. Choose a
 representative after corner blow-ups and a sequence of successively
@@ -35,7 +35,7 @@ charge is $24$, independently of the number of singular points
 ::: {.definition #def:integral-affine-divisor title="Integral-affine divisor" defines="integral-affine divisor; unhyphenated|integral affine divisor; r-ia|$R_{\IA}$"}
 
 Let $B$ be an integral-affine sphere with the singularity data above.
-An *integral-affine divisor* $R_{\IA}$ consists of:
+An @{term:def:integral-affine-divisor} $R_{\IA}$ consists of:
 
 1. A finite graph in $B$ with rational-slope line segments as edges
    $v_{ij}$ and an integer weight $n_{ij}$ on each edge.
@@ -51,9 +51,9 @@ with a chosen triangulation means that each graph edge is a union of
 edges of that triangulation [@ABE22, Definition 5.21].
 :::
 
-::: {.definition #def:polarizing-integral-affine-divisor title="Polarizing integral-affine divisor" defines="polarizing integral-affine divisor"}
+::: {.definition #def:polarizing-integral-affine-divisor title="Polarizing integral-affine divisor" defines="polarizing integral-affine divisor; polarizing"}
 
-An @term:def:integral-affine-divisor is *polarizing* if every $L_i$ is
+An @term:def:integral-affine-divisor is @{term:def:polarizing-integral-affine-divisor/polarizing} if every $L_i$ is
 nef and at least one $L_i$ is big [@ABE22, Definition 5.18].
 :::
 
@@ -321,7 +321,7 @@ dictionary; the gluing periods and changes of model must also be tracked.
 
 ::: {.definition #def:admissible-mirror-cusp title="An admissible isotropic vector" defines="$m$-admissible"}
 Let $M\hookrightarrow\lkt$ be a primitive (@def:primitive-embedding) hyperbolic lattice (@not:reflection-groups-sign-convention) and put
-$N=M^\perp$. A primitive @{term:def:orthogonal-complement/isotropic} vector $f\in N$ is *$m$-admissible*
+$N=M^\perp$. A primitive @{term:def:orthogonal-complement/isotropic} vector $f\in N$ is @{term:def:admissible-mirror-cusp}
 if $\operatorname{div}_N(f)=m$ and there is a primitive isotropic
 $g\in N$ with $(f,g)=m$ and $\operatorname{div}_N(g)=m$
 [@Dol96, §5, Definition preceding Lemma 5.4].

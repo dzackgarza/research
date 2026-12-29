@@ -2,8 +2,8 @@
 
 The scheme $X$, its complexification $X_{\mathbb C}$ and the sheaves $\mathcal O_{X_{\mathbb C}}$, $\mathcal O^h_{X_{\mathbb C}}$ are as in @conv:calculus-complex-setting.
 
-::: {.definition #def:calculus-holomorphic-module title="Holomorphic modules and sections" defines="holomorphic structure on a complex $\mathcal O_X$-module; holomorphic-o-x-module|holomorphic $\mathcal O_X$-module; holomorphic section; e-h|$E^h$; bar-partial-e|$\bar\partial_E$"}
-Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A *holomorphic structure on $E$* is a $\mathbb C$-linear morphism of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
+::: {.definition #def:calculus-holomorphic-module title="Holomorphic modules and sections" defines="holomorphic structure on a complex $\mathcal O_X$-module; holomorphic-o-x-module|holomorphic $\mathcal O_X$-module; holomorphic section; e-h|$E^h$; bar-partial-e|$\bar\partial_E$; holomorphic-structure-on-e|holomorphic structure on $E$; sheaf-of-holomorphic-sections-of-e|sheaf of holomorphic sections of $E$"}
+Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A @{term:def:calculus-holomorphic-module/holomorphic-structure-on-e} is a $\mathbb C$-linear morphism of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
 $$
 \bar\partial_E\colon E_J\to\Omega^{0,1}_{X_{\mathbb C}}(E_J):=\Omega^{0,1}_{X_{\mathbb C}}\otimes_{\mathcal O_{X_{\mathbb C}}}E_J
 $$
@@ -11,9 +11,9 @@ satisfying the Leibniz rule
 $$
 \bar\partial_E(f.s)=(\bar\partial(f)\otimes s)+f.\bar\partial_E(s)\qquad\forall f\in\mathcal O_{X_{\mathbb C}},\ s\in E_J
 $$
-and $\bar\partial_E^2=0$. Here $\bar\partial_E$ is extended to $\Omega^{0,1}_{X_{\mathbb C}}(E_J)\to\Omega^{0,2}_{X_{\mathbb C}}(E_J)$ by $\alpha\otimes s\mapsto\bar\partial(\alpha)\otimes s-\alpha\wedge\bar\partial_E(s)$, as in @def:calculus-exterior-connection, with $\bar\partial$ as in @rmk:calculus-types. We refer to $(E,J_E,\bar\partial_E)$ as a *holomorphic $\mathcal O_X$-module*.
+and $\bar\partial_E^2=0$. Here $\bar\partial_E$ is extended to $\Omega^{0,1}_{X_{\mathbb C}}(E_J)\to\Omega^{0,2}_{X_{\mathbb C}}(E_J)$ by $\alpha\otimes s\mapsto\bar\partial(\alpha)\otimes s-\alpha\wedge\bar\partial_E(s)$, as in @def:calculus-exterior-connection, with $\bar\partial$ as in @rmk:calculus-types. We refer to $(E,J_E,\bar\partial_E)$ as a @{term:def:calculus-holomorphic-module/holomorphic-o-x-module}.
 
-A smooth section $s\in E$ is said to be a *holomorphic section* if $\bar\partial_E(s)=0$. We write $E^h:=\ker(\bar\partial_E)$ for the *sheaf of holomorphic sections of $E$*, which is an $\mathcal O^h_{X_{\mathbb C}}$-module. For a complex vector bundle on a complex manifold, such an operator determines a holomorphic structure [@Huy05, Theorem 2.6.26].
+A smooth section $s\in E$ is said to be a @{term:def:calculus-holomorphic-module/holomorphic-section} if $\bar\partial_E(s)=0$. We write $E^h:=\ker(\bar\partial_E)$ for the @{term:def:calculus-holomorphic-module/sheaf-of-holomorphic-sections-of-e}, which is an $\mathcal O^h_{X_{\mathbb C}}$-module. For a complex vector bundle on a complex manifold, such an operator determines a holomorphic structure [@Huy05, Theorem 2.6.26].
 :::
 
 ::: {.proposition #prop:calculus-holomorphic-module-integrable title="A holomorphic structure and the integrability of $J_X$"}
@@ -60,7 +60,7 @@ For complex connections the second condition alone is the condition of [@Huy05, 
 :::
 
 ::: {.definition #def:calculus-holomorphic-connection title="Holomorphic connections" defines="holomorphic connection; partial-e|$\partial_E$"}
-Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over an almost complex scheme $(X,J_X)$. A *holomorphic connection* on $E$ is a $\mathbb C$-linear morphism of sheaves between $\mathcal O^h_{X_{\mathbb C}}$-modules
+Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over an almost complex scheme $(X,J_X)$. A @{term:def:calculus-holomorphic-connection} on $E$ is a $\mathbb C$-linear morphism of sheaves between $\mathcal O^h_{X_{\mathbb C}}$-modules
 $$
 \partial_E\colon E^h\to\Omega^{1,0}_{X_{\mathbb C}}(E^h):=\Omega^{1,0}_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h
 $$

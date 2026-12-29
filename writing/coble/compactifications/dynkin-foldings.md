@@ -2,7 +2,7 @@
 
 ::: {#not:folding-sign-convention .notation title="Sign convention" defines="negative definite root lattice"}
 
-Root lattices are negative definite (@def:definiteness) and roots have norm $-2$ (@def:root-lattice).
+We use the @{term:not:folding-sign-convention} convention (@def:definiteness), with roots of norm $-2$ (@def:root-lattice).
 :::
 
 ## Foldings of simply-laced diagrams
@@ -24,7 +24,7 @@ This is [@Kac90, Prop. 7.9(b), (e), (f)].
 
 ::: {.definition #def:folded-root title="Orbit sums in the fixed lattice" defines="$[\alpha]$; orbit-sum vector; beta-alpha|$\beta_{[\alpha]}$; phi-sum-g|$\Phi_{\mathrm{sum}}^G$; folded-roots|folded roots; folded root"}
 
-Let $L$ be a nondegenerate integral lattice, let $\Phi\subset L$ be a specified $G$-stable set of roots, and let $G\subset\Orth(L)$ be finite. For a distinct-element orbit $O=[\alpha]\subset\Phi$, set
+Let $L$ be a nondegenerate integral lattice, let $\Phi\subset L$ be a specified $G$-stable set of roots, and let $G\subset\Orth(L)$ be finite. Write @{term:def:folded-root} for the orbit $O$ of $\alpha$ in $\Phi$. Summing over distinct elements, set
 $$
 \beta_O=\sum_{\alpha'\in O}\alpha'\in L^G,\qquad
 \Phi_{\mathrm{sum}}^G=\{\beta_O:O\in\Phi/G\}.
@@ -56,11 +56,11 @@ $$
 The nonzero orbit sums therefore do not form an integral root system under the hypotheses of a root-set action alone. Also, the involution $-\id$ of $A_1$ has zero as its only root-orbit sum.
 :::
 
-::: {.definition #def:fixed-lattice-chamber-groups title="The groups in a chamber-folding comparison"}
+::: {.definition #def:fixed-lattice-chamber-groups title="The groups in a chamber-folding comparison" defines="restricted wall arrangement; full integral-root reflection group; folded|$W_{\mathrm{fold}}$; centralizer|$C_W(\sigma)$; reflection-subgroup|$W(G_M)$"}
 
 Let $L$ be an even hyperbolic lattice with a chosen positive cone, $W\leq\Orth^+(L)$ a reflection group with chamber $C$ and specified primitive inward wall normals $\Pi$, and $\sigma\in\Orth(L)$ an involution. Put $M=L^\sigma$ and assume its real fixed subspace meets the positive cone.
 
-1. The restricted wall arrangement consists of the proper hyperplanes $\alpha^\perp\cap M_\mathbb R$ for ambient mirrors under consideration. Its facet normals are projections of ambient roots, with duplicate hyperplanes removed.
+1. The @{term:def:fixed-lattice-chamber-groups} consists of the proper hyperplanes $\alpha^\perp\cap M_\mathbb R$ for ambient mirrors under consideration. Its facet normals are projections of ambient roots, with duplicate hyperplanes removed.
 2. If $\sigma C=C$, conjugation preserves the Coxeter generators of $W$. Its fixed subgroup is $C_W(\sigma)=\{w\in W:w\sigma=\sigma w\}$, with restriction homomorphism $\operatorname{res}\colon C_W(\sigma)\to\Orth(M)$.
 3. Given those primitive facet normals whose reflections preserve $M$, their reflections generate a subgroup $W_{\mathrm{fold}}\leq\Orth^+(M)$.
 4. For an independently specified arithmetic group $G_M\leq\Orth^+(M)$, put $W(G_M)=\langle s_r:s_r\in G_M,\ r\in M\text{ primitive},\ r^2<0\rangle$. The full integral-root reflection group is the special case $G_M=\Orth^+(M)$.
@@ -84,13 +84,13 @@ Treat separately an involution which does not preserve the chosen chamber, inclu
 Number the simple roots as in Bourbaki and write Gram matrices for the positive-definite root lattices; the Gram matrices in the convention of @def:root-lattice are their negatives.
 For each diagram automorphism below, the simple roots in one orbit are pairwise orthogonal, and the @{term:def:folded-root/folded-roots} of @def:folded-root have the following Gram matrices.
 
-- **$A_5 \to B_3(2)$**: for the involution with orbits $\{\alpha_1, \alpha_5\}, \{\alpha_2, \alpha_4\}, \{\alpha_3\}$, the Gram matrix is $\begin{pmatrix} 4 & -2 & 0 \\ -2 & 4 & -2 \\ 0 & -2 & 2 \end{pmatrix} = 2\, G_{B_3}$ (norms $4, 4, 2$: two long, one short).
+- $A_5 \to B_3(2)$: for the involution with orbits $\{\alpha_1, \alpha_5\}, \{\alpha_2, \alpha_4\}, \{\alpha_3\}$, the Gram matrix is $\begin{pmatrix} 4 & -2 & 0 \\ -2 & 4 & -2 \\ 0 & -2 & 2 \end{pmatrix} = 2\, G_{B_3}$ (norms $4, 4, 2$: two long, one short).
 
-- **$D_4 \to C_3$**: for the involution with orbits $\{\alpha_1\}, \{\alpha_2\}, \{\alpha_3, \alpha_4\}$, the Gram matrix is $\begin{pmatrix} 2 & -1 & 0 \\ -1 & 2 & -2 \\ 0 & -2 & 4 \end{pmatrix} = G_{C_3}$.
+- $D_4 \to C_3$: for the involution with orbits $\{\alpha_1\}, \{\alpha_2\}, \{\alpha_3, \alpha_4\}$, the Gram matrix is $\begin{pmatrix} 2 & -1 & 0 \\ -1 & 2 & -2 \\ 0 & -2 & 4 \end{pmatrix} = G_{C_3}$.
 
-- **$D_4 \to G_2$**: for the automorphism of order $3$ with orbits $\{\alpha_2\}, \{\alpha_1, \alpha_3, \alpha_4\}$, the Gram matrix is $\begin{pmatrix} 2 & -3 \\ -3 & 6 \end{pmatrix} = G_{G_2}$.
+- $D_4 \to G_2$: for the automorphism of order $3$ with orbits $\{\alpha_2\}, \{\alpha_1, \alpha_3, \alpha_4\}$, the Gram matrix is $\begin{pmatrix} 2 & -3 \\ -3 & 6 \end{pmatrix} = G_{G_2}$.
 
-- **$E_6 \to F_4(2)$**: for the involution with orbits $\{\alpha_1, \alpha_6\}, \{\alpha_3, \alpha_5\}, \{\alpha_4\}, \{\alpha_2\}$, the Gram matrix is $\begin{pmatrix} 4 & -2 & 0 & 0 \\ -2 & 4 & -2 & 0 \\ 0 & -2 & 2 & -1 \\ 0 & 0 & -1 & 2 \end{pmatrix} = 2\, G_{F_4}$.
+- $E_6 \to F_4(2)$: for the involution with orbits $\{\alpha_1, \alpha_6\}, \{\alpha_3, \alpha_5\}, \{\alpha_4\}, \{\alpha_2\}$, the Gram matrix is $\begin{pmatrix} 4 & -2 & 0 & 0 \\ -2 & 4 & -2 & 0 \\ 0 & -2 & 2 & -1 \\ 0 & 0 & -1 & 2 \end{pmatrix} = 2\, G_{F_4}$.
 
 Here $G_{B_3}$, $G_{C_3}$, $G_{G_2}$ and $G_{F_4}$ are the Gram matrices of the simple roots of the @{term:def:root-system-base/root-systems} in their Bourbaki coordinates, and the scaling notation $B_3(2)$ and $F_4(2)$ records the factor $2$.
 In each case the type is the Langlands dual of the type of the fixed point subalgebra in @prop:classical-foldings, as the orbit sums are its simple coroots.
@@ -100,7 +100,7 @@ In each case the type is the Langlands dual of the type of the fixed point subal
 
 ::: {#not:short-and-long-roots-tdp .notation title="Short and long roots of $\tdp$" defines="$\Phi^2$; phi-4|$\Phi^4$"}
 
-$\Phi^2$ denotes the @{term:def:2elementary-roots/short-roots} ($(-2)$-roots) and $\Phi^4$ the @{term:def:2elementary-long-root/long-roots} ($(-4)$-roots, of @{term:def:lattice-divisibility/divisibility} $2$) of @def:k-root.
+@{term:not:short-and-long-roots-tdp} denotes the @{term:def:2elementary-roots/short-roots} ($(-2)$-roots) and $\Phi^4$ the @{term:def:2elementary-long-root/long-roots} ($(-4)$-roots, of @{term:def:lattice-divisibility/divisibility} $2$) of @def:k-root.
 :::
 
 ::: {.lemma #lem:root-folding-tdp title="Root folding criterion"}
@@ -179,13 +179,13 @@ The last statement and the list (1)--(3) together are the forward direction of [
 
 A @{term:def:mirror-move} is a lattice-theoretic operation governed by the existence of a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector $\eta \in T$ of a specified type and splitting [@AE22, Def. 5.6, printed p. 23]:
 
-- *Odd/simple:* $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
+- Odd/simple: $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
   The new invariants are $(r-2, a, \delta)$: the odd move preserves the @{term:def:lattice-coparity}.
 
-- *Even ordinary (@def:two-elementary-isotropic-types):* $\divisibility_T(\eta) = 2$ and $\eta^*$ is ordinary, splitting as $T \cong U(2) \oplus K$.
+- Even ordinary (@def:two-elementary-isotropic-types): $\divisibility_T(\eta) = 2$ and $\eta^*$ is ordinary, splitting as $T \cong U(2) \oplus K$.
   The new invariants are $(r-2, a-2, \delta)$: the @{term:def:two-elementary-isotropic-types/even-ordinary} move preserves the coparity and lowers the discriminant generator length (@def:coble-discriminant-forms) by two.
 
-- *Even, characteristic:* $\divisibility_T(\eta) = 2$ and $\eta^*$ is characteristic, splitting as $T \cong I_{1,1}(2) \oplus K$.
+- Even, characteristic: $\divisibility_T(\eta) = 2$ and $\eta^*$ is characteristic, splitting as $T \cong I_{1,1}(2) \oplus K$.
   The move is possible only from a lattice of coparity $\delta = 1$, and the new invariants are $(r-2, a-2, 0)$.
 
 The move replaces $T$ with $\overline{T}_\eta = \eta^{\perp T}/\eta$.

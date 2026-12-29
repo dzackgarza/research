@@ -78,10 +78,10 @@ Hence $(2)\Longleftrightarrow(6)$.
 
 ## Primitive-embedding groupoid and orbit sets
 
-::: {.definition #def:coble-embedding-equivalence title="The groupoid of primitive embeddings" defines="groupoid of primitive embeddings; prim-emb-s|$\mathbf{PrimEmb}_S$; emb-s-l|$\Emb(S,L)$; fixed-target isomorphism classes; primitive-subobject orbit set; mathbf-primemb-s|$\mathbf{PrimEmb}_S$"}
+::: {.definition #def:coble-embedding-equivalence title="The groupoid of primitive embeddings" defines="groupoid of primitive embeddings; emb-s-l|$\Emb(S,L)$; fixed-target isomorphism classes; primitive-subobject orbit set; mathbf-primemb-s|$\mathbf{PrimEmb}_S$"}
 
 Fix a lattice $S$.
-Let $\mathbf{PrimEmb}_S$ be the @{term:def:core/core} of the @{term:def:subcategory} of the undercategory
+Let @{term:def:coble-embedding-equivalence/mathbf-primemb-s} be the @{term:def:core/core} of the @{term:def:subcategory} of the undercategory
 $S/\mathbf{Lat}_\ZZ$ on @{term:def:primitive-embedding/primitive} morphisms.
 Thus its objects are @{term:def:primitive-embedding/primitive-embeddings} $\iota\colon S\injects M$, and a morphism
 from $\iota_1\colon S\injects M_1$ to $\iota_2\colon S\injects M_2$ is an isometry
@@ -213,7 +213,7 @@ Then $j\definedas\iota_S\perp\iota_T\colon S\perp T\injects L$ is an even @{term
 $$
 0\too S\perp T\xrightarrow{j}L\too H_j\too0.
 $$
-Let $h_{j,q}\colon(H_j,0)\injects A_{S,q}\perp A_{T,q}$ be its @{term:def:orthogonal-complement/isotropic} quadratic @{term:def:subobject-relation} from @thm:nikulin-gluing.
+For the @{term:cons:embedding-gluing-data}, let $h_{j,q}\colon(H_j,0)\injects A_{S,q}\perp A_{T,q}$ be its @{term:def:orthogonal-complement/isotropic} quadratic @{term:def:subobject-relation} from @thm:nikulin-gluing.
 
 Primitivity implies that the two projections of $h_{j,q}$ are monomorphisms.
 Write the induced quadratic subobjects as
@@ -263,7 +263,7 @@ The last arrow restricts characters from $L/S$ to $T/S$. In particular the two d
 
 The orthogonal square models have nondegenerate even symmetric integral $\ZZ$-lattices as objects, including zero.
 
-::: {.definition #def:lattice-square-models title="Rational and integral orthogonal square models"}
+::: {.definition #def:lattice-square-models title="Rational and integral orthogonal square models" defines="rational orthogonal model; integral orthogonal pushout model; primitive integral model"}
 
 For a commutative square of isometric embeddings with corners
 $$
@@ -273,12 +273,12 @@ A&\longrightarrow&B\\
 C&\longrightarrow&D,
 \end{matrix}
 $$
-identify the images in $D_{\QQ}$. In the *rational orthogonal model* the distinguished squares satisfy
+identify the images in $D_{\QQ}$. In the @{term:def:lattice-square-models} the distinguished squares satisfy
 $$
 D_{\QQ}=A_{\QQ}\perp(B_{\QQ}\ominus A_{\QQ})
                   \perp(C_{\QQ}\ominus A_{\QQ}),
 $$
-where $\ominus$ means the orthogonal complement of the indicated nondegenerate subspace. The *integral orthogonal pushout model* additionally requires $B\cap C=A$ and $B+C=D$ as abelian groups. Both directions of arrows may be arbitrary isometric embeddings; the *primitive integral model* restricts every arrow to a primitive isometric embedding. Denote their zeroth squares groups by $K_0^{\square,\mathrm{rat}}$, $K_0^{\square,\mathrm{int}}$ and $K_0^{\square,\mathrm{prim}}$.
+where $\ominus$ means the orthogonal complement of the indicated nondegenerate subspace. The @{term:def:lattice-square-models/integral-orthogonal-pushout-model} additionally requires $B\cap C=A$ and $B+C=D$ as abelian groups. Both directions of arrows may be arbitrary isometric embeddings; the @{term:def:lattice-square-models/primitive-integral-model} restricts every arrow to a primitive isometric embedding. Denote their zeroth squares groups by $K_0^{\square,\mathrm{rat}}$, $K_0^{\square,\mathrm{int}}$ and $K_0^{\square,\mathrm{prim}}$.
 :::
 
 These are squares categories in the sense of [@CKMZ26, Definitions 1.1 and 1.3]. For example, pasting along $A\subset B\subset E$ successively adds the orthogonal complements $B_{\QQ}\ominus A_{\QQ}$ and $E_{\QQ}\ominus B_{\QQ}$; their sum is $E_{\QQ}\ominus A_{\QQ}$. The other direction is identical. Integral pushouts are closed under pasting, primitive embeddings under composition, and all three conditions under orthogonal sum. Zero is initial in both arrow categories. The two ordinary orthogonal-sum squares with bottom-right corner $X\perp Y$ satisfy the additional hypothesis of that paper's Theorem 3.1. Thus these groups have generators $[L]$ and relations
@@ -424,7 +424,7 @@ For an odd prime $p$, write a Jordan decomposition of a nondegenerate integral s
 $$
 L\cong\mathop{\perp}_{j\ge0}U_j(p^j).
 $$
-Only finitely many unimodular constituents $U_j$ are nonzero. Put $r_j=\operatorname{rk}U_j$ and $(-1)^{e_j}=(\det U_j/p)$, with $e_j=0$ if $r_j=0$. The local isometry class is determined by $(r_j,e_j)_j$ [@CS10, Chapter 15, §7, Theorem 9]. Its orthogonal-sum group completion is
+The exponent $j$ of each nonzero constituent is its @{term:not:jordan-scales}. Only finitely many unimodular constituents $U_j$ are nonzero. Put $r_j=\operatorname{rk}U_j$ and $(-1)^{e_j}=(\det U_j/p)$, with $e_j=0$ if $r_j=0$. The local isometry class is determined by $(r_j,e_j)_j$ [@CS10, Chapter 15, §7, Theorem 9]. Its orthogonal-sum group completion is
 $$
 \ZZ[t]\oplus\mathbf F_2[t],\qquad
 L\longmapsto(R(t),E(t))=\qty{\sum r_jt^j,\sum e_jt^j}.
@@ -548,9 +548,9 @@ $(t-1)^2P_2$, exactly the kernel of $f\mapsto(f(1),f'(1))$. This map is onto usi
 
 ### A canonical graded functor and a finite-congruence higher theorem
 
-::: {.definition #def:orthogonal-sum-spectrum title="The orthogonal-sum group-completion spectrum"}
+::: {.definition #def:orthogonal-sum-spectrum title="The orthogonal-sum group-completion spectrum" defines="$E^\perp(\mathcal C)$; orthogonal-sum group-completion spectrum"}
 
-For a symmetric monoidal isometry groupoid $\mathcal C$, let $E^\perp(\mathcal C)$ be the connective spectrum associated to the group completion of the $E_\infty$-space $B\mathcal C$ under orthogonal sum.
+For a symmetric monoidal isometry groupoid $\mathcal C$, let @{term:def:orthogonal-sum-spectrum} be the connective spectrum associated to the group completion of the $E_\infty$-space $B\mathcal C$ under orthogonal sum.
 :::
 
 For odd $p$, let $\mathcal C$ be the groupoid of finite free $\ZZ_p$-modules with integral symmetric form nonsingular over $\QQ_p$ and all integral isometries. Let $\mathcal D$ be the groupoid of finite-support sequences of nondegenerate symmetric $\mathbf F_p$-spaces, with componentwise isometries.
@@ -683,7 +683,7 @@ R \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & \widehat 
 K \arrow[r] & \mathbb A_{K,f}
 \end{tikzcd}
 
-is a pullback of commutative rings (@def:pullback-square). Indeed an element of $K$ is integral at every finite place exactly when it lies in $R$. For an integral lattice $L$ whose pairing is nonsingular over $K$, put $V=L\otimes_R K$ and $\widehat L=L\otimes_R\widehat R$. Write $G$ for the orthogonal group of $V$ over $K$. Each $g\in G(\mathbb A_{K,f})$ gives the integral lattice
+is a pullback of commutative rings (@def:pullback-square). Indeed an element of $K$ is integral at every finite place exactly when it lies in $R$. For an integral lattice $L$ whose pairing is nonsingular over $K$, put $V=L\otimes_R K$ and $\widehat L=L\otimes_R\widehat R$. Write $G$ for the orthogonal group of $V$ over $K$. By @{term:cons:adelic-gluing-genus}, each $g\in G(\mathbb A_{K,f})$ gives the integral lattice
 $$
 L_g=V\cap g\widehat L\ \subset V\otimes_K\mathbb A_{K,f}.
 $$
@@ -698,10 +698,10 @@ $$
 These double cosets describe precisely the classes of @def:genus whose fraction-field pairing is isometric to $V$: the converse follows by identifying the rational spaces, using the local integral isometries at the finitely many places where the lattices differ, and using the identity elsewhere. For nonsingular symmetric pairings the local isometries at all places imply the rational isometry by Hasse--Minkowski, as in @def:spinor-genus-partition, so in that case their number is the @{term:def:genus/class-number}. When this @{term:def:genus/class-set} is finite and its stabilizers are finite, their reciprocal orders sum to the mass (@def:mass). For instance $E_8^{\perp2}$ and $D_{16}^+$ are different global classes with the same local isometry types (@ex:rank16-genus-spinor-partition).
 :::
 
-::: {.definition #def:adelic-form-groupoids title="Adelic form groupoids"}
+::: {.definition #def:adelic-form-groupoids title="Adelic form groupoids" defines="$\mathcal F(C)$; adelic form groupoids"}
 
 Let $R=\mathcal O_K$, $S=R\setminus\{0\}$, $B=\prod_{v<\infty}R_v$ and
-$A=\mathbb A_{K,f}=S^{-1}B$. For $C=R,B,K,A$, let $\mathcal F(C)$ be the isometry groupoid of finite projective $C$-modules with symmetric pairing whose adjoint becomes invertible over $S^{-1}C$. At $K,A$ it must already be invertible; at $R,B$ it need not be. One may instead impose $b(x,x)\in2C$ throughout. Use orthogonal sum as monoidal operation.
+$A=\mathbb A_{K,f}=S^{-1}B$. For $C=R,B,K,A$, let @{term:def:adelic-form-groupoids} be the isometry groupoid of finite projective $C$-modules with symmetric pairing whose adjoint becomes invertible over $S^{-1}C$. At $K,A$ it must already be invertible; at $R,B$ it need not be. One may instead impose $b(x,x)\in2C$ throughout. Use orthogonal sum as monoidal operation.
 :::
 
 The equality $A=S^{-1}B$ follows because an adele has nonintegral coordinates at finitely many places, and a nonzero element of the product of the requisite denominator ideals clears them. This is a finite-support condition, not merely invertibility of each separate local adjoint.
@@ -929,8 +929,8 @@ The module kernel of $F_m$ is $(\frac1mL)/L\simeq L/mL$ and its value kernel is 
 The value kernel cannot be replaced by the image of $\kappa_m$. For $L=\langle2\rangle$ and $m=2$, the latter image is zero while $W_m(L)=\frac12\mathbb Z/\mathbb Z$. The category retains the entire value module even when the restricted form does not generate it.
 :::
 
-::: {.definition #def:simultaneous-discriminant-spinor-kernel title="Simultaneous discriminant and spinor kernel" defines="simultaneous discriminant and spinor kernel; widetilde-orth-plus-l|$\widetilde\Orth^+(L)$; widetilde-orth-l|$\widetilde\Orth^+(L)$"}
-Let $\Orth^+(L)\injects\Orth(L)$ be the spinor kernel of @def:lattice-spinor-kernels. Define $\widetilde\Orth^+(L)$ by the pullback (@def:pullback-square)
+::: {.definition #def:simultaneous-discriminant-spinor-kernel title="Simultaneous discriminant and spinor kernel" defines="simultaneous discriminant and spinor kernel; widetilde-orth-l|$\widetilde\Orth^+(L)$"}
+Let $\Orth^+(L)\injects\Orth(L)$ be the spinor kernel of @def:lattice-spinor-kernels. Define @{term:def:simultaneous-discriminant-spinor-kernel/widetilde-orth-l} by the pullback (@def:pullback-square)
 
 \begin{tikzcd}
 \widetilde\Orth^+(L) \arrow[r] \arrow[d] & \widetilde\Orth(L) \arrow[d] \\

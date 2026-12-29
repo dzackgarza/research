@@ -75,7 +75,7 @@ The double coset set controlling the split of the full $\Orth(\ten)$-orbit by th
 
 ::: {.question #qst:coble_root_orbit_uniqueness title="Are the $(-2)$ vectors of $\ten$ with Coble complement one $\gent$-orbit?"}
 
-A **Coble root** is a $(-2)$ vector $\alpha\in\ten$ with $\alpha^{\perp\ten}\cong T_\Co$, and $\delta$ is one, with $\delta^{\perp\ten} = T_\Co$ itself (@lem:coble-heegner-vector).
+A Coble root is a $(-2)$ vector $\alpha\in\ten$ with $\alpha^{\perp\ten}\cong T_\Co$, and $\delta$ is one, with $\delta^{\perp\ten} = T_\Co$ itself (@lem:coble-heegner-vector).
 The question is whether the Coble roots are one orbit (@def:group-orbit) under $\gent$, the group of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the discriminant representation (@def:discriminant-rep) and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7] define it as the image of the isometries of the K3 lattice that commute with the Enriques involution and fix the degree-$2$ polarization.
 Sterk writes this group $\Gamma$, and it is $\gent$ and not $\Orth(\ten)$ by @prop:sterk-group-identification(1); the full group contains it with index $2^7\cdot17\cdot31 = 67\,456$ (@prop:gamma-en-two-index).
 That difference is the whole content of the question, since a single $\Orth(\ten)$-orbit can split into several $\gent$-orbits, so the single $\Orth(\ten)$-orbit of $(-2)$ vectors [@Nam85, Thm. 2.13] is not an answer.
@@ -138,7 +138,7 @@ The orbit statement is about the action on the lattice, so it is unaffected by w
 
 ::: {.definition #def:gamma-co-en title="The Enriques restriction and its positive subgroup" defines="$R_{\gent}^{+}$"}
 
-For the Heegner vector $\delta$ of @lem:coble-heegner-vector, use the restriction image $R_{\gent}\leq\Orth(T_\Co)$ of @def:gamma-co-groups(4). Its subgroup acting on the chosen period component is
+For the Heegner vector $\delta$ of @lem:coble-heegner-vector, use the restriction image $R_{\gent}\leq\Orth(T_\Co)$ of @def:gamma-co-groups(4). Its subgroup @{term:def:gamma-co-en} acting on the chosen period component is
 $$
 R_{\gent}^{+}=R_{\gent}\cap\Orth^+(T_\Co).
 $$

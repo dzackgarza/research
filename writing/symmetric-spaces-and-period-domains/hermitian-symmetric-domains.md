@@ -32,8 +32,8 @@ Indeed, a first-order graph is a map $F\to V/F$, and $\det Q\otimes\det S\cong\d
 The split real orthogonal group $\operatorname O(g,g)$ does not give type $II_g$ by selecting positive maximal complex isotropics: if $z=x+iy$ is complex isotropic and $\beta(z,\bar z)>0$, then $x,y$ span a positive real two-plane, and a positive complex $g$-plane would require a positive real $2g$-plane in signature $(g,g)$. Type $II_g$ has real form $\operatorname{SO}^*(2g)$, as in the table [@Viv14, §3.2].
 :::
 
-:::{.definition #def:hsd-tube-type title="Tube domains" defines="tube domain; tube type"}
-A *tube domain* is $V+iC\subset V_{\mathbb C}$, where $V$ is a real vector space and $C\subset V$ is an open cone (@def:closed-cone). A bounded symmetric domain is *of tube type* if it is biholomorphic to such a domain.
+:::{.definition #def:hsd-tube-type title="Tube domains" defines="tube domain; tube type; of tube type"}
+A @{term:def:hsd-tube-type} is $V+iC\subset V_{\mathbb C}$, where $V$ is a real vector space and $C\subset V$ is an open cone (@def:closed-cone). A bounded symmetric domain is @{term:def:hsd-tube-type/of-tube-type} if it is biholomorphic to such a domain.
 :::
 
 The irreducible tube types are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$, and $VI$ [@Viv14, Corollary 4.45]. The product $IV_2$ is also of tube type. In BDI this is the Hermitian case, where one signature index is two.
@@ -41,7 +41,7 @@ The irreducible tube types are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$
 ## Siegel space and polarized tori {#sec-hsd-siegel}
 
 :::{.definition #def:hsd-siegel title="Siegel upper half-space and disc" defines="Siegel upper half-space; h-n|$\mathfrak H_n$; Siegel disc; d-n|$\mathfrak D_n$"}
-Set
+Define the @{term:def:hsd-siegel} and the @{term:def:hsd-siegel/siegel-disc} by
 
 \begin{align*}
 \mathfrak H_n&=\{Z=A+iB:A,B\in\operatorname{Sym}_n(\mathbb R),\ B>0\},\\

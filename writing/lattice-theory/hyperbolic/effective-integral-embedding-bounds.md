@@ -1,6 +1,6 @@
 # Effective bounds for integral embeddings {#sec-effective-integral-embedding-bounds}
 
-Let $A\in\operatorname{Sym}_m(\bZ)$ and $G\in\operatorname{Sym}_n(\bZ)$ be nondegenerate Gram matrices in *selected* bases. An embedding has column matrix $X$ with $X^TGX=A$. Write $\|C\|_\infty=\max_{ij}|C_{ij}|$. A bound containing one representative in every target-isometry orbit suffices for the unconstrained existence problem. A bound containing **every** embedding also permits arbitrary decidable conditions on its coordinates.
+Let $A\in\operatorname{Sym}_m(\bZ)$ and $G\in\operatorname{Sym}_n(\bZ)$ be nondegenerate Gram matrices in *selected* bases. An embedding has column matrix $X$ with $X^TGX=A$. Write $\|C\|_\infty=\max_{ij}|C_{ij}|$. A bound containing one representative in every target-isometry orbit suffices for the unconstrained existence problem. A bound containing every embedding also permits arbitrary decidable conditions on its coordinates.
 
 ## Definite targets {#sec-definite-embedding-bound}
 

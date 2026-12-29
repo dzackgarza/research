@@ -4,7 +4,7 @@ The scheme $X$, its tangent sheaf $\mathcal T_{X/k}$ and its differentials are a
 
 ## Pairings and positivity {#sec-calculus-pairings}
 
-::: {.definition #def:calculus-real-positivity title="Symmetric, positive and nondegenerate pairings" defines="positive semidefinite; positive-definite-at-p|positive definite at $p$; nondegenerate-at-p|nondegenerate at $p$"}
+::: {.definition #def:calculus-real-positivity title="Symmetric, positive and nondegenerate pairings" defines="positive semidefinite; positive-definite-at-p|positive definite at $p$; nondegenerate-at-p|nondegenerate at $p$; symmetric; positive-semi-definite-at-p|positive (semi)definite at $p$; positive-semi-definite|positive (semi)definite; nondegenerate"}
 Let $X/\operatorname{Spec}\mathbb R$ be a scheme and let $E_1,E_2$ be $\mathcal O_X$-modules. A pairing $g\colon E_1\otimes_{\mathcal O_X}E_2\to\mathcal O_X$ induces two morphisms [@HK24, Definitions 3.1, 7.1 and 7.3]
 $$
 g_1\colon E_1\to\operatorname{Hom}_{\mathcal O_X}(E_2,\mathcal O_X),\qquad g_2\colon E_2\to\operatorname{Hom}_{\mathcal O_X}(E_1,\mathcal O_X),
@@ -13,13 +13,13 @@ with $g_1(s)=g(s\otimes-)$ and $g_2(t)=g(-\otimes t)$. Setting $E=E_1=E_2$, we s
 $$
 g\colon E\otimes_{\mathcal O_X}E\to\mathcal O_X
 $$
-is *symmetric* if $g_1=g_2$. Letting $p\colon\operatorname{Spec}\mathbb R\to X$ be an $\mathbb R$-point of $X$, we say $g$ is *positive (semi)definite at $p$* if the induced symmetric bilinear form on the finite-dimensional $\mathbb R$-module $p^*E$ is positive (semi)definite (@def:definiteness). We say $g$ is *positive (semi)definite* if it is positive (semi)definite at every point $p$. We say that $g$ is *nondegenerate at $p$* if the morphism $p^*E\to\operatorname{Hom}_{\mathbb R}(p^*E,p^*\mathcal O_X)$ induced by $p^*g$ is an isomorphism (@def:isomorphism-of-objects), and *nondegenerate* if it is nondegenerate at every point $p$.
+is @{term:def:calculus-real-positivity/symmetric} if $g_1=g_2$. Letting $p\colon\operatorname{Spec}\mathbb R\to X$ be an $\mathbb R$-point of $X$, we say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite-at-p} if the induced symmetric bilinear form on the finite-dimensional $\mathbb R$-module $p^*E$ is positive (semi)definite (@def:definiteness). We say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite} if it is positive (semi)definite at every point $p$. We say that $g$ is @{term:def:calculus-real-positivity/nondegenerate-at-p} if the morphism $p^*E\to\operatorname{Hom}_{\mathbb R}(p^*E,p^*\mathcal O_X)$ induced by $p^*g$ is an isomorphism (@def:isomorphism-of-objects), and @{term:def:calculus-real-positivity/nondegenerate} if it is nondegenerate at every point $p$.
 :::
 
 ## Metrics and Riemannian schemes {#sec-calculus-riemannian-schemes}
 
-::: {.definition #def:calculus-metric-module title="Metrics on $\mathcal O_X$-modules" defines="metric on an $\mathcal O_X$-module; metric-o-x-module|metric $\mathcal O_X$-module; Riemannian metric on a scheme; Riemannian scheme"}
-Let $X$ be a smooth scheme over $k$ and $E$ an $\mathcal O_X$-module on $X$. A *(Riemannian) metric on $E$* is a morphism of $\mathcal O_X$-modules
+::: {.definition #def:calculus-metric-module title="Metrics on $\mathcal O_X$-modules" defines="metric on an $\mathcal O_X$-module; metric-o-x-module|metric $\mathcal O_X$-module; Riemannian metric on a scheme; Riemannian scheme; riemannian-metric-on-e|(Riemannian) metric on $E$; riemannian-metric|(Riemannian) metric"}
+Let $X$ be a smooth scheme over $k$ and $E$ an $\mathcal O_X$-module on $X$. A @{term:def:calculus-metric-module/riemannian-metric-on-e} is a morphism of $\mathcal O_X$-modules
 $$
 g\in\operatorname{Hom}_{\mathcal O_X}(E\otimes_{\mathcal O_X}E,\mathcal O_X)=(E\otimes_{\mathcal O_X}E)^\vee
 $$
@@ -27,9 +27,9 @@ which induces a nondegenerate bilinear form on fibers
 $$
 g_x\colon E(x)\otimes_{\kappa(x)}E(x)\to\kappa(x)
 $$
-for all closed points $x\in X$. We refer to $(E,g)$ as a *metric $\mathcal O_X$-module*. When $E$ is finite locally free (@def:finite-locally-free-module), $(E\otimes_{\mathcal O_X}E)^\vee\cong E^\vee\otimes_{\mathcal O_X}E^\vee$ (@rmk:calculus-duality), and $g$ is a section of $E^\vee\otimes_{\mathcal O_X}E^\vee$.
+for all closed points $x\in X$. We refer to $(E,g)$ as a @{term:def:calculus-metric-module/metric-o-x-module}. When $E$ is finite locally free (@def:finite-locally-free-module), $(E\otimes_{\mathcal O_X}E)^\vee\cong E^\vee\otimes_{\mathcal O_X}E^\vee$ (@rmk:calculus-duality), and $g$ is a section of $E^\vee\otimes_{\mathcal O_X}E^\vee$.
 
-A *(Riemannian) metric* on a smooth scheme $X/k$ is a metric $g$ on $E:=\mathcal T_{X/k}$. We call $(X,g)$ a *Riemannian scheme*.
+A @{term:def:calculus-metric-module/riemannian-metric} on a smooth scheme $X/k$ is a metric $g$ on $E:=\mathcal T_{X/k}$. We call $(X,g)$ a @{term:def:calculus-metric-module/riemannian-scheme}.
 :::
 
 ::: {.proposition #prop:calculus-metric-perfect title="A metric identifies a finite locally free module with its dual"}
@@ -47,8 +47,8 @@ The statements are local. Let $U\subseteq X$ be open with a frame $e_1,\ldots,e_
 Assume (1), and let $Z\subseteq U$ be the closed subset where $\det G(x)=0$. On a manifold each point is closed, so $Z=\emptyset$. Let $X$ be a smooth scheme over $k$. It is locally of finite type over a field, so its underlying space is Jacobson [@stacks-02J6, Lemma 29.16.10]. Then $U$ is Jacobson, and a closed point of $U$ is closed in $X$ [@stacks-005X, Lemma 5.18.5]. If $Z\neq\emptyset$, then $Z$ contains a closed point of $U$ [@stacks-005U, Definition 5.18.1]. At this closed point of $X$ the form $g_x$ is degenerate, which contradicts (1). Hence $Z=\emptyset$, which is (4). $\square$
 :::
 
-::: {.definition #def:calculus-isometric-endomorphism title="Endomorphisms compatible with metrics" defines="endomorphism compatible with a metric"}
-Let $X$ be a scheme and $F\in\operatorname{End}_{\mathcal O_X}(E)$ for $(E,g)$ a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say $F$ is *compatible with $g$* if
+::: {.definition #def:calculus-isometric-endomorphism title="Endomorphisms compatible with metrics" defines="endomorphism compatible with a metric; compatible-with-g|compatible with $g$"}
+Let $X$ be a scheme and $F\in\operatorname{End}_{\mathcal O_X}(E)$ for $(E,g)$ a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say $F$ is @{term:def:calculus-isometric-endomorphism/compatible-with-g} if
 $$
 g(F(s),F(t))=g(s,t)\qquad\forall s,t\in E,
 $$
@@ -57,12 +57,12 @@ i.e. $F$ induces isometries on all fibers. When $X$ is a smooth scheme over $k$ 
 
 ## Metric connections {#sec-calculus-metric-connections}
 
-::: {.definition #def:calculus-metric-connection title="Metric connections on schemes" defines="compatible with $g$; connection compatible with a metric; orthogonal connection"}
-Let $X$ be a smooth scheme and let $(E,g)$ be a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say a connection (@def:calculus-connection) $\nabla$ on $E$ is *compatible with the metric $g$* on $E$ if
+::: {.definition #def:calculus-metric-connection title="Metric connections on schemes" defines="compatible with $g$; connection compatible with a metric; orthogonal connection; compatible-with-the-metric-g|compatible with the metric $g$; orthogonal"}
+Let $X$ be a smooth scheme and let $(E,g)$ be a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say a connection (@def:calculus-connection) $\nabla$ on $E$ is @{term:def:calculus-metric-connection/compatible-with-the-metric-g} on $E$ if
 $$
 \partial_v(g(s,t))=g(\nabla_v(s),t)+g(s,\nabla_v(t))\in\mathcal O_X\qquad\forall v\in\mathcal T_{X/k},\ \forall s,t\in E,
 $$
-noting that $g(s,t)\in\mathcal O_X$ and $\partial_v\colon\mathcal O_X\to\mathcal O_X$ is the derivation associated to $v$. We also say that $\nabla$ is *orthogonal* with respect to $g$. This can be abbreviated
+noting that $g(s,t)\in\mathcal O_X$ and $\partial_v\colon\mathcal O_X\to\mathcal O_X$ is the derivation associated to $v$. We also say that $\nabla$ is @{term:def:calculus-metric-connection/orthogonal} with respect to $g$. This can be abbreviated
 $$
 d(g(s,t))=g(\nabla(s),t)+g(s,\nabla(t))\in\Omega_X,
 $$

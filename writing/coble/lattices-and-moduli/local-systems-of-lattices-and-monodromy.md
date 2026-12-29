@@ -22,12 +22,12 @@ The inverse image local system is locally constant on $[0,1]$. Choose a finite c
 
 ::: {.definition #def:transport-and-monodromy title="Transport and the monodromy representation" defines="transport along $\gamma$; gamma-star|$\gamma^*$; monodromy representation; rho|$\rho$; monodromy group; monodromy-groups|monodromy groups; monodromy-representations|monodromy representations; parallel transport; initial-parallel-transport|Parallel transport"}
 
-The *transport along $\gamma$* is the composite
+The @{term:def:transport-and-monodromy} is the composite
 $$
 \gamma^*\colon\bL_{\gamma(0)}\iso\bL_{\gamma(1)}
 $$
 of the inverse of the first isomorphism (@def:isomorphism-of-objects) of @lem:local-system-on-interval with the second.
-For $s\in B$, the *monodromy representation*
+For $s\in B$, the @{term:def:transport-and-monodromy/monodromy-representation}
 $$
 \rho\colon\pi_1(B,s)\too\Aut(\bL_s)
 $$
@@ -53,14 +53,14 @@ Statement (3) follows from (1) and (2).
 
 ## Local systems of lattices {#sec-local-systems-of-lattices-definition}
 
-::: {.definition #def:local-system-of-lattices title="Local system of lattices" defines="local system of lattices; morphism of local systems of lattices"}
+::: {.definition #def:local-system-of-lattices title="Local system of lattices" defines="local system of lattices; morphism of local systems of lattices; morphism"}
 
 A @{term:def:local-system-of-lattices} on $B$ is a pair $(\bL,\beta)$ in which $\bL$ is a local system on $B$ whose @{term:def:stalk/stalks} are finitely generated (@def:module-subcategories) free (@def:free-module) abelian @{term:def:group/groups} and
 $$
 \beta\colon\bL\tensor_{\underline{\ZZ}_B}\bL\too\underline{\ZZ}_B
 $$
 is a morphism of sheaves of abelian groups.
-A *morphism* $(\bL,\beta)\to(\bL',\beta')$ is a morphism of sheaves $\phi\colon\bL\to\bL'$ with $\beta'\circ(\phi\tensor\phi)=\beta$.
+A @{term:def:local-system-of-lattices/morphism} $(\bL,\beta)\to(\bL',\beta')$ is a morphism of sheaves $\phi\colon\bL\to\bL'$ with $\beta'\circ(\phi\tensor\phi)=\beta$.
 :::
 
 Each stalk $(\bL_b,\beta_b)$ of a @{term:def:local-system-of-lattices} is a $\ZZ$-lattice in the sense of @def:lattice.
@@ -233,10 +233,10 @@ Neither $\operatorname{Or}^+_{\bL}$ nor $\operatorname{Or}^-_{\bL}$ has a global
 
 ## Polarized variations of Hodge structure {#sec-polarized-vhs}
 
-::: {.definition #def:polarized-integral-vhs title="Polarized integral variation of Hodge structure" defines="Hodge structure of weight $k$ on $L$ polarized by $Q$; h-p-q|$H^{p,q}$; Hodge numbers; h-p-q-2|$h^{p,q}$; polarized-integral-variation-of-hodge-structure-of-weight-k-2|polarized integral variation of Hodge structure of weight $k$; polarization form; s|$S$; polarized-integral-variation-of-hodge-structure-of-weight-k|polarized integral variation of Hodge structure of weight $k$"}
+::: {.definition #def:polarized-integral-vhs title="Polarized integral variation of Hodge structure" defines="Hodge structure of weight $k$ on $L$ polarized by $Q$; h-p-q|$H^{p,q}$; Hodge numbers; h-p-q-2|$h^{p,q}$; polarization form; s|$S$; polarized-integral-variation-of-hodge-structure-of-weight-k|polarized integral variation of Hodge structure of weight $k$"}
 
 Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ @{term:def:polarization/nondegenerate}, symmetric if $k$ is [even]{.other-sense} and @{term:def:alternating-form/alternating} if $k$ is odd.
-A *Hodge structure (@def:polarized-integral-vhs) of weight $k$ on $L$ polarized by $Q$* is a decreasing filtration $F^\bullet$ of $L_\CC$ by complex subspaces such that the subspaces
+A @{term:def:polarized-integral-vhs} is a decreasing filtration $F^\bullet$ of $L_\CC$ by complex subspaces such that the subspaces
 $$
 H^{p,q}\definedas F^p\cap\overline{F^q},\qquad p+q=k,
 $$
@@ -250,7 +250,7 @@ $$
 Its @{term:def:polarized-integral-vhs/hodge-numbers} are $h^{p,q}\definedas\dim_\CC H^{p,q}$.
 
 Let $B$ be a connected complex manifold.
-A *polarized integral variation of Hodge structure of weight $k$* on $B$ is a triple $(\bL,Q,F^\bullet)$ in which $(\bL,Q)$ is a @{term:def:local-system-of-lattices} on $B$ and $F^\bullet$ is a decreasing filtration of the holomorphic vector bundle $\bL\tensor_\ZZ\OO_B$ by holomorphic subbundles, such that
+A @{term:def:polarized-integral-vhs/polarized-integral-variation-of-hodge-structure-of-weight-k} on $B$ is a triple $(\bL,Q,F^\bullet)$ in which $(\bL,Q)$ is a @{term:def:local-system-of-lattices} on $B$ and $F^\bullet$ is a decreasing filtration of the holomorphic vector bundle $\bL\tensor_\ZZ\OO_B$ by holomorphic subbundles, such that
 
 1. for every $b\in B$, the fibre $F^\bullet_b$ is a Hodge structure of weight $k$ on $\bL_b$ polarized by $Q_b$;
 2. $\nabla F^p\iscontainedin F^{p-1}\tensor\Omega^1_B$ for every $p$, where $\nabla$ is the @{term:def:calculus-flat} on $\bL\tensor_\ZZ\OO_B$ with $\ker\nabla=\bL\tensor_\ZZ\underline{\CC}_B$

@@ -21,7 +21,7 @@ Then in either case:
 
 In Case B there are the following additional conclusions.
 
-3. The restriction $\F^{\mathrm{gen}}(I\sqcup J)\cap H_\RR$ is the generalized Coxeter semifan of $C_\delta$ for the **effective** irrelevant set
+3. The restriction $\F^{\mathrm{gen}}(I\sqcup J)\cap H_\RR$ is the generalized Coxeter semifan of $C_\delta$ for the effective irrelevant set
 $$
 J_\delta=\{\alpha|_H:\alpha\in J,\quad (\alpha,\bar\delta)=0\ \text{or}\ \bar\delta\in J\}.
 $$
@@ -49,7 +49,7 @@ For (4), a rational polyhedral cone contained in the closure of the Lorentzian p
 ::: {.proposition #prop:semifan-restriction-obstruction title="A projected wall need not define an integral reflection"}
 Let $\bar T = U\oplus A_3$ with simple roots $\alpha_1,\alpha_2,\alpha_3$ of the $A_3$ summand, and $\bar\delta = \alpha_2$. Then $\bar S = U\oplus\langle\alpha_1-\alpha_3,\ \alpha_2+2\alpha_3\rangle$ has signature (@def:signature) $(1,2)$, and the wall (@not:coxeter-polytope-faces) cut by $\alpha_1$ is not reflective (@def:reflective-lattice) in $\bar S$: no multiple of the projection $\alpha_1+\tfrac12\alpha_2$ that lies in $\bar S$ has an integral reflection there. So the reflectivity condition fails and the restricted cone (@def:closed-cone) is not cut out by reflections of $\bar S$.
 
-The example $U\oplus A_2$ with $\bar\delta = \alpha_1$ does **not** obstruct: the projection of $\alpha_2$ is $\tfrac12 v$ with $v = \alpha_1+2\alpha_2$ of square $-6$, the two have the same wall $v^{\perp}$ in $\bar S = U\oplus\ZZ v$, and $v\cdot\bar S = 6\ZZ$ makes $s_v(x) = x+\tfrac13(x\cdot v)v$ integral. Reflectivity depends on the normal line rather than on the scaling of its generator.
+The example $U\oplus A_2$ with $\bar\delta = \alpha_1$ does not obstruct: the projection of $\alpha_2$ is $\tfrac12 v$ with $v = \alpha_1+2\alpha_2$ of square $-6$, the two have the same wall $v^{\perp}$ in $\bar S = U\oplus\ZZ v$, and $v\cdot\bar S = 6\ZZ$ makes $s_v(x) = x+\tfrac13(x\cdot v)v$ integral. Reflectivity depends on the normal line rather than on the scaling of its generator.
 :::
 
 ::: {.proof}
@@ -77,7 +77,7 @@ $$
 $$
 Cusp $1$ has no white node. The node order at each cusp, the coloured bond lists, the exact integral root representatives, and the resulting integral wall (@not:coxeter-polytope-faces) Gram matrices are printed in `computations/reports/coble_enriques-white-root-facets-run.txt`; the coloured graph match to Figures 7--8 is checked entry by entry in `computations/reports/coble_enriques-white-root-facets.py`.
 
-Let $\delta$ be a white node and let $i,j$ range over **every** pair of distinct walls other than $\delta^\perp$, including walls orthogonal to $\delta$. Put $\theta_{ij}=\arccos g_{ij}$ and define $\phi_{ij}$ by
+Let $\delta$ be a white node and let $i,j$ range over every pair of distinct walls other than $\delta^\perp$, including walls orthogonal to $\delta$. Put $\theta_{ij}=\arccos g_{ij}$ and define $\phi_{ij}$ by
 $$
 \cos\phi_{ij}
  =\frac{g_{ij}+g_{\delta i}g_{\delta j}}

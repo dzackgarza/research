@@ -131,20 +131,20 @@ Let $W\leq\Orth(L)$ be a @{term:def:reflection-group} (@def:group) with fundamen
 The @{term:def:coxeter-semifan} $\mathcal F^{\mathrm{cox}}$ of the chamber has, modulo $W$, the cones $\mathfrak{C}$, its faces, and their $W$-translates; it is a fan if and only if $W$ has finite @{term:def:covolume} in the sense of [@AE22, Def. 3.5, printed p. 10].
 :::
 
-::: {.definition #def:generalized-coxeter-semifan defines="relevant root; irrelevant root; phi-relevant|$\Phi^{\relevant}$; phi-irrelevant|$\Phi^{\irrelevant}$; w-irrelevant|$W^{\irrelevant}$; generalized Coxeter semifan; mcf-gen|$\mcf_{\mathrm{gen}}$; irrelevant-roots|irrelevant roots; relevant-roots|relevant roots; generalized-coxeter-semifans|generalized Coxeter semifans" title="Generalized Coxeter semifans"}
+::: {.definition #def:generalized-coxeter-semifan defines="relevant root; irrelevant root; phi-relevant|$\Phi^{\relevant}$; phi-irrelevant|$\Phi^{\irrelevant}$; w-irrelevant|$W^{\irrelevant}$; generalized Coxeter semifan; mcf-gen|$\mcf_{\mathrm{gen}}$; irrelevant-roots|irrelevant roots; relevant-roots|relevant roots; generalized-coxeter-semifans|generalized Coxeter semifans; relevant content" title="Generalized Coxeter semifans"}
 
 Fix a discrete integral @{term:def:reflection-group} $W$ on a hyperbolic lattice $K$, a positive-cone component $C$, and a closed fundamental chamber $\mathfrak C$ in the rational closure $C^+$. Assume the $W$-translates of $\mathfrak C$ and their faces form the specified Coxeter semifan with support $C^+$. Partition its simple roots into a relevant set $I$ and an irrelevant set $J$, and put
 $$
 W_J=\langle s_j:j\in J\rangle,
 \qquad L_J=\bigcup_{h\in W_J}h\mathfrak C.
 $$
-In the generalized Coxeter construction of [@AET23, Definition 4.16 and Proposition 4.17(1)--(3), pp. 26--27], the maximal cones are $wL_J$, $w\in W$. The remaining cones are their **actual faces**, with equal faces identified. Arithmetic equivariance and the compatibility at isotropic planes must additionally be checked to obtain a semitoroidal compactification for a specified period quotient.
+In the generalized Coxeter construction of [@AET23, Definition 4.16 and Proposition 4.17(1)--(3), pp. 26--27], the maximal cones are $wL_J$, $w\in W$. The remaining cones are their actual faces, with equal faces identified. Arithmetic equivariance and the compatibility at isotropic planes must additionally be checked to obtain a semitoroidal compactification for a specified period quotient.
 
 For a Coxeter cone $F$, its image under coarsening is the smallest generalized cone $\tau(F)$ whose relative interior contains $\operatorname{relint}F$. Equivalently, it is the intersection of the generalized cones containing $F$. Thus $F\subseteq\tau(F)$; equality need not hold. Deleting an irrelevant wall can enlarge neighbouring lower-dimensional faces as well as merge maximal chambers.
 
 For example, in the cone $t>\sqrt{x^2+y^2}$ let the two commuting reflections change the signs of $x$ and $y$, and choose the chamber $x,y\ge0$. Declaring the $x$-wall irrelevant gives the half-cone $y\ge0$. Its $y$-facet contains both signs of $x$, while the original chamber's $y$-facet contained only $x\ge0$.
 
-For the published elliptic/parabolic diagram descriptions, the *relevant content* of a subdiagram is obtained by deleting each connected component consisting entirely of irrelevant vertices, not by deleting every irrelevant vertex from a mixed component [@AE22, Definition 9.3, p. 53]. This is a description of the coarsening map on diagram types; actual cones still carry their embeddings and group action.
+For the published elliptic/parabolic diagram descriptions, the @{term:def:generalized-coxeter-semifan/relevant-content} of a subdiagram is obtained by deleting each connected component consisting entirely of irrelevant vertices, not by deleting every irrelevant vertex from a mixed component [@AE22, Definition 9.3, p. 53]. This is a description of the coarsening map on diagram types; actual cones still carry their embeddings and group action.
 :::
 
 ::: {.proposition #prop:generalized-coxeter-semifan-is-fan title="A sufficient fan criterion and the published ramification criterion"}
@@ -171,9 +171,9 @@ The normalization and refinement are [@AET23, Thm. 1.2]. The morphism from the C
 
 ## KSBA compactifications
 
-::: {.definition #def:ksba-compactification defines="KSBA-stable pair; semi-log-canonical-slc-2|semi log canonical (slc); KSBA compactification; o-f-r|$\oF^R$; ksba-stable-pairs|KSBA-stable pairs; semi-log-canonical-slc|semi log canonical (slc); ksba-compactifications|KSBA compactifications" title="Stable pairs and their KSBA compactification"}
+::: {.definition #def:ksba-compactification defines="KSBA-stable pair; KSBA compactification; o-f-r|$\oF^R$; ksba-stable-pairs|KSBA-stable pairs; semi-log-canonical-slc|semi log canonical (slc); ksba-compactifications|KSBA compactifications; KSBA-stable" title="Stable pairs and their KSBA compactification"}
 
-A pair $(X, D = \Sum b_j D_j)$ is *KSBA-stable* [@KS88; @Ale96] if:
+A pair $(X, D = \Sum b_j D_j)$ is @{term:def:ksba-compactification/ksba-stable}, as in [@KS88; @Ale96] if:
 
 1. $X$ is a projective demi-normal variety;
 

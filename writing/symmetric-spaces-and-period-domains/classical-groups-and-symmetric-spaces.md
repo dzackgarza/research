@@ -32,7 +32,7 @@ Here $*$ on quaternionic matrices is quaternionic conjugate transpose. Under the
 with the Hermitian form represented by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding basis. The compact group $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
 
 :::{.definition #def:hsd-quaternionic-real-forms title="Quaternionic real forms" defines="$\operatorname{SU}^*(2n)$; so-star-2n|$\operatorname{SO}^*(2n)$"}
-Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Set
+Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Define the groups @{term:def:hsd-quaternionic-real-forms} and @{term:def:hsd-quaternionic-real-forms/so-star-2n} by
 
 \begin{align*}
 \operatorname{SU}^*(2n)&=\{g\in\operatorname{SL}(2n,\mathbb C):g\jmath=\jmath g\},\\
@@ -59,8 +59,8 @@ Write $G^0$ for the identity component of a real Lie group. For block diagonal g
 
 ## Homogeneous spaces and Grassmannians {#sec-hsd-grassmannians}
 
-:::{.definition #def:hsd-symmetric-space title="Symmetric spaces" defines="symmetric space; Hermitian symmetric"}
-A connected Riemannian manifold is *symmetric* if every point $x$ admits an isometry $s_x$ with $s_x(x)=x$ and $(ds_x)_x=-1$. It is *Hermitian symmetric* if it is Hermitian and each $s_x$ can be chosen holomorphic [@Hel01, §IV.3 and §VIII.4; @Viv14, Definition 2.4].
+:::{.definition #def:hsd-symmetric-space title="Symmetric spaces" defines="symmetric space; Hermitian symmetric; symmetric"}
+A connected Riemannian manifold is @{term:def:hsd-symmetric-space/symmetric} if every point $x$ admits an isometry $s_x$ with $s_x(x)=x$ and $(ds_x)_x=-1$. It is @{term:def:hsd-symmetric-space/hermitian-symmetric} if it is Hermitian and each $s_x$ can be chosen holomorphic [@Hel01, §IV.3 and §VIII.4; @Viv14, Definition 2.4].
 :::
 
 :::{.remark #rmk:hsd-local-symmetry title="Local and global symmetries"}
@@ -107,7 +107,7 @@ The sphere has isometry group $\operatorname O(n+1)$; its antipodal quotient has
 :::
 
 :::{.definition #def:hsd-positive-grassmannians title="Positive Grassmannians" defines="positive Grassmannian; gr-k-plus-r-p-q|$\operatorname{Gr}_k^+(\mathbb R^{p,q})$; oriented positive Grassmannian; gr-k-plus-or-r-p-q|$\operatorname{Gr}_k^{+,\mathrm{or}}(\mathbb R^{p,q})$"}
-On $\mathbb R^{p,q}$ use the form with matrix $I_{p,q}$. Set
+On $\mathbb R^{p,q}$ use the form with matrix $I_{p,q}$. Define the @{term:def:hsd-positive-grassmannians} by
 
 \begin{align*}
 \operatorname{Gr}_k^+(\mathbb R^{p,q})
@@ -147,7 +147,7 @@ An orientation on the graph is specified by an orientation of its projection ont
 ### Isotropic Grassmannians and complex structures
 
 :::{.definition #def:hsd-isotropic-grassmannians title="Isotropic Grassmannians" defines="$\operatorname{OGr}_k(V,b)$; sgr-k-v-omega|$\operatorname{SGr}_k(V,\omega)$; Lagrangian Grassmannian; lgr-v-omega|$\operatorname{LGr}(V,\omega)$"}
-For a nondegenerate (@def:polarization) symmetric form (@def:form-axioms) $b$ on $V$, write $\operatorname{OGr}_k(V,b)=\{W\in\operatorname{Gr}_k(V):b|_{W\times W}=0\}$. For an alternating (@def:alternating-form) form $\omega$, use $\operatorname{SGr}_k(V,\omega)$ for the same condition. In symplectic dimension $2n$, $\operatorname{LGr}(V,\omega)=\operatorname{SGr}_n(V,\omega)$ is the *Lagrangian Grassmannian*.
+For a nondegenerate (@def:polarization) symmetric form (@def:form-axioms) $b$ on $V$, write $\operatorname{OGr}_k(V,b)=\{W\in\operatorname{Gr}_k(V):b|_{W\times W}=0\}$. For an alternating (@def:alternating-form) form $\omega$, use $\operatorname{SGr}_k(V,\omega)$ for the same condition. In symplectic dimension $2n$, $\operatorname{LGr}(V,\omega)=\operatorname{SGr}_n(V,\omega)$ is the @{term:def:hsd-isotropic-grassmannians/lagrangian-grassmannian}.
 :::
 
 :::{.example #ex:hsd-isotropic-models title="Compact models for isotropic Grassmannians"}

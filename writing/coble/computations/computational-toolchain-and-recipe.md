@@ -19,13 +19,15 @@ notes: |-
 
 ::: {#cons:lattice-to-cusps-recipe .construction title="Cusps and integral-affine structures" defines="lattice-to-cusps recipe"}
 
-1. **Build the lattice** from $U$, $U(2)$, $E_8$, $E_8(2)$, $\generators{\pm2}$ blocks.
+The @{term:cons:lattice-to-cusps-recipe} constructs the cusp data from the integral form.
+
+1. Build the lattice from $U$, $U(2)$, $E_8$, $E_8(2)$, $\generators{\pm2}$ blocks.
    Confirm 2-elementarity and read off $(r,a,\delta)$, computing $\delta$ by the diagonal test on the @{term:def:discquad}.
 
-2. **Find the roots** by Vinberg's algorithm, or write them down by hand and verify with `root_intersection_matrix`, which asserts that the Gram matrix is symmetric with diagonal contained in $\{-2,-4\}$.
+2. Find the roots by Vinberg's algorithm, or write them down by hand and verify with `root_intersection_matrix`, which asserts that the Gram matrix is symmetric with diagonal contained in $\{-2,-4\}$.
    The polyhedral presentation of the resulting chamber (@cons:chamber-cone), and the test deciding whether the accepted roots bound a finite-volume @{term:def:hyperbolic-polyhedron}, are in [fundamental chamber polyhedra](#sec-fundamental-chamber-polyhedra).
 
-3. **Run CoxIter** on the diagram for the $f$-vector, a finite-covolume certificate, the count of vertices at infinity, and the growth series.
+3. Run CoxIter on the diagram for the $f$-vector, a finite-covolume certificate, the count of vertices at infinity, and the growth series.
 
 4. **Fold along an explicit involution.** Realize $\sigma$ either as a permutation of root labels or as a product of reflections; assert $\sigma^2 = \id$; take $s = v + \sigma(v)$, or $x + w_\alpha(x)$ when composition with a root reflection is used.
    The rank of the $+1$-eigenspace is the number of independent edge-length parameters.
@@ -34,10 +36,10 @@ notes: |-
 5. **Enumerate maximal elliptic subdiagrams (@def:elliptic-subdiagram) up to symmetry.** All vertex subsets, filtered to connected with @{term:def:definiteness/definite} Gram; maximal under inclusion via `Poset(subgraphs, subset).maximal_elements()`; then `Aut(Gamma).orbit(vertices, action="OnSets")`, canonicalizing each @{term:def:group-orbit/orbit} as a sorted tuple of tuples in a set; label the representative by `M.is_similar(M_type)` against `get_all_rank_n_types(n)`, joining components with direct sums.
    The definiteness tests that decide each type, and the monotonicity that prunes the subset search, are in [lattice algorithms by signature (@def:signature)](#sec-lattice-algorithms-by-signature).
 
-6. **Enumerate isotropic (@def:orthogonal-complement) orbits** with the function `vector_orbit_representatives` of `sage-indefinite-port`, using $\divisibility(v)$ and $v^\perp/v$ as separating invariants, matched against the table of $2$-elementary lattices keyed by $(r,a,\delta)$ [@Nik79b].
+6. Enumerate isotropic (@def:orthogonal-complement) orbits with the function `vector_orbit_representatives` of `sage-indefinite-port`, using $\divisibility(v)$ and $v^\perp/v$ as separating invariants, matched against the table of $2$-elementary lattices keyed by $(r,a,\delta)$ [@Nik79b].
    The algorithm this invokes, its hypotheses, and the @{term:def:signature-two-tits-building} it computes are in [isotropic orbits and Tits buildings](#sec-isotropic-orbits-and-tits-buildings).
 
-7. **Build the integral-affine structure** by the polygon-walking procedure in [Sterk integral-affine data](#sec-sterk-integral-affine-data).
+7. Build the integral-affine structure by the polygon-walking procedure in [Sterk integral-affine data](#sec-sterk-integral-affine-data).
 :::
 
 ## The reusable modules

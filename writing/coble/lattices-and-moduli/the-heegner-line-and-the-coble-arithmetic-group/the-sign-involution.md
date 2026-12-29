@@ -47,7 +47,7 @@ A base-point-free class is nef, so $2h$ and hence $h$ are nef, and $h^2 = 2>0$ m
 
 Let $S$ and $h$ be as in @prop:unnodal-coble-polarization-nef.
 
-1. $\mathfrak C\subset S$ is the unique curve in $\abs{-2K_S}$; it is a smooth rational curve with $\mathfrak C^2 = -4$ [@CD12, §3.2].
+1. Let @{term:cons:cd12-double-plane/c} be the unique curve in $\abs{-2K_S}$; it is a smooth rational curve with $\mathfrak C^2 = -4$ [@CD12, §3.2].
 2. $\pi\colon\widetilde X\to S$ is the K3 double cover (@not:coble-ten-point-blowup) branched along $\mathfrak C$, with $\pi_*\OO_{\widetilde X} = \OO_S\oplus\OO_S(K_S)$; $I_\Co$ is its deck involution, and $R_\pi\definedas\pi^{-1}(\mathfrak C)$ is the fixed curve of $I_\Co$.
 3. $\phi_h\colon S\to\mathsf D\subset\PP^4$ is the morphism defined by $\abs{2h}$. It is $2$-to-$1$ onto a del Pezzo surface (@def:degree-of-del-pezzo-surface) $\mathsf D$ of degree $4$ with four ordinary double points (@def:ordinary-double-point) [@CD12, Lemmas 3.9, 3.10], and it contracts $\mathfrak C$ to one of them, $q$, because $h\cdot\mathfrak C = h\cdot(-2K_S) = 0$.
 4. $\mathrm{bl}_q\colon\mathsf D'\to\mathsf D$ is the blowup of $q$, with exceptional curve $E_q$, and $\phi'\colon S\to\mathsf D'$ is the induced finite double cover, so that $\mathfrak C = \phi'^{-1}(E_q)$; $\tau\in\Aut(S)$ is its deck involution.

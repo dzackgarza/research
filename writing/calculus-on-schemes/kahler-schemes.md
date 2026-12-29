@@ -10,8 +10,8 @@ The scheme $X$ and its complexification are as in @conv:calculus-complex-setting
 
 ## Kähler structures on modules {#sec-calculus-kahler-structures}
 
-::: {.definition #def:calculus-kahler-structure title="Kähler structures" defines="Kähler structure on an $\mathcal O_X$-module with connection; almost complex Riemannian scheme"}
-Let $(X,J,g)$ be an *almost complex Riemannian scheme*, an almost complex scheme (@def:calculus-module-complex-structure) with a Riemannian metric $g$ (@def:calculus-metric-module), and let $(E,\nabla^E,J^E)$ be an $\mathcal O_X$-module with connection (@def:calculus-connection) and a complex structure. We say $E$ admits a *Kähler structure* if
+::: {.definition #def:calculus-kahler-structure title="Kähler structures" defines="Kähler structure on an $\mathcal O_X$-module with connection; almost complex Riemannian scheme; kahler-structure|Kähler structure"}
+Let $(X,J,g)$ be an @{term:def:calculus-kahler-structure/almost-complex-riemannian-scheme}, an almost complex scheme (@def:calculus-module-complex-structure) with a Riemannian metric $g$ (@def:calculus-metric-module), and let $(E,\nabla^E,J^E)$ be an $\mathcal O_X$-module with connection (@def:calculus-connection) and a complex structure. We say $E$ admits a @{term:def:calculus-kahler-structure/kahler-structure} if
 $$
 \tilde\nabla^E(J^E)=0,\qquad\text{that is,}\qquad\nabla^E\circ J^E=(1\otimes J^E)\circ\nabla^E,
 $$
@@ -35,9 +35,9 @@ and $g_1\colon E\to E^\vee$ is injective (@prop:calculus-metric-perfect).
 ## Kähler schemes {#sec-calculus-kahler-definition}
 
 ::: {.definition #def:calculus-kahler title="Kähler schemes" defines="almost Kähler scheme; kahler-scheme|Kähler scheme"}
-An almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian) is an *almost Kähler scheme* if the associated Kähler form $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is closed, i.e. $d\omega=0$, and thus $\omega$ is a symplectic form on $X$ (@def:calculus-symplectic, @rmk:calculus-symplectic-classical).
+An almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian) is an @{term:def:calculus-kahler} if the associated Kähler form $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is closed, i.e. $d\omega=0$, and thus $\omega$ is a symplectic form on $X$ (@def:calculus-symplectic, @rmk:calculus-symplectic-classical).
 
-An almost Hermitian scheme is a *Kähler scheme* if any of the following equivalent conditions hold:
+An almost Hermitian scheme is a @{term:def:calculus-kahler/kahler-scheme} if any of the following equivalent conditions hold:
 
 1. $X$ is Hermitian and almost Kähler, i.e. $J$ is integrable (@def:calculus-integrable) and $d\omega=0$,
 2. $(\mathcal T_X,\nabla_{LC})$ admits a Kähler structure (@def:calculus-kahler-structure), i.e. $\tilde\nabla_{LC}(J)=0$,

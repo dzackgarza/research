@@ -64,7 +64,7 @@ Let $I_{\mathrm{En}}$ be the Enriques involution on the K3 lattice, acting as $+
 Let $w_\alpha$ be the reflection in the root $\alpha$.
 
 ::: {.construction #cons:coble-involution title="The composite involution $I_{\Co}=w_\alpha I_{\mathrm{En}}$" defines="$I_{\Co}$"}
-Define
+Define the involution @{term:cons:coble-involution} by
 
 $$
 I_{\Co}:=w_\alpha I_{\mathrm{En}}.

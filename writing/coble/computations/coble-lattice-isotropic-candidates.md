@@ -38,7 +38,7 @@ $$
 
 ::: {#cons:isotropic-transport-embedding-chain .construction title="Term-by-term transport along the embedding chain" defines="term-by-term transport along the embedding chain"}
 
-The same 17 vectors are mapped term-by-term along the embedding chain $T_{\Co}\injects \ten\injects \tdp$:
+Apply @{term:cons:isotropic-transport-embedding-chain} to the same 17 vectors, using $T_{\Co}\injects \ten\injects \tdp$:
 
 - into $\ten = U \oplus U(2) \oplus E_8(2)$ by $h \mapsto e+f$;
 
@@ -47,7 +47,7 @@ The same 17 vectors are mapped term-by-term along the embedding chain $T_{\Co}\i
 
 ::: {#rmk:isotropic-trichotomy .remark title="The isotropic trichotomy used as a separating invariant"}
 
-A primitive @{term:def:isotropic-subspace/isotropic-vector} is classified as **Odd**, **Even ordinary**, or **Even characteristic**, by testing $(v^\perp/v)^\perp$ against $U$, $U(2)$ and $I_{1,1}(2)$.
+A primitive @{term:def:isotropic-subspace/isotropic-vector} is classified as Odd, Even ordinary, or Even characteristic, by testing $(v^\perp/v)^\perp$ against $U$, $U(2)$ and $I_{1,1}(2)$.
 :::
 
 ## Sterk's five representatives

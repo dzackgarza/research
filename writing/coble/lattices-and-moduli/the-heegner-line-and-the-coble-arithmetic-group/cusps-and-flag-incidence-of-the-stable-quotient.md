@@ -146,7 +146,7 @@ Let $B=\latI_{2,9}$ and $T_\Co=B(2)$ [@DK13, (3.6)], so that $\Orth(T_\Co)=\Orth
 $$
 H\definedas\rho(\Gamma)\leq Q
 $$
-its **discriminant image**.
+its discriminant image.
 
 An *object* is a primitive isotropic line $\ell\subset T_\Co$, a primitive isotropic plane $P\subset T_\Co$, or a flag $L\subset P$ of a primitive isotropic line in a primitive isotropic plane. Its *finite datum* is, respectively, the nonzero isotropic class $[\ell/2]\in A_{T_\Co}$ of @lem:isotropic-classes-lift, the pair $(J(P),s(P))$ of the order-$4$ isotropic subgroup of @prop:coble-planecusp-finite(1) and the star (@def:plane-star) of @lem:plane-stars, and the triple $(J(P),s(P),[L/2])$.
 

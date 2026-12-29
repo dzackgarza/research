@@ -2,10 +2,10 @@
 
 ## Rings with involution and duality {#sec-ring-with-involution}
 
-::: {.definition #def:ring-with-involution title="Involutions and the duality functor" defines="ring with involution; bar-a|$\bar a$; duality functor; star|$(-)^{*}$; f-star|$f^{*}$; can-m|$\operatorname{can}_M$"}
+::: {.definition #def:ring-with-involution title="Involutions and the duality functor" defines="ring with involution; bar-a|$\bar a$; duality functor; star|$(-)^{*}$; f-star|$f^{*}$; can-m|$\operatorname{can}_M$; involution"}
 
-An *involution* on a ring $A$ is a ring @{term:def:isomorphism-of-objects/isomorphism} $A\to A^{\opop}$, written $a\mapsto\bar a$, with $\overline{\bar a}=a$ for every $a\in A$.
-It defines the *duality functor*
+An @{term:def:ring-with-involution/involution} on a ring $A$ is a ring @{term:def:isomorphism-of-objects/isomorphism} $A\to A^{\opop}$, written $a\mapsto\bar a$, with $\overline{\bar a}=a$ for every $a\in A$.
+It defines the @{term:def:ring-with-involution/duality-functor}
 $$
 (-)^{*}\colon A\text{-}\mathbf{Mod}\too A\text{-}\mathbf{Mod},
 \qquad
@@ -21,10 +21,10 @@ $$
 is an isomorphism [@Ran98, §20A, paragraph before Def. 20.1].
 :::
 
-::: {.definition #def:epsilon-symmetric-form title="$\epsilon$-symmetric and $\epsilon$-quadratic forms" defines="$\epsilon$-symmetric form; nonsingular-epsilon-symmetric-form|nonsingular $\epsilon$-symmetric form; epsilon-quadratic-form|$\epsilon$-quadratic form; epsilon-symmetrization|$\epsilon$-symmetrization; epsilon--quadratic-form|$\epsilon$-quadratic form"}
+::: {.definition #def:epsilon-symmetric-form title="$\epsilon$-symmetric and $\epsilon$-quadratic forms" defines="$\epsilon$-symmetric form; nonsingular-epsilon-symmetric-form|nonsingular $\epsilon$-symmetric form; epsilon-symmetrization|$\epsilon$-symmetrization; epsilon--quadratic-form|$\epsilon$-quadratic form; nonsingular"}
 
 Let $\epsilon\in A$ be a central unit with $\bar\epsilon=\epsilon^{-1}$.
-An *$\epsilon$-symmetric form* $(M,\phi)$ is a @{term:def:finitely-generated-projective-module} $A$-module $M$ together with an $A$-module morphism $\phi\colon M\to M^{*}$ making the triangle
+An @{term:def:epsilon-symmetric-form} $(M,\phi)$ is a @{term:def:finitely-generated-projective-module} $A$-module $M$ together with an $A$-module morphism $\phi\colon M\to M^{*}$ making the triangle
 
 \begin{tikzcd}
 M
@@ -37,8 +37,8 @@ M^{**} \arrow[d,"\epsilon\,\phi^{*}"]
 \end{tikzcd}
 
 commute.
-The form is *nonsingular* if $\phi$ is an @{term:def:isomorphism-of-objects/isomorphism}.
-An *$\epsilon$-quadratic form* $(M,\psi)$ is a @{term:def:finitely-generated-projective-module} $A$-module $M$ together with a class of morphisms $\psi\colon M\to M^{*}$ modulo the relation $\psi\sim\psi+\chi-\epsilon\chi^{*}$ for $\chi\in\Hom_A(M,M^{*})$; its *$\epsilon$-symmetrization* is $(M,\psi+\epsilon\psi^{*})$ [@Ran98, Def. 20.1].
+The form is @{term:def:epsilon-symmetric-form/nonsingular} if $\phi$ is an @{term:def:isomorphism-of-objects/isomorphism}.
+An @{term:def:epsilon-symmetric-form/epsilon--quadratic-form} $(M,\psi)$ is a @{term:def:finitely-generated-projective-module} $A$-module $M$ together with a class of morphisms $\psi\colon M\to M^{*}$ modulo the relation $\psi\sim\psi+\chi-\epsilon\chi^{*}$ for $\chi\in\Hom_A(M,M^{*})$; its @{term:def:epsilon-symmetric-form/epsilon-symmetrization} is $(M,\psi+\epsilon\psi^{*})$ [@Ran98, Def. 20.1].
 In both formulas the dual $\chi^{*}\colon M^{**}\to M^{*}$ of a morphism $M\to M^{*}$ is precomposed with $\operatorname{can}_M$, as in the triangle above.
 :::
 
@@ -73,23 +73,23 @@ Normalization throws away the @{term:def:definiteness} simplices: the quotient o
 Enough projectives (@def:module-subcategories) is not used; the statement is for any abelian $\mca$.
 :::
 
-::: {.definition #def:comonad-resolution title="Comonad resolutions and the bar construction" defines="comonad resolution; bot|$\bot$; bar resolution"}
+::: {.definition #def:comonad-resolution title="Comonad resolutions and the bar construction" defines="comonad resolution; bot|$\bot$; bar resolution; relative bar resolution"}
 
 Let $F\colon\mcc\to\mca$ be left adjoint to $U\colon\mca\to\mcc$.
 The composite $\bot=FU$, with counit $\eps\colon\bot\Rightarrow\id_{\mca}$ and comultiplication built from the unit, is a comonad on $\mca$ [@Wei94, Def. 8.6.1, Main Application 8.6.2].
 For an object $X$ of $\mca$, the associated augmented simplicial object has $\bot^{\,n+1}X$ in @{term:def:graded-object/degree} $n$, with faces and degeneracies induced by $\eps$ and the unit [@Wei94, 8.6.4].
-If $\mca$ is abelian, its alternating-face @{term:def:chain-complexes} is defined, but *need not be an exact resolution of $X$*.
-The general result is that the augmented simplicial object becomes left contractible *after applying $U$* [@Wei94, Prop. 8.6.10]; exactness of the augmented @{term:def:chain-complexes} in $\mca$ follows, for example, when $X$ is $\bot$-projective [@Wei94, Prop. 8.6.8].
+If $\mca$ is abelian, its alternating-face @{term:def:chain-complexes} is defined, but need not be an exact resolution of $X$.
+The general result is that the augmented simplicial object becomes left contractible after applying $U$ [@Wei94, Prop. 8.6.10]; exactness of the augmented @{term:def:chain-complexes} in $\mca$ follows, for example, when $X$ is $\bot$-projective [@Wei94, Prop. 8.6.8].
 For a counterexample to unconditional exactness, take $\mcc=\mca=\mathbf{Ab}$, $F(V)=(\bZ/2)\tensor_{\bZ}V$, $U(M)=\Hom_{\bZ}(\bZ/2,M)$, and $X=\bZ$. The tensor–Hom adjunction gives $\bot X=0$, so the augmented complex $0\to X\to0$ is not exact.
 
-For a ring homomorphism $k\to R$, the forgetful functor $U:R\text{-}\mathbf{Mod}\to k\text{-}\mathbf{Mod}$ with left adjoint $F(V)=R\tensor_kV$ yields the *relative bar resolution*: its degree-$n$ term is $R^{\tensor_k(n+1)}\tensor_kM$, and the augmented complex is exact over $R$ and split exact over $k$; its terms need not be projective $R$-modules [@Wei94, 8.6.12].
-In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module left adjoint $F(S)=R^{(S)}$, the cotriple yields an *ordinary free resolution* of every $R$-module, suitable for computing ordinary left-derived functors of additive functors [@Wei94, 8.6.14].
+For a ring homomorphism $k\to R$, the forgetful functor $U:R\text{-}\mathbf{Mod}\to k\text{-}\mathbf{Mod}$ with left adjoint $F(V)=R\tensor_kV$ yields the @{term:def:comonad-resolution/relative-bar-resolution}: its degree-$n$ term is $R^{\tensor_k(n+1)}\tensor_kM$, and the augmented complex is exact over $R$ and split exact over $k$; its terms need not be projective $R$-modules [@Wei94, 8.6.12].
+In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module left adjoint $F(S)=R^{(S)}$, the cotriple yields an ordinary free resolution of every $R$-module, suitable for computing ordinary left-derived functors of additive functors [@Wei94, 8.6.14].
 :::
 
-::: {.definition #def:n-dual-complex title="The $n$-dual of a complex" defines="$C^{r}$; n-dual|$n$-dual; n--dual|$n$-dual"}
+::: {.definition #def:n-dual-complex title="The $n$-dual of a complex" defines="$C^{r}$; n--dual|$n$-dual"}
 
 Let $A$ be a @{term:def:ring-with-involution} and $C$ an $A$-module @{term:def:chain-complexes}, and write $C^{r}=(C_r)^{*}$.
-The *$n$-dual* $C^{n-*}$ is the $A$-module @{term:def:chain-complexes} with
+The @{term:def:n-dual-complex/n--dual} $C^{n-*}$ is the $A$-module @{term:def:chain-complexes} with
 $$
 (C^{n-*})_r=C^{\,n-r},
 \qquad
@@ -98,14 +98,14 @@ $$
 [@Ran98, §20A, paragraph after Def. 20.1].
 :::
 
-::: {.definition #def:poincare-complex title="Algebraic Poincaré complexes and decorated $L$-groups" defines="$n$-dimensional $\epsilon$-symmetric Poincaré complex; epsilon-transposition-involution|$\epsilon$-transposition involution; t-epsilon|$T_{\epsilon}$; l-n-u-a-epsilon|$L^n_U(A,\epsilon)$; l-u-n-a-epsilon|$L^U_n(A,\epsilon)$"}
+::: {.definition #def:poincare-complex title="Algebraic Poincaré complexes and decorated $L$-groups" defines="$n$-dimensional $\epsilon$-symmetric Poincaré complex; epsilon-transposition-involution|$\epsilon$-transposition involution; t-epsilon|$T_{\epsilon}$; l-n-u-a-epsilon|$L^n_U(A,\epsilon)$; l-u-n-a-epsilon|$L^U_n(A,\epsilon)$; poincare|Poincaré"}
 
 Let $C$ be a bounded complex of finitely generated projective $A$-modules. The involution on $A$ makes the first factor of $C\tensor_A C$ a right module; its $\epsilon$-transposition is
 $$T_\epsilon(x\tensor y)=(-1)^{pq}\epsilon\,y\tensor x
 \quad(x\in C_p,\ y\in C_q).$$
 For a free resolution $W\to\ZZ$ over $\ZZ[\ZZ/2]$, an $n$-dimensional symmetric structure is a degree-$n$ cycle in $\Hom_{\ZZ[\ZZ/2]}(W,C\tensor_A C)$; a quadratic structure is a degree-$n$ cycle in $W\tensor_{\ZZ[\ZZ/2]}(C\tensor_A C)$, with the total-complex conventions of [@Ran98, Def. 20.2, pp. 209–210]. Thus the structure includes its higher components.
 
-The symmetric complex $(C,\phi)$ is *Poincaré* when $\phi_0:C^{n-*}\to C$ is a chain homotopy equivalence (@def:chain-homotopy-equivalence); the quadratic condition uses $(1+T_\epsilon)\psi_0$. For a duality-invariant subgroup $U\subseteq\widetilde K_0(A)$, the groups $L^n_U(A,\epsilon)$ and $L^U_n(A,\epsilon)$ use these Poincaré complexes with Euler class $[C]\in U$, and the correspondingly decorated cobordisms [@Ran98, Def. 20.10, pp. 213–214]. The choice $U=\widetilde K_0(A)$ is the unrestricted projective decoration. Decorations imposing freeness or a Whitehead-torsion condition are different data and are not dropped on passing to dimension zero.
+The symmetric complex $(C,\phi)$ is @{term:def:poincare-complex/poincare} when $\phi_0:C^{n-*}\to C$ is a chain homotopy equivalence (@def:chain-homotopy-equivalence); the quadratic condition uses $(1+T_\epsilon)\psi_0$. For a duality-invariant subgroup $U\subseteq\widetilde K_0(A)$, the groups $L^n_U(A,\epsilon)$ and $L^U_n(A,\epsilon)$ use these Poincaré complexes with Euler class $[C]\in U$, and the correspondingly decorated cobordisms [@Ran98, Def. 20.10, pp. 213–214]. The choice $U=\widetilde K_0(A)$ is the unrestricted projective decoration. Decorations imposing freeness or a Whitehead-torsion condition are different data and are not dropped on passing to dimension zero.
 :::
 
 ::: {.theorem #thm:l-zero-is-witt title="The zero-dimensional projective $L$-group"}
@@ -116,14 +116,14 @@ For $U=\widetilde K_0(A)$, the symmetric group $L^0_U(A,\epsilon)$ is the Witt g
 In degree zero, a chain homotopy equivalence is an isomorphism of the single module. The symmetric and quadratic structures therefore give the respective nonsingular forms. The identification of their projective Poincaré cobordisms with the corresponding Witt relations is [@Ran98, Ex. 20.11, p. 214]. The restriction on $U$ records exactly the data in Definition 20.10.
 :::
 
-For a commutative Dedekind domain $R$, identity involution and $\epsilon=1$, this is the classical Witt group of **symmetric** unimodular forms. Hyperbolic forms are zero by their displayed lagrangians (@prop:hyperbolic-metabolic).
+For a commutative Dedekind domain $R$, identity involution and $\epsilon=1$, this is the classical Witt group of symmetric unimodular forms. Hyperbolic forms are zero by their displayed lagrangians (@prop:hyperbolic-metabolic).
 
 
 ## Model presentation {#sec-model-presentation}
 
 ::: {.definition #def:model-category title="Model categories" defines="model category; homotopy category"}
 
-A *model category* is a category together with three classes of maps in it, the fibrations, the cofibrations, and the weak equivalences (@def:equivalence-of-objects), satisfying the axioms of [@Qui67, Ch. I §1, Def. 1].
+A @{term:def:model-category} is a category together with three classes of maps in it, the fibrations, the cofibrations, and the weak equivalences (@def:equivalence-of-objects), satisfying the axioms of [@Qui67, Ch. I §1, Def. 1].
 Its @{term:def:model-category/homotopy-category} is the localization at the weak equivalences [@Qui67, Ch. I §1, Def. 6].
 :::
 
@@ -186,7 +186,7 @@ The corresponding $\infty$-categorical constructions are @def:loops-suspension, 
 
 ## Stabilization {#sec-stabilization-of-modules}
 
-::: {.definition #def:stable-infinity-category title="Stable $\infty$-categories" defines="stable $\infty$-category; fiber; cofiber; exact triangle; coexact triangle; stable|stable"}
+::: {.definition #def:stable-infinity-category title="Stable $\infty$-categories" defines="stable $\infty$-category; fiber; cofiber; exact triangle; coexact triangle; stable|stable; exact; coexact"}
 
 Here all universal properties are homotopy coherent. A zero object $0$ is both initial and terminal, so every mapping space to or from it is contractible. For $f:X\to Y$, its fiber is the pullback $X\times_Y0$, and its cofiber is the pushout $Y\amalg_X0$. In particular the fiber represents
 $$
@@ -195,7 +195,7 @@ T\longmapsto\operatorname{Map}(T,X)
 $$
 These are not ordinary kernels and cokernels in the homotopy category.
 
-A triangle is a coherent square with vertices $X,Y,0,Z$ and maps $X\to Y\to Z$, including the nullhomotopy of the composite. It is *exact* when that square is a pullback and *coexact* when it is a pushout. An $\infty$-category is @{term:def:stable-infinity-category/stable} when it has a zero object, every morphism has a fiber and cofiber, and these two classes of triangles coincide [@Lur09, Defs. 2.1, 2.4, 2.6, 2.9 and Rmk. 2.5, pp. 3–5].
+A triangle is a coherent square with vertices $X,Y,0,Z$ and maps $X\to Y\to Z$, including the nullhomotopy of the composite. It is @{term:def:stable-infinity-category/exact} when that square is a pullback and @{term:def:stable-infinity-category/coexact} when it is a pushout. An $\infty$-category is @{term:def:stable-infinity-category/stable} when it has a zero object, every morphism has a fiber and cofiber, and these two classes of triangles coincide [@Lur09, Defs. 2.1, 2.4, 2.6, 2.9 and Rmk. 2.5, pp. 3–5].
 
 Its homotopy category is triangulated, it admits finite limits and colimits, and suspension and loops are inverse equivalences [@Lur09, Thm. 3.11 and Prop. 4.4]. The equivalent suspension criterion requires a pointed category with the indicated cofibers and suspension an equivalence [@Lur09, Rmk. 3.12].
 :::
@@ -343,11 +343,11 @@ The unrestricted assertions fail even over $\ZZ$. The ordinary dual of $\ZZ/2$ i
 
 ## Ring spectra and trace invariants {#sec-ring-spectra-trace}
 
-::: {.definition #def:ring-spectrum title="Ring spectra and their modules" defines="$B$-algebra; module spectrum; enveloping-b-algebra|enveloping $B$-algebra; a-e|$A^{e}$; enveloping-b--algebra|enveloping $B$-algebra"}
+::: {.definition #def:ring-spectrum title="Ring spectra and their modules" defines="$B$-algebra; module spectrum; a-e|$A^{e}$; enveloping-b--algebra|enveloping $B$-algebra"}
 
 Let $B$ be a @{term:def:operation-axioms/commutative} $S$-algebra.
-A *$B$-algebra* is a @{term:def:semigroup-monoid/monoid} in the @{term:def:braided-symmetric/symmetric-monoidal-category} of $B$-modules under $\wedge_B$, and a module spectrum over it is a module for that monoid [@EKMM07, Def. VII.1.1].
-The *enveloping $B$-algebra* of a $B$-algebra $A$ is $A^{e}=A\wedge_B A^{\opop}$.
+A @{term:def:ring-spectrum} is a @{term:def:semigroup-monoid/monoid} in the @{term:def:braided-symmetric/symmetric-monoidal-category} of $B$-modules under $\wedge_B$, and a module spectrum over it is a module for that monoid [@EKMM07, Def. VII.1.1].
+The @{term:def:ring-spectrum/enveloping-b--algebra} of a $B$-algebra $A$ is $A^{e}=A\wedge_B A^{\opop}$.
 :::
 
 ::: {.definition #def:thh title="Topological Hochschild homology" defines="topological Hochschild homology; thh-b-a|$THH^{B}(A; m|M)$"}

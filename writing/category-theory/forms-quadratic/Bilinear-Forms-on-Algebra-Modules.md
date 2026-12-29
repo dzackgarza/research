@@ -5,9 +5,9 @@ The tensor-hom adjunction of $R\text{-}\mathbf{Mod}$ identifies $R$-bilinear map
 
 ## Associative unital $R$-algebras {#sec-r-algebras}
 
-::: {.definition #def:r-algebra title="Associative unital $R$-algebras" defines="associative unital $R$-algebra; r-alg|$R\text{-}\mathbf{Alg}$; u|$U$; r-calg|$R\text{-}\mathbf{CAlg}$; r-text---mathbf-alg|$R\text{-}\mathbf{Alg}$"}
+::: {.definition #def:r-algebra title="Associative unital $R$-algebras" defines="associative unital $R$-algebra; u|$U$; r-calg|$R\text{-}\mathbf{CAlg}$; r-text---mathbf-alg|$R\text{-}\mathbf{Alg}$"}
 
-An *associative (@def:operation-axioms) unital $R$-algebra* is a @{term:def:semigroup-monoid/monoid} in $(R\text{-}\mathbf{Mod},\tensor_R,R)$: an $R$-module $A$ together with $R$-linear maps
+An @{term:def:r-algebra} (@def:operation-axioms) is a @{term:def:semigroup-monoid/monoid} in $(R\text{-}\mathbf{Mod},\tensor_R,R)$: an $R$-module $A$ together with $R$-linear maps
 $$
 \mu\colon A\tensor_R A\too A,
 \qquad
@@ -53,7 +53,7 @@ The tensor product in this Hom is the tensor product of $R$-algebras.
 
 The forgetful functor $U$ sends an @{term:def:algebra-bilinear-form} $\phi$ to a @{term:def:module-bilinear-form} $U(\phi)$ on $U(A)$, using $U(A\tensor_R A)\cong U(A)\tensor_R U(A)$.
 
-::: {.definition #def:algebra-generating-set title="Algebra generating sets and module bases" defines="$R\langle S\rangle$; module basis; algebra generating set"}
+::: {.definition #def:algebra-generating-set title="Algebra generating sets and module bases" defines="$R\langle S\rangle$; module basis; algebra generating set; generates-a-as-a-unital-r-algebra|generates $A$ as a unital $R$-algebra"}
 
 Let $A$ be an associative (@def:operation-axioms) unital $R$-algebra.
 The @{term:def:free-module/free} unital associative $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of @{term:def:concrete-category/underlying-sets} extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
@@ -61,7 +61,7 @@ The @{term:def:free-module/free} unital associative $R$-algebra $R\langle S\rang
 - $A$ is free as an $R$-module on a set $E=\{e_i\}_{i\in I}$ when $U(A)\cong R^{(I)}$ on that @{term:def:based-module}.
   Every $v\in A$ is then uniquely $v=\Sum_{i\in I} v^i e_i$ with finite support in $I$.
 
-- A subset $S\subset A$ *generates $A$ as a unital $R$-algebra* when the unique homomorphism $R\langle S\rangle\to A$ sending each generator to the corresponding element of $S$ is surjective.
+- A subset $S\subset A$ @{term:def:algebra-generating-set/generates-a-as-a-unital-r-algebra} when the unique homomorphism $R\langle S\rangle\to A$ sending each generator to the corresponding element of $S$ is surjective.
 
 Finite algebra generation does not imply that $U(A)$ is @{term:def:module-subcategories}.
 The polynomial ring $R[x]$ is generated as a unital $R$-algebra by $\{x\}$, and is free as an $R$-module on $\{x^n:n\ge 0\}$.
@@ -69,9 +69,9 @@ The polynomial ring $R[x]$ is generated as a unital $R$-algebra by $\{x\}$, and 
 
 ## Associative bilinear forms {#sec-associative-forms}
 
-::: {.definition #def:associative-bilinear-form title="Associative bilinear forms" defines="associative bilinear form"}
+::: {.definition #def:associative-bilinear-form title="Associative bilinear forms" defines="associative bilinear form; associative"}
 Let $B$ be a @{term:def:module-bilinear-form} on $U(A)$.
-The form $B$ is *associative (@def:operation-axioms)* if
+The form $B$ is @{term:def:associative-bilinear-form/associative} (@def:operation-axioms) if
 $$
 B\circ(\mu\tensor_R\id_A)
 =

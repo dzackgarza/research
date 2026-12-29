@@ -26,7 +26,7 @@ Here $n$ in the source programme's notation $F_{\Co,n}$ counts boundary componen
 ::: {#cons:coble-set-lattices .construction title="The lattices from a Coble set" defines="$M$; n|$N$"}
 
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n$ boundary components, and let $X$ be its @{term:not:coble-ten-point-blowup/k3-double-cover}, branched along $C = C_1 + \cdots + C_n$.
-For a general such $S$, $\Pic(X)$ is the $2$-elementary lattice $M$ of @tbl-coble-lattices with invariants $(r,a,\delta) = (10+n,\, 12-n,\, \delta)$.
+For a general such $S$, $\Pic(X)$ is the $2$-elementary lattice @{term:cons:coble-set-lattices} of @tbl-coble-lattices with invariants $(r,a,\delta) = (10+n,\, 12-n,\, \delta)$.
 The period-domain construction of @sec-moduli-construction applies to $N = M^{\perp\lkt}$. Its comparison with $\mcM_{\Co,n}^{\mathrm{bdry}}$ is @qst:coble-n-moduli-comparison; the lattice table alone does not specify the denominator group or a moduli functor.
 :::
 
@@ -78,7 +78,7 @@ The lattices of @tbl-coble-lattices form the $g=0$ row of Nikulin's triangle.
 
 ::: {.notation #not:the-triangle-and-its-edge title="The triangle and its edge" defines="Nikulin triangle; r-a-delta|$(r, a, \delta)$; t-plus-t|$(t_+, t_-)$"}
 
-For an even $2$-elementary lattice $S$ write $(r, a, \delta)$ for the rank, the @{term:def:coble-discriminant-forms} $a(S)$ of @def:p-elementary and the coparity $\delta_S$, and $(t_+, t_-)$ for its signature; thus $r = t_+ + t_-$.
+For an even $2$-elementary lattice $S$ write @{term:not:the-triangle-and-its-edge/r-a-delta} for the rank, the @{term:def:coble-discriminant-forms} $a(S)$ of @def:p-elementary and the coparity $\delta_S$, and $(t_+, t_-)$ for its signature; thus $r = t_+ + t_-$.
 Nikulin's Theorem 3.6.2 [@Nik80, Thm. 3.6.2, printed pp. 144--145] gives the conditions for the existence of an even $2$-elementary lattice with prescribed $(\delta; t_+, t_-, a)$, and it determines the lattice up to isometry once $t_+ > 0$ and $t_- > 0$.
 The two conditions used below read $a \leq t_+ + t_-$ and $t_+ + t_- + a \equiv 0 \pmod 2$.
 

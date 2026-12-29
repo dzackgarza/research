@@ -6,38 +6,38 @@ Throughout, $\mcc$ is a category and $J$ is a small category, the *shape* of the
 
 ::: {.definition #def:diagram title="Diagrams and the diagonal functor" defines="diagram of shape $J$; constant functor; diagonal functor"}
 
-A *diagram of shape $J$* in $\mcc$ is a functor $D\colon J\to\mcc$.
+A @{term:def:diagram} in $\mcc$ is a functor $D\colon J\to\mcc$.
 For an object $c\in\mcc$, the @{term:def:diagram/constant-functor} $\Delta c\colon J\to\mcc$ sends every object of $J$ to $c$ and every morphism of $J$ to $\id_c$.
-The assignment $c\mapsto\Delta c$, together with the constant natural transformation on a morphism $f\colon c\to c'$, is the *diagonal functor*
+The assignment $c\mapsto\Delta c$, together with the constant natural transformation on a morphism $f\colon c\to c'$, is the @{term:def:diagram/diagonal-functor}
 $$
 \Delta\colon\mcc\too\mcc^{J}
 $$
 [@Rie16, Definition 3.1.1].
 :::
 
-::: {.definition #def:cone title="Cones and cocones" defines="cone over $D$ with apex $c$; legs; cocone-under-d-with-nadir-c-2|cocone under $D$ with nadir $c$; category-of-cones-over-d-2|category of cones over $D$; cocone-under-d-with-nadir-c|cocone under $D$ with nadir $c$; category-of-cones-over-d|category of cones over $D$"}
+::: {.definition #def:cone title="Cones and cocones" defines="cone over $D$ with apex $c$; legs; cocone-under-d-with-nadir-c|cocone under $D$ with nadir $c$; category-of-cones-over-d|category of cones over $D$"}
 
-A *cone over $D$ with apex $c$* is a natural transformation $\lambda\colon\Delta c\Rightarrow D$.
+A @{term:def:cone} is a natural transformation $\lambda\colon\Delta c\Rightarrow D$.
 Its components $\lambda_j\colon c\to D(j)$ are its @{term:def:cone/legs}, and naturality says that
 $$
 D(u)\circ\lambda_j=\lambda_k
 \qquad\text{for every }u\colon j\to k\text{ in }J.
 $$
-A *cocone under $D$ with nadir $c$* is a natural transformation $\mu\colon D\Rightarrow\Delta c$, so that $\mu_k\circ D(u)=\mu_j$ for every $u\colon j\to k$ [@Rie16, Definition 3.1.2; @Mac98, §III.4].
+A @{term:def:cone/cocone-under-d-with-nadir-c} is a natural transformation $\mu\colon D\Rightarrow\Delta c$, so that $\mu_k\circ D(u)=\mu_j$ for every $u\colon j\to k$ [@Rie16, Definition 3.1.2; @Mac98, §III.4].
 
 Precomposition with $h\colon c'\to c$ sends a cone with apex $c$ to one with apex $c'$, so the cones over $D$ assemble into a presheaf
 $$
 \operatorname{Cone}(-,D)\colon\mcc^{\opop}\too\mathbf{Set},
 $$
 and dually the cocones under $D$ into a covariant functor $\operatorname{Cone}(D,-)$.
-The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @def:category-of-elements is the *category of cones over $D$*: its objects are the cones, and a morphism from $\lambda$ with apex $c$ to $\lambda'$ with apex $c'$ is a morphism $h\colon c\to c'$ with $\lambda'_j\circ h=\lambda_j$ for every $j$.
+The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @def:category-of-elements is the @{term:def:cone/category-of-cones-over-d}: its objects are the cones, and a morphism from $\lambda$ with apex $c$ to $\lambda'$ with apex $c'$ is a morphism $h\colon c\to c'$ with $\lambda'_j\circ h=\lambda_j$ for every $j$.
 :::
 
 ## Limits {#sec-limits}
 
 ::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones"}
 
-A *limit of $D$* is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a cone (@def:cone) $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural isomorphism (@def:isomorphism-of-objects)
+A @{term:def:limit} is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a cone (@def:cone) $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural isomorphism (@def:isomorphism-of-objects)
 $$
 \Hom_{\mcc}(-,\lim D)\;\cong\;\operatorname{Cone}(-,D).
 $$
@@ -160,9 +160,9 @@ A commutative square is presented by the four-edge square graph with the relatio
 
 ## Existence {#sec-completeness}
 
-::: {.definition #def:complete title="Complete and cocomplete categories" defines="complete category; cocomplete category; bicomplete category; finitely complete; finitely cocomplete"}
+::: {.definition #def:complete title="Complete and cocomplete categories" defines="complete category; cocomplete category; bicomplete category; finitely complete; finitely cocomplete; complete; cocomplete; bicomplete"}
 
-$\mcc$ is *complete* when every diagram of small shape has a limit, *cocomplete* when every such diagram has a @{term:def:limit/colimit}, and *bicomplete* when both hold.
+$\mcc$ is @{term:def:complete/complete} when every diagram of small shape has a limit, @{term:def:complete/cocomplete} when every such diagram has a @{term:def:limit/colimit}, and @{term:def:complete/bicomplete} when both hold.
 It is @{term:def:complete/finitely-complete} when every diagram of finite shape has a limit, and @{term:def:complete/finitely-cocomplete} dually.
 :::
 
@@ -204,10 +204,10 @@ If $F$ creates limits of a class of diagrams and $\mcd$ has those limits, then $
 
 ## Kan extensions {#sec-kan}
 
-::: {.definition #def:kan-extension title="Right and left Kan extensions" defines="$\mca^{K}$; right-kan-extension-of-t-along-k-2|right Kan extension of $T$ along $K$; left Kan extension; right-kan-extension-of-t-along-k|right Kan extension of $T$ along $K$"}
+::: {.definition #def:kan-extension title="Right and left Kan extensions" defines="$\mca^{K}$; left Kan extension; right-kan-extension-of-t-along-k|right Kan extension of $T$ along $K$"}
 
 Let $K\colon M\to\mcc$ and $T\colon M\to\mca$ be functors, and let $\mca^{K}\colon\mca^{\mcc}\to\mca^{M}$ be the functor given by precomposition with $K$.
-A *right Kan extension of $T$ along $K$* is a pair
+A @{term:def:kan-extension/right-kan-extension-of-t-along-k} is a pair
 $$
 \qty{\operatorname{Ran}_KT\in\mca^{\mcc},\quad
 \eps\colon(\operatorname{Ran}_KT)\circ K\Rightarrow T}

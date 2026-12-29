@@ -4,7 +4,7 @@ Let $R$ be a Dedekind domain with fraction field $K$; the main case is $R=\bZ$ a
 
 ::: {.definition #def:lattice title="Lattices" defines="$R$-lattice; lat-r|$\mathbf{Lat}_R$; lat-r-nd|$\mathbf{Lat}_R^{\mathrm{nd}}$; lattice|lattice"}
 
-An $R$-*lattice* is a bilinear module $(L,R,\beta_L)$ whose underlying $R$-module is @{term:def:finitely-generated-projective-module}.
+An @{term:def:lattice} is a bilinear module $(L,R,\beta_L)$ whose underlying $R$-module is @{term:def:finitely-generated-projective-module}.
 Write $\mathbf{Lat}_R\hookrightarrow\mathcal B_{R,R}$ for the @{term:def:property-structure-stuff/replete-full-subcategory} of @def:form-categories on these objects, and $\mathbf{Lat}_R^{\mathrm{nd}}\hookrightarrow\mathbf{Lat}_R$ for the replete full subcategory cut out by nondegeneracy in @def:polarization.
 :::
 
@@ -51,9 +51,9 @@ Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding @{
 
 ## Classification by signature {#sec-lattice-signature}
 
-::: {.definition #def:signature-subcategories title="Signature subcategories" defines="signature subcategory; lat-r-underline-s|$\mathbf{Lat}_R^{\underline s}$; def-b-z-plus|$\mathbf{Def}_{\bZ}^{+}$; def-b-z|$\mathbf{Def}_{\bZ}^{-}$; def-b-z-2|$\mathbf{Def}_{\bZ}$; indef-b-z|$\mathbf{Indef}_{\bZ}$; hyp-b-z|$\mathbf{Hyp}_{\bZ}$; mathbf-def-bz|$\mathbf{Def}_{\bZ}^{-}$"}
+::: {.definition #def:signature-subcategories title="Signature subcategories" defines="signature subcategory; lat-r-underline-s|$\mathbf{Lat}_R^{\underline s}$; def-b-z-plus|$\mathbf{Def}_{\bZ}^{+}$; def-b-z-2|$\mathbf{Def}_{\bZ}$; indef-b-z|$\mathbf{Indef}_{\bZ}$; hyp-b-z|$\mathbf{Hyp}_{\bZ}$; mathbf-def-bz|$\mathbf{Def}_{\bZ}^{-}$"}
 
-For a signature tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let $\mathbf{Lat}_R^{\underline s}\hookrightarrow\mathbf{Lat}_R$ be the @{term:def:property-structure-stuff/replete-full-subcategory} of symmetric lattices with signature tuple $\underline s$.
+For a signature tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let the @{term:def:signature-subcategories} @{term:def:signature-subcategories/lat-r-underline-s} of $\mathbf{Lat}_R$ be the @{term:def:property-structure-stuff/replete-full-subcategory} of symmetric lattices with signature tuple $\underline s$.
 
 For $R=\bZ$, define
 $$
@@ -92,7 +92,7 @@ $$
 The root lattices are objects of $\mathbf{Def}_{\bZ}^{-}$.
 :::
 
-::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; i-integral-structure|$I$-integral structure; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure"}
+::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral"}
 
 Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and let $I\injects K$ be a nonzero fractional ideal.
 The coefficient @{term:def:exact-complex/exact} sequence is
@@ -123,7 +123,7 @@ L_K
 \isoto
 \Hom_R(L,K).
 $$
-The *metric $I$-dual* $L^{\# I}$ is the pullback
+The @{term:def:metric-dual} $L^{\# I}$ is the pullback
 
 \begin{tikzcd}
 L^{\# I} \arrow[r] \arrow[d] &
@@ -132,14 +132,14 @@ L_K \arrow[d,"\beta_{L_K}^{\sharp}"] \\
 \Hom_R(L,K)
 \end{tikzcd}
 
-An *$I$-integral structure* on $L$ is the unique morphism $\eta_{L,I}\colon L\too L^{\# I}$ in $R\text{-}\mathbf{Mod}$ making
+An @{term:def:metric-dual/i--integral-structure} on $L$ is the unique morphism $\eta_{L,I}\colon L\too L^{\# I}$ in $R\text{-}\mathbf{Mod}$ making
 
 \begin{tikzcd}
 & L^{\# I} \arrow[d] \\
 L \arrow[ur,"\eta_{L,I}"] \arrow[r] & L_K
 \end{tikzcd}
 
-commute; $L$ is *$I$-integral* when this lift exists.
+commute; $L$ is @{term:def:metric-dual/i-integral} when this lift exists.
 For an $I$-integral lattice define $A_L^{\# I}$ by the exact sequence
 $$
 0
@@ -195,7 +195,7 @@ Put $c=(0,1/4)$. Then $b(c,L)\subset\mathbb Z$ while $b(e_1,c)=1/2$. Thus the se
 
 ::: {.definition #def:unimodular title="$I$-modular and unimodular lattices" defines="$I$-modular lattice; mod-lat-r-i|$\mathbf{ModLat}_{R,I}$; unimodular lattice; unimod-r|$\mathbf{Unimod}_R$; unimodular-lattices|unimodular lattices; i--modular|$I$-modular"}
 
-An $I$-integral lattice $L$ is *$I$-modular* when $A_L^{\# I}=0$.
+An $I$-integral lattice $L$ is @{term:def:unimodular/i--modular} when $A_L^{\# I}=0$.
 Equivalently, its defining @{term:def:exact-complex/exact} sequence is
 $$
 0\too L\xrightarrow{\eta_{L,I}}L^{\# I}\too0.
@@ -327,7 +327,7 @@ $$
 ::: {.definition #def:p-elementary title="$p$-elementary lattices" defines="$p$-elementary lattice; a|$a$; p--elementary|$p$-elementary"}
 
 Let $p$ be a prime and let $S\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
-The lattice $S$ is *$p$-elementary* when the $\bZ$-module $A_S^\sharp$ is $p$-elementary.
+The lattice $S$ is @{term:def:p-elementary/p--elementary} when the $\bZ$-module $A_S^\sharp$ is $p$-elementary.
 Writing $a\definedas\ell\qty{A_S^\sharp}$, one has
 $$
 A_S^\sharp\isoto(\bZ/p\bZ)^a,
@@ -341,7 +341,7 @@ The condition defines a @{term:def:property-structure-stuff/replete-full-subcate
 
 :::
 
-::: {.definition #def:lattice-coparity title="Coparity of an even 2-elementary lattice" defines="coparity; delta-l-2|$\delta(L)$; delta-l|$\delta(L)$"}
+::: {.definition #def:lattice-coparity title="Coparity of an even 2-elementary lattice" defines="coparity; delta-l|$\delta(L)$"}
 Let $L$ be a symmetric even $2$-elementary lattice (@def:p-elementary).
 Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. The @{term:def:lattice-coparity} is $\delta(L)=0$ when the image of the composite $j_{q,L}\circ q_L$ lies in the canonical submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
 Equivalently, $\delta(L)=0$ when the submodule generated by the values of $j_{q,L}\circ q_L$ is contained in $\bZ/2\bZ$: containment of the generators is equivalent to containment of their span.

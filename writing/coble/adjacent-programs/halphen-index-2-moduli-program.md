@@ -15,11 +15,11 @@ notes: |-
 
 ## Definitions and known moduli
 
-::: {#def:halphen-surface-index .definition title="Index, Halphen pencil, Halphen surface" defines="rational elliptic surface; rational genus-one surface; Halphen index; halphen-pencil-of-index-m-2|Halphen pencil of index $m$; halphen-surface-of-index-m-2|Halphen surface of index $m$; rational-elliptic-surfaces|rational elliptic surfaces; halphen-pencil-of-index-m|Halphen pencil of index $m$; halphen-surface-of-index-m|Halphen surface of index $m$"}
+::: {#def:halphen-surface-index .definition title="Index, Halphen pencil, Halphen surface" defines="rational elliptic surface; rational genus-one surface; Halphen index; rational-elliptic-surfaces|rational elliptic surfaces; halphen-pencil-of-index-m|Halphen pencil of index $m$; halphen-surface-of-index-m|Halphen surface of index $m$; index"}
 
-A **rational genus-one surface** is a smooth projective rational surface $Y$ with a @{term:def:relatively-minimal-fibration} $\pi: Y\to\PP^1$ whose generic [fiber]{.other-sense} is a smooth geometrically integral curve of genus one. The term @{term:def:halphen-surface-index} is also used here without requiring a section; a section makes the fibration Jacobian.
-Its **index** is the minimal $m$ with $\pi$ given by $|-mK_Y|$.
-A **Halphen pencil of index $m$** is the plane pencil associated with such a fibration by a blowdown to $\PP^2$: its members have degree $3m$ and nine, possibly infinitely near, base points of multiplicity $m$ [@MZ21, §1]. Its resolved rational genus-one surface is a **Halphen surface of index $m$**. The minimality of $m$ is part of the index condition.
+A @{term:def:halphen-surface-index/rational-genus-one-surface} is a smooth projective rational surface $Y$ with a @{term:def:relatively-minimal-fibration} $\pi: Y\to\PP^1$ whose generic [fiber]{.other-sense} is a smooth geometrically integral curve of genus one. The term @{term:def:halphen-surface-index} is also used here without requiring a section; a section makes the fibration Jacobian.
+Its @{term:def:halphen-surface-index/index} is the minimal $m$ with $\pi$ given by $|-mK_Y|$.
+A @{term:def:halphen-surface-index/halphen-pencil-of-index-m} is the plane pencil associated with such a fibration by a blowdown to $\PP^2$: its members have degree $3m$ and nine, possibly infinitely near, base points of multiplicity $m$ [@MZ21, §1]. Its resolved rational genus-one surface is a @{term:def:halphen-surface-index/halphen-surface-of-index-m}. The minimality of $m$ is part of the index condition.
 :::
 
 ::: {.definition #def:halphen-index-two-family title="Families of index-two Halphen fibrations" defines="index-two Halphen family; h-2|$\mathcal H_2$"}

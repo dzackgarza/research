@@ -4,14 +4,14 @@ unit: reference
 
 # Dependency graph {#sec-dependency-graph}
 
-Each numbered block is a node. An arrow from $a$ to $b$ means that the statement of $a$, or its proof, cites $b$.
+Each numbered block is a node. An arrow from $a$ to $b$ means that the statement of $a$, or its proof, cites $b$. A missing citation leaves the corresponding dependency out of the graph.
 
-An arrow is one of two kinds.
+The style of the arrow records the kind of dependency.
 
-- A **uses** arrow, drawn solid, joins two blocks of the logical development: theorems, propositions, lemmas, corollaries, observations, claims, conjectures, definitions, constructions, notations, conventions and assumptions. The statement or proof of $a$ takes $b$ as a premise.
-- A **mentions** arrow, drawn dashed, has an example, remark, note, warning, exercise, problem or question at one end. These blocks illustrate or point, or they ask for work that the text does not do. None of them is a premise, so the arrow records a reference and not a dependency.
+- A solid arrow means “uses”. It joins two blocks of the logical development: theorems, propositions, lemmas, corollaries, observations, claims, conjectures, definitions, constructions, notations, conventions and assumptions. The statement or proof of $a$ takes $b$ as a premise.
+- A dashed arrow means “mentions”. It has an example, remark, note, warning, exercise, problem or question at one end. These blocks illustrate or point, or they ask for work that the text does not do. None of them is a premise, so the arrow records a reference and not a dependency.
 
-
+The checker assigns each block to one of these two classes.
 
 | Kind | Side | Reason |
 |---|---|---|
@@ -27,15 +27,17 @@ An arrow is one of two kinds.
 | exercise, problem | commentary | it asks for work that the text does not do, so it cannot be a premise |
 | question | commentary | it asks whether something holds; it states no fact |
 
+The checker reports unclassified block kinds.
 
+A result of another work is also a node, drawn grey and named by the work's bibliography key and the result: a block that cites `[@AEGS25, Lem. 3.9]` has an arrow to the node "AEGS25 Lem. 3.9". "Theorem 2" and "Thm. 2" name one node. A result taken from a paper is a premise, so the arrow from a block of the logical development is a solid arrow; from a commentary block it is a dashed arrow. Such a result cites nothing in the book, so each chain of uses stops at a definition, at a block with no citations, or at the literature.
 
-A result of another work is also a node, drawn grey and named by the work's bibliography key and the result: a block that cites `[@AEGS25, Lem. 3.9]` has an arrow to the node "AEGS25 Lem. 3.9". "Theorem 2" and "Thm. 2" name one node. A result taken from a paper is a premise, so the arrow from a block of the logical development is a uses arrow; from a commentary block it is a mentions arrow. Such a result cites nothing in the book, so each chain of uses stops at a definition, at a block with no citations, or at the literature.
+A citation of a whole work, as `[@Vin75]`, or of a chapter, a section or a page of one, names no result. It says where something comes from, or it summarizes the work, so it makes no arrow. In a proof it is an unlocated citation on the findings list: if the proof rests on one result of the work, the citation names that result, and if it only says where the argument comes from, the attribution goes in the statement or the text around the block.
 
-A citation of a whole work, as `[@Vin75]`, or of a chapter, a section or a page of one, names no result. It says where something comes from, or it summarizes the work, so it makes no arrow. In a proof it is an **unlocated citation** on the findings list: if the proof rests on one result of the work, the citation names that result, and if it only says where the argument comes from, the attribution goes in the statement or the text around the block.
+Only solid arrows can make a definition or a proof circular. So the check for circular definitions and proofs reads the solid arrows only, and a remark and the theorem it discusses can cite each other.
 
-Only uses arrows can make a definition or a proof circular. So the check for circular definitions and proofs reads the uses arrows only, and a remark and the theorem it discusses can cite each other.
+The checker compares each occurrence in the text with the vocabulary declared by the defining blocks. An uncited use is an occurrence without a link to its definition. Check the sense in context. For example, the adjoints of a functor and the adjoints of a pairing have different definitions. The markup `[word]{.other-sense}` marks a homonym when the book only defines the other meaning.
 
-Choose a block to see what it rests on, what rests on it, or both, to a chosen depth. Click a node to move to it; the link under the graph opens the block in its chapter. The render builds the graph from the chapter sources. The same graph is in [GraphML](dependency-graph/dependency-graph.graphml), [DOT](dependency-graph/dependency-graph.dot) [node-link JSON](dependency-graph/dependency-graph.json), and [Literature Links](dependency-graph/book.lit.jsonl). The [source findings](dependency-graph/source-findings.json) give the citing block and locator for references that could not be resolved to a passage.
+Choose a block to see what it rests on, what rests on it, or both, to a chosen depth. Click a node to move to it; the link under the graph opens the block in its chapter. The render builds the graph from the chapter sources. The same graph is in [GraphML](dependency-graph/dependency-graph.graphml), [DOT](dependency-graph/dependency-graph.dot), [node-link JSON](dependency-graph/dependency-graph.json), and [Literature Links](dependency-graph/book.lit.jsonl). The [source findings](dependency-graph/source-findings.json) give the citing block and locator for references that could not be resolved to a passage.
 
 ```{=html}
 <div class="depgraph">

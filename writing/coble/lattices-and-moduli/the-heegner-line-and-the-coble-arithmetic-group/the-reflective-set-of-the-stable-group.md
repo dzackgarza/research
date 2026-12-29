@@ -1,7 +1,7 @@
 # The reflective set of the stable group {#sec-gamma-co-reflective-set}
 
 ::: {#not:discriminants-of-twists-by-2 .notation title="Discriminants of twists by $2$" defines="$T_\Co^*$; s-en-star|$S_\En^*$"}
-$T_\Co = B(2)$ and $S_\En = C(2)$ are twists (@def:form-twist) by $2$ of unimodular lattices (@def:unimodular), so their duals are half of them,
+$T_\Co = B(2)$ and $S_\En = C(2)$ are twists (@def:form-twist) by $2$ of unimodular lattices (@def:unimodular), so their duals @{term:not:discriminants-of-twists-by-2} and @{term:not:discriminants-of-twists-by-2/s-en-star} are obtained by dividing by two,
 $$
 T_\Co^* = \tfrac12 T_\Co \subset T_\Co\tensor\bQ,
 \qquad
@@ -20,7 +20,7 @@ By @def:2elementary-roots, the roots of the $2$-elementary lattice $T_\Co$ are t
 
 ::: {.definition #def:reflective-set title="The reflective set of an arithmetic group" defines="reflective set"}
 
-Let $T$ be an even lattice (@def:even-lattice) and $\Gamma\leq\Orth(T)$. The *reflective set* of $\Gamma$ is the set of primitive vectors $v\in T$ with $v^2\neq0$ whose reflection $s_v\colon x\mapsto x-2\frac{(x,v)}{v^2}v$ is an element of $\Gamma$.
+Let $T$ be an even lattice (@def:even-lattice) and $\Gamma\leq\Orth(T)$. The @{term:def:reflective-set} of $\Gamma$ is the set of primitive vectors $v\in T$ with $v^2\neq0$ whose reflection $s_v\colon x\mapsto x-2\frac{(x,v)}{v^2}v$ is an element of $\Gamma$.
 :::
 
 ::: {.proposition #prop:gamma-co-reflective-set title="The reflective set of the stable Coble group"}

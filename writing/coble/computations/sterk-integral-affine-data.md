@@ -55,7 +55,7 @@ Determine these maps and their integral saturation for all five cases, and prove
 
 1. Fix the ordered @{term:def:primitive-embedding/primitive} boundary directions $v_i \in \ZZ^2$.
 
-2. Solve $\Sum \ell_i v_i = 0$ by `A.right_kernel()`, then rescale for evenness and @{term:def:lattice-divisibility/divisibility}.
+2. For the edge lengths @{term:cons:polygon-from-boundary-directions} solve $\Sum \ell_i v_i = 0$ by `A.right_kernel()`, then rescale for evenness and @{term:def:lattice-divisibility/divisibility}.
 
 3. Walk the polygon by $p_{i+1} = p_i + \ell_i v_i$.
 

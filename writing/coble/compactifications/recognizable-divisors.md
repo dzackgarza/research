@@ -1,8 +1,8 @@
 # Recognizable divisors {#sec-recognizable-divisors}
 
-::: {.definition #def:recognizable-divisor defines="recognizable divisor" title="Recognizable divisors"}
+::: {.definition #def:recognizable-divisor defines="recognizable divisor; recognizable" title="Recognizable divisors"}
 
-Fix the lattice-polarized K3 moduli problem and a canonical polarizing-divisor choice, given as a rational section of the appropriate relative linear-system bundle; let $U$ be its regular locus. It is *recognizable* if every quasipolarized Kulikov central surface $X_0$ of Type I, II or III has a divisor $R_0\subset X_0$ such that, for every smoothing with punctured base in $U$, the flat limit of the chosen divisors belongs to the $\operatorname{Aut}^0(X_0)$-orbit of $R_0$ [@AE23, Definitions 6.1--6.2, p. 15]. The automorphism group here belongs to the whole central surface, not independently to its normalization components. This is a quantified smoothing-independence property of the chosen divisor, not just extension along one family.
+Fix the lattice-polarized K3 moduli problem and a canonical polarizing-divisor choice, given as a rational section of the appropriate relative linear-system bundle; let $U$ be its regular locus. It is @{term:def:recognizable-divisor/recognizable} if every quasipolarized Kulikov central surface $X_0$ of Type I, II or III has a divisor $R_0\subset X_0$ such that, for every smoothing with punctured base in $U$, the flat limit of the chosen divisors belongs to the $\operatorname{Aut}^0(X_0)$-orbit of $R_0$ [@AE23, Definitions 6.1--6.2, p. 15]. The automorphism group here belongs to the whole central surface, not independently to its normalization components. This is a quantified smoothing-independence property of the chosen divisor, not just extension along one family.
 :::
 
 ::: {.theorem #thm:recognizable-semitoroidal title="Semitoroidal compactification from a recognizable divisor"}
@@ -31,9 +31,9 @@ The stable combinatorial type depends only on the projective monodromy invariant
 
 Two basic examples of recognizable divisors:
 
-1. The **rational curve divisor** $R_{\rcop} = \Sum R_i$ (the sum of rational curves in $|L|$ on the generic surface, as in [@AE23, Def. 10.3], with the special-fibre multiplicities of [@AE23, Def. 10.6]), recognizable for all $d$ [@AE23]. It lies in $|n_dL|$ [@AE23a].
+1. The rational curve divisor $R_{\rcop} = \Sum R_i$ (the sum of rational curves in $|L|$ on the generic surface, as in [@AE23, Def. 10.3], with the special-fibre multiplicities of [@AE23, Def. 10.6]), recognizable for all $d$ [@AE23]. It lies in $|n_dL|$ [@AE23a].
 
-2. The **ramification divisor** $R_\iota$ of a nonsymplectic involution.
+2. The ramification divisor $R_\iota$ of a nonsymplectic involution.
 
 :::
 
@@ -41,7 +41,7 @@ Two basic examples of recognizable divisors:
 
 ::: {.lemma #lem:unigonal-hyperplane-fan title="The semifan on the unigonal hyperplane, for every $d$"}
 
-Let $\eta$ be the $0$-cusp of $F_{2d}$ with $p_*(\delta)=1$, with $t^\perp=\langle-2d\rangle^\perp=U\oplus E_8(-1)^{\oplus2}$ as in @lem:unigonal-restriction, and let $P\subset t^\perp$ be the chamber of the Coxeter fan of $t^\perp$. Then the restriction of $\mcf_{R_{\rcop},\eta}$ to $t^\perp$ is the fan of [@ABE22, §4C, printed p. 14]: it cuts $P$ by the four hyperplanes $\beta_L^\perp$, $\gamma_L^\perp$, $\beta_R^\perp$, $\gamma_R^\perp$ into nine cones (@def:closed-cone) $\sigma_{LR}$, of which $\sigma_{22}$ is one, and every one of the nine is a cone of $\mcf_{R_{\rcop},\eta}$. In particular the restriction **does not depend on $d$**: the same nine-cone fan occurs on the unigonal hyperplane at the unigonal cusp of every $F_{2d}$, because that hyperplane is $U\oplus E_8(-1)^{\oplus2}$ for every $d$ and the four cutting classes are classes of it.
+Let $\eta$ be the $0$-cusp of $F_{2d}$ with $p_*(\delta)=1$, with $t^\perp=\langle-2d\rangle^\perp=U\oplus E_8(-1)^{\oplus2}$ as in @lem:unigonal-restriction, and let $P\subset t^\perp$ be the chamber of the Coxeter fan of $t^\perp$. Then the restriction of $\mcf_{R_{\rcop},\eta}$ to $t^\perp$ is the fan of [@ABE22, §4C, printed p. 14]: it cuts $P$ by the four hyperplanes $\beta_L^\perp$, $\gamma_L^\perp$, $\beta_R^\perp$, $\gamma_R^\perp$ into nine cones (@def:closed-cone) $\sigma_{LR}$, of which $\sigma_{22}$ is one, and every one of the nine is a cone of $\mcf_{R_{\rcop},\eta}$. In particular the restriction does not depend on $d$: the same nine-cone fan occurs on the unigonal hyperplane at the unigonal cusp of every $F_{2d}$, because that hyperplane is $U\oplus E_8(-1)^{\oplus2}$ for every $d$ and the four cutting classes are classes of it.
 :::
 
 ::: {.proof}
@@ -51,7 +51,7 @@ By @lem:unigonal-restriction(iii) the restricted fan is the fan of [@ABE22, §4C
 
 ::: {.lemma #lem:unigonal-restriction title="Restriction at the cusp with $p_*=1$"}
 
-Let $\eta$ be the $0$-cusp of $F_{2d}$ with $p_*(\delta)=1$, so that $k=d$ (@lem:cusp-census), with boundary lattice $\bar T=\langle-2d\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ and $t$ a generator of the $\langle-2d\rangle$ summand, $t^2=-2d$. Then: (i) the restriction of $\mcf_{R_{\rcop},\eta}$ to $t^\perp$ is a **fan**; (ii) $t^\perp\cap C^+$ is a union of cones (@def:closed-cone) of $\mcf_{R_{\rcop},\eta}$; (iii) that fan is the fan of [@ABE22, §4C, printed p. 14]; and (iv) each maximal cone (@def:maximal-cone-of-fan) of it is itself a cone of $\mcf_{R_{\rcop},\eta}$, not only a slice of a $19$-dimensional one. All four are [@AE23, Thm. 10.16, printed p. 38] with its proof.
+Let $\eta$ be the $0$-cusp of $F_{2d}$ with $p_*(\delta)=1$, so that $k=d$ (@lem:cusp-census), with boundary lattice $\bar T=\langle-2d\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ and $t$ a generator of the $\langle-2d\rangle$ summand, $t^2=-2d$. Then: (i) the restriction of $\mcf_{R_{\rcop},\eta}$ to $t^\perp$ is a fan; (ii) $t^\perp\cap C^+$ is a union of cones (@def:closed-cone) of $\mcf_{R_{\rcop},\eta}$; (iii) that fan is the fan of [@ABE22, §4C, printed p. 14]; and (iv) each maximal cone (@def:maximal-cone-of-fan) of it is itself a cone of $\mcf_{R_{\rcop},\eta}$, not only a slice of a $19$-dimensional one. All four are [@AE23, Thm. 10.16, printed p. 38] with its proof.
 :::
 
 ::: {.proof}
@@ -73,7 +73,7 @@ The lattice is @lem:cusp-lattice-p-greater-one at $k=1$. By @lem:unigonal-locus-
 
 At the unique $0$-cusp of $F_2$, write $K=\ZZ t\perp M$, where $t^2=-2$ and $M=U\oplus E_8(-1)^{\oplus2}$, with $E_8(-1)$ denoting the negative definite $E_8$ lattice in this formula. The restriction of $\mathfrak F_{R_{\mathrm{rc}},\eta}$ to the unigonal hyperplane $t^\perp=M_\RR$ is the elliptic rational-curve fan of [@ABE22, §4C, p. 14], subdividing its Coxeter chamber into nine cones. These maximal cones of the restricted fan are actual cones of the ambient rational-curve semifan, as in the proof of [@AE23, Theorem 10.16, pp. 37--38].
 
-This proves a strict refinement **on the unigonal hyperplane**. It does not classify the whole $F_2$ semifan off that hyperplane, and $F_2$ is a degree-two K3 moduli space, not a Coble moduli space.
+This proves a strict refinement on the unigonal hyperplane. It does not classify the whole $F_2$ semifan off that hyperplane, and $F_2$ is a degree-two K3 moduli space, not a Coble moduli space.
 :::
 
 ::: {.proof}
@@ -87,7 +87,7 @@ Let $\Sigma$ be a semifan invariant under a reflection group $W$, with $C^+=\big
 $$
 \Sigma=\{w\tau:w\in W,\ \tau\in\Sigma,\ \operatorname{relint}(\tau)\cap\mathfrak C\ne\varnothing\}.
 $$
-Thus the **whole cones** whose relative interiors meet the closed chamber give orbit representatives. Their intersections $\tau\cap\mathfrak C$ alone need not determine how cones continue across its walls.
+Thus the whole cones whose relative interiors meet the closed chamber give orbit representatives. Their intersections $\tau\cap\mathfrak C$ alone need not determine how cones continue across its walls.
 
 At a degree-$2d$ K3 cusp this applies to $\Sigma=\mathfrak F_{R_{\mathrm{rc}},\eta}$ and $W=W_2(K)$, by @lem:minus-two-reflections-lift. Finitely many arithmetic orbits do not imply finitely many $W$-orbits without an additional argument. Finite index of $W$ in the actual arithmetic cusp image is a sufficient extra hypothesis.
 :::
@@ -120,7 +120,7 @@ For a primitive pointwise-fixed polarization lattice $M\subset\Lambda_{K3}$, the
 
 Let $W\leq O^+(K)$ be the specified integral reflection group with simple roots $(r_i)_{i\in V}$ and chamber $\mathfrak C$, whose Coxeter semifan has support $C^+$. Assume that $\Sigma=\mathfrak F_{R,\eta}$ is $W$-invariant; containment $W\subseteq\Gamma_\eta^{\mathrm{lin}}$ is sufficient. Assume:
 
-- **(W)** $\Sigma$ coarsens that Coxeter semifan;
+- (W) $\Sigma$ coarsens that Coxeter semifan;
 - for a fixed subset $J\subseteq V$, the adjacent chambers $w\mathfrak C$ and $ws_j\mathfrak C$ belong to the same maximal cone of $\Sigma$ exactly when $j\in J$, for every $w\in W$.
 
 Put $I=V\setminus J$, $W_J=\langle s_j:j\in J\rangle$ and $L_J=\bigcup_{h\in W_J}h\mathfrak C$. Then:
@@ -132,7 +132,7 @@ Put $I=V\setminus J$, $W_J=\langle s_j:j\in J\rangle$ and $L_J=\bigcup_{h\in W_J
       \{x:(x,h r_i)\ge0\},
    \qquad \operatorname{Stab}_W(L_J)=W_J.
    $$
-   In particular $L_J$ is convex and locally polyhedral inside $C$. The **collection** $\{wL_J\}$ has support $C^+$; an individual $L_J$ need not have that support.
+   In particular $L_J$ is convex and locally polyhedral inside $C$. The collection $\{wL_J\}$ has support $C^+$; an individual $L_J$ need not have that support.
 3. For each Coxeter cone $F$, $\tau(F)$ is the unique coarse cone containing its relative interior. In the published elliptic/parabolic diagram description its type is computed by the relevant-content rule of @def:generalized-coxeter-semifan. Equality of abstract diagram labels is not an equality of embedded cones or arithmetic orbits without the corresponding group identification.
 4. The fan criterion is @prop:generalized-coxeter-semifan-is-fan. In particular rational polyhedral Coxeter cones and finite $W_J$ suffice, while the exact criterion quoted from [@AE22] concerns its specified ramification systems.
 :::

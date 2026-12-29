@@ -57,7 +57,7 @@ X \arrow[d,"f"]\\
 1 \arrow[r,"y"'] & Y
 \end{tikzcd}
 
-The *fiber of $f$ over $y$*, denoted $f^{-1}(y)$, is $F_y$.
+The @{term:def:fiber-over-point}, denoted $f^{-1}(y)$, is $F_y$.
 When $C$ is pointed and $y$ is the zero point, this is the fiber of @def:fiber-cofiber.
 :::
 

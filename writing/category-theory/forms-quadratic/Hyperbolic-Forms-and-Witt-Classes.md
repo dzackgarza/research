@@ -90,7 +90,7 @@ For $R=\bZ$ the lattice $H(\bZ)$ is @{term:def:even-lattice/even}, unimodular, a
 
 ::: {.definition #def:hyperbolic-functor title="The hyperbolic functor" defines="$H(u)$; hyperbolic functor; h|$H$"}
 
-For an @{term:def:isomorphism-of-objects/isomorphism} $u\colon M\to N$ of $R$-modules set
+For an @{term:def:isomorphism-of-objects/isomorphism} $u\colon M\to N$ of $R$-modules define @{term:def:hyperbolic-functor} by
 $$
 H(u)(x,\varphi)=\qty{u(x),\varphi\circ u^{-1}}.
 $$
@@ -116,7 +116,7 @@ $$
 N^{\perp}=\{x\in M\mid b(x,y)=0\text{ for all }y\in N\}.
 $$
 A @{term:def:lagrangian/lagrangian} of $(M,b)$ is a direct summand $N\iscontainedin M$ with $N=N^{\perp}$.
-The form $(M,b)$ is *metabolic* if it admits a lagrangian. This definition is used here on the ambient bilinear category. Its symmetric specialization is the one in [@MH73, §I.6; @Ran98, Def. 20.1]; those references do not identify arbitrary nonsymmetric metabolic forms with symmetric hyperbolic forms.
+The form $(M,b)$ is @{term:def:lagrangian/metabolic} if it admits a lagrangian. This definition is used here on the ambient bilinear category. Its symmetric specialization is the one in [@MH73, §I.6; @Ran98, Def. 20.1]; those references do not identify arbitrary nonsymmetric metabolic forms with symmetric hyperbolic forms.
 :::
 
 ::: {#not:split-and-metabolic .notation title="Split and metabolic" defines="split form"}
@@ -287,7 +287,7 @@ Over $R=\bZ/4\bZ$ the form $\langle2\rangle$ has $\ker b_2^{\sharp}=2\bZ/4\bZ$, 
 ::: {.definition #def:witt-class title="Witt equivalence" defines="Witt class; Witt equivalence; sim|$\sim$; witt-classes|Witt classes"}
 
 Let $R$ be a Dedekind domain.
-Two **symmetric** unimodular $R$-lattices $X$ and $X'$ have the same @{term:def:witt-class}, written $X\sim X'$, if there are **symmetric metabolic** unimodular $R$-lattices $Y$ and $Y'$ with
+Two symmetric unimodular $R$-lattices $X$ and $X'$ have the same @{term:def:witt-class}, written $X\sim X'$, if there are symmetric metabolic unimodular $R$-lattices $Y$ and $Y'$ with
 $$
 X\perp Y\;\cong\;X'\perp Y'
 $$
@@ -386,7 +386,7 @@ By @thm:witt-shift-by-summand, $F_{\langle1\rangle}$ translates $W(\bZ)$ by $1$ 
 ::: {.theorem #thm:metabolic-is-hyperbolic title="Metabolic forms when $2$ is a unit"}
 
 Let $R$ be a ring over which every finitely generated projective (@def:finitely-generated-projective-module) module is @{term:def:free-module/free} and in which $2$ is a unit.
-Then every **symmetric** metabolic unimodular form over $R$ is isometric to an @{term:def:orthogonal-sum} of copies of $H(R)$ [@MH73, Lem. I.6.3].
+Then every symmetric metabolic unimodular form over $R$ is isometric to an @{term:def:orthogonal-sum} of copies of $H(R)$ [@MH73, Lem. I.6.3].
 Conversely such an @{term:def:orthogonal-sum} is metabolic over any $R$, by @prop:hyperbolic-metabolic and the closure of @{term:def:lagrangian/metabolic-forms} under @{term:def:orthogonal-sum} (@prop:metabolic-closure) [@MH73, Lem. I.6.2].
 :::
 
@@ -428,7 +428,7 @@ In $\bZ$ the element $2$ is not a unit, and the hypothesis of @thm:metabolic-is-
 
 ::: {.definition #def:bilinear-witt-group title="Bilinear metabolic equivalence" defines="$W_{\mathrm{bil}}(R)$"}
 
-For a Dedekind domain $R$, let $W_{\mathrm{bil}}(R)$ be isometry classes of perfect bilinear forms on finite projective $R$-modules, modulo the relation
+For a Dedekind domain $R$, let @{term:def:bilinear-witt-group} be isometry classes of perfect bilinear forms on finite projective $R$-modules, modulo the relation
 $$
 X\perp M\cong X'\perp M'
 $$

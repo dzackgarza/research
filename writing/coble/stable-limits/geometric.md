@@ -29,7 +29,7 @@ The residual effective divisor is linearly trivial and must vanish.
 :::
 
 ::: {.definition #def:coble-boundary-component title="Boundary component of a Coble surface" defines="Coble boundary component; boundary component of a Coble surface; boundary-components|boundary components; boundary-component|boundary component"}
-For $S$ terminal of K3 type (@def:terminal-coble-k3-type), a *boundary component* is an irreducible component of the unique divisor $C$ of @lem:coble-boundary-unique.
+For $S$ terminal of K3 type (@def:terminal-coble-k3-type), a @{term:def:coble-boundary-component/boundary-component} is an irreducible component of the unique divisor $C$ of @lem:coble-boundary-unique.
 :::
 
 ::: {.lemma #lem:coble-boundary-disjoint title="Disjointness of the boundary curves"}
@@ -185,7 +185,7 @@ This proves the assertion for sufficiently small positive $\eps$.
 
 ::: {.definition #def:ade-surfaces title="ADE surfaces" defines="ADE surface; ade-surfaces|ADE surfaces"}
 
-The *ADE surfaces* are the irreducible components of the KSBA stable degenerations of K3 surfaces with a nonsymplectic involution.
+The @{term:def:ade-surfaces/ade-surfaces} are the irreducible components of the KSBA stable degenerations of K3 surfaces with a nonsymplectic involution.
 A Type III component is labelled by a Dynkin diagram $A_n$, $D_n$ or $E_n$, and a Type II component by an affine diagram $\wA_n$, $\wD_n$ or $\wE_n$, matching the elliptic and @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of the @{term:def:coxeter-vinberg-diagram} (@def:elliptic-subdiagram). Each @{term:def:ade-surfaces} $(X, D + \eps R)$ comes with a double cover $\pi\colon X\to Y$ onto a del Pezzo @{term:def:ade-surfaces} $\qty{Y,\ C + \tfrac{1+\eps}{2}B}$ of index $2$ [@AEGS25 §6].
 :::
 

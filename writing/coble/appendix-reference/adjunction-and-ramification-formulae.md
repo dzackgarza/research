@@ -60,7 +60,7 @@ Work locally in smooth coordinates $x_1,\ldots,x_n$ with $V$ defined by $x_1=\cd
 ::: {.proposition #prop:ramification-formula-curves title="Canonical divisors under a finite separable morphism of curves"}
 
 Let $k$ be an @{term:def:algebraically-closed-field}, and let $f\colon Y\to X$ be a finite separable morphism of complete nonsingular curves over $k$.
-The **ramification divisor** of $f$ is
+The ramification divisor of $f$ is
 $$
 R \definedas \Sum_{p\in Y} \mathrm{len}\qty{\Omega_{Y/X, p}}\, p
 .

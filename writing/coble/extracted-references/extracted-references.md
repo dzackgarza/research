@@ -76,7 +76,7 @@ Arthur Coble. *Algebraic geometry and Theta functions* (1929). [@Cob29] [Source]
 Igor Dolgachev, Shigeyuki Kondō. *Enriques Surfaces II* (2025). [@DK25] [Source](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf>).
 
 - Constructs the canonical double cover of a terminal Coble surface of K3 type and gives the plane-sextic and Halphen models. Props. 9.1.1, 9.1.3 and 9.1.4. Cor. 9.1.5 bounds the number of boundary components.
-- For an **unnodal** Coble surface $V$, proves that $\operatorname{Aut}(V)$ acts faithfully on the Coble–Mukai lattice and its image contains $W(E_{10})(2)$. Thm. 9.6.1.
+- For an unnodal Coble surface $V$, proves that $\operatorname{Aut}(V)$ acts faithfully on the Coble–Mukai lattice and its image contains $W(E_{10})(2)$. Thm. 9.6.1.
 
 ## DM20 {#sec-coble-extracted-dm20}
 

@@ -149,7 +149,7 @@ A primitive totally isotropic sublattice $P\leq L$ determines the cusp lattice $
 ::: {.notation #not:isotropic-reduction-setup title="The data of an isotropic reduction" defines="data of an isotropic reduction; v|$V$; w|$W$; m|$M$; q|$Q$; n|$N$; n-v|$N_V$; d-p|$D(P)$; h|$H$"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $P\leq L$ be a @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} sublattice of rank $r\geq1$.
-Put
+Use the following @{term:not:isotropic-reduction-setup}.
 $$
 V\definedas P_{\bQ},
 \qquad

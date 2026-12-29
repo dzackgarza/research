@@ -66,7 +66,7 @@ is exact.
 
 ::: {.convention #conv:stable-subgroup title="Stable subgroups" defines="stable subgroup; widetilde-g|$\widetilde G$; stable subgroups"}
 
-For a subgroup $G\le\Orth(L)$, define $\widetilde G$ by the pullback (@def:pullback-square)
+For a subgroup $G\le\Orth(L)$, define @{term:conv:stable-subgroup/widetilde-g} by the pullback (@def:pullback-square)
 
 \begin{tikzcd}
 \widetilde G \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & G \arrow[d] \\
@@ -201,7 +201,7 @@ Equivalently, $b_M(f^*y,x)=b_N(y,fx)$. Perfectness makes $G_M^{\mathsf T}$ inver
 An invertible $f$ preserves the form exactly when $(Au)^{\mathsf T}G_M(Av)=u^{\mathsf T}G_Mv$ for all $u,v$, which is $A^{\mathsf T}G_MA=G_M$. If $G_M$ is invertible, this equation gives $(G_M^{-1}A^{\mathsf T}G_M)A=I$. Taking determinants shows that $\det A$ is a unit, so $A$ is invertible and its inverse is the displayed left inverse.
 :::
 
-::: {.definition #def:similarity title="Similarity morphisms" defines="$\operatorname{Sim}_\lambda(M,N)$; similarity-morphism-of-multiplier-lambda-2|similarity morphism of multiplier $\lambda$; similarity-morphism-of-multiplier-lambda|similarity morphism of multiplier $\lambda$"}
+::: {.definition #def:similarity title="Similarity morphisms" defines="$\operatorname{Sim}_\lambda(M,N)$; similarity-morphism-of-multiplier-lambda|similarity morphism of multiplier $\lambda$"}
 
 For $(M,b_M),(N,b_N)\in\mathcal B_{R,W}$ and $\lambda\in R$, define
 $$
@@ -210,7 +210,7 @@ $$
 \Hom_{\mathcal B_{R,W}}\qty{M(\lambda),N},
 $$
 where $M(\lambda)$ is the twist of @def:form-twist.
-An element of this Hom-set is a *similarity morphism of multiplier $\lambda$*. For $W=R$, finite @{term:def:free-module/free} $M,N$, and chosen bases $B_M,B_N$, a morphism $f\in\operatorname{Sim}_\lambda(M,N)$ with matrix $A=[f]_{B_N\leftarrow B_M}$ satisfies $A^{\mathsf T}G_NA=\lambda G_M$.
+An element of this Hom-set is a @{term:def:similarity/similarity-morphism-of-multiplier-lambda}. For $W=R$, finite @{term:def:free-module/free} $M,N$, and chosen bases $B_M,B_N$, a morphism $f\in\operatorname{Sim}_\lambda(M,N)$ with matrix $A=[f]_{B_N\leftarrow B_M}$ satisfies $A^{\mathsf T}G_NA=\lambda G_M$.
 If $M$ and $N$ have equal rank $n$, then $\det(A)^2\det(G_N)=\lambda^n\det(G_M)$.
 :::
 
@@ -342,7 +342,7 @@ Over $\bZ$, let $L$ have rank $r>0$ and nonsingular Gram matrix $B$. For $m>1$, 
 
 ## Local integral Hermitian isometries {#sec-local-hermitian-isometries}
 
-For the Hermitian version of @def:genus, the completions must be taken at the places of the **specified fixed field**. Let $K$ be a characteristic-zero nonarchimedean local field with integer ring $R$, maximal ideal $\mathfrak p$, and residue cardinality $q$. Let $E/K$ be quadratic étale with its nontrivial $K$-involution $\sigma$, and let $B$ be the maximal order of $E$. Write $I$ for the maximal ideal if $E$ is a field, and $I=\mathfrak p B$ if $E=K\times K$. In the latter case $\sigma$ exchanges the factors; neither individual factor with the identity involution models this Hermitian problem. Put $P^*=\sigma(P)^{\mathsf T}$ and use the conjugate-linear-first convention, so the transporter from a Gram matrix $H$ to a Gram matrix $G$ satisfies $P^*GP=H$. For the linear-first convention conjugate both Gram matrices. In every quotient $B/I^k$ the involution is induced by the actual $\sigma$, even when its action on $B/I$ is trivial.
+For the Hermitian version of @def:genus, the completions must be taken at the places of the specified fixed field. Let $K$ be a characteristic-zero nonarchimedean local field with integer ring $R$, maximal ideal $\mathfrak p$, and residue cardinality $q$. Let $E/K$ be quadratic étale with its nontrivial $K$-involution $\sigma$, and let $B$ be the maximal order of $E$. Write $I$ for the maximal ideal if $E$ is a field, and $I=\mathfrak p B$ if $E=K\times K$. In the latter case $\sigma$ exchanges the factors; neither individual factor with the identity involution models this Hermitian problem. Put $P^*=\sigma(P)^{\mathsf T}$ and use the conjugate-linear-first convention, so the transporter from a Gram matrix $H$ to a Gram matrix $G$ satisfies $P^*GP=H$. For the linear-first convention conjugate both Gram matrices. In every quotient $B/I^k$ the involution is induced by the actual $\sigma$, even when its action on $B/I$ is trivial.
 
 The local lattice bases used below are bases of the completed lattice, including its fractional-ideal coefficients, not merely bases of its scalar extension to $E$.
 

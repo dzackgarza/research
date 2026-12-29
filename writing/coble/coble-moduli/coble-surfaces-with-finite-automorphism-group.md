@@ -73,12 +73,12 @@ For two components use [@Kon21, Proposition 3.1(1)], which allows both half-clas
 Over $\CC$ the comparison for arbitrary $n$ is [@Kon21, Proposition 3.1(2)].
 :::
 
-::: {.definition #def:effective-irreducible-root title="Effective roots and irreducible effective roots" defines="effective irreducible root; effective-irreducible-roots|effective irreducible roots"}
+::: {.definition #def:effective-irreducible-root title="Effective roots and irreducible effective roots" defines="effective irreducible root; effective-irreducible-roots|effective irreducible roots; effective root; irreducible; dual graph"}
 
 Let $S$ be a @{term:def:strong-coble-surface}.
-An effective class $\alpha\in\CM(S)$ with $\alpha^2=-2$ is an *effective root*, and $\alpha$ is *irreducible* if $\abs{\alpha-\beta}=\varnothing$ for every other effective root $\beta$ [@Kon21, §3].
+An effective class $\alpha\in\CM(S)$ with $\alpha^2=-2$ is an @{term:def:effective-irreducible-root/effective-root}, and $\alpha$ is @{term:def:effective-irreducible-root/irreducible} if $\abs{\alpha-\beta}=\varnothing$ for every other effective root $\beta$ [@Kon21, §3].
 Since $\abs{-2K_S}=\theset{B_1+\cdots+B_n}$, the curves of negative self-intersection on $S$ are the boundary components and the $(-2)$- and $(-1)$-curves, so an @{term:def:effective-irreducible-root} is either the class of a $(-2)$-curve or the class of a $(-1)$-curve boosted by half of two boundary components (@lem:effective-root-dichotomy).
-The *dual graph* of a set of @{term:def:effective-irreducible-root/effective-irreducible-roots} has that set as its vertex set and joins two vertices by a single edge when their intersection number is $1$, by $m$ lines when it is $m$ [@Kon21, §2].
+The @{term:def:effective-irreducible-root/dual-graph} of a set of @{term:def:effective-irreducible-root/effective-irreducible-roots} has that set as its vertex set and joins two vertices by a single edge when their intersection number is $1$, by $m$ lines when it is $m$ [@Kon21, §2].
 :::
 
 ::: {.lemma #lem:effective-root-dichotomy title="The two kinds of effective irreducible root, and their intersection numbers"}
@@ -86,7 +86,7 @@ The *dual graph* of a set of @{term:def:effective-irreducible-root/effective-irr
 Let $S$ be a @{term:def:strong-coble-surface} with boundary components $B_1,\ldots,B_n$ and boundary classes $\beta_i$.
 
 1. An @{term:def:effective-irreducible-root} is either the class of a $(-2)$-curve on $S$, or has the form $2e+\tfrac12\beta_j+\tfrac12\beta_k$ where $E$ is a $(-1)$-curve meeting the two distinct boundary components $B_j$ and $B_k$ [@Kon21, Lemma 3.2].
-   The second kind is called a $(-1)$-**root**.
+   The second kind is called a $(-1)$-root.
 2. For $(-1)$-roots $\alpha=2e+\tfrac12\beta_1+\tfrac12\beta_2$ and $\alpha'=2e'+\tfrac12\beta_1'+\tfrac12\beta_2'$,
 $$
 \alpha\cdot\alpha' = 4E\cdot E'+4-\abs{\theset{B_1,B_2,B_1',B_2'}},
@@ -102,9 +102,9 @@ For (3): $\alpha\cdot C=2e\cdot C$ for a $(-2)$-root $C$ as soon as $C$ is disjo
 
 :::
 
-::: {.definition #def:coble-r-invariant title="The $R$-invariant in characteristic $p\neq2$" defines="R-invariant of a Coble surface"}
+::: {.definition #def:coble-r-invariant title="The $R$-invariant in characteristic $p\neq2$" defines="R-invariant of a Coble surface; r-invariant|$R$-invariant"}
 
-Let $S$ be a @{term:def:strong-coble-surface} over an @{term:def:algebraically-closed-field} $k$ of characteristic $p\neq2$, with boundary components $B_1,\dots,B_n$. Let $\pi\colon X\too S$ be the *separable* double cover branched along $\sum_iB_i$, with its nontrivial covering involution $\sigma$, and put $L^+=\pi^*\CM(S)$ and let $L^-$ be the orthogonal complement of $L^+$ in $\Pic(X)$; the $(-2)$-curves $\tilde B_i$ with $\pi^*(B_i)=2\tilde B_i$ lie in $L^-$ [@Kon21, §3].
+Let $S$ be a @{term:def:strong-coble-surface} over an @{term:def:algebraically-closed-field} $k$ of characteristic $p\neq2$, with boundary components $B_1,\dots,B_n$. Let $\pi\colon X\too S$ be the separable double cover branched along $\sum_iB_i$, with its nontrivial covering involution $\sigma$, and put $L^+=\pi^*\CM(S)$ and let $L^-$ be the orthogonal complement of $L^+$ in $\Pic(X)$; the $(-2)$-curves $\tilde B_i$ with $\pi^*(B_i)=2\tilde B_i$ lie in $L^-$ [@Kon21, §3].
 Put
 $$
 h^\pm = \theset{\delta^\pm\in L^\pm : \exists\delta^\mp\in L^\mp,\ (\delta^\pm)^2=-4,\ \tfrac12(\delta^+ + \delta^-)\in\Pic(X)}
@@ -119,16 +119,16 @@ $$
 K_H = \theset{x\in \tfrac12 K : [2x]_{2K}\in H}
 $$
 contains $K$ with index $\abs{H}$.
-The pair $(K,H)$ is the $R$-*invariant* of $S$ [@Kon21, §3].
+The pair $(K,H)$ is the @{term:def:coble-r-invariant/r-invariant} of $S$ [@Kon21, §3].
 
 The isomorphism $K_H/K\iso H$ sends $x+K$ to $[2x]_{2K}$: its kernel is zero, and $v/2$ lifts every $[v]\in H$. The form on $K_H$ is the rational extension of the form on $K$. Isotropy for $q_{K/2K}$ alone does not imply integrality of its bilinear pairing: for the orthogonal basis $e_1,e_2,e_3$ of $A_1^{\oplus3}$ of square $-2$, the subgroup generated by $[e_1+e_2]$ and $[e_2+e_3]$ is isotropic, whereas the two half-sums pair to $-1/2$. For the geometric kernel $H$, $K_H(2)$ embeds in $L^-$: if a class $[\delta^-]$ of $K(2)/2K(2)$ lies in $H$, a compatible $\delta^+\in L^+$ with $(\delta^++\delta^-)/2\in\Pic(X)$ may be taken in $2L^+$, by adding the half-sum relations for the generators of $K(2)$. Thus $\delta^-/2\in\Pic(X)\cap(L^-)_{\QQ}=L^-$. This assertion concerns the scaled pairing, not integrality of the unscaled pairing for an arbitrary isotropic subgroup.
 :::
 
-The hypothesis $p\neq2$ is essential to this K3-cover formulation. In characteristic $2$ the canonical cover is instead a **purely inseparable $\mu_2$-cover**, which can be singular and need not be a K3 surface [@KK21, Introduction, Theorem 1.1]. On function fields its extension $k(S)\subseteq k(X)$ is purely inseparable of degree $2$: every $z\in k(X)$ satisfies $z^2\in k(S)$. If $\tau\in\Aut_{k(S)}(k(X))$, then
+The hypothesis $p\neq2$ is essential to this K3-cover formulation. In characteristic $2$ the canonical cover is instead a purely inseparable $\mu_2$-cover, which can be singular and need not be a K3 surface [@KK21, Introduction, Theorem 1.1]. On function fields its extension $k(S)\subseteq k(X)$ is purely inseparable of degree $2$: every $z\in k(X)$ satisfies $z^2\in k(S)$. If $\tau\in\Aut_{k(S)}(k(X))$, then
 $$
 (\tau(z)-z)^2=\tau(z^2)-z^2=0.
 $$
-Since $k(X)$ is a field, $\tau(z)=z$ for every $z$, whence $\tau=\id$. Thus **there is no nontrivial geometric deck involution** in characteristic $2$; the infinitesimal group scheme $\mu_2$ is not an order-two automorphism on geometric points, since $\mu_2(k)=\{1\}$. The source [@Kon21, §3], which assumes characteristic different from $2$, therefore does **not** define the displayed $R$-invariant through a covering involution on an arbitrary characteristic-two @{term:def:coble-surface}. A characteristic-two analogue would require a separate definition and proof involving the $\mu_2$ action and the potentially singular cover.
+Since $k(X)$ is a field, $\tau(z)=z$ for every $z$, whence $\tau=\id$. Thus there is no nontrivial geometric deck involution in characteristic $2$; the infinitesimal group scheme $\mu_2$ is not an order-two automorphism on geometric points, since $\mu_2(k)=\{1\}$. The source [@Kon21, §3], which assumes characteristic different from $2$, therefore does not define the displayed $R$-invariant through a covering involution on an arbitrary characteristic-two @{term:def:coble-surface}. A characteristic-two analogue would require a separate definition and proof involving the $\mu_2$ action and the potentially singular cover.
 
 Under the hypotheses of @def:coble-r-invariant, a $(-2)$-curve $C$ contributes $\delta^\pm=\tilde C^+\pm\tilde C^-$, and a $(-1)$-root $2e+\tfrac12\beta_i+\tfrac12\beta_j$ contributes $\delta^+=2\tilde E+\tilde B_i+\tilde B_j$ and $\delta^-=\tilde B_i\pm\tilde B_j$, so both kinds of @{term:def:effective-irreducible-root} are visible in $h^\pm$ [@Kon21, §3].
 The boundary vectors of [@Kon21, §3] are the individual $\tilde B_i$ under the embedding $K_H(2)\hookrightarrow L^-$: they have square $-2$ there and square $-1$ with the unscaled form on $K_H$. The half-sum $(\tilde B_i+\tilde B_j)/2$ has square $-1$ in the K3 rational Picard space, so cannot belong to the even K3 Picard lattice; its square after dividing the pairing by two would instead be $-1/2$. For complex Coble surfaces, $\CM(S)\simeq E_{10}$ for every number of boundary components by @prop:kondo-coble-mukai-is-e10. The three geometric examples below are in characteristic three [@Kon21, Table 2].
@@ -140,7 +140,7 @@ For the actual Coble types V, MI and MII of [@Kon21, Table 2, Props. 4.8, 4.19, 
 ::: {.proof}
 **The classified rational extensions.**
 
-By definition, \(K_H=\{x\in\frac12K:[2x]\in H\}\), and \(K_H/K\cong H\). Consequently, by changing an integral basis of the free abelian groups, \(|\det K_H|=|\det K|/|H|^2\), with the **unscaled** rational pairing. The classified examples give:
+By definition, \(K_H=\{x\in\frac12K:[2x]\in H\}\), and \(K_H/K\cong H\). Consequently, by changing an integral basis of the free abelian groups, \(|\det K_H|=|\det K|/|H|^2\), with the unscaled rational pairing. The classified examples give:
 
 | Type | \(K\) | \(|H|\) | \(|\det K_H|\) |
 |---|---|---:|---:|
@@ -148,7 +148,7 @@ By definition, \(K_H=\{x\in\frac12K:[2x]\in H\}\), and \(K_H/K\cong H\). Consequ
 | MI | \(A_5^2\oplus A_1^2\) | 8 | \(144/64=9/4\) |
 | MII | \(D_8\oplus A_2^2\) | 4 | \(36/16=9/4\) |
 
-An integral Gram matrix has integer determinant. Thus **none of these three \(K_H\) is an integral lattice with its unscaled pairing**. The \(A_m\) tridiagonal Cartan determinant is \(m+1\) by the recurrence \(d_m=2d_{m-1}-d_{m-2}\) with \(d_0=1,d_1=2\); \(D_8\) has index two in the standard Euclidean integer lattice, hence determinant 4; the \(E_7\) diagram with arms of lengths 1, 2, 3 has determinant \(2\cdot3\cdot4(2-\frac12-\frac23-\frac34)=2\) by taking the Schur complement of its central vertex. Changing signs does not affect absolute determinants.
+An integral Gram matrix has integer determinant. Thus none of these three \(K_H\) is an integral lattice with its unscaled pairing. The \(A_m\) tridiagonal Cartan determinant is \(m+1\) by the recurrence \(d_m=2d_{m-1}-d_{m-2}\) with \(d_0=1,d_1=2\); \(D_8\) has index two in the standard Euclidean integer lattice, hence determinant 4; the \(E_7\) diagram with arms of lengths 1, 2, 3 has determinant \(2\cdot3\cdot4(2-\frac12-\frac23-\frac34)=2\) by taking the Schur complement of its central vertex. Changing signs does not affect absolute determinants.
 
 **The MII pairing.**
 
@@ -194,7 +194,7 @@ A $(-1)$-root meets two *different* boundary components by @lem:effective-root-d
 ::: {.definition #def:coble-mukai-nef-domain title="The domain $D(S)$ and the reflection group $W(S)$" defines="Coble–Mukai nef domain"}
 
 Let $S$ be a @{term:def:strong-coble-surface}, let $\overline{\CM(S)}^+$ be the closure in $\CM(S)\otimes\RR$ of the component of $\theset{x^2>0}$ containing a @{term:def:nef-cone/nef-class}, and let $W(S)\subset\Orth(\CM(S))$ be generated by the reflections $s_\alpha\colon x\mapsto x+\langle x,\alpha\rangle\alpha$ in the @{term:def:effective-irreducible-root/effective-irreducible-roots}.
-Then
+Define the @{term:def:coble-mukai-nef-domain} by
 $$
 D(S) = \theset{x\in\overline{\CM(S)}^+: x\cdot\alpha\ge0\text{ for every effective irreducible root }\alpha}
 $$
@@ -225,7 +225,7 @@ Let $S$ be a @{term:def:strong-coble-surface} with boundary components $B_1,\dot
 1. The genus one fibrations $p\colon S\too\PP^1$ correspond bijectively to the primitive @{term:def:isotropic-subspace/isotropic-vectors} of $D(S)\intersect\CM(S)$ by taking the primitive generator $f$ of the fibre ray. For an actual general fibre $F$, [@Kon21, Lemma 3.11] gives that $[F]$ is isotropic in $D(S)\intersect\CM(S)$, not that $[F]$ is primitive; conversely a primitive isotropic $f$ gives a fibration whose pullback to the covering K3 surface is nef and isotropic. In the index-two Halphen case $[F]=2f$ with $f$ primitive [@DK25, Proposition 9.1.4, Example 9.1.7]. Thus the condition $r\cdot F=2$ in (4) says $r\cdot f=1$ when $[F]=2f$, and $r\cdot f=2$ when $[F]=f$.
 2. Every genus one fibration on $S$ is obtained from a Halphen surface of index $2$ by blowing up all singular points, and their infinitely near points, of one reduced singular fibre, or from a Halphen surface of index $1$ by doing this to two reduced singular fibres [@Kon21, Proposition 3.8].
 3. If $F$ is blown up from a fibre of type $\II$, $\III$, $\IV$ or $\mathrm{I}_n$, then its inverse image on the covering K3 surface is of type $\IV$, $\mathrm{I}_0^*$, $\IV^*$ or $\mathrm{I}_{2n}$ respectively [@Kon21, Lemma 3.9].
-4. An @{term:def:effective-irreducible-root} $r$ with $r\cdot F=2$ for a general fibre $F$ is a **special bi-section**, and the fibration is then **special**; if $\Aut(S)$ is finite, the Jacobian fibration of the minimal model of $p$ is extremal [@Kon21, Proposition 3.10]; and if $S$ has an @{term:def:effective-irreducible-root}, then $S$ has a special genus one fibration [@Kon21, Lemma 3.13].
+4. An @{term:def:effective-irreducible-root} $r$ with $r\cdot F=2$ for a general fibre $F$ is a special bi-section, and the fibration is then special; if $\Aut(S)$ is finite, the Jacobian fibration of the minimal model of $p$ is extremal [@Kon21, Proposition 3.10]; and if $S$ has an @{term:def:effective-irreducible-root}, then $S$ has a special genus one fibration [@Kon21, Lemma 3.13].
 :::
 
 ::: {.proof}
@@ -583,7 +583,7 @@ In particular the ten points of the plane model are not ten distinct points at w
 
 The first sentence is @prop:strong-coble-is-terminal-coble and @thm:coble-smooth-antibicanonical-is-a-plane-blowup(2)--(3).
 The eight $(-2)$-curves are @prop:type-i-e8-summand(2), and the E8 configuration is of $(-2)$-curves as @prop:coble-e8-configuration-excludes-ten-distinct-centres requires.
-That proposition gives the absence of ten pairwise disjoint $(-1)$-curves; the exceptional curves of a morphism with ten distinct centres are ten pairwise disjoint $(-1)$-curves, so no such morphism exists. By @thm:coble-smooth-antibicanonical-is-a-plane-blowup(4), if a plane model had ten distinct centres, $Z$ would have exactly ten double points, each an ordinary node **or an ordinary cusp**. Such a model is excluded here, and in particular a presentation by ten distinct ordinary nodes is impossible.
+That proposition gives the absence of ten pairwise disjoint $(-1)$-curves; the exceptional curves of a morphism with ten distinct centres are ten pairwise disjoint $(-1)$-curves, so no such morphism exists. By @thm:coble-smooth-antibicanonical-is-a-plane-blowup(4), if a plane model had ten distinct centres, $Z$ would have exactly ten double points, each an ordinary node or an ordinary cusp. Such a model is excluded here, and in particular a presentation by ten distinct ordinary nodes is impossible.
 
 :::
 

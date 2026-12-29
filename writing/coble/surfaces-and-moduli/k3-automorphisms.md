@@ -2,8 +2,8 @@
 
 ## Finite groups
 
-An automorphism of a complex K3 surface is **symplectic** if it fixes
-the line $H^{2,0}(X)$ pointwise. It is **nonsymplectic** if its action on
+An automorphism of a complex K3 surface is symplectic if it fixes
+the line $H^{2,0}(X)$ pointwise. It is nonsymplectic if its action on
 that line is nontrivial. It is *purely nonsymplectic* if the scalar has
 the same order as the automorphism.
 
@@ -35,7 +35,7 @@ C_2\times C_4,\quad C_2\times C_6
 $$
 [@Huy16, Thm. 15.3.13; @GS08].
 The quotient by a finite symplectic group can have ADE singularities;
-its **minimal resolution** is a K3 surface. The singular quotient
+its minimal resolution is a K3 surface. The singular quotient
 itself need not be smooth [@Muk88, Prop. 8.10].
 
 ## Gluing and the automorphism group
@@ -268,11 +268,11 @@ With $\operatorname{MM}^+(N)=\mathrm E_+(N)$ the last map forgets the discrimina
 This identifies every map of the displayed sequence with the corresponding map of (3.18).
 :::
 
-::: {.definition #def:k3-mm-obstruction title="The signed Miranda–Morrison obstruction of a K3 surface" defines="signed Miranda–Morrison obstruction; ob-x|$\operatorname{ob}_X$; a-2|$A_2$; operatorname-ob-x|$\operatorname{ob}_X$"}
+::: {.definition #def:k3-mm-obstruction title="The signed Miranda–Morrison obstruction of a K3 surface" defines="signed Miranda–Morrison obstruction; a-2|$A_2$; operatorname-ob-x|$\operatorname{ob}_X$"}
 
 In @not:k3-automorphism-data, suppose $\rho\geq3$.
 Then $S$ is @{term:def:polarization/nondegenerate}, @{term:def:definiteness/indefinite}, even and of rank $\rho\geq3$ by @prop:k3-ns-transcendental, and its @{term:def:group/group} $\Orth^+(S)$ in @thm:signed-miranda-morrison is the group $\Orth^+(S)$ of @not:k3-automorphism-data by @lem:k3-sign-structure.
-Define
+Define the @{term:def:k3-mm-obstruction} @{term:def:k3-mm-obstruction/operatorname-ob-x} by
 $$
 \operatorname{ob}_X\definedas e_S^+\circ b|_{G_X}\colon G_X\too\operatorname{MM}^+(S),
 \qquad
@@ -364,7 +364,7 @@ Take @not:k3-automorphism-data.
 Let $Y\iscontainedin P_S$ be a symmetric set of @{term:def:group/group} generators of $P_S$ and let $Z\iscontainedin G_X$ be a set of group generators of $G_X$, given as isometries of $S$ and of $T$; let $\gamma_q$ be given.
 
 1. Put $H\definedas a(P_S)=\generators{a(Y)}\le Q$. It is finite because $A_{S,q}$ is finite.
-2. Put $K\definedas b|_{G_X}^{-1}(H)\le G_X$. The group $G_X$ is finite cyclic [@MS24, §2.2], so $K$ is finite cyclic.
+2. Let @{term:cons:k3-aut-group-generators/k} be the subgroup $b|_{G_X}^{-1}(H)\le G_X$. The group $G_X$ is finite cyclic [@MS24, §2.2], so $K$ is finite cyclic.
 3. Put $N\definedas\ker a=A_1$. Let $P_S$ act on $H$ by $g\cdot h=a(g)h$. For each $h\in H$ choose $r_h\in P_S$ with $a(r_h)=h$, as a word in $Y$, with $r_1=\id$. Put
    $$
    Y_N\definedas\theset{r_{a(y)h}^{-1}\,y\,r_h\st y\in Y,\ h\in H}.

@@ -37,7 +37,7 @@ Assume $\mca$ abelian for the remainder of the chapter.
 
 ::: {.definition #def:homology title="Cycles, boundaries, and homology" defines="$n$-cycle; n-boundary|$n$-boundary; homology; z-n-c|$Z_n(C)$; b-n-c|$B_n(C)$; h-n-c|$H_n(C)$; n--cycles|$n$-cycles; n--boundaries|$n$-boundaries"}
 
-The *$n$-cycles* and *$n$-boundaries* of $C\in\mathbf{Ch}(\mca)$ are
+The @{term:def:homology/n--cycles} and @{term:def:homology/n--boundaries} of $C\in\mathbf{Ch}(\mca)$ are
 $$
 Z_n(C)=\ker d^C_n,
 \qquad
@@ -53,7 +53,7 @@ $$
 
 ::: {.definition #def:exact-complex title="Exactness" defines="exact at $n$; exact; short exact sequence; short-exact-sequences|short exact sequences"}
 
-A complex $C$ is *exact at $n$* if $H_n(C)=0$, and *exact* if it is exact at every @{term:def:graded-object/degree}.
+A complex $C$ is @{term:def:exact-complex} if $H_n(C)=0$, and @{term:def:exact-complex/exact} if it is exact at every @{term:def:graded-object/degree}.
 Exactness at $n$ and exactness are isomorphism-invariant properties of objects of $\mathbf{Ch}(\mca)$ and therefore define replete @{term:def:subcategory/full-subcategories}, the second being the intersection over $n\in\bZ$ of the first.
 
 A short exact sequence
@@ -102,11 +102,11 @@ The top row is right exact, and the bottom row becomes left exact after insertin
 The vertical kernels are $H_n(A),H_n(B),H_n(C)$ and their cokernels are $H_{n-1}(A),H_{n-1}(B),H_{n-1}(C)$. The snake lemma in its right-exact-top/left-exact-bottom form gives those six terms. For modules the connecting map sends a cycle $c$ to the class of $a$ with $f(a)=d_Bb$, where $g(b)=c$; different choices change $a$ by a boundary. Applying the construction in each degree gives the full long exact sequence, with naturality inherited from the snake lemma.
 :::
 
-::: {.definition #def:chain-homotopy-equivalence title="Chain homotopies and chain equivalences" defines="chain homotopy; chain homotopy equivalence; chain equivalence; contractible complex"}
+::: {.definition #def:chain-homotopy-equivalence title="Chain homotopies and chain equivalences" defines="chain homotopy; chain homotopy equivalence; chain equivalence; contractible complex; contractible"}
 
 For chain maps $f,g:C\to D$, a chain homotopy from $g$ to $f$ is a family $h_n:C_n\to D_{n+1}$ with
 $$ f_n-g_n=d^D_{n+1}h_n+h_{n-1}d^C_n. $$
-A *chain equivalence* means a chain homotopy equivalence: a chain map $f$ admitting a chain map $g$ in the reverse direction for which $gf$ and $fg$ are chain homotopic to the respective identities. A complex is *contractible* if its identity is chain homotopic to zero [@Wei94, §1.4].
+A @{term:def:chain-homotopy-equivalence/chain-equivalence} means a chain homotopy equivalence: a chain map $f$ admitting a chain map $g$ in the reverse direction for which $gf$ and $fg$ are chain homotopic to the respective identities. A complex is @{term:def:chain-homotopy-equivalence/contractible} if its identity is chain homotopic to zero [@Wei94, §1.4].
 :::
 
 ::: {.proposition #prop:projective-quasi-isomorphism-homotopy title="When a quasi-isomorphism is a chain equivalence"}
@@ -132,7 +132,7 @@ is acyclic. A contracting homotopy would give a section of its final quotient ma
 
 ::: {.definition #def:translation title="Translation" defines="$p$th translate; c-p|$C[p]$"}
 
-For $p\in\bZ$ the *$p$th translate* $C[p]$ of $C$ has $C[p]_n=C_{n+p}$ with differential $(-1)^pd^C$.
+For $p\in\bZ$ the @{term:def:translation} $C[p]$ of $C$ has $C[p]_n=C_{n+p}$ with differential $(-1)^pd^C$.
 Setting $f[p]_n=f_{n+p}$ on @{term:def:chain-complexes/chain-maps} makes $[p]$ an isomorphism (@def:isomorphism-of-objects) of categories $\mathbf{Ch}(\mca)\to\mathbf{Ch}(\mca)$ with inverse $[-p]$, and
 $$
 H_n(C[p])=H_{n+p}(C)
@@ -140,9 +140,9 @@ $$
 [@Wei94, 1.2.8].
 :::
 
-::: {.definition #def:good-truncation title="Good truncation" defines="good truncation; tau-ge-n-c-2|$\tau_{\ge n}C$; tau-n-c|$\tau_{<n}C$; tau-ge-n-c|$\tau_{\ge n}C$"}
+::: {.definition #def:good-truncation title="Good truncation" defines="good truncation; tau-n-c|$\tau_{<n}C$; tau-ge-n-c|$\tau_{\ge n}C$"}
 
-For $n\in\bZ$ let $\tau_{\ge n}C$ be the subcomplex of $C$ with
+For $n\in\bZ$ let @{term:def:good-truncation/tau-ge-n-c} be the subcomplex of $C$ with
 $$
 (\tau_{\ge n}C)_i=
 \begin{cases}
@@ -196,15 +196,15 @@ $$
 @{term:def:commutative-diagram/commutes} with the two differentials and is an isomorphism (@def:isomorphism-of-objects) of complexes; it is the symmetry of @def:braided-symmetric for this tensor product.
 :::
 
-::: {.definition #def:value-complex title="Value complexes" defines="value complex; w-langle-n-rangle-2|$W\langle n\rangle$; w-langle-n-rangle|$W\langle n\rangle$"}
+::: {.definition #def:value-complex title="Value complexes" defines="value complex; w-langle-n-rangle|$W\langle n\rangle$"}
 
-Regard $W$ as the complex concentrated in degree zero. For $n\in\bZ$ define $W\langle n\rangle:=W[-n]$, using @def:translation; thus $W\langle n\rangle$ has $W$ in degree $n$, zero modules elsewhere, and zero differentials. This placement notation is distinct from the translate $W[n]$, which is concentrated in degree $-n$.
+Regard $W$ as the complex concentrated in degree zero. For $n\in\bZ$ define $W\langle n\rangle:=W[-n]$, using @def:translation; thus @{term:def:value-complex/w-langle-n-rangle} has $W$ in degree $n$, zero modules elsewhere, and zero differentials. This placement notation is distinct from the translate $W[n]$, which is concentrated in degree $-n$.
 :::
 
-::: {.definition #def:complex-form title="Bilinear forms on a complex" defines="$W$-valued bilinear form of degree $n$ on $C$"}
+::: {.definition #def:complex-form title="Bilinear forms on a complex" defines="$W$-valued bilinear form of degree $n$ on $C$; symmetric"}
 
 Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$.
-A *$W$-valued bilinear form of degree (@def:graded-object) $n$ on $C$* is a chain map (@def:chain-complexes)
+A @{term:def:complex-form} (@def:graded-object) is a chain map (@def:chain-complexes)
 $$
 \beta\colon C\tensor_RC\too W\langle n\rangle.
 $$
@@ -221,7 +221,7 @@ $$
 $$
 This is the compatibility of the form with the differential.
 
-The form is *symmetric* if $\beta\circ\tau=\beta$, that is if
+The form is @{term:def:complex-form/symmetric} if $\beta\circ\tau=\beta$, that is if
 $$
 \beta_{q,p}(y,x)=(-1)^{pq}\beta_{p,q}(x,y)
 \qquad(x\in C_p,\ y\in C_q,\ p+q=n).
@@ -341,7 +341,7 @@ $$
 is @{term:def:exact-complex/exact}.
 It is a @{term:def:resolution/projective-resolution} if every $P_i$ is @{term:def:projective-module/projective} and a @{term:def:resolution/free-resolution} if every $P_i$ is free (@def:free-module) [@Wei94, Def. 2.2.4].
 Every $R$-module has a @{term:def:resolution/projective-resolution}, and every object of an @{term:def:abelian-category} with enough projectives has one [@Wei94, Lem. 2.2.5].
-A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the projective model structure on bounded-below complexes. For modules, the *free-on-sets cotriple* of @def:comonad-resolution produces an ordinary free resolution [@Wei94, 8.6.14]; the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be projective.
+A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the projective model structure on bounded-below complexes. For modules, the free-on-sets cotriple of @def:comonad-resolution produces an ordinary free resolution [@Wei94, 8.6.14]; the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be projective.
 :::
 
 ::: {.theorem #thm:resolution-comparison title="Comparison of resolutions"}
@@ -365,7 +365,7 @@ $$
 \cdots\too F_2\xrightarrow{\ \varphi_2\ }F_1\xrightarrow{\ \varphi_1\ }F_0
 $$
 be a @{term:def:resolution/free-resolution} of an $R$-module $M$, so that $\coker\varphi_1=M$.
-The *$i$th syzygy module* of $M$ is $\im\varphi_i$ [@Eis95, §1.10].
+The @{term:def:syzygy} of $M$ is $\im\varphi_i$ [@Eis95, §1.10].
 
 A surjection $F_0\twoheadrightarrow M$ determines its kernel (@def:kernel-cokernel); a free (@def:free-module) module surjecting onto that kernel is a further choice, and the resolution records the whole sequence of such choices together with the chosen @{term:def:generating-frame/generating-family} of each syzygy module.
 :::
@@ -396,7 +396,7 @@ Let $(R,\mathfrak m)$ be a commutative Noetherian local ring and $M$ a @{term:de
 
 The same existence statement holds in the graded category when $R$ is a Noetherian nonnegatively graded commutative $k$-algebra, $R_0=k$ is a field, $\mathfrak m=R_{>0}$, and $M$ is @{term:def:module-subcategories} as a graded module.
 
-In either the local or graded setting, **if** $M$ admits a degreewise finite free minimal resolution $F\to M$, then every @{term:def:resolution/free-resolution} $G\to M$ (with no finite-rank requirement on $G_i$) is isomorphic, as an augmented complex, to $F\oplus C$, where $C$ is a contractible complex of @{term:def:free-module/free-modules} resolving zero. Every @{term:def:minimal-resolution} is therefore isomorphic to $F$. This is the conditional splitting principle of [@Eis95, Thm. 20.2, p. 491]; the finiteness condition on $F_i$ is part of the argument.
+In either the local or graded setting, if $M$ admits a degreewise finite free minimal resolution $F\to M$, then every @{term:def:resolution/free-resolution} $G\to M$ (with no finite-rank requirement on $G_i$) is isomorphic, as an augmented complex, to $F\oplus C$, where $C$ is a contractible complex of @{term:def:free-module/free-modules} resolving zero. Every @{term:def:minimal-resolution} is therefore isomorphic to $F$. This is the conditional splitting principle of [@Eis95, Thm. 20.2, p. 491]; the finiteness condition on $F_i$ is part of the argument.
 
 :::
 
@@ -446,7 +446,7 @@ For a left exact $F$ and an $\mca$ with enough @{term:def:injective-map/injectiv
 
 ::: {.definition #def:ext-tor title="Ext and Tor" defines="Ext; ext-i-r|$\Ext^i_R$; Tor; tor-r-n|$\Tor^R_n$"}
 
-For $R$-modules $A$ and $B$,
+For $R$-modules $A$ and $B$, define @{term:def:ext-tor} and @{term:def:ext-tor/tor} by
 $$
 \Ext^i_R(A,B)=R^i\Hom_R(A,-)(B),
 \qquad

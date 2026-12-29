@@ -1,7 +1,7 @@
 # Classification of $2$-elementary discriminant forms {#sec-two-elementary-discriminant-classification}
 
-::: {.definition #def:twoelementary-finite-quadratic-generators title="The elementary quadratic forms" defines="elementary quadratic form; c-2-2|$C_2$; w|$W$; p|$p$; q|$q$; u|$u$; v|$v$; elementary-quadratic-forms|elementary quadratic forms; c-2|$C_2$"}
-Write $C_2\definedas\bZ/2\bZ$ and $W\definedas\tfrac12\bZ/2\bZ$. The following are @{term:def:polarization/nondegenerate} finite quadratic modules with value module $W$ in the form category of @def:form-categories.
+::: {.definition #def:twoelementary-finite-quadratic-generators title="The elementary quadratic forms" defines="elementary quadratic form; w|$W$; p|$p$; q|$q$; u|$u$; v|$v$; elementary-quadratic-forms|elementary quadratic forms; c-2|$C_2$"}
+Write @{term:def:twoelementary-finite-quadratic-generators/c-2} for $\bZ/2\bZ$ and @{term:def:twoelementary-finite-quadratic-generators/w} for $\tfrac12\bZ/2\bZ$. The following are @{term:def:polarization/nondegenerate} finite quadratic modules with value module $W$ in the form category of @def:form-categories.
 
 The rank-one forms $p,q$ have underlying module $C_2$ with generator $e$ and quadratic values
 $$

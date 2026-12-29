@@ -8,7 +8,7 @@ Equivalently, its elements are isomorphism-invariant properties of objects of $C
 
 ::: {.definition #def:replete-full-meet title="Meets" defines="meet of replete full subcategories"}
 
-For $A,B\in\operatorname{RFull}(C)$, their meet is the @{term:def:property-structure-stuff/replete-full-subcategory} on the objects lying in both $A$ and $B$.
+The @{term:def:replete-full-meet} $A,B\in\operatorname{RFull}(C)$ is the @{term:def:property-structure-stuff/replete-full-subcategory} on the objects lying in both $A$ and $B$.
 It is represented by the pullback
 
 \begin{tikzcd}

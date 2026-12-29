@@ -53,6 +53,8 @@ The structured objects of $\mcd$ obtained from $U$ are given by the pseudo-pullb
 
 ::: {.definition #def:axiom-through-functor title="Pulling back structured objects" defines="pullback of structured objects"}
 
+The @{term:def:axiom-through-functor} along $F$ is the upper left category in the following square.
+
 \begin{tikzcd}
 \mathcal P
   \arrow[r,"\operatorname{pr}_{\mathcal S}"]
@@ -68,8 +70,8 @@ Its objects are exactly the $D\in\mcd$ for which $F(D)$ satisfies the stated pro
 
 ## Classifying objects and families {#sec-axiom-classifiers-general}
 
-::: {.definition #def:classifying-object title="Classifying objects and universal families" defines="represented functor; classifying object; universal family; represented-functors|represented functors"}
-A functor $H\colon\mcc^{\opop}\to\mcs$ is *represented* by $B\in\mcc$ when there is a natural equivalence (@def:equivalence-of-objects)
+::: {.definition #def:classifying-object title="Classifying objects and universal families" defines="represented functor; classifying object; universal family; represented-functors|represented functors; represented"}
+A functor $H\colon\mcc^{\opop}\to\mcs$ is @{term:def:classifying-object/represented} by $B\in\mcc$ when there is a natural equivalence (@def:equivalence-of-objects)
 $$
 \eta\colon H(-)\simeq\operatorname{Map}_{\mcc}(-,B).
 $$

@@ -64,12 +64,12 @@ q_2:\mathcal K_2^{\mathrm{an},\mathrm{cl}}
 \longrightarrow\mathcal C_2^{\mathrm{an},\mathrm{cl}},
 \qquad (f,\pi,\iota,h)\longmapsto(f,h).
 $$
-The K3 relative Picard class used in the period calculation is $\tilde h=\pi^*h$. Write $\Delta_2$ for the arithmetic Heegner divisor of @lem:d2-degree-two-base(1), with its full arithmetic period locus.
+The K3 relative Picard class used in the period calculation is $\tilde h=\pi^*h$. Write @{term:def:coble-family-degree-two/delta-2} for the arithmetic Heegner divisor of @lem:d2-degree-two-base(1), with its full arithmetic period locus.
 :::
 
-::: {.definition #def:coble-ample-family title="Ample polarized Coble families" defines="ample polarized Coble family; c-d-amp|$\mathcal C_d^{\mathrm{amp}}$"}
+::: {.definition #def:coble-ample-family title="Ample polarized Coble families" defines="ample polarized Coble family; c-d-amp|$\mathcal C_d^{\mathrm{amp}}$; ample polarized Coble families"}
 
-Fix an integer $d>0$ and use the bases of @def:coble-surface-family. The groupoid $\mathcal C_d^{\mathrm{amp}}(B)$ has objects $(f:S\to B,a)$ with $f\in\mathcal C(B)$ and
+Fix an integer $d>0$ and use the bases of @def:coble-surface-family. The groupoid of @{term:def:coble-ample-family/ample-polarized-coble-families} over $B$ is $\mathcal C_d^{\mathrm{amp}}(B)$. Its objects are $(f:S\to B,a)$ with $f\in\mathcal C(B)$ and
 $$
 a\in\operatorname{Pic}_{S/B}(B),\qquad a_b^2=d
 $$
@@ -150,7 +150,7 @@ $$
 Then:
 
 1. The arithmetic period quotient $D^+/H$ is the normalization of the full Heegner divisor $\Delta_2$ in $F_{\En,2}$.
-2. For the wider smooth Coble cover stack of @def:coble-moduli-functor, adding the same nef numerical class as in D2b, the period image in $D^+/H$ is exactly $(D^+\setminus Z_T)/H$. For the **classical** D2b of @def:coble-family-degree-two, the exact image is $D_{\mathrm{cl}}/H$. In particular $D_{\mathrm{cl}}\subset D^+\setminus Z_T$, and the union defining it is a finite union of translates of the open sextic locus. In both assertions every point of the stated locus is realized by an actual polarized cover with these two integral labels.
+2. For the wider smooth Coble cover stack of @def:coble-moduli-functor, adding the same nef numerical class as in D2b, the period image in $D^+/H$ is exactly $(D^+\setminus Z_T)/H$. For the classical D2b of @def:coble-family-degree-two, the exact image is $D_{\mathrm{cl}}/H$. In particular $D_{\mathrm{cl}}\subset D^+\setminus Z_T$, and the union defining it is a finite union of translates of the open sextic locus. In both assertions every point of the stated locus is realized by an actual polarized cover with these two integral labels.
 3. The monodromy of actual D2b is $H$ by @thm:gamma-co-is-the-stack-monodromy.
 4. $\Delta_2$ is irreducible. There is a point of $\Delta_2$ with no lift from even the wider smooth polarized Coble stack.
 
@@ -302,7 +302,7 @@ The actual equality with $R_{\gent}\cap\Orth^+(T_\Co)$ is @thm:gamma-co-is-the-s
 
 ::: {.remark #rmk:d2-degree-two-vs-DK13 title="The moduli space $\mcm_\Co(2)$ of Dolgachev--Kondo"}
 
-[@DK13, §8] assumes that $S$ is **unnodal** and considers only the **nondegenerate** degree-$2$ polarization $h=[F_1+F_2]$: here $F_1,F_2$ are nef, $F_i^2=0$ and $F_1\cdot F_2=1$. It writes $\mcm_\Co(2)$ for the resulting coarse moduli space, and its rational forgetful map $\Phi'\colon\mcm_\Co(2)\dashrightarrow\mcm_\Co$ has degree $2^7\cdot17\cdot31$ [@DK13, §8]. The moduli problem in @def:coble-family-degree-two also permits nodal Coble surfaces and degenerate nef classes.
+[@DK13, §8] assumes that $S$ is unnodal and considers only the nondegenerate degree-$2$ polarization $h=[F_1+F_2]$: here $F_1,F_2$ are nef, $F_i^2=0$ and $F_1\cdot F_2=1$. It writes $\mcm_\Co(2)$ for the resulting coarse moduli space, and its rational forgetful map $\Phi'\colon\mcm_\Co(2)\dashrightarrow\mcm_\Co$ has degree $2^7\cdot17\cdot31$ [@DK13, §8]. The moduli problem in @def:coble-family-degree-two also permits nodal Coble surfaces and degenerate nef classes.
 
 By @lem:d2-degree-two-polarization the pullback of $h_\Co=F_1+F_2$ has square $4$ and type $\Gamma_{\tilde h}=R_{\gent}$. The arithmetic quotient $D^+/H$ is the normalization of $\Delta_2$ by @lem:d2-degree-two-base(1), while @thm:coble-degree-two-torelli gives the exact classical image $D_{\mathrm{cl}}/H$ of the wider D2b problem. DK13's period image is the further restriction of $D_{\mathrm{cl}}/H$ to unnodal Coble surfaces with this nondegenerate polarization.
 
@@ -311,7 +311,7 @@ The degree of $\Phi'$ coincides with the arithmetic index $[\Orth(T_\Co):R_{\gen
 
 ::: {.remark #rmk:degree-two-two-meanings title="The meanings of degree $2$"}
 
-1. *The Coble polarization.* That of @def:coble-family-degree-two and of @def:coble-polarization-classes: a **nef** class $h_\Co\in K_S^{\perp}$ with $h_\Co^2=2$. The unnodal nondegenerate locus, with $h_\Co=F_1+F_2$, $F_i^2=0$ and $F_1\cdot F_2=1$, is the problem of [@DK13, §8]. For $H=R_{\gent}\cap\Orth^+(T_\Co)$, the normalization of the full Heegner divisor is the arithmetic period quotient $D^+/H$; the exact classical period image is $D_{\mathrm{cl}}/H$, and the wider smooth image is $(D^+\setminus Z_T)/H$ (@lem:d2-degree-two-base(1)--(3)).
+1. *The Coble polarization.* That of @def:coble-family-degree-two and of @def:coble-polarization-classes: a nef class $h_\Co\in K_S^{\perp}$ with $h_\Co^2=2$. The unnodal nondegenerate locus, with $h_\Co=F_1+F_2$, $F_i^2=0$ and $F_1\cdot F_2=1$, is the problem of [@DK13, §8]. For $H=R_{\gent}\cap\Orth^+(T_\Co)$, the normalization of the full Heegner divisor is the arithmetic period quotient $D^+/H$; the exact classical period image is $D_{\mathrm{cl}}/H$, and the wider smooth image is $(D^+\setminus Z_T)/H$ (@lem:d2-degree-two-base(1)--(3)).
 2. *The Enriques-lattice class.* The pullback $\tilde h=f^*h_\Co$ lies in the sublattice $f^*(K_S^\perp)\cong U(2)\oplus E_8(2)$ and has square $4$. After the integral normalization of @thm:gamma-co-is-the-stack-monodromy, it is the vector $h=e+f$ fixed in the abstract Enriques lattice by [@AEGS25, Definitions 2.5--2.6]. For a nondegenerate decomposition this identification is explicit in @lem:d2-degree-two-polarization(2)--(3). In the singular Enriques boundary construction this is the limiting numerical polarization label (@cor:coble-one-node-boundary-degree-two). The arithmetic quotient $D^+/H$ maps finitely onto $\Delta_2$, with the actual classical and wider smooth period images specified in (1).
 3. *The plane model.* The degree is $H^2=2$ of the K3 double cover $X\to\PP^2$ itself, that is the statement that $X$ is a double plane whose branch sextic is $Z$ and whose Coble quotient is $S=\Bl_{10}\PP^2$ (@prop:coble-period-domain(1), @prop:coble-is-the-ten-nodal-sextic-type). Every classical Coble surface has such a model, so this is the whole plane-presentation base $B$.
 

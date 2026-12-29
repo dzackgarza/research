@@ -222,7 +222,7 @@ $$
 $$
 
 
-For a connected complex manifold $S$, an object of $\ftd(S)$ is a pair
+For a connected complex manifold $S$, an object of @{term:def:degree-2d-k3-period-data/ftd-s} is a pair
 $$
 \qty{f\colon\mcx\too S,\mcl}
 $$

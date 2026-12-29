@@ -89,7 +89,7 @@ For $n\ne0$, let $X_n^{\rm prim}(L)$ consist of the primitive $x\in L$ with $(x,
 $$
 M_\Gamma(L,n)=\sum_{[x]\in\Gamma\backslash X_n^{\rm prim}(L)}\frac1{|\Gamma_x|}.
 $$
-How can this total be computed before searching for representatives? For a local-density formula, which congruence counts at the @{term:def:lattice-bad-primes/bad-primes}, which real measure, and which normalization for $\Gamma$ give the mass for the **fixed** lattice $L$? If a formula gives a weighted average over the genus, how can the contribution from $L$ be isolated? For an infinite arithmetic stabilizer, which finite positive covolume, with what common choice of measures, replaces the reciprocal order?
+How can this total be computed before searching for representatives? For a local-density formula, which congruence counts at the @{term:def:lattice-bad-primes/bad-primes}, which real measure, and which normalization for $\Gamma$ give the mass for the fixed lattice $L$? If a formula gives a weighted average over the genus, how can the contribution from $L$ be isolated? For an infinite arithmetic stabilizer, which finite positive covolume, with what common choice of measures, replaces the reciprocal order?
 
 Once the total is known independently, pairwise inequivalent candidates $x_1,\ldots,x_s$ exhaust the orbits if and only if $\sum_i|\Gamma_{x_i}|^{-1}=M_\Gamma(L,n)$. Every omitted orbit would have positive weight. The same argument applies to a finite sum of positive covolumes.
 :::

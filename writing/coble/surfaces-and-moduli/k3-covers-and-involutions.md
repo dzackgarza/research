@@ -88,11 +88,11 @@ Let $B\in\abs{-2K_Y} = \abs{\OO_Y(4,4)}$ be a smooth $\tau$-invariant divisor th
 Write $X$ as the hypersurface $z^2 + f(x,y) = 0$, where $f$ is the $\tau$-invariant polynomial of bidegree $(4,4)$ that defines $B$.
 Then the following hold [@AEGS25, Sec. 2.1].
 
-1. $X$ is a K3 surface. The deck involution of $\pi$ is the **del Pezzo** involution $\idp(x,y,z) = (x,y,-z)$, and $X/\idp = Y$.
+1. $X$ is a K3 surface. The deck involution of $\pi$ is the del Pezzo involution $\idp(x,y,z) = (x,y,-z)$, and $X/\idp = Y$.
 
 2. The involution $\tau$ has two lifts to $X$:
-   - the **Enriques** involution $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an Enriques surface (@def:enriques-surface);
-   - the **Nikulin** involution $\inik(x,y,z) = (-x,-y,z)$, whose quotient $Z' = X/\inik$ has eight $A_1$ singularities and a K3 @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}.
+   - the Enriques involution $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an Enriques surface (@def:enriques-surface);
+   - the Nikulin involution $\inik(x,y,z) = (-x,-y,z)$, whose quotient $Z' = X/\inik$ has eight $A_1$ singularities and a K3 @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}.
 
 3. The involutions $\idp$, $\ien$ and $\inik$ commute, and with the identity they form a Klein four-group in $\Aut(X)$.
 
@@ -130,12 +130,12 @@ The double-cover diagram is related to the projective models of
 period construction [@Hor78]. Its double-plane antecedent is Enriques'
 construction [@Enr07]; [@CDL25] gives the broader historical account.
 
-Horikawa starts with a birational double-cover model of the **Enriques
-surface** over $\PP^1\times\PP^1$. Its branch divisor consists of two
+Horikawa starts with a birational double-cover model of the Enriques
+surface over $\PP^1\times\PP^1$. Its branch divisor consists of two
 fibres $\Gamma_1,\Gamma_2$ of one projection and a bidegree-$(4,4)$
 curve $B_E^0$ with prescribed singularities and tangencies on those
 fibres. Thus the total branch class is $(4,6)$ in Horikawa's bidegree
-convention. To construct the **K3 cover**, he
+convention. To construct the K3 cover, he
 pulls $B_E^0$ back under the degree-two map of the base ramified at
 $\Gamma_1,\Gamma_2$ and applies two elementary transformations. The
 resulting birational K3 model is a double cover of
@@ -272,10 +272,10 @@ is developed in @sec-abcde-surfaces and the classifying map in
 
 ## Induced lattice involutions on $H^2$
 
-::: {.definition #def:lattice-involutions-k3 title="Lattice involutions for K3 covers" defines="lattice involution; idp-2|$\Idp$; ien|$\Ien$; inik|$\Inik$; lattice-involutions|lattice involutions; idp|$\Idp$"}
+::: {.definition #def:lattice-involutions-k3 title="Lattice involutions for K3 covers" defines="lattice involution; ien|$\Ien$; inik|$\Inik$; lattice-involutions|lattice involutions; idp|$\Idp$"}
 
 Fix a @{term:def:based-module} of the K3 lattice $\lkt$ corresponding to the decomposition $U^3 \oplus E_8^2$, and write a general vector as $(u_1, u_2, u_3, \alpha_1, \alpha_2)$ with $u_i \in U$ and $\alpha_j \in E_8$.
-The three geometric involutions $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted $\Idp$, $\Ien$, and $\Inik$ respectively, given in this basis by
+The three geometric involutions $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted @{term:def:lattice-involutions-k3/idp}, $\Ien$, and $\Inik$ respectively, given in this basis by
 $$
 \begin{aligned}
     \Idp(u_1, u_2, u_3, \alpha_1, \alpha_2)        &= (-u_1,\, u_3,\, u_2,\, -\alpha_1,\, -\alpha_2), \\

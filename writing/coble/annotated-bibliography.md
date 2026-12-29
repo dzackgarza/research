@@ -768,7 +768,7 @@ its hypotheses. These distinctions enter
 | Alexeev--Argüz--Bousseau, *The KSBA moduli space of stable log Calabi--Yau surfaces* [@AAB24a] | Symington polytopes, open Kulikov models, mirror families, and the secondary-fan construction; Theorem 8.13 gives the toric finite-cover result in the setting of the paper. |
 
 For the last row, §1.1 of version 2402.15117v3 assumes a maximal
-log Calabi--Yau pair with **reduced**, nonempty singular
+log Calabi--Yau pair with reduced, nonempty singular
 anticanonical boundary $D$ and an ample line bundle $L$; its stable
 pairs have boundary $D+\epsilon C$ with $C\in|L|$. A proposed Coble
 pair with fractional boundary $\tfrac12 C$ does not satisfy that

@@ -40,7 +40,7 @@ These definitions specialize in pointed spaces to the usual homotopy @{term:def:
 
 ::: {.definition #def:loops-suspension title="Loops and suspension" defines="loop object; suspension object; omega-x|$\Omega X$; sigma-x|$\Sigma X$"}
 
-For an object $X$ of $\mcc$, loops (@def:based-loop) are defined by the pullback (@def:pullback-square) square
+For an object $X$ of $\mcc$, the @{term:def:loops-suspension} @{term:def:loops-suspension/omega-x} is defined by the pullback (@def:pullback-square) square
 
 \begin{tikzcd}
 \Omega X
@@ -51,7 +51,7 @@ For an object $X$ of $\mcc$, loops (@def:based-loop) are defined by the pullback
 * \arrow[r,"0"'] & X
 \end{tikzcd}
 
-Suspension is defined by the pushout (@def:pullback-square) square
+The @{term:def:loops-suspension/suspension-object} @{term:def:loops-suspension/sigma-x} is defined by the pushout (@def:pullback-square) square
 
 \begin{tikzcd}
 X
@@ -99,7 +99,7 @@ $$
 [[1],C]\too C\times C.
 $$
 
-For ordinary categories the strict endpoint fibre is the discrete Hom-set. In a higher model, identifying an endpoint fibre with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its **core** gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
+For ordinary categories the strict endpoint fibre is the discrete Hom-set. In a higher model, identifying an endpoint fibre with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
 
 ::: {.question #qst:arrow-fibre-fullness title="In what sense does the arrow category contain a hom-category?"}
 
@@ -145,7 +145,7 @@ Its component-level portion is the pointed-set sequence of @sec-pi0-fiber.
 ## The spaces of the sphere spectrum {#sec-sphere-spectrum-spaces}
 
 ::: {.definition #def:q-construction title="The infinite loop space $QX$" defines="$QX$"}
-For a based CW complex $X$, put
+For a based CW complex $X$, define @{term:def:q-construction} by
 $$
 QX=\operatorname*{colim}_{r\geq 0}\Omega^r\Sigma^r X .
 $$

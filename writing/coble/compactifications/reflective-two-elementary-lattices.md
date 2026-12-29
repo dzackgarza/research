@@ -74,7 +74,7 @@ This is [@Ale22, §3, paragraph "Other coeven lattices"].
 
 ::: {.theorem #thm:two-elementary-hyperbolic-decomposition title="Elementary summands"}
 
-Every even hyperbolic (@def:definiteness) $2$-elementary lattice is an orthogonal direct sum of exactly one of the **elementary hyperbolic summands**
+Every even hyperbolic (@def:definiteness) $2$-elementary lattice is an orthogonal direct sum of exactly one of the elementary hyperbolic summands
 $$
 \generators{2} = (1,1,1),
 \qquad
@@ -140,7 +140,7 @@ The @{term:def:main-roots} of $L$ are the @{term:def:2elementary-roots/short-roo
 ::: {.definition #def:edge-n-fold-graph title="The edge $n$-fold graph" defines="edge $n$-fold graph; g-n|$G^{(n)}$"}
 
 Let $G$ be a graph and $n\geq 2$ an integer.
-The *edge $n$-fold graph* $G^{(n)}$ is obtained from $G$ by subdividing each edge into $n$ edges, inserting $n-1$ new vertices on each.
+The @{term:def:edge-n-fold-graph} $G^{(n)}$ is obtained from $G$ by subdividing each edge into $n$ edges, inserting $n-1$ new vertices on each.
 Thus $G^{(n)}$ has $n\abs{E_G}$ edges and $\abs{V_G} + (n-1)\abs{E_G}$ vertices, where $E_G$ and $V_G$ are the edge and vertex sets of $G$.
 The vertices of $G^{(2)}$ are in natural bijection with the vertices and edges of $G$ together.
 :::
@@ -232,7 +232,7 @@ Reflectivity gives a finite-volume chamber for $W_r(S)$, and two-reflectivity gi
 
 ::: {.notation #not:reflective-fundamental-polytope title="The fundamental polytope of $W_r$" defines="$C_S^+$; p-r|$P_r$; alpha-s|$\alpha_s$; k|$K$; sym-p-r|$\Sym(P_r)$"}
 
-Let $S$ be a reflective (@def:reflective-lattice) even (@def:even-lattice) hyperbolic (@def:definiteness) $2$-elementary lattice, let $C_S^+$ be the component of its @{term:not:reflection-groups-sign-convention/positive-cone} preserved by $\Orth^+(S)$, and let $P_r\iscontainedin\HH^{r-1}_S$ be a fundamental @{term:def:coxeter-polytope} of $W_r(S)$, with @{term:not:coxeter-polytope-faces/walls} indexed by the vertex set $I$ of $\Gamma_r$.
+Let $S$ be a reflective (@def:reflective-lattice) even (@def:even-lattice) hyperbolic (@def:definiteness) $2$-elementary lattice, let @{term:not:reflective-fundamental-polytope} be the component of its @{term:not:reflection-groups-sign-convention/positive-cone} preserved by $\Orth^+(S)$, and let $P_r\iscontainedin\HH^{r-1}_S$ be a fundamental @{term:def:coxeter-polytope} of $W_r(S)$, with @{term:not:coxeter-polytope-faces/walls} indexed by the vertex set $I$ of $\Gamma_r$.
 For $s\in I$ let $\alpha_s\in S$ be the root orthogonal to the wall $H_s$, with sign chosen so that $x\cdot\alpha_s\geq 0$ on $P_r$ [@Ale22, §2].
 A root of $S$ is @{term:def:primitive-embedding/primitive}: if $\alpha = m\beta$ with $m\geq 2$, then $\alpha^2\in\theset{-2,-4}$ forces $m = 2$ and $\beta^2 = -1$, which is impossible in an @{term:def:even-lattice}.
 Write

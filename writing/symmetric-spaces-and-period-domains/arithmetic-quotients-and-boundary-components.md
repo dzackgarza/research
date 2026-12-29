@@ -1,11 +1,11 @@
 # Arithmetic quotients and boundary components {#sec-hsd-arithmetic-boundary}
 
-:::{.definition #def:hsd-arithmetic-subgroup title="Arithmetic subgroups" defines="$G(\mathbb Z)$; arithmetic subgroup; arithmetic subgroups"}
-Let $G$ be a linear algebraic group (@def:group) over $\mathbb Q$ with a fixed faithful rational representation (@def:faithful-rational-representation) $G\hookrightarrow\operatorname{GL}_m$. Put $G(\mathbb Z)=G(\mathbb Q)\cap\operatorname{GL}_m(\mathbb Z)$. A subgroup $\Gamma\subset G(\mathbb Q)$ is *arithmetic* if it is commensurable with $G(\mathbb Z)$. This condition is independent of the chosen faithful rational representation [@BB66, 3.1].
+:::{.definition #def:hsd-arithmetic-subgroup title="Arithmetic subgroups" defines="$G(\mathbb Z)$; arithmetic subgroup; arithmetic subgroups; arithmetic"}
+Let $G$ be a linear algebraic group (@def:group) over $\mathbb Q$ with a fixed faithful rational representation (@def:faithful-rational-representation) $G\hookrightarrow\operatorname{GL}_m$. Put $G(\mathbb Z)=G(\mathbb Q)\cap\operatorname{GL}_m(\mathbb Z)$. A subgroup $\Gamma\subset G(\mathbb Q)$ is @{term:def:hsd-arithmetic-subgroup/arithmetic} if it is commensurable with $G(\mathbb Z)$. This condition is independent of the chosen faithful rational representation [@BB66, 3.1].
 :::
 
-:::{.definition #def:hsd-parabolic-subgroup title="Parabolic subgroups" defines="parabolic subgroup; rational parabolic"}
-For a connected reductive algebraic group (@def:group) $G$ over $\mathbb Q$, a subgroup $P\subset G$ is *parabolic (@def:hsd-parabolic-subgroup)* if $G/P$ is projective. A rational parabolic is one defined over $\mathbb Q$. In $\operatorname{SL}_2$, the stabilizer (@def:group-orbit) of a line is parabolic; for the upper-triangular subgroup $B$, the map $gB\mapsto g\langle e_1\rangle$ identifies $\operatorname{SL}_2(\mathbb Q)/B(\mathbb Q)$ with $\mathbb P^1(\mathbb Q)$ [@DS05, §1.5].
+:::{.definition #def:hsd-parabolic-subgroup title="Parabolic subgroups" defines="parabolic subgroup; rational parabolic; parabolic"}
+For a connected reductive algebraic group (@def:group) $G$ over $\mathbb Q$, a subgroup $P\subset G$ is @{term:def:hsd-parabolic-subgroup/parabolic} if $G/P$ is projective. A rational parabolic is one defined over $\mathbb Q$. In $\operatorname{SL}_2$, the stabilizer (@def:group-orbit) of a line is parabolic; for the upper-triangular subgroup $B$, the map $gB\mapsto g\langle e_1\rangle$ identifies $\operatorname{SL}_2(\mathbb Q)/B(\mathbb Q)$ with $\mathbb P^1(\mathbb Q)$ [@DS05, §1.5].
 :::
 
 Let $\operatorname O(L)^+$ be the subgroup preserving $\Omega_L^+$. For an arithmetic subgroup $\Gamma\subset\operatorname O(L_{\mathbb Q})\cap\operatorname O^+(L_{\mathbb R})$, put
@@ -19,7 +19,7 @@ This is a locally symmetric arithmetic quotient. Baily–Borel theory makes it a
 ::: {.definition #def:hsd-orthogonal-modular-form title="Orthogonal modular form" defines="modular form of weight $k$ and character $\chi$; m-k-gamma-chi|$M_k(\Gamma,\chi)$"}
 Suppose $n\geq3$, and let $\widetilde\Omega_L^+\subset L\otimes\mathbb C$
 be the inverse image of $\Omega_L^+$ under projectivization, with the zero
-vector removed. A *modular form of weight $k$ and character $\chi$* for a
+vector removed. A @{term:def:hsd-orthogonal-modular-form} for a
 finite-index subgroup $\Gamma\subset\operatorname O^+(L)$ is a holomorphic
 function $f:\widetilde\Omega_L^+\to\mathbb C$ satisfying
 $$

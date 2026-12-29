@@ -76,10 +76,10 @@ $$
 Equivalently, the values of the quadratic form on the @{term:def:definite-minimum-shell/minimal-shell} determine the form up to scale [@Mar03, Ch. 4].
 :::
 
-::: {.definition #def:regular-ternary-lattice title="Regular and spinor-regular ternary lattices" defines="regular ternary lattice; spinor regular"}
+::: {.definition #def:regular-ternary-lattice title="Regular and spinor-regular ternary lattices" defines="regular ternary lattice; spinor regular; regular"}
 
 Let $L$ be a positive-definite integral ternary lattice, and let $\mathfrak s_L$ be the @{term:def:spinor-genus-partition/spinor-genus} containing $[L]$ in the partition of @def:spinor-genus-partition.
-The lattice $L$ is *regular* when
+The lattice $L$ is @{term:def:regular-ternary-lattice/regular} when
 $$
 \bigcup_{[M]\in\operatorname{Gen}(L)}
 \theset{n\in\bZ_{>0}\st M[n]\neq\varnothing}

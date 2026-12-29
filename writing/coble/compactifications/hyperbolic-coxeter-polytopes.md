@@ -84,15 +84,15 @@ A @{term:def:hyperbolic-polyhedron} in @{term:def:hyperbolic-model/hh-n-l} is th
 A @{term:def:hyperbolic-polyhedron} has finite @{term:def:hyperbolic-volume} if and only if it is the convex hull of finitely many points, proper or improper; a @{term:def:hyperbolic-polyhedron} of finite volume is a @{term:def:hyperbolic-polyhedron/hyperbolic-polytope}&#32;[@Vin75, §2, item 4].
 :::
 
-::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group"}
+::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group; commensurable"}
 
 An @{term:def:arithmetic-group} is a group $\Gamma$ that is an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} of $G(\mathbb Q)$ for a linear algebraic group $G$ over $\mathbb Q$ with a fixed faithful @{term:def:faithful-rational-representation/rational-representation}: $\Gamma$ is commensurable with $G(\mathbb Z)$.
-Two subgroups of a group are *commensurable* when their intersection has finite @{term:def:index} in both [@BH62, §6.1; @Vin67, §5].
+Two subgroups of a group are @{term:def:arithmetic-group/commensurable} when their intersection has finite @{term:def:index} in both [@BH62, §6.1; @Vin67, §5].
 :::
 
 ## The Tits cone
 
-::: {.definition #def:tits-cone defines="closed fundamental chamber; o-c|$\oC$; Tits cone; u-2|$U$; u|$U$" title="The Tits cone"}
+::: {.definition #def:tits-cone defines="closed fundamental chamber; o-c|$\oC$; Tits cone; u|$U$" title="The Tits cone"}
 
 Let $(W,S)$ be a @{term:def:coxeter-group/coxeter-system} with @{term:def:coxeter-gram-form} $G$ (@def:coxeter-gram-form) on $V \definedas \RR^S$ and simple roots $\theset{\alpha_s}_{s\in S}$, and let $W$ act on the dual space $V^*$ by the contragredient of its action on $V$.
 The @{term:def:tits-cone} is
@@ -170,13 +170,13 @@ Let $I\iscontainedin S$.
    $$
    \Intersect_{s\in I} H_s
    $$
-   is a single point of $\HH^n_L$, an **ordinary vertex** of $P$ when it lies in $\overline{P}$.
+   is a single point of $\HH^n_L$, an ordinary vertex of $P$ when it lies in $\overline{P}$.
 
 2. If $\Sigma_I$ is parabolic (@def:definiteness) of rank $n-1$, then $\dim A_I = n$, the form $\restrictionof{\beta_L}{A_I}$ is negative semidefinite with @{term:def:two-witnesses} a line $\RR\eta$ spanned by an @{term:def:orthogonal-complement/isotropic} vector $\eta$, one has $A_I^{\perp L_\RR} = \RR\eta$, and
    $$
    \Intersect_{s\in I}\overline{H_s}
    $$
-   meets the closure of $\HH^n_L$ in the single boundary point $[\eta]\in\del\HH^n_L$, an **ideal vertex** of $P$ when it lies in $\overline P$.
+   meets the closure of $\HH^n_L$ in the single boundary point $[\eta]\in\del\HH^n_L$, an ideal vertex of $P$ when it lies in $\overline P$.
    In this case the negative-definite lattice $\eta^{\perp L}/\eta$ has rank $n-1$, and the @{term:def:group-orbit/stabilizer} of $[\eta]$ in $W$ is $W_I$, acting on $(\eta^{\perp L}/\eta)\tensor_\ZZ\RR \cong \EE^{\,n-1}$ as the euclidean @{term:def:reflection-group} with diagram $\Sigma_I$.
 :::
 
@@ -372,11 +372,11 @@ Let $G$ be a @{term:def:real-lie-group}, for instance $\operatorname{SL}(n,\math
 A @{term:def:complex-representation-of-lie-group/complex-representation} of $G$ is a Lie group homomorphism $\rho\colon G\to\operatorname{GL}(V)$ into the general linear group of a finite-dimensional complex vector space $V$ [@FH91, §7.2].
 :::
 
-::: {.definition #def:faithful-rational-representation title="Faithful rational representation" defines="faithful rational representation of an algebraic group; rational representation"}
+::: {.definition #def:faithful-rational-representation title="Faithful rational representation" defines="faithful rational representation of an algebraic group; rational representation; faithful"}
 
 Let $G$ be an algebraic @{term:def:group/group} defined over $\mathbb Q$.
 A @{term:def:faithful-rational-representation/rational-representation} of $G$ is a morphism of algebraic groups $\alpha\colon G\to\operatorname{GL}_V$, and it is defined over $\mathbb Q$ when it is a $\mathbb Q$-morphism [@Bor91, §1.6].
-It is *faithful* when it is @{term:def:injective-map/injective}, so that $G$ is identified with its image in $\operatorname{GL}_n$ by a rational injective homomorphism defined over $\mathbb Q$ [@BH62, §6.1].
+It is @{term:def:faithful-rational-representation/faithful} when it is @{term:def:injective-map/injective}, so that $G$ is identified with its image in $\operatorname{GL}_n$ by a rational injective homomorphism defined over $\mathbb Q$ [@BH62, §6.1].
 :::
 
 ::: {.definition #def:block-diagonal-matrix title="Block diagonal matrix" defines="block diagonal matrix"}
@@ -388,10 +388,10 @@ $$
 in which each block $A_i$ is a square matrix and all entries outside the blocks are zero; for $k=2$ it is $\begin{pmatrix} A & 0\\ 0& B\end{pmatrix}$ [@Lee13, Example 10.7].
 :::
 
-::: {.definition #def:maximal-clique title="Maximal clique" defines="clique; maximal clique of a graph"}
+::: {.definition #def:maximal-clique title="Maximal clique" defines="clique; maximal clique of a graph; maximal clique"}
 
 A @{term:def:maximal-clique} of a graph is a complete subgraph [@Bon06, §13.1].
-A *maximal clique* is a clique that is not contained in a larger clique.
+A @{term:def:maximal-clique/maximal-clique} is a clique that is not contained in a larger clique.
 :::
 
 ::: {.definition #def:positive-sign-structure title="Positive sign structure" defines="positive sign structure; positive-sign-structures|positive sign structures"}

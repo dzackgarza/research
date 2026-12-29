@@ -5,15 +5,15 @@ The scheme $X$, its complexification $X_{\mathbb C}$ and the maps $\pi$, $\tau$ 
 ## Sesquilinear pairings {#sec-calculus-sesquilinear}
 
 ::: {.definition #def:calculus-sesquilinear title="Sesquilinear pairings" defines="sesquilinear pairing"}
-Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure) and let $H$ be an $\mathcal O_X$-module. A *sesquilinear pairing* on $H$ is a morphism
+Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure) and let $H$ be an $\mathcal O_X$-module. A @{term:def:calculus-sesquilinear} on $H$ is a morphism
 $$
 h\in\operatorname{Hom}_{\mathcal O_X}(H\otimes_{\mathcal O_X}\overline H,\mathcal O_X).
 $$
 Here $\overline H$ is the conjugate of @def:calculus-conjugate, for $H$ a complex $\mathcal O_X$-module or an $\mathcal O_{X_{\mathbb C}}$-module. The Hermitian metrics of @def:calculus-hermitian-metric are the pairings of this form on an $\mathcal O_{X_{\mathbb C}}$-module that are linear over $\mathcal O_{X_{\mathbb C}}$ with values in $\mathcal O_{X_{\mathbb C}}$.
 :::
 
-::: {.definition #def:calculus-flat-sesquilinear title="Flat sesquilinear pairings" defines="flat sesquilinear pairing"}
-Let $(X,J)$ be an almost complex scheme and $(H,\nabla)$ a flat $\mathcal O_X$-module (@def:calculus-flat). A sesquilinear pairing $h$ (@def:calculus-sesquilinear) is *flat* if
+::: {.definition #def:calculus-flat-sesquilinear title="Flat sesquilinear pairings" defines="flat sesquilinear pairing; flat"}
+Let $(X,J)$ be an almost complex scheme and $(H,\nabla)$ a flat $\mathcal O_X$-module (@def:calculus-flat). A sesquilinear pairing $h$ (@def:calculus-sesquilinear) is @{term:def:calculus-flat-sesquilinear/flat} if
 $$
 d(h(a,\overline b))=h(\nabla a,\overline b)+h(a,\overline{\nabla b}).
 $$
@@ -29,26 +29,26 @@ where $\partial^H=\nabla^{1,0}$ and $\bar\partial^H=\nabla^{0,1}$ (@rmk:calculus
 
 ## Hermitian modules and Hermitian metrics {#sec-calculus-hermitian-modules}
 
-::: {.definition #def:calculus-hermitian-module title="Hermitian modules" defines="Hermitian pairing on a complex $\mathcal O_X$-module; hermitian-o-x-module|Hermitian $\mathcal O_X$-module"}
+::: {.definition #def:calculus-hermitian-module title="Hermitian modules" defines="Hermitian pairing on a complex $\mathcal O_X$-module; hermitian-o-x-module|Hermitian $\mathcal O_X$-module; Hermitian"}
 Let $(X,J)$ be an almost complex scheme and $(E,J^E)$ a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A pairing
 $$
 h\in\operatorname{Hom}_{\mathcal O_X}(E\otimes_{\mathcal O_X}E,\mathcal O_X)
 $$
-is *Hermitian* if $h$ is a positive-definite symmetric bilinear form (@def:calculus-real-positivity) and is compatible with $J^E$ in the following sense:
+is @{term:def:calculus-hermitian-module/hermitian} if $h$ is a positive-definite symmetric bilinear form (@def:calculus-real-positivity) and is compatible with $J^E$ in the following sense:
 $$
 h(s,t)=h(J^E(s),J^E(t))\qquad\forall s,t\in E.
 $$
-We call the tuple $(E,J^E,h)$ a *Hermitian $\mathcal O_X$-module*.
+We call the tuple $(E,J^E,h)$ a @{term:def:calculus-hermitian-module/hermitian-o-x-module}.
 :::
 
-::: {.definition #def:calculus-hermitian-metric title="Hermitian metrics" defines="Hermitian metric on an $\mathcal O_{X_{\mathbb C}}$-module; hermitian-o-x-c-module|Hermitian $\mathcal O_{X_{\mathbb C}}$-module"}
+::: {.definition #def:calculus-hermitian-metric title="Hermitian metrics" defines="Hermitian metric on an $\mathcal O_{X_{\mathbb C}}$-module; hermitian-o-x-c-module|Hermitian $\mathcal O_{X_{\mathbb C}}$-module; Hermitian; positive definite; hermitian-metric-on-e|Hermitian metric on $E$"}
 Let $E$ be an $\mathcal O_{X_{\mathbb C}}$-module. A pairing
 $$
 h\in\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline E,\mathcal O_{X_{\mathbb C}})
 $$
-is *Hermitian* if it is positive definite and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the pullback of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is *positive definite* if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the Hermitian form $p^*h$ on the $\mathbb C$-module $p^*E$ is positive definite.
+is @{term:def:calculus-hermitian-metric/hermitian} if it is positive definite and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the pullback of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is @{term:def:calculus-hermitian-metric/positive-definite} if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the Hermitian form $p^*h$ on the $\mathbb C$-module $p^*E$ is positive definite.
 
-We call $h$ a *Hermitian metric on $E$*, and call the tuple $(E,h)$ a *Hermitian $\mathcal O_{X_{\mathbb C}}$-module*.
+We call $h$ a @{term:def:calculus-hermitian-metric/hermitian-metric-on-e}, and call the tuple $(E,h)$ a @{term:def:calculus-hermitian-metric/hermitian-o-x-c-module}.
 :::
 
 ::: {.remark #rmk:calculus-hermitian-three title="Three ways to specify a Hermitian metric"}
@@ -126,7 +126,7 @@ for all closed points $x\in X_{\mathbb C}$.
 ## Hermitian connections {#sec-calculus-hermitian-connections}
 
 ::: {.definition #def:calculus-hermitian-connection title="Hermitian connections" defines="Hermitian connection"}
-Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) over an almost complex scheme $(X,J)$. A real connection (@def:calculus-connection) $\nabla$ on $E$ is a *Hermitian connection* if it preserves both the complex structure and the real metric (@def:calculus-metric-connection):
+Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) over an almost complex scheme $(X,J)$. A real connection (@def:calculus-connection) $\nabla$ on $E$ is a @{term:def:calculus-hermitian-connection} if it preserves both the complex structure and the real metric (@def:calculus-metric-connection):
 $$
 \nabla\circ J^E=(1\otimes J^E)\circ\nabla,\qquad\tilde\nabla(h)=0.
 $$
@@ -153,28 +153,28 @@ both preserve $h$. Under the identification of targets in @rmk:calculus-compatib
 
 ## Hermitian schemes {#sec-calculus-hermitian-metrics-on-schemes}
 
-::: {.definition #def:calculus-almost-hermitian title="Hermitian schemes" defines="Hermitian metric on a scheme; almost Hermitian scheme; Hermitian scheme"}
-Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). A *Hermitian metric on $X$* is a Hermitian metric $h$ (@def:calculus-hermitian-metric) on the $\mathcal O_{X_{\mathbb C}}$-module $E=\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-types). The triple $(X,h,J)$ is an *almost Hermitian scheme*, and if $J$ is integrable (@def:calculus-integrable), we say $X$ is a *Hermitian scheme*.
+::: {.definition #def:calculus-almost-hermitian title="Hermitian schemes" defines="Hermitian metric on a scheme; almost Hermitian scheme; Hermitian scheme; hermitian-metric-on-x|Hermitian metric on $X$"}
+Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). A @{term:def:calculus-almost-hermitian/hermitian-metric-on-x} is a Hermitian metric $h$ (@def:calculus-hermitian-metric) on the $\mathcal O_{X_{\mathbb C}}$-module $E=\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-types). The triple $(X,h,J)$ is an @{term:def:calculus-almost-hermitian/almost-hermitian-scheme}, and if $J$ is integrable (@def:calculus-integrable), we say $X$ is a @{term:def:calculus-almost-hermitian/hermitian-scheme}.
 :::
 
-::: {.definition #def:calculus-symplectic title="Symplectic forms and symplectic schemes" defines="symplectic form on an $\mathcal O_X$-module; closed-2-form-on-a-scheme|closed $2$-form on a scheme; underlying-2-form|underlying $2$-form; symplectic form on a scheme; symplectic scheme"}
-Let $E$ be an $\mathcal O_X$-module. A *symplectic form* on $E$ is a skew-symmetric bilinear form
+::: {.definition #def:calculus-symplectic title="Symplectic forms and symplectic schemes" defines="symplectic form on an $\mathcal O_X$-module; closed-2-form-on-a-scheme|closed $2$-form on a scheme; underlying-2-form|underlying $2$-form; symplectic form on a scheme; symplectic scheme; symplectic form; closed-2-form-on-x|closed $2$-form on $X$; symplectic-form-on-x|symplectic form on $X$"}
+Let $E$ be an $\mathcal O_X$-module. A @{term:def:calculus-symplectic/symplectic-form} on $E$ is a skew-symmetric bilinear form
 $$
 \omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
 $$
 which induces a nondegenerate form on the fiber $E(x)$ for all closed points $x\in X$, as in @def:calculus-metric-module.
 
-A *closed $2$-form on $X$* is a class
+A @{term:def:calculus-symplectic/closed-2-form-on-x} is a class
 $$
 \omega\in H^2(X,\sigma_{\geq2}\Omega^\bullet_X),
 $$
-where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0118, Section 12.15; @stacks-0FM8, Definition 50.7.1]. The *underlying $2$-form* of $\omega$ is its image under the map
+where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0118, Section 12.15; @stacks-0FM8, Definition 50.7.1]. The @{term:def:calculus-symplectic/underlying-2-form} of $\omega$ is its image under the map
 $$
 H^2(X,\sigma_{\geq2}\Omega^\bullet_X)\to H^0(X,\Omega^2_X)
 $$
 induced by the quotient $\sigma_{\geq2}\Omega^\bullet_X\to\Omega^2_X[-2]$ by $\sigma_{\geq3}\Omega^\bullet_X$.
 
-A *symplectic form on $X$* is a closed $2$-form $\omega$ on $X$ whose underlying $2$-form is nondegenerate: the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an isomorphism (@def:isomorphism-of-objects). Then $(X,\omega)$ is a *symplectic scheme*. This is the case $n=0$ of an $n$-shifted symplectic structure [@PTVV11, Definition 1.18]; the classical form of the definition is in @rmk:calculus-symplectic-classical.
+A @{term:def:calculus-symplectic/symplectic-form-on-x} is a closed $2$-form $\omega$ on $X$ whose underlying $2$-form is nondegenerate: the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an isomorphism (@def:isomorphism-of-objects). Then $(X,\omega)$ is a @{term:def:calculus-symplectic/symplectic-scheme}. This is the case $n=0$ of an $n$-shifted symplectic structure [@PTVV11, Definition 1.18]; the classical form of the definition is in @rmk:calculus-symplectic-classical.
 :::
 
 ::: {.remark #rmk:calculus-symplectic-classical title="Closed $2$-forms, the condition $d\omega=0$, and shifted symplectic structures"}

@@ -15,8 +15,8 @@ The classification and gluing theory of even $2$-elementary lattices are used in
 
 ## Surface singularities and covers {#sec-surface-terminology}
 
-A **rational double point** or **ADE singularity** is a Du Val surface singularity.
-An **$A_1$-singularity** is analytically $\{xy-z^2=0\}\subset\bA^3$.
+A rational double point or ADE singularity is a Du Val surface singularity.
+An $A_1$-singularity is analytically $\{xy-z^2=0\}\subset\bA^3$.
 
 The cyclic quotient singularity
 
@@ -36,7 +36,7 @@ A normal surface is $R_1$ and $S_2$.
 In particular, the $\frac{1}{4}(1,1)$-singularity is normal.
 Nonnormal surfaces can occur at the KSBA boundary through conductor self-gluings.
 
-The terms **index-one cover**, **reflexive power**, **deminormal**, **semi-log-canonical**, and **divisorially log terminal** are used in the standard MMP sense [@KM98; @Kol23a; @Stacks].
+The terms index-one cover, reflexive power, deminormal, semi-log-canonical, and divisorially log terminal are used in the standard MMP sense [@KM98; @Kol23a; @Stacks].
 In particular, an slc pair is tested by requiring the normalized pair with conductor to be log canonical, not klt.
 
 ## K3, Enriques, and Coble terminology {#sec-surface-classes}
@@ -45,12 +45,12 @@ A K3 surface is a smooth projective surface $X$ with $K_X\sim0$ and $H^1(X,\math
 An Enriques surface is a smooth projective surface $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
 
 ::: {.definition #def:singular-coble title="singular Coble quotient" defines="singular Coble quotient"}
-A *singular Coble quotient* is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic involution that fixes the singular point and is otherwise free in codimension one.
+A @{term:def:singular-coble} is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic involution that fixes the singular point and is otherwise free in codimension one.
 The quotient has one singularity of type $\frac{1}{4}(1,1)$.
 :::
 
 ::: {.definition #def:resolved-coble title="resolved Coble surface" defines="resolved Coble surface; w-v|$\wV$"}
-The *resolved Coble surface* (@def:coble-surface) $\wV$ is the minimal resolution (@def:minimal-resolution-of-surface-singularity) of $V^\sharp$.
+The @{term:def:resolved-coble} (@def:coble-surface) $\wV$ is the minimal resolution (@def:minimal-resolution-of-surface-singularity) of $V^\sharp$.
 It is a smooth rational surface satisfying
 
 $$
@@ -67,7 +67,7 @@ On the specified one-node locus, the curve $C$ of @sec-anti-bicanonical is the e
 
 ## Polarizations {#sec-polarization-terminology}
 
-A **quasipolarization** is a nef and big line bundle.
+A quasipolarization is a nef and big line bundle.
 A polarization is ample.
 In the Coble setting, the natural class on $\wV$ is orthogonal to the anti-bicanonical $(-4)$-curve and is therefore not ample.
 It becomes ample after contracting the complete null locus.
@@ -86,10 +86,10 @@ $$
 $$
 
 If $\Gamma\subset O^+(T)$ is arithmetic, the quotient $\Gamma\backslash\bD(T)$ is a quasi-projective orthogonal modular variety.
-For a negative vector $r\in T$, the image of $\bD(T)\intersect r^\perp$ is a **Heegner divisor** or arrangement divisor.
+For a negative vector $r\in T$, the image of $\bD(T)\intersect r^\perp$ is a Heegner divisor or arrangement divisor.
 See [@BB66; @Loo02] for the compactification theory and [@Nik80; @Nam85] for the relevant Enriques lattice geometry.
 
-A primitive isotropic line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a **$0$-cusp**. A primitive isotropic plane determines a one-dimensional boundary component, called a **$1$-cusp**. The arithmetic orbit, not merely the rational isotropic subspace, is part of the cusp datum.
+A primitive isotropic line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a $0$-cusp. A primitive isotropic plane determines a one-dimensional boundary component, called a $1$-cusp. The arithmetic orbit, not merely the rational isotropic subspace, is part of the cusp datum.
 
 ## Reflection theory {#sec-reflection-terminology}
 
@@ -100,9 +100,9 @@ $$
 w_r(x)=x-\frac{2(x,r)}{r^2}r.
 $$
 
-The vector $r$ is a **root** if $w_r\in O(M)$. For primitive $r$, this is equivalent to $2\divisibility(r)\in r^2\bZ$: primitivity makes $\bQ r\cap M=\bZ r$, so the displayed reflection is integral exactly when $2(x,r)/r^2$ is an integer for every $x\in M$.
+The vector $r$ is a root if $w_r\in O(M)$. For primitive $r$, this is equivalent to $2\divisibility(r)\in r^2\bZ$: primitivity makes $\bQ r\cap M=\bZ r$, so the displayed reflection is integral exactly when $2(x,r)/r^2$ is an integer for every $x\in M$.
 
-A **Coxeter chamber** is a fundamental chamber for a reflection group acting on the positive cone.
+A Coxeter chamber is a fundamental chamber for a reflection group acting on the positive cone.
 Its codimension-one walls are perpendicular to simple roots.
 A maximal parabolic subdiagram determines an isotropic ray and hence a Type II direction.
 An elliptic subdiagram determines a Type III cone.
@@ -110,13 +110,13 @@ The terminology and algorithms are those of Vinberg [@Vin72; @Vin75].
 
 ## Degenerations and integral-affine structures {#sec-degeneration-terminology}
 
-A **Kulikov model** is a semistable $K$-trivial model of a degeneration of K3 surfaces [@Kul77; @PP81].
+A Kulikov model is a semistable $K$-trivial model of a degeneration of K3 surfaces [@Kul77; @PP81].
 Type II degenerations have dual complex a segment; Type III degenerations have dual complex a $2$-sphere.
 Type III dual complexes carry canonical integral-affine structures with singularities [@Eng18; @EF21; @GHK15a].
 
-A **divisor model** is a Kulikov or dlt model carrying a nef extension of the distinguished divisor.
+A divisor model is a Kulikov or dlt model carrying a nef extension of the distinguished divisor.
 Its integral-affine polarization is a weighted balanced graph on the dual complex [@ABE22; @AE22].
-A **visible curve** is a curve class represented by a path joining affine singularities with parallel monodromy.
+A visible curve is a curve class represented by a path joining affine singularities with parallel monodromy.
 Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ singularity.
 
 ## KSBA and semitoroidal compactifications {#sec-compactification-terminology}

@@ -2,7 +2,7 @@
 
 Fix a commutative ring $R$ and let $M,W\in R\text{-}\mathbf{Mod}$.
 
-::: {.definition #def:R-quadratic-maps title="Quadratic maps of modules" defines="cross-effect; d-q|$d_q$; second scalar cross-action; q-r|$q_{[r]}$; r-quadratic-map|$R$-quadratic map; homogeneous quadratic map; rquad-r-m-w|$\operatorname{RQuad}_R(M,W)$; hquad-r-m-w|$\operatorname{HQuad}_R(M,W)$; homogeneous-quadratic-maps|homogeneous quadratic maps"}
+::: {.definition #def:R-quadratic-maps title="Quadratic maps of modules" defines="cross-effect; d-q|$d_q$; second scalar cross-action; q-r|$q_{[r]}$; r-quadratic-map|$R$-quadratic map; homogeneous quadratic map; rquad-r-m-w|$\operatorname{RQuad}_R(M,W)$; hquad-r-m-w|$\operatorname{HQuad}_R(M,W)$; homogeneous-quadratic-maps|homogeneous quadratic maps; r-quadratic|$R$-quadratic; homogeneous quadratic"}
 
 For a map $q\colon M\to W$, define its cross-effect and its @{term:def:R-quadratic-maps/second-scalar-cross-action} by
 $$
@@ -14,7 +14,7 @@ x&\longmapsto q(rx)-r^2q(x)
 \qquad(r\in R).
 \end{aligned}
 $$
-The map $q$ is *$R$-quadratic* when $d_q$ is $R$-bilinear and $q_{[r]}$ is a morphism in $R\text{-}\mathbf{Mod}$ for every $r\in R$. It is *homogeneous quadratic* when $q_{[r]}=0$ for every $r\in R$. Denote the corresponding $R$-modules of maps by $\operatorname{RQuad}_R(M,W)$ and $\operatorname{HQuad}_R(M,W)$, respectively.
+The map $q$ is @{term:def:R-quadratic-maps/r-quadratic} when $d_q$ is $R$-bilinear and $q_{[r]}$ is a morphism in $R\text{-}\mathbf{Mod}$ for every $r\in R$. It is @{term:def:R-quadratic-maps/homogeneous-quadratic} when $q_{[r]}=0$ for every $r\in R$. Denote the corresponding $R$-modules of maps by $\operatorname{RQuad}_R(M,W)$ and $\operatorname{HQuad}_R(M,W)$, respectively.
 :::
 
 ::: {.definition #def:quadratic-representing-modules title="Universal quadratic modules" defines="universal $R$-quadratic module; p-r-2-m|$P_R^2(M)$; p-m|$p_M$; degree-two divided-power module; gamma-r-2-m|$\Gamma_R^2(M)$; gamma-m|$\gamma_M$"}

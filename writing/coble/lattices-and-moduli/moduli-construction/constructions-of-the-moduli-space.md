@@ -119,7 +119,7 @@ Let $\lkt = U^3 \oplus E_8^2$ be the canonical K3 lattice.
 
 ::: {.definition #def:type-iv-period-domain title="Type IV period domain and its arithmetic quotients" defines="$\Omega_T$; b-d-t|$\bD(T)$; b-d-t-gamma|$\bD(T)/\Gamma$; orth-plus-t-star|$\Orth^+(T)^*$"}
 
-Let $T$ be a lattice of signature (@def:signature) $(2,n)$ with $n\geq1$, and let $\Omega_T$ be the set of @def:period-component-character.
+Let $T$ be a lattice of signature (@def:signature) $(2,n)$ with $n\geq1$, and let @{term:def:type-iv-period-domain} be the set of @def:period-component-character.
 It has two connected components.
 Fix one of them and call it $\bD(T)$.
 By @prop:period-spinor-character, the group (@def:group) $\Orth^+(T)$ of @def:lattice-spinor-kernels is the stabilizer (@def:group-orbit) of $\bD(T)$ in $\Orth(T)$.
@@ -197,7 +197,7 @@ For $M=S_\Co$ of rank $11$ the complement has signature $(2,9)$, giving $\dim_\C
 ::: {.definition #def:heegner-divisor title="Heegner divisor" defines="$(-2d)$-Heegner divisor; mch-2d|$\mch_{-2d}$"}
 
 Let $N$ be an even lattice (@def:even-lattice) of signature (@def:signature) $(2, m)$, and let $\bD(N)$ be its period domain (@def:type-iv-period-domain).
-For $d\in\ZZ$, the *$(-2d)$-Heegner divisor* of $\bD(N)$ is
+For $d\in\ZZ$, the @{term:def:heegner-divisor} of $\bD(N)$ is
 $$
 \mch_{-2d} \definedas \Union_{\delta\in N,\ \delta^2 = -2d} \theset{[\omega]\in\bD(N) \suchthat \omega\cdot\delta = 0}
 $$
@@ -281,7 +281,7 @@ The indefinite $2$-elementary classification [@Nik80, Theorem 3.6.2] identifies 
 
 ::: {.notation #not:coble-classical-moduli-space title="The intrinsic classical Coble period space" defines="$M_\Co$; mcm-co|$\mcm_\Co$; d-cl-un|$D_{\mathrm{cl}}^{\mathrm{un}}$"}
 
-Let $D_{\mathrm{cl}}^{\mathrm{un}}\subset D_{T_\Co}^+$ be the periods of K3 covers whose quotient surface admits a plane model with ten distinct ordinary nodes. Write
+Let $D_{\mathrm{cl}}^{\mathrm{un}}\subset D_{T_\Co}^+$ be the periods of K3 covers whose quotient surface admits a plane model with ten distinct ordinary nodes. Use @{term:not:coble-classical-moduli-space} and @{term:not:coble-classical-moduli-space/mcm-co} for the same classical quotient
 $$
 M_\Co=\mcm_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co).
 $$
@@ -346,9 +346,9 @@ Since [@DK13, Theorem 4.1] gives a rational nine-dimensional variety for Case 1,
 
 ## The sextic moduli construction
 
-::: {.notation #not:sextic-singular-type title="Moduli of sextics of a fixed singular type" defines="$\mcv_T$; mcm-t|$\mcm_T$; wh-x|$\wh X$; x|$X$; h|$H$; l|$L$; delta|$\Delta$; p|$P$; q|$Q$"}
+::: {.notation #not:sextic-singular-type title="Moduli of sextics of a fixed singular type" defines="$\mcv_T$; mcm-t|$\mcm_T$; wh-x|$\wh X$; x|$X$; h|$H$; l|$L$; delta|$\Delta$; p|$P$; q|$Q$; singular type"}
 
-For an ADE root lattice $R$, a **singular type** $T$ is a chosen irreducible component of the stratum of reduced sextics whose singularities have root lattice $R$, as in [@YZZ25, Introduction and §2.1]. Write $\mcv_T$ for the corresponding sextic forms, so $\PP\mcv_T$ is that component, and
+For an ADE root lattice $R$, a @{term:not:sextic-singular-type/singular-type} $T$ is a chosen irreducible component of the stratum of reduced sextics whose singularities have root lattice $R$, as in [@YZZ25, Introduction and §2.1]. Write $\mcv_T$ for the corresponding sextic forms, so $\PP\mcv_T$ is that component, and
 $$
 \mcm_T \definedas \PP\mcv_T \modmod \SL_3
 $$
@@ -444,7 +444,7 @@ $$
 
 where \(I_i\) consists of the intersection nodes of \(Z_i\) with the other components. The self-node multiplicity two drops out modulo \(B\); the intersection-node multiplicity one contributes its coordinate. Signs likewise do not matter modulo \(B\). Thus \(G=P/B=\langle w_i\rangle\), and their sum is zero. The finite quadratic form on \(A_B\) is \((a-\operatorname{wt}(x))/2\bmod2\mathbb Z\) for binary coordinates \((a,x)\). Directly, \(A_P=G^\perp/G\) (pairing with \(P\) is equivalent to annihilating \(G\) in \(A_B\)). Each row has at least one self-node, which is outside every glue-word support; its class \(r_j/2\) belongs to \(G^\perp\) and has square \(-1/2\bmod2\mathbb Z\). Hence the discriminant parity is 1 in every row, and the length is \(11-2(l-1)\). The orthogonal complement \(Q=P^\perp\) has the opposite finite quadratic form by unimodular primitive gluing.
 
-More precisely, writing \(\Delta=\{r_1,\dots,r_{10}\}\), the finite group \(O(P,H,\Delta)\) of isometries fixing \(H\) and preserving \(\Delta\) as a set is **exactly the stabilizer of \(G\) under the node permutations \(S_{10}\)**. An isometry in this group is determined on \(P_\mathbb Q=B_\mathbb Q\); conversely a permutation extends to \(P\) iff it preserves \(G\), because \(P\) is its full inverse image in \(B^\vee\).
+More precisely, writing \(\Delta=\{r_1,\dots,r_{10}\}\), the finite group \(O(P,H,\Delta)\) of isometries fixing \(H\) and preserving \(\Delta\) as a set is exactly the stabilizer of \(G\) under the node permutations \(S_{10}\). An isometry in this group is determined on \(P_\mathbb Q=B_\mathbb Q\); conversely a permutation extends to \(P\) iff it preserves \(G\), because \(P\) is its full inverse image in \(B^\vee\).
 
 | Degrees | \([P:B]\) | \(|A_P|=|A_Q|\) | \(O(P,H,\Delta)\) |
 | --- | ---: | ---: | --- |
@@ -491,7 +491,7 @@ $$
 ,
 $$
 restricted to the subgroup preserving a chosen component $D(Q)$; it is arithmetic of finite index (@def:index) in $\Orth(Q)$, and contains every isometry of $Q$ acting trivially on $A_Q$ [@YZZ25 §3.1].
-The **occult period map (@def:period-map)**
+The occult period map (@def:period-map)
 $$
 \per_T\colon \mcm_T \too \Gamma_T\backslash D(Q)
 $$

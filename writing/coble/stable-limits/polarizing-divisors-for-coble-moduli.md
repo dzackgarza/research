@@ -473,7 +473,7 @@ There is a regular projective common log resolution $M\to T$ with birational mor
 $$X_i\simeq\operatorname{Proj}_T\bigoplus_m f_{M*}\OO_M(mD_i),$$
 where, in the same divisible Veronese indexing,
 $$D_i=K_{M/T}+V+H+c_iC_M+\eps W_M.$$
-Here $V$ is the reduced special fibre, $H$ is the **reduced sum of all** horizontal primes exceptional over $S_\eta$, and $C_M,W_M$ are the closures of the generic divisors. The output and its divisor are independent of the common log resolution and of the generic modification. In the second model the first marked divisor is zero, so it is the contracted stable reduction.
+Here $V$ is the reduced special fibre, $H$ is the reduced sum of all horizontal primes exceptional over $S_\eta$, and $C_M,W_M$ are the closures of the generic divisors. The output and its divisor are independent of the common log resolution and of the generic modification. In the second model the first marked divisor is zero, so it is the contracted stable reduction.
 
 If $V_j$ maps birationally onto a component $F_{ij}$ of $F_i$, write $g:V_j\to B_{ij}$ for the induced map to its normalization, $G_{ij}$ for its reduced preimage of the conductor, and $\Delta_{ij}^{\nu}$ for the pulled-back stable boundary. Thus $K_{B_{ij}}+G_{ij}+\Delta_{ij}^{\nu}$ is the different of $(X_i,\Delta_i+F_i)$ along $F_{ij}$; the total space $X_i$ is normal, so no total-space double locus contributes along $F_{ij}$. Write $\Phi=f_M^*(0)=\sum_km_kV_k$ for the full special fibre. Then $m_j=1$, and the exact normalization-conductor comparison is
 $$K_{V_j}+\sum_{k\ne j}V_k|_{V_j}+H|_{V_j}+c_iC_M|_{V_j}+\eps W_M|_{V_j}
@@ -528,7 +528,7 @@ Use the notation of @thm:coble-weighted-model-over-graph. For $e\in\{0,1\}$, the
 3. $\phi_{1-e}$ is constant on every fibre of $\phi_e$.
 4. There is a morphism $\psi:Y_e\to Y_{1-e}$ with $\phi_{1-e}=\psi\circ\phi_e$.
 
-Nonfiniteness of $\pi_e$ is therefore equivalent to the existence of an integral projective curve $L\subset Y_a$ for which $\phi_e(L)$ is a point but $\phi_{1-e}(L)$ is a curve. A curve contracted by both reductions is inconclusive, because it disappears in $q$. In particular, the fibres of $\phi_0,\phi_1$ are **not** equivalent to the graph fibres $\pi_0,\pi_1$.
+Nonfiniteness of $\pi_e$ is therefore equivalent to the existence of an integral projective curve $L\subset Y_a$ for which $\phi_e(L)$ is a point but $\phi_{1-e}(L)$ is a curve. A curve contracted by both reductions is inconclusive, because it disappears in $q$. In particular, the fibres of $\phi_0,\phi_1$ are not equivalent to the graph fibres $\pi_0,\pi_1$.
 :::
 
 ::: {.proof}
@@ -538,13 +538,13 @@ Conversely suppose $\phi_1$ is constant on every such fibre. Zariski's main theo
 :::
 
 ::: {.proposition #prop:cusp2-two-a7-cover-model title="Conditional two-$A_7$ normal form at the primed cusp-two wall"}
-On a trait whose primed central model has the cusp-two Type III $A_{15}$ configuration, suppose that the two normalized stable cover components have a common minimal resolution $\pi_i:\widetilde V\to V_i$ on which the prescribed roots are represented by effective irreducible $(-2)$-curves **disjoint from the conductor**. Write $L_0,L_1$ for the ample stable log polarizations divided by the common positive coefficient $\eps$, and suppose that $A=\pi_1^*L_1$ is orthogonal to the whole chain, which $\pi_1$ contracts. Also assume that the exceptional correction for the $c_0$ coefficient is supported in that chain. Then the contraction on this fixed common resolution is forced as follows: two outer $A_7$ chains contract, and the middle curve survives with square $-1/4$. Its contraction recovers the $c_1$ component. The conductor boundary and its gluing are unchanged by these contractions.
+On a trait whose primed central model has the cusp-two Type III $A_{15}$ configuration, suppose that the two normalized stable cover components have a common minimal resolution $\pi_i:\widetilde V\to V_i$ on which the prescribed roots are represented by effective irreducible $(-2)$-curves disjoint from the conductor. Write $L_0,L_1$ for the ample stable log polarizations divided by the common positive coefficient $\eps$, and suppose that $A=\pi_1^*L_1$ is orthogonal to the whole chain, which $\pi_1$ contracts. Also assume that the exceptional correction for the $c_0$ coefficient is supported in that chain. Then the contraction on this fixed common resolution is forced as follows: two outer $A_7$ chains contract, and the middle curve survives with square $-1/4$. Its contraction recovers the $c_1$ component. The conductor boundary and its gluing are unchanged by these contractions.
 
 Explicitly, let $\psi:X\to S$ be the generic K3 double cover, $E$ the reduced inverse image of $C$, and $R_0=\psi^*W$. Put $A=R_0+E$. Then the two cover divisors are $K_X+\eps(A-E)$ at $c_0$ and $K_X+\eps A$ at $c_1$. On the ordered chain $E_1,\ldots,E_{15}$ with $E=E_8$,
 $$
 (A-E)\cdot E_i=(0,0,0,0,0,0,-1,2,-1,0,0,0,0,0,0),
 $$
-so $A-E$ is **not** nef on the unchanged smooth chain: in particular, the outer neighbouring curves have negative degree, although their sum with the middle curve and the affine null vector have degree zero. Thus $A-E$ cannot be used with the big-and-nef section-ring argument of the unmodified cusp-$245$ half-divisor model. Both outer contractions are necessary.
+so $A-E$ is not nef on the unchanged smooth chain: in particular, the outer neighbouring curves have negative degree, although their sum with the middle curve and the affine null vector have degree zero. Thus $A-E$ cannot be used with the big-and-nef section-ring argument of the unmodified cusp-$245$ half-divisor model. Both outer contractions are necessary.
 
 Write $\pi_0^*L_0=A-E-F$ for the polarization of the normalized $c_0$ candidate, with $F\ge0$ chain-supported. Contracted chain curves have intersection zero, while every uncontracted chain curve has positive intersection. There is exactly one such effective $F$, namely
 $F_8=0,\qquad F_i=\frac{\min(i,16-i)}8\qquad(i\ne8).$
@@ -692,7 +692,7 @@ For the explicit fixed-node pencil defined below, the resolved and contracted no
 
 ::: {.proof}
 
-**1. The fixed-node pencil**
+1. The fixed-node pencil
 
 Work over $\mathbb C$ and put $Y=\mathbb P^1\times\mathbb P^1$, with affine coordinates $(x,y)$ and
 $\tau(x,y)=(-x,-y)$. Let $p=(0,0)$ and choose
@@ -725,7 +725,7 @@ These commuting involutions preserve the branch divisor. The del Pezzo ramificat
 $\widehat R=(z=0)$, and the $\iota$-ramification on the fixed-node resolution is the exceptional curve
 over $p$. The factor $\iota$ is the Coble involution.
 
-**2. Resolution of the fixed node**
+2. Resolution of the fixed node
 
 On generic fibres, $\mathcal X^\sharp_t$ has only the $A_1$ node at $p$, fixed by $\iota$. On the closed
 fibre there are the eight additional $A_1$ points, exchanged in four free pairs. Resolve only that fixed
@@ -767,7 +767,7 @@ $\psi^*K_{\mathcal S/B}=-E$. Hence on the central model
 $$C^2=-4,\qquad K=-C/2,\qquad K+C/2=0.$$
 The covering exceptional curves give $D_i^2=-2$, pairwise disjoint from one another and from $C$.
 
-**3. Markings and stable central pairs**
+3. Markings and stable central pairs
 
 Use $\widetilde S\to F_0$ as in Section 2. The direct $(1,1)$ class satisfies
 $$\psi^*h=q^*\mathcal O_Y(1,1),$$
@@ -813,7 +813,7 @@ $$F_{\mathrm{res}}=(F_0,C/2+\varepsilon W_D),\qquad
 F_{\mathrm{con}}=(Z_c,\varepsilon\bar W)$$
 are KSBA-stable.
 
-**4. Base change for the relative log canonical models**
+4. Base change for the relative log canonical models
 
 Apply the finite-generation/relative-generation theorem proved in
 `research/669-relative-section-rings/checks/claim.md`.
@@ -856,7 +856,7 @@ The central pairs are therefore the closed fibres of the stable relative Projs
 $$\Proj_B\bigoplus_m f_*\mathcal O_V(mD).$$
 Separatedness identifies them with the coarse KSBA stable limits of this trait. Each is normal and irreducible, with empty conductor.
 
-**5. Intrinsic comparison of the two stable pairs**
+5. Intrinsic comparison of the two stable pairs
 
 On $F_{\mathrm{res}}$, $C$ is the unique marked component with coefficient $1/2$, because
 $\varepsilon\ne1/2$. It has square $-4$, and $K_{F_0}=-C/2$ and $W_D=K_{F_0}+2h$ determine $h$ from the marked
@@ -866,7 +866,7 @@ is $\mu_C:F_0\to Z_c$ from Sections 3--4. It leaves the other four $A_1$ points 
 the stated $1/4(1,1)$ point. Conversely the unique $1/4(1,1)$ singularity recovers $F_0$ by resolving it, with
 $W_D=\mu_C^*\bar W-C/2$. Thus the isomorphism classes of these marked stable pairs determine one another.
 
-**6. Family-level contraction and the normalized-point fibre**
+6. Family-level contraction and the normalized-point fibre
 
 Let $\mathcal Y_a$
 be the proper Deligne--Mumford stack of the normalized high-weight model, with the universal normalized

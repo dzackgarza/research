@@ -4,7 +4,7 @@ Let $L$ be a nondegenerate indefinite even integral lattice of rank at least $3$
 
 ## Adelic determinant and spinor data
 
-::: {.definition #def:mm-adelic-det-spinor title="Adelic determinant–spinor character" defines="$\Gamma_p$; gamma-p-0|$\Gamma_{p,0}$; adelic-determinant-spinor-group-2|adelic determinant–spinor group; gamma-a-f|$\Gamma_{\mathbb A_f}$; sigma-a-f|$\sigma_{\mathbb A_f}$; gamma-b-q|$\Gamma_\bQ$; adelic-determinant-spinor-group|adelic determinant–spinor group"}
+::: {.definition #def:mm-adelic-det-spinor title="Adelic determinant–spinor character" defines="$\Gamma_p$; gamma-p-0|$\Gamma_{p,0}$; gamma-a-f|$\Gamma_{\mathbb A_f}$; sigma-a-f|$\sigma_{\mathbb A_f}$; gamma-b-q|$\Gamma_\bQ$; adelic-determinant-spinor-group|adelic determinant–spinor group"}
 
 For each prime $p$, write
 $$
@@ -30,7 +30,7 @@ $\Gamma_\bQ:=\theset{\pm1}\times\bQ^\times/(\bQ^\times)^2$.
 
 ::: {.definition #def:mm-integral-spinor-data title="Integral determinant–spinor images" defines="discriminant kernel; widetilde-orth-widehat-l|$\widetilde\Orth(\widehat L)$; sigma-l|$\Sigma(L)$; sigma-sharp-l|$\Sigma^\sharp(L)$; k-l|$K_L$"}
 
-The action of $\Orth(\widehat L)$ on the @{term:def:discriminant/quadratic-discriminant-form} defines the discriminant kernel
+The action of $\Orth(\widehat L)$ on the @{term:def:discriminant/quadratic-discriminant-form} defines the @{term:def:mm-integral-spinor-data}
 $$
 \widetilde\Orth(\widehat L)\definedas
 \ker\qty{\Orth(\widehat L)\longrightarrow\Orth(A_{L,q})}.
@@ -108,7 +108,7 @@ $$
 \twoheadrightarrow\ker\qty{\operatorname{MM}(L)\to g(L)}
 \too1.
 $$
-In particular, the final quotient here is the **kernel (@def:kernel-cokernel) of the genus morphism**, not $\operatorname{MM}(L)$ in general [@MM09, Ch. VIII, Thm. 5.1].
+In particular, the final quotient here is the kernel (@def:kernel-cokernel) of the genus morphism, not $\operatorname{MM}(L)$ in general [@MM09, Ch. VIII, Thm. 5.1].
 :::
 
 ::: {.proof}

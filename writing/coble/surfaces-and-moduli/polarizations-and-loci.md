@@ -2,10 +2,10 @@
 
 ## Numerical polarizations
 
-::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization"}
+::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization"}
 
 A @{term:def:numerical-polarization} $[h]$ on an algebraic surface $Z$ --- for instance an @{term:def:enriques-surface} --- is the numerical class of $h \definedas c_1(\mcl)$ for an ample line bundle $\mcl\in\Pic(Z)$, often written $[\mcl]$.
-The *degree of the numerical polarization* is its self-intersection $h^2$, computed in $\Num(Z)$.
+The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is its self-intersection $h^2$, computed in $\Num(Z)$.
 :::
 
 An ample numerical polarization differs from a *numerical
@@ -105,7 +105,7 @@ polarized by $U(2)$, of rank two, and
 ::: {.proposition #prop:enriques-cover-two-involutions title="The two involutions on the K3 cover of a degree-$2$ polarized Enriques surface"}
 
 Let $Z$ be an @{term:def:enriques-surface} with a numerical polarization $[\mcl_Z]$ of degree $2$ (@def:numerical-polarization), and let $\pi\colon X\to Z$ be its canonical double cover.
-Then the K3 surface $X$ has two commuting involutions: the fixed-point-free **Enriques involution** $\ien$, which is the deck transformation of $\pi$, and the **del Pezzo involution** $\idp$.
+Then the K3 surface $X$ has two commuting involutions: the fixed-point-free Enriques involution $\ien$, which is the deck transformation of $\pi$, and the del Pezzo involution $\idp$.
 The surface $X$ and both involutions are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
 :::
 
@@ -119,15 +119,15 @@ They therefore commute, and their actions extend to the K3 cover by that diagram
 The quotient maps to $Z$ and $Y$ distinguish $\ien$ and $\idp$, respectively, without a choice of representative of the polarization.
 :::
 
-::: {.definition #def:nl-locus-enriques title="Noether–Lefschetz locus \\mathrm{NL}_{S_{\\mathrm{En}}}" defines="Noether–Lefschetz locus; nl-s-en|$\mathrm{NL}_{S_{\mathrm{En}}}$; sen|$\sen$; noether-lefschetz-closure-2|Noether–Lefschetz closure; b|$B$; noether-lefschetz-closure|Noether–Lefschetz closure"}
+::: {.definition #def:nl-locus-enriques title="Noether–Lefschetz locus \\mathrm{NL}_{S_{\\mathrm{En}}}" defines="Noether–Lefschetz locus; nl-s-en|$\mathrm{NL}_{S_{\mathrm{En}}}$; sen|$\sen$; b|$B$; noether-lefschetz-closure|Noether–Lefschetz closure"}
 
-The moduli space $\fentwo$ of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces} maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization. The image lies in the @{term:def:nl-locus-enriques} $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the @{term:def:primitive-embedding/primitive-embedding} of the *invariant* (algebraic) lattice of $\ien$,
+The moduli space $\fentwo$ of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces} maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization. The image lies in the @{term:def:nl-locus-enriques} $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the @{term:def:primitive-embedding/primitive-embedding} of the invariant (algebraic) lattice of $\ien$,
 $$
 \sen = E_{10}(2) = U(2)\oplus E_8(2)
 ,
 $$
 the rank-$10$, $2$-elementary, signature-$(1,9)$ lattice of type $(10,10,0)$ (see the Enriques-lattice definition (@def:enriques-lattice) and the Special Lattices section).
-The *Noether–Lefschetz closure* is the Zariski closure
+The @{term:def:nl-locus-enriques/noether-lefschetz-closure} is the Zariski closure
 $$
 B \definedas \overline{j(\fentwo)}\iscontainedin \ksbacpt{\fttz}
 .

@@ -18,7 +18,7 @@ notes: |-
 ::: {.construction #cons:chamber-cone title="The chamber of a root set" defines="$R$; chamber of a root set; c|$C$"}
 
 Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let $R = \theset{r_1,\dots,r_k}\subset L$ be a set of roots.
-The cone (@def:closed-cone) they bound is
+The @{term:cons:chamber-cone/chamber-of-a-root-set} is the cone (@def:closed-cone) they bound is
 $$
 C \definedas \theset{\, x\in L_\RR \;:\; \beta_L(r_i, x)\geq 0 \ \textfor i = 1,\dots,k \,}
 \iscontainedin L_\RR ,
@@ -92,9 +92,9 @@ In both cases $C$ is full-dimensional, closed and non-compact.
 
 ## An exact invariant for a pair of walls
 
-::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; t-v-w-2|$t(v,w)$; t-v-w|$t(v,w)$"}
+::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; t-v-w|$t(v,w)$"}
 
-For negative roots $v,w$ (@def:k-root) of a nondegenerate symmetric integral lattice $L$, set
+For negative roots $v,w$ (@def:k-root) of a nondegenerate symmetric integral lattice $L$, define the @{term:def:bond-invariant} @{term:def:bond-invariant/t-v-w} by
 $$
 g_{vw} \definedas \frac{\beta_L(v,w)}{\sqrt{v^2w^2}},
 \qquad

@@ -2,16 +2,16 @@
 
 Fix a commutative ring $R$.
 
-::: {.definition #def:modules-over-ring title="Left modules" defines="$A\text{-}\mathbf{Mod}$; left-a-module|left $A$-module; left-a--module|left $A$-module"}
-For a ring $A$, a *left $A$-module* is an abelian @{term:def:group/group} $M$ with an action $A\times M\to M$ satisfying the distributive laws in both variables, $(ab)x=a(bx)$, and $1x=x$. Write $A\text{-}\mathbf{Mod}$ for the category of these modules and action-preserving additive maps.
+::: {.definition #def:modules-over-ring title="Left modules" defines="$A\text{-}\mathbf{Mod}$; left-a--module|left $A$-module"}
+For a ring $A$, a @{term:def:modules-over-ring/left-a--module} is an abelian @{term:def:group/group} $M$ with an action $A\times M\to M$ satisfying the distributive laws in both variables, $(ab)x=a(bx)$, and $1x=x$. Write $A\text{-}\mathbf{Mod}$ for the category of these modules and action-preserving additive maps.
 :::
 
 ::: {.definition #def:right-module title="Right modules" defines="right module; right-a--module|right $A$-module"}
-A *right $A$-module* is a left module over the opposite ring $A^{\opop}$ (@def:modules-over-ring).
+A @{term:def:right-module/right-a--module} is a left module over the opposite ring $A^{\opop}$ (@def:modules-over-ring).
 :::
 
 ::: {.definition #def:bimodule title="Bimodules" defines="$(A,B)$-bimodule"}
-For rings $A,B$, an *$(A,B)$-bimodule* is a left $A$-module (@def:modules-over-ring) and right $B$-module (@def:right-module) on the same abelian @{term:def:group/group}, with $(ax)b=a(xb)$. Denote their category with maps linear for both actions by ${}_A\mathbf{Bimod}_B$.
+For rings $A,B$, an @{term:def:bimodule} is a left $A$-module (@def:modules-over-ring) and right $B$-module (@def:right-module) on the same abelian @{term:def:group/group}, with $(ax)b=a(xb)$. Denote their category with maps linear for both actions by ${}_A\mathbf{Bimod}_B$.
 :::
 
 Forgetting one action yields $A\text{-}\mathbf{Mod}\longleftarrow{}_A\mathbf{Bimod}_B\too B^{\opop}\text{-}\mathbf{Mod}$. If $A$ is @{term:def:operation-axioms/commutative}, the identity $A=A^{\opop}$ identifies left and @{term:def:right-module} categories.
@@ -71,10 +71,10 @@ Suppose $R$ is an integral domain. An $R$-module is @{term:def:torsion-free-modu
 
 Each property is invariant under module isomorphisms and hence specifies a replete @{term:def:subcategory}. For a general ring, a torsion subcategory requires a specified torsion theory.
 
-::: {.definition #def:based-module title="Bases" defines="basis; based module; bas-i-m|$\operatorname{Bas}_I(M)$; r-mod-bas-i|$R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$; u-bas|$U_{\mathrm{bas}}$; based-modules|based modules; bases|bases"}
+::: {.definition #def:based-module title="Bases" defines="basis; based module; bas-i-m|$\operatorname{Bas}_I(M)$; r-mod-bas-i|$R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$; u-bas|$U_{\mathrm{bas}}$; based-modules|based modules; bases|bases; based"}
 
 Fix a set $I$.
-A @{term:def:based-module} of an $R$-module $M$ indexed by $I$ is an @{term:def:isomorphism-of-objects/isomorphism} $e\colon R^{(I)}\xrightarrow{\ \sim\ }M$, and a *based* module is a pair $(M,e)$.
+A @{term:def:based-module} of an $R$-module $M$ indexed by $I$ is an @{term:def:isomorphism-of-objects/isomorphism} $e\colon R^{(I)}\xrightarrow{\ \sim\ }M$, and a @{term:def:based-module/based} module is a pair $(M,e)$.
 Write $\operatorname{Bas}_I(M)$ for the set of such isomorphisms.
 
 The @{term:def:group/group} $\Aut_R(R^{(I)})$ acts on $\operatorname{Bas}_I(M)$ by precomposition, and the action is simply transitive whenever the set is nonempty: for $e,e'\in\operatorname{Bas}_I(M)$ the automorphism $e^{-1}e'$ is the unique one taking $e$ to $e'$.
@@ -104,7 +104,7 @@ A generating frame (@def:generating-frame) requires $e$ to be surjective; a basi
 An object of the fibre is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A morphism to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each basis $e$ is the image of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the fibre condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same image exactly when there is a unique morphism between them, so this map is an equivalence with the discrete category on $\operatorname{Bas}_I(M)$.
 :::
 
-::: {.definition #def:free-module-orientation title="Orientation of a free module" defines="$\det(M)$; orientation; orientation-modulo-u-2|orientation modulo $U$; orientation-modulo-u|orientation modulo $U$"}
+::: {.definition #def:free-module-orientation title="Orientation of a free module" defines="$\det(M)$; orientation; orientation-modulo-u|orientation modulo $U$"}
 
 Let $R$ be a @{term:def:operation-axioms/commutative} ring and let $M$ be a @{term:def:free-module/free} $R$-module of finite rank $n$.
 The top exterior power $\det(M)\definedas\bigwedge^n M$ is a free $R$-module of rank $1$.
@@ -113,6 +113,6 @@ $$
 \omega\colon R\xrightarrow{\ \sim\ }\det(M).
 $$
 Fix a subgroup of units $U\le R^\times$.
-An *orientation modulo $U$* is an orbit (@def:group-orbit) of such isomorphisms under the action of $U$ by scalar multiplication.
+An @{term:def:free-module-orientation/orientation-modulo-u} is an orbit (@def:group-orbit) of such isomorphisms under the action of $U$ by scalar multiplication.
 Two ordered @{term:def:based-module/bases} $(e_1,\dots,e_n)$ and $(f_1,\dots,f_n)$ of $M$ determine the same orientation modulo $U$ if and only if the change-of-basis matrix $A\in\GL_n(R)$, defined by $f_j=\Sum_{i=1}^n A_{ij}e_i$, satisfies $\det(A)\in U$.
 :::

@@ -151,7 +151,7 @@ Locally, $R^\sharp$ is the image of the union of the coordinate axes $(uv=0)$ in
 Its local class is $2$ in $\operatorname{Cl}(\frac{1}{4}(1,1))\cong\bZ/4$, so it is $\bQ$-Cartier of index $2$.
 
 ::: {.definition #def:open-stable-coble-pair title="open stable Coble pair" defines="open degree-$2$ stable Coble pair"}
-An open degree-$2$ stable Coble pair is
+An @{term:def:open-stable-coble-pair} is
 
 $$
 (V^\sharp,\epsilon R^\sharp),

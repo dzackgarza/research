@@ -207,7 +207,7 @@ $$
 $$
 4. For the one-node invariant $(4,4)$ enhancements defining $T(Y)$, the cover involution and the labels $h,\alpha$ determine the auxiliary involution cohomologically.
 
-5. This notation is **not** the set of all enrichments of $Y$ admitted by @def:resolved-coble-cover-tuple: it is the set of those one-node invariant $(4,4)$ enhancements whose labelled type is the presented one. @thm:presentation-fails-on-complex-points supplies a valid enhancement with a different $j$-quotient, so that wider set is strictly larger than $T(Y)$ and cannot be used as if it counted all possible enrichments.
+5. This notation is not the set of all enrichments of $Y$ admitted by @def:resolved-coble-cover-tuple: it is the set of those one-node invariant $(4,4)$ enhancements whose labelled type is the presented one. @thm:presentation-fails-on-complex-points supplies a valid enhancement with a different $j$-quotient, so that wider set is strictly larger than $T(Y)$ and cannot be used as if it counted all possible enrichments.
 :::
 
 ::: {.proof}
@@ -532,7 +532,7 @@ $$K_{Z_k}=\pi^*(K_Q\otimes L)=\pi^*\OO_Q(-1,0),$$
 and $\OO_Q(-1,0)$ has zero self-intersection, hence $K_{Z_k}^2=0$.
 
 *4. Why that is a counterexample.* In the presented model the del Pezzo quotient is $\PP^1\times\PP^1$, with $K_Y=-B/2$ a degree-eight del Pezzo, hence $K_Y^2=8$. Complete-tuple isomorphisms preserve $X^\sharp$, $c$ and the retained involution, so they induce isomorphisms of the quotient by that involution and preserve $K^2$; here $0\ne8$. The fourth power in the algebra and the normalization computations above are unchanged by any base change, so no fppf cover repairs it.
- Over one and the same underlying polarized cover $Y$ there are therefore **at least two nonisomorphic complete enhancements** -- the presented del Pezzo enhancement and this $k$-enhancement -- with different retained-involution quotients. So the full fibre $F^{-1}(Y)$ is not necessarily connected, even before one uses nonisomorphism to fail essential surjectivity.
+ Over one and the same underlying polarized cover $Y$ there are therefore at least two nonisomorphic complete enhancements -- the presented del Pezzo enhancement and this $k$-enhancement -- with different retained-involution quotients. So the full fibre $F^{-1}(Y)$ is not necessarily connected, even before one uses nonisomorphism to fail essential surjectivity.
 
 *5. Scope.* The accepted transfer produces a presented tuple and its descent but does not assert every enhancement carries it; @thm:B24 reconstructs the labelled one-node presentation on the period open $O$, not arbitrary tuples with a second involution. $T(Y)$ of @prop:second-involution-fibre is consequently that presented enhancement, while $(Y,k,c)$ is an additional enrichment admitted by @def:resolved-coble-cover-tuple without entering the presented image.
 :::

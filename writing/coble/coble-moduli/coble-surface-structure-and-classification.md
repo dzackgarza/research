@@ -481,12 +481,12 @@ The @{term:def:coble-surface/coble-surfaces} with finite @{term:def:endomorphism
 
 ## The Dolgachev-Zhang classification
 
-::: {.definition #def:coble-elliptic-rational-type title="Elliptic and rational types" defines="elliptic type with respect to $E$; rational-type-with-respect-to-e-2|rational type with respect to $E$; elliptic type; rational type; rational-type-with-respect-to-e|rational type with respect to $E$"}
+::: {.definition #def:coble-elliptic-rational-type title="Elliptic and rational types" defines="elliptic type with respect to $E$; elliptic type; rational type; rational-type-with-respect-to-e|rational type with respect to $E$"}
 
 Let $X$ be a @{term:def:coble-surface}, let $E$ be a $(-1)$-curve on $X$ with blowdown $\pi\colon X\to Y$, and assume that $p_a(-2K_X + 2E) = 1$.
 Write $\abs{-2K_X + 2E} = \abs{M} + P$, where $\abs{M}$ is the mobile part and $P$ is the fixed part.
-Then $X$ is of *elliptic type with respect to $E$* if $p_a(M) = 1$, and of *rational type with respect to $E$* if $p_a(M) = 0$ [@DZ99, 2.1].
-A @{term:def:coble-surface} is of *elliptic type* if it is of Halphen type or of Jacobian type, and of @{term:def:coble-elliptic-rational-type/rational-type} if it is not of elliptic type [@DZ99, 2.9].
+Then $X$ is of @{term:def:coble-elliptic-rational-type} if $p_a(M) = 1$, and of @{term:def:coble-elliptic-rational-type/rational-type-with-respect-to-e} if $p_a(M) = 0$ [@DZ99, 2.1].
+A @{term:def:coble-surface} is of @{term:def:coble-elliptic-rational-type/elliptic-type} if it is of Halphen type or of Jacobian type, and of @{term:def:coble-elliptic-rational-type/rational-type} if it is not of elliptic type [@DZ99, 2.9].
 :::
 
 ::: {.theorem #thm:coble-elliptic-type-classification title="Coble surfaces of elliptic type"}
@@ -494,9 +494,9 @@ A @{term:def:coble-surface} is of *elliptic type* if it is of Halphen type or of
 A Coble surface (@def:coble-surface) of elliptic type (@def:coble-elliptic-rational-type) admits a birational morphism onto a surface $Y$ such that $\abs{-K_Y}$ has exactly one member and a general member of the mobile part of $\abs{-2K_Y}$ is a smooth elliptic curve.
 After a birational contraction to a model of elliptic type with respect to a $(-1)$-curve, the two constructions are the following.
 
-- **Halphen type**: as a blowup of singular points, and their infinitely near points, of a non-multiple fibre of a relatively minimal (@def:relatively-minimal-fibration) @{term:def:halphen-surface-index} with one @{term:def:multiple-fibre}, of multiplicity $2$;
+- Halphen type: as a blowup of singular points, and their infinitely near points, of a non-multiple fibre of a relatively minimal (@def:relatively-minimal-fibration) @{term:def:halphen-surface-index} with one @{term:def:multiple-fibre}, of multiplicity $2$;
 
-- **Jacobian type**: as a blowdown of some disjoint sections, and possibly of components of one fibre, of a blown-up rational elliptic fibration with a section.
+- Jacobian type: as a blowdown of some disjoint sections, and possibly of components of one fibre, of a blown-up rational elliptic fibration with a section.
 
 A @{term:def:coble-surface} of @{term:def:coble-elliptic-rational-type/elliptic-type} admits a birational morphism onto $\PP^2$ [@DZ99, Thm. 4.3].
 :::
@@ -580,7 +580,7 @@ Work over $\CC$. The minimal resolution of every rational projective log Enrique
    * every connected component of $D$ is either one $(-4)$-curve or a chain with two $(-3)$-ends and only $(-2)$-curves between them.
 When these conditions hold, $D$ is the unique member of $\abs{-2K_X}$, and a projective birational contraction $\pi:X\to Y$ of exactly its components exists. When $X$ is the given minimal resolution, every exceptional graph outside $D$ is an ordinary crepant Du Val ADE configuration; contracting those additional graphs is optional, not part of the anti-bicanonical contraction.
 2. The singularity obtained by contracting a connected component of length $r$ is $\frac1{4r}(1,2r-1)$, and its local index-one canonical cover is an $A_{2r-1}$ point. The residual involution on that cover is quasi-étale, fixing its vertex and acting freely elsewhere.
-3. A @{term:def:coble-surface} is @{term:def:terminal-coble-surface/terminal} exactly when its unique anti-bicanonical divisor $D$ is reduced and a disjoint union of $(-4)$-curves. In that case, contracting **all** of $D$ produces a rational log Enriques surface with only $1/4(1,1)$ singularities. Conversely, a rational normal projective surface $Y$ with $2K_Y\sim0$ and a nonempty singular set consisting of $1/4(1,1)$ points has a terminal Coble minimal resolution whose entire anti-bicanonical divisor is exceptional. The same conclusion holds if additional Du Val points are allowed: their crepant exceptional curves are disjoint from, and do not belong to, that divisor. A partial contraction that leaves some component of $D$ uncontracted does **not** satisfy $2K_Y\sim0$.
+3. A @{term:def:coble-surface} is @{term:def:terminal-coble-surface/terminal} exactly when its unique anti-bicanonical divisor $D$ is reduced and a disjoint union of $(-4)$-curves. In that case, contracting all of $D$ produces a rational log Enriques surface with only $1/4(1,1)$ singularities. Conversely, a rational normal projective surface $Y$ with $2K_Y\sim0$ and a nonempty singular set consisting of $1/4(1,1)$ points has a terminal Coble minimal resolution whose entire anti-bicanonical divisor is exceptional. The same conclusion holds if additional Du Val points are allowed: their crepant exceptional curves are disjoint from, and do not belong to, that divisor. A partial contraction that leaves some component of $D$ uncontracted does not satisfy $2K_Y\sim0$.
 4. Let $n$ be the total number of components of $D$, and let $a$ be the sum of the ranks of the additional crepant ADE configurations in a minimal resolution as in (1). Then $n+a\le10$, necessarily; this inequality is not an existence or moduli classification.
 
 The first three assertions are the corrected form of [@DZ99, Prop. 6.4], retaining the global log Enriques input required by the proof of its (1) and the full-divisor contraction in the converse of its (3).

@@ -2,6 +2,7 @@
 
 ::: {#not:lattices-of-chapter .notation title="The lattices of this chapter" defines="$\lkt$; e-10|$E_{10}$; s-en|$S_\En$; t-en|$T_\En$; s-co|$S_\Co$; t-co|$T_\Co$; sdp|$\sdp$; tdp|$\tdp$"}
 
+Write @{term:not:lattices-of-chapter} for the K3 lattice and @{term:not:lattices-of-chapter/e-10} for the Enriques lattice. We use the following decompositions.
 $$
 \begin{aligned}
     \lkt &= (22, 0, 0)_3 = U^3 \oplus E_8^2 = \latII_{3, 19} &
@@ -130,7 +131,7 @@ $$
 \Gamma^K_\En=\Orth(T_\En),\qquad
 \gent=\rho_{T_\En}^{-1}\qty{\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})},
 $$
-where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the group denoted $\Gamma_\En$ in [@AEGS25, Definition 2.6]; the third is that source's degree-two group, with its description in [@Ste91, Proposition 2.7]. On a single period component their acting groups are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
+where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the group denoted @{term:def:gamma-co-groups/gamma-en} in [@AEGS25, Definition 2.6]; the third is that source's degree-two group, with its description in [@Ste91, Proposition 2.7]. On a single period component their acting groups are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
 
 1. Let $p:\mathcal X\to\mathcal K^{\mathrm{an}}$ be the universal K3 family of @def:coble-moduli-functor, with its universal deck involution $\iota$. Set
    $$

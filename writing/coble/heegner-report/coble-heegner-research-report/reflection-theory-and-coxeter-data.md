@@ -85,7 +85,7 @@ Let $a$ be a $(-2)$ root in a hyperbolic lattice $M$, and let $b$ be another neg
 The normal inside $a^\perp$ to the intersection $b^\perp\intersect a^\perp$ is the primitive vector proportional to the orthogonal projection of $b$ to $a^\perp$.
 
 ::: {.construction #cons:wall-link title="orthogonal wall link" defines="orthogonal wall link; b-link|$b_{\operatorname{link}}$"}
-Define
+Define the @{term:cons:wall-link} vector @{term:cons:wall-link/b-link} by
 
 $$
 b_{\operatorname{link}}

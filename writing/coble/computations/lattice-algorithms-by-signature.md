@@ -105,7 +105,7 @@ Over $\QQ$, the form $R_I$ has an orthogonal @{term:def:based-module} (@thm:orth
 ::: {.construction #cons:decomposition-search title="Search over signature-additive multisets" defines="catalogue of standard blocks; b|$\mathcal B$"}
 
 @{term:def:signature/initial-signature} is additive over orthogonal direct sums, so a decomposition $L\cong\bigoplus_i L_i$ satisfies $\Sum_i (p_i,q_i) = (p,q)$ where $(p,q)$ is the signature of $L$.
-Fixing a catalogue $\mathcal B$ of standard blocks, a decomposition of $L$ within $\mathcal B$ is found by
+Fixing a catalogue @{term:cons:decomposition-search/b} of standard blocks, a decomposition of $L$ within $\mathcal B$ is found by
 
 1. grouping $\mathcal B$ by signature;
 
