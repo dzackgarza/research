@@ -17,7 +17,7 @@ notes: |-
 
 ::: {.construction #cons:chamber-cone title="The chamber of a root set" defines="$R$; chamber of a root set; c|$C$"}
 
-Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let $R = \theset{r_1,\dots,r_k}\subset L$ be a set of roots.
+Let $L$ be a @{term:not:reflection-groups-sign-convention} with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let $R = \theset{r_1,\dots,r_k}\subset L$ be a set of roots.
 The @{term:cons:chamber-cone/chamber-of-a-root-set} is the @{term:def:closed-cone/cone} they bound is
 $$
 C \definedas \theset{\, x\in L_\RR \;:\; \beta_L(r_i, x)\geq 0 \ \textfor i = 1,\dots,k \,}
@@ -76,11 +76,11 @@ By @thm:coxeter-polytope-volume(2) the polytope is compact exactly when it has n
 
 From the presentation of @cons:chamber-cone one reads off:
 
-- the extremal rays and the @{term:def:facet-maximal-face/facets}, with the incidence between them, the facets being the @{term:not:coxeter-polytope-faces/walls} indexed by $R$;
+- the extremal rays and the @{term:def:facet-maximal-face/facets}, with the incidence between them, the @{term:def:facet-maximal-face/facets} being the @{term:not:coxeter-polytope-faces/walls} indexed by $R$;
 
 - a @{term:cons:chamber-integral-data} of each ray, obtained by clearing denominators by their least common multiple and dividing by the greatest common divisor of the resulting entries;
 
-- the @{term:cons:chamber-integral-data/hilbert-basis} of the @{term:def:semigroup-monoid/monoid} $C\intersect L$, that is, its unique [minimal]{.other-sense} generating set as a monoid, together with generators for its integral points.
+- the @{term:cons:chamber-integral-data/hilbert-basis} of the @{term:def:semigroup-monoid/monoid} $C\intersect L$, that is, its unique [minimal]{.other-sense} generating set as a @{term:def:semigroup-monoid/monoid}, together with generators for its integral points.
 
 :::
 
@@ -100,14 +100,14 @@ g_{vw} \definedas \frac{\beta_L(v,w)}{\sqrt{v^2w^2}},
 \qquad
 t(v,w) \definedas \frac{4\,\beta_L(v,w)^2}{v^2w^2}=4g_{vw}^2.
 $$
-For inward normals to @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} Coxeter polytope (@def:coxeter-vinberg-diagram), this is the square of the normalized Gram entry multiplied by $4$.
+For inward normals to @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} (@def:coxeter-vinberg-diagram), this is the square of the normalized Gram entry multiplied by $4$.
 :::
 
 ::: {.proposition #prop:bond-invariant-rational title="Integral bond values and pairwise reflection orders"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots (@def:k-root).
 Then $t=t(v,w)\in\ZZ_{\geq0}$ and the order $m=\operatorname{ord}(s_vs_w)$ is determined by $t$ as follows.
-For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} Coxeter polytope, the last column gives the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors}.
+For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope}, the last column gives the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors}.
 
 | $t$ | $m$ | Relative position |
 |:---:|:---:|:---|
@@ -153,7 +153,7 @@ If two negative roots are proportional, their @{term:def:reflection-in-a-vector/
 ::: {.proposition #prop:two-elementary-bond-values title="Bond values for even two-elementary lattices"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots. Write $p=\beta_L(v,w)$.
-The possible numerical families for their bond invariant are
+The possible numerical families for their @{term:def:bond-invariant} are
 
 | $(v^2,w^2)$ up to interchange | Pairing | $t$ |
 |:---|:---|:---|
@@ -174,8 +174,8 @@ These are necessary pairwise conditions on the Gram matrices of the folded and c
 
 ::: {.example #ex:mixed-length-integral-bond title="An irrational normalized entry for integral roots"}
 
-Let $L=\langle2\rangle\perp\langle-2\rangle\perp\langle-2\rangle$, an @{term:def:even-lattice/even} $2$-elementary hyperbolic lattice with $A_L\simeq(\ZZ/2)^3$. In its diagonal @{term:def:based-module} take $v=(0,1,0)$ and $w=(0,-1,1)$. Both vectors are @{term:def:saturation/primitive}, $v^2=-2$, $w^2=-4$, and $\beta_L(v,w)=2$. Since $\divisibility_L(w)=2$, both are roots by @thm:2elementary-roots-characterization.
-Their normalized Gram entry and bond invariant are
+Let $L=\langle2\rangle\perp\langle-2\rangle\perp\langle-2\rangle$, an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention} with $A_L\simeq(\ZZ/2)^3$. In its diagonal @{term:def:based-module} take $v=(0,1,0)$ and $w=(0,-1,1)$. Both vectors are @{term:def:saturation/primitive}, $v^2=-2$, $w^2=-4$, and $\beta_L(v,w)=2$. Since $\divisibility_L(w)=2$, both are roots by @thm:2elementary-roots-characterization.
+Their normalized Gram entry and @{term:def:bond-invariant} are
 $$
 g_{vw}=\frac{1}{\sqrt2},
 \qquad
@@ -186,8 +186,8 @@ The inward halfspaces of the two intersecting @{term:not:hyperbolic-polytope-set
 
 ::: {.example #ex:ultraparallel-integral-bond title="Infinite reflection order with bond value greater than four"}
 
-Let $L=U\perp\langle-2\rangle$, with @{term:def:based-module} $e,f,g$ satisfying $e^2=f^2=0$, $\beta_L(e,f)=1$, $g^2=-2$, and $g$ @{term:def:orthogonal-complement/orthogonal} to $e,f$. This is an even lattice of @{term:def:signature} $(1,2)$ with $A_L\simeq\ZZ/2$.
-The primitive vectors $v=e-f$ and $w=3f+g$ have squares $-2$, hence are roots, and $\beta_L(v,w)=3$.
+Let $L=U\perp\langle-2\rangle$, with @{term:def:based-module} $e,f,g$ satisfying $e^2=f^2=0$, $\beta_L(e,f)=1$, $g^2=-2$, and $g$ @{term:def:orthogonal-complement/orthogonal} to $e,f$. This is an @{term:def:even-lattice} of @{term:def:signature} $(1,2)$ with $A_L\simeq\ZZ/2$.
+The @{term:def:saturation/primitive-vectors} $v=e-f$ and $w=3f+g$ have squares $-2$, hence are roots, and $\beta_L(v,w)=3$.
 On the sheet of the hyperboloid containing the positive ray of $v+w$ (whose square is $2$), the two halfspaces $\beta_L(v,x)\geq0$ and $\beta_L(w,x)\geq0$ contain that ray and bound the strip between the ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors}. Their normalized pairing is $3/2$ and $t(v,w)=9$.
 The product on the span of $v,w$ has matrix
 $$

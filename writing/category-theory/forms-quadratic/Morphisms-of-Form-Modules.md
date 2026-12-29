@@ -6,7 +6,7 @@ $$
 b_N\qty{f(x),f(y)}=b_M(x,y)
 \qquad(x,y\in M).
 $$
-For $R$ a Dedekind [domain]{.other-sense}, the @{term:def:lattice/lattice} category $\mathbf{Lat}_R$ of @def:lattice is a replete full subcategory of $\mathcal B_{R,R}$, so its @{term:def:cells/morphisms} are these maps.
+For $R$ a Dedekind [domain]{.other-sense}, the @{term:def:lattice/lattice} category $\mathbf{Lat}_R$ of @def:lattice is a @{term:def:property-structure-stuff/replete-full-subcategory} of $\mathcal B_{R,R}$, so its @{term:def:cells/morphisms} are these maps.
 
 ## Injectivity {#sec-form-morphisms-injective}
 
@@ -92,7 +92,7 @@ For $R$ a Dedekind [domain]{.other-sense} and $M$ an $R$-lattice the same holds 
 By @prop:form-initial-object the pair $(0,0)$ is initial in $\mathcal B_{R,W}$, and it is an $R$-lattice, so it is initial in the @{term:def:subcategory} $\mathbf{Lat}_R$ as well: the unique @{term:def:cells/morphism} out of it is the same map.
 Now $0\perp M\cong M$, and $\Hom\qty{M,(0,0)}$ is empty by @prop:form-initial-object, since $b_M\neq0$; an @{term:def:initial-terminal/initial-object} admits a @{term:def:cells/morphism} to every object, so $M$ is not initial, and $F_M$ carries an @{term:def:initial-terminal/initial-object} to a non-initial one.
 
-A left adjoint @{term:def:preserve-reflect-create/preserves} @{term:def:limit/colimits}, and the @{term:def:initial-terminal/initial-object} is the colimit of the empty diagram, so a left adjoint @{term:def:preserve-reflect-create/preserves} @{term:def:initial-terminal/initial-objects}; an equivalence does too, being part of an adjoint equivalence.
+A left adjoint @{term:def:preserve-reflect-create/preserves} @{term:def:limit/colimits}, and the @{term:def:initial-terminal/initial-object} is the @{term:def:limit/colimit} of the empty diagram, so a left adjoint @{term:def:preserve-reflect-create/preserves} @{term:def:initial-terminal/initial-objects}; an equivalence does too, being part of an adjoint equivalence.
 Hence $F_M$ is neither.
 A functor admits a right adjoint exactly when it is a left adjoint, so $F_M$ has no right adjoint either.
 For $S=F_{H(R)}$ the hypothesis is $h_R\neq0$, which holds by @ex:hyperbolic-plane, so $S$ has no right adjoint.
@@ -130,7 +130,7 @@ If $R$ is in addition a Dedekind [domain]{.other-sense}, then $\mathbf{Lat}_R$ h
 
 ::: {.proof}
 
-Write $\langle1\rangle$ for the object $(R,b)$ with $b(x,y)=xy$; it lies in $\mathcal B_{R,R}$, and in $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, $R$ being a finitely generated projective (@def:finitely-generated-projective-module) module over itself.
+Write $\langle1\rangle$ for the object $(R,b)$ with $b(x,y)=xy$; it lies in $\mathcal B_{R,R}$, and in $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, $R$ being a @{term:def:finitely-generated-projective-module} module over itself.
 
 An $R$-linear map $u\colon R\to P$ is determined by $p=u(1)$.
 If $u$ is a @{term:def:cells/morphism} $\langle1\rangle\to(P,c)$ then $c(u x,u y)=xy$ for all $x,y$, and $x=y=1$ gives $c(p,p)=1$; conversely $c(px,py)=xy\,c(p,p)=xy$ when $c(p,p)=1$.
@@ -158,8 +158,8 @@ For $R$ a Dedekind [domain]{.other-sense} with $4\cdot1_R\neq0$ the same conclus
 
 ::: {.proof}
 
-An @{term:def:preadditive/additive-category} is an $\mathbf{Ab}$-category with a zero object and finite products [@Wei94, §A.4].
-A zero object is an object that is both initial and @{term:def:initial-terminal/terminal}, so a category with no terminal object (@def:initial-terminal) has no zero object and is not additive.
+An @{term:def:preadditive/additive-category} is an $\mathbf{Ab}$-category with a @{term:def:preadditive/zero-object} and finite products [@Wei94, §A.4].
+A @{term:def:preadditive/zero-object} is an object that is both initial and @{term:def:initial-terminal/terminal}, so a category with no @{term:def:initial-terminal} has no @{term:def:preadditive/zero-object} and is not additive.
 By @thm:form-no-terminal this applies to $\mathcal B_{R,R}$, and to $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, under the hypothesis $4\cdot1_R\neq0$.
 An @{term:def:abelian-category} is additive by @def:abelian-category, so neither category is abelian.
 :::

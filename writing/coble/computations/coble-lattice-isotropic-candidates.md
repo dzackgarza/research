@@ -47,7 +47,7 @@ Apply @{term:cons:isotropic-transport-embedding-chain} to the same 17 vectors, u
 
 ::: {#rmk:isotropic-trichotomy .remark title="The isotropic trichotomy used as a separating invariant"}
 
-A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} is classified as @{term:def:two-elementary-isotropic-types/initial-odd}, Even ordinary, or Even characteristic, by testing $(v^\perp/v)^\perp$ against $U$, $U(2)$ and $I_{1,1}(2)$.
+A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} is classified as @{term:def:two-elementary-isotropic-types/initial-odd}, @{term:def:two-elementary-isotropic-types/initial-even-ordinary}, or @{term:def:two-elementary-isotropic-types/initial-even-characteristic}, by testing $(v^\perp/v)^\perp$ against $U$, $U(2)$ and $I_{1,1}(2)$.
 :::
 
 ## Sterk's five representatives

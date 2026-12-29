@@ -77,7 +77,7 @@ $$
 (L_g)_i=\{d\in C_i(M,q):g(x)d=(-1)^i d x\text{ for every }x\in M\},
 \qquad L_g=(L_g)_0\oplus(L_g)_1.
 $$
-Suppose $M$ is @{term:def:free-module/free} of finite @{term:def:rank-of-free-module/rank} and $b_q$ is @{term:def:polarization/perfect}. Then $L_g$ is @{term:def:equivalence-of-categories/invertible}, and Clifford conjugation gives a perfect pairing
+Suppose $M$ is @{term:def:free-module/free} of finite @{term:def:rank-of-free-module/rank} and $b_q$ is @{term:def:polarization/perfect}. Then $L_g$ is @{term:def:equivalence-of-categories/invertible}, and Clifford conjugation gives a @{term:def:pairing-adjoints/perfect-pairing}
 $$
 f_g\colon L_g^{\otimes2}\longrightarrow R,\qquad
 d\otimes e\longmapsto d\bar e.
@@ -437,7 +437,7 @@ For $L=M\oplus\langle2\rangle$, where the last summand has bilinear Gram matrix 
 
 ::: {.definition #def:vhs-monodromy title="Monodromy of a lattice-valued variation" defines="monodromy of a lattice-valued variation; m-v|$m_{\mathbb V}$; gamma-mathbb-v|$\Gamma_{\mathbb V}$"}
 
-Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a @{term:def:base-point-linear-system/base-point} $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its parallel transport (@rmk:calculus-flat-analytic) defines the representation @{term:def:vhs-monodromy/m-v} and its @{term:def:codomain-of-a-map/image} @{term:def:vhs-monodromy/gamma-mathbb-v} by
+Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a @{term:def:base-point-linear-system/base-point} $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) defines the representation @{term:def:vhs-monodromy/m-v} and its @{term:def:codomain-of-a-map/image} @{term:def:vhs-monodromy/gamma-mathbb-v} by
 $$
 m_{\mathbb V}\colon\pi_1(B,b)\longrightarrow O(L),\qquad
 \Gamma_{\mathbb V}=\operatorname{im}m_{\mathbb V}.
@@ -451,7 +451,7 @@ $$
 $$
 ### Lattice-polarized K3 periods
 
-Fix a primitive embedding $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of @{term:def:signature} $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(3,19)$. Put $T=P^\perp$. The @{term:def:group/group} of changes of marking fixing the @{term:def:numerical-polarization/polarization} pointwise is
+Fix a @{term:def:primitive-embedding} $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of @{term:def:signature} $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(3,19)$. Put $T=P^\perp$. The @{term:def:group/group} of changes of marking fixing the @{term:def:numerical-polarization/polarization} pointwise is
 $$
 \Gamma(P)=\{\gamma\in O(\Lambda_{\mathrm{K3}}):\gamma|_P=1\}.
 $$
@@ -461,9 +461,9 @@ $$
 \qquad
 \operatorname{Stab}_{\Gamma_P}(\Omega_T^+)=\widetilde O_{\mathrm{sp}}^+(T).
 $$
-The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component @{term:def:group-orbit/stabilizer}. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the @{term:def:period-map/period} @{term:def:injective-map/fibres} is false for the original @{term:def:ample-line-bundle} and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the @{term:def:ample-line-bundle} condition of @def:lattice-polarization-k3, namely that the chosen Weyl chamber contain some @{term:def:ample-line-bundle/ample-class}, does not in general determine a unique marked surface from its @{term:def:period-map/period}, [even]{.other-sense} after excluding the root hyperplanes of $T$.
+The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component @{term:def:group-orbit/stabilizer}. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the @{term:def:period-map/period} @{term:def:injective-map/fibres} is false for the original @{term:def:ample-line-bundle} and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the @{term:def:ample-line-bundle} condition of @def:lattice-polarization-k3, namely that the chosen @{term:def:weyl-chamber} contain some @{term:def:ample-line-bundle/ample-class}, does not in general determine a unique marked surface from its @{term:def:period-map/period}, [even]{.other-sense} after excluding the root hyperplanes of $T$.
 
-For the corrected analytic moduli problem over $\mathbb C$, keep the primitive embedding fixed and choose a fixed very irrational positive vector $h\in P_{\mathbb R}$ (one lying in no proper rational subspace). Alexeev and Engel [@AE25, Definitions 4.1–4.2, Theorem 4.7 and Corollary 4.8] prove that the marked locus where the @{term:def:codomain-of-a-map/image} of $h$ is @{term:def:ample-line-bundle} maps isomorphically to
+For the corrected analytic moduli problem over $\mathbb C$, keep the @{term:def:primitive-embedding} fixed and choose a fixed very irrational positive vector $h\in P_{\mathbb R}$ (one lying in no proper rational subspace). Alexeev and Engel [@AE25, Definitions 4.1–4.2, Theorem 4.7 and Corollary 4.8] prove that the marked locus where the @{term:def:codomain-of-a-map/image} of $h$ is @{term:def:ample-line-bundle} maps isomorphically to
 $$
 \Omega_T^\circ=\Omega_T\setminus\bigcup_{\substack{r\in T\\r^2=-2}}r^\perp.
 $$

@@ -1,6 +1,6 @@
 # Loops and suspension {#sec-loops-suspension}
 
-Let $\mcc$ be a pointed $\infty$-category, with zero object $*$, and suppose that it has the finite limits and colimits required below.
+Let $\mcc$ be a pointed $\infty$-category, with @{term:def:preadditive/zero-object} $*$, and suppose that it has the finite limits and @{term:def:limit/colimits} required below.
 
 ::: {.definition #def:fiber-cofiber title="Fibers and cofibers" defines="fiber; cofiber; fib-f|$\operatorname{Fib}(f)$; cof-f|$\operatorname{Cof}(f)$; fibers|fibers"}
 []{#sec-cobase-changes}
@@ -51,7 +51,7 @@ For an object $X$ of $\mcc$, the @{term:def:loops-suspension} @{term:def:loops-s
 * \arrow[r,"0"'] & X
 \end{tikzcd}
 
-The @{term:def:loops-suspension/suspension-object} @{term:def:loops-suspension/sigma-x} is defined by the pushout (@def:pullback-square) square
+The @{term:def:loops-suspension/suspension-object} @{term:def:loops-suspension/sigma-x} is defined by the @{term:def:pullback-square/pushout} square
 
 \begin{tikzcd}
 X
@@ -99,7 +99,7 @@ $$
 [[1],C]\too C\times C.
 $$
 
-For [ordinary]{.other-sense} categories the strict endpoint @{term:def:fiber-over-point/fibre} is the discrete Hom-set. In a higher model, identifying an endpoint @{term:def:fiber-over-point/fibre} with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
+For [ordinary]{.other-sense} categories the strict endpoint @{term:def:fiber-over-point/fibre} is the discrete Hom-set. In a higher model, identifying an endpoint @{term:def:fiber-over-point/fibre} with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the @{term:def:internal-hom} is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its @{term:def:subcategory} on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
 
 ::: {.question #qst:arrow-fibre-fullness title="In what sense does the arrow category contain a hom-category?"}
 
@@ -110,7 +110,7 @@ Is it full on those objects? In vector spaces the square from $\id_V$ to itself 
 
 ## The suspension-loop adjunction {#sec-adjunctions}
 
-When $\mcc$ is pointed and has finite limits and colimits, suspension is left adjoint to loops:
+When $\mcc$ is pointed and has finite limits and @{term:def:limit/colimits}, suspension is left adjoint to loops:
 $$
 \adj{\mcc}{\mcc}{\Sigma}{\Omega},
 \qquad \Sigma\dashv\Omega.

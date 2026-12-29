@@ -79,7 +79,7 @@ Define $\mathbf{QuadMod}_R$ and $p_{\mathrm{Quad}}$ analogously using $\Gamma_R^
 :::
 
 ::: {.proposition #prop:bilmod-cokernels title="Cokernels in the variable-value form category"}
-The category $\mathbf{BilMod}_R$ has zero object $(0,0,0)$. For a @{term:def:cells/morphism}
+The category $\mathbf{BilMod}_R$ has @{term:def:preadditive/zero-object} $(0,0,0)$. For a @{term:def:cells/morphism}
 $(f,u):(M,W,b)\to(N,V,c)$, put
 $$
 J=\operatorname{im}u+
@@ -93,11 +93,11 @@ $(\ker f,\ker u,b|_{\ker f})$. These constructions do not make this category abe
 Bilinearity makes the form descend to $V/J$ in both arguments. If a form @{term:def:cells/morphism} $(g,v)$ kills $(f,u)$, then $g f=0$ and $v u=0$, and
 $v c(fm,n)=c'(gfm,gn)=0$, with the analogous equality in the other argument. Thus both components factor uniquely through the displayed quotients, and the factored maps still preserve the form. This is the @{term:def:kernel-cokernel/cokernel} universal property. The @{term:def:kernel-cokernel} follows because $u b(x,y)=c(fx,fy)=0$ on $\ker f$; every @{term:def:cells/morphism} killed by $(f,u)$ factors through both module @{term:def:kernel-cokernel/kernels}.
 
-For nonadditivity, let $A=(\mathbb Z,0,0)$ and $P=(\mathbb Z^2,0,0)$. Maps from any object to $A$ are arbitrary maps of its module to $\mathbb Z$, so $P=A\times A$. Let $H=(\mathbb Z^2,\mathbb Z,c)$, with $c(x,y)=x_1y_2+x_2y_1$. The two coordinate inclusions $A\to H$ are form @{term:def:cells/morphisms}, but no map $P\to H$ restricts to both: its module map would be identity and its value map zero, contradicting $c(e_1,e_2)=1$. The product with its [canonical]{.other-sense} inclusions is therefore not a biproduct. In particular the @{term:def:kernel-cokernel/cokernel} of $A\to H$, $1\mapsto e_1$, has value module zero, not $\mathbb Z$. Componentwise quotients are valid only when the mixed pairings already lie in $\operatorname{im}u$.
+For nonadditivity, let $A=(\mathbb Z,0,0)$ and $P=(\mathbb Z^2,0,0)$. Maps from any object to $A$ are arbitrary maps of its module to $\mathbb Z$, so $P=A\times A$. Let $H=(\mathbb Z^2,\mathbb Z,c)$, with $c(x,y)=x_1y_2+x_2y_1$. The two coordinate inclusions $A\to H$ are form @{term:def:cells/morphisms}, but no map $P\to H$ restricts to both: its module map would be identity and its value map zero, contradicting $c(e_1,e_2)=1$. The product with its [canonical]{.other-sense} inclusions is therefore not a @{term:def:preadditive/biproduct}. In particular the @{term:def:kernel-cokernel/cokernel} of $A\to H$, $1\mapsto e_1$, has value module zero, not $\mathbb Z$. Componentwise quotients are valid only when the mixed pairings already lie in $\operatorname{im}u$.
 :::
 
 ::: {.notation #not:form-diagonal title="Diagonal and switch of a bilinear form" defines="$U$; delta-m|$\Delta_M$; q-b|$q_b$; tau|$\tau$"}
-Let $U\colon R\text{-}\mathbf{Mod}\to\mathbf{Set}$ be the forgetful functor and let $M$ be an $R$-module. The natural diagonal @{term:not:form-diagonal/delta-m} of the underlying sets is
+Let $U\colon R\text{-}\mathbf{Mod}\to\mathbf{Set}$ be the forgetful functor and let $M$ be an $R$-module. The natural diagonal @{term:not:form-diagonal/delta-m} of the @{term:def:concrete-category/underlying-sets} is
 $$
 \Delta_M\colon U(M)\too U(M\tensor_R M),\qquad x\longmapsto x\tensor x.
 $$
@@ -119,7 +119,7 @@ The form $b$ is @{term:def:form-axioms/symmetric} if $b\circ\tau=b$, with $\tau$
 The form $b$ is @{term:def:skew-symmetric-form/skew-symmetric} if $b\circ\tau=-b$ (@not:form-diagonal).
 :::
 
-::: {.definition #def:alternating-form title="Alternating bilinear forms" defines="alternating form; alternating"}
+::: {.definition #def:alternating-form title="Alternating bilinear forms" defines="alternating form; alternating; alternating forms"}
 The form $b$ is @{term:def:alternating-form/alternating} if $q_b=0$ (@not:form-diagonal).
 :::
 
@@ -135,7 +135,7 @@ Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmet
 :::
 
 ::: {.proof}
-For an @{term:def:alternating-form}, $0=q_b(x+y)-q_b(x)-q_b(y)=b(x,y)+b(y,x)$ by bilinearity. If $b$ is skew-symmetric, then $2b(x,x)=0$, hence $b(x,x)=0$ when multiplication by $2$ is injective. If $2W=W$, take $\widetilde q_b=q_b$; the diagonal of a bilinear form is quadratic since $q_b(rx)=r^2q_b(x)$ and its @{term:def:polarization-functors/polarization} is bilinear.
+For an @{term:def:alternating-form}, $0=q_b(x+y)-q_b(x)-q_b(y)=b(x,y)+b(y,x)$ by bilinearity. If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, then $2b(x,x)=0$, hence $b(x,x)=0$ when multiplication by $2$ is injective. If $2W=W$, take $\widetilde q_b=q_b$; the diagonal of a bilinear form is quadratic since $q_b(rx)=r^2q_b(x)$ and its @{term:def:polarization-functors/polarization} is bilinear.
 :::
 
 ::: {.definition #def:polarization title="Adjoints, radicals, and nondegeneracy" defines="$b^\sharp$; sharp-b|${}^\sharp b$; nondegenerate; perfect; coradicals; radical; coradical; initial-perfect|Perfect"}
@@ -152,7 +152,7 @@ b^\sharp(x)(y)=b(x,y),
 \qquad
 {}^\sharp b(y)(x)=b(x,y).
 $$
-Define the left and right radicals and @{term:def:polarization/coradicals} (@def:pairing-adjoints) by the exact sequences
+Define the left and @{term:def:pairing-adjoints/right-radicals} and @{term:def:polarization/coradicals} (@def:pairing-adjoints) by the exact sequences
 $$
 0\too\radic_{\mathrm L}(M)
 \too M
@@ -198,7 +198,7 @@ b_{M\perp N}\circ(\iota_M\tensor\iota_N)&=0,
 b_{M\perp N}\circ(\iota_N\tensor\iota_M)&=0.
 \end{aligned}
 $$
-The biproduct coherence @{term:def:cells/morphisms} of $R\text{-}\mathbf{Mod}$ are form-preserving for these forms, giving the symmetric monoidal category (@def:braided-symmetric)
+The @{term:def:preadditive/biproduct} coherence @{term:def:cells/morphisms} of $R\text{-}\mathbf{Mod}$ are form-preserving for these forms, giving the @{term:def:braided-symmetric/symmetric-monoidal-category}
 $$
 \qty{
 \mathcal B_{R,W},
@@ -272,7 +272,7 @@ $$
 $$
 commuting with the four structure @{term:def:cells/morphisms} above.
 
-The subobject $\iota$ is @{term:def:orthogonal-complement/isotropic} when
+The @{term:def:subobject-relation} $\iota$ is @{term:def:orthogonal-complement/isotropic} when
 $$
 \iota^*b=0.
 $$
@@ -296,13 +296,13 @@ $$
 \kappa_{\iota}^{\mathrm R}\circ\ell_{\iota}^{\mathrm R}=\iota.
 $$
 
-For a symmetric form the two complements coincide. We call their common submodule the @{term:def:orthogonal-complement/orthogonal-complement} of $T$. Thus $x$ is @{term:def:orthogonal-complement/orthogonal} to $T$ if $b(x,t)=0$ for every $t\in T$.
+For a @{term:def:form-axioms} the two complements coincide. We call their common submodule the @{term:def:orthogonal-complement/orthogonal-complement} of $T$. Thus $x$ is @{term:def:orthogonal-complement/orthogonal} to $T$ if $b(x,t)=0$ for every $t\in T$.
 :::
 
 ::: {.proposition #prop:orthogonal-galois-connection title="The orthogonal complement is an antitone Galois connection"}
 
-Let $(M,W,b)$ be a @{term:def:form-axioms/symmetric} bilinear module, and let $\operatorname{Sub}(M)$ be the @{term:def:preorder-category/poset} of subobjects of $M$ in $R\text{-}\mathbf{Mod}$ (@def:subobject-relation), with $S\subseteq T$ when $S$ factors through $T$.
-For a subobject $S$ represented by $\iota\colon S\injects M$, let $S^\perp$ be the subobject represented by $\kappa_\iota^{\mathrm R}\colon S^{\perp_b}\injects M$ of @def:orthogonal-complement.
+Let $(M,W,b)$ be a @{term:def:form-axioms/symmetric} bilinear module, and let $\operatorname{Sub}(M)$ be the @{term:def:preorder-category/poset} of @{term:def:subobject-relation/subobjects} of $M$ in $R\text{-}\mathbf{Mod}$ (@def:subobject-relation), with $S\subseteq T$ when $S$ factors through $T$.
+For a @{term:def:subobject-relation} $S$ represented by $\iota\colon S\injects M$, let $S^\perp$ be the @{term:def:subobject-relation} represented by $\kappa_\iota^{\mathrm R}\colon S^{\perp_b}\injects M$ of @def:orthogonal-complement.
 Then $S\mapsto S^\perp$ is a well-defined order-reversing map $\operatorname{Sub}(M)\too\operatorname{Sub}(M)$, and for all $S,T\in\operatorname{Sub}(M)$
 $$
 S\subseteq T^\perp
@@ -320,25 +320,25 @@ $$
 
 ::: {.proof}
 
-In $R\text{-}\mathbf{Mod}$ a subobject of $M$ is determined by the @{term:def:codomain-of-a-map/image} of any representative, and $S\subseteq T$ holds exactly when the @{term:def:abelian-category/image} of $S$ is contained in the @{term:def:abelian-category/image} of $T$.
+In $R\text{-}\mathbf{Mod}$ a @{term:def:subobject-relation} of $M$ is determined by the @{term:def:codomain-of-a-map/image} of any representative, and $S\subseteq T$ holds exactly when the @{term:def:abelian-category/image} of $S$ is contained in the @{term:def:abelian-category/image} of $T$.
 By the @{term:def:exact-complex/exact} sequence that defines $S^{\perp_b}$, the @{term:def:abelian-category/image} of $\kappa_\iota^{\mathrm R}$ is
 $$
 \{x\in M : b(y,x)=0\text{ for all }y\in\iota(S)\},
 $$
-which depends only on $\iota(S)$, so $S^\perp$ depends only on the subobject $S$.
+which depends only on $\iota(S)$, so $S^\perp$ depends only on the @{term:def:subobject-relation} $S$.
 If $\iota(S)\subseteq\iota'(T)$, every $x$ @{term:def:orthogonal-complement/orthogonal} to $\iota'(T)$ is @{term:def:orthogonal-complement/orthogonal} to $\iota(S)$, so $T^\perp\subseteq S^\perp$.
 
 Both $S\subseteq T^\perp$ and $T\subseteq S^\perp$ state that $b(y,z)=0$ for all $y$ in the @{term:def:codomain-of-a-map/image} of $T$ and $z$ in the @{term:def:codomain-of-a-map/image} of $S$, the second after the symmetry $b(y,z)=b(z,y)$.
 So the two conditions are equivalent.
 
 Regard $(-)^\perp$ as two order-preserving maps $F\colon\operatorname{Sub}(M)\too\operatorname{Sub}(M)^{\mathrm{op}}$ and $G\colon\operatorname{Sub}(M)^{\mathrm{op}}\too\operatorname{Sub}(M)$.
-The displayed equivalence states that $FS\supseteq T$ in $\operatorname{Sub}(M)$ if and only if $S\subseteq GT$, so $F$ is left adjoint to $G$ and the pair is a Galois connection [@Mac98, §IV.5, Thm. 1].
+The displayed equivalence states that $FS\supseteq T$ in $\operatorname{Sub}(M)$ if and only if $S\subseteq GT$, so $F$ is left adjoint to $G$ and the pair is a @{term:def:galois-connection/galois-connection} (see [@Mac98, §IV.5, Thm. 1]).
 Taking $T=S^\perp$ gives $S\subseteq S^{\perp\perp}$.
 Applying the order-reversing map to $S\subseteq S^{\perp\perp}$ gives $S^{\perp\perp\perp}\subseteq S^\perp$, and $S^\perp\subseteq(S^\perp)^{\perp\perp}$ is the previous inclusion for $S^\perp$.
 Hence $S^\perp=S^{\perp\perp\perp}$.
 :::
 
-::: {.definition #def:nondegenerate-reduction title="Nondegenerate reduction" defines="$B^{\mathrm{nd}}$; nondegenerate reduction; t-perp|$T^\perp$"}
+::: {.definition #def:nondegenerate-reduction title="Nondegenerate reduction" defines="$B^{\mathrm{nd}}$; nondegenerate reduction; t-perp|$T^\perp$; nondegenerate reductions"}
 
 Let $B=(M,W,b)$ be a @{term:def:form-axioms/symmetric} bilinear module, and let $\iota\colon\radic(B)\injects M$ be the @{term:def:kernel-cokernel} of $b^\sharp$ (@def:polarization).
 The @{term:def:polarization/radical} inclusion defines the @{term:def:cells/morphism}
@@ -374,7 +374,7 @@ $$
 f(\radic(B))\subseteq\radic(C).
 $$
 The induced @{term:def:cells/morphism} is unique, with $\bar f([x])=[f(x)]$.
-These induced maps preserve identities and composition; in particular, every @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:form-axioms/symmetric} bilinear modules induces an @{term:def:isomorphism-of-objects/isomorphism} of their nondegenerate reductions.
+These induced maps preserve identities and composition; in particular, every @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:form-axioms/symmetric} bilinear modules induces an @{term:def:isomorphism-of-objects/isomorphism} of their @{term:def:nondegenerate-reduction/nondegenerate-reductions}.
 :::
 
 ::: {.proof}
@@ -431,7 +431,7 @@ Every family $(G_{ij})_{i,j\in I}$ in $R$ arises uniquely in this way.
 ::: {.proof}
 
 The first claim is bilinearity applied to two finite sums, and the second is that a bilinear form is determined by its values on pairs of @{term:def:based-module} vectors, with the displayed formula reconstructing it.
-This is the standard bijection between forms and matrices on a free module [@MH73, I §2.1].
+This is the standard bijection between forms and matrices on a @{term:def:free-module} (see [@MH73, I §2.1]).
 :::
 
 ::: {.proposition #prop:gram-congruence title="Congruence"}
@@ -475,7 +475,7 @@ $$
 
 Normalizing by the first [index]{.other-sense} instead produces $A^{\mathsf T}$, and when $2$ is a unit the recovery identity is $G_{ij}=d_i(A^{\mathsf T})_{ij}$.
 
-$G$ is @{term:def:form-axioms/symmetric}, while $A$ need not be. A nonsymmetric $A$ cannot be the Gram matrix of a symmetric form. For $R=\bQ$ and $\ell=2$, take
+$G$ is @{term:def:form-axioms/symmetric}, while $A$ need not be. A nonsymmetric $A$ cannot be the Gram matrix of a @{term:def:form-axioms}. For $R=\bQ$ and $\ell=2$, take
 $$
 G=\begin{pmatrix}-2&2\\2&-4\end{pmatrix},
 \qquad
@@ -489,7 +489,7 @@ Unequal diagonal weights alone do not force nonsymmetry: $G=\operatorname{diag}(
 
 ::: {.definition #def:determinant-class title="The determinant" defines="$R^{\bullet}$; r-bullet-2|$(R^{\bullet})^{2}$; determinant class"}
 
-Let the underlying free module have finite @{term:def:rank-of-free-module/rank}. Write @{term:def:determinant-class} for the @{term:def:group/group} of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
+Let the underlying @{term:def:free-module} have finite @{term:def:rank-of-free-module/rank}. Write @{term:def:determinant-class} for the @{term:def:group/group} of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
 By @prop:gram-congruence the determinant of a Gram matrix changes by the square of a unit under change of @{term:def:based-module}, so a @{term:def:polarization/perfect} form on a @{term:def:free-module/free} module has a well-defined
 $$
 \det(b)\in R^{\bullet}/(R^{\bullet})^{2},
@@ -525,13 +525,13 @@ $$
 b(e_1+e_2,e_1+e_2)=b(e_1,e_1)+2\,b(e_1,e_2)+b(e_2,e_2)=2\neq0,
 $$
 so $b$ is not @{term:def:alternating-form/alternating}.
-The form $b$ is not skew-symmetric, because $b(e_2,e_1)=1\neq-1=-b(e_1,e_2)$.
+The form $b$ is not @{term:def:skew-symmetric-form/skew-symmetric}, because $b(e_2,e_1)=1\neq-1=-b(e_1,e_2)$.
 So @prop:alternating-gram fails without its skew-symmetry hypothesis.
 :::
 
 ## Tensor product and twisting {#sec-form-tensor}
 
-::: {.definition #def:form-tensor title="Tensor product of forms" defines="tensor product of forms; eps--symmetric|$\eps$-symmetric"}
+::: {.definition #def:form-tensor title="Tensor product of forms" defines="tensor product of forms; eps--symmetric|$\eps$-symmetric; initial-tensor-product-of-forms|Tensor product of forms"}
 
 Let $b_M$ have value module $W_M$ and $b_N$ have value module $W_N$.
 There is exactly one bilinear map
@@ -557,7 +557,7 @@ For $W_M=W_N=R$ the value module is $R$.
 
 Call a form @{term:def:form-tensor/eps--symmetric} when $b(x,y)=\eps\,b(y,x)$, so that $1$-symmetric means @{term:def:form-axioms/symmetric} and $(-1)$-symmetric means @{term:def:skew-symmetric-form/skew-symmetric}.
 The tensor product of an $\eps$-symmetric and an $\eps'$-symmetric form is $\eps\eps'$-symmetric [@MH73, I §5.2].
-If both forms are @{term:def:polarization/perfect} and both modules are finitely generated projective (@def:finitely-generated-projective-module), the tensor product is @{term:def:polarization/perfect} (see [@MH73, I §5.3]).
+If both forms are @{term:def:polarization/perfect} and both modules are @{term:def:finitely-generated-projective-module}, the tensor product is @{term:def:polarization/perfect} (see [@MH73, I §5.3]).
 :::
 
 ::: {.proposition #prop:tensor-gram title="Gram matrix and determinant of a tensor product"}
@@ -605,7 +605,7 @@ $$
 \definedas
 \Hom_{\mathbf{CRing}}(R,\bR).
 $$
-Let $b$ be an $R$-valued symmetric form on an $R$-module $M$ such that $M\tensor_{R,\sigma}\bR$ is finite-dimensional for every $\sigma\in\Sigma_\infty(R)$. For such a $\sigma$, let
+Let $b$ be an $R$-valued @{term:def:form-axioms} on an $R$-module $M$ such that $M\tensor_{R,\sigma}\bR$ is finite-dimensional for every $\sigma\in\Sigma_\infty(R)$. For such a $\sigma$, let
 $$
 \operatorname{sig}_\sigma(M,b)
 $$
@@ -622,7 +622,7 @@ Each component with @{term:def:polarization/radical} dimension $0$ is written as
 :::
 
 ::: {.proposition #prop:perfect-form-real-specializations title="Real specializations of a perfect form"}
-Let $M$ be a finitely generated projective $R$-module and $b$ a @{term:def:polarization/perfect} @{term:def:form-axioms/symmetric} $R$-valued form on $M$.
+Let $M$ be a @{term:def:finitely-generated-projective-module} $R$-module and $b$ a @{term:def:polarization/perfect} @{term:def:form-axioms/symmetric} $R$-valued form on $M$.
 Then every component of $\operatorname{sig}_R(M,b)$ has @{term:def:polarization/radical} dimension $0$.
 :::
 
@@ -659,12 +659,14 @@ For @{term:def:definiteness} $b$, let $N$ be a complement of $\radic(V)$.
 Every pairing with $\radic(V)$ vanishes, so $V\cong\radic(V)\perp N$; the restriction $b|_N$ is @{term:def:polarization/perfect}, because an element of $N$ pairing to zero with $N$ pairs to zero with all of $V$; and the @{term:def:polarization/perfect} case applied to $N$ gives $V\cong V^{+}\perp V^{-}\perp\radic(V)$ and $p+q+r=\dim V$.
 :::
 
-::: {.definition #def:definiteness title="Definiteness" defines="degenerate; positive definite; negative definite; definite; indefinite; hyperbolic form; Lorentzian signature; parabolic form; hyperbolic|hyperbolic; parabolic|parabolic; lorentzian|Lorentzian; initial-positive-definite|Positive definite; initial-indefinite|Indefinite; degenerates; initial-hyperbolic|Hyperbolic; initial-definite|Definite"}
+::: {.definition #def:definiteness title="Definiteness" defines="degenerate; positive definite; negative definite; definite; indefinite; hyperbolic form; Lorentzian signature; parabolic form; hyperbolic|hyperbolic; parabolic|parabolic; lorentzian|Lorentzian; initial-positive-definite|Positive definite; initial-indefinite|Indefinite; degenerates; initial-hyperbolic|Hyperbolic; initial-definite|Definite; positive semidefinite"}
 
 Let $b$ be a @{term:def:form-axioms/symmetric} bilinear form of @{term:def:signature} $(p,q,r)$ and set $n=p+q+r$.
 Then $b$ is
 
 - @{term:def:definiteness} if $r>0$;
+
+- @{term:def:definiteness/positive-semidefinite} if $q=0$,
 
 - @{term:def:definiteness/positive-definite} if $(p,q,r)=(n,0,0)$, and @{term:def:definiteness/negative-definite} if $(p,q,r)=(0,n,0)$;
 
@@ -712,7 +714,7 @@ Over a ring whose @{term:def:finitely-generated-projective-module} modules are @
 
 ::: {.definition #def:witt-index title="Witt index" defines="Witt index; i-v|$i(V)$"}
 
-The @{term:def:witt-index} $i(V)$ of a @{term:def:polarization/perfect} symmetric form (@def:form-axioms) on a finite-dimensional vector space $V$ over a field is the greatest dimension of a totally @{term:def:orthogonal-complement/isotropic} subspace.
+The @{term:def:witt-index} $i(V)$ of a @{term:def:polarization/perfect} @{term:def:form-axioms} on a finite-dimensional vector space $V$ over a field is the greatest dimension of a totally @{term:def:orthogonal-complement/isotropic} subspace.
 It satisfies
 $$
 0\leq i(V)\leq\tfrac12\dim V,
@@ -722,11 +724,11 @@ with $i(V)=0$ exactly when the form is anisotropic and $i(V)=\tfrac12\dim V$ exa
 
 ::: {.theorem #thm:witt-decomposition title="Witt decomposition"}
 
-Every @{term:def:polarization/perfect} symmetric form (@def:form-axioms) on a finite-dimensional vector space $V$ over a field $F$ decomposes as
+Every @{term:def:polarization/perfect} @{term:def:form-axioms} on a finite-dimensional vector space $V$ over a field $F$ decomposes as
 $$
 V\cong S\perp A
 $$
-with $S$ @{term:def:split-form/split} and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to @{term:def:isomorphism-of-objects/isomorphism} by the Witt class (@def:witt-class) of $V$ [@MH73, III §1.7].
+with $S$ @{term:def:split-form/split} and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to @{term:def:isomorphism-of-objects/isomorphism} by the @{term:def:witt-class} of $V$ [@MH73, III §1.7].
 Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 :::
 
@@ -738,7 +740,7 @@ Existence does not need $2$ to be a unit: if $v$ is @{term:def:orthogonal-comple
 So the induction produces $S\perp A$ with $A$ anisotropic over any field.
 
 Since $A$ is anisotropic, $i(S\perp A)+i(S)\leq\dim S=2i(S)$ [@MH73, III Lem. 1.3 and the paragraph following its proof].
-Every totally isotropic subspace of $S$ is also @{term:def:orthogonal-complement/totally-isotropic} in $S\perp A$, so the reverse inequality gives $i(V)=i(S)$.
+Every @{term:def:isotropic-subspace/totally-isotropic-subspace} of $S$ is also @{term:def:orthogonal-complement/totally-isotropic} in $S\perp A$, so the reverse inequality gives $i(V)=i(S)$.
 The anisotropic representative of a @{term:def:witt-class} is unique up to @{term:def:isomorphism-of-objects/isomorphism} over every field, including @{term:def:characteristic-of-field/characteristic} $2$ [@MH73, III Thm. 1.7].
 For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard @{term:def:orthogonal-complement/isotropic} line in $A$ has dimension $1=\tfrac12\dim A$, so $i(S\perp A)=1$ whereas $i(S)=0$.
 :::
@@ -754,7 +756,7 @@ For a @{term:def:saturation/primitive} integral solution of $x^{2}+y^{2}=3z^{2}$
 :::
 
 ::: {#not:signature-pair-and-integer .notation title="The signature as a pair and as an integer" defines="signature at the ordering; signature"}
-For a @{term:def:polarization/nondegenerate} symmetric form (@def:form-axioms) over an ordered field $F$, the @{term:def:signature} is the pair $(p,q)$ of @def:signature.
+For a @{term:def:polarization/nondegenerate} @{term:def:form-axioms} over an ordered field $F$, the @{term:def:signature} is the pair $(p,q)$ of @def:signature.
 [@MH73, III §2.5] calls the integer $p-q$ the @{term:not:signature-pair-and-integer}. This integer depends only on the @{term:def:witt-class}. It is additive over @{term:def:orthogonal-sum/orthogonal-sums} and multiplicative over tensor products, and so defines a ring homomorphism $W(F)\to\bZ$ [@MH73, III Lem. 2.6].
 :::
 

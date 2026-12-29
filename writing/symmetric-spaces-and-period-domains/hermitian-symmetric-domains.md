@@ -27,16 +27,16 @@ T_D&\cong\mathcal H om(S,Q)=S^\vee\otimes Q,\\
 K_D&\cong(\det S)^{p+q}\otimes(\det V)^{-p}.
 \end{align*}
 
-Indeed, a first-order graph is a map $F\to V/F$, and $\det Q\otimes\det S\cong\det V$. Graph coordinates for positive $p$-planes are $q\times p$ matrices; transposition gives the $p\times q$ realization in the table. The line $\det S$ is the tautological automorphic line for this realization. After fixing a volume form on $V$, the canonical bundle is its $(p+q)$th power; for the ball $I_{1,q}$ the [exponent]{.other-sense} is $q+1$, not the dimension $q$. The bounded graph realization and Grassmannian compact [dual]{.other-sense} are those of [@Viv14, §3.1].
+Indeed, a first-order graph is a map $F\to V/F$, and $\det Q\otimes\det S\cong\det V$. Graph coordinates for positive $p$-planes are $q\times p$ matrices; transposition gives the $p\times q$ realization in the table. The line $\det S$ is the tautological automorphic line for this realization. After fixing a volume form on $V$, the @{term:def:canonical-bundle} is its $(p+q)$th power; for the ball $I_{1,q}$ the [exponent]{.other-sense} is $q+1$, not the dimension $q$. The bounded graph realization and Grassmannian compact [dual]{.other-sense} are those of [@Viv14, §3.1].
 
 The [split]{.other-sense} real @{term:def:lattice-isometries} $\operatorname O(g,g)$ does not give type $II_g$ by selecting positive [maximal]{.other-sense} complex @{term:def:isotropic-subspace/isotropics}: if $z=x+iy$ is complex @{term:def:isotropic-subspace/isotropic} and $\beta(z,\bar z)>0$, then $x,y$ span a positive real two-plane, and a positive complex $g$-plane would require a positive real $2g$-plane in @{term:def:signature} $(g,g)$. Type $II_g$ has real form $\operatorname{SO}^*(2g)$, as in the table [@Viv14, §3.2].
 :::
 
-:::{.definition #def:hsd-tube-type title="Tube domains" defines="tube domain; tube type; of tube type"}
+:::{.definition #def:hsd-tube-type title="Tube domains" defines="tube domain; tube type; of tube type; tube types; initial-tube-domain|Tube domain"}
 A @{term:def:hsd-tube-type} is $V+iC\subset V_{\mathbb C}$, where $V$ is a real vector space and $C\subset V$ is an open @{term:def:closed-cone/cone}. A bounded symmetric [domain]{.other-sense} is @{term:def:hsd-tube-type/of-tube-type} if it is biholomorphic to such a [domain]{.other-sense}.
 :::
 
-The @{term:def:irreducible-closed-subset/irreducible} tube types are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$, and $VI$ [@Viv14, Corollary 4.45]. The product $IV_2$ is also of tube type. In BDI this is the Hermitian case, where one signature [index]{.other-sense} is two.
+The @{term:def:irreducible-closed-subset/irreducible} @{term:def:hsd-tube-type/tube-types} are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$, and $VI$ [@Viv14, Corollary 4.45]. The product $IV_2$ is also @{term:def:hsd-tube-type/of-tube-type}. In BDI this is the Hermitian case, where one signature [index]{.other-sense} is two.
 
 ## Siegel space and polarized tori {#sec-hsd-siegel}
 
@@ -66,7 +66,7 @@ The second formula shows that the action @{term:def:group-orbit/preserves} $\mat
 \Bqty{\begin{pmatrix}A&B\\-B&A\end{pmatrix}:A+iB\in\operatorname U(n)}\cong\operatorname U(n).
 \end{align*}
 
-This also gives $\dim_{\mathbb C}\mathfrak H_n=n(n+1)/2$. The Cayley transform in @def:hsd-siegel is the bounded realization by complex @{term:def:form-axioms/symmetric} matrices of operator norm less than one [@BL04, §8.1; @Viv14, §3.3].
+This also gives $\dim_{\mathbb C}\mathfrak H_n=n(n+1)/2$. The Cayley transform in @def:hsd-siegel is the bounded realization by complex @{term:def:form-axioms/symmetric} matrices of @{term:def:operator-norm} less than one [@BL04, §8.1; @Viv14, §3.3].
 :::
 
 :::{.remark #rmk:hsd-siegel-complex-structures title="Compatible complex structures"}
@@ -88,7 +88,7 @@ Let $(\Lambda,\omega)$ be an integral unimodular symplectic @{term:def:lattice/l
 X_J&=(\Lambda_{\mathbb R},J)/\Lambda.
 \end{align*}
 
-The integral alternating form $\omega$, with $\omega(Ju,Jv)=\omega(u,v)$ and $\omega(u,Ju)>0$, is a Riemann form, so $X_J$ is @{term:def:projective-variety/projective} (see [@Huy05, Corollary 5.3.5]). It defines a principal @{term:def:polarized-integral-vhs/polarization}: unimodularity makes the induced homomorphism $\Lambda\to\Lambda^\vee$ an @{term:def:isomorphism-of-objects/isomorphism}. Conversely, the marking $\Lambda\xrightarrow{\sim}H_1(X,\mathbb Z)$ of a principally polarized abelian variety is required to preserve its @{term:def:polarized-integral-vhs/polarization} pairing; pulling back its complex structure recovers $J$. These constructions are inverse, so $\mathfrak H_n$ parametrizes the marked @{term:def:isomorphism-of-objects/isomorphism} classes. The form $g_J$ is the associated positive symmetric form; the integral Riemann form is $\omega$. Forgetting the symplectic marking gives $\operatorname{Sp}(2n,\mathbb Z)\backslash\mathfrak H_n$ [@Kon20, Remark 5.7].
+The integral @{term:def:alternating-form} $\omega$, with $\omega(Ju,Jv)=\omega(u,v)$ and $\omega(u,Ju)>0$, is a Riemann form, so $X_J$ is @{term:def:projective-variety/projective} (see [@Huy05, Corollary 5.3.5]). It defines a principal @{term:def:polarized-integral-vhs/polarization}: unimodularity makes the induced homomorphism $\Lambda\to\Lambda^\vee$ an @{term:def:isomorphism-of-objects/isomorphism}. Conversely, the marking $\Lambda\xrightarrow{\sim}H_1(X,\mathbb Z)$ of a principally polarized abelian variety is required to preserve its @{term:def:polarized-integral-vhs/polarization} pairing; pulling back its complex structure recovers $J$. These constructions are inverse, so $\mathfrak H_n$ parametrizes the marked @{term:def:isomorphism-of-objects/isomorphism} classes. The form $g_J$ is the associated positive @{term:def:form-axioms}; the integral Riemann form is $\omega$. Forgetting the symplectic marking gives $\operatorname{Sp}(2n,\mathbb Z)\backslash\mathfrak H_n$ [@Kon20, Remark 5.7].
 :::
 
 :::{.remark #rmk:hsd-polarization-types title="Period matrices for general polarization type"}
@@ -108,23 +108,23 @@ The tuple $(d_1,\ldots,d_n)$ is the @{term:def:polarized-integral-vhs/polarizati
 Conversely $Z\in\mathfrak H_n$ gives $X_Z=\mathbb C^n/(D,Z)\mathbb Z^{2n}$ and the positive Hermitian form $H_Z(v,w)=v^{\mathsf t}(\operatorname{Im}Z)^{-1}\bar w$, whose negative imaginary part has matrix $J_D$ on the displayed @{term:def:lattice/lattice}. Thus $\mathfrak H_n$ parametrizes polarized complex tori of type $D$ with symplectic @{term:def:based-module}. The integral change-of-basis @{term:def:group/group} is $\Gamma_D=\{M\in\operatorname{GL}(2n,\mathbb Z):M^{\mathsf t}J_DM=J_D\}$; forgetting the @{term:def:based-module} gives $\Gamma_D\backslash\mathfrak H_n$ with its induced action. For $D=I_n$ this is the principal case of @rmk:hsd-ppav. Birkenhake–Lange use $E_L=\operatorname{Im}H_L$ and order the @{term:def:based-module} so the @{term:def:period-map} is $(Z,D)$; exchanging the two blocks and using $-\operatorname{Im}H_L$ gives the convention here [@BL04, §4.2 and §8.1, Propositions 8.1.1–8.1.3].
 :::
 
-For a @{term:def:polarized-integral-vhs/polarization} of type $(d_1,\ldots,d_n)$, the abelian variety has trivial canonical bundle. Kodaira vanishing and Riemann--Roch therefore give $h^0(X,L)=\chi(X,L)=c_1(L)^n/n!=d_1\cdots d_n$. Thus $L$ is principal exactly when $h^0(X,L)=1$; on an abelian surface, $L^2=2h^0(X,L)$ [@BL04, §3.6].
+For a @{term:def:polarized-integral-vhs/polarization} of type $(d_1,\ldots,d_n)$, the abelian variety has trivial @{term:def:canonical-bundle}. Kodaira vanishing and Riemann--Roch therefore give $h^0(X,L)=\chi(X,L)=c_1(L)^n/n!=d_1\cdots d_n$. Thus $L$ is principal exactly when $h^0(X,L)=1$; on an abelian surface, $L^2=2h^0(X,L)$ [@BL04, §3.6].
 
 :::{.remark #rmk:hsd-hodge-line title="The Hodge line and the tangent bundle"}
-Use the cohomological realization $W=H^1(X,\mathbb R)$ of a marked polarized [torus]{.other-sense}, with its alternating polarization form $Q$. A point of $\mathfrak H_n$ is a weight-one Hodge decomposition
+Use the cohomological realization $W=H^1(X,\mathbb R)$ of a marked polarized [torus]{.other-sense}, with its alternating @{term:def:polarized-integral-vhs/polarization-form} $Q$. A point of $\mathfrak H_n$ is a weight-one Hodge decomposition
 
 \begin{align*}
 W_{\mathbb C}&=F\oplus\bar F,&F&=H^{1,0}(X),&Q_{\mathbb C}(F,F)&=0,&iQ_{\mathbb C}(v,\bar v)&>0\quad(v\in F\setminus0).
 \end{align*}
 
-Let $\mathcal F$ be the tautological rank-$n$ Hodge bundle and $\lambda=\det\mathcal F$ [@Huy05, §3.C, Definition 3.C.5 and Proposition 3.C.10]. The @{term:def:polarized-integral-vhs/polarization} identifies $W_{\mathbb C}/F\cong F^\vee$. A tangent vector to the Lagrangian Grassmannian is a map $F\to W_{\mathbb C}/F$ whose induced bilinear form is @{term:def:form-axioms/symmetric}. Consequently
+Let $\mathcal F$ be the tautological rank-$n$ Hodge bundle and $\lambda=\det\mathcal F$ [@Huy05, §3.C, Definition 3.C.5 and Proposition 3.C.10]. The @{term:def:polarized-integral-vhs/polarization} identifies $W_{\mathbb C}/F\cong F^\vee$. A tangent vector to the @{term:def:hsd-isotropic-grassmannians/lagrangian-grassmannian} is a map $F\to W_{\mathbb C}/F$ whose induced bilinear form is @{term:def:form-axioms/symmetric}. Consequently
 
 \begin{align*}
 T_{\mathfrak H_n}&\cong\operatorname{Sym}^2\mathcal F^\vee,&
 K_{\mathfrak H_n}&\cong(\det\mathcal F)^{n+1}=\lambda^{n+1}.
 \end{align*}
 
-The determinant identity follows by diagonalizing a transition matrix of $\mathcal F$: its eigenvalues $t_i$ act on $\operatorname{Sym}^2\mathcal F$ with product $\prod_{i\leq j}t_it_j=(\prod_i t_i)^{n+1}$. These are equivariant line-bundle identities and descend to a torsion-free @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient. The Borel embedding into the complex Lagrangian Grassmannian is described in [@Viv14, §3.3]; the @{term:def:period-map/period} and Hodge interpretation is [@BL04, §8.1].
+The determinant identity follows by diagonalizing a transition matrix of $\mathcal F$: its eigenvalues $t_i$ act on $\operatorname{Sym}^2\mathcal F$ with product $\prod_{i\leq j}t_it_j=(\prod_i t_i)^{n+1}$. These are equivariant line-bundle identities and descend to a torsion-free @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient. The Borel embedding into the complex @{term:def:hsd-isotropic-grassmannians/lagrangian-grassmannian} is described in [@Viv14, §3.3]; the @{term:def:period-map/period} and Hodge interpretation is [@BL04, §8.1].
 :::
 
 ## The circle action and Shimura data {#sec-hsd-shimura-circle}
@@ -147,11 +147,11 @@ A finite-dimensional real *Jordan algebra* is a commutative algebra $(J,\circ)$ 
 C_J&=\{x^2:x\in J\text{ invertible}\}\subset J,
 \end{align*}
 
-which is the component of the [invertible]{.other-sense} elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a @{term:def:base-point-linear-system/base-point} determines a @{term:def:euclidean-structure/euclidean} Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the [irreducible]{.other-sense} Hermitian symmetric [domains]{.other-sense} of tube type [@Viv14, §4.3 and Corollary 4.45].
+which is the component of the [invertible]{.other-sense} elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a @{term:def:base-point-linear-system/base-point} determines a @{term:def:euclidean-structure/euclidean} Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the [irreducible]{.other-sense} Hermitian symmetric [domains]{.other-sense} @{term:def:hsd-tube-type/of-tube-type} (see [@Viv14, §4.3 and Corollary 4.45]).
 
 | [Euclidean]{.other-sense} Jordan algebra $J$ | @{term:def:closed-cone/initial-cone} $C_J$ | Tube-domain family |
 | --- | --- | --- |
-| $\operatorname{Sym}_n(\mathbb R)$ | @{term:def:definiteness/initial-positive-definite} real @{term:def:form-axioms/symmetric} matrices | $III_n$, the Siegel upper half-space |
+| $\operatorname{Sym}_n(\mathbb R)$ | @{term:def:definiteness/initial-positive-definite} real @{term:def:form-axioms/symmetric} matrices | $III_n$, the @{term:def:hsd-siegel} |
 | $\operatorname{Herm}_n(\mathbb C)$ | @{term:def:definiteness/initial-positive-definite} complex Hermitian matrices | $I_{n,n}$ |
 | $\operatorname{Herm}_n(\mathbb H)$ | @{term:def:definiteness/initial-positive-definite} quaternionic Hermitian matrices | $II_{2n}$ |
 | $\mathbb R\oplus\mathbb R^{n-1}$, the spin factor | A component of the Lorentz @{term:def:closed-cone/cone} | $IV_n$ |
@@ -167,7 +167,7 @@ A simple root is *cominuscule* if it occurs with coefficient one in the expansio
 | --- | --- | --- | --- |
 | $I_{p,q}$ | $A_{p+q-1}$ | $\alpha_p$ (or $\alpha_q$ after reversing the chain) | $\operatorname{Gr}_p(\mathbb C^{p+q})$ |
 | $II_n$, $n\geq4$ | $D_n$ | Either fork endpoint, $\alpha_{n-1}$ or $\alpha_n$ | One component of the [maximal]{.other-sense} @{term:def:lattice-isometries/orthogonal} Grassmannian |
-| $III_n$, $n\geq2$ | $C_n$ | The long-root endpoint $\alpha_n$ | Lagrangian Grassmannian |
+| $III_n$, $n\geq2$ | $C_n$ | The long-root endpoint $\alpha_n$ | @{term:def:hsd-isotropic-grassmannians/lagrangian-grassmannian} |
 | $IV_{2m-1}$, $m\geq2$ | $B_m$ | The long-root endpoint $\alpha_1$ | Smooth quadric |
 | $IV_{2m-2}$, $m\geq4$ | $D_m$ | The endpoint opposite the fork, $\alpha_1$ | Smooth quadric |
 | $V$ | $E_6$ | Either of the two exchanged outer nodes, $\alpha_1$ or $\alpha_6$ | The $E_6$ cominuscule variety |

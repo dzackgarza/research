@@ -2,12 +2,12 @@
 
 ## The main theorem
 
-The degree-six polarized Enriques model arising from Enriques' original construction has a stable-pair compactification described for a four-dimensional subfamily [@Sch22]. The full family has dimension ten. Numerical @{term:def:degree-line-bundle-curve/degree} two is the smallest positive @{term:def:numerical-polarization/degree} for an Enriques @{term:def:numerical-polarization/polarization}. Its universal K3 cover also has a nonsymplectic @{term:def:endomorphism-monoid/involution} whose fixed locus contains a curve, so the stable-pair theory of K3 surfaces with such @{term:def:endomorphism-monoid/involutions} applies [@AE22].
+The degree-six polarized Enriques model arising from Enriques' original construction has a stable-pair compactification described for a four-dimensional subfamily [@Sch22]. The full family has dimension ten. Numerical @{term:def:degree-line-bundle-curve/degree} two is the smallest positive @{term:def:numerical-polarization/degree} for an Enriques @{term:def:numerical-polarization/polarization}. Its universal K3 cover also has a nonsymplectic @{term:def:endomorphism-monoid/involution} whose fixed locus contains a curve, so the stable-pair theory of @{term:def:k3-surface/k3-surfaces} with such @{term:def:endomorphism-monoid/involutions} applies [@AE22].
 
 ::: {.theorem #thm:fen2_main title="Compactification of $\fentwo$"}
 
 Let $\ksbacpt{\fentwo}$ denote the @{term:def:ksba-compactification/ksba-compactification} of the moduli space $\fentwo$ of numerically polarized @{term:def:enriques-surface/enriques-surfaces} of @{term:def:numerical-polarization/degree} $2$.
-Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded semifans for the $0$-cusps.
+Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded @{term:def:semitoroidal-compactification/semifans} for the $0$-cusps.
 
 1. The normalization $\normksbacpt{\fentwo}$ is isomorphic to the @{term:def:semitoroidal-compactification} $\semifancpt{\fentwo}{\semitorfan}$ [@AEGS25, Thm. 1.1].
 
@@ -18,10 +18,10 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded s
 :::
 
 ::: {.proof}
-By [@AEGS25, Definition 5.3 and Lemma 5.5] the restriction of the K3 ramification semifan is the collection of folded semifans in the statement.
+By [@AEGS25, Definition 5.3 and Lemma 5.5] the restriction of the K3 ramification @{term:def:semitoroidal-compactification/semifan} is the collection of folded @{term:def:semitoroidal-compactification/semifans} in the statement.
 The normalized @{term:def:codomain-of-a-map/image} $B^\nu$ has this semitoroidal structure.
 The coarse classifying @{term:def:cells/morphism} in [@AEGS25, proof of Theorem 5.9] is an @{term:def:isomorphism-of-objects/isomorphism} on the common dense interior.
-The double-curve comparison there excludes a strictly coarser semifan, so this proper map is finite.
+The double-curve comparison there excludes a strictly coarser @{term:def:semitoroidal-compactification/semifan}, so this proper map is finite.
 It is thus the normalization of its @{term:def:codomain-of-a-map/image}, which is the Enriques stable-pair closure.
 The toroidal loci are the fan cases of [@AEGS25, Lemmas 5.6 and 5.7].
 :::
@@ -44,7 +44,7 @@ There exists a @{term:def:closed-subscheme} $X \subset \fttz$ such that $\fentwo
 
 ::: {.proof}
 
-This is established via an algebraic @{term:def:cells/morphism} of period domains
+This is established via an algebraic @{term:def:cells/morphism} of @{term:def:hsd-period-domain/period-domains}
 $$
 \Psi : \fentwo \to \fttz
 $$
@@ -91,7 +91,7 @@ The $0$-cusps of $\fttz$ are distinguished by the @{term:def:lattice-divisibilit
 The boundary of the @{term:def:ksba-compactification/ksba-compactification} $\ksbacpt{\fentwo}$ has $27$ divisors across five $0$-cusps: $6$ of Type II and $21$ of Type III [@AEGS25 Lem. 5.8].
 The per-cusp counts below are counts of *rays*. A Type II divisor contributes one ray at each $0$-cusp it meets, so the per-cusp Type II counts sum to $13$, not to $6$.
 These counts are obtained from the numbers $4+4$, $2+8$, $3+15$, $4+12$, $5+17$ of Type II and Type III rays of the Coxeter fans [@AEGS25, Lem. 5.2] by removing the subgraphs that contain a connected component of irrelevant vertices [@AEGS25, proof of Lem. 5.8].
-Each item gives the topological type of the reduced dual complex $\Gamma(\mcz_0)$ [@AEGS25, Prop. 4.8], the numbers of Type II and Type III rays, and the integral-affine-structure (IAS) @{term:def:endomorphism-monoid/involution} $\iota_{\En,\IA}$ [@AEGS25, Prop. 4.5].
+Each item gives the topological type of the reduced @{term:def:dual-complex} $\Gamma(\mcz_0)$ [@AEGS25, Prop. 4.8], the numbers of Type II and Type III rays, and the integral-affine-structure (IAS) @{term:def:endomorphism-monoid/involution} $\iota_{\En,\IA}$ [@AEGS25, Prop. 4.5].
 The toroidal and semitoroidal cusps are those of @thm:fen2_main(2).
 
 1. Cusp 1: Semitoroidal.
@@ -119,7 +119,7 @@ The toroidal and semitoroidal cusps are those of @thm:fen2_main(2).
 
 ::: {.lemma #lem:enriques-embedding-chain title="Uniqueness of the period-lattice embedding chain"}
 
-The chain of primitive embeddings (@def:primitive-embedding)
+The chain of @{term:def:primitive-embedding/primitive-embeddings}
 $$
 \ten=U\oplus U(2)\oplus E_8(2)
 \hookrightarrow \tdp=U\oplus U(2)\oplus E_8^2
@@ -130,7 +130,7 @@ is unique up to the action of $\Orth(\lkt)$ [@AEGS25, Lem. 2.4].
 
 ::: {.proof}
 
-Taking @{term:def:orthogonal-complement/orthogonal-complements} turns this into the chain $U(2)\hookrightarrow U(2)\oplus E_8(2)\hookrightarrow\lkt$. Nikulin's primitive embedding theorem gives uniqueness of the second inclusion [@Nik80, Thm. 1.14.4]. After scaling by $2$, uniqueness of the first reduces to the embedding $U\hookrightarrow U\oplus E_8$: its perpendicular is $E_8$, which determines the embedding up to isometry. Every isometry of $\tdp$ extends to one of $\lkt$ by the gluing and surjectivity results of [@Nik80, Cor. 1.5.2 and Thm. 3.6.3]. Thus an isometry taking one embedded copy of $\ten$ to another extends over the full chain [@AEGS25, proof of Lem. 2.4].
+Taking @{term:def:orthogonal-complement/orthogonal-complements} turns this into the chain $U(2)\hookrightarrow U(2)\oplus E_8(2)\hookrightarrow\lkt$. Nikulin's @{term:def:primitive-embedding} theorem gives uniqueness of the second inclusion [@Nik80, Thm. 1.14.4]. After scaling by $2$, uniqueness of the first reduces to the embedding $U\hookrightarrow U\oplus E_8$: its perpendicular is $E_8$, which determines the embedding up to isometry. Every isometry of $\tdp$ extends to one of $\lkt$ by the gluing and surjectivity results of [@Nik80, Cor. 1.5.2 and Thm. 3.6.3]. Thus an isometry taking one embedded copy of $\ten$ to another extends over the full chain [@AEGS25, proof of Lem. 2.4].
 :::
 
 ::: {.construction #cons:fen2-cusp-involutions title="The five cusp folding involutions" defines="cusp folding involution; overline-t-en|$\overline{T}_{\mathrm{En}}$; overline-t-d-p|$\overline{T}_{\mathrm{dP}}$; j|$J$"}
@@ -190,7 +190,7 @@ Each $J$ lifts to $\tdp$ by @lem:enriques-folding-lifts, so the five chambers co
 
 ::: {#rmk:archived-diagram-symmetries .remark title="Diagram symmetries"}
 
-The $22$ nodes of the $(18,2,0)_1$ diagram in @fig-k3-cusp-18-2-0-vinberg are numbered $v_1,\ldots,v_{22}$, where $v_i=\alpha_{i-1}$ in the [canonical]{.other-sense} root coordinates. Its diagram automorphism group is the dihedral @{term:def:group/group} $D_4$, generated by the following permutations:
+The $22$ nodes of the $(18,2,0)_1$ diagram in @fig-k3-cusp-18-2-0-vinberg are numbered $v_1,\ldots,v_{22}$, where $v_i=\alpha_{i-1}$ in the [canonical]{.other-sense} root coordinates. Its diagram @{term:def:endomorphism-monoid/automorphism-group} is the dihedral @{term:def:group/group} $D_4$, generated by the following permutations:
 $$
 \begin{aligned}
 \rho={}&(5,9,13,1)(6,10,14,2)(7,11,15,3)\\
@@ -256,13 +256,12 @@ The root lists agree with the construction in
 $22$-root diagram and all $171$ pairings of the $19$-root diagram
 against [@AEGS25, Fig. 5] (`computations/reports/sterk_figure5_adjacency.py`).
 
-For cusp $1$, the first seven folded roots are the paired simple roots
+For cusp $1$, the first seven @{term:def:folded-root/folded-roots} are the paired simple roots
 $\alpha_i+\alpha'_i$ for $i=1,3,4,5,6,7,8$. The next two are
 $v_2+v_{10}=2e'+2f'+\bar\alpha_1+\bar\alpha'_1+\bar\alpha_8+\bar\alpha'_8$
 and $v_{17}+v_{19}=2e'+\bar\alpha_8+\bar\alpha'_8$.
 The remaining roots are $v_{21}$, $v_{22}$, and $v_{18}+v_{20}$.
-For cusp $2$, the corresponding folded
-roots are $w_1+w_{17},\ldots,w_8+w_{10}$, then $w_9$ and
+For cusp $2$, the corresponding @{term:def:folded-root/folded-roots} are $w_1+w_{17},\ldots,w_8+w_{10}$, then $w_9$ and
 $w_{18}+w_{19}$. For cusps $3$--$5$, the fold sums are
 computed in `computations/reports/sterk_figure5_adjacency.py`, and the published @{term:def:elliptic-subdiagram/parabolic}
 incidences are those of @sec-cusp-diagrams-by-moduli-space.

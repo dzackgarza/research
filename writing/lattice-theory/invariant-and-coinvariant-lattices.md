@@ -43,7 +43,7 @@ For $y\in L^G$, invariance of the pairing gives $\beta_L(N_Gx,y)=n\beta_L(x,y)$.
 $$
 n\id_L-N_G=\sum_{g\in G}(\id_L-\rho(g)).
 $$
-Thus $nL_G\subseteq I_G L\subseteq L_G$, proving the @{term:def:saturation} identity and primitivity of $L_G$. The invariant lattice is @{term:def:saturation/primitive} because it is the common @{term:def:kernel-cokernel} of the maps $\rho(g)-\id_L$. Its @{term:def:orthogonal-complement/orthogonal-complement} $L_G$ is @{term:def:polarization/nondegenerate} because $L^G_\bQ$ is @{term:def:polarization/nondegenerate} in $L_\bQ$.
+Thus $nL_G\subseteq I_G L\subseteq L_G$, proving the @{term:def:saturation} identity and primitivity of $L_G$. The @{term:def:invariant_coinvariant_lattices/invariant-lattice} is @{term:def:saturation/primitive} because it is the common @{term:def:kernel-cokernel} of the maps $\rho(g)-\id_L$. Its @{term:def:orthogonal-complement/orthogonal-complement} $L_G$ is @{term:def:polarization/nondegenerate} because $L^G_\bQ$ is @{term:def:polarization/nondegenerate} in $L_\bQ$.
 
 Passing the @{term:not:lattice-basic-invariants} through $L/I_G L$ gives $\ker\bar\nu_G=L_G/I_G L=\coker(\kappa_G)$ and $\coker\bar\nu_G=\coker(\nu_G)$. The displayed identity also yields $nL\subseteq L^G+L_G$, so $C_G$ is finite and $n$-torsion. Finally $\nu_G(s)=ns$ for $s\in L^G$, establishing the same annihilator for $\coker(\nu_G)$; that for $\coker(\kappa_G)$ follows from $nL_G\subseteq I_G L$.
 :::
@@ -118,11 +118,11 @@ $$
 L_{J_G}=L^G,\qquad
 L_G=\Sat_L\qty{\sum_{\substack{\mathfrak p\in\mathcal P_G\\\mathfrak p\ne J_G}}L_{\mathfrak p}}.
 $$
-Thus invariant lattices are trivial integral isotypic components, and geometric coinvariants are @{term:def:saturation/saturations} of the nontrivial components.
+Thus @{term:def:invariant_coinvariant_lattices/invariant-lattices} are trivial integral isotypic components, and geometric coinvariants are @{term:def:saturation/saturations} of the nontrivial components.
 :::
 
 ::: {.proof}
-The integral @{term:def:group/group} ring is an order in the semisimple rational algebra $\bQ[G]$, so $\Delta_G$ is @{term:def:injective-map/injective} with finite @{term:def:kernel-cokernel/cokernel}. Let $d>0$ annihilate this @{term:def:kernel-cokernel/cokernel}. For each $\mathfrak p$, choose $a_{\mathfrak p}\in\bZ[G]$ mapping to $d$ in its factor and zero in all others. Since $\Delta_G$ is injective, $\sum_{\mathfrak p}a_{\mathfrak p}=d$ and $\mathfrak p\,a_{\mathfrak p}=0$. Consequently $a_{\mathfrak p}L\subseteq L_{\mathfrak p}$ and $dL\subseteq\sum L_{\mathfrak p}$, proving finite @{term:def:index} and the annihilator containment. Each $L_{\mathfrak p}$ is @{term:def:saturation/saturated} as an intersection of @{term:def:kernel-cokernel/kernels} on the torsion-free module (@def:free-module) $L$.
+The integral @{term:def:group/group} ring is an order in the semisimple rational algebra $\bQ[G]$, so $\Delta_G$ is @{term:def:injective-map/injective} with finite @{term:def:kernel-cokernel/cokernel}. Let $d>0$ annihilate this @{term:def:kernel-cokernel/cokernel}. For each $\mathfrak p$, choose $a_{\mathfrak p}\in\bZ[G]$ mapping to $d$ in its factor and zero in all others. Since $\Delta_G$ is injective, $\sum_{\mathfrak p}a_{\mathfrak p}=d$ and $\mathfrak p\,a_{\mathfrak p}=0$. Consequently $a_{\mathfrak p}L\subseteq L_{\mathfrak p}$ and $dL\subseteq\sum L_{\mathfrak p}$, proving finite @{term:def:index} and the annihilator containment. Each $L_{\mathfrak p}$ is @{term:def:saturation/saturated} as an intersection of @{term:def:kernel-cokernel/kernels} on the @{term:def:torsion-free-module} (@def:free-module) $L$.
 
 Every simple rational $G$-module admits a $G$-invariant positive-definite rational @{term:def:form-axioms} and hence is self-dual. Thus the group-ring @{term:def:endomorphism-monoid/involution} $g\mapsto g^{-1}$ fixes each [minimal]{.other-sense} prime, making $a_{\mathfrak p}$ self-adjoint. For $x\in L_{\mathfrak p}$ and $y\in L_{\mathfrak q}$ with $\mathfrak p\ne\mathfrak q$, $a_{\mathfrak p}x=dx$ while $a_{\mathfrak p}y=0$, so $d\beta_L(x,y)=\beta_L(x,a_{\mathfrak p}y)=0$. This gives orthogonality; nondegeneracy follows because the components span $L_\bQ$.
 
@@ -130,7 +130,7 @@ The quotient $\bZ[G]/J_G=\bZ$ identifies $L_{J_G}=L^G$. The other components lie
 :::
 
 ::: {.example #ex:integral-cyclic-three-isotypic title="The regular lattice of a cyclic group of order three"}
-Let $G=C_3=\generators{g}$ and let $L=\bZ[G]$ carry the orthonormal integral bilinear form on the @{term:def:based-module} $(1,g,g^2)$. The [regular]{.other-sense} left action @{term:def:form-categories/preserves} this form. The @{term:def:minimal-prime-ideal/minimal-prime-ideals} of $\bZ[C_3]\isoto\bZ[t]/(t^3-1)$ are $(t-1)$ and $(t^2+t+1)$. Their integral isotypic @{term:def:lattice/lattices} are
+Let $G=C_3=\generators{g}$ and let $L=\bZ[G]$ carry the @{term:def:orthonormal-basis/orthonormal} integral bilinear form on the @{term:def:based-module} $(1,g,g^2)$. The [regular]{.other-sense} left action @{term:def:form-categories/preserves} this form. The @{term:def:minimal-prime-ideal/minimal-prime-ideals} of $\bZ[C_3]\isoto\bZ[t]/(t^3-1)$ are $(t-1)$ and $(t^2+t+1)$. Their integral isotypic @{term:def:lattice/lattices} are
 $$
 L_{(t-1)}=\bZ(1+g+g^2),\qquad
 L_{(t^2+t+1)}=(g-1)\bZ[C_3]
@@ -175,7 +175,7 @@ Each left-hand side lies in $M_\bQ$; primitivity gives $L\cap M_\bQ=M$, hence $n
 :::
 
 ::: {.theorem #thm:unimodular-finite-group-gluing title="Discriminant gluing of a finite isometry group"}
-Let $L$ be an @{term:def:even-lattice/even} unimodular lattice (@def:unimodular) and let $\rho\colon G\too\Orth(L)$ be an action of a finite @{term:def:group/group} of order $n$. Put $S=L^G$ and $T=L_G$. The @{term:def:primitive-embedding/primitive}-complement gluing correspondence of @thm:nikulin-gluing supplies a quadratic anti-isometry
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} and let $\rho\colon G\too\Orth(L)$ be an action of a finite @{term:def:group/group} of order $n$. Put $S=L^G$ and $T=L_G$. The @{term:def:primitive-embedding/primitive}-complement gluing correspondence of @thm:nikulin-gluing supplies a quadratic anti-isometry
 $$
 \gamma_G\colon A_{S,q}\xrightarrow{\sim}A_{T,q}(-1),
 $$
@@ -321,7 +321,7 @@ Thus multiplication by $2$ annihilates $A_{L^\pm}^\sharp$, so $L^\pm$ is $2$-ele
 ## Involution gluing and discriminant forms {#sec-involution-gluing}
 
 ::: {.corollary #cor:unimodular-involution-gluing title="Gluing of invariant and coinvariant lattices of an involution"}
-Let $L$ be an @{term:def:even-lattice/even} unimodular lattice (@def:unimodular) and let $I\in\Orth(L)$ be an @{term:def:endomorphism-monoid/involution}. Put $S=L^{\generators{I}}$ and $T=L_{\generators{I}}$. The gluing graph of @thm:unimodular-finite-group-gluing is a quadratic anti-isometry
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} and let $I\in\Orth(L)$ be an @{term:def:endomorphism-monoid/involution}. Put $S=L^{\generators{I}}$ and $T=L_{\generators{I}}$. The gluing graph of @thm:unimodular-finite-group-gluing is a quadratic anti-isometry
 $$
 \gamma_I\colon A_{S,q}\xrightarrow{\sim}A_{T,q}(-1)
 $$

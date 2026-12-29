@@ -11,7 +11,7 @@ A @{term:def:torsion-pairing/torsion-linking-pairing} is a bilinear form
 $$
 b\colon T\tensor_RT\longrightarrow K/R
 $$
-with $T$ of finite length; equivalently, it is an object of $\mathcal B_{R,K/R}^{\mathrm{fl}}$. The left and right adjoints and their complete @{term:def:pairing-adjoints/radical}–@{term:def:pairing-adjoints/coradical} exact sequences are the restrictions of @def:pairing-adjoints.
+with $T$ @{term:def:module-of-finite-length/of-finite-length}; equivalently, it is an object of $\mathcal B_{R,K/R}^{\mathrm{fl}}$. The left and right adjoints and their complete @{term:def:pairing-adjoints/radical}–@{term:def:pairing-adjoints/coradical} exact sequences are the restrictions of @def:pairing-adjoints.
 :::
 
 ::: {.definition #def:torsion-Pontryagin-dual title="The dual of a finite torsion module" defines="torsion dual; t-dagger|$T^\dagger$; evaluation morphism; eta-t|$\eta_T$; dual"}
@@ -25,9 +25,9 @@ The @{term:def:cells/morphism} $\eta_T$ is induced by evaluation $T\tensor_RT^\d
 :::
 
 ::: {.proposition #prop:torsion-duality-exact title="Exact self-duality of finite torsion modules"}
-The contravariant functor $(-)^\dagger$ is @{term:def:exact-complex/exact} on the category of finite-length $R$-modules. The map $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} for every finite-length torsion module $T$. If $R$ is not a field, every finite-length module is torsion; if $R=K$ is a field, then $T^\dagger=0$ and $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} exactly when $T=0$.
+The contravariant functor $(-)^\dagger$ is @{term:def:exact-complex/exact} on the category of finite-length $R$-modules. The map $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} for every finite-length @{term:def:torsion-module} $T$. If $R$ is not a field, every finite-length module is torsion; if $R=K$ is a field, then $T^\dagger=0$ and $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} exactly when $T=0$.
 
-For a short exact sequence (@def:exact-complex)
+For a @{term:def:exact-complex/short-exact-sequence}
 $$
 0\too T_1\too T_2\too T_3\too0
 $$
@@ -41,7 +41,7 @@ is exact, and $T^\dagger$ has the same finite @{term:def:module-of-finite-length
 ::: {.proof}
 The module $K/R$ is injective. Indeed, every nonzero ideal $I$ is @{term:def:projective-module/projective} (see [@stacks-0AUW]), so a map $I\to K/R$ lifts to a map $g\colon I\to K$. Choose $0\ne a\in I$; linearity gives $a g(x)=x g(a)$ for $x\in I$, so $g(x)=cx$ with $c=g(a)/a\in K$. Multiplication by $c$ extends $g$ to $R$, and composition with $K\to K/R$ extends the original map. Baer's criterion [@stacks-0AVF] gives injectivity, hence exactness of $\Hom_R(-,K/R)$.
 
-A finite-length torsion module is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The @{term:def:torsion-Pontryagin-dual/dual} of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same @{term:def:module-of-finite-length/length}. The evaluation pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the cyclic module with its double @{term:def:torsion-Pontryagin-dual/dual}. Finite direct sums give $\eta_T$ and the asserted local @{term:def:module-of-finite-length/lengths}.
+A finite-length @{term:def:torsion-module} is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The @{term:def:torsion-Pontryagin-dual/dual} of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same @{term:def:module-of-finite-length/length}. The evaluation pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the @{term:def:cyclic-module} with its double @{term:def:torsion-Pontryagin-dual/dual}. Finite direct sums give $\eta_T$ and the asserted local @{term:def:module-of-finite-length/lengths}.
 
 If $R$ is not a field, every [maximal]{.other-sense} ideal is nonzero, so a composition series of a finite-length module has torsion factors and the module is torsion. If $R=K$, then $K/R=0$ and $\eta_T$ is the zero map $T\to0$, proving the remaining assertions.
 :::

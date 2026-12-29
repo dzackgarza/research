@@ -31,14 +31,14 @@ $$
 $$
 Its rows are the coordinates of these classes in the cohomology @{term:def:based-module} [dual]{.other-sense} to the transported cycles. Replacing the frame by $\omega'_j=\sum_l C_{jl}\omega_l$ and the cycles by $\Sigma'_i=\sum_l\Sigma_l B_{li}$ gives $\Pi'=C\Pi B$. Left multiplication @{term:def:group-orbit/preserves} the row space. Right multiplication expresses that same subspace in the new coordinates.
 
-Transport on the universal cover $\widetilde M$ therefore gives a holomorphic map to $\Gr(p,H^m(X,\CC))$. For a polarized variation the full Hodge filtration gives the @{term:def:period-map/period-map} $\mathcal P\colon M\to\mathcal D/\Gamma$, where $\mathcal D$ classifies filtrations of the prescribed @{term:def:polarized-integral-vhs/hodge-numbers} satisfying the Hodge--Riemann relations and $\Gamma$ is the @{term:def:transport-and-monodromy/monodromy-group}. The row space above records its top filtration piece.
+Transport on the universal cover $\widetilde M$ therefore gives a @{term:def:calculus-holomorphic-map/holomorphic-map} to $\Gr(p,H^m(X,\CC))$. For a polarized variation the full Hodge filtration gives the @{term:def:period-map/period-map} $\mathcal P\colon M\to\mathcal D/\Gamma$, where $\mathcal D$ classifies filtrations of the prescribed @{term:def:polarized-integral-vhs/hodge-numbers} satisfying the Hodge--Riemann relations and $\Gamma$ is the @{term:def:transport-and-monodromy/monodromy-group}. The row space above records its top filtration piece.
 
-When $p=1$, as for a K3 surface, choose a local generator $\Omega_t$ of the Hodge line and put $\omega_i(t)=\int_{\Sigma_i(t)}\Omega_t$. The @{term:def:period-map/projective-period-map} in a @{term:def:calculus-horizontal-section/flat} marking is
+When $p=1$, as for a @{term:def:k3-surface/k3-surface}, choose a local generator $\Omega_t$ of the Hodge line and put $\omega_i(t)=\int_{\Sigma_i(t)}\Omega_t$. The @{term:def:period-map/projective-period-map} in a @{term:def:calculus-horizontal-section/flat} marking is
 $$
 \omega\colon\widetilde M\to\PP(H^m(X,\CC)),\qquad
 \tilde t\longmapsto P_{X_t,\tilde t}=[\omega_0(t):\cdots:\omega_{k-1}(t)].
 $$
-For a marked K3 surface with marking $\varphi\colon H^2(X_t,\ZZ)\isoto\lkt$, the @{term:def:period-map/period-point} is the line $\varphi_{\CC}(H^{2,0}(X_t))\subset\lkt\otimes\CC$. Rescaling $\Omega_t$ fixes the point. A deck transformation acts on it by @{term:def:projective-action/projective-monodromy}. Over $M$ the Hodge line defines a section of the projectivized cohomology bundle, and the marked @{term:def:period-map/period} descends to the quotient by $\Gamma$. A global @{term:def:calculus-horizontal-section/flat} marking gives a map to the fixed projective space itself.
+For a marked @{term:def:k3-surface/k3-surface} with marking $\varphi\colon H^2(X_t,\ZZ)\isoto\lkt$, the @{term:def:period-map/period-point} is the line $\varphi_{\CC}(H^{2,0}(X_t))\subset\lkt\otimes\CC$. Rescaling $\Omega_t$ fixes the point. A deck transformation acts on it by @{term:def:projective-action/projective-monodromy}. Over $M$ the Hodge line defines a section of the projectivized cohomology bundle, and the marked @{term:def:period-map/period} descends to the quotient by $\Gamma$. A global @{term:def:calculus-horizontal-section/flat} marking gives a map to the fixed @{term:def:projective-morphism-of-schemes} itself.
 :::
 
 ## From the family equation to monodromy
@@ -101,7 +101,7 @@ $$
 Its eigenvalues $\zeta^{-1},\zeta$ agree with the continuation factors for the two rows of the @{term:def:period-map}.
 :::
 
-[^elliptic-period-implementations]: For the scalar equation, see Lairez's Magma package `periods` [@Lai15, §8] and Koutschan's `HolonomicFunctions`. An annihilating operator can have higher order than the [minimal]{.other-sense} operator derived here. For the connection matrix, Movasati describes `gaussmaninmatrix` in the Singular library `foliation.lib` [@Mov21, §20.3]. Compare the result in the ordered @{term:def:based-module} $(\omega,\eta)$. Numerical continuation with `ore_algebra` starts from a supplied differential operator. Comparison with integral cycles is a further step.
+[^elliptic-period-implementations]: For the scalar equation, see Lairez's [Magma]{.other-sense} package `periods` [@Lai15, §8] and Koutschan's `HolonomicFunctions`. An annihilating operator can have higher order than the [minimal]{.other-sense} operator derived here. For the connection matrix, Movasati describes `gaussmaninmatrix` in the Singular library `foliation.lib` [@Mov21, §20.3]. Compare the result in the ordered @{term:def:based-module} $(\omega,\eta)$. Numerical continuation with `ore_algebra` starts from a supplied differential operator. Comparison with integral cycles is a further step.
 
 ::: {.corollary #cor:pf-unipotent-monodromy title="Unipotence and the logarithm of monodromy"}
 
@@ -148,7 +148,7 @@ The Jordan type of the monodromy in any @{term:def:based-module} of $H^1(X_t,\CC
 
 ::: {.proof}
 
-The monodromy is induced by parallel transport (@rmk:calculus-flat-analytic) along a @{term:def:based-loop} in the [base]{.other-sense}, which is a homeomorphism of the @{term:def:fiber-cofiber}.
+The monodromy is induced by @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) along a @{term:def:based-loop} in the [base]{.other-sense}, which is a homeomorphism of the @{term:def:fiber-cofiber}.
 It therefore @{term:def:group-orbit/preserves} $H_1(X_t,\ZZ)\cong\ZZ^2$ and $H^1(X_t,\ZZ)$, and its matrix in a $\ZZ$-basis of either lies in $\GL_2(\ZZ)$.
 The matrix $T$ of @ex:legendre-monodromy has the entry $2\pi i\notin\ZZ$.
 The second statement is @cor:pf-unipotent-monodromy(3) applied to the single Jordan block of $T$.

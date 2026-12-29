@@ -21,7 +21,7 @@ Let $\varphi\colon A\to B$ be a homomorphism of @{term:def:operation-axioms/comm
 :::
 
 ::: {.proposition #prop:extension-restriction-adjunction title="Extension and restriction of scalars"}
-Extension of scalars (@def:extension-of-scalars) is left adjoint to restriction of scalars:
+@{term:def:extension-of-scalars/initial-extension-of-scalars} is left adjoint to restriction of scalars:
 $$
 \adj{A\text{-}\mathbf{Mod}}{B\text{-}\mathbf{Mod}}{B\tensor_A-}{\Res_{\varphi}}.
 $$
@@ -69,7 +69,7 @@ Suppose $R$ is an integral [domain]{.other-sense}. An $R$-module is @{term:def:t
 Suppose $R$ is an integral [domain]{.other-sense}. An $R$-module is @{term:def:torsion-free-module/torsion-free} if multiplication by each nonzero element of $R$ is @{term:def:injective-map/injective}.
 :::
 
-Each property is invariant under module @{term:def:isomorphism-of-objects/isomorphisms} and hence specifies a replete @{term:def:subcategory}. For a general ring, a torsion subcategory requires a specified torsion theory.
+Each property is invariant under module @{term:def:isomorphism-of-objects/isomorphisms} and hence specifies a @{term:def:replete-subcategory/replete} @{term:def:subcategory}. For a general ring, a torsion subcategory requires a specified torsion theory.
 
 ::: {.definition #def:based-module title="Bases" defines="basis; based module; bas-i-m|$\operatorname{Bas}_I(M)$; r-mod-bas-i|$R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$; u-bas|$U_{\mathrm{bas}}$; based-modules|based modules; bases|bases; based"}
 
@@ -87,7 +87,7 @@ $$
 U_{\mathrm{bas}}\colon R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I\too R\text{-}\mathbf{Mod}
 $$
 is faithful.
-If $R\ne0$ and $I\ne\varnothing$, it is not full: the endomorphism set of $(R^{(I)},\id)$ consists only of the identity, while the module also has a distinct zero endomorphism. If $R=0$ or $I=\varnothing$, every based module is zero and $U_{\mathrm{bas}}$ is full.
+If $R\ne0$ and $I\ne\varnothing$, it is not full: the endomorphism set of $(R^{(I)},\id)$ consists only of the identity, while the module also has a distinct zero endomorphism. If $R=0$ or $I=\varnothing$, every @{term:def:based-module/based-module} is zero and $U_{\mathrm{bas}}$ is full.
 :::
 
 ::: {.proposition #prop:basis-is-structure title="A basis is structure"}
@@ -96,7 +96,7 @@ The @{term:def:fiber-over-point/fibre} of $U_{\mathrm{bas}}$ over $M$ is equival
 
 By @def:property-structure-stuff a faithful functor with discrete @{term:def:fiber-over-point/fibres} presents structure: a @{term:def:based-module} is a chosen object of the @{term:def:fiber-over-point/fibre}, while freeness of @def:free-module is the property that the @{term:def:fiber-over-point/fibre} be nonempty for some $I$.
 
-A generating frame (@def:generating-frame) requires $e$ to be surjective; a @{term:def:based-module} requires it to be an @{term:def:isomorphism-of-objects/isomorphism}.
+A @{term:def:generating-frame/generating-frame} requires $e$ to be surjective; a @{term:def:based-module} requires it to be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}

@@ -6,7 +6,7 @@ The archived working picture @fig-archived-cusp-correspondence-sketch juxtaposes
 
 ## The Enriques moduli space
 
-@fig-enriques-cusps is the cusp diagram of the moduli space $\fen$ of unpolarized Enriques surfaces [@AEGS25, Fig. 3], and @fig-enriques-coxeter-diagrams gives the corresponding @{term:def:coxeter-diagram/coxeter-diagrams}.
+@fig-enriques-cusps is the cusp diagram of the moduli space $\fen$ of unpolarized @{term:def:enriques-surface/enriques-surfaces} (see [@AEGS25, Fig. 3]), and @fig-enriques-coxeter-diagrams gives the corresponding @{term:def:coxeter-diagram/coxeter-diagrams}.
 
 ::: {#fig-enriques-cusps .figure}
 \input{tikz/fig_Cusp_Diagram_En.tex}
@@ -60,7 +60,7 @@ For roots $h_i$, $h_j$ joined by an @{term:def:signature-two-tits-building/edge}
 2. On the vertex set $\theset{2,\ldots,10}$ of $G_{(10,8,0)_1}$, minus the Gram matrix of the roots is $2$ times the Gram matrix of the simple roots $-(e_1+e_2), e_1-e_2, \ldots, e_7-e_8, e_8$ of $\wB_8$, whose @{term:def:2elementary-roots/short-roots} have square $1$ as in @def:root-system-Bn-Cn. So this @{term:def:elliptic-subdiagram/parabolic} is $\wB_8(2)$.
 3. On the vertex set $\theset{2,\ldots,9}$ of $G_{(9,9,1)_1}$, the same comparison with $\wB_7$ gives $\wB_7(2)$.
 
-Each of these matrices is positive semidefinite of @{term:def:rank-of-free-module/rank} $8$, $8$ and $7$ respectively.
+Each of these matrices is @{term:def:definiteness/positive-semidefinite} of @{term:def:rank-of-free-module/rank} $8$, $8$ and $7$ respectively.
 This is a computation in SageMath with exact rational [arithmetic]{.other-sense}.
 :::
 
@@ -96,7 +96,7 @@ The unique @{term:def:parabolic-subdiagram} $\wB_7(2)$ of $(9, 9, 1)_1$, corresp
 By @thm:coble-cusp-chamber, exactly one of the nine one-node deletions of the @{term:def:coxeter-diagram} $G_{(9, 9, 1)_1}$ is @{term:def:elliptic-subdiagram/parabolic}, and it has type $\tilde B_7(2)$ (@fig-coble-cusp-9-9-1-parabolics).
 So, for the @{term:def:group/group} $\Orth^+(T_\Co)$, the $0$-cusp represented by $v_0$ is incident to exactly one $1$-cusp, and its boundary @{term:def:lattice/lattice} is $(7,7,1)_0$.
 For the @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$, the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$ form $527$ @{term:def:group-orbit/orbits}, one for each nonzero @{term:def:descent-class/isotropic-class} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2), one @{term:def:group-orbit/orbit} per class by @thm:coble-integral-lifting-fibre(1), (2)).
-At cusp $2$ of $\fentwo$, the facet of the unique white node $r_{10}$ has the nine-wall diagram $G_{(9,9,1)_1}$ with the induced bond $8-9$ double (@prop:facet-angles-aegs), and all nine white candidates of [@AEGS25, Fig. 7; @AEGS25, Fig. 8], have perpendicular @{term:def:lattice/lattice} $T_\Co$ (@prop:cusp-white-root-complements).
+At cusp $2$ of $\fentwo$, the @{term:def:facet-maximal-face/facet} of the unique white node $r_{10}$ has the nine-wall diagram $G_{(9,9,1)_1}$ with the induced bond $8-9$ double (@prop:facet-angles-aegs), and all nine white candidates of [@AEGS25, Fig. 7; @AEGS25, Fig. 8], have perpendicular @{term:def:lattice/lattice} $T_\Co$ (@prop:cusp-white-root-complements).
 
 :::
 
@@ -112,7 +112,7 @@ Sterk's cusp diagram for $\fentwo$.
 
 The one-cusps incident to a zero-cusp of $\fentwo$ are represented by @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the Vinberg diagram of $U\oplus E_8^2$ or $U(2)\oplus E_8^2$ that are invariant under the corresponding one of the five folding @{term:def:endomorphism-monoid/involutions}. At cusps $3$ and $5$, the diagram must also contain the roots in which the @{term:def:endomorphism-monoid/involution} includes @{term:def:reflection-in-a-vector/reflections}: $\alpha_{20}$ for cusp $3$, and $\alpha_1,\alpha_3,\ldots,\alpha_{15}$ for cusp $5$. Indeed, a one-cusp is an @{term:def:isotropic-subspace/isotropic} plane in the fixed @{term:def:lattice/lattice}, and an invariant [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} records its @{term:def:isotropic-subspace/isotropic} line in the boundary @{term:def:lattice/lattice} (see [@AEGS25, §3D]).
 
-The blue subdiagram in each published panel is the invariant [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic}; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques @{term:def:elliptic-subdiagram/parabolic} type. Crosses mark @{term:def:reflection-in-a-vector/reflection} roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no @{term:def:form-axioms/symmetric} [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} under these @{term:def:endomorphism-monoid/involutions}, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
+The blue @{term:def:coxeter-subdiagram} in each published panel is the invariant [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic}; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques @{term:def:elliptic-subdiagram/parabolic} type. Crosses mark @{term:def:reflection-in-a-vector/reflection} roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no @{term:def:form-axioms/symmetric} [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} under these @{term:def:endomorphism-monoid/involutions}, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
 
 The invariant [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolics} and their folded types appear in [@AEGS25, Figure 7, p. 594] for cusp $2$ and Figure 8, p. 595 for cusps $1,3,4,5$. Their folded diagrams are computed from the root data in @prop:facet-angles-aegs.
 

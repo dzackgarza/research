@@ -2,9 +2,9 @@
 
 ## Quasi-polarizations and ADE models
 
-The local deformation space of a smooth K3 surface is smooth of dimension
+The local deformation space of a smooth @{term:def:k3-surface/k3-surface} is smooth of dimension
 $20$; this local assertion does not provide a separated coarse moduli
-space of all unpolarized @{term:def:projective-variety/projective} K3 surfaces. For a @{term:def:saturation/primitive}
+space of all unpolarized @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surfaces}. For a @{term:def:saturation/primitive}
 @{term:def:definiteness/hyperbolic} @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} $M\hookrightarrow\lkt$ of @{term:def:rank-of-free-module/rank} $r$,
 fix the positive chamber and quasi-polarization data of
 [@AE23, Definition 2.6]. The marked quasi-polarized moduli space
@@ -18,7 +18,7 @@ $$
 [@AE23, Theorem 2.8].
 
 Let $\Gamma=\{\gamma\in O(\lkt):\gamma|_M=\mathrm{id}\}$.
-The stack of unmarked quasi-polarized K3 surfaces is
+The stack of unmarked quasi-polarized @{term:def:k3-surface/k3-surfaces} is
 $[\mathcal M_M/\Gamma]$. Contracting the curves @{term:def:orthogonal-complement/orthogonal} to the
 quasi-polarization gives its separated ADE moduli stack, whose coarse
 space is $\Omega_{M^\perp}/\Gamma$. The ADE stack is not the quotient
@@ -42,11 +42,11 @@ $$
 $$
 with its integral @{term:def:form-axioms/symmetric} bilinear form; this is the K3 @{term:def:lattice/lattice} of @{term:def:signature} $(3,19)$.
 
-For a connected complex manifold $S$, let $F_{\Kthree}(S)$ be the groupoid of smooth proper holomorphic maps
+For a connected complex manifold $S$, let $F_{\Kthree}(S)$ be the groupoid of smooth proper @{term:def:calculus-holomorphic-map/holomorphic-maps}
 $$
 f\colon\mcx\too S
 $$
-whose @{term:def:base-scheme/fibers} $X_s$ are K3 surfaces, with @{term:def:cells/morphisms} the cartesian @{term:def:isomorphism-of-objects/isomorphisms} over $S$.
+whose @{term:def:base-scheme/fibers} $X_s$ are @{term:def:k3-surface/k3-surfaces}, with @{term:def:cells/morphisms} the cartesian @{term:def:isomorphism-of-objects/isomorphisms} over $S$.
 No @{term:def:numerical-polarization/polarization}, marking, or level structure is part of an object of $F_{\Kthree}$.
 
 For $f\in F_{\Kthree}(S)$, set
@@ -87,7 +87,7 @@ $$
 \iso
 \lkt.
 $$
-A global marking trivializes $\bV_f$ and hence its monodromy representation.
+A global marking trivializes $\bV_f$ and hence its @{term:def:transport-and-monodromy/monodromy-representation}.
 
 For any @{term:def:lattice/lattice} $L$, write
 $$
@@ -115,7 +115,7 @@ $$
 \eta_{s_0}\colon
 H^2(X_{s_0},\ZZ)\iso\lkt.
 $$
-The local system $\bV_f$ has monodromy representation (@def:transport-and-monodromy)
+The local system $\bV_f$ has @{term:def:transport-and-monodromy/monodromy-representation}
 $$
 \rho_{f,s_0}\colon
 \pi_1(S,s_0)
@@ -231,7 +231,7 @@ $$
 c_1(\mcl_s)^2=2d
 $$
 on every @{term:def:base-scheme/fiber}.
-The classes $c_1(\mcl_s)$ form a flat section
+The classes $c_1(\mcl_s)$ form a @{term:def:transport-and-monodromy/flat-section}
 $$
 c_1(\mcl)\in\Gamma(S,\bV_f),
 $$
@@ -303,7 +303,7 @@ $$
 
 ::: {.proof}
 
-Because $c_1(\mcl)$ is a flat section of $\bV_f$, every element
+Because $c_1(\mcl)$ is a @{term:def:transport-and-monodromy/flat-section} of $\bV_f$, every element
 $$
 g\in\operatorname{Mon}(f,s_0,\eta_{s_0})
 \iscontainedin\Orth(\lkt)

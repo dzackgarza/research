@@ -29,7 +29,7 @@ The same scaling shows $\beta_{T_\Co}(v,v) = 2\beta_B(v,v)$ vanishes exactly whe
 
 ::: {.proposition #prop:tco-split-maximal title="$T_\Co$ is a twist with two hyperbolic summands"}
 
-The @{term:def:lattice/lattice} $B\cong\latI_{2,9}$ of @prop:tco-as-twist has no proper integral overlattice and has two @{term:def:hyperbolic-plane/hyperbolic} summands:
+The @{term:def:lattice/lattice} $B\cong\latI_{2,9}$ of @prop:tco-as-twist has no proper integral @{term:def:overlattice} and has two @{term:def:hyperbolic-plane/hyperbolic} summands:
 $$
 B \cong U\oplus U\oplus\latI_{0,7},
 \qquad\text{hence}\qquad
@@ -47,7 +47,7 @@ $$
 
 ::: {.proof}
 
-$B$ is unimodular. Any integral overlattice $B'$ in $B_\QQ$ satisfies $B\subseteq B'\subseteq B^\vee=B$, since every element of $B'$ pairs integrally with $B$; hence $B'=B$.
+$B$ is unimodular. Any integral @{term:def:overlattice} $B'$ in $B_\QQ$ satisfies $B\subseteq B'\subseteq B^\vee=B$, since every element of $B'$ pairs integrally with $B$; hence $B'=B$.
 The @{term:def:lattice/lattice} $U\oplus U\oplus\latI_{0,7}$ is unimodular of @{term:def:signature} $(2,9)$ and @{term:def:odd-lattice/odd}, because $\latI_{0,7}$ is, so it is isometric to $\latI_{2,9}\cong B$ by @thm:indefinite-unimodular-classification.
 Twisting this isometry by $2$ gives the decomposition of $T_\Co = B(2)$, with $\latI_{0,7}(2) = \generators{-2}^{\oplus 7} = A_1^{\oplus 7}$.
 For the quotients, take $e$ to be an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vector of the first @{term:def:hyperbolic-plane/hyperbolic} summand of $B\cong U\oplus U\oplus\latI_{0,7}$; then $e^{\perp B} = \ZZ e\oplus U\oplus\latI_{0,7}$ and $e^{\perp}/e\cong U\oplus\latI_{0,7}\cong\latI_{1,8}$, which is @{term:def:odd-lattice/odd} unimodular of @{term:def:signature} $(1,8)$.
@@ -127,7 +127,7 @@ The zero count follows from $\#\inverseof{\bar q}(0)+\#\inverseof{\bar q}(1) = 2
 
 ::: {.lemma #lem:even-unimodular-mod-two-form title="The mod-$2$ form of an even unimodular lattice"}
 
-Let $M$ be an @{term:def:even-lattice/even} unimodular lattice (@def:unimodular) of @{term:def:rank-of-free-module/rank} $2m$, and define $\bar q_M\colon M/2M\to\bF_2$ by $\bar q_M(x+2M) = \tfrac12\beta_M(x,x)\bmod 2$.
+Let $M$ be an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:rank-of-free-module/rank} $2m$, and define $\bar q_M\colon M/2M\to\bF_2$ by $\bar q_M(x+2M) = \tfrac12\beta_M(x,x)\bmod 2$.
 Then $\bar q_M$ is a quadratic form with @{term:def:polarization/nondegenerate} polar form, it is of plus type, and it has $2^{2m-1}+2^{m-1}$ zeros.
 In particular $\bar q_{U}$, $\bar q_{E_8}$ and $\bar q_{E_{10}}$ have $3$, $136$ and $528$ zeros.
 :::
@@ -182,7 +182,7 @@ For $G = \Orth(A^0,q)$, each of the twelve odd-order $G$-conjugacy classes meeti
 
 ::: {.proof}
 
-In the two-dimensional hyperbolic plane $A_{U(2)}$, let $u,v$ be the two nonzero classes of $q$-value zero; then $u+v$ has $q$-value one.
+In the two-dimensional @{term:def:hyperbolic-plane} $A_{U(2)}$, let $u,v$ be the two nonzero classes of $q$-value zero; then $u+v$ has $q$-value one.
 A nonidentity isometry must exchange $u$ and $v$ and fix $u+v$, so it has order two.
 Hence an [odd]{.other-sense} block action is $\id_{A_{U(2)}}\perp\bar w$ for some $\bar w$ of [odd]{.other-sense} order $n$ in $\operatorname{GO}^+_8(2)$.
 
@@ -329,9 +329,9 @@ By @thm:coble-isotropic-class-orbits, the nonzero @{term:def:descent-class/isotr
 
 Let $B = U\oplus U\oplus\latI_{0,7}$ and $T_\Co = B(2)$ as in @prop:tco-split-maximal, and let $e, f$ be the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) vectors of the first @{term:def:hyperbolic-plane/hyperbolic} summand of $B$, so that in $T_\Co$ they are @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} with $e\cdot f = 2$.
 Then no $g\in\widetilde\Orth^+(T_\Co)$ satisfies $g(\ZZ e) = \ZZ f$.
-So $\Orth^+(T_\Co)$ is transitive on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ (@thm:unpolarized-cusps), and it is transitive on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes by @thm:plane-transitivity-tco. The universal monodromy group of the unmarked cover stack $\mathcal K^{\mathrm{an}}$ (@def:gamma-co-groups(1)) is $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, so the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for that @{term:def:group/group} has one $0$-cusp and one $1$-cusp. The @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$ is different: $\ZZ e$ and $\ZZ f$ lie in distinct @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbits}, and all its line @{term:def:group-orbit/orbits} are indexed by the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2)), with one @{term:def:group-orbit/orbit} over each class (@thm:coble-integral-lifting-fibre(1), (2)). These @{term:conv:stable-subgroup/stable} counts belong to the moduli problem of @cor:coble-invariant-marking-monodromy, not to the unmarked stack.
+So $\Orth^+(T_\Co)$ is transitive on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ (@thm:unpolarized-cusps), and it is transitive on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes by @thm:plane-transitivity-tco. The universal @{term:def:transport-and-monodromy/monodromy-group} of the unmarked cover stack $\mathcal K^{\mathrm{an}}$ (@def:gamma-co-groups(1)) is $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, so the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for that @{term:def:group/group} has one $0$-cusp and one $1$-cusp. The @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$ is different: $\ZZ e$ and $\ZZ f$ lie in distinct @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbits}, and all its line @{term:def:group-orbit/orbits} are indexed by the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2)), with one @{term:def:group-orbit/orbit} over each class (@thm:coble-integral-lifting-fibre(1), (2)). These @{term:conv:stable-subgroup/stable} counts belong to the moduli problem of @cor:coble-invariant-marking-monodromy, not to the unmarked stack.
 
-Put $R=\bar\rho^{-1}(P)$. Then $R$ has four line @{term:def:group-orbit/orbits} (@thm:four-r-orbits), one over each of Sterk's cusps $2,3,4,5$, so $\bD(T_\Co)/R$ has four $0$-cusps (@thm:cusp-fibres-four), and its $1$-cusps and incidence are @thm:cusp-diagram-tco. The actual degree-two monodromy group of @def:coble-family-degree-two is $\Gamma_{\Co,2}=R\intersect\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. @thm:o2-positive-parabolic-families proves that $R$ and $\Gamma_{\Co,2}$ have identical line, plane and flag @{term:def:group-orbit/orbit} sets and endpoint incidence, so the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for the actual $\Gamma_{\Co,2}$ has four $0$-cusps, seven $1$-cusps and the same incidence.
+Put $R=\bar\rho^{-1}(P)$. Then $R$ has four line @{term:def:group-orbit/orbits} (@thm:four-r-orbits), one over each of Sterk's cusps $2,3,4,5$, so $\bD(T_\Co)/R$ has four $0$-cusps (@thm:cusp-fibres-four), and its $1$-cusps and incidence are @thm:cusp-diagram-tco. The actual degree-two @{term:def:transport-and-monodromy/monodromy-group} of @def:coble-family-degree-two is $\Gamma_{\Co,2}=R\intersect\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. @thm:o2-positive-parabolic-families proves that $R$ and $\Gamma_{\Co,2}$ have identical line, plane and flag @{term:def:group-orbit/orbit} sets and endpoint incidence, so the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for the actual $\Gamma_{\Co,2}$ has four $0$-cusps, seven $1$-cusps and the same incidence.
 :::
 
 ::: {.proof}

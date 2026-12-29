@@ -24,7 +24,7 @@ The category is @{term:def:monoidal-category/strict} when $\tensor$ is @{term:de
 
 ::: {.theorem #thm:coherence title="Coherence"}
 
-In a monoidal category (@def:monoidal-category), every diagram built from instances of $\alpha$, $\lambda$, $\varrho$, identities, and $\tensor$ commutes (@def:commutative-diagram); equivalently, every monoidal category is monoidally equivalent to a strict (@def:monoidal-category) one [@Mac98, §VII.2].
+In a @{term:def:monoidal-category}, every diagram built from instances of $\alpha$, $\lambda$, $\varrho$, identities, and $\tensor$ commutes (@def:commutative-diagram); equivalently, every @{term:def:monoidal-category} is monoidally equivalent to a strict (@def:monoidal-category) one [@Mac98, §VII.2].
 :::
 
 ::: {.proof}
@@ -36,7 +36,7 @@ By @thm:coherence, write $a_1\tensor\cdots\tensor a_n$ without parentheses.
 
 ::: {.example #ex:cartesian-monoidal title="Cartesian and cocartesian structures"}
 
-Let $B$ have finite products. Choose a product $a\times b$ for each pair of objects and a terminal object $e$. For @{term:def:cells/morphisms} $f\colon a\to a'$ and $g\colon b\to b'$, define
+Let $B$ have finite products. Choose a product $a\times b$ for each pair of objects and a @{term:def:initial-terminal} $e$. For @{term:def:cells/morphisms} $f\colon a\to a'$ and $g\colon b\to b'$, define
 $$
 f\times g=\langle f\pi_1,g\pi_2\rangle\colon a\times b\longrightarrow a'\times b',
 $$
@@ -63,7 +63,7 @@ For a commutative ring $R$, tensor product and direct sum give the monoidal stru
 ::: {.definition #def:braided-symmetric title="Braided and symmetric structures" defines="braiding; symmetric monoidal category; symmetric"}
 
 A @{term:def:braided-symmetric} on a @{term:def:monoidal-category} is a natural @{term:def:isomorphism-of-objects/isomorphism} $\gamma_{a,b}\colon a\tensor b\cong b\tensor a$ satisfying the two hexagon conditions relating $\gamma$ to $\alpha$.
-A @{term:def:monoidal-category} is @{term:def:braided-symmetric/symmetric} when it is equipped with a braiding satisfying
+A @{term:def:monoidal-category} is @{term:def:braided-symmetric/symmetric} when it is equipped with a @{term:def:braided-symmetric} satisfying
 $$
 \gamma_{a,b}\circ\gamma_{b,a}=1,
 \qquad
@@ -124,7 +124,7 @@ is an @{term:def:isomorphism-of-objects/isomorphism} by [@Lam99, (2.9) and (2.11
 
 ::: {.proof}
 
-By the @{term:def:dualizable-object/dual} @{term:def:based-module} lemma for a finitely generated projective module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
+By the @{term:def:dualizable-object/dual} @{term:def:based-module} lemma for a @{term:def:finitely-generated-projective-module} module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
 $$
 a=\sum_{i=1}^n a_i\,f_i(a)
 \qquad\text{for all }a\in A.
@@ -138,7 +138,7 @@ $$
 
 The first triangle identity sends $a$ to $\sum_i a_i\tensor f_i\tensor a$ and then to $\sum_i a_if_i(a)=a$.
 The second sends $f$ to $\sum_i f\tensor a_i\tensor f_i$ and then to $\sum_i f(a_i)f_i=f$.
-Thus $(A^\vee,\operatorname{coev}_A,\operatorname{ev}_A)$ exhibits $A$ as dualizable.
+Thus $(A^\vee,\operatorname{coev}_A,\operatorname{ev}_A)$ exhibits $A$ as @{term:def:dualizable-object}.
 
 If $\varepsilon_A(a)=0$, then $f_i(a)=0$ for every $i$, so $a=\sum_i a_if_i(a)=0$.
 Given $\varphi\in A^{\vee\vee}$, put $a\definedas\sum_i a_i\,\varphi(f_i)$.
@@ -152,7 +152,7 @@ Hence the $R$-linear map $\varepsilon_A$ is bijective, and so an @{term:def:isom
 
 ## Internal algebraic objects {#sec-internal-objects}
 
-::: {.definition #def:monoid-object title="Monoid objects" defines="monoid in a monoidal category"}
+::: {.definition #def:monoid-object title="Monoid objects" defines="monoid in a monoidal category; monoid; monoids"}
 
 A @{term:def:monoid-object} $\langle B,\otimes,e\rangle$ is a triple $\langle c,\mu,\eta\rangle$ consisting of an object $c\in B$ and @{term:def:cells/morphisms}
 $$
@@ -177,13 +177,13 @@ A @{term:def:cells/morphism} of @{term:def:semigroup-monoid/monoids} is a @{term
 
 ::: {.example #ex:monoid-object-instances title="Instances"}
 
-A monoid in $(\mathbf{Set},\times,1)$ is a monoid in the sense of @def:semigroup-monoid, the two unit laws for $\eta$ becoming the unit laws for the element $\eta(*)$.
+A @{term:def:monoid-object/monoid} in $(\mathbf{Set},\times,1)$ is a @{term:def:semigroup-monoid/monoid} in the sense of @def:semigroup-monoid, the two unit laws for $\eta$ becoming the unit laws for the element $\eta(*)$.
 
-For a commutative ring $R$, a monoid in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is an associative unital $R$-algebra.
-A monoid in the @{term:def:monoidal-category/strict-monoidal-category} of endofunctors of a category, with $\tensor$ composition, is a monad [@Mac98, §VII.3 and §VI.1].
+For a commutative ring $R$, a @{term:def:monoid-object/monoid} in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is an associative unital $R$-algebra.
+A @{term:def:monoid-object/monoid} in the @{term:def:monoidal-category/strict-monoidal-category} of endofunctors of a category, with $\tensor$ composition, is a monad [@Mac98, §VII.3 and §VI.1].
 :::
 
-::: {.definition #def:group-object title="Group objects" defines="group object; group; groups"}
+::: {.definition #def:group-object title="Group objects" defines="group object; group; groups; Group objects; group-objects-2|group objects"}
 
 Let $\mcc$ have finite products and a @{term:def:initial-terminal} $1$.
 A @{term:def:group-object} of $\mcc$ is a @{term:def:semigroup-monoid/monoid} $\langle c,\mu,\eta\rangle$ for the cartesian structure together with a @{term:def:cells/morphism} $\zeta\colon c\to c$ such that
@@ -197,10 +197,10 @@ where $\delta\colon c\to c\times c$ is the diagonal (@def:diagonal-morphism) and
 
 ::: {.remark #rmk:group-objects-of-set-top-man title="Classical, topological and Lie groups"}
 
-Group objects of $\mathbf{Set}$, of $\mathbf{Top}$, and of the category of @{term:def:smooth-manifold/smooth-manifolds} are @{term:def:group/classical-groups}, topological @{term:def:group/groups}, and Lie @{term:def:real-lie-group/groups}; in particular $\mathbf{Grp}=\operatorname{Grp}(\mathbf{Set})$.
+@{term:def:group-object/group-objects} of $\mathbf{Set}$, of $\mathbf{Top}$, and of the category of @{term:def:smooth-manifold/smooth-manifolds} are @{term:def:group/classical-groups}, topological @{term:def:group/groups}, and Lie @{term:def:real-lie-group/groups}; in particular $\mathbf{Grp}=\operatorname{Grp}(\mathbf{Set})$.
 :::
 
-The inverse axiom uses the diagonal, which the cartesian structure supplies; group objects are therefore defined for a cartesian monoidal structure, while monoid objects need only the data of @def:monoidal-category.
+The inverse axiom uses the diagonal, which the cartesian structure supplies; @{term:def:group-object/group-objects-2} are therefore defined for a cartesian monoidal structure, while @{term:def:monoid-object/monoid} objects need only the data of @def:monoidal-category.
 
 ## The Grothendieck group of a monoidal structure {#sec-k0}
 
@@ -221,7 +221,7 @@ The @{term:def:k0-monoidal} of $S$ is $K_0(S)=\pi_0K(S)$ (@def:monoidal-k-space)
 :::
 
 ::: {.proposition #prop:k0-group-completion title="The group-completion property of monoidal K-theory"}
-The [canonical]{.other-sense} map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exhibits $K_0(S)$ as the universal abelian @{term:def:group/group} completion of the commutative monoid $\pi_0(C)$ [@Wei13, Ch. IV, Lemma 4.3.1].
+The [canonical]{.other-sense} map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exhibits $K_0(S)$ as the universal abelian @{term:def:group/group} completion of the commutative @{term:def:semigroup-monoid/monoid} $\pi_0(C)$ [@Wei13, Ch. IV, Lemma 4.3.1].
 :::
 
 ::: {.proof}

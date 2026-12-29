@@ -18,7 +18,7 @@ An @{term:def:enriques-surface} $Y$ is @{term:def:nodal-enriques-surface/nodal} 
 
 ::: {.definition #def:nodal-enriques-family title="Families of nodal Enriques surfaces" defines="nodal Enriques family; mc-m-nod|$\mcM_{\Nod}$"}
 
-Over a complex scheme $B$, a @term:def:nodal-enriques-family is a smooth proper family of algebraic spaces $Y\to B$ with every @{term:def:base-scheme/geometric-fibre} a nodal Enriques surface. These families, with cartesian @{term:def:isomorphism-of-objects/isomorphisms}, define $\mcM_{\Nod}$ on the fppf site. A chosen nodal curve, @{term:def:numerical-polarization/polarization}, and K3 cover are separate extra data.
+Over a @{term:def:calculus-integrable/complex-scheme} $B$, a @term:def:nodal-enriques-family is a smooth proper family of algebraic spaces $Y\to B$ with every @{term:def:base-scheme/geometric-fibre} a @{term:def:nodal-enriques-surface}. These families, with cartesian @{term:def:isomorphism-of-objects/isomorphisms}, define $\mcM_{\Nod}$ on the fppf site. A chosen @{term:def:nodal-curve/nodal-curve}, @{term:def:numerical-polarization/polarization}, and K3 cover are separate extra data.
 :::
 
 ::: {.definition #def:nodal-enriques-curve-family title="A chosen nodal curve in a family" defines="nodal Enriques family with a chosen curve; mc-m-nod-curve|$\mcM_{\Nod}^{\mathrm{curve}}$"}
@@ -43,24 +43,24 @@ The fibrewise polarized and numerically polarized objects are those of [@GH15, �
 
 ::: {.proposition #prop:nodal-enriques-period-locus title="The nodal period locus"}
 
-Let $\mch_{-4,\mathrm{ev}}$ be the union of hyperplanes in the Enriques period domain @{term:def:orthogonal-complement/orthogonal} to primitive vectors $v\in\ten$ with $v^2=-4$ and $\divisibility_{\ten}(v)=2$. The @{term:def:hsd-period-domain/period} locus parametrizing nodal Enriques surfaces is
+Let $\mch_{-4,\mathrm{ev}}$ be the union of hyperplanes in the Enriques @{term:def:hsd-period-domain/period-domain} @{term:def:orthogonal-complement/orthogonal} to @{term:def:saturation/primitive-vectors} $v\in\ten$ with $v^2=-4$ and $\divisibility_{\ten}(v)=2$. The @{term:def:hsd-period-domain/period} locus parametrizing @{term:def:nodal-enriques-surface/nodal-enriques-surfaces} is
 $$
 F_{\Nod}=\qty{\mch_{-4,\mathrm{ev}}\setminus\mch_{-2}}/\Orth(\ten),
 $$
-with the two-component period-domain convention. It is @{term:def:irreducible-closed-subset/irreducible} and quasiprojective of dimension nine [@CDL25, Theorem 5.6.2; @GH15, §3]. For a very general nodal Enriques surface, the Picard @{term:def:lattice/lattice} of its K3 cover and its @{term:def:orthogonal-complement/orthogonal-complement} are
+with the two-component period-domain convention. It is @{term:def:irreducible-closed-subset/irreducible} and quasiprojective of dimension nine [@CDL25, Theorem 5.6.2; @GH15, §3]. For a very general @{term:def:nodal-enriques-surface}, the Picard @{term:def:lattice/lattice} of its K3 cover and its @{term:def:orthogonal-complement/orthogonal-complement} are
 $$
 S_{\Nod} = \generators{-4}\oplus U \oplus E_8(2),
 \qquad
 T_{\Nod} \definedas S_{\Nod}^\perp \cong \generators{4}\oplus U \oplus E_8(2),
 $$
-where the primitive embedding is the Cayley-lattice embedding of [@CDL25, Definition 5.6.3 and the following paragraph].
+where the @{term:def:primitive-embedding} is the Cayley-lattice embedding of [@CDL25, Definition 5.6.3 and the following paragraph].
 :::
 
 ::: {.proof}
-The difference of the two disjoint lifts of a nodal curve has square $-4$.
+The difference of the two disjoint lifts of a @{term:def:nodal-curve/nodal-curve} has square $-4$.
 Its pairing with an anti-invariant vector is twice the pairing with either chosen lift, up to sign.
-It is @{term:def:saturation/primitive} by evenness, so its @{term:def:lattice-divisibility/divisibility} is two since the discriminant group has @{term:def:exponent-of-abelian-group/exponent} two.
-Conversely [@Nam85, Proposition 6.2] gives a nodal Enriques surface on these @{term:not:hyperbolic-polytope-setting/mirrors} away from the root arrangement.
+It is @{term:def:saturation/primitive} by evenness, so its @{term:def:lattice-divisibility/divisibility} is two since the @{term:def:metric-dual/discriminant-group} has @{term:def:exponent-of-abelian-group/exponent} two.
+Conversely [@Nam85, Proposition 6.2] gives a @{term:def:nodal-enriques-surface} on these @{term:not:hyperbolic-polytope-setting/mirrors} away from the root arrangement.
 The single @{term:def:group-orbit/orbit} in [@Nam85, Theorem 2.15] and the @{term:def:period-map/period} theorem [@CDL25, Theorem 5.6.2] give irreducibility and quasi-projectivity.
 Each @{term:not:hyperbolic-polytope-setting/mirror} cuts the ten-dimensional [domain]{.other-sense} by one dimension.
 
@@ -84,21 +84,21 @@ $$
 j_2\colon ((e,f), x) \mapsto \qty{(\tilde f,\ 2\tilde e + \tilde f + h),\ x},
 $$
 the identity on the $E_8(2)$ factor, is the composite $\tau\circ j_1\circ\sigma$, where $\sigma$ is the isometry $e\leftrightarrow f$ of $\sen$ and $\tau$ is the isometry $\tilde e\leftrightarrow\tilde f$ of $S_{\Nod}$, both the identity on the other summands.
-Hence $j_2$ is also a primitive embedding.
+Hence $j_2$ is also a @{term:def:primitive-embedding}.
 :::
 
 ::: {.proof}
 
 The map $j_1\circ\sigma$ sends $e\mapsto\tilde e$ and $f\mapsto 2\tilde f+\tilde e+h$.
 Then $\tau$ sends these to $\tilde f$ and $2\tilde e+\tilde f+h$, which is $j_2$.
-A composite of a primitive embedding with isometries of the @{term:def:codomain-of-a-map/source} and of the @{term:def:codomain-of-a-map/target} is a primitive embedding.
+A composite of a @{term:def:primitive-embedding} with isometries of the @{term:def:codomain-of-a-map/source} and of the @{term:def:codomain-of-a-map/target} is a @{term:def:primitive-embedding}.
 :::
 
 ## The program
 
 ::: {#qst:nodal-enriques-baily-borel-boundary .question title="The complete nodal boundary and compactification programme"}
 
-Determine the Baily--Borel boundary, all cusp incidences, dlt models, polarized integral-affine structures, and KSBA @{term:def:ksba-compactification/stable} limits for the @{term:def:nodal-enriques-surface/nodal} Enriques moduli problem and its specified polarized enhancements. The degree-two construction must be compared with the stable-pair compactification of [@AEGS25]; the @{term:def:lattice/lattice} embedding @prop:nodal-embedding-forms supplies a period-lattice input, while the family, @{term:def:group/group}, and stable-model comparisons are the questions below.
+Determine the Baily--Borel boundary, all cusp incidences, @{term:def:dlt-model/dlt-models}, polarized integral-affine structures, and KSBA @{term:def:ksba-compactification/stable} limits for the @{term:def:nodal-enriques-surface/nodal} Enriques moduli problem and its specified polarized enhancements. The degree-two construction must be compared with the stable-pair compactification of [@AEGS25]; the @{term:def:lattice/lattice} embedding @prop:nodal-embedding-forms supplies a period-lattice input, while the family, @{term:def:group/group}, and stable-model comparisons are the questions below.
 :::
 
 ::: {.question #qst:nodal-family-period-comparison title="The nodal stack and its period presentation"}
@@ -106,7 +106,7 @@ Determine the Baily--Borel boundary, all cusp incidences, dlt models, polarized 
 
 Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
 
-Compare the family stacks above with families of K3 covers with Enriques involution and with Cayley-lattice-polarized K3 families. Determine the @{term:def:base-scheme/fibres} and inertia of the forgetful @{term:def:cells/morphisms}, the descent of the cover and its cohomology, and the role of choosing a curve or only its class. Relate these stacks to the @{term:def:hsd-period-domain/period} locus of @prop:nodal-enriques-period-locus and its normalization, including points with several nodal curves. A nodal Enriques surface here is smooth and contains a $(-2)$-curve; a surface with an @{term:def:ordinary-double-point} is a different object.
+Compare the family stacks above with families of K3 covers with @{term:def:enriques-surface/enriques-involution} and with Cayley-lattice-polarized K3 families. Determine the @{term:def:base-scheme/fibres} and inertia of the forgetful @{term:def:cells/morphisms}, the descent of the cover and its cohomology, and the role of choosing a curve or only its class. Relate these stacks to the @{term:def:hsd-period-domain/period} locus of @prop:nodal-enriques-period-locus and its normalization, including points with several @{term:def:nodal-curve/nodal-curves}. A @{term:def:nodal-enriques-surface} here is smooth and contains a $(-2)$-curve; a surface with an @{term:def:ordinary-double-point} is a different object.
 
 For a chosen hyperplane $v^\perp$, compare the actual universal monodromy with the restriction @{term:def:codomain-of-a-map/image}
 $$
@@ -132,7 +132,7 @@ Research: [research#873](https://github.com/dzackgarza/research/issues/873), [re
 
 For the degree-two numerical problem, specify the actual @{term:def:nodal-enriques-surface/nodal} locus inside the AEGS family of Enriques @{term:def:ksba-compactification/stable-pairs} and construct its reduced closure and normalization. Determine how smooth quasipolarized @{term:def:nodal-enriques-surface/nodal} surfaces, their ADE contractions, and the @{term:def:ample-line-bundle} models in [@AEGS25, §2] compare on families. State which data the @{term:def:ksba-compactification/stable-pair} remembers and whether its normalization is the compactification of the same moduli problem identified above.
 
-For every cusp and admissible monodromy invariant $\lambda$, use the polarized integral-affine construction and the equivariant Kulikov/dlt models of [@AEGS25, §4] to determine the @{term:def:ksba-compactification/stable-pair}, its gluing data, and its stratum. Identify the relevant and irrelevant @{term:not:coxeter-polytope-faces/walls} by constancy of the @{term:def:ksba-compactification/stable} combinatorial type; prove compatibility at one-dimensional cusps and determine the semifan of the normalized closure. Compare the resulting compactification with $\mcM_{\Nod}$ under the forgetful @{term:def:cells/morphism}.
+For every cusp and admissible monodromy invariant $\lambda$, use the polarized integral-affine construction and the equivariant Kulikov/@{term:def:dlt-model/dlt-models} of [@AEGS25, §4] to determine the @{term:def:ksba-compactification/stable-pair}, its gluing data, and its stratum. Identify the relevant and irrelevant @{term:not:coxeter-polytope-faces/walls} by constancy of the @{term:def:ksba-compactification/stable} combinatorial type; prove compatibility at one-dimensional cusps and determine the @{term:def:semitoroidal-compactification/semifan} of the normalized closure. Compare the resulting compactification with $\mcM_{\Nod}$ under the forgetful @{term:def:cells/morphism}.
 :::
 
 ::: {.proposition #prop:nodal-transcendental-not-two-elementary title="$T_{\Nod}$ is not $2$-elementary"}
@@ -160,7 +160,7 @@ $$
 N=\langle4\rangle\perp U\perp E_8(2),\qquad
 N'=\langle2\rangle\perp U(2)\perp E_8.
 $$
-After the rational identification and positive rescaling in [@DK13, Theorem 6.2], their full @{term:def:lattice-isometries/orthogonal-groups} have the same action on the period domain. Consequently their full @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients, and the @{term:def:group-orbit/orbits} of rational @{term:def:isotropic-subspace/isotropic} lines, planes and incidence flags, are identified. Here $A_N\cong\ZZ/4\oplus(\ZZ/2)^8$, whereas $A_{N'}\cong(\ZZ/2)^3$; the @{term:def:lattice/lattices} are not integrally isometric.
+After the rational identification and positive rescaling in [@DK13, Theorem 6.2], their full @{term:def:lattice-isometries/orthogonal-groups} have the same action on the @{term:def:hsd-period-domain/period-domain}. Consequently their full @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients, and the @{term:def:group-orbit/orbits} of rational @{term:def:isotropic-subspace/isotropic} lines, planes and incidence flags, are identified. Here $A_N\cong\ZZ/4\oplus(\ZZ/2)^8$, whereas $A_{N'}\cong(\ZZ/2)^3$; the @{term:def:lattice/lattices} are not integrally isometric.
 :::
 
 ::: {.proof}
@@ -168,10 +168,10 @@ In the common rational space write
 $$
 K=N'(1/2)=\langle1\rangle\perp U\perp E_8(1/2).
 $$
-Then $K^\vee=\langle1\rangle\perp U\perp E_8(2)$ and its even-norm sublattice is $N$. Thus every isometry of $K$ @{term:def:group-orbit/preserves} $N$. Conversely $N^\vee=\langle1/4\rangle\perp U\perp E_8(1/2)$, and $K/N$ consists exactly of the classes of integral discriminant @{term:not:lattice-basic-invariants}: the $\ZZ/4$ generator has @{term:not:lattice-basic-invariants} $1/4$, while the $E_8(2)$ discriminant @{term:not:lattice-basic-invariants/norms} are integral. This characterizes $K$ intrinsically inside $N^\vee$, so every isometry of $N$ @{term:def:group-orbit/preserves} $K$. Therefore $\Orth(N)=\Orth(K)$ in the common rational space. Scaling $K$ by two gives $N'$ and changes neither its isometries nor its isotropic subspaces or period domain. The same @{term:def:group/group} therefore has the same @{term:def:group-orbit/orbits} and incidence on the common rational isotropic subspaces. @{term:def:saturation/initial-primitive} integral representatives are recovered separately by intersecting those subspaces with $N$ and $N'$.
+Then $K^\vee=\langle1\rangle\perp U\perp E_8(2)$ and its even-norm sublattice is $N$. Thus every isometry of $K$ @{term:def:group-orbit/preserves} $N$. Conversely $N^\vee=\langle1/4\rangle\perp U\perp E_8(1/2)$, and $K/N$ consists exactly of the classes of integral discriminant @{term:not:lattice-basic-invariants}: the $\ZZ/4$ generator has @{term:not:lattice-basic-invariants} $1/4$, while the $E_8(2)$ discriminant @{term:not:lattice-basic-invariants/norms} are integral. This characterizes $K$ intrinsically inside $N^\vee$, so every isometry of $N$ @{term:def:group-orbit/preserves} $K$. Therefore $\Orth(N)=\Orth(K)$ in the common rational space. Scaling $K$ by two gives $N'$ and changes neither its isometries nor its @{term:def:isotropic-subspace/isotropic-subspaces} or @{term:def:hsd-period-domain/period-domain}. The same @{term:def:group/group} therefore has the same @{term:def:group-orbit/orbits} and incidence on the common rational @{term:def:isotropic-subspace/isotropic-subspaces}. @{term:def:saturation/initial-primitive} integral representatives are recovered separately by intersecting those subspaces with $N$ and $N'$.
 :::
 
-This supplies an [arithmetic]{.other-sense} method for the full-group @{term:def:nodal-enriques-surface/nodal} quotient. For a smaller monodromy or marking subgroup, transport that specified subgroup and its @{term:def:group-orbit/stabilizers} through the rational identification; full-group @{term:def:group-orbit/orbit} counts cannot replace them. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:isomorphism-of-objects/isomorphism} is not a comparison of @{term:def:nodal-k3-surface/nodal} family stacks, @{term:def:numerical-polarization/polarization} chambers, hyperplane arrangements or KSBA compactifications. Those are the remaining questions @qst:nodal-family-period-comparison, @qst:nodal-cusp-incidence and @qst:nodal-ksba-comparison.
+This supplies an [arithmetic]{.other-sense} method for the full-group @{term:def:nodal-enriques-surface/nodal} quotient. For a smaller monodromy or marking subgroup, transport that specified subgroup and its @{term:def:group-orbit/stabilizers} through the rational identification; full-group @{term:def:group-orbit/orbit} counts cannot replace them. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:isomorphism-of-objects/isomorphism} is not a comparison of @{term:def:nodal-k3-surface/nodal} family stacks, @{term:def:numerical-polarization/polarization} chambers, hyperplane arrangements or @{term:def:ksba-compactification/ksba-compactifications}. Those are the remaining questions @qst:nodal-family-period-comparison, @qst:nodal-cusp-incidence and @qst:nodal-ksba-comparison.
 
 
 ## Known results on nodal Enriques surfaces
@@ -179,7 +179,7 @@ This supplies an [arithmetic]{.other-sense} method for the full-group @{term:def
 ::: {.proposition #prop:nodal-enriques-known-results title="Automorphisms, Reye congruences, derived categories and rationality"}
 
 1. Let $Q$ be the quadratic form of @{term:def:coxeter-subdiagram/rank} $10$ of the Dynkin diagram $T_{2,4,6}$, let $W$ be its @{term:def:weyl-group}, and let $\overline W(2)$ be the unique normal subgroup of $W$ that contains the $2$-congruence subgroup $W(2)$ and has $W/\overline W(2)\cong\mathrm{Sp}(8,\mathbb F_2)$.
-   Over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\notin\theset{2,3,5,7,17}$, the @{term:def:endomorphism-monoid/automorphism-group} of a generic @{term:def:nodal-enriques-surface/nodal} @{term:def:enriques-surface} is isomorphic to $\overline W(2)$, and any two [nonsingular]{.other-sense} rational curves on a generic nodal Enriques surface differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
+   Over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\notin\theset{2,3,5,7,17}$, the @{term:def:endomorphism-monoid/automorphism-group} of a generic @{term:def:nodal-enriques-surface/nodal} @{term:def:enriques-surface} is isomorphic to $\overline W(2)$, and any two [nonsingular]{.other-sense} rational curves on a generic @{term:def:nodal-enriques-surface} differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
 
 2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano @{term:def:numerical-polarization/polarization} $H$ whose @{term:def:cells/morphism} $\varphi_H\colon X\to\PP^5$ maps $X$ onto a @{term:def:polarization/nondegenerate} surface (@def:nondegenerate-projective-variety) of [degree]{.other-sense} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
 

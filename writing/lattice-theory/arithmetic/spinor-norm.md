@@ -24,7 +24,7 @@ $$
 =
 \bqty{-\frac{\beta(w,w)}2}.
 $$
-Define $\SO(V)$ and $\Theta_F(V)$ by the short exact sequences (@def:exact-complex)
+Define $\SO(V)$ and $\Theta_F(V)$ by the @{term:def:exact-complex/short-exact-sequences}
 $$
 1
 \too
@@ -54,12 +54,12 @@ $$
 
 Let $L$ be a finite-rank @{term:def:free-module/free} integral module with a @{term:def:form-axioms/symmetric} pairing @{term:def:regular-scheme/nonsingular} over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines @{term:def:lattice-spinor-kernels/so-f-l} without a nondegeneracy assumption on the reduced form.
 
-The spinor character is defined here only if $\operatorname{char}F\ne2$ and the scalar-extended symmetric form on $L_F$ is @{term:def:polarization/nondegenerate}, as required by @def:spinor-norm. Under these hypotheses, put
+The spinor character is defined here only if $\operatorname{char}F\ne2$ and the scalar-extended @{term:def:form-axioms} on $L_F$ is @{term:def:polarization/nondegenerate}, as required by @def:spinor-norm. Under these hypotheses, put
 $$
 \Theta_F(L)=\ker\qty{\Orth(L)\longrightarrow
 \Orth(L_F)\xrightarrow{\spinornorm_F}F^\times/(F^\times)^2}.
 $$
-Each character gives the short exact sequence from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in @{term:def:characteristic-of-field/characteristic} zero and at an [odd]{.other-sense} prime $p$ exactly when $p\nmid\det B$.
+Each character gives the @{term:def:exact-complex/short-exact-sequence} from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in @{term:def:characteristic-of-field/characteristic} zero and at an [odd]{.other-sense} prime $p$ exactly when $p\nmid\det B$.
 
 Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad [odd]{.other-sense} prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the [ordinary]{.other-sense} field spinor @{term:def:spinor-norm/norm} of the @{term:def:definiteness} reduction. @{term:def:characteristic-of-field/initial-characteristic} two requires a separate construction.
 :::
@@ -74,7 +74,7 @@ V_i=F_i/F_{i+1}.
 $$
 These are the intrinsic Jordan graded spaces of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981#page=20): their $H_i=L(i)+pL$ gives $\rho_i(L)=V_i$. They prove surjectivity of the graded action in Proposition 5.4. The character identities below are obtained from this structure and @{term:def:spinor-norm/reflection} parity in the normalization of @def:spinor-norm.
 
-For representatives in $L(i)$ the formula $b_i=p^{-i}b\bmod p$ induces a @{term:def:polarization/nondegenerate} symmetric form on $V_i$. Every $g\in\Orth(L)$ induces $g_i\in\Orth(V_i,b_i)$. Write $\epsilon_i=0$ or $1$ according as $\det g_i=1$ or $-1$, and let $\iota:k^\times/k^{\times2}\to R^\times/R^{\times2}$ be the map given by any unit lift. With the normalized spinor norms of @def:spinor-norm,
+For representatives in $L(i)$ the formula $b_i=p^{-i}b\bmod p$ induces a @{term:def:polarization/nondegenerate} @{term:def:form-axioms} on $V_i$. Every $g\in\Orth(L)$ induces $g_i\in\Orth(V_i,b_i)$. Write $\epsilon_i=0$ or $1$ according as $\det g_i=1$ or $-1$, and let $\iota:k^\times/k^{\times2}\to R^\times/R^{\times2}$ be the map given by any unit lift. With the @{term:def:spinor-norm/normalized-spinor-norms} of @def:spinor-norm,
 $$
 \det g=\prod_i\det g_i,\qquad
 \spinornorm_{\QQ_p}(g)
@@ -320,8 +320,8 @@ By @prop:spinor-norm-orientation-classes (1) and (2), an isometry lies in $\SO(V
 The inclusion $\supseteq$ is therefore @lem:orientation-classes-action (2) for $V$ and for $V(-1)$.
 Let $g\in\SO(V)\cap\Theta_\bR(V)$, fix $W\in\Gr^+(V)$, and let $\phi\colon W\to W^\perp$ be the linear map whose graph is $gW$ (@lem:positive-grassmannian).
 For $t\in[0,1]$ let $W_t$ be the graph of $t\phi$; it lies in $\Gr^+(V)$, and $W_t^\perp$ is the graph of $t\phi^*\colon W^\perp\to W$, where $\beta(\phi x,y)=-\beta(x,\phi^*y)$.
-Choose @{term:def:based-module/bases} of $W$ and of $W^\perp$ that are orthonormal for $\beta$ and for $-\beta$.
-Applying the Gram--Schmidt process to their @{term:def:codomain-of-a-map/images} under $x\mapsto x+t\phi x$ and $y\mapsto y+t\phi^*y$ gives @{term:def:based-module/bases} of $W_t$ and of $W_t^\perp$, orthonormal for $\beta$ and for $-\beta$, that depend continuously on $t$.
+Choose @{term:def:based-module/bases} of $W$ and of $W^\perp$ that are @{term:def:orthonormal-basis/orthonormal} for $\beta$ and for $-\beta$.
+Applying the Gram--Schmidt process to their @{term:def:codomain-of-a-map/images} under $x\mapsto x+t\phi x$ and $y\mapsto y+t\phi^*y$ gives @{term:def:based-module/bases} of $W_t$ and of $W_t^\perp$, @{term:def:orthonormal-basis/orthonormal} for $\beta$ and for $-\beta$, that depend continuously on $t$.
 Let $h_t\in\Orth(V)$ carry the chosen @{term:def:based-module/bases} to these.
 Then $h_0=\id$, so $h_1\in\Orth(V)^\circ$, and $h_1W=gW$.
 

@@ -2,7 +2,7 @@
 
 ## The fixed-locus trichotomy
 
-Let $(X,\iota)$ be a K3 surface with a nonsymplectic @{term:def:endomorphism-monoid/involution}, and
+Let $(X,\iota)$ be a @{term:def:k3-surface/k3-surface} with a nonsymplectic @{term:def:endomorphism-monoid/involution}, and
 write $(r,a,\delta)$ for the invariants of $H^2(X,\ZZ)^{\iota^*=1}$.
 Alexeev and Nikulin divide these pairs by the geometry of $X^\iota$
 [@AN06, §2.8]:
@@ -14,7 +14,7 @@ Alexeev and Nikulin divide these pairs by the geometry of $X^\iota$
 | @{term:def:definiteness/initial-hyperbolic} | Disjoint rational curves, or the empty set | $r+a=22$, together with $(10,10,0)$ |
 
 The empty fixed locus occurs for the @{term:def:enriques-surface/enriques-involution} with
-invariant lattice $E_{10}(2)$, of type $(10,10,0)$.
+@{term:def:invariant_coinvariant_lattices/invariant-lattice} $E_{10}(2)$, of type $(10,10,0)$.
 The genus-$g$ ramification construction below lies in the [elliptic]{.other-sense}
 case of this terminology. The table classifies the *smooth fixed
 locus*; the pumpkin descriptions below concern its Type III @{term:def:ksba-compactification/stable}
@@ -22,7 +22,7 @@ limits.
 
 ## Equivariant periods and cusp parity
 
-Fix an @{term:def:endomorphism-monoid/involution} $\rho\in O(\lkt)$ with @{term:def:definiteness/hyperbolic} invariant lattice
+Fix an @{term:def:endomorphism-monoid/involution} $\rho\in O(\lkt)$ with @{term:def:definiteness/hyperbolic} @{term:def:invariant_coinvariant_lattices/invariant-lattice}
 $S=\lkt^\rho$ and @{term:def:orthogonal-complement/orthogonal-complement} $T=S^\perp$. A *$\rho$-marking*
 of $(X,\iota)$ is an isometry $\phi\colon H^2(X,\ZZ)\to\lkt$ such that
 $\phi\iota^*=\rho\phi$. The corresponding @{term:def:hsd-period-domain/period} space is
@@ -110,8 +110,7 @@ double-prime or $+$ shapes in that table.
 In the @{term:def:maximally-degenerate-family/maximally-degenerate} @{term:def:two-elementary-isotropic-types/odd} model, the equatorial cycle has
 $2\bar k$ @{term:def:free-category/edges}. Its components are $2\bar k$ copies of
 $(\PP^2,\text{line}+\text{conic})$. Singly circled [odd]{.other-sense} vertices record
-the lines and doubly circled [even]{.other-sense} vertices the conics. The maximally
-degenerate smashed model, for $\bar k\ge2$, has $2\bar k-2$
+the lines and doubly circled [even]{.other-sense} vertices the conics. The @{term:def:maximally-degenerate-family/maximally-degenerate} smashed model, for $\bar k\ge2$, has $2\bar k-2$
 components: $2\bar k-4$
 [ordinary]{.other-sense} line–conic pairs and two whose conic side is folded onto
 itself. For nongeneric monodromy $\lambda$, an equatorial vertex in
@@ -149,11 +148,11 @@ $-$ marks the position of a short side. @{term:def:euclidean-structure/euclidean
 drawing does not determine the label: $A_3$ has two long sides,
 whereas $A_2^-$ has a long left side and a short right side.
 
-Priming is the weighted blowup and contraction of @def:priming.
+@{term:def:priming/initial-priming} is the weighted blowup and contraction of @def:priming.
 Locally its ideal is $(y,x^2)$: it is resolved by two [ordinary]{.other-sense}
 blowups followed by contraction of a $(-2)$-curve to an $A_1$
 singularity. For a pair, its centers lie at the transverse
-intersections $B\cap C$. A prime records priming on a long side;
+intersections $B\cap C$. A prime records @{term:def:priming} on a long side;
 on a short side the sign changes from $-$ to $+$. The nefness and
 bigness conditions in @def:priming are necessary: the weighted
 blowup alone need not produce an admissible shape

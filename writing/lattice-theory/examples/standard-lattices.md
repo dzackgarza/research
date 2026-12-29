@@ -2,7 +2,7 @@
 
 ## The hyperbolic plane and its orthogonal group
 
-Let $U$ be the @{term:def:hyperbolic-plane} of @def:hyperbolic-plane and fix an ordered hyperbolic basis
+Let $U$ be the @{term:def:hyperbolic-plane} of @def:hyperbolic-plane and fix an ordered @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis}
 $$
 B_U=(e,f).
 $$

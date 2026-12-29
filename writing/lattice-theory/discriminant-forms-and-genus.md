@@ -10,7 +10,7 @@ Write @{term:conv:discriminant-lattice-notation} and $A_{L,q}$ for the bilinear 
 
 Let $R$ be a nonzero commutative ring with identity.
 Any two @{term:def:based-module/bases} of a @{term:def:free-module/free} $R$-module have the same cardinality [@Hun74, Ch. IV, Cor. 2.12].
-This cardinality is the @{term:def:rank-of-free-module/rank} of the free module (@def:free-module) [@Hun74, Ch. IV, Def. 2.8].
+This cardinality is the @{term:def:rank-of-free-module/rank} of the @{term:def:free-module} (see [@Hun74, Ch. IV, Def. 2.8]).
 For the zero ring, $R^{(I)}=0$ for every set $I$, so the cardinality of a chosen @{term:def:based-module} is not an invariant of the underlying module.
 :::
 
@@ -80,7 +80,7 @@ The @{term:def:norm-element/norm-element} of the @{term:def:group/group} ring $\
 It is central in $\bZ G$ and satisfies $hN=N=Nh$ for every $h\in G$ [@Wei94, 6.1.8].
 :::
 
-::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices; nilpotent; index"}
+::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices; nilpotent; index; initial-nilpotency-index|Nilpotency index"}
 
 An element $z$ of a ring is @{term:def:nilpotency-index/nilpotent} if $z^t=0$ for some $t\ge1$.
 The @{term:def:nilpotency-index/index-of-nilpotency} of nilpotency* of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
@@ -176,7 +176,7 @@ $$
 \too
 \mathbb A_{K,f}^{\times}/(\mathbb A_{K,f}^{\times})^2.
 $$
-For spinor genera the adelic spinor kernel is the @{term:def:kernel-cokernel} on the special @{term:def:lattice-isometries}, i.e. the intersection of the determinant-one subgroup with the full normalized spinor @{term:def:kernel-cokernel}:
+For spinor genera the @{term:def:spinor-genus-partition/adelic-spinor-kernel} is the @{term:def:kernel-cokernel} on the special @{term:def:lattice-isometries}, i.e. the intersection of the determinant-one subgroup with the full normalized spinor @{term:def:kernel-cokernel}:
 $$
 \Theta_{\mathbb A_f}(V)
 \definedas
@@ -261,7 +261,7 @@ Apply Eichler's theorem for @{term:def:polarization/nondegenerate} [indefinite]{
 
 ::: {.definition #def:mass title="Mass of a lattice genus" defines="mass of a lattice genus; m-l|$m(L)$; mass|mass"}
 
-When the @{term:def:genus} $\operatorname{Gen}(L)$ is @{term:def:groupoid-cardinality} in the sense of @def:groupoid-cardinality, its @{term:def:mass/mass} is the groupoid cardinality
+When the @{term:def:genus} $\operatorname{Gen}(L)$ is @{term:def:groupoid-cardinality} in the sense of @def:groupoid-cardinality, its @{term:def:mass/mass} is the @{term:def:groupoid-cardinality/groupoid-cardinality}
 $m(L)\definedas\cardinality{\operatorname{Gen}(L)}$.
 :::
 ## Brown invariant and Milgram's formula
@@ -288,7 +288,7 @@ $$
 
 ::: {.theorem #thm:milgram title="Milgram's formula"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} even lattice (@def:even-lattice) of @{term:def:signature} $(n_+,n_-)$.
+Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:even-lattice} of @{term:def:signature} $(n_+,n_-)$.
 Then
 $$
 \operatorname{Br}(A_{L,q})
@@ -306,7 +306,7 @@ This is Milgram's theorem [@MH73, Ch. II §5, Rem. 2], proved in Appendix 4 of t
 
 ::: {.corollary #cor:primitive-complement-signature title="Signature congruence for primitive complements"}
 
-Let $\iota\colon S\injects\Lambda$ be a primitive embedding into an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice}, and let $\kappa\colon T\injects\Lambda$ represent its @{term:def:orthogonal-complement/orthogonal-complement}.
+Let $\iota\colon S\injects\Lambda$ be a @{term:def:primitive-embedding} into an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice}, and let $\kappa\colon T\injects\Lambda$ represent its @{term:def:orthogonal-complement/orthogonal-complement}.
 The gluing construction of @cons:embedding-gluing-data gives an isometry $A_{S,q}\isoto A_{T,q}(-1)$.
 Hence
 $$
@@ -320,5 +320,5 @@ and @thm:milgram gives $\signature{S}+\signature{T}\equiv0\pmod8$.
 
 ::: {.proof}
 
-The restricted form on $S_{\bR}$ is @{term:def:polarization/nondegenerate}, hence @{term:def:polarization/perfect}. Applying @thm:orthogonal-decomposition after extension of scalars gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so @{term:def:signature/signatures} add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
+The restricted form on $S_{\bR}$ is @{term:def:polarization/nondegenerate}, hence @{term:def:polarization/perfect}. Applying @thm:orthogonal-decomposition after @{term:def:extension-of-scalars} gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so @{term:def:signature/signatures} add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
 :::

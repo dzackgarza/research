@@ -5,8 +5,8 @@ part of the data. A fibration with a section is called Jacobian.
 
 ::: {.proposition #prop:halphen-surface-fibres title="Fibres of Halphen surfaces"}
 
-A relatively minimal @{term:def:halphen-surface-index} $V$ is a Halphen surface of @{term:def:halphen-surface-index/index} $n$ if the class of its @{term:def:base-scheme/fibre} is $-nK_V$.
-Every relatively minimal rational elliptic surface is a Halphen surface of some @{term:def:halphen-surface-index/index} $n$.
+A @{term:def:relatively-minimal-fibration/relatively-minimal} @{term:def:halphen-surface-index} $V$ is a Halphen surface of @{term:def:halphen-surface-index/index} $n$ if the class of its @{term:def:base-scheme/fibre} is $-nK_V$.
+Every @{term:def:relatively-minimal-fibration/relatively-minimal} rational elliptic surface is a Halphen surface of some @{term:def:halphen-surface-index/index} $n$.
 
 1. A Halphen surface of @{term:def:halphen-surface-index/index} $1$ is a Jacobian @{term:def:halphen-surface-index}: its fibration has no @{term:def:multiple-fibre/multiple-fibres}, equivalently it has a section.
 
@@ -16,10 +16,10 @@ Every relatively minimal rational elliptic surface is a Halphen surface of some 
 :::
 
 ::: {.proof}
-The canonical bundle formula for a relatively minimal rational genus-one fibration gives the Halphen description and the multiple-fibre alternatives of [@DZ99, §2.4].
+The @{term:def:canonical-bundle} formula for a @{term:def:relatively-minimal-fibration/relatively-minimal} rational genus-one fibration gives the Halphen description and the multiple-fibre alternatives of [@DZ99, §2.4].
 If $n=1$, a $(-1)$-curve meets $-K_V$ once by adjunction, hence is a section.
-A section precludes a multiple fibre since the intersection number with a multiple fibre is divisible by its multiplicity.
-For $n>1$ the unique multiple fibre is $nF_1'$ with $F_1'\sim-K_V$.
+A section precludes a @{term:def:multiple-fibre} since the @{term:def:intersection-number-divisor-curve/intersection-number} with a @{term:def:multiple-fibre} is divisible by its multiplicity.
+For $n>1$ the unique @{term:def:multiple-fibre} is $nF_1'$ with $F_1'\sim-K_V$.
 For $0<i<n$ multiplication by the section of $(n-i)F_1'$ embeds the sections of $-iK_V$ into the pencil of $-nK_V$.
 Only the @{term:def:base-scheme/fibre} $nF_1'$ in that pencil contains $F_1'$, so $\abs{-iK_V}$ has just the stated member.
 :::
@@ -43,17 +43,17 @@ after interchanging the half-fibres if necessary [@CD89].
 
 ::: {.proof}
 Adjunction and numerical triviality of $K_Z$ give $E^2=0$.
-Distinct smooth integral members have no common component, so their zero intersection number rules out @{term:def:base-point-linear-system/base-points}.
+Distinct smooth integral members have no common component, so their zero @{term:def:intersection-number-divisor-curve/intersection-number} rules out @{term:def:base-point-linear-system/base-points}.
 The general member is connected, hence the pencil gives a genus-one fibration.
 Over $\CC$ the surface is classical and [@CDL25, Proposition 2.2.8 and Corollary 2.2.9] give exactly two double @{term:def:base-scheme/fibres}.
 Since $2F_1\sim2F_2$, the difference is torsion.
-The half-fibres are distinct and each has a zero-dimensional linear system, so the difference is nonzero.
+The half-fibres are distinct and each has a zero-dimensional @{term:def:linear-system-divisors/linear-system}, so the difference is nonzero.
 The only such torsion class is $K_Z$ by @prop:enriques-cohomology.
 :::
 
 ## Singular fibres and local monodromy {#sec-kodaira-fibres-monodromy}
 
-For a relatively minimal complex [elliptic]{.other-sense} surface with section, choose a
+For a @{term:def:relatively-minimal-fibration/relatively-minimal} complex [elliptic]{.other-sense} surface with section, choose a
 @{term:def:based-module} of the first homology of a nearby smooth @{term:def:base-scheme/fibre}. The local monodromy
 around a singular @{term:def:base-scheme/fibre} is then an $\mathrm{SL}_2(\bZ)$ conjugacy class.
 Representatives and the corresponding affine Dynkin types of reducible
@@ -72,7 +72,7 @@ Table (VI.2.1)].
 | $III^*$ | $\qty{\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}}$ | $\widetilde E_7$ |
 | $II^*$ | $\qty{\begin{smallmatrix}0&-1\\1&1\end{smallmatrix}}$ | $\widetilde E_8$ |
 
-The $I_1$ @{term:def:base-scheme/fibre} is an @{term:def:irreducible-closed-subset/irreducible} nodal curve; $I_n$ for $n\geq2$ is a
+The $I_1$ @{term:def:base-scheme/fibre} is an @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal-curve}; $I_n$ for $n\geq2$ is a
 cycle of $n$ rational curves, with $I_2$ having two intersection points.
 The $III$ @{term:def:injective-map/fibre} has two tangent components and the $IV$ @{term:def:base-scheme/fibre} has three
 components meeting at one point [@Mir89, Lecture II, Table (II.3.1)].
@@ -89,9 +89,9 @@ S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
 T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
 R=ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix}.
 $$
-Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first homology of the [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. For comparison, in a Kulikov degeneration of K3 surfaces the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
+Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first homology of the [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. For comparison, in a Kulikov degeneration of @{term:def:k3-surface/k3-surfaces} the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
 
-| Nilpotency index of $N$ | Representative of $M$ | Kodaira @{term:def:base-scheme/fibre}, in the same order |
+| @{term:def:nilpotency-index/initial-nilpotency-index} of $N$ | Representative of $M$ | Kodaira @{term:def:base-scheme/fibre}, in the same order |
 | --- | --- | --- |
 | $1$ | $I,\ -I$ | $I_0,\ I_0^*$ |
 | $1$ | $S^{-1},\ S$ | $III,\ III^*$ |
@@ -104,7 +104,7 @@ For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nil
 
 ::: {.proposition #prop:terminal-coble-halphen-blowup title="Terminal Coble surfaces as blowups of Halphen surfaces"}
 
-Let $V$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type).
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type).
 Then $V$ is isomorphic to one of the following:
 
 1. the blowup of a Halphen surface of @{term:def:index} $1$ at singular points of two simple reduced @{term:def:base-scheme/fibres};
@@ -128,18 +128,18 @@ The bounds on their total @{term:def:rank-of-free-module/rank} and the allowed @
 
 ::: {.proposition #prop:coble-sextic-halphen-pencil title="The Halphen pencil of a Coble sextic"}
 
-Let $V$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the @{term:def:irreducible-closed-subset/irreducible} plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the @{term:def:irreducible-closed-subset/irreducible} plane sextic of @prop:coble-sextic-model, with $10$ @{term:def:nodal-curve/ordinary-nodes} or cusps, possibly infinitely near.
 Choose $9$ of the $10$ double points of $W$, taking each infinitely near centre after its predecessors.
 Then a plane cubic $V(F_3)$ passes through them, and the pencil $V(\lambda F_6 + \mu F_3^2)$ is a Halphen pencil of @{term:def:index} $2$.
 The @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of its @{term:def:base-point-linear-system/base-points} is a Halphen surface of @{term:def:halphen-surface-index/index} $2$, and $V$ is the blowup of a singular point of an @{term:def:irreducible-closed-subset/irreducible} simple @{term:def:base-scheme/fibre} of this pencil.
 
-Let $F$ be a reduced reducible simple @{term:def:base-scheme/fibre} of the pencil with ordinary nodes.
+Let $F$ be a reduced reducible simple @{term:def:base-scheme/fibre} of the pencil with @{term:def:nodal-curve/ordinary-nodes}.
 The blowup of a singular point of $F$ is a non-terminal @{term:def:coble-surface} of K3 type with $K^2=-1$, whose anti-bicanonical curve is the @{term:def:strict-transform/proper-transform} of $F$.
 The blowup of the singular points of this curve is a @{term:def:terminal-coble-surface} of K3 type whose number $n$ of @{term:def:coble-boundary-component/boundary-components} is the number of components of $F$ [@DK25, Ex. 9.1.7].
 :::
 
 ::: {.proof}
-On the blowup of the nine chosen centres the strict transform of the sextic has class $-2K$ and square zero.
+On the blowup of the nine chosen centres the @{term:def:strict-transform} of the sextic has class $-2K$ and square zero.
 Nine linear conditions on the ten cubic coefficients leave a nonzero cubic.
 Its double and the @{term:def:irreducible-closed-subset/irreducible} sextic have no common component and zero intersection after resolving the nine @{term:def:base-point-linear-system/base-points}.
 They therefore generate a pencil without residual @{term:def:base-point-linear-system/base-points}.
@@ -147,8 +147,8 @@ There cannot be two independent cubics through the nine centres, since a linear 
 This proves minimality of the @{term:def:index} two pencil of [@DK25, Example 9.1.7].
 The omitted centre lies on the @{term:def:irreducible-closed-subset/irreducible} simple @{term:def:base-scheme/fibre} and blowing it up recovers $V$.
 
-At a double point of a reduced reducible @{term:def:base-scheme/fibre} the total transform less twice the exceptional divisor is its strict transform.
-The unique anticanonical divisor on the Halphen surface is supported on the multiple fibre by @prop:halphen-surface-fibres, so the blowup has no anticanonical member.
+At a double point of a reduced reducible @{term:def:base-scheme/fibre} the total transform less twice the exceptional divisor is its @{term:def:strict-transform}.
+The unique anticanonical divisor on the Halphen surface is supported on the @{term:def:multiple-fibre} by @prop:halphen-surface-fibres, so the blowup has no anticanonical member.
 The anti-bicanonical member still has crossings.
 Blowing these up separates the components without introducing new branch components, by @prop:coble-k3-type-snc.
 Thus the number of final @{term:def:coble-boundary-component/boundary-components} is the original number of components of $F$.
@@ -157,7 +157,7 @@ Thus the number of final @{term:def:coble-boundary-component/boundary-components
 ::: {.proposition #prop:terminal-coble-deformations title="Deformations of terminal Coble surfaces"}
 
 Let $k$ be the [base]{.other-sense} field, of @{term:def:characteristic-of-field/characteristic} $p\neq2$.
-Let $V$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
 Then
 $$
 h^i(\Theta_{V/k}) = \begin{cases} 10 + 2n & i = 1, \\ 0 & \text{otherwise} \end{cases}
@@ -228,13 +228,13 @@ Thus $h^0(-K_Y) = 1$, and the unique effective divisor $F_0\in\abs{-K_Y}$ does n
 So $\abs{-2K_Y}$ contains the two linearly independent divisors $2F_0$ and $F$, and $h^0(-2K_Y)\geq2$.
 Since $K_Y^2 = 0$, the divisors $2F_0$ and $F$ are disjoint, and $\abs{-2K_Y}$ has no fixed components.
 It contains the reduced @{term:def:irreducible-closed-subset/irreducible} curve $F$, so it is an @{term:def:irreducible-closed-subset/irreducible} pencil.
-Thus $Y$ is a Halphen surface of @{term:def:halphen-surface-index/index} $2$, $F$ is a @{term:def:base-scheme/fibre} of its Halphen fibration through $y_0$, and $C$ is the proper transform of $F$.
+Thus $Y$ is a Halphen surface of @{term:def:halphen-surface-index/index} $2$, $F$ is a @{term:def:base-scheme/fibre} of its Halphen fibration through $y_0$, and $C$ is the @{term:def:strict-transform/proper-transform} of $F$.
 
 Conversely, let $Y$ be a Halphen surface of @{term:def:halphen-surface-index/index} $2$, let $F$ be an @{term:def:irreducible-closed-subset/irreducible} non-multiple @{term:def:base-scheme/fibre}, let $y_0$ be a singular point of $F$, and let $\pi_E\colon X\to Y$ be the blowup of $y_0$.
 Then $K_X^2 = K_Y^2 - 1 = -1$.
-Since $F\in\abs{-2K_Y}$ and its singular point is blown up, $\abs{-2K_X}$ is not empty and contains the proper transform $C$ of $F$, which is a smooth rational curve.
+Since $F\in\abs{-2K_Y}$ and its singular point is blown up, $\abs{-2K_X}$ is not empty and contains the @{term:def:strict-transform/proper-transform} $C$ of $F$, which is a smooth rational curve.
 Since $C$ is @{term:def:irreducible-closed-subset/irreducible} and $C^2 = 4K_X^2 = -4 < 0$, every $D\in\abs{-2K_X}$ satisfies $D\cdot C = C^2 < 0$, so $C$ is a component of $D$ and $D - C\sim 0$ is effective; thus $\abs{-2K_X} = \theset{C}$.
-The linear system $\abs{-K_X}$ is empty, because $\abs{-K_Y}$ consists of the unique @{term:def:multiple-fibre} $F_0$ of $Y$, and $F_0$ does not pass through $y_0$.
+The @{term:def:linear-system-divisors/linear-system} $\abs{-K_X}$ is empty, because $\abs{-K_Y}$ consists of the unique @{term:def:multiple-fibre} $F_0$ of $Y$, and $F_0$ does not pass through $y_0$.
 :::
 
 ::: {.conjecture #conj:coble-halphen-moduli-correspondence title="Coble and Halphen moduli"}

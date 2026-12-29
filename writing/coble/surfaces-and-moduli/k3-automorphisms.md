@@ -2,14 +2,14 @@
 
 ## Finite groups
 
-An automorphism of a complex K3 surface is symplectic if it fixes
+An automorphism of a complex @{term:def:k3-surface/k3-surface} is symplectic if it fixes
 the line $H^{2,0}(X)$ pointwise. It is nonsymplectic if its action on
 that line is nontrivial. It is *purely nonsymplectic* if the scalar has
 the same order as the automorphism.
 
 ::: {.proposition #prop:k3-finite-automorphism-bounds title="Bounds for finite automorphism groups of complex K3 surfaces"}
 
-Let $G$ be a finite @{term:def:group/group} acting faithfully on a complex K3 surface.
+Let $G$ be a finite @{term:def:group/group} acting faithfully on a complex @{term:def:k3-surface/k3-surface}.
 If every element acts symplectically, then $|G|\leq960$; equality is
 attained by the Mathieu @{term:def:group/group} $M_{20}$ [@Muk88, Thm. 0.6 and Ex. 0.4].
 Without the symplectic condition, $|G|\leq3840$, and the [maximal]{.other-sense} @{term:def:group/group}
@@ -35,7 +35,7 @@ C_2\times C_4,\quad C_2\times C_6
 $$
 [@Huy16, Thm. 15.3.13; @GS08].
 The quotient by a finite symplectic @{term:def:group/group} can have ADE singularities;
-its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a K3 surface. The singular quotient
+its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a @{term:def:k3-surface/k3-surface}. The singular quotient
 itself need not be smooth [@Muk88, Prop. 8.10].
 
 ## Gluing and the automorphism group
@@ -75,7 +75,7 @@ $$
 
 In @not:k3-automorphism-data:
 
-1. $S=H^{1,1}(X)\intersect L$, and $S$ and $T$ are primitive sublattices of $L$ with $T=S^{\perp L}$ and $S=T^{\perp L}$.
+1. $S=H^{1,1}(X)\intersect L$, and $S$ and $T$ are @{term:def:saturation/primitive-sublattices} of $L$ with $T=S^{\perp L}$ and $S=T^{\perp L}$.
 2. $S$ is @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,\rho-1)$.
 3. $H^{2,0}(X)\iscontainedin T\tensor\CC$.
 4. An isometry of $L$ is a @{term:not:k3-automorphism-data/hodge-isometry} if and only if its complex extension @{term:def:group-orbit/preserves} each of $H^{2,0}(X)$, $H^{1,1}(X)$ and $H^{0,2}(X)$.
@@ -158,7 +158,7 @@ Let $g$ be such an isometry.
 By @prop:k3-ns-transcendental (4) and (1), $g$ @{term:def:group-orbit/preserves} $S=H^{1,1}(X)\intersect L$ and hence $T=S^{\perp L}$.
 Put $s\definedas g|_S$ and $t\definedas g|_T$.
 Then $s\in P_S$ because $\Amp(X)\iscontainedin S\tensor\RR$, and $t\in G_X$ because $H^{2,0}(X)\iscontainedin T\tensor\CC$ by @prop:k3-ns-transcendental (3).
-By @cor:lifting-unimodular, $\bar s\circ\gamma=\gamma\circ\bar t$ in the bilinear discriminant groups.
+By @cor:lifting-unimodular, $\bar s\circ\gamma=\gamma\circ\bar t$ in the bilinear @{term:def:metric-dual/discriminant-groups}.
 The forgetful map $\Orth(A_{S,q})\to\Orth(A_S)$ is a monomorphism and $\gamma_q$ has the same underlying map as $\gamma$ (@def:discriminant-rep, @cor:lifting-unimodular).
 So the condition is equivalent to $a(s)=b(t)$, and $(s,t)$ lies in the @{term:def:base-scheme/fibre-product}.
 The pair determines $g$ by the uniqueness clause of @thm:automorphism-lifting-criterion.
@@ -233,12 +233,12 @@ Hence $\rho_{S,q}(g)=\rho_{S,q}(wg)=a(wg)$.
 ::: {.lemma #lem:k3-sign-structure title="Positive sign structures on the Néron–Severi lattice"}
 
 In @not:k3-automorphism-data, suppose $\rho\geq2$.
-Then the subgroup of $\Orth(S)$ that @{term:def:group-orbit/preserves} positive sign structures (@def:positive-sign-structure) [@AD15, §3.7] is $\Orth^+(S)$.
+Then the subgroup of $\Orth(S)$ that @{term:def:group-orbit/preserves} @{term:def:positive-sign-structure/positive-sign-structures} (see [@AD15, §3.7]) is $\Orth^+(S)$.
 :::
 
 ::: {.proof}
 
-A @{term:def:positive-sign-structure} on $S$ is an @{term:def:free-module-orientation/orientation} of a maximal positive-definite subspace (@def:maximal-positive-definite-subspace) of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry @{term:def:group-orbit/preserves} or reverses it [@AD15, §3.7].
+A @{term:def:positive-sign-structure} on $S$ is an @{term:def:free-module-orientation/orientation} of a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry @{term:def:group-orbit/preserves} or reverses it [@AD15, §3.7].
 The same definition gives a homomorphism $\det_+\colon\Orth(S\tensor\RR)\to\theset{\pm1}$.
 Let $w\in S\tensor\RR$ with $w^2\neq0$.
 If $w^2<0$, then $w^\perp$ has @{term:def:signature} $(1,\rho-2)$, so it contains a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee}, which $s_w$ fixes; hence $\det_+(s_w)=1$.
@@ -264,7 +264,7 @@ Apply the signed version of the Miranda–Morrison sequence in [@AD15, §3.7, eq
 Its hypotheses are exactly evenness, nondegeneracy, indefiniteness and @{term:def:rank-of-free-module/rank} at least three.
 The automorphisms of the finite quadratic form in that sequence are $\Orth(A_{N,q})$.
 The map $d$ sends an integral isometry to its induced action on $N^\sharp/N$ [@AD15, §3.2], hence restricts to $\rho_{N,q}$ on $\Orth^+(N)$.
-With $\operatorname{MM}^+(N)=\mathrm E_+(N)$ the last map forgets the discriminant identification and takes values in the same genus group.
+With $\operatorname{MM}^+(N)=\mathrm E_+(N)$ the last map forgets the discriminant identification and takes values in the same @{term:def:mm-genus-group}.
 This identifies every map of the displayed sequence with the corresponding map of (3.18).
 :::
 
@@ -347,10 +347,10 @@ Then $a\colon P_S\to Q$ is @{term:def:injective-map/injective}, so $A_1=1$ and $
 
 ::: {.proof}
 The two boundary rays of the @{term:not:reflection-groups-sign-convention/positive-cone} of $S$ are rational because one of them is generated by a @{term:def:base-scheme/fibre} and $S$ has @{term:def:rank-of-free-module/rank} two.
-An isometry preserving the ample cone either fixes both @{term:def:saturation/primitive} generators and is the identity, or interchanges them.
+An isometry preserving the @{term:def:ample-cone} either fixes both @{term:def:saturation/primitive} generators and is the identity, or interchanges them.
 In the second case both rays are @{term:def:nef-cone/nef}.
-The calculation in [@MS24, Lemma 3.2 and proof of Proposition 3.10, equation (3.8)] shows that the two generators divided by their common @{term:def:lattice-divisibility/divisibility} give distinct discriminant classes in this case.
-The interchange therefore acts nontrivially on the discriminant group of $S$.
+The calculation in [@MS24, Lemma 3.2 and proof of Proposition 3.10, equation (3.8)] shows that the two generators divided by their common @{term:def:lattice-divisibility/divisibility} give distinct @{term:def:lattice-discriminant-class/discriminant-classes} in this case.
+The interchange therefore acts nontrivially on the @{term:def:metric-dual/discriminant-group} of $S$.
 This proves $\ker a=1$.
 By @thm:k3-aut-fibre-product a given $t\in G_X$ extends exactly when $b(t)=a(s)$ for some $s\in P_S$.
 Injectivity gives uniqueness, proving both assertions about the restriction.

@@ -4,7 +4,7 @@ Throughout, $\mcc$ is a category and $J$ is a small category, the *shape* of the
 
 ## Diagrams and cones {#sec-diagrams-cones}
 
-::: {.definition #def:diagram title="Diagrams and the diagonal functor" defines="diagram of shape $J$; constant functor; diagonal functor"}
+::: {.definition #def:diagram title="Diagrams and the diagonal functor" defines="diagram of shape $J$; constant functor; diagonal functor; constant functors"}
 
 A @{term:def:diagram} in $\mcc$ is a functor $D\colon J\to\mcc$.
 For an object $c\in\mcc$, the @{term:def:diagram/constant-functor} $\Delta c\colon J\to\mcc$ sends every object of $J$ to $c$ and every @{term:def:cells/morphism} of $J$ to $\id_c$.
@@ -35,13 +35,13 @@ The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @d
 
 ## Limits {#sec-limits}
 
-::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones"}
+::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones; initial-colimit|Colimit"}
 
 A @{term:def:limit} is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a @{term:def:cone/cone} $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \Hom_{\mcc}(-,\lim D)\;\cong\;\operatorname{Cone}(-,D).
 $$
-The @{term:def:cone/cone} $\lambda$ is the @{term:def:limit/limit-cone}, and it is the universal element of the representation.
+The @{term:def:cone/cone} $\lambda$ is the @{term:def:limit/limit-cone}, and it is the @{term:def:representable-presheaf/universal-element} of the representation.
 Equivalently, $\lambda$ is a @{term:def:initial-terminal} of the category of @{term:def:cone/cones} over $D$.
 Dually, a @{term:def:limit/colimit} of $D$ is a representation of $\operatorname{Cone}(D,-)$, equivalently an @{term:def:initial-terminal/initial-object} of the category of cocones under $D$ [@Rie16, Definitions 3.1.5 and 3.1.6].
 
@@ -50,35 +50,35 @@ Limits of $D$ are unique up to a unique @{term:def:isomorphism-of-objects/isomor
 
 ::: {.question #qst:colimit-functor-model title="What turns objectwise universal constructions into one functor?"}
 
-Fix the diagram shape $J$. Two constructions of the homotopy colimit agree up to equivalence on each diagram. What compares these choices as the diagram varies?
+Fix the diagram shape $J$. Two constructions of the homotopy @{term:def:limit/colimit} agree up to equivalence on each diagram. What compares these choices as the diagram varies?
 
 In an [ordinary]{.other-sense} category, choose a universal cocone $\eta_D\colon D\to\Delta C_D$ for each $D$. A natural transformation $u\colon D\to E$ gives the cocone $\eta_Eu$. Universality gives a unique arrow $C_u\colon C_D\to C_E$ with $\Delta(C_u)\eta_D=\eta_Eu$. The identity and composition laws follow by applying the same uniqueness to $\eta_D$ and to $\eta_Fvu$. Two choices of universal cocones consequently give a unique natural @{term:def:isomorphism-of-objects/isomorphism} compatible with their legs.
 
-In an $\infty$-category admitting $J$-shaped colimits, the corresponding structure is the adjunction
+In an $\infty$-category admitting $J$-shaped @{term:def:limit/colimits}, the corresponding structure is the adjunction
 $
 \adj{\operatorname{Fun}(J,\mcc)}{\mcc}{\operatorname{colim}_J}{\Delta}.
 $
-Its mapping-space equivalence is natural in both the diagram and the target [@Lur18c, Definition 7.1.1.18, Tag 05Q9]. The full subcategory of universal cocones is contractible: its objects are initial objects of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint?
+Its mapping-space equivalence is natural in both the diagram and the target [@Lur18c, Definition 7.1.1.18, Tag 05Q9]. The @{term:def:subcategory} of universal cocones is contractible: its objects are @{term:def:initial-terminal/initial-objects} of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint?
 :::
 
 ## Named shapes {#sec-named-shapes}
 
-Each standard construction is the limit or colimit of a diagram of a specific shape [@Rie16, Definitions 3.1.9–3.1.23; @Mac98, §III.3–4].
+Each standard construction is the limit or @{term:def:limit/colimit} of a diagram of a specific shape [@Rie16, Definitions 3.1.9–3.1.23; @Mac98, §III.3–4].
 
-| Shape $J$ | Limit | Colimit |
+| Shape $J$ | Limit | @{term:def:limit/initial-colimit} |
 | --- | --- | --- |
-| empty | terminal object | initial object |
+| empty | @{term:def:initial-terminal} | @{term:def:initial-terminal/initial-object} |
 | discrete on a set $I$ | product $\prod_{i\in I}D_i$ | coproduct $\coprod_{i\in I}D_i$ |
 | parallel pair $\bullet\rightrightarrows\bullet$ | equalizer | coequalizer |
 | $\bullet\to\bullet\from\bullet$ | @{term:def:pullback-square} | — |
-| $\bullet\from\bullet\to\bullet$ | — | pushout |
+| $\bullet\from\bullet\to\bullet$ | — | @{term:def:pullback-square/pushout} |
 | $\omega^{\opop}$ | inverse limit of a tower | — |
-| $\omega$ | — | colimit of a sequence |
+| $\omega$ | — | @{term:def:limit/colimit} of a sequence |
 
 A @{term:def:cone/cone} over the empty diagram is an object with no further data, so the category of such @{term:def:cone/cones} is $\mcc$ itself and the limit is a @{term:def:initial-terminal} of $\mcc$ [@Mac98, §III.4].
 A @{term:def:cone/cone} over a parallel pair $f,g\colon A\to B$ is determined by a single @{term:def:cells/morphism} $a\colon C\to A$ with $fa=ga$, its leg at $B$ being the common composite [@Rie16, Definition 3.1.13].
 
-::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; x-times-z-y|$X\times_Z Y$; pushout; x-amalg-z-y|$X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback; fibre product; fiber product; base change; initial-base-change|Base change; base changes"}
+::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; x-times-z-y|$X\times_Z Y$; pushout; x-amalg-z-y|$X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback; fibre product; fiber product; base change; initial-base-change|Base change; base changes; pushouts"}
 
 For @{term:def:cells/morphisms} $f\colon X\to Z$ and $g\colon Y\to Z$, the limit of the diagram they form has apex written $X\times_ZY$ and @{term:def:cone/legs} $p,q$, displayed by the cartesian square
 
@@ -116,8 +116,8 @@ Viewed over $Y$, the @{term:def:pullback-square} $X\times_ZY\to Y$ is the @{term
 ::: {.definition #def:preorder-category title="Preorders and thin categories" defines="preorder; poset; posets|posets"}
 
 A @{term:def:preorder-category} is a category $P$ with at most one @{term:def:cells/morphism} $p\to p'$ for each pair of objects.
-Writing $p\leq p'$ when such a @{term:def:cells/morphism} exists gives a reflexive transitive relation on the objects, and every reflexive transitive relation arises this way from a unique preorder.
-A preorder is a @{term:def:preorder-category/poset} when the relation is antisymmetric, so that $p\leq p'$ and $p'\leq p$ imply $p=p'$ [@Mac98, §I.2].
+Writing $p\leq p'$ when such a @{term:def:cells/morphism} exists gives a reflexive transitive relation on the objects, and every reflexive transitive relation arises this way from a unique @{term:def:preorder-category}.
+A @{term:def:preorder-category} is a @{term:def:preorder-category/poset} when the relation is antisymmetric, so that $p\leq p'$ and $p'\leq p$ imply $p=p'$ [@Mac98, §I.2].
 :::
 
 
@@ -129,8 +129,8 @@ $$
 Equivalently $F\colon P\to Q^{\opop}$ is left adjoint to $G\colon Q^{\opop}\to P$ [@Mac98, §IV.5, Thm. 1].
 :::
 
-The shapes for products, @{term:def:pullback-square/pullbacks}, pushouts, and towers are posets.
-The parallel pair is not a preorder, since it has two distinct @{term:def:cells/morphisms} between the same pair of objects; it is the free category on a graph with two parallel @{term:def:free-category/edges}.
+The shapes for products, @{term:def:pullback-square/pullbacks}, @{term:def:pullback-square/pushouts}, and towers are @{term:def:preorder-category/posets}.
+The parallel pair is not a @{term:def:preorder-category}, since it has two distinct @{term:def:cells/morphisms} between the same pair of objects; it is the @{term:def:free-category/free-category} on a graph with two parallel @{term:def:free-category/edges}.
 
 ::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths; edge; undirected graph; loop; edges"}
 
@@ -181,7 +181,7 @@ p_uf=p_{\operatorname{cod}u},
 p_ug=D(u)\circ p_{\dom u},
 $$
 with @{term:def:limit/limit-cone} $\lambda_j=p_j\circ e$ for the equalizer $e$.
-Consequently a category with equalizers and all small products is complete (@def:complete), and a category with a @{term:def:initial-terminal}, binary products, and equalizers is finitely complete (@def:complete) [@Mac98, §V.2, Theorem 1 and Corollaries 1–2].
+Consequently a category with equalizers and all small products is complete (@def:complete), and a category with a @{term:def:initial-terminal}, binary products, and equalizers is @{term:def:complete/finitely-complete} (see [@Mac98, §V.2, Theorem 1 and Corollaries 1–2]).
 :::
 
 ::: {.proof}
@@ -190,7 +190,7 @@ This is [@Mac98, §V.2, Theorem 1 and Corollaries 1-2].
 :::
 
 A @{term:def:initial-terminal} and @{term:def:pullback-square/pullbacks} also suffice for finite completeness: the product $X\times Y$ is the @{term:def:pullback-square} of $X\to *\from Y$, and the equalizer of $f,g\colon X\to Y$ is the @{term:def:pullback-square} of $(\id,f)$ and $(\id,g)\colon X\to X\times Y$.
-Completeness is a stronger hypothesis than finite completeness, and a small category that is complete is a preorder with all small meets [@Mac98, §V.2, Proposition 3].
+Completeness is a stronger hypothesis than finite completeness, and a small category that is complete is a @{term:def:preorder-category} with all small meets [@Mac98, §V.2, Proposition 3].
 
 ## Preservation, reflection, and creation {#sec-preservation}
 
@@ -200,7 +200,7 @@ Let $F\colon\mcc\to\mcd$ and fix a class of diagrams in $\mcc$.
 $F$ @{term:def:preserve-reflect-create/preserves} those limits when the [image]{.other-sense} of a @{term:def:limit/limit-cone} over $K$ is a @{term:def:limit/limit-cone} over $FK$.
 $F$ @{term:def:preserve-reflect-create/reflects} them when a @{term:def:cone/cone} over $K$ whose [image]{.other-sense} is a @{term:def:limit/limit-cone} over $FK$ is already a @{term:def:limit/limit-cone}.
 $F$ @{term:def:preserve-reflect-create/creates} them when, whenever $FK$ has a limit in $\mcd$, some @{term:def:limit/limit-cone} over $FK$ lifts to a @{term:def:limit/limit-cone} over $K$, and $F$ @{term:def:preserve-reflect-create/reflects} those limits.
-The [dual]{.other-sense} conditions define preservation, @{term:def:preserve-reflect-create/reflection}, and creation of colimits (@def:limit) [@Rie16, Definition 3.3.1].
+The [dual]{.other-sense} conditions define preservation, @{term:def:preserve-reflect-create/reflection}, and creation of @{term:def:limit/colimits} (see [@Rie16, Definition 3.3.1]).
 
 If $F$ @{term:def:preserve-reflect-create/creates} limits of a class of diagrams and $\mcd$ has those limits, then $\mcc$ has them and $F$ @{term:def:preserve-reflect-create/preserves} them [@Rie16, Proposition 3.3.3].
 :::
@@ -237,7 +237,7 @@ the limit over the @{term:def:comma-category} $(c\downarrow K)$ of @def:comma-ca
 
 Let $!\colon J\to\mathbf 1$ be the unique functor to the @{term:def:terminal-category}.
 A functor $\mathbf 1\to\mca$ is an object of $\mca$, and a natural transformation $T\Rightarrow S\circ{!}$ is a cocone under $T$ with nadir the object $S$.
-Hence the @{term:def:kan-extension/left-kan-extension} $\operatorname{Lan}_{!}T$ is the @{term:def:limit/colimit} of $T$, with its universal transformation the colimit cocone, and dually $\operatorname{Ran}_{!}T$ is the limit of $T$ [@Mac98, §X.7].
+Hence the @{term:def:kan-extension/left-kan-extension} $\operatorname{Lan}_{!}T$ is the @{term:def:limit/colimit} of $T$, with its universal transformation the @{term:def:limit/colimit} cocone, and dually $\operatorname{Ran}_{!}T$ is the limit of $T$ [@Mac98, §X.7].
 :::
 
 ::: {.proof}

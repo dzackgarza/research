@@ -40,7 +40,7 @@ Moreover, $Q(V, D)\geq0$, and $Q(V, D) = 0$ if and only if $(V, D)$ is toric [@F
 
 ::: {.proof}
 If $\pi$ is the blowup with exceptional curve $E$, the new boundary is $\pi^*D-E$ in both cases.
-At a corner it contains $E$ in addition to the strict transform, and at a smooth point it is just the strict transform.
+At a corner it contains $E$ in addition to the @{term:def:strict-transform}, and at a smooth point it is just the @{term:def:strict-transform}.
 Its square is $D^2-1$, while its @{term:def:anticanonical-pair/length} increases by one at a corner and stays fixed otherwise.
 Substitution in @def:charge gives the two changes.
 The nonnegativity and characterization of equality for a rational anticanonical cycle are [@Fri15, Lemma 2.7].
@@ -52,7 +52,7 @@ A @{term:def:toric-model-anticanonical} of an @{term:def:anticanonical-pair} $(V
 $$
 (V,D) \longleftarrow (V',D') \longrightarrow (\bar V,\bar D),
 $$
-where $(\bar V,\bar D)$ is a smooth toric surface with its toric boundary, $V'\to V$ is a sequence of corner blowups at nodes of $D$, and $V'\to\bar V$ is the contraction of the exceptional curves of a sequence of interior blowups at smooth points of the boundary. The boundary on the corner blowup is the reduced inverse image; on an interior blowup it is the strict transform (@def:strict-transform) [@AE22, §6.1].
+where $(\bar V,\bar D)$ is a smooth toric surface with its toric boundary, $V'\to V$ is a sequence of corner blowups at nodes of $D$, and $V'\to\bar V$ is the contraction of the exceptional curves of a sequence of interior blowups at smooth points of the boundary. The boundary on the corner blowup is the reduced inverse image; on an interior blowup it is the @{term:def:strict-transform} (see [@AE22, §6.1]).
 
 The diagram gives a birational map $V\dashrightarrow\bar V$ through their common model $V'$. The intermediate $V'$ need not be toric: its map to the toric surface contracts curves created by interior blowups.
 :::
@@ -85,7 +85,7 @@ The toric pair $(\bar V,\bar D)$ has @{term:def:charge} $0$ by @prop:charge-unde
 
 ::: {.example #ex:nine-interior-blowups title="Nine interior blowups of $\PP^1\times\PP^1$"}
 
-Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine distinct smooth points of $D$, away from its nodes, and let $D'$ be its strict transform. The pair $(V',D')$ is anticanonical and has charge $9$ by @prop:charge-counts-interior-blowups.
+Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine distinct smooth points of $D$, away from its nodes, and let $D'$ be its @{term:def:strict-transform}. The pair $(V',D')$ is anticanonical and has charge $9$ by @prop:charge-counts-interior-blowups.
 :::
 
 ::: {.theorem #thm:friedman-miranda-charge title="Friedman--Miranda charge theorem"}
@@ -109,7 +109,7 @@ A cycle of $r$ rational curves has Euler [characteristic]{.other-sense} $2r-r=r$
 Thus $Q(\tilde V_i,\tilde D_i)=e(\tilde V_i\setminus\tilde D_i)$.
 In a reduced normal crossing degeneration the nearby @{term:def:base-scheme/fibre} over a stratum where $j$ branches meet has local homotopy @{term:def:fiber-over-point/fibre} $(S^1)^{j-1}$.
 Only the open component strata have nonzero Euler contribution.
-The sum therefore equals the Euler [characteristic]{.other-sense} of the nearby K3 surface, namely $24$ [@FM83, Proposition 3.7].
+The sum therefore equals the Euler [characteristic]{.other-sense} of the nearby @{term:def:k3-surface/k3-surface}, namely $24$ [@FM83, Proposition 3.7].
 :::
 
 ## Singularities in the minimal model program
@@ -164,7 +164,7 @@ The pair $(X, D)$ is @{term:def:divisorial-log-terminal/divisorial-log-terminal}
 
 - A @{term:def:scheme-as-lrs/scheme} $X$ is @{term:def:demi-normal-slc/demi-normal} if it satisfies Serre's condition $S_2$ and each of its codimension-$1$ points is a @{term:def:regular-ternary-lattice/regular} point or a node [@Kol23a, Def. 11.10].
 
-- Let $X$ be demi-normal, with normalization $\pi\colon\bar X\to X$ and conductors $\Sigma\subset X$ and $\bar\Sigma\subset\bar X$.
+- Let $X$ be @{term:def:demi-normal-slc/demi-normal}, with normalization $\pi\colon\bar X\to X$ and conductors $\Sigma\subset X$ and $\bar\Sigma\subset\bar X$.
   Let $D$ be an effective $\RR$-divisor on $X$ whose support contains no @{term:def:irreducible-closed-subset/irreducible} component of $\Sigma$, and let $\bar D$ be the divisorial part of $\pi^{-1}(D)$.
   The pair $(X, D)$ is @{term:def:demi-normal-slc/semi-log-canonical-slc} if $K_X + D$ is $\RR$-Cartier and $(\bar X, \bar\Sigma + \bar D)$ is log @{term:def:mmp-singularities/canonical} (see [@Kol23a, Def. 11.11]).
 :::

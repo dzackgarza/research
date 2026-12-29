@@ -4,7 +4,7 @@ Fix a commutative ring $R$ and let $M,W\in R\text{-}\mathbf{Mod}$.
 
 ::: {.definition #def:R-quadratic-maps title="Quadratic maps of modules" defines="cross-effect; d-q|$d_q$; second scalar cross-action; q-r|$q_{[r]}$; r-quadratic-map|$R$-quadratic map; homogeneous quadratic map; rquad-r-m-w|$\operatorname{RQuad}_R(M,W)$; hquad-r-m-w|$\operatorname{HQuad}_R(M,W)$; homogeneous-quadratic-maps|homogeneous quadratic maps; r-quadratic|$R$-quadratic; homogeneous quadratic"}
 
-For a map $q\colon M\to W$, define its cross-effect and its @{term:def:R-quadratic-maps/second-scalar-cross-action} by
+For a map $q\colon M\to W$, define its @{term:def:R-quadratic-maps} and its @{term:def:R-quadratic-maps/second-scalar-cross-action} by
 $$
 \begin{aligned}
 d_q\colon M\times M&\longrightarrow W,&
@@ -48,11 +48,11 @@ $$
 0\too K_R(M)\too F_R(M)
 \xrightarrow{\pi_M}P_R^2(M)\too0,
 $$
-where $\pi_M([x])=p_M(x)$. The homogeneous quadratic module is presented by the corresponding @{term:def:kernel-cokernel/cokernel} with the additional relations $[rx]-r^2[x]$; equivalently, there is a natural epimorphism $P_R^2(M)\twoheadrightarrow\Gamma_R^2(M)$.
+where $\pi_M([x])=p_M(x)$. The @{term:def:R-quadratic-maps/homogeneous-quadratic} module is presented by the corresponding @{term:def:kernel-cokernel/cokernel} with the additional relations $[rx]-r^2[x]$; equivalently, there is a natural epimorphism $P_R^2(M)\twoheadrightarrow\Gamma_R^2(M)$.
 :::
 
 ::: {.proof}
-An $R$-module @{term:def:cells/morphism} $F_R(M)\to W$ is uniquely determined by its values $q(x)$ on the generators. Its restriction to $K_R(M)$ vanishes if and only if the cross-effect $d_q$ is additive in both variables and satisfies $d_q(rx,sy)=rs\,d_q(x,y)$ and each @{term:def:R-quadratic-maps/second-scalar-cross-action} $q_{[r]}$ is $R$-linear. These are the conditions of @def:R-quadratic-maps; the @{term:def:kernel-cokernel/cokernel} universal property (@def:kernel-cokernel) establishes the first representing @{term:def:isomorphism-of-objects/isomorphism}. Adding $[rx]=r^2[x]$ forces homogeneity, giving the second representing @{term:def:isomorphism-of-objects/isomorphism}. The resulting degree-two homogeneous relations are the relations for the degree-two summand of the divided-power algebra.
+An $R$-module @{term:def:cells/morphism} $F_R(M)\to W$ is uniquely determined by its values $q(x)$ on the generators. Its restriction to $K_R(M)$ vanishes if and only if the @{term:def:R-quadratic-maps} $d_q$ is additive in both variables and satisfies $d_q(rx,sy)=rs\,d_q(x,y)$ and each @{term:def:R-quadratic-maps/second-scalar-cross-action} $q_{[r]}$ is $R$-linear. These are the conditions of @def:R-quadratic-maps; the @{term:def:kernel-cokernel/cokernel} universal property (@def:kernel-cokernel) establishes the first representing @{term:def:isomorphism-of-objects/isomorphism}. Adding $[rx]=r^2[x]$ forces homogeneity, giving the second representing @{term:def:isomorphism-of-objects/isomorphism}. The resulting degree-two homogeneous relations are the relations for the degree-two summand of the divided-power algebra.
 :::
 
 ::: {.proposition #prop:quad-presheaf-homogeneous title="Quadratic forms are homogeneous quadratic maps"}

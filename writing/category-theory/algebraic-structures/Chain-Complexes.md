@@ -6,8 +6,8 @@ Write $d^C_n\colon C_n\to C_{n-1}$ for the differentials of $C$.
 
 ## The category of chain complexes {#sec-chain-complex-category}
 
-The object $C_n$ is the @{term:def:codomain-of-a-map/domain} of $d^C_n$ and the codomain of $d^C_{n+1}$, so the differentials determine the objects.
-A @{term:def:chain-complexes} is therefore the same datum as a family of @{term:def:cells/morphisms} $(d_n)_{n\in\bZ}$ of $\mca$ in which the codomain of $d_{n+1}$ is the @{term:def:codomain-of-a-map/domain} of $d_n$ and every composite $d_nd_{n+1}$ vanishes.
+The object $C_n$ is the @{term:def:codomain-of-a-map/domain} of $d^C_n$ and the @{term:def:codomain-of-a-map/codomain} of $d^C_{n+1}$, so the differentials determine the objects.
+A @{term:def:chain-complexes} is therefore the same datum as a family of @{term:def:cells/morphisms} $(d_n)_{n\in\bZ}$ of $\mca$ in which the @{term:def:codomain-of-a-map/codomain} of $d_{n+1}$ is the @{term:def:codomain-of-a-map/domain} of $d_n$ and every composite $d_nd_{n+1}$ vanishes.
 
 An additive functor $F\colon\mca\to\mathcal B$ induces $\mathbf{Ch}(F)\colon\mathbf{Ch}(\mca)\to\mathbf{Ch}(\mathcal B)$ with $\mathbf{Ch}(F)(C)_n=F(C_n)$ and differentials $F(d^C_n)$, and this assignment respects composition of additive functors.
 
@@ -54,16 +54,16 @@ $$
 ::: {.definition #def:exact-complex title="Exactness" defines="exact at $n$; exact; short exact sequence; short-exact-sequences|short exact sequences"}
 
 A complex $C$ is @{term:def:exact-complex} if $H_n(C)=0$, and @{term:def:exact-complex/exact} if it is exact at every @{term:def:graded-object/degree}.
-Exactness at $n$ and exactness are isomorphism-invariant properties of objects of $\mathbf{Ch}(\mca)$ and therefore define replete @{term:def:subcategory/full-subcategories}, the second being the intersection over $n\in\bZ$ of the first.
+Exactness at $n$ and exactness are isomorphism-invariant properties of objects of $\mathbf{Ch}(\mca)$ and therefore define @{term:def:replete-subcategory/replete} @{term:def:subcategory/full-subcategories}, the second being the intersection over $n\in\bZ$ of the first.
 
-A short exact sequence
+A @{term:def:exact-complex/short-exact-sequence}
 $$
 0\to A\xrightarrow{\,i\,}B\xrightarrow{\,p\,}C\to0
 $$
-is the complex concentrated in @{term:def:graded-object/degrees} $2,1,0$ with $d_2=i$ and $d_1=p$, together with the assertion that this complex is exact: exactness at $2$ says $i$ is monic, exactness at $1$ says $\im i$ and $\ker p$ are the same subobject of $B$, and exactness at $0$ says $p$ is epic.
+is the complex concentrated in @{term:def:graded-object/degrees} $2,1,0$ with $d_2=i$ and $d_1=p$, together with the assertion that this complex is exact: exactness at $2$ says $i$ is monic, exactness at $1$ says $\im i$ and $\ker p$ are the same @{term:def:subobject-relation} of $B$, and exactness at $0$ says $p$ is epic.
 :::
 
-::: {.definition #def:quasi-isomorphism title="Quasi-isomorphisms" defines="quasi-isomorphism"}
+::: {.definition #def:quasi-isomorphism title="Quasi-isomorphisms" defines="quasi-isomorphism; quasi-isomorphisms"}
 
 A @{term:def:chain-complexes/chain-map} $u\colon C\to D$ is a @{term:def:quasi-isomorphism} if $H_n(u)$ is an @{term:def:isomorphism-of-objects/isomorphism} for every $n$ [@Wei94, Def. 1.1.2].
 These are the weak equivalences (@def:quasi-isomorphism) of the model structure of @thm:projective-model-structure.
@@ -97,26 +97,26 @@ Z_{n-1}(B) \arrow[r] &
 Z_{n-1}(C) & {}
 \end{tikzcd}
 
-The top row is right exact, and the bottom row becomes left exact after inserting $0\to Z_{n-1}(A)$; neither is asserted short exact. To check the top middle term for modules, if $b$ maps to a boundary $d_Cc'$, lift $c'$ to $b'$ and replace $b$ by $b-d_Bb'$; it then lies in the @{term:def:abelian-category/image} of $A_n$. Surjectivity at the final top term follows from degreewise surjectivity. The bottom assertion follows from left exactness of @{term:def:kernel-cokernel/kernels} applied to the degreewise exact sequence. These statements and the snake-lemma diagram hold in any abelian category, as in [@Wei94, proof of Thm. 1.3.1, pp. 13–14].
+The top row is right exact, and the bottom row becomes left exact after inserting $0\to Z_{n-1}(A)$; neither is asserted short exact. To check the top middle term for modules, if $b$ maps to a boundary $d_Cc'$, lift $c'$ to $b'$ and replace $b$ by $b-d_Bb'$; it then lies in the @{term:def:abelian-category/image} of $A_n$. Surjectivity at the final top term follows from degreewise surjectivity. The bottom assertion follows from left exactness of @{term:def:kernel-cokernel/kernels} applied to the degreewise exact sequence. These statements and the snake-lemma diagram hold in any @{term:def:abelian-category}, as in [@Wei94, proof of Thm. 1.3.1, pp. 13–14].
 
 The vertical @{term:def:kernel-cokernel/kernels} are $H_n(A),H_n(B),H_n(C)$ and their @{term:def:kernel-cokernel/cokernels} are $H_{n-1}(A),H_{n-1}(B),H_{n-1}(C)$. The snake lemma in its right-exact-top/left-exact-bottom form gives those six terms. For modules the connecting map sends a cycle $c$ to the class of $a$ with $f(a)=d_Bb$, where $g(b)=c$; different choices change $a$ by a boundary. Applying the construction in each @{term:def:graded-object/degree} gives the full long exact sequence, with naturality inherited from the snake lemma.
 :::
 
-::: {.definition #def:chain-homotopy-equivalence title="Chain homotopies and chain equivalences" defines="chain homotopy; chain homotopy equivalence; chain equivalence; contractible complex; contractible"}
+::: {.definition #def:chain-homotopy-equivalence title="Chain homotopies and chain equivalences" defines="chain homotopy; chain homotopy equivalence; chain equivalence; contractible complex; contractible; chain equivalences"}
 
-For chain maps $f,g:C\to D$, a chain homotopy from $g$ to $f$ is a family $h_n:C_n\to D_{n+1}$ with
+For @{term:def:chain-complexes/chain-maps} $f,g:C\to D$, a @{term:def:chain-homotopy-equivalence} from $g$ to $f$ is a family $h_n:C_n\to D_{n+1}$ with
 $$ f_n-g_n=d^D_{n+1}h_n+h_{n-1}d^C_n. $$
-A @{term:def:chain-homotopy-equivalence/chain-equivalence} means a chain homotopy equivalence: a chain map $f$ admitting a chain map $g$ in the reverse direction for which $gf$ and $fg$ are chain homotopic to the respective identities. A complex is @{term:def:chain-homotopy-equivalence/contractible} if its identity is chain homotopic to zero [@Wei94, §1.4].
+A @{term:def:chain-homotopy-equivalence/chain-equivalence} means a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}: a @{term:def:chain-complexes/chain-map} $f$ admitting a @{term:def:chain-complexes/chain-map} $g$ in the reverse direction for which $gf$ and $fg$ are chain homotopic to the respective identities. A complex is @{term:def:chain-homotopy-equivalence/contractible} if its identity is chain homotopic to zero [@Wei94, §1.4].
 :::
 
 ::: {.proposition #prop:projective-quasi-isomorphism-homotopy title="When a quasi-isomorphism is a chain equivalence"}
-Every chain homotopy equivalence is a quasi-isomorphism. Conversely, a quasi-isomorphism between bounded-below complexes of projective modules is a chain homotopy equivalence.
+Every @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence} is a @{term:def:quasi-isomorphism}. Conversely, a @{term:def:quasi-isomorphism} between bounded-below complexes of @{term:def:projective-module/projective-modules} is a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}.
 :::
 
 ::: {.proof}
-Homotopic maps induce the same map on homology, proving the first assertion. For the converse, the mapping cone of a quasi-isomorphism is acyclic by @def:mapping-cone and remains bounded below and degreewise @{term:def:projective-module/projective}. Every such acyclic complex $E$ is contractible: starting at its lowest @{term:def:graded-object/degree}, [split]{.other-sense}
+Homotopic maps induce the same map on homology, proving the first assertion. For the converse, the @{term:def:mapping-cone} of a @{term:def:quasi-isomorphism} is acyclic by @def:mapping-cone and remains bounded below and degreewise @{term:def:projective-module/projective}. Every such acyclic complex $E$ is contractible: starting at its lowest @{term:def:graded-object/degree}, [split]{.other-sense}
 $$0\to Z_n(E)\to E_n\to Z_{n-1}(E)\to0$$
-inductively. The first cycle module is @{term:def:projective-module/projective}; each succeeding one is a direct summand of a projective module. In the resulting coordinates $E_n=Z_n(E)\oplus Z_{n-1}(E)$ the differential is $(x,y)\mapsto(y,0)$, and $(x,y)\mapsto(0,x)$ is a contracting homotopy. For the sign convention of @def:mapping-cone, the negative of the upper-right block of a contracting homotopy of $\cone(f)$ is a chain map $g:D\to C$; the two diagonal equations in $dh+hd=1$ say $gf\simeq1_C$ and $fg\simeq1_D$. Thus $f$ is a chain equivalence.
+inductively. The first cycle module is @{term:def:projective-module/projective}; each succeeding one is a direct summand of a @{term:def:projective-module}. In the resulting coordinates $E_n=Z_n(E)\oplus Z_{n-1}(E)$ the differential is $(x,y)\mapsto(y,0)$, and $(x,y)\mapsto(0,x)$ is a contracting homotopy. For the sign convention of @def:mapping-cone, the negative of the upper-right block of a contracting homotopy of $\cone(f)$ is a @{term:def:chain-complexes/chain-map} $g:D\to C$; the two diagonal equations in $dh+hd=1$ say $gf\simeq1_C$ and $fg\simeq1_D$. Thus $f$ is a @{term:def:chain-homotopy-equivalence/chain-equivalence}.
 :::
 
 ::: {.example #ex:acyclic-noncontractible-complex title="A quasi-isomorphism without a chain homotopy inverse"}
@@ -125,7 +125,7 @@ $$
 0\to\ZZ/2\xrightarrow{\,1\mapsto2\,}\ZZ/4
  \xrightarrow{\ \mathrm{mod}\,2\ }\ZZ/2\to0
 $$
-is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has @{term:def:abelian-category/image} in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a quasi-isomorphism but not a chain equivalence. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ homology at both ends.
+is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has @{term:def:abelian-category/image} in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a @{term:def:quasi-isomorphism} but not a @{term:def:chain-homotopy-equivalence/chain-equivalence}. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ homology at both ends.
 :::
 
 ## Translation, truncation, and the mapping cone {#sec-translation-cone}
@@ -165,7 +165,7 @@ $$
 d(b,c)=\qty{-d^Bb,\;d^Cc-f(b)}
 $$
 [@Wei94, 1.5.1].
-The inclusion of $C$ and the projection onto $B[-1]$ form a short exact sequence (@def:exact-complex)
+The inclusion of $C$ and the projection onto $B[-1]$ form a @{term:def:exact-complex/short-exact-sequence}
 $$
 0\too C\too\cone(f)\too B[-1]\too0,
 $$
@@ -204,7 +204,7 @@ Regard $W$ as the complex concentrated in @{term:def:graded-object/degree} zero.
 ::: {.definition #def:complex-form title="Bilinear forms on a complex" defines="$W$-valued bilinear form of degree $n$ on $C$; symmetric"}
 
 Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$.
-A @{term:def:complex-form} (@def:graded-object) is a chain map (@def:chain-complexes)
+A @{term:def:complex-form} (@def:graded-object) is a @{term:def:chain-complexes/chain-map}
 $$
 \beta\colon C\tensor_RC\too W\langle n\rangle.
 $$
@@ -239,7 +239,7 @@ $$
 $$
 Then $\beta\mapsto\beta^{\sharp}$ is a bijection from the bilinear forms of @{term:def:graded-object/degree} $n$ on $C$ to the @{term:def:chain-complexes/chain-maps} $C\to C^{n-*}$.
 
-The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a chain homotopy equivalence (@def:chain-homotopy-equivalence). A Poincaré complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading equivalence alone does not supply those coherence data.
+The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}. A Poincaré complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading equivalence alone does not supply those coherence data.
 :::
 
 ::: {.proof}
@@ -259,7 +259,7 @@ $$
 $$
 that is, multiplying by $(-1)^{r-1}$, exactly when $\beta_{r-1,n-r+1}(d^Cx,y)+(-1)^{r}\beta_{r,n-r}(x,d^Cy)=0$ for all $r$, which is the condition of @def:complex-form with $p=r$ and $q=n+1-r$.
 
-If $C$ is bounded and degreewise finitely generated projective, then so is $C^{n-*}$; @prop:projective-quasi-isomorphism-homotopy makes quasi-isomorphism and chain equivalence equivalent for $\beta^\sharp$. No such implication is asserted for the arbitrary module complexes in the first part of the proposition; @ex:acyclic-noncontractible-complex shows why that restriction is necessary.
+If $C$ is bounded and degreewise @{term:def:finitely-generated-projective-module}, then so is $C^{n-*}$; @prop:projective-quasi-isomorphism-homotopy makes @{term:def:quasi-isomorphism} and @{term:def:chain-homotopy-equivalence/chain-equivalence} equivalent for $\beta^\sharp$. No such implication is asserted for the arbitrary module complexes in the first part of the proposition; @ex:acyclic-noncontractible-complex shows why that restriction is necessary.
 :::
 
 ::: {.proposition #prop:form-on-homology title="The induced pairing on homology"}
@@ -341,7 +341,7 @@ $$
 is @{term:def:exact-complex/exact}.
 It is a @{term:def:resolution/projective-resolution} if every $P_i$ is @{term:def:projective-module/projective} and a @{term:def:resolution/free-resolution} if every $P_i$ is @{term:def:free-module/free} (see [@Wei94, Def. 2.2.4]).
 Every $R$-module has a @{term:def:resolution/projective-resolution}, and every object of an @{term:def:abelian-category} with enough @{term:def:projective-module/projectives} has one [@Wei94, Lem. 2.2.5].
-A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the @{term:def:projective-module/projective} model structure on bounded-below complexes. For modules, the free-on-sets cotriple of @def:comonad-resolution produces an [ordinary]{.other-sense} free resolution [@Wei94, 8.6.14]; the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be @{term:def:projective-module/projective}.
+A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the @{term:def:projective-module/projective} model structure on bounded-below complexes. For modules, the free-on-sets cotriple of @def:comonad-resolution produces an [ordinary]{.other-sense} @{term:def:resolution/free-resolution} (see [@Wei94, 8.6.14]); the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be @{term:def:projective-module/projective}.
 :::
 
 ::: {.theorem #thm:resolution-comparison title="Comparison of resolutions"}
@@ -396,7 +396,7 @@ Let $(R,\mathfrak m)$ be a commutative Noetherian local ring and $M$ a @{term:de
 
 The same existence statement holds in the graded category when $R$ is a Noetherian nonnegatively graded commutative $k$-algebra, $R_0=k$ is a field, $\mathfrak m=R_{>0}$, and $M$ is @{term:def:module-subcategories} as a graded module.
 
-In either the local or graded setting, if $M$ admits a degreewise finite @{term:def:free-module/free} @{term:def:minimal-resolution/minimal-resolution} $F\to M$, then every @{term:def:resolution/free-resolution} $G\to M$ (with no finite-rank requirement on $G_i$) is isomorphic, as an augmented complex, to $F\oplus C$, where $C$ is a contractible complex of @{term:def:free-module/free-modules} resolving zero. Every @{term:def:minimal-resolution} is therefore isomorphic to $F$. This is the conditional splitting principle of [@Eis95, Thm. 20.2, p. 491]; the finiteness condition on $F_i$ is part of the argument.
+In either the local or graded setting, if $M$ admits a degreewise finite @{term:def:free-module/free} @{term:def:minimal-resolution/minimal-resolution} $F\to M$, then every @{term:def:resolution/free-resolution} $G\to M$ (with no finite-rank requirement on $G_i$) is isomorphic, as an augmented complex, to $F\oplus C$, where $C$ is a @{term:def:chain-homotopy-equivalence/contractible-complex} of @{term:def:free-module/free-modules} resolving zero. Every @{term:def:minimal-resolution} is therefore isomorphic to $F$. This is the conditional splitting principle of [@Eis95, Thm. 20.2, p. 491]; the finiteness condition on $F_i$ is part of the argument.
 
 :::
 
@@ -419,7 +419,7 @@ $$
 R=\bigcup_{j\geq0}k[[t^{1/2^j}]],\qquad
 \mathfrak m=\bigcup_{j\geq0}t^{1/2^j}k[[t^{1/2^j}]]
 $$
-inside the union of the corresponding Laurent-series fields, with $t^{1/2^j}=(t^{1/2^{j+1}})^2$. Then $R$ is a local @{term:def:codomain-of-a-map/domain} with residue field $k$ and nonzero idempotent [maximal]{.other-sense} ideal $\mathfrak m^2=\mathfrak m$. The @{term:def:cyclic-module} $k=R/\mathfrak m$ admits no minimal free resolution, [even]{.other-sense} allowing infinite @{term:def:free-module/free} @{term:def:rank-of-free-module/ranks}.
+inside the union of the corresponding Laurent-series fields, with $t^{1/2^j}=(t^{1/2^{j+1}})^2$. Then $R$ is a local @{term:def:codomain-of-a-map/domain} with residue field $k$ and nonzero idempotent [maximal]{.other-sense} ideal $\mathfrak m^2=\mathfrak m$. The @{term:def:cyclic-module} $k=R/\mathfrak m$ admits no @{term:def:minimal-resolution}, [even]{.other-sense} allowing infinite @{term:def:free-module/free} @{term:def:rank-of-free-module/ranks}.
 
 Indeed the compatible constant-term maps have @{term:def:kernel-cokernel} $\mathfrak m$ and every element outside it is already a unit in one of the power-series rings. If $x=t^{1/2^j}u\in\mathfrak m$, it is the product of $t^{1/2^{j+1}}$ and $t^{1/2^{j+1}}u$, both in $\mathfrak m$; hence $\mathfrak m^2=\mathfrak m\ne0$. Suppose a @{term:def:minimal-resolution} $F\to k$ exists. Then
 $$

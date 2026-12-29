@@ -6,10 +6,10 @@ S_{\Nod}=\langle-4\rangle\perp U\perp E_8(2),
 \qquad
 T_{\Nod}=\langle4\rangle\perp U\perp E_8(2).
 $$
-These are the @{term:def:lattice/lattices} of [@DK13, Prop. 3.1] and @prop:nodal-enriques-period-locus. Their discriminant groups are both
+These are the @{term:def:lattice/lattices} of [@DK13, Prop. 3.1] and @prop:nodal-enriques-period-locus. Their @{term:def:metric-dual/discriminant-groups} are both
 $\ZZ/4\ZZ\oplus(\ZZ/2\ZZ)^8$; the rank-one summand contributes the element of order four. Consequently neither @{term:def:lattice/lattice} has a $2$-elementary $(r,a,\delta)$ classification label. In particular $S_{\Nod}$ is not $\langle-4\rangle\perp E_{10}(2)$.
 
-For the primitive embedding
+For the @{term:def:primitive-embedding}
 $$
 S_{\En}=U(2)\perp E_8(2)\longrightarrow
 U\perp\langle-4\rangle\perp E_8(2),

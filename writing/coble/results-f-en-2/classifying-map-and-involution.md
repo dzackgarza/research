@@ -39,16 +39,16 @@ of @prop:enriques-involution-extends, from the normalization $\normalize{B}$ of 
 
 The normalization of the @{term:def:ksba-compactification/ksba-compactification} dominates its Baily–Borel compactification: at a Type II boundary point, the [elliptic]{.other-sense} modulus can be recovered from the slc Enriques pair. Either its double curve is [elliptic]{.other-sense}, or it is a rational curve with four distinguished $A_1$ points. In the latter case, the double cover of $\PP^1$ branched at those points has the required $j$-invariant [@AEGS25, proof of Thm. 5.9; @AET23, Thm. 3.17].
 
-The normalized KSBA space therefore lies between the @{term:def:semitoroidal-compactification} determined by the folded semifans $\semifan{F}_k$ and Baily–Borel. The semitoroidal comparison theorem makes its semifans coarsenings $\semifan{G}_k$ of the $\semifan{F}_k$ [@AE23, Thm. 7.18]. If a maximal cone (@def:maximal-cone-of-fan) were lost in a @{term:def:refinement-coarsening-of-fan/strict-coarsening}, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a one-dimensional family of K3 pairs with fewer than the [maximal]{.other-sense} number of double curves while their Enriques quotients had the [maximal]{.other-sense} number. The explicit quotient models have the [maximal]{.other-sense} number of double curves exactly when their K3 covers do [@AEGS25, Prop. 4.8, Cor. 4.9]. Thus the @{term:def:maximal-cone-of-fan/maximal-cones} remain distinct, and the classifying @{term:def:cells/morphism} is finite by the semitoroidal @{term:def:closed-cone/cone} comparison [@AEGS25, proof of Thm. 5.9].
+The normalized KSBA space therefore lies between the @{term:def:semitoroidal-compactification} determined by the folded @{term:def:semitoroidal-compactification/semifans} $\semifan{F}_k$ and Baily–Borel. The semitoroidal comparison theorem makes its @{term:def:semitoroidal-compactification/semifans} coarsenings $\semifan{G}_k$ of the $\semifan{F}_k$ [@AE23, Thm. 7.18]. If a @{term:def:maximal-cone-of-fan/maximal-cone} were lost in a @{term:def:refinement-coarsening-of-fan/strict-coarsening}, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a one-dimensional family of K3 pairs with fewer than the [maximal]{.other-sense} number of double curves while their Enriques quotients had the [maximal]{.other-sense} number. The explicit quotient models have the [maximal]{.other-sense} number of double curves exactly when their K3 covers do [@AEGS25, Prop. 4.8, Cor. 4.9]. Thus the @{term:def:maximal-cone-of-fan/maximal-cones} remain distinct, and the classifying @{term:def:cells/morphism} is finite by the semitoroidal @{term:def:closed-cone/cone} comparison [@AEGS25, proof of Thm. 5.9].
 :::
 
 ::: {.proposition #prop:enriques-semifan-coarsening title="The semifans of the normalized KSBA compactification"}
 
 Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} of the folded @{term:def:coxeter-vinberg-diagram/coxeter--vinberg-diagrams} of the five $0$-cusps of $\fentwo$ [@AEGS25, Def. 5.3, Lem. 5.5].
 
-1. The normalization $\normksbacpt{\fentwo}$ dominates the Baily--Borel compactification $\bbcpt{\fentwo}$, and it is the @{term:def:semitoroidal-compactification} for a collection of semifans $\semifan{G}_k$ that coarsen the $\semifan{F}_k$.
+1. The normalization $\normksbacpt{\fentwo}$ dominates the Baily--Borel compactification $\bbcpt{\fentwo}$, and it is the @{term:def:semitoroidal-compactification} for a collection of @{term:def:semitoroidal-compactification/semifans} $\semifan{G}_k$ that coarsen the $\semifan{F}_k$.
 
-2. If the maximal cones (@def:maximal-cone-of-fan) of the $\semifan{G}_k$ are the maximal cones (@def:maximal-cone-of-fan) of the $\semifan{F}_k$, then $\phi$ is finite.
+2. If the @{term:def:maximal-cone-of-fan/maximal-cones} of the $\semifan{G}_k$ are the @{term:def:maximal-cone-of-fan/maximal-cones} of the $\semifan{F}_k$, then $\phi$ is finite.
 
 3. A degeneration of $(\mcz, \eps\mcr_\mcz)$ has the [maximal]{.other-sense} number of double curves if and only if the corresponding degeneration of $(\mcx, \eps\mcr)$ does.
 
@@ -58,8 +58,8 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the @{term:def:generalized
 ::: {.proof}
 For a Type II limit one recovers the [elliptic]{.other-sense} modulus from the double curve, either directly or from the double cover of the rational double curve branched at its four distinguished points.
 This gives the map to Baily--Borel by the criterion used in [@AEGS25, proof of Theorem 5.9].
-The intermediate compactification theorem [@AE23, Theorem 7.18] then gives semifans coarsening the original ones.
-If the maximal cones coincide, all their faces coincide and there is no contraction between the two normalized spaces.
+The intermediate compactification theorem [@AE23, Theorem 7.18] then gives @{term:def:semitoroidal-compactification/semifans} coarsening the original ones.
+If the @{term:def:maximal-cone-of-fan/maximal-cones} coincide, all their faces coincide and there is no contraction between the two normalized spaces.
 The remaining map to the stable-pair closure is the finite normalization map.
 Finally the quotient and contraction in [@AEGS25, Proposition 4.8 and Corollary 4.9] preserve the condition of having the [maximal]{.other-sense} number of double curves, as verified in the proof of [@AEGS25, Theorem 5.9].
 :::
@@ -75,7 +75,7 @@ Then $f$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 ::: {.proof}
 
 A finite @{term:def:cells/morphism} is affine, so locally $Y = \Spec A$ and $X = \Spec B$ with $B$ a finite $A$-module containing $A$; birationality identifies $\Frac B$ with $\Frac A = K$, giving $A\iscontainedin B\iscontainedin K$.
-Since $Y$ is normal, $A$ is integrally closed in $K$, and $B$ is integral over $A$, so $B = A$.
+Since $Y$ is normal, $A$ is @{term:def:integrally-closed-ring/integrally-closed} in $K$, and $B$ is integral over $A$, so $B = A$.
 
 :::
 
@@ -91,5 +91,5 @@ with $\nu\circ\psi=\phi$, and $\psi$ is an @{term:def:isomorphism-of-objects/iso
 
 ::: {.proof}
 
-The relevant connected @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient is @{term:def:irreducible-closed-subset/irreducible} and normal. Its reduced closure and the reduced closure $B$ of its @{term:def:codomain-of-a-map/image} are @{term:def:irreducible-closed-subset/irreducible}. The @{term:def:cells/morphism} $\phi$ is finite by @thm:classifying-map-finite and agrees on the dense interior with the original degree-two moduli identification [@AEGS25, Lem. 2.8 and proof of Thm. 5.9]; hence it is birational. Since $B^\nu$ is normal, finite birationality identifies it with the normalization of its target. Explicitly, on affine charts $A\subset D\subset\Frac A$, the algebra $D$ is finite over $A$ and integrally closed, so it equals the integral closure of $A$. This gives the unique @{term:def:isomorphism-of-objects/isomorphism} $\psi$ and its compatibility with $\phi$.
+The relevant connected @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient is @{term:def:irreducible-closed-subset/irreducible} and normal. Its reduced closure and the reduced closure $B$ of its @{term:def:codomain-of-a-map/image} are @{term:def:irreducible-closed-subset/irreducible}. The @{term:def:cells/morphism} $\phi$ is finite by @thm:classifying-map-finite and agrees on the dense interior with the original degree-two moduli identification [@AEGS25, Lem. 2.8 and proof of Thm. 5.9]; hence it is birational. Since $B^\nu$ is normal, finite birationality identifies it with the normalization of its target. Explicitly, on affine charts $A\subset D\subset\Frac A$, the algebra $D$ is finite over $A$ and @{term:def:integrally-closed-ring/integrally-closed}, so it equals the integral closure of $A$. This gives the unique @{term:def:isomorphism-of-objects/isomorphism} $\psi$ and its compatibility with $\phi$.
 :::

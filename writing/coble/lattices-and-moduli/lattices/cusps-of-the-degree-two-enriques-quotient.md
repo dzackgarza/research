@@ -2,7 +2,7 @@
 
 ::: {.proposition #prop:sterk-group-identification title="The discriminant image of $\gent$"}
 
-Let $\rho\colon\Orth(\ten)\to\Orth(A_{\ten}, q_{\ten})$ be the discriminant representation (@def:discriminant-rep) and $K = \ker\rho$.
+Let $\rho\colon\Orth(\ten)\to\Orth(A_{\ten}, q_{\ten})$ be the @{term:def:discriminant-rep/discriminant-representation} and $K = \ker\rho$.
 Identify $\ten = U\oplus U(2)\oplus E_8(2)$ with the @{term:def:lattice/lattice} $L_- = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)$ of [@Ste91, 1.3] summand by summand, and let $e', f'$ be the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of $U(2)$, with $(e', f') = 2$.
 
 1. $\gent$ is the @{term:def:group/group} $\Gamma$ of [@Ste91, §2, Prop. 2.7], and $\gent = \theset{g\in\Orth(\ten) \st \rho(g)\text{ preserves the summands } A_{U(2)} \text{ and } A_{E_8(2)} \text{ of } A_{\ten}}$.
@@ -12,7 +12,7 @@ Identify $\ten = U\oplus U(2)\oplus E_8(2)$ with the @{term:def:lattice/lattice}
 
 ::: {.proof}
 
-(1) The @{term:def:group/group} $\Gamma$ of [@Ste91, Prop. 2.7] is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of the isometries of the K3 @{term:def:lattice/lattice} that commute with the Enriques involution (@def:enriques-surface) and fix the polarization vector (@def:polarization-vector), and $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the same @{term:def:group/group} (see [@AEGS25 Def. 2.6]).
+(1) The @{term:def:group/group} $\Gamma$ of [@Ste91, Prop. 2.7] is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the polarization vector (@def:polarization-vector), and $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the same @{term:def:group/group} (see [@AEGS25 Def. 2.6]).
 The description by the two summands is [@Ste91, Prop. 2.7].
 
 (2) Because $U$ is unimodular, $A_{\ten} = A_{U(2)}\perp A_{E_8(2)}$, and an isometry of $q_{\ten}$ @{term:def:group-orbit/preserves} both summands exactly when it is a pair of isometries of the summands.
@@ -44,7 +44,7 @@ This is the @{term:def:index} computed in [@Ste91, Rem. 2.12].
 
 ::: {.proposition #prop:ten-plane-classes title="The two classes of primitive isotropic planes of $\ten$"}
 
-Write $e,f$ for the isotropic basis (@def:isotropic-basis-hyperbolic-plane) (@def:based-module) of $U$ and $e',f'$ for that of $U(2)$, with $(e,f) = 1$ and $(e',f') = 2$.
+Write $e,f$ for the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) of $U$ and $e',f'$ for that of $U(2)$, with $(e,f) = 1$ and $(e',f') = 2$.
 Identify the summand $E_8(2)$ with $E_8 = \theset{y_0\in\ZZ^8\cup(\ZZ^8+s) \st \textstyle\sum_i y_{0,i}\in2\ZZ}$, $s = \tfrac12(1,\dots,1)$ [@CS10, Ch. 4, §8.1], so that $y\leftrightarrow y_0$ and $(y,y') = -2\,y_0\cdot y_0'$.
 Let $\alpha\in E_8(2)$ correspond to $2e_1$, and put $z\definedas 2e+2f+\alpha$.
 For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane $\varPi\subseteq\ten$ let $D(\varPi)\leq A_{\ten}$ be the @{term:def:codomain-of-a-map/image} of $\varPi_\QQ\cap\ten^*$, as in @not:isotropic-reduction-setup.
@@ -58,10 +58,10 @@ For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-iso
 ::: {.proof}
 
 (1) The vectors $e$, $e'$ and $z$ are @{term:def:isotropic-subspace/isotropic}, since $(2e+2f)^2=8$ and $\alpha^2=-2\cdot4=-8$. The summand $U(2)$ is @{term:def:orthogonal-complement/orthogonal} to $U\perp E_8(2)$, so $(e,e')=(z,e')=0$. These are precisely the orthogonality relations required for the two displayed planes; $(e,z)=2$ is nonzero.
-The vector $\alpha/2$ corresponds to $e_1\notin E_8$, so $z$ is @{term:def:saturation/primitive} in $U\oplus E_8(2)$, and $e'$ is @{term:def:saturation/primitive} in $U(2)$; a span of primitive vectors of two @{term:def:orthogonal-sum/orthogonal} summands is @{term:def:saturation/primitive} in their sum, so $\varPi_2$ is @{term:def:saturation/primitive}, and so is $\varPi_1$.
+The vector $\alpha/2$ corresponds to $e_1\notin E_8$, so $z$ is @{term:def:saturation/primitive} in $U\oplus E_8(2)$, and $e'$ is @{term:def:saturation/primitive} in $U(2)$; a span of @{term:def:saturation/primitive-vectors} of two @{term:def:orthogonal-sum/orthogonal} summands is @{term:def:saturation/primitive} in their sum, so $\varPi_2$ is @{term:def:saturation/primitive}, and so is $\varPi_1$.
 The vector $e$ has @{term:def:lattice-divisibility/divisibility} one.
 For a @{term:def:saturation/primitive} $az+be'\in\varPi_2$, the ideal $(az+be',\ten)$ contains $(az+be',f) = 2a$ and $(az+be',f') = 2b$, and it lies in $2\ZZ$ because $(z,\ten)$ and $(e',\ten)$ do; so $az+be'$ has @{term:def:lattice-divisibility/divisibility} two.
-By [@Ste91, Prop. 4.6] there are exactly two $\Orth(\ten)$-classes of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. An independent proof of both rank-one and rank-two transitivity classifications is [@All99, Lemma 1 and Corollary 4]: the intrinsic @{term:def:lattice/lattice} construction identifies the full isometry @{term:def:group/group} of $U\perp U(2)\perp E_8(2)$ with that of the @{term:def:odd-lattice/odd} unimodular lattice $I_{2,10}$, where Corollary 4 proves that each of the two @{term:def:rank-of-free-module/ranks} has exactly two @{term:def:group-orbit/orbits}. The correspondence on primitive sublattices sends a rational totally isotropic subspace to its saturated intersection with the respective @{term:def:lattice/lattice} (after the common scalar rescaling in Lemma 1); it is bijective and equivariant for the identical actions. Thus the @{term:def:group-orbit/orbit} counts apply to $\ten$ itself, not merely to its finite discriminant form. @{term:def:lattice-divisibility/initial-divisibility} is invariant under $\Orth(\ten)$, so $\varPi_1$ and $\varPi_2$ represent the two classes.
+By [@Ste91, Prop. 4.6] there are exactly two $\Orth(\ten)$-classes of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. An independent proof of both rank-one and rank-two transitivity classifications is [@All99, Lemma 1 and Corollary 4]: the intrinsic @{term:def:lattice/lattice} construction identifies the full isometry @{term:def:group/group} of $U\perp U(2)\perp E_8(2)$ with that of the @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} $I_{2,10}$, where Corollary 4 proves that each of the two @{term:def:rank-of-free-module/ranks} has exactly two @{term:def:group-orbit/orbits}. The correspondence on @{term:def:saturation/primitive-sublattices} sends a rational @{term:def:isotropic-subspace/totally-isotropic-subspace} to its saturated intersection with the respective @{term:def:lattice/lattice} (after the common scalar rescaling in Lemma 1); it is bijective and equivariant for the identical actions. Thus the @{term:def:group-orbit/orbit} counts apply to $\ten$ itself, not merely to its finite discriminant form. @{term:def:lattice-divisibility/initial-divisibility} is invariant under $\Orth(\ten)$, so $\varPi_1$ and $\varPi_2$ represent the two classes.
 
 (2), (3): the subgroup $D(\varPi)$.
 $A_{\ten}$ has @{term:def:exponent-of-abelian-group/exponent} two, so $2\ten^*\subseteq\ten$, and primitivity of $\varPi$ gives $\varPi_\QQ\cap\ten^*\subseteq\tfrac12(\varPi_\QQ\cap\ten) = \tfrac12\varPi$.
@@ -69,7 +69,7 @@ A vector $p/2$ with $p\in\varPi$ lies in $\ten^*$ exactly when $(p,\ten)\subsete
 So $D(\varPi)$ is the @{term:def:codomain-of-a-map/image} of $\theset{p\in\varPi \st (p,\ten)\subseteq 2\ZZ}$ in $\varPi/2\varPi$.
 If $\varPi$ contains a vector of @{term:def:lattice-divisibility/divisibility} one, then by (1) it is the @{term:def:codomain-of-a-map/image} of $\varPi_1$ under an isometry, so it has a @{term:def:based-module} $u, v$ with $\operatorname{div}(u) = 1$ and $\operatorname{div}(v) = 2$.
 Then $(au+bv,\ten)\subseteq 2\ZZ$ exactly when $a$ is [even]{.other-sense}, so $D(\varPi) = \theset{0,[v/2]}$; a @{term:def:saturation/primitive} $au+bv$ with $a$ [even]{.other-sense} has $b$ [odd]{.other-sense} and the class $[v/2]$.
-If $\varPi$ contains no vector of @{term:def:lattice-divisibility/divisibility} one, then every $p\in\varPi$ has $(p,\ten)\subseteq 2\ZZ$, so $D(\varPi) = \varPi/2\varPi$ has order $4$, and its nonzero elements are the classes of the primitive vectors.
+If $\varPi$ contains no vector of @{term:def:lattice-divisibility/divisibility} one, then every $p\in\varPi$ has $(p,\ten)\subseteq 2\ZZ$, so $D(\varPi) = \varPi/2\varPi$ has order $4$, and its nonzero elements are the classes of the @{term:def:saturation/primitive-vectors}.
 
 (2), (3): the quotients.
 An isometry carrying $\varPi$ to $\varPi'$ induces an isometry $\varPi^\perp/\varPi\to\varPi'^\perp/\varPi'$, so by (1) it suffices to compute the quotients for $\varPi_1$ and $\varPi_2$.
@@ -89,12 +89,12 @@ It is contained in this set, because $u$ and $y_{0,1}$ are both integers or both
 For $(u,y')\in\ZZ^8\cup(\ZZ^8+s)$ choose $y_{0,1}$ in $\ZZ$ or in $\ZZ+\tfrac12$, matching $u$, with $y_{0,1}+\sum_j y'_j$ [even]{.other-sense}; then $y_0 = (y_{0,1},y')\in E_8$, the numbers $a = y_{0,1}+u$ and $b = y_{0,1}-u$ are integers, and $\pi(ae+bf+y) = (u,y')$.
 The set $\ZZ^8\cup(\ZZ^8+s)$ is $D_8^*$ [@CS10, Ch. 4, §7.1], so $\pi$ induces an isometry $\varPi_2^\perp/\varPi_2\cong D_8^*(2)$.
 
-There is also a direct obstruction to a third, trivial-discriminant stratum, independent of the classification in (1). Reduce $N=U\perp U(2)\perp E_8(2)$ modulo $2N$. The alternating form induced by its integral pairing is supported entirely on $U/2U$, where it is @{term:def:polarization/nondegenerate} of dimension two. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane $\varPi$, primitivity gives an injection $\varPi/2\varPi\injects N/2N$. Its @{term:def:codomain-of-a-map/image} is @{term:def:isotropic-subspace/isotropic} for the mod-two pairing, so its projection onto $U/2U$ has dimension at most one. Consequently a nonzero class of $\varPi/2\varPi$ has zero $U/2U$-projection. Choose a @{term:def:saturation/primitive} lift $p\in\varPi$ of that nonzero parity class (any nonzero element of $\bF_2^2$ lifts to a primitive vector of $\ZZ^2$). Its $U$-coordinates are [even]{.other-sense}, while all pairings in the other two summands are @{term:def:even-lattice/even}, so $(p,N)\subseteq2\ZZ$ and $p/2\in N^*$. The class $[p/2]\in A_N$ is nonzero: otherwise $p\in2N$, and primitivity of $\varPi$ would give $p\in2\varPi$, contrary to its nonzero parity class. In particular $D(\varPi)$ is never trivial: the zero-dimensional finite discriminant stratum cannot lift to a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane. The other two strata are realized by $\varPi_1$ and $\varPi_2$, and all their finite subgroups are realized by the transitivity and surjectivity arguments of the cusp theorem (2).
+There is also a direct obstruction to a third, trivial-discriminant stratum, independent of the classification in (1). Reduce $N=U\perp U(2)\perp E_8(2)$ modulo $2N$. The @{term:def:alternating-form} induced by its integral pairing is supported entirely on $U/2U$, where it is @{term:def:polarization/nondegenerate} of dimension two. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane $\varPi$, primitivity gives an injection $\varPi/2\varPi\injects N/2N$. Its @{term:def:codomain-of-a-map/image} is @{term:def:isotropic-subspace/isotropic} for the mod-two pairing, so its projection onto $U/2U$ has dimension at most one. Consequently a nonzero class of $\varPi/2\varPi$ has zero $U/2U$-projection. Choose a @{term:def:saturation/primitive} lift $p\in\varPi$ of that nonzero parity class (any nonzero element of $\bF_2^2$ lifts to a @{term:def:saturation/primitive-vector} of $\ZZ^2$). Its $U$-coordinates are [even]{.other-sense}, while all pairings in the other two summands are @{term:def:even-lattice/even}, so $(p,N)\subseteq2\ZZ$ and $p/2\in N^*$. The class $[p/2]\in A_N$ is nonzero: otherwise $p\in2N$, and primitivity of $\varPi$ would give $p\in2\varPi$, contrary to its nonzero parity class. In particular $D(\varPi)$ is never trivial: the zero-dimensional finite discriminant stratum cannot lift to a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane. The other two strata are realized by $\varPi_1$ and $\varPi_2$, and all their finite subgroups are realized by the transitivity and surjectivity arguments of the cusp theorem (2).
 :::
 
 ::: {.lemma #lem:half-vector-eichler title="Eichler transvections along a vector of divisibility two"}
 
-Let $A = A_{\ten}$ with its discriminant quadratic form (@def:discquad) $q$ of @def:discriminant.
+Let $A = A_{\ten}$ with its @{term:def:discquad} $q$ of @def:discriminant.
 Then $q([x/2]) = x^2/4\bmod 2$, so $(A, q)$ is a quadratic space over $\bF_2$, with polar form $\beta_q([x/2],[y/2]) = (x,y)/2\bmod 2$.
 Let $d\in A$ be @{term:def:isotropic-subspace/isotropic} and nonzero, and for $c\in d^\perp$ define
 $$
@@ -102,7 +102,7 @@ T_{d,c}(a)\definedas a+\beta_q(a,d)\,c+\qty{\beta_q(a,c)+q(c)\,\beta_q(a,d)}\,d 
 $$
 Let $\eta\in\ten$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} of @{term:def:lattice-divisibility/divisibility} two with $[\eta/2] = d$.
 
-1. For $w\in\ten^*$ with $(w,\eta) = 0$, the Eichler--Siegel transvection $E_{\eta,w}$ of @def:eichler-siegel lies in $\Orth(\ten)$, fixes $\eta$, maps every @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane that contains $\eta$ onto itself, and satisfies $\rho(E_{\eta,w}) = T_{d,[w]}$.
+1. For $w\in\ten^*$ with $(w,\eta) = 0$, the @{term:def:eichler-siegel} $E_{\eta,w}$ of @def:eichler-siegel lies in $\Orth(\ten)$, fixes $\eta$, maps every @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane that contains $\eta$ onto itself, and satisfies $\rho(E_{\eta,w}) = T_{d,[w]}$.
 2. Every $c\in d^\perp$ is $[w]$ for some $w\in\ten^*$ with $(w,\eta) = 0$.
 3. $c\mapsto T_{d,c}$ is a homomorphism $d^\perp\to\Orth(A,q)$ with @{term:def:kernel-cokernel} $\generators{d}$; its @{term:def:codomain-of-a-map/image} $U_d$ has order $2^8$.
 4. Each $T_{d,c}$ fixes $d$ and acts trivially on $d^\perp/\generators{d}$.
@@ -249,10 +249,10 @@ Each $r$ has $r^2 = -4$, $(r,\ten)\subseteq2\ZZ$ and $(r,e') = (r,z) = 0$, so th
 So $s_r\in\Stab_{\Orth(\ten)}(\varPi_2)$, and $\rho(s_r)$ acts trivially on $D\subseteq\tfrac12\varPi_2/\varPi_2$.
 The map $\pi$ of @prop:ten-plane-classes sends $R$ bijectively onto the $112$ roots $\pm e_i\pm e_j$ of $D_8$, and since $(x,r) = -2\,\pi(x)\cdot\pi(r)$, the vector $\pi(s_r x)$ is the @{term:def:euclidean-structure/euclidean} @{term:def:reflection-in-a-vector/reflection} of $\pi(x)$ in $\pi(r)$.
 So the $s_r$ induce $W(D_8)$ on $\varPi_2^\perp/\varPi_2\cong D_8^*(2)$.
-The discriminant group of $D_8^*(2)$ is $\tfrac12D_8/D_8^*$, which multiplication by $2$ identifies with $D_8/2D_8^*$; and $2D_8^*$ is the set of integral vectors whose coordinates all have the same parity.
+The @{term:def:metric-dual/discriminant-group} of $D_8^*(2)$ is $\tfrac12D_8/D_8^*$, which multiplication by $2$ identifies with $D_8/2D_8^*$; and $2D_8^*$ is the set of integral vectors whose coordinates all have the same parity.
 Sign changes act trivially on $D_8/2D_8^*$, since $x-\varepsilon x$ has [even]{.other-sense} coordinates.
 The @{term:def:kernel-cokernel} of $S_8\to\Aut(D_8/2D_8^*)$ is normal in $S_8$ and contains neither the transposition $(1\,2)$ nor the $3$-cycle $(1\,2\,3)$, because they move $e_1+e_3$ and $e_1+e_4$, respectively, by $e_2-e_1\notin2D_8^*$; so it is trivial.
-Hence the $s_r$ induce a @{term:def:group/group} of order $8! = 40\,320$ on the discriminant group of $\varPi_2^\perp/\varPi_2$.
+Hence the $s_r$ induce a @{term:def:group/group} of order $8! = 40\,320$ on the @{term:def:metric-dual/discriminant-group} of $\varPi_2^\perp/\varPi_2$.
 By @cor:isotropic-reduction-stabilizer(2), the @{term:def:isomorphism-of-objects/isomorphism} $\varphi_{\varPi_2}$ of @thm:isotropic-reduction-discriminant intertwines this action with the action of $\rho(s_r)$ on $D^\perp/D$.
 So $\Phi(S)\supseteq 1\times\bar R$ with $\abs{\bar R} = 40\,320$.
 
@@ -302,8 +302,8 @@ Use the four $M$-orbits $A$, $B$, $C$, $D$ of nonzero @{term:def:discriminant/is
 3. Label a plane by the types of the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} it contains, as in [@Ste91, §4.3.15].
    The labels of the nine @{term:def:group-orbit/orbits} of item 2 are, in the order listed there, $\theset{1,2}$, $\theset{1,3}$, $\theset{1,4}$, $\theset{1,5}$ and $\theset{2,4,5}$, $\theset{4,5}$, $\theset{3,5}$, $\theset{3,4}$, $\theset{5,5}$.
    A plane @{term:def:group-orbit/orbit} is incident to a line @{term:def:group-orbit/orbit} of type $t$ exactly when $t$ occurs in its label.
-   For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$, the planes containing $v$ correspond to the @{term:def:isotropic-subspace/isotropic} lines of $v^\perp/\ZZ v$, and their $\Stab_{\gent}(v)$-orbits correspond to the parabolic subdiagrams (@def:elliptic-subdiagram) of @{term:def:rank-of-free-module/rank} $8$, modulo symmetry, of the Vinberg diagram of the @{term:def:reflection-in-a-vector/reflection} subgroup of the @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(v)$ in $\Orth(v^\perp/\ZZ v)$ [@Ste91, §4.3.1--4.3.3].
-   The subdiagram (@def:coxeter-subdiagram) of each plane @{term:def:group-orbit/orbit} at a vector of each type in its label is:
+   For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$, the planes containing $v$ correspond to the @{term:def:isotropic-subspace/isotropic} lines of $v^\perp/\ZZ v$, and their $\Stab_{\gent}(v)$-orbits correspond to the @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of @{term:def:rank-of-free-module/rank} $8$, modulo symmetry, of the Vinberg diagram of the @{term:def:reflection-in-a-vector/reflection} subgroup of the @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(v)$ in $\Orth(v^\perp/\ZZ v)$ [@Ste91, §4.3.1--4.3.3].
+   The @{term:def:coxeter-subdiagram} of each plane @{term:def:group-orbit/orbit} at a vector of each type in its label is:
 
    | label | type $1$ | type $2$ | type $3$ | type $4$ | type $5$ |
    | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -340,8 +340,8 @@ $\Orth(A,q)$ is transitive on these subgroups (@prop:coble-planecusp-finite(2) a
 Subgroups of different orders are not $M$-equivalent, so there are nine @{term:def:group-orbit/orbits}.
 
 (3) A @{term:def:saturation/primitive} $v\in\varPi$ of @{term:def:lattice-divisibility/divisibility} one has class $0$ and type $1$, and one of @{term:def:lattice-divisibility/divisibility} two has class $[v/2]\in D(\varPi)\setminus0$.
-For a plane with a vector of @{term:def:lattice-divisibility/divisibility} one, every primitive vector of @{term:def:lattice-divisibility/divisibility} two has the class $c$ (@prop:ten-plane-classes(2)), and such vectors exist, for example $e'\in\varPi_1$.
-For a plane without one, the classes of the primitive vectors are the three nonzero elements of $D(\varPi)$ (@prop:ten-plane-classes(3)).
+For a plane with a vector of @{term:def:lattice-divisibility/divisibility} one, every @{term:def:saturation/primitive-vector} of @{term:def:lattice-divisibility/divisibility} two has the class $c$ (@prop:ten-plane-classes(2)), and such vectors exist, for example $e'\in\varPi_1$.
+For a plane without one, the classes of the @{term:def:saturation/primitive-vectors} are the three nonzero elements of $D(\varPi)$ (@prop:ten-plane-classes(3)).
 By item 1 the type of a vector is read off from the $M$-orbit of its class, which gives the labels.
 A $0$-dimensional @{term:def:hsd-boundary-component} lies in the closure of a $1$-dimensional one exactly when the line is $\gent$-equivalent to a line in the plane [@Ste91, §4.4].
 The diagrams at the vectors of types $1$ to $5$ are those of [@Ste91, Figs. 5, 7, 9, 11, 13]; there are $4$, $2$, $3$, $4$ and $5$ of them, the number of labels that contain each type.
@@ -383,7 +383,7 @@ Every $\Gamma$-orbit is therefore a single $\Gamma^+$-orbit.
 
 ::: {.theorem #thm:enriques-spinor-orbit-agreement title="Spinor agreement for every polarization family of $\ten$: isotropic lines, isotropic planes and flags"}
 
-Let $N=\ten=U\oplus U(2)\oplus E_8(2)$ with @{term:def:signature} $(2,10)$, let $\rho$ be its quadratic discriminant representation (@def:discriminant-rep) and $\widetilde\Orth(N)=\ker\rho$ its @{term:def:discriminant-rep/discriminant-kernel}, and let $\Gamma\leq\Orth(N)$ be a subgroup with $\widetilde\Orth(N)\subseteq\Gamma$.
+Let $N=\ten=U\oplus U(2)\oplus E_8(2)$ with @{term:def:signature} $(2,10)$, let $\rho$ be its @{term:def:discriminant-rep/quadratic-discriminant-representation} and $\widetilde\Orth(N)=\ker\rho$ its @{term:def:discriminant-rep/discriminant-kernel}, and let $\Gamma\leq\Orth(N)$ be a subgroup with $\widetilde\Orth(N)\subseteq\Gamma$.
 Every preimage $\rho^{-1}(M)$ with $M\leq\Orth(A_\ten,q_\ten)$ is of this form.
 Put $\Gamma^+=\Gamma\intersect\Orth^+(N)$.
 Then $\Gamma$ and $\Gamma^+$ have the same @{term:def:group-orbit/orbits} on
@@ -392,13 +392,13 @@ Then $\Gamma$ and $\Gamma^+$ have the same @{term:def:group-orbit/orbits} on
 2. the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes of $N$;
 3. the flags $\ell\subset P$ consisting of a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line contained in a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane.
 
-For the lines the same holds for @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors}: $-\id_N$ lies in $\ker\rho$ and in $\Orth^+(N)$, being level two because $A_\ten$ is annihilated by $2$ and spinor-positive by @lem:minus-identity-spinor-norm at positive index (@def:maximal-positive-definite-subspace) two, so $-\id_N\in\Gamma\intersect\Gamma^+$ and the two generators of a line lie in one @{term:def:group-orbit/orbit} of both @{term:def:group/groups}.
+For the lines the same holds for @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors}: $-\id_N$ lies in $\ker\rho$ and in $\Orth^+(N)$, being level two because $A_\ten$ is annihilated by $2$ and spinor-positive by @lem:minus-identity-spinor-norm at @{term:def:maximal-positive-definite-subspace/positive-index} two, so $-\id_N\in\Gamma\intersect\Gamma^+$ and the two generators of a line lie in one @{term:def:group-orbit/orbit} of both @{term:def:group/groups}.
 :::
 
 ::: {.proof}
 
 *Notation.*
-Write $e,f$ for the hyperbolic basis of the summand $U$, $e',f'$ for that of $U(2)$, and $r_1,r_2$ for two @{term:def:orthogonal-complement/orthogonal} roots of the summand $E_8(2)$ — the roots corresponding to $e_1-e_2$ and $e_1+e_2$ in the coordinates of @prop:ten-plane-classes, of square $-4$ — with $\alpha\definedas r_1+r_2$ and $z\definedas 2e+2f+\alpha$.
+Write $e,f$ for the @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} of the summand $U$, $e',f'$ for that of $U(2)$, and $r_1,r_2$ for two @{term:def:orthogonal-complement/orthogonal} roots of the summand $E_8(2)$ — the roots corresponding to $e_1-e_2$ and $e_1+e_2$ in the coordinates of @prop:ten-plane-classes, of square $-4$ — with $\alpha\definedas r_1+r_2$ and $z\definedas 2e+2f+\alpha$.
 Put
 $$
 \tau\definedas\id_U\oplus(-\id_{U(2)})\oplus\id_{E_8(2)} ,
@@ -451,7 +451,7 @@ let $\Gamma(2)\definedas\ker\qty(\SL_2(\bZ)\too\SL_2(\bF_2))$ act on $\bZ^2$ and
 Then $\Lambda\leq\Gamma(2)$, and for a @{term:def:saturation/primitive} $(a,c)\in\bZ^2$:
 
 1. there is $\lambda\in\Lambda$ with $\lambda(a,c)$ equal to $\pm(1,0)$ if $a$ is [odd]{.other-sense} and $c$ [even]{.other-sense}, to $\pm(0,1)$ if $a$ is [even]{.other-sense} and $c$ [odd]{.other-sense}, and to $\pm(1,1)$ if $a$ and $c$ are both [odd]{.other-sense};
-2. every element of $\Gamma(2)$ is congruent to the identity modulo $2$ and therefore @{term:def:group-orbit/preserves} the class of a vector modulo $2$ and sign, so the $\Gamma(2)$-orbits on $\PP^1(\bZ)$ are exactly the three classes $[1:0]$, $[0:1]$, $[1:1]$, and each of them is a single $\Lambda$-orbit of primitive vectors;
+2. every element of $\Gamma(2)$ is congruent to the identity modulo $2$ and therefore @{term:def:group-orbit/preserves} the class of a vector modulo $2$ and sign, so the $\Gamma(2)$-orbits on $\PP^1(\bZ)$ are exactly the three classes $[1:0]$, $[0:1]$, $[1:1]$, and each of them is a single $\Lambda$-orbit of @{term:def:saturation/primitive-vectors};
 3. $\mu$ is not congruent to the identity modulo $2$; it carries $[1:0]$ to $[1:1]$, and fixes $[0:1]$; and every element of $\generators{\Lambda,\mu}$ @{term:def:group-orbit/preserves} the parity of the first coordinate, so that $\generators{\Lambda,\mu}$ has exactly two @{term:def:group-orbit/orbits} on $\PP^1(\bZ)$, the @{term:def:saturation/primitive} lines $[a:c]$ with $a$ [odd]{.other-sense} and those with $a$ [even]{.other-sense}.
 
 :::
@@ -465,7 +465,7 @@ A^k\colon(a,c)\mapsto(a+2kc,\,c),\qquad
 B^k\colon(a,c)\mapsto(a,\,c+2ka),
 $$
 while $-\id$ acts by $(a,c)\mapsto(-a,-c)$.
-All three carry primitive vectors to primitive vectors, because $\gcd(a+2kc,c)=\gcd(a,c)$ and $\gcd(a,c+2ka)=\gcd(a,c)$; and all three preserve the parity type of the pair, that is each of the three alternatives of item 1.
+All three carry @{term:def:saturation/primitive-vectors} to @{term:def:saturation/primitive-vectors}, because $\gcd(a+2kc,c)=\gcd(a,c)$ and $\gcd(a,c+2ka)=\gcd(a,c)$; and all three preserve the parity type of the pair, that is each of the three alternatives of item 1.
 
 *Odd--odd.*
 Let $a$ and $c$ be [odd]{.other-sense}.
@@ -485,7 +485,7 @@ Symmetrically, a @{term:def:saturation/primitive} pair with $a$ [even]{.other-se
 
 *Item 2.*
 Every element of $\Gamma(2)$ is congruent to the identity modulo $2$, hence acts trivially on $\bF_2^2$ and @{term:def:group-orbit/preserves} the class of every vector; and by item 1 each class is a single $\Lambda$-orbit, with $\Lambda\leq\Gamma(2)$.
-So no $\Gamma(2)$-orbit is a union of two classes, and the $\Gamma(2)$-orbits on primitive vectors are exactly the three classes.
+So no $\Gamma(2)$-orbit is a union of two classes, and the $\Gamma(2)$-orbits on @{term:def:saturation/primitive-vectors} are exactly the three classes.
 Passing to lines changes nothing, since $-\id$ acts trivially on $\PP^1(\bZ)$; and the three classes are distinct because they are distinct modulo $2$.
 
 *Item 3.*
@@ -523,7 +523,7 @@ Therefore $\spinornorm_\bR(g)=\chi(1)=1$.
 
 ::: {.lemma #lem:enriques-level-two-transvections title="The level-two transvections of $\ten$: images, plane actions and spinor signs"}
 
-Let $N=\ten=U\oplus U(2)\oplus E_8(2)$, with $e,f$ the hyperbolic basis of $U$, $e',f'$ that of $U(2)$, and $r_1,r_2$ two @{term:def:orthogonal-complement/orthogonal} roots of the summand $E_8(2)$ — the roots corresponding to $e_1-e_2$ and $e_1+e_2$ in the coordinates of @prop:ten-plane-classes; the summand is @{term:def:definiteness/negative-definite}, so its @{term:not:lattice-basic-invariants/norms} lie in $4\bZ$ and its inner products in $2\bZ$.
+Let $N=\ten=U\oplus U(2)\oplus E_8(2)$, with $e,f$ the @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} of $U$, $e',f'$ that of $U(2)$, and $r_1,r_2$ two @{term:def:orthogonal-complement/orthogonal} roots of the summand $E_8(2)$ — the roots corresponding to $e_1-e_2$ and $e_1+e_2$ in the coordinates of @prop:ten-plane-classes; the summand is @{term:def:definiteness/negative-definite}, so its @{term:not:lattice-basic-invariants/norms} lie in $4\bZ$ and its inner products in $2\bZ$.
 Put $\alpha\definedas r_1+r_2$ and $z\definedas 2e+2f+\alpha$.
 Then $\alpha^2=-8$, the vector $z$ is @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} of @{term:def:lattice-divisibility/divisibility} $2$, and $\beta(x,\alpha)\in2\bZ$ for every $x\in N$.
 
@@ -556,7 +556,7 @@ $$
 are again integral isometries.
 2. All five lie in $\widetilde\Orth(N)=\ker\rho$.
 3. $\spinornorm_\bR(\sigma_U)=\spinornorm_\bR(\tau_0)=-1$, and $\spinornorm_\bR(E_1)=\spinornorm_\bR(E_2)=\spinornorm_\bR(E_3)=1$.
-4. $E_1$, $E_1^2$ and $E_2$ stabilize $P_1=\generators{e,e'}$; $E_1$ and $E_3$ stabilize $P_2=\generators{z,e'}$; $\sigma_U$ stabilizes $P_1$; $\tau_0$ stabilizes both. For a @{term:def:saturation/primitive} $v=ae+ce'$ of $P_1$ the @{term:def:lattice-divisibility/divisibility} is $\gcd(a,2c)$, and every primitive vector of $P_2$ has @{term:def:lattice-divisibility/divisibility} $2$.
+4. $E_1$, $E_1^2$ and $E_2$ stabilize $P_1=\generators{e,e'}$; $E_1$ and $E_3$ stabilize $P_2=\generators{z,e'}$; $\sigma_U$ stabilizes $P_1$; $\tau_0$ stabilizes both. For a @{term:def:saturation/primitive} $v=ae+ce'$ of $P_1$ the @{term:def:lattice-divisibility/divisibility} is $\gcd(a,2c)$, and every @{term:def:saturation/primitive-vector} of $P_2$ has @{term:def:lattice-divisibility/divisibility} $2$.
 
 :::
 
@@ -617,7 +617,7 @@ $\beta(x,a)\beta(w,y)-\beta(x,w)\beta(a,y)+\beta(y,a)\beta(x,w)-\beta(y,w)\beta(
 $\beta(x,a)\beta(y,a)\beta(w,w)-\beta(x,a)\beta(y,w)\beta(w,a)-\beta(x,w)\beta(y,a)\beta(a,w)+\beta(x,w)\beta(y,w)\beta(a,a)$, which vanishes because $a$ and $w$ are @{term:def:isotropic-subspace/isotropic} and @{term:def:orthogonal-complement/orthogonal}.
 So $\sigma^{(i)}_t\in\Orth(N_\bR)$ for every $t$, and $\sigma^{(i)}_s\sigma^{(i)}_t=\sigma^{(i)}_{s+t}$ because $\sigma^{(i)}_t$ fixes both $a$ and $w$ and @{term:def:group-orbit/preserves} the two pairings $\beta(\cdot,a)$, $\beta(\cdot,w)$.
 Thus $\sigma^{(i)}_1=E_i$ lies in a one-parameter subgroup of $\Orth(N_\bR)$, and $t\mapsto\spinornorm_\bR(\sigma^{(i)}_t)$ is a homomorphism from $(\bR,+)$ to a @{term:def:group/group} of @{term:def:exponent-of-abelian-group/exponent} two, hence trivial; so $\spinornorm_\bR(E_i)=1$, which is also the statement of @lem:unipotent-spinor-trivial.
-For the two sign changes, @lem:minus-identity-spinor-norm gives $\spinornorm_\bR(-\id_U)=[(-1)^1]$ and $\spinornorm_\bR(-\id_{U(2)})=[(-1)^1]$, the summands having positive index (@def:maximal-positive-definite-subspace) one, and the spinor @{term:def:spinor-norm/norm} of an @{term:def:orthogonal-sum} is the product of the spinor @{term:def:spinor-norm/norms} of its summands, since a @{term:def:reflection-in-a-vector/reflection} of a summand is the corresponding @{term:def:reflection-in-a-vector/reflection} of the sum; so both have spinor @{term:def:spinor-norm/norm} $-1$.
+For the two sign changes, @lem:minus-identity-spinor-norm gives $\spinornorm_\bR(-\id_U)=[(-1)^1]$ and $\spinornorm_\bR(-\id_{U(2)})=[(-1)^1]$, the summands having @{term:def:maximal-positive-definite-subspace/positive-index} one, and the spinor @{term:def:spinor-norm/norm} of an @{term:def:orthogonal-sum} is the product of the spinor @{term:def:spinor-norm/norms} of its summands, since a @{term:def:reflection-in-a-vector/reflection} of a summand is the corresponding @{term:def:reflection-in-a-vector/reflection} of the sum; so both have spinor @{term:def:spinor-norm/norm} $-1$.
 
 *The planes.*
 From the displayed @{term:def:codomain-of-a-map/images}: $E_1(e)=e+e'$ and $E_1(e')=e'$ give $E_1^2(e)=e+2e'$, and $E_2(e')=e'+2e$; all three stabilize $P_1$.
@@ -672,7 +672,7 @@ The subgroup generated by $E_1$ and $E_3$, together with $-\id_N$, stabilizes $P
 $$
 E_1\mapsto B=\begin{pmatrix}1&0\\2&1\end{pmatrix},\qquad E_3\mapsto A=\begin{pmatrix}1&2\\0&1\end{pmatrix},\qquad -\id_N\mapsto-I .
 $$
-By parts 1 and 2 of @lem:congruence-two-transitivity this @{term:def:group/group} @{term:def:group-orbit/preserves} the class modulo $2$ of a primitive vector of $P_2$ and is transitive on the primitive vectors of each of the three classes.
+By parts 1 and 2 of @lem:congruence-two-transitivity this @{term:def:group/group} @{term:def:group-orbit/preserves} the class modulo $2$ of a @{term:def:saturation/primitive-vector} of $P_2$ and is transitive on the @{term:def:saturation/primitive-vectors} of each of the three classes.
 The [base]{.other-sense} lines are $\ZZ z$ and $\ZZ e'$, both fixed by $\tau_0$, and $\ZZ(z+e')$, fixed by $\theta$; the three have pairwise distinct classes, since $z\equiv(1,0)$, $e'\equiv(0,1)$ and $z+e'\equiv(1,1)$ modulo $2$.
 So every @{term:def:saturation/primitive} line of $P_2$ is the @{term:def:codomain-of-a-map/image} of one of these three under an element of the @{term:def:group/group}, and the corresponding conjugate is a witness for it.
 
@@ -700,7 +700,7 @@ So exactly one of $g$ and $g\tau_0$ lies in $\Gamma^+$, which gives $\Gamma=\Gam
 
 (2) The first sentence is @thm:enriques-spinor-orbit-agreement, with @thm:enriques-flag-witnesses for the flags, and the second is @lem:spinor-orbit-agreement.
 
-*Application to the polarization tables of Dutour Sikirić--Hulek.* In [@SH23, arXiv v2, pp. 6--7, equation (5)], the invariant and coinvariant @{term:def:lattice/lattices} are $M=U(2)\oplus E_8(2)$ and $N=U\oplus M$, and the @{term:def:group/group} before taking the component-preserving half is $\Gamma_h=\pi_N^{-1}(\pi_M(\Orth(M,h)))$, with the discriminant actions identified through the gluing anti-isometry. This is a full preimage: since the @{term:def:saturation/primitive} @{term:def:orthogonal-sum/orthogonal} summands are glued along their entire discriminant forms in the unimodular K3 @{term:def:lattice/lattice}, a pair of isometries extends precisely when their discriminant actions agree under that anti-isometry ([@Nik80, Cor. 1.5.2], @thm:automorphism-lifting-criterion). Thus the restriction of the centralizer of the Enriques involution fixing $h$ is exactly $\Gamma_h$, and contains $\ker\pi_N$. The scaling of the invariant form by two does not change its isometry @{term:def:group/group} or its @{term:def:numerical-polarization/polarization} @{term:def:group-orbit/stabilizer}.
+*Application to the polarization tables of Dutour Sikirić--Hulek.* In [@SH23, arXiv v2, pp. 6--7, equation (5)], the invariant and coinvariant @{term:def:lattice/lattices} are $M=U(2)\oplus E_8(2)$ and $N=U\oplus M$, and the @{term:def:group/group} before taking the component-preserving half is $\Gamma_h=\pi_N^{-1}(\pi_M(\Orth(M,h)))$, with the discriminant actions identified through the gluing anti-isometry. This is a full preimage: since the @{term:def:saturation/primitive} @{term:def:orthogonal-sum/orthogonal} summands are glued along their entire discriminant forms in the unimodular K3 @{term:def:lattice/lattice}, a pair of isometries extends precisely when their discriminant actions agree under that anti-isometry ([@Nik80, Cor. 1.5.2], @thm:automorphism-lifting-criterion). Thus the restriction of the centralizer of the @{term:def:enriques-surface/enriques-involution} fixing $h$ is exactly $\Gamma_h$, and contains $\ker\pi_N$. The scaling of the invariant form by two does not change its isometry @{term:def:group/group} or its @{term:def:numerical-polarization/polarization} @{term:def:group-orbit/stabilizer}.
 
 The counts on pp. 12--14 (Tables 1--2) are stated for $\Gamma_h^+$, whereas Section 3.6, pp. 22--23, uses the full preimage in computing the @{term:def:group-orbit/orbits}. For any @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} flag $x=(\ell\subset P)$, @thm:enriques-flag-witnesses gives $k\in\ker\pi_N$ fixing $x$ with negative real spinor sign. In particular this includes the odd--odd @{term:def:saturation/primitive} lines in the second plane class: the witness there is $E_1\tau_0$ transported by the level-two shears. If $g\in\Gamma_h$ takes $x$ to $y$, either $g$ or $gk$ belongs to $\Gamma_h^+$ and takes $x$ to $y$. The same argument applies to lines and planes by @thm:enriques-spinor-orbit-agreement. Consequently the two @{term:def:group/groups} have identical @{term:def:group-orbit/orbit} partitions on each of the three sets, for every $h$. This justifies using the full polarization-stabilizer preimage in the computation. For Table 4 (p. 17), the conjugacy classes counted are those of the finite discriminant @{term:def:codomain-of-a-map/images}; equality of these @{term:def:codomain-of-a-map/images} for $\Gamma_h$ and $\Gamma_h^+$ follows from (1).
 :::
@@ -709,7 +709,7 @@ The counts on pp. 12--14 (Tables 1--2) are stated for $\Gamma_h^+$, whereas Sect
 
 ::: {.lemma #lem:gamma-transport-identity title="The gluing anti-isometry for $\gent$"}
 
-Write $A_{\sen} = A_{U(2)}\oplus A_{E_8(2)}$ and $A_{\ten} = A_U\oplus A_{U(2)}\oplus A_{E_8(2)}$ for the two discriminant groups, summand by summand, with $A_U = 0$ because $U$ is unimodular.
+Write $A_{\sen} = A_{U(2)}\oplus A_{E_8(2)}$ and $A_{\ten} = A_U\oplus A_{U(2)}\oplus A_{E_8(2)}$ for the two @{term:def:metric-dual/discriminant-groups}, summand by summand, with $A_U = 0$ because $U$ is unimodular.
 Under the identification of the common summands the two forms agree, $q_{\ten} = q_{\sen}$; both take values in $\ZZ/2\ZZ$, where $-1 = 1$, so $q_{\ten}\circ\gamma = -q_{\sen}$ holds for $\gamma = \id$.
 Consequently
 $$
@@ -722,9 +722,9 @@ Any other admissible anti-isometry gives a preimage conjugate to $\gent$ in $\Or
 
 ::: {.proof}
 
-The discriminant groups of $U(2)$ and of $E_8(2)$ are the same in the two @{term:def:lattice/lattices}, because both @{term:def:lattice/lattices} contain those summands isometrically; $U$ contributes nothing. So the [canonical]{.other-sense} identification is an isometry of quadratic spaces, and $\gamma = \id$ is an anti-isometry because negating a $\ZZ/2\ZZ$-valued form changes nothing.
+The @{term:def:metric-dual/discriminant-groups} of $U(2)$ and of $E_8(2)$ are the same in the two @{term:def:lattice/lattices}, because both @{term:def:lattice/lattices} contain those summands isometrically; $U$ contributes nothing. So the [canonical]{.other-sense} identification is an isometry of quadratic spaces, and $\gamma = \id$ is an anti-isometry because negating a $\ZZ/2\ZZ$-valued form changes nothing.
 The generators act on the discriminant through their own summands and trivially on the other, so the @{term:def:codomain-of-a-map/images} of the nine isometries of $\ten$ are the nine generators of the @{term:def:group/group} in @thm:coble-heegner-finite-orbits' first item and equal the $\gamma$-transport of @prop:gamma-en-two-gluing's @{term:def:codomain-of-a-map/image}.
-Two admissible anti-isometries differ by $\tau\in\Orth(A_{\ten},q_{\ten})$, since both satisfy $q_{\ten}(\gamma x) = -q_{\sen}(x)$; by the surjectivity of the discriminant representation (@def:discriminant-rep) (@thm:two-elementary-surjectivity) $\tau = \rho_{\ten}(s)$ for some isometry $s$ of $\ten$, and then
+Two admissible anti-isometries differ by $\tau\in\Orth(A_{\ten},q_{\ten})$, since both satisfy $q_{\ten}(\gamma x) = -q_{\sen}(x)$; by the surjectivity of the @{term:def:discriminant-rep/discriminant-representation} (@thm:two-elementary-surjectivity) $\tau = \rho_{\ten}(s)$ for some isometry $s$ of $\ten$, and then
 $$
 \rho_{\ten}^{-1}(\tau M\tau^{-1}) = s\,\rho_{\ten}^{-1}(M)\,s^{-1},
 $$
@@ -742,7 +742,7 @@ A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$ 
 By [@AEGS25, §3.2], $\Orth(\ten)$ has two @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors}, distinguished by @{term:def:lattice-divisibility/divisibility} $1$ or $2$, and $\Orth(A_{\ten},q_{\ten})$ is transitive on the $527$ nonzero @{term:def:descent-class/isotropic-classes}.
 
 A $0$-cusp is a @{term:def:saturation/primitive} @{term:def:discriminant/isotropic} line $\ZZ v$, whose @{term:def:saturation/primitive} generators are $v$ and $-v$.
-The two counts agree because $-\id_{\ten}\in\Orth(\ten)$ sends $v$ to $-v$, so a line's $\Orth(\ten)$-orbit is the @{term:def:codomain-of-a-map/image} of a single vector @{term:def:group-orbit/orbit} and the map $\text{vector orbits}\to\text{line orbits}$ is bijective: it is onto by definition of the action on subobjects, and injective because the two generators of a line lie in one vector @{term:def:group-orbit/orbit}.
+The two counts agree because $-\id_{\ten}\in\Orth(\ten)$ sends $v$ to $-v$, so a line's $\Orth(\ten)$-orbit is the @{term:def:codomain-of-a-map/image} of a single vector @{term:def:group-orbit/orbit} and the map $\text{vector orbits}\to\text{line orbits}$ is bijective: it is onto by definition of the action on @{term:def:subobject-relation/subobjects}, and injective because the two generators of a line lie in one vector @{term:def:group-orbit/orbit}.
 The same argument makes the class $[v/\operatorname{div}(v)]$ an invariant of the line, since $v$ and $-v$ have the same class in $A_{\ten}$. So the @{term:def:codomain-of-a-map/image} of the $\operatorname{div}=2$ class is a single $\Orth(q)$-orbit, and it is nonempty: every one of the $527$ classes is $[v/2]$ for some @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$ with $\operatorname{div}(v)=2$. The @{term:def:lattice-divisibility/divisibility} map is therefore surjective onto the classes, and $\gent$-orbits map onto $\rho(\gent)$-orbits.
 
 *Fibres of the discriminant-class map.*
@@ -757,7 +757,7 @@ $$
 \quad\Longleftrightarrow\quad
 \Stab_{\rho(\Gamma^K_\En)}(c) = M_c\cdot\rho(H),
 $$
-the middle equality being the @{term:def:codomain-of-a-map/image} of the first under $\rho$ and the last a rewriting of it; the criterion is stated in $\rho(\Gamma^K_\En)$, and replacing that @{term:def:group/group} by all of $\Orth(q_{\ten})$ uses the surjectivity of the discriminant representation (@thm:two-elementary-surjectivity), not the definition.
+the middle equality being the @{term:def:codomain-of-a-map/image} of the first under $\rho$ and the last a rewriting of it; the criterion is stated in $\rho(\Gamma^K_\En)$, and replacing that @{term:def:group/group} by all of $\Orth(q_{\ten})$ uses the surjectivity of the @{term:def:discriminant-rep/discriminant-representation} (@thm:two-elementary-surjectivity), not the definition.
 It holds in particular when $\rho(H) = \Stab_{\rho(\Gamma^K_\En)}(c)$: when the discriminant @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of the chosen line is the *whole* @{term:def:group-orbit/stabilizer} of its class in the @{term:def:codomain-of-a-map/image} @{term:def:group/group}.
 Transitivity of the @{term:def:kernel-cokernel} $K = \ker\rho$ on the @{term:def:injective-map/fibre} is sufficient for a single $\gent$-orbit there: $K\subseteq\gent_c$ by @prop:gamma-en-two-index, so $K$ transitive gives $\Gamma_c = K\cdot H$, whence $\rho(\Gamma_c) = \rho(H)$, and the criterion holds because $M_c\subseteq\rho(\Gamma_c)$. It is not necessary, and the obstruction is exactly the lifting of $M_c$: $\gent_c/K\cong M_c$ acts on the set of $K$-orbits in the @{term:def:injective-map/fibre}, the @{term:def:injective-map/fibre} is one $\gent_c$-orbit exactly when that action is transitive, and $M_c$ may permute several $K$-orbits cyclically. That is why the criterion is stated with $\rho(H)$ and not with $K$, and why $K$-transitivity is a sufficient but not a necessary condition.
 What the criterion needs is the @{term:def:codomain-of-a-map/image} of $\Stab_{\Orth(\ten)}(x)$: by @lem:line-stabilizer-image that @{term:def:codomain-of-a-map/image} *is* the @{term:def:group-orbit/stabilizer} of the class — $M_c$ at the $\gent$ level — so the criterion holds with equality and the finite count $5 = 1+4$ is the number of $0$-cusps of $\fentwo$, not merely a count of $\rho(\gent)$-orbits on classes.
@@ -778,7 +778,7 @@ Its order is the product of the two nonzero Smith invariant factors of $BG$. App
 The script `computations/reports/coble_gammaEn2-plane-strata.py` applies these two tests in the rank-four summand $U\oplus U(2)$ of $\ten=U\oplus U(2)\oplus E_8(2)$. It enumerates pairs of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} with coordinates in $[-3,3]$, retaining the pairs that span a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane. The stored transcript `computations/reports/coble_gammaEn2-plane-strata-run.txt` gives $1\,040$ unordered @{term:def:based-module} presentations with $|\varPi^*/\varPi|=2$, and no presentations of order $1$ or $4$ in that box. Distinct @{term:def:base-scheme/bases} of the same plane contribute distinct presentations, so $1\,040$ is not a count of planes or of @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbits}. The plane $\varPi_1=\generators{e,e'}$ of @prop:ten-plane-classes is an order-two example. The bounded enumeration concerns only the four coordinates of this summand; a calculation in the full rank-twelve @{term:def:lattice/lattice} also has the $E_8(2)$ coordinates.
 
 *Reduction and halving questions.*
-What reduction relates a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane in $\ten$ to the rank-four summand? For the proposed halving argument, can one choose a primitive vector $w\in\varPi\cap U(2)$? If such a vector is available, is the next half-vector integral in $\ten$? The existence and primitivity of $w$ and the integrality of the subsequent halving are separate conditions.
+What reduction relates a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane in $\ten$ to the rank-four summand? For the proposed halving argument, can one choose a @{term:def:saturation/primitive-vector} $w\in\varPi\cap U(2)$? If such a vector is available, is the next half-vector integral in $\ten$? The existence and primitivity of $w$ and the integrality of the subsequent halving are separate conditions.
 
 For @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes, the order-$1$ case is impossible and the order-$4$ case occurs by @prop:ten-plane-classes. Together with the order-$2$ case, their integral @{term:def:group-orbit/orbit} classification gives the nine $1$-cusps described above. These conclusions use that classification, independently of the bounded rank-four enumeration.
 

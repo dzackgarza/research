@@ -65,20 +65,20 @@ Both $L$ and $S$ are unimodular. Here $r_{\mathrm L}(a,b)=a$ and $r_{\mathrm R}(
 
 Let $L$ be a @{term:def:polarization/nondegenerate} unimodular $\ZZ$-lattice and let $v\in L$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vector.
 Then there exists $w\in L$ with $\beta_L(v, w) = 1$.
-In particular $\divisibility_L(v) = 1$ for every primitive vector $v\in L$.
+In particular $\divisibility_L(v) = 1$ for every @{term:def:saturation/primitive-vector} $v\in L$.
 :::
 
 ::: {.proof}
 
-The @{term:def:isomorphism-of-objects/isomorphism} $\beta_L^\sharp:L\simeq L^\vee$ sends the primitive vector $v$ to a @{term:def:saturation/primitive} integral functional. In a $\ZZ$-basis, primitivity of a functional means that its coefficients have greatest common divisor one, equivalently that its @{term:def:codomain-of-a-map/image} is $\ZZ$. Therefore some $w\in L$ satisfies $\beta_L(v,w)=1$, and $\beta_L(v,L)=\ZZ$. This argument uses no symmetry and does not require $v$ to be @{term:def:isotropic-subspace/isotropic}.
+The @{term:def:isomorphism-of-objects/isomorphism} $\beta_L^\sharp:L\simeq L^\vee$ sends the @{term:def:saturation/primitive-vector} $v$ to a @{term:def:saturation/primitive} integral functional. In a $\ZZ$-basis, primitivity of a functional means that its coefficients have greatest common divisor one, equivalently that its @{term:def:codomain-of-a-map/image} is $\ZZ$. Therefore some $w\in L$ satisfies $\beta_L(v,w)=1$, and $\beta_L(v,L)=\ZZ$. This argument uses no symmetry and does not require $v$ to be @{term:def:isotropic-subspace/isotropic}.
 :::
 
 Assume henceforth that the integral @{term:def:lattice/lattices} have @{term:def:form-axioms/symmetric} pairing.
 
 ::: {.corollary #cor:hyperbolic-splitting title="Hyperbolic splitting of unimodular lattices"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} unimodular lattice (@def:unimodular) containing a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vector.
-Then $L$ @{term:def:lattice-split/splits} (@def:hyperbolic-plane) off a rank-$2$ unimodular hyperbolic plane (@def:hyperbolic-plane):
+Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:unimodular/unimodular-lattice} containing a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vector.
+Then $L$ @{term:def:lattice-split/splits} (@def:hyperbolic-plane) off a rank-$2$ unimodular @{term:def:hyperbolic-plane}:
 $$
 L \cong P\oplus P^{\perp L},
 \qquad
@@ -95,7 +95,7 @@ $$
 Let $e\in L$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}.
 By @lem:unimodular-divisibility choose $w\in L$ with $\beta_L(e, w) = 1$, and set $k\definedas w^2$.
 The sublattice $P\definedas\generators{e, w}$ has Gram matrix $\begin{bmatrix}0 & 1\\ 1 & k\end{bmatrix}$ of determinant $-1$, hence $P$ is a rank-$2$ unimodular sublattice, and it is @{term:def:saturation/primitive} since a unimodular sublattice is saturated by the primitive-sublattice characterization (@prop:primitive-characterization).
-The isometry type of $P$ is governed by the parity of $k = w^2$: the Gram matrix $\begin{bmatrix}0 & 1\\ 1 & k\end{bmatrix}$ gives $P\cong U$ when $k$ is [even]{.other-sense} and $P\cong\latI_{1, 1}$ (the [odd]{.other-sense} rank-$2$ unimodular hyperbolic lattice (@not:reflection-groups-sign-convention)) when $k$ is [odd]{.other-sense}.
+The isometry type of $P$ is governed by the parity of $k = w^2$: the Gram matrix $\begin{bmatrix}0 & 1\\ 1 & k\end{bmatrix}$ gives $P\cong U$ when $k$ is [even]{.other-sense} and $P\cong\latI_{1, 1}$ (the [odd]{.other-sense} rank-$2$ unimodular @{term:not:reflection-groups-sign-convention}) when $k$ is [odd]{.other-sense}.
 We adjust $w$ within its coset to realize the parity dictated by $L$; note that adding to $w$ any vector of $\generators{e}^{\perp L}$ @{term:def:form-categories/preserves} $\beta_L(e, w) = 1$.
 
 If $L$ is @{term:def:even-bilinear-form/even} then $k = w^2$ is [even]{.other-sense}; replacing $w$ by $w - \tfrac{k}{2}e$ (and $e\in\generators{e}^{\perp L}$ since $e^2 = 0$) leaves $\beta_L(e, w) = 1$ unchanged and makes $w^2 = 0$, so $P\cong U$.
@@ -113,16 +113,16 @@ Since $P$ is unimodular, @prop:unimodular-splits gives $L\cong P\oplus P^{\perp 
 
 ::: {.definition #def:maximal-lattice title="Maximal lattices" defines="maximal lattice; maximal overlattice; maximal"}
 
-An @{term:def:even-lattice/even} @{term:def:lattice/lattice} $L'$ is @{term:def:maximal-lattice/maximal} if $A_{L',q}$ has no nonzero @{term:def:isotropic-subspace/isotropic} quadratic subobject (@def:subobject-relation)
+An @{term:def:even-lattice/even} @{term:def:lattice/lattice} $L'$ is @{term:def:maximal-lattice/maximal} if $A_{L',q}$ has no nonzero @{term:def:isotropic-subspace/isotropic} quadratic @{term:def:subobject-relation}
 $(H,0)\injects A_{L',q}$.
-A maximal overlattice (@def:overlattice) of $L$ is an @{term:def:even-lattice/even} overlattice @{term:def:cells/morphism}
+A @{term:def:maximal-lattice/maximal-overlattice} (@def:overlattice) of $L$ is an @{term:def:even-lattice/even} @{term:def:overlattice} @{term:def:cells/morphism}
 $\iota\colon L\injects L'$ whose target (@def:codomain-of-a-map) is [maximal]{.other-sense}.
 :::
 
 ::: {.lemma #lem:maximal-overlattice-exists title="Existence of maximal overlattices"}
 
-Every @{term:def:even-lattice/even} @{term:def:lattice/lattice} admits a @{term:def:maximal-lattice/maximal} overlattice (@def:overlattice).
-A unimodular lattice (@def:unimodular) is [maximal]{.other-sense}.
+Every @{term:def:even-lattice/even} @{term:def:lattice/lattice} admits a @{term:def:maximal-lattice/maximal} @{term:def:overlattice}.
+A @{term:def:unimodular/unimodular-lattice} is [maximal]{.other-sense}.
 :::
 
 ::: {.proof}
@@ -133,10 +133,10 @@ $$
 \isoto
 \operatorname{IsoSub}(A_{L,q})
 $$
-as posets (@def:preorder-category), with overlattices ordered by @{term:def:cells/morphisms} over $L$ and @{term:def:isotropic-subspace/isotropic} quadratic subobjects (@def:subobject-relation) ordered by factorization.
-The discriminant module $A_L^\sharp$ has finite @{term:def:module-of-finite-length/length}, so $\operatorname{IsoSub}(A_{L,q})$ is a finite poset and has a [maximal]{.other-sense} element.
-Its corresponding @{term:def:even-lattice/even} overlattice admits no proper @{term:def:even-lattice/even} overlattice, hence is [maximal]{.other-sense}.
-For a unimodular lattice $A_{L,q}=0$, so the zero subobject is [maximal]{.other-sense}.
+as @{term:def:preorder-category/posets}, with @{term:def:overlattice/overlattices} ordered by @{term:def:cells/morphisms} over $L$ and @{term:def:isotropic-subspace/isotropic} quadratic @{term:def:subobject-relation/subobjects} ordered by factorization.
+The discriminant module $A_L^\sharp$ has finite @{term:def:module-of-finite-length/length}, so $\operatorname{IsoSub}(A_{L,q})$ is a finite @{term:def:preorder-category/poset} and has a [maximal]{.other-sense} element.
+Its corresponding @{term:def:even-lattice/even} @{term:def:overlattice} admits no proper @{term:def:even-lattice/even} @{term:def:overlattice}, hence is [maximal]{.other-sense}.
+For a @{term:def:unimodular/unimodular-lattice} $A_{L,q}=0$, so the zero @{term:def:subobject-relation} is [maximal]{.other-sense}.
 :::
 
 ::: {.definition #def:split-maximal title="Maximal lattices with two hyperbolic summands" defines="split maximal; u-oplus2-decomposable|$U^{\oplus2}$-decomposable"}
@@ -179,15 +179,15 @@ two displayed @{term:def:hyperbolic-plane/hyperbolic} summands, and the Attwell-
 
 ## Primitive isotropic sublattices of odd unimodular lattices
 
-::: {.definition #def:characteristic-vector title="Characteristic vectors" defines="characteristic vector; characteristic"}
+::: {.definition #def:characteristic-vector title="Characteristic vectors" defines="characteristic vector; characteristic; characteristic vectors"}
 
-A vector $c$ of a unimodular lattice (@def:unimodular) $L$ is @{term:def:characteristic-vector/characteristic} if $c\cdot x\equiv x^2\pmod 2$ for every
+A vector $c$ of a @{term:def:unimodular/unimodular-lattice} $L$ is @{term:def:characteristic-vector/characteristic} if $c\cdot x\equiv x^2\pmod 2$ for every
 $x\in L$.
 :::
 
 ::: {.lemma #lem:characteristic-vectors-of-Ipq title="Characteristic vectors of $\latI_{p,q}$"}
 
-Every characteristic vector (@def:characteristic-vector) of $\latI_{p,q}$ has square $\equiv p-q\pmod 8$. Hence, if
+Every @{term:def:characteristic-vector} of $\latI_{p,q}$ has square $\equiv p-q\pmod 8$. Hence, if
 $p-q\not\equiv0\pmod 8$, no @{term:def:isotropic-subspace/isotropic} vector of $\latI_{p,q}$ is @{term:def:characteristic-of-field/characteristic}.
 :::
 
@@ -208,9 +208,8 @@ $\Orth(\latI_{2,9})$ acts transitively on the @{term:def:saturation/primitive} @
 
 ::: {.proof}
 
-James' integral Witt theorem [@Jam68, Theorem, p. 303]: for $L$ unimodular, an isometry between primitive
-sublattices $J$, $K$ with $r(L)-\abs{\fs(L)}\geq2(r(J)+1)$ extends to an isometry of $L$ if and only
-if it carries characteristic vectors (@def:characteristic-vector) to characteristic vectors. For $B=\latI_{2,9}$ one has
+James' integral Witt theorem [@Jam68, Theorem, p. 303]: for $L$ unimodular, an isometry between @{term:def:saturation/primitive-sublattices} $J$, $K$ with $r(L)-\abs{\fs(L)}\geq2(r(J)+1)$ extends to an isometry of $L$ if and only
+if it carries @{term:def:characteristic-vector/characteristic-vectors} to @{term:def:characteristic-vector/characteristic-vectors}. For $B=\latI_{2,9}$ one has
 $r-\abs{\fs}=11-7=4=2(1+1)$, so the inequality holds for a @{term:def:saturation/primitive} rank-one $J$ with equality, and
 it is the only hypothesis besides the @{term:def:characteristic-of-field/characteristic} clause. Given two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} $v$,
 $w$, the isometry $\langle v\rangle\to\langle w\rangle$, $v\mapsto w$, therefore extends provided
@@ -229,7 +228,7 @@ $\Orth(\latI_{2,2})$ is not transitive on @{term:def:saturation/primitive} @{ter
 
 ::: {.theorem #thm:stable-roots-of-doubled-unimodular-summand title="Root stabilizers and stable transitivity in $U\perp E(2)$"}
 
-Let $E$ be @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(p,q)$ with $q>0$, and let $L=U\perp E(2)$. Write $\widetilde\Orth$ for the @{term:def:kernel-cokernel} of the quadratic discriminant representation. For every $r\in L$ with $r^2=-2$, put $N_r=r^{\perp L}$. Then
+Let $E$ be @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(p,q)$ with $q>0$, and let $L=U\perp E(2)$. Write $\widetilde\Orth$ for the @{term:def:kernel-cokernel} of the @{term:def:discriminant-rep/quadratic-discriminant-representation}. For every $r\in L$ with $r^2=-2$, put $N_r=r^{\perp L}$. Then
 $$
 \begin{gathered}
 N_r\cong\langle2\rangle\perp E(2)\cong I_{p+1,q}(2),\\
@@ -243,19 +242,19 @@ The @{term:def:group/group} $\widetilde\Orth(L)$ is transitive on the vectors of
 
 ::: {.proof}
 
-Give $L_\QQ$ half its form, and write $e,f$ for the hyperbolic basis of $U$. In the rescaled space put
+Give $L_\QQ$ half its form, and write $e,f$ for the @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} of $U$. In the rescaled space put
 $$
 B=\ZZ(e+f)\perp\ZZ(e-f)\perp E\cong I_{1,1}\perp E.
 $$
 This is the @{term:def:odd-lattice/odd} unimodular realization of [@All99, Lemma 1, manuscript p. 2]. In fact the @{term:def:even-lattice/even} sublattice of $B$ is $B_{\mathrm{ev}}=2\ZZ e+2\ZZ f+E$, whose @{term:def:metric-dual/dual} for the half-form is $L$. In the other direction the @{term:def:metric-dual/dual} of $L$ for this half-form is $B_{\mathrm{ev}}$; its three index-two unimodular extensions are $B$ and the two @{term:def:even-lattice/even} extensions obtained by adjoining $e$ or $f$. The three exhaust the possibilities because $B_{\mathrm{ev}}^\vee/B_{\mathrm{ev}}\cong(\ZZ/2)^2$. Thus $B$ is intrinsic, and $\Orth(B)=\Orth(L)$ in the common rational space.
 
-Writing a root as $r=ae+bf+y$ gives $2ab+2y^2_E=-2$. Since $E$ is @{term:def:even-lattice/even}, $a,b$ are [odd]{.other-sense}, so $r\in B$ and its half-norm is $-1$. Conversely every vector of half-norm $-1$ in $B$ lies in $L$ and is a root. Each @{term:def:lattice-split/splits} off a unimodular summand of $B$, leaving an odd-rank unimodular lattice of @{term:def:signature} $(p+1,q)$. It is @{term:def:odd-lattice/odd}, since an @{term:def:even-lattice/even} unimodular lattice has [even]{.other-sense} @{term:def:rank-of-free-module/rank}, and @{term:def:definiteness/indefinite} by hypothesis. By the @{term:def:definiteness/indefinite} unimodular classification [@Ser73, Ch. V, Thm. 6; @MH73, Ch. II, Thm. 5.3] all these complements are isometric. Pairing an isometry of complements with the isometry of the distinguished negative unit vectors gives a transporter in $\Orth(B)=\Orth(L)$. This is Allcock's argument for Corollary 3 (loc. cit., p. 2), applied to the stated general @{term:def:signature}.
+Writing a root as $r=ae+bf+y$ gives $2ab+2y^2_E=-2$. Since $E$ is @{term:def:even-lattice/even}, $a,b$ are [odd]{.other-sense}, so $r\in B$ and its half-norm is $-1$. Conversely every vector of half-norm $-1$ in $B$ lies in $L$ and is a root. Each @{term:def:lattice-split/splits} off a unimodular summand of $B$, leaving an odd-rank @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(p+1,q)$. It is @{term:def:odd-lattice/odd}, since an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} has [even]{.other-sense} @{term:def:rank-of-free-module/rank}, and @{term:def:definiteness/indefinite} by hypothesis. By the @{term:def:definiteness/indefinite} unimodular classification [@Ser73, Ch. V, Thm. 6; @MH73, Ch. II, Thm. 5.3] all these complements are isometric. Pairing an isometry of complements with the isometry of the distinguished negative unit vectors gives a transporter in $\Orth(B)=\Orth(L)$. This is Allcock's argument for Corollary 3 (loc. cit., p. 2), applied to the stated general @{term:def:signature}.
 
-It suffices therefore to compute the root @{term:def:group-orbit/stabilizer} at $r_0=e-f$. Its perpendicular in $L$ is $N=\ZZ h\perp E(2)$, where $h=e+f$, $h^2=2$. The even lattice $L$ is obtained from $\ZZ r_0\perp N$ by adjoining $(h+r_0)/2=e$, so the gluing subgroup of the discriminant form is generated by $([r_0/2],k)$ with $k=[h/2]\in A_N$. Write $b_N$ for the discriminant bilinear form, valued in $\QQ/\ZZ$, and $q_N$ for the quadratic form, valued in $\QQ/2\ZZ$. The class $k$ is intrinsic:
+It suffices therefore to compute the root @{term:def:group-orbit/stabilizer} at $r_0=e-f$. Its perpendicular in $L$ is $N=\ZZ h\perp E(2)$, where $h=e+f$, $h^2=2$. The @{term:def:even-lattice} $L$ is obtained from $\ZZ r_0\perp N$ by adjoining $(h+r_0)/2=e$, so the gluing subgroup of the discriminant form is generated by $([r_0/2],k)$ with $k=[h/2]\in A_N$. Write $b_N$ for the @{term:def:discbil}, valued in $\QQ/\ZZ$, and $q_N$ for the quadratic form, valued in $\QQ/2\ZZ$. The class $k$ is intrinsic:
 $$
 b_N(x,k)=q_N(x)\pmod{\ZZ}\quad (x\in A_N).
 $$
-Indeed $A_N=\langle k\rangle\perp A_{E(2)}$, $b_N(k,k)=q_N(k)=1/2$ modulo $\ZZ$, and $q_{E(2)}$ takes integral values by evenness and unimodularity of $E$. Nondegeneracy makes $k$ unique. Therefore every isometry of $N$ fixes $k$ on the discriminant group, and the gluing criterion [@Nik80, Prop. 1.4.1, Cor. 1.5.2] extends it, with the identity on $r_0$, uniquely to $L$. This gives the first restriction @{term:def:isomorphism-of-objects/isomorphism}.
+Indeed $A_N=\langle k\rangle\perp A_{E(2)}$, $b_N(k,k)=q_N(k)=1/2$ modulo $\ZZ$, and $q_{E(2)}$ takes integral values by evenness and unimodularity of $E$. Nondegeneracy makes $k$ unique. Therefore every isometry of $N$ fixes $k$ on the @{term:def:metric-dual/discriminant-group}, and the gluing criterion [@Nik80, Prop. 1.4.1, Cor. 1.5.2] extends it, with the identity on $r_0$, uniquely to $L$. This gives the first restriction @{term:def:isomorphism-of-objects/isomorphism}.
 
 The @{term:def:isotropic-subspace/isotropic} gluing subgroup has perpendicular quotient canonically isometric to $k^\perp=A_{E(2)}$ in $A_N$: each class of the perpendicular modulo the gluing subgroup has a unique representative of the form $(0,x)$ with $x\in k^\perp$. Thus its discriminant action is precisely the restriction of the action on $A_N$ to $k^\perp$. Every isometry of $A_N$ fixes $k$, so restriction induces $\Orth(A_N)\cong\Orth(A_L)$, with inverse extension by the identity on $\langle k\rangle$. Since $N$ is @{term:def:even-lattice/even}, @{term:def:definiteness/indefinite} and $2$-elementary, Nikulin's Theorem 3.6.3 [@Nik80, printed pp. 144--145] gives surjectivity of $\Orth(N)\to\Orth(A_N)$. Consequently the root @{term:def:group-orbit/stabilizer} surjects onto $\Orth(A_L)$, and its @{term:def:discriminant-rep/discriminant-kernel} is exactly the inverse image of $\widetilde\Orth(N)$ under restriction. Given a transporter $g$ with $gr_0=r$, choose $h_0\in\Stab_{\Orth(L)}(r_0)$ of the same discriminant action; then $gh_0^{-1}\in\widetilde\Orth(L)$ sends $r_0$ to $r$. Conjugating the two @{term:def:group-orbit/stabilizer} @{term:def:isomorphism-of-objects/isomorphisms} by a transporter gives the result at every root.
 
@@ -263,7 +262,7 @@ The @{term:def:isotropic-subspace/isotropic} gluing subgroup has perpendicular q
 
 ::: {.lemma #lem:odd-unimodular-isotropic-splitting title="Splitting an odd unimodular lattice at a primitive isotropic line"}
 
-Let $L$ be an @{term:def:odd-lattice/odd} unimodular lattice (@def:unimodular) of @{term:def:signature} $(p,q)$ and let $l$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of $L$.
+Let $L$ be an @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(p,q)$ and let $l$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of $L$.
 Then $L=P\perp M$ with $l\subset P\cong\latI_{1,1}$ and $M$ unimodular of @{term:def:signature} $(p-1,q-1)$, and
 $l^{\perp L}=l\perp M$, so $l^{\perp L}/l\cong M$. Moreover:
 
@@ -279,28 +278,28 @@ unimodular of @{term:def:signature} $(p-1,q-1)$ because $P$ is unimodular of @{t
 so after replacing $f$ by $-f$ one has $l=\ZZ(e+f)$. An element $ae+bf+m$ with $m\in M$ is @{term:def:orthogonal-complement/orthogonal} to
 $l$ exactly when $a=b$, so $l^{\perp L}=l\perp M$.
 
-(1) An @{term:def:even-lattice/even} unimodular lattice has @{term:def:signature} $\equiv0\pmod 8$, and $1-8\not\equiv0\pmod 8$, so $M$ is @{term:def:odd-lattice/odd}
+(1) An @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} has @{term:def:signature} $\equiv0\pmod 8$, and $1-8\not\equiv0\pmod 8$, so $M$ is @{term:def:odd-lattice/odd}
 and @{term:def:definiteness/indefinite} of @{term:def:signature} $(1,8)$, and $M\cong\latI_{1,8}$ by @thm:indefinite-unimodular-classification.
 
 (2) An @{term:def:even-lattice/even} unimodular @{term:def:definiteness/definite} @{term:def:lattice/lattice} has @{term:def:rank-of-free-module/rank} divisible by $8$, so $M$, of @{term:def:rank-of-free-module/rank} $7$, is @{term:def:odd-lattice/odd}. The @{term:def:odd-lattice/odd}
-@{term:def:definiteness/definite} unimodular lattice of @{term:def:rank-of-free-module/rank} $7$ is unique by @thm:definite-unimodular-class-numbers and the first
-row of @tbl-unimodular-definite-class-numbers, for the negative-definite sign by the sign twist (@def:sign-twist-equivalence) that theorem
+@{term:def:definiteness/definite} @{term:def:unimodular/unimodular-lattice} of @{term:def:rank-of-free-module/rank} $7$ is unique by @thm:definite-unimodular-class-numbers and the first
+row of @tbl-unimodular-definite-class-numbers, for the negative-definite sign by the @{term:def:sign-twist-equivalence/sign-twist} that theorem
 records. So $M\cong\latI_{0,7}$.
 :::
 
 ::: {.lemma #lem:odd-rank-scaled-unimodular-line-transitivity title="Primitive isotropic lines of odd-rank scaled unimodular lattices"}
 
-Let $B$ be a @{term:def:polarization/nondegenerate} integral unimodular lattice of [odd]{.other-sense} @{term:def:rank-of-free-module/rank} and @{term:def:signature} $(p,q)$, with $p,q\geq2$, and let $L=B(d)$ for a positive integer $d$. Then $\Orth(L)$ is transitive on its @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors}, hence on its @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines. In particular the set of $\Orth(L)$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines has exactly one element.
+Let $B$ be a @{term:def:polarization/nondegenerate} integral @{term:def:unimodular/unimodular-lattice} of [odd]{.other-sense} @{term:def:rank-of-free-module/rank} and @{term:def:signature} $(p,q)$, with $p,q\geq2$, and let $L=B(d)$ for a positive integer $d$. Then $\Orth(L)$ is transitive on its @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors}, hence on its @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines. In particular the set of $\Orth(L)$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines has exactly one element.
 
 :::
 
 ::: {.proof}
 
-The form of $B$ is @{term:def:odd-lattice/odd} because an @{term:def:even-lattice/even} unimodular integral @{term:def:lattice/lattice} has [even]{.other-sense} @{term:def:rank-of-free-module/rank} (its reduction modulo $2$ is @{term:def:polarization/nondegenerate} alternating). By the @{term:def:definiteness/indefinite} unimodular classification, $B\cong\latI_{p,q}$ [@PS24, Theorem 2.3.1, p. 62]. In particular $B$ has a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}, the sum of a positive and a negative unit vector. In that diagonal model every characteristic vector has all coordinates [odd]{.other-sense}, and its square is congruent to $p-q$ modulo $8$ by @lem:characteristic-vectors-of-Ipq. Since the @{term:def:rank-of-free-module/rank} is [odd]{.other-sense}, $p-q$ is [odd]{.other-sense}; no @{term:def:isotropic-subspace/isotropic-vector} is @{term:def:characteristic-of-field/characteristic}.
+The form of $B$ is @{term:def:odd-lattice/odd} because an @{term:def:even-lattice/even} unimodular integral @{term:def:lattice/lattice} has [even]{.other-sense} @{term:def:rank-of-free-module/rank} (its reduction modulo $2$ is @{term:def:polarization/nondegenerate} alternating). By the @{term:def:definiteness/indefinite} unimodular classification, $B\cong\latI_{p,q}$ [@PS24, Theorem 2.3.1, p. 62]. In particular $B$ has a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}, the sum of a positive and a negative unit vector. In that diagonal model every @{term:def:characteristic-vector} has all coordinates [odd]{.other-sense}, and its square is congruent to $p-q$ modulo $8$ by @lem:characteristic-vectors-of-Ipq. Since the @{term:def:rank-of-free-module/rank} is [odd]{.other-sense}, $p-q$ is [odd]{.other-sense}; no @{term:def:isotropic-subspace/isotropic-vector} is @{term:def:characteristic-of-field/characteristic}.
 
-For an arbitrary @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$, choose $w$ with $(v,w)=1$ using unimodularity. If $w^2$ is [odd]{.other-sense}, there is an element $z\in v^\perp$ of [odd]{.other-sense} square: otherwise, writing every $x\in B$ as $(v,x)w+z_x$ with $z_x\in v^\perp$ gives $x^2\equiv (v,x)\pmod 2$ and makes $v$ @{term:def:characteristic-of-field/characteristic}. Replace $w$ by $w+z$ in this case, so in either case $w$ has [even]{.other-sense} square and $(v,w)=1$. Then $f=w-(w^2/2)v$ satisfies $f^2=0$, $(v,f)=1$. The span $\ZZ v+\ZZ f$ is unimodular, hence @{term:def:lattice-split/splits} off orthogonally. Its complement is unimodular of @{term:def:signature} $(p-1,q-1)$, of [odd]{.other-sense} @{term:def:rank-of-free-module/rank}, hence @{term:def:odd-lattice/odd} and @{term:def:definiteness/indefinite}. Again the @{term:def:definiteness/indefinite} unimodular classification identifies the complement with $\latI_{p-1,q-1}$. For two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} choose these splittings; mapping the marked hyperbolic bases and any isometry between the two complements gives an integral isometry carrying the first vector to the second.
+For an arbitrary @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$, choose $w$ with $(v,w)=1$ using unimodularity. If $w^2$ is [odd]{.other-sense}, there is an element $z\in v^\perp$ of [odd]{.other-sense} square: otherwise, writing every $x\in B$ as $(v,x)w+z_x$ with $z_x\in v^\perp$ gives $x^2\equiv (v,x)\pmod 2$ and makes $v$ @{term:def:characteristic-of-field/characteristic}. Replace $w$ by $w+z$ in this case, so in either case $w$ has [even]{.other-sense} square and $(v,w)=1$. Then $f=w-(w^2/2)v$ satisfies $f^2=0$, $(v,f)=1$. The span $\ZZ v+\ZZ f$ is unimodular, hence @{term:def:lattice-split/splits} off orthogonally. Its complement is unimodular of @{term:def:signature} $(p-1,q-1)$, of [odd]{.other-sense} @{term:def:rank-of-free-module/rank}, hence @{term:def:odd-lattice/odd} and @{term:def:definiteness/indefinite}. Again the @{term:def:definiteness/indefinite} unimodular classification identifies the complement with $\latI_{p-1,q-1}$. For two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} choose these splittings; mapping the marked @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-bases} and any isometry between the two complements gives an integral isometry carrying the first vector to the second.
 
-Scaling the form by $d$ does not change its integral @{term:def:lattice-isometries}, primitive vectors, or @{term:def:isotropic-subspace/isotropic-vectors}, so the result follows for $L$.
+Scaling the form by $d$ does not change its integral @{term:def:lattice-isometries}, @{term:def:saturation/primitive-vectors}, or @{term:def:isotropic-subspace/isotropic-vectors}, so the result follows for $L$.
 
 :::
 
@@ -321,7 +320,7 @@ and $v=\pm(e+f)$, $v'=\pm(e'+f')$ in @{term:def:orthogonal-complement/orthogonal
 $e\mapsto e'$, $f\mapsto f'$ and an isometry $M\to M'$ together give $g\in\Orth(L)$ with $g(\ZZ v)=\ZZ v'$.
 So $\Orth(L)$ is transitive on lines.
 
-By @lem:minus-identity-spinor-norm, $-\id_L\notin\Orth^+(L)$, since the positive index (@def:maximal-positive-definite-subspace) is $1$, and
+By @lem:minus-identity-spinor-norm, $-\id_L\notin\Orth^+(L)$, since the @{term:def:maximal-positive-definite-subspace/positive-index} is $1$, and
 $\Orth^+(L)$ has @{term:def:index} $2$ in $\Orth(L)$. Hence for $g$ carrying $\ZZ v$ to $\ZZ v'$, either $g$ or $-g$ lies
 in $\Orth^+(L)$, and $-g$ also carries $\ZZ v$ to $\ZZ v'$. So $\Orth^+(L)$ is transitive on lines too.
 :::
@@ -346,7 +345,7 @@ Twisting by $2$ @{term:def:group-orbit/preserves} the module, the isometry @{ter
 
 (1) By @prop:rank-nine-line-transitivity there is $g\in\Orth(L)$ with $g(\bZ v)=\bZ v'$, that is $g(v)=\pm v'$; composing with $-\id_L$, which lies in $\Orth(L)$, gives the sign.
 
-(2) By @lem:minus-identity-spinor-norm, $\spinornorm_\bR(-\id_L)=[(-1)^1]=-1$ because the positive index (@def:maximal-positive-definite-subspace) is $1$, so $-\id_L\notin\Orth^+(L)$ and $\Orth(L)=\Orth^+(L)\cup(-\id_L)\Orth^+(L)$.
+(2) By @lem:minus-identity-spinor-norm, $\spinornorm_\bR(-\id_L)=[(-1)^1]=-1$ because the @{term:def:maximal-positive-definite-subspace/positive-index} is $1$, so $-\id_L\notin\Orth^+(L)$ and $\Orth(L)=\Orth^+(L)\cup(-\id_L)\Orth^+(L)$.
 Hence $\Orth(L)\cdot v=\Orth^+(L)\cdot v\cup\Orth^+(L)\cdot(-v)$, and by (1) there are at most two $\Orth^+(L)$-orbits.
 There are at least two: $\Orth^+(L)$ @{term:def:group-orbit/preserves} each component of $C^+$ by @prop:spinor-plus-cone-components, so for $g\in\Orth^+(L)$ and $e\in C^+$ one has $ge\in C^+$ and
 $$
@@ -360,7 +359,7 @@ So the two @{term:def:group-orbit/orbits} are the two sides.
 
 ::: {.lemma #lem:split-isometry-spinor-norm title="Spinor norm of an isometry fixing a summand"}
 
-Let $B=P\perp M$ be an orthogonal splitting (@def:lattice-split) of a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} and let $\varphi\in\Orth(M)$. Then
+Let $B=P\perp M$ be an @{term:def:lattice-split} of a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} and let $\varphi\in\Orth(M)$. Then
 $\spinornorm_\bR(\id_P\perp\varphi)=\spinornorm_\bR(\varphi)$, so $\id_P\perp\varphi\in\Orth^+(B)$ exactly
 when $\varphi\in\Orth^+(M)$.
 :::
@@ -391,7 +390,7 @@ As $\Orth^+(B)$ has @{term:def:index} $2$ in $\Orth(B)$, one of $g$ and $\sigma'
 to $l'$.
 
 For @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} $v,v'$, an element $g\in\Orth^+(B)$ with $g(\ZZ v)=\ZZ v'$ has $g(v)=\pm v'$,
-and $-\id_B\in\Orth^+(B)$ by @lem:minus-identity-spinor-norm, since the positive index (@def:maximal-positive-definite-subspace) is $2$.
+and $-\id_B\in\Orth^+(B)$ by @lem:minus-identity-spinor-norm, since the @{term:def:maximal-positive-definite-subspace/positive-index} is $2$.
 :::
 
 ::: {.theorem #thm:plane-transitivity-tco title="Primitive isotropic planes of $T_\Co$"}
@@ -406,7 +405,7 @@ orthogonality and isotropy, so $\Orth^+(T_\Co)=\Orth^+(B)$ as subgroups of $\GL(
 @{term:def:isotropic-subspace/isotropic} planes of the two @{term:def:lattice/lattices} are the same set.
 
 Let $J,J'$ be @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes of $B$, and choose @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines $l\subset J$ and
-$l'\subset J'$; a primitive vector of a primitive sublattice is @{term:def:saturation/primitive} in $B$. By
+$l'\subset J'$; a @{term:def:saturation/primitive-vector} of a @{term:def:saturation/primitive-sublattice} is @{term:def:saturation/primitive} in $B$. By
 @lem:I29-plus-line-transitivity some $g\in\Orth^+(B)$ carries $l$ to $l'$. [Split]{.other-sense} $B=P'\perp M'$ at $l'$ by
 @lem:odd-unimodular-isotropic-splitting(1), so $l'^{\perp B}=l'\perp M'$ with $M'\cong\latI_{1,8}$. An
 @{term:def:isotropic-subspace/isotropic} plane $K\supset l'$ lies in $l'^{\perp B}$, and $K=l'\oplus(K\cap M')$ with $K\cap M'$ a @{term:def:saturation/primitive}

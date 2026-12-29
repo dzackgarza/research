@@ -12,7 +12,7 @@ tags:
 
 ## Length table
 
-$\ell(L)$ is the [minimal]{.other-sense} cardinality of a set of @{term:def:group/group} generators of the discriminant group $A_L$.
+$\ell(L)$ is the [minimal]{.other-sense} cardinality of a set of @{term:def:group/group} generators of the @{term:def:metric-dual/discriminant-group} $A_L$.
 
 | $L$ | $A_L$ | $\ell(L)$ |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ $\ell(L)$ is the [minimal]{.other-sense} cardinality of a set of @{term:def:grou
 | 4-fold @{term:def:coxeter-diagram-edge/edge} | $H_i \pitchfork H_j$ | 6 | $\pi/6$ | $\sqrt3/2$ |
 | Labelled simple @{term:def:coxeter-diagram-edge/edge} | $H_i \pitchfork H_j$ | $m_{ij}\geq 7$ | $\pi/m_{ij}$ | $\cos(\pi/m_{ij})$ |
 | Thick @{term:def:coxeter-diagram-edge/edge} | $H_i \parallel H_j$ at infinity | $\infty$ | $0$ | $1$ |
-| Dotted @{term:def:coxeter-diagram-edge/edge} | $H_i$ ultraparallel $H_j$ | -- | undefined; distance $\rho(H_i,H_j)$ | $\cosh\rho(H_i,H_j)$ |
+| @{term:def:coxeter-vinberg-diagram/initial-dotted} @{term:def:coxeter-diagram-edge/edge} | $H_i$ ultraparallel $H_j$ | -- | undefined; distance $\rho(H_i,H_j)$ | $\cosh\rho(H_i,H_j)$ |
 | White vertex | $h_i^2 = -2$ | - | - | 2 |
 | Black vertex | $h_i^2 = -4$ | - | - | 4 |
 
@@ -57,14 +57,14 @@ $|h_1 h_2| = \sqrt{h_1^2 h_2^2}\, w_{12}$ with $w_{12}$ from the table above.
 | white, white, no @{term:def:coxeter-diagram-edge/edge} | $-2$ | $-2$ | 0 |
 | white, white, simple | $-2$ | $-2$ | 1 |
 | white, white, thick | $-2$ | $-2$ | 2 |
-| white, white, dotted | $-2$ | $-2$ | $>2$ |
+| white, white, @{term:def:coxeter-vinberg-diagram/dotted} | $-2$ | $-2$ | $>2$ |
 | white, black, no @{term:def:coxeter-diagram-edge/edge} | $-2$ | $-4$ | 0 |
 | white, black, double | $-2$ | $-4$ | 2 |
-| white, black, dotted | $-2$ | $-4$ | $>2$ |
+| white, black, @{term:def:coxeter-vinberg-diagram/dotted} | $-2$ | $-4$ | $>2$ |
 | black, black, no @{term:def:coxeter-diagram-edge/edge} | $-4$ | $-4$ | 0 |
 | black, black, simple | $-4$ | $-4$ | 2 |
 | black, black, thick | $-4$ | $-4$ | 4 |
-| black, black, dotted | $-4$ | $-4$ | $>4$ |
+| black, black, @{term:def:coxeter-vinberg-diagram/dotted} | $-4$ | $-4$ | $>4$ |
 
 The tables above give the numerical conventions for the diagrams of [Reflection groups and Vinberg](#sec-reflection-groups-and-vinberg), and the reconstruction formula
 $$
@@ -78,7 +78,7 @@ of [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-f
 | --- | --- | --- |
 | Boundary strata | 1-cusps, curves $C_i$ | 0-cusps, points $p_j$ |
 | Sublattice type | @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes in $L$ | @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines in $L$ |
-| Subdiagram type | [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} | [maximal]{.other-sense} @{term:def:elliptic-subdiagram/elliptic} |
+| @{term:def:coxeter-subdiagram/initial-subdiagram} type | [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} | [maximal]{.other-sense} @{term:def:elliptic-subdiagram/elliptic} |
 
 ## $E_8$ Gram matrix
 
@@ -135,10 +135,10 @@ The four period-domain @{term:def:group/groups} are defined in @def:gamma-co-gro
 
 | @{term:def:group/group} | what defines it | source |
 | --- | --- | --- |
-| $\Gamma^{\mathrm{un}}_\Co = \Orth(T_\Co)$ | the moduli space of Coble surfaces is an open subset of $\bD(N)/\Orth(N)$, $N = \generators{2}\oplus E(2) = T_\Co$ | [@DK13, (3.6), Prop. 3.2, p. 513] |
+| $\Gamma^{\mathrm{un}}_\Co = \Orth(T_\Co)$ | the moduli space of @{term:def:coble-surface/coble-surfaces} is an open subset of $\bD(N)/\Orth(N)$, $N = \generators{2}\oplus E(2) = T_\Co$ | [@DK13, (3.6), Prop. 3.2, p. 513] |
 | $\Gamma_\Co=\Orth^+(T_\Co)$ | integral anti-invariant monodromy of the universal K3 family over the unmarked cover stack $\mathcal K^{\mathrm{an}}$ | @thm:gamma-co-is-the-stack-monodromy, @def:gamma-co-groups(1) |
 | $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ | integral anti-invariant monodromy of the universal K3 family over the classical degree-two cover stack $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ | @thm:gamma-co-is-the-stack-monodromy, @def:gamma-co-groups(5), @prop:gamma-co-images(3) |
-| $\widetilde\Orth^+(T_\Co)$ | the stable subgroup $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the @{term:def:codomain-of-a-map/image} of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
+| $\widetilde\Orth^+(T_\Co)$ | the @{term:conv:stable-subgroup} $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the @{term:def:codomain-of-a-map/image} of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
 
 The @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} is the monodromy @{term:def:codomain-of-a-map/image} of the invariant-marked cover stack, by @cor:coble-invariant-marking-monodromy, and not of the unmarked stack. The chosen labelled plane presentation still has its own monodromy question (@qst:gamma-co-sign-is-realised).
 The integral @{term:def:group-orbit/orbit} counts are as follows: the full @{term:def:group/group} and its component-preserving subgroup (the actual unpolarized monodromy) have one line @{term:def:group-orbit/orbit}, one plane @{term:def:group-orbit/orbit} and one flag @{term:def:group-orbit/orbit}; the @{term:def:mm-integral-spinor-data} and its positive subgroup have $527$ line @{term:def:group-orbit/orbits}, $189\,720$ plane @{term:def:group-orbit/orbits} and $569\,160$ flag @{term:def:group-orbit/orbits}; the full restricted @{term:def:group-orbit/stabilizer} and its positive subgroup (the actual degree-two monodromy) have four line @{term:def:group-orbit/orbits}, seven plane @{term:def:group-orbit/orbits} and thirteen flag @{term:def:group-orbit/orbits}, with thirteen incidence @{term:def:signature-two-tits-building/edges}. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These counts describe the @{term:def:hsd-arithmetic-subgroup/arithmetic} Baily--Borel boundary.

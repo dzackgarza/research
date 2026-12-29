@@ -4,7 +4,7 @@
 
 ::: {.definition #def:dlt-model title="dlt models and half-divisor models" defines="dlt model; half-divisor model; mcz|$\mcz$; mcz-mcr-mcz|$(\mcz,\mcr_{\mcz})$; half-divisor-models|half-divisor models; dlt-models|dlt models; initial-dlt-models|Dlt models"}
 
-Let $\mcx \to (C,0)$, resp. $(\mcx,\mcr)\to(C,0)$, be a @{term:def:kulikov-model}, resp. a @{term:def:coble-divisor-model}, of Enriques K3 surfaces on which the @{term:def:enriques-surface/enriques-involution} $\iota_\En$ is a [regular]{.other-sense} @{term:def:endomorphism-monoid/involution} of $\mcx$, resp. a [regular]{.other-sense} @{term:def:endomorphism-monoid/involution} that @{term:def:group-orbit/preserves} $\mcr$.
+Let $\mcx \to (C,0)$, resp. $(\mcx,\mcr)\to(C,0)$, be a @{term:def:kulikov-model}, resp. a @{term:def:coble-divisor-model}, of Enriques @{term:def:k3-surface/k3-surfaces} on which the @{term:def:enriques-surface/enriques-involution} $\iota_\En$ is a [regular]{.other-sense} @{term:def:endomorphism-monoid/involution} of $\mcx$, resp. a [regular]{.other-sense} @{term:def:endomorphism-monoid/involution} that @{term:def:group-orbit/preserves} $\mcr$.
 The @{term:def:dlt-model}, resp. the @{term:def:dlt-model/half-divisor-model}, is the quotient by the @{term:def:enriques-surface/enriques-involution}:
 $$
 \mcz \definedas \mcx/\iota_\En,
@@ -53,7 +53,7 @@ its relation to the component covers is described in
 
 ::: {.proposition #prop:enriques-quotient-dual-complex title="Dual complexes of Enriques quotients"}
 
-Let $\mcx \to (C,0)$ be a @{term:def:kulikov-model} of Enriques K3 surfaces, and assume that the Enriques involution (@def:enriques-surface) of the general @{term:def:base-scheme/fiber} extends to an @{term:def:endomorphism-monoid/involution} $\iota_{\En,0}$ of the central @{term:def:base-scheme/fiber}.
+Let $\mcx \to (C,0)$ be a @{term:def:kulikov-model} of Enriques @{term:def:k3-surface/k3-surfaces}, and assume that the @{term:def:enriques-surface/enriques-involution} of the general @{term:def:base-scheme/fiber} extends to an @{term:def:endomorphism-monoid/involution} $\iota_{\En,0}$ of the central @{term:def:base-scheme/fiber}.
 
 1. If $0\in C$ maps to a $0$-cusp of $\overline{F}^{BB}_{(10,10,0)}$, then $\Gamma(\mcx_0)$ is a $2$-sphere.
    At the $0$-cusp $(10,10,0)_1$ the action of $\iota_{\En,0}$ on $\Gamma(\mcx_0)$ is an antipodal @{term:def:endomorphism-monoid/involution}, and the quotient is $\RP^2$.
@@ -64,7 +64,7 @@ Let $\mcx \to (C,0)$ be a @{term:def:kulikov-model} of Enriques K3 surfaces, and
 
 [@AEGS25, Sec. 3.2].
 
-Let $(\mcz,\mcr_\mcz)\to(C,0)$ be a half-divisor model (@def:dlt-model) for $\fentwo$ for the divisor models of [@AEGS25, Prop. 4.5].
+Let $(\mcz,\mcr_\mcz)\to(C,0)$ be a @{term:def:dlt-model/half-divisor-model} for $\fentwo$ for the @{term:def:coble-divisor-model/divisor-models} of [@AEGS25, Prop. 4.5].
 In Type $\mathrm{III}$, $\Gamma(\mcz_0) = \RP^2$ at cusp $1$ and $\Gamma(\mcz_0) = \Dc^2$ at cusps $2$ to $5$.
 In Type $\latII$, $\Gamma(\mcz_0)$ is a segment [@AEGS25, Prop. 4.8].
 :::
@@ -74,15 +74,14 @@ The cusp and @{term:def:endomorphism-monoid/involution} classification in [@AEGS
 The antipodal action identifies opposite points and hence gives the @{term:def:projective-morphism-of-schemes/projective} plane.
 A @{term:def:reflection-in-a-vector/reflection} exchanging the hemispheres leaves a @{term:def:closed-subset/closed} hemisphere as fundamental domain, with the equator fixed, giving a disc.
 For an interval both the identity and @{term:def:reflection-in-a-vector/reflection} have an interval as quotient.
-For the indicated half-divisor models [@AEGS25, Proposition 4.8] identifies these quotients with the dual complexes downstairs and assigns the antipodal case to cusp $1$ and the hemisphere case to cusps $2$ through $5$.
+For the indicated @{term:def:dlt-model/half-divisor-models} (see [@AEGS25, Proposition 4.8]) identifies these quotients with the @{term:def:dual-complex/dual-complexes} downstairs and assigns the antipodal case to cusp $1$ and the hemisphere case to cusps $2$ through $5$.
 :::
 
 ## Divisor models
 
 ::: {.definition #def:coble-divisor-model title="Divisor model" defines="divisor model; divisor-models|divisor models"}
 
-Let $\mcx^*\to C^*=C\setminus\{0\}$ be a family of smooth K3
-surfaces, let $L^*$ be a relatively big and @{term:def:nef-cone/nef} line bundle on
+Let $\mcx^*\to C^*=C\setminus\{0\}$ be a family of smooth @{term:def:k3-surface/k3-surfaces}, let $L^*$ be a relatively big and @{term:def:nef-cone/nef} line bundle on
 $\mcx^*$, and let $\mcr^*\in|L^*|$ have no vertical components.
 A @{term:def:coble-divisor-model} is a Kulikov extension $\mcx\to(C,0)$ together
 with a relatively @{term:def:nef-cone/nef} line bundle $L$ extending $L^*$ and an
@@ -96,13 +95,13 @@ with double curves. In Type III, restriction gives the associated
 @term:def:integral-affine-divisor by taking
 $L_i=L|_{V_i}$ on a component $V_i$, and taking the weight
 $n_{ij}=L_i\cdot D_{ij}$ [@ABE22, Definition 5.19]. Quotients by the
-[regular]{.other-sense} Enriques involution are the separate half-divisor models of
+[regular]{.other-sense} @{term:def:enriques-surface/enriques-involution} are the separate @{term:def:dlt-model/half-divisor-models} of
 @def:dlt-model [@AEGS25, Definition 4.7].
 
 ::: {.theorem #thm:ia-data-verdict title="Combinatorial type and limiting periods"}
 
 Consider the ramification divisor and the Enriques K3 degenerations
-of [@AEGS25, §4.1]. The combinatorial data of their divisor models can
+of [@AEGS25, §4.1]. The combinatorial data of their @{term:def:coble-divisor-model/divisor-models} can
 be chosen constant for a fixed Picard--Lefschetz transformation. In
 Type III these data are represented by
 $(\Gamma(\mcx_0),R_{\IA})$: the triangulated integral-affine sphere,
@@ -112,7 +111,7 @@ type of the KSBA @{term:def:ksba-compactification/stable} limit [@AE23, Theorem 
 and Corollary 8.13].
 
 The loci of monodromy invariants giving a fixed @{term:def:ksba-compactification/stable} combinatorial
-type determine the semifan. Cones [index]{.other-sense} boundary strata, with the
+type determine the @{term:def:semitoroidal-compactification/semifan}. Cones [index]{.other-sense} boundary strata, with the
 @{term:def:hsd-arithmetic-subgroup/arithmetic} identifications of the compactification; a stratum is a
 moduli space, not the @{term:def:closed-cone/cone} itself [@AE23, §5C and Theorem 9.3;
 @AEGS25, Theorem 5.9]. Fixing the Picard--Lefschetz transformation and
@@ -124,13 +123,12 @@ the @{term:def:ksba-compactification/stable} limit: nonuniqueness already occurs
 
 The constancy and determination of @{term:def:ksba-compactification/stable} combinatorial type are the
 consequences of recognizability stated in [@AEGS25, §4.1], using
-[@AE23, Theorem 8.11(5) and Corollary 8.13]. The semifan is recovered
+[@AE23, Theorem 8.11(5) and Corollary 8.13]. The @{term:def:semitoroidal-compactification/semifan} is recovered
 from these loci by [@AE23, Theorem 9.3]. Its moduli strata retain
 @{term:def:period-map/period} parameters: [@AE23, Theorem 9.12] describes the polarized ADE
 component triples, and Remark 9.15 records component and gluing data.
 Theorem 5.9 of [@AEGS25] identifies the Enriques
-semitoroidal compactification with the normalization of its KSBA
-compactification.
+@{term:def:semitoroidal-compactification} with the normalization of its @{term:def:ksba-compactification/ksba-compactification}.
 
 For nonuniqueness, fix a one-dimensional Baily--Borel @{term:def:hsd-boundary-component}. Its [elliptic]{.other-sense} parameter has uncountably many $j$-values:
 the component is a modular curve, and its map to the $j$-line is
@@ -141,13 +139,13 @@ there are @{term:def:ksba-compactification/stable} limits with uncountably many 
 $j$-values. These are limits of one-parameter degenerations, by the
 construction of the stable-pair closure [@AEGS25, §5.3].
 
-For each such value choose a degeneration and, after finite @{term:def:base-scheme/base-change}, a divisor model and an identification of the integral
+For each such value choose a degeneration and, after finite @{term:def:base-scheme/base-change}, a @{term:def:coble-divisor-model} and an identification of the integral
 cohomology of its general K3 @{term:def:base-scheme/fiber} with the K3 @{term:def:lattice/lattice}. The
 Picard--Lefschetz transformation is then an integral matrix on a
 fixed finite-rank @{term:def:lattice/lattice}. There are only countably many such
 matrices, since they form a subset of a finite Cartesian power of
 $\bZ$. Thus one transformation occurs for at least two distinct
-$j$-values. The constancy statement supplies divisor models with the
+$j$-values. The constancy statement supplies @{term:def:coble-divisor-model/divisor-models} with the
 same combinatorial data for those degenerations. Their @{term:def:ksba-compactification/stable} limits
 are non-isomorphic because their recovered $j$-invariants differ.
 This argument uses only transformations of actual degenerations;
@@ -160,7 +158,7 @@ and gluing parameters as well as its combinatorial data. For Type III
 these gluings appear in [@AE22, Construction 6.15]; the corresponding
 Type II geometry is described in [@AET23, §6F]. The relative Proj in
 @prop:half-divisor-stable-limit is the final contraction of a
-constructed half-divisor model. Determining that model uses the
+constructed @{term:def:dlt-model/half-divisor-model}. Determining that model uses the
 [integral-affine construction](#sec-ias-degenerations) and its
 component and gluing data [@AEGS25, §4 and Corollary 4.9].
 
@@ -168,7 +166,7 @@ component and gluing data [@AEGS25, §4 and Corollary 4.9].
 
 ::: {.proposition #prop:half-divisor-stable-limit title="Stable limits from half-divisor models"}
 
-Let $\pi\colon(\mcz,\mcr_\mcz)\to(C,0)$ be a half-divisor model (@def:dlt-model) for $\fentwo$ for the divisor models of [@AEGS25, Prop. 4.5].
+Let $\pi\colon(\mcz,\mcr_\mcz)\to(C,0)$ be a @{term:def:dlt-model/half-divisor-model} for $\fentwo$ for the @{term:def:coble-divisor-model/divisor-models} of [@AEGS25, Prop. 4.5].
 Then the @{term:def:fiber-cofiber/fibers} of $\mcz$ have slc singularities, $K_\mcz + \eps\mcr_\mcz$ is relatively big and @{term:def:nef-cone/nef} over $C$, and $\mcr_\mcz$ contains no log @{term:def:mmp-singularities/canonical} centers [@AEGS25, Prop. 4.8].
 The KSBA @{term:def:ksba-compactification/stable} limit of the degeneration $(\mcz^*, \eps\mcr_\mcz^*)\to C^*$ is
 $$
@@ -180,7 +178,7 @@ These are pairs $(Z, \eps R_Z)$ with slc singularities and $K_Z\equiv 0$, in whi
 :::
 
 ::: {.proof}
-The divisor models of [@AEGS25, Proposition 4.5] satisfy precisely the hypotheses of [@AEGS25, Proposition 4.8].
+The @{term:def:coble-divisor-model/divisor-models} of [@AEGS25, Proposition 4.5] satisfy precisely the hypotheses of [@AEGS25, Proposition 4.8].
 The latter gives the slc @{term:def:base-scheme/fibres}, the relative bigness and nefness and the avoidance of log @{term:def:mmp-singularities/canonical} centres.
 Their relative log @{term:def:mmp-singularities/canonical} contraction is therefore the relative Proj in [@AEGS25, Corollary 4.9].
 Replacing the section algebra by a positive Veronese to clear denominators leaves its Proj unchanged.

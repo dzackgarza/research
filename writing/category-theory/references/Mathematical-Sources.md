@@ -24,7 +24,7 @@ Integral @{term:def:lattice/lattices} and their discriminant forms are treated i
 The exact sequence in @thm:miranda-morrison follows [@MM09, Thm. V.5.1].
 The pointed-set sequence used to distinguish a @{term:def:fiber-over-point/fiber} after $\pi_0$ from the components of a homotopy @{term:def:fiber-over-point/fiber} is in [@May99].
 
-Associative unital $R$-algebras as monoids in $R\text{-}\mathbf{Mod}$ follow [@nlab:associative_algebra], which also supplies the full subcategory $R\text{-}\mathbf{CAlg}$ of commutative objects.
+Associative unital $R$-algebras as @{term:def:monoid-object/monoids} in $R\text{-}\mathbf{Mod}$ follow [@nlab:associative_algebra], which also supplies the @{term:def:subcategory} $R\text{-}\mathbf{CAlg}$ of commutative objects.
 A @{term:def:frobenius-form} is a linear form $\varepsilon$ for which $\varepsilon\circ\mu$ is a @{term:def:pairing-adjoints/perfect-pairing}&#32;[@nlab:frobenius_algebra].
 @{term:def:module-bilinear-form/initial-module-bilinear-forms} $\Hom_{R\text{-}\mathbf{Mod}}(M\otimes_R M,R)$ and @{term:def:algebra-bilinear-form/algebra-bilinear-forms} $\Hom_{R\text{-}\mathbf{Alg}}(A\otimes_R A,R)$ are defined in @def:module-bilinear-form and @def:algebra-bilinear-form; the tensor-hom identification of the former with $\Bil_{R,R}(M)$ uses [@MM12].
 For $A$ in $R\text{-}\mathbf{CAlg}$, the classification of @{term:def:algebra-bilinear-form/algebra-bilinear-forms} is the coproduct universal property of $A\otimes_R A$ in $R\text{-}\mathbf{CAlg}$ (@prop:characters-pair).

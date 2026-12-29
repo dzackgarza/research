@@ -2,7 +2,7 @@
 
 ::: {.proposition #prop:nikulin-fixed-locus title="Fixed locus of an involution acting as $-1$ on the transcendental lattice"}
 
-Let $X$ be a complex algebraic K3 surface and let $\sigma$ be an @{term:def:endomorphism-monoid/involution} of $X$ that acts as $-\id$ on the @{term:not:k3-automorphism-data/transcendental-lattice} $T(X)$.
+Let $X$ be a complex algebraic @{term:def:k3-surface/k3-surface} and let $\sigma$ be an @{term:def:endomorphism-monoid/involution} of $X$ that acts as $-\id$ on the @{term:not:k3-automorphism-data/transcendental-lattice} $T(X)$.
 Then $M\definedas\Pic(X)^{\sigma^*}$ is a $2$-elementary @{term:def:lattice/lattice} that contains an @{term:def:ample-line-bundle} divisor class [@CDL25, Lemma 5.3.3].
 Let $(r,a,\delta)$ be its invariants, with $a$ as in @def:p-elementary.
 The fixed locus of $\sigma$ is
@@ -22,25 +22,25 @@ $$
 
 ::: {.proof}
 If $H$ is @{term:def:ample-line-bundle}, then $H+\sigma^*H$ is an invariant @{term:def:ample-line-bundle/ample-class}.
-An invariant integral cohomology class pairs trivially with the entire transcendental lattice because $\sigma^*$ acts there by $-1$.
-Thus the invariant lattice in $H^2(X;\ZZ)$ is exactly $M$.
-It is @{term:def:saturation/primitive}, so any functional on it extends to the ambient unimodular lattice.
+An invariant integral cohomology class pairs trivially with the entire @{term:not:k3-automorphism-data/transcendental-lattice} because $\sigma^*$ acts there by $-1$.
+Thus the @{term:def:invariant_coinvariant_lattices/invariant-lattice} in $H^2(X;\ZZ)$ is exactly $M$.
+It is @{term:def:saturation/primitive}, so any functional on it extends to the ambient @{term:def:unimodular/unimodular-lattice}.
 Writing the extension as pairing with $x$, the sum $x+\sigma^*x$ belongs to $M$ and induces twice the given functional.
-This kills the discriminant group by two.
+This kills the @{term:def:metric-dual/discriminant-group} by two.
 
 The action on the holomorphic two-form is negative, so the fixed-locus formula for a nonsymplectic @{term:def:endomorphism-monoid/involution} applies [@CDL25, Lemma 5.3.3 and equation (5.3.1)].
 It gives the empty and the two-elliptic-curve cases for the first two triples, respectively.
 In all other cases its relations $r=11-g+k$ and $a=11-g-k$ give the displayed $g,k$.
-Adjunction on the K3 surface gives square $-2$ for each rational component.
+Adjunction on the @{term:def:k3-surface/k3-surface} gives square $-2$ for each rational component.
 :::
 
 ::: {.proposition #prop:coble-k3-cover title="The K3 cover of a terminal Coble surface"}
 
-Let $S$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$, where $C_1,\dots,C_n$ are disjoint $(-4)$-curves.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$, where $C_1,\dots,C_n$ are disjoint $(-4)$-curves.
 Let $\mcl \definedas \OO_S(-K_S)$, let $s\in H^0(S, \mcl^{\tensor_{\OO_S} 2})$ have $Z(s) = C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
 Let $\sigma$ be the covering @{term:def:endomorphism-monoid/involution} of $f$.
 
-1. $X$ is a K3 surface, and the ramification divisor of $f$ is the disjoint union of $n$ smooth rational curves [@DK25, Prop. 9.1.1 and its proof].
+1. $X$ is a @{term:def:k3-surface/k3-surface}, and the ramification divisor of $f$ is the disjoint union of $n$ smooth rational curves [@DK25, Prop. 9.1.1 and its proof].
 2. $e(S) = 12+n$ and $\rho(S) = 10+n$ [@DK25, §9.1].
 3. The preimages $\bar C_i$ of the curves $C_i$ are disjoint $(-2)$-curves on $X$ [@CDL25, §5.4, p. 552].
 4. $S$ is the blowup of $\PP^2$ at $N\geq 10$ points, possibly infinitely near, and $K_S^2 = 9-N = -n$ [@CDL25, §5.4, (5.4.1)].
@@ -51,7 +51,7 @@ Let $\sigma$ be the covering @{term:def:endomorphism-monoid/involution} of $f$.
 ::: {.proof}
 The cover is the one in @prop:coble-canonical-cover.
 Its fixed @{term:def:scheme-as-lrs/scheme} is the reduced ramification divisor, with each $\bar C_i$ mapping isomorphically to $C_i$.
-Since $f^*C_i=2\bar C_i$ and @{term:def:pullback-of-divisor/pullback} doubles intersection numbers, $\bar C_i^2=-2$.
+Since $f^*C_i=2\bar C_i$ and @{term:def:pullback-of-divisor/pullback} doubles @{term:def:intersection-number-divisor-curve/intersection-numbers}, $\bar C_i^2=-2$.
 Moreover $4K_S^2=C^2=-4n$.
 Rationality gives $\chi(\OO_S)=1$ and all second cohomology is algebraic, so Noether's formula yields $e(S)=12+n$ and $\rho(S)=e(S)-2$.
 The plane contraction exists by [@DK25, Proposition 9.1.3], and counting blowups gives $N=9+n$.
@@ -62,7 +62,7 @@ Indeed, if a sum of ramification components is linearly equivalent to a @{term:d
 An invariant section vanishes to [even]{.other-sense} order along every ramification component, while an anti-invariant one vanishes to [odd]{.other-sense} order along every component, by the local equation $z^2=s$.
 Thus only the empty and full subsets give relations.
 It follows that $[M:P]=2^{n-1}$.
-Since $P$ is a unimodular lattice scaled by two, $2M^\sharp\subseteq2P^\sharp=P\subseteq M$.
+Since $P$ is a @{term:def:unimodular/unimodular-lattice} scaled by two, $2M^\sharp\subseteq2P^\sharp=P\subseteq M$.
 The discriminant order drops by the square of the @{term:def:index}, giving $a(M)=1+N-2(n-1)=12-n$.
 The fixed locus in @prop:nikulin-fixed-locus has $g=0$, $k=n-1$.
 The very general Picard assertion now follows from @prop:coble-canonical-cover.
@@ -103,7 +103,7 @@ $$
 \pi\colon X \definedas \Spec_S\qty{\OO_S\oplus\inverseof{\mcl}}\to S
 $$
 be the double cover determined by $s$, branched along $B$.
-Then $X$ is a K3 surface, and for divisors $D, D'$ on $S$,
+Then $X$ is a @{term:def:k3-surface/k3-surface}, and for divisors $D, D'$ on $S$,
 $$
 \pi^{*}D\cdot\pi^{*}D' = 2\,(D\cdot D')
 .
@@ -112,7 +112,7 @@ $$
 
 ::: {.proof}
 
-The canonical bundle formula for a cyclic double cover branched along $B\in\abs{\mcl^{\tensor_{\OO_S} 2}}$ gives
+The @{term:def:canonical-bundle} formula for a cyclic double cover branched along $B\in\abs{\mcl^{\tensor_{\OO_S} 2}}$ gives
 $$
 K_X = \pi^{*}(K_S + \mcl) = \pi^{*}(K_S - K_S) = 0
 ,
@@ -131,26 +131,26 @@ $$
 ,
 $$
 and combining $\chi(\OO_X) = 1 - h^1(\OO_X) + h^2(\OO_X)$ with $h^1(\OO_X) = 0$ gives $p_g(X) = h^2(\OO_X) = 1$.
-A @{term:def:smooth-projective-surface} with $\omega_X\cong\OO_X$ and $h^1(\OO_X) = 0$ is a K3 surface, which is the first claim.
+A @{term:def:smooth-projective-surface} with $\omega_X\cong\OO_X$ and $h^1(\OO_X) = 0$ is a @{term:def:k3-surface/k3-surface}, which is the first claim.
 
-For the intersection numbers, $\pi$ is finite of @{term:def:graded-object/degree} $2$, so $\pi_*\pi^{*} = 2$ on divisor classes, and the projection formula gives
+For the @{term:def:intersection-number-divisor-curve/intersection-numbers}, $\pi$ is finite of @{term:def:graded-object/degree} $2$, so $\pi_*\pi^{*} = 2$ on divisor classes, and the projection formula gives
 $$
 \pi^{*}D\cdot\pi^{*}D' = D\cdot\pi_*\pi^{*}D' = D\cdot 2D' = 2(D\cdot D')
 .
 $$
 :::
 
-Cantat and Dolgachev [@CD12, Remark 3.12] state that the @{term:def:pullback-of-divisor/pullback} of the Coble Picard @{term:def:lattice/lattice} to its K3 double cover is @{term:def:saturation/primitive} and isometric to $\generators{-2}\oplus E_{10}(2)$. In the geometric blowup @{term:def:based-module}, Nikulin’s fixed-locus formulas identify it with the invariant lattice.
+Cantat and Dolgachev [@CD12, Remark 3.12] state that the @{term:def:pullback-of-divisor/pullback} of the Coble Picard @{term:def:lattice/lattice} to its @{term:not:coble-ten-point-blowup/k3-double-cover} is @{term:def:saturation/primitive} and isometric to $\generators{-2}\oplus E_{10}(2)$. In the geometric blowup @{term:def:based-module}, Nikulin’s fixed-locus formulas identify it with the @{term:def:invariant_coinvariant_lattices/invariant-lattice}.
 
 ::: {.proposition #prop:coble-invariant-lattice title="The invariant lattice in the blowup basis"}
 
-Let $f: X\to S$ be the K3 double cover (@not:coble-ten-point-blowup) of a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $\sigma$ be the covering @{term:def:endomorphism-monoid/involution}.
+Let $f: X\to S$ be the @{term:not:coble-ten-point-blowup/k3-double-cover} of a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $\sigma$ be the covering @{term:def:endomorphism-monoid/involution}.
 Write $\Pic(S) = \generators{H, E_1, \ldots, E_{10}} \cong \latI_{1, 10}$, where $H$ is the @{term:def:pullback-of-divisor/pullback} of a line and the $E_i$ are the exceptional curves of $S = \Bl_{p_1, \ldots, p_{10}} \PP^2$, so that $H^2 = 1$, $E_i^2 = -1$, and $H\cdot E_i = E_i\cdot E_j = 0$ for $i\neq j$.
 Then $f^*: \Pic(S)\to \Pic(X)$ is @{term:def:injective-map/injective}, its @{term:def:codomain-of-a-map/image}
 $$
 S_\Co \definedas f^*\Pic(S) = \generators{f^*H, f^*E_1, \ldots, f^*E_{10}}
 $$
-is the invariant lattice $H^2(X, \bZ)^\sigma$, and
+is the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $H^2(X, \bZ)^\sigma$, and
 $$
 S_\Co \cong \generators{2}\oplus\generators{-2}^{10} = \latI_{1, 10}(2) = (11, 11, 1)_1
 .
@@ -169,13 +169,13 @@ Applied to the @{term:def:orthogonal-complement/orthogonal} @{term:def:based-mod
 
 The @{term:def:lattice/lattice} $S_\Co$ is $\sigma$-invariant, so $S_\Co\iscontainedin H^2(X, \bZ)^\sigma$.
 The fixed locus $\Fix(\sigma) = R$ is a single smooth rational curve (the case $n = 1$), so $\chi(R) = 2$.
-On the K3 surface $X$, both $H^0$ and $H^4$ are $\sigma$-invariant of @{term:def:rank-of-free-module/rank} $1$ and $H^1 = H^3 = 0$, so the topological Lefschetz fixed-point formula reads
+On the @{term:def:k3-surface/k3-surface} $X$, both $H^0$ and $H^4$ are $\sigma$-invariant of @{term:def:rank-of-free-module/rank} $1$ and $H^1 = H^3 = 0$, so the topological Lefschetz fixed-point formula reads
 $$
 \chi(R) = \Sum_i (-1)^i \trace\qty(\sigma^* \mid H^i(X, \bZ)) = 2 + \trace\qty(\sigma^* \mid H^2(X, \bZ))
 .
 $$
 Since $\chi(R) = 2$, we obtain $\trace(\sigma^* \mid H^2(X, \bZ)) = 0$.
-As $H^2(X, \bZ)$ has @{term:def:rank-of-free-module/rank} $22$ and $\sigma^*$ is an @{term:def:endomorphism-monoid/involution}, the invariant lattice has @{term:def:rank-of-free-module/rank} $\tfrac{1}{2}(22 + 0) = 11$ and the coinvariant @{term:def:lattice/lattice} @{term:def:rank-of-free-module/rank} $\tfrac{1}{2}(22 - 0) = 11$, so that $11 + 11 = 22$; cf. @prop:involution_eigenspaces. Hence $S_\Co$, of @{term:def:rank-of-free-module/rank} $11$, is a finite-index sublattice of $H^2(X, \bZ)^\sigma$.
+As $H^2(X, \bZ)$ has @{term:def:rank-of-free-module/rank} $22$ and $\sigma^*$ is an @{term:def:endomorphism-monoid/involution}, the @{term:def:invariant_coinvariant_lattices/invariant-lattice} has @{term:def:rank-of-free-module/rank} $\tfrac{1}{2}(22 + 0) = 11$ and the coinvariant @{term:def:lattice/lattice} @{term:def:rank-of-free-module/rank} $\tfrac{1}{2}(22 - 0) = 11$, so that $11 + 11 = 22$; cf. @prop:involution_eigenspaces. Hence $S_\Co$, of @{term:def:rank-of-free-module/rank} $11$, is a finite-index sublattice of $H^2(X, \bZ)^\sigma$.
 
 The @{term:def:lattice/lattice} $S_\Co \cong \generators{2}\oplus\generators{-2}^{10}$ has
 $$
@@ -200,7 +200,7 @@ So @prop:nikulin-fixed-locus applies to $\sigma$ and to $M = \Pic(X)^{\sigma^*} 
 The fixed locus $R$ is nonempty and is not a union of two [elliptic]{.other-sense} curves, so it has the form $C^{(g)}+\Sum_{i=1}^k R_i$.
 A single smooth rational curve gives $g = 0$ and $k = 0$, so $22-r-a = 0$ and $r-a = 0$, that is $r = a = 11$.
 As $M$ is $2$-elementary with $a = 11$, $\abs{\det H^2(X, \bZ)^\sigma} = 2^{11}$.
-Since $S_\Co \iscontainedin H^2(X, \bZ)^\sigma$ have equal @{term:def:rank-of-free-module/rank} $11$ and equal absolute determinant $2^{11}$, the @{term:def:index} $[H^2(X, \bZ)^\sigma : S_\Co]$ is $1$: the two coincide, and by @thm:invariants-coinvariants-integral the invariant lattice -- hence $S_\Co$ -- is @{term:def:saturation/primitive} in $H^2(X, \bZ)$.
+Since $S_\Co \iscontainedin H^2(X, \bZ)^\sigma$ have equal @{term:def:rank-of-free-module/rank} $11$ and equal absolute determinant $2^{11}$, the @{term:def:index} $[H^2(X, \bZ)^\sigma : S_\Co]$ is $1$: the two coincide, and by @thm:invariants-coinvariants-integral the @{term:def:invariant_coinvariant_lattices/invariant-lattice} -- hence $S_\Co$ -- is @{term:def:saturation/primitive} in $H^2(X, \bZ)$.
 That the invariants $(11, 11, 1)_1$ determine the isometry class $\generators{2}\oplus\generators{-2}^{10}\cong\generators{-2}\oplus E_{10}(2)$ is Nikulin's classification of @{term:def:definiteness/indefinite} @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} (see [@Nik80, Thm. 3.6.2]).
 :::
 
@@ -215,7 +215,7 @@ Let $e_0\in\Pic(S)$ be the @{term:def:pullback-of-divisor/pullback} of the class
 
 1. The classes $e_0, e_1, \ldots, e_N$ form a @{term:def:based-module} of $\Pic(S)$ with $e_0^2 = 1$, $e_i^2 = -1$ for $i\geq 1$, and $e_i\cdot e_j = 0$ for $i\neq j$. So $\Pic(S)\cong\latI_{1,N}$, and $\rho(S) = N+1$.
 2. $K_S = -3e_0 + e_1 + \cdots + e_N$.
-3. If $S$ is a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) and $f\colon X\to S$ is the double cover of @prop:coble-k3-cover, then $f^*$ is injective (@def:injective-map) and $f^*\Pic(S)\cong\latI_{1,N}(2)$, with @{term:def:based-module} $f^*e_0,\dots,f^*e_N$.
+3. If $S$ is a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) and $f\colon X\to S$ is the double cover of @prop:coble-k3-cover, then $f^*$ is injective (@def:injective-map) and $f^*\Pic(S)\cong\latI_{1,N}(2)$, with @{term:def:based-module} $f^*e_0,\dots,f^*e_N$.
 
 A choice of such a @{term:def:based-module} is a marking of $S$, and it defines an @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:lattice/lattices} $\Pic(S)\to\latI_{1,N}$ [@CDL25, §5.4, p. 552].
 
@@ -226,7 +226,7 @@ A choice of such a @{term:def:based-module} is a marking of $S$, and it defines 
 For $N = 0$, $\Pic(\PP^2)\cong\bZ$ with generator the class $h$ of a line, $h^2 = 1$ [@Har77, V Ex. 1.4.2], and $K_{\PP^2} = -3h$ [@Har77, V Ex. 1.4.4].
 For $N\geq 1$, @prop:blowup-geometric-basis holds for $S_{N-1}$ by induction, with @{term:def:based-module} $e_0', \ldots, e_{N-1}'$.
 By [@Har77, V.3.2], $\Pic(S_N)\cong\Pic(S_{N-1})\oplus\bZ\,E_N$ by $\pi_N^*$ and $1\mapsto E_N$, with $(\pi_N^*D)\cdot(\pi_N^*D') = D\cdot D'$, $(\pi_N^*D)\cdot E_N = 0$ and $E_N^2 = -1$.
-So $e_i = \pi_N^* e_i'$ for $i < N$ and $e_N = [E_N]$ form a @{term:def:based-module} of $\Pic(S_N)$ with the stated intersection numbers, which is (1).
+So $e_i = \pi_N^* e_i'$ for $i < N$ and $e_N = [E_N]$ form a @{term:def:based-module} of $\Pic(S_N)$ with the stated @{term:def:intersection-number-divisor-curve/intersection-numbers}, which is (1).
 By [@Har77, V.3.3], $K_{S_N} = \pi_N^*K_{S_{N-1}} + E_N = -3e_0 + e_1 + \cdots + e_{N-1} + e_N$, which is (2).
 
 For (3), the divisor $C\in\abs{-2K_S}$ is the disjoint union of the smooth curves $C_i$, so it is smooth, and $S$ is a smooth rational surface.

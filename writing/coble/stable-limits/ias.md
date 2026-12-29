@@ -9,7 +9,7 @@ belong to $\operatorname{SL}_2(\bZ)\ltimes\RR^2$
 ::: {.definition #def:singular_ias title="Integral-affine singularity" defines="integral-affine singularity"}
 
 An @{term:def:singular_ias} is an integral-affine @{term:def:closed-cone/cone} germ modeled
-by the pseudofan $\mathcal F(V,D)$ of an anticanonical pair
+by the @{term:def:ias-pseudofan} $\mathcal F(V,D)$ of an @{term:def:anticanonical-pair}
 (@def:ias-pseudofan), together with the following ray data. Choose a
 representative after corner blow-ups and a sequence of successively
 contractible $(-1)$-curves outside its boundary whose contraction gives
@@ -17,7 +17,7 @@ a toric pair. Record, with multiplicity, the rays corresponding to the
 @{term:def:anticanonical-pair/boundary-components} meeting those exceptional curves. An @{term:def:isomorphism-of-objects/isomorphism}
 of two such singularities is an affine @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:closed-cone/cone} germs
 for which the transported and target multisets of rays determine the
-same deformation type of anticanonical pair after corner blow-ups
+same deformation type of @{term:def:anticanonical-pair} after corner blow-ups
 [@ABE22, Definitions 5.8--5.10].
 :::
 
@@ -25,7 +25,7 @@ Thus an integral-affine sphere in this chapter has both the underlying
 structure of @def:singular-integral-affine-surface and the local
 singularity data of @def:singular_ias [@ABE22, Definition 5.11]. A Type
 III Kulikov central @{term:def:base-scheme/fiber} supplies these data through its component
-anticanonical pairs. Conversely, a unit-lattice-triangulated sphere
+@{term:def:anticanonical-pair/anticanonical-pairs}. Conversely, a unit-lattice-triangulated sphere
 determines the central @{term:def:base-scheme/fiber} only up to topologically trivial
 deformations; the gluing parameters remain to be specified
 [@ABE22, Theorem 5.16; @AE22, Construction 6.15]. The total singularity
@@ -39,8 +39,8 @@ An @{term:def:integral-affine-divisor} $R_{\IA}$ consists of:
 
 1. A finite graph in $B$ with rational-slope line segments as @{term:def:facet-maximal-face/edges}
    $v_{ij}$ and an integer weight $n_{ij}$ on each @{term:def:facet-maximal-face/edge}.
-2. At each vertex $v_i$, an anticanonical pair $(V_i,D_i)$ whose
-   pseudofan models the local singularity and contains all incident
+2. At each vertex $v_i$, an @{term:def:anticanonical-pair} $(V_i,D_i)$ whose
+   @{term:def:ias-pseudofan} models the local singularity and contains all incident
    @{term:def:facet-maximal-face/edge} rays, and a line bundle $L_i\in\operatorname{Pic}(V_i)$.
    If $D_{ij}$ corresponds to the @{term:def:facet-maximal-face/edge} $v_{ij}$, then
    $\deg(L_i|_{D_{ij}})=n_{ij}$; the @{term:def:degree-line-bundle-curve/degree} is zero on every other
@@ -74,7 +74,7 @@ $\mu\colon(S,\omega)\to B$ be its Lagrangian [torus]{.other-sense} fibration. Th
 class $f=[\mu^{-1}(p)]$ for a [regular]{.other-sense} point $p\in B$ is the @{term:def:base-scheme/fiber} class.
 It is also represented by a @{term:def:nodal-curve/nodal} $I_1$ @{term:def:base-scheme/fiber}, whose class is the
 specialization of the nearby smooth @{term:def:base-scheme/fibers}. For a Type III Kulikov
-degeneration with dual complex $B$, the diffeomorphism of
+degeneration with @{term:def:dual-complex} $B$, the diffeomorphism of
 [@AET23, Theorem 2.43] carries $f$ to the @{term:cons:lefschetz-periods} $\delta$
 and $[\omega]$ to the monodromy invariant $\lambda$ in
 $\delta^\perp/\bZ\delta\otimes\RR$. Thus the @{term:def:base-scheme/fiber} class does not
@@ -114,9 +114,9 @@ At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts fre
 
 ## Symington polytopes and the mirror construction {#sec-symington-polytopes}
 
-::: {.definition #def:symington_polytope title="Symington polytope" defines="Symington polytope"}
+::: {.definition #def:symington_polytope title="Symington polytope" defines="Symington polytope; Symington polytopes"}
 
-Fix an anticanonical pair $(\widehat V,\widehat D)$, a
+Fix an @{term:def:anticanonical-pair} $(\widehat V,\widehat D)$, a
 @term:def:toric-model-anticanonical
 $\widehat V\xleftarrow{f}\widehat V'\xrightarrow{g}\overline V$,
 and a big and @{term:def:nef-cone/nef} line bundle $L$ on $\widehat V$. Here $f$ is a
@@ -139,7 +139,7 @@ singularities, is a @{term:def:symington_polytope} for these choices
 [@AE22, Construction 6.16; @Sym03, §6].
 :::
 
-The existence of suitable toric models and surgeries is addressed in
+The existence of suitable @{term:def:toric-model-anticanonical/toric-models} and surgeries is addressed in
 [@EF21, Theorem 5.4]. When the anticanonical boundary is smooth, the extension
 of the construction uses a degeneration to a @{term:def:nodal-curve/nodal} boundary followed
 by node-smoothing surgery [@AE22, Construction 6.16].
@@ -147,14 +147,14 @@ by node-smoothing surgery [@AE22, Construction 6.16].
 For the degree-two and @{term:def:endomorphism-monoid/involution} constructions, zero-length boundary
 parameters are treated by the singularity-collision constructions of
 [@AET23, §§6B--6D, especially Theorem 6.29; @AE22, §8D]. The local
-data at a collision are the resulting integral-affine singularity
+data at a collision are the resulting @{term:def:singular_ias}
 of @def:singular_ias, rather than a list of distinct $I_1$ points.
 
 In the specific [mirror]{.other-sense} construction of [@AEGS25, §4.2], the chosen
 [mirror]{.other-sense} @{term:def:lattice/lattice} and roots $\alpha_i$ give intersection coordinates
 $\ell_i=\lambda\cdot\alpha_i$. The notation $P(\lambda)$ refers to
-the Symington polytope made from that [mirror]{.other-sense} surface and its chosen
-toric model. The associated sphere is obtained by the prescribed
+the @{term:def:symington_polytope} made from that [mirror]{.other-sense} surface and its chosen
+@{term:def:toric-model-anticanonical}. The associated sphere is obtained by the prescribed
 boundary gluing
 $$
 B(\lambda)=P(\lambda)\union_{\varphi}P(\lambda)^{\opop}.
@@ -163,7 +163,7 @@ Here $\varphi$ is the boundary identification in the construction;
 both it and the divisor data $R_{\IA}$ must be specified. In the
 ramification construction the equator supports the divisor, with
 weights supplied by the @{term:def:numerical-polarization/polarization} (see [@AE22, §7; @AEGS25, §4.2]).
-The equivariant Kulikov and divisor models realizing these spheres
+The equivariant Kulikov and @{term:def:coble-divisor-model/divisor-models} realizing these spheres
 use the realization and @{term:def:period-map/period} arguments of [@AE22, Theorem 8.3] and
 [@AEGS25, Theorems 4.4 and 4.6]. The
 [mirror-lattice comparison](#sec-mirror-lattices-half-twist) below
@@ -192,7 +192,7 @@ A triangulated @{term:def:singular-integral-affine-surface/integral-affine-spher
 \pic {object=ias/sterk3-kulikov};
 \end{tikzpicture}
 
-A combinatorial @{term:def:kulikov-model} whose dual complex is $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13].
+A combinatorial @{term:def:kulikov-model} whose @{term:def:dual-complex} is $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13].
 :::
 
 ## The integral affine structure $B_3(\ell)$ at Sterk cusp 3
@@ -294,7 +294,7 @@ For cusp $2$, which choices of the additional vector $w$ from the
 Heegner move close the polygon and satisfy the @{term:def:lattice/lattice} conditions?
 For cusp $3$, what are the closure equations and the dimension of the
 resulting family? For cusp $4$, are the alternating @{term:def:facet-maximal-face/edge} weights
-compatible with polygon closure and the Enriques involution, and
+compatible with polygon closure and the @{term:def:enriques-surface/enriques-involution}, and
 which of the ten-dimensional formal [length]{.other-sense} assignments admit
 geometric realizations?
 
@@ -319,7 +319,7 @@ dictionary; the gluing @{term:def:period-map/periods} and changes of model must 
 ## Mirror lattices and the Enriques half-twist {#sec-mirror-lattices-half-twist}
 
 ::: {.definition #def:admissible-mirror-cusp title="An admissible isotropic vector" defines="$m$-admissible"}
-Let $M\hookrightarrow\lkt$ be a @{term:def:saturation/primitive} hyperbolic lattice (@not:reflection-groups-sign-convention) and put
+Let $M\hookrightarrow\lkt$ be a @{term:def:saturation/primitive} @{term:not:reflection-groups-sign-convention} and put
 $N=M^\perp$. A @{term:def:saturation/primitive} @{term:def:orthogonal-complement/isotropic} vector $f\in N$ is @{term:def:admissible-mirror-cusp}
 if $\operatorname{div}_N(f)=m$ and there is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic}
 $g\in N$ with $(f,g)=m$ and $\operatorname{div}_N(g)=m$
@@ -351,12 +351,10 @@ $\operatorname{sig}(\lkt)=(3,19)$ gives the stated @{term:def:signature} and @{t
 :::
 
 After fixing this embedding and a positive chamber, Dolgachev's [mirror]{.other-sense}
-moduli space is the moduli of $\check M$-polarized K3 surfaces
-[@Dol96, §6]. The summand is the scaled @{term:def:hyperbolic-plane} $U(m)$.
+moduli space is the moduli of $\check M$-polarized @{term:def:k3-surface/k3-surfaces} (see [@Dol96, §6]). The summand is the scaled @{term:def:hyperbolic-plane} $U(m)$.
 
-For K3 surfaces with a nonsymplectic @{term:def:endomorphism-monoid/involution}, the equivariant
-Lagrangian [torus]{.other-sense} fibrations of [@AE22, Theorem 7.4] use a [mirror]{.other-sense} invariant
-lattice
+For @{term:def:k3-surface/k3-surfaces} with a nonsymplectic @{term:def:endomorphism-monoid/involution}, the equivariant
+Lagrangian [torus]{.other-sense} fibrations of [@AE22, Theorem 7.4] use a [mirror]{.other-sense} @{term:def:invariant_coinvariant_lattices/invariant-lattice}
 $$
 \widehat S=(r,a,\delta)
 =\qty{10+k-(g-1),\ 10-k-(g-1),\ \delta}
@@ -410,7 +408,7 @@ superpotential or categorical equivalence forms part of the answer?
 
 Research: [research#655](https://github.com/dzackgarza/research/issues/655).
 
-Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal monodromy group; replacing that @{term:def:group/group} by an @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate requires the comparison in @prob:group-identification. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $e\in T$, put
+Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal @{term:def:transport-and-monodromy/monodromy-group}; replacing that @{term:def:group/group} by an @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate requires the comparison in @prob:group-identification. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $e\in T$, put
 $$
 L_e=e^\perp/\ZZ e,\qquad
 G_e=\operatorname{im}\qty{\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)}.

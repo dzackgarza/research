@@ -62,8 +62,8 @@ with $r_0$ attached to $r_3$ by a single @{term:def:coxeter-diagram-edge/edge}.
 Signed permutations of the $E_i$ reduce to the ordered region, and the Cremona @{term:def:reflection-in-a-vector/reflection} in $r_0$ reduces the final inequality.
 This is the standard Vinberg chamber for $I_{1,8}$, with the form scaled by $2$.
 
-The unique maximal parabolic subdiagram (@def:parabolic-subdiagram) is obtained by deleting $r_1$ and has type $\widetilde B_7$.
-The rank-$8$ elliptic subdiagrams (@def:elliptic-subdiagram) are listed in @tbl-unpolarized-elliptic.
+The unique @{term:def:parabolic-subdiagram} is obtained by deleting $r_1$ and has type $\widetilde B_7$.
+The rank-$8$ @{term:def:elliptic-subdiagram/elliptic-subdiagrams} are listed in @tbl-unpolarized-elliptic.
 
 | Deleted node | Elliptic type |
 | :--- | :--- |
@@ -76,13 +76,13 @@ The rank-$8$ elliptic subdiagrams (@def:elliptic-subdiagram) are listed in @tbl-
 | $r_7$ | $E_7+A_1$ |
 | $r_8$ | $E_8$ |
 
-: Rank-$8$ elliptic subdiagrams of the unpolarized chamber. {#tbl-unpolarized-elliptic}
+: Rank-$8$ @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of the unpolarized chamber. {#tbl-unpolarized-elliptic}
 :::
 
 ## Orthogonal wall links {#sec-orthogonal-link}
 
-Let $a$ be a $(-2)$ root in a hyperbolic lattice $M$, and let $b$ be another negative @{term:not:coxeter-polytope-faces} normal.
-The normal inside $a^\perp$ to the intersection $b^\perp\intersect a^\perp$ is the primitive vector proportional to the @{term:def:orthogonal-complement/orthogonal} projection of $b$ to $a^\perp$.
+Let $a$ be a $(-2)$ root in a @{term:not:reflection-groups-sign-convention} $M$, and let $b$ be another negative @{term:not:coxeter-polytope-faces} normal.
+The normal inside $a^\perp$ to the intersection $b^\perp\intersect a^\perp$ is the @{term:def:saturation/primitive-vector} proportional to the @{term:def:orthogonal-complement/orthogonal} projection of $b$ to $a^\perp$.
 
 ::: {.construction #cons:wall-link title="orthogonal wall link" defines="orthogonal wall link; b-link|$b_{\operatorname{link}}$"}
 Define the @{term:cons:wall-link} vector @{term:cons:wall-link/b-link} by
@@ -130,7 +130,7 @@ The chosen roots are $\alpha_{10}$, $\alpha_0$, $\alpha_6$, and $\alpha_{16}$, r
 These @{term:not:coxeter-polytope-faces/walls} form complete @{term:def:weyl-chamber/simple-systems} by @prop:coble-recorded-facets-are-arithmetic-chambers.
 
 ::: {.theorem #thm:one-cusp-lattice title="one cusp lattice for every $0$-cusp of $\bD(T_\Co)$"}
-Let $\Gamma\le\Orth(T_\Co)$ be any arithmetic subgroup (@def:hsd-arithmetic-subgroup) and let $e$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$ whose line is a $0$-cusp of $\bD(T_\Co)/\Gamma$.
+Let $\Gamma\le\Orth(T_\Co)$ be any @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} and let $e$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$ whose line is a $0$-cusp of $\bD(T_\Co)/\Gamma$.
 Then
 $$e^{\perp}/\bZ e\cong I_{1,8}(2).$$
 In particular the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ and the one $0$-cusp of $F^{\mathrm{un}}_{\Co}$ have one and the same cusp @{term:def:lattice/lattice}, and the Coxeter data by which they differ are the @{term:def:codomain-of-a-map/images} $\Gamma_e\le\Orth(I_{1,8}(2))$ of their @{term:def:group-orbit/stabilizers}, not the @{term:def:lattice/lattice}.
@@ -144,7 +144,7 @@ So there is an isometry $g$ of $T_\Co$ with $g(e)=e_0$ for the representative $e
 ::: {.remark #rmk:what-this-fixes-in-prob-coxeter-completeness-and-what-it-leaves title="The lattice, parabolic image and chamber are different inputs"}
 All four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps have the @{term:def:lattice/lattice} $K_v=v^\perp/\bZ v\cong I_{1,8}(2)$ by @thm:one-cusp-lattice. Their @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} need not coincide. The finite datum to reduce is the entire decomposition $A_{T_\Co}=\langle c\rangle\perp H\perp V$ preserved by $P=O(H)\times O(V)$, where $c=[h/2]$, $H=A_{U(2)}$ and $V=A_{E_8(-2)}$. The [characteristic]{.other-sense} class $c$ alone cannot distinguish the four @{term:def:codomain-of-a-map/images}: every discriminant isometry fixes it.
 
-Let $R=\rho_{T_\Co}^{-1}(P)$ be the full congruence group. For the connected type-IV @{term:def:hsd-period-domain/domain} the fixed @{term:def:group/group} is $\Gamma^{\mathrm{lab}}_{\Co,2}=R\cap O^+(T_\Co)$ of @thm:B25; this concerns that theorem's cover-tuple stack, with the comparison to other surface functors stated separately. It is not the member-dependent chamber @{term:def:group/group} $\Gamma^{\mathrm{dir}}_{\Co,2,b}$.
+Let $R=\rho_{T_\Co}^{-1}(P)$ be the full @{term:def:congruence-group/congruence-group}. For the connected type-IV @{term:def:hsd-period-domain/domain} the fixed @{term:def:group/group} is $\Gamma^{\mathrm{lab}}_{\Co,2}=R\cap O^+(T_\Co)$ of @thm:B25; this concerns that theorem's cover-tuple stack, with the comparison to other surface functors stated separately. It is not the member-dependent chamber @{term:def:group/group} $\Gamma^{\mathrm{dir}}_{\Co,2,b}$.
 :::
 
 ::: {.lemma #lem:cusp-image-is-finite title="Exact integral parabolic image from the finite quadratic datum"}
@@ -152,12 +152,12 @@ Fix a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-v
 $$
 A_{K_v}\cong x^\perp/\langle x\rangle
 $$
-uses orthogonality for the discriminant bilinear form. Then
+uses orthogonality for the @{term:def:discbil}. Then
 $$
 G_v:=\operatorname{im}\qty{\Stab_R(v)\longrightarrow O(K_v)}
  =\rho_{K_v}^{-1}\!\qty{\operatorname{im}\qty{P_x\longrightarrow O(x^\perp/\langle x\rangle)}}.
 $$
-The integral @{term:def:elliptic-subdiagram/parabolic} @{term:def:kernel-cokernel} is infinite. Its @{term:def:codomain-of-a-map/image} on the finite discriminant group is the finite @{term:def:kernel-cokernel} needed to correct a block lift; finiteness of the discriminant datum is not finiteness of that integral @{term:def:kernel-cokernel}.
+The integral @{term:def:elliptic-subdiagram/parabolic} @{term:def:kernel-cokernel} is infinite. Its @{term:def:codomain-of-a-map/image} on the finite @{term:def:metric-dual/discriminant-group} is the finite @{term:def:kernel-cokernel} needed to correct a block lift; finiteness of the discriminant datum is not finiteness of that integral @{term:def:kernel-cokernel}.
 
 Choose a positive-cone sheet of $K_v\otimes\bR$ compatible with the [domain]{.other-sense} component and the oriented ray $\bR_{>0}v$. The @{term:def:codomain-of-a-map/image} of $\Stab_{\Gamma^{\mathrm{lab}}_{\Co,2}}(v)$ is $G_v^+=G_v\cap O^+(K_v)$. The unoriented line @{term:def:group-orbit/stabilizer} also contains the central sign, which acts trivially after projectivization.
 :::
@@ -229,11 +229,11 @@ All four chambers have finite hyperbolic volume. For the full @{term:def:group/g
 $$
 G_v=\{\pm1_K\}\times G_v^+.
 $$
-The action of $S_v^+$ on inward facet normals is faithful. The full @{term:def:group/group}'s @{term:def:projective-action} factors through its quotient by the central sign.
+The action of $S_v^+$ on inward @{term:def:facet-maximal-face/facet} normals is faithful. The full @{term:def:group/group}'s @{term:def:projective-action} factors through its quotient by the central sign.
 :::
 
 ::: {.proof}
-For cusp $2$, @{term:def:elliptic-subdiagram/parabolic} reduction retains $V$. At cusps $3$ and $4$, it fixes $[a]=[b]$. An element of $P_x$ acting trivially on $Q$ fixes $b^\perp\subset V$ pointwise, because its $H$ component is zero there, whereas a nonzero multiple of $x$ has nonzero $H$ component. Such an isometry is the identity, or the transvection in $b$ when $b$ is anisotropic. In case $3$ the @{term:def:kernel-cokernel} is the order-two pair of transvections in $a,b$; in case $4$ it is trivial. Comparing @{term:def:group-orbit/stabilizer} orders in the isometric plus spaces $V,Q$ gives the full @{term:def:group-orbit/stabilizers} stated. In case $5$, splitting a hyperbolic plane through $b$ realizes every isometry of $b^\perp/\langle b\rangle$, giving the displayed product. The first three indices count the appropriate vector @{term:def:group-orbit/orbits}. The last counts hyperbolic planes: $135$ nonzero singular vectors, $64$ singular partners pairing to $1$, and two ordered hyperbolic bases per plane give $135\cdot64/2=4320$.
+For cusp $2$, @{term:def:elliptic-subdiagram/parabolic} reduction retains $V$. At cusps $3$ and $4$, it fixes $[a]=[b]$. An element of $P_x$ acting trivially on $Q$ fixes $b^\perp\subset V$ pointwise, because its $H$ component is zero there, whereas a nonzero multiple of $x$ has nonzero $H$ component. Such an isometry is the identity, or the transvection in $b$ when $b$ is anisotropic. In case $3$ the @{term:def:kernel-cokernel} is the order-two pair of transvections in $a,b$; in case $4$ it is trivial. Comparing @{term:def:group-orbit/stabilizer} orders in the isometric plus spaces $V,Q$ gives the full @{term:def:group-orbit/stabilizers} stated. In case $5$, splitting a @{term:def:hyperbolic-plane} through $b$ realizes every isometry of $b^\perp/\langle b\rangle$, giving the displayed product. The first three indices count the appropriate vector @{term:def:group-orbit/orbits}. The last counts @{term:def:hyperbolic-plane/hyperbolic-planes}: $135$ nonzero singular vectors, $64$ singular partners pairing to $1$, and two ordered @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-bases} per plane give $135\cdot64/2=4320$.
 
 The @{term:def:lattice/lattice} result used next is [@AN06, §7.1 and the proof of Lemma 7.12, case $N=10$]:
 $$
@@ -242,7 +242,7 @@ W(E_8)\twoheadrightarrow O(Q),\quad\ker=\{\pm1_{E_8}\}.
 $$
 Short @{term:def:reflection-in-a-vector/reflections} act trivially on the discriminant, so the inverse-image formula gives $G_v^+=N\rtimes\widetilde D_x$. The long @{term:def:reflection-in-a-vector/reflections} are the $N$-conjugates of finite $E_8$ root @{term:def:reflection-in-a-vector/reflections}. Those lying in $G_v^+$ are exactly the ones whose anisotropic transvections belong to $D_x$.
 
-These finite root subsystems can be checked in the unscaled positive $E_8$. Opposite root pairs represent the $120$ anisotropic classes bijectively: two distinct nonopposite congruent roots would have a half-difference of positive [even]{.other-sense} @{term:not:lattice-basic-invariants} less than $2$. Fixing an anisotropic class gives its perpendicular $E_7$ and its own $A_1$. For the singular class represented by $2e_1$, exactly the integral roots $\pm e_i\pm e_j$ pair evenly, giving $D_8$. For a hyperbolic plane choose the singular classes represented by
+These finite root subsystems can be checked in the unscaled positive $E_8$. Opposite root pairs represent the $120$ anisotropic classes bijectively: two distinct nonopposite congruent roots would have a half-difference of positive [even]{.other-sense} @{term:not:lattice-basic-invariants} less than $2$. Fixing an anisotropic class gives its perpendicular $E_7$ and its own $A_1$. For the singular class represented by $2e_1$, exactly the integral roots $\pm e_i\pm e_j$ pair evenly, giving $D_8$. For a @{term:def:hyperbolic-plane} choose the singular classes represented by
 $$
 X=2e_1,\qquad Y=(3/2,-1/2,1/2,\ldots,1/2).
 $$
@@ -271,14 +271,14 @@ The formula for a long @{term:def:reflection-in-a-vector/reflection} induces the
 
 For the exact Gram comparison, the AN normal order in [@AN06, §9.4.5] maps to these original facet-node labels:
 
-| Cusp | AN order mapped to the facet labels | AN @{term:def:based-module} indices of Gram determinant absolute value $512$ |
+| Cusp | AN order mapped to the @{term:def:facet-maximal-face/facet} labels | AN @{term:def:based-module} indices of Gram determinant absolute value $512$ |
 |---|---|---|
 | $2$ | $3,4,2,1,5,6,7,8,9$ | $1,2,3,4,5,6,7,8,9$ |
 | $3$ | $3,12,2,1,6,7,8,10,9,4,11$ | $1,2,3,4,5,6,7,9,10$ |
 | $4$ | $10,6,1,2,3,4,5,11,8,7$ | $1,2,3,4,5,6,7,9,10$ |
 | $5$ | $14,2,1,8,7,6,5,4,9,3,13,12,10$ | $1,2,3,4,5,6,7,9,11$ |
 
-The entries are obtained by $(p_i,p_j)=(\alpha_i,\alpha_j)+(\alpha_i,\delta)(\alpha_j,\delta)/2$ and the published AN coordinate vectors; thus this is an equality of Gram matrices including @{term:not:lattice-basic-invariants/norms} and all pairings. Each indicated subset is an integral @{term:def:based-module}, because its determinant equals $|\det K_v|=512$. The resulting integral isometry carries the entire AN inward-wall set to the facet normals. The facet @{term:def:reflection/reflection-group} and $W_v$ consequently have equal finite covolume. Together with the proved inclusion, the @{term:def:index}/covolume formula gives $W_{\mathrm{facet}}=W_v$.
+The entries are obtained by $(p_i,p_j)=(\alpha_i,\alpha_j)+(\alpha_i,\delta)(\alpha_j,\delta)/2$ and the published AN coordinate vectors; thus this is an equality of Gram matrices including @{term:not:lattice-basic-invariants/norms} and all pairings. Each indicated subset is an integral @{term:def:based-module}, because its determinant equals $|\det K_v|=512$. The resulting integral isometry carries the entire AN inward-wall set to the @{term:def:facet-maximal-face/facet} normals. The @{term:def:facet-maximal-face/facet} @{term:def:reflection/reflection-group} and $W_v$ consequently have equal finite @{term:def:covolume}. Together with the proved inclusion, the @{term:def:index}/@{term:def:covolume} formula gives $W_{\mathrm{facet}}=W_v$.
 :::
 
 ::: {.proposition #prop:coble-cusp-root-orbits title="Root-line orbits for the four cusp images"}
@@ -291,7 +291,7 @@ For either [length]{.other-sense}, the @{term:def:group-orbit/orbits} of all roo
 | $4$ | $2$ | $2$ | $56,64$ | $56$ |
 | $5$ | $4$ | $4$ | $1,28,35,56$ | $1,28$ |
 
-The sizes count finite discriminant classes, not @{term:def:lattice/lattice} vectors. For signed roots the same counts hold under the full @{term:def:group/group} $G_v$, which contains $-1_K$.
+The sizes count finite @{term:def:lattice-discriminant-class/discriminant-classes}, not @{term:def:lattice/lattice} vectors. For signed roots the same counts hold under the full @{term:def:group/group} $G_v$, which contains $-1_K$.
 :::
 
 ::: {.proof}
@@ -313,7 +313,7 @@ The coordinate classes $[H_0/2]$ and $[h/2]$ in $I_{1,8}(2)$ are different: the 
 :::
 
 ::: {.remark #rmk:the-lifting-theory-the-earlier-form-of-this-section-said-was-needed title="Parabolic images and root orbits"}
-The integral lift correction is @lem:cusp-image-is-finite, and the four @{term:def:reflection-group/reflection-groups} are @thm:coble-four-arithmetic-cusp-groups. The facet and vertex calculations of @thm:coble-pair-semifan are also recorded in [research#781](https://github.com/dzackgarza/research/issues/781#issuecomment-7151621337).
+The integral lift correction is @lem:cusp-image-is-finite, and the four @{term:def:reflection-group/reflection-groups} are @thm:coble-four-arithmetic-cusp-groups. The @{term:def:facet-maximal-face/facet} and vertex calculations of @thm:coble-pair-semifan are also recorded in [research#781](https://github.com/dzackgarza/research/issues/781#issuecomment-7151621337).
 
 Which roots represent effective component curves, with which relevance markings, in Coble degenerations? How do their KSBA contractions compare with these chambers? These are the geometric questions of @warn:coble-marking, @prob:affine-realization, @prob:algebraic-extension and @prob:component-classification.
 
@@ -323,9 +323,9 @@ Root @{term:def:group-orbit/orbits} whose @{term:def:reflection-in-a-vector/refl
 ::: {.problem #prob:coxeter-completeness title="Cusp subdiagrams and arithmetic group actions"}
 For the degree-two cover-tuple @{term:def:group/group} $\Gamma^{\mathrm{lab}}_{\Co,2}$, @thm:one-cusp-lattice gives the cusp @{term:def:lattice/lattice}, @thm:coble-four-arithmetic-cusp-groups gives the @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} and chamber @{term:def:group/groups}, and @prop:coble-recorded-facets-are-arithmetic-chambers identifies their complete @{term:def:weyl-chamber/simple-systems}.
 
-What are all [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} and elliptic subdiagrams modulo each full @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group/group}?
+What are all [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} and @{term:def:elliptic-subdiagram/elliptic-subdiagrams} modulo each full @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group/group}?
 
-For every zero-cusp of each other polarized Coble moduli functor, determine its @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:lattice/lattice} and @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image}. Compute the simple roots by Vinberg's algorithm or a two-sided root-link theorem, prove that they bound a fundamental chamber, and determine the chamber automorphism group and the @{term:def:reflection-in-a-vector/reflection} @{term:def:index}. Enumerate all [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} and elliptic subdiagrams modulo the full cusp @{term:def:group/group}. How do these @{term:def:lattice/lattices}, @{term:def:group/groups}, chambers and subdiagram @{term:def:group-orbit/orbits} compare with those of $\Gamma^{\mathrm{lab}}_{\Co,2}$?
+For every zero-cusp of each other polarized Coble moduli functor, determine its @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:lattice/lattice} and @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image}. Compute the simple roots by Vinberg's algorithm or a two-sided root-link theorem, prove that they bound a fundamental chamber, and determine the chamber @{term:def:endomorphism-monoid/automorphism-group} and the @{term:def:reflection-in-a-vector/reflection} @{term:def:index}. Enumerate all [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} and @{term:def:elliptic-subdiagram/elliptic-subdiagrams} modulo the full cusp @{term:def:group/group}. How do these @{term:def:lattice/lattices}, @{term:def:group/groups}, chambers and @{term:def:coxeter-subdiagram} @{term:def:group-orbit/orbits} compare with those of $\Gamma^{\mathrm{lab}}_{\Co,2}$?
 :::
 
 The @{term:def:reflection-in-a-vector/reflections} of $T_\Co$ that lie in $\widetilde\Orth^+(T_\Co)$ are given by @prop:gamma-co-reflective-set, and the @{term:def:index} in $\widetilde\Orth^+(T_\Co)$ of the @{term:def:group/group} they generate is @qst:gamma-co-generators.
@@ -335,7 +335,7 @@ The @{term:def:reflection-in-a-vector/reflections} of $T_\Co$ that lie in $\wide
 The four arrangements are the chambers of @prop:coble-recorded-facets-are-arithmetic-chambers, with the Gram entry of @sec-gram-correction.
 
 White vertices below have square $-2$ and black vertices have square $-4$.
-A double arrow denotes the non-simply-laced Coxeter @{term:def:coxeter-diagram-edge/edge} between roots of unequal [length]{.other-sense}; $==$ denotes a thick @{term:def:coxeter-diagram-edge/edge}; and $\cdots$ denotes a dotted @{term:def:coxeter-diagram-edge/edge}.
+A double arrow denotes the non-simply-laced Coxeter @{term:def:coxeter-diagram-edge/edge} between roots of unequal [length]{.other-sense}; $==$ denotes a thick @{term:def:coxeter-diagram-edge/edge}; and $\cdots$ denotes a @{term:def:coxeter-vinberg-diagram/dotted} @{term:def:coxeter-diagram-edge/edge}.
 
 ### Slice over the triangular AEGS cusp {#sec-slice-2}
 

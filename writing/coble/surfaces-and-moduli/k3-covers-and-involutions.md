@@ -22,9 +22,9 @@ Substituting $\mcl = -K_Y$ gives $K_X = \pi^*(K_Y - K_Y) = \OO_X$.
 
 ::: {.proposition #prop:coble-canonical-cover title="The canonical cover of a terminal Coble surface"}
 
-Let $S$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
 Let $\mcl = \OO_S(-K_S)$, let $s\in H^0(\mcl^{\tensor_{\OO_S} 2})$ be a section with zero locus $C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
-Then $X$ is a smooth K3 surface [@DK25, Prop. 9.1.1].
+Then $X$ is a smooth @{term:def:k3-surface/k3-surface} (see [@DK25, Prop. 9.1.1]).
 For a very general such $S$, $\Pic(X)$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $10+n$ whose discriminant @{term:def:group/group} has @{term:def:rank-of-free-module/rank} $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
 :::
 
@@ -38,11 +38,11 @@ $$
 f_*\OO_X=\OO_S\oplus\omega_S.
 $$
 Since $S$ is rational, both summands have vanishing first cohomology by Serre duality.
-Thus $X$ is a K3 surface.
+Thus $X$ is a @{term:def:k3-surface/k3-surface}.
 
 The fixed curves of the deck transformation are the $n$ ramification curves.
 In the notation of [@CDL25, equation (5.3.1) and §5.4 following Definition 5.4.3], take $g=0$ and $k=n-1$.
-The invariant lattice has @{term:def:rank-of-free-module/rank} $11-g+k=10+n$ and discriminant @{term:def:coble-discriminant-forms/length} $11-g-k=12-n$.
+The @{term:def:invariant_coinvariant_lattices/invariant-lattice} has @{term:def:rank-of-free-module/rank} $11-g+k=10+n$ and discriminant @{term:def:coble-discriminant-forms/length} $11-g-k=12-n$.
 For a very general @{term:def:period-map/period} this is the whole Picard @{term:def:lattice/lattice}, since each additional integral class imposes a proper @{term:def:hsd-period-domain/period} hyperplane in the corresponding lattice-polarized family [@CDL25, Table 5.1 and the discussion following Proposition 5.4.6].
 :::
 
@@ -71,7 +71,7 @@ $M\oplus M\oplus U$. In this marking, the @{term:def:enriques-surface/enriques-i
 $$
 \iota^*(m,m',u)=(m',m,-u).
 $$
-Its invariant lattice is the diagonal copy
+Its @{term:def:invariant_coinvariant_lattices/invariant-lattice} is the diagonal copy
 $\{(m,m,0):m\in M\}\cong M(2)$, since
 $(m,m,0)^2=2m^2$. Its anti-invariant @{term:def:lattice/lattice} is
 $\{(m,-m,u):m\in M,\ u\in U\}\cong M(2)\oplus U$.
@@ -88,10 +88,10 @@ Let $B\in\abs{-2K_Y} = \abs{\OO_Y(4,4)}$ be a smooth $\tau$-invariant divisor th
 Write $X$ as the hypersurface $z^2 + f(x,y) = 0$, where $f$ is the $\tau$-invariant polynomial of bidegree $(4,4)$ that defines $B$.
 Then the following hold [@AEGS25, Sec. 2.1].
 
-1. $X$ is a K3 surface. The deck @{term:def:endomorphism-monoid/involution} of $\pi$ is the del Pezzo @{term:def:endomorphism-monoid/involution} $\idp(x,y,z) = (x,y,-z)$, and $X/\idp = Y$.
+1. $X$ is a @{term:def:k3-surface/k3-surface}. The deck @{term:def:endomorphism-monoid/involution} of $\pi$ is the del Pezzo @{term:def:endomorphism-monoid/involution} $\idp(x,y,z) = (x,y,-z)$, and $X/\idp = Y$.
 
 2. The @{term:def:endomorphism-monoid/involution} $\tau$ has two lifts to $X$:
-   - the Enriques involution $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an Enriques surface (@def:enriques-surface);
+   - the @{term:def:enriques-surface/enriques-involution} $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an @{term:def:enriques-surface};
    - the Nikulin @{term:def:endomorphism-monoid/involution} $\inik(x,y,z) = (-x,-y,z)$, whose quotient $Z' = X/\inik$ has eight $A_1$ singularities and a K3 @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}.
 
 3. The @{term:def:endomorphism-monoid/involutions} $\idp$, $\ien$ and $\inik$ commute, and with the identity they form a Klein four-group in $\Aut(X)$.
@@ -130,8 +130,7 @@ The double-cover diagram is related to the @{term:def:projective-variety/project
 @{term:def:period-map/period} construction [@Hor78]. Its double-plane antecedent is Enriques'
 construction [@Enr07]; [@CDL25] gives the broader historical account.
 
-Horikawa starts with a birational double-cover model of the Enriques
-surface over $\PP^1\times\PP^1$. Its branch divisor consists of two
+Horikawa starts with a birational double-cover model of the @{term:def:enriques-surface} over $\PP^1\times\PP^1$. Its branch divisor consists of two
 @{term:def:base-scheme/fibres} $\Gamma_1,\Gamma_2$ of one projection and a bidegree-$(4,4)$
 curve $B_E^0$ with prescribed singularities and tangencies on those
 @{term:def:base-scheme/fibres}. Thus the total branch class is $(4,6)$ in Horikawa's bidegree
@@ -145,7 +144,7 @@ does not equal $\OO(4,4)$ [@Hor77, pp. 54--55].
 
 Let $(Z,[L])$ be a degree-two numerically polarized @{term:def:enriques-surface} in
 this construction, and work with its normal @{term:def:projective-variety/projective} models. The
-linear system $|L^{\otimes2}|$ determines the quotient surface $W$.
+@{term:def:linear-system-divisors/linear-system} $|L^{\otimes2}|$ determines the quotient surface $W$.
 It is independent of the choice between $L$ and $L\otimes K_Z$, since
 $2K_Z=0$. In the non-special case $W$ has four $A_1$ singularities;
 in the special case it has singularities $A_3+2A_1$ and the intermediate
@@ -170,14 +169,13 @@ On the open set where the quotient is @{term:def:free-module/free}, the @{term:d
 the Klein four-group cover; normalization extends it to the normal
 models. The @{term:def:endomorphism-monoid/involutions} and the third quotient $X/\iota_{\mathrm{Nik}}$
 are then recovered from the two covering transformations. If $X$ has
-ADE singularities, its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} gives the smooth K3 surface.
+ADE singularities, its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} gives the smooth @{term:def:k3-surface/k3-surface}.
 
 ## The Horikawa parameter space {#sec-horikawa-parameters}
 
 If the branch divisor has ADE singularities, the double cover can be singular:
-its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a smooth K3 surface. The @{term:def:endomorphism-monoid/involutions} lift to that
-resolution. The quotient by the Enriques involution is then a smooth Enriques
-surface, while the quotient of the unresolved cover is its ADE model
+its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a smooth @{term:def:k3-surface/k3-surface}. The @{term:def:endomorphism-monoid/involutions} lift to that
+resolution. The quotient by the @{term:def:enriques-surface/enriques-involution} is then a smooth @{term:def:enriques-surface}, while the quotient of the unresolved cover is its ADE model
 [@AEGS25, Sec. 2.1].
 
 For the smooth branch curves in @prop:k3-cover-p1xp1-involutions, write
@@ -336,9 +334,9 @@ For an exchange of two copies of $M$, the two eigensublattices are $(x,x)$ and $
 A negative exchange reverses their roles.
 Thus $\Idp$ fixes a diagonal $U(2)$ and negates the antidiagonal, the first $U$ and both $E_8$ summands.
 For $\Ien$ the two $E_8$ summands instead contribute one $E_8(2)$ to each sign.
-For $\Inik$ all three hyperbolic planes are fixed and the negative exchange of the two $E_8$ summands again contributes one $E_8(2)$ to each sign.
+For $\Inik$ all three @{term:def:hyperbolic-plane/hyperbolic-planes} are fixed and the negative exchange of the two $E_8$ summands again contributes one $E_8(2)$ to each sign.
 These descriptions give the @{term:def:rank-of-free-module/ranks} and @{term:def:signature/signatures}.
-For each @{term:def:even-lattice/even} unimodular $M$, the discriminant group of $M(2)$ is $M/2M$, with squares $x^2/2$ integral.
+For each @{term:def:even-lattice/even} unimodular $M$, the @{term:def:metric-dual/discriminant-group} of $M(2)$ is $M/2M$, with squares $x^2/2$ integral.
 Hence $\delta=0$ and $a$ is the sum of the @{term:def:rank-of-free-module/ranks} of the doubled summands in each row.
 :::
 
@@ -346,7 +344,7 @@ Hence $\delta=0$ and $a$ is the sum of the @{term:def:rank-of-free-module/ranks}
 
 ::: {.proposition #prop:del-pezzo-invariant-has-no-roots title="The del Pezzo invariant lattice contains no class of square $-2$"}
 
-Let $X$ be a K3 surface and let $\iota\in\Aut(X)$ be an @{term:def:endomorphism-monoid/involution} whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} is $H^2(X,\ZZ)^{\iota}\cong\sdp = U(2)$.
+Let $X$ be a @{term:def:k3-surface/k3-surface} and let $\iota\in\Aut(X)$ be an @{term:def:endomorphism-monoid/involution} whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} is $H^2(X,\ZZ)^{\iota}\cong\sdp = U(2)$.
 Then $H^2(X,\ZZ)^{\iota}$ contains no class of square $-2$, and consequently $\iota$ fixes no smooth rational curve on $X$.
 :::
 
@@ -357,14 +355,14 @@ With an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based
 
 ::: {#ex:square-minus-2-class-tdp .example title="A class of square $-2$ in $\tdp$"}
 
-Let $E,F$ be a hyperbolic basis of $U$ and $a,b$ an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} of $U(2)$ with $a\cdot b=2$.
+Let $E,F$ be a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} of $U$ and $a,b$ an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} of $U(2)$ with $a\cdot b=2$.
 In $\tdp=U\oplus U(2)\oplus E_8^2$ the class $E+F+a-b$ has square $2-4=-2$.
 So the anti-invariant @{term:def:lattice/lattice} of an @{term:def:endomorphism-monoid/involution} as in @prop:del-pezzo-invariant-has-no-roots can contain classes of square $-2$.
 :::
 
 ::: {.proposition #prop:product-of-involutions title="When a product of involutions is an involution"}
 
-Let $X$ be a K3 surface and let $\iota,\iota'\in\Aut(X)$ be @{term:def:endomorphism-monoid/involutions}.
+Let $X$ be a @{term:def:k3-surface/k3-surface} and let $\iota,\iota'\in\Aut(X)$ be @{term:def:endomorphism-monoid/involutions}.
 Then $\iota\iota'$ is an @{term:def:endomorphism-monoid/involution} if and only if $\iota$ and $\iota'$ commute.
 If a generator $\sigma$ of $H^{2,0}(X)$ satisfies $\iota^*\sigma = \iota'^*\sigma = -\sigma$, then $(\iota\iota')^*\sigma = +\sigma$; with commutation as well, $\iota\iota'$ is therefore a symplectic @{term:def:endomorphism-monoid/involution}.
 :::

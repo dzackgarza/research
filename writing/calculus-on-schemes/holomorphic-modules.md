@@ -2,8 +2,8 @@
 
 The @{term:def:scheme-as-lrs/scheme} $X$, its complexification $X_{\mathbb C}$ and the sheaves $\mathcal O_{X_{\mathbb C}}$, $\mathcal O^h_{X_{\mathbb C}}$ are as in @conv:calculus-complex-setting.
 
-::: {.definition #def:calculus-holomorphic-module title="Holomorphic modules and sections" defines="holomorphic structure on a complex $\mathcal O_X$-module; holomorphic-o-x-module|holomorphic $\mathcal O_X$-module; holomorphic section; e-h|$E^h$; bar-partial-e|$\bar\partial_E$; holomorphic-structure-on-e|holomorphic structure on $E$; sheaf-of-holomorphic-sections-of-e|sheaf of holomorphic sections of $E$"}
-Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A @{term:def:calculus-holomorphic-module/holomorphic-structure-on-e} is a $\mathbb C$-linear @{term:def:cells/morphism} of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
+::: {.definition #def:calculus-holomorphic-module title="Holomorphic modules and sections" defines="holomorphic structure on a complex $\mathcal O_X$-module; holomorphic-o-x-module|holomorphic $\mathcal O_X$-module; holomorphic section; e-h|$E^h$; bar-partial-e|$\bar\partial_E$; holomorphic-structure-on-e|holomorphic structure on $E$; sheaf-of-holomorphic-sections-of-e|sheaf of holomorphic sections of $E$; holomorphic sections"}
+Let $(X,J_X)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A @{term:def:calculus-holomorphic-module/holomorphic-structure-on-e} is a $\mathbb C$-linear @{term:def:cells/morphism} of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
 $$
 \bar\partial_E\colon E_J\to\Omega^{0,1}_{X_{\mathbb C}}(E_J):=\Omega^{0,1}_{X_{\mathbb C}}\otimes_{\mathcal O_{X_{\mathbb C}}}E_J
 $$
@@ -17,11 +17,11 @@ A smooth section $s\in E$ is said to be a @{term:def:calculus-holomorphic-module
 :::
 
 ::: {.proposition #prop:calculus-holomorphic-module-integrable title="A holomorphic structure and the integrability of $J_X$"}
-Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over an almost complex scheme $(X,J_X)$. Then
+Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J_X)$. Then
 $$
 (\bar\partial\bar\partial f)\otimes s=0\qquad\forall f\in\mathcal O_{X_{\mathbb C}},\ s\in E_J.
 $$
-If $E_J$ is finite locally free (@def:finite-locally-free-module) of positive @{term:def:finite-locally-free-module/rank} on an open subset $U\subseteq X$, with $X$ as in @conv:calculus-complex-setting, then $J_X$ is integrable (@def:calculus-integrable) on $U$.
+If $E_J$ is @{term:def:finite-locally-free-module/finite-locally-free} of positive @{term:def:finite-locally-free-module/rank} on an open subset $U\subseteq X$, with $X$ as in @conv:calculus-complex-setting, then $J_X$ is integrable (@def:calculus-integrable) on $U$.
 :::
 
 ::: {.proof}
@@ -60,7 +60,7 @@ For complex connections the second condition alone is the condition of [@Huy05, 
 :::
 
 ::: {.definition #def:calculus-holomorphic-connection title="Holomorphic connections" defines="holomorphic connection; partial-e|$\partial_E$"}
-Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over an almost complex scheme $(X,J_X)$. A @{term:def:calculus-holomorphic-connection} on $E$ is a $\mathbb C$-linear @{term:def:cells/morphism} of sheaves between $\mathcal O^h_{X_{\mathbb C}}$-modules
+Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J_X)$. A @{term:def:calculus-holomorphic-connection} on $E$ is a $\mathbb C$-linear @{term:def:cells/morphism} of sheaves between $\mathcal O^h_{X_{\mathbb C}}$-modules
 $$
 \partial_E\colon E^h\to\Omega^{1,0}_{X_{\mathbb C}}(E^h):=\Omega^{1,0}_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h
 $$
@@ -74,21 +74,21 @@ We write this as a tuple $(E,J_E,\partial_E,\bar\partial_E)$.
 ::: {.remark #rmk:calculus-holomorphic-and-smooth-connections title="Holomorphic connections and $C^\infty_X$ connections"}
 Given a holomorphic $\mathcal O_X$-module with connection $(E,J_E,\bar\partial_E,\partial_E)$ (@def:calculus-holomorphic-connection), one can construct a $C^\infty_X$ connection (@def:calculus-connection) on $E$ by setting $\nabla:=\partial_E\oplus\bar\partial_E$. Here $\partial_E$ is extended to $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h$ by $\partial_E(f\otimes s):=\partial(f)\otimes s+f.\partial_E(s)$, and $\nabla$ is defined on $E_J$ when the multiplication $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J$ is an @{term:def:isomorphism-of-objects/isomorphism}. For a complex vector bundle on a complex manifold it is one [@Huy05, Theorem 2.6.26].
 
-Suppose $X$ is as in @conv:calculus-complex-setting, $J_X$ is integrable, and $E_J$ is finite locally free. The subcase of [@Huy05, Definition 4.2.17] is characterized by
+Suppose $X$ is as in @conv:calculus-complex-setting, $J_X$ is integrable, and $E_J$ is @{term:def:finite-locally-free-module/finite-locally-free}. The subcase of [@Huy05, Definition 4.2.17] is characterized by
 $$
 \partial_E(E^h)\subseteq\ker\qty{\bar\partial\colon\Omega^{1,0}_{X_{\mathbb C}}\to\Omega^{1,1}_{X_{\mathbb C}}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h.
 $$
 For a local holomorphic frame $e_a$, write $\partial_E(e_a)=\sum_b A_{ba}\otimes e_b$. The containment holds if and only if every smooth $(1,0)$-form $A_{ba}$ is holomorphic, equivalently $\bar\partial A_{ba}=0$ (@rmk:calculus-types). The Leibniz rule then makes $\partial_E$ a connection with values in the sheaf of holomorphic $1$-forms tensored with $E^h$.
 
-Conversely, let $(X,J_X)$ be a complex scheme (@def:calculus-integrable), and let $\nabla$ be a @{term:def:calculus-flat/flat} $C^\infty_X$ connection on an $\mathcal O_X$-module $E$ which admits a complex structure $J^E$ with $\nabla\circ J^E=(1\otimes J^E)\circ\nabla$. Setting $\bar\partial_E:=\nabla^{0,1}$ defines a holomorphic structure on $E$, and $\partial_E:=\nabla^{1,0}$ defines a holomorphic connection on $E$. The condition on $J^E$ gives the Leibniz rule of $\nabla^{0,1}$ for $f\in\mathcal O_{X_{\mathbb C}}$; since $d=\partial+\bar\partial$ (@prop:calculus-integrable-criteria), the component of $R_\nabla$ in $\Omega^{0,2}_{X_{\mathbb C}}(E_J)$ is $(\nabla^{0,1})^2$, which is zero.
+Conversely, let $(X,J_X)$ be a @{term:def:calculus-integrable/complex-scheme}, and let $\nabla$ be a @{term:def:calculus-flat/flat} $C^\infty_X$ connection on an $\mathcal O_X$-module $E$ which admits a complex structure $J^E$ with $\nabla\circ J^E=(1\otimes J^E)\circ\nabla$. Setting $\bar\partial_E:=\nabla^{0,1}$ defines a holomorphic structure on $E$, and $\partial_E:=\nabla^{1,0}$ defines a holomorphic connection on $E$. The condition on $J^E$ gives the Leibniz rule of $\nabla^{0,1}$ for $f\in\mathcal O_{X_{\mathbb C}}$; since $d=\partial+\bar\partial$ (@prop:calculus-integrable-criteria), the component of $R_\nabla$ in $\Omega^{0,2}_{X_{\mathbb C}}(E_J)$ is $(\nabla^{0,1})^2$, which is zero.
 
 In the smooth setting, let $s\in E^h$ and write $\nabla^{1,0}s=\sum_j dz_j\otimes s_j$ in local holomorphic coordinates. The $(1,1)$-component of $R_\nabla(s)=0$ and the graded Leibniz rule (@def:calculus-exterior-connection) give $0=\bar\partial_E(\nabla^{1,0}s)=-\sum_j dz_j\wedge\bar\partial_E(s_j)$, hence $\bar\partial_E(s_j)=0$ for each $j$. Thus $\partial_E(s)=\sum_j dz_j\otimes s_j$ takes values in the displayed tensor product with the sheaf of holomorphic $1$-forms. This argument uses local freeness of the cotangent sheaf and applies to arbitrary $E$.
 :::
 
 ::: {.question #qst:calculus-holomorphic-module-generation title="Which holomorphic $\mathcal O_X$-modules are generated by their holomorphic sections?"}
-Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over a complex scheme. For which $E$ is the multiplication
+Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over a @{term:def:calculus-integrable/complex-scheme}. For which $E$ is the multiplication
 $$
 \mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J
 $$
-an @{term:def:isomorphism-of-objects/isomorphism}? It is one for a finite locally free $E_J$ on a complex manifold [@Huy05, Theorem 2.6.26]. The construction $\nabla:=\partial_E\oplus\bar\partial_E$ of @rmk:calculus-holomorphic-and-smooth-connections uses it. What is the criterion for a quasicoherent $E_J$ that is not finite locally free? [research#884](https://github.com/dzackgarza/research/issues/884).
+an @{term:def:isomorphism-of-objects/isomorphism}? It is one for a @{term:def:finite-locally-free-module/finite-locally-free} $E_J$ on a complex manifold [@Huy05, Theorem 2.6.26]. The construction $\nabla:=\partial_E\oplus\bar\partial_E$ of @rmk:calculus-holomorphic-and-smooth-connections uses it. What is the criterion for a quasicoherent $E_J$ that is not @{term:def:finite-locally-free-module/finite-locally-free}? [research#884](https://github.com/dzackgarza/research/issues/884).
 :::

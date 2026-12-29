@@ -75,10 +75,10 @@ So $(g(e),g(f))$ is one of $(e,f)$, $(f,e)$, $(-e,-f)$, $(-f,-e)$, and each of t
 | Vectors of square $c$ | finite list | @{term:def:group-orbit/orbit} representatives and @{term:def:group/group} generators |
 | Theta series | convergent for $\lvert q\rvert<1$ | coefficient of $q^0$ infinite for $U$ |
 | $\Orth(L)$ | finite, by action on the vectors of a fixed square | order $4$ for $U$ (@prop:orthogonal-group-of-definite-lattice) |
-| $W(L)$ | finite Weyl group | simple roots by Vinberg's algorithm |
+| $W(L)$ | finite @{term:def:weyl-group} | simple roots by Vinberg's algorithm |
 | Isometry class | reduction and finite search | genus invariants and Nikulin's criteria [@Nik80] |
-| Primitive embedding $L_1\injects L_2$ | finite search | genus criteria [@Nik80] |
-| Finite covolume of $W(L)$ | vacuous | CoxIter certificate [@Gug15] |
+| @{term:def:primitive-embedding/initial-primitive-embedding} $L_1\injects L_2$ | finite search | genus criteria [@Nik80] |
+| Finite @{term:def:covolume} of $W(L)$ | vacuous | CoxIter certificate [@Gug15] |
 
 ## Deciding the type of a subdiagram
 

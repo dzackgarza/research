@@ -19,17 +19,17 @@ notes: |-
 
 A @{term:def:halphen-surface-index/rational-genus-one-surface} is a smooth @{term:def:projective-variety/projective} rational surface $Y$ with a @{term:def:relatively-minimal-fibration} $\pi: Y\to\PP^1$ whose generic [fiber]{.other-sense} is a smooth geometrically integral curve of genus one. The term @{term:def:halphen-surface-index} is also used here without requiring a section; a section makes the fibration Jacobian.
 Its @{term:def:halphen-surface-index/index} is the [minimal]{.other-sense} $m$ with $\pi$ given by $|-mK_Y|$.
-A @{term:def:halphen-surface-index/halphen-pencil-of-index-m} is the plane pencil associated with such a fibration by a blowdown to $\PP^2$: its members have @{term:def:degree-of-plane-pencil/degree} $3m$ and nine, possibly infinitely near, @{term:def:base-point-linear-system/base-points} of multiplicity $m$ [@MZ21, §1]. Its resolved rational genus-one surface is a @{term:def:halphen-surface-index/halphen-surface-of-index-m}. The minimality of $m$ is part of the @{term:def:halphen-surface-index/index} condition.
+A @{term:def:halphen-surface-index/halphen-pencil-of-index-m} is the plane pencil associated with such a fibration by a blowdown to $\PP^2$: its members have @{term:def:degree-of-plane-pencil/degree} $3m$ and nine, possibly infinitely near, @{term:def:base-point-linear-system/base-points} of multiplicity $m$ [@MZ21, §1]. Its resolved @{term:def:halphen-surface-index/rational-genus-one-surface} is a @{term:def:halphen-surface-index/halphen-surface-of-index-m}. The minimality of $m$ is part of the @{term:def:halphen-surface-index/index} condition.
 :::
 
 ::: {.definition #def:halphen-index-two-family title="Families of index-two Halphen fibrations" defines="index-two Halphen family; h-2|$\mathcal H_2$"}
 
-Over a complex scheme $B$, an @term:def:halphen-index-two-family is a diagram of algebraic spaces $Y\xrightarrow{\pi}P\to B$ with $Y\to B$ smooth and proper, $P\to B$ a smooth proper family of genus-zero curves, and $\pi$ a @{term:def:flat-morphism/flat} proper @{term:def:cells/morphism} whose @{term:def:base-scheme/geometric-fibres} over $B$ are relatively minimal Halphen fibrations of @{term:def:halphen-surface-index/index} two. An @{term:def:isomorphism-of-objects/isomorphism} consists of @{term:def:isomorphism-of-objects/isomorphisms} of $Y$ and $P$ commuting with $\pi$. These groupoids, with @{term:def:pullback-square}, define $\mathcal H_2$ on the fppf site. A coordinate on $P$, section of $\pi$, plane model, and multisection are separate extra data.
+Over a @{term:def:calculus-integrable/complex-scheme} $B$, an @term:def:halphen-index-two-family is a diagram of algebraic spaces $Y\xrightarrow{\pi}P\to B$ with $Y\to B$ smooth and proper, $P\to B$ a smooth proper family of genus-zero curves, and $\pi$ a @{term:def:flat-morphism/flat} proper @{term:def:cells/morphism} whose @{term:def:base-scheme/geometric-fibres} over $B$ are @{term:def:relatively-minimal-fibration/relatively-minimal} Halphen fibrations of @{term:def:halphen-surface-index/index} two. An @{term:def:isomorphism-of-objects/isomorphism} consists of @{term:def:isomorphism-of-objects/isomorphisms} of $Y$ and $P$ commuting with $\pi$. These groupoids, with @{term:def:pullback-square}, define $\mathcal H_2$ on the fppf site. A coordinate on $P$, section of $\pi$, plane model, and multisection are separate extra data.
 :::
 
 ::: {.definition #def:halphen-chosen-fibre-family title="A specified fibre of type $I_k$" defines="Halphen family with a chosen $I_k$ fibre; h-2-k-fib|$\mathcal H_{2,k}^{\mathrm{fib}}$"}
 
-For $0\leq k\leq9$, a @term:def:halphen-chosen-fibre-family is $(Y\xrightarrow{\pi}P\to B,t)$ with $Y\to P\to B$ an @term:def:halphen-index-two-family and $t:B\to P$ a section such that $F=\pi^{-1}(t(B))$ is a relative effective Cartier divisor whose @{term:def:base-scheme/geometric-fibres} are simple @{term:def:base-scheme/fibres} of Kodaira type $I_k$. Its stack is $\mathcal H_{2,k}^{\mathrm{fib}}$. Here $I_0$ means a smooth genus-one @{term:def:base-scheme/fibre}; for $k>0$ the notation is that of @sec-kodaira-fibres-monodromy. @{term:def:isomorphism-of-objects/initial-isomorphisms} preserve $t$, but no ordering of the components of $F$ is chosen. For $k>0$, let $\mathcal H_{2,k}\subset\mathcal H_2$ instead denote the full subcategory in groupoids consisting of families whose @{term:def:base-scheme/geometric-fibres} each have at least one simple $I_k$ @{term:def:base-scheme/fibre}, without selecting it; put $\mathcal H_{2,0}=\mathcal H_2$. Forgetting $t$ defines $\mathcal H_{2,k}^{\mathrm{fib}}\to\mathcal H_{2,k}$.
+For $0\leq k\leq9$, a @term:def:halphen-chosen-fibre-family is $(Y\xrightarrow{\pi}P\to B,t)$ with $Y\to P\to B$ an @term:def:halphen-index-two-family and $t:B\to P$ a section such that $F=\pi^{-1}(t(B))$ is a relative effective Cartier divisor whose @{term:def:base-scheme/geometric-fibres} are simple @{term:def:base-scheme/fibres} of Kodaira type $I_k$. Its stack is $\mathcal H_{2,k}^{\mathrm{fib}}$. Here $I_0$ means a smooth genus-one @{term:def:base-scheme/fibre}; for $k>0$ the notation is that of @sec-kodaira-fibres-monodromy. @{term:def:isomorphism-of-objects/initial-isomorphisms} preserve $t$, but no ordering of the components of $F$ is chosen. For $k>0$, let $\mathcal H_{2,k}\subset\mathcal H_2$ instead denote the @{term:def:subcategory} in groupoids consisting of families whose @{term:def:base-scheme/geometric-fibres} each have at least one simple $I_k$ @{term:def:base-scheme/fibre}, without selecting it; put $\mathcal H_{2,0}=\mathcal H_2$. Forgetting $t$ defines $\mathcal H_{2,k}^{\mathrm{fib}}\to\mathcal H_{2,k}$.
 :::
 
 ::: {.definition #def:halphen-polarized-family title="A chosen polarization on a Halphen family" defines="polarized Halphen family"}
@@ -62,7 +62,7 @@ Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) a
 A pencil of plane cubics is a two-plane in the ten-dimensional space of cubics.
 This gives $2(10-2)=16$ dimensions before dividing by $\PGL_3$ of dimension eight.
 A general pencil has finite @{term:def:group-orbit/stabilizer}, since its nine @{term:def:base-point-linear-system/base-points} include a @{term:def:projective-action/projective} frame.
-In higher @{term:def:halphen-surface-index/index} one chooses the @{term:def:base-scheme/fibre} supporting the multiple fibre and a torsion datum of fixed order, the latter a finite choice [@MZ21, §1 and Theorem 1.1].
+In higher @{term:def:halphen-surface-index/index} one chooses the @{term:def:base-scheme/fibre} supporting the @{term:def:multiple-fibre} and a torsion datum of fixed order, the latter a finite choice [@MZ21, §1 and Theorem 1.1].
 
 In the Weierstrass presentation the changes of scale and [base]{.other-sense} coordinates give the stated action.
 The reduced-fibre criterion is [@Mir81, Theorem 6.2].
@@ -86,11 +86,11 @@ has multiplication determined by the section cutting out $F$ and $\varphi$. Requ
 
 ::: {.proposition #prop:halphen-k3-lattices title="The $2$-elementary lattices of Halphen K3 surfaces"}
 
-Let $X$ be a complex K3 surface with a nonsymplectic @{term:def:endomorphism-monoid/involution} $\iota$ whose invariant lattice is the entire $2$-elementary Picard @{term:def:lattice/lattice} $S$, and let $Y \definedas X/\iota$.
+Let $X$ be a complex @{term:def:k3-surface/k3-surface} with a nonsymplectic @{term:def:endomorphism-monoid/involution} $\iota$ whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} is the entire $2$-elementary Picard @{term:def:lattice/lattice} $S$, and let $Y \definedas X/\iota$.
 
-1. If $S = \HalphenInvariants$, then $Y$ is a Halphen surface of @{term:def:halphen-surface-index/index} two (@def:halphen-surface-index), and the fixed locus $X^\iota$ is a smooth [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. The quotient map is branched along the corresponding simple @{term:def:base-scheme/fibre} of $Y$ and is unramified over its unique multiple fibre [@AE22, Thm. 4.1(3)].
+1. If $S = \HalphenInvariants$, then $Y$ is a Halphen surface of @{term:def:halphen-surface-index/index} two (@def:halphen-surface-index), and the fixed locus $X^\iota$ is a smooth [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. The quotient map is branched along the corresponding simple @{term:def:base-scheme/fibre} of $Y$ and is unramified over its unique @{term:def:multiple-fibre} (see [@AE22, Thm. 4.1(3)]).
 
-2. If $S = (10+k,\, 12-k,\, \delta)$ with $1\leq k\leq 9$, then $X$ has the genus-one fibration with an $I_{2k}$ @{term:def:base-scheme/fibre} described in [@AE22, §4C]; contracting the $(-1)$-curves in the special @{term:def:base-scheme/fibre} of $Y$ gives a rational index-two Halphen surface with an $I_k$ @{term:def:base-scheme/fibre}. The phrase "@{term:def:halphen-surface-index/index} $2$ Halphen K3 surface" in that source refers to this K3 fibration.
+2. If $S = (10+k,\, 12-k,\, \delta)$ with $1\leq k\leq 9$, then $X$ has the genus-one fibration with an $I_{2k}$ @{term:def:base-scheme/fibre} described in [@AE22, §4C]; contracting the $(-1)$-curves in the special @{term:def:base-scheme/fibre} of $Y$ gives a rational index-two Halphen surface with an $I_k$ @{term:def:base-scheme/fibre}. The phrase "@{term:def:halphen-surface-index/index} $2$ Halphen @{term:def:k3-surface/k3-surface}" in that source refers to this K3 fibration.
 :::
 
 ::: {.proof}
@@ -128,7 +128,7 @@ $$
 $$
 and the quotient-and-contraction correspondence with @{term:def:terminal-coble-surface/terminal} Coble families. Compare these family constructions with the branched covers of [@Kim20, §3.1] and the quotients and contractions of [@AE22, §4C]. Determine the extra choices, inertia, and @{term:def:base-scheme/geometric-fibres} of each map, including multiple eligible @{term:def:base-scheme/fibres}, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction and existence of simultaneous resolutions over a given @{term:def:base-scheme/base}, and their behavior under @{term:def:base-scheme/base-change}. Determine the locus on which the @{term:def:period-map/period} has each proposed @{term:def:lattice/lattice} type. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices and compare the two loci.
 
-For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open period domain, universal monodromy, arithmetic group, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the @{term:def:codomain-of-a-map/image} and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the smooth bisection-marked pairs $(Y,\theta)$ with the contracted marked moduli space of @prop:known-halphen-moduli(3), by relative contraction and simultaneous resolution, and with the plane-pencil GIT space of item (4). Their retained data differ from those of $\mathcal H_{2,k}$.
+For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open @{term:def:hsd-period-domain/period-domain}, universal monodromy, @{term:def:arithmetic-group}, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the @{term:def:codomain-of-a-map/image} and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the smooth bisection-marked pairs $(Y,\theta)$ with the contracted marked moduli space of @prop:known-halphen-moduli(3), by relative contraction and simultaneous resolution, and with the plane-pencil GIT space of item (4). Their retained data differ from those of $\mathcal H_{2,k}$.
 :::
 
 ::: {.question #qst:halphen-cusps-and-stable-models title="Cusp incidence and the geometric compactification theorem"}
@@ -136,7 +136,7 @@ For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine
 
 Research: [research#874](https://github.com/dzackgarza/research/issues/874), [research#872](https://github.com/dzackgarza/research/issues/872).
 
-After @qst:halphen-family-period-comparison fixes the moduli problem and its @{term:def:group/group}, classify @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and flags in its @{term:def:period-map/period} @{term:def:lattice/lattice}, with integral representatives, @{term:def:group-orbit/stabilizers}, and all boundary incidences. For every line $I$, compute $I^\perp/I$ and the appropriate @{term:def:reflection-in-a-vector/reflection} chamber or semifan.
+After @qst:halphen-family-period-comparison fixes the moduli problem and its @{term:def:group/group}, classify @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and flags in its @{term:def:period-map/period} @{term:def:lattice/lattice}, with integral representatives, @{term:def:group-orbit/stabilizers}, and all boundary incidences. For every line $I$, compute $I^\perp/I$ and the appropriate @{term:def:reflection-in-a-vector/reflection} chamber or @{term:def:semitoroidal-compactification/semifan}.
 
 Construct an effective relative pair divisor on the specified polarized or marked family, establish the hypotheses for recognizability on its K3 cover, and determine its descent to the Halphen model. Use the integral-affine, Symington-surgery, Kulikov, and dlt constructions of [@AE22, §§6--8] to compute @{term:def:ksba-compactification/stable} limits and the regions of monodromy invariants with constant @{term:def:ksba-compactification/stable} combinatorial type. Prove the claimed normalized KSBA/semitoroidal comparison, including compatibility at one-dimensional cusps, and compare it with the existing toric and plane-pencil compactifications.
 :::
@@ -157,7 +157,7 @@ Write $F$ for the @{term:def:base-scheme/fiber} class of the Halphen fibration, 
 $F=-mK_Y$ and $F^2=0$. Every divisor supported on @{term:def:base-scheme/fibers} has @{term:def:degree-line-bundle-curve/degree}
 zero on the generic @{term:def:base-scheme/fiber}. Hence $K_Y+\epsilon R$ has @{term:def:degree-line-bundle-curve/degree} zero
 there when $R$ is vertical, and cannot be big: a big divisor has a
-multiple whose complete linear system defines a birational rational
+multiple whose @{term:def:complete-linear-system} defines a birational rational
 map, which cannot be constant on the generic @{term:def:base-scheme/fiber}. A line bundle of
 nonpositive @{term:def:degree-line-bundle-curve/degree} on a smooth @{term:def:projective-action/projective} integral curve has at most
 one independent global section. This obstruction is stronger than
@@ -165,8 +165,7 @@ the failure of the multiple @{term:def:base-scheme/fiber} itself to be big.
 
 ::: {.proposition #prop:halphen-translation-polarization-obstruction title="Mordell--Weil translation obstruction to an unmarked polarization"}
 
-Let $Y$ be a complex Halphen surface of @{term:def:halphen-surface-index/index} $m$, with relatively
-minimal genus-one fibration $f:Y\to\PP^1$ and @{term:def:base-scheme/fiber} class $F$.
+Let $Y$ be a complex Halphen surface of @{term:def:halphen-surface-index/index} $m$, with @{term:def:relatively-minimal-fibration/relatively-minimal} genus-one fibration $f:Y\to\PP^1$ and @{term:def:base-scheme/fiber} class $F$.
 Set $K=\mathbb C(\PP^1)$, $C=Y_\eta$ and
 $J=\operatorname{Pic}^0_{C/K}$. If $J(K)$ has positive @{term:def:rank-of-free-module/rank}, then:
 
@@ -245,7 +244,7 @@ Thm. 2.10] (published pp. 871--873).
 
 ::: {.corollary #cor:halphen-double-base-change-polarization-obstruction title="The obstruction on the double-base-change K3 cover"}
 
-Suppose $X$ is the smooth relatively minimal K3 model of a connected
+Suppose $X$ is the smooth @{term:def:relatively-minimal-fibration/relatively-minimal} K3 model of a connected
 double @{term:def:base-scheme/base-change} of a Halphen fibration as in
 @prop:halphen-translation-polarization-obstruction. No big class on
 $X$ has finite @{term:def:group-orbit/orbit} under automorphisms preserving the fibration
@@ -255,14 +254,14 @@ and commuting with the deck @{term:def:endomorphism-monoid/involution}.
 ::: {.proof}
 Over the quadratic function-field extension, $a$ remains
 nontorsion, and the translation by its @{term:def:base-scheme/base-change} extends to
-the relatively minimal @{term:def:regular-scheme/regular} model. Uniqueness of the [minimal]{.other-sense}
+the @{term:def:relatively-minimal-fibration/relatively-minimal} @{term:def:regular-scheme/regular} model. Uniqueness of the [minimal]{.other-sense}
 @{term:def:regular-scheme/regular} model for a smooth curve of genus one gives this
 extension [@Liu10, Theorem 9.3.21 and Corollary 9.3.24]. On the generic @{term:def:base-scheme/fiber} the translation
 commutes with the deck action because it is defined over $K$;
 hence their extensions commute. The degree-and-sum argument of
 @prop:halphen-translation-polarization-obstruction applies to
 the base-changed generic @{term:def:base-scheme/fiber}. Numerical and linear equivalence
-agree for integral line bundles on a K3 surface: if a numerically
+agree for integral line bundles on a @{term:def:k3-surface/k3-surface}: if a numerically
 trivial line bundle is not trivial, neither it nor its inverse
 can have a nonzero section (an effective nonzero divisor has
 positive intersection with an @{term:def:ample-line-bundle} divisor), whereas
@@ -285,18 +284,18 @@ The double-base-change K3 model satisfies the same obstruction by
 ## The program for $S = \HalphenInvariants$
 
 Let $S \definedas \HalphenInvariants$ and let
-$T=S^{\perp\lkt}$ for a chosen primitive embedding.
+$T=S^{\perp\lkt}$ for a chosen @{term:def:primitive-embedding}.
 
 ::: {.remark #rmk:halphen-smooth-branch-dimension title="The smooth branch fibre is additional moduli data"}
 
-Here $\rank S=10$, so the K3 period domain has dimension $20-\rank S=10$ by @prop:type-iv-dimension. The space of smooth marked pairs $(Y,\theta)$ in @prop:known-halphen-moduli(3) has dimension nine. The cover construction of @prop:halphen-k3-lattices(1) retains a smooth branch @{term:def:base-scheme/fibre}. The maps forgetting this @{term:def:base-scheme/fibre} and the bisection belong to @qst:halphen-family-period-comparison, with $k=0$ on the cover side.
+Here $\rank S=10$, so the K3 @{term:def:hsd-period-domain/period-domain} has dimension $20-\rank S=10$ by @prop:type-iv-dimension. The space of smooth marked pairs $(Y,\theta)$ in @prop:known-halphen-moduli(3) has dimension nine. The cover construction of @prop:halphen-k3-lattices(1) retains a smooth branch @{term:def:base-scheme/fibre}. The maps forgetting this @{term:def:base-scheme/fibre} and the bisection belong to @qst:halphen-family-period-comparison, with $k=0$ on the cover side.
 :::
 
 1. Identify the family problem parametrized by the chosen component of $\mathcal K_{H,2,0}$ and its relation to $\mathcal H_2$, including the branch @{term:def:base-scheme/fibre} and the comparison with the smooth marked pairs of @def:halphen-marked-res.
 2. Determine its universal monodromy and @{term:def:period-map/period} open set. Only then specify $F_S=\bD(T)/\Gamma$ and distinguish the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient from that open moduli space.
 3. Classify $\Gamma$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and flags, determine every @{term:def:group-orbit/stabilizer} and incidence, and compute $I^\perp/I$ and its @{term:def:reflection-in-a-vector/reflection} decomposition at each zero-cusp.
 4. Construct the polarizing pair data on the chosen family problem and resolve @qst:halphen-multiple-fiber-divisor with the scope of the translation obstruction stated above.
-5. Construct the dlt models and polarized integral-affine structures and determine all @{term:def:ksba-compactification/stable} limits using [@AE22, §§6--8].
+5. Construct the @{term:def:dlt-model/dlt-models} and polarized integral-affine structures and determine all @{term:def:ksba-compactification/stable} limits using [@AE22, §§6--8].
 6. Prove the normalized KSBA/semitoroidal comparison and its compatibility with the forgetful and Coble--Halphen maps, as required in @qst:halphen-cusps-and-stable-models.
 
 Related: [Coble families research program](#sec-coble-families-research-program), [nodal Enriques moduli program](#sec-nodal-enriques-moduli-program), [computational toolchain and recipe](#sec-computational-toolchain-and-recipe).

@@ -17,7 +17,7 @@ For a @{term:def:form-axioms/symmetric} @{term:def:lattice/lattice} $L$, $O(L)$ 
 
 When nonempty, $\operatorname{Iso}(L,M)$ is an $(O(M),O(L))$-bitorsor: $O(M)$ acts on the left by postcomposition and $O(L)$ acts on the right by precomposition.
 
-::: {.definition #def:discriminant-rep title="Bilinear and quadratic discriminant representations" defines="$\bar\varphi$; bilinear discriminant representation; rho-l|$\rho_L$; widetilde-orth-l|$\widetilde\Orth(L)$; i-l|$I_L$; quadratic discriminant representation; rho-l-q|$\rho_{L,q}$; j-q|$j_q$; i-l-q|$I_{L,q}$; discriminant-representation|discriminant representation; discriminant kernel"}
+::: {.definition #def:discriminant-rep title="Bilinear and quadratic discriminant representations" defines="$\bar\varphi$; bilinear discriminant representation; rho-l|$\rho_L$; widetilde-orth-l|$\widetilde\Orth(L)$; i-l|$I_L$; quadratic discriminant representation; rho-l-q|$\rho_{L,q}$; j-q|$j_q$; i-l-q|$I_{L,q}$; discriminant-representation|discriminant representation; discriminant kernel; discriminant representations"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and $\varphi\in\Orth(L)$.
 Scalar extension gives $\varphi_\QQ\in\Orth(L_\QQ)$.
@@ -52,7 +52,7 @@ is @{term:def:exact-complex/exact}.
 
 If $L$ is @{term:def:even-lattice/even}, $\bar{\varphi}$ @{term:def:group-orbit/preserves} $A_{L,q}$ and defines $\rho_{L,q}\colon\Orth(L)\too\Orth(A_{L,q})$.
 The forgetful monomorphism $j_q\colon\Orth(A_{L,q})\injects\Orth(A_L)$ satisfies $\rho_L=j_q\circ\rho_{L,q}$.
-Let $I_{L,q}\injects\Orth(A_{L,q})$ be the @{term:def:abelian-category/image} subobject.
+Let $I_{L,q}\injects\Orth(A_{L,q})$ be the @{term:def:abelian-category/image} @{term:def:subobject-relation}.
 Since $j_q$ is monic,
 $$
 1
@@ -102,7 +102,7 @@ For $L\in\mathbf{Lat}_R^{\mathrm{nd}}$, $\radic(L)=0$; hence $\ker(Uf)=0$ and $U
 Faithfulness of the forgetful functor gives the monomorphism $U_{L,M}$, while $j_{L,M}$ is the defining inclusion of the primitive-embedding @{term:def:subobject-relation}.
 :::
 
-::: {.definition #def:primitive-embedding title="Primitive embeddings" defines="primitive embedding; prim-emb-l-m|$\operatorname{PrimEmb}(L,M)$; primitive embedding; primitive|primitive; primitive-embeddings|primitive embeddings"}
+::: {.definition #def:primitive-embedding title="Primitive embeddings" defines="primitive embedding; prim-emb-l-m|$\operatorname{PrimEmb}(L,M)$; primitive embedding; primitive|primitive; primitive-embeddings|primitive embeddings; initial-primitive-embeddings|Primitive embeddings; initial-primitive-embedding|Primitive embedding"}
 
 A @{term:def:cells/morphism} $f\colon L\to M$ of $\mathbf{Lat}_R^{\mathrm{nd}}$ is a @{term:def:primitive-embedding/primitive-embedding} when the @{term:def:kernel-cokernel/cokernel} sequence of $U(f)$ in $R\text{-}\mathbf{Mod}$
 $$
@@ -118,15 +118,15 @@ Q_f
 $$
 in $R\text{-}\mathbf{Mod}$ has torsion-free $Q_f$.
 Write $\operatorname{PrimEmb}(L,M)$ for the set of @{term:def:cells/morphisms} satisfying this condition.
-A subobject of $M$ (@def:subobject-relation) is @{term:def:primitive-embedding/primitive} when any representing monomorphism has this property.
+A @{term:def:subobject-relation} of $M$ (@def:subobject-relation) is @{term:def:primitive-embedding/primitive} when any representing monomorphism has this property.
 
 Identities are @{term:def:primitive-embedding/primitive}, and primitivity is @{term:def:closed-under-composition/closed-under-composition}.
-For @{term:def:primitive-embedding/primitive} $f\colon L\to M$ and $g\colon M\to P$, the [canonical]{.other-sense} @{term:def:kernel-cokernel/cokernel} maps fit into the short exact sequence (@def:exact-complex)
+For @{term:def:primitive-embedding/primitive} $f\colon L\to M$ and $g\colon M\to P$, the [canonical]{.other-sense} @{term:def:kernel-cokernel/cokernel} maps fit into the @{term:def:exact-complex/short-exact-sequence}
 $$
 0\too Q_f\too Q_{gf}\too Q_g\too0.
 $$
 Since $Q_f$ and $Q_g$ are torsion-free, so is $Q_{gf}$.
-Hence the primitive embeddings form a subcategory of $\mathbf{Lat}_R$ with the same objects.
+Hence the @{term:def:primitive-embedding/primitive-embeddings} form a subcategory of $\mathbf{Lat}_R$ with the same objects.
 :::
 
 ::: {.example #ex:primitive-and-scaled title="Primitive and nonprimitive embeddings"}
@@ -190,7 +190,7 @@ $$
 G_M\definedas[b_M]_{B_M},\qquad G_N\definedas[b_N]_{B_N},\qquad
 A\definedas[f]_{B_N\leftarrow B_M}.
 $$
-If $b_M$ is @{term:def:polarization/perfect}, then $[f^*]_{B_M\leftarrow B_N}=(G_M^{\mathsf T})^{-1}A^{\mathsf T}G_N^{\mathsf T}$. For symmetric forms this is $G_M^{-1}A^{\mathsf T}G_N$.
+If $b_M$ is @{term:def:polarization/perfect}, then $[f^*]_{B_M\leftarrow B_N}=(G_M^{\mathsf T})^{-1}A^{\mathsf T}G_N^{\mathsf T}$. For @{term:def:form-axioms/symmetric-forms} this is $G_M^{-1}A^{\mathsf T}G_N$.
 When $M=N$, $B_M=B_N=B$, and $f\in\operatorname{End}_{R\text{-}\mathbf{Mod}}(M)$, one has $f\in O(M)$ exactly when $A\in\GL_n(R)$ and $A^{\mathsf T}G_MA=G_M$. If $b_M$ is @{term:def:polarization/perfect}, the matrix equation alone implies invertibility, with $A^{-1}=G_M^{-1}A^{\mathsf T}G_M$.
 :::
 
@@ -352,7 +352,7 @@ The local @{term:def:lattice/lattice} @{term:def:based-module/bases} used below 
 
 ### An unweighted finite precision criterion
 
-The correction method below is the Hermitian version of the linear Gram-error correction used for quadratic forms by Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, §4, Algorithm 1 and its proof](https://arxiv.org/pdf/2303.11981v2#page=13). Their result concerns symmetric forms over the $p$-adic integers; the relative trace-one factor and the precision bound below are the corresponding Hermitian argument.
+The correction method below is the Hermitian version of the linear Gram-error correction used for quadratic forms by Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, §4, Algorithm 1 and its proof](https://arxiv.org/pdf/2303.11981v2#page=13). Their result concerns @{term:def:form-axioms/symmetric-forms} over the $p$-adic integers; the relative trace-one factor and the precision bound below are the corresponding Hermitian argument.
 
 ::: {.proposition #prop:hermitian-unweighted-lift title="Finite precision criterion for an integral Hermitian transporter"}
 Let $G,H$ be [nonsingular]{.other-sense} integral Hermitian Gram matrices of equal @{term:def:rank-of-free-module/rank}. Choose integers $b,a\geq0$ such that $I^b G^{-1}\subseteq\operatorname{Mat}_n(B)$ and some $t\in I^{-a}$ satisfies $t+\sigma(t)=1$. For $k\geq1$ put
@@ -386,7 +386,7 @@ Consequently an integral isometry must preserve $ac$ on $\mathbb F_2^2$. It can 
 
 ### Direct lifting from ordinary residue matrices in Jordan bases
 
-By Ronald Jacobowitz, *Hermitian forms over local fields* (1962), Proposition 4.3, as cited in Markus Kirschmer, [*Determinant groups of hermitian lattices over local fields*, Definition 2.1 and Proposition 3.2](https://arxiv.org/pdf/1904.04518v1#page=3), the local @{term:def:lattice/lattice} admits an @{term:def:orthogonal-sum/orthogonal} decomposition into modular summands. @{term:def:group/initial-group} the summands by their scale $I^i$. A Gram block $H_i$ of an $I^i$-modular summand has entries in $I^i$, with inverse entries in $I^{-i}$. In particular these are [ordinary]{.other-sense} @{term:def:lattice/lattice} @{term:def:based-module/bases}, including in the ramified dyadic case. Equality of Jordan scale multiplicities for two isometric @{term:def:lattice/lattices} is necessary: the elementary divisors of their Gram maps agree under @{term:def:equivalence-of-categories/invertible} left and right transformations (in the [split]{.other-sense} case use either factor). The following criterion decides liftability of a specified residue matrix; the determinant-group classification in Kirschmer's Theorem 3.7 alone does not decide it. Brandhorst–Veniani, [§4, Definitions 4.1–4.2, equations (11)–(13), and Algorithms 2–3 with their proofs](https://arxiv.org/pdf/2303.11981v2#page=13), already use the corresponding scale-weighted matrix and Gram-error conditions for quadratic forms, with the transposed matrix convention. The argument below treats the Hermitian case using conjugate transpose, the relative trace ideal in place of diagonal halving, and inverse-transporter reconstruction from [ordinary]{.other-sense} residue data. The quadratic algorithms do not themselves establish this Hermitian criterion.
+By Ronald Jacobowitz, *Hermitian forms over local fields* (1962), Proposition 4.3, as cited in Markus Kirschmer, [*Determinant groups of hermitian lattices over local fields*, Definition 2.1 and Proposition 3.2](https://arxiv.org/pdf/1904.04518v1#page=3), the local @{term:def:lattice/lattice} admits an @{term:def:orthogonal-sum/orthogonal} decomposition into modular summands. @{term:def:group/initial-group} the summands by their scale $I^i$. A Gram block $H_i$ of an $I^i$-modular summand has entries in $I^i$, with inverse entries in $I^{-i}$. In particular these are [ordinary]{.other-sense} @{term:def:lattice/lattice} @{term:def:based-module/bases}, including in the ramified dyadic case. Equality of @{term:not:jordan-scales} multiplicities for two isometric @{term:def:lattice/lattices} is necessary: the elementary divisors of their Gram maps agree under @{term:def:equivalence-of-categories/invertible} left and right transformations (in the [split]{.other-sense} case use either factor). The following criterion decides liftability of a specified residue matrix; the determinant-group classification in Kirschmer's Theorem 3.7 alone does not decide it. Brandhorst–Veniani, [§4, Definitions 4.1–4.2, equations (11)–(13), and Algorithms 2–3 with their proofs](https://arxiv.org/pdf/2303.11981v2#page=13), already use the corresponding scale-weighted matrix and Gram-error conditions for quadratic forms, with the transposed matrix convention. The argument below treats the Hermitian case using conjugate transpose, the relative trace ideal in place of diagonal halving, and inverse-transporter reconstruction from [ordinary]{.other-sense} residue data. The quadratic algorithms do not themselves establish this Hermitian criterion.
 
 The following trace-ideal identity is a direct consequence of the standard inverse-different definition, recalled in [Kirschmer, §2, p. 2](https://arxiv.org/pdf/1904.04518v1#page=2).
 
@@ -419,7 +419,7 @@ D_{ij}\in I^{k+\max(i,j)}\operatorname{Mat}_{n_i,n_j}(B),
 \qquad
 (D_{ii})_{aa}\in T_{k+i}.
 $$
-There is no search over extensions of $U$ to higher residue depth. The threshold on $k$ does not depend on the largest Jordan scale.
+There is no search over extensions of $U$ to higher residue depth. The threshold on $k$ does not depend on the largest @{term:not:jordan-scales}.
 :::
 
 ::: {.proof}
@@ -511,7 +511,7 @@ To enumerate the exact @{term:def:codomain-of-a-map/image} modulo $I^k$, take $N
 | $2$ | $16$ | $128$ | $256$ |
 | $4$ | $32$ | $256$ | $512$ |
 
-The @{term:def:codomain-of-a-map/image} sizes need not agree across scales at the initial depth; the successive layer ratios do agree. The enumeration is an independent check on the proof, not a claim about a Sage or Magma implementation.
+The @{term:def:codomain-of-a-map/image} sizes need not agree across scales at the initial depth; the successive layer ratios do agree. The enumeration is an independent check on the proof, not a claim about a Sage or [Magma]{.other-sense} implementation.
 :::
 
 The repository-specific Hermitian arguments and the displayed divided-norm calculation are recorded in the investigation [research#962](https://github.com/dzackgarza/research/issues/962), specifically the [unweighted cutoff](https://github.com/dzackgarza/research/issues/962#issuecomment-7663684498) and [Jordan-weighted lifting and layer computation](https://github.com/dzackgarza/research/issues/962#issuecomment-7680635389). They are separate from quadratic spinor-norm lifting ([research#916](https://github.com/dzackgarza/research/issues/916)) and genus normalization ([research#894](https://github.com/dzackgarza/research/issues/894)). They use the actual coefficient @{term:def:endomorphism-monoid/involution} and the relative different; substituting the identity @{term:def:endomorphism-monoid/involution} at a ramified place or an absolute different of the coefficient field changes the problem.

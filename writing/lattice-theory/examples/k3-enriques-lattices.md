@@ -65,7 +65,7 @@ Taking the @{term:def:orthogonal-complement/orthogonal-complement} in the remain
 ## K3-embeddable $2$-elementary building blocks
 
 ::: {.example #ex:2elementary-k3-building-blocks title="K3-embeddable $2$-elementary building blocks"}
-Nikulin's theory of @{term:def:even-lattice/even} $2$-elementary hyperbolic lattices with primitive embeddings into $\lkt$ includes the basic summands
+Nikulin's theory of @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention/hyperbolic-lattices} with @{term:def:primitive-embedding/primitive-embeddings} into $\lkt$ includes the basic summands
 $$
 A_1,\quad D_4,\quad D_6,\quad D_8,\quad E_7,\quad E_8,\quad E_8(2),\quad
 \generators{2},\quad U,\quad U(2).

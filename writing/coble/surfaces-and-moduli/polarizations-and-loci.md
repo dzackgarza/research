@@ -2,24 +2,23 @@
 
 ## Numerical polarizations
 
-::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization; degrees; polarizations; initial-degree|Degree"}
+::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization; degrees; polarizations; initial-degree|Degree; Numerical polarizations; numerical-polarizations-2|numerical polarizations; initial-numerical-polarization|Numerical polarization"}
 
 A @{term:def:numerical-polarization} $[h]$ on an algebraic surface $Z$ --- for instance an @{term:def:enriques-surface} --- is the numerical class of $h \definedas c_1(\mcl)$ for an @{term:def:ample-line-bundle/ample-line-bundle} $\mcl\in\Pic(Z)$, often written $[\mcl]$.
 The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is its self-intersection $h^2$, computed in $\Num(Z)$.
 :::
 
-An @{term:def:ample-line-bundle} numerical polarization differs from a *numerical
+An @{term:def:ample-line-bundle} @{term:def:numerical-polarization} differs from a *numerical
 quasi-polarization*, for which the representative is big and @{term:def:nef-cone/nef}.
-The latter permits curves @{term:def:orthogonal-complement/orthogonal} to the class. For K3 surfaces the
-semiample contraction gives a polarized ADE surface; its behavior in
+The latter permits curves @{term:def:orthogonal-complement/orthogonal} to the class. For @{term:def:k3-surface/k3-surfaces} the
+semiample contraction gives a polarized @{term:def:ade-surfaces}; its behavior in
 families is part of the distinction between smooth quasipolarized and
 ADE polarized moduli [@AE25, §2 and Theorem 5.5]. A contraction of a
 general rational surface need not have ADE singularities. In the Coble
 problem the anti-bicanonical curve instead leads to the
 $\frac14(1,1)$ singularity of @prop:coble-quarter-singularity.
-On a smooth complex Enriques
-surface, the two line bundles with a given numerical class differ by
-$K_Z$. Numerical polarization forgets this choice. For comparison,
+On a smooth complex @{term:def:enriques-surface}, the two line bundles with a given numerical class differ by
+$K_Z$. @{term:def:numerical-polarization/initial-numerical-polarization} forgets this choice. For comparison,
 on an abelian variety $A$ an @{term:def:ample-line-bundle/ample-line-bundle} $L$ induces
 $$
 \lambda_L\colon A\longrightarrow A^\vee,\qquad
@@ -29,10 +28,10 @@ which depends on its class in $\operatorname{NS}(A)$ rather than on
 the representative line bundle.
 
 For a @{term:def:saturation/primitive} positive class $h\in\operatorname{Num}(Z)\cong E_{10}$,
-the arithmetic group of the numerically polarized @{term:def:hsd-period-domain/period} space is the
+the @{term:def:arithmetic-group} of the numerically polarized @{term:def:hsd-period-domain/period} space is the
 @{term:def:codomain-of-a-map/image} on $\ten$ of the isometries of $\lkt$ that commute with the
 @{term:def:enriques-surface/enriques-involution} and fix the @{term:def:pullback-of-divisor/pullback} of $h$. Write this @{term:def:codomain-of-a-map/image} as $\Gamma_h^+$
-after restriction to the chosen component of the period domain. By
+after restriction to the chosen component of the @{term:def:hsd-period-domain/period-domain}. By
 discriminant gluing it contains the @{term:conv:stable-subgroup/stable} @{term:def:lattice-isometries}
 $\widetilde\Orth^+(\ten)$ and lies in $\Orth^+(\ten)$, so there are
 finite maps
@@ -64,7 +63,7 @@ is @{term:def:irreducible-closed-subset/irreducible}: the numerical degree-two c
 and a class of square $2$ cannot be twice an integral class, so
 [@Knu20, Theorem 1.1] applies.
 
-The @{term:def:group/group} $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so this @{term:def:group/group} is an algebraic @{term:def:group-object/group} of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a @{term:def:calculus-tangent/vector-field} would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the @{term:def:group/group} is zero-dimensional and finite in @{term:def:characteristic-of-field/characteristic} zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:group-orbit/stabilizer} also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite @{term:def:group/group} just proved is the @{term:def:group/group} after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient parametrizes @{term:def:isomorphism-of-objects/isomorphism} classes set-theoretically [@AEH24, Thm. 2.9].
+The @{term:def:group/group} $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in @{term:def:projective-morphism-of-schemes}, so this @{term:def:group/group} is an algebraic @{term:def:group-object/group} of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a @{term:def:calculus-tangent/vector-field} would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the @{term:def:group/group} is zero-dimensional and finite in @{term:def:characteristic-of-field/characteristic} zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:group-orbit/stabilizer} also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite @{term:def:group/group} just proved is the @{term:def:group/group} after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite @{term:def:endomorphism-monoid/automorphism-groups} (see [@Ste91, §2]). The unpolarized @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient parametrizes @{term:def:isomorphism-of-objects/isomorphism} classes set-theoretically [@AEH24, Thm. 2.9].
 
 For a normal compactification $\overline F^{\mathrm{num}}_{\En,2}$,
 the polarized compactification is its normalization in the finite
@@ -81,14 +80,14 @@ unchanged.
 
 ## Degree-four K3 models {#sec-degree-four-k3-models}
 
-For an @{term:def:ample-line-bundle/ample-line-bundle} $H$ with $H^2=4$ on a smooth K3 surface,
-the complete linear system has the following forms
+For an @{term:def:ample-line-bundle/ample-line-bundle} $H$ with $H^2=4$ on a smooth @{term:def:k3-surface/k3-surface},
+the @{term:def:complete-linear-system} has the following forms
 [@Sha81, introduction, pp. 271–272]:
 
-| Case | Linear system and @{term:def:codomain-of-a-map/image} |
+| Case | @{term:def:linear-system-divisors/initial-linear-system} and @{term:def:codomain-of-a-map/image} |
 | --- | --- |
 | @{term:def:ample-line-bundle/initial-very-ample} | $X\hookrightarrow\PP^3$ is a quartic surface. |
-| Hyperelliptic | $|H|$ is base-point-free and maps two-to-one onto a smooth quadric or a quadric @{term:def:closed-cone/cone}. |
+| Hyperelliptic | $|H|$ is @{term:def:base-point-free-linear-system/base-point-free} and maps two-to-one onto a smooth quadric or a quadric @{term:def:closed-cone/cone}. |
 | Unigonal | $H\sim3E+\Gamma$, with $|E|$ an [elliptic]{.other-sense} pencil and $\Gamma$ a section; after removing the fixed component $\Gamma$, the @{term:def:codomain-of-a-map/image} is a twisted cubic. |
 
 In the last row $E^2=0$, $E\cdot\Gamma=1$, and $\Gamma^2=-2$, so
@@ -104,13 +103,13 @@ polarized by $U(2)$, of @{term:def:rank-of-free-module/rank} two, and
 
 ::: {.proposition #prop:enriques-cover-two-involutions title="The two involutions on the K3 cover of a degree-$2$ polarized Enriques surface"}
 
-Let $Z$ be an @{term:def:enriques-surface} with a numerical polarization $[\mcl_Z]$ of @{term:def:numerical-polarization/degree} $2$ (@def:numerical-polarization), and let $\pi\colon X\to Z$ be its [canonical]{.other-sense} double cover.
-Then the K3 surface $X$ has two commuting @{term:def:endomorphism-monoid/involutions}: the fixed-point-free Enriques involution $\ien$, which is the deck transformation of $\pi$, and the del Pezzo @{term:def:endomorphism-monoid/involution} $\idp$.
+Let $Z$ be an @{term:def:enriques-surface} with a @{term:def:numerical-polarization} $[\mcl_Z]$ of @{term:def:numerical-polarization/degree} $2$ (@def:numerical-polarization), and let $\pi\colon X\to Z$ be its [canonical]{.other-sense} double cover.
+Then the @{term:def:k3-surface/k3-surface} $X$ has two commuting @{term:def:endomorphism-monoid/involutions}: the fixed-point-free @{term:def:enriques-surface/enriques-involution} $\ien$, which is the deck transformation of $\pi$, and the del Pezzo @{term:def:endomorphism-monoid/involution} $\idp$.
 The surface $X$ and both @{term:def:endomorphism-monoid/involutions} are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
 :::
 
 ::: {.proof}
-The two line bundles representing the numerical class differ by $K_Z$, so they determine the same doubled linear system.
+The two line bundles representing the numerical class differ by $K_Z$, so they determine the same doubled @{term:def:linear-system-divisors/linear-system}.
 Its @{term:def:codomain-of-a-map/image} $W$ and the double cover $Z\to W$ are intrinsic.
 The nonzero torsion class of $\operatorname{Cl}(W)$ determines a second double cover $Y\to W$.
 By [@AEGS25, Remark 2.2], in both the general and special models the covering diagram is recovered from these two maps.
@@ -185,13 +184,13 @@ $H=b^*c_1(\OO_{\PP^2}(1))$. Write $e_0=f^*H$ on its K3 cover.
 
 ::: {.definition #def:coble-polarization-classes title="Degree-two numerical quasi-polarizations of smooth Coble surfaces" defines="degree-two numerical quasi-polarization; h-co|$h_\Co$; tilde-h-co|$\tilde h_\Co$; hyperplane-classes|hyperplane classes; degree--2-numerical-polarization|degree-$2$ numerical polarization"}
 
-Let $S$ be a smooth one-boundary Coble surface with
+Let $S$ be a smooth one-boundary @{term:def:coble-surface} with
 $C\sim-2K_S$. A @term:def:coble-polarization-classes on $S$ is a
 class $h_\Co\in\Pic(S)=\Num(S)$ satisfying
 $$
 h_\Co\ \text{nef},\qquad h_\Co^2=2,\qquad h_\Co\cdot K_S=0.
 $$
-Write $\tilde h_\Co=f^*h_\Co$ when a K3 double cover $f:X\to S$
+Write $\tilde h_\Co=f^*h_\Co$ when a @{term:not:coble-ten-point-blowup/k3-double-cover} $f:X\to S$
 has been chosen. In a family the datum is the relative Picard section
 of @def:coble-family-degree-two; a line bundle representing that
 section is additional data.
@@ -243,7 +242,7 @@ containing $\Amp(X)$.
 
 ::: {.example #ex:coble-polarization-small-degree title="$h_\Co$ against $(-2)$-classes of $H$-degree at most $3$"}
 Let $h_\Co = 6H-2\Sum_{i\le8}E_i-E_9-E_{10}$, as in @prop:coble-cover-marking.
-On @{term:def:unnodal-coble-point-set/unnodal} members $\abs{2h_\Co}$ is base-point-free [@CD12, Lemmas 3.7--3.10].
+On @{term:def:unnodal-coble-point-set/unnodal} members $\abs{2h_\Co}$ is @{term:def:base-point-free-linear-system/base-point-free} (see [@CD12, Lemmas 3.7--3.10]).
 
 The class $h_\Co$ meets the exceptional curves as $h_\Co\cdot E_i = 2$ for $i\le8$ and $h_\Co\cdot E_i = 1$ for $i = 9,10$, and it meets the anti-bicanonical curve $C = 6H-2\Sum_iE_i$ as $h_\Co\cdot C = 36-32-4 = 0$.
 

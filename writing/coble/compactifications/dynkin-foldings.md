@@ -22,16 +22,16 @@ This is [@Kac90, Prop. 7.9(b), (e), (f)].
 
 ## Orbit sums, root systems, and fixed-lattice reflections
 
-::: {.definition #def:folded-root title="Orbit sums in the fixed lattice" defines="$[\alpha]$; orbit-sum vector; beta-alpha|$\beta_{[\alpha]}$; phi-sum-g|$\Phi_{\mathrm{sum}}^G$; folded-roots|folded roots; folded root"}
+::: {.definition #def:folded-root title="Orbit sums in the fixed lattice" defines="$[\alpha]$; orbit-sum vector; beta-alpha|$\beta_{[\alpha]}$; phi-sum-g|$\Phi_{\mathrm{sum}}^G$; folded-roots|folded roots; folded root; orbit-sum vectors"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice}, let $\Phi\subset L$ be a specified $G$-stable set of roots, and let $G\subset\Orth(L)$ be finite. Write @{term:def:folded-root} for the @{term:def:group-orbit/orbit} $O$ of $\alpha$ in $\Phi$. Summing over distinct elements, set
 $$
 \beta_O=\sum_{\alpha'\in O}\alpha'\in L^G,\qquad
 \Phi_{\mathrm{sum}}^G=\{\beta_O:O\in\Phi/G\}.
 $$
-These are orbit-sum vectors. For an @{term:def:endomorphism-monoid/involution} $I$, the sum is $\alpha$ when $I\alpha=\alpha$ and $\alpha+I\alpha$ otherwise.
+These are @{term:def:folded-root/orbit-sum-vectors}. For an @{term:def:endomorphism-monoid/involution} $I$, the sum is $\alpha$ when $I\alpha=\alpha$ and $\alpha+I\alpha$ otherwise.
 
-For a nonzero @{term:def:group-orbit/orbit} sum with $\beta_O^2<0$, let $r_O$ be the primitive vector of $L^G$ on the ray $\mathbb R_{>0}\beta_O$. The @{term:def:reflection-in-a-vector/reflection} is
+For a nonzero @{term:def:group-orbit/orbit} sum with $\beta_O^2<0$, let $r_O$ be the @{term:def:saturation/primitive-vector} of $L^G$ on the ray $\mathbb R_{>0}\beta_O$. The @{term:def:reflection-in-a-vector/reflection} is
 $$
 s_{r_O}(x)=x-\frac{2(x,r_O)}{(r_O,r_O)}r_O
 $$
@@ -42,7 +42,7 @@ $$
 Indeed, primitivity gives $\mathbb Qr_O\cap L^G=\mathbb Zr_O$, so $s_{r_O}(x)\in L^G$ exactly when $2(x,r_O)/(r_O,r_O)\in\mathbb Z$; the inclusion is an equality because $s_{r_O}^2=1$.
 The vectors $\beta_O$, $|O|^{-1}\beta_O$ and $r_O$ define the same @{term:def:reflection-in-a-vector/reflection} and perpendicular hyperplane. Their squares and their membership in $L^G$ can differ.
 
-A diagram folding has, in addition, a @{term:def:weyl-chamber/simple-system} $\Pi\subseteq\Phi$ with $G\Pi=\Pi$. Its candidate simple vectors are the @{term:def:group-orbit/orbit} sums for $O\in\Pi/G$. For a specified arithmetic subgroup $G_M\leq\Orth(L^G)$ and a specified set of allowed @{term:not:lattice-basic-invariants} and @{term:def:lattice-divisibility/divisibility} pairs, an admissible @{term:def:saturation/primitive} candidate $r_O$ satisfies the displayed integrality condition, $s_{r_O}\in G_M$, and the @{term:not:lattice-basic-invariants} and @{term:def:lattice-divisibility/divisibility} restriction. The root-system and chamber comparisons for these candidates are the questions in @qst:fixed-lattice-chamber-comparison.
+A diagram folding has, in addition, a @{term:def:weyl-chamber/simple-system} $\Pi\subseteq\Phi$ with $G\Pi=\Pi$. Its candidate simple vectors are the @{term:def:group-orbit/orbit} sums for $O\in\Pi/G$. For a specified @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} $G_M\leq\Orth(L^G)$ and a specified set of allowed @{term:not:lattice-basic-invariants} and @{term:def:lattice-divisibility/divisibility} pairs, an admissible @{term:def:saturation/primitive} candidate $r_O$ satisfies the displayed integrality condition, $s_{r_O}\in G_M$, and the @{term:not:lattice-basic-invariants} and @{term:def:lattice-divisibility/divisibility} restriction. The root-system and chamber comparisons for these candidates are the questions in @qst:fixed-lattice-chamber-comparison.
 :::
 
 For the finite simply-laced examples below, the diagram action @{term:def:group-orbit/preserves} the specified @{term:def:weyl-chamber/simple-system} and the simple roots in each @{term:def:group-orbit/orbit} are pairwise @{term:def:orthogonal-complement/orthogonal}. These are the admissible folding hypotheses of Stembridge [@Ste08, condition (1) and Claims 1, 3–4, pp. 1–3]; @prop:classical-foldings gives the associated root/coroot convention. The @{term:def:definiteness/hyperbolic} problem requires its own chamber and arithmetic-group comparison.
@@ -53,17 +53,17 @@ In $A_3=\{x\in\mathbb Z^4:\sum x_i=0\}$ with the negative @{term:def:euclidean-s
 $$
 s_u(v)=v+\frac23u\notin A_3^I.
 $$
-The nonzero @{term:def:group-orbit/orbit} sums therefore do not form an integral root system under the hypotheses of a root-set action alone. Also, the @{term:def:endomorphism-monoid/involution} $-\id$ of $A_1$ has zero as its only root-orbit sum.
+The nonzero @{term:def:group-orbit/orbit} sums therefore do not form an integral @{term:def:root-system-base/root-system} under the hypotheses of a root-set action alone. Also, the @{term:def:endomorphism-monoid/involution} $-\id$ of $A_1$ has zero as its only root-orbit sum.
 :::
 
 ::: {.definition #def:fixed-lattice-chamber-groups title="The groups in a chamber-folding comparison" defines="restricted wall arrangement; full integral-root reflection group; folded|$W_{\mathrm{fold}}$; centralizer|$C_W(\sigma)$; reflection-subgroup|$W(G_M)$"}
 
-Let $L$ be an @{term:def:even-lattice/even} hyperbolic lattice with a chosen @{term:not:reflection-groups-sign-convention/positive-cone}, $W\leq\Orth^+(L)$ a @{term:def:reflection/reflection-group} with chamber $C$ and specified @{term:def:saturation/primitive} inward @{term:not:coxeter-polytope-faces} normals $\Pi$, and $\sigma\in\Orth(L)$ an @{term:def:endomorphism-monoid/involution}. Put $M=L^\sigma$ and assume its real fixed subspace meets the @{term:not:reflection-groups-sign-convention/positive-cone}.
+Let $L$ be an @{term:def:even-lattice/even} @{term:not:reflection-groups-sign-convention} with a chosen @{term:not:reflection-groups-sign-convention/positive-cone}, $W\leq\Orth^+(L)$ a @{term:def:reflection/reflection-group} with chamber $C$ and specified @{term:def:saturation/primitive} inward @{term:not:coxeter-polytope-faces} normals $\Pi$, and $\sigma\in\Orth(L)$ an @{term:def:endomorphism-monoid/involution}. Put $M=L^\sigma$ and assume its real fixed subspace meets the @{term:not:reflection-groups-sign-convention/positive-cone}.
 
-1. The @{term:def:fixed-lattice-chamber-groups} consists of the proper hyperplanes $\alpha^\perp\cap M_\mathbb R$ for ambient @{term:not:hyperbolic-polytope-setting/mirrors} under consideration. Its facet normals are projections of ambient roots, with duplicate hyperplanes removed.
+1. The @{term:def:fixed-lattice-chamber-groups} consists of the proper hyperplanes $\alpha^\perp\cap M_\mathbb R$ for ambient @{term:not:hyperbolic-polytope-setting/mirrors} under consideration. Its @{term:def:facet-maximal-face/facet} normals are projections of ambient roots, with duplicate hyperplanes removed.
 2. If $\sigma C=C$, conjugation @{term:def:group-orbit/preserves} the Coxeter generators of $W$. Its fixed subgroup is $C_W(\sigma)=\{w\in W:w\sigma=\sigma w\}$, with restriction homomorphism $\operatorname{res}\colon C_W(\sigma)\to\Orth(M)$.
-3. Given those @{term:def:saturation/primitive} facet normals whose @{term:def:reflection-in-a-vector/reflections} preserve $M$, their @{term:def:reflection-in-a-vector/reflections} generate a subgroup $W_{\mathrm{fold}}\leq\Orth^+(M)$.
-4. For an independently specified arithmetic group $G_M\leq\Orth^+(M)$, put $W(G_M)=\langle s_r:s_r\in G_M,\ r\in M\text{ primitive},\ r^2<0\rangle$. The full integral-root reflection group is the special case $G_M=\Orth^+(M)$.
+3. Given those @{term:def:saturation/primitive} @{term:def:facet-maximal-face/facet} normals whose @{term:def:reflection-in-a-vector/reflections} preserve $M$, their @{term:def:reflection-in-a-vector/reflections} generate a subgroup $W_{\mathrm{fold}}\leq\Orth^+(M)$.
+4. For an independently specified @{term:def:arithmetic-group} $G_M\leq\Orth^+(M)$, put $W(G_M)=\langle s_r:s_r\in G_M,\ r\in M\text{ primitive},\ r^2<0\rangle$. The @{term:def:fixed-lattice-chamber-groups/full-integral-root-reflection-group} is the special case $G_M=\Orth^+(M)$.
 
 :::
 
@@ -71,7 +71,7 @@ Let $L$ be an @{term:def:even-lattice/even} hyperbolic lattice with a chosen @{t
 
 Determine and prove the exact hypotheses under which $C\cap M_\mathbb R$ is a fundamental chamber for $W_{\mathrm{fold}}$, identify the restriction of $C_W(\sigma)$ and its @{term:def:kernel-cokernel}, and prove the criterion for equality with the independently specified $W(G_M)$. Include nonorthogonal simple-root @{term:def:group-orbit/orbits}, @{term:def:saturation/primitive} integral normalization and any redundant restricted @{term:not:coxeter-polytope-faces/walls}. The root converse must account for every @{term:not:hyperbolic-polytope-setting/mirror} of $W(G_M)$; a negative @{term:def:group-orbit/orbit} sum alone does not supply it.
 
-For a chamber-preserving diagram action on a Coxeter system with finitely many simple @{term:def:reflection-in-a-vector/reflections}, the fixed subgroup is a Coxeter group generated by the longest elements of the finite @{term:def:coxeter-subdiagram/parabolic-subgroups} associated to the simple-reflection @{term:def:group-orbit/orbits} (see [@GI14, Theorem 1]). Determine their geometric restrictions and integral @{term:def:reflection-in-a-vector/reflection} roots, and compare the resulting @{term:def:reflection/reflection-group} with $W(G_M)$.
+For a chamber-preserving diagram action on a @{term:def:coxeter-group/coxeter-system} with finitely many simple @{term:def:reflection-in-a-vector/reflections}, the fixed subgroup is a @{term:def:coxeter-group} generated by the longest elements of the finite @{term:def:coxeter-subdiagram/parabolic-subgroups} associated to the simple-reflection @{term:def:group-orbit/orbits} (see [@GI14, Theorem 1]). Determine their geometric restrictions and integral @{term:def:reflection-in-a-vector/reflection} roots, and compare the resulting @{term:def:reflection/reflection-group} with $W(G_M)$.
 
 Treat separately an @{term:def:endomorphism-monoid/involution} which does not preserve the chosen chamber, including the reflection-composed @{term:def:endomorphism-monoid/involutions} at Enriques cusps $3,5$ in [@AEGS25, Lemma 3.10, pp. 594–595]. In that case the diagram fixed-subgroup theorem is not a substitute for the restricted-mirror argument and full-lattice extension in [@AEGS25, Lemmas 3.4, 3.8 and 3.11]. Recover all five published Enriques cases and establish the new Coble root converse, chamber equality and labelled lifts in @prob:C1–@prob:C5.
 
@@ -182,11 +182,11 @@ A @{term:def:mirror-move} is a lattice-theoretic operation governed by the exist
 - @{term:def:two-elementary-isotropic-types/initial-odd}/simple: $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
   The new invariants are $(r-2, a, \delta)$: the @{term:def:two-elementary-isotropic-types/odd} move @{term:def:group-orbit/preserves} the @{term:def:lattice-coparity}.
 
-- Even ordinary (@def:two-elementary-isotropic-types): $\divisibility_T(\eta) = 2$ and $\eta^*$ is [ordinary]{.other-sense}, splitting as $T \cong U(2) \oplus K$.
-  The new invariants are $(r-2, a-2, \delta)$: the @{term:def:two-elementary-isotropic-types/even-ordinary} move @{term:def:group-orbit/preserves} the coparity and lowers the discriminant generator length (@def:coble-discriminant-forms) by two.
+- @{term:def:two-elementary-isotropic-types/initial-even-ordinary}: $\divisibility_T(\eta) = 2$ and $\eta^*$ is [ordinary]{.other-sense}, splitting as $T \cong U(2) \oplus K$.
+  The new invariants are $(r-2, a-2, \delta)$: the @{term:def:two-elementary-isotropic-types/even-ordinary} move @{term:def:group-orbit/preserves} the @{term:def:lattice-coparity} and lowers the @{term:def:coble-discriminant-forms/discriminant-generator-length} by two.
 
 - [Even]{.other-sense}, @{term:def:characteristic-of-field/characteristic}: $\divisibility_T(\eta) = 2$ and $\eta^*$ is @{term:def:characteristic-of-field/characteristic}, splitting as $T \cong I_{1,1}(2) \oplus K$.
-  The move is possible only from a @{term:def:lattice/lattice} of coparity $\delta = 1$, and the new invariants are $(r-2, a-2, 0)$.
+  The move is possible only from a @{term:def:lattice/lattice} of @{term:def:lattice-coparity} $\delta = 1$, and the new invariants are $(r-2, a-2, 0)$.
 
 The move replaces $T$ with $\overline{T}_\eta = \eta^{\perp T}/\eta$.
 :::

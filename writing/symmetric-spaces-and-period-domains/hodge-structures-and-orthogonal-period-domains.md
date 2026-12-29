@@ -22,22 +22,22 @@ and $H(k)^{p,q}=H^{p+k,q+k}$. Thus the first Chern class of a line
 bundle on a complex surface is naturally a @{term:def:cells/morphism} into
 $H^2(X,\ZZ(1))$, while its untwisted class has type $(1,1)$
 [@Del71]. A @{term:def:polarized-integral-vhs/polarization} is a bilinear form satisfying the
-Hodge orthogonality and positivity conditions; for a K3 surface,
+Hodge orthogonality and positivity conditions; for a @{term:def:k3-surface/k3-surface},
 the cup-product form polarizes the @{term:def:saturation/primitive} weight-two structure
 [@Huy16, §1.2].
 
 Two integral Hodge structures are *isogenous* when their rational
-Hodge structures are isomorphic. For a @{term:def:projective-variety/projective} K3 surface $X$,
+Hodge structures are isomorphic. For a @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface} $X$,
 the first Chern class identifies
 $\operatorname{NS}(X)=H^2(X,\ZZ)\cap H^{1,1}(X)$, and its
-transcendental lattice is
+@{term:not:k3-automorphism-data/transcendental-lattice} is
 $T(X)=\operatorname{NS}(X)^\perp\subset H^2(X,\ZZ)$.
 It is an integral Hodge substructure; after tensoring with $\QQ$,
 the @{term:def:polarized-integral-vhs/polarization} [splits]{.other-sense} $H^2(X,\QQ)$ into its algebraic and
 transcendental parts. Integral @{term:def:orthogonal-complement/orthogonal} direct-sum splitting need
-not hold because the two primitive sublattices can be glued through
-their discriminant groups [@Huy16, §§1.2–1.3].
-For a nonprojective compact complex K3 surface, the same @{term:def:orthogonal-complement/orthogonal}
+not hold because the two @{term:def:saturation/primitive-sublattices} can be glued through
+their @{term:def:metric-dual/discriminant-groups} (see [@Huy16, §§1.2–1.3]).
+For a nonprojective compact complex @{term:def:k3-surface/k3-surface}, the same @{term:def:orthogonal-complement/orthogonal}
 definition of $T(X)$ is available, but $\operatorname{NS}(X)$ need not
 have @{term:def:definiteness/hyperbolic} @{term:def:signature}. Consequently its @{term:def:orthogonal-complement/orthogonal-complement}
 need not be a polarizable, @{term:def:irreducible-closed-subset/irreducible} Hodge structure
@@ -52,7 +52,7 @@ H^{2p}(X,\QQ)\cap H^{p,p}(X)
 \theset{[Z]\st Z\subset X\text{ has codimension }p}.
 $$
 The Lefschetz $(1,1)$ theorem proves this for $p=1$. Hence it holds
-for every Hodge class on a @{term:def:projective-variety/projective} K3 surface, where the only
+for every Hodge class on a @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface}, where the only
 @{term:def:numerical-polarization/degrees} are $0$, $2$ and $4$ [@Voi07].
 
 For a compact Kähler manifold $X$ of complex dimension $n$ and a
@@ -72,7 +72,7 @@ the Néron–Severi @{term:def:group/group} is the algebraic Hodge [index]{.othe
 
 ## Orthogonal period domains {#sec-hsd-period-domains}
 
-:::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; omega-l|$\Omega_L$; omega-l-plus|$\Omega_L^+$; omega-l-2|$\Omega_L^-$; period domain; period domains; period; domain; domains"}
+:::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; omega-l|$\Omega_L$; omega-l-plus|$\Omega_L^+$; omega-l-2|$\Omega_L^-$; period domain; period domains; period; domain; domains; type IV period domains"}
 Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly. The @{term:def:hsd-period-domain} of $L$ is
 
 \begin{align*}
@@ -134,7 +134,7 @@ Then $(w,w)=0$, $(w,e)=1$, and $(w,\bar w)=2(\operatorname{Im}z,\operatorname{Im
 C^+\text{ a component of }\{y\in V:(y,y)>0\}.
 \end{align*}
 
-For $n=1$, this is the [ordinary]{.other-sense} upper half-plane. Rational choices of $e,f$ are available when the rational quadratic space contains a hyperbolic plane (@def:hyperbolic-plane).
+For $n=1$, this is the [ordinary]{.other-sense} upper half-plane. Rational choices of $e,f$ are available when the rational quadratic space contains a @{term:def:hyperbolic-plane}.
 :::
 
 :::{.example #ex:hsd-conic-half-plane title="The conic and the upper half-plane"}
@@ -156,38 +156,35 @@ R_{-2}(L)&=\{\delta\in L:(\delta,\delta)=-2\},&
 \mathcal H_L&=\bigcup_{\delta\in R_{-2}(L)}\qty{\delta^\perp\cap\Omega_L^+}.
 \end{align*}
 
-This is the root hyperplane arrangement, or *discriminant arrangement*. For polarized K3 surfaces the @{term:def:ample-line-bundle} @{term:def:period-map/periods} form its complement in the appropriate [domain]{.other-sense}; the quasi-polarized @{term:def:period-map/periods} permit these hyperplanes [@GHS13, Thm. 2.9]. In other @{term:def:period-map/period} problems the excluded arrangement depends on the moduli problem and its Torelli theorem.
+This is the root hyperplane arrangement, or *discriminant arrangement*. For polarized @{term:def:k3-surface/k3-surfaces} the @{term:def:ample-line-bundle} @{term:def:period-map/periods} form its complement in the appropriate [domain]{.other-sense}; the quasi-polarized @{term:def:period-map/periods} permit these hyperplanes [@GHS13, Thm. 2.9]. In other @{term:def:period-map/period} problems the excluded arrangement depends on the moduli problem and its Torelli theorem.
 
 The @{term:def:lattice-isometries/orthogonal} @{term:def:period-map/period} @{term:def:lattice/lattices} have the following @{term:def:signature/signatures} (see [@GHS13, Proposition 3.2 and §5.1]):
 
 | @{term:def:period-map/initial-period} problem | @{term:def:signature/initial-signature} of the @{term:def:lattice-isometries/orthogonal} @{term:def:period-map/period} @{term:def:lattice/lattice} |
 | --- | --- |
-| Polarized K3 surfaces | $(2,19)$ |
-| K3 surfaces polarized by a @{term:def:lattice/lattice} of @{term:def:signature} $(1,r-1)$ | $(2,20-r)$ |
+| Polarized @{term:def:k3-surface/k3-surfaces} | $(2,19)$ |
+| @{term:def:k3-surface/k3-surfaces} polarized by a @{term:def:lattice/lattice} of @{term:def:signature} $(1,r-1)$ | $(2,20-r)$ |
 | Polarized abelian surfaces and their Kummer surfaces | $(2,3)$ |
-| Enriques surfaces | $(2,10)$ |
+| @{term:def:enriques-surface/enriques-surfaces} | $(2,10)$ |
 | Polarized generalized Kummer varieties | $(2,4)$ |
 | Polarized O'Grady sixfolds | $(2,5)$ |
 | Polarized manifolds of K3$^{[m]}$ type, $m\geq2$ | $(2,20)$ |
 | Polarized O'Grady tenfolds | $(2,21)$ |
 
-For lattice-polarized K3 surfaces the @{term:def:period-map/period} @{term:def:lattice/lattice} is the @{term:def:orthogonal-complement/orthogonal-complement} of the prescribed @{term:def:polarized-integral-vhs/polarization} @{term:def:lattice/lattice} in $\Lambda_{\mathrm{K3}}$. For the @{term:def:irreducible-closed-subset/irreducible} symplectic examples, it is the @{term:def:orthogonal-complement/orthogonal-complement} of a positive @{term:def:polarized-integral-vhs/polarization} class in the Beauville @{term:def:lattice/lattice}. Removing a positive direction explains the @{term:def:signature/signatures} in the table. These [domains]{.other-sense} supply @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients; the actual moduli @{term:def:codomain-of-a-map/image} and arithmetic group still depend on the marking and @{term:def:polarized-integral-vhs/polarization} data. In particular, the abelian and Kummer moduli problems need not have the same @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient [@GHS13, §3.2].
+For lattice-polarized @{term:def:k3-surface/k3-surfaces} the @{term:def:period-map/period} @{term:def:lattice/lattice} is the @{term:def:orthogonal-complement/orthogonal-complement} of the prescribed @{term:def:polarized-integral-vhs/polarization} @{term:def:lattice/lattice} in $\Lambda_{\mathrm{K3}}$. For the @{term:def:irreducible-closed-subset/irreducible} symplectic examples, it is the @{term:def:orthogonal-complement/orthogonal-complement} of a positive @{term:def:polarized-integral-vhs/polarization} class in the Beauville @{term:def:lattice/lattice}. Removing a positive direction explains the @{term:def:signature/signatures} in the table. These [domains]{.other-sense} supply @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients; the actual moduli @{term:def:codomain-of-a-map/image} and @{term:def:arithmetic-group} still depend on the marking and @{term:def:polarized-integral-vhs/polarization} data. In particular, the abelian and Kummer moduli problems need not have the same @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient [@GHS13, §3.2].
 
-The marked complex K3 period domain has complex dimension $20$.
+The marked complex K3 @{term:def:hsd-period-domain/period-domain} has complex dimension $20$.
 Fixing a @{term:def:saturation/primitive} positive class $h$ of square $2d$ imposes the
 single @{term:def:period-map/period} equation $(\omega,h)=0$ and gives a type IV @{term:def:hsd-period-domain/domain} of
-dimension $19$. Its @{term:def:ample-line-bundle} open locus modulo the appropriate arithmetic
-group is the quasiprojective moduli space of primitively polarized K3
-surfaces of @{term:def:numerical-polarization/degree} $2d$. Varying over all possible @{term:def:polarized-integral-vhs/polarizations} does
-not give one $19$-dimensional moduli space of *all* @{term:def:projective-variety/projective} K3
-surfaces [@Huy16, Chs. 6--7].
+dimension $19$. Its @{term:def:ample-line-bundle} open locus modulo the appropriate @{term:def:arithmetic-group} is the quasiprojective moduli space of primitively polarized @{term:def:k3-surface/k3-surfaces} of @{term:def:numerical-polarization/degree} $2d$. Varying over all possible @{term:def:polarized-integral-vhs/polarizations} does
+not give one $19$-dimensional moduli space of *all* @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surfaces} (see [@Huy16, Chs. 6--7]).
 Inside a fixed polarized moduli space, a Noether--Lefschetz locus
 records @{term:def:period-map/periods} with an algebraic class independent of $h$; its
 members have $\rho(X)\geq2$. The condition $\rho(X)\geq1$ is automatic
-for a polarized K3 surface.
+for a polarized @{term:def:k3-surface/k3-surface}.
 The moduli stack retains automorphisms of each polarized pair;
 its coarse space retains only @{term:def:isomorphism-of-objects/isomorphism} classes. In @{term:def:characteristic-of-field/characteristic}
-zero the stack of primitively polarized K3 surfaces of fixed @{term:def:numerical-polarization/degree} is
+zero the stack of primitively polarized @{term:def:k3-surface/k3-surfaces} of fixed @{term:def:numerical-polarization/degree} is
 Deligne--Mumford and its coarse space is quasiprojective. The @{term:def:hsd-period-domain/period}
 quotient describes the coarse space after the @{term:def:ample-line-bundle} root hyperplanes
 are removed [@Huy16, Ch. 7; @GHS13, Thm. 2.9].

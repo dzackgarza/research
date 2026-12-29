@@ -26,7 +26,7 @@ $$
 On an @{term:def:enriques-surface} $K_X$ is numerically trivial and
 $\chi(\OO_X)=1$. For @{term:def:rank-of-free-module/rank} two this becomes
 $\chi(E)=2+\tfrac12c_1(E)^2-c_2(E)$.
-On a K3 surface $\chi(\OO_X)=2$ and $K_X=0$, so for any @{term:def:rank-of-free-module/rank} $r$
+On a @{term:def:k3-surface/k3-surface} $\chi(\OO_X)=2$ and $K_X=0$, so for any @{term:def:rank-of-free-module/rank} $r$
 the formula is
 $$
 \chi(E)=2r+\frac12c_1(E)^2-c_2(E).
@@ -53,7 +53,7 @@ If $X$ is a @{term:def:smooth-projective-surface/nonsingular-projective-surface}
 
 ::: {.proof}
 
-Work locally in smooth coordinates $x_1,\ldots,x_n$ with $V$ defined by $x_1=\cdots=x_r=0$. On the blowup chart $x_i=x_1t_i$ for $2\le i\le r$, the @{term:def:pullback-of-divisor/pullback} of $dx_1\wedge\cdots\wedge dx_n$ is $x_1^{r-1}\,dx_1\wedge dt_2\wedge\cdots\wedge dt_r\wedge dx_{r+1}\wedge\cdots\wedge dx_n$. The charts with the other distinguished coordinates give the same order $r-1$ along $E$; off $E$ the blowup is an @{term:def:isomorphism-of-objects/isomorphism}. Thus the relative canonical divisor is $(r-1)E$. For a surface blown up at a point, $E\simeq\mathbf P^1$, its normal bundle is $\mathcal O_{\mathbf P^1}(-1)$ from the blowup charts, and the restriction of any pulled-back line bundle to $E$ is trivial. Consequently $E^2=-1$ and $f^*K_X\cdot E=0$, giving $(f^*K_X+E)^2=K_X^2-1$.
+Work locally in smooth coordinates $x_1,\ldots,x_n$ with $V$ defined by $x_1=\cdots=x_r=0$. On the blowup chart $x_i=x_1t_i$ for $2\le i\le r$, the @{term:def:pullback-of-divisor/pullback} of $dx_1\wedge\cdots\wedge dx_n$ is $x_1^{r-1}\,dx_1\wedge dt_2\wedge\cdots\wedge dt_r\wedge dx_{r+1}\wedge\cdots\wedge dx_n$. The charts with the other distinguished coordinates give the same order $r-1$ along $E$; off $E$ the blowup is an @{term:def:isomorphism-of-objects/isomorphism}. Thus the relative @{term:def:canonical-bundle/canonical-divisor} is $(r-1)E$. For a surface blown up at a point, $E\simeq\mathbf P^1$, its normal bundle is $\mathcal O_{\mathbf P^1}(-1)$ from the blowup charts, and the restriction of any pulled-back line bundle to $E$ is trivial. Consequently $E^2=-1$ and $f^*K_X\cdot E=0$, giving $(f^*K_X+E)^2=K_X^2-1$.
 :::
 
 ::: {.proposition #prop:ramification-formula-curves title="Canonical divisors under a finite separable morphism of curves"}

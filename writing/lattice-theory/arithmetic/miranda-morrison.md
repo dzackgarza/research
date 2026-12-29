@@ -124,7 +124,7 @@ $$
 The first @{term:def:isomorphism-of-objects/isomorphism} theorem gives the asserted @{term:def:exact-complex/short-exact-sequence}.
 :::
 
-Consequently the epi--mono factorization of the discriminant representation of @def:discriminant-rep satisfies
+Consequently the epi--mono factorization of the @{term:def:discriminant-rep/discriminant-representation} of @def:discriminant-rep satisfies
 $$
 I_{L,q}
 \isoto

@@ -48,7 +48,7 @@ Since $K_{\wX}\sim0$ and $\wV$ is rational, $C\sim-2K_{\wV}$.
 Moreover, $2C^2=(2E)^2=-8$ and $C^2=-4$.
 
 ::: {.proposition #prop:antibicanonical-system title="anti-bicanonical system on the one-node locus"}
-For the resolved one-node Coble surface (@def:coble-surface),
+For the resolved one-node @{term:def:coble-surface},
 
 $$
 |-K_{\wV}|=\varnothing,
@@ -62,15 +62,15 @@ If $D\in|-2K_{\wV}|$, then $\psi^*D\in|2E|$.
 Since $E^2=-2$, every effective divisor linearly equivalent to $2E$ contains $E$; iterating gives $|2E|=\{2E\}$.
 Thus $D=C$.
 If $D\in|-K_{\wV}|$, then $\psi^*D\in|E|=\{E\}$.
-The pullback of a divisor (@def:pullback-of-divisor) from the quotient has [even]{.other-sense} multiplicity along a branch component, so this is impossible.
+The @{term:def:pullback-of-divisor} from the quotient has [even]{.other-sense} multiplicity along a branch component, so this is impossible.
 
-If the invariant branch curve has ordinary nodes at $k$ distinct fixed points, the same argument gives $|-2K_{\wV}| =\{C_1+\cdots+C_k\}$, where the $C_i$ are disjoint rational $(-4)$-curves.
+If the invariant branch curve has @{term:def:nodal-curve/ordinary-nodes} at $k$ distinct fixed points, the same argument gives $|-2K_{\wV}| =\{C_1+\cdots+C_k\}$, where the $C_i$ are disjoint rational $(-4)$-curves.
 Thus $n=1$ on the generic Heegner divisor but not on its higher-codimension multiple-node loci.
 :::
 
 ## The del Pezzo ramification divisor {#sec-ramification-divisor}
 
-Let $\wR\subset\wX$ be the strict transform of the fixed curve of $\iota_{\mathrm{dP}}$.
+Let $\wR\subset\wX$ be the @{term:def:strict-transform} of the fixed curve of $\iota_{\mathrm{dP}}$.
 At the node, the total ramification divisor contains the exceptional curve with multiplicity one, and $\wR+E\sim2H$.
 
 Let $R_{\wV}$ be the quotient divisor on $\wV$.
@@ -116,12 +116,12 @@ $$
 :::
 
 ::: {.corollary #cor:resolved-coble-canonical-not-torsion title="The canonical class of $\wV$ is not torsion"}
-The canonical class $K_{\wV}$ is not a torsion class in $\Pic(\wV)$.
+The @{term:def:canonical-bundle/canonical-class} $K_{\wV}$ is not a torsion class in $\Pic(\wV)$.
 :::
 
 ::: {.proof}
 By @prop:ramification-numerics, $K_{\wV}\cdot R_{\wV}=-1$.
-A torsion class is numerically trivial, so its intersection number with every divisor is $0$.
+A torsion class is numerically trivial, so its @{term:def:intersection-number-divisor-curve/intersection-number} with every divisor is $0$.
 :::
 
 ## Contraction to the singular Coble surface {#sec-canonical-contraction}
@@ -134,7 +134,7 @@ K_{\wV}
  =\mu^*K_{V^\sharp}-\frac12C.
 $$
 
-Consequently $2K_{V^\sharp}\sim0$, with exact global [canonical]{.other-sense} @{term:def:index} two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a terminal Coble surface whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different canonical class relation.
+Consequently $2K_{V^\sharp}\sim0$, with exact global [canonical]{.other-sense} @{term:def:index} two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a @{term:def:terminal-coble-surface} whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different @{term:def:canonical-bundle/canonical-class} relation.
 
 Let $R^\sharp=\mu_*R_{\wV}$.
 Then

@@ -14,17 +14,17 @@ Research: [research#650](https://github.com/dzackgarza/research/issues/650), [re
 
 For the specified direct degree-two functor, determine its open @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and prove a coarse @{term:def:period-map/period} @{term:def:isomorphism-of-objects/isomorphism} with the quotient of that @{term:def:codomain-of-a-map/image} by its universal geometric monodromy group. Determine the corresponding stack presentation separately, retaining or rigidifying the stated inertia and resolving the chamber ambiguity. The @{term:def:group/group} cannot be defined as the denominator that makes the desired comparison work.
 
-Construct the direct KSBA compactification and prove that its normalization is the semitoroidal compactification for the explicit direct Coble semifans. Determine all cusps, @{term:def:group-orbit/stabilizer} chambers, Type II and Type III @{term:def:ksba-compactification/stable} component pairs and their gluing, and the fan-versus-semifan loci. Prove the geometric realization and completeness of the boundary classification.
+Construct the direct @{term:def:ksba-compactification/ksba-compactification} and prove that its normalization is the @{term:def:semitoroidal-compactification} for the explicit direct Coble @{term:def:semitoroidal-compactification/semifans}. Determine all cusps, @{term:def:group-orbit/stabilizer} chambers, Type II and Type III @{term:def:ksba-compactification/stable} component pairs and their gluing, and the fan-versus-semifan loci. Prove the geometric realization and completeness of the boundary classification.
 
 Complete the original unpolarized objective as well: construct the compactification and moduli interpretation of @qst:coble-unpolarized-compactification and prove its relationship to the degree-two and plane-presentation constructions.
 :::
 
 
 ::: {.theorem #thm:direct-period-misses-root-walls title="no period of the direct construction lies on a root divisor of $T_\Co$"}
-Let $X$ be a @{term:def:projective-variety/projective} K3 surface, $\iota$ a nonsymplectic @{term:def:endomorphism-monoid/involution} of $X$, $h$ an @{term:def:ample-line-bundle/ample-class} fixed by $\iota^*$, and $T\subset H^2(X,\ZZ)$ the $(-1)$-eigenspace of $\iota^*$.
+Let $X$ be a @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface}, $\iota$ a nonsymplectic @{term:def:endomorphism-monoid/involution} of $X$, $h$ an @{term:def:ample-line-bundle/ample-class} fixed by $\iota^*$, and $T\subset H^2(X,\ZZ)$ the $(-1)$-eigenspace of $\iota^*$.
 Then $T\intersect\Pic(X)$ contains no class of square $-2$.
 
-Consequently at every member $b$ of the direct one-node construction (@prop:one-node-family), with its Coble @{term:def:endomorphism-monoid/involution} $\widehat\iota_{\Co,b}$, its invariant lattice $S_{\Co,b}$, its anti-invariant @{term:def:lattice/lattice} $T_{\Co,b}=S_{\Co,b}^{\perp}$ and $A_b=2H_b-\alpha_b$, the @{term:def:lattice/lattice} $T_{\Co,b}\intersect\Pic(\widehat X_b)$ contains no class of square $-2$.
+Consequently at every member $b$ of the direct one-node construction (@prop:one-node-family), with its Coble @{term:def:endomorphism-monoid/involution} $\widehat\iota_{\Co,b}$, its @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S_{\Co,b}$, its anti-invariant @{term:def:lattice/lattice} $T_{\Co,b}=S_{\Co,b}^{\perp}$ and $A_b=2H_b-\alpha_b$, the @{term:def:lattice/lattice} $T_{\Co,b}\intersect\Pic(\widehat X_b)$ contains no class of square $-2$.
 Equivalently, the @{term:def:period-map/period} of $\widehat X_b$ is @{term:def:orthogonal-complement/orthogonal} to no $(-2)$-vector of $T_{\Co,b}$: the @{term:def:codomain-of-a-map/image} of the direct @{term:def:period-map/period-map} is disjoint from the $(-2)$-Heegner divisor of $T_\Co$.
 :::
 
@@ -40,10 +40,10 @@ So $A_b\in S_{\Co,b}$, which is @{term:def:orthogonal-complement/orthogonal} to 
 And $A_b$ is @{term:def:ample-line-bundle}: $2H_b-\alpha_b=\widehat\pi_b^*(-K_{\widehat Y})$ with $-K_{\widehat Y}$ @{term:def:ample-line-bundle} and $\widehat\pi_b$ finite (@prop:one-node-period-image).
 
 *The class is effective up to sign.*
-Riemann–Roch on a K3 surface reads [@AN06, display (11)]
+Riemann–Roch on a @{term:def:k3-surface/k3-surface} reads [@AN06, display (11)]
 $$l(\delta)+l(-\delta)=h^1(\delta)+\tfrac12\delta^2+2\ge\tfrac12\delta^2+2=1,$$
 so one of $\pm\delta$ is effective.
-The same step is stated as a necessary condition on the @{term:def:period-map/period} of a polarized K3 surface in [@Nik80], and it is the observation of [@DK13] that the @{term:def:period-map/period-point} of a marked K3 surface lies on the $(-2)$-Heegner divisor of the complement @{term:def:lattice/lattice} exactly when the @{term:def:codomain-of-a-map/image} of a $(-2)$-vector is an effective class @{term:def:orthogonal-complement/orthogonal} to every class of the polarized @{term:def:lattice/lattice}.
+The same step is stated as a necessary condition on the @{term:def:period-map/period} of a polarized @{term:def:k3-surface/k3-surface} in [@Nik80], and it is the observation of [@DK13] that the @{term:def:period-map/period-point} of a marked @{term:def:k3-surface/k3-surface} lies on the $(-2)$-Heegner divisor of the complement @{term:def:lattice/lattice} exactly when the @{term:def:codomain-of-a-map/image} of a $(-2)$-vector is an effective class @{term:def:orthogonal-complement/orthogonal} to every class of the polarized @{term:def:lattice/lattice}.
 
 *The contradiction.*
 Let $D\ne0$ be an effective divisor whose class is $\pm\delta$, so that $h\cdot D=0$.
@@ -51,7 +51,7 @@ An @{term:def:ample-line-bundle/ample-class} meets every curve positively, this 
 So $h\cdot D>0$, a contradiction.
 
 *From algebraicity to the period.*
-A class of $T_{\Co,b}$ is @{term:def:orthogonal-complement/orthogonal} to the @{term:def:period-map/period} $\omega_b$ exactly when it lies in $H^{1,1}(\widehat X_b)$, and on a K3 surface the integral classes of type $(1,1)$ are exactly the classes of divisors; this is the equivalence by which [@DK13] reads membership of the @{term:def:period-map/period-point} in a Heegner divisor as the existence of the corresponding class in $\Pic$.
+A class of $T_{\Co,b}$ is @{term:def:orthogonal-complement/orthogonal} to the @{term:def:period-map/period} $\omega_b$ exactly when it lies in $H^{1,1}(\widehat X_b)$, and on a @{term:def:k3-surface/k3-surface} the integral classes of type $(1,1)$ are exactly the classes of divisors; this is the equivalence by which [@DK13] reads membership of the @{term:def:period-map/period-point} in a Heegner divisor as the existence of the corresponding class in $\Pic$.
 So no $(-2)$-vector of $T_{\Co,b}$ is @{term:def:orthogonal-complement/orthogonal} to $\omega_b$.
 :::
 
@@ -73,7 +73,7 @@ For $q_L([x])=x^2\bmod2\ZZ$, the numbers of classes at the four possible values 
 
 These counts follow directly from parity vectors: a vector with $p$ [odd]{.other-sense} positive coordinates and $q$ [odd]{.other-sense} negative coordinates has value $(p-q)/2\bmod2$. Equivalently, reduce $(1+z)(1+z^3)^{10}$ and $(1+z)^2(1+z^3)^9$ modulo $z^4-1$ and read the coefficients of $1,z,z^2,z^3$. The explicit count $120+240+136=496$ at value one is proved in @thm:B24.
 
-The integral vector and its divided discriminant class must be distinguished. For a @{term:def:saturation/primitive} $v\in T_\Co$, @{term:def:lattice-divisibility/divisibility} is two and $q_T([v/2])=v^2/4\bmod2$; hence squares $-2,-4,-6,-8$ give values $\frac32,1,\frac12,0$, respectively. The class $[v]$ itself is zero. The $121$ classes in @thm:B24 are the @{term:def:codomain-of-a-map/images} of the $242$ roots of $A^{\perp I_{1,10}}=E_8(-1)\perp Q$, modulo sign, under the specified @{term:def:saturation/primitive} gluing. They are a proper subset of the $496$ value-one classes. Their geometric exclusion and the absence of further excluded divisors are proved by the ample-class reconstruction, not by identifying $121$ with a complete discriminant level.
+The integral vector and its divided @{term:def:lattice-discriminant-class/discriminant-class} must be distinguished. For a @{term:def:saturation/primitive} $v\in T_\Co$, @{term:def:lattice-divisibility/divisibility} is two and $q_T([v/2])=v^2/4\bmod2$; hence squares $-2,-4,-6,-8$ give values $\frac32,1,\frac12,0$, respectively. The class $[v]$ itself is zero. The $121$ classes in @thm:B24 are the @{term:def:codomain-of-a-map/images} of the $242$ roots of $A^{\perp I_{1,10}}=E_8(-1)\perp Q$, modulo sign, under the specified @{term:def:saturation/primitive} gluing. They are a proper subset of the $496$ value-one classes. Their geometric exclusion and the absence of further excluded divisors are proved by the ample-class reconstruction, not by identifying $121$ with a complete discriminant level.
 :::
 
 ::: {.theorem #thm:direct-period-meets-minus-four title="the direct period image meets a $(-4)$-Heegner divisor"}

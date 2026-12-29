@@ -36,7 +36,7 @@ By Nikulin's gluing theorem (@thm:nikulin-gluing) the corresponding @{term:def:d
 ::: {.corollary #cor:eta-is-heegner-complement title="The embedding $\eta$ is the inclusion of $\delta^{\perp\ten}$"}
 
 Take $(u,w) = (\tilde e,\tilde f)$.
-The primitive embedding $\eta\colon T_\Co\injects\ten$ of @lem:primitive_embedding_eta has @{term:def:codomain-of-a-map/image} $\delta^{\perp\ten}$, and the gluing class of $\eta(T_\Co)\subset\ten$ is $\tfrac12\eta(h) = \tfrac12\zeta$.
+The @{term:def:primitive-embedding} $\eta\colon T_\Co\injects\ten$ of @lem:primitive_embedding_eta has @{term:def:codomain-of-a-map/image} $\delta^{\perp\ten}$, and the gluing class of $\eta(T_\Co)\subset\ten$ is $\tfrac12\eta(h) = \tfrac12\zeta$.
 :::
 
 ::: {.proof}
@@ -76,7 +76,7 @@ The double coset set controlling the [split]{.other-sense} of the full $\Orth(\t
 ::: {.question #qst:coble_root_orbit_uniqueness title="Are the $(-2)$ vectors of $\ten$ with Coble complement one $\gent$-orbit?"}
 
 A Coble root is a $(-2)$ vector $\alpha\in\ten$ with $\alpha^{\perp\ten}\cong T_\Co$, and $\delta$ is one, with $\delta^{\perp\ten} = T_\Co$ itself (@lem:coble-heegner-vector).
-The question is whether the Coble roots are one @{term:def:group-orbit/orbit} under $\gent$, the @{term:def:group/group} of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the discriminant representation (@def:discriminant-rep) and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7] define it as the @{term:def:codomain-of-a-map/image} of the isometries of the K3 @{term:def:lattice/lattice} that commute with the Enriques involution and fix the degree-$2$ @{term:def:numerical-polarization/polarization}.
+The question is whether the Coble roots are one @{term:def:group-orbit/orbit} under $\gent$, the @{term:def:group/group} of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the @{term:def:discriminant-rep/discriminant-representation} and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7] define it as the @{term:def:codomain-of-a-map/image} of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the degree-$2$ @{term:def:numerical-polarization/polarization}.
 Sterk writes this @{term:def:group/group} $\Gamma$, and it is $\gent$ and not $\Orth(\ten)$ by @prop:sterk-group-identification(1); the full @{term:def:group/group} contains it with @{term:def:index} $2^7\cdot17\cdot31 = 67\,456$ (@prop:gamma-en-two-index).
 That difference is the whole content of the question, since a single $\Orth(\ten)$-orbit can [split]{.other-sense} into several $\gent$-orbits, so the single $\Orth(\ten)$-orbit of $(-2)$ vectors [@Nam85, Thm. 2.13] is not an answer.
 
@@ -100,7 +100,7 @@ Sterk compares this with full-group transitivity [@Nam85, Theorem 2.13]. Part (1
 
 Sterk's root set, @{term:def:group/group} and vectors agree with those in (1)--(2), as follows.
 
-**(i) Lattice and signs.** By [@Ste91, 1.3] the K3 @{term:def:lattice/lattice} is $L = \mathbf H^{\oplus 3}\oplus E_8(-1)^{\oplus 2}$ with the Enriques involution (@def:enriques-surface) $I\colon (m,m',h)\mapsto (m',m,-h)$, and its anti-invariant @{term:def:lattice/lattice} is
+**(i) Lattice and signs.** By [@Ste91, 1.3] the K3 @{term:def:lattice/lattice} is $L = \mathbf H^{\oplus 3}\oplus E_8(-1)^{\oplus 2}$ with the @{term:def:enriques-surface/enriques-involution} $I\colon (m,m',h)\mapsto (m',m,-h)$, and its anti-invariant @{term:def:lattice/lattice} is
 $$
 L_- = \theset{(m,-m,h) \st m\in M,\ h\in\mathbf H} \cong \mathbf H\oplus M(2) = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)
 $$
@@ -129,9 +129,9 @@ The sign: the set is $\theset{x \st x^2 = -2}$ and not $\theset{x \st x^2 = 2}$,
 The @{term:def:group/group}: Sterk's $\Gamma$ is $\gent$, of @{term:def:index} $67\,456$ in $\Orth(\ten)$.
 The vectors: they are vectors of the @{term:def:lattice/lattice} and not lines, and not classes modulo $\ten$, so (1) is the statement @thm:coble-heegner-line-unique gives only after projectivising.
 
-Sterk's $\Omega_-$ is the union of the two components of the period domain, and $\Gamma$ contains the isometry $-\id_{\mathbf H}\oplus\id$ interchanging them [@Ste91, Rem. 2.9], whereas $\bD(\ten)$ is one component (AEGS 2025, Def. 2.5).
+Sterk's $\Omega_-$ is the union of the two components of the @{term:def:hsd-period-domain/period-domain}, and $\Gamma$ contains the isometry $-\id_{\mathbf H}\oplus\id$ interchanging them [@Ste91, Rem. 2.9], whereas $\bD(\ten)$ is one component (AEGS 2025, Def. 2.5).
 That element is $\sigma_U = -\id_U\oplus\id_{U(2)}\oplus\id_{E_8(2)}$, which acts trivially on $A_{\ten}$ because $U$ is unimodular, so it lies in $\ker\rho\subseteq\gent$ (@prop:sterk-group-identification(2)) and the two descriptions of the @{term:def:group/group} agree on it.
-The @{term:def:group-orbit/orbit} statement is about the action on the @{term:def:lattice/lattice}, so it is unaffected by which of the two quotients of the period domain one forms.
+The @{term:def:group-orbit/orbit} statement is about the action on the @{term:def:lattice/lattice}, so it is unaffected by which of the two quotients of the @{term:def:hsd-period-domain/period-domain} one forms.
 :::
 
 ## Restriction from the degree-two Enriques group
@@ -170,13 +170,13 @@ $\Gamma_{\Co,2}=R_{\gent}^{+}$ by @thm:gamma-co-is-the-stack-monodromy.
 
 ::: {.proposition #prop:gamma-en-two-gluing title="Discriminant description of $\gent$"}
 
-Let $\sen = U(2)\oplus E_8(2)$ and $\ten$ be the invariant and coinvariant @{term:def:lattice/lattices} of the Enriques involution (@def:enriques-surface) on $\lkt$, and let
+Let $\sen = U(2)\oplus E_8(2)$ and $\ten$ be the invariant and coinvariant @{term:def:lattice/lattices} of the @{term:def:enriques-surface/enriques-involution} on $\lkt$, and let
 $$
 \gamma\colon A_{\sen}\iso A_{\ten},
 \qquad
 q_{\ten}\circ\gamma = -q_{\sen}
 $$
-be the gluing anti-isometry supplied by the embedding-gluing description (@cons:embedding-gluing-data) for the primitive embedding $\sen\injects\lkt$ with complement $\ten$.
+be the gluing anti-isometry supplied by the embedding-gluing description (@cons:embedding-gluing-data) for the @{term:def:primitive-embedding} $\sen\injects\lkt$ with complement $\ten$.
 Then
 $$
 \gent
@@ -195,20 +195,20 @@ Equivalently, the @{term:def:codomain-of-a-map/image} of $\gent$ in $\Orth(q_{\t
 ::: {.proof}
 
 By definition $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the isometries of $\lkt$ that commute with $\Ien$ and fix $h$ [@AEGS25 Def. 2.6].
-An isometry of $\lkt$ commuting with $\Ien$ is the same as a pair $(g_S, g_T)\in\Orth(\sen)\times\Orth(\ten)$ preserving the two eigenlattices, and by Nikulin's gluing theorem (@thm:nikulin-gluing) such a pair extends over the overlattice $\lkt$ of $\sen\oplus \ten$ exactly when it @{term:def:group-orbit/preserves} the graph of $\gamma$, that is when $\bar g_T\circ\gamma = \gamma\circ\bar g_S$.
+An isometry of $\lkt$ commuting with $\Ien$ is the same as a pair $(g_S, g_T)\in\Orth(\sen)\times\Orth(\ten)$ preserving the two eigenlattices, and by Nikulin's gluing theorem (@thm:nikulin-gluing) such a pair extends over the @{term:def:overlattice} $\lkt$ of $\sen\oplus \ten$ exactly when it @{term:def:group-orbit/preserves} the graph of $\gamma$, that is when $\bar g_T\circ\gamma = \gamma\circ\bar g_S$.
 The @{term:def:numerical-polarization/polarization} $h$ lies in $\sen$, so the condition $g(h) = h$ on $\lkt$ is the condition $g_S(h) = h$.
 :::
 
 ::: {.question #qst:enriques-polarization-ambient-lattice title="Can a polarization be absorbed into a change of ambient lattice?"}
 
-Let $\iota$ be an Enriques involution on the K3 @{term:def:lattice/lattice} $\Lambda$, and $h$ the @{term:def:saturation/primitive} invariant class of square four pulled back from a numerical polarization of @{term:def:numerical-polarization/degree} two. Replace $\Lambda$ by $K=h^\perp$ *before* taking the centralizer of $\iota$. What happens to the @{term:def:period-map/period} @{term:def:lattice/lattice}, and what happens to the @{term:def:group/group} acting on it?
+Let $\iota$ be an @{term:def:enriques-surface/enriques-involution} on the K3 @{term:def:lattice/lattice} $\Lambda$, and $h$ the @{term:def:saturation/primitive} invariant class of square four pulled back from a @{term:def:numerical-polarization} of @{term:def:numerical-polarization/degree} two. Replace $\Lambda$ by $K=h^\perp$ *before* taking the centralizer of $\iota$. What happens to the @{term:def:period-map/period} @{term:def:lattice/lattice}, and what happens to the @{term:def:group/group} acting on it?
 
 The anti-invariant @{term:def:lattice/lattice} $T=\ker(1+\iota)$ is unchanged, @{term:def:even-lattice/even} integrally. For $x\in T$, the identity $(x,h)=(\iota x,\iota h)=-(x,h)$ gives $x\in K$. For the @{term:def:group/groups}, restriction gives
 $$
 \{g\in O(\Lambda):g\iota=\iota g,\ g(h)=h\}
 \longrightarrow C_{O(K)}(\iota|_K)\longrightarrow O(T).
 $$
-An isometry in the middle @{term:def:group/group} lifts fixing $h$ precisely when it acts trivially on $A_K$. Indeed $\Lambda$ is unimodular, so the glue of $\ZZ h\perp K$ is the graph of an anti-isometry of the full discriminant groups (@cor:lifting-unimodular). The extension commutes with $\iota$ because it does so on the finite-index sum.
+An isometry in the middle @{term:def:group/group} lifts fixing $h$ precisely when it acts trivially on $A_K$. Indeed $\Lambda$ is unimodular, so the glue of $\ZZ h\perp K$ is the graph of an anti-isometry of the full @{term:def:metric-dual/discriminant-groups} (@cor:lifting-unimodular). The extension commutes with $\iota$ because it does so on the finite-index sum.
 
 Do the two @{term:def:group/groups} have the same @{term:def:codomain-of-a-map/image} on $T$? Here $A_K\cong\ZZ/4$, since $h^2=4$. An element $g$ of the middle @{term:def:group/group} acts there by $+1$ or $-1$. In the latter case multiply it by $(-\id_K)\iota|_K$. This factor acts by $-1$ on $A_K$, since $\iota$ extends fixing $h$, and it acts by $+1$ on $T$, since $\iota|_T=-\id_T$. Thus the corrected element extends and has exactly the same restriction to $T$. The integral @{term:def:codomain-of-a-map/images} coincide, hence so do their actions on either chosen @{term:def:hsd-period-domain/period} component after restricting to its @{term:def:group-orbit/stabilizer}. The extension condition still distinguishes isometries of $K$ itself. Compare @prop:polarization-stabilizer-enriques.
 :::
@@ -232,8 +232,8 @@ of order $2\abs{W(E_8)} = 1\,393\,459\,200$, and the element $\id_U\oplus(-\id_{
 Twisting does not change the isometry @{term:def:group/group}, so $\Orth(\sen) = \Orth(C)$ and $\Stab_{\Orth(\sen)}(h) = \Stab_{\Orth(C)}(h)$.
 Computing in $C$, one has $h^2 = 2$ and $h^{\perp C} = \ZZ(u_0 - w_0)\oplus E_8$ with $(u_0-w_0)^2 = -2$, so $h^{\perp C}\cong\generators{-2}\oplus E_8$.
 An isometry fixing $h$ @{term:def:group-orbit/preserves} $h^{\perp C}$, giving the restriction homomorphism, which is injective (@def:injective-map) because $C_\QQ = \QQ h\oplus (h^{\perp C})_\QQ$.
-It is surjective: $A_{h^{\perp C}}\cong A_{\generators{-2}}\cong\ZZ/2\ZZ$ has trivial automorphism group (@def:endomorphism-monoid), so every isometry of $h^{\perp C}$ @{term:def:group-orbit/preserves} the gluing class of the index-two overlattice $C$ of $\ZZ h\oplus h^{\perp C}$ and extends over $C$ fixing $h$, by Nikulin's gluing theorem (@thm:nikulin-gluing).
-The @{term:def:lattice/lattice} $\generators{-2}\oplus E_8$ is @{term:def:definiteness/negative-definite} and generated by its $(-2)$ vectors, whose root system (@def:root-system-base) is $A_1\oplus E_8$; no isometry mixes summands of different @{term:def:rank-of-free-module/ranks}, so its isometry @{term:def:group/group} is $\Orth(\generators{-2})\times\Orth(E_8) = \theset{\pm1}\times W(E_8)$.
+It is surjective: $A_{h^{\perp C}}\cong A_{\generators{-2}}\cong\ZZ/2\ZZ$ has trivial @{term:def:endomorphism-monoid/automorphism-group}, so every isometry of $h^{\perp C}$ @{term:def:group-orbit/preserves} the gluing class of the index-two @{term:def:overlattice} $C$ of $\ZZ h\oplus h^{\perp C}$ and extends over $C$ fixing $h$, by Nikulin's gluing theorem (@thm:nikulin-gluing).
+The @{term:def:lattice/lattice} $\generators{-2}\oplus E_8$ is @{term:def:definiteness/negative-definite} and generated by its $(-2)$ vectors, whose @{term:def:root-system-base/root-system} is $A_1\oplus E_8$; no isometry mixes summands of different @{term:def:rank-of-free-module/ranks}, so its isometry @{term:def:group/group} is $\Orth(\generators{-2})\times\Orth(E_8) = \theset{\pm1}\times W(E_8)$.
 
 For the last claim, $\id_U\oplus(-\id_{E_8})$ fixes $h\in U$ and acts on $A_{\sen}\cong C/2C$ as in @prop:twisted-unimodular-discriminant, by the identity on $U/2U$ and by $x\mapsto -x\equiv x$ on $E_8/2E_8$.
 :::
@@ -265,12 +265,12 @@ An @{term:def:group-orbit/orbit} of $G_\Co$ on $A_{T_\Co}$ therefore stays in it
 
 With the notation of @prop:polarization-stabilizer-enriques and @lem:coble-heegner-vector:
 
-1. the @{term:def:codomain-of-a-map/image} of the integral @{term:def:group-orbit/stabilizer} in the discriminant group,
+1. the @{term:def:codomain-of-a-map/image} of the integral @{term:def:group-orbit/stabilizer} in the @{term:def:metric-dual/discriminant-group},
    $$
    G \definedas \im\qty{\Stab_{\Orth(\sen)}(h)\to\Orth(A_{\sen}, q_{\sen})}
    ,
    $$
-   has order $\abs{W(E_8)} = 696\,729\,600$, and is generated by the @{term:def:codomain-of-a-map/images} of the swap of the two isotropic basis (@def:isotropic-basis-hyperbolic-plane) vectors $u_0, w_0$ of the $U$ summand of $C$, which fixes $h$, and of the @{term:def:reflection-in-a-vector/reflections} in the simple roots of the $E_8$ summand;
+   has order $\abs{W(E_8)} = 696\,729\,600$, and is generated by the @{term:def:codomain-of-a-map/images} of the swap of the two @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors $u_0, w_0$ of the $U$ summand of $C$, which fixes $h$, and of the @{term:def:reflection-in-a-vector/reflections} in the simple roots of the $E_8$ summand;
 
 2. the corresponding @{term:def:group/group} $G_\Co\leq\Orth(A_{T_\Co}, q_{T_\Co})$, obtained by transporting $G$ along $\gamma$ and restricting to the Coble Heegner complement $\delta^{\perp\ten} = T_\Co$, has order $\abs{W(E_8)}$ and acts on the $528$ @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ with @{term:def:group-orbit/orbit} [lengths]{.other-sense}
    $$

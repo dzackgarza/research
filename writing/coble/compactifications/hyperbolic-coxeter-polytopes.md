@@ -2,7 +2,7 @@
 
 ::: {#not:hyperbolic-polytope-setting .notation defines="$C_L^+$; hh-n-l|$\HH^n_L$; mirror; h-v|$H_v$; mirrors|mirrors" title="The ambient hyperbolic space and its walls"}
 
-Throughout, $L$ is a hyperbolic lattice of @{term:def:signature} $(1,n)$, @{term:not:hyperbolic-polytope-setting} is a fixed component of its @{term:not:reflection-groups-sign-convention/positive-cone}, and $\HH^n_L$ is the associated @{term:def:hyperbolic-model/hyperbolic} $n$-space of @def:hyperbolic-model.
+Throughout, $L$ is a @{term:not:reflection-groups-sign-convention} of @{term:def:signature} $(1,n)$, @{term:not:hyperbolic-polytope-setting} is a fixed component of its @{term:not:reflection-groups-sign-convention/positive-cone}, and $\HH^n_L$ is the associated @{term:def:hyperbolic-model/hyperbolic} $n$-space of @def:hyperbolic-model.
 Roots are negative-definite directions, so a @{term:not:hyperbolic-polytope-setting/mirror} $H_v = v^{\perp}\intersect\HH^n_L$ is nonempty exactly when $v^2 < 0$.
 :::
 
@@ -49,7 +49,7 @@ The @{term:def:complete-mirror-arrangement} of $\Gamma$ is the set of @{term:not
 Let a @{term:def:group/group} $\Gamma$ act properly discontinuously on a metric space $X$.
 A subset $R\subseteq X$ is a @{term:def:fundamental-domain} for $\Gamma$ if $\gamma R\intersect R=\emptyset$ for every $\gamma\neq\mathrm{id}$ in $\Gamma$, and $\Union_{\gamma\in\Gamma}\overline{\gamma R}=X$ [@Ser05, Definition 5.1].
 Then the @{term:def:closed-subset/closed-set} $\overline{R}$ meets every $\Gamma$-orbit.
-A closed set $D\subseteq X$ is a @{term:def:fundamental-domain/strict-fundamental-domain} when every $\Gamma$-orbit meets $D$ in exactly one point [@Hum90, §1.12].
+A @{term:def:closed-subset/closed-set} $D\subseteq X$ is a @{term:def:fundamental-domain/strict-fundamental-domain} when every $\Gamma$-orbit meets $D$ in exactly one point [@Hum90, §1.12].
 :::
 
 ::: {.definition #def:geometric-representation title="Geometric representation of a Coxeter group" defines="geometric representation of a Coxeter group; geometric representation"}
@@ -84,9 +84,9 @@ A @{term:def:hyperbolic-polyhedron} in @{term:def:hyperbolic-model/hh-n-l} is th
 A @{term:def:hyperbolic-polyhedron} has finite @{term:def:hyperbolic-volume} if and only if it is the convex hull of finitely many points, proper or improper; a @{term:def:hyperbolic-polyhedron} of finite volume is a @{term:def:hyperbolic-polyhedron/hyperbolic-polytope}&#32;[@Vin75, §2, item 4].
 :::
 
-::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group; commensurable"}
+::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group; commensurable; arithmetic groups"}
 
-An @{term:def:arithmetic-group} is a @{term:def:group/group} $\Gamma$ that is an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} of $G(\mathbb Q)$ for a linear algebraic @{term:def:group-object/group} $G$ over $\mathbb Q$ with a fixed faithful @{term:def:faithful-rational-representation/rational-representation}: $\Gamma$ is commensurable with $G(\mathbb Z)$.
+An @{term:def:arithmetic-group} is a @{term:def:group/group} $\Gamma$ that is an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} of $G(\mathbb Q)$ for a linear algebraic @{term:def:group-object/group} $G$ over $\mathbb Q$ with a fixed faithful @{term:def:faithful-rational-representation/rational-representation}: $\Gamma$ is @{term:def:arithmetic-group/commensurable} with $G(\mathbb Z)$.
 Two subgroups of a @{term:def:group/group} are @{term:def:arithmetic-group/commensurable} when their intersection has finite @{term:def:index} in both [@BH62, §6.1; @Vin67, §5].
 :::
 
@@ -116,7 +116,7 @@ Let $(W,S)$, $\oC$ and $U$ be as in @def:tits-cone, and for $f\in \oC$ write $I(
 
 2. The @{term:def:group-orbit/stabilizer} of $f\in\oC$ in $W$ is the @{term:def:coxeter-subdiagram/standard-parabolic-subgroup} $W_{I(f)}$ of @def:coxeter-subdiagram.
 
-3. A point $f\in\oC$ lies in the interior of $U$ if and only if $W_{I(f)}$ is finite, that is, if and only if the subdiagram $\Sigma_{I(f)}$ is @{term:def:elliptic-subdiagram/elliptic}.
+3. A point $f\in\oC$ lies in the interior of $U$ if and only if $W_{I(f)}$ is finite, that is, if and only if the @{term:def:coxeter-subdiagram} $\Sigma_{I(f)}$ is @{term:def:elliptic-subdiagram/elliptic}.
 
 4. $W$ acts properly discontinuously on the interior of $U$.
 :::
@@ -209,7 +209,7 @@ By the choice of $I$ this gives $J = I$.
 
 ## Covolume, compactness, and finite volume
 
-::: {.definition #def:covolume defines="covolume" title="Covolume"}
+::: {.definition #def:covolume defines="covolume; covolumes" title="Covolume"}
 
 Let $\Gamma\leq\Isom(\HH^n_L)$ be a discrete subgroup.
 Its @{term:def:covolume} is the @{term:def:hyperbolic-volume} $\vol(\HH^n_L/\Gamma)$ of the @{term:def:orbifold-quotient-structure/quotient-orbifold}.
@@ -273,7 +273,7 @@ That they exist only in @{term:def:coxeter-group/ranks} $3$, $4$ and $5$ is [@Hu
 
 In @{term:def:coxeter-group/rank} $3$, @cor:coxeter-simplex-volume(1) requires each rank-two @{term:def:coxeter-subdiagram} to be @{term:def:elliptic-subdiagram/elliptic}, that is each $m_{st}$ finite, and @ex:hyperbolic-triangle-groups gives the @{term:def:definiteness/hyperbolic} condition $\tfrac1p + \tfrac1q + \tfrac1r < 1$; the triples $(2,3,r)$ for $r\geq 7$ give infinitely many.
 
-In @{term:def:coxeter-subdiagram/ranks} $4$ and $5$ every @{term:def:coxeter-diagram-edge/edge} of the connected diagram lies in a connected subdiagram on three vertices, which is @{term:def:elliptic-subdiagram/elliptic} and hence $A_3$, $B_3$ or $H_3$ by @thm:spherical-classification, so every $m_{st}\in\theset{2,3,4,5}$.
+In @{term:def:coxeter-subdiagram/ranks} $4$ and $5$ every @{term:def:coxeter-diagram-edge/edge} of the connected diagram lies in a connected @{term:def:coxeter-subdiagram} on three vertices, which is @{term:def:elliptic-subdiagram/elliptic} and hence $A_3$, $B_3$ or $H_3$ by @thm:spherical-classification, so every $m_{st}\in\theset{2,3,4,5}$.
 An enumeration of the @{term:def:coxeter-matrix/coxeter-matrices} of @{term:def:coxeter-group/ranks} $4$ and $5$ with entries in $\theset{2,3,4,5}$, keeping those with connected diagram, @{term:not:schlafli-matrix-normalization} of @{term:def:signature} $(n-1,1)$ and every diagram with one vertex removed @{term:def:definiteness/positive-definite}, computed with floating-point eigenvalues and reduced modulo permutations of $S$, gives $9$ classes in @{term:def:coxeter-group/rank} $4$ and $5$ classes in @{term:def:coxeter-group/rank} $5$.
 :::
 
@@ -289,7 +289,7 @@ $$
 < 1 & \text{hyperbolic, and the triangle lies in } \HH^2.
 \end{cases}
 $$
-In the @{term:def:definiteness/hyperbolic} case the triangle has area $\pi\qty{1 - \tfrac1p - \tfrac1q - \tfrac1r}$ by the Gauss--Bonnet theorem, so every @{term:def:definiteness/hyperbolic} triangle @{term:def:group/group} has finite covolume; it is cocompact exactly when $p,q,r$ are all finite, and each entry equal to $\infty$ contributes one ideal vertex.
+In the @{term:def:definiteness/hyperbolic} case the triangle has area $\pi\qty{1 - \tfrac1p - \tfrac1q - \tfrac1r}$ by the Gauss--Bonnet theorem, so every @{term:def:definiteness/hyperbolic} triangle @{term:def:group/group} has finite @{term:def:covolume}; it is cocompact exactly when $p,q,r$ are all finite, and each entry equal to $\infty$ contributes one ideal vertex.
 The spherical solutions are $(2,2,r)$, $(2,3,3)$, $(2,3,4)$ and $(2,3,5)$, which are the rank-three entries $I_2(r)\times A_1$, $A_3$, $B_3$ and $H_3$ of @thm:spherical-classification; the @{term:def:euclidean-structure/euclidean-2} solutions are $(2,3,6)$, $(2,4,4)$ and $(3,3,3)$, which are $\tilde G_2$, $\tilde C_2$ and $\tilde A_2$.
 :::
 
@@ -329,7 +329,7 @@ Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} with finitely man
 
 3. Let $M$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(2,n+1)$, let $I\iscontainedin M$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} sublattice of @{term:def:coxeter-group/rank} $1$, and let $L = I^{\perp M}/I$.
    Then $J\mapsto J/I$ is a bijection from the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} sublattices $J\iscontainedin M$ of @{term:def:coxeter-group/rank} $2$ that contain $I$ onto the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} sublattices of $L$ of @{term:def:coxeter-group/rank} $1$.
-   For an @{term:def:arithmetic-group} $\Gamma\leq\Orth(M)$ that @{term:def:group-orbit/preserves} a connected component $D$ of the period domain of $M$, the @{term:def:hsd-boundary-component/rational-boundary-component} of each such $J$ contains that of $I$ in its boundary, and the $1$-cusps of $\bbcpt{D/\Gamma}$ incident to the $0$-cusp of $I$, in the sense of [@Sca87, (2.1.10)], are the $\Gamma$-orbits of these $J$.
+   For an @{term:def:arithmetic-group} $\Gamma\leq\Orth(M)$ that @{term:def:group-orbit/preserves} a connected component $D$ of the @{term:def:hsd-period-domain/period-domain} of $M$, the @{term:def:hsd-boundary-component/rational-boundary-component} of each such $J$ contains that of $I$ in its boundary, and the $1$-cusps of $\bbcpt{D/\Gamma}$ incident to the $0$-cusp of $I$, in the sense of [@Sca87, (2.1.10)], are the $\Gamma$-orbits of these $J$.
 :::
 
 ::: {.proof}
@@ -347,7 +347,7 @@ By @prop:polytope-vertex-subdiagram(2), $[u]$ is the point cut out by $\Sigma_J$
 
 (2) Let $[\eta]$ be an ideal vertex and $K\iscontainedin S$ its set of @{term:not:coxeter-polytope-faces/walls}.
 By @prop:polytope-vertex-subdiagram(2), $\RR\eta = A_K^{\perp}$, and $A_K$ is spanned by vectors of $L$, so $A_K^{\perp}$ is spanned by a vector of $L\tensor_\ZZ\QQ$.
-Hence $\RR\eta\intersect L$ is a primitive sublattice of @{term:def:coxeter-group/rank} $1$ of $L$, spanned by $\pm\eta_0$ with $\eta_0$ @{term:def:saturation/primitive} and @{term:def:isotropic-subspace/isotropic}, and exactly one of $\pm\eta_0$ lies in the closure of $C_L^+$.
+Hence $\RR\eta\intersect L$ is a @{term:def:saturation/primitive-sublattice} of @{term:def:coxeter-group/rank} $1$ of $L$, spanned by $\pm\eta_0$ with $\eta_0$ @{term:def:saturation/primitive} and @{term:def:isotropic-subspace/isotropic}, and exactly one of $\pm\eta_0$ lies in the closure of $C_L^+$.
 
 (3) A @{term:def:isotropic-subspace/totally-isotropic} $J\containing I$ lies in $I^{\perp M}$, and the form of $L$ is induced from that of $I^{\perp M}$, so $J/I$ is @{term:def:isotropic-subspace/isotropic}.
 The sublattice $I^{\perp M}$ is @{term:def:saturation/primitive} in $M$, so $J$ is @{term:def:saturation/primitive} in $M$ if and only if it is @{term:def:saturation/primitive} in $I^{\perp M}$, that is, $I^{\perp M}/J\cong L/(J/I)$ is torsion-free, that is, $J/I$ is @{term:def:saturation/primitive} in $L$.
@@ -391,7 +391,7 @@ in which each block $A_i$ is a square matrix and all entries outside the blocks 
 ::: {.definition #def:maximal-clique title="Maximal clique" defines="clique; maximal clique of a graph; maximal clique"}
 
 A @{term:def:maximal-clique} of a graph is a complete subgraph [@Bon06, §13.1].
-A @{term:def:maximal-clique/maximal-clique} is a clique that is not contained in a larger clique.
+A @{term:def:maximal-clique/maximal-clique} is a @{term:def:maximal-clique} that is not contained in a larger @{term:def:maximal-clique}.
 :::
 
 ::: {.definition #def:positive-sign-structure title="Positive sign structure" defines="positive sign structure; positive-sign-structures|positive sign structures"}

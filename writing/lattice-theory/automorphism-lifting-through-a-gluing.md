@@ -32,15 +32,15 @@ L \arrow[r] \arrow[d,two heads,"c"'] & (M\perp N)^\# \arrow[d,two heads,"\pi_{M\
 H \arrow[r,hook,"U_{\mathrm{mod}}(h)"'] & A_{M\perp N}^\sharp
 \end{tikzcd}
 
-The @{term:def:gluing-datum-of-a-pair} is the @{term:def:orthogonal-complement/isotropic} subobject $h$ of $A_{M\perp N}$, whose value module is $W_b(M\perp N)$ of @def:discriminant.
+The @{term:def:gluing-datum-of-a-pair} is the @{term:def:orthogonal-complement/isotropic} @{term:def:subobject-relation} $h$ of $A_{M\perp N}$, whose value module is $W_b(M\perp N)$ of @def:discriminant.
 
 If $L,M,N$ are @{term:def:even-lattice/even}, $h$ refines to
 $h_q\colon(H,0)\injects A_{M\perp N,q}$
 by @thm:nikulin-gluing.
-Equivalently, $h$ is the graph subobject of an isometry
+Equivalently, $h$ is the graph @{term:def:subobject-relation} of an isometry
 $\gamma\colon H_M\isoto H_N(-1)$
-between subobjects $H_M\injects A_M$ and $H_N\injects A_N$.
-In the @{term:def:even-lattice/even} case, $\gamma$ refines to an isometry of the induced quadratic subobjects after the $(-1)$-twist.
+between @{term:def:subobject-relation/subobjects} $H_M\injects A_M$ and $H_N\injects A_N$.
+In the @{term:def:even-lattice/even} case, $\gamma$ refines to an isometry of the induced quadratic @{term:def:subobject-relation/subobjects} after the $(-1)$-twist.
 :::
 
 ::: {.theorem #thm:automorphism-lifting-criterion title="When a pair of isometries lifts"}
@@ -70,9 +70,9 @@ $$
 \pi\colon(M\oplus N)^\#\twoheadrightarrow A_{M\perp N}^\sharp\isoto A_M^\sharp\oplus A_N^\sharp
 $$
 be the discriminant quotient @{term:def:cells/morphism}.
-By @def:gluing-datum-of-a-pair, $L$ is the inverse image under $\pi$ of the subobject $h\colon(H,0)\injects A_{M\perp N}$.
+By @def:gluing-datum-of-a-pair, $L$ is the inverse image under $\pi$ of the @{term:def:subobject-relation} $h\colon(H,0)\injects A_{M\perp N}$.
 The automorphism induced by $\psi_\QQ$ on the @{term:def:codomain-of-a-map/target} of $\pi$ is $U_{\mathrm{mod}}(\bar\psi)$.
-Hence $\psi_\QQ$ @{term:def:group-orbit/preserves} $L$ exactly when $\bar\psi$ @{term:def:group-orbit/preserves} the subobject $h$, which is equivalent to the existence of the automorphism $u$ in the commuting square above.
+Hence $\psi_\QQ$ @{term:def:group-orbit/preserves} $L$ exactly when $\bar\psi$ @{term:def:group-orbit/preserves} the @{term:def:subobject-relation} $h$, which is equivalent to the existence of the automorphism $u$ in the commuting square above.
 In that case $\restrictionof{\psi_\QQ}{L}$ is the required isometry.
 :::
 
@@ -80,7 +80,7 @@ In that case $\restrictionof{\psi_\QQ}{L}$ is the required isometry.
 
 With the notation of @thm:automorphism-lifting-criterion, fix $\varphi_N=\id_N$ and let
 $\Gamma\injects\Orth(M)$ be a subgroup @{term:def:cells/morphism}.
-Let $\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M)$ be the @{term:def:group-orbit/stabilizer} of the bilinear gluing subobject
+Let $\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M)$ be the @{term:def:group-orbit/stabilizer} of the bilinear gluing @{term:def:subobject-relation}
 $h\colon(H,0)\injects A_{M\perp N}$ under the action through the first summand of the common-value isometry of @prop:discriminant-orthogonal-sum.
 The @{term:def:group-orbit/stabilizer} $\Stab_\Gamma(h)$ is the @{term:def:pullback-square} in $\mathbf{Grp}$
 
@@ -129,11 +129,11 @@ Both this matrix and the one obtained from $F^{-1}$ are integral, so the extensi
 
 ::: {.example #ex:hyperbolic-plane-gluing-extension title="A complement isometry that fails to extend over the hyperbolic plane"}
 
-In $L=U$ take a hyperbolic basis $p,q$ and put $v=p+2q$. Then $K=\ZZ(p-2q)$ and $L/(\ZZ v\oplus K)\cong\ZZ/4$. The rational isometry fixing $v$ and negating $p-2q$ sends $p$ to $2q$ and $q$ to $p/2$. Thus negation on $K$ fails to extend [even]{.other-sense} though $L$ is unimodular.
+In $L=U$ take a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} $p,q$ and put $v=p+2q$. Then $K=\ZZ(p-2q)$ and $L/(\ZZ v\oplus K)\cong\ZZ/4$. The rational isometry fixing $v$ and negating $p-2q$ sends $p$ to $2q$ and $q$ to $p/2$. Thus negation on $K$ fails to extend [even]{.other-sense} though $L$ is unimodular.
 :::
 
 ::: {.proposition #prop:gluing-lifting-obstruction-sequence title="Exact sequence and obstruction set for gluing extensions"}
-For $\Gamma\injects\Orth(M)$ and the gluing subobject $h$ of @cor:liftable-automorphisms, put
+For $\Gamma\injects\Orth(M)$ and the gluing @{term:def:subobject-relation} $h$ of @cor:liftable-automorphisms, put
 $$
 I_\Gamma\definedas\rho_M(\Gamma)\injects\Orth(A_M),
 \qquad

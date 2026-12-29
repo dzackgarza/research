@@ -28,7 +28,7 @@ q(x,y)=ax^2+bxy+cy^2 .
 $$
 Put $k=\gcd(a,b,c)$, $q_0=q/k=a_0x^2+b_0xy+c_0y^2$, and $D=b_0^2-4a_0c_0>0$. Then $\Orth(M)=\Orth(q_0)$, and the following finite procedure returns a generating set $S_{\mathrm{bin}}(M)$.
 
-1. **Square discriminant.** If $D$ is a square, transport $q_0$ by a computable element of $\GL_2(\ZZ)$ so that $q_0=y\ell$ with $\ell=b'x+c'y$ and $\gcd(b',c')=1$. For each $\varepsilon=\pm1$, solve the two linear systems
+1. **Square discriminant.** If $D$ is a square, transport $q_0$ by a computable element of $\GL_2(\ZZ)$ so that $q_0=y\ell$ with $\ell=b'x+c'y$ and $\gcd(b',c')=1$. For each $\varepsilon=\pm1$, solve the two [linear systems]{.other-sense}
    $$
    (g^*y,g^*\ell)=(\varepsilon y,\varepsilon\ell),\qquad
    (g^*y,g^*\ell)=(\varepsilon\ell,\varepsilon y).
@@ -353,7 +353,7 @@ With the notation of @not:isotropic-image-section-data:
    h_\lambda\colon s(z)+\mu v\longmapsto s(\psi z)+(\mu+\lambda(z))v .
    $$ {#eq-isotropic-lift-family}
    The $h_\lambda$ are exactly the elements of $\Orth(M_v)$ that fix $v$ and induce $\psi$ on $K_v$, and each is an isometry of $M_v$.
-2. The classes modulo $dK_v$ of vectors $p\in K_v$ that solve the linear system
+2. The classes modulo $dK_v$ of vectors $p\in K_v$ that solve the [linear system]{.other-sense}
    $$
    (p,h_\lambda y)=(f,y-h_\lambda y)\qquad\text{for all }y\in M_v
    $$ {#eq-isotropic-linear-condition}
@@ -361,7 +361,7 @@ With the notation of @not:isotropic-image-section-data:
    $$
    \Sigma_\psi\definedas\theset{p+dK_v\mid p\in K_v,\ p-\bar\nu_{\psi,s}\in dK_v^\#}\subseteq K_v/dK_v ,
    $$ {#eq-isotropic-finite-test-set}
-   which is independent of a choice of lift. For each $\lambda$ the linear system has a unique solution in $K_{v,\QQ}$; the solutions lying in $K_v$ have precisely the classes in $\Sigma_\psi$.
+   which is independent of a choice of lift. For each $\lambda$ the [linear system]{.other-sense} has a unique solution in $K_{v,\QQ}$; the solutions lying in $K_v$ have precisely the classes in $\Sigma_\psi$.
    The set $\Sigma_\psi$ is either empty or a coset of $(dK_v^\#\cap K_v)/dK_v$, whose order divides $d^{n-2}$.
 3. $\Phi_s$ induces a function $\bar\Phi_s\colon K_v/dK_v\too\ZZ/d\ZZ$, and the value $\bar\Phi_s(\bar p)$ is independent of $s$.
 4. $\bar\nu_{\psi,s}+dK_v^\#$ and $\Sigma_\psi$ are unchanged when $s$ is replaced by $s+\lambda v$ and when $\psi$ is replaced by $\psi\gamma$ with $\gamma\in\Gamma_v(d)=\ker(\Orth(K_v)\to\Orth(K_v/dK_v))$.
@@ -562,7 +562,7 @@ Let $v\in L$ be @{term:def:saturation/primitive} with $v^2\ne0$, put $M_v\define
 $$
 H_v\definedas L/(\ZZ v\oplus M_v)
 $$
-be the gluing subobject of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the @{term:def:kernel-cokernel/cokernel} of the inclusion $\ZZ v\perp M_v\injects L$; it has finite @{term:def:module-of-finite-length/length}.
+be the gluing @{term:def:subobject-relation} of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the @{term:def:kernel-cokernel/cokernel} of the inclusion $\ZZ v\perp M_v\injects L$; it has finite @{term:def:module-of-finite-length/length}.
 Since $v^2\ne0$, @{term:not:anisotropic-vector-stabilizer-data} is @{term:def:polarization/nondegenerate} of @{term:def:rank-of-free-module/rank} $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
 Put
 $$
@@ -589,8 +589,8 @@ is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\O
 
 *Injectivity.* An isometry fixing $v$ and $M_v$ pointwise fixes the spanning set $\QQ v\perp M_{v,\QQ}=L_\QQ$ pointwise.
 
-*Image.* Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:primitive-embedding/primitive} subobjects of $L$ that are @{term:def:orthogonal-complement/orthogonal-complements}, and the gluing subobject is $H_v$ by @def:gluing-datum-of-a-pair.
-That theorem states that $\id_{\ZZ v}\perp\psi$ extends to an isometry of $L$ if and only if the induced discriminant automorphism $\id_{A_{\ZZ v}}\oplus\bar\psi$ @{term:def:group-orbit/preserves} the subobject $H_v$, which is the defining condition of $G_{v,\mathrm{glue}}$; the extension is then unique, and it is $\id_{\QQ v}\perp\psi$.
+*Image.* Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:primitive-embedding/primitive} @{term:def:subobject-relation/subobjects} of $L$ that are @{term:def:orthogonal-complement/orthogonal-complements}, and the gluing @{term:def:subobject-relation} is $H_v$ by @def:gluing-datum-of-a-pair.
+That theorem states that $\id_{\ZZ v}\perp\psi$ extends to an isometry of $L$ if and only if the induced discriminant automorphism $\id_{A_{\ZZ v}}\oplus\bar\psi$ @{term:def:group-orbit/preserves} the @{term:def:subobject-relation} $H_v$, which is the defining condition of $G_{v,\mathrm{glue}}$; the extension is then unique, and it is $\id_{\QQ v}\perp\psi$.
 This is Nikulin's criterion [@Nik80, Cor. 1.5.2] in the form used by @thm:automorphism-lifting-criterion.
 
 *Finite index.* The subgroup $H_v$ of the finite @{term:def:group/group} $A_{\ZZ v}\oplus A_{M_v}$ has finitely many @{term:def:codomain-of-a-map/images} under the finite @{term:def:group/group} $\Orth(A_{M_v})$, so its @{term:def:group-orbit/stabilizer} has finite @{term:def:index}; the preimage of a finite-index subgroup has finite @{term:def:index}.
@@ -599,7 +599,7 @@ This is Nikulin's criterion [@Nik80, Cor. 1.5.2] in the form used by @thm:automo
 
 ::: {.theorem #thm:anisotropic-stabilizer-generators title="A finite generating family for the anisotropic stabilizer"}
 
-Take $S=S(M_v)$ from @thm:even-orthogonal-group-generators and put $X=S\cup S^{-1}$. Let $\rho_{M_v}:\Orth(M_v)\to\Orth(A_{M_v})$ be the discriminant representation, put $F_v=\im\rho_{M_v}$, and let $D_v=F_v\cap\Stab_{\Orth(A_{M_v})}(H_v)$. Let $T$ and the Schreier elements $\sigma_{t,x}=tx\,\overline{tx}^{-1}$ be the output of @lem:finite-image-schreier-transversal for $(S,\rho_{M_v},D_v)$. Put $g_{t,x}\definedas\id_{\QQ v}\perp\sigma_{t,x}$, which lies in $\Stab_{\Orth(L)}(v)$ by @thm:anisotropic-stabilizer-image.
+Take $S=S(M_v)$ from @thm:even-orthogonal-group-generators and put $X=S\cup S^{-1}$. Let $\rho_{M_v}:\Orth(M_v)\to\Orth(A_{M_v})$ be the @{term:def:discriminant-rep/discriminant-representation}, put $F_v=\im\rho_{M_v}$, and let $D_v=F_v\cap\Stab_{\Orth(A_{M_v})}(H_v)$. Let $T$ and the Schreier elements $\sigma_{t,x}=tx\,\overline{tx}^{-1}$ be the output of @lem:finite-image-schreier-transversal for $(S,\rho_{M_v},D_v)$. Put $g_{t,x}\definedas\id_{\QQ v}\perp\sigma_{t,x}$, which lies in $\Stab_{\Orth(L)}(v)$ by @thm:anisotropic-stabilizer-image.
 Then
 $$
 \Stab_{\Orth(L)}(v)=\bracket{ g_{t,x}\ (t\in T,\ x\in X)} ,

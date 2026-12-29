@@ -32,8 +32,7 @@ The cusp-restriction map $\Phi$ takes values in the tensor product of [elliptic]
 
 ## Genus classes and enumeration
 
-For $n>2$ and $n\equiv2\pmod8$, uniqueness of the @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} unimodular
-lattice gives
+For $n>2$ and $n\equiv2\pmod8$, uniqueness of the @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} gives
 
 $$
 \operatorname{Cl}(II_{n,2})=\{[II_{n,2}]\},\qquad
@@ -51,7 +50,7 @@ For an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of @{term
 $$
 m(D)=\sum_{[D']\in\operatorname{Cl}(D)}\frac1{|O(D')|}
 $$
-of @def:mass. It need not equal the class number.
+of @def:mass. It need not equal the @{term:def:genus/class-number}.
 
 ## The eigenvalue identity
 

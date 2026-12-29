@@ -97,8 +97,7 @@ The quotient $\Delta_L/d_L$ is a rational square and $p\nmid d_L$, so this holds
 
 ::: {.proposition #prop:positive-lattice-theta-modularity title="Theta series of an even positive-definite lattice"}
 
-Let $L$ be an @{term:def:even-lattice/even} positive-definite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $2m$ and quadratic
-level (@def:lattice-level) $N=N_q(L)$. Its theta series is
+Let $L$ be an @{term:def:even-lattice/even} positive-definite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $2m$ and @{term:def:lattice-level} $N=N_q(L)$. Its theta series is
 $$
 \Theta_L(\tau)
 \definedas

@@ -2,7 +2,7 @@
 
 ::: {#not:lattices-of-chapter .notation title="The lattices of this chapter" defines="$\lkt$; e-10|$E_{10}$; s-en|$S_\En$; t-en|$T_\En$; s-co|$S_\Co$; t-co|$T_\Co$; sdp|$\sdp$; tdp|$\tdp$"}
 
-Write @{term:not:lattices-of-chapter} for the K3 @{term:def:lattice/lattice} and @{term:not:lattices-of-chapter/e-10} for the Enriques lattice. We use the following decompositions.
+Write @{term:not:lattices-of-chapter} for the K3 @{term:def:lattice/lattice} and @{term:not:lattices-of-chapter/e-10} for the @{term:def:enriques-lattice}. We use the following decompositions.
 $$
 \begin{aligned}
     \lkt &= (22, 0, 0)_3 = U^3 \oplus E_8^2 = \latII_{3, 19} &
@@ -41,7 +41,7 @@ $$
 $$
 
 which sends the @{term:def:based-module} vector $h$ of $\generators{2}$ to $\tilde e+\tilde f\in U$ and is the identity on the $E_{10}(2)$ summand.
-Since $\coker \eta$ is torsionfree, $\eta$ is a primitive embedding.
+Since $\coker \eta$ is torsionfree, $\eta$ is a @{term:def:primitive-embedding}.
 :::
 
 ::: {.proof}
@@ -58,7 +58,7 @@ The homomorphism $U\to\bZ$, $a\tilde e+b\tilde f\mapsto a-b$, is surjective with
 
 ::: {.lemma #lem:sequence_of_embeddings title="The chain of period lattice embeddings"}
 
-There is a sequence of primitive embeddings
+There is a sequence of @{term:def:primitive-embedding/primitive-embeddings}
 
 $$
 T_{\Co} \injects \ten \injects \tdp \injects \lkt
@@ -74,7 +74,7 @@ $$
 \end{aligned}
 $$
 
-and thus an inclusion of type IV period domains $\bD(T_\Co)\injects\bD(\tdp)$.
+and thus an inclusion of @{term:def:hsd-period-domain/type-iv-period-domains} $\bD(T_\Co)\injects\bD(\tdp)$.
 The three matrices, in the standard @{term:def:based-module} of the marking of @thm:theta-co-coordinates, are displayed later in the book.
 :::
 
@@ -100,19 +100,19 @@ E_{10} \injects \generators{-1}\oplus E_{10}
 $$
 
 This embedding is unique because $E_{10} = U \oplus E_8$ is unimodular.
-For a primitive embedding $\iota\colon E_{10}\injects L$, @prop:unimodular-splits gives $L\isoto E_{10}\perp E_{10}^{\perp L}$.
+For a @{term:def:primitive-embedding} $\iota\colon E_{10}\injects L$, @prop:unimodular-splits gives $L\isoto E_{10}\perp E_{10}^{\perp L}$.
 By @cons:embedding-gluing-data, its gluing datum is the graph of an isometry between a subgroup of $A_{E_{10}}$ and a subgroup of $A_{E_{10}^{\perp L}}$; since $A_{E_{10}}=0$, the datum is trivial and the embedding is determined by the isometry class of the complement.
 Similarly, by [@Nik80 Cor. 1.5.2, Thm. 3.6.3], the homomorphism $\Orth(\lkt)\to \Orth(T_\Co)$ is surjective.
 :::
 
 ::: {.lemma #lem:locally_closed_embedding_BB title="Extension of an equivariant period-domain map"}
 
-Let an isometric @{term:def:lattice/lattice} inclusion induce a holomorphic map of connected type IV @{term:def:hsd-period-domain/domains}. If the map is equivariant for the chosen arithmetic groups, the induced map of quotients extends uniquely to a @{term:def:cells/morphism} of their Baily--Borel compactifications.
+Let an isometric @{term:def:lattice/lattice} inclusion induce a @{term:def:calculus-holomorphic-map/holomorphic-map} of connected type IV @{term:def:hsd-period-domain/domains}. If the map is equivariant for the chosen @{term:def:arithmetic-group/arithmetic-groups}, the induced map of quotients extends uniquely to a @{term:def:cells/morphism} of their Baily--Borel compactifications.
 :::
 
 ::: {.proof}
 
-The map on quotients has a holomorphic lift, namely the given inclusion of [domains]{.other-sense}. Apply [@KK72, §5, Thm. 2] on the identity components of the transformation @{term:def:group/groups}. For a finite extension of the arithmetic groups preserving the chosen [domains]{.other-sense}, pass first to compatible normal subgroups in the identity components. Uniqueness on the dense interior makes the extension equivariant under the finite quotient, so it descends. The compactifications are @{term:def:projective-variety/projective}, hence the holomorphic extension is algebraic.
+The map on quotients has a holomorphic lift, namely the given inclusion of [domains]{.other-sense}. Apply [@KK72, §5, Thm. 2] on the identity components of the transformation @{term:def:group/groups}. For a finite extension of the @{term:def:arithmetic-group/arithmetic-groups} preserving the chosen [domains]{.other-sense}, pass first to compatible normal subgroups in the identity components. Uniqueness on the dense interior makes the extension equivariant under the finite quotient, so it descends. The compactifications are @{term:def:projective-variety/projective}, hence the holomorphic extension is algebraic.
 :::
 
 ## The groups of the Coble lattice
@@ -125,7 +125,7 @@ $H=\generators{(h/2,\delta/2)}$.
 For either @{term:def:lattice/lattice} $T$, let $\Omega_T$ be the full type-IV @{term:def:hsd-period-domain/domain} and $D_T^+=\bD(T)$ the chosen component. The @{term:def:group/group} $\Orth^+(T)$ is its @{term:def:group-orbit/stabilizer} in $\Orth(T)$; $\widetilde\Orth(T)=\ker(\Orth(T)\to\Orth(q_T))$, and
 $\widetilde\Orth^+(T)=\widetilde\Orth(T)\cap\Orth^+(T)$.
 
-The Enriques arithmetic groups used here are
+The Enriques @{term:def:arithmetic-group/arithmetic-groups} used here are
 $$
 \Gamma_\En=\widetilde\Orth^+(T_\En),\qquad
 \Gamma^K_\En=\Orth(T_\En),\qquad
@@ -137,7 +137,7 @@ where the two factors preserve the displayed discriminant summands of $T_\En$. T
    $$
    \bT=\ker\qty{\iota^*+\id:R^2p_*\underline{\ZZ}\to R^2p_*\underline{\ZZ}}.
    $$
-   Choose a [base]{.other-sense} object and an isometry of its stalk with $T_\Co$ carrying its @{term:def:period-map/period} into $D_{T_\Co}^+$. The universal geometric @{term:def:group/group} is
+   Choose a [base]{.other-sense} object and an isometry of its @{term:def:stalk/stalk} with $T_\Co$ carrying its @{term:def:period-map/period} into $D_{T_\Co}^+$. The universal geometric @{term:def:group/group} is
    $$
    \Gamma_\Co=\operatorname{im}\qty{\pi_1(\mathcal K^{\mathrm{an}})
    \longrightarrow\Orth(T_\Co)}.
@@ -191,7 +191,7 @@ Fixing an invariant marking instead means requiring $g|_M=\id_M$. These are @{te
 
 The Enriques root embedding induces the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:not:hyperbolic-polytope-setting/mirror} restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The universal integral anti-invariant VHS is defined on the cover stack $\mathcal K^{\mathrm{an}}$, and its unmarked @{term:def:codomain-of-a-map/image} is $\Orth^+(T_\Co)$; the relative-Picard degree-two cover stack has @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). Only the [projective]{.other-sense} @{term:def:period-map/period} data descend to the bare surface stacks, since the deck @{term:def:endomorphism-monoid/involution} acts as $-\id$ on this integral local system (@prop:coble-cover-vhs-rigidification). The @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} is the @{term:def:codomain-of-a-map/image} with an invariant-lattice marking in the stated component of @cor:coble-invariant-marking-monodromy. The [projective]{.other-sense} @{term:def:codomain-of-a-map/images} of the chosen plane-model families and their independent integral sign question are @thm:gamma-co-is-stable.
 
-Full and component-preserving arithmetic groups are related by their [domain]{.other-sense} actions:
+Full and component-preserving @{term:def:arithmetic-group/arithmetic-groups} are related by their [domain]{.other-sense} actions:
 $$
 \Omega_{T_\Co}/\Orth(T_\Co)\cong
 D_{T_\Co}^+/\Orth^+(T_\Co)
@@ -200,16 +200,16 @@ $$
 :::
 
 ::: {.remark #rmk:gamma-co-stable title="Universal and invariant-marked monodromy"}
-The universal anti-invariant local system on the cover stack has monodromy $\Gamma_\Co=\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). The positive @{term:def:group/group} maps onto the discriminant group (@thm:two-elementary-surjectivity and @prop:gamma-co-reflective-set(2)), so its stable subgroup has @{term:def:index} $46\,998\,591\,897\,600$ (@prop:coble-discriminant-group). The equality $\Gamma_\Co(B)=\widetilde\Orth^+(T_\Co)$ for the specified labelled plane-model family remains open (@qst:gamma-co-sign-is-realised).
+The universal anti-invariant local system on the cover stack has monodromy $\Gamma_\Co=\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). The positive @{term:def:group/group} maps onto the @{term:def:metric-dual/discriminant-group} (@thm:two-elementary-surjectivity and @prop:gamma-co-reflective-set(2)), so its @{term:conv:stable-subgroup} has @{term:def:index} $46\,998\,591\,897\,600$ (@prop:coble-discriminant-group). The equality $\Gamma_\Co(B)=\widetilde\Orth^+(T_\Co)$ for the specified labelled plane-model family remains open (@qst:gamma-co-sign-is-realised).
 :::
 
 ::: {.remark #rmk:gamma-co-nodal-pair-proposal title="Nodal-pair reflections and local meridians"}
 
 If a two-node degeneration has commuting Picard--Lefschetz @{term:def:reflection-in-a-vector/reflections} $w_\delta,w_{\delta'}$ whose product restricts to $s_e$ for $e=\delta-\delta'$ of square $-4$, then its transport on $T_\Co$ is an integral component-preserving @{term:def:reflection-in-a-vector/reflection} with nontrivial discriminant action (@prop:gamma-co-reflective-set(3); `computations/reports/smwo_direct-period.md`, Theorem E). It therefore cannot be monodromy of the labelled plane family, whose @{term:def:codomain-of-a-map/image} acts trivially on the discriminant (@thm:gamma-co-is-stable).
 
-The identification of this @{term:def:lattice/lattice} isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a comparison of its integral transport with the product of @{term:def:reflection-in-a-vector/reflections}. A singular one-node quotient and its resolved smooth Coble surface are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse @{term:def:period-map/period} assignment of [@DK13, Proposition 3.2] alone supplies neither the family nor its local transport. Once a @{term:def:cells/morphism} from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
+The identification of this @{term:def:lattice/lattice} isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a comparison of its integral transport with the product of @{term:def:reflection-in-a-vector/reflections}. A singular one-node quotient and its resolved smooth @{term:def:coble-surface} are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse @{term:def:period-map/period} assignment of [@DK13, Proposition 3.2] alone supplies neither the family nor its local transport. Once a @{term:def:cells/morphism} from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
 
-In the classical model the algebraic classes $e_0,\dots,e_{10}$ span the invariant lattice $M_X$, and their @{term:def:reflection-in-a-vector/reflections} restrict to the identity on $T_\Co=M_X^\perp$ (@prop:coble-transcendental). Vanishing classes in a degeneration preserving these labels are perpendicular to $M_X$ and lie in $T_\Co$; they are not the persistent classes $e_i$.
+In the classical model the algebraic classes $e_0,\dots,e_{10}$ span the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M_X$, and their @{term:def:reflection-in-a-vector/reflections} restrict to the identity on $T_\Co=M_X^\perp$ (@prop:coble-transcendental). @{term:def:coble-marked-root/vanishing-classes} in a degeneration preserving these labels are perpendicular to $M_X$ and lie in $T_\Co$; they are not the persistent classes $e_i$.
 
 Every integral negative-norm @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ belongs to the universal @{term:def:group/group} $\Orth^+(T_\Co)$ and is realized by a stack loop (@thm:gamma-co-is-the-stack-monodromy). Whether a specified such loop is the local meridian of a specified degeneration, with its integral central sign, is the separate comparison in @lem:d2-vanishing-reflections and @qst:gamma-co-sign-is-realised. For a specified ordinary-double-point smoothing, the transport is given by [@Voi07, Theorem 3.16].
 :::

@@ -18,13 +18,13 @@ $$
 ## Creation of limits {#sec-creation}
 
 ::: {.theorem #thm:monadic-creation title="Creation by monadic functors"}
-A monadic functor $U\colon\mca\to\mcc$ @{term:def:preserve-reflect-create/creates} limits (@def:preserve-reflect-create) that exist in $\mcc$, and @{term:def:preserve-reflect-create/creates} colimits that exist in $\mcc$ and are preserved by the corresponding monad $T$ and $T^2$ [@Rie16, Theorem 5.6.5].
+A monadic functor $U\colon\mca\to\mcc$ @{term:def:preserve-reflect-create/creates} limits (@def:preserve-reflect-create) that exist in $\mcc$, and @{term:def:preserve-reflect-create/creates} @{term:def:limit/colimits} that exist in $\mcc$ and are preserved by the corresponding monad $T$ and $T^2$ [@Rie16, Theorem 5.6.5].
 :::
 
 ::: {.proof}
 Use the comparison with the category of algebras for $T$. Let $(L,p_i)$ be a limit of the underlying diagram of algebras $(X_i,a_i)$. The maps $a_i\circ T(p_i)$ form a @{term:def:closed-cone/cone} with vertex $TL$, so there is a unique $a\colon TL\to L$ with $p_i a=a_iT(p_i)$. Composing the unit and multiplication identities for $a$ with each $p_i$ reduces them to the corresponding identities for $a_i$; the limit property gives the identities for $a$. If a @{term:def:cone/cone} of algebras induces $h\colon Y\to L$, the equalities $p_i h a_Y=p_i aT(h)$ for every $i$ prove that $h$ is an algebra @{term:def:cells/morphism}. This proves @{term:def:preserve-reflect-create/creation-of-limits}.
 
-For a colimit $(Q,q_i)$ preserved by $T$ and $T^2$, the maps $q_i a_i$ form a cocone on the diagram $TX_i$. Hence there is a unique $a\colon TQ\to Q$ with $aT(q_i)=q_i a_i$. The unit identity follows after precomposing with every $q_i$, and the multiplication identity follows after precomposing with every $T^2(q_i)$. These families are jointly epimorphic by the respective colimit properties. The induced map from $Q$ to any algebra cocone is an algebra @{term:def:cells/morphism} by precomposition with the maps $T(q_i)$. This proves the colimit assertion.
+For a @{term:def:limit/colimit} $(Q,q_i)$ preserved by $T$ and $T^2$, the maps $q_i a_i$ form a cocone on the diagram $TX_i$. Hence there is a unique $a\colon TQ\to Q$ with $aT(q_i)=q_i a_i$. The unit identity follows after precomposing with every $q_i$, and the multiplication identity follows after precomposing with every $T^2(q_i)$. These families are jointly epimorphic by the respective @{term:def:limit/colimit} properties. The induced map from $Q$ to any algebra cocone is an algebra @{term:def:cells/morphism} by precomposition with the maps $T(q_i)$. This proves the @{term:def:limit/colimit} assertion.
 :::
 
 ::: {.corollary #cor:module-limits-created title="Limits of modules on their underlying sets"}
@@ -32,10 +32,10 @@ The forgetful functor from $R\text{-}\mathbf{Mod}$ to $\mathbf{Set}$ @{term:def:
 :::
 
 ::: {.proof}
-The module forgetful functor is monadic by [@Rie16, Corollary 5.5.3]. Apply @thm:monadic-creation to the equalizer of $f$ and the zero @{term:def:cells/morphism} (@def:kernel-cokernel); the module operations on the zero @{term:def:injective-map/fibre} are restrictions because $f$ [preserves]{.other-sense} them. The same monadicity assertion applies to monoids, @{term:def:group/groups}, abelian @{term:def:group/groups}, rings and vector spaces over a fixed field [@Rie16, Corollary 5.5.3].
+The module forgetful functor is monadic by [@Rie16, Corollary 5.5.3]. Apply @thm:monadic-creation to the equalizer of $f$ and the zero @{term:def:cells/morphism} (@def:kernel-cokernel); the module operations on the zero @{term:def:injective-map/fibre} are restrictions because $f$ [preserves]{.other-sense} them. The same monadicity assertion applies to @{term:def:semigroup-monoid/monoids}, @{term:def:group/groups}, abelian @{term:def:group/groups}, rings and vector spaces over a fixed field [@Rie16, Corollary 5.5.3].
 :::
 
-Creation is a statement about @{term:def:limit/limit-cones}: a subgroup of the underlying abelian @{term:def:group/group} of an $R$-module need not be a submodule, while the underlying set of a @{term:def:kernel-cokernel} admits exactly one module structure making it the @{term:def:kernel-cokernel} in $R\text{-}\mathbf{Mod}$.
+Creation is a statement about @{term:def:limit/limit-cones}: a subgroup of the underlying abelian @{term:def:group/group} of an $R$-module need not be a submodule, while the @{term:def:concrete-category/underlying-set} of a @{term:def:kernel-cokernel} admits exactly one module structure making it the @{term:def:kernel-cokernel} in $R\text{-}\mathbf{Mod}$.
 
 ## Parallel functors {#sec-parallel-functors}
 
@@ -52,7 +52,7 @@ If the transformation has an inverse, evaluation at each object gives an inverse
 :::
 
 ::: {.example #ex:ring-forgetful-functors title="Distinct functors from rings to monoids"}
-The additive and multiplicative monoids of a ring give distinct functors $\mathbf{Ring}\to\mathbf{Mon}$: for a nonzero ring the identity of the additive monoid is $0$ and that of the multiplicative monoid is $1$.
+The additive and multiplicative @{term:def:semigroup-monoid/monoids} of a ring give distinct functors $\mathbf{Ring}\to\mathbf{Mon}$: for a nonzero ring the identity of the additive @{term:def:semigroup-monoid/monoid} is $0$ and that of the multiplicative @{term:def:semigroup-monoid/monoid} is $1$.
 :::
 
 ## Comparison through a common target {#sec-comparison-common-target}
@@ -65,11 +65,11 @@ When several targets are available, the comparison data include either a chosen 
 ## Landing statements and constructions {#sec-statements-vs-constructions}
 
 ::: {.definition #def:landing-factorization title="Landing in a replete full subcategory" defines="landing in a replete full subcategory; lands-in|lands in"}
-Let $F\colon C\to D$ be a functor and $i\colon D_P\hookrightarrow D$ a replete full subcategory (@def:replete-subcategory). To say that $F$ @{term:def:landing-factorization/lands-in} $D_P$ is to specify a factorization through $i$ in the sense of @def:distinguished-factorization.
+Let $F\colon C\to D$ be a functor and $i\colon D_P\hookrightarrow D$ a @{term:def:property-structure-stuff/replete-full-subcategory} (@def:replete-subcategory). To say that $F$ @{term:def:landing-factorization/lands-in} $D_P$ is to specify a factorization through $i$ in the sense of @def:distinguished-factorization.
 :::
 
 ::: {.proposition #prop:landing-objectwise title="Objectwise criterion for landing"}
-For [ordinary]{.other-sense} categories, if $F(X)$ belongs to the replete full subcategory $D_P$ for every object $X$ of $C$, then $F=i\circ\bar F$ for a unique functor $\bar F\colon C\to D_P$.
+For [ordinary]{.other-sense} categories, if $F(X)$ belongs to the @{term:def:property-structure-stuff/replete-full-subcategory} $D_P$ for every object $X$ of $C$, then $F=i\circ\bar F$ for a unique functor $\bar F\colon C\to D_P$.
 :::
 
 ::: {.proof}

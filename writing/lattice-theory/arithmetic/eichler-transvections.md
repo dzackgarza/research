@@ -66,7 +66,7 @@ If this lies in $L$, then $\tfrac12 a^2 e\in L$, and since $e$ is @{term:def:sat
 ::: {.remark #rmk:eichler-transvections title="Eichler transvections"}
 
 On an @{term:def:even-lattice} every $a\in L$ has [even]{.other-sense} square, so @def:eichler-group is the generating family of [@GHS08, §3.3], whose @{term:def:lattice/lattice} is integral and @{term:def:even-lattice/even} by hypothesis.
-The rational transvection formula is [@GHS08, §3.1, Lem. 3.1, eq. (4)]; @prop:eichler-integrality-criterion gives the integral criterion for primitive vectors of @{term:def:lattice-divisibility/divisibility} one.
+The rational transvection formula is [@GHS08, §3.1, Lem. 3.1, eq. (4)]; @prop:eichler-integrality-criterion gives the integral criterion for @{term:def:saturation/primitive-vectors} of @{term:def:lattice-divisibility/divisibility} one.
 :::
 
 ::: {.theorem #thm:eichler-criterion title="The Eichler criterion"}
@@ -95,7 +95,7 @@ The converse follows because every element of $\widetilde{\SO}^+(L)$ @{term:def:
 
 ::: {.example #ex:eichler-criterion-fails-odd title="The Eichler criterion fails on an odd unimodular lattice"}
 
-Let $L = U\perp U_1\perp\ZZ a$ with $a^2 = -1$, of @{term:def:signature} $(2,3)$, let $e,f$ be the hyperbolic basis of the first plane $U$, and let $e_1,f_1$ be that of $U_1$.
+Let $L = U\perp U_1\perp\ZZ a$ with $a^2 = -1$, of @{term:def:signature} $(2,3)$, let $e,f$ be the @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} of the first plane $U$, and let $e_1,f_1$ be that of $U_1$.
 Put $v \definedas a$ and $w \definedas a+e$.
 Both are @{term:def:saturation/primitive} of @{term:not:lattice-basic-invariants} $-1$ and of @{term:def:lattice-divisibility/divisibility} $1$, and $L$ is unimodular, so $A_L = 0$ and $v^* = w^*$: the two vectors satisfy the hypotheses of @thm:eichler-criterion other than evenness.
 Nevertheless no isometry of $L$ carries $v$ to $w$.
@@ -112,7 +112,7 @@ $$
 =
 \varnothing.
 $$
-Indeed, every value of $\beta_{M(2)}$ lies in $2\bZ$, whereas for a hyperbolic basis $e,f$ of $U$ one has $\beta_U(e,f)=1$.
+Indeed, every value of $\beta_{M(2)}$ lies in $2\bZ$, whereas for a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} $e,f$ of $U$ one has $\beta_U(e,f)=1$.
 Consequently no isometry $U^{\oplus2}\perp L_0\isoto M(2)$ exists for any @{term:def:lattice/lattice} $L_0$.
 :::
 

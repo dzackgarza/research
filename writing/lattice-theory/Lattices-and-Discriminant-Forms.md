@@ -5,7 +5,7 @@ Let $R$ be a Dedekind [domain]{.other-sense} with fraction field $K$; the main c
 ::: {.definition #def:lattice title="Lattices" defines="$R$-lattice; lat-r|$\mathbf{Lat}_R$; lat-r-nd|$\mathbf{Lat}_R^{\mathrm{nd}}$; lattice|lattice; lattices; initial-lattices|Lattices; initial-lattice|Lattice"}
 
 An @{term:def:lattice} is a bilinear module $(L,R,\beta_L)$ whose underlying $R$-module is @{term:def:finitely-generated-projective-module}.
-Write $\mathbf{Lat}_R\hookrightarrow\mathcal B_{R,R}$ for the @{term:def:property-structure-stuff/replete-full-subcategory} of @def:form-categories on these objects, and $\mathbf{Lat}_R^{\mathrm{nd}}\hookrightarrow\mathbf{Lat}_R$ for the replete full subcategory cut out by nondegeneracy in @def:polarization.
+Write $\mathbf{Lat}_R\hookrightarrow\mathcal B_{R,R}$ for the @{term:def:property-structure-stuff/replete-full-subcategory} of @def:form-categories on these objects, and $\mathbf{Lat}_R^{\mathrm{nd}}\hookrightarrow\mathbf{Lat}_R$ for the @{term:def:property-structure-stuff/replete-full-subcategory} cut out by nondegeneracy in @def:polarization.
 :::
 
 
@@ -92,7 +92,7 @@ $$
 The root @{term:def:lattice/lattices} are objects of $\mathbf{Def}_{\bZ}^{-}$.
 :::
 
-::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral; discriminant group; dual lattices; duals; dual; dual lattice; initial-duals|Duals"}
+::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral; discriminant group; dual lattices; duals; dual; dual lattice; initial-duals|Duals; discriminant groups"}
 
 Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and let $I\injects K$ be a nonzero fractional ideal.
 The coefficient @{term:def:exact-complex/exact} sequence is
@@ -173,7 +173,7 @@ The metric @{term:def:metric-dual/dual} of @def:metric-dual is $D_\ell$. One has
 $$
 D_rD_\ell(P)=P=D_\ell D_r(P).
 $$
-If $L$ is integral, there is a [canonical]{.other-sense} perfect pairing
+If $L$ is integral, there is a [canonical]{.other-sense} @{term:def:pairing-adjoints/perfect-pairing}
 $$
 (D_\ell(L)/L)\times(D_r(L)/L)\longrightarrow K/R,\qquad
 (\bar x,\bar y)\longmapsto b(x,y)+R.
@@ -182,7 +182,7 @@ For @{term:def:form-axioms/symmetric} $b$, the two @{term:def:metric-dual/duals}
 :::
 
 ::: {.proof}
-The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite @{term:def:module-of-finite-length/length}, and torsion duality [preserves]{.other-sense} its local @{term:def:module-of-finite-length/lengths} by @prop:torsion-duality-exact. The two injections into the opposite @{term:def:metric-dual/dual} therefore force equal [lengths]{.other-sense} and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
+The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite @{term:def:free-module/free-modules} and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite @{term:def:module-of-finite-length/length}, and torsion duality [preserves]{.other-sense} its local @{term:def:module-of-finite-length/lengths} by @prop:torsion-duality-exact. The two injections into the opposite @{term:def:metric-dual/dual} therefore force equal [lengths]{.other-sense} and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
 ::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
@@ -206,7 +206,7 @@ For $I=R$ set $\mathbf{Unimod}_R\definedas\mathbf{ModLat}_{R,R}$.
 :::
 
 
-::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; iota-l|$\boldsymbol\iota_L$; bilinear discriminant form; a-l|$A_L$; bar-beta-l|$\bar{\beta}_L$; j-l|$J_L$; q-l|$q_L$; quadratic discriminant form; a-l-q|$A_{L,q}$; quadratic-discriminant-forms|quadratic discriminant forms; isotropic subgroup; isotropic; isotropic class; isotropic subgroups; totally isotropic"}
+::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; iota-l|$\boldsymbol\iota_L$; bilinear discriminant form; a-l|$A_L$; bar-beta-l|$\bar{\beta}_L$; j-l|$J_L$; q-l|$q_L$; quadratic discriminant form; a-l-q|$A_{L,q}$; quadratic-discriminant-forms|quadratic discriminant forms; isotropic subgroup; isotropic; isotropic class; isotropic subgroups; totally isotropic; bilinear discriminant forms"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and @{term:def:form-axioms/symmetric}. This is the classical [domain]{.other-sense} of [@Huy16, Chapter 14, §0.1]; the general bilinear [domain]{.other-sense} uses @prop:metric-mixed-biduality.
 Let $N_b(L)=\exp\qty{A_L^\sharp}$ be the @{term:def:lattice-level/bilinear-denominator} of @def:lattice-level.
@@ -279,9 +279,9 @@ A_{L,q}
 \definedas
 \qty{A_L^\sharp,\tfrac2{N_q(L)}\bZ/J_L,q_L}.
 $$
-Descent follows from $b(x+z,x+z)-b(x,x)=2b(x,z)+b(z,z)\in J_L$ for $z\in L$. If $L$ is @{term:def:even-lattice/even}, $J_L=2\mathbb Z$, giving the usual @{term:def:even-bilinear-form/even} quadratic discriminant form [@Nik80, §1.1]. If $L$ is @{term:def:odd-lattice/odd}, $J_L=\mathbb Z$ and this diagonal modulo $\mathbb Z$ has @{term:def:numerical-polarization/polarization} $2\bar b$, not $\bar b$. It is not a choice of quadratic refinement with polar form $\bar b$, and need not be @{term:def:polarization/nondegenerate} as a quadratic object. The natural-refinement obstruction is @prop:odd-discriminant-refinement-obstruction.
+Descent follows from $b(x+z,x+z)-b(x,x)=2b(x,z)+b(z,z)\in J_L$ for $z\in L$. If $L$ is @{term:def:even-lattice/even}, $J_L=2\mathbb Z$, giving the usual @{term:def:even-bilinear-form/even} @{term:def:discriminant/quadratic-discriminant-form} (see [@Nik80, §1.1]). If $L$ is @{term:def:odd-lattice/odd}, $J_L=\mathbb Z$ and this diagonal modulo $\mathbb Z$ has @{term:def:numerical-polarization/polarization} $2\bar b$, not $\bar b$. It is not a choice of quadratic refinement with polar form $\bar b$, and need not be @{term:def:polarization/nondegenerate} as a quadratic object. The natural-refinement obstruction is @prop:odd-discriminant-refinement-obstruction.
 
-For the quadratic discriminant form, an @{term:def:discriminant/isotropic-class} is a class $c$ with $q_L(c)=0$. A subgroup $H$ is an @{term:def:discriminant/isotropic-subgroup} if every class in it is @{term:def:discriminant/isotropic}. For the bilinear discriminant form alone, isotropy of $H$ means that the pairing vanishes on $H\times H$.
+For the @{term:def:discriminant/quadratic-discriminant-form}, an @{term:def:discriminant/isotropic-class} is a class $c$ with $q_L(c)=0$. A subgroup $H$ is an @{term:def:discriminant/isotropic-subgroup} if every class in it is @{term:def:discriminant/isotropic}. For the @{term:def:discriminant/bilinear-discriminant-form} alone, isotropy of $H$ means that the pairing vanishes on $H\times H$.
 :::
 
 ::: {.definition #def:discbil title="Discriminant bilinear forms" defines="discriminant bilinear form; disc-bil-b-z-simeq|$\mathbf{DiscBil}_{\bZ}^{\simeq}$; discriminant-bilinear-forms|discriminant bilinear forms"}
@@ -306,7 +306,7 @@ Their bilinearizations are $\operatorname{polar}(A_{L,q})$ in the sense of @def:
 Write $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ for their full subgroupoid in the groupoid of quadratic modules fibred over their value modules.
 :::
 
-Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the full subcategory of @{term:def:form-axioms/symmetric} integral @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}. The two constructions are functors on its core: an integral isometry transports the metric @{term:def:metric-dual/dual}, the two denominator ideals and the descended forms, and this transport respects composition.
+Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the @{term:def:subcategory} of @{term:def:form-axioms/symmetric} integral @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}. The two constructions are functors on its core: an integral isometry transports the metric @{term:def:metric-dual/dual}, the two denominator ideals and the descended forms, and this transport respects composition.
 $$
 \begin{aligned}
 \qty{\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}}^{\simeq}

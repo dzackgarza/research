@@ -6,7 +6,7 @@ Judgmental equality is relative to a formal language, an identity type to a chos
 
 ## The identification space {#sec-identification-space}
 
-Fix a model with local hom-objects and the reversible-cell core of @def:core. Write
+Fix a model with @{term:def:internal-hom/local-hom-objects} and the reversible-cell core of @def:core. Write
 $$
 \mathcal E(C,D)\subset[C,D]
 $$
@@ -14,10 +14,10 @@ for the full higher subcategory on equivalence functors, and write
 $$
 E(C,D)=\mathcal E(C,D)^\simeq
 $$
-for its core. The first retains noninvertible higher transformations; the second is a space. These are not interchangeable in homotopy quotients. The space $E(C,C)$ is the automorphism space under composition. An action of the whole higher category $\mathcal E(C,C)$ would require a separately specified higher categorical quotient.
+for its core. The first retains noninvertible higher transformations; the second is a space. These are not interchangeable in homotopy quotients. The space $E(C,C)$ is the automorphism space under composition. An action of the whole @{term:def:higher-category} $\mathcal E(C,C)$ would require a separately specified higher categorical quotient.
 
 ::: {.proposition #prop:identification-aut-invariance title="Full automorphism invariance cannot select special equivalences"}
-Suppose $\operatorname{Way}(C,D)$ is a replete subspace of $E(C,D)$, meaning a union of connected components, or equivalently a $(-1)$-truncated inclusion of spaces, and is invariant under all automorphisms of the endpoints. If it contains an equivalence, then it is all of $E(C,D)$.
+Suppose $\operatorname{Way}(C,D)$ is a @{term:def:replete-subcategory/replete} subspace of $E(C,D)$, meaning a union of connected components, or equivalently a $(-1)$-truncated inclusion of spaces, and is invariant under all automorphisms of the endpoints. If it contains an equivalence, then it is all of $E(C,D)$.
 :::
 
 ::: {.proof}
@@ -52,13 +52,13 @@ For a nontrivial discrete @{term:def:group/group} $G$, acting on itself by $(b,a
 :::
 
 ::: {.proof}
-The action is transitive. The @{term:def:group-orbit/stabilizer} of $1$ consists exactly of $(a,a)$ with $a\in G$. The full subgroupoid on $1$ is therefore the one-object groupoid with automorphism group $G$, and its inclusion into the action groupoid is fully faithful and essentially surjective. Its nerve is $BG$, with fundamental @{term:def:group/group} $G$, so it is not contractible.
+The action is transitive. The @{term:def:group-orbit/stabilizer} of $1$ consists exactly of $(a,a)$ with $a\in G$. The full subgroupoid on $1$ is therefore the one-object groupoid with @{term:def:endomorphism-monoid/automorphism-group} $G$, and its inclusion into the action groupoid is fully faithful and essentially surjective. Its nerve is $BG$, with fundamental @{term:def:group/group} $G$, so it is not contractible.
 
 For a discrete two-element category $C$, the equivalence functors form $G=S_2$. In the natural choice in which both endpoint maps identify this $BG$ with itself, the remaining homotopy @{term:def:fiber-over-point/fibre} is the @{term:def:fiber-over-point/fibre} of the diagonal $BG\to BG\times BG$, namely $\Omega BG\simeq G$, also noncontractible.
 :::
 
 ::: {.question #qst:equality-construction title="Can the intended canonical-identification predicate be constructed?"}
-For a fixed formal equality notion $\operatorname{Eq}$, which identification spaces, endpoint automorphism groups, quotient models and coherent endpoint maps make the predicate $Q^0(C,D)\simeq *$ reflexive, @{term:def:form-axioms/symmetric} and transitive, with a comparison
+For a fixed formal equality notion $\operatorname{Eq}$, which identification spaces, endpoint @{term:def:endomorphism-monoid/automorphism-groups}, quotient models and coherent endpoint maps make the predicate $Q^0(C,D)\simeq *$ reflexive, @{term:def:form-axioms/symmetric} and transitive, with a comparison
 $$
 \qty{Q^0(C,D)\simeq *}\simeq\operatorname{Eq}(C,D)?
 $$
@@ -68,7 +68,7 @@ Research question: [research#878](https://github.com/dzackgarza/research/issues/
 :::
 ## Presentation by the walking equivalence {#sec-walking-equivalence}
 
-In an established $(\infty,1)$ model the space of equivalence functors can be presented by equivalence data and then forgetting their inverse and coherences; the space of such coherent inverse data is contractible for an equivalence (@sec-inverse-data). The construction applies to the core with fully coherent inverse data. The comparison for an unbounded higher category retaining noninvertible transformations is @qst:unbounded-higher-family-classifier.
+In an established $(\infty,1)$ model the space of equivalence functors can be presented by equivalence data and then forgetting their inverse and coherences; the space of such coherent inverse data is contractible for an equivalence (@sec-inverse-data). The construction applies to the core with fully coherent inverse data. The comparison for an unbounded @{term:def:higher-category} retaining noninvertible transformations is @qst:unbounded-higher-family-classifier.
 
 ## Properties of the construction {#sec-equality-properties}
 

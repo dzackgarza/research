@@ -18,14 +18,14 @@ Let $(X,\mathcal O_X)=(X,C^\infty(X,\mathbb R))$ be as in @conv:calculus-complex
 :::
 
 ::: {.proof}
-A section $f+ig$ of $\mathcal O_X\otimes_{\mathbb R}\mathbb C$ near $x$ with $(f(x),g(x))\neq(0,0)$ has the inverse $(f-ig)(f^2+g^2)^{-1}$. Hence each stalk $\mathcal O_{X,x}\otimes_{\mathbb R}\mathbb C$ is a local ring with [maximal]{.other-sense} ideal $\mathfrak m_x\otimes_{\mathbb R}\mathbb C$, and $(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ is a locally ringed space over $\operatorname{Spec}\mathbb C$.
+A section $f+ig$ of $\mathcal O_X\otimes_{\mathbb R}\mathbb C$ near $x$ with $(f(x),g(x))\neq(0,0)$ has the inverse $(f-ig)(f^2+g^2)^{-1}$. Hence each @{term:def:stalk/stalk} $\mathcal O_{X,x}\otimes_{\mathbb R}\mathbb C$ is a local ring with [maximal]{.other-sense} ideal $\mathfrak m_x\otimes_{\mathbb R}\mathbb C$, and $(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ is a locally ringed space over $\operatorname{Spec}\mathbb C$.
 
-Let $T$ be a locally ringed space. A @{term:def:cells/morphism} $T\to\operatorname{Spec}\mathbb C$ over $\operatorname{Spec}\mathbb R$ is a homomorphism of $\mathbb R$-algebras $\mathbb C\to\mathcal O_T(T)$ [@stacks-01I1]. Together with a @{term:def:cells/morphism} $(q,q^\#)\colon T\to X$ it gives a homomorphism $q^{-1}(\mathcal O_X\otimes_{\mathbb R}\mathbb C)\to\mathcal O_T$. On the stalk at $t$, the preimage of $\mathfrak m_t$ contains $\mathfrak m_{q(t)}\otimes_{\mathbb R}\mathbb C$, which is [maximal]{.other-sense}, so the homomorphism is local. Conversely, a @{term:def:cells/morphism} $T\to(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ gives such a pair by composition. This is the universal property of the @{term:def:base-scheme/fiber-product}. $\square$
+Let $T$ be a locally ringed space. A @{term:def:cells/morphism} $T\to\operatorname{Spec}\mathbb C$ over $\operatorname{Spec}\mathbb R$ is a homomorphism of $\mathbb R$-algebras $\mathbb C\to\mathcal O_T(T)$ [@stacks-01I1]. Together with a @{term:def:cells/morphism} $(q,q^\#)\colon T\to X$ it gives a homomorphism $q^{-1}(\mathcal O_X\otimes_{\mathbb R}\mathbb C)\to\mathcal O_T$. On the @{term:def:stalk/stalk} at $t$, the preimage of $\mathfrak m_t$ contains $\mathfrak m_{q(t)}\otimes_{\mathbb R}\mathbb C$, which is [maximal]{.other-sense}, so the homomorphism is local. Conversely, a @{term:def:cells/morphism} $T\to(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ gives such a pair by composition. This is the universal property of the @{term:def:base-scheme/fiber-product}. $\square$
 :::
 
 ## Complex structures {#sec-calculus-complex-structures}
 
-::: {.definition #def:calculus-module-complex-structure title="Almost complex structures" defines="complex structure on an $\mathcal O_X$-module; complex-o-x-module|complex $\mathcal O_X$-module; e-j|$E_J$; almost complex scheme; almost complex structure; complex-structure-on-e|complex structure on $E$; almost-complex-scheme-x-c|almost complex scheme $X_{\mathbb C}$"}
+::: {.definition #def:calculus-module-complex-structure title="Almost complex structures" defines="complex structure on an $\mathcal O_X$-module; complex-o-x-module|complex $\mathcal O_X$-module; e-j|$E_J$; almost complex scheme; almost complex structure; complex-structure-on-e|complex structure on $E$; almost-complex-scheme-x-c|almost complex scheme $X_{\mathbb C}$; almost complex schemes"}
 Let $(X,\mathcal O_X)$ be a @{term:def:scheme-as-lrs/scheme} over $\operatorname{Spec}\mathbb R$ and let $E$ be an $\mathcal O_X$-module. A @{term:def:calculus-module-complex-structure/complex-structure-on-e} is an endomorphism
 $$
 J_E\in\operatorname{End}_{\mathcal O_X}(E),\qquad J_E^2=-\operatorname{id}_E.
@@ -41,10 +41,10 @@ $$
 so the action respects multiplication and its unit acts as $\operatorname{id}_E$. We call the pair $(E,J_E)$ a @{term:def:calculus-module-complex-structure/complex-o-x-module} and denote the resulting module by $E_J$. Its underlying sheaf of abelian @{term:def:group/groups} is $E$. In the setting of @conv:calculus-complex-setting, $\mathcal O_X\otimes_{\mathbb R}\mathbb C=\mathcal O_{X_{\mathbb C}}$ on the same underlying space, so $E_J$ is an $\mathcal O_{X_{\mathbb C}}$-module.
 
 An @{term:def:calculus-module-complex-structure/almost-complex-scheme-x-c} is a @{term:def:scheme-as-lrs/scheme} $(X,\mathcal O_X)$ with a complex structure $J$ on its tangent sheaf $\mathcal T_X$ over $(X,\mathcal O_X)$, and we write this as a pair $(X,J)$. We call $J$ an @{term:def:calculus-module-complex-structure/almost-complex-structure} on $X$.
-For a smooth real manifold with $\mathcal O_X=C^\infty_X$, this specializes to an almost complex structure on the tangent bundle [@Hel01, Ch. VIII, §1].
+For a smooth real manifold with $\mathcal O_X=C^\infty_X$, this specializes to an @{term:def:calculus-module-complex-structure/almost-complex-structure} on the tangent bundle [@Hel01, Ch. VIII, §1].
 :::
 
-For a complex module $(E,J)$ as in @def:calculus-module-complex-structure, we write $s\in E_J$ for a smooth complex section. More generally, $s\in E$ denotes a smooth complex section of an $\mathcal O_{X_{\mathbb C}}$-module $E$. For a holomorphic module, $s\in E^h$ denotes a section of the sheaf of holomorphic sections (@def:calculus-holomorphic-module).
+For a complex module $(E,J)$ as in @def:calculus-module-complex-structure, we write $s\in E_J$ for a smooth complex section. More generally, $s\in E$ denotes a smooth complex section of an $\mathcal O_{X_{\mathbb C}}$-module $E$. For a holomorphic module, $s\in E^h$ denotes a section of the sheaf of @{term:def:calculus-holomorphic-module/holomorphic-sections}.
 
 ::: {.remark #rmk:calculus-real-structures title="Real structures and descent" defines="real structure on a $\mathbb C$-scheme; real-structure-on-an-o-x-c-module|real structure on an $\mathcal O_{X_{\mathbb C}}$-module; re-e|$\operatorname{Re}(E)$; e-c|$E_{\mathbb C}$; e-r|$E_{\mathbb R}$"}
 Let $\sigma\colon\operatorname{Spec}\mathbb C\to\operatorname{Spec}\mathbb C$ be induced by complex conjugation. Given a $\mathbb C$-scheme $f\colon V\to\operatorname{Spec}\mathbb C$, a *real structure* on $V$ is an involutive @{term:def:isomorphism-of-objects/isomorphism} $\tau\colon V\to V$ of $\mathbb R$-schemes such that $f\circ\tau=\sigma\circ f$. This is a descent datum for $\mathbb C/\mathbb R$.
@@ -112,7 +112,7 @@ Moreover, $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ induces an $\mathcal O_X$-
 :::
 
 ::: {.remark #rmk:calculus-types title="Types on the tangent and cotangent sheaves" defines="$J_{\mathbb C}$; holomorphic tangent sheaf; holomorphic cotangent sheaf; t-p-q-x-c|$\mathcal T^{p,q}_{X_{\mathbb C}}$; omega-p-q-x-c|$\Omega^{p,q}_{X_{\mathbb C}}$; partial|$\partial$; bar-partial|$\bar\partial$; o-h-x-c|$\mathcal O^h_{X_{\mathbb C}}$; holomorphic function on an almost complex scheme; almost complex manifold"}
-An almost complex structure $J$ on $X$ (@def:calculus-module-complex-structure) induces a complexified endomorphism $J_{\mathbb C}\in\operatorname{End}_{\mathcal O_{X_{\mathbb C}}}(\mathcal T_{X_{\mathbb C}})$ by defining $J_{\mathbb C}(s\otimes z):=J(s)\otimes z$. Since $J_{\mathbb C}$ has eigenvalues $i,-i$, it induces eigensheaf decompositions (@rmk:calculus-eigensheaves) on the complexifications of the tangent and cotangent sheaves:
+An @{term:def:calculus-module-complex-structure/almost-complex-structure} $J$ on $X$ (@def:calculus-module-complex-structure) induces a complexified endomorphism $J_{\mathbb C}\in\operatorname{End}_{\mathcal O_{X_{\mathbb C}}}(\mathcal T_{X_{\mathbb C}})$ by defining $J_{\mathbb C}(s\otimes z):=J(s)\otimes z$. Since $J_{\mathbb C}$ has eigenvalues $i,-i$, it induces eigensheaf decompositions (@rmk:calculus-eigensheaves) on the complexifications of the tangent and cotangent sheaves:
 $$
 \mathcal T_{X_{\mathbb C}}:=\pi^*\mathcal T_X\cong\mathcal T^{1,0}_{X_{\mathbb C}}\oplus\mathcal T^{0,1}_{X_{\mathbb C}},\qquad
 \Omega_{X_{\mathbb C}}:=\pi^*\Omega_X\cong\Omega^{1,0}_{X_{\mathbb C}}\oplus\Omega^{0,1}_{X_{\mathbb C}}.
@@ -133,7 +133,7 @@ Correspondingly, if we denote the complexification of $d\colon\mathcal O_X\to\Om
 $$
 \partial\colon\mathcal O_{X_{\mathbb C}}\to\Omega^{1,0}_{X_{\mathbb C}},\qquad\bar\partial\colon\mathcal O_{X_{\mathbb C}}\to\Omega^{0,1}_{X_{\mathbb C}}.
 $$
-On $\Omega^{p,q}_{X_{\mathbb C}}$, the complexified exterior derivative
+On $\Omega^{p,q}_{X_{\mathbb C}}$, the complexified @{term:def:calculus-de-rham/exterior-derivative}
 $$
 d\colon\Omega^{p,q}_{X_{\mathbb C}}\to\textstyle\bigwedge^{p+q+1}\Omega_{X_{\mathbb C}}
 $$
@@ -149,17 +149,17 @@ Indeed, $\bar\partial(\sum_j b_j\,dz_j)=\sum_j\bar\partial(b_j)\wedge dz_j$, whi
 :::
 
 ::: {.proposition #prop:calculus-holomorphic-functions-local title="The holomorphic functions form a locally ringed space"}
-Let $(X,J)$ be an almost complex scheme with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is integrable (@def:calculus-integrable), it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is integrable (@def:calculus-integrable), it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
 :::
 
 ::: {.proof}
-The map $\bar\partial$ is a $\mathbb C$-linear derivation, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique [maximal]{.other-sense} ideal of the stalk. If $J$ is integrable, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
+The map $\bar\partial$ is a $\mathbb C$-linear derivation, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique [maximal]{.other-sense} ideal of the @{term:def:stalk/stalk}. If $J$ is integrable, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
 :::
 
 ## Integrability {#sec-calculus-integrability}
 
-::: {.definition #def:calculus-integrable title="Integrable almost complex structures and complex schemes" defines="integrable almost complex structure; integrable|integrable; complex scheme"}
-Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). We say $J$ is @def:calculus-integrable if the bracket of local sections of $\mathcal T^{0,1}_{X_{\mathbb C}}$ is again of type $(0,1)$ [@Huy05, Proposition 2.6.17]. In the smooth setting of @conv:calculus-complex-setting these are smooth sections. Equivalently,
+::: {.definition #def:calculus-integrable title="Integrable almost complex structures and complex schemes" defines="integrable almost complex structure; integrable|integrable; complex scheme; complex schemes"}
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. We say $J$ is @def:calculus-integrable if the bracket of local sections of $\mathcal T^{0,1}_{X_{\mathbb C}}$ is again of type $(0,1)$ [@Huy05, Proposition 2.6.17]. In the smooth setting of @conv:calculus-complex-setting these are smooth sections. Equivalently,
 $$
 [\mathcal T^{1,0}_{X_{\mathbb C}},\mathcal T^{1,0}_{X_{\mathbb C}}]_{\mathcal T_{X_{\mathbb C}}}\subseteq\mathcal T^{1,0}_{X_{\mathbb C}}.
 $$
@@ -169,7 +169,7 @@ We say that $(X,J)$ is a @{term:def:calculus-integrable/complex-scheme} if $J$ i
 :::
 
 ::: {.proposition #prop:calculus-integrable-criteria title="Integrability and the exterior derivative"}
-Let $(X,J)$ be an almost complex scheme with $X$ as in @conv:calculus-complex-setting. The following are equivalent:
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The following are equivalent:
 
 1. $J$ is integrable (@def:calculus-integrable);
 2. $d(\Omega^{p,q}_{X_{\mathbb C}})\subseteq\Omega^{p+1,q}_{X_{\mathbb C}}\oplus\Omega^{p,q+1}_{X_{\mathbb C}}$ for all $p,q$, that is, $d=\partial+\bar\partial$ (@rmk:calculus-types);
@@ -190,7 +190,7 @@ and the left side is $(\bar\partial\bar\partial f)(u,v)$ because $u,v$ are of ty
 :::
 
 ::: {.lemma #lem:calculus-nijenhuis title="Integrability in terms of the bracket on $\mathcal T_X$" defines="$N_J$"}
-Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). For sections $v,w\in\mathcal T_X$ put
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. For sections $v,w\in\mathcal T_X$ put
 $$
 N_J(v,w):=[J(v),J(w)]-J([J(v),w])-J([v,J(w)])-[v,w],
 $$
@@ -212,7 +212,7 @@ with $a,b\in\mathcal T_X$, and $a+i.b$ is in $\mathcal T^{0,1}_{X_{\mathbb C}}$ 
 ## Conjugate modules {#sec-calculus-conjugate}
 
 ::: {.definition #def:calculus-conjugate title="Conjugate modules" defines="conjugate structure sheaf; conjugate complex scheme; conjugate-o-x-c-module|conjugate $\mathcal O_{X_{\mathbb C}}$-module; conjugate-complex-o-x-module|conjugate complex $\mathcal O_X$-module; tau-e|$\tau_E$"}
-Let $(X,J)$ be a complex scheme (@def:calculus-integrable) and let $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ be the @{term:def:cells/morphism} induced by conjugation. We define the @{term:def:calculus-conjugate} $\overline{\mathcal O_{X_{\mathbb C}}}:=\mathcal O_{\overline{X_{\mathbb C}}}:=\tau^*\mathcal O_{X_{\mathbb C}}$ and the @{term:def:calculus-conjugate/conjugate-complex-scheme} $\overline X:=(X,\mathcal O_{\overline{X_{\mathbb C}}})$. Note that $\mathcal O_{\overline{X_{\mathbb C}}}$ is an $\mathcal O_{X_{\mathbb C}}$-module by the action $f.\overline g:=\overline{fg}$, and similarly $\mathcal O_{X_{\mathbb C}}$ is an $\overline{\mathcal O_{X_{\mathbb C}}}$-module with action $\overline f.g:=fg$.
+Let $(X,J)$ be a @{term:def:calculus-integrable/complex-scheme} and let $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ be the @{term:def:cells/morphism} induced by conjugation. We define the @{term:def:calculus-conjugate} $\overline{\mathcal O_{X_{\mathbb C}}}:=\mathcal O_{\overline{X_{\mathbb C}}}:=\tau^*\mathcal O_{X_{\mathbb C}}$ and the @{term:def:calculus-conjugate/conjugate-complex-scheme} $\overline X:=(X,\mathcal O_{\overline{X_{\mathbb C}}})$. Note that $\mathcal O_{\overline{X_{\mathbb C}}}$ is an $\mathcal O_{X_{\mathbb C}}$-module by the action $f.\overline g:=\overline{fg}$, and similarly $\mathcal O_{X_{\mathbb C}}$ is an $\overline{\mathcal O_{X_{\mathbb C}}}$-module with action $\overline f.g:=fg$.
 
 More generally, given an $\mathcal O_{X_{\mathbb C}}$-module $E$, the @{term:def:calculus-conjugate/conjugate-o-x-c-module} is defined as $\overline E:=\tau^*E=E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{\mathcal O_{X_{\mathbb C}}}$. Similarly, given an $\overline{\mathcal O_{X_{\mathbb C}}}$-module $F$, we define the $\mathcal O_{X_{\mathbb C}}$-module $\overline F:=\tau^*F=F\otimes_{\overline{\mathcal O_{X_{\mathbb C}}}}\mathcal O_{X_{\mathbb C}}$.
 
@@ -227,8 +227,8 @@ With $\eta$, $\bar\eta$ and $\tau^*$ as in @rmk:calculus-eigensheaves, we can wr
 
 ## Holomorphic maps and functions {#sec-calculus-holomorphic-maps}
 
-::: {.definition #def:calculus-holomorphic-map title="$J$-holomorphic maps" defines="$J$-holomorphic map; holomorphic map of complex schemes; j-holomorphic-map-f-colon-x-1-to-x-2|$J$-holomorphic map $f\colon X_1\to X_2$; holomorphic map"}
-Let $(X_1,J_1)$ and $(X_2,J_2)$ be two almost complex schemes (@def:calculus-module-complex-structure). A @{term:def:calculus-holomorphic-map/j-holomorphic-map-f-colon-x-1-to-x-2} is a @{term:def:cells/morphism} $(f,f^\#)\colon(X_1,\mathcal O_{X_1})\to(X_2,\mathcal O_{X_2})$ of $\mathbb R$-schemes whose differential satisfies
+::: {.definition #def:calculus-holomorphic-map title="$J$-holomorphic maps" defines="$J$-holomorphic map; holomorphic map of complex schemes; j-holomorphic-map-f-colon-x-1-to-x-2|$J$-holomorphic map $f\colon X_1\to X_2$; holomorphic map; holomorphic maps"}
+Let $(X_1,J_1)$ and $(X_2,J_2)$ be two @{term:def:calculus-module-complex-structure/almost-complex-schemes}. A @{term:def:calculus-holomorphic-map/j-holomorphic-map-f-colon-x-1-to-x-2} is a @{term:def:cells/morphism} $(f,f^\#)\colon(X_1,\mathcal O_{X_1})\to(X_2,\mathcal O_{X_2})$ of $\mathbb R$-schemes whose differential satisfies
 $$
 df\circ J_1-f^*J_2\circ df=0\in\operatorname{Hom}_{\mathcal O_{X_1}}(\mathcal T_{X_1},f^*\mathcal T_{X_2}),
 $$
@@ -240,7 +240,7 @@ is the induced endomorphism under [pullback]{.other-sense}, where we have used t
 :::
 
 ::: {.definition #def:calculus-holomorphic-function title="Holomorphic functions" defines="$\bar\partial_J$; j-holomorphic-function|$J$-holomorphic function; o-j-x-c|$\mathcal O^J_{X_{\mathbb C}}$; j-holomorphic|$J$-holomorphic; sheaf-of-j-holomorphic-holomorphic-functions-on-x|sheaf of $J$-holomorphic (holomorphic) functions on $X$"}
-Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). Recall that a smooth $\mathbb C$-valued function $f\in\mathcal O_{X_{\mathbb C}}$ can be regarded as a @{term:def:cells/morphism} $f\colon X_{\mathbb C}\to\mathbb A^1_{\mathbb C}$ [@stacks-01I1], and since $\mathbb A^1_{\mathbb C}$ is smooth, this yields a @{term:def:cells/morphism} $df\colon\mathcal T_{X_{\mathbb C}}\to f^*\mathcal T_{\mathbb A^1_{\mathbb C}}$. Since $\mathcal T_{\mathbb A^1_{\mathbb C}}$ is trivial, we can regard the differential as a map $df\colon\mathcal T_{X_{\mathbb C}}\to\mathcal O_{X_{\mathbb C}}$ and thus an element of $\mathcal T_{X_{\mathbb C}}^\vee\cong\Omega_{X_{\mathbb C}}$. Define
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. Recall that a smooth $\mathbb C$-valued function $f\in\mathcal O_{X_{\mathbb C}}$ can be regarded as a @{term:def:cells/morphism} $f\colon X_{\mathbb C}\to\mathbb A^1_{\mathbb C}$ [@stacks-01I1], and since $\mathbb A^1_{\mathbb C}$ is smooth, this yields a @{term:def:cells/morphism} $df\colon\mathcal T_{X_{\mathbb C}}\to f^*\mathcal T_{\mathbb A^1_{\mathbb C}}$. Since $\mathcal T_{\mathbb A^1_{\mathbb C}}$ is trivial, we can regard the differential as a map $df\colon\mathcal T_{X_{\mathbb C}}\to\mathcal O_{X_{\mathbb C}}$ and thus an element of $\mathcal T_{X_{\mathbb C}}^\vee\cong\Omega_{X_{\mathbb C}}$. Define
 
 \begin{align*}
 \bar\partial_J\colon\mathcal O_{X_{\mathbb C}}&\to\Omega^{0,1}_{X_{\mathbb C}}\\
@@ -254,7 +254,7 @@ $$
 :::
 
 ::: {.proposition #prop:calculus-j-holomorphic-functions title="The two sheaves of holomorphic functions agree"}
-For an almost complex scheme $(X,J)$, the operator of @def:calculus-holomorphic-function is $\bar\partial_J=-2i\,\bar\partial$, with $\bar\partial$ as in @rmk:calculus-types. Hence $\mathcal O^J_{X_{\mathbb C}}=\mathcal O^h_{X_{\mathbb C}}$.
+For an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$, the operator of @def:calculus-holomorphic-function is $\bar\partial_J=-2i\,\bar\partial$, with $\bar\partial$ as in @rmk:calculus-types. Hence $\mathcal O^J_{X_{\mathbb C}}=\mathcal O^h_{X_{\mathbb C}}$.
 :::
 
 ::: {.proof}

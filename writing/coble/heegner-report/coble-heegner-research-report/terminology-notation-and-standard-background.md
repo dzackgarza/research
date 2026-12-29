@@ -6,11 +6,11 @@ The ground field is $\bC$.
 In this chapter, @{term:def:lattice/lattices} are @{term:def:free-module/free} abelian @{term:def:group/groups} of finite @{term:def:rank-of-free-module/rank} equipped with a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} bilinear form.
 The K3 @{term:def:lattice/lattice} is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is @{term:def:definiteness/negative-definite}.
 If $M$ is a @{term:def:lattice/lattice}, then $M(n)$ denotes the same abelian @{term:def:group/group} with its bilinear form multiplied by $n$.
-For a hyperbolic lattice $M$, $O^+(M)$ @{term:def:group-orbit/preserves} a chosen component of its @{term:not:reflection-groups-sign-convention/positive-cone}. For @{term:def:signature} $(2,n)$, it @{term:def:group-orbit/preserves} a chosen component of the space of oriented positive two-planes, equivalently the type-IV @{term:def:hsd-period-domain/domain} $\bD(M)$ below.
+For a @{term:not:reflection-groups-sign-convention} $M$, $O^+(M)$ @{term:def:group-orbit/preserves} a chosen component of its @{term:not:reflection-groups-sign-convention/positive-cone}. For @{term:def:signature} $(2,n)$, it @{term:def:group-orbit/preserves} a chosen component of the space of oriented positive two-planes, equivalently the type-IV @{term:def:hsd-period-domain/domain} $\bD(M)$ below.
 
-For an even lattice $M$, its discriminant group and discriminant quadratic form are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
+For an @{term:def:even-lattice} $M$, its @{term:def:metric-dual/discriminant-group} and @{term:def:discquad} are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
 
-A primitive embedding is an embedding whose @{term:def:kernel-cokernel/cokernel} is torsion [free]{.other-sense}.
+A @{term:def:primitive-embedding} is an embedding whose @{term:def:kernel-cokernel/cokernel} is torsion [free]{.other-sense}.
 The classification and gluing theory of @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattices} are used in the sense of Nikulin [@Nik80].
 
 ## Surface singularities and covers {#sec-surface-terminology}
@@ -41,11 +41,11 @@ In particular, an slc pair is tested by requiring the normalized pair with condu
 
 ## K3, Enriques, and Coble terminology {#sec-surface-classes}
 
-A K3 surface is a smooth projective surface $X$ with $K_X\sim0$ and $H^1(X,\mathcal O_X)=0$.
-An Enriques surface is a smooth projective surface $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
+A @{term:def:k3-surface/k3-surface} is a @{term:def:smooth-projective-surface} $X$ with $K_X\sim0$ and $H^1(X,\mathcal O_X)=0$.
+An @{term:def:enriques-surface} is a @{term:def:smooth-projective-surface} $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
 
 ::: {.definition #def:singular-coble title="singular Coble quotient" defines="singular Coble quotient"}
-A @{term:def:singular-coble} is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic @{term:def:endomorphism-monoid/involution} that fixes the singular point and is otherwise @{term:def:free-module/free} in codimension one.
+A @{term:def:singular-coble} is a normal rational surface $V^\sharp$ obtained as the quotient of a @{term:def:k3-surface/k3-surface} $X^\sharp$ with one $A_1$-singularity by a nonsymplectic @{term:def:endomorphism-monoid/involution} that fixes the singular point and is otherwise @{term:def:free-module/free} in codimension one.
 The quotient has one singularity of type $\frac{1}{4}(1,1)$.
 :::
 
@@ -87,9 +87,9 @@ $$
 
 If $\Gamma\subset O^+(T)$ is @{term:def:hsd-arithmetic-subgroup/arithmetic}, the quotient $\Gamma\backslash\bD(T)$ is a quasi-projective @{term:def:hsd-orthogonal-modular-form/orthogonal} modular variety.
 For a negative vector $r\in T$, the @{term:def:codomain-of-a-map/image} of $\bD(T)\intersect r^\perp$ is a Heegner divisor or arrangement divisor.
-See [@BB66; @Loo02] for the compactification theory and [@Nik80; @Nam85] for the relevant Enriques lattice geometry.
+See [@BB66; @Loo02] for the compactification theory and [@Nik80; @Nam85] for the relevant @{term:def:enriques-lattice} geometry.
 
-A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line in $T$ determines a zero-dimensional Baily--Borel @{term:def:hsd-boundary-component}, called a $0$-cusp. A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane determines a one-dimensional @{term:def:hsd-boundary-component}, called a $1$-cusp. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbit}, not merely the rational isotropic subspace, is part of the cusp datum.
+A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line in $T$ determines a zero-dimensional Baily--Borel @{term:def:hsd-boundary-component}, called a $0$-cusp. A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane determines a one-dimensional @{term:def:hsd-boundary-component}, called a $1$-cusp. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbit}, not merely the rational @{term:def:isotropic-subspace}, is part of the cusp datum.
 
 ## Reflection theory {#sec-reflection-terminology}
 
@@ -104,18 +104,18 @@ The vector $r$ is a root if $w_r\in O(M)$. For @{term:def:saturation/primitive} 
 
 A Coxeter chamber is a fundamental chamber for a @{term:def:reflection/reflection-group} acting on the @{term:not:reflection-groups-sign-convention/positive-cone}.
 Its codimension-one @{term:not:coxeter-polytope-faces/walls} are perpendicular to simple roots.
-A maximal parabolic subdiagram determines an @{term:def:isotropic-subspace/isotropic} ray and hence a Type II direction.
-An elliptic subdiagram determines a Type III @{term:def:closed-cone/cone}.
+A @{term:def:parabolic-subdiagram} determines an @{term:def:isotropic-subspace/isotropic} ray and hence a Type II direction.
+An @{term:def:elliptic-subdiagram} determines a Type III @{term:def:closed-cone/cone}.
 The terminology and algorithms are those of Vinberg [@Vin72; @Vin75].
 
 ## Degenerations and integral-affine structures {#sec-degeneration-terminology}
 
-A Kulikov model is a semistable $K$-trivial model of a degeneration of K3 surfaces [@Kul77; @PP81].
-Type II degenerations have dual complex a segment; Type III degenerations have dual complex a $2$-sphere.
-Type III dual complexes carry [canonical]{.other-sense} integral-affine structures with singularities [@Eng18; @EF21; @GHK15a].
+A @{term:def:kulikov-model} is a semistable $K$-trivial model of a degeneration of @{term:def:k3-surface/k3-surfaces} (see [@Kul77; @PP81]).
+Type II degenerations have @{term:def:dual-complex} a segment; Type III degenerations have @{term:def:dual-complex} a $2$-sphere.
+Type III @{term:def:dual-complex/dual-complexes} carry [canonical]{.other-sense} integral-affine structures with singularities [@Eng18; @EF21; @GHK15a].
 
-A divisor model is a Kulikov or dlt model carrying a @{term:def:nef-cone/nef} extension of the distinguished divisor.
-Its integral-affine @{term:def:numerical-polarization/polarization} is a weighted balanced graph on the dual complex [@ABE22; @AE22].
+A @{term:def:coble-divisor-model} is a Kulikov or @{term:def:dlt-model} carrying a @{term:def:nef-cone/nef} extension of the distinguished divisor.
+Its integral-affine @{term:def:numerical-polarization/polarization} is a weighted balanced graph on the @{term:def:dual-complex} (see [@ABE22; @AE22]).
 A visible curve is a curve class represented by a path joining affine singularities with parallel monodromy.
 Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ singularity.
 
@@ -124,6 +124,6 @@ Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ si
 A KSBA @{term:def:ksba-compactification/stable-pair} $(X,B)$ is a @{term:def:projective-variety/projective} deminormal pair such that $(X,B)$ is slc and $K_X+B$ is @{term:def:ample-line-bundle} and $\bQ$-Cartier [@Kol23a].
 For small-coefficient polarized Calabi--Yau pairs, boundedness and independence of sufficiently small $\epsilon$ are used in the form of [@KX20; @Bir23].
 
-A toroidal compactification is defined by compatible rational polyhedral fans at the @{term:def:hsd-boundary-component/rational-boundary-components}.
-A semitoroidal compactification is defined by compatible semifans; @{term:def:closed-cone/cones} may have infinitely many rational generators [@Loo02; @AE23].
-A generalized Coxeter semifan is obtained from a Coxeter fan by removing the @{term:not:coxeter-polytope-faces/walls} generated entirely by roots that do not occur in the stable-pair combinatorics [@AET23; @AEGS25].
+A @{term:def:toroidal-compactification} is defined by compatible rational polyhedral fans at the @{term:def:hsd-boundary-component/rational-boundary-components}.
+A @{term:def:semitoroidal-compactification} is defined by compatible @{term:def:semitoroidal-compactification/semifans}; @{term:def:closed-cone/cones} may have infinitely many rational generators [@Loo02; @AE23].
+A @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} is obtained from a Coxeter fan by removing the @{term:not:coxeter-polytope-faces/walls} generated entirely by roots that do not occur in the stable-pair combinatorics [@AET23; @AEGS25].

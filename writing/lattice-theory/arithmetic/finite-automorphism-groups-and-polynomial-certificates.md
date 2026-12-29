@@ -2,7 +2,7 @@
 
 ## Completeness as infeasibility
 
-Let $G$ be a finite undirected graph with $n$ vertices, and let
+Let $G$ be a finite @{term:def:free-category/undirected-graph} with $n$ vertices, and let
 $H=\langle a_1,\ldots,a_m\rangle\leq\operatorname{Aut}(G)$.
 
 Drecun constructs a polynomial system

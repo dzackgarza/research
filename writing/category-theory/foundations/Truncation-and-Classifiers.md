@@ -15,8 +15,8 @@ Let $U\colon\mcs\to\mcc$ be a forgetful functor.
 - A general $U$ may forget stuff [@BS07, §2; @nlab:stuff_structure_property].
 
 Repleteness is separate from these conditions.
-If $U$ is fully faithful, then it induces an @{term:def:equivalence-of-objects} from $\mcs$ to its @{term:def:replete-subcategory/replete} full essential image in $\mcc$.
-An isomorphism-invariant property $P$ of objects of $\mcc$ defines the replete full subcategory $\mcc_P$ spanned by the objects satisfying $P$.
+If $U$ is fully faithful, then it induces an @{term:def:equivalence-of-objects} from $\mcs$ to its @{term:def:replete-subcategory/replete} full @{term:def:replete-subcategory/essential-image} in $\mcc$.
+An isomorphism-invariant property $P$ of objects of $\mcc$ defines the @{term:def:property-structure-stuff/replete-full-subcategory} $\mcc_P$ spanned by the objects satisfying $P$.
 :::
 
 ::: {.proposition #prop:forgetful-homotopy-fibers title="Forgetfulness read from homotopy fibers"}
@@ -42,7 +42,7 @@ Several nonisomorphic choices may lie over the same $X$.
 A @{term:def:cells/morphism} in $\mcs$ must preserve the @{term:def:chosen-structure}.
 
 For example, the unit of a @{term:def:semigroup-monoid/monoid} is part of its structure.
-Although a two-sided unit is unique when it exists, a @{term:def:semigroup-monoid} homomorphism between unital semigroups need not preserve it.
+Although a two-sided unit is unique when it exists, a @{term:def:semigroup-monoid} homomorphism between unital @{term:def:semigroup-monoid/semigroups} need not preserve it.
 Hence $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full.
 :::
 

@@ -16,7 +16,7 @@ Its Gram matrix in the @{term:def:based-module} $\{\alpha_s\}$ is $G$ with $G_{s
 The source [@Hum90, §5.3] uses $B(\alpha_s,\alpha_t)=-\cos(\pi/m(s,t))$, so $B(\alpha_s,\alpha_s)=1$ and $b=-2B$.
 Every definiteness statement quoted from that source is therefore read here with the sign reversed, in the convention of @def:definiteness.
 
-The data are those of a @{term:def:coxeter-form/coxeter-graph}: a finite undirected graph on $S$ whose @{term:def:coxeter-diagram-edge/edges} are labelled by integers at least $3$ or by $\infty$, with $m(s,t)=2$ for distinct vertices joined by no @{term:def:coxeter-diagram-edge/edge} and $m(s,s)=1$ [@Hum90, §2.3].
+The data are those of a @{term:def:coxeter-form/coxeter-graph}: a finite @{term:def:free-category/undirected-graph} on $S$ whose @{term:def:coxeter-diagram-edge/edges} are labelled by integers at least $3$ or by $\infty$, with $m(s,t)=2$ for distinct vertices joined by no @{term:def:coxeter-diagram-edge/edge} and $m(s,s)=1$ [@Hum90, §2.3].
 
 For each $s$ the @{term:def:reflection-in-a-vector/reflection}
 $$
@@ -86,7 +86,7 @@ $$
 C=\{\lambda\in V\mid b(\lambda,\alpha_s)<0\ \text{for all}\ s\in S\}.
 $$
 
-- The @{term:def:signature} condition. The form $b$ is @{term:def:hyperbolic-coxeter/hyperbolic}, equivalently of Lorentzian signature, when its @{term:def:signature} is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a @{term:def:lattice/lattice} is called @{term:def:hyperbolic-coxeter/hyperbolic}.
+- The @{term:def:signature} condition. The form $b$ is @{term:def:hyperbolic-coxeter/hyperbolic}, equivalently of @{term:def:definiteness/lorentzian-signature}, when its @{term:def:signature} is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a @{term:def:lattice/lattice} is called @{term:def:hyperbolic-coxeter/hyperbolic}.
   The term @{term:def:hyperbolic-coxeter/lorentzian} for a form with exactly one positive square is the usage of [@CS10, Ch. 27].
 
 - The condition of [@Hum90, §6.8]. The system $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} when $b$ has @{term:def:signature} $(1,n-1,0)$ and, in addition, $b(\lambda,\lambda)>0$ for every $\lambda\in C$.
@@ -125,7 +125,7 @@ A @{term:def:coxeter-system-in-lattice} (@def:coxeter-group) over $R$ is a tripl
 
 - a @{term:def:lattice/lattice} $L$ over $R$, and
 
-- a primitive embedding $\iota\colon\langle\Phi\rangle\hookrightarrow L$ in the sense of @def:primitive-embedding.
+- a @{term:def:primitive-embedding} $\iota\colon\langle\Phi\rangle\hookrightarrow L$ in the sense of @def:primitive-embedding.
 
 A @{term:def:cells/morphism} $(\Phi_1,L_1,\iota_1)\to(\Phi_2,L_2,\iota_2)$ is a pair $(u,g)$ consisting of a @{term:def:cells/morphism} $u\colon\langle\Phi_1\rangle\to\langle\Phi_2\rangle$ of $\mathbf{Lat}_R$ sending $\Phi_1$ into $\Phi_2$ and a @{term:def:cells/morphism} $g\colon L_1\to L_2$ of $\mathbf{Lat}_R$, such that the square
 
@@ -161,5 +161,5 @@ The determinant formula and the criterion are @prop:embedding-index applied to $
 
 For @{term:def:saturation/primitive} $\iota$, let $Q\definedas L/\iota(\langle\Phi\rangle)$.
 Primitivity of $\iota$ in the sense of @def:primitive-embedding is exactly that $Q$ is torsion-free, and equal @{term:def:rank-of-free-module/ranks} give $\rank Q=\rank L-\rank\langle\Phi\rangle=0$, the @{term:def:rank-of-free-module/ranks} being additive in a @{term:def:exact-complex/short-exact-sequence} of @{term:def:cyclic-module/finitely-generated-modules} over the [domain]{.other-sense} $\ZZ$.
-A finitely generated torsion-free module of @{term:def:rank-of-free-module/rank} $0$ is $0$, hence $Q=0$ and $\iota$ is surjective, so it is an isometry by the criterion above.
+A finitely generated @{term:def:torsion-free-module} of @{term:def:rank-of-free-module/rank} $0$ is $0$, hence $Q=0$ and $\iota$ is surjective, so it is an isometry by the criterion above.
 :::

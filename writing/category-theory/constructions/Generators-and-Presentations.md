@@ -4,7 +4,7 @@ Fix a commutative ring $R$.
 
 ## Generating frames {#sec-generating-frames}
 
-::: {.definition #def:generating-frame title="Generating frames" defines="$\operatorname{GenFrame}_I(R)$; generating frame; generating family; generating-frames|generating frames"}
+::: {.definition #def:generating-frame title="Generating frames" defines="$\operatorname{GenFrame}_I(R)$; generating frame; generating family; generating-frames|generating frames; initial-generating-frames|Generating frames"}
 
 Fix a set $I$ and write $R^{(I)}$ for the @{term:def:free-module/free} $R$-module on $I$.
 The under-category (@def:comma-category) $\qty{R^{(I)}\downarrow R\text{-}\mathbf{Mod}}$ has objects the pairs $(M,s)$ with $s\colon R^{(I)}\to M$ an $R$-linear map, and a @{term:def:cells/morphism} $(M,s)\to(N,t)$ is an $R$-linear map $f\colon M\to N$ satisfying $fs=t$ [@stacks-001H].
@@ -47,7 +47,7 @@ An object of the homotopy @{term:def:fiber-over-point/fibre} is $((N,t),\varphi)
 ::: {.definition #def:coordinatized-module title="The two morphism conventions" defines="$\operatorname{Coord}_I(R)$"}
 
 Let @{term:def:coordinatized-module} be the category with the same objects as $\operatorname{GenFrame}_I(R)$ in which a @{term:def:cells/morphism} $(M,s)\to(N,t)$ is an arbitrary $R$-linear map $M\to N$.
-Its projection to $R\text{-}\mathbf{Mod}$ is fully faithful, so it is an equivalence (@def:equivalence-of-objects) onto the replete full subcategory of modules admitting an $I$-indexed @{term:def:generating-frame/generating-frame}, and by @def:property-structure-stuff it describes a property.
+Its projection to $R\text{-}\mathbf{Mod}$ is fully faithful, so it is an equivalence (@def:equivalence-of-objects) onto the @{term:def:property-structure-stuff/replete-full-subcategory} of modules admitting an $I$-indexed @{term:def:generating-frame/generating-frame}, and by @def:property-structure-stuff it describes a property.
 The identity on objects and the inclusion on @{term:def:cells/morphisms} give a faithful functor
 $$
 \operatorname{GenFrame}_I(R)\too\operatorname{Coord}_I(R).
@@ -67,7 +67,7 @@ If $s$ and $t$ are @{term:def:isomorphism-of-objects/isomorphisms}, the lift is 
 
 Let $b$ be an $R$-valued bilinear form on $M$.
 The @{term:def:pullback-square} $s^*b$ has Gram matrix $G_s=(b(s(e_i),s(e_j)))_{i,j\in I}$.
-For $u\in\Aut_R(R^{(I)})$ with matrix $P$, the generating frame $su$ satisfies
+For $u\in\Aut_R(R^{(I)})$ with matrix $P$, the @{term:def:generating-frame/generating-frame} $su$ satisfies
 $$
 G_{su}=P^{\mathsf T}G_sP.
 $$
@@ -79,7 +79,7 @@ Projectivity of $R^{(I)}$ lifts $fs$ through the surjection $t$; in the finite c
 
 For nonuniqueness take $R\ne0$, $I=\{1,2\}$, $M=N=R$, $s=t\colon(a,b)\mapsto a$, and $f=\id_R$. Both $A=\id_{R^2}$ and $A'=\operatorname{diag}(1,0)$ lift $f$.
 For the Gram identity, bilinearity gives $b(su(e_i),su(e_j))=\sum_{k,l}P_{ki}G_{s,kl}P_{lj}$. Each sum is finite because the $i$th and $j$th columns of $P$ have finite support. Thus the identity holds for arbitrary $I$; its finite case is @prop:gram-congruence.
-Generating frames need not lie in one $\Aut_R(R^{(I)})$-orbit: for $R=\bZ$, $I=\{1\}$ and $M=\bZ/5\bZ$, the surjections $s(1)=\bar1$ and $s'(1)=\bar2$ cannot satisfy $s'=su$, since $u=\pm1$.
+@{term:def:generating-frame/initial-generating-frames} need not lie in one $\Aut_R(R^{(I)})$-orbit: for $R=\bZ$, $I=\{1\}$ and $M=\bZ/5\bZ$, the surjections $s(1)=\bar1$ and $s'(1)=\bar2$ cannot satisfy $s'=su$, since $u=\pm1$.
 :::
 
 ::: {.definition #def:cyclic-module title="Cyclic and finitely generated modules" defines="cyclic module; finitely generated module; cyclic-modules|cyclic modules; finitely-generated-modules|finitely generated modules; cyclic; finitely generated"}
@@ -92,8 +92,8 @@ Finite generation is the property of @def:module-subcategories that asserts that
 ::: {.definition #def:finite-module title="Finiteness of the underlying set" defines="finite underlying set"}
 
 Finiteness of the @{term:def:concrete-category/underlying-set} is a @{term:def:property-structure-stuff} of objects (@def:property-structure-stuff) of $\mathbf{Set}$; the modules with @{term:def:finite-module} are its @{term:def:pullback-square} along the underlying-set functor $R\text{-}\mathbf{Mod}\to\mathbf{Set}$ in the sense of @def:axiom-through-functor.
-A module with finite underlying set is finitely generated: its entire underlying set is a finite generating set. The converse fails.
-Over $R=\bZ$: the module $\bZ$ is @{term:def:module-subcategories} and has infinite underlying set, $\bQ/\bZ$ has infinite underlying set and admits no finite @{term:def:generating-frame/generating-frame}, and $\bZ/n\bZ$ has both properties.
+A module with @{term:def:finite-module} is finitely generated: its entire @{term:def:concrete-category/underlying-set} is a finite generating set. The converse fails.
+Over $R=\bZ$: the module $\bZ$ is @{term:def:module-subcategories} and has infinite @{term:def:concrete-category/underlying-set}, $\bQ/\bZ$ has infinite @{term:def:concrete-category/underlying-set} and admits no finite @{term:def:generating-frame/generating-frame}, and $\bZ/n\bZ$ has both properties.
 :::
 
 ## Presentations {#sec-presentations}
@@ -111,7 +111,7 @@ The module $M$ is @{term:def:finite-presentation/finitely-presented} if it admit
 
 ::: {.definition #def:presentation-category title="The category of finite presentations" defines="category of finite presentations; operatorname-finpres-r|$\operatorname{FinPres}(R)$"}
 
-Let @{term:def:presentation-category/operatorname-finpres-r} be the category whose objects are the @{term:def:finite-presentation/finite-presentations} of @def:finite-presentation and whose @{term:def:cells/morphisms} are the commutative diagrams
+Let @{term:def:presentation-category/operatorname-finpres-r} be the category whose objects are the @{term:def:finite-presentation/finite-presentations} of @def:finite-presentation and whose @{term:def:cells/morphisms} are the @{term:def:commutative-diagram/commutative-diagrams}
 
 \begin{tikzcd}
 R^{m} \arrow[r,"d_M"] \arrow[d,"A_1"'] &
@@ -153,7 +153,7 @@ So the pair $(A_1,A_0)$ of @prop:presentation-lift is not determined by $f$.
 
 Let $(A_1,A_0)$ and $(A_1',A_0')$ be @{term:def:cells/morphisms} of $\operatorname{FinPres}(R)$ between the same two @{term:def:finite-presentation/finite-presentations}, both over $f\colon M\to N$.
 Extend the presentation of $M$ to a @{term:def:resolution/projective-resolution} $P$ of $M$ with $P_1\to P_0$ equal to $d_M$, and the presentation of $N$ to a resolution $Q$ of $N$ with $Q_1\to Q_0$ equal to $d_N$.
-Then each of the two @{term:def:cells/morphisms} extends to a @{term:def:chain-complexes/chain-map} $P\to Q$ over $f$, and any two such chain maps are chain homotopic.
+Then each of the two @{term:def:cells/morphisms} extends to a @{term:def:chain-complexes/chain-map} $P\to Q$ over $f$, and any two such @{term:def:chain-complexes/chain-maps} are chain homotopic.
 In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m'}$.
 :::
 
@@ -166,12 +166,12 @@ Since $P_2$ is @{term:def:projective-module/projective}, it lifts along $Q_2\two
 The higher @{term:def:graded-object/degrees} follow by the same induction as in the proof of @thm:resolution-comparison.
 The same argument extends $(A_1',A_0')$.
 Both @{term:def:chain-complexes/chain-maps} lift $f$, so they are chain homotopic by @thm:resolution-comparison.
-A chain homotopy $s$ satisfies $f_0-f_0'=d^Q_1s_0$ in @{term:def:graded-object/degree} $0$, because $P_{-1}=0$, and this is the last assertion with $h_0=s_0$.
+A @{term:def:chain-homotopy-equivalence} $s$ satisfies $f_0-f_0'=d^Q_1s_0$ in @{term:def:graded-object/degree} $0$, because $P_{-1}=0$, and this is the last assertion with $h_0=s_0$.
 :::
 
 ::: {.definition #def:fp-n title="Modules of type $FP_n$" defines="type $FP_n$"}
 
-For $n\ge0$, an $R$-module $M$ is of @{term:def:fp-n} if it admits a projective resolution (@def:resolution)
+For $n\ge0$, an $R$-module $M$ is of @{term:def:fp-n} if it admits a @{term:def:resolution/projective-resolution}
 $$
 \cdots\too P_1\too P_0\too M\too0
 $$

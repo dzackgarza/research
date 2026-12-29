@@ -3,7 +3,7 @@
 All @{term:def:lattice/lattices} in this section have @{term:def:form-axioms/symmetric} pairing.
 
 For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement @{term:def:kernel-cokernel}.
-When $v$ is @{term:def:isotropic-subspace/isotropic}, $v^{\perp_L}$ is [degenerate]{.other-sense} with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
+When $v$ is @{term:def:isotropic-subspace/isotropic}, $v^{\perp_L}$ is [degenerate]{.other-sense} with @{term:def:nondegenerate-reduction/nondegenerate-reduction} $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
 
 ::: {.proposition #prop:primitive-isotropic-complement title="Primitive isotropic complements"}
 
@@ -39,7 +39,7 @@ L_\bQ .
 \end{tikzcd}
 
 Hence $\radic(v^{\perp_L})$ is the @{term:def:pullback-square} of $\bQ v\injects v^{\perp_{L_\bQ}}$ along $v^{\perp_L}\injects v^{\perp_{L_\bQ}}$, so $\bar{\lambda}_v$ is an @{term:def:isomorphism-of-objects/isomorphism}.
-The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its @{term:def:kernel-cokernel} is that same zero-value object.
+The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed @{term:def:nondegenerate-reduction/nondegenerate-reduction}. Its @{term:def:kernel-cokernel} is that same zero-value object.
 :::
 
 ::: {.proposition #prop:isotropic-complement-embedding title="Splitting an isotropic orthogonal complement"}
@@ -394,7 +394,7 @@ The commutativity of the square follows, and restricting to $g\in\Stab_{\Orth(L)
 
 ::: {.corollary #cor:isotropic-reduction-stabilizer title="The parabolic stabilizer action on the discriminant subquotient"}
 
-Let the data and hypotheses be those of @thm:isotropic-reduction-discriminant, put $Q_0=\rho_L(\Orth(L))$ for the discriminant representation $\rho_L$ of @def:discriminant-rep, and let
+Let the data and hypotheses be those of @thm:isotropic-reduction-discriminant, put $Q_0=\rho_L(\Orth(L))$ for the @{term:def:discriminant-rep/discriminant-representation} $\rho_L$ of @def:discriminant-rep, and let
 $$
 C\definedas\ker\qty(\Stab_{Q_0}\qty(D(P))\too\Aut\qty(D(P)^{\perp}/D(P))).
 $$

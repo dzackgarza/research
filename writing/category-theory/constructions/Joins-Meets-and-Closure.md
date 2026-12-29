@@ -3,7 +3,7 @@
 ## The inclusion preorder
 
 Fix a $\mathcal U$-small category $C$.
-Let $\operatorname{RFull}(C)$ be the preorder of replete full subcategories of $C$, ordered by inclusion.
+Let $\operatorname{RFull}(C)$ be the @{term:def:preorder-category} of @{term:def:replete-subcategory/replete} @{term:def:subcategory/full-subcategories} of $C$, ordered by inclusion.
 Equivalently, its elements are isomorphism-invariant properties of objects of $C$, ordered by implication.
 
 ::: {.definition #def:replete-full-meet title="Meets" defines="meet of replete full subcategories"}
@@ -33,7 +33,7 @@ Thus disjunction of two object properties is a valid property and defines a @{te
 ## Closure under specified operations
 
 Suppose a family of operations on subcategories has been specified.
-The closure of a family $\{A_i\}$ is the meet in $\operatorname{RFull}(C)$ of all replete full subcategories containing every $A_i$ and [closed]{.other-sense} under those operations.
+The closure of a family $\{A_i\}$ is the meet in $\operatorname{RFull}(C)$ of all @{term:def:replete-subcategory/replete} @{term:def:subcategory/full-subcategories} containing every $A_i$ and [closed]{.other-sense} under those operations.
 Since $C$ is $\mathcal U$-small, this collection is a $\mathcal U$-set.
 
 ## Partitions of a fixed set
@@ -46,5 +46,5 @@ A total order on $X$ supplies additional data. An arc connects consecutive eleme
 ## Categories of structured objects
 
 The compatible combination of forgetful functors $U\colon\mathcal A\to C$ and $V\colon\mathcal B\to C$ is the pseudo-pullback $\mathcal A\times_C\mathcal B$ from @sec-pullback-cat.
-When both functors identify replete full subcategories, this pseudo-pullback represents their meet in $\operatorname{RFull}(C)$.
-A general pair of forgetful functors specifies structured objects over $C$ and hence lies outside that preorder.
+When both functors identify @{term:def:replete-subcategory/replete} @{term:def:subcategory/full-subcategories}, this pseudo-pullback represents their meet in $\operatorname{RFull}(C)$.
+A general pair of forgetful functors specifies structured objects over $C$ and hence lies outside that @{term:def:preorder-category}.
