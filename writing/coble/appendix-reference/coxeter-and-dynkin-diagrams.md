@@ -2,9 +2,9 @@
 
 Conventions:
 
-1. White vertices: $v^2 = -2$.
+1. @{term:def:coxeter-vinberg-diagram/initial-white} vertices: $v^2 = -2$.
 
-2. Black vertices: $v^2 = -4$.
+2. @{term:def:coxeter-vinberg-diagram/initial-black} vertices: $v^2 = -4$.
 
 ## Classical and affine Dynkin diagrams
 

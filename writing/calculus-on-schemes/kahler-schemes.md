@@ -1,6 +1,6 @@
 # Kähler schemes {#sec-calculus-kahler-schemes}
 
-The @{term:def:scheme-as-lrs/scheme} $X$ and its complexification are as in @conv:calculus-complex-setting. For an $\mathcal O_X$-module $E$ with connection $\nabla$, the @{term:cons:calculus-induced-connections/induced-connections} $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(E)$ and on $(E\otimes_{\mathcal O_X}E)^\vee$ are as in @cons:calculus-induced-connections:
+The @{term:def:scheme-as-lrs/scheme} $X$ and its complexification are as in @conv:calculus-complex-setting. For an $\mathcal O_X$-module $E$ with @{term:def:calculus-connection} $\nabla$, the @{term:cons:calculus-induced-connections/induced-connections} $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(E)$ and on $(E\otimes_{\mathcal O_X}E)^\vee$ are as in @cons:calculus-induced-connections:
 
 \begin{align*}
 (\tilde\nabla_vF)(s)&=\nabla_v(F(s))-F(\nabla_v(s)),\\
@@ -11,7 +11,7 @@ The @{term:def:scheme-as-lrs/scheme} $X$ and its complexification are as in @con
 ## Kähler structures on modules {#sec-calculus-kahler-structures}
 
 ::: {.definition #def:calculus-kahler-structure title="Kähler structures" defines="Kähler structure on an $\mathcal O_X$-module with connection; almost complex Riemannian scheme; kahler-structure|Kähler structure"}
-Let $(X,J,g)$ be an @{term:def:calculus-kahler-structure/almost-complex-riemannian-scheme}, an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with a Riemannian metric $g$ (@def:calculus-metric-module), and let $(E,\nabla^E,J^E)$ be an $\mathcal O_X$-module with connection (@def:calculus-connection) and a complex structure. We say $E$ admits a @{term:def:calculus-kahler-structure/kahler-structure} if
+Let $(X,J,g)$ be an @{term:def:calculus-kahler-structure/almost-complex-riemannian-scheme}, an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with a Riemannian metric $g$ (@def:calculus-metric-module), and let $(E,\nabla^E,J^E)$ be an $\mathcal O_X$-module with @{term:def:calculus-connection} and a complex structure. We say $E$ admits a @{term:def:calculus-kahler-structure/kahler-structure} if
 $$
 \tilde\nabla^E(J^E)=0,\qquad\text{that is,}\qquad\nabla^E\circ J^E=(1\otimes J^E)\circ\nabla^E,
 $$
@@ -23,7 +23,7 @@ A complex $\mathcal O_X$-module $(E,J^E)$ can admit a @{term:def:skew-symmetric-
 $$
 \omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
 $$
-which is compatible with $J^E$, so $\omega(J^E(s),J^E(t))=\omega(s,t)$ for all $s,t\in E$, and such that $g(s,t):=\omega(s,J^E(t))$ defines a Riemannian metric on $E$. Then $g(t,s)=\omega(t,J^E(s))=-\omega(J^E(s),t)=\omega(s,J^E(t))=g(s,t)$. If $g$ is @{term:def:calculus-real-positivity/positive-definite}, $h:=g-i\omega$ is a Hermitian metric, by the formulas of @rmk:calculus-hermitian-riemannian-symplectic [@Huy05, Lemma 1.2.15].
+which is compatible with $J^E$, so $\omega(J^E(s),J^E(t))=\omega(s,t)$ for all $s,t\in E$, and such that $g(s,t):=\omega(s,J^E(t))$ defines a Riemannian metric on $E$. Then $g(t,s)=\omega(t,J^E(s))=-\omega(J^E(s),t)=\omega(s,J^E(t))=g(s,t)$. If $g$ is @{term:def:calculus-real-positivity/positive-definite}, $h:=g-i\omega$ is a @{term:def:calculus-hermitian-metric/hermitian} metric, by the formulas of @rmk:calculus-hermitian-riemannian-symplectic [@Huy05, Lemma 1.2.15].
 
 Let $E$ be @{term:def:finite-locally-free-module/finite-locally-free} and let $\nabla^E$ be compatible with $g$ (@def:calculus-metric-connection). Then $E$ admits a @{term:def:calculus-kahler-structure/kahler-structure} if and only if $\tilde\nabla^E(\omega)=0$. Indeed $\omega(s,t)=g(J^E(s),t)$, so
 $$
@@ -39,12 +39,12 @@ An @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} $(X,h,J)$ (@def
 
 An @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} is a @{term:def:calculus-kahler/kahler-scheme} if any of the following equivalent conditions hold:
 
-1. $X$ is Hermitian and almost Kähler, i.e. $J$ is integrable (@def:calculus-integrable) and $d\omega=0$,
+1. $X$ is @{term:def:calculus-hermitian-module/hermitian} and almost Kähler, i.e. $J$ is @{term:def:calculus-integrable/integrable} and $d\omega=0$,
 2. $(\mathcal T_X,\nabla_{LC})$ admits a @{term:def:calculus-kahler-structure/kahler-structure}, i.e. $\tilde\nabla_{LC}(J)=0$,
 3. $\tilde\nabla_{LC}(\omega)=0$,
 4. $\nabla_{LC}\circ J=J\circ\nabla_{LC}$.
 
-Here $\nabla_{LC}$ is the Levi-Civita connection (@thm:calculus-levi-civita) of the @{term:def:calculus-metric-module/riemannian-scheme} $(X,g)$, $g=\operatorname{Re}(h)$. We write a @{term:def:calculus-kahler/kahler-scheme} as a tuple $(X,h,J)$.
+Here $\nabla_{LC}$ is the Levi-Civita @{term:def:calculus-connection} (@thm:calculus-levi-civita) of the @{term:def:calculus-metric-module/riemannian-scheme} $(X,g)$, $g=\operatorname{Re}(h)$. We write a @{term:def:calculus-kahler/kahler-scheme} as a tuple $(X,h,J)$.
 :::
 
 The four conditions are equivalent by @thm:calculus-kahler-equivalences.
@@ -80,7 +80,7 @@ The form $\tilde\nabla_u\omega$ is @{term:def:skew-symmetric-form/skew-symmetric
 $$
 d\omega(u,v,w)=A(u,v,w)+A(v,w,u)+A(w,u,v).
 $$
-Since $\nabla$ is torsion-free, each bracket in $N_J(v,w)$ is a difference of @{term:def:calculus-covariant-derivative/covariant-derivatives}, and with $\nabla_x(J(y))=(\tilde\nabla_xJ)(y)+J(\nabla_x(y))$ the terms without $\tilde\nabla J$ cancel:
+Since $\nabla$ is @{term:def:calculus-torsion/torsion-free}, each @{term:def:calculus-bracket/bracket} in $N_J(v,w)$ is a difference of @{term:def:calculus-covariant-derivative/covariant-derivatives}, and with $\nabla_x(J(y))=(\tilde\nabla_xJ)(y)+J(\nabla_x(y))$ the terms without $\tilde\nabla J$ cancel:
 $$
 N_J(v,w)=(\tilde\nabla_{J(v)}J)(w)-(\tilde\nabla_{J(w)}J)(v)+J((\tilde\nabla_wJ)(v))-J((\tilde\nabla_vJ)(w)).
 $$
@@ -94,7 +94,7 @@ d\omega(u,v,w)-d\omega(u,J(v),J(w))=2A(u,v,w)+A(v,w,u)+A(w,u,v)-A(J(v),J(w),u)-A
 $$
 The sum of the last two displays is $2A(u,v,w)$, which is the stated identity.
 
-If (2) holds, then $A=0$, so $d\omega=0$ and $N_J=0$; then $J$ is integrable (@lem:calculus-nijenhuis), which is (1). If (1) holds, then $d\omega=0$ and $N_J=0$, so $2A=0$ by the identity. Since $2$ is [invertible]{.other-sense} in $\mathcal O_X$ and $g_1$ is @{term:def:injective-map/injective}, $\tilde\nabla_uJ=0$, which is (2). $\square$
+If (2) holds, then $A=0$, so $d\omega=0$ and $N_J=0$; then $J$ is @{term:def:calculus-integrable/integrable} (@lem:calculus-nijenhuis), which is (1). If (1) holds, then $d\omega=0$ and $N_J=0$, so $2A=0$ by the identity. Since $2$ is [invertible]{.other-sense} in $\mathcal O_X$ and $g_1$ is @{term:def:injective-map/injective}, $\tilde\nabla_uJ=0$, which is (2). $\square$
 :::
 
 ::: {.remark #rmk:calculus-kahler-scope title="The setting of the equivalence"}

@@ -364,7 +364,7 @@ Take @not:k3-automorphism-data.
 Let $Y\iscontainedin P_S$ be a [symmetric]{.other-sense} set of @{term:def:group/group} generators of $P_S$ and let $Z\iscontainedin G_X$ be a set of @{term:def:group/group} generators of $G_X$, given as isometries of $S$ and of $T$; let $\gamma_q$ be given.
 
 1. Put $H\definedas a(P_S)=\generators{a(Y)}\le Q$. It is finite because $A_{S,q}$ is finite.
-2. Let @{term:cons:k3-aut-group-generators/k} be the subgroup $b|_{G_X}^{-1}(H)\le G_X$. The @{term:def:group/group} $G_X$ is finite cyclic [@MS24, §2.2], so $K$ is finite cyclic.
+2. Let @{term:cons:k3-aut-group-generators/k} be the subgroup $b|_{G_X}^{-1}(H)\le G_X$. The @{term:def:group/group} $G_X$ is finite @{term:def:group/cyclic} (see [@MS24, §2.2]), so $K$ is finite @{term:def:group/cyclic}.
 3. Put $N\definedas\ker a=A_1$. Let $P_S$ act on $H$ by $g\cdot h=a(g)h$. For each $h\in H$ choose $r_h\in P_S$ with $a(r_h)=h$, as a word in $Y$, with $r_1=\id$. Put
    $$
    Y_N\definedas\theset{r_{a(y)h}^{-1}\,y\,r_h\st y\in Y,\ h\in H}.

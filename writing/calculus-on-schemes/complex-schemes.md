@@ -64,7 +64,7 @@ with inverse $s\mapsto\tfrac12(s+\tau(s))\otimes1+\tfrac1{2i}(s-\tau(s))\otimes 
 
 Note that if $E$ is an $\mathcal O_X$-module, then $E_{\mathbb C}:=E\otimes_{\mathcal O_X}\mathcal O_{X_{\mathbb C}}$ has a [canonical]{.other-sense} real structure given by $\tau(s\otimes\lambda):=s\otimes\bar\lambda$. Similarly, $X_{\mathbb C}:=X\times_{\operatorname{Spec}\mathbb R}\operatorname{Spec}\mathbb C$ has a natural real structure given by $\tau_X:=\operatorname{id}_X\times\sigma$.
 
-For an algebraic $\mathbb C$-scheme $V$ with real structure $\tau$, the descent datum is effective in @{term:def:scheme-as-lrs/schemes} if and only if $V$ has a cover by $\tau$-invariant affine open subschemes. Indeed, if $V\cong Y_{\mathbb C}$ compatibly with the descent datum, the inverse images of affine opens of $Y$ give such a cover. Conversely, each invariant affine open $\operatorname{Spec}A$ descends to $\operatorname{Spec}(A^\tau)$ by affine faithfully @{term:def:flat-morphism/flat} descent [@stacks-0245], and the descended opens glue by [@stacks-0AP4]. Here $A^\tau\otimes_{\mathbb R}\mathbb C\cong A$ by the fixed-section decomposition above applied to the conjugate-linear ring @{term:def:endomorphism-monoid/involution}. In particular, quasi-projective $\mathbb C$-schemes with real structures descend to @{term:def:scheme-as-lrs/schemes} (see [@stacks-0CCJ]).
+For an algebraic $\mathbb C$-scheme $V$ with real structure $\tau$, the descent datum is effective in @{term:def:scheme-as-lrs/schemes} if and only if $V$ has a cover by $\tau$-invariant affine open subschemes. Indeed, if $V\cong Y_{\mathbb C}$ compatibly with the descent datum, the @{term:def:codomain-of-a-map/inverse-images} of affine opens of $Y$ give such a cover. Conversely, each invariant affine open $\operatorname{Spec}A$ descends to $\operatorname{Spec}(A^\tau)$ by affine faithfully @{term:def:flat-morphism/flat} descent [@stacks-0245], and the descended opens glue by [@stacks-0AP4]. Here $A^\tau\otimes_{\mathbb R}\mathbb C\cong A$ by the fixed-section decomposition above applied to the conjugate-linear ring @{term:def:endomorphism-monoid/involution}. In particular, quasi-projective $\mathbb C$-schemes with real structures descend to @{term:def:scheme-as-lrs/schemes} (see [@stacks-0CCJ]).
 
 In general, the quotient of $V$ as an fppf sheaf over $\mathbb R$ by the descent relation has complex @{term:def:base-scheme/base-change} $V$, since $\mathbb C\otimes_{\mathbb R}\mathbb C\cong\mathbb C\times\mathbb C$ [splits]{.other-sense} the descent cover. Thus the quotient is a real algebraic space [@stacks-04SK], but it need not be a @{term:def:scheme-as-lrs/scheme}. For example, let $V$ be the affine line over $\mathbb C$ with doubled origin, glued along the two punctured affine lines. Exchange the two copies and conjugate coefficients. This is a real structure, but its descended algebraic space is not a @{term:def:scheme-as-lrs/scheme} (see [@stacks-03FN]). Indeed, any invariant open containing one origin contains both; an open containing both is not separated over $\mathbb C$, as the two inclusions of $\operatorname{Spec}\mathbb C[t]_{(t)}$ agree on the generic point and differ at the @{term:def:closed-subset/closed} point. Such an open cannot be affine. The invariant affine cover criterion therefore fails.
 
@@ -137,11 +137,11 @@ On $\Omega^{p,q}_{X_{\mathbb C}}$, the complexified @{term:def:calculus-de-rham/
 $$
 d\colon\Omega^{p,q}_{X_{\mathbb C}}\to\textstyle\bigwedge^{p+q+1}\Omega_{X_{\mathbb C}}
 $$
-has projections to $\Omega^{p+1,q}_{X_{\mathbb C}}$ and $\Omega^{p,q+1}_{X_{\mathbb C}}$, which we call $\partial$ and $\bar\partial$ respectively [@Huy05, Definition 2.6.9]. When $J$ is integrable, $d$ has no other component (@prop:calculus-integrable-criteria).
+has projections to $\Omega^{p+1,q}_{X_{\mathbb C}}$ and $\Omega^{p,q+1}_{X_{\mathbb C}}$, which we call $\partial$ and $\bar\partial$ respectively [@Huy05, Definition 2.6.9]. When $J$ is @{term:def:calculus-integrable/integrable}, $d$ has no other component (@prop:calculus-integrable-criteria).
 
-We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a complex $\mathcal O_X$-module $(E,J_E)$, the splitting into types induces the @{term:def:codomain-of-a-map/target} decomposition $\nabla=\nabla^{1,0}+\nabla^{0,1}$ of any real connection. Its two components are complex-linear connection operators when $\nabla$ [preserves]{.other-sense} $J_E$ (@rmk:calculus-compatible-holomorphic); the decomposition does not imply this preservation.
+We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a complex $\mathcal O_X$-module $(E,J_E)$, the splitting into types induces the @{term:def:codomain-of-a-map/target} decomposition $\nabla=\nabla^{1,0}+\nabla^{0,1}$ of any real @{term:def:calculus-connection}. Its two components are complex-linear @{term:def:calculus-connection} operators when $\nabla$ [preserves]{.other-sense} $J_E$ (@rmk:calculus-compatible-holomorphic); the decomposition does not imply this preservation.
 
-For $X$ as in @conv:calculus-complex-setting and $J$ integrable (@def:calculus-integrable), a smooth section $\sum_j a_j\partial/\partial z_j$ of $\mathcal T^{1,0}_{X_{\mathbb C}}$ is a @def:calculus-holomorphic-module exactly when every $a_j$ is holomorphic in local holomorphic coordinates $z_1,\ldots,z_n$ [@Huy05, Definition 2.2.14, Example 2.2.20 and Proposition 2.6.4]. The sheaf of holomorphic $1$-forms is
+For $X$ as in @conv:calculus-complex-setting and $J$ @{term:def:calculus-integrable/integrable}, a smooth section $\sum_j a_j\partial/\partial z_j$ of $\mathcal T^{1,0}_{X_{\mathbb C}}$ is a @def:calculus-holomorphic-module exactly when every $a_j$ is holomorphic in local holomorphic coordinates $z_1,\ldots,z_n$ [@Huy05, Definition 2.2.14, Example 2.2.20 and Proposition 2.6.4]. The sheaf of holomorphic $1$-forms is
 $$
 \ker\qty{\bar\partial\colon\Omega^{1,0}_{X_{\mathbb C}}\to\Omega^{1,1}_{X_{\mathbb C}}}.
 $$
@@ -149,29 +149,29 @@ Indeed, $\bar\partial(\sum_j b_j\,dz_j)=\sum_j\bar\partial(b_j)\wedge dz_j$, whi
 :::
 
 ::: {.proposition #prop:calculus-holomorphic-functions-local title="The holomorphic functions form a locally ringed space"}
-Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is integrable (@def:calculus-integrable), it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is @{term:def:calculus-integrable/integrable}, it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
 :::
 
 ::: {.proof}
-The map $\bar\partial$ is a $\mathbb C$-linear derivation, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique [maximal]{.other-sense} ideal of the @{term:def:stalk/stalk}. If $J$ is integrable, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
+The map $\bar\partial$ is a $\mathbb C$-linear @{term:def:calculus-derivation}, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique [maximal]{.other-sense} ideal of the @{term:def:stalk/stalk}. If $J$ is @{term:def:calculus-integrable/integrable}, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
 :::
 
 ## Integrability {#sec-calculus-integrability}
 
 ::: {.definition #def:calculus-integrable title="Integrable almost complex structures and complex schemes" defines="integrable almost complex structure; integrable|integrable; complex scheme; complex schemes"}
-Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. We say $J$ is @def:calculus-integrable if the bracket of local sections of $\mathcal T^{0,1}_{X_{\mathbb C}}$ is again of type $(0,1)$ [@Huy05, Proposition 2.6.17]. In the smooth setting of @conv:calculus-complex-setting these are smooth sections. Equivalently,
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. We say $J$ is @def:calculus-integrable if the @{term:def:calculus-bracket/bracket} of local sections of $\mathcal T^{0,1}_{X_{\mathbb C}}$ is again of type $(0,1)$ [@Huy05, Proposition 2.6.17]. In the smooth setting of @conv:calculus-complex-setting these are smooth sections. Equivalently,
 $$
 [\mathcal T^{1,0}_{X_{\mathbb C}},\mathcal T^{1,0}_{X_{\mathbb C}}]_{\mathcal T_{X_{\mathbb C}}}\subseteq\mathcal T^{1,0}_{X_{\mathbb C}}.
 $$
-The bracket on $\mathcal T_{X_{\mathbb C}}=\mathcal T_X\otimes_{\mathbb R}\mathbb C$ is the $\mathbb C$-bilinear extension. It @{term:def:commutative-diagram/commutes} with conjugation, and conjugation exchanges $\mathcal T^{1,0}_{X_{\mathbb C}}$ and $\mathcal T^{0,1}_{X_{\mathbb C}}$, so the two conditions are the same.
+The @{term:def:calculus-bracket/bracket} on $\mathcal T_{X_{\mathbb C}}=\mathcal T_X\otimes_{\mathbb R}\mathbb C$ is the $\mathbb C$-bilinear extension. It @{term:def:commutative-diagram/commutes} with conjugation, and conjugation exchanges $\mathcal T^{1,0}_{X_{\mathbb C}}$ and $\mathcal T^{0,1}_{X_{\mathbb C}}$, so the two conditions are the same.
 
-We say that $(X,J)$ is a @{term:def:calculus-integrable/complex-scheme} if $J$ is integrable, and write it as a pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$.
+We say that $(X,J)$ is a @{term:def:calculus-integrable/complex-scheme} if $J$ is @{term:def:calculus-integrable/integrable}, and write it as a pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$.
 :::
 
 ::: {.proposition #prop:calculus-integrable-criteria title="Integrability and the exterior derivative"}
 Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The following are equivalent:
 
-1. $J$ is integrable (@def:calculus-integrable);
+1. $J$ is @{term:def:calculus-integrable/integrable};
 2. $d(\Omega^{p,q}_{X_{\mathbb C}})\subseteq\Omega^{p+1,q}_{X_{\mathbb C}}\oplus\Omega^{p,q+1}_{X_{\mathbb C}}$ for all $p,q$, that is, $d=\partial+\bar\partial$ (@rmk:calculus-types);
 3. $\bar\partial\circ\bar\partial=0$ on $\mathcal O_{X_{\mathbb C}}$.
 
@@ -194,7 +194,7 @@ Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-sc
 $$
 N_J(v,w):=[J(v),J(w)]-J([J(v),w])-J([v,J(w)])-[v,w],
 $$
-with the bracket of @def:calculus-bracket. Then $J$ is integrable (@def:calculus-integrable) if and only if $N_J(v,w)=0$ for all $v,w\in\mathcal T_X$.
+with the @{term:def:calculus-bracket/bracket} of @def:calculus-bracket. Then $J$ is @{term:def:calculus-integrable/integrable} if and only if $N_J(v,w)=0$ for all $v,w\in\mathcal T_X$.
 :::
 
 ::: {.proof}
@@ -202,7 +202,7 @@ The sections $v+i.J(v)=2\bar\eta(v)$, $v\in\mathcal T_X$, generate $\mathcal T^{
 $$
 [f.Z_1,g.Z_2]=fg.[Z_1,Z_2]+f\partial_{Z_1}(g).Z_2-g\partial_{Z_2}(f).Z_1,
 $$
-so $\mathcal T^{0,1}_{X_{\mathbb C}}$ is [closed]{.other-sense} under the bracket if and only if it contains the brackets of these sections. Now
+so $\mathcal T^{0,1}_{X_{\mathbb C}}$ is [closed]{.other-sense} under the @{term:def:calculus-bracket/bracket} if and only if it contains the @{term:def:calculus-bracket/brackets} of these sections. Now
 $$
 [v+i.J(v),w+i.J(w)]=a+i.b,\qquad a:=[v,w]-[J(v),J(w)],\quad b:=[J(v),w]+[v,J(w)],
 $$
@@ -236,7 +236,7 @@ where $df\in\operatorname{Hom}_{\mathcal O_{X_1}}(\mathcal T_{X_1},f^*\mathcal T
 $$
 f^*J_2\in f^*\operatorname{End}_{\mathcal O_{X_2}}(\mathcal T_{X_2})\cong\operatorname{End}_{f^*\mathcal O_{X_2}}(f^*\mathcal T_{X_2})\cong\operatorname{End}_{\mathcal O_{X_1}}(f^*\mathcal T_{X_2})
 $$
-is the induced endomorphism under [pullback]{.other-sense}, where we have used that $f^*\mathcal O_{X_2}:=f^{-1}\mathcal O_{X_2}\otimes_{f^{-1}\mathcal O_{X_2}}\mathcal O_{X_1}\cong\mathcal O_{X_1}$. If $J_1$ and $J_2$ are integrable (@def:calculus-integrable), a @{term:def:calculus-holomorphic-map/holomorphic-map} is simply a @{term:def:cells/morphism} of $\mathbb C$-schemes $(f,f^\#)\colon(X_{1,\mathbb C},\mathcal O^h_{X_{1,\mathbb C}})\to(X_{2,\mathbb C},\mathcal O^h_{X_{2,\mathbb C}})$.
+is the induced endomorphism under [pullback]{.other-sense}, where we have used that $f^*\mathcal O_{X_2}:=f^{-1}\mathcal O_{X_2}\otimes_{f^{-1}\mathcal O_{X_2}}\mathcal O_{X_1}\cong\mathcal O_{X_1}$. If $J_1$ and $J_2$ are @{term:def:calculus-integrable/integrable}, a @{term:def:calculus-holomorphic-map/holomorphic-map} is simply a @{term:def:cells/morphism} of $\mathbb C$-schemes $(f,f^\#)\colon(X_{1,\mathbb C},\mathcal O^h_{X_{1,\mathbb C}})\to(X_{2,\mathbb C},\mathcal O^h_{X_{2,\mathbb C}})$.
 :::
 
 ::: {.definition #def:calculus-holomorphic-function title="Holomorphic functions" defines="$\bar\partial_J$; j-holomorphic-function|$J$-holomorphic function; o-j-x-c|$\mathcal O^J_{X_{\mathbb C}}$; j-holomorphic|$J$-holomorphic; sheaf-of-j-holomorphic-holomorphic-functions-on-x|sheaf of $J$-holomorphic (holomorphic) functions on $X$"}

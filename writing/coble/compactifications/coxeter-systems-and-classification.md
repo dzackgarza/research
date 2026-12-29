@@ -2,7 +2,7 @@
 
 ::: {#rmk:coxeter-sign-convention .remark title="Sign convention"}
 
-Simple roots are negative-definite directions of @{term:not:lattice-basic-invariants} $-2$, following the algebraic-geometry convention of @def:root-lattice, so a spherical @{term:def:coxeter-group/coxeter-system} has a @{term:def:definiteness/negative-definite} @{term:def:coxeter-gram-form}.
+Simple roots are negative-definite directions of @{term:not:lattice-basic-invariants} $-2$, following the algebraic-geometry convention of @def:root-lattice, so a @{term:def:coxeter-system-type/spherical} @{term:def:coxeter-group/coxeter-system} has a @{term:def:definiteness/negative-definite} @{term:def:coxeter-gram-form}.
 :::
 
 ## Coxeter matrices and their Gram forms
@@ -82,7 +82,7 @@ g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
 $$
 read as $g_{st} = 1$ when $m_{st} = \infty$.
 In particular $g_{st}\leq 1$.
-For actual @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this [canonical]{.other-sense} value when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect or are asymptotically parallel; for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors} the actual entry is $\cosh d>1$, where $d$ is their distance.
+For actual @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this [canonical]{.other-sense} value when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect or are asymptotically @{term:def:coxeter-vinberg-diagram/parallel}; for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors} the actual entry is $\cosh d>1$, where $d$ is their distance.
 :::
 
 ::: {.proof}
@@ -104,7 +104,7 @@ $$
 ::: {#not:schlafli-matrix-normalization .notation title="The opposite normalization" defines="Schläfli matrix; c|$C$"}
 
 Much of the reflection-group literature normalizes simple roots to $\alpha_s^2 = +2$ and attaches to $M$ the @{term:not:schlafli-matrix-normalization} $C_{st} = -2\cos(\pi/m_{st})$, with $C_{ss} = 2$.
-Then $C = -G(M)$, and the definiteness conditions of @def:coxeter-system-type are read with the opposite sign: a spherical system has $C$ @{term:def:definiteness/positive-definite}.
+Then $C = -G(M)$, and the definiteness conditions of @def:coxeter-system-type are read with the opposite sign: a @{term:def:coxeter-system-type/spherical} system has $C$ @{term:def:definiteness/positive-definite}.
 :::
 
 ## Classification by definiteness
@@ -117,14 +117,14 @@ An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is @{ter
 An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is @{term:def:euclidean-coxeter-system/euclidean}, also called @{term:def:euclidean-coxeter-system/parabolic}, if its @{term:def:coxeter-gram-form} is negative semidefinite with one-dimensional @{term:def:two-witnesses}.
 :::
 
-The @{term:def:definiteness/lorentzian-signature} condition on an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ is $\operatorname{sig}(\RR^S,G)=(1,n-1,0)$. The more restrictive definition of a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system}, which imposes a condition on its chamber, is @def:hyperbolic-coxeter. A form with at least two positive directions satisfies none of the spherical, @{term:def:euclidean-coxeter-system/euclidean}, or @{term:def:definiteness/lorentzian-signature} conditions.
+The @{term:def:definiteness/lorentzian-signature} condition on an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ is $\operatorname{sig}(\RR^S,G)=(1,n-1,0)$. The more restrictive definition of a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system}, which imposes a condition on its chamber, is @def:hyperbolic-coxeter. A form with at least two positive directions satisfies none of the @{term:def:coxeter-system-type/spherical}, @{term:def:euclidean-coxeter-system/euclidean}, or @{term:def:definiteness/lorentzian-signature} conditions.
 
 For @{term:def:coxeter-subdiagram/subdiagrams}, @def:elliptic-subdiagram specifies the terminology for the corresponding conditions. If a @{term:def:elliptic-subdiagram/parabolic-subdiagram} has $k$ vertices in $c$ connected components, its Gram matrix is the direct sum of the component matrices. The @{term:def:two-witnesses} therefore has dimension $c$, and the @{term:def:coxeter-group/rank} is $k-c$.
 
 ::: {.proposition #prop:coxeter-type-signature title="The three types by signature"}
 
 Let $(W,S)$ be an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ with @{term:def:coxeter-gram-form} $G$, and let $\operatorname{sig}(\RR^S, G) = (p,q,r)$ be the @{term:def:signature} of @def:signature.
-Then $(W,S)$ is spherical if and only if $(p,q,r) = (0,n,0)$, @{term:def:euclidean-coxeter-system/euclidean} if and only if $(p,q,r) = (0,n-1,1)$, and its form is @{term:def:definiteness/lorentzian} if and only if $(p,q,r) = (1,n-1,0)$.
+Then $(W,S)$ is @{term:def:coxeter-system-type/spherical} if and only if $(p,q,r) = (0,n,0)$, @{term:def:euclidean-coxeter-system/euclidean} if and only if $(p,q,r) = (0,n-1,1)$, and its form is @{term:def:definiteness/lorentzian} if and only if $(p,q,r) = (1,n-1,0)$.
 :::
 
 ::: {.proof}
@@ -139,8 +139,8 @@ It is @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,n-1)$ 
 
 Let $(W,S)$ be an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ with @{term:def:coxeter-gram-form} $G$.
 
-1. $(W,S)$ is spherical if and only if $W$ is finite.
-   In that case $W$ acts on the unit @{term:def:spheres} of the @{term:def:definiteness/positive-definite} space $(\RR^S, -G)$ as a finite @{term:def:reflection-group} (@def:group) whose @{term:def:fundamental-domain} is a spherical simplex [@Bou08, Ch. V §4 no. 8, Th. 2 and Prop. 9].
+1. $(W,S)$ is @{term:def:coxeter-system-type/spherical} if and only if $W$ is finite.
+   In that case $W$ acts on the unit @{term:def:spheres} of the @{term:def:definiteness/positive-definite} space $(\RR^S, -G)$ as a finite @{term:def:reflection-group} (@def:group) whose @{term:def:fundamental-domain} is a @{term:def:coxeter-system-type/spherical} simplex [@Bou08, Ch. V §4 no. 8, Th. 2 and Prop. 9].
 
 2. $(W,S)$ is @{term:def:euclidean-coxeter-system/euclidean} if and only if $W$ is infinite and admits a @{term:def:permutation-representation/faithful} action on a @{term:def:euclidean-structure/euclidean-space} $\EE^{\,n-1}$ as a discrete @{term:def:group/group} generated by $n$ affine @{term:def:reflection-group/reflections}, with @{term:def:fundamental-domain} a @{term:def:euclidean-coxeter-system/euclidean} simplex [@Bou08, Ch. V §4 no. 9, Lemma 2 and Props. 10 and 11].
 
@@ -155,7 +155,7 @@ Let $(W,S)$ be an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-s
 
 All three follow from [@Hum90, §§6.4, 6.5 and 6.8] and the cited results of Bourbaki, with $G=-2B$ for their invariant form $B$. Thus positive definiteness for $B$ corresponds to negative definiteness for $G$.
 
-In (1), since $-G=2B$, the homothety $v\mapsto v/\sqrt2$ identifies the $B$-unit sphere with the $(-G)$-unit sphere and @{term:def:commutative-diagram/commutes} with every @{term:def:reflection-in-a-vector/reflection}. The @{term:def:closed-subset/closed} @{term:def:closed-cone/cone} $\overline{C}_0$ on which every $B(\alpha_s,-)$ is nonnegative is a fundamental domain [@Bou08, Ch. V §4 no. 8, Prop. 9]. It is a simplicial @{term:def:closed-cone/cone} because the $\alpha_s$ form a @{term:def:based-module}, so it meets the sphere in a spherical simplex.
+In (1), since $-G=2B$, the homothety $v\mapsto v/\sqrt2$ identifies the $B$-unit @{term:def:path-connectedness/sphere} with the $(-G)$-unit @{term:def:path-connectedness/sphere} and @{term:def:commutative-diagram/commutes} with every @{term:def:reflection-in-a-vector/reflection}. The @{term:def:closed-subset/closed} @{term:def:closed-cone/cone} $\overline{C}_0$ on which every $B(\alpha_s,-)$ is nonnegative is a @{term:def:fundamental-domain} (see [@Bou08, Ch. V §4 no. 8, Prop. 9]). It is a simplicial @{term:def:closed-cone/cone} because the $\alpha_s$ form a @{term:def:based-module}, so it meets the @{term:def:path-connectedness/sphere} in a @{term:def:coxeter-system-type/spherical} simplex.
 In (2) the @{term:def:euclidean-structure/euclidean-space} is the affine hyperplane $A$ of [@Bou08, Ch. V §4 no. 9, Prop. 10]. Its translation space is @{term:def:dualizable-object/dual} to $\RR^S/\ker G$, and $G$ identifies it with $\RR^S/\ker G$, of dimension $n-1$. The affine [reflections]{.other-sense} are the restrictions of the contragredient @{term:def:reflection-in-a-vector/reflections} of the $s_{\alpha_s}$ to $A$, and discreteness is properness of the action.
 In (3) the hyperboloid inside the @{term:def:polarization/nondegenerate} space $(\RR^S,G)$ is the model of $\HH^{n-1}$ of @def:hyperbolic-model, and $P$ is the chamber of @def:coxeter-polytope.
 :::
@@ -230,7 +230,7 @@ For (2), apply the upper bound of @prop:signature-under-restriction with $n_+(G)
 
 ::: {.theorem #thm:spherical-classification title="Classification of spherical Coxeter systems"}
 
-An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is spherical if and only if its @{term:def:coxeter-diagram} is one of
+An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is @{term:def:coxeter-system-type/spherical} if and only if its @{term:def:coxeter-diagram} is one of
 $$
 A_n\ (n\geq 1),\quad
 B_n\ (n\geq 2),\quad
@@ -247,7 +247,7 @@ and diagrams from distinct entries of this list are not isomorphic [@Bou08, Ch. 
 
 ::: {.proof}
 
-By definition, $(W,S)$ is spherical exactly when $B=-\tfrac12G$ is @{term:def:definiteness/positive-definite}. The connected @{term:def:coxeter-diagram/coxeter-graphs} with $B$ @{term:def:definiteness/positive-definite} are those of [@Hum90, §2.4, Figure 1, and §2.7, Theorem]. In [@Bou08, Ch. VI §4 no. 1, Ths. 1 and 2] the same list is the list of connected @{term:def:coxeter-diagram/coxeter-graphs} with $W$ finite, and $W$ is finite exactly when $B$ is @{term:def:definiteness/positive-definite} (see [@Bou08, Ch. V §4 no. 8, Th. 2]).
+By definition, $(W,S)$ is @{term:def:coxeter-system-type/spherical} exactly when $B=-\tfrac12G$ is @{term:def:definiteness/positive-definite}. The connected @{term:def:coxeter-diagram/coxeter-graphs} with $B$ @{term:def:definiteness/positive-definite} are those of [@Hum90, §2.4, Figure 1, and §2.7, Theorem]. In [@Bou08, Ch. VI §4 no. 1, Ths. 1 and 2] the same list is the list of connected @{term:def:coxeter-diagram/coxeter-graphs} with $W$ finite, and $W$ is finite exactly when $B$ is @{term:def:definiteness/positive-definite} (see [@Bou08, Ch. V §4 no. 8, Th. 2]).
 
 The cited statements classify the connected @{term:def:coxeter-diagram/coxeter-graphs} whose form $B$ is @{term:def:definiteness/positive-definite}, and $G = -2B$.
 :::
@@ -401,7 +401,7 @@ The remaining orders therefore give irrational entries, and the three admissible
 
 ::: {.example #ex:noncrystallographic-base-rings title="The non-crystallographic spherical types"}
 
-Of the spherical types of @thm:spherical-classification, those that are not @{term:def:crystallographic-coxeter/crystallographic} are $H_3$, $H_4$, and $I_2(p)$ for $p\notin\theset{2,3,4,6}$.
+Of the @{term:def:coxeter-system-type/spherical} types of @thm:spherical-classification, those that are not @{term:def:crystallographic-coxeter/crystallographic} are $H_3$, $H_4$, and $I_2(p)$ for $p\notin\theset{2,3,4,6}$.
 
 For $m = 5$,
 $$

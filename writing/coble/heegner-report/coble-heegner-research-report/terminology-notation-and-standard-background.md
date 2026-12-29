@@ -18,7 +18,7 @@ The classification and gluing theory of @{term:def:even-lattice/even} $2$-elemen
 A rational double point or ADE singularity is a Du Val surface singularity.
 An $A_1$-singularity is analytically $\{xy-z^2=0\}\subset\bA^3$.
 
-The cyclic quotient singularity
+The [cyclic]{.other-sense} quotient singularity
 
 $$
 \frac{1}{4}(1,1)
@@ -110,14 +110,14 @@ The terminology and algorithms are those of Vinberg [@Vin72; @Vin75].
 
 ## Degenerations and integral-affine structures {#sec-degeneration-terminology}
 
-A @{term:def:kulikov-model} is a semistable $K$-trivial model of a degeneration of @{term:def:k3-surface/k3-surfaces} (see [@Kul77; @PP81]).
+A @{term:def:kulikov-model} is a @{term:def:kulikov-model/semistable} $K$-trivial model of a degeneration of @{term:def:k3-surface/k3-surfaces} (see [@Kul77; @PP81]).
 Type II degenerations have @{term:def:dual-complex} a segment; Type III degenerations have @{term:def:dual-complex} a $2$-sphere.
 Type III @{term:def:dual-complex/dual-complexes} carry [canonical]{.other-sense} integral-affine structures with singularities [@Eng18; @EF21; @GHK15a].
 
 A @{term:def:coble-divisor-model} is a Kulikov or @{term:def:dlt-model} carrying a @{term:def:nef-cone/nef} extension of the distinguished divisor.
 Its integral-affine @{term:def:numerical-polarization/polarization} is a weighted balanced graph on the @{term:def:dual-complex} (see [@ABE22; @AE22]).
-A visible curve is a curve class [represented]{.other-sense} by a path joining affine singularities with parallel monodromy.
-Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ singularity.
+A visible curve is a curve class [represented]{.other-sense} by a @{term:def:free-category/path} joining affine singularities with @{term:def:calculus-horizontal-section/parallel} monodromy.
+Collapsing such a @{term:def:free-category/path} can merge two $I_1$ affine singularities into an $I_2$ singularity.
 
 ## KSBA and semitoroidal compactifications {#sec-compactification-terminology}
 

@@ -37,14 +37,14 @@ For $0\leq k\leq9$, a @term:def:halphen-chosen-fibre-family is $(Y\xrightarrow{\
 Fix a Hilbert polynomial $P_L$. A @term:def:halphen-polarized-family is an object of one of the preceding family problems with a @{term:def:ample-line-bundle/relatively-ample} line bundle $L$ on $Y$ of Hilbert polynomial $P_L$ on every @{term:def:base-scheme/geometric-fibre}; an @{term:def:isomorphism-of-objects/isomorphism} includes an @{term:def:isomorphism-of-objects/isomorphism} of $L$. Its relative-Picard-class version instead retains a section $\ell\in\operatorname{Pic}_{Y/B}(B)$ whose geometric values are @{term:def:ample-line-bundle} of the specified type. Forgetting $L$, or $\ell$, recovers the indicated unpolarized problem. Numerical and Picard classes on individual rational @{term:def:base-scheme/fibres} agree as in @prop:coble-relative-picard-cohomology, while a relative class need not have a global line-bundle representative.
 :::
 
-::: {.definition #def:halphen-marked-res title="The marking in Miranda--Zanardini's moduli space" defines="marked rational elliptic surface of index two; marked rational elliptic surface"}
+::: {.definition #def:halphen-marked-res title="The marking in Miranda--Zanardini's moduli space" defines="marked rational elliptic surface of index two; marked rational elliptic surface; Marked rational elliptic surfaces"}
 
 Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) and a chosen smooth rational bisection $\theta$. In the published definition of Miranda--Zanardini [@MZ21, §1, p. 2 of the accepted manuscript], the @term:def:halphen-marked-res is the pair $(\bar Y,\theta)$ obtained by contracting the @{term:def:base-scheme/fibre} components disjoint from $\theta$; $\bar Y$ has only rational double points and $\theta$ is @{term:def:ample-line-bundle/relatively-ample}. The marking is the curve, not a Picard-lattice marking or an ordering of @{term:def:base-scheme/fibre} components. The smooth pair $(Y,\theta)$ is a separate family problem. The published Theorem 1.1 uses the contracted object.
 :::
 
 ::: {.proposition #prop:known-halphen-moduli title="Moduli of rational elliptic surfaces of index $1$ and $2$"}
 
-1. Marked rational elliptic surfaces (@def:halphen-marked-res) of @{term:def:halphen-surface-index/index} $1$ (@def:halphen-surface-index) depend on $8$ parameters. Plane cubic pencil presentations are parametrized by an open subset of the $16$-dimensional Grassmannian $\Gr(2,10)$ before quotienting by @{term:def:projective-variety/projective} changes of coordinates.
+1. @{term:def:halphen-marked-res/marked-rational-elliptic-surfaces} of @{term:def:halphen-surface-index/index} $1$ (@def:halphen-surface-index) depend on $8$ parameters. Plane cubic pencil presentations are parametrized by an open subset of the $16$-dimensional Grassmannian $\Gr(2,10)$ before quotienting by @{term:def:projective-variety/projective} changes of coordinates.
    Marked @{term:def:halphen-surface-index/rational-elliptic-surfaces} of @{term:def:halphen-surface-index/index} at least $2$ depend on $9$ parameters; the additional parameter is the choice of the multiple @{term:def:base-scheme/fiber} (@def:multiple-fibre) [@MZ21, §1].
 
 2. A rational Weierstrass fibration $X\to\PP^1$ is defined by a pair of forms $(A,B)$, up to the action of $k^*\times\SL(V_1)$.
@@ -62,7 +62,7 @@ Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) a
 A pencil of plane cubics is a two-plane in the ten-dimensional space of cubics.
 This gives $2(10-2)=16$ dimensions before dividing by $\PGL_3$ of dimension eight.
 A general pencil has finite @{term:def:group-orbit/stabilizer}, since its nine @{term:def:base-point-linear-system/base-points} include a @{term:def:projective-action/projective} frame.
-In higher @{term:def:halphen-surface-index/index} one chooses the @{term:def:base-scheme/fibre} supporting the @{term:def:multiple-fibre} and a torsion datum of fixed order, the latter a finite choice [@MZ21, §1 and Theorem 1.1].
+In higher @{term:def:halphen-surface-index/index} one chooses the @{term:def:base-scheme/fibre} supporting the @{term:def:multiple-fibre} and a @{term:def:torsion-module/torsion} datum of fixed order, the latter a finite choice [@MZ21, §1 and Theorem 1.1].
 
 In the Weierstrass presentation the changes of scale and [base]{.other-sense} coordinates give the stated action.
 The reduced-fibre criterion is [@Mir81, Theorem 6.2].
@@ -147,10 +147,10 @@ Construct an effective relative pair divisor on the specified polarized or marke
 Research: [research#874](https://github.com/dzackgarza/research/issues/874), [research#872](https://github.com/dzackgarza/research/issues/872).
 
 A Halphen surface of @{term:def:halphen-surface-index/index} $m\geq 2$ has a unique multiple @{term:def:base-scheme/fiber} of multiplicity $m$ [@MZ21, §1].
-Can that @{term:def:base-scheme/fiber}, together with a suitable [canonical]{.other-sense} horizontal divisor,
-be used to construct a recognizable polarizing divisor $R$ on a specified family problem? On a polarized or bisection-marked enhancement, determine which relative divisor is part of the data and which, if any, is canonically constructed from it. On the unmarked positive-Mordell--Weil-rank locus, the required functorial divisor is obstructed by @prop:halphen-translation-polarization-obstruction.
+Can that @{term:def:base-scheme/fiber}, together with a suitable [canonical]{.other-sense} @{term:def:base-scheme/horizontal} divisor,
+be used to construct a @{term:def:recognizable-divisor/recognizable} @{term:def:numerical-polarization/polarizing} divisor $R$ on a specified family problem? On a polarized or bisection-marked enhancement, determine which relative divisor is part of the data and which, if any, is canonically constructed from it. On the unmarked positive-Mordell--Weil-rank locus, the required functorial divisor is obstructed by @prop:halphen-translation-polarization-obstruction.
 
-For an enhancement retaining a plane model or horizontal multisection, construct the divisor from those data and prove recognizability. If a coarse-space construction is used, determine its relation to the unmarked family problem and its @{term:def:hsd-period-domain/period} space. On the extremal locus, determine whether a functorial polarizing divisor exists and construct it when possible.
+For an enhancement retaining a plane model or @{term:def:base-scheme/horizontal} multisection, construct the divisor from those data and prove recognizability. If a coarse-space construction is used, determine its relation to the unmarked family problem and its @{term:def:hsd-period-domain/period} space. On the extremal locus, determine whether a functorial @{term:def:numerical-polarization/polarizing} divisor exists and construct it when possible.
 :::
 
 Write $F$ for the @{term:def:base-scheme/fiber} class of the Halphen fibration, so that
@@ -188,7 +188,7 @@ Choose a nontorsion point $a\in J(K)$. Over an algebraic closure of
 $K$, choose an origin on $C$ to identify it with $J$.
 
 If an effective divisor $R$ has finite @{term:def:group-orbit/orbit}, some power $t_{na}$
-($n>0$) of translation fixes $R$. A horizontal component of $R$
+($n>0$) of translation fixes $R$. A @{term:def:base-scheme/horizontal} component of $R$
 would give a nonempty finite support on the geometric generic
 @{term:def:base-scheme/fiber}. The induced permutation of this support would have finite
 order, giving a fixed point of a translation by a nonzero multiple
@@ -271,7 +271,7 @@ Thus the finite-orbit claim holds for numerical classes as well.
 A big class has positive generic-fiber @{term:def:degree-of-finite-morphism/degree}.
 :::
 
-Consequently the proposed functorially chosen polarizing divisor in
+Consequently the proposed functorially chosen @{term:def:numerical-polarization/polarizing} divisor in
 @qst:halphen-multiple-fiber-divisor does not exist on the
 nonextremal locus if it is required to be functorial for the
 unmarked surface (or for the indicated finite marking covers).
@@ -294,7 +294,7 @@ Here $\rank S=10$, so the K3 @{term:def:hsd-period-domain/period-domain} has dim
 1. Identify the family problem parametrized by the chosen component of $\mathcal K_{H,2,0}$ and its relation to $\mathcal H_2$, including the branch @{term:def:base-scheme/fibre} and the [comparison]{.other-sense} with the smooth marked pairs of @def:halphen-marked-res.
 2. Determine its universal monodromy and @{term:def:period-map/period} open set. Only then specify $F_S=\bD(T)/\Gamma$ and distinguish the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient from that open moduli space.
 3. Classify $\Gamma$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and flags, determine every @{term:def:group-orbit/stabilizer} and incidence, and compute $I^\perp/I$ and its @{term:def:reflection-in-a-vector/reflection} decomposition at each zero-cusp.
-4. Construct the polarizing pair data on the chosen family problem and resolve @qst:halphen-multiple-fiber-divisor with the scope of the translation obstruction stated above.
+4. Construct the @{term:def:numerical-polarization/polarizing} pair data on the chosen family problem and resolve @qst:halphen-multiple-fiber-divisor with the scope of the translation obstruction stated above.
 5. Construct the @{term:def:dlt-model/dlt-models} and polarized integral-affine structures and determine all @{term:def:ksba-compactification/stable} limits using [@AE22, §§6--8].
 6. Prove the normalized KSBA/semitoroidal [comparison]{.other-sense} and its compatibility with the forgetful and Coble--Halphen maps, as required in @qst:halphen-cusps-and-stable-models.
 

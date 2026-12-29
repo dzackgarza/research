@@ -131,7 +131,7 @@ For $I_2(5)$, the product of the two simple @{term:def:reflection-in-a-vector/re
 
 Let $W$ be a finite @{term:def:reflection-group} acting on a real vector space.
 The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:def:kernel-cokernel} of the determinant: the normal subgroup of elements of determinant $1$ (the rotation subgroup), which are the products of an [even]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections} (see [@Hum90, §2.12 and §5.2]).
-If $W$ is nontrivial, $W^+$ has @{term:def:index} $2$ and the @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an [odd]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections}. If $W$ is trivial, its odd part is empty.
+If $W$ is nontrivial, $W^+$ has @{term:def:index} $2$ and the @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an [odd]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections}. If $W$ is trivial, its @{term:def:even-odd-part-reflection-group/odd-part} is empty.
 :::
 
 ::: {.definition #def:nef-cone title="Nef cone" defines="nef cone; nef-x|$\operatorname{Nef}(X)$; nef class; nef-classes|nef classes; nef-cones|nef cones; nef; initial-nef|Nef"}

@@ -188,7 +188,7 @@ g_T\in\Orth(\ten)
 \,}
 ,
 $$
-where $h = e + f\in U(2) = \sdp\iscontainedin \sen$ is the degree-$2$ polarization vector (@def:polarization-vector), with $e^2 = f^2 = 0$ and $e\cdot f = 2$, so that $h^2 = 4$ [@AEGS25 Def. 2.5 and Def. 2.6].
+where $h = e + f\in U(2) = \sdp\iscontainedin \sen$ is the degree-$2$ @{term:def:polarization-vector}, with $e^2 = f^2 = 0$ and $e\cdot f = 2$, so that $h^2 = 4$ [@AEGS25 Def. 2.5 and Def. 2.6].
 Equivalently, the @{term:def:codomain-of-a-map/image} of $\gent$ in $\Orth(q_{\ten})$ is the $\gamma$-transport of the @{term:def:codomain-of-a-map/image} of $\Stab_{\Orth(\sen)}(h)$ in $\Orth(q_{\sen})$.
 :::
 

@@ -53,7 +53,7 @@ For primitivity, $\eta(T_{\Co})=\bZ(\tilde e+\tilde f)\oplus E_{10}(2)$, so
 $$
 T_\En/\eta(T_\Co)\;\cong\;U/\bZ(\tilde e+\tilde f).
 $$
-The homomorphism $U\to\bZ$, $a\tilde e+b\tilde f\mapsto a-b$, is surjective with @{term:def:kernel-cokernel} $\bZ(\tilde e+\tilde f)$, so $\coker\eta\cong\bZ$ is torsion-free, and $\eta$ is @{term:def:saturation/primitive} by @prop:primitive-characterization.
+The homomorphism $U\to\bZ$, $a\tilde e+b\tilde f\mapsto a-b$, is surjective with @{term:def:kernel-cokernel} $\bZ(\tilde e+\tilde f)$, so $\coker\eta\cong\bZ$ is @{term:def:torsion-free-module/torsion-free}, and $\eta$ is @{term:def:saturation/primitive} by @prop:primitive-characterization.
 :::
 
 ::: {.lemma #lem:sequence_of_embeddings title="The chain of period lattice embeddings"}
@@ -83,7 +83,7 @@ The three matrices, in the standard @{term:def:based-module} of the marking of @
 The displayed map is isometric on each summand: on $\generators{2}$ as in @lem:primitive_embedding_eta, on $U(2)$ as the identity, and on $E_8(2)$ because $(y,y)^2 = 2y^2$ in $E_8\oplus E_8$.
 Its @{term:def:kernel-cokernel/cokernel} is $U/\bZ(\tilde e+\tilde f)\oplus(E_8\oplus E_8)/\theset{(y,y)}$.
 The first summand is $\bZ$ by @lem:primitive_embedding_eta, and $(a,b)\mapsto a-b$ identifies the second with $E_8$.
-The @{term:def:kernel-cokernel/cokernel} is torsion-free, so the map is @{term:def:saturation/primitive} by @prop:primitive-characterization.
+The @{term:def:kernel-cokernel/cokernel} is @{term:def:torsion-free-module/torsion-free}, so the map is @{term:def:saturation/primitive} by @prop:primitive-characterization.
 
 For uniqueness, by [@AEGS25 Lem. 2.4] it suffices to show uniqueness of $\sen \injects S_{\Co}$, i.e.
 
@@ -101,7 +101,7 @@ $$
 
 This embedding is unique because $E_{10} = U \oplus E_8$ is unimodular.
 For a @{term:def:primitive-embedding} $\iota\colon E_{10}\injects L$, @prop:unimodular-splits gives $L\isoto E_{10}\perp E_{10}^{\perp L}$.
-By @cons:embedding-gluing-data, its gluing datum is the graph of an isometry between a subgroup of $A_{E_{10}}$ and a subgroup of $A_{E_{10}^{\perp L}}$; since $A_{E_{10}}=0$, the datum is trivial and the embedding is determined by the isometry class of the complement.
+By @cons:embedding-gluing-data, its @{term:def:gluing-datum-of-a-pair} is the graph of an isometry between a subgroup of $A_{E_{10}}$ and a subgroup of $A_{E_{10}^{\perp L}}$; since $A_{E_{10}}=0$, the datum is trivial and the embedding is determined by the isometry class of the complement.
 Similarly, by [@Nik80 Cor. 1.5.2, Thm. 3.6.3], the homomorphism $\Orth(\lkt)\to \Orth(T_\Co)$ is surjective.
 :::
 
@@ -196,7 +196,7 @@ $$
 \Omega_{T_\Co}/\Orth(T_\Co)\cong
 D_{T_\Co}^+/\Orth^+(T_\Co)
 $$
-(@lem:period-quotient-full-domain). The @{term:def:group/group} $\Orth^+(T_\Co)$ is the index-two subgroup preserving the chosen component. A tilde imposes the condition of trivial discriminant action. The unmarked polarized denominators of [@GH15, §3, (5) and Theorem 3.2] are inverse images of the allowed action on the @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} under discriminant gluing, followed by intersection with the positive @{term:def:group/group}. The stack presentations are given in @thm:coble-chamber-stack-presentations.
+(@lem:period-quotient-full-domain). The @{term:def:group/group} $\Orth^+(T_\Co)$ is the index-two subgroup preserving the chosen component. A tilde imposes the condition of trivial discriminant action. The unmarked polarized denominators of [@GH15, §3, (5) and Theorem 3.2] are @{term:def:codomain-of-a-map/inverse-images} of the allowed action on the @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} under discriminant gluing, followed by intersection with the positive @{term:def:group/group}. The stack presentations are given in @thm:coble-chamber-stack-presentations.
 :::
 
 ::: {.remark #rmk:gamma-co-stable title="Universal and invariant-marked monodromy"}
@@ -211,5 +211,5 @@ The identification of this @{term:def:lattice/lattice} isometry with a local mer
 
 In the classical model the algebraic classes $e_0,\dots,e_{10}$ span the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M_X$, and their @{term:def:reflection-in-a-vector/reflections} restrict to the identity on $T_\Co=M_X^\perp$ (@prop:coble-transcendental). @{term:def:coble-marked-root/vanishing-classes} in a degeneration preserving these labels are perpendicular to $M_X$ and lie in $T_\Co$; they are not the persistent classes $e_i$.
 
-Every integral negative-norm @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ belongs to the universal @{term:def:group/group} $\Orth^+(T_\Co)$ and is realized by a stack loop (@thm:gamma-co-is-the-stack-monodromy). Whether a specified such loop is the local meridian of a specified degeneration, with its integral central sign, is the separate [comparison]{.other-sense} in @lem:d2-vanishing-reflections and @qst:gamma-co-sign-is-realised. For a specified ordinary-double-point smoothing, the transport is given by [@Voi07, Theorem 3.16].
+Every integral negative-norm @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ belongs to the universal @{term:def:group/group} $\Orth^+(T_\Co)$ and is realized by a stack @{term:not:paths-of-a-groupoid-quotient/loop} (@thm:gamma-co-is-the-stack-monodromy). Whether a specified such @{term:not:paths-of-a-groupoid-quotient/loop} is the local meridian of a specified degeneration, with its integral central sign, is the separate [comparison]{.other-sense} in @lem:d2-vanishing-reflections and @qst:gamma-co-sign-is-realised. For a specified ordinary-double-point smoothing, the transport is given by [@Voi07, Theorem 3.16].
 :::

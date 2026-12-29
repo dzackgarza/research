@@ -142,7 +142,7 @@ The @{term:def:orthogonal-complement/orthogonal} projection onto $M_{\QQ}$ is
 $$
 p(w)=w+\sum_i\frac{(w,b_i)}4b_i.
 $$
-It maps $Q^*$ into $M$. The subgroup $M$ is saturated in the @{term:def:free-module/free} abelian @{term:def:group/group} $Q$, since it is the intersection with a rational vector subspace. Every integral functional on $M$ therefore extends to $Q$. Given $z\in M^*$, extend $(z,-)$ in this way and represent the extension by $w\in Q^*$ using the @{term:def:polarization/nondegenerate} rational pairing. For every $m\in M$ one has $(p(w)-z,m)=0$. Nondegeneracy on $M_{\QQ}$ gives $z=p(w)\in M$. Thus $M^*=M$.
+It maps $Q^*$ into $M$. The subgroup $M$ is @{term:def:saturation/saturated} in the @{term:def:free-module/free} abelian @{term:def:group/group} $Q$, since it is the intersection with a rational vector subspace. Every integral functional on $M$ therefore extends to $Q$. Given $z\in M^*$, extend $(z,-)$ in this way and represent the extension by $w\in Q^*$ using the @{term:def:polarization/nondegenerate} rational pairing. For every $m\in M$ one has $(p(w)-z,m)=0$. Nondegeneracy on $M_{\QQ}$ gives $z=p(w)\in M$. Thus $M^*=M$.
 
 The @{term:def:signature} of $P$ is $(1,9+n)$ by the Hodge [index]{.other-sense} theorem; removing the $n$ negative @{term:def:orthogonal-complement/orthogonal} directions $b_i$ gives (3). The classification of @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattices} now gives $M\cong U\perp E_8(-1)$, proving (6); see [@Huy16, Chapter 14, Corollary 1.3].
 
@@ -156,7 +156,7 @@ and the sole binary relation among the generators of $Q/P$ is $\sum_i d_i=-K_S$.
 
 ::: {.remark #rmk:coble-mukai-source-comparison title="Exact definition and the characteristic-independent argument"}
 
-The @{term:def:group/group} $Q$ here is precisely the span of $\Pic(S)$ and the individual half-boundary classes in [@DK25, §9.2, (9.2.1), printed p. 288]; it is not a different saturation. That [source]{.other-sense} states the general isometry as Conjecture 9.2.13 and proves it over $\CC$ in Theorem 9.2.14. The dual-and-projection argument proves the assertion in every @{term:def:characteristic-of-field/characteristic} for disjoint $(-4)$-boundaries.
+The @{term:def:group/group} $Q$ here is precisely the span of $\Pic(S)$ and the individual half-boundary classes in [@DK25, §9.2, (9.2.1), printed p. 288]; it is not a different @{term:def:saturation}. That [source]{.other-sense} states the general isometry as Conjecture 9.2.13 and proves it over $\CC$ in Theorem 9.2.14. The dual-and-projection argument proves the assertion in every @{term:def:characteristic-of-field/characteristic} for disjoint $(-4)$-boundaries.
 :::
 
 ### The boundary isotropic subgroup and the Picard extension group
@@ -224,7 +224,7 @@ Allowing the two @{term:def:coble-boundary-component/boundary-components} to be 
 
 ::: {.proof}
 
-Changing $x$ by $2z$ changes the expression for $\Delta_g$ by $(gz-z,y)$, which is [even]{.other-sense} because $g^{-1}\bar y=\bar y$. Changing $y$ by $2z$ also leaves it unchanged. If $z=(gx-x)/2$, equality of squares gives $(x,z)=-z^2\in2\ZZ$, so the form is alternating. Expanding $gh-1$ and using that $g^{-1}$ fixes $T_0$ proves additivity.
+Changing $x$ by $2z$ changes the expression for $\Delta_g$ by $(gz-z,y)$, which is [even]{.other-sense} because $g^{-1}\bar y=\bar y$. Changing $y$ by $2z$ also leaves it unchanged. If $z=(gx-x)/2$, equality of squares gives $(x,z)=-z^2\in2\ZZ$, so the form is @{term:def:alternating-form/alternating}. Expanding $gh-1$ and using that $g^{-1}$ fixes $T_0$ proves additivity.
 
 Any extension fixing the boundary has the unique rational form $g\perp1_D$. It @{term:def:group-orbit/preserves} $R$, $J$ and hence $W$, so its reduction fixes $T_0$ pointwise. Conversely, for $g\in G_{T_0}$ and $p,p'\in P$, put $x=2p_M$, $y=2p'_M$ in $M$. Then
 $$
@@ -343,7 +343,7 @@ $$
 
 ::: {.proposition #prop:enriques-level-two-four title="Exact level-two to level-four image"}
 
-Identify $\bigwedge^2V$ with alternating binary forms using $b_V$, and let
+Identify $\bigwedge^2V$ with @{term:def:alternating-form/alternating} binary forms using $b_V$, and let
 $\kappa(u\wedge v)=b_V(u,v)$. The homomorphism
 $$
 g\longmapsto L_g,\qquad
@@ -365,7 +365,7 @@ For a null @{term:def:based-module} vector $e$ of $U\subset M$ and $a\in e^\perp
 $$
 E(e,2a)x=x-2(a,x)e+2(e,x)a-2a^2(e,x)e
 $$
-belongs to $K_2^\uparrow$ and maps to $\bar e\wedge\bar a$. Its inverse is $E(e,-2a)$, and the same formula with a real parameter supplies a path from the identity, proving @{term:def:closed-cone/cone} preservation. This formula requires one @{term:def:hyperbolic-plane} only; compare [@GHS08, Lemma 3.1]. Reduction of $e^\perp$ is $\bar e^\perp$. Surjectivity of $O(M)\to O(V)$ and transitivity on nonzero @{term:def:isotropic-subspace/isotropic-vectors} therefore realize every $u\wedge v$ with $q_V(u)=0$ and $b_V(u,v)=0$.
+belongs to $K_2^\uparrow$ and maps to $\bar e\wedge\bar a$. Its inverse is $E(e,-2a)$, and the same formula with a real parameter supplies a @{term:def:path-connectedness} from the identity, proving @{term:def:closed-cone/cone} preservation. This formula requires one @{term:def:hyperbolic-plane} only; compare [@GHS08, Lemma 3.1]. Reduction of $e^\perp$ is $\bar e^\perp$. Surjectivity of $O(M)\to O(V)$ and transitivity on nonzero @{term:def:isotropic-subspace/isotropic-vectors} therefore realize every $u\wedge v$ with $q_V(u)=0$ and $b_V(u,v)=0$.
 
 For a [split]{.other-sense} @{term:def:based-module} $e_i,f_i$, $1\le i\le5$, these elements span $\ker\kappa$: they include the forty off-pair @{term:def:based-module} wedges, while
 $(e_i+e_j)\wedge(f_i+f_j)$ gives the four independent differences between the five diagonal wedges. The form of $-1_M$ corresponds to $\sum_i e_i\wedge f_i$, of contraction $5=1$, giving all of $\bigwedge^2V$.
@@ -421,7 +421,7 @@ $$
 2(r_w,p_w)=(Av_w)^2-p_w^2-r_w^2
 \equiv(r_w,k)-r_w^2=0\pmod2.
 $$
-Thus $F_A$ is alternating. It vanishes identically exactly when each $r_w$ pairs integrally with $P$, hence lies in $P=P^*$; equal @{term:def:covolume/covolumes} then give $A(P)=P$.
+Thus $F_A$ is @{term:def:alternating-form/alternating}. It vanishes identically exactly when each $r_w$ pairs integrally with $P$, hence lies in $P=P^*$; equal @{term:def:covolume/covolumes} then give $A(P)=P$.
 
 Replacing $A$ by $(u\perp1_D)A$ with $u\in K_2^\uparrow$ adds to $F_A$ the @{term:def:pullback-of-divisor/pullback} of $L_u|_{T_0}$ under $W\to T_0$. The surjectivity proved in @cor:coble-labelled-picard-index says that all such @{term:def:alternating-form/alternating-forms} occur. An @{term:def:alternating-form} on $W$ descends to $T_0$ exactly when it annihilates the @{term:def:kernel-cokernel} in both variables. This proves the criterion.
 
@@ -477,7 +477,7 @@ For each connected family problem fixed in @qst:coble-n-moduli-comparison, deter
 The universal integral factorization already fails on the unpolarized one-boundary cover stack by @prop:coble-unpolarized-inertia-comparison, while the labelled mod-two factorization holds by @thm:coble-finite-boundary-group. Determine the remaining [comparisons]{.other-sense} on the actual polarized and multi-boundary family objects, including the relation to the @{term:def:group/groups} in @def:gamma-co-groups. A surface automorphism @{term:def:codomain-of-a-map/image}, a Picard extension @{term:def:group/group} and universal monodromy are separate representations [even]{.other-sense} when they act on isometric @{term:def:lattice/lattices}.
 :::
 
-The @{term:def:coble-surface/coble-surfaces} with finite @{term:def:endomorphism-monoid/automorphism-group} are classified, in nine @{term:def:isomorphism-of-objects/isomorphism} classes in @{term:def:characteristic-of-field/characteristic} $p\neq2$, by their dual graph of @{term:def:effective-irreducible-root/effective-irreducible-roots}: [Coble surfaces with finite automorphism group](#sec-coble-finite-automorphism).
+The @{term:def:coble-surface/coble-surfaces} with finite @{term:def:endomorphism-monoid/automorphism-group} are classified, in nine @{term:def:isomorphism-of-objects/isomorphism} classes in @{term:def:characteristic-of-field/characteristic} $p\neq2$, by their @{term:def:effective-irreducible-root/dual-graph} of @{term:def:effective-irreducible-root/effective-irreducible-roots}: [Coble surfaces with finite automorphism group](#sec-coble-finite-automorphism).
 
 ## The Dolgachev-Zhang classification
 
@@ -486,13 +486,13 @@ The @{term:def:coble-surface/coble-surfaces} with finite @{term:def:endomorphism
 Let $X$ be a @{term:def:coble-surface}, let $E$ be a $(-1)$-curve on $X$ with blowdown $\pi\colon X\to Y$, and assume that $p_a(-2K_X + 2E) = 1$.
 Write $\abs{-2K_X + 2E} = \abs{M} + P$, where $\abs{M}$ is the mobile part and $P$ is the fixed part.
 Then $X$ is of @{term:def:coble-elliptic-rational-type} if $p_a(M) = 1$, and of @{term:def:coble-elliptic-rational-type/rational-type-with-respect-to-e} if $p_a(M) = 0$ [@DZ99, 2.1].
-A @{term:def:coble-surface} is of @{term:def:coble-elliptic-rational-type/elliptic-type} if it is of Halphen type or of Jacobian type, and of @{term:def:coble-elliptic-rational-type/rational-type} if it is not of elliptic type [@DZ99, 2.9].
+A @{term:def:coble-surface} is of @{term:def:coble-elliptic-rational-type/elliptic-type} if it is of Halphen type or of Jacobian type, and of @{term:def:coble-elliptic-rational-type/rational-type} if it is not of @{term:def:coble-elliptic-rational-type/elliptic-type} (see [@DZ99, 2.9]).
 :::
 
 ::: {.theorem #thm:coble-elliptic-type-classification title="Coble surfaces of elliptic type"}
 
-A @{term:def:coble-surface} of elliptic type (@def:coble-elliptic-rational-type) admits a birational @{term:def:cells/morphism} onto a surface $Y$ such that $\abs{-K_Y}$ has exactly one member and a general member of the mobile part of $\abs{-2K_Y}$ is a smooth [elliptic]{.other-sense} curve.
-After a birational contraction to a model of elliptic type with respect to a $(-1)$-curve, the two constructions are the following.
+A @{term:def:coble-surface} of @{term:def:coble-elliptic-rational-type/elliptic-type} admits a birational @{term:def:cells/morphism} onto a surface $Y$ such that $\abs{-K_Y}$ has exactly one member and a general member of the mobile part of $\abs{-2K_Y}$ is a smooth [elliptic]{.other-sense} curve.
+After a birational contraction to a model of @{term:def:coble-elliptic-rational-type/elliptic-type} with respect to a $(-1)$-curve, the two constructions are the following.
 
 - Halphen type: as a blowup of singular points, and their infinitely near points, of a non-multiple @{term:def:base-scheme/fibre} of a @{term:def:relatively-minimal-fibration/relatively-minimal} @{term:def:halphen-surface-index} with one @{term:def:multiple-fibre}, of multiplicity $2$;
 
@@ -567,7 +567,7 @@ $$
 \omega_{\bar X}^{[2]}\cong\OO_{\bar X},
 \qquad \omega_{\bar X}\not\cong\OO_{\bar X}.
 $$
-Thus two is the least positive integer $m$ for which the reflexive power $\omega_{\bar X}^{[m]}$ is trivial. This is a global linear-equivalence condition, not merely the local Cartier-index condition $2K_{\bar X}$ Cartier. In this rational surface setting $K_{\bar X}$ must in fact fail to be Cartier somewhere, as the discrepancy argument below shows; additional Du Val singularities have local @{term:def:index-of-log-del-pezzo-surface/index} one and are permitted unless explicitly excluded [@DZ99, §6, paragraph before Prop. 6.4].
+Thus two is the least positive integer $m$ for which the reflexive power $\omega_{\bar X}^{[m]}$ is trivial. This is a global linear-equivalence condition, not merely the local Cartier-index condition $2K_{\bar X}$ Cartier. In this rational surface setting $K_{\bar X}$ must in fact fail to be Cartier somewhere, as the @{term:def:discrepancy} argument below shows; additional Du Val singularities have local @{term:def:index-of-log-del-pezzo-surface/index} one and are permitted unless explicitly excluded [@DZ99, §6, paragraph before Prop. 6.4].
 :::
 
 ::: {.theorem #thm:coble-log-enriques-resolution title="The log Enriques resolution criterion"}
@@ -588,7 +588,7 @@ The first three assertions are the corrected form of [@DZ99, Prop. 6.4], retaini
 
 ::: {.proof}
 
-*Negative definiteness is the path criterion.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the dual graph is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. @{term:not:divisor-adjunction/initial-adjunction} and $D\sim-2K_X$ give
+*Negative definiteness is the path criterion.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the @{term:def:effective-irreducible-root/dual-graph} is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. @{term:not:divisor-adjunction/initial-adjunction} and $D\sim-2K_X$ give
 $$
 C_i^2+d_i=D\cdot C_i=-2K_X\cdot C_i=4+2C_i^2,
 \qquad\text{hence } C_i^2=d_i-4.
@@ -599,7 +599,7 @@ Q(x)
  =-\!\!\sum_{i-j\text{ an edge}}\!\!(x_i-x_j)^2
   -\sum_i(4-2d_i)x_i^2 .
 $$
-On a path, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is @{term:def:definiteness/negative-definite}. On a cycle all valencies are two, and $Q(1,\ldots,1)=-2n+2n=0$, so it is not @{term:def:definiteness/negative-definite}. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the central diagonal contribution is at least $-9$ and those of the three neighbours total at least $-9$, while the three chosen @{term:def:free-category/edge} contributions total $18$ and every remaining contribution is nonnegative. Hence $Q(x)\ge-9-9+18=0$, so negative definiteness excludes a fork. This proves the [equivalence]{.other-sense} of the two descriptions in (1), and also uniqueness: if $F$ is the componentwise common part of $D$ and an effective $E\sim D$, put $A=D-F$ and $B=E-F$. Then $A$ is supported on $D$, and $A\sim B$ with no common component between $A$ and $B$. If $A\ne0$, then $A^2<0$ by negative definiteness, whereas $A^2=A\cdot B\ge0$; hence $A=0$. Then $B\sim0$, and projectivity forces $B=0$, so $E=D$.
+On a @{term:def:free-category/path}, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is @{term:def:definiteness/negative-definite}. On a cycle all valencies are two, and $Q(1,\ldots,1)=-2n+2n=0$, so it is not @{term:def:definiteness/negative-definite}. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the central diagonal contribution is at least $-9$ and those of the three neighbours total at least $-9$, while the three chosen @{term:def:free-category/edge} contributions total $18$ and every remaining contribution is nonnegative. Hence $Q(x)\ge-9-9+18=0$, so negative definiteness excludes a fork. This proves the [equivalence]{.other-sense} of the two descriptions in (1), and also uniqueness: if $F$ is the componentwise common part of $D$ and an effective $E\sim D$, put $A=D-F$ and $B=E-F$. Then $A$ is supported on $D$, and $A\sim B$ with no common component between $A$ and $B$. If $A\ne0$, then $A^2<0$ by negative definiteness, whereas $A^2=A\cdot B\ge0$; hence $A=0$. Then $B\sim0$, and projectivity forces $B=0$, so $E=D$.
 
 *Projectivity.* Let $H$ be @{term:def:ample-line-bundle} and solve $Ma=-(H\cdot C_i)_i$. [Split]{.other-sense} $a$ into positive and negative parts. If the nonpositive part $a_-$ is nonzero, then
 $$
@@ -615,13 +615,13 @@ so $L$ is @{term:def:nef-cone/nef} and big. Also $(X,D/2)$ is klt and $K_X+D/2\s
 $$
 K_X=\pi^*K_Y-\tfrac12D.
 $$
-The displayed crepant identity and the klt property of $(X,D/2)$ imply that $Y$ is klt, hence has quotient surface singularities [@KM98, Prop. 4.18]. More explicitly, the Hirzebruch–Jung calculation in (2) identifies the @{term:def:codomain-of-a-map/image} of a length-$r$ component of $D$ as $\frac1{4r}(1,2r-1)$, and $Y$ is smooth elsewhere. At the @{term:def:codomain-of-a-map/image} of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives [exact]{.other-sense} global @{term:def:rational-log-enriques/index} two. This proves sufficiency in (1).
+The displayed crepant identity and the klt property of $(X,D/2)$ imply that $Y$ is klt, hence has quotient surface singularities [@KM98, Prop. 4.18]. More explicitly, the Hirzebruch–Jung calculation in (2) identifies the @{term:def:codomain-of-a-map/image} of a length-$r$ component of $D$ as $\frac1{4r}(1,2r-1)$, and $Y$ is smooth elsewhere. At the @{term:def:codomain-of-a-map/image} of each component of $D$, the nonintegral @{term:def:discrepancy} means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives [exact]{.other-sense} global @{term:def:rational-log-enriques/index} two. This proves sufficiency in (1).
 
 *Necessity and the crepant distinction.* Let $\pi:X\to Y$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of any rational @{term:def:projective-variety/projective} log @{term:def:enriques-surface} of [exact]{.other-sense} global @{term:def:rational-log-enriques/index} two, without assuming in advance that $X$ is Coble, with full exceptional set $\{E_i\}$, where $K_X=\pi^*K_Y+\sum b_iE_i$. The matrix $N=(E_i\cdot E_j)$ is @{term:def:definiteness/negative-definite}, $E_i^2\le-2$, and $b_i\in\frac12\ZZ$ because $2K_Y$ is Cartier. Klt gives $b_i>-1$, while @{term:not:divisor-adjunction/adjunction} gives $K_X\cdot E_i\ge0$, equivalently $Nb\ge0$. If the positive part $b_+$ were nonzero, then
 $$
 0\le b_+^{T}Nb=b_+^{T}Nb_++b_+^{T}Nb_-<0.
 $$
-Thus every $b_i$ is either $0$ or $-1/2$. Let $D_0$ be the reduced sum for which $b_i=-1/2$; then $2K_X+D_0\sim0$. If $D_0=0$, the @{term:def:canonical-bundle/canonical-class} of the smooth rational surface $X$ would be torsion in $\operatorname{Pic}(X)$, which is impossible. Hence $D_0\ne0$. Its intersection matrix is a negative-definite principal submatrix of $N$. Applying the preceding common-part argument to $D_0$ and any effective divisor linearly equivalent to it gives
+Thus every $b_i$ is either $0$ or $-1/2$. Let $D_0$ be the reduced sum for which $b_i=-1/2$; then $2K_X+D_0\sim0$. If $D_0=0$, the @{term:def:canonical-bundle/canonical-class} of the smooth rational surface $X$ would be @{term:def:torsion-module/torsion} in $\operatorname{Pic}(X)$, which is impossible. Hence $D_0\ne0$. Its intersection matrix is a negative-definite principal submatrix of $N$. Applying the preceding common-part argument to $D_0$ and any effective divisor linearly equivalent to it gives
 $$
 \abs{-2K_X}=\{D_0\}.
 $$
@@ -655,12 +655,12 @@ Let $Y=\mathbb P(1,1,4)$ over $\CC$. It is normal, @{term:def:projective-variety
 $$
 s^2=-4,\qquad f^2=0,\qquad s\cdot f=1,\qquad K_{\mathbb F_4}=-2s-6f.
 $$
-The exceptional discrepancy is $-1/2$, but $-K_{\mathbb F_4}=2s+6f$ is effective and $K_{\mathbb F_4}^2=8$, so $\mathbb F_4$ is not Coble. Equivalently $\mathcal O_Y(2K_Y)\simeq\mathcal O_Y(-12)\not\simeq\mathcal O_Y$, although $2K_Y$ is Cartier. Thus the displayed hypothesis missing from the original wording of [@DZ99, Prop. 6.4(3)] is essential.
+The exceptional @{term:def:discrepancy} is $-1/2$, but $-K_{\mathbb F_4}=2s+6f$ is effective and $K_{\mathbb F_4}^2=8$, so $\mathbb F_4$ is not Coble. Equivalently $\mathcal O_Y(2K_Y)\simeq\mathcal O_Y(-12)\not\simeq\mathcal O_Y$, although $2K_Y$ is Cartier. Thus the displayed hypothesis missing from the original wording of [@DZ99, Prop. 6.4(3)] is essential.
 :::
 
 ::: {.proof}
 
-The scalar $\mu_4$ chart has invariants $\CC[u^4,u^3v,u^2v^2,uv^3,v^4]$, the @{term:def:closed-cone/cone} over the degree-four rational normal curve. Its resolution is $\mathcal O_{\mathbb P^1}(-4)$, giving $s^2=-4$. @{term:not:divisor-adjunction/initial-adjunction} gives $K\cdot f=-2$ and $K\cdot s=2$, hence $K=-2s-6f$. @{term:not:divisor-adjunction/initial-adjunction} on $s$ gives $K\cdot s=2$, and [comparison]{.other-sense} with $K=\pi^*K_Y+as$ gives $-4a=2$, the stated discrepancy. The scalar action multiplies a two-form by $\zeta^2$, so $2K_Y$ is Cartier; it is not trivial in the weighted-projective class @{term:def:group/group}. A @{term:def:terminal-coble-surface} with one @{term:def:coble-boundary-component/boundary-component} instead has $K^2=-1$.
+The scalar $\mu_4$ chart has invariants $\CC[u^4,u^3v,u^2v^2,uv^3,v^4]$, the @{term:def:closed-cone/cone} over the degree-four rational normal curve. Its resolution is $\mathcal O_{\mathbb P^1}(-4)$, giving $s^2=-4$. @{term:not:divisor-adjunction/initial-adjunction} gives $K\cdot f=-2$ and $K\cdot s=2$, hence $K=-2s-6f$. @{term:not:divisor-adjunction/initial-adjunction} on $s$ gives $K\cdot s=2$, and [comparison]{.other-sense} with $K=\pi^*K_Y+as$ gives $-4a=2$, the stated @{term:def:discrepancy}. The scalar action multiplies a two-form by $\zeta^2$, so $2K_Y$ is Cartier; it is not trivial in the weighted-projective class @{term:def:group/group}. A @{term:def:terminal-coble-surface} with one @{term:def:coble-boundary-component/boundary-component} instead has $K^2=-1$.
 :::
 
 

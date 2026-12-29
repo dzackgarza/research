@@ -29,11 +29,11 @@ The residual effective divisor is linearly trivial and must vanish.
 :::
 
 ::: {.definition #def:coble-boundary-component title="Boundary component of a Coble surface" defines="Coble boundary component; boundary component of a Coble surface; boundary-components|boundary components; boundary-component|boundary component; Coble boundary components"}
-For $S$ terminal of K3 type (@def:terminal-coble-k3-type), a @{term:def:coble-boundary-component/boundary-component} is an @{term:def:irreducible-closed-subset/irreducible} component of the unique divisor $C$ of @lem:coble-boundary-unique.
+For $S$ @{term:def:terminal-coble-k3-type}, a @{term:def:coble-boundary-component/boundary-component} is an @{term:def:irreducible-closed-subset/irreducible} component of the unique divisor $C$ of @lem:coble-boundary-unique.
 :::
 
 ::: {.lemma #lem:coble-boundary-disjoint title="Disjointness of the boundary curves"}
-Distinct @{term:def:coble-boundary-component/boundary-components} of a @{term:def:coble-surface} terminal of K3 type are disjoint.
+Distinct @{term:def:coble-boundary-component/boundary-components} of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} are disjoint.
 :::
 
 ::: {.proof}
@@ -41,7 +41,7 @@ The divisor of @lem:coble-boundary-unique is smooth by @def:terminal-coble-k3-ty
 :::
 
 ::: {.lemma #lem:coble-boundary-rational title="Rationality of the boundary curves"}
-Each @{term:def:coble-boundary-component/boundary-component} of a @{term:def:coble-surface} terminal of K3 type is a smooth rational curve [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
+Each @{term:def:coble-boundary-component/boundary-component} of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} is a smooth rational curve [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
 :::
 
 ::: {.proof}
@@ -52,12 +52,12 @@ Over the @{term:def:algebraically-closed-field/algebraically-closed} ground fiel
 :::
 
 ::: {.lemma #lem:coble-boundary-self-intersection title="Self-intersection of a boundary curve"}
-Each @{term:def:coble-boundary-component/boundary-component} $C_i$ of a @{term:def:coble-surface} terminal of K3 type has self-intersection $C_i^2=-4$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
+Each @{term:def:coble-boundary-component/boundary-component} $C_i$ of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} has self-intersection $C_i^2=-4$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
 :::
 
 ::: {.proof}
 By @lem:coble-boundary-disjoint and $C\sim-2K_S$ we have $C_i^2=C_i\cdot C=-2K_S\cdot C_i$.
-By @lem:coble-boundary-rational the adjunction formula reads $-2=C_i^2+K_S\cdot C_i=C_i^2/2$.
+By @lem:coble-boundary-rational the @{term:not:divisor-adjunction} reads $-2=C_i^2+K_S\cdot C_i=C_i^2/2$.
 :::
 
 ::: {.proposition #prop:terminal-coble-basic-rational title="Numerical invariants and plane models of terminal Coble surfaces"}
@@ -115,7 +115,7 @@ Locally the @{term:def:endomorphism-monoid/involution} on $xy=z^2$ negates all t
 It @{term:def:group-orbit/preserves} the smoothing $xy=z^2+t$ and has no fixed point there for $t\neq0$.
 We explain why the nodes can be smoothed together.
 Write $c:X_0\to Y$ and $R=\sum R_i$.
-Then $c_*\Theta_{X_0}(-\log R)=\Theta_Y$, since derivations at a node preserve its [maximal]{.other-sense} ideal and lift to its blowup.
+Then $c_*\Theta_{X_0}(-\log R)=\Theta_Y$, since @{term:def:calculus-derivation/derivations} at a node preserve its [maximal]{.other-sense} ideal and lift to its blowup.
 The higher direct [images]{.other-sense} vanish by formal functions [@stacks-020C].
 Indeed the restriction to each $R_i$ is an extension of $T_{R_i}$ by $\OO_{R_i}$, and the successive [twists]{.other-sense} on the thickenings are by $\OO_{\PP^1}(2a)$ with $a\geq0$.
 All have vanishing first cohomology.

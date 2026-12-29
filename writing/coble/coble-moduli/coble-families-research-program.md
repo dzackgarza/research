@@ -208,7 +208,7 @@ The ramification divisor $R=X^\sigma=\sum_{i=1}^n\bar C_i$ is a disjoint union o
 $$
 (K_X+\eps R)\cdot\bar C_i=-2\eps<0.
 $$
-Moreover, $\abs{mR}=\{mR\}$ for every positive integer $m$, so $R$ is not big. Thus the fixed divisor alone does not give the polarizing divisor required for the stable-pair construction.
+Moreover, $\abs{mR}=\{mR\}$ for every positive integer $m$, so $R$ is not big. Thus the fixed divisor alone does not give the @{term:def:numerical-polarization/polarizing} divisor required for the stable-pair construction.
 :::
 
 ::: {.proof}
@@ -229,7 +229,7 @@ The identification of the @{term:def:ksba-compactification/ksba-compactification
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
-For each row, construct a moduli problem of polarized pairs and an effective relative divisor whose K3 @{term:def:pullback-of-divisor/pullback} is a recognizable polarizing divisor in the sense of @def:recognizable-divisor. Specify whether the @{term:def:numerical-polarization/polarization} is a line bundle on the total space, a relative Picard class, or a numerical class, its @{term:def:numerical-polarization/degree} and positivity, and whether the @{term:def:ksba-compactification/stable-pair} is formed on the smooth surface or a contraction. Prove the [comparison]{.other-sense} with $\mcM_{\Co,n}^{\mathrm{bdry}}$ after forgetting these data; a chosen @{term:def:numerical-polarization/polarization} need not be invariant under every automorphism of the surface without that @{term:def:numerical-polarization/polarization}.
+For each row, construct a moduli problem of polarized pairs and an effective relative divisor whose K3 @{term:def:pullback-of-divisor/pullback} is a @{term:def:recognizable-divisor/recognizable} @{term:def:numerical-polarization/polarizing} divisor in the sense of @def:recognizable-divisor. Specify whether the @{term:def:numerical-polarization/polarization} is a line bundle on the total space, a relative Picard class, or a numerical class, its @{term:def:numerical-polarization/degree} and positivity, and whether the @{term:def:ksba-compactification/stable-pair} is formed on the smooth surface or a contraction. Prove the [comparison]{.other-sense} with $\mcM_{\Co,n}^{\mathrm{bdry}}$ after forgetting these data; a chosen @{term:def:numerical-polarization/polarization} need not be invariant under every automorphism of the surface without that @{term:def:numerical-polarization/polarization}.
 
 For a proposed divisor $R+a f^*H$, the projection formula gives
 $$
@@ -259,9 +259,9 @@ Each generalized @{term:def:closed-cone/cone} is the indicated union of @{term:d
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
-After the family and @{term:def:group/group} [comparisons]{.other-sense}, cusp classification, and polarizing-divisor construction above, identify the normalized KSBA closure for each row with a @{term:def:semitoroidal-compactification} of its specified @{term:def:hsd-period-domain/period} quotient. For each cusp and monodromy invariant $\lambda$, construct the polarized integral-affine sphere or quotient, its Kulikov or @{term:def:dlt-model}, and the @{term:def:ksba-compactification/stable-pair}. Determine the regions on which the combinatorial type is constant and verify compatibility at @{term:def:isotropic-subspace/isotropic} planes and under the @{term:def:arithmetic-group}.
+After the family and @{term:def:group/group} [comparisons]{.other-sense}, cusp classification, and polarizing-divisor construction above, identify the normalized KSBA closure for each row with a @{term:def:semitoroidal-compactification} of its specified @{term:def:hsd-period-domain/period} quotient. For each cusp and monodromy invariant $\lambda$, construct the polarized integral-affine @{term:def:singular-integral-affine-surface/sphere} or quotient, its Kulikov or @{term:def:dlt-model}, and the @{term:def:ksba-compactification/stable-pair}. Determine the regions on which the combinatorial type is constant and verify compatibility at @{term:def:isotropic-subspace/isotropic} planes and under the @{term:def:arithmetic-group}.
 
-Compare this geometrically determined @{term:def:semitoroidal-compactification/semifan} with the Coxeter decomposition of the actual cusp @{term:def:lattice/lattice}: determine its relevant roots and every refinement, coarsening, or equality. Treat non-reflective cases with their @{term:def:reflection-in-a-vector/reflection} @{term:def:semitoroidal-compactification/semifans}; @thm:coble-n-boundaries-verdict(4) supplies no obstruction to the existence of a different polarized compactification. The compactification and boundary classification are required for all eleven rows, including the zero-dimensional endpoint. See also @qst:semifan-poset-position and @qst:coble-nonreflective-semifans.
+Compare this geometrically determined @{term:def:semitoroidal-compactification/semifan} with the Coxeter decomposition of the actual cusp @{term:def:lattice/lattice}: determine its @{term:def:generalized-coxeter-semifan/relevant-roots} and every refinement, @{term:def:refinement-coarsening-of-fan/coarsening}, or equality. Treat non-reflective cases with their @{term:def:reflection-in-a-vector/reflection} @{term:def:semitoroidal-compactification/semifans}; @thm:coble-n-boundaries-verdict(4) supplies no obstruction to the existence of a different polarized compactification. The compactification and boundary classification are required for all eleven rows, including the zero-dimensional endpoint. See also @qst:semifan-poset-position and @qst:coble-nonreflective-semifans.
 :::
 
 Related: [The Coble cusp correspondence and the morphism chain](#sec-cusp-correspondence-morphism-chain), [Moduli of index 2 Halphen and rational elliptic surfaces](#sec-halphen-index-2-moduli-program), [The nodal Enriques moduli program](#sec-nodal-enriques-moduli-program).

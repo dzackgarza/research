@@ -1,6 +1,6 @@
 # Hyperbolic forms and Witt classes {#sec-hyperbolic-witt}
 
-Fix a commutative ring $R$ and take the value module $W=R$, so that the form category is $\mathcal B_{R,R}$ as in @def:form-categories, and its objects are pairs $(M,b)$ with $b\colon M\times M\to R$ bilinear.
+Fix a @{term:def:operation-axioms/commutative} ring $R$ and take the value module $W=R$, so that the form category is $\mathcal B_{R,R}$ as in @def:form-categories, and its objects are pairs $(M,b)$ with $b\colon M\times M\to R$ bilinear.
 @{term:def:lattice/initial-lattices}, unimodularity, @{term:def:metric-dual/dual-lattices}, and discriminant modules are those of @sec-lattices-discriminant. The ambient bilinear category does not impose symmetry. The classical Witt ring $W(R)=W_{\mathrm{sym}}(R)$ defined in @def:witt-class uses only @{term:def:form-axioms/symmetric} unimodular forms and @{term:def:form-axioms/symmetric} @{term:def:lagrangian/metabolic} summands. The separate @{term:def:group/group} $W_{\mathrm{bil}}(R)$ on the full bilinear @{term:def:codomain-of-a-map/domain} is defined in @def:bilinear-witt-group.
 
 ## The hyperbolic form on a module and its dual {#sec-hyperbolic-form}
@@ -52,7 +52,7 @@ For a @{term:def:finitely-generated-projective-module} $R$-module $M$, the bidua
 @{term:def:dualizable-object/initial-evaluation} commutes (@def:commutative-diagram) with finite @{term:def:preadditive/biproducts}: $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a @{term:def:preadditive/biproduct} is a pair of functionals and @{term:def:dualizable-object/evaluation} is componentwise.
 For a @{term:def:free-module/free} module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and @{term:def:dualizable-object/evaluation} against the @{term:def:dualizable-object/dual} @{term:def:based-module} returns those values.
 
-A @{term:def:finitely-generated-projective-module} module is a summand of a finitely generated (@def:module-subcategories) @{term:def:free-module}, $M\oplus M'\cong R^{n}$.
+A @{term:def:finitely-generated-projective-module} module is a summand of a @{term:def:module-subcategories} @{term:def:free-module}, $M\oplus M'\cong R^{n}$.
 Then $\operatorname{can}_M\oplus\operatorname{can}_{M'}\cong\operatorname{can}_{R^{n}}\cong\id$, and a summand of an @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism}: if $f\oplus g$ is @{term:def:equivalence-of-categories/invertible}, its inverse has components $f^{-1}$ and $g^{-1}$ under the same @{term:def:preadditive/biproduct} decomposition.
 Hence $\operatorname{can}_M$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
@@ -105,10 +105,10 @@ The assignment defines a functor
 $$
 H\colon(R\text{-}\mathbf{Mod})^{\simeq}\too(\mathcal B_{R,R})^{\simeq}
 $$
-between the cores of @def:core.
+between the @{term:def:core/cores} of @def:core.
 :::
 
-::: {.definition #def:lagrangian title="Lagrangians and metabolic forms" defines="$N^{\perp}$; lagrangian; metabolic form; lagrangians|lagrangians; metabolic-forms|metabolic forms; metabolic"}
+::: {.definition #def:lagrangian title="Lagrangians and metabolic forms" defines="$N^{\perp}$; lagrangian; metabolic form; lagrangians|lagrangians; metabolic-forms|metabolic forms; metabolic; initial-lagrangian|Lagrangian"}
 
 Let $(M,b)$ be an object of $\mathcal B_{R,R}$ and let $N\iscontainedin M$ be a submodule.
 Write
@@ -116,7 +116,9 @@ $$
 N^{\perp}=\{x\in M\mid b(x,y)=0\text{ for all }y\in N\}.
 $$
 A @{term:def:lagrangian/lagrangian} of $(M,b)$ is a direct summand $N\iscontainedin M$ with $N=N^{\perp}$.
-The form $(M,b)$ is @{term:def:lagrangian/metabolic} if it admits a lagrangian. This definition is used here on the ambient bilinear category. Its @{term:def:form-axioms/symmetric} specialization is the one in [@MH73, §I.6; @Ran98, Def. 20.1]; those references do not identify arbitrary nonsymmetric @{term:def:lagrangian/metabolic-forms} with @{term:def:form-axioms/symmetric} @{term:def:hyperbolic-form/hyperbolic-forms}.
+The form $(M,b)$ is @{term:def:lagrangian/metabolic} if it admits a @{term:def:lagrangian/lagrangian}. This definition is used here on the ambient bilinear category. Its @{term:def:form-axioms/symmetric} specialization is the one in [@MH73, §I.6; @Ran98, Def. 20.1]; those references do not identify arbitrary nonsymmetric @{term:def:lagrangian/metabolic-forms} with @{term:def:form-axioms/symmetric} @{term:def:hyperbolic-form/hyperbolic-forms}.
+
+For a symplectic vector space over a field, the same equation $N=N^\perp$ characterizes a @{term:def:lagrangian/initial-lagrangian} subspace. A submanifold of a symplectic manifold is @{term:def:lagrangian/initial-lagrangian} if its tangent space is @{term:def:lagrangian/initial-lagrangian} at every point. A fibration is @{term:def:lagrangian/initial-lagrangian} when its @{term:def:regular-scheme/regular} @{term:def:fiber-over-point/fibres} have this property.
 :::
 
 ::: {#not:split-and-metabolic .notation title="Split and metabolic" defines="split form"}
@@ -126,7 +128,7 @@ In the @{term:def:form-axioms/symmetric} category, a @{term:def:lagrangian/metab
 ::: {.proposition #prop:hyperbolic-metabolic title="Hyperbolic forms are metabolic"}
 
 Let $M$ be an $R$-module for which $\operatorname{can}_M$ is @{term:def:injective-map/injective}.
-Then $0\oplus M^{*}$ is a lagrangian of $H(M)$.
+Then $0\oplus M^{*}$ is a @{term:def:lagrangian/lagrangian} of $H(M)$.
 :::
 
 ::: {.proof}
@@ -137,13 +139,13 @@ $$
 h_M\qty{(x,\varphi),(0,\psi)}=\psi(x)+\varphi(0)=\psi(x),
 $$
 so $(0\oplus M^{*})^{\perp}$ consists of the pairs $(x,\varphi)$ with $\psi(x)=0$ for every $\psi\in M^{*}$, that is, with $\operatorname{can}_M(x)=0$.
-Injectivity of $\operatorname{can}_M$ gives $x=0$, so $(0\oplus M^{*})^{\perp}=0\oplus M^{*}$ and the submodule is a lagrangian in the sense of @def:lagrangian.
+Injectivity of $\operatorname{can}_M$ gives $x=0$, so $(0\oplus M^{*})^{\perp}=0\oplus M^{*}$ and the submodule is a @{term:def:lagrangian/lagrangian} in the sense of @def:lagrangian.
 :::
 
 ::: {.proposition #prop:metabolic-closure title="Closure of metabolic forms"}
 
 Let $(X,b_X)$ and $(Y,b_Y)$ be @{term:def:lagrangian/metabolic} @{term:def:polarization/perfect} forms on @{term:def:finitely-generated-projective-module} $R$-modules, with @{term:def:lagrangian/lagrangians} $N_X$ and $N_Y$, and let $(Z,b_Z)$ be @{term:def:polarization/perfect} on a @{term:def:finitely-generated-projective-module} module. Symmetry is not needed for the following closures.
-Then $X\perp Y$ is @{term:def:lagrangian/metabolic}, with lagrangian $N_X\perp N_Y$, and $X\otimes Z$, with the tensor product form of @def:form-tensor, is @{term:def:lagrangian/metabolic}, with lagrangian $N_X\otimes Z$.
+Then $X\perp Y$ is @{term:def:lagrangian/metabolic}, with @{term:def:lagrangian/lagrangian} $N_X\perp N_Y$, and $X\otimes Z$, with the tensor product form of @def:form-tensor, is @{term:def:lagrangian/metabolic}, with @{term:def:lagrangian/lagrangian} $N_X\otimes Z$.
 :::
 
 ::: {.proof}
@@ -280,7 +282,7 @@ Throughout this section, $W(R)$ denotes the classical @{term:def:form-axioms/sym
 For $a\in R$ write $\langle a\rangle$ for the object $(R,b_a)$ of $\mathcal B_{R,R}$ with $b_a(x,y)=axy$.
 Under the @{term:def:isomorphism-of-objects/isomorphism} $R^{*}\cong R$, $f\mapsto f(1)$, the @{term:def:pairing-adjoints/adjoint} map of @def:polarization is multiplication by $a$.
 So $\langle a\rangle$ is @{term:def:polarization/nondegenerate} exactly when $a$ is not a zero divisor, and unimodular exactly when $a$ is a unit.
-In particular $\langle1\rangle$ is unimodular over every commutative ring.
+In particular $\langle1\rangle$ is unimodular over every @{term:def:operation-axioms/commutative} ring.
 Over $R=\bZ/4\bZ$ the form $\langle2\rangle$ has $\ker b_2^{\sharp}=2\bZ/4\bZ$, so it is @{term:def:definiteness}.
 :::
 
@@ -302,7 +304,7 @@ Let $R$ be a Dedekind [domain]{.other-sense}.
 
 ::: {.proof}
 
-Reflexivity holds with $Y=Y'=0$, the zero @{term:def:lattice/lattice} being @{term:def:lagrangian/metabolic} with lagrangian $0$ by @def:lagrangian, and symmetry is symmetry of the defining condition.
+Reflexivity holds with $Y=Y'=0$, the zero @{term:def:lattice/lattice} being @{term:def:lagrangian/metabolic} with @{term:def:lagrangian/lagrangian} $0$ by @def:lagrangian, and symmetry is symmetry of the defining condition.
 Transitivity, and compatibility with @{term:def:orthogonal-sum} and tensor product, are [@MH73, Lem. I.7.2].
 :::
 
@@ -327,7 +329,7 @@ In particular $[H(P)]=0$ for every @{term:def:finitely-generated-projective-modu
 
 ::: {.proof}
 
-The zero @{term:def:lattice/lattice} is @{term:def:lagrangian/metabolic}, with lagrangian $0$.
+The zero @{term:def:lattice/lattice} is @{term:def:lagrangian/metabolic}, with @{term:def:lagrangian/lagrangian} $0$.
 Taking $Y=0$ and $Y'=X$ in @def:witt-class, both @{term:def:lagrangian/metabolic} by hypothesis, the isometry $X\perp0\cong0\perp X$ of the @{term:def:braided-symmetric/symmetric} monoidal coherence exhibits $X\sim0$, so the class of $X$ is zero in $W(R)$ of @thm:witt-ring.
 
 The @{term:not:reflection-groups-sign-convention} $H(P)$ of @def:hyperbolic-form is @{term:def:lagrangian/metabolic} by @prop:hyperbolic-metabolic, applied with the @{term:def:isomorphism-of-objects/isomorphism} $\operatorname{can}_P$ of @lem:double-dual-fg-projective.
@@ -394,7 +396,7 @@ Conversely such an @{term:def:orthogonal-sum} is @{term:def:lagrangian/metabolic
 
 This is [@MH73, Lem. I.6.3].
 
-Let $(M,b)$ be @{term:def:form-axioms/symmetric}, @{term:def:lagrangian/metabolic} and @{term:def:polarization/perfect}, with lagrangian $N$ and complement $W$. The restriction map $M\to N^*$ is onto with @{term:def:kernel-cokernel} $N$, so $W\simeq N^*$. All three modules are @{term:def:free-module/free} by hypothesis, and $\rank N=\rank W=n$.
+Let $(M,b)$ be @{term:def:form-axioms/symmetric}, @{term:def:lagrangian/metabolic} and @{term:def:polarization/perfect}, with @{term:def:lagrangian/lagrangian} $N$ and complement $W$. The restriction map $M\to N^*$ is onto with @{term:def:kernel-cokernel} $N$, so $W\simeq N^*$. All three modules are @{term:def:free-module/free} by hypothesis, and $\rank N=\rank W=n$.
 In an adapted @{term:def:based-module} the Gram matrix is
 $$
 G=\begin{pmatrix}0&A\\A^{T}&B\end{pmatrix},
@@ -432,7 +434,7 @@ For a Dedekind [domain]{.other-sense} $R$, let @{term:def:bilinear-witt-group} b
 $$
 X\perp M\cong X'\perp M'
 $$
-for @{term:def:polarization/perfect} @{term:def:lagrangian/metabolic} bilinear forms $M,M'$. Neither the forms nor the @{term:def:lagrangian/metabolic} summands are required to be @{term:def:form-axioms/symmetric}. @{term:def:orthogonal-sum/initial-orthogonal-sum} makes this an abelian @{term:def:group/group}: transitivity follows by adjoining the two @{term:def:lagrangian/metabolic} witnesses, closure under sum is @prop:metabolic-closure, and $[X(-1)]$ is the inverse of $[X]$ by @prop:negation-is-metabolic. The same tensor-product closure makes this a commutative ring, but it is not the classical @{term:def:form-axioms/symmetric} Witt ring. Inclusion of @{term:def:form-axioms/symmetric-forms} gives a natural homomorphism $W(R)\to W_{\mathrm{bil}}(R)$.
+for @{term:def:polarization/perfect} @{term:def:lagrangian/metabolic} bilinear forms $M,M'$. Neither the forms nor the @{term:def:lagrangian/metabolic} summands are required to be @{term:def:form-axioms/symmetric}. @{term:def:orthogonal-sum/initial-orthogonal-sum} makes this an abelian @{term:def:group/group}: transitivity follows by adjoining the two @{term:def:lagrangian/metabolic} witnesses, closure under sum is @prop:metabolic-closure, and $[X(-1)]$ is the inverse of $[X]$ by @prop:negation-is-metabolic. The same tensor-product closure makes this a @{term:def:operation-axioms/commutative} ring, but it is not the classical @{term:def:form-axioms/symmetric} Witt ring. Inclusion of @{term:def:form-axioms/symmetric-forms} gives a natural homomorphism $W(R)\to W_{\mathrm{bil}}(R)$.
 :::
 
 ::: {.proposition #prop:bilinear-witt-asymmetry-quotient title="An infinite quotient distinguishing bilinear and symmetric Witt theory"}
@@ -441,7 +443,7 @@ There is a surjective homomorphism
 $$
 W_{\mathrm{bil}}(\ZZ)\longrightarrow\bigoplus_{n\ge3}\ZZ/2
 $$
-which vanishes on the @{term:def:codomain-of-a-map/image} of $W(\ZZ)$. Consequently $W_{\mathrm{bil}}(\ZZ)$ is not finitely generated and the @{term:def:form-axioms/symmetric} inclusion is not surjective.
+which vanishes on the @{term:def:codomain-of-a-map/image} of $W(\ZZ)$. Consequently $W_{\mathrm{bil}}(\ZZ)$ is not @{term:def:module-subcategories} and the @{term:def:form-axioms/symmetric} inclusion is not surjective.
 :::
 
 ::: {.proof}
@@ -452,7 +454,7 @@ T_G=G^{-1}G^{\mathsf T}.
 $$
 Congruence changes $T_G$ by similarity, and @{term:def:orthogonal-sum} changes it by direct sum. For a monic [irreducible]{.other-sense} self-reciprocal polynomial $p\in\QQ[t]$ with nonzero constant term, let $\nu_p(G)\in\ZZ/2$ be its multiplicity in $\det(tI-T_G)$ modulo two. These invariants are additive and invariant under isometries.
 
-They vanish on every @{term:def:lagrangian/metabolic} @{term:def:polarization/perfect} bilinear form. Rationalize and choose a @{term:def:based-module} adapted to a lagrangian. The map to its @{term:def:dualizable-object/dual} is onto with @{term:def:kernel-cokernel} the lagrangian, so the latter has half the dimension. The Gram matrix and asymmetry have the block forms
+They vanish on every @{term:def:lagrangian/metabolic} @{term:def:polarization/perfect} bilinear form. Rationalize and choose a @{term:def:based-module} adapted to a @{term:def:lagrangian/lagrangian}. The map to its @{term:def:dualizable-object/dual} is onto with @{term:def:kernel-cokernel} the @{term:def:lagrangian/lagrangian}, so the latter has half the dimension. The Gram matrix and asymmetry have the block forms
 $$
 G=\begin{pmatrix}0&A\\ C&D\end{pmatrix},
 \qquad

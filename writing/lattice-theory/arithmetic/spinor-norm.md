@@ -84,7 +84,7 @@ $$
 
 ::: {.proof}
 @{term:def:orthogonal-complement/initial-orthogonal} elimination gives a Jordan decomposition
-$L=\perp_jU_j(p^j)$ with $U_j$ unimodular: choose a vector of minimum @{term:not:lattice-basic-invariants} valuation; if the minimum pairing valuation occurs off the diagonal, a sum of the two vectors realizes it because $2$ is a unit. @{term:def:lattice-split/split} off its rank-one summand and iterate. In this decomposition,
+$L=\perp_jU_j(p^j)$ with $U_j$ unimodular: choose a vector of [minimum]{.other-sense} @{term:not:lattice-basic-invariants} valuation; if the [minimum]{.other-sense} pairing valuation occurs off the diagonal, a sum of the two vectors realizes it because $2$ is a unit. @{term:def:lattice-split/split} off its rank-one summand and iterate. In this decomposition,
 $$
 L(i)=\bigoplus_jp^{\max(i-j,0)}U_j,\qquad
 F_i=\bigoplus_{j\ge i}U_j/pU_j,\qquad
@@ -94,7 +94,7 @@ These formulas also prove that changes of representatives by $L(i+1)$ or $pL\cap
 
 By Cartan--Dieudonne, each $g_i$ is a product of anisotropic @{term:def:spinor-norm/reflections}. Lift the reflecting vectors to $U_i$; they have unit @{term:not:lattice-basic-invariants}. Their @{term:def:spinor-norm/reflections} extend integrally by the identity on the other Jordan constituents. Thus $\Orth(L)\to\prod_i\Orth(V_i)$ is onto. A @{term:def:spinor-norm/reflection} lifted at scale $i$ has local spinor class $[p]^i$ times the lift of its normalized residue spinor class. Unit lifts define the same square class because $1+pR$ consists of squares by Hensel's lemma. @{term:def:spinor-norm/initial-reflection} parity is $\epsilon_i$.
 
-Brandhorst and Veniani describe the graded-action @{term:def:kernel-cokernel} and its congruence filtration in the same paper, pp. 23–24. At [odd]{.other-sense} $p$ this @{term:def:kernel-cokernel} $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence @{term:def:kernel-cokernel/kernels} are subgroups of additive matrix @{term:def:group/groups} over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two @{term:def:codomain-of-a-map/targets}, so they vanish on $N$. Comparing $g$ with a product of the lifted @{term:def:spinor-norm/reflections} gives both formulas.
+Brandhorst and Veniani describe the graded-action @{term:def:kernel-cokernel} and its congruence filtration in the same paper, pp. 23–24. At [odd]{.other-sense} $p$ this @{term:def:kernel-cokernel} $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence @{term:def:kernel-cokernel/kernels} are subgroups of additive matrix @{term:def:group/groups} over $k$. Every element of $N$ has a square root in $N$: in the closure of its @{term:def:group/cyclic} subgroup, the compatible @{term:def:group/cyclic} finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two @{term:def:codomain-of-a-map/targets}, so they vanish on $N$. Comparing $g$ with a product of the lifted @{term:def:spinor-norm/reflections} gives both formulas.
 :::
 
 ::: {.corollary #cor:odd-prime-discriminant-kernel-character title="Character image of the local discriminant kernel"}
@@ -195,7 +195,7 @@ When the form must be named, these spaces are written $\Gr^+(V,\beta)$ and $\wid
 Let $W_0\in\Gr^+(V)$, and let $\pi_{W_0}\colon V\to W_0$ be the projection with @{term:def:kernel-cokernel} $W_0^\perp$.
 
 1. For every $W\in\Gr^+(V)$, the restriction $\pi_{W_0}|_W\colon W\to W_0$ is an @{term:def:isomorphism-of-objects/isomorphism}.
-2. The space $\Gr^+(V)$ is contractible, and $\widetilde\Gr^+(V)$ has exactly two connected components.
+2. The space $\Gr^+(V)$ is @{term:def:path-connectedness/contractible}, and $\widetilde\Gr^+(V)$ has exactly two connected components.
 3. Two points $(W,o)$ and $(W',o')$ of $\widetilde\Gr^+(V)$ lie in the same component exactly when $\pi_W|_{W'}\colon W'\to W$ carries $o'$ to $o$.
 :::
 
@@ -212,7 +212,7 @@ $$
 $$
 which says that $\phi$ has @{term:def:operator-norm} (@not:lattice-basic-invariants) less than $1$ for the Euclidean [norms]{.other-sense} $\beta|_{W_0}$ and $-\beta|_{W_0^\perp}$.
 The map $W\mapsto\phi_W$ is therefore a homeomorphism from $\Gr^+(V)$ onto an open ball of $\Hom_\bR(W_0,W_0^\perp)$.
-A covering of a contractible space is trivial, so $\widetilde\Gr^+(V)$ has two components, and they are exchanged by $(W,o)\mapsto(W,-o)$.
+A covering of a @{term:def:path-connectedness/contractible} space is trivial, so $\widetilde\Gr^+(V)$ has two components, and they are exchanged by $(W,o)\mapsto(W,-o)$.
 
 For (3), define $c\qty{(W,o),(W',o')}\in\theset{\pm1}$ to be $+1$ when $\pi_W|_{W'}$ carries $o'$ to $o$ and $-1$ otherwise.
 By (1) this function is defined on all of $\widetilde\Gr^+(V)\times\widetilde\Gr^+(V)$.

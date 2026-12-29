@@ -12,7 +12,7 @@ Identify $\ten = U\oplus U(2)\oplus E_8(2)$ with the @{term:def:lattice/lattice}
 
 ::: {.proof}
 
-(1) The @{term:def:group/group} $\Gamma$ of [@Ste91, Prop. 2.7] is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the polarization vector (@def:polarization-vector), and $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the same @{term:def:group/group} (see [@AEGS25 Def. 2.6]).
+(1) The @{term:def:group/group} $\Gamma$ of [@Ste91, Prop. 2.7] is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the @{term:def:polarization-vector}, and $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the same @{term:def:group/group} (see [@AEGS25 Def. 2.6]).
 The description by the two summands is [@Ste91, Prop. 2.7].
 
 (2) Because $U$ is unimodular, $A_{\ten} = A_{U(2)}\perp A_{E_8(2)}$, and an isometry of $q_{\ten}$ @{term:def:group-orbit/preserves} both summands exactly when it is a pair of isometries of the summands.
@@ -61,7 +61,7 @@ For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-iso
 The vector $\alpha/2$ corresponds to $e_1\notin E_8$, so $z$ is @{term:def:saturation/primitive} in $U\oplus E_8(2)$, and $e'$ is @{term:def:saturation/primitive} in $U(2)$; a span of @{term:def:saturation/primitive-vectors} of two @{term:def:orthogonal-sum/orthogonal} summands is @{term:def:saturation/primitive} in their sum, so $\varPi_2$ is @{term:def:saturation/primitive}, and so is $\varPi_1$.
 The vector $e$ has @{term:def:lattice-divisibility/divisibility} one.
 For a @{term:def:saturation/primitive} $az+be'\in\varPi_2$, the ideal $(az+be',\ten)$ contains $(az+be',f) = 2a$ and $(az+be',f') = 2b$, and it lies in $2\ZZ$ because $(z,\ten)$ and $(e',\ten)$ do; so $az+be'$ has @{term:def:lattice-divisibility/divisibility} two.
-By [@Ste91, Prop. 4.6] there are exactly two $\Orth(\ten)$-classes of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. An independent proof of both rank-one and rank-two transitivity classifications is [@All99, Lemma 1 and Corollary 4]: the intrinsic @{term:def:lattice/lattice} construction identifies the full isometry @{term:def:group/group} of $U\perp U(2)\perp E_8(2)$ with that of the @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} $I_{2,10}$, where Corollary 4 proves that each of the two @{term:def:rank-of-free-module/ranks} has exactly two @{term:def:group-orbit/orbits}. The correspondence on @{term:def:saturation/primitive-sublattices} sends a rational @{term:def:isotropic-subspace/totally-isotropic-subspace} to its saturated intersection with the respective @{term:def:lattice/lattice} (after the common scalar rescaling in Lemma 1); it is bijective and equivariant for the identical actions. Thus the @{term:def:group-orbit/orbit} counts apply to $\ten$ itself, not merely to its finite discriminant form. @{term:def:lattice-divisibility/initial-divisibility} is invariant under $\Orth(\ten)$, so $\varPi_1$ and $\varPi_2$ represent the two classes.
+By [@Ste91, Prop. 4.6] there are exactly two $\Orth(\ten)$-classes of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. An independent proof of both rank-one and rank-two transitivity classifications is [@All99, Lemma 1 and Corollary 4]: the intrinsic @{term:def:lattice/lattice} construction identifies the full isometry @{term:def:group/group} of $U\perp U(2)\perp E_8(2)$ with that of the @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} $I_{2,10}$, where Corollary 4 proves that each of the two @{term:def:rank-of-free-module/ranks} has exactly two @{term:def:group-orbit/orbits}. The correspondence on @{term:def:saturation/primitive-sublattices} sends a rational @{term:def:isotropic-subspace/totally-isotropic-subspace} to its @{term:def:saturation/saturated} intersection with the respective @{term:def:lattice/lattice} (after the common scalar rescaling in Lemma 1); it is bijective and equivariant for the identical actions. Thus the @{term:def:group-orbit/orbit} counts apply to $\ten$ itself, not merely to its finite discriminant form. @{term:def:lattice-divisibility/initial-divisibility} is invariant under $\Orth(\ten)$, so $\varPi_1$ and $\varPi_2$ represent the two classes.
 
 (2), (3): the subgroup $D(\varPi)$.
 $A_{\ten}$ has @{term:def:exponent-of-abelian-group/exponent} two, so $2\ten^*\subseteq\ten$, and primitivity of $\varPi$ gives $\varPi_\QQ\cap\ten^*\subseteq\tfrac12(\varPi_\QQ\cap\ten) = \tfrac12\varPi$.
@@ -478,7 +478,7 @@ Of these, $(-1,-1)=-\id(1,1)$ and $(-1,1)=-\id(1,-1)$ are reached from $(1,1)$ a
 *Odd--even.*
 Let $a$ be [odd]{.other-sense} and $c$ [even]{.other-sense}.
 Reducing the larger absolute value by a multiple of twice the smaller keeps $a$ [odd]{.other-sense} and $c$ [even]{.other-sense}, and strictly decreases the maximum until no move reduces it; then either $\abs a=\abs c$, which the parities forbid, or an entry is $0$, which cannot be $a$.
-So $c=0$ and $\abs a=1$ by primitivity, the terminal pair is $\pm(1,0)$, and $-\id$ settles the sign.
+So $c=0$ and $\abs a=1$ by primitivity, the [terminal pair]{.other-sense} is $\pm(1,0)$, and $-\id$ settles the sign.
 
 *Even--odd.*
 Symmetrically, a @{term:def:saturation/primitive} pair with $a$ [even]{.other-sense} and $c$ [odd]{.other-sense} is carried to $\pm(0,1)$.
@@ -503,12 +503,12 @@ Let $N$ be a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} 
 
 ::: {.proof}
 
-Put $V\definedas N\otimes_\bZ\bR$; unipotence says that $n\definedas g-\id$ is nilpotent.
+Put $V\definedas N\otimes_\bZ\bR$; unipotence says that $n\definedas g-\id$ is @{term:def:nilpotency-index/nilpotent}.
 Then
 $$
 \nu\definedas\log g\definedas\sum_{k\geq1}\frac{(-1)^{k+1}}{k}n^k
 $$
-is a finite sum, hence a nilpotent endomorphism of $V$ with $\exp(\nu)=g$; both statements are the formal identities for a nilpotent endomorphism evaluated in the finite-dimensional commutative (@def:operation-axioms) algebra $\bR[n]$.
+is a finite sum, hence a @{term:def:nilpotency-index/nilpotent} endomorphism of $V$ with $\exp(\nu)=g$; both statements are the formal identities for a @{term:def:nilpotency-index/nilpotent} endomorphism evaluated in the finite-dimensional @{term:def:operation-axioms/commutative} algebra $\bR[n]$.
 
 *All real powers of $g$ are isometries.*
 Put $g^t\definedas\exp(t\nu)=\sum_{k\geq0}t^k\nu^k/k!$, again a finite sum.
@@ -773,7 +773,7 @@ The map $\varPi_\QQ\to\operatorname{row}_{\QQ}(BG)$ sending a vector to its pair
 $$
 \varPi^*/\varPi\cong R^{\mathrm{sat}}/R.
 $$
-Its order is the product of the two nonzero Smith invariant factors of $BG$. Applying the same saturation calculation to the rows of $B$ itself shows that $\varPi$ is @{term:def:saturation/primitive} in $L$ exactly when that product for $B$ is $1$.
+Its order is the product of the two nonzero Smith invariant factors of $BG$. Applying the same @{term:def:saturation} calculation to the rows of $B$ itself shows that $\varPi$ is @{term:def:saturation/primitive} in $L$ exactly when that product for $B$ is $1$.
 
 The script `computations/reports/coble_gammaEn2-plane-strata.py` applies these two tests in the rank-four summand $U\oplus U(2)$ of $\ten=U\oplus U(2)\oplus E_8(2)$. It enumerates pairs of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} with coordinates in $[-3,3]$, retaining the pairs that span a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane. The stored transcript `computations/reports/coble_gammaEn2-plane-strata-run.txt` gives $1\,040$ unordered @{term:def:based-module} presentations with $|\varPi^*/\varPi|=2$, and no presentations of order $1$ or $4$ in that box. Distinct @{term:def:base-scheme/bases} of the same plane contribute distinct presentations, so $1\,040$ is not a count of planes or of @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbits}. The plane $\varPi_1=\generators{e,e'}$ of @prop:ten-plane-classes is an order-two example. The bounded enumeration concerns only the four coordinates of this summand; a calculation in the full rank-twelve @{term:def:lattice/lattice} also has the $E_8(2)$ coordinates.
 

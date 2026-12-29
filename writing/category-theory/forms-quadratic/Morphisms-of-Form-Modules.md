@@ -1,6 +1,6 @@
 # Morphisms of form modules {#sec-form-morphisms}
 
-Fix a commutative ring $R$ and an $R$-module $W$, and use the form category $\mathcal B_{R,W}$ of @def:form-categories.
+Fix a @{term:def:operation-axioms/commutative} ring $R$ and an $R$-module $W$, and use the form category $\mathcal B_{R,W}$ of @def:form-categories.
 A @{term:def:cells/morphism} $f\colon(M,b_M)\to(N,b_N)$ of $\mathcal B_{R,W}$ is an $R$-linear map with $f^{*}b_N=b_M$, that is,
 $$
 b_N\qty{f(x),f(y)}=b_M(x,y)
@@ -116,7 +116,7 @@ The zero module is @{term:def:finitely-generated-projective-module}, so $(0,0)$ 
 
 For (1), an inverse of $M$ is a @{term:def:lattice/lattice} $N$ with $M\perp N\cong0$.
 An @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:lattice/lattices} is in particular an @{term:def:isomorphism-of-objects/isomorphism} of underlying modules, and $M\oplus N=0$ forces $M=0$.
-The class of the zero @{term:def:lattice/lattice} is zero in $W(R)$ by @prop:metabolic-witt-trivial, its lagrangian being $0$.
+The class of the zero @{term:def:lattice/lattice} is zero in $W(R)$ by @prop:metabolic-witt-trivial, its @{term:def:lagrangian/lagrangian} being $0$.
 
 For (2), if $b_M=0$ then $b_M^{\sharp}=0$, and the zero map is @{term:def:injective-map/injective} only from the zero module, so $M=0$.
 :::
@@ -166,7 +166,7 @@ An @{term:def:abelian-category} is additive by @def:abelian-category, so neither
 
 ## Hypotheses of the homological constructions {#sec-additive-hypotheses}
 
-A @{term:def:chain-complexes} is a family $C_n$ with $d_{n-1}d_n=0$, an equation naming the zero @{term:def:cells/morphism}; the category $\mathbf{Ch}(\mca)$ and its homology functors are built for $\mca$ additive (@def:preadditive).
+A @{term:def:chain-complexes} is a family $C_n$ with $d_{n-1}d_n=0$, an equation naming the zero @{term:def:cells/morphism}; the category $\mathbf{Ch}(\mca)$ and its @{term:def:homology/homology} functors are built for $\mca$ additive (@def:preadditive).
 Normalization is an intersection of @{term:def:kernel-cokernel/kernels} and the Dold–Kan correspondence is stated for $\mca$ abelian (@thm:dold-kan).
 The @{term:def:comonad-resolution/bar-resolution} is the augmented simplicial object of the comonad of an @{term:def:adjunction}, in a module category, and it computes the derived functors of an additive functor out of that category (@def:comonad-resolution).
 The @{term:def:projective-module/projective} model structure is stated for bounded-below complexes in an @{term:def:abelian-category} with enough @{term:def:projective-module/projectives} (@thm:projective-model-structure).

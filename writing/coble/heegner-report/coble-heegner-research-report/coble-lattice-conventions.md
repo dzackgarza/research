@@ -49,7 +49,7 @@ So $\abs{A_{T_{\Co}}}=2^{1+2+8}=2^{11}$, and since $2T_{\Co}^{\#}\subseteq T_{\C
 
 *The invariant $\delta$.*
 By @def:two-elementary-isotropic-types and the criterion of @thm:two-elementary-classification, $\delta(T_{\Co})=0$ exactly when the quadratic form $q_L$ takes values in $\bZ/2\bZ\subseteq\bQ/2\bZ$.
-For the $\langle2\rangle$ summand with generator $\eta$ of square $2$, the dual vector is $\eta/2$ and
+For the $\langle2\rangle$ summand with generator $\eta$ of square $2$, the @{term:def:lattice-discriminant-class} is $\eta/2$ and
 $$
 q(\eta/2)=\tfrac{1}{4}\,\eta^2=\tfrac12.
 $$
@@ -140,7 +140,7 @@ The [comparison]{.other-sense} in families, including simultaneous-resolution da
 
 ## Labeled lattice data {#sec-labeled-lattice-data}
 
-Consider the labeled tuple
+Consider the [labeled]{.other-sense} tuple
 
 $$
 \mathfrak L_{\Co,2}
@@ -170,7 +170,7 @@ where
 On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant @{term:def:rank-of-free-module/rank} of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate [even]{.other-sense} after omitting the chamber. The uniform @{term:def:group/group} of @thm:B25 is the chamber-free labelled @{term:def:group/group}, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
 :::
 
-The direct @{term:def:projective-variety/projective} construction gives the tuple of @prop:tuple-of-the-construction. The ambient isometry of @prop:coble-enriques-ambient-isometry compares the Coble-to-Enriques labels in the AEGS marking. For one-node members, @thm:reflected-pair-integral-gluing identifies the geometric @{term:def:endomorphism-monoid/involutions}, @{term:def:numerical-polarization/polarization} and effective root with the reflected AEGS labels in the integral K3 @{term:def:lattice/lattice}. At the split-fibre member, however, the restriction @{term:def:codomain-of-a-map/image} of the chamber @{term:def:group-orbit/stabilizer} is strictly smaller than the Heegner @{term:def:codomain-of-a-map/image} by @thm:chamber-subscript-image.
+The direct @{term:def:projective-variety/projective} construction gives the tuple of @prop:tuple-of-the-construction. The ambient isometry of @prop:coble-enriques-ambient-isometry compares the Coble-to-Enriques labels in the AEGS marking. For one-node members, @thm:reflected-pair-integral-gluing identifies the geometric @{term:def:endomorphism-monoid/involutions}, @{term:def:numerical-polarization/polarization} and @{term:def:effective-irreducible-root/effective-root} with the reflected AEGS labels in the integral K3 @{term:def:lattice/lattice}. At the split-fibre member, however, the restriction @{term:def:codomain-of-a-map/image} of the chamber @{term:def:group-orbit/stabilizer} is strictly smaller than the Heegner @{term:def:codomain-of-a-map/image} by @thm:chamber-subscript-image.
 
 ::: {.lemma #lem:one-node-picard-rank title="the invariant lattices of a one-node member"}
 Let $b$ be a one-node member of @prop:one-node-family.
@@ -291,7 +291,7 @@ The polynomial calculations are recorded in `computations/reports/coble_a21_cham
 :::
 
 ::: {.remark #rmk:the-reading-under-which-the-fourth-bullet-is-a-theorem-and-why-it-is-not-the-one-in-force title="Chambers in the labelled sublattice"}
-The chamber cut out by the root arrangement of the labelled sublattice $\generators{e_b,f_b,\alpha_b}$ is determined by $H$ and $\alpha$ and is transported by every label-preserving isometry. The chamber of @def:coble-kahler-chamber instead uses the effective roots in the full Picard @{term:def:lattice/lattice} of the member. These chambers need not be conjugate [even]{.other-sense} when the labels are conjugate, by @thm:chamber-clause-fails.
+The chamber cut out by the root arrangement of the labelled sublattice $\generators{e_b,f_b,\alpha_b}$ is determined by $H$ and $\alpha$ and is transported by every label-preserving isometry. The chamber of @def:coble-kahler-chamber instead uses the @{term:def:effective-irreducible-root/effective-roots} in the full Picard @{term:def:lattice/lattice} of the member. These chambers need not be conjugate [even]{.other-sense} when the labels are conjugate, by @thm:chamber-clause-fails.
 :::
 
 ::: {.proposition #prop:del-pezzo-saturation-higher-k title="The del Pezzo invariant lattice for several fixed nodes"}
@@ -300,13 +300,13 @@ $$
 S_{\mathrm{dP}}=\pi^*\Pic(Y)\perp\bigoplus_{i=1}^k\ZZ D_i
 \cong U(2)\perp A_1^{\oplus k},
 $$
-where the $D_i$ are the exceptional $(-2)$-curves. In particular this displayed @{term:def:lattice/lattice} is already saturated in the full integral @{term:def:invariant_coinvariant_lattices/invariant-lattice}, for every member satisfying these hypotheses.
+where the $D_i$ are the exceptional $(-2)$-curves. In particular this displayed @{term:def:lattice/lattice} is already @{term:def:saturation/saturated} in the full integral @{term:def:invariant_coinvariant_lattices/invariant-lattice}, for every member satisfying these hypotheses.
 :::
 
 ::: {.proof}
 There are four fixed corners, so $k\le4$. If $B$ were reducible, choose a nonempty proper union of components of bidegree $(a,b)$; its complementary union has bidegree $(4-a,4-b)$. Their total intersection is $4a+4b-2ab$. Every such intersection is one of the @{term:def:nodal-curve/ordinary-nodes}, with multiplicity one and no triple branch. For integral $0\le a,b\le4$, excluding $(0,0),(4,4)$, the intersection is at least four, with equality only at $(1,0),(0,1),(3,4),(4,3)$. This follows by minimizing the linear expression in $a$ for each $b=0,1,2,3,4$. Reducibility would therefore force $k=4$ and a ruling component meeting the complement at four distinct fixed corners. A ruling contains at most two fixed corners, a contradiction. Thus $B$ is integral and its normalization has genus $(4-1)(4-1)-k=9-k$.
 
-Blow up the $k$ nodes of $Y$. The smooth branch @{term:def:strict-transform} is anti-bicanonical on the blown-up surface, so its double cover is the [minimal]{.other-sense} K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its inverse image $D_i$ is a smooth rational double cover branched at those two points. The deck @{term:def:endomorphism-monoid/involution} @{term:def:group-orbit/preserves} $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
+Blow up the $k$ nodes of $Y$. The smooth branch @{term:def:strict-transform} is anti-bicanonical on the blown-up surface, so its double cover is the [minimal]{.other-sense} K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its @{term:def:codomain-of-a-map/inverse-image} $D_i$ is a smooth rational double cover branched at those two points. The deck @{term:def:endomorphism-monoid/involution} @{term:def:group-orbit/preserves} $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
 
 The two @{term:def:pullback-of-divisor/pullback} ruling classes have intersection matrix $U(2)$, each $D_i$ has square $-2$, and they are mutually @{term:def:orthogonal-complement/orthogonal} because the $D_i$ are contracted to distinct points of $Y$. All these classes are invariant. Their direct sum has full @{term:def:rank-of-free-module/rank} $k+2$ and determinant of absolute value $4\cdot2^k=2^{k+2}$. The square of its @{term:def:index} in $S_{\mathrm{dP}}$ is the ratio of the two determinants, namely one.
 :::
@@ -340,7 +340,7 @@ The two reflected @{term:def:endomorphism-monoid/involutions} commute. This is @
 
 ::: {.proof}
 Let $m_b$ be the integral marking of @thm:reflected-pair-integral-gluing.
-It intertwines the actual pair with the reflected pair and carries $(H_b,\alpha_b)$ to $(H,\alpha)$, including the sign of the effective root.
+It intertwines the actual pair with the reflected pair and carries $(H_b,\alpha_b)$ to $(H,\alpha)$, including the sign of the @{term:def:effective-irreducible-root/effective-root}.
 Set $g=m_b^{-1}$ in the chosen @{term:def:lattice/lattice} coordinates.
 Inverting the two intertwining identities gives both displayed conjugations, and inverting the last two equalities gives the labelled classes.
 The actual pair @{term:def:commutative-diagram/commutes}, hence so does its conjugate.

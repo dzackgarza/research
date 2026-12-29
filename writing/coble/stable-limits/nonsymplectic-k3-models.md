@@ -32,8 +32,7 @@ $$
 \qquad
 \Gamma_\rho=\{\gamma\in O(\lkt):\gamma\rho=\rho\gamma\}.
 $$
-The smooth @{term:def:endomorphism-monoid/involution} locus is obtained by removing the relevant
-root hyperplanes from $\Omega_T$ and taking the quotient by the
+The smooth @{term:def:endomorphism-monoid/involution} locus is obtained by removing the @{term:def:generalized-coxeter-semifan} hyperplanes from $\Omega_T$ and taking the quotient by the
 restriction of $\Gamma_\rho$ [@AE22, §2]. The roots excluded here lie
 in $T$, not in $S$: every vector in $S$ is already perpendicular to
 the entire [domain]{.other-sense}.
@@ -102,7 +101,7 @@ the normalizations of the @{term:def:ksba-compactification/stable} components wi
 with @{term:def:endomorphism-monoid/involution} of [@AT17, Table 2]. An @{term:def:two-elementary-isotropic-types/odd} cusp gives @{term:def:pumpkin-model};
 an @{term:def:two-elementary-isotropic-types/even} cusp gives smashed-pumpkin type. The assertion follows by
 applying the contraction defined by $C_{g,i}$ to the components in
-the construction: the @{term:def:two-elementary-isotropic-types/odd} case retains the cyclic sides, while the
+the construction: the @{term:def:two-elementary-isotropic-types/odd} case retains the [cyclic]{.other-sense} sides, while the
 @{term:def:two-elementary-isotropic-types/even} case has a zero-length side and the contraction described above.
 The ADE shapes with a contracted side are exactly the indicated
 double-prime or $+$ shapes in that table.
@@ -116,7 +115,7 @@ components: $2\bar k-4$
 itself. For nongeneric monodromy $\lambda$, an equatorial vertex in
 $V_2(\lambda)$ smooths the corresponding side; an off-equator vertex
 connected to such an equatorial vertex changes the component type
-and increases the charge of its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} (see [@AE22, §9B, following Theorem 9.9]).
+and increases the @{term:def:charge} of its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} (see [@AE22, §9B, following Theorem 9.9]).
 
 The Enriques quotient components and their equations are described
 in @sec-abcde-surfaces.

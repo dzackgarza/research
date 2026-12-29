@@ -23,7 +23,7 @@ Geometrically, a root is relevant only if crossing its @{term:not:coxeter-polyto
 Assume that the direct cusp @{term:def:group/groups} and Coxeter chambers have been computed.
 For each direct Coble $0$-cusp, define a root to be relevant if a general crossing of its @{term:not:coxeter-polytope-faces} changes at least one of the following @{term:def:ksba-compactification/stable} data:
 
-1. the support or @{term:def:degree-line-bundle-curve/degree} distribution of $R^\sharp$;
+1. the support or @{term:def:degree-line-bundle-curve/degree} [distribution]{.other-sense} of $R^\sharp$;
 
 2. the branch curve or exceptional-root contraction;
 
@@ -49,13 +49,13 @@ At the unpolarized @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp, @thm:cob
 ## Normalized closure of a subtorus {#sec-subtorus-lemma}
 
 ::: {.lemma #lem:subtorus-normalization title="normalization of a subtorus closure"}
-Let $N\subset M$ be a saturated (@def:saturation) sublattice of cocharacter @{term:def:toric-lattice/lattices}, let $T_N\subset T_M$ be the corresponding subtorus, and let $X_\torfan$ be a toric variety for a fan $\torfan\subset M_\bR$.
-The normalization of the closure of $T_N$ in $X_\torfan$ is the toric variety associated with the induced fan $\torfan|_{N_\bR} =\{\sigma\intersect N_\bR:\sigma\in\torfan\}$, with the induced @{term:def:lattice/lattices} saturated.
+Let $N\subset M$ be a @{term:def:saturation/saturated} sublattice of cocharacter @{term:def:toric-lattice/lattices}, let $T_N\subset T_M$ be the corresponding subtorus, and let $X_\torfan$ be a toric variety for a fan $\torfan\subset M_\bR$.
+The normalization of the closure of $T_N$ in $X_\torfan$ is the toric variety associated with the induced fan $\torfan|_{N_\bR} =\{\sigma\intersect N_\bR:\sigma\in\torfan\}$, with the induced @{term:def:lattice/lattices} @{term:def:saturation/saturated}.
 :::
 
 ::: {.proof}
 
-Let $M^\vee$ and $N^\vee$ be the character @{term:def:toric-lattice/lattices}. Saturation makes the restriction $\rho:M^\vee\to N^\vee$ surjective. On the affine chart
+Let $M^\vee$ and $N^\vee$ be the character @{term:def:toric-lattice/lattices}. @{term:def:saturation/initial-saturation} makes the restriction $\rho:M^\vee\to N^\vee$ surjective. On the affine chart
 $$
 U_\sigma=\operatorname{Spec}\bC[\sigma^\vee\cap M^\vee],
 $$
@@ -67,11 +67,11 @@ Indeed, this is the @{term:def:codomain-of-a-map/image} of the character-ring ma
 $$
 \rho_{\bR}(\sigma^\vee)=(\sigma\cap N_\bR)^\vee.
 $$
-The normalization of a finitely generated @{term:def:semigroup-monoid/monoid} algebra is the algebra of its saturation in the generated @{term:def:group/group} (see [@CLS11, Prop. 1.3.8]). Thus the normalized chart is
+The normalization of a [finitely generated]{.other-sense} @{term:def:semigroup-monoid/monoid} algebra is the algebra of its @{term:def:semigroup-monoid/saturation} in the generated @{term:def:group/group} (see [@CLS11, Prop. 1.3.8]). Thus the normalized chart is
 $$
 \operatorname{Spec}\bC[(\sigma\cap N_\bR)^\vee\cap N^\vee].
 $$
-These charts agree on the face localizations and glue to the toric variety of the induced fan. Saturation of $N\subset M$ identifies the character @{term:def:group/group}; normalization saturates each $S_\sigma$, which need not itself be saturated.
+These charts agree on the face localizations and glue to the toric variety of the induced fan. @{term:def:saturation/initial-saturation} of $N\subset M$ identifies the character @{term:def:group/group}; normalization saturates each $S_\sigma$, which need not itself be @{term:def:saturation/saturated}.
 
 :::
 
@@ -82,7 +82,7 @@ The normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} Heegner closure is
 ::: {.remark #rmk:coble-arithmetic-restriction-normalization title="Hypotheses and normal form of the arithmetic Heegner restriction"}
 1. Let $V\subset V'$ be a rational @{term:def:polarization/nondegenerate} quadratic subspace of @{term:def:signature} $(2,n)$, $n\ge3$, in @{term:def:signature} $(2,n')$, let $G'$ be an integral congruence @{term:def:arithmetic-group} on $V'$, and let $H$ be the full @{term:def:codomain-of-a-map/image} on $V$ of its setwise subdomain @{term:def:group-orbit/stabilizer}. Use compatible connected [domain]{.other-sense} components and assume $X=\bD(V)/H\to Y=\bD(V')/G'$ is generically @{term:def:injective-map/injective}. At a Coble root $\delta$, $V=\delta^\perp$ and $V'=T_\En\otimes\QQ$. The @{term:def:discriminant-rep/discriminant-kernel} supplies the congruence property, and @{term:def:reflection-in-a-vector/reflection} in $\delta$ makes the full setwise @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image} $R_\gent$ (@cor:coble-polarized-semitoroidal-closures).
 2. Let $Z$ be the normalization of the reduced closure. Using the AEGS normalization $(\overline{F}_{\En,2}^{\mathcal F}\to\overline{F}_{\En,2}$) and @cor:coble-degree-two-ksba-normalization, the same $Z$ is obtained from either the closure $W_\Delta$ in the AEGS @{term:def:semitoroidal-compactification} or its @{term:def:codomain-of-a-map/image} $\bar\Delta$ in the @{term:def:ksba-compactification/ksba-compactification}. This follows from finiteness of the normalization map.
-3. The @{term:def:maximal-cone-of-fan/maximal-cones} are precisely the full-dimensional intersections of the ambient @{term:def:semitoroidal-compactification/semifan} @{term:def:closed-cone/cones} with the Coble cusp subspaces, after saturated intersection; faces and rank-two collapsing data are induced as well. Merging across a codimension-one face of a common toroidal refinement is detected by contraction of the corresponding @{term:def:split-torus/torus} @{term:def:group-orbit/orbit}. At the Coble instance these are $\mathcal F^k\cap\delta^\perp$ for $k=2,3,4,5$, with the effective relevance markings and rank-two contraction subgroups computed in @thm:coble-pair-semifan. The resulting collection is toroidal at the first three and strictly semitoroidal at the fourth.
+3. The @{term:def:maximal-cone-of-fan/maximal-cones} are precisely the full-dimensional intersections of the ambient @{term:def:semitoroidal-compactification/semifan} @{term:def:closed-cone/cones} with the Coble cusp subspaces, after @{term:def:saturation/saturated} intersection; faces and rank-two collapsing data are induced as well. Merging across a codimension-one face of a common toroidal refinement is detected by contraction of the corresponding @{term:def:split-torus/torus} @{term:def:group-orbit/orbit}. At the Coble instance these are $\mathcal F^k\cap\delta^\perp$ for $k=2,3,4,5$, with the effective relevance markings and rank-two contraction subgroups computed in @thm:coble-pair-semifan. The resulting collection is toroidal at the first three and strictly semitoroidal at the fourth.
 4. The degree-two @{term:def:transport-and-monodromy/monodromy-group} is $H^{+}=R_\gent\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. By @thm:o2-positive-parabolic-families, the four zero-cusp line @{term:def:group-orbit/orbits} do not [split]{.other-sense}. Thus the compactification just described also applies to the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for the degree-two @{term:def:group/group} on the chosen component. The smooth and classical @{term:def:period-map/period} loci are identified in @lem:d2-degree-two-base.
 :::
 

@@ -46,7 +46,7 @@ It does not imply that the positive-definite genus $II_{n-2,0}$ has one class.
 Distinct positive-definite complements can give the same @{term:def:definiteness/indefinite} @{term:def:lattice/lattice}
 after adjoining two @{term:def:hyperbolic-plane/hyperbolic-planes}.
 
-For an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least three, each improper spinor genus consists of one isometry class by @prop:eichler-spinor-class. For a positive-definite @{term:def:lattice/lattice} $D$, the genus mass is the weighted sum
+For an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least three, each improper @{term:def:spinor-genus-partition/spinor-genus} consists of one isometry class by @prop:eichler-spinor-class. For a positive-definite @{term:def:lattice/lattice} $D$, the genus @{term:def:mass/mass} is the weighted sum
 $$
 m(D)=\sum_{[D']\in\operatorname{Cl}(D)}\frac1{|O(D')|}
 $$

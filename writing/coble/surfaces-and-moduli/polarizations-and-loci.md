@@ -2,10 +2,12 @@
 
 ## Numerical polarizations
 
-::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization; degrees; polarizations; initial-degree|Degree; Numerical polarizations; numerical-polarizations-2|numerical polarizations; initial-numerical-polarization|Numerical polarization"}
+::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization; degrees; polarizations; initial-degree|Degree; Numerical polarizations; numerical-polarizations-2|numerical polarizations; initial-numerical-polarization|Numerical polarization; polarizing"}
 
 A @{term:def:numerical-polarization} $[h]$ on an algebraic surface $Z$ --- for instance an @{term:def:enriques-surface} --- is the numerical class of $h \definedas c_1(\mcl)$ for an @{term:def:ample-line-bundle/ample-line-bundle} $\mcl\in\Pic(Z)$, often written $[\mcl]$.
 The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is its self-intersection $h^2$, computed in $\Num(Z)$.
+
+A @{term:def:numerical-polarization/polarizing} divisor represents the prescribed @{term:def:numerical-polarization/polarization} class. In a quasi-polarized problem we use the prescribed big and @{term:def:nef-cone/nef-class} instead.
 :::
 
 An @{term:def:ample-line-bundle} @{term:def:numerical-polarization} differs from a *numerical
@@ -111,7 +113,7 @@ The surface $X$ and both @{term:def:endomorphism-monoid/involutions} are determi
 ::: {.proof}
 The two line bundles representing the numerical class differ by $K_Z$, so they determine the same doubled @{term:def:linear-system-divisors/linear-system}.
 Its @{term:def:codomain-of-a-map/image} $W$ and the double cover $Z\to W$ are intrinsic.
-The nonzero torsion class of $\operatorname{Cl}(W)$ determines a second double cover $Y\to W$.
+The nonzero @{term:def:torsion-module/torsion} class of $\operatorname{Cl}(W)$ determines a second double cover $Y\to W$.
 By [@AEGS25, Remark 2.2], in both the general and special models the covering diagram is recovered from these two maps.
 On the common unramified locus their two deck transformations act independently on the two factors of the @{term:def:base-scheme/fibre-product}.
 They therefore commute, and their actions extend to the K3 cover by that diagram.

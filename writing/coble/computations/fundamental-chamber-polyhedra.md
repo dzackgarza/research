@@ -115,7 +115,7 @@ For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a @{t
 | $1$ | $3$ | Dihedral angle $\pi/3$ |
 | $2$ | $4$ | Dihedral angle $\pi/4$ |
 | $3$ | $6$ | Dihedral angle $\pi/6$ |
-| $4$ | $\infty$ | Asymptotically parallel |
+| $4$ | $\infty$ | Asymptotically @{term:def:coxeter-vinberg-diagram/parallel} |
 | $>4$ | $\infty$ | Ultraparallel |
 
 In the ultraparallel case $t=4\cosh^2 d$, where $d$ is the distance between the @{term:not:hyperbolic-polytope-setting/mirrors} (@def:hyperbolic-model).
@@ -162,7 +162,7 @@ The possible numerical families for their @{term:def:bond-invariant} are
 | $(-4,-4)$ | $p=2k$, $k\in\ZZ$ | $k^2$ |
 
 Consequently the only finite orders of $s_vs_w$ are $2,3,4$. Order $3$ requires roots of equal square; order $4$ requires roots of different squares.
-In the @{term:def:definiteness/hyperbolic} case a mixed-length pair of distinct @{term:not:hyperbolic-polytope-setting/mirrors} cannot be asymptotically parallel. A nonorthogonal mixed-length @{term:not:coxeter-polytope-faces} pair meets at angle $\pi/4$ when $|k|=1$, and is ultraparallel when $|k|\geq2$.
+In the @{term:def:definiteness/hyperbolic} case a mixed-length pair of distinct @{term:not:hyperbolic-polytope-setting/mirrors} cannot be asymptotically @{term:def:coxeter-vinberg-diagram/parallel}. A nonorthogonal mixed-length @{term:not:coxeter-polytope-faces} pair meets at angle $\pi/4$ when $|k|=1$, and is ultraparallel when $|k|\geq2$.
 :::
 
 ::: {.proof}

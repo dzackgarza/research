@@ -1,6 +1,6 @@
 # Bilinear and quadratic forms {#sec-form-theory}
 
-Fix a commutative ring $R$ and an $R$-module $W$, the *value module*.
+Fix a @{term:def:operation-axioms/commutative} ring $R$ and an $R$-module $W$, the *value module*.
 
 ::: {.definition #def:form-presheaves title="Bilinear and quadratic form presheaves" defines="$T_R(M)_2$; bil-r-w|$\Bil_{R,W}$; quad-r-w|$\operatorname{Quad}_{R,W}$; gamma-r-2-m|$\Gamma_R^2(M)$"}
 
@@ -131,7 +131,7 @@ $$
 :::
 
 ::: {.proposition #prop:form-symmetry-relations title="Relations between alternation, skew-symmetry and evenness"}
-Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmetric}. If multiplication by $2$ on $W$ is @{term:def:injective-map/injective}, every @{term:def:skew-symmetric-form} is alternating. If multiplication by $2$ on $W$ is surjective, every bilinear form is @{term:def:even-bilinear-form/even}.
+Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmetric}. If multiplication by $2$ on $W$ is @{term:def:injective-map/injective}, every @{term:def:skew-symmetric-form} is @{term:def:alternating-form/alternating}. If multiplication by $2$ on $W$ is surjective, every bilinear form is @{term:def:even-bilinear-form/even}.
 :::
 
 ::: {.proof}
@@ -785,7 +785,7 @@ $$
 \diag(\operatorname{polar}(q))=2q.
 $$
 If $2$ is @{term:def:equivalence-of-categories/invertible} on $W$, division by $2$ gives inverse @{term:def:equivalence-of-objects/equivalences} between @{term:def:form-axioms/symmetric} bilinear forms and quadratic forms.
-For a general value module, they define parallel functors whose composites are multiplication by $2$.
+For a general value module, they define @{term:def:globular-boundary/parallel} functors whose composites are multiplication by $2$.
 
 For discriminant forms, the @{term:def:isomorphism-of-objects/isomorphism}
 $$

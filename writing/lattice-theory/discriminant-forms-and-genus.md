@@ -8,7 +8,7 @@ Write @{term:conv:discriminant-lattice-notation} and $A_{L,q}$ for the bilinear 
 
 ::: {.definition #def:rank-of-free-module title="Rank of a free module" defines="rank of a free module; rank|rank; ranks; initial-rank|Rank; initial-ranks|Ranks"}
 
-Let $R$ be a nonzero commutative ring with identity.
+Let $R$ be a nonzero @{term:def:operation-axioms/commutative} ring with identity.
 Any two @{term:def:based-module/bases} of a @{term:def:free-module/free} $R$-module have the same cardinality [@Hun74, Ch. IV, Cor. 2.12].
 This cardinality is the @{term:def:rank-of-free-module/rank} of the @{term:def:free-module} (see [@Hun74, Ch. IV, Def. 2.8]).
 For the zero ring, $R^{(I)}=0$ for every set $I$, so the cardinality of a chosen @{term:def:based-module} is not an invariant of the underlying module.
@@ -63,7 +63,7 @@ For an extension field $E$ of a field $F$, the @{term:def:degree-of-field-extens
 
 Let $k$ be a field.
 An element $\zeta\in k$ with $\zeta^m=1$ for some integer $m\ge1$ is an $m$-th root of unity.
-If $m$ is not divisible by the @{term:def:characteristic-of-field/characteristic} of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a @{term:def:primitive-root-of-unity/primitive-m--th-root-of-unity}, that is, an $m$-th root of unity of [exact]{.other-sense} multiplicative order $m$ [@Lan05, Ch. VI, §3].
+If $m$ is not divisible by the @{term:def:characteristic-of-field/characteristic} of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a @{term:def:group/cyclic} @{term:def:group/group} of order $m$, and a generator of it is a @{term:def:primitive-root-of-unity/primitive-m--th-root-of-unity}, that is, an $m$-th root of unity of [exact]{.other-sense} multiplicative order $m$ [@Lan05, Ch. VI, §3].
 :::
 
 ::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; k-plus|$K^+$; maximal-real-subfield|maximal real subfield"}
@@ -80,11 +80,12 @@ The @{term:def:norm-element/norm-element} of the @{term:def:group/group} ring $\
 It is central in $\bZ G$ and satisfies $hN=N=Nh$ for every $h\in G$ [@Wei94, 6.1.8].
 :::
 
-::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices; nilpotent; index; initial-nilpotency-index|Nilpotency index"}
+::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices; nilpotent; index; initial-nilpotency-index|Nilpotency index; nilpotent elements; nilpotents"}
 
 An element $z$ of a ring is @{term:def:nilpotency-index/nilpotent} if $z^t=0$ for some $t\ge1$.
-The @{term:def:nilpotency-index/index-of-nilpotency} of nilpotency* of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
+The @{term:def:nilpotency-index/index-of-nilpotency} of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
 For an endomorphism $N$ of a module, this is the least $t$ with $N^t=0$ in the ring of endomorphisms.
+An ideal $I$ is @{term:def:nilpotency-index/nilpotent} if $I^t=0$ for some $t\ge1$. A @{term:def:closed-subscheme/closed-immersion} defined by such an ideal sheaf is a @{term:def:nilpotency-index/nilpotent} thickening.
 :::
 
 ::: {.definition #def:minimal-prime-ideal title="Minimal prime ideal" defines="minimal prime ideal; minimal-prime-ideals|minimal prime ideals"}
@@ -240,7 +241,7 @@ $$
 =
 \theset{[E_8^{\perp2}],[D_{16}^+]}.
 $$
-The genus of an @{term:def:even-lattice/even} unimodular $\bZ$-lattice is a single spinor genus [@CS10, Ch. 15], so
+The genus of an @{term:def:even-lattice/even} unimodular $\bZ$-lattice is a single @{term:def:spinor-genus-partition/spinor-genus} (see [@CS10, Ch. 15]), so
 $$
 \operatorname{SpinGen}(L_{16})
 =

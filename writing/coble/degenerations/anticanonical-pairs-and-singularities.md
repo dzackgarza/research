@@ -32,7 +32,7 @@ Let $(V, D)$ be an @{term:def:anticanonical-pair} whose divisor $D$ is a cycle o
 
 - Corner blowups, at nodes of $D$ (points where two components of $D$ meet), preserve the @{term:def:charge}.
 
-- Interior blowups, at smooth points of $D$ (points lying on a single component of $D$), increase the charge by $1$
+- Interior blowups, at smooth points of $D$ (points lying on a single component of $D$), increase the @{term:def:charge} by $1$
 
 [@Fri15, Lem. 2.2(iii)].
 Moreover, $Q(V, D)\geq0$, and $Q(V, D) = 0$ if and only if $(V, D)$ is toric [@Fri15, Lem. 2.7].
@@ -52,7 +52,7 @@ A @{term:def:toric-model-anticanonical} of an @{term:def:anticanonical-pair} $(V
 $$
 (V,D) \longleftarrow (V',D') \longrightarrow (\bar V,\bar D),
 $$
-where $(\bar V,\bar D)$ is a smooth toric surface with its toric boundary, $V'\to V$ is a sequence of corner blowups at nodes of $D$, and $V'\to\bar V$ is the contraction of the exceptional curves of a sequence of interior blowups at smooth points of the boundary. The boundary on the corner blowup is the reduced inverse image; on an interior blowup it is the @{term:def:strict-transform} (see [@AE22, §6.1]).
+where $(\bar V,\bar D)$ is a smooth toric surface with its toric boundary, $V'\to V$ is a sequence of corner blowups at nodes of $D$, and $V'\to\bar V$ is the contraction of the exceptional curves of a sequence of interior blowups at smooth points of the boundary. The boundary on the corner blowup is the reduced @{term:def:codomain-of-a-map/inverse-image}; on an interior blowup it is the @{term:def:strict-transform} (see [@AE22, §6.1]).
 
 The diagram gives a birational map $V\dashrightarrow\bar V$ through their common model $V'$. The intermediate $V'$ need not be toric: its map to the toric surface contracts curves created by interior blowups.
 :::
@@ -80,12 +80,12 @@ For any @{term:def:toric-model-anticanonical} of $(V,D)$, the number of interior
 
 ::: {.proof}
 
-The toric pair $(\bar V,\bar D)$ has @{term:def:charge} $0$ by @prop:charge-under-blowup. Each interior blowup raises charge by $1$, and each corner blowup [preserves]{.other-sense} it. Thus the charge of $(V',D')$ is the number of interior blowups and equals the charge of $(V,D)$ [@AE22, §6.1].
+The toric pair $(\bar V,\bar D)$ has @{term:def:charge} $0$ by @prop:charge-under-blowup. Each interior blowup raises @{term:def:charge} by $1$, and each corner blowup [preserves]{.other-sense} it. Thus the @{term:def:charge} of $(V',D')$ is the number of interior blowups and equals the @{term:def:charge} of $(V,D)$ [@AE22, §6.1].
 :::
 
 ::: {.example #ex:nine-interior-blowups title="Nine interior blowups of $\PP^1\times\PP^1$"}
 
-Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine distinct smooth points of $D$, away from its nodes, and let $D'$ be its @{term:def:strict-transform}. The pair $(V',D')$ is anticanonical and has charge $9$ by @prop:charge-counts-interior-blowups.
+Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine distinct smooth points of $D$, away from its nodes, and let $D'$ be its @{term:def:strict-transform}. The pair $(V',D')$ is anticanonical and has @{term:def:charge} $9$ by @prop:charge-counts-interior-blowups.
 :::
 
 ::: {.theorem #thm:friedman-miranda-charge title="Friedman--Miranda charge theorem"}
@@ -95,7 +95,7 @@ $$
 \mcx_0 = \Union_{i=1}^n V_i
 .
 $$
-Let $\tilde V_i$ be the normalization of $V_i$, and let $\tilde D_i$ be the inverse image in $\tilde V_i$ of the double curve of $\mcx_0$ on $V_i$, so that each $(\tilde V_i, \tilde D_i)$ is an @{term:def:anticanonical-pair}.
+Let $\tilde V_i$ be the normalization of $V_i$, and let $\tilde D_i$ be the @{term:def:codomain-of-a-map/inverse-image} in $\tilde V_i$ of the double curve of $\mcx_0$ on $V_i$, so that each $(\tilde V_i, \tilde D_i)$ is an @{term:def:anticanonical-pair}.
 Then the sum of the @{term:def:charge/charges} of all components is exactly $24$:
 $$
 \Sum_{i=1}^n Q(\tilde V_i, \tilde D_i) = 24

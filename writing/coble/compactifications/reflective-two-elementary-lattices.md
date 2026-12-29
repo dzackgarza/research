@@ -18,7 +18,7 @@ Write $\Gamma_2$ and $\Gamma_r$ for the @{term:def:coxeter-vinberg-diagram/coxet
 ::: {.corollary #cor:vinberg-terminates-reflective title="Termination of Vinberg's algorithm"}
 
 Let $S$ be an @{term:def:even-lattice/even} @{term:not:reflection-groups-sign-convention}.
-Vinberg's algorithm (@thm:vinberg-algorithm) terminates on $S$ for the @{term:def:group/group} $W_r(S)$ if and only if $S$ is reflective, and for the @{term:def:group/group} $W_2(S)$ if and only if $S$ is @{term:def:reflective-lattice/two-reflective}.
+Vinberg's algorithm (@thm:vinberg-algorithm) terminates on $S$ for the @{term:def:group/group} $W_r(S)$ if and only if $S$ is @{term:def:reflective-lattice/reflective}, and for the @{term:def:group/group} $W_2(S)$ if and only if $S$ is @{term:def:reflective-lattice/two-reflective}.
 :::
 
 ::: {.proof}
@@ -31,7 +31,7 @@ For $\Gamma = W_r(S)$ and $\Gamma = W_2(S)$ these are the conditions of @def:ref
 
 Let $S$ be an @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary @{term:def:lattice/lattice} with invariants $(r,a,\delta)$.
 Then $a\leq r$, and if $S$ is @{term:def:reflective-lattice/reflective} then $r\leq 20$ or $r = 22$.
-In particular there are only finitely many reflective @{term:def:even-lattice/even} @{term:def:hyperbolic-model/hyperbolic} $2$-elementary @{term:def:lattice/lattices}.
+In particular there are only finitely many @{term:def:reflective-lattice/reflective} @{term:def:even-lattice/even} @{term:def:hyperbolic-model/hyperbolic} $2$-elementary @{term:def:lattice/lattices}.
 This is stated in [@Ale22, §1], where the bound $r\leq 20$ or $r = 22$ is attributed to Esselmann.
 :::
 
@@ -50,7 +50,7 @@ The @{term:def:lattice/lattice} $S$ is @{term:def:coeven-coodd/coeven} if $S^{\d
 
 ::: {.proposition #prop:coeven-direct-sum title="Coparity of a direct sum"}
 
-An @{term:def:orthogonal-sum/orthogonal} direct sum $S_1\oplus S_2$ of $2$-elementary @{term:def:lattice/lattices} is @{term:def:coeven-coodd/coeven} if and only if $S_1$ and $S_2$ are coeven.
+An @{term:def:orthogonal-sum/orthogonal} direct sum $S_1\oplus S_2$ of $2$-elementary @{term:def:lattice/lattices} is @{term:def:coeven-coodd/coeven} if and only if $S_1$ and $S_2$ are @{term:def:coeven-coodd/coeven}.
 :::
 
 ::: {.proof}
@@ -61,7 +61,7 @@ For $x = x_1 + x_2$ in an @{term:def:orthogonal-sum/orthogonal} direct sum, $x^2
 
 ::: {.theorem #thm:coeven-duality title="Duality for coeven lattices"}
 
-If $S$ is @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary and @{term:def:coeven-coodd/coeven} with invariants $(r, a, 0)$, then $S^{\dagger} = \dualof{S}(2)$ is again @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} and coeven, with invariants $(r, r - a, 0)$.
+If $S$ is @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary and @{term:def:coeven-coodd/coeven} with invariants $(r, a, 0)$, then $S^{\dagger} = \dualof{S}(2)$ is again @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} and @{term:def:coeven-coodd/coeven}, with invariants $(r, r - a, 0)$.
 The @{term:def:coxeter-diagram/coxeter-diagrams} $\Gamma_r(S)$ and $\Gamma_r(S^{\dagger})$ correspond to each other with the short and @{term:def:2elementary-long-root/long-roots} interchanged, and there is a bijection between the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the two.
 :::
 
@@ -185,7 +185,7 @@ By @prop:coble-table-invariants and @tbl-coble-lattices, $M$ has invariants $(10
 ::: {.theorem #thm:nonreflective-r-plus-a-22 title="Non-reflective lattices on the line $r + a = 22$"}
 
 The @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattices} $(17, 5, 1)$, $(18, 4, 1)$ and $(19, 3, 1)$ are not @{term:def:reflective-lattice/reflective}.
-Every other @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} on the line $r + a = 22$ is reflective.
+Every other @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} on the line $r + a = 22$ is @{term:def:reflective-lattice/reflective}.
 :::
 
 ::: {.proof}
@@ -211,8 +211,8 @@ Therefore $M \notin \mathcal F_{\langle 0\rangle}$, whence $M \notin \mathcal F$
 
 ::: {.corollary #cor:coble-table-reflectivity title="Reflectivity of the Coble lattices"}
 
-The @{term:def:lattice/lattices} $(17,5,1)$, $(18,4,1)$ and $(19,3,1)$ of the rows $n = 7, 8, 9$ of @tbl-coble-lattices are not reflective, and Vinberg's algorithm for their @{term:def:group/groups} $W_r$ does not terminate.
-The @{term:def:lattice/lattices} of the other eight rows are reflective.
+The @{term:def:lattice/lattices} $(17,5,1)$, $(18,4,1)$ and $(19,3,1)$ of the rows $n = 7, 8, 9$ of @tbl-coble-lattices are not @{term:def:reflective-lattice/reflective}, and Vinberg's algorithm for their @{term:def:group/groups} $W_r$ does not terminate.
+The @{term:def:lattice/lattices} of the other eight rows are @{term:def:reflective-lattice/reflective}.
 None of the eleven is @{term:def:reflective-lattice/two-reflective}.
 For the K3 cover $X$ of a general @{term:def:coble-surface} in the corresponding family, $\Aut X$ is infinite in every row.
 :::
@@ -232,7 +232,7 @@ Reflectivity gives a finite-volume chamber for $W_r(S)$, and two-reflectivity gi
 
 ::: {.notation #not:reflective-fundamental-polytope title="The fundamental polytope of $W_r$" defines="$C_S^+$; p-r|$P_r$; alpha-s|$\alpha_s$; k|$K$; sym-p-r|$\Sym(P_r)$"}
 
-Let $S$ be a reflective (@def:reflective-lattice) @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary @{term:def:lattice/lattice}, let @{term:not:reflective-fundamental-polytope} be the component of its @{term:not:reflection-groups-sign-convention/positive-cone} preserved by $\Orth^+(S)$, and let $P_r\iscontainedin\HH^{r-1}_S$ be a fundamental @{term:def:coxeter-polytope} of $W_r(S)$, with @{term:not:coxeter-polytope-faces/walls} indexed by the vertex set $I$ of $\Gamma_r$.
+Let $S$ be a @{term:def:reflective-lattice/reflective} @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary @{term:def:lattice/lattice}, let @{term:not:reflective-fundamental-polytope} be the component of its @{term:not:reflection-groups-sign-convention/positive-cone} preserved by $\Orth^+(S)$, and let $P_r\iscontainedin\HH^{r-1}_S$ be a fundamental @{term:def:coxeter-polytope} of $W_r(S)$, with @{term:not:coxeter-polytope-faces/walls} indexed by the vertex set $I$ of $\Gamma_r$.
 For $s\in I$ let $\alpha_s\in S$ be the root @{term:def:orthogonal-complement/orthogonal} to the @{term:not:coxeter-polytope-faces} $H_s$, with sign chosen so that $x\cdot\alpha_s\geq 0$ on $P_r$ [@Ale22, §2].
 A root of $S$ is @{term:def:primitive-embedding/primitive}: if $\alpha = m\beta$ with $m\geq 2$, then $\alpha^2\in\theset{-2,-4}$ forces $m = 2$ and $\beta^2 = -1$, which is impossible in an @{term:def:even-lattice}.
 Write
@@ -348,7 +348,7 @@ Both assertions follow from (2).
 
 ::: {.theorem #thm:maximal-parabolic-counts title="Counts of maximal parabolic subdiagrams"}
 
-For the reflective (@def:reflective-lattice) @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} with $r + a\geq 22$ the numbers of @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $\Gamma_r$, in total and modulo $\Aut\Gamma_r$, are the following.
+For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} with $r + a\geq 22$ the numbers of @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $\Gamma_r$, in total and modulo $\Aut\Gamma_r$, are the following.
 
 | @{term:def:lattice/initial-lattice} | Total | Modulo $\Aut\Gamma_r$ |
 | --- | ---: | ---: |
@@ -427,7 +427,7 @@ For the three non-reflective rows of @cor:coble-table-reflectivity the boundary 
 | $n = 8$, $\delta = 1$ | $(18,4,1)$ | $(2,2,1)$ and $(2,2,0)$ |
 | $n = 9$ | $(19,3,1)$ | $(1,1,1) = \generators{2}$ |
 
-Each of these boundary @{term:def:lattice/lattices} is a $2$-elementary @{term:not:reflection-groups-sign-convention} with $r + a \leqslant 18$, so it is @{term:def:reflective-lattice/two-reflective}, hence reflective, with finite @{term:def:coxeter-diagram} (see [@Nik79b, Thm. 0.2.3 with the corollary following it, printed pp. 1403--1404; @AN06, Table 1, printed p. 52; @AE22, §3C, printed p. 11]).
+Each of these boundary @{term:def:lattice/lattices} is a $2$-elementary @{term:not:reflection-groups-sign-convention} with $r + a \leqslant 18$, so it is @{term:def:reflective-lattice/two-reflective}, hence @{term:def:reflective-lattice/reflective}, with finite @{term:def:coxeter-diagram} (see [@Nik79b, Thm. 0.2.3 with the corollary following it, printed pp. 1403--1404; @AN06, Table 1, printed p. 52; @AE22, §3C, printed p. 11]).
 For $n = 9$ the boundary @{term:def:lattice/lattice} $\generators{2}$ has no roots, so the fan of the @{term:def:toroidal-compactification} at such a cusp is the @{term:not:reflection-groups-sign-convention/positive-cone} itself.
 For $n = 1$ the table gives $(9,9,1)$, recovering the boundary @{term:def:lattice/lattice} of the unique $0$-cusp of $F^{\mathrm{un}}_\Co$ (@thm:coble-cusp-chamber).
 For $n = 10$ the complement $N = \latI_{2,0}(2)$ is @{term:def:definiteness/positive-definite} of @{term:def:rank-of-free-module/rank} $2$, the moduli space is zero-dimensional (@prop:type-iv-dimension), it is the unique point of [@AE22, §4C, printed p. 17], and there are no $0$-cusps.
@@ -470,9 +470,9 @@ Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
 For $n=7$, $n=8$ with $\delta=1$, and $n=9$, the generic invariant/Picard @{term:def:lattice/lattice} $M$ is respectively $(17,5,1)$, $(18,4,1)$, and $(19,3,1)$ and is non-reflective (@thm:nonreflective-r-plus-a-22). Its @{term:def:reflection-in-a-vector/reflection} chamber still exists; non-reflectivity concerns the @{term:def:index}/@{term:def:covolume} of its @{term:def:reflection/reflection-group}, not the existence of a chamber.
 
-The cusp @{term:def:lattice/lattice} is a different object. Put $N=M^{\perp\lkt}$ and, for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $\eta\in N$, put $K_\eta=\eta^{\perp N}/\ZZ\eta$. By @prop:coble-table-cusp-boundary-lattices the actual cusp @{term:def:lattice/lattices} are $(3,3,1)$; $(2,2,1)$ and $(2,2,0)$; and $\langle2\rangle$, respectively. They are reflective, with finite Coxeter data; $\langle2\rangle$ is rootless and its positive ray gives the cusp fan. Non-reflectivity of $M$ does not imply non-reflectivity of $K_\eta$ or refute a compactification theorem for the @{term:def:hsd-period-domain/period} space.
+The cusp @{term:def:lattice/lattice} is a different object. Put $N=M^{\perp\lkt}$ and, for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $\eta\in N$, put $K_\eta=\eta^{\perp N}/\ZZ\eta$. By @prop:coble-table-cusp-boundary-lattices the actual cusp @{term:def:lattice/lattices} are $(3,3,1)$; $(2,2,1)$ and $(2,2,0)$; and $\langle2\rangle$, respectively. They are @{term:def:reflective-lattice/reflective}, with finite Coxeter data; $\langle2\rangle$ is rootless and its positive ray gives the cusp fan. Non-reflectivity of $M$ does not imply non-reflectivity of $K_\eta$ or refute a compactification theorem for the @{term:def:hsd-period-domain/period} space.
 
-For each of these three families, fix the actual family functor, the @{term:def:numerical-polarization/polarization} or added structure, and the relative @{term:def:ksba-compactification/stable} divisor. Construct its stable-pair compactification, prove the required recognizability and semitoroidal [comparison]{.other-sense}, and determine its compatible @{term:def:semitoroidal-compactification/semifans} at every actual cusp, under the actual @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:codomain-of-a-map/images}. Decide by proof whether each is described by a generalized Coxeter construction or a folding of specified ambient diagrams. The @{term:def:hsd-arithmetic-subgroup/arithmetic} chamber alone does not specify the @{term:def:ksba-compactification/stable} divisor or its relevance marking.
+For each of these three families, fix the actual family functor, the @{term:def:numerical-polarization/polarization} or added structure, and the relative @{term:def:ksba-compactification/stable} divisor. Construct its stable-pair compactification, prove the required recognizability and semitoroidal [comparison]{.other-sense}, and determine its compatible @{term:def:semitoroidal-compactification/semifans} at every actual cusp, under the actual @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:codomain-of-a-map/images}. Decide by proof whether each is described by a generalized Coxeter construction or a @{term:def:folding-bc} of specified ambient diagrams. The @{term:def:hsd-arithmetic-subgroup/arithmetic} chamber alone does not specify the @{term:def:ksba-compactification/stable} divisor or its relevance marking.
 
 The raw fixed rational-curve divisor does not satisfy the positive-genus hypothesis of [@AE22, Theorem 9.10, printed p. 56]; its positivity obstruction is @thm:coble-n-recognizable-verdict. This does not disprove the [target]{.other-sense} for another specified @{term:def:ksba-compactification/stable} divisor.
 :::
@@ -510,7 +510,7 @@ The proof of [@Ale22, Lem. 4.1] uses the Torelli theorem, by which $\Aut(X)\to\O
 
 ::: {.theorem #thm:long-root-subdiagrams title="Long-root subdiagrams on the line $r + a = 22$"}
 
-For the reflective (@def:reflective-lattice) @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} on the line $r + a = 22$, the diagram @{term:def:endomorphism-monoid/automorphism-group} and the long-root @{term:def:coxeter-subdiagram} $\Gamma_4$ of @thm:k3-automorphism-sequence are the following, where $T_{p,q,r}$ denotes a tree with three legs of [lengths]{.other-sense} $p$, $q$, $r$.
+For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} on the line $r + a = 22$, the diagram @{term:def:endomorphism-monoid/automorphism-group} and the long-root @{term:def:coxeter-subdiagram} $\Gamma_4$ of @thm:k3-automorphism-sequence are the following, where $T_{p,q,r}$ denotes a tree with three [legs]{.other-sense} of [lengths]{.other-sense} $p$, $q$, $r$.
 
 | @{term:def:lattice/initial-lattice} | $\Aut\Gamma_r$ | $\Gamma_4$ |
 | --- | --- | --- |
@@ -544,7 +544,7 @@ and $\Aut(X)$ is infinite.
 
 ::: {.proof}
 
-$S_\Co$ is reflective by @thm:nonreflective-r-plus-a-22.
+$S_\Co$ is @{term:def:reflective-lattice/reflective} by @thm:nonreflective-r-plus-a-22.
 The @{term:def:lattice/lattice} $S_\Co$ is not $\EnriquesInvariants$, and it embeds primitively in $\lkt$ with the @{term:def:orthogonal-complement/orthogonal-complement} $N$ of @tbl-coble-lattices (@prop:coble-table-invariants), so @thm:k3-automorphism-sequence applies.
 By @thm:long-root-subdiagrams, $\Aut\Gamma_r = 1$ and $\Gamma_4 = T_{2,3,7}$, so $\Sym(P_r) = 1$ by @prop:reflective-semidirect(2), which gives the @{term:def:exact-pair}.
 The connected diagram $T_{2,3,7}$ has a vertex of valence $3$ and is none of $D_n$, $E_6$, $E_7$, $E_8$, the diagrams of @thm:spherical-classification with such a vertex; so $W(T_{2,3,7})$ is infinite by @thm:coxeter-type-and-geometry (1), and so is $\Aut(X)$.
@@ -590,7 +590,7 @@ For an integral divisor class $L$ on a @{term:def:projective-variety/projective}
 Nakai--Moishezon gives
 $L$ @{term:def:ample-line-bundle} if and only if $L^2>0$ and $L\cdot C>0$ for every
 @{term:def:irreducible-closed-subset/irreducible} curve $C$. A @{term:def:nef-cone/nef-class} satisfies $L\cdot C\geq0$ instead.
-The strict inequality distinguishes ampleness from nefness [even]{.other-sense} when
+The [strict]{.other-sense} inequality distinguishes ampleness from nefness [even]{.other-sense} when
 $L^2>0$ [@Huy16, §8.1].
 
 ::: {.example #ex:k3-big-nef-fixed-component title="A big and nef K3 divisor with a fixed component"}

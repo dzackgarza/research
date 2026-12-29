@@ -1,6 +1,6 @@
 # Bilinear forms on the underlying module of an algebra {#sec-algebra-module-forms}
 
-Fix a commutative ring $R$.
+Fix a @{term:def:operation-axioms/commutative} ring $R$.
 The tensor-hom @{term:def:adjunction} of $R\text{-}\mathbf{Mod}$ identifies $R$-bilinear maps $M\times M\to R$ with $R$-module homomorphisms $M\tensor_R M\to R$ [@MM12]; the former are $\Bil_{R,R}(M)$ in @def:form-presheaves.
 
 ## Associative unital $R$-algebras {#sec-r-algebras}
@@ -15,7 +15,7 @@ $$
 $$
 satisfying the associativity and unitality diagrams [@nlab:associative_algebra].
 Equivalently, $A$ is a ring equipped with a ring homomorphism $R\to A$ whose @{term:def:codomain-of-a-map/image} lies in the centre of $A$.
-A homomorphism of associative unital $R$-algebras is an $R$-linear map preserving $\mu$ and $\eta$.
+A homomorphism of @{term:def:associative-bilinear-form/associative} unital $R$-algebras is an $R$-linear map preserving $\mu$ and $\eta$.
 Write $R\text{-}\mathbf{Alg}$ for the resulting category, and
 $$
 U\colon R\text{-}\mathbf{Alg}\too R\text{-}\mathbf{Mod}
@@ -38,7 +38,7 @@ By the tensor-hom @{term:def:adjunction} this Hom-module is $\Bil_{R,R}(M)$ (@de
 
 ::: {.definition #def:algebra-bilinear-form title="Algebra bilinear forms" defines="algebra bilinear form; algebra-bilinear-forms|algebra bilinear forms"}
 
-Let $A$ be an associative (@def:operation-axioms) unital $R$-algebra.
+Let $A$ be an @{term:def:associative-bilinear-form/associative} unital $R$-algebra.
 The tensor product $A\tensor_R A$ in $R\text{-}\mathbf{Alg}$ is the @{term:def:semigroup-monoid/monoid} in $R\text{-}\mathbf{Mod}$ whose underlying module is $U(A)\tensor_R U(A)$ and whose multiplication is
 $$
 (a\tensor_R b)(c\tensor_R d)=ac\tensor_R bd
@@ -55,8 +55,8 @@ The forgetful functor $U$ sends an @{term:def:algebra-bilinear-form} $\phi$ to a
 
 ::: {.definition #def:algebra-generating-set title="Algebra generating sets and module bases" defines="$R\langle S\rangle$; module basis; algebra generating set; generates-a-as-a-unital-r-algebra|generates $A$ as a unital $R$-algebra"}
 
-Let $A$ be an associative (@def:operation-axioms) unital $R$-algebra.
-The @{term:def:free-module/free} unital associative $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of @{term:def:concrete-category/underlying-sets} extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
+Let $A$ be an @{term:def:associative-bilinear-form/associative} unital $R$-algebra.
+The @{term:def:free-module/free} unital @{term:def:associative-bilinear-form/associative} $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of @{term:def:concrete-category/underlying-sets} extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
 
 - $A$ is @{term:def:free-module/free} as an $R$-module on a set $E=\{e_i\}_{i\in I}$ when $U(A)\cong R^{(I)}$ on that @{term:def:based-module}.
   Every $v\in A$ is then uniquely $v=\Sum_{i\in I} v^i e_i$ with finite support in $I$.
@@ -87,7 +87,7 @@ equivalently $B(xy,z)=B(x,yz)$ for all $x,y,z\in A$.
 Let $A$ be an @{term:def:operation-axioms} unital $R$-algebra and $B$ a @{term:def:module-bilinear-form} on $U(A)$.
 The following are equivalent:
 
-1. $B$ is associative;
+1. $B$ is @{term:def:associative-bilinear-form/associative};
 
 2. there exists an $R$-linear map $\eps\colon A\to R$ such that $B(x,y)=\eps(xy)$ for all $x,y\in A$.
 
@@ -145,7 +145,7 @@ Let $R\ne0$ and $A=R[x]$, generated as a unital $R$-algebra by $\{x\}$ and @{ter
 Let $B_1$ be the zero @{term:def:module-bilinear-form}, and let $B_2$ be the @{term:def:module-bilinear-form} with $B_2(x^i,x^j)=1$ if $(i,j)=(2,2)$ and $B_2(x^i,x^j)=0$ otherwise.
 Then $B_1$ and $B_2$ agree on $\operatorname{Span}_R\{1,x\}$, while $B_2(x^2,x^2)=1\neq 0$.
 
-If $B$ is associative, @thm:associative-is-trace gives $B(x,y)=\eps(xy)$.
+If $B$ is @{term:def:associative-bilinear-form/associative}, @thm:associative-is-trace gives $B(x,y)=\eps(xy)$.
 The values of $B$ on $\operatorname{Span}_R\{1,x\}$ determine $\eps$ on $\{1,x,x^2\}$, and leave $\eps(x^n)$ for $n\ge 3$ @{term:def:free-module/free}, so $B(x^2,x^2)=\eps(x^4)$ is not determined by those values.
 :::
 
@@ -202,11 +202,11 @@ $$
 $$
 So $\phi$ is determined by the pair, and $\chi_L(1_A)=\phi(1_A\tensor_R1_A)=1_R$ by unitality of $\phi$.
 
-Each $\chi$ is multiplicative, because the tensor product is that of $R\text{-}\mathbf{Alg}$ and the @{term:def:codomain-of-a-map/codomain} $R$ is commutative:
+Each $\chi$ is multiplicative, because the tensor product is that of $R\text{-}\mathbf{Alg}$ and the @{term:def:codomain-of-a-map/codomain} $R$ is @{term:def:operation-axioms/commutative}:
 $$
 \chi_L(ab)=\phi\qty{ab\tensor_R1_A}=\phi\qty{\iota_L(a)\iota_L(b)}=\phi(\iota_La)\phi(\iota_Lb)=\chi_L(a)\chi_L(b),
 $$
-and likewise for $\chi_R$; conversely a pair of $R$-algebra homomorphisms defines $\phi(a\tensor_Rb)\definedas\chi_L(a)\chi_R(b)$, which is multiplicative because both factors are and $R$ is commutative.
+and likewise for $\chi_R$; conversely a pair of $R$-algebra homomorphisms defines $\phi(a\tensor_Rb)\definedas\chi_L(a)\chi_R(b)$, which is multiplicative because both factors are and $R$ is @{term:def:operation-axioms/commutative}.
 :::
 
 ::: {.proposition #prop:calg-product-coproduct title="Products and coproducts of commutative algebras"}
@@ -241,10 +241,10 @@ On pure tensors,
 $$
 h\qty{(a\tensor_Rb)(a'\tensor_Rb')}=f(aa')g(bb')=f(a)g(b)\,f(a')g(b'),
 $$
-because $C$ is commutative, and $R$-bilinearity of the multiplication extends this to all elements; also $h(1_A\tensor_R1_B)=1_C$.
+because $C$ is @{term:def:operation-axioms/commutative}, and $R$-bilinearity of the multiplication extends this to all elements; also $h(1_A\tensor_R1_B)=1_C$.
 The inclusions $a\mapsto a\tensor_R1_B$ and $b\mapsto1_A\tensor_Rb$ are homomorphisms, and their composites with $h$ are $f$ and $g$.
 Any homomorphism $h'$ with these composites satisfies $h'(a\tensor_Rb)=h'\qty{(a\tensor_R1_B)(1_A\tensor_Rb)}=f(a)g(b)$, and pure tensors span $A\tensor_RB$, so $h'=h$.
-The algebra $A\tensor_RB$ is commutative because $A$ and $B$ are.
+The algebra $A\tensor_RB$ is @{term:def:operation-axioms/commutative} because $A$ and $B$ are.
 :::
 
 ::: {.corollary #cor:symmetric-algebra-form-one-character title="Symmetric algebra bilinear forms"}

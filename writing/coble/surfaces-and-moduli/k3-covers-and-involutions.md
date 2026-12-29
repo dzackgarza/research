@@ -56,7 +56,7 @@ $$
 with multiplication determined by $\omega_Z^{\otimes2}\cong\OO_Z$.
 It is étale. A *marking* of $Z$ is an isometry
 $\phi\colon\operatorname{Num}(Z)\to E_{10}$. @{term:def:pullback-of-divisor/initial-pullback} kills the
-[canonical]{.other-sense} torsion class and induces an isometric embedding
+[canonical]{.other-sense} @{term:def:torsion-module/torsion} class and induces an isometric embedding
 $$
 q^*\colon\operatorname{Num}(Z)(2)\hookrightarrow H^2(X,\ZZ),
 \qquad \operatorname{im}(q^*)=H^2(X,\ZZ)^{\iota^*=1}
@@ -152,7 +152,7 @@ surface is $Y=\PP(1,1,2)$ [@AEGS25, §§2.1–2.2].
 
 The intrinsic reconstruction uses the nonzero class
 $A\in\operatorname{Cl}(W)_{\mathrm{tors}}\cong\ZZ/2$.
-Put $M=\OO_W(A)$ and choose $M^{[2]}\cong\OO_W$, where brackets denote
+Put $M=\OO_W(A)$ and choose $M^{[2]}\cong\OO_W$, where [brackets]{.other-sense} denote
 reflexive powers. Then
 $$
 Y=\operatorname{Spec}_W(\OO_W\oplus M),\qquad

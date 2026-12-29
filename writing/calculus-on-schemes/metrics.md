@@ -58,11 +58,11 @@ i.e. $F$ induces isometries on all @{term:def:finite-locally-free-module/fibers}
 ## Metric connections {#sec-calculus-metric-connections}
 
 ::: {.definition #def:calculus-metric-connection title="Metric connections on schemes" defines="compatible with $g$; connection compatible with a metric; orthogonal connection; compatible-with-the-metric-g|compatible with the metric $g$; orthogonal"}
-Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} and let $(E,g)$ be a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say a connection (@def:calculus-connection) $\nabla$ on $E$ is @{term:def:calculus-metric-connection/compatible-with-the-metric-g} on $E$ if
+Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} and let $(E,g)$ be a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say a @{term:def:calculus-connection} $\nabla$ on $E$ is @{term:def:calculus-metric-connection/compatible-with-the-metric-g} on $E$ if
 $$
 \partial_v(g(s,t))=g(\nabla_v(s),t)+g(s,\nabla_v(t))\in\mathcal O_X\qquad\forall v\in\mathcal T_{X/k},\ \forall s,t\in E,
 $$
-noting that $g(s,t)\in\mathcal O_X$ and $\partial_v\colon\mathcal O_X\to\mathcal O_X$ is the derivation associated to $v$. We also say that $\nabla$ is @{term:def:calculus-metric-connection/orthogonal} with respect to $g$. This can be abbreviated
+noting that $g(s,t)\in\mathcal O_X$ and $\partial_v\colon\mathcal O_X\to\mathcal O_X$ is the @{term:def:calculus-derivation} associated to $v$. We also say that $\nabla$ is @{term:def:calculus-metric-connection/orthogonal} with respect to $g$. This can be abbreviated
 $$
 d(g(s,t))=g(\nabla(s),t)+g(s,\nabla(t))\in\Omega_X,
 $$
@@ -80,18 +80,18 @@ where $\tilde\nabla$ is the @{term:cons:calculus-induced-connections} on $(E\oti
 ## The Levi-Civita connection of a Riemannian scheme {#sec-calculus-levi-civita}
 
 ::: {.theorem #thm:calculus-levi-civita title="Levi-Civita connection"}
-Let $(X,g)$ be a @{term:def:calculus-metric-module/riemannian-scheme} over a field $k$ in which $2$ is [invertible]{.other-sense}, or a @{term:conv:calculus-manifold-as-scheme} with a metric $g$ on $\mathcal T_{X/\mathbb R}$. Let $g$ be @{term:def:calculus-real-positivity/symmetric}, $g_1=g_2$. There exists a unique connection $\nabla$ on $X$ (@def:calculus-connection-on-scheme) which is
+Let $(X,g)$ be a @{term:def:calculus-metric-module/riemannian-scheme} over a field $k$ in which $2$ is [invertible]{.other-sense}, or a @{term:conv:calculus-manifold-as-scheme} with a metric $g$ on $\mathcal T_{X/\mathbb R}$. Let $g$ be @{term:def:calculus-real-positivity/symmetric}, $g_1=g_2$. There exists a unique @{term:def:calculus-connection} $\nabla$ on $X$ (@def:calculus-connection-on-scheme) which is
 
-1. torsion-free (@def:calculus-torsion):
+1. @{term:def:calculus-torsion/torsion-free}:
 $$
 T_\nabla(u,v)=0\qquad\forall u,v\in\mathcal T_{X/k},\text{ and}
 $$
-2. compatible with $g$ (@def:calculus-metric-connection): letting $\tilde\nabla$ be the connection on $\mathcal T_{X/k}^\vee\otimes\mathcal T_{X/k}^\vee$ induced by $\nabla$,
+2. compatible with $g$ (@def:calculus-metric-connection): letting $\tilde\nabla$ be the @{term:def:calculus-connection} on $\mathcal T_{X/k}^\vee\otimes\mathcal T_{X/k}^\vee$ induced by $\nabla$,
 $$
 \tilde\nabla(g)=0.
 $$
 
-This connection is the *Levi-Civita connection* $\nabla_{LC}$ of $(X,g)$. It is determined by the formula
+This @{term:def:calculus-connection} is the *Levi-Civita connection* $\nabla_{LC}$ of $(X,g)$. It is determined by the formula
 
 \begin{align*}
 2g(\nabla_uv,w)
@@ -103,7 +103,7 @@ For a Riemannian manifold this is [@Huy05, Theorem 4.A.3; @Ram04, Ch. 7, Thm. 4.
 :::
 
 ::: {.proof title="Koszul formula"}
-Let $K(u,v,w)$ denote the right-hand side. Expanding the brackets (@lem:calculus-bracket-lie) and the derivatives, and using the symmetry of $g$, gives
+Let $K(u,v,w)$ denote the right-hand side. Expanding the @{term:def:calculus-bracket/brackets} (@lem:calculus-bracket-lie) and the derivatives, and using the symmetry of $g$, gives
 
 \begin{align*}
 K(u,v,f.w)&=f.K(u,v,w),\\
@@ -111,9 +111,9 @@ K(f.u,v,w)&=f.K(u,v,w),\\
 K(u,f.v,w)&=f.K(u,v,w)+2\partial_u(f)g(v,w).
 \end{align*}
 
-Thus $K(u,v,-)/2$ is a section of $\mathcal T_{X/k}^\vee$. The map $g_1\colon\mathcal T_{X/k}\to\mathcal T_{X/k}^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism} (@prop:calculus-metric-perfect), because $\mathcal T_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free} (@prop:calculus-universal-differentials). Apply $g_1^{-1}$ to define $\nabla_uv$. The other two identities are the identities of @prop:calculus-covariant, so $\nabla$ is a connection.
+Thus $K(u,v,-)/2$ is a section of $\mathcal T_{X/k}^\vee$. The map $g_1\colon\mathcal T_{X/k}\to\mathcal T_{X/k}^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism} (@prop:calculus-metric-perfect), because $\mathcal T_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free} (@prop:calculus-universal-differentials). Apply $g_1^{-1}$ to define $\nabla_uv$. The other two identities are the identities of @prop:calculus-covariant, so $\nabla$ is a @{term:def:calculus-connection}.
 
 Subtracting $K(v,u,w)$ from $K(u,v,w)$ yields $2g([u,v],w)$. Adding $K(u,w,v)$ to $K(u,v,w)$ yields $2\partial_u(g(v,w))$. Since $g_1$ is @{term:def:injective-map/injective}, these give torsion-freeness and compatibility.
 
-Conversely, let $\nabla$ be torsion-free and compatible with $g$. Write compatibility for the triples $(u,v,w)$, $(v,w,u)$, and $(w,u,v)$. Add the first two equations and subtract the third; replacing differences of @{term:def:calculus-covariant-derivative/covariant-derivatives} by brackets gives the displayed formula. Since $g_1$ is @{term:def:injective-map/injective}, the formula determines $\nabla_uv$. The local solutions therefore agree on overlaps. $\square$
+Conversely, let $\nabla$ be @{term:def:calculus-torsion/torsion-free} and compatible with $g$. Write compatibility for the triples $(u,v,w)$, $(v,w,u)$, and $(w,u,v)$. Add the first two equations and subtract the third; replacing differences of @{term:def:calculus-covariant-derivative/covariant-derivatives} by @{term:def:calculus-bracket/brackets} gives the displayed formula. Since $g_1$ is @{term:def:injective-map/injective}, the formula determines $\nabla_uv$. The local solutions therefore agree on overlaps. $\square$
 :::

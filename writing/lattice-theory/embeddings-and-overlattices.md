@@ -4,7 +4,7 @@ Throughout, $S$, $T$, and $L$ denote @{term:def:form-axioms/symmetric} @{term:de
 
 ## Primitive and saturated sublattices
 
-::: {.definition #def:saturation title="Saturation" defines="saturation; saturated; sat-l-iota|$\Sat_L(\iota)$; saturations|saturations; primitive; primitive vector; primitive sublattice; initial-primitive|Primitive; primitive sublattices; primitive vectors"}
+::: {.definition #def:saturation title="Saturation" defines="saturation; saturated; sat-l-iota|$\Sat_L(\iota)$; saturations|saturations; primitive; primitive vector; primitive sublattice; initial-primitive|Primitive; primitive sublattices; primitive vectors; initial-saturation|Saturation"}
 
 Let $\iota\colon S\injects L$ be a @{term:def:cells/morphism} of @{term:def:lattice/lattices}, let
 $\iota_\QQ\colon S_\QQ\injects L_\QQ$ be its @{term:def:module-base-change/base-change} along $\ZZ\to\QQ$, and let
@@ -20,8 +20,8 @@ The maps $S\to S_\QQ$ and $\iota\colon S\to L$ induce a [canonical]{.other-sense
 $S\to\Sat_L(\iota)$.
 The embedding $\iota$ is @{term:def:saturation/saturated} when this @{term:def:cells/morphism} is an @{term:def:isomorphism-of-objects/isomorphism}.
 
-For integral @{term:def:lattice/lattices} this condition says that $L/\iota S$ is torsion-free.
-Indeed, a class in this quotient is torsion exactly when a nonzero integer multiple of a representative belongs to $\iota S$, or equivalently when the representative belongs to $L\cap\iota_\QQ S_\QQ$ in $L_\QQ$.
+For integral @{term:def:lattice/lattices} this condition says that $L/\iota S$ is @{term:def:torsion-free-module/torsion-free}.
+Indeed, a class in this quotient is @{term:def:torsion-module/torsion} exactly when a nonzero integer multiple of a representative belongs to $\iota S$, or equivalently when the representative belongs to $L\cap\iota_\QQ S_\QQ$ in $L_\QQ$.
 We call $\iota S$ a @{term:def:saturation/primitive-sublattice} in this case. A @{term:def:saturation/primitive-vector} is a nonzero $v\in L$ for which $\ZZ v$ is @{term:def:saturation/primitive}. These definitions apply also when the restricted form vanishes.
 :::
 
@@ -34,7 +34,7 @@ $$
 be its @{term:def:kernel-cokernel/cokernel} sequence.
 The following conditions are equivalent.
 
-1. $Q_\iota$ is torsion-free (@def:free-module).
+1. $Q_\iota$ is @{term:def:torsion-free-module/torsion-free} (@def:free-module).
 
 2. The [canonical]{.other-sense} [comparison]{.other-sense} $S\to\Sat_L(\iota)$ of @def:saturation is an @{term:def:isomorphism-of-objects/isomorphism}.
 
@@ -61,17 +61,17 @@ $$
 \too0
 $$
 is @{term:def:exact-complex/exact}.
-The last term is the torsion subgroup of the @{term:def:module-subcategories} $\ZZ$-module $Q_\iota$, proving $(1)\Longleftrightarrow(2)$.
+The last term is the @{term:def:torsion-module/torsion} subgroup of the @{term:def:module-subcategories} $\ZZ$-module $Q_\iota$, proving $(1)\Longleftrightarrow(2)$.
 
-A @{term:def:module-subcategories} torsion-free $\ZZ$-module is @{term:def:free-module/free}.
+A @{term:def:module-subcategories} @{term:def:torsion-free-module/torsion-free} $\ZZ$-module is @{term:def:free-module/free}.
 Hence $(1)$ implies that the @{term:def:kernel-cokernel/cokernel} sequence @{term:def:split-short-exact-sequence/splits}, producing the retraction in $(3)$.
 Conversely, a retraction gives $L\cong S\oplus\ker r$, so $Q_\iota\cong\ker r$ is @{term:def:free-module/free}.
 Thus $(1)\Longleftrightarrow(3)$.
 
 A splitting $L\cong S\oplus\ker r$ extends every @{term:def:based-module} of $S$ to a @{term:def:based-module} of $L$, so $(3)\Longrightarrow(4)$.
 Condition $(4)$ implies $(5)$ by extending the values of a functional on an extended @{term:def:based-module}.
-For $(5)\Longrightarrow(1)$, the Smith normal form of $\iota$ shows that a nonzero torsion invariant factor in $Q_\iota$ would obstruct surjectivity of $\iota^\vee$.
-Hence $Q_\iota$ is torsion-free.
+For $(5)\Longrightarrow(1)$, the Smith normal form of $\iota$ shows that a nonzero @{term:def:torsion-module/torsion} invariant factor in $Q_\iota$ would obstruct surjectivity of $\iota^\vee$.
+Hence $Q_\iota$ is @{term:def:torsion-free-module/torsion-free}.
 
 Over $\QQ$, nondegeneracy gives
 $\qty{(S_\QQ)^{\perp L_\QQ}}^{\perp L_\QQ}=S_\QQ$.
@@ -123,7 +123,7 @@ $$
 Since $\iota_\QQ\colon S_\QQ\isoto L_\QQ$, its inverse induces
 $\lambda_\iota\colon L\injects S^\#$ with $\lambda_\iota\circ\iota=\iota_S$.
 The inclusion $L\subset S^\#$ gives the module injection $H_\iota=L/S\hookrightarrow A_S^\sharp$. Its pairing is zero modulo $\mathbb Z$ because $L$ is integral, so it defines the form @{term:def:cells/morphism} $\bar\lambda_\iota:(H_\iota,0,0)\hookrightarrow A_S$.
-If $S$ is @{term:def:even-lattice/even}, $L$ is @{term:def:even-lattice/even} exactly when this refines to
+If $S$ is @{term:def:even-lattice/even}, $L$ is @{term:def:even-lattice/even} exactly when this [refines]{.other-sense} to
 $\bar{\lambda}_{\iota,q}\colon(H_\iota,0)\injects A_{S,q}$.
 :::
 
@@ -209,7 +209,7 @@ $\abs{\disc{S}}=[L_h:S]^2\abs{\disc{L_h}}$.
 Equivariance under $\Orth(S)$ follows from functoriality of $S\mapsto(S^\#,A_S,q_S)$.
 :::
 
-::: {.construction #cons:embedding-gluing-data title="Gluing data of a primitive embedding" defines="gluing data; h-s-q|$h_{S,q}$; h-t-q|$h_{T,q}$; gamma-q|$\gamma_q$"}
+::: {.construction #cons:embedding-gluing-data title="Gluing data of a primitive embedding" defines="gluing data; h-s-q|$h_{S,q}$; h-t-q|$h_{T,q}$; gamma-q|$\gamma_q$; gluing datum"}
 
 Let $\iota_S\colon S\injects L$ be a @{term:def:primitive-embedding/primitive-embedding} of @{term:def:even-lattice/even} @{term:def:lattice/lattices} with $L$ @{term:def:even-lattice/even}, and let
 $\iota_T\colon T\injects L$ represent its @{term:def:orthogonal-complement/orthogonal-complement}.
@@ -269,7 +269,7 @@ The @{term:def:orthogonal-complement/orthogonal} square models have @{term:def:p
 
 ::: {.definition #def:lattice-square-models title="Rational and integral orthogonal square models" defines="rational orthogonal model; integral orthogonal pushout model; primitive integral model"}
 
-For a commutative square of isometric embeddings with corners
+For a @{term:def:commutative-diagram/commutative} square of isometric embeddings with corners
 $$
 \begin{matrix}
 A&\longrightarrow&B\\
@@ -417,7 +417,7 @@ Research: [research#850](https://github.com/dzackgarza/research/issues/850).
 
 The two square constructions, their @{term:def:index} defect and their full zeroth @{term:def:group/groups} are determined in @prop:lattice-squares-rationalization-index and @thm:integral-lattice-squares-k0. For a @{term:def:primitive-embedding} $S\subset L$, the inclusion $S\perp S^\perp\subset L$ can still have a nontrivial finite @{term:def:kernel-cokernel/cokernel}; retaining only its @{term:def:index} or abstract glue @{term:def:group/group} cannot recover the discriminant form by @ex:primitive-glue-discriminant-loss.
 
-Which square or correspondence category records the embedded @{term:def:discriminant/isotropic} discriminant subgroup compatibly with successive @{term:def:primitive-embedding/primitive-embeddings}? What are its objects, horizontal and vertical maps, distinguished squares, and @{term:def:pullback-square/pullbacks} expressing common refinements? How does it compare with @{term:def:isotropic-subspace/isotropic} reduction of linking forms and with local Jordan data? Which data survive its relations and @{term:def:group/group} completion? The unweighted integral square relations do not preserve the full constituent polynomial, and orthogonal-sum stabilization has the additional identifications of @prop:integral-form-monoidal-k0.
+Which square or correspondence category records the embedded @{term:def:discriminant/isotropic} discriminant subgroup compatibly with successive @{term:def:primitive-embedding/primitive-embeddings}? What are its objects, [horizontal]{.other-sense} and vertical maps, distinguished squares, and @{term:def:pullback-square/pullbacks} expressing common refinements? How does it compare with @{term:def:isotropic-subspace/isotropic} reduction of linking forms and with local Jordan data? Which data survive its relations and @{term:def:group/group} completion? The unweighted integral square relations do not preserve the full constituent polynomial, and orthogonal-sum [stabilization]{.other-sense} has the additional identifications of @prop:integral-form-monoidal-k0.
 :::
 
 ## Jordan constituents and higher Grothendieck--Witt groups {#sec-jordan-higher-gw}
@@ -538,7 +538,7 @@ In $H\perp\langle2\rangle$, the span of $e+z,f+z$ has Gram matrix
 $\qty{\begin{smallmatrix}2&3\\3&2\end{smallmatrix}}$, isometric to $V_2$; its @{term:def:orthogonal-complement/orthogonal} line has square class $10$. Hence $[H]=[V_2]+b$. This proves a surjection
 $\ZZ\langle x_1,x_2\rangle\oplus(\ZZ/4)\langle a\rangle\oplus(\ZZ/2)\langle b\rangle\to Q_2^\square$.
 
-For injectivity use $(r,d,u,\sigma_2)$, where $\det L=2^du$, $u\in(\ZZ/8)^\times$, and $\sigma_2$ is computed in a rational diagonalization by summing the odd parts and adding four for each coefficient $2^ku$ with [odd]{.other-sense} $k$ and $u\equiv\pm3\pmod8$. This rational invariant is additive [@AGM20, §3]; it is not the oddity of a chosen Jordan symbol. Rational isometry and the integral determinant identity show all four coordinates descend. The @{term:def:free-module/free} coordinates of $x_1,x_2$ are $(1,1),(1,2)$. On the torsion generators,
+For injectivity use $(r,d,u,\sigma_2)$, where $\det L=2^du$, $u\in(\ZZ/8)^\times$, and $\sigma_2$ is computed in a rational diagonalization by summing the [odd parts]{.other-sense} and adding four for each coefficient $2^ku$ with [odd]{.other-sense} $k$ and $u\equiv\pm3\pmod8$. This rational invariant is additive [@AGM20, §3]; it is not the oddity of a chosen Jordan symbol. Rational isometry and the integral determinant identity show all four coordinates descend. The @{term:def:free-module/free} coordinates of $x_1,x_2$ are $(1,1),(1,2)$. On the @{term:def:torsion-module/torsion} generators,
 $$
 (u(a),\sigma_2(a))=(3,6),\qquad
 (u(b),\sigma_2(b))=(5,0).
@@ -625,9 +625,9 @@ The localization inverts multiplication by $p$; it is not $p$-completion.
 ::: {.proof}
 
 Apply the finite-kernel result of Brandhorst–Veniani in @prop:canonical-jordan-graded-functor to the group-completion [comparison]{.other-sense}. On each component, @prop:canonical-jordan-graded-functor gives
-$BN_n\to BG_n\to B\prod_iO(V_i)$. For a finite $p$-group, positive-degree homology over $\ZZ[1/p]$ vanishes: averaging by $|N_n|^{-1}\sum_{g\in N_n}g$ [splits]{.other-sense} the augmentation, making the trivial group-ring module @{term:def:projective-module/projective}. The group-extension homology spectral sequence therefore shows that $BJ_n$ is a $\ZZ[1/p]$-homology [equivalence]{.other-sense}. It is also a bijection on components.
+$BN_n\to BG_n\to B\prod_iO(V_i)$. For a finite $p$-group, positive-degree @{term:def:homology/homology} over $\ZZ[1/p]$ vanishes: averaging by $|N_n|^{-1}\sum_{g\in N_n}g$ [splits]{.other-sense} the augmentation, making the trivial group-ring module @{term:def:projective-module/projective}. The group-extension @{term:def:homology/homology} spectral sequence therefore shows that $BJ_n$ is a $\ZZ[1/p]$-homology [equivalence]{.other-sense}. It is also a bijection on components.
 
-The group-completion theorem localizes homology at the component @{term:def:semigroup-monoid/monoid}; its centrality condition holds for @{term:def:braided-symmetric/symmetric} monoidal groupoids [@MS76, Proposition 1]. Thus the group-completed spaces still have the same $\ZZ[1/p]$-homology. Their iterated bar deloopings do as well, by Künneth and the realization spectral sequence. The associated connective spectra therefore have identical [stable]{.other-sense} [ordinary]{.other-sense} homology after inverting $p$. A nonzero connective cofiber would have a first nonzero @{term:def:homotopy-groups}, detected by [stable]{.other-sense} Hurewicz in that @{term:def:graded-object/degree}, a contradiction. This proves the [equivalence]{.other-sense} with $E^\perp(\mathcal D)[1/p]$. Finally $\mathcal D$ is the filtered union of finite products of the residue-form groupoid. @{term:def:group/initial-group} completion [commutes]{.other-sense} with these filtered @{term:def:limit/colimits} and finite products, giving the displayed coproduct of spectra.
+The group-completion theorem localizes @{term:def:homology/homology} at the component @{term:def:semigroup-monoid/monoid}; its centrality condition holds for @{term:def:braided-symmetric/symmetric} monoidal groupoids [@MS76, Proposition 1]. Thus the group-completed spaces still have the same $\ZZ[1/p]$-homology. Their iterated bar deloopings do as well, by Künneth and the realization spectral sequence. The associated connective spectra therefore have identical [stable]{.other-sense} [ordinary]{.other-sense} @{term:def:homology/homology} after inverting $p$. A nonzero connective @{term:def:fiber-cofiber/cofiber} would have a first nonzero @{term:def:homotopy-groups}, detected by [stable]{.other-sense} Hurewicz in that @{term:def:graded-object/degree}, a contradiction. This proves the [equivalence]{.other-sense} with $E^\perp(\mathcal D)[1/p]$. Finally $\mathcal D$ is the filtered union of finite products of the residue-form groupoid. @{term:def:group/initial-group} completion [commutes]{.other-sense} with these filtered @{term:def:limit/colimits} and finite products, giving the displayed coproduct of spectra.
 :::
 
 ::: {.question #qst:jordan-higher-gw title="The integral higher comparison beyond finite congruence quotients"}
@@ -637,7 +637,7 @@ Research: [research#850](https://github.com/dzackgarza/research/issues/850).
 
 The [canonical]{.other-sense} functor, its [exact]{.other-sense} finite @{term:def:kernel-cokernel/kernels} and the all-degrees [comparison]{.other-sense} after inverting $p$ at each finite congruence level are proved in @prop:canonical-jordan-graded-functor and @thm:jordan-finite-congruence-higher. The full constituent polynomial is $\pi_0E^\perp(\mathcal C)$, whereas imposing the integral square relations gives the smaller quotient in @thm:odd-jordan-square-quotient.
 
-What are the positive-degree @{term:def:group/groups} of $E^\perp(\mathcal C)$ when integral isometry @{term:def:group/groups} are treated as discrete? How do they compare with full unimodular $\ZZ_p$ Grothendieck--Witt spectra indexed by scale? What is the $p$-primary congruence contribution? Does a valuation filtration [split]{.other-sense}, or does it have nontrivial extension data? Does @{term:def:group/group} completion commute with the inverse limit of the finite congruence groupoids? The underlying discrete inverse-limit @{term:def:group/group} need not satisfy the finite-group homology argument. How do the moving-summand isometries of @ex:jordan-summands-not-functorial affect a splitting, and how do the relations of a square category or a category retaining embedded glue affect the [comparison]{.other-sense}?
+What are the positive-degree @{term:def:group/groups} of $E^\perp(\mathcal C)$ when integral isometry @{term:def:group/groups} are treated as discrete? How do they compare with full unimodular $\ZZ_p$ Grothendieck--Witt spectra indexed by scale? What is the $p$-primary congruence contribution? Does a valuation filtration [split]{.other-sense}, or does it have nontrivial extension data? Does @{term:def:group/group} completion commute with the inverse limit of the finite congruence groupoids? The underlying discrete inverse-limit @{term:def:group/group} need not satisfy the finite-group @{term:def:homology/homology} argument. How do the moving-summand isometries of @ex:jordan-summands-not-functorial affect a splitting, and how do the relations of a square category or a category retaining embedded glue affect the [comparison]{.other-sense}?
 :::
 
 ### Orthogonal-sum group completion over the integers
@@ -687,7 +687,7 @@ R \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & \widehat 
 K \arrow[r] & \mathbb A_{K,f}
 \end{tikzcd}
 
-is a @{term:def:pullback-square} of commutative rings (@def:pullback-square). Indeed an element of $K$ is integral at every finite place exactly when it lies in $R$. For an integral @{term:def:lattice/lattice} $L$ whose pairing is @{term:def:epsilon-symmetric-form/nonsingular} over $K$, put $V=L\otimes_R K$ and $\widehat L=L\otimes_R\widehat R$. Write $G$ for the @{term:def:lattice-isometries} of $V$ over $K$. By @{term:cons:adelic-gluing-genus}, each $g\in G(\mathbb A_{K,f})$ gives the integral @{term:def:lattice/lattice}
+is a @{term:def:pullback-square} of @{term:def:operation-axioms/commutative} rings (@def:pullback-square). Indeed an element of $K$ is integral at every finite place exactly when it lies in $R$. For an integral @{term:def:lattice/lattice} $L$ whose pairing is @{term:def:epsilon-symmetric-form/nonsingular} over $K$, put $V=L\otimes_R K$ and $\widehat L=L\otimes_R\widehat R$. Write $G$ for the @{term:def:lattice-isometries} of $V$ over $K$. By @{term:cons:adelic-gluing-genus}, each $g\in G(\mathbb A_{K,f})$ gives the integral @{term:def:lattice/lattice}
 $$
 L_g=V\cap g\widehat L\ \subset V\otimes_K\mathbb A_{K,f}.
 $$
@@ -699,7 +699,7 @@ G(K)\backslash G(\mathbb A_{K,f})/\Orth(\widehat L),
 \qquad
 \Orth(L_g)=G(K)\cap g\Orth(\widehat L)g^{-1}.
 $$
-These double cosets describe precisely the classes of @def:genus whose fraction-field pairing is isometric to $V$: the converse follows by identifying the rational spaces, using the local integral isometries at the finitely many places where the @{term:def:lattice/lattices} differ, and using the identity elsewhere. For @{term:def:epsilon-symmetric-form/nonsingular} @{term:def:form-axioms/symmetric} pairings the local isometries at all places imply the rational isometry by Hasse--Minkowski, as in @def:spinor-genus-partition, so in that case their number is the @{term:def:genus/class-number}. When this @{term:def:genus/class-set} is finite and its @{term:def:group-orbit/stabilizers} are finite, their reciprocal orders sum to the mass (@def:mass). For instance $E_8^{\perp2}$ and $D_{16}^+$ are different global classes with the same local isometry types (@ex:rank16-genus-spinor-partition).
+These double cosets describe precisely the classes of @def:genus whose fraction-field pairing is isometric to $V$: the converse follows by identifying the rational spaces, using the local integral isometries at the finitely many places where the @{term:def:lattice/lattices} differ, and using the identity elsewhere. For @{term:def:epsilon-symmetric-form/nonsingular} @{term:def:form-axioms/symmetric} pairings the local isometries at all places imply the rational isometry by Hasse--Minkowski, as in @def:spinor-genus-partition, so in that case their number is the @{term:def:genus/class-number}. When this @{term:def:genus/class-set} is finite and its @{term:def:group-orbit/stabilizers} are finite, their reciprocal orders sum to the @{term:def:mass/mass}. For instance $E_8^{\perp2}$ and $D_{16}^+$ are different global classes with the same local isometry types (@ex:rank16-genus-spinor-partition).
 :::
 
 ::: {.definition #def:adelic-form-groupoids title="Adelic form groupoids" defines="$\mathcal F(C)$; adelic form groupoids"}
@@ -728,7 +728,7 @@ Choose a full reference @{term:def:lattice/lattice} $L_0\subset V$. Clearing the
 $$
 a\widehat L_0\subset\alpha P\subset a^{-1}\widehat L_0.
 $$
-The finite module $a^{-1}L_0/aL_0$ is the product of its local primary modules at primes dividing $a$. Its submodules satisfy the same Chinese-remainder decomposition. Hence $\alpha P/a\widehat L_0$ descends uniquely to a submodule, whose inverse image is
+The finite module $a^{-1}L_0/aL_0$ is the product of its local primary modules at primes dividing $a$. Its submodules satisfy the same Chinese-remainder decomposition. Hence $\alpha P/a\widehat L_0$ descends uniquely to a submodule, whose @{term:def:codomain-of-a-map/inverse-image} is
 $$
 L=V\cap\alpha P.
 $$
@@ -738,7 +738,7 @@ A compatible rational and integral-adelic isometry @{term:def:group-orbit/preser
 
 For a common-rank local family with Gram matrix in $M_n(B)$, its inverse belongs to $M_n(A)$ exactly when the local inverse is integral almost everywhere. This is equivalent to local unimodularity almost everywhere. For example, the family $\langle p\rangle$ at every rational prime is @{term:def:regular-scheme/nonsingular} at each $\QQ_p$, but its inverse tuple $(1/p)_p$ is not an adele, so it is not an object of the required $B$-corner.
 
-Finally the @{term:def:kernel-cokernel/cokernel} of $L\to L^\vee$ is finite torsion. @{term:def:metric-dual/initial-duals} of finite @{term:def:projective-module/projectives} commute with completion, so its localizations are the local discriminant modules. Its description as $L^\#/L$ identifies the pairings. The value-module @{term:def:isomorphism-of-objects/isomorphism}
+Finally the @{term:def:kernel-cokernel/cokernel} of $L\to L^\vee$ is finite @{term:def:torsion-module/torsion}. @{term:def:metric-dual/initial-duals} of finite @{term:def:projective-module/projectives} commute with completion, so its localizations are the local discriminant modules. Its description as $L^\#/L$ identifies the pairings. The value-module @{term:def:isomorphism-of-objects/isomorphism}
 $$
 K/R\cong\bigoplus_{v<\infty}K_v/R_v
 $$
@@ -774,7 +774,7 @@ $$
 $$
 is a unit, @{term:def:reflection-in-a-vector/reflection} in $w-e$, or @{term:def:reflection-in-a-vector/reflection} in $w+e$ followed by @{term:def:reflection-in-a-vector/reflection} in $e$, sends $w$ to $e$ integrally. Restrict to $e^\perp$ and induct. At the finitely many other places use the same argument over the field, choosing nonzero @{term:not:lattice-basic-invariants/norms}. At most $2m$ @{term:def:reflection-in-a-vector/reflections} suffice; pad with identities and assemble the factors across places. Each factor is an adelic @{term:def:endomorphism-monoid/involution}.
 
-Each such @{term:def:endomorphism-monoid/involution} $h$ @{term:def:group-orbit/preserves} a $B$-lattice: start with $Q$ and take $Q+hQ$, which differs from it at only finitely many places. Scale it to make the pairing integral and, if required, @{term:def:even-lattice/even}. No common @{term:def:lattice/lattice} for all @{term:def:endomorphism-monoid/involutions} or for $g$ itself is asserted. The group-completion homology theorem says that degree-one homology is generated by translated automorphism classes of actual objects: before completion the space is a disjoint union of classifying spaces, and completion localizes at its components. The identity component is an infinite loop space, so its $\pi_1$ is abelian and equals $H_1$. A product of automorphisms gives the sum of its loop classes. The @{term:def:endomorphism-monoid/involution} factorization therefore lifts every generator of $\pi_1E(A)$ to $\pi_1E(B)$. The homology theorem used here is [@MS76, Proposition 1].
+Each such @{term:def:endomorphism-monoid/involution} $h$ @{term:def:group-orbit/preserves} a $B$-lattice: start with $Q$ and take $Q+hQ$, which differs from it at only finitely many places. Scale it to make the pairing integral and, if required, @{term:def:even-lattice/even}. No common @{term:def:lattice/lattice} for all @{term:def:endomorphism-monoid/involutions} or for $g$ itself is asserted. The group-completion @{term:def:homology/homology} theorem says that degree-one @{term:def:homology/homology} is generated by translated automorphism classes of actual objects: before completion the space is a disjoint union of classifying spaces, and completion localizes at its components. The identity component is an infinite @{term:def:loops-suspension/loop} space, so its $\pi_1$ is abelian and equals $H_1$. A product of automorphisms gives the sum of its @{term:def:based-loop} classes. The @{term:def:endomorphism-monoid/involution} factorization therefore lifts every generator of $\pi_1E(A)$ to $\pi_1E(B)$. The @{term:def:homology/homology} theorem used here is [@MS76, Proposition 1].
 
 The @{term:def:fiber-sequence}
 $P_E\to E(K)\oplus E(B)\to E(A)$ now proves connectivity and the stated formula for $\pi_0P_E$.
@@ -805,7 +805,7 @@ E(R)\longrightarrow E(K)\times^h_{E(\mathbb A_{K,f})}E(\widehat R)
 $$
 an @{term:def:equivalence-of-objects} in positive @{term:def:graded-object/degrees} for the @{term:def:even-lattice/even} or unrestricted @{term:def:form-axioms/symmetric} groupoid model of @def:adelic-form-groupoids? Is it @{term:def:injective-map/injective} on $\pi_0$ over general number rings? What are the higher connecting maps, beginning with $\pi_2E(\mathbb A_{K,f})$? For a square or form spectrum with additional data and relations, when does @{term:def:group/group} completion preserve the adelic @{term:def:pullback-square}?
 
-The individual genus classes and @{term:def:group-orbit/stabilizers} of @cons:adelic-gluing-genus are retained by its groupoid. Their separate mass contributions cannot be recovered from the group-completed component alone: @prop:integral-form-monoidal-k0 and @ex:integral-form-group-completion-loses-genus give the precise failure already over $\ZZ$. How does a higher or enriched form construction compare with that groupoid and its @{term:def:group-orbit/stabilizers}?
+The individual genus classes and @{term:def:group-orbit/stabilizers} of @cons:adelic-gluing-genus are retained by its groupoid. Their separate @{term:def:mass/mass} contributions cannot be recovered from the group-completed component alone: @prop:integral-form-monoidal-k0 and @ex:integral-form-group-completion-loses-genus give the precise failure already over $\ZZ$. How does a higher or enriched form construction compare with that groupoid and its @{term:def:group-orbit/stabilizers}?
 :::
 
 ## Finiteness of embedding orbits

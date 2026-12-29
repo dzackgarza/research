@@ -4,8 +4,8 @@
 
 A @{term:def:flower-pot-degeneration} $(V, D)$ is an algebraic surface $V$ with a reduced effective divisor $D\subset V$ with local normal crossings.
 
-- A @{term:def:flower-pot-degeneration/flower} is a marked surface $(\PP^2, C)$ with $C\subset\PP^2$ a conic.
-- A @{term:def:stalk/stalk} is a marked surface $(\FF_4, \sigma_0 + \sigma_\infty)$, where $\sigma_0$ and $\sigma_\infty$ are the $0$- and $\infty$-sections of the Hirzebruch surface $\FF_4$, of self-intersection $4$ and $-4$.
+- A @{term:def:flower-pot-degeneration/flower} is a @{term:def:flower-pot-degeneration} $(\PP^2, C)$ with $C\subset\PP^2$ a conic.
+- A @{term:def:stalk/stalk} is a @{term:def:flower-pot-degeneration} $(\FF_4, \sigma_0 + \sigma_\infty)$, where $\sigma_0$ and $\sigma_\infty$ are the $0$- and $\infty$-sections of the Hirzebruch surface $\FF_4$, of self-intersection $4$ and $-4$.
 - A @{term:def:flower-pot-degeneration/stalk-assembly} of @{term:def:anticanonical-pair/length} $k$ is a @{term:def:flower-pot-degeneration/flower} joined to $k - 1$ @{term:def:stalk/stalks}.
 - A @{term:def:flower-pot-degeneration/pot} is a rational surface $V$ marked by $D = \Sum C_\alpha$, with each $C_\alpha$ rational and $C_\alpha\cdot C_\beta = -4\delta_{\alpha\beta}$.
 - A @{term:def:flower-pot-degeneration/flower-pot-degeneration} is a @{term:def:kulikov-model/semistable} degeneration $X\to\Delta$ such that $X_0$ consists of a @{term:def:flower-pot-degeneration/pot} meeting @{term:def:stalk/stalk} assemblies along its double curves.
@@ -30,7 +30,7 @@ The two rulings of the lifted @{term:def:flower-pot-degeneration/flower} are exc
 The limiting class has square $-2$ and is algebraic on the limiting @{term:def:k3-surface/k3-surface}.
 Consequently the extended @{term:def:period-map/period} lies on the corresponding hyperplane.
 
-In the weakly @{term:def:projective-variety/projective} case a semistable model with numerically trivial twice-canonical divisor would have smooth Enriques central @{term:def:base-scheme/fibre}, by the zero-monodromy argument of [@Mor81, Corollary 7.2].
+In the weakly @{term:def:projective-variety/projective} case a @{term:def:kulikov-model/semistable} model with numerically trivial twice-canonical divisor would have smooth Enriques central @{term:def:base-scheme/fibre}, by the zero-monodromy argument of [@Mor81, Corollary 7.2].
 Its @{term:def:period-map/period} would extend with value in the smooth Enriques locus.
 This contradicts the first assertion, since that locus omits the root @{term:not:hyperbolic-polytope-setting/mirrors} by @prop:enriques-period-domain.
 :::
@@ -47,14 +47,14 @@ The cases (i a), (i b), (ii a), (ii b), (iii a) and (iii b) of the classificatio
 - Type $\mathrm{III}$ degenerations with $\Gamma(Z_0) = \Dc^2$ (cusps $2$ to $5$).
 
 Case (i b) is the @{term:def:flower-pot-degeneration/flower} @{term:def:flower-pot-degeneration/pot}.
-The @{term:def:flower-pot-degeneration/flowers} and @{term:def:stalk/stalk} assemblies (@def:flower-pot-degeneration) are the semistable resolutions of the $S_2$-quotients of the $ADE$ singularities in the total space of the smoothing.
+The @{term:def:flower-pot-degeneration/flowers} and @{term:def:stalk/stalk} assemblies (@def:flower-pot-degeneration) are the @{term:def:kulikov-model/semistable} resolutions of the $S_2$-quotients of the $ADE$ singularities in the total space of the smoothing.
 The @{term:def:flower-pot-degeneration/pots} are the components of the @{term:def:dlt-model/dlt-models} along which the @{term:def:flower-pot-degeneration/flower} and @{term:def:flower-pot-degeneration/stalk-assembly} are attached [@AEGS25, Rem. 4.12].
 :::
 
 ::: {.proof}
-In [@AEGS25, Remark 4.12] the semistable resolution contracts the @{term:def:flower-pot-degeneration/flowers} and @{term:def:stalk/stalk} assemblies to the indicated quotient singularities, leaving the @{term:def:flower-pot-degeneration/pots} as the attaching components.
+In [@AEGS25, Remark 4.12] the @{term:def:kulikov-model/semistable} resolution contracts the @{term:def:flower-pot-degeneration/flowers} and @{term:def:stalk/stalk} assemblies to the indicated quotient singularities, leaving the @{term:def:flower-pot-degeneration/pots} as the attaching components.
 For a point as @{term:def:dual-complex}, the presence of the contracted @{term:def:flower-pot-degeneration/flower} separates the singular case (i b) from (i a).
 For an interval the two alternatives are distinguished by whether the endpoints are exchanged or fixed.
-For the sphere, @prop:enriques-quotient-dual-complex gives the @{term:def:projective-morphism-of-schemes/projective} plane for the @{term:def:free-group-action/free} antipodal action and the disc for the hemispherical action.
+For the @{term:def:path-connectedness/sphere}, @prop:enriques-quotient-dual-complex gives the @{term:def:projective-morphism-of-schemes/projective} plane for the @{term:def:free-group-action/free} antipodal action and the disc for the hemispherical action.
 These are respectively the first and the remaining four Type III cusps, giving the listed correspondence with [@Mor81, Corollary 6.2].
 :::

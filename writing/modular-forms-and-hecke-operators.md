@@ -48,7 +48,7 @@ telescoping product of these elements.
 The analytic modular curve is $Y(\Gamma)=\Gamma\backslash\mathfrak H$.
 Adding the $\Gamma$-orbits in $\mathbb P^1(\mathbb Q)$ gives its compactification
 $X(\Gamma)$. Write $Y_0(N),Y_1(N),Y(N)$, and similarly $X_0(N),X_1(N),X(N)$.
-Their moduli descriptions use [elliptic]{.other-sense} curves with, respectively, a cyclic
+Their moduli descriptions use [elliptic]{.other-sense} curves with, respectively, a @{term:def:group/cyclic}
 subgroup of order $N$, a point of [exact]{.other-sense} order $N$, or a full level-$N$ @{term:def:based-module}
 (with the Weil-pairing convention fixing a connected component). Coarse curves
 retain the quotient points; the moduli stack also retains their automorphisms
@@ -128,7 +128,7 @@ L(f,s)=\sum_{n\geq1}\frac{a_n}{n^s}
 $$
 
 At a @{term:def:lattice-bad-primes} the quadratic term vanishes. For a newform these are the
-@{term:def:saturation/primitive} local factors; an oldform or a chosen stabilization requires its
+@{term:def:saturation/primitive} local factors; an oldform or a chosen [stabilization]{.other-sense} requires its
 own level and operator conventions [@DS05, Theorem 5.9.2].
 
 Analytic continuation requires hypotheses beyond the existence of a formal
@@ -192,8 +192,8 @@ $$
 Its points are [represented]{.other-sense} by $(a+b\tau)/n$, $0\leq a,b<n$: the points of
 $\frac1n\Lambda$ in the half-open fundamental parallelogram. For
 $\mathbb C^g/\Lambda$, the same calculation gives
-$(\mathbb Z/n\mathbb Z)^{2g}$ and $n^{2g}$ points. This is complex torsion;
-the rational torsion subgroup over a number field need not contain these
+$(\mathbb Z/n\mathbb Z)^{2g}$ and $n^{2g}$ points. This is complex @{term:def:torsion-module/torsion};
+the rational @{term:def:torsion-module/torsion} subgroup over a number field need not contain these
 points [@Sil09, Prop. VI.5.4; @DS05, §1.4].
 
 ## Automorphic forms
@@ -203,7 +203,7 @@ modular form $f$ of level $\Gamma_0(N)$ and character $\chi$ adelizes to an
 automorphic form on $\operatorname{GL}_2(\mathbb A_{\mathbb Q})$. If $f$ is
 nonzero, cuspidal, and a Hecke eigenform, its adelization generates an
 @{term:def:irreducible-closed-subset/irreducible} cuspidal automorphic [representation]{.other-sense} $\pi_f$
-[@Bum97, §3.6, Eq. (6.3) and Theorem 3.6.1]. At a prime $p\nmid N$, the spherical Hecke
+[@Bum97, §3.6, Eq. (6.3) and Theorem 3.6.1]. At a prime $p\nmid N$, the [spherical]{.other-sense} Hecke
 character of $\pi_f$ is determined by the classical Hecke eigenvalues and
 $\chi(p)$ [@Bum97, proof of Theorem 3.6.1]. In the unitary normalization,
 the local Euler factor satisfies

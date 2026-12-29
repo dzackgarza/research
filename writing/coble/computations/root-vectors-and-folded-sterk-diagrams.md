@@ -61,7 +61,7 @@ Under $\tilde\eta$ the Coble $0$-cusp maps to the $0$-cusp $(18,0,0)_1 = U\oplus
 
 ## The folded diagrams
 
-Folding is performed by summing a root with its @{term:def:codomain-of-a-map/image} under the relevant @{term:def:endomorphism-monoid/involution}, $s = v + \sigma(v)$.
+@{term:def:folding-bc/initial-folding} is performed by summing a root with its @{term:def:codomain-of-a-map/image} under the relevant @{term:def:endomorphism-monoid/involution}, $s = v + \sigma(v)$.
 
 ::: {#cons:sterk-1-root-vectors .construction title="Sterk 1: 12 nodes, all of norm -4" defines="$s^1_k$"}
 
@@ -148,7 +148,7 @@ For example $(v_1,v_2)=1$ and $(v_{18},v_{22})=2$. The diagonal entries are $-2$
 
 The sixteen simple roots visible in the list generate both $E_8$ factors. Modulo these, $v_{17}$ gives $e'$, and $v_{21}=f'-e'$ then gives $f'$. Hence the vectors generate $L$ integrally.
 
-The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The [source]{.other-sense} roots also generate that @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation @{term:def:kernel-cokernel/kernels} therefore equal the @{term:def:kernel-cokernel} of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published @{term:not:coxeter-polytope-faces} roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
+The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The [source]{.other-sense} roots also generate that @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}. For either @{term:def:group/generating-family}, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation @{term:def:kernel-cokernel/kernels} therefore equal the @{term:def:kernel-cokernel} of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published @{term:not:coxeter-polytope-faces} roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
 :::
 
 | @{term:def:period-map/initial-period} problem | @{term:def:definiteness/initial-hyperbolic} cusp @{term:def:lattice/lattice} | @{term:def:rank-of-free-module/initial-rank} and @{term:def:metric-dual/discriminant-group} |

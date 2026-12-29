@@ -12,7 +12,7 @@ It is a one-boundary @{term:def:coble-surface} in the specified wider sense. A p
 :::
 
 ::: {.proof}
-The local quotient has the single $(-4)$ exceptional curve by @prop:coble-quarter-singularity. Its [canonical]{.other-sense} @{term:def:rational-log-enriques/index} is two. The nonsymplectic quotient has $2K_Z\sim0$, and its discrepancy formula is
+The local quotient has the single $(-4)$ exceptional curve by @prop:coble-quarter-singularity. Its [canonical]{.other-sense} @{term:def:rational-log-enriques/index} is two. The nonsymplectic quotient has $2K_Z\sim0$, and its @{term:def:discrepancy} formula is
 $K_S=\mu^*K_Z-\tfrac12C$; consequently $2K_S+C\sim0$.
 The K3 central surface has $H^1(\mathcal O)=0$, and the trace splitting for the finite quotient gives $H^1(Z,\mathcal O_Z)=0$. The quotient singularity is rational, so $H^1(S,\mathcal O_S)=0$. Since $2K_S\sim-C$ and $C\ne0$ is effective, $K_S$ has negative intersection with an @{term:def:ample-line-bundle/ample-class} and no positive multiple has a section. The classification of @{term:def:smooth-projective-surface/smooth-projective-surfaces} of Kodaira dimension $-\infty$ with irregularity zero gives that $S$ is rational [@Bea96, Chapter III].
 
@@ -41,7 +41,7 @@ Research: [research#669](https://github.com/dzackgarza/research/issues/669), [re
 
 Compare the given @{term:def:nodal-enriques-surface/nodal} Enriques specialization above with the weakly @{term:def:projective-variety/projective} flower-pot models of @def:flower-pot-degeneration and [@Mor81, Example 1.6 and Corollary 6.2]. Determine the precise correspondence, including finite @{term:def:base-scheme/base-changes}, equivariant birational modifications, the resolved @{term:def:flower-pot-degeneration/pot} $S$, attached @{term:def:flower-pot-degeneration/flowers}/@{term:def:stalk/stalks}, their double curves, and the contraction to $Z$. Prove the necessary and sufficient hypotheses and the converse realization statement for the intended Coble family functor.
 
-In [@AEGS25, Remark 4.12], Morrison's flower-pot case (i b) is Type I with a klt singularity. The @{term:def:dual-complex} of a Type III K3 @{term:def:kulikov-model} is a sphere (@def:kulikov-types); the disc and $\mathbb{RP}^2$ in [@AEGS25, Remarks 4.10--4.12] are quotient @{term:def:dual-complex/dual-complexes}, determined by the specified @{term:def:endomorphism-monoid/involution}.
+In [@AEGS25, Remark 4.12], Morrison's flower-pot case (i b) is Type I with a klt singularity. The @{term:def:dual-complex} of a Type III K3 @{term:def:kulikov-model} is a @{term:def:path-connectedness/sphere} (@def:kulikov-types); the disc and $\mathbb{RP}^2$ in [@AEGS25, Remarks 4.10--4.12] are quotient @{term:def:dual-complex/dual-complexes}, determined by the specified @{term:def:endomorphism-monoid/involution}.
 
 For degenerations of the direct Coble pairs, construct and classify the actual equivariant @{term:def:kulikov-model/kulikov-models}, quotient dlt @{term:def:flower-pot-degeneration/pot} components, @{term:def:stalk/stalk} assemblies and @{term:def:ksba-compactification/stable} contractions, with their divisors, conductors and gluing. Determine the quotient topology from the actual action, and prove how these models specialize from the Enriques construction. See also @qst:coble-dlt-models-pot-geometry.
 :::

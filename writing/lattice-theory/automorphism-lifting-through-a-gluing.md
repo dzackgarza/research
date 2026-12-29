@@ -34,13 +34,13 @@ H \arrow[r,hook,"U_{\mathrm{mod}}(h)"'] & A_{M\perp N}^\sharp
 
 The @{term:def:gluing-datum-of-a-pair} is the @{term:def:orthogonal-complement/isotropic} @{term:def:subobject-relation} $h$ of $A_{M\perp N}$, whose value module is $W_b(M\perp N)$ of @def:discriminant.
 
-If $L,M,N$ are @{term:def:even-lattice/even}, $h$ refines to
+If $L,M,N$ are @{term:def:even-lattice/even}, $h$ [refines]{.other-sense} to
 $h_q\colon(H,0)\injects A_{M\perp N,q}$
 by @thm:nikulin-gluing.
 Equivalently, $h$ is the graph @{term:def:subobject-relation} of an isometry
 $\gamma\colon H_M\isoto H_N(-1)$
 between @{term:def:subobject-relation/subobjects} $H_M\injects A_M$ and $H_N\injects A_N$.
-In the @{term:def:even-lattice/even} case, $\gamma$ refines to an isometry of the induced quadratic @{term:def:subobject-relation/subobjects} after the $(-1)$-twist.
+In the @{term:def:even-lattice/even} case, $\gamma$ [refines]{.other-sense} to an isometry of the induced quadratic @{term:def:subobject-relation/subobjects} after the $(-1)$-twist.
 :::
 
 ::: {.theorem #thm:automorphism-lifting-criterion title="When a pair of isometries lifts"}
@@ -70,7 +70,7 @@ $$
 \pi\colon(M\oplus N)^\#\twoheadrightarrow A_{M\perp N}^\sharp\isoto A_M^\sharp\oplus A_N^\sharp
 $$
 be the discriminant quotient @{term:def:cells/morphism}.
-By @def:gluing-datum-of-a-pair, $L$ is the inverse image under $\pi$ of the @{term:def:subobject-relation} $h\colon(H,0)\injects A_{M\perp N}$.
+By @def:gluing-datum-of-a-pair, $L$ is the @{term:def:codomain-of-a-map/inverse-image} under $\pi$ of the @{term:def:subobject-relation} $h\colon(H,0)\injects A_{M\perp N}$.
 The automorphism induced by $\psi_\QQ$ on the @{term:def:codomain-of-a-map/target} of $\pi$ is $U_{\mathrm{mod}}(\bar\psi)$.
 Hence $\psi_\QQ$ @{term:def:group-orbit/preserves} $L$ exactly when $\bar\psi$ @{term:def:group-orbit/preserves} the @{term:def:subobject-relation} $h$, which is equivalent to the existence of the automorphism $u$ in the commuting square above.
 In that case $\restrictionof{\psi_\QQ}{L}$ is the required isometry.
@@ -176,7 +176,7 @@ By the @{term:def:pullback-square} in @cor:liftable-automorphisms, $\Stab_\Gamma
 Suppose in addition that $L$ is unimodular.
 Then $H$ is the graph of an isometry $\gamma\colon A_M\isoto A_N(-1)$ defined on all of $A_M$, and $\varphi_M\perp\varphi_N$ extends to $L$ if and only if
 $\bar{\varphi}_N\circ\gamma=\gamma\circ\bar{\varphi}_M$.
-If $L,M,N$ are @{term:def:even-lattice/even}, $\gamma$ refines to an isometry $\gamma_q\colon A_{M,q}\isoto A_{N,q}(-1)$.
+If $L,M,N$ are @{term:def:even-lattice/even}, $\gamma$ [refines]{.other-sense} to an isometry $\gamma_q\colon A_{M,q}\isoto A_{N,q}(-1)$.
 :::
 
 ::: {.proof}

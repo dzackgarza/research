@@ -45,8 +45,8 @@ $\ell(L)$ is the [minimal]{.other-sense} cardinality of a set of @{term:def:grou
 | Labelled simple @{term:def:coxeter-diagram-edge/edge} | $H_i \pitchfork H_j$ | $m_{ij}\geq 7$ | $\pi/m_{ij}$ | $\cos(\pi/m_{ij})$ |
 | Thick @{term:def:coxeter-diagram-edge/edge} | $H_i \parallel H_j$ at infinity | $\infty$ | $0$ | $1$ |
 | @{term:def:coxeter-vinberg-diagram/initial-dotted} @{term:def:coxeter-diagram-edge/edge} | $H_i$ ultraparallel $H_j$ | -- | undefined; distance $\rho(H_i,H_j)$ | $\cosh\rho(H_i,H_j)$ |
-| White vertex | $h_i^2 = -2$ | - | - | 2 |
-| Black vertex | $h_i^2 = -4$ | - | - | 4 |
+| @{term:def:coxeter-vinberg-diagram/initial-white} vertex | $h_i^2 = -2$ | - | - | 2 |
+| @{term:def:coxeter-vinberg-diagram/initial-black} vertex | $h_i^2 = -4$ | - | - | 4 |
 
 ### Valid node-edge configurations
 
@@ -54,17 +54,17 @@ $|h_1 h_2| = \sqrt{h_1^2 h_2^2}\, w_{12}$ with $w_{12}$ from the table above.
 
 | Configuration | $h_1^2$ | $h_2^2$ | $\abs{h_1 h_2}$ |
 | --- | --- | --- | --- |
-| white, white, no @{term:def:coxeter-diagram-edge/edge} | $-2$ | $-2$ | 0 |
-| white, white, simple | $-2$ | $-2$ | 1 |
-| white, white, thick | $-2$ | $-2$ | 2 |
-| white, white, @{term:def:coxeter-vinberg-diagram/dotted} | $-2$ | $-2$ | $>2$ |
-| white, black, no @{term:def:coxeter-diagram-edge/edge} | $-2$ | $-4$ | 0 |
-| white, black, double | $-2$ | $-4$ | 2 |
-| white, black, @{term:def:coxeter-vinberg-diagram/dotted} | $-2$ | $-4$ | $>2$ |
-| black, black, no @{term:def:coxeter-diagram-edge/edge} | $-4$ | $-4$ | 0 |
-| black, black, simple | $-4$ | $-4$ | 2 |
-| black, black, thick | $-4$ | $-4$ | 4 |
-| black, black, @{term:def:coxeter-vinberg-diagram/dotted} | $-4$ | $-4$ | $>4$ |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/white}, no @{term:def:coxeter-diagram-edge/edge} | $-2$ | $-2$ | 0 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/white}, simple | $-2$ | $-2$ | 1 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/white}, thick | $-2$ | $-2$ | 2 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/dotted} | $-2$ | $-2$ | $>2$ |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/black}, no @{term:def:coxeter-diagram-edge/edge} | $-2$ | $-4$ | 0 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/black}, double | $-2$ | $-4$ | 2 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/dotted} | $-2$ | $-4$ | $>2$ |
+| @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, no @{term:def:coxeter-diagram-edge/edge} | $-4$ | $-4$ | 0 |
+| @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, simple | $-4$ | $-4$ | 2 |
+| @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, thick | $-4$ | $-4$ | 4 |
+| @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/dotted} | $-4$ | $-4$ | $>4$ |
 
 The tables above give the numerical conventions for the diagrams of [Reflection groups and Vinberg](#sec-reflection-groups-and-vinberg), and the reconstruction formula
 $$

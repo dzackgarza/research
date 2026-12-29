@@ -35,7 +35,7 @@ $$
 2.6246613781819533651112379994955986218 ,
 $$
 a Perron number that is neither a Pisot number nor a Salem number.
-At @{term:def:coxeter-subdiagram/rank} $9$ the Sterk 1 diagram has $4$ spherical @{term:def:coxeter-subdiagram/subdiagrams} of type $A_1 \oplus E_8$, each with @{term:def:weyl-group} of order $1393459200$.
+At @{term:def:coxeter-subdiagram/rank} $9$ the Sterk 1 diagram has $4$ @{term:def:coxeter-system-type/spherical} @{term:def:coxeter-subdiagram/subdiagrams} of type $A_1 \oplus E_8$, each with @{term:def:weyl-group} of order $1393459200$.
 :::
 
 ::: {.proposition #prop:aegs-coxeter-ray-counts title="Rays of the Coxeter fans and of the semifans"}

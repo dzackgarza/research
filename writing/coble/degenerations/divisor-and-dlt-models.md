@@ -23,7 +23,7 @@ configurations that form its indeterminacy locus makes the @{term:def:endomorphi
 [regular]{.other-sense} on the resulting model. Its quotient is generally dlt rather
 than a Kulikov-type normal crossings model.
 
-::: {.definition #def:dlt-involution-pair title="Polarized involution pair" defines="$(K+D)$-trivial polarized involution pair; polarized involution pair; involution pair"}
+::: {.definition #def:dlt-involution-pair title="Polarized involution pair" defines="$(K+D)$-trivial polarized involution pair; polarized involution pair; involution pair; involution pairs"}
 
 A @{term:def:dlt-involution-pair} $(X,D,\iota)$ consists
 of a normal @{term:def:projective-variety/projective} surface $X$, a reduced effective divisor $D$,
@@ -70,9 +70,9 @@ In Type $\latII$, $\Gamma(\mcz_0)$ is a segment [@AEGS25, Prop. 4.8].
 :::
 
 ::: {.proof}
-The cusp and @{term:def:endomorphism-monoid/involution} classification in [@AEGS25, §3.2] gives the two sphere actions in Type III and the two actions on the interval in Type II.
+The cusp and @{term:def:endomorphism-monoid/involution} classification in [@AEGS25, §3.2] gives the two @{term:def:path-connectedness/sphere} actions in Type III and the two actions on the interval in Type II.
 The antipodal action identifies opposite points and hence gives the @{term:def:projective-morphism-of-schemes/projective} plane.
-A @{term:def:reflection-in-a-vector/reflection} exchanging the hemispheres leaves a @{term:def:closed-subset/closed} hemisphere as fundamental domain, with the equator fixed, giving a disc.
+A @{term:def:reflection-in-a-vector/reflection} exchanging the hemispheres leaves a @{term:def:closed-subset/closed} hemisphere as @{term:def:fundamental-domain}, with the equator fixed, giving a disc.
 For an interval both the identity and @{term:def:reflection-in-a-vector/reflection} have an interval as quotient.
 For the indicated @{term:def:dlt-model/half-divisor-models} (see [@AEGS25, Proposition 4.8]) identifies these quotients with the @{term:def:dual-complex/dual-complexes} downstairs and assigns the antipodal case to cusp $1$ and the hemisphere case to cusps $2$ through $5$.
 :::
@@ -104,7 +104,7 @@ Consider the ramification divisor and the Enriques K3 degenerations
 of [@AEGS25, §4.1]. The combinatorial data of their @{term:def:coble-divisor-model/divisor-models} can
 be chosen constant for a fixed Picard--Lefschetz transformation. In
 Type III these data are [represented]{.other-sense} by
-$(\Gamma(\mcx_0),R_{\IA})$: the triangulated integral-affine sphere,
+$(\Gamma(\mcx_0),R_{\IA})$: the triangulated integral-affine @{term:def:singular-integral-affine-surface/sphere},
 its component-pair deformation types, and the @{term:def:numerical-polarization/polarization} classes
 under topological identifications. They determine the combinatorial
 type of the KSBA @{term:def:ksba-compactification/stable} limit [@AE23, Theorem 8.11(5), Definition 8.12,
@@ -126,7 +126,7 @@ consequences of recognizability stated in [@AEGS25, §4.1], using
 [@AE23, Theorem 8.11(5) and Corollary 8.13]. The @{term:def:semitoroidal-compactification/semifan} is recovered
 from these loci by [@AE23, Theorem 9.3]. Its moduli strata retain
 @{term:def:period-map/period} parameters: [@AE23, Theorem 9.12] describes the polarized ADE
-component triples, and Remark 9.15 records component and gluing data.
+component triples, and Remark 9.15 records component and [gluing data]{.other-sense}.
 Theorem 5.9 of [@AEGS25] identifies the Enriques
 @{term:def:semitoroidal-compactification} with the normalization of its @{term:def:ksba-compactification/ksba-compactification}.
 
@@ -160,7 +160,7 @@ Type II geometry is described in [@AET23, §6F]. The relative Proj in
 @prop:half-divisor-stable-limit is the final contraction of a
 constructed @{term:def:dlt-model/half-divisor-model}. Determining that model uses the
 [integral-affine construction](#sec-ias-degenerations) and its
-component and gluing data [@AEGS25, §4 and Corollary 4.9].
+component and [gluing data]{.other-sense} [@AEGS25, §4 and Corollary 4.9].
 
 ## Half-divisor models
 

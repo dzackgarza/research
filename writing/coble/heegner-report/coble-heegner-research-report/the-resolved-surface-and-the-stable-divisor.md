@@ -116,18 +116,18 @@ $$
 :::
 
 ::: {.corollary #cor:resolved-coble-canonical-not-torsion title="The canonical class of $\wV$ is not torsion"}
-The @{term:def:canonical-bundle/canonical-class} $K_{\wV}$ is not a torsion class in $\Pic(\wV)$.
+The @{term:def:canonical-bundle/canonical-class} $K_{\wV}$ is not a @{term:def:torsion-module/torsion} class in $\Pic(\wV)$.
 :::
 
 ::: {.proof}
 By @prop:ramification-numerics, $K_{\wV}\cdot R_{\wV}=-1$.
-A torsion class is numerically trivial, so its @{term:def:intersection-number-divisor-curve/intersection-number} with every divisor is $0$.
+A @{term:def:torsion-module/torsion} class is numerically trivial, so its @{term:def:intersection-number-divisor-curve/intersection-number} with every divisor is $0$.
 :::
 
 ## Contraction to the singular Coble surface {#sec-canonical-contraction}
 
 Let $\mu:\wV\too V^\sharp$ contract $C$.
-The discrepancy formula is
+The @{term:def:discrepancy} formula is
 
 $$
 K_{\wV}

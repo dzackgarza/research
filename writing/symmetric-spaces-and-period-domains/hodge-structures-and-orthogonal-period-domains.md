@@ -145,7 +145,7 @@ Take coordinates $(a,b,c)$ with quadratic form $a^2+2bc$, of @{term:def:signatur
 z&\longmapsto[z:-z^2/2:1].
 \end{align*}
 
-The Hermitian square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the @{term:def:isotropic-subspace/isotropic} point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive @{term:def:period-map/period}: the conic equation would then force $a=0$, leaving that @{term:def:isotropic-subspace/isotropic} point, whose Hermitian square is zero.
+The @{term:def:ring-with-involution/hermitian} square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the @{term:def:isotropic-subspace/isotropic} point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive @{term:def:period-map/period}: the conic equation would then force $a=0$, leaving that @{term:def:isotropic-subspace/isotropic} point, whose @{term:def:ring-with-involution/hermitian} square is zero.
 :::
 
 :::{.remark #rmk:hsd-discriminant-arrangements title="Discriminant arrangements"}

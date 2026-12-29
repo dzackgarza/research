@@ -9,7 +9,7 @@ Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-sc
 $$
 h\in\operatorname{Hom}_{\mathcal O_X}(H\otimes_{\mathcal O_X}\overline H,\mathcal O_X).
 $$
-Here $\overline H$ is the conjugate of @def:calculus-conjugate, for $H$ a complex $\mathcal O_X$-module or an $\mathcal O_{X_{\mathbb C}}$-module. The Hermitian metrics of @def:calculus-hermitian-metric are the pairings of this form on an $\mathcal O_{X_{\mathbb C}}$-module that are linear over $\mathcal O_{X_{\mathbb C}}$ with values in $\mathcal O_{X_{\mathbb C}}$.
+Here $\overline H$ is the conjugate of @def:calculus-conjugate, for $H$ a complex $\mathcal O_X$-module or an $\mathcal O_{X_{\mathbb C}}$-module. The @{term:def:calculus-hermitian-metric/hermitian} metrics of @def:calculus-hermitian-metric are the pairings of this form on an $\mathcal O_{X_{\mathbb C}}$-module that are linear over $\mathcal O_{X_{\mathbb C}}$ with values in $\mathcal O_{X_{\mathbb C}}$.
 :::
 
 ::: {.definition #def:calculus-flat-sesquilinear title="Flat sesquilinear pairings" defines="flat sesquilinear pairing; flat"}
@@ -17,7 +17,7 @@ Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-sc
 $$
 d(h(a,\overline b))=h(\nabla a,\overline b)+h(a,\overline{\nabla b}).
 $$
-In the complex-valued case let $H$ have complex structure $J^H$, let $h$ be an $\mathcal O_{X_{\mathbb C}}$-linear pairing on $H_J\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{H_J}$, and require the @{term:def:calculus-flat-sesquilinear/flat} real connection to preserve $J^H$ so that it induces a complex connection on $H_J$ and its conjugate connection on $\overline{H_J}$ (@rmk:calculus-compatible-holomorphic). Extend $h$ to forms by $h(\alpha\otimes a,\overline b):=\alpha.h(a,\overline b)$ and $h(a,\overline{\beta\otimes b}):=\overline\beta.h(a,\overline b)$. Then the condition is equivalent to
+In the complex-valued case let $H$ have complex structure $J^H$, let $h$ be an $\mathcal O_{X_{\mathbb C}}$-linear pairing on $H_J\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{H_J}$, and require the @{term:def:calculus-flat-sesquilinear/flat} real @{term:def:calculus-connection} to preserve $J^H$ so that it induces a complex @{term:def:calculus-connection} on $H_J$ and its conjugate @{term:def:calculus-connection} on $\overline{H_J}$ (@rmk:calculus-compatible-holomorphic). Extend $h$ to forms by $h(\alpha\otimes a,\overline b):=\alpha.h(a,\overline b)$ and $h(a,\overline{\beta\otimes b}):=\overline\beta.h(a,\overline b)$. Then the condition is equivalent to
 
 \begin{align*}
 \partial(h(a,\overline b))&=h(\partial^Ha,\overline b)+h(a,\overline{\bar\partial^Hb}),\\
@@ -46,15 +46,15 @@ Let $E$ be an $\mathcal O_{X_{\mathbb C}}$-module. A pairing
 $$
 h\in\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline E,\mathcal O_{X_{\mathbb C}})
 $$
-is @{term:def:calculus-hermitian-metric/hermitian} if it is @{term:def:calculus-hermitian-metric/positive-definite} and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the [pullback]{.other-sense} of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is @{term:def:calculus-hermitian-metric/positive-definite} if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the Hermitian form $p^*h$ on the $\mathbb C$-module $p^*E$ is @{term:def:calculus-hermitian-metric/positive-definite}.
+is @{term:def:calculus-hermitian-metric/hermitian} if it is @{term:def:calculus-hermitian-metric/positive-definite} and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the [pullback]{.other-sense} of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is @{term:def:calculus-hermitian-metric/positive-definite} if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the @{term:def:calculus-hermitian-metric/hermitian} form $p^*h$ on the $\mathbb C$-module $p^*E$ is @{term:def:calculus-hermitian-metric/positive-definite}.
 
 We call $h$ a @{term:def:calculus-hermitian-metric/hermitian-metric-on-e}, and call the tuple $(E,h)$ a @{term:def:calculus-hermitian-metric/hermitian-o-x-c-module}.
 :::
 
 ::: {.remark #rmk:calculus-hermitian-three title="Three ways to specify a Hermitian metric"}
-There are three equivalent ways to specify a Hermitian metric on an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$:
+There are three equivalent ways to specify a @{term:def:calculus-hermitian-metric/hermitian} metric on an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$:
 
-- A @{term:def:calculus-hermitian-metric/positive-definite} Hermitian structure, satisfying
+- A @{term:def:calculus-hermitian-metric/positive-definite} @{term:def:calculus-hermitian-module/hermitian} structure, satisfying
     - $h(u,v)=\overline{h(v,u)}$,
     - $h(J(u),v)=i\,h(u,v)$,
     - $h(v,v)>0$ for $v\neq0$.
@@ -71,18 +71,18 @@ The three are related by $h=g-i\omega$, as in @rmk:calculus-hermitian-riemannian
 :::
 
 ::: {.proposition #prop:calculus-hermitian-complexification title="The complexified form of a Hermitian $\mathcal O_X$-module"}
-Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module). The complexified form
+Let $(E,J^E,h)$ be a @{term:def:calculus-hermitian-module/hermitian} $\mathcal O_X$-module (@def:calculus-hermitian-module). The complexified form
 
 \begin{align*}
 \pi^*h\colon\pi^*E\otimes_{\mathcal O_{X_{\mathbb C}}}\pi^*E&\to\mathcal O_{X_{\mathbb C}}\\
 s\otimes t&\mapsto\pi^*h(s^{1,0},t^{0,1}),
 \end{align*}
 
-which for $s,t\in E$ has the value $\tfrac12(h(s,t)+i.h(s,J(t)))$, defines a Hermitian $\mathcal O_{X_{\mathbb C}}$-module (@def:calculus-hermitian-metric): the pairing
+which for $s,t\in E$ has the value $\tfrac12(h(s,t)+i.h(s,J(t)))$, defines a @{term:def:calculus-hermitian-module/hermitian} $\mathcal O_{X_{\mathbb C}}$-module (@def:calculus-hermitian-metric): the pairing
 $$
 h_{\mathbb C}\colon E^{1,0}\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{E^{1,0}}\to\mathcal O_{X_{\mathbb C}},\qquad a\otimes\overline b\mapsto\pi^*h(a,\tau^*b),
 $$
-is a Hermitian metric on $E^{1,0}$ (@rmk:calculus-eigensheaves). Under $\eta\colon E_J\to E^{1,0}$ it is the Hermitian metric $s\otimes\overline t\mapsto\tfrac12(h(s,t)+i.h(s,J(t)))$ on $E_J$.
+is a @{term:def:calculus-hermitian-metric/hermitian} metric on $E^{1,0}$ (@rmk:calculus-eigensheaves). Under $\eta\colon E_J\to E^{1,0}$ it is the @{term:def:calculus-hermitian-metric/hermitian} metric $s\otimes\overline t\mapsto\tfrac12(h(s,t)+i.h(s,J(t)))$ on $E_J$.
 :::
 
 ::: {.proof}
@@ -112,11 +112,11 @@ Concretely, the condition $h_1=\tau^*h_2$ enforces
 $$
 h(s\otimes t)=\tau_{\mathcal O_{X_{\mathbb C}}}(h(\tau_E^{-1}(t)\otimes\tau_E(s)))\qquad\forall s\in E_J,\ t\in\overline{E_J},
 $$
-with $\tau_E$ as in @def:calculus-conjugate, which on @{term:def:finite-locally-free-module/fibers} reduces to the identity for Hermitian forms
+with $\tau_E$ as in @def:calculus-conjugate, which on @{term:def:finite-locally-free-module/fibers} reduces to the identity for @{term:def:calculus-hermitian-metric/hermitian} forms
 $$
 h(s,\overline t)=\overline{h(t,\overline s)}\qquad\forall s\in E,\ \overline t\in\overline E.
 $$
-Similarly, the @{term:def:calculus-hermitian-metric/positive-definite} condition enforces $h(s,\overline s)>0$ for all nonzero $s$ in a @{term:def:finite-locally-free-module/fiber} of $E_J$. Thus $h$ induces a Hermitian form on each @{term:def:finite-locally-free-module/fiber}
+Similarly, the @{term:def:calculus-hermitian-metric/positive-definite} condition enforces $h(s,\overline s)>0$ for all nonzero $s$ in a @{term:def:finite-locally-free-module/fiber} of $E_J$. Thus $h$ induces a @{term:def:calculus-hermitian-metric/hermitian} form on each @{term:def:finite-locally-free-module/fiber}
 $$
 h_x\colon E(x)\otimes_{\kappa(x)}\overline{E(x)}\to\kappa(x)
 $$
@@ -126,25 +126,25 @@ for all @{term:def:closed-subset/closed} points $x\in X_{\mathbb C}$.
 ## Hermitian connections {#sec-calculus-hermitian-connections}
 
 ::: {.definition #def:calculus-hermitian-connection title="Hermitian connections" defines="Hermitian connection; Hermitian connections"}
-Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) over an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$. A real connection (@def:calculus-connection) $\nabla$ on $E$ is a @{term:def:calculus-hermitian-connection} if it [preserves]{.other-sense} both the complex structure and the real metric (@def:calculus-metric-connection):
+Let $(E,J^E,h)$ be a @{term:def:calculus-hermitian-module/hermitian} $\mathcal O_X$-module (@def:calculus-hermitian-module) over an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$. A real @{term:def:calculus-connection} $\nabla$ on $E$ is a @{term:def:calculus-hermitian-connection} if it [preserves]{.other-sense} both the complex structure and the real metric (@def:calculus-metric-connection):
 $$
 \nabla\circ J^E=(1\otimes J^E)\circ\nabla,\qquad\tilde\nabla(h)=0.
 $$
-Equivalently, in the setting of @conv:calculus-complex-setting it is a complex connection on $E_J$ preserving the complex Hermitian metric of @prop:calculus-hermitian-complexification [@Kob14, Sections 1.1 and 1.4]. Indeed, the first equality is equivalent to the complex Leibniz rule (@rmk:calculus-compatible-holomorphic). For such a connection, preservation of $h$ implies preservation of the form $(s,t)\mapsto h(s,J^Et)$ by the Leibniz rule and preservation of $J^E$. Therefore it [preserves]{.other-sense} $\tfrac12(h(s,t)+i.h(s,J^Et))$. Conversely, taking the real part of the metric compatibility equation for this complex metric gives compatibility with $\tfrac12h$, hence with $h$.
+Equivalently, in the setting of @conv:calculus-complex-setting it is a complex @{term:def:calculus-connection} on $E_J$ preserving the complex @{term:def:calculus-hermitian-metric/hermitian} metric of @prop:calculus-hermitian-complexification [@Kob14, Sections 1.1 and 1.4]. Indeed, the first equality is equivalent to the complex Leibniz rule (@rmk:calculus-compatible-holomorphic). For such a @{term:def:calculus-connection}, preservation of $h$ implies preservation of the form $(s,t)\mapsto h(s,J^Et)$ by the Leibniz rule and preservation of $J^E$. Therefore it [preserves]{.other-sense} $\tfrac12(h(s,t)+i.h(s,J^Et))$. Conversely, taking the real part of the metric compatibility equation for this complex metric gives compatibility with $\tfrac12h$, hence with $h$.
 :::
 
 ::: {.remark #rmk:calculus-chern-connection title="The Chern connection" defines="Chern connection; nabla-ch|$\nabla_{Ch}$"}
-Let $(E,J^E,\bar\partial_E)$ be the underlying smooth module of a holomorphic vector bundle on a complex manifold, with compatible positive-definite real metric $h$. There is a unique real connection $\nabla_{Ch}$ satisfying
+Let $(E,J^E,\bar\partial_E)$ be the underlying smooth module of a holomorphic vector bundle on a complex manifold, with compatible positive-definite real metric $h$. There is a unique real @{term:def:calculus-connection} $\nabla_{Ch}$ satisfying
 $$
 \nabla_{Ch}\circ J^E=(1\otimes J^E)\circ\nabla_{Ch},\qquad
 \tilde\nabla_{Ch}(h)=0,\qquad
 \nabla_{Ch}^{0,1}=\bar\partial_E.
 $$
-It is the *Chern connection*: by @def:calculus-hermitian-connection and @rmk:calculus-compatible-holomorphic these are precisely the conditions of the existence and uniqueness theorem for complex connections on Hermitian holomorphic vector bundles [@Huy05, Proposition 4.2.14; @Kob14, Proposition 1.4.9].
+It is the *Chern connection*: by @def:calculus-hermitian-connection and @rmk:calculus-compatible-holomorphic these are precisely the conditions of the existence and uniqueness theorem for complex @{term:def:calculus-connection/connections} on @{term:def:calculus-hermitian-metric/hermitian} holomorphic vector bundles [@Huy05, Proposition 4.2.14; @Kob14, Proposition 1.4.9].
 :::
 
 ::: {.example #ex:calculus-real-metric-not-chern title="Real metric connections with the same $(0,1)$ projection"}
-On a complex disc with $z=x+iy$, let $E$ be the trivial holomorphic bundle of @{term:def:finite-locally-free-module/rank} two, $J^E(s)=is$, and $h(s,t)=\operatorname{Re}(s_1\overline{t_1}+s_2\overline{t_2})$. Define the real-linear endomorphism $B(s_1,s_2)=(\overline{s_2},-\overline{s_1})$. It satisfies $BJ^E=-J^EB$ and $B^2=-1$. It [preserves]{.other-sense} the Euclidean [norm]{.other-sense}, so $B^t=B^{-1}=-B$, and $(J^EB)^t=BJ^E=-J^EB$. Thus the distinct real connections
+On a complex disc with $z=x+iy$, let $E$ be the trivial holomorphic bundle of @{term:def:finite-locally-free-module/rank} two, $J^E(s)=is$, and $h(s,t)=\operatorname{Re}(s_1\overline{t_1}+s_2\overline{t_2})$. Define the real-linear endomorphism $B(s_1,s_2)=(\overline{s_2},-\overline{s_1})$. It satisfies $BJ^E=-J^EB$ and $B^2=-1$. It [preserves]{.other-sense} the Euclidean [norm]{.other-sense}, so $B^t=B^{-1}=-B$, and $(J^EB)^t=BJ^E=-J^EB$. Thus the distinct real @{term:def:calculus-connection/connections}
 $$
 \nabla_0=d,\qquad \nabla_1=d+dx\otimes B+dy\otimes J^EB
 $$
@@ -154,7 +154,7 @@ both preserve $h$. Under the identification of @{term:def:codomain-of-a-map/targ
 ## Hermitian schemes {#sec-calculus-hermitian-metrics-on-schemes}
 
 ::: {.definition #def:calculus-almost-hermitian title="Hermitian schemes" defines="Hermitian metric on a scheme; almost Hermitian scheme; Hermitian scheme; hermitian-metric-on-x|Hermitian metric on $X$"}
-Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. A @{term:def:calculus-almost-hermitian/hermitian-metric-on-x} is a Hermitian metric $h$ (@def:calculus-hermitian-metric) on the $\mathcal O_{X_{\mathbb C}}$-module $E=\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-types). The triple $(X,h,J)$ is an @{term:def:calculus-almost-hermitian/almost-hermitian-scheme}, and if $J$ is integrable (@def:calculus-integrable), we say $X$ is a @{term:def:calculus-almost-hermitian/hermitian-scheme}.
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. A @{term:def:calculus-almost-hermitian/hermitian-metric-on-x} is a @{term:def:calculus-hermitian-metric/hermitian} metric $h$ (@def:calculus-hermitian-metric) on the $\mathcal O_{X_{\mathbb C}}$-module $E=\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-types). The triple $(X,h,J)$ is an @{term:def:calculus-almost-hermitian/almost-hermitian-scheme}, and if $J$ is @{term:def:calculus-integrable/integrable}, we say $X$ is a @{term:def:calculus-almost-hermitian/hermitian-scheme}.
 :::
 
 ::: {.definition #def:calculus-symplectic title="Symplectic forms and symplectic schemes" defines="symplectic form on an $\mathcal O_X$-module; closed-2-form-on-a-scheme|closed $2$-form on a scheme; underlying-2-form|underlying $2$-form; symplectic form on a scheme; symplectic scheme; symplectic form; closed-2-form-on-x|closed $2$-form on $X$; symplectic-form-on-x|symplectic form on $X$"}
@@ -209,9 +209,9 @@ which are related by
 $$
 g=\operatorname{Re}(h)=\tfrac12(h+\overline h),\qquad\omega=-\operatorname{Im}(h)=\tfrac i2(h-\overline h),
 $$
-and all of $g,\omega,h$ are compatible with $J$. If $g$ is @{term:def:calculus-hermitian-metric/positive-definite} (@def:calculus-real-positivity), this determines an @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification [@Huy05, Lemmas 1.2.15 and 1.2.17].
+and all of $g,\omega,h$ are compatible with $J$. If $g$ is @{term:def:calculus-hermitian-metric/positive-definite} (@def:calculus-real-positivity), this determines an @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a @{term:def:calculus-hermitian-metric/hermitian} metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification [@Huy05, Lemmas 1.2.15 and 1.2.17].
 
-Conversely, given an @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible @{term:def:calculus-real-positivity/nondegenerate} $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a @{term:def:calculus-metric-module/riemannian-scheme} $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a @{term:def:calculus-symplectic/symplectic-form} $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a @{term:def:calculus-symplectic/symplectic-scheme} if and only if $d\omega=0$ (@rmk:calculus-symplectic-classical), that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
+Conversely, given an @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible @{term:def:calculus-real-positivity/nondegenerate} $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a @{term:def:calculus-metric-module/riemannian-scheme} $(X,g)$ with Levi-Civita @{term:def:calculus-connection} $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a @{term:def:calculus-symplectic/symplectic-form} $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a @{term:def:calculus-symplectic/symplectic-scheme} if and only if $d\omega=0$ (@rmk:calculus-symplectic-classical), that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
 
 Finally, any @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$ with a @{term:def:calculus-hermitian-metric/positive-definite} @{term:def:calculus-real-positivity/symmetric} Riemannian metric $g$ admits a metric $\tilde g$ which is compatible with $J$ by averaging:
 $$

@@ -4,7 +4,7 @@
 
 Categories, functors and invariant maps from modules, through the form categories, to
 integral @{term:def:lattice/lattices} and their discriminant and genus invariants. The discriminant
-construction is drawn on category cores. The genus is the @{term:def:injective-map/fibre} of the displayed map on
+construction is drawn on category @{term:def:core/cores}. The genus is the @{term:def:injective-map/fibre} of the displayed map on
 isometry classes over the @{term:def:codomain-of-a-map/image} of a @{term:def:lattice/lattice} class.
 
 ```{=html}

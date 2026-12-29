@@ -25,7 +25,7 @@ The @{term:def:cells/morphism} $\eta_T$ is induced by @{term:def:torsion-Pontrya
 :::
 
 ::: {.proposition #prop:torsion-duality-exact title="Exact self-duality of finite torsion modules"}
-The contravariant functor $(-)^\dagger$ is @{term:def:exact-complex/exact} on the category of finite-length $R$-modules. The map $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} for every finite-length @{term:def:torsion-module} $T$. If $R$ is not a field, every finite-length module is torsion; if $R=K$ is a field, then $T^\dagger=0$ and $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} exactly when $T=0$.
+The contravariant functor $(-)^\dagger$ is @{term:def:exact-complex/exact} on the category of finite-length $R$-modules. The map $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} for every finite-length @{term:def:torsion-module} $T$. If $R$ is not a field, every finite-length module is @{term:def:torsion-module/torsion}; if $R=K$ is a field, then $T^\dagger=0$ and $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} exactly when $T=0$.
 
 For a @{term:def:exact-complex/short-exact-sequence}
 $$
@@ -43,7 +43,7 @@ The module $K/R$ is @{term:def:injective-map/injective}. Indeed, every nonzero i
 
 A finite-length @{term:def:torsion-module} is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The @{term:def:torsion-Pontryagin-dual/dual} of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same @{term:def:module-of-finite-length/length}. The @{term:def:torsion-Pontryagin-dual/evaluation} pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the @{term:def:cyclic-module} with its double @{term:def:torsion-Pontryagin-dual/dual}. Finite direct sums give $\eta_T$ and the asserted local @{term:def:module-of-finite-length/lengths}.
 
-If $R$ is not a field, every [maximal]{.other-sense} ideal is nonzero, so a composition series of a finite-length module has torsion factors and the module is torsion. If $R=K$, then $K/R=0$ and $\eta_T$ is the zero map $T\to0$, proving the remaining assertions.
+If $R$ is not a field, every [maximal]{.other-sense} ideal is nonzero, so a composition series of a finite-length module has @{term:def:torsion-module/torsion} factors and the module is @{term:def:torsion-module/torsion}. If $R=K$, then $K/R=0$ and $\eta_T$ is the zero map $T\to0$, proving the remaining assertions.
 :::
 
 ::: {.proposition #prop:torsion-perfectness title="Nondegenerate linking pairings are perfect"}
@@ -51,7 +51,7 @@ Let $b\colon T\tensor_RT\too K/R$ be a @{term:def:form-axioms/symmetric} pairing
 $$
 b^\sharp\colon T\longrightarrow T^\dagger.
 $$
-Then $\ker(b^\sharp)=0$ if and only if $b^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. If $T$ is torsion, these conditions are also equivalent to $\operatorname{coker}(b^\sharp)=0$. Hence a @{term:def:form-axioms/symmetric} finite @{term:def:torsion-pairing/torsion-linking-pairing} is @{term:def:pairing-adjoints/nondegenerate} exactly when it is @{term:def:pairing-adjoints/perfect}.
+Then $\ker(b^\sharp)=0$ if and only if $b^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. If $T$ is @{term:def:torsion-module/torsion}, these conditions are also equivalent to $\operatorname{coker}(b^\sharp)=0$. Hence a @{term:def:form-axioms/symmetric} finite @{term:def:torsion-pairing/torsion-linking-pairing} is @{term:def:pairing-adjoints/nondegenerate} exactly when it is @{term:def:pairing-adjoints/perfect}.
 
 The [complete]{.other-sense} @{term:def:exact-pair} is
 $$
@@ -61,7 +61,7 @@ $$
 :::
 
 ::: {.proof}
-For torsion $T$, the modules $T$ and $T^\dagger$ have identical finite @{term:def:module-of-finite-length/lengths} at every prime by @prop:torsion-duality-exact. An @{term:def:injective-map/injective} @{term:def:cells/morphism} between them must have zero @{term:def:kernel-cokernel/cokernel}, and a surjective @{term:def:cells/morphism} must have zero @{term:def:kernel-cokernel}. Symmetry identifies the two @{term:def:pairing-adjoints/adjoints} of @def:pairing-adjoints, proving the [equivalence]{.other-sense} with nondegeneracy. The remaining case is $R=K$, when $b^\sharp\colon T\to0$ is @{term:def:injective-map/injective} exactly when $T=0$, equivalently when it is an @{term:def:isomorphism-of-objects/isomorphism}. Its @{term:def:kernel-cokernel/cokernel} is zero for every $T$, so @{term:def:kernel-cokernel/cokernel} vanishing alone is insufficient in this case.
+For @{term:def:torsion-module/torsion} $T$, the modules $T$ and $T^\dagger$ have identical finite @{term:def:module-of-finite-length/lengths} at every prime by @prop:torsion-duality-exact. An @{term:def:injective-map/injective} @{term:def:cells/morphism} between them must have zero @{term:def:kernel-cokernel/cokernel}, and a surjective @{term:def:cells/morphism} must have zero @{term:def:kernel-cokernel}. Symmetry identifies the two @{term:def:pairing-adjoints/adjoints} of @def:pairing-adjoints, proving the [equivalence]{.other-sense} with nondegeneracy. The remaining case is $R=K$, when $b^\sharp\colon T\to0$ is @{term:def:injective-map/injective} exactly when $T=0$, equivalently when it is an @{term:def:isomorphism-of-objects/isomorphism}. Its @{term:def:kernel-cokernel/cokernel} is zero for every $T$, so @{term:def:kernel-cokernel/cokernel} vanishing alone is insufficient in this case.
 :::
 
 ## Discriminant forms as categorical cokernels {#sec-torsion-discriminants}

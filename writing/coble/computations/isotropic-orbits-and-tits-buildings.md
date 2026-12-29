@@ -191,7 +191,7 @@ Compute the @{term:def:group-orbit/stabilizer} @{term:def:group-orbit/orbits} on
 Projecting each resulting flag representative to its two vertices computes the incidence maps.
 For the graph of incident endpoint pairs take their @{term:def:codomain-of-a-map/image}, as in [@Daw22, Algorithm 3.1].
 
-For a maximal lattice @{term:def:lattice-split/split-2} by two @{term:def:hyperbolic-plane/hyperbolic-planes}, [@Daw22, Algorithm 3.2] gives one line @{term:def:group-orbit/orbit} and enumerates the plane @{term:def:group-orbit/orbits} by the @{term:def:definiteness/definite} genus of the residual @{term:def:rank-of-free-module/rank} $n-2$ @{term:def:lattice/lattice}.
+For a @{term:def:maximal-lattice} @{term:def:lattice-split/split-2} by two @{term:def:hyperbolic-plane/hyperbolic-planes}, [@Daw22, Algorithm 3.2] gives one line @{term:def:group-orbit/orbit} and enumerates the plane @{term:def:group-orbit/orbits} by the @{term:def:definiteness/definite} genus of the residual @{term:def:rank-of-free-module/rank} $n-2$ @{term:def:lattice/lattice}.
 Each plane contains a @{term:def:saturation/primitive} line and is therefore incident to the unique line @{term:def:group-orbit/orbit}.
 :::
 
@@ -210,7 +210,7 @@ For a @{term:def:numerical-polarization/polarization} $h$ of an @{term:def:enriq
 :::
 
 ::: {.proof}
-Reduction on the @{term:def:metric-dual/discriminant-group} identifies the possible @{term:def:group/groups} with the inverse images of the finite @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} of @{term:def:numerical-polarization/polarizations} (see [@SH23, equation (5)]).
+Reduction on the @{term:def:metric-dual/discriminant-group} identifies the possible @{term:def:group/groups} with the @{term:def:codomain-of-a-map/inverse-images} of the finite @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} of @{term:def:numerical-polarization/polarizations} (see [@SH23, equation (5)]).
 The @{term:def:group-orbit/orbit} and conjugacy calculation of [@SH23, Theorems 3.3 and 3.5] gives the $87$ classes.
 By [@SH23, Theorem 3.1] a vector of square $1240$ realizes the @{term:conv:stable-subgroup/stable} @{term:def:group/group}.
 This @{term:def:group/group} lies in every $\Gamma_h^+$, so the map on @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients gives the asserted domination.

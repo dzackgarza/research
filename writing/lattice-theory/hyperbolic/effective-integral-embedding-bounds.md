@@ -28,11 +28,11 @@ For $m>0$ put $B=\max_j b_G(A_{jj})$. Every column of every embedding lies in $[
 $$G=\begin{pmatrix}1&N\\N&N^2+1\end{pmatrix},\quad N>0,$$
 the vector $(-N,1)$ has square one and $b_G(1)=N$: a small bound after changing @{term:def:based-module} does not bound coordinates in the selected @{term:def:based-module}. For the zero @{term:def:codomain-of-a-map/source}, the empty column family is the only candidate.
 
-The same inequality proves finiteness of a @{term:def:definiteness/definite} @{term:not:lattice-basic-invariants/norm-shell}. The nonzero minimum of a @{term:def:definiteness/positive-definite} integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows [exact]{.other-sense} minimization. For a @{term:def:definiteness/negative-definite} form, negating the corresponding positive minimum gives the nonzero square closest to zero.
+The same inequality proves finiteness of a @{term:def:definiteness/definite} @{term:not:lattice-basic-invariants/norm-shell}. The nonzero @{term:def:definite-minimum-shell} of a @{term:def:definiteness/positive-definite} integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows [exact]{.other-sense} minimization. For a @{term:def:definiteness/negative-definite} form, negating the corresponding positive @{term:def:definite-minimum-shell} gives the nonzero square closest to zero.
 
 For $G=\qty{\begin{smallmatrix}2&1\\1&2\end{smallmatrix}}$, the square-two shell is $\{\pm e_1,\pm e_2,\pm(e_1-e_2)\}$. Thus $\operatorname{Emb}_{\bZ}(\langle2\rangle,L)$ has six elements. Requiring a positive first @{term:def:codomain-of-a-map/target} coordinate keeps $e_1$ and $e_1-e_2$, exactly two. This condition depends on the selected @{term:def:based-module}, so the example uses a box containing every embedding. For
 $$G=2^{34}\begin{pmatrix}2&-1\\-1&2\end{pmatrix},\qquad a=2^{35},$$
-the shell is $\{\pm e_1,\pm e_2,\pm(e_1+e_2)\}$, the shell at $a=1$ is empty, and the positive minimum is $2^{35}$. Negating $G$ gives closest-to-zero nonzero square $-2^{35}$.
+the shell is $\{\pm e_1,\pm e_2,\pm(e_1+e_2)\}$, the shell at $a=1$ is empty, and the positive @{term:def:definite-minimum-shell} is $2^{35}$. Negating $G$ gives closest-to-zero nonzero square $-2^{35}$.
 
 ## Rank at least three {#sec-higher-rank-embedding-bound}
 

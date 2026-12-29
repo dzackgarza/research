@@ -174,7 +174,7 @@ Then $\alpha = [R]$; so $\alpha$ is effective and $-\alpha$ is the class of no e
 ::: {.proof}
 
 The @{term:def:strict-transform} $\tilde C$ is smooth and $f$ is ramified along $R$ with @{term:def:index} $2$, so $f^*[\tilde C] = 2[R]$.
-With $[\tilde C] = 6H-2\Sum_iE_i = -2K_S$ this gives $2[R] = f^*(-2K_S) = 2\alpha$, and $H^2(X,\ZZ)$ is torsion-free, so $[R] = \alpha$.
+With $[\tilde C] = 6H-2\Sum_iE_i = -2K_S$ this gives $2[R] = f^*(-2K_S) = 2\alpha$, and $H^2(X,\ZZ)$ is @{term:def:torsion-free-module/torsion-free}, so $[R] = \alpha$.
 If $D$ were effective with $[D] = -\alpha$, then $R+D$ would be a nonzero effective divisor of class $0$, whose intersection with an @{term:def:ample-line-bundle/ample-class} is $0$, which is impossible.
 :::
 
@@ -285,7 +285,7 @@ The integral coordinates are given in `computations/reports/coble_a21-ambient-ex
 
 In the abstract AEGS marking, part 3 identifies the @{term:def:numerical-polarization/polarization} and the @{term:def:primitive-embedding/primitive} @{term:def:lattice/lattice} embeddings, and part 4 gives the sign change on the root. The labelled extension to the geometric one-node member is @thm:reflected-pair-integral-gluing, including the reflected rank-three del Pezzo @{term:def:invariant_coinvariant_lattices/invariant-lattice} and the full integral glue.
 
-The @{term:def:lattice/lattice} labels do not determine the member's effective chamber (@thm:chamber-clause-fails). The multi-node strata also have different del Pezzo invariant @{term:def:rank-of-free-module/ranks}: $\rank S_{\mathrm{dP}}=k+2$ (@prop:tuple-of-the-construction(5)), so one-node and two-node tuples are not conjugate (@prop:node-count-invariant). The saturation identity for $k\ge2$ remains @prop:del-pezzo-saturation-higher-k. Both marked gluing anti-isometries are @{term:def:congruence-group/block-compatible} by @prop:coble-block-compatibility.
+The @{term:def:lattice/lattice} labels do not determine the member's effective chamber (@thm:chamber-clause-fails). The multi-node strata also have different del Pezzo invariant @{term:def:rank-of-free-module/ranks}: $\rank S_{\mathrm{dP}}=k+2$ (@prop:tuple-of-the-construction(5)), so one-node and two-node tuples are not conjugate (@prop:node-count-invariant). The @{term:def:saturation} identity for $k\ge2$ remains @prop:del-pezzo-saturation-higher-k. Both marked gluing anti-isometries are @{term:def:congruence-group/block-compatible} by @prop:coble-block-compatibility.
 
 @{term:def:transport-and-monodromy/initial-parallel-transport} identifies the Coble labels on the one-node locus (@thm:a21-labels). The [comparison]{.other-sense} with the reflected Enriques labels is @thm:reflected-pair-integral-gluing; at the split-fibre member the full chamber-preserving @{term:def:codomain-of-a-map/image} is proper (@thm:chamber-subscript-image).
 :::
@@ -515,7 +515,7 @@ Then $\iota'(\alpha) = -\alpha$, and no automorphism of $\widetilde X$ induces $
 
 $S$ is @{term:def:even-bilinear-form/even} because $H^2(\widetilde X,\bZ)$ is, and it has @{term:def:signature} $(1,\cdot)$: $\iota$ is nonsymplectic, so it acts as $-\id$ on $H^{2,0}\oplus H^{0,2}$, and a Kähler class can be averaged over $\set{\id,\iota}$ to an invariant one.
 Hence $H$, of positive square, spans a @{term:def:maximal-positive-definite-subspace}, and $H^{\perp S}$ is @{term:def:definiteness/negative-definite}, the @{term:def:orthogonal-complement/orthogonal-complement} of a non-isotropic vector being @{term:def:polarization/nondegenerate}.
-$\iota'$ @{term:def:commutative-diagram/commutes} with $\iota$, so it @{term:def:group-orbit/preserves} $S$, and $A \definedas S\cap S'$ is the fixed @{term:def:lattice/lattice} of $\iota'$ in $S$; it is saturated (@def:saturation) in $S$ because both factors are saturated in $H^2(\widetilde X,\bZ)$.
+$\iota'$ @{term:def:commutative-diagram/commutes} with $\iota$, so it @{term:def:group-orbit/preserves} $S$, and $A \definedas S\cap S'$ is the fixed @{term:def:lattice/lattice} of $\iota'$ in $S$; it is @{term:def:saturation/saturated} in $S$ because both factors are @{term:def:saturation/saturated} in $H^2(\widetilde X,\bZ)$.
 By hypothesis $\rank A = 1$ and $H\in A$, so $A = \ZZ H$: $H$ is @{term:def:saturation/primitive} in $S$, since $H/2\in S$ would give $(H/2)^2 = 1$, [odd]{.other-sense} in an @{term:def:even-lattice}.
 Therefore $\iota'$ is $+\id$ on $\ZZ H$ and $-\id$ on $H^{\perp S}$, which is its $(-1)$-eigenspace in $S$.
 The class $\alpha$ lies in $S$ and $\alpha\cdot H = 0$, so $\alpha\in H^{\perp S}$ and $\iota'(\alpha) = -\alpha$.

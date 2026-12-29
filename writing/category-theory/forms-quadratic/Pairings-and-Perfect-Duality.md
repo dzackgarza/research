@@ -1,6 +1,6 @@
 # Module pairings and perfect duality {#sec-module-pairings}
 
-Fix a commutative ring $R$. The tensor product, @{term:def:closed-monoidal/internal-hom-ce95993}, and duality of $R\text{-}\mathbf{Mod}$ are those of @def:closed-monoidal and @def:dualizable-object.
+Fix a @{term:def:operation-axioms/commutative} ring $R$. The tensor product, @{term:def:closed-monoidal/internal-hom-ce95993}, and duality of $R\text{-}\mathbf{Mod}$ are those of @def:closed-monoidal and @def:dualizable-object.
 
 ## Pairings of two modules {#sec-general-pairings}
 
@@ -130,13 +130,13 @@ $$
 b_K(f,g)=\iint_{U\times U}
   \mu_\RR\!\qty{f(x),\mu_\RR(K(x,y),g(y))}\,dx\,dy .
 $$
-With $(f,h)_{L^2}=\int_U\mu_\RR(f(x),h(x))\,dx$, the distributional operator of @cons:kernel-pairing satisfies $(T_Kg)(f)=(f,A_Kg)_{L^2}$ for the distribution defined by $K$. Moving $M_{K(x,y)}$ between the two scalar arguments uses commutativity and associativity of $\mu_\RR$. Taking the @{term:def:pairing-adjoints/adjoint} of $A_K$ also exchanges $x$ and $y$. Interchanging integration variables gives $(f,A_Kg)_{L^2}=(A_{K^\top}f,g)_{L^2}$ with $K^\top(x,y)=K(y,x)$.
+With $(f,h)_{L^2}=\int_U\mu_\RR(f(x),h(x))\,dx$, the distributional operator of @cons:kernel-pairing satisfies $(T_Kg)(f)=(f,A_Kg)_{L^2}$ for the @{term:def:distribution-dual} defined by $K$. Moving $M_{K(x,y)}$ between the two scalar arguments uses commutativity and associativity of $\mu_\RR$. Taking the @{term:def:pairing-adjoints/adjoint} of $A_K$ also exchanges $x$ and $y$. Interchanging integration variables gives $(f,A_Kg)_{L^2}=(A_{K^\top}f,g)_{L^2}$ with $K^\top(x,y)=K(y,x)$.
 :::
 
 ::: {.question #qst:gram-operator-kernel title="How does a Gram operator generalize to a distributional or algebra-valued kernel?"}
 In @cons:kernel-pairing, where does a reference pairing enter if the @{term:def:kernel-cokernel} is to act on functions? Let $\mathcal D(U)$ embed continuously and densely in a real Hilbert space $H$, and let $J\colon H\to H'$ be the Riesz map $Jg(f)=(f,g)_H$. For which $g\in\mathcal D(U)$ is $T_Kg$ continuous for the $H$-norm, and hence the restriction of a unique $Ju$ with $u\in H$?
 
-For an associative real algebra $A$ with multiplication $\mu_A$, fixing $a\in A$ gives two operators on $A$, $L_a=\mu_A(a,-)$ and $R_a=\mu_A(-,a)$. For test functions with values in modules over $A$, what replaces the integrand $\mu_\RR(f(x),M_{K(x,y)}(g(y)))$ of @ex:scalar-kernel-multiplication? For $K(x,y)\in A$, which pairing lets the left action on the input move across as a right action on the output test function? If the @{term:def:kernel-cokernel} takes values in a bimodule instead, which map sends its value to an operator between the coefficient modules? Which transpose or @{term:def:ring-with-involution/involution} enters the integral @{term:def:pairing-adjoints/adjoint}?
+For an @{term:def:operation-axioms} real algebra $A$ with multiplication $\mu_A$, fixing $a\in A$ gives two operators on $A$, $L_a=\mu_A(a,-)$ and $R_a=\mu_A(-,a)$. For test functions with values in modules over $A$, what replaces the integrand $\mu_\RR(f(x),M_{K(x,y)}(g(y)))$ of @ex:scalar-kernel-multiplication? For $K(x,y)\in A$, which pairing lets the left action on the input move across as a right action on the output test function? If the @{term:def:kernel-cokernel} takes values in a bimodule instead, which map sends its value to an operator between the coefficient modules? Which transpose or @{term:def:ring-with-involution/involution} enters the integral @{term:def:pairing-adjoints/adjoint}?
 
 Research question: [research#880](https://github.com/dzackgarza/research/issues/880).
 :::

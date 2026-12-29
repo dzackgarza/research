@@ -4,7 +4,7 @@
 
 ::: {.definition #def:toroidal-compactification defines="toroidal compactification; torcpt-fg|$\torcpt{\FG}$; toroidal-compactifications|toroidal compactifications" title="Toroidal compactifications"}
 
-A @{term:def:toroidal-compactification} $\torcpt{\FG}$ refines the singular cusps of the Baily--Borel compactification by choosing an admissible rational polyhedral fan $\torfan_I$ for each cusp $I$.
+A @{term:def:toroidal-compactification} $\torcpt{\FG}$ @{term:def:refinement-coarsening-of-fan/refines} the singular cusps of the Baily--Borel compactification by choosing an admissible rational polyhedral fan $\torfan_I$ for each cusp $I$.
 
 Locally, the boundary is modeled on toric varieties $X_{\torfan_I}$.
 :::
@@ -55,9 +55,9 @@ For example, $Q=\qty{\begin{smallmatrix}2&1\\1&3\end{smallmatrix}}$ is @{term:de
 
 ::: {.question #qst:genus-two-boundary-chamber title="Does a period map explain the genus-two specialization poset?"}
 
-A stratum of the Deligne--Mumford boundary of $\overline{\mathcal M}_2$ has a [stable]{.other-sense} dual graph: vertices record the genera of the components, and @{term:def:free-category/edges} record nodes. Smoothing nodes contracts the corresponding @{term:def:free-category/edges}, with the genus of the vertex increasing when the @{term:def:free-category/edge} is a loop. On the @{term:def:period-map/period} side, specialization of strata is read from faces of @{term:def:closed-cone/cones}, modulo the @{term:def:arithmetic-group} and with any prescribed roots declared irrelevant (@def:generalized-coxeter-semifan).
+A stratum of the Deligne--Mumford boundary of $\overline{\mathcal M}_2$ has a [stable]{.other-sense} @{term:def:nodal-curve/dual-graph}: vertices record the genera of the components, and @{term:def:free-category/edges} record nodes. Smoothing nodes contracts the corresponding @{term:def:free-category/edges}, with the genus of the vertex increasing when the @{term:def:free-category/edge} is a @{term:def:free-category/loop}. On the @{term:def:period-map/period} side, specialization of strata is read from faces of @{term:def:closed-cone/cones}, modulo the @{term:def:arithmetic-group} and with any prescribed roots declared irrelevant (@def:generalized-coxeter-semifan).
 
-For an unmarked [stable]{.other-sense} graph of genus two, the vertex contributions $2g_v-2+\operatorname{val}(v)$ are positive integers with sum $2$. Hence there are at most two vertices. With one vertex, its genus and its number of loops sum to two. With two, each contribution is one, so each vertex is @{term:def:elliptic-subdiagram/elliptic} of valence one or rational of valence three. Connectedness now gives the following list. Order the strata by specialization from the smooth stratum. Label the smooth graph by $24$, the @{term:def:irreducible-closed-subset/irreducible} one-node graph by $12$, and the two @{term:def:elliptic-subdiagram/elliptic} vertices joined by a bridge by $8$. In codimension two, label the rational vertex with two loops by $6$, and the rational vertex with a loop joined to an [elliptic]{.other-sense} vertex by $4$. The trivalent graphs have two rational vertices. Label the graph with three parallel @{term:def:free-category/edges} by $3$ and the graph with a loop at each end of a bridge by $2$. Contracting an @{term:def:free-category/edge} gives precisely the covers for @{term:def:lattice-divisibility/divisibility} on these labels, with $24$ at the smooth end. For instance the bridge in the last graph contracts to give $6$, and either loop contracts to give $4$. The graph labelled $3$ contracts only to $6$. Thus the [comparison]{.other-sense} with the divisors of $24$ other than $1$ includes the smooth stratum; the proper boundary omits $24$.
+For an unmarked [stable]{.other-sense} graph of genus two, the vertex contributions $2g_v-2+\operatorname{val}(v)$ are positive integers with sum $2$. Hence there are at most two vertices. With one vertex, its genus and its number of @{term:def:free-category/loops} sum to two. With two, each contribution is one, so each vertex is @{term:def:elliptic-subdiagram/elliptic} of valence one or rational of valence three. Connectedness now gives the following list. Order the strata by specialization from the smooth stratum. Label the smooth graph by $24$, the @{term:def:irreducible-closed-subset/irreducible} one-node graph by $12$, and the two @{term:def:elliptic-subdiagram/elliptic} vertices joined by a bridge by $8$. In codimension two, label the rational vertex with two @{term:def:free-category/loops} by $6$, and the rational vertex with a @{term:def:free-category/loop} joined to an [elliptic]{.other-sense} vertex by $4$. The trivalent graphs have two rational vertices. Label the graph with three @{term:def:free-category/parallel} @{term:def:free-category/edges} by $3$ and the graph with a @{term:def:free-category/loop} at each end of a bridge by $2$. Contracting an @{term:def:free-category/edge} gives precisely the covers for @{term:def:lattice-divisibility/divisibility} on these labels, with $24$ at the smooth end. For instance the bridge in the last graph contracts to give $6$, and either @{term:def:free-category/loop} contracts to give $4$. The graph labelled $3$ contracts only to $6$. Thus the [comparison]{.other-sense} with the divisors of $24$ other than $1$ includes the smooth stratum; the proper boundary omits $24$.
 
 Does a @{term:def:period-map/period} model induce this correspondence? What @{term:def:lattice/lattice}, cusp and @{term:def:reflection-group} would produce the proposed $D_4$-shaped diagram, with which @{term:def:coxeter-diagram-edge/edge} labels? Which graph contraction corresponds to each face specialization, and how do the respective @{term:def:group-orbit/stabilizers} act? The abstract @{term:def:preorder-category/poset} calculation leaves open whether a @{term:def:cells/morphism} of compactifications induces it.
 :
@@ -75,7 +75,7 @@ An admissible system is $\Gamma$-equivariant with finitely many @{term:def:hsd-a
 
 ::: {.proposition #prop:semifan-refinement-morphism title="Morphisms from refinements"}
 
-Let $\mcf$ and $\mathfrak{G}$ be @{term:def:semitoroidal-compactification/semifans} for $\FG$ such that $\mathfrak{G}$ refines $\mcf$.
+Let $\mcf$ and $\mathfrak{G}$ be @{term:def:semitoroidal-compactification/semifans} for $\FG$ such that $\mathfrak{G}$ @{term:def:refinement-coarsening-of-fan/refines} $\mcf$.
 Then there is a @{term:def:cells/morphism} $\overline{F}^{\mathfrak{G}} \to \overline{F}^{\mcf}$ that maps strata to strata [@AE23, Thm. 5.13; @Loo02, Lem. 6.6].
 :::
 
@@ -86,7 +86,7 @@ This is [@AE23, Thm. 5.13], which cites [@Loo02, Lem. 6.6].
 
 ::: {.corollary #cor:toroidal-to-baily-borel title="The tower over the Baily--Borel compactification"}
 
-Let $\torfan$ be a fan and $\mcf$ a @{term:def:semitoroidal-compactification/semifan} for $\FG$ such that $\torfan$ refines $\mcf$.
+Let $\torfan$ be a fan and $\mcf$ a @{term:def:semitoroidal-compactification/semifan} for $\FG$ such that $\torfan$ @{term:def:refinement-coarsening-of-fan/refines} $\mcf$.
 Then there are @{term:def:cells/morphisms}
 $$
 \torcpt{\FG} \too
@@ -99,7 +99,7 @@ $$
 ::: {.proof}
 
 Every fan is a @{term:def:semitoroidal-compactification/semifan}, and the @{term:def:semitoroidal-compactification/semifan} $\{C_I^+\}$ defines the Baily--Borel compactification [@AE23, Ex. 5.12].
-Every @{term:def:semitoroidal-compactification/semifan} refines $\{C_I^+\}$, because its @{term:def:closed-cone/cones} lie in $C_I^+$.
+Every @{term:def:semitoroidal-compactification/semifan} @{term:def:refinement-coarsening-of-fan/refines} $\{C_I^+\}$, because its @{term:def:closed-cone/cones} lie in $C_I^+$.
 Apply @prop:semifan-refinement-morphism to $\torfan$ refining $\mcf$ and to $\mcf$ refining $\{C_I^+\}$.
 :::
 
@@ -133,18 +133,18 @@ The @{term:def:coxeter-semifan} $\mathcal F^{\mathrm{cox}}$ of the chamber has, 
 
 ::: {.definition #def:generalized-coxeter-semifan defines="relevant root; irrelevant root; phi-relevant|$\Phi^{\relevant}$; phi-irrelevant|$\Phi^{\irrelevant}$; w-irrelevant|$W^{\irrelevant}$; generalized Coxeter semifan; mcf-gen|$\mcf_{\mathrm{gen}}$; irrelevant-roots|irrelevant roots; relevant-roots|relevant roots; generalized-coxeter-semifans|generalized Coxeter semifans; relevant content" title="Generalized Coxeter semifans"}
 
-Fix a discrete integral @{term:def:reflection-group} $W$ on a @{term:not:reflection-groups-sign-convention} $K$, a positive-cone component $C$, and a closed fundamental chamber $\mathfrak C$ in the rational closure $C^+$. Assume the $W$-translates of $\mathfrak C$ and their faces form the specified @{term:def:coxeter-semifan} with support $C^+$. Partition its simple roots into a relevant set $I$ and an irrelevant set $J$, and put
+Fix a discrete integral @{term:def:reflection-group} $W$ on a @{term:not:reflection-groups-sign-convention} $K$, a positive-cone component $C$, and a @{term:def:tits-cone} $\mathfrak C$ in the rational closure $C^+$. Assume the $W$-translates of $\mathfrak C$ and their faces form the specified @{term:def:coxeter-semifan} with support $C^+$. Partition its simple roots into a relevant set $I$ and an irrelevant set $J$, and put
 $$
 W_J=\langle s_j:j\in J\rangle,
 \qquad L_J=\bigcup_{h\in W_J}h\mathfrak C.
 $$
 In the generalized Coxeter construction of [@AET23, Definition 4.16 and Proposition 4.17(1)--(3), pp. 26--27], the @{term:def:maximal-cone-of-fan/maximal-cones} are $wL_J$, $w\in W$. The remaining @{term:def:closed-cone/cones} are their actual faces, with equal faces identified. @{term:def:hsd-arithmetic-subgroup/initial-arithmetic} equivariance and the compatibility at @{term:def:isotropic-subspace/isotropic} planes must additionally be checked to obtain a @{term:def:semitoroidal-compactification} for a specified @{term:def:hsd-period-domain/period} quotient.
 
-For a Coxeter @{term:def:closed-cone/cone} $F$, its @{term:def:codomain-of-a-map/image} under coarsening is the smallest generalized @{term:def:closed-cone/cone} $\tau(F)$ whose relative interior contains $\operatorname{relint}F$. Equivalently, it is the intersection of the generalized @{term:def:closed-cone/cones} containing $F$. Thus $F\subseteq\tau(F)$; equality need not hold. Deleting an irrelevant @{term:not:coxeter-polytope-faces} can enlarge neighbouring lower-dimensional faces as well as merge [maximal]{.other-sense} chambers.
+For a Coxeter @{term:def:closed-cone/cone} $F$, its @{term:def:codomain-of-a-map/image} under @{term:def:refinement-coarsening-of-fan/coarsening} is the smallest generalized @{term:def:closed-cone/cone} $\tau(F)$ whose relative interior contains $\operatorname{relint}F$. Equivalently, it is the intersection of the generalized @{term:def:closed-cone/cones} containing $F$. Thus $F\subseteq\tau(F)$; equality need not hold. Deleting an irrelevant @{term:not:coxeter-polytope-faces} can enlarge neighbouring lower-dimensional faces as well as merge [maximal]{.other-sense} chambers.
 
 For example, in the @{term:def:closed-cone/cone} $t>\sqrt{x^2+y^2}$ let the two commuting @{term:def:reflection-in-a-vector/reflections} change the signs of $x$ and $y$, and choose the chamber $x,y\ge0$. Declaring the $x$-wall irrelevant gives the half-cone $y\ge0$. Its $y$-facet contains both signs of $x$, while the original chamber's $y$-facet contained only $x\ge0$.
 
-For the published [elliptic]{.other-sense}/@{term:def:elliptic-subdiagram/parabolic} diagram descriptions, the @{term:def:generalized-coxeter-semifan/relevant-content} of a @{term:def:coxeter-subdiagram} is obtained by deleting each connected component consisting entirely of irrelevant vertices, not by deleting every irrelevant vertex from a mixed component [@AE22, Definition 9.3, p. 53]. This is a description of the coarsening map on diagram types; actual @{term:def:closed-cone/cones} still carry their embeddings and @{term:def:group-orbit}.
+For the published [elliptic]{.other-sense}/@{term:def:elliptic-subdiagram/parabolic} diagram descriptions, the @{term:def:generalized-coxeter-semifan/relevant-content} of a @{term:def:coxeter-subdiagram} is obtained by deleting each connected component consisting entirely of irrelevant vertices, not by deleting every irrelevant vertex from a mixed component [@AE22, Definition 9.3, p. 53]. This is a description of the @{term:def:refinement-coarsening-of-fan/coarsening} map on diagram types; actual @{term:def:closed-cone/cones} still carry their embeddings and @{term:def:group-orbit}.
 :::
 
 ::: {.proposition #prop:generalized-coxeter-semifan-is-fan title="A sufficient fan criterion and the published ramification criterion"}
@@ -159,7 +159,7 @@ The @{term:def:closed-cone/cone} $L_J$ is convex by the half-space formula in @t
 
 ::: {.theorem #thm:degree-two-k3-semifan title="The ramification semifan for degree-two K3 surfaces"}
 
-Let $F_2$ be the moduli space of degree-two polarized @{term:def:k3-surface/k3-surfaces} $(X,L)$. The covering @{term:def:endomorphism-monoid/involution} of $X\to\PP^2$ has ramification divisor $R\in|3L|$. The normalization of the @{term:def:ksba-compactification/ksba-compactification} of pairs $(X,\eps R)$ is a @{term:def:semitoroidal-compactification} of $F_2$. Its @{term:def:semitoroidal-compactification/semifan} is a coarsening of the Coxeter fan of the @{term:not:reflection-groups-sign-convention} $N=U\oplus E_8(-1)^2\oplus A_1(-1)$: equivalently, the Coxeter fan refines the ramification @{term:def:semitoroidal-compactification/semifan} (see [@AET23, Thm. 1.2]).
+Let $F_2$ be the moduli space of degree-two polarized @{term:def:k3-surface/k3-surfaces} $(X,L)$. The covering @{term:def:endomorphism-monoid/involution} of $X\to\PP^2$ has ramification divisor $R\in|3L|$. The normalization of the @{term:def:ksba-compactification/ksba-compactification} of pairs $(X,\eps R)$ is a @{term:def:semitoroidal-compactification} of $F_2$. Its @{term:def:semitoroidal-compactification/semifan} is a @{term:def:refinement-coarsening-of-fan/coarsening} of the Coxeter fan of the @{term:not:reflection-groups-sign-convention} $N=U\oplus E_8(-1)^2\oplus A_1(-1)$: equivalently, the Coxeter fan @{term:def:refinement-coarsening-of-fan/refines} the ramification @{term:def:semitoroidal-compactification/semifan} (see [@AET23, Thm. 1.2]).
 :::
 
 ::: {.proof}
@@ -183,8 +183,8 @@ A pair $(X, D = \Sum b_j D_j)$ is @{term:def:ksba-compactification/ksba-stable},
 
 4. $K_X + D$ is @{term:def:ample-line-bundle} and $\QQ$-Cartier.
 
-For K-trivial varieties (like K3 or @{term:def:enriques-surface/enriques-surfaces}), one uses pairs $(X, \eps R)$ for $0 < \eps \ll 1$ and a polarizing divisor $R$. On a slc K3 limit with trivial dualizing sheaf, the divisor $R$ must be @{term:def:ample-line-bundle} and avoid the log @{term:def:mmp-singularities/canonical} centers; then small $\eps>0$ @{term:def:group-orbit/preserves} the slc condition and makes $K_X+\eps R$ @{term:def:ample-line-bundle} (see [@AE23, §6B]).
-For a choice of polarizing divisor $R$ on the @{term:def:k3-surface/k3-surfaces} of an open subset $U \subseteq F$, the @{term:def:ksba-compactification/ksba-compactification} $\oF^R$ is the coarse space of the closure of $U$ in the moduli stack of @{term:def:ksba-compactification/stable-pairs} $(X, \eps R)$ [@AE23, Def. 6.11].
+For K-trivial varieties (like K3 or @{term:def:enriques-surface/enriques-surfaces}), one uses pairs $(X, \eps R)$ for $0 < \eps \ll 1$ and a @{term:def:numerical-polarization/polarizing} divisor $R$. On a slc K3 limit with trivial dualizing sheaf, the divisor $R$ must be @{term:def:ample-line-bundle} and avoid the log @{term:def:mmp-singularities/canonical} centers; then small $\eps>0$ @{term:def:group-orbit/preserves} the slc condition and makes $K_X+\eps R$ @{term:def:ample-line-bundle} (see [@AE23, §6B]).
+For a choice of @{term:def:numerical-polarization/polarizing} divisor $R$ on the @{term:def:k3-surface/k3-surfaces} of an open subset $U \subseteq F$, the @{term:def:ksba-compactification/ksba-compactification} $\oF^R$ is the coarse space of the closure of $U$ in the moduli stack of @{term:def:ksba-compactification/stable-pairs} $(X, \eps R)$ [@AE23, Def. 6.11].
 :::
 
 ::: {.example #ex:stable-curves-as-ksba title="The curve case of KSBA stability"}
@@ -195,7 +195,7 @@ $$
 $$
 Thus a rational component needs at least three distinguished branches and an [elliptic]{.other-sense} component needs at least one. The [stable]{.other-sense} curves of [@DM69] are precisely these one-dimensional [stable]{.other-sense} varieties.
 
-For a one-parameter family of smooth curves, @{term:def:ksba-compactification/stable} reduction first makes the family semistable after finite @{term:def:base-scheme/base-change}. Passing to the relative [minimal]{.other-sense} model contracts exceptional curves in the total space; the relative [canonical]{.other-sense} model then contracts central-fiber components on which the dualizing sheaf has @{term:def:degree-line-bundle-curve/degree} zero. In the @{term:def:nodal-curve/nodal} central @{term:def:base-scheme/fiber} these are rational components with two distinguished branches. The final [stable]{.other-sense} curve is unique after the chosen @{term:def:base-scheme/base-change}, although semistable models can differ [@DM69]. The @{term:def:ample-line-bundle} dualizing sheaf is the part of this construction that extends to the KSBA condition $K_X+D$ @{term:def:ample-line-bundle} in higher dimensions.
+For a one-parameter family of smooth curves, @{term:def:ksba-compactification/stable} reduction first makes the family @{term:def:kulikov-model/semistable} after finite @{term:def:base-scheme/base-change}. Passing to the relative [minimal]{.other-sense} model contracts exceptional curves in the total space; the relative [canonical]{.other-sense} model then contracts central-fiber components on which the dualizing sheaf has @{term:def:degree-line-bundle-curve/degree} zero. In the @{term:def:nodal-curve/nodal} central @{term:def:base-scheme/fiber} these are rational components with two distinguished branches. The final [stable]{.other-sense} curve is unique after the chosen @{term:def:base-scheme/base-change}, although @{term:def:kulikov-model/semistable} models can differ [@DM69]. The @{term:def:ample-line-bundle} dualizing sheaf is the part of this construction that extends to the KSBA condition $K_X+D$ @{term:def:ample-line-bundle} in higher dimensions.
 :::
 
 ::: {.example #ex:degree-two-k3-branch-pair title="The sextic branch pair"}

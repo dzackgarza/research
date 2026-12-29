@@ -29,7 +29,7 @@ Here $*$ on quaternionic matrices is quaternionic conjugate transpose. Under the
 \operatorname{Sp}(2(p+q),\mathbb C)\cap\operatorname U(2p,2q),
 \end{align*}
 
-with the Hermitian form [represented]{.other-sense} by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding @{term:def:based-module}. The compact @{term:def:group/group} $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
+with the @{term:def:ring-with-involution/hermitian} form [represented]{.other-sense} by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding @{term:def:based-module}. The compact @{term:def:group/group} $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
 
 :::{.definition #def:hsd-quaternionic-real-forms title="Quaternionic real forms" defines="$\operatorname{SU}^*(2n)$; so-star-2n|$\operatorname{SO}^*(2n)$"}
 Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Define the @{term:def:group/groups} @{term:def:hsd-quaternionic-real-forms} and @{term:def:hsd-quaternionic-real-forms/so-star-2n} by
@@ -52,19 +52,19 @@ $\tau(a+bi+cj+dk)=a+bi-cj+dk$ is an anti-involution. It satisfies $\tau(q)=j^{-1
 g^*(jI_n)g=jI_n.
 \end{align*}
 
-This is the quaternionic skew-Hermitian description of $\operatorname{SO}^*(2n)$, sometimes written $\operatorname{SO}(n,\mathbb H)$. It is distinct from $\operatorname{Sp}(n)$, which @{term:def:group-orbit/preserves} a quaternionic Hermitian form.
+This is the quaternionic skew-Hermitian description of $\operatorname{SO}^*(2n)$, sometimes written $\operatorname{SO}(n,\mathbb H)$. It is distinct from $\operatorname{Sp}(n)$, which @{term:def:group-orbit/preserves} a quaternionic @{term:def:ring-with-involution/hermitian} form.
 :::
 
-Write $G^0$ for the identity component of a real Lie group. For block diagonal @{term:def:group/groups}, $S(G_1\times G_2)$ means the subgroup with product of determinants equal to one.
+Write $G^0$ for the identity component of a @{term:def:real-lie-group}. For block diagonal @{term:def:group/groups}, $S(G_1\times G_2)$ means the subgroup with product of determinants equal to one.
 
 ## Homogeneous spaces and Grassmannians {#sec-hsd-grassmannians}
 
-:::{.definition #def:hsd-symmetric-space title="Symmetric spaces" defines="symmetric space; Hermitian symmetric; symmetric; symmetric spaces"}
-A connected Riemannian manifold is @{term:def:hsd-symmetric-space/symmetric} if every point $x$ admits an isometry $s_x$ with $s_x(x)=x$ and $(ds_x)_x=-1$. It is @{term:def:hsd-symmetric-space/hermitian-symmetric} if it is Hermitian and each $s_x$ can be chosen holomorphic [@Hel01, §IV.3 and §VIII.4; @Viv14, Definition 2.4].
+:::{.definition #def:hsd-symmetric-space title="Symmetric spaces" defines="symmetric space; Hermitian symmetric; symmetric; symmetric spaces; Hermitian"}
+A connected Riemannian manifold is @{term:def:hsd-symmetric-space/symmetric} if every point $x$ admits an isometry $s_x$ with $s_x(x)=x$ and $(ds_x)_x=-1$. It is @{term:def:hsd-symmetric-space/hermitian-symmetric} if it is @{term:def:hsd-symmetric-space/hermitian} and each $s_x$ can be chosen holomorphic [@Hel01, §IV.3 and §VIII.4; @Viv14, Definition 2.4].
 :::
 
 :::{.remark #rmk:hsd-local-symmetry title="Local and global symmetries"}
-In normal coordinates the geodesic symmetry at $x$ is $s_x(\exp_xv)=\exp_x(-v)$. For the Levi-Civita connection it is a local isometry at every point precisely when $\nabla R=0$ [@Hel01, Chapter IV, §1, Theorems 1.1 and 1.3]. If also $\nabla J=0$, the local symmetries preserve $J$: they preserve the connection, and their differentials commute with $J$ at $x$ and hence throughout a normal neighborhood by @{term:def:transport-and-monodromy/parallel-transport}. The latter equation is the Kähler criterion of @thm:calculus-kahler-equivalences. A global symmetry is a holomorphic isometry defined on all of $M$; the local condition alone does not give one on a quotient of $M$.
+In normal coordinates the geodesic symmetry at $x$ is $s_x(\exp_xv)=\exp_x(-v)$. For the Levi-Civita @{term:def:calculus-connection} it is a local isometry at every point precisely when $\nabla R=0$ [@Hel01, Chapter IV, §1, Theorems 1.1 and 1.3]. If also $\nabla J=0$, the local symmetries preserve $J$: they preserve the @{term:def:calculus-connection}, and their differentials commute with $J$ at $x$ and hence throughout a normal neighborhood by @{term:def:transport-and-monodromy/parallel-transport}. The latter equation is the Kähler criterion of @thm:calculus-kahler-equivalences. A global symmetry is a holomorphic isometry defined on all of $M$; the local condition alone does not give one on a quotient of $M$.
 
 An involutive holomorphic isometry fixing $x$ with $x$ isolated in its fixed locus has $(ds_x)_x=-1$. Indeed, the differential of an @{term:def:endomorphism-monoid/involution} has eigenvalues $\pm1$, and the $+1$ eigenspace is tangent to its local fixed locus. This is the isolated-fixed-point formulation in [@Viv14, Definition 2.4 and Remark 2.5].
 :::
@@ -103,7 +103,7 @@ S^n&\cong\operatorname{SO}(n+1)/\operatorname{SO}(n)
 \mathbb P^n(\mathbb H)&\cong\operatorname{Sp}(n+1)/(\operatorname{Sp}(n)\times\operatorname{Sp}(1)).
 \end{align*}
 
-The sphere has isometry @{term:def:group/group} $\operatorname O(n+1)$; its antipodal quotient has isometry @{term:def:group/group} $\operatorname{PO}(n+1)$. @{term:def:euclidean-structure/initial-euclidean-space} has the homogeneous description $\mathbb R^n\cong(\mathbb R^n\rtimes\operatorname O(n))/\operatorname O(n)$.
+The @{term:def:path-connectedness/sphere} has isometry @{term:def:group/group} $\operatorname O(n+1)$; its antipodal quotient has isometry @{term:def:group/group} $\operatorname{PO}(n+1)$. @{term:def:euclidean-structure/initial-euclidean-space} has the homogeneous description $\mathbb R^n\cong(\mathbb R^n\rtimes\operatorname O(n))/\operatorname O(n)$.
 :::
 
 :::{.definition #def:hsd-positive-grassmannians title="Positive Grassmannians" defines="positive Grassmannian; gr-k-plus-r-p-q|$\operatorname{Gr}_k^+(\mathbb R^{p,q})$; oriented positive Grassmannian; gr-k-plus-or-r-p-q|$\operatorname{Gr}_k^{+,\mathrm{or}}(\mathbb R^{p,q})$"}
@@ -123,13 +123,13 @@ Adding an @{term:def:free-module-orientation/orientation} gives $\operatorname{G
 &\cong\frac{\operatorname O(p,q)}{\operatorname{SO}(k)\times\operatorname O(p-k,q)}.
 \end{align*}
 
-In particular, the @{term:def:group-orbit/stabilizer} of the standard [maximal]{.other-sense} positive subspace $\mathbb R^p\oplus0$ is $\operatorname O(p)\times\operatorname O(q)$. For $p,q>0$, the oriented [maximal]{.other-sense} positive Grassmannian has two components, each isomorphic to
+In particular, the @{term:def:group-orbit/stabilizer} of the standard [maximal]{.other-sense} positive subspace $\mathbb R^p\oplus0$ is $\operatorname O(p)\times\operatorname O(q)$. For $p,q>0$, the oriented [maximal]{.other-sense} @{term:def:hsd-positive-grassmannians} has two components, each isomorphic to
 
 \begin{align*}
 \frac{\operatorname{SO}^0(p,q)}{\operatorname{SO}(p)\times\operatorname{SO}(q)}.
 \end{align*}
 
-Over $\mathbb C$, the corresponding positive Grassmannian is
+Over $\mathbb C$, the corresponding @{term:def:hsd-positive-grassmannians} is
 $\operatorname{Gr}_p^+(\mathbb C^{p,q})\cong\operatorname U(p,q)/(\operatorname U(p)\times\operatorname U(q))\cong\operatorname{SU}(p,q)/S(\operatorname U(p)\times\operatorname U(q))$.
 :::
 
@@ -147,7 +147,7 @@ An @{term:def:orientation-classes/orientation} on the graph is specified by an @
 ### Isotropic Grassmannians and complex structures
 
 :::{.definition #def:hsd-isotropic-grassmannians title="Isotropic Grassmannians" defines="$\operatorname{OGr}_k(V,b)$; sgr-k-v-omega|$\operatorname{SGr}_k(V,\omega)$; Lagrangian Grassmannian; lgr-v-omega|$\operatorname{LGr}(V,\omega)$"}
-For a @{term:def:polarization/nondegenerate} @{term:def:form-axioms} $b$ on $V$, write $\operatorname{OGr}_k(V,b)=\{W\in\operatorname{Gr}_k(V):b|_{W\times W}=0\}$. For an alternating (@def:alternating-form) form $\omega$, use $\operatorname{SGr}_k(V,\omega)$ for the same condition. In symplectic dimension $2n$, $\operatorname{LGr}(V,\omega)=\operatorname{SGr}_n(V,\omega)$ is the @{term:def:hsd-isotropic-grassmannians/lagrangian-grassmannian}.
+For a @{term:def:polarization/nondegenerate} @{term:def:form-axioms} $b$ on $V$, write $\operatorname{OGr}_k(V,b)=\{W\in\operatorname{Gr}_k(V):b|_{W\times W}=0\}$. For an @{term:def:alternating-form/alternating} form $\omega$, use $\operatorname{SGr}_k(V,\omega)$ for the same condition. In symplectic dimension $2n$, $\operatorname{LGr}(V,\omega)=\operatorname{SGr}_n(V,\omega)$ is the @{term:def:hsd-isotropic-grassmannians/lagrangian-grassmannian}.
 :::
 
 :::{.example #ex:hsd-isotropic-models title="Compact models for isotropic Grassmannians"}
@@ -161,7 +161,7 @@ Choose a positive compatible complex structure on $(\mathbb R^{2n},\omega)$. A r
 &\cong\operatorname{Sp}(n)/\operatorname U(n).
 \end{align*}
 
-In the complex case, extend an @{term:def:orthonormal-basis} of a Lagrangian using the standard quaternionic structure to obtain a symplectic unitary @{term:def:based-module}; its @{term:def:group-orbit/stabilizer} is $\operatorname U(n)$.
+In the complex case, extend an @{term:def:orthonormal-basis} of a @{term:def:lagrangian/initial-lagrangian} using the standard quaternionic structure to obtain a symplectic unitary @{term:def:based-module}; its @{term:def:group-orbit/stabilizer} is $\operatorname U(n)$.
 
 For real @{term:def:signature} $(p,q)$ and $k\leq\min(p,q)$, an @{term:def:isotropic-subspace/isotropic} plane is the graph of an isometry between $k$-planes in the positive and negative factors. Consequently
 
@@ -184,15 +184,15 @@ Indeed, a complex @{term:def:isotropic-subspace/isotropic} $k$-plane determines 
 :::{.remark #rmk:hsd-structures-versus-subspaces title="Spaces of compatible structures"}
 - @{term:def:orthogonal-complement/initial-orthogonal} complex structures on $\mathbb R^{2n}$ form $\operatorname O(2n)/\operatorname U(n)$.
 - Quaternionic-linear @{term:def:orthogonal-complement/orthogonal} complex structures on $\mathbb H^n$ form $\operatorname{Sp}(n)/\operatorname U(n)$: conjugate left multiplication by $i$, whose centralizer is $\operatorname U(n)$.
-- Conjugate-linear isometric @{term:def:endomorphism-monoid/involutions} on $\mathbb C^n$ form $\operatorname U(n)/\operatorname O(n)$. Their fixed real subspaces are Lagrangian for the imaginary part of the Hermitian form.
+- Conjugate-linear isometric @{term:def:endomorphism-monoid/involutions} on $\mathbb C^n$ form $\operatorname U(n)/\operatorname O(n)$. Their fixed real subspaces are @{term:def:lagrangian/initial-lagrangian} for the imaginary part of the @{term:def:ring-with-involution/hermitian} form.
 - Conjugate-linear isometries $Q$ on $\mathbb C^{2n}$ with $Q^2=-1$ form $\operatorname U(2n)/\operatorname{Sp}(n)$; these are compatible quaternionic structures.
 - Positive $\omega$-compatible complex structures on $\mathbb R^{2n}$ form $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$, as in @sec-hsd-siegel.
 
-Each quotient follows by taking an @{term:def:orthonormal-basis} adapted to the structure and computing its @{term:def:group-orbit/stabilizer}. In particular, a quaternionic Hermitian vector space needs a specified additional form before an @{term:def:isotropic-subspace/isotropic} Grassmannian is defined.
+Each quotient follows by taking an @{term:def:orthonormal-basis} adapted to the structure and computing its @{term:def:group-orbit/stabilizer}. In particular, a quaternionic @{term:def:ring-with-involution/hermitian} vector space needs a specified additional form before an @{term:def:isotropic-subspace/isotropic} Grassmannian is defined.
 :::
 
 :::{.example #ex:hsd-split-isotropics title="Split Hermitian and skew-Hermitian forms"}
-For $k=\mathbb R,\mathbb C,\mathbb H$, put $U_k(n)=\operatorname O(n),\operatorname U(n),\operatorname{Sp}(n)$ respectively. The @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic-subspaces} for the [split]{.other-sense} Hermitian form with matrix $D_n$ on $k^{2n}$ form
+For $k=\mathbb R,\mathbb C,\mathbb H$, put $U_k(n)=\operatorname O(n),\operatorname U(n),\operatorname{Sp}(n)$ respectively. The @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic-subspaces} for the [split]{.other-sense} @{term:def:ring-with-involution/hermitian} form with matrix $D_n$ on $k^{2n}$ form
 
 \begin{align*}
 \frac{U_k(n)\times U_k(n)}{\Delta U_k(n)}\cong U_k(n).
@@ -214,7 +214,7 @@ Let $\operatorname{Sym}_n(\mathbb R)=\{A:A^{\mathsf t}=A\}$ and $\operatorname{H
 \operatorname{Herm}_{n,1}^+(\mathbb C)&\cong\operatorname{SL}(n,\mathbb C)/\operatorname{SU}(n).
 \end{align*}
 
-Surjectivity follows from the positive square root; the displayed compact @{term:def:group/groups} are the @{term:def:group-orbit/stabilizers} of $I_n$. Here positivity includes symmetry or Hermitian symmetry. The real dimension of $\operatorname{Sym}_{n,1}^+(\mathbb R)$ is $n(n+1)/2-1$: @{term:def:form-axioms/symmetric} matrices have $n(n+1)/2$ independent entries, and the derivative of determinant at $I_n$ is the nonzero trace functional.
+Surjectivity follows from the positive square root; the displayed compact @{term:def:group/groups} are the @{term:def:group-orbit/stabilizers} of $I_n$. Here positivity includes symmetry or @{term:def:hsd-symmetric-space/hermitian} symmetry. The real dimension of $\operatorname{Sym}_{n,1}^+(\mathbb R)$ is $n(n+1)/2-1$: @{term:def:form-axioms/symmetric} matrices have $n(n+1)/2$ independent entries, and the derivative of determinant at $I_n$ is the nonzero trace functional.
 
 :::{.example #ex:hsd-classical-pairs title="Classical symmetric pairs"}
 The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
@@ -229,7 +229,7 @@ The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
 | CI | $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$ | $\operatorname{Sp}(n)/\operatorname U(n)$ |
 | CII | $\operatorname{Sp}(p,q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ | $\operatorname{Sp}(p+q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ |
 
-The Hermitian families are AIII, DIII, CI, and BDI when one signature [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with [maximal]{.other-sense} compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with [maximal]{.other-sense} compact locally $E_6\times\operatorname U(1)$. Their compact [duals]{.other-sense} use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
+The @{term:def:hsd-symmetric-space/hermitian} families are AIII, DIII, CI, and BDI when one signature [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with [maximal]{.other-sense} compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with [maximal]{.other-sense} compact locally $E_6\times\operatorname U(1)$. Their compact [duals]{.other-sense} use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
 :::
 
 ## Hyperbolic models {#sec-hsd-hyperbolic}
@@ -262,7 +262,7 @@ The full isometry @{term:def:group/group} is the sheet-preserving subgroup $\ope
 
 ![A positive cone and one normalized sheet in $\mathbb R^{1,2}$.](/rendered/fig_hyperboloid_sheet.png){#fig-hyperboloid-cone-sheet}
 
-Stereographic projection from $(-1,0,\ldots,0)$ gives the Poincaré ball
+Stereographic projection from $(-1,0,\ldots,0)$ gives the [Poincaré]{.other-sense} ball
 model. With $x=(x_0,x_1,\ldots,x_n)\in H^+$, its map and inverse are
 $$
 \phi(x)=\frac{(x_1,\ldots,x_n)}{1+x_0}\in B^n,
@@ -272,7 +272,7 @@ $$
 The hyperboloid equation gives $\lVert\phi(x)\rVert<1$ and verifies the
 inverse formula. In this model geodesics are diameters or circular arcs
 @{term:def:orthogonal-complement/orthogonal} to $\partial B^n$. Central projection $x\mapsto(x_1,\ldots,x_n)/x_0$
-instead gives the @{term:def:hyperbolic-model/projective} (Klein) ball model; it is not the Poincaré
+instead gives the @{term:def:hyperbolic-model/projective} (Klein) ball model; it is not the [Poincaré]{.other-sense}
 projection.
 :::
 
@@ -289,16 +289,16 @@ The following models are diffeomorphic, with invariant metrics matched by a scal
 \end{align*}
 
 The Cayley transform $z\mapsto(z-i)/(z+i)$ gives the unit disc, also $\mathbb H_{\mathbb C}^1\cong\operatorname{SU}(1,1)/S(\operatorname U(1)\times\operatorname U(1))$.
-Among the spaces $\operatorname{SL}(n,\mathbb R)/\operatorname{SO}(n)$ with $n\geq2$, only $n=2$ is @{term:def:hsd-symmetric-space/hermitian-symmetric}: the @{term:def:irreducible-closed-subset/irreducible} Hermitian families in @rmk:hsd-type-dictionary contain the rank-one coincidence $AI_2\cong CI_1$, but no higher-rank $AI_n$ [@Hel01, §X.6.3 and Table V].
+Among the spaces $\operatorname{SL}(n,\mathbb R)/\operatorname{SO}(n)$ with $n\geq2$, only $n=2$ is @{term:def:hsd-symmetric-space/hermitian-symmetric}: the @{term:def:irreducible-closed-subset/irreducible} @{term:def:hsd-symmetric-space/hermitian} families in @rmk:hsd-type-dictionary contain the rank-one coincidence $AI_2\cong CI_1$, but no higher-rank $AI_n$ [@Hel01, §X.6.3 and Table V].
 :::
 
 :::{.example #ex:hsd-one-dimensional title="The disc, projective line, and flat quotients"}
-On $\mathfrak H_1=\{x+iy:y>0\}$, the metric $y^{-2}(dx^2+dy^2)$ has curvature $-1$. The holomorphic isometry $z\mapsto-1/z$ fixes $i$ in isolation; conjugating it by the transitive $\operatorname{PSL}(2,\mathbb R)$ action gives a symmetry at every point. Under the Cayley transform the symmetry at $0\in\mathbb D$ is $z\mapsto-z$. Explicitly,
+On $\mathfrak H_1=\{x+iy:y>0\}$, the metric $y^{-2}(dx^2+dy^2)$ has [curvature]{.other-sense} $-1$. The holomorphic isometry $z\mapsto-1/z$ fixes $i$ in isolation; conjugating it by the transitive $\operatorname{PSL}(2,\mathbb R)$ action gives a symmetry at every point. Under the Cayley transform the symmetry at $0\in\mathbb D$ is $z\mapsto-z$. Explicitly,
 
 \begin{align*}
 \operatorname{SU}(1,1)&=\Bqty{\begin{pmatrix}a&b\\\bar b&\bar a\end{pmatrix}:|a|^2-|b|^2=1},&
 \begin{pmatrix}a&b\\\bar b&\bar a\end{pmatrix}\cdot z&=\frac{az+b}{\bar bz+\bar a}.
 \end{align*}
 
-The complex @{term:def:projective-morphism-of-schemes/projective} line, with a Fubini–Study metric scaled to make $\mathbb P^1(\mathbb C)\cong S^2$ the unit round sphere, is the compact counterpart. Its holomorphic isometry $[z_0:z_1]\mapsto[z_0:-z_1]$ fixes $[1:0]$ in isolation; $\operatorname{PSU}(2)\cong\operatorname{SO}(3)$ moves this symmetry to every point. Finally, $\mathbb C^m/\Lambda$ is of @{term:def:euclidean-coxeter-system/initial-euclidean} type: translations are transitive and $[z]\mapsto[2a-z]$ is the symmetry at $[a]$ [@Viv14, Example 2.6].
+The complex @{term:def:projective-morphism-of-schemes/projective} line, with a Fubini–Study metric scaled to make $\mathbb P^1(\mathbb C)\cong S^2$ the unit round @{term:def:path-connectedness/sphere}, is the compact counterpart. Its holomorphic isometry $[z_0:z_1]\mapsto[z_0:-z_1]$ fixes $[1:0]$ in isolation; $\operatorname{PSU}(2)\cong\operatorname{SO}(3)$ moves this symmetry to every point. Finally, $\mathbb C^m/\Lambda$ is of @{term:def:euclidean-coxeter-system/initial-euclidean} type: translations are transitive and $[z]\mapsto[2a-z]$ is the symmetry at $[a]$ [@Viv14, Example 2.6].
 :::

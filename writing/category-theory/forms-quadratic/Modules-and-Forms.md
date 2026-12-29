@@ -1,12 +1,12 @@
 # Modules and base change {#sec-module-categories}
 
-Fix a commutative ring $R$.
+Fix a @{term:def:operation-axioms/commutative} ring $R$.
 
 ::: {.definition #def:modules-over-ring title="Left modules" defines="$A\text{-}\mathbf{Mod}$; left-a--module|left $A$-module"}
 For a ring $A$, a @{term:def:modules-over-ring/left-a--module} is an abelian @{term:def:group/group} $M$ with an action $A\times M\to M$ satisfying the distributive laws in both variables, $(ab)x=a(bx)$, and $1x=x$. Write $A\text{-}\mathbf{Mod}$ for the category of these modules and action-preserving additive maps.
 :::
 
-::: {.definition #def:right-module title="Right modules" defines="right module; right-a--module|right $A$-module"}
+::: {.definition #def:right-module title="Right modules" defines="right module; right-a--module|right $A$-module; right modules"}
 A @{term:def:right-module/right-a--module} is a left module over the opposite ring $A^{\opop}$ (@def:modules-over-ring).
 :::
 
@@ -32,7 +32,7 @@ For $M\in A\text{-}\mathbf{Mod}$ and $N\in B\text{-}\mathbf{Mod}$, a $B$-linear 
 :::
 
 ::: {.definition #def:module-base-change title="Base change of a bilinear map" defines="base change of a bilinear map; b-b|$b_B$; base-change|base change; initial-base-change|Base change"}
-Let $\varphi\colon A\to B$ be a homomorphism of commutative rings and $b\colon M\tensor_A M\to W$ an $A$-linear map. The @{term:def:module-base-change/base-change} $b_B$ is the composite
+Let $\varphi\colon A\to B$ be a homomorphism of @{term:def:operation-axioms/commutative} rings and $b\colon M\tensor_A M\to W$ an $A$-linear map. The @{term:def:module-base-change/base-change} $b_B$ is the composite
 $$
 (B\tensor_A M)\tensor_B(B\tensor_A M)
 \xrightarrow{\ \sim\ }B\tensor_A(M\tensor_A M)
@@ -61,15 +61,17 @@ An $R$-module $M$ is @{term:def:projective-module/projective} if it is a direct 
 An $R$-module is @{term:def:finitely-generated-projective-module} if it is @{term:def:module-subcategories} and @{term:def:projective-module/projective}.
 :::
 
-::: {.definition #def:torsion-module title="Torsion modules over an integral domain" defines="torsion module; torsion|torsion"}
+::: {.definition #def:torsion-module title="Torsion modules over an integral domain" defines="torsion module; torsion|torsion; torsion element; initial-torsion|Torsion"}
 Suppose $R$ is an integral [domain]{.other-sense}. An $R$-module is @{term:def:torsion-module/torsion} if each of its elements is annihilated by some nonzero element of $R$.
+
+An element $m$ so annihilated is a @{term:def:torsion-module/torsion-element}. For abelian @{term:def:group/groups}, viewed as $\mathbb Z$-modules, these are the elements of finite order. In particular a line bundle is @{term:def:torsion-module/torsion} in the Picard @{term:def:group/group} if some positive tensor power is trivial.
 :::
 
 ::: {.definition #def:torsion-free-module title="Torsion-free modules over an integral domain" defines="torsion-free module; torsion-free|torsion-free"}
 Suppose $R$ is an integral [domain]{.other-sense}. An $R$-module is @{term:def:torsion-free-module/torsion-free} if multiplication by each nonzero element of $R$ is @{term:def:injective-map/injective}.
 :::
 
-Each property is invariant under module @{term:def:isomorphism-of-objects/isomorphisms} and hence specifies a @{term:def:replete-subcategory/replete} @{term:def:subcategory}. For a general ring, a torsion subcategory requires a specified torsion theory.
+Each property is invariant under module @{term:def:isomorphism-of-objects/isomorphisms} and hence specifies a @{term:def:replete-subcategory/replete} @{term:def:subcategory}. For a general ring, a @{term:def:torsion-module/torsion} subcategory requires a specified @{term:def:torsion-module/torsion} theory.
 
 ::: {.definition #def:based-module title="Bases" defines="basis; based module; bas-i-m|$\operatorname{Bas}_I(M)$; r-mod-bas-i|$R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$; u-bas|$U_{\mathrm{bas}}$; based-modules|based modules; bases|bases; based"}
 

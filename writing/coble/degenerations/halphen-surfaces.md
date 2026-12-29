@@ -6,7 +6,7 @@ part of the data. A fibration with a section is called Jacobian.
 ::: {.proposition #prop:halphen-surface-fibres title="Fibres of Halphen surfaces"}
 
 A @{term:def:relatively-minimal-fibration/relatively-minimal} @{term:def:halphen-surface-index} $V$ is a Halphen surface of @{term:def:halphen-surface-index/index} $n$ if the class of its @{term:def:base-scheme/fibre} is $-nK_V$.
-Every @{term:def:relatively-minimal-fibration/relatively-minimal} rational elliptic surface is a Halphen surface of some @{term:def:halphen-surface-index/index} $n$.
+Every @{term:def:relatively-minimal-fibration/relatively-minimal} @{term:def:halphen-surface-index} is a Halphen surface of some @{term:def:halphen-surface-index/index} $n$.
 
 1. A Halphen surface of @{term:def:halphen-surface-index/index} $1$ is a Jacobian @{term:def:halphen-surface-index}: its fibration has no @{term:def:multiple-fibre/multiple-fibres}, equivalently it has a section.
 
@@ -46,15 +46,15 @@ after interchanging the half-fibres if necessary [@CD89].
 Distinct smooth integral members have no common component, so their zero @{term:def:intersection-number-divisor-curve/intersection-number} rules out @{term:def:base-point-linear-system/base-points}.
 The general member is connected, hence the pencil gives a genus-one fibration.
 Over $\CC$ the surface is classical and [@CDL25, Proposition 2.2.8 and Corollary 2.2.9] give exactly two double @{term:def:base-scheme/fibres}.
-Since $2F_1\sim2F_2$, the difference is torsion.
+Since $2F_1\sim2F_2$, the difference is @{term:def:torsion-module/torsion}.
 The half-fibres are distinct and each has a zero-dimensional @{term:def:linear-system-divisors/linear-system}, so the difference is nonzero.
-The only such torsion class is $K_Z$ by @prop:enriques-cohomology.
+The only such @{term:def:torsion-module/torsion} class is $K_Z$ by @prop:enriques-cohomology.
 :::
 
 ## Singular fibres and local monodromy {#sec-kodaira-fibres-monodromy}
 
 For a @{term:def:relatively-minimal-fibration/relatively-minimal} complex [elliptic]{.other-sense} surface with section, choose a
-@{term:def:based-module} of the first homology of a nearby smooth @{term:def:base-scheme/fibre}. The local monodromy
+@{term:def:based-module} of the first @{term:def:homology/homology} of a nearby smooth @{term:def:base-scheme/fibre}. The local monodromy
 around a singular @{term:def:base-scheme/fibre} is then an $\mathrm{SL}_2(\bZ)$ conjugacy class.
 Representatives and the corresponding affine Dynkin types of reducible
 @{term:def:base-scheme/fibres} are as follows [@Mir89, Lecture II, Table (II.3.1), and Lecture VI,
@@ -76,20 +76,20 @@ The $I_1$ @{term:def:base-scheme/fibre} is an @{term:def:irreducible-closed-subs
 cycle of $n$ rational curves, with $I_2$ having two intersection points.
 The $III$ @{term:def:injective-map/fibre} has two tangent components and the $IV$ @{term:def:base-scheme/fibre} has three
 components meeting at one point [@Mir89, Lecture II, Table (II.3.1)].
-Changing the homology @{term:def:based-module} conjugates every displayed matrix.
+Changing the @{term:def:homology/homology} @{term:def:based-module} conjugates every displayed matrix.
 
 ::: {.question #qst:genus-one-monodromy-types title="How does the genus-one degeneration classification read directly from $M\in\mathrm{SL}_2(\ZZ)$?"}
 Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a @{term:def:base-scheme/base-change} $t=u^e$ making $M^e$ unipotent, what is the @{term:def:nilpotency-index} of $N=\log(M^e)$? Within each resulting type, which powers of the modular generators $S$, $ST$, or $T$, with which central sign, represent the integral conjugacy class of the original $M$?
 :::
 
 ::: {.example #ex:genus-one-monodromy-powers title="The Kodaira matrices as powers of modular generators"}
-Use the homology @{term:def:based-module} and loop [orientation]{.other-sense} of the Kodaira table above. Put
+Use the @{term:def:homology/homology} @{term:def:based-module} and loop [orientation]{.other-sense} of the Kodaira table above. Put
 $$
 S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
 T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
 R=ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix}.
 $$
-Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first homology of the [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. For [comparison]{.other-sense}, in a Kulikov degeneration of @{term:def:k3-surface/k3-surfaces} the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
+Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first @{term:def:homology/homology} of the [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. For [comparison]{.other-sense}, in a Kulikov degeneration of @{term:def:k3-surface/k3-surfaces} the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
 
 | @{term:def:nilpotency-index/initial-nilpotency-index} of $N$ | Representative of $M$ | Kodaira @{term:def:base-scheme/fibre}, in the same order |
 | --- | --- | --- |
@@ -99,7 +99,7 @@ Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\
 | $1$ | $R^{-2},\ R^2$ | $IV,\ IV^*$ |
 | $2$ | $T^n,\ -T^n$ for $n>0$ | $I_n,\ I_n^*$ |
 
-For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nilpotency-index} one. For $M=\pm T^n$, write $E=T-I$. Since $E^2=0$, one has $\log(T^n)=nE$ and $\log((-T^n)^2)=2nE$. Both have @{term:def:nilpotency-index} two. Before @{term:def:base-scheme/base-change}, the trace distinguishes the signs. The @{term:def:index} of $(M\mp I)\ZZ^2$ in its saturation is $n$ for $M=\pm T^n$, so integral conjugacy also @{term:def:group-orbit/preserves} the shear parameter.
+For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nilpotency-index} one. For $M=\pm T^n$, write $E=T-I$. Since $E^2=0$, one has $\log(T^n)=nE$ and $\log((-T^n)^2)=2nE$. Both have @{term:def:nilpotency-index} two. Before @{term:def:base-scheme/base-change}, the trace distinguishes the signs. The @{term:def:index} of $(M\mp I)\ZZ^2$ in its @{term:def:saturation} is $n$ for $M=\pm T^n$, so integral conjugacy also @{term:def:group-orbit/preserves} the shear parameter.
 :::
 
 ::: {.proposition #prop:terminal-coble-halphen-blowup title="Terminal Coble surfaces as blowups of Halphen surfaces"}

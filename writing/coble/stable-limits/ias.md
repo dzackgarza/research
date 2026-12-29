@@ -2,7 +2,7 @@
 
 ## Singularities and divisor data {#sec-ias-singularities-divisors}
 
-The integral-affine spheres are oriented: transition functions away from the singularities
+The integral-affine @{term:def:singular-integral-affine-surface/spheres} are oriented: transition functions away from the singularities
 belong to $\operatorname{SL}_2(\bZ)\ltimes\RR^2$
 [@ABE22, Definition 5.1] (@def:singular-integral-affine-surface).
 
@@ -12,7 +12,7 @@ An @{term:def:singular_ias} is an integral-affine @{term:def:closed-cone/cone} g
 by the @{term:def:ias-pseudofan} $\mathcal F(V,D)$ of an @{term:def:anticanonical-pair}
 (@def:ias-pseudofan), together with the following ray data. Choose a
 representative after corner blow-ups and a sequence of successively
-contractible $(-1)$-curves outside its boundary whose contraction gives
+[contractible]{.other-sense} $(-1)$-curves outside its boundary whose contraction gives
 a toric pair. Record, with multiplicity, the rays corresponding to the
 @{term:def:anticanonical-pair/boundary-components} meeting those exceptional curves. An @{term:def:isomorphism-of-objects/isomorphism}
 of two such singularities is an affine @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:closed-cone/cone} germs
@@ -21,20 +21,20 @@ same deformation type of @{term:def:anticanonical-pair} after corner blow-ups
 [@ABE22, Definitions 5.8--5.10].
 :::
 
-Thus an integral-affine sphere in this chapter has both the underlying
+Thus an integral-affine @{term:def:singular-integral-affine-surface/sphere} in this chapter has both the underlying
 structure of @def:singular-integral-affine-surface and the local
 singularity data of @def:singular_ias [@ABE22, Definition 5.11]. A Type
 III Kulikov central @{term:def:base-scheme/fiber} supplies these data through its component
-@{term:def:anticanonical-pair/anticanonical-pairs}. Conversely, a unit-lattice-triangulated sphere
+@{term:def:anticanonical-pair/anticanonical-pairs}. Conversely, a unit-lattice-triangulated @{term:def:singular-integral-affine-surface/sphere}
 determines the central @{term:def:base-scheme/fiber} only up to topologically trivial
 deformations; the gluing parameters remain to be specified
 [@ABE22, Theorem 5.16; @AE22, Construction 6.15]. The total singularity
-charge is $24$, independently of the number of singular points
+@{term:def:charge} is $24$, independently of the number of singular points
 [@AE23, Proposition 3.8]; see [Type III spheres](#sec-type-iii-ias).
 
 ::: {.definition #def:integral-affine-divisor title="Integral-affine divisor" defines="integral-affine divisor; unhyphenated|integral affine divisor; r-ia|$R_{\IA}$"}
 
-Let $B$ be an integral-affine sphere with the singularity data above.
+Let $B$ be an integral-affine @{term:def:singular-integral-affine-surface/sphere} with the singularity data above.
 An @{term:def:integral-affine-divisor} $R_{\IA}$ consists of:
 
 1. A finite graph in $B$ with rational-slope line segments as @{term:def:facet-maximal-face/edges}
@@ -90,13 +90,13 @@ $$
 [@AET23, proof of Theorem 2.43]. The volume is the sum of the
 normalized volumes of the triangles in the chosen integral affine
 triangulation. It varies with the degeneration and @{term:def:numerical-polarization/polarization}; the
-fixed total singularity charge $24$ is a different quantity.
+fixed total singularity @{term:def:charge} $24$ is a different quantity.
 
 For an @term:def:integral-affine-divisor on this generic $B$, the
-weighted @{term:def:facet-maximal-face/edges} lift to Lagrangian cylinders in the [torus]{.other-sense} fibration.
-The local closing construction gives a Lagrangian visible surface
+weighted @{term:def:facet-maximal-face/edges} lift to [Lagrangian]{.other-sense} cylinders in the [torus]{.other-sense} fibration.
+The local closing construction gives a @{term:def:lagrangian/initial-lagrangian} visible surface
 $\Sigma_{R_{\mathrm{IA}}}$. The choice of closing chains changes its
-homology class only by a multiple of $f$, so it defines a class in
+@{term:def:homology/homology} class only by a multiple of $f$, so it defines a class in
 $f^\perp/\bZ f$. If a line bundle $\mathcal L$ on the Kulikov family
 induces $R_{\mathrm{IA}}$, the same diffeomorphism identifies this
 visible-surface class with $c_1(\mathcal L_t)$ in
@@ -106,11 +106,11 @@ Near a Type III cusp, [@AET23, Proposition 3.2] says that the @{term:def:period-
 translate of the cocharacter $t\mapsto t^\lambda$ in the boundary
 [torus]{.other-sense} $(I^\perp/I)\otimes\CC^*$. In [torus]{.other-sense} coordinates this means a
 leading term $c\,t^\lambda$ with a holomorphic correction tending to
-the identity as $t\to0$. This is the nilpotent @{term:def:group-orbit/orbit} approximation;
+the identity as $t\to0$. This is the [nilpotent]{.other-sense} @{term:def:group-orbit/orbit} approximation;
 the translate $c$ records limiting @{term:def:period-map/period} data, and the cocharacter
 $\lambda$ records the monodromy direction.
 
-At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts freely on the Type III @{term:def:singular-integral-affine-surface/integral-affine-sphere} by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its @{term:def:period-map/period} condition, are given in [@AEGS25, Thm. 4.6]; the @{term:def:ksba-compactification/stable-pair} follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
+At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts freely on the Type III @{term:def:singular-integral-affine-surface/integral-affine-sphere} by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same @{term:def:charge} upstairs, so the quotient has total @{term:def:charge} $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its @{term:def:period-map/period} condition, are given in [@AEGS25, Thm. 4.6]; the @{term:def:ksba-compactification/stable-pair} follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
 
 ## Symington polytopes and the mirror construction {#sec-symington-polytopes}
 
@@ -154,7 +154,7 @@ In the specific [mirror]{.other-sense} construction of [@AEGS25, §4.2], the cho
 [mirror]{.other-sense} @{term:def:lattice/lattice} and roots $\alpha_i$ give intersection coordinates
 $\ell_i=\lambda\cdot\alpha_i$. The notation $P(\lambda)$ refers to
 the @{term:def:symington_polytope} made from that [mirror]{.other-sense} surface and its chosen
-@{term:def:toric-model-anticanonical}. The associated sphere is obtained by the prescribed
+@{term:def:toric-model-anticanonical}. The associated @{term:def:singular-integral-affine-surface/sphere} is obtained by the prescribed
 boundary gluing
 $$
 B(\lambda)=P(\lambda)\union_{\varphi}P(\lambda)^{\opop}.
@@ -163,7 +163,7 @@ Here $\varphi$ is the boundary identification in the construction;
 both it and the divisor data $R_{\IA}$ must be specified. In the
 ramification construction the equator supports the divisor, with
 weights supplied by the @{term:def:numerical-polarization/polarization} (see [@AE22, §7; @AEGS25, §4.2]).
-The equivariant Kulikov and @{term:def:coble-divisor-model/divisor-models} realizing these spheres
+The equivariant Kulikov and @{term:def:coble-divisor-model/divisor-models} realizing these @{term:def:singular-integral-affine-surface/spheres}
 use the realization and @{term:def:period-map/period} arguments of [@AE22, Theorem 8.3] and
 [@AEGS25, Theorems 4.4 and 4.6]. The
 [mirror-lattice comparison](#sec-mirror-lattices-half-twist) below
@@ -202,13 +202,13 @@ A combinatorial @{term:def:kulikov-model} whose @{term:def:dual-complex} is $B_3
 \pic {object=ias/sterk3-ias};
 \end{tikzpicture}
 
-The integral affine structure $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13], drawn in the plane: five integral affine singularities are marked with their charges, solid segments are the @{term:def:facet-maximal-face/edges} of the triangulation of the shaded region, and dashed segments are the @{term:def:lattice/lattice} lines outside it.
+The integral affine structure $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13], drawn in the plane: five integral affine singularities are marked with their @{term:def:charge/charges}, solid segments are the @{term:def:facet-maximal-face/edges} of the triangulation of the shaded region, and dashed segments are the @{term:def:lattice/lattice} lines outside it.
 :::
 
 ::: {#fig-ias2-disc-slice .figure}
 \input{tikz/fig_ias2_construction.tex}
 
-The integral affine disc $P(\lambda)$, one hemisphere of the sphere $B(\lambda)$, with the outward rays at its boundary points.
+The integral affine disc $P(\lambda)$, one hemisphere of the @{term:def:singular-integral-affine-surface/sphere} $B(\lambda)$, with the outward rays at its boundary points.
 :::
 
 ::: {#fig-ias2-disc .figure}
@@ -220,7 +220,7 @@ The integral affine disc $\bD^2$.
 ::: {#fig-geometric-degeneration .figure}
 \input{tikz/fig_geometric_degeneration.tex}
 
-A triangulated integral affine polytope with its charge distribution, in the directions $(2,2)$ and $(3,-3)$.
+A triangulated integral affine polytope with its @{term:def:charge} [distribution]{.other-sense}, in the directions $(2,2)$ and $(3,-3)$.
 :::
 
 ::: {#fig-symington-16gon .figure}
@@ -254,7 +254,7 @@ sum vanish.
 ::: {#fig-ias-v3-st-2 .figure}
 \input{tikz/fig_ias_v3_sterk_2.tex}
 
-The horizontal assignment for $(18,0,0)_1$ has ten labels and includes
+The [horizontal]{.other-sense} assignment for $(18,0,0)_1$ has ten labels and includes
 the additional vector $w$ from the Heegner move used to close the polygon.
 :::
 
@@ -267,11 +267,11 @@ The diagonal assignment for $(18,2,0)_1$ has twelve labels.
 ::: {#fig-ias-v3-st-4 .figure}
 \input{tikz/fig_ias_v3_sterk_4.tex}
 
-The horizontal assignment for $(18,2,0)_1$ has eleven @{term:def:group-orbit/orbits}: nine on the
+The [horizontal]{.other-sense} assignment for $(18,2,0)_1$ has eleven @{term:def:group-orbit/orbits}: nine on the
 outer cycle and two in the interior. Requiring the half-polygon's vector
 sum to lie on the symmetry axis imposes one linear condition, giving a
 ten-dimensional space of formal [length]{.other-sense} assignments. The drawing
-records alternating @{term:def:facet-maximal-face/edge} weights.
+records [alternating]{.other-sense} @{term:def:facet-maximal-face/edge} weights.
 :::
 
 ::: {#fig-ias-v3-st-5 .figure}
@@ -279,7 +279,7 @@ records alternating @{term:def:facet-maximal-face/edge} weights.
 
 A twelve-label assignment for cusp $5$. The drawing highlights the
 even-numbered outer vertices and labels the odd-numbered ones; the
-proposed lattice involution places the odd-numbered root vectors in
+proposed @{term:def:lattice-involutions-k3} places the odd-numbered root vectors in
 the negative eigenspace.
 :::
 
@@ -293,13 +293,13 @@ into @{term:def:singular-integral-affine-surface/integral-affine-spheres} with a
 For cusp $2$, which choices of the additional vector $w$ from the
 Heegner move close the polygon and satisfy the @{term:def:lattice/lattice} conditions?
 For cusp $3$, what are the closure equations and the dimension of the
-resulting family? For cusp $4$, are the alternating @{term:def:facet-maximal-face/edge} weights
+resulting family? For cusp $4$, are the [alternating]{.other-sense} @{term:def:facet-maximal-face/edge} weights
 compatible with polygon closure and the @{term:def:enriques-surface/enriques-involution}, and
 which of the ten-dimensional formal [length]{.other-sense} assignments admit
 geometric realizations?
 
 For cusp $5$, which marked vertices survive in the positive eigenspace
-of the ambient lattice involution, and how do the highlighted
+of the ambient @{term:def:lattice-involutions-k3}, and how do the highlighted
 even-numbered and labelled odd-numbered vertices correspond to that
 eigenspace?
 :::
@@ -413,7 +413,7 @@ $$
 L_e=e^\perp/\ZZ e,\qquad
 G_e=\operatorname{im}\qty{\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)}.
 $$
-The @{term:def:numerical-polarization/polarization} and level conditions are already part of $\Gamma$. Fix the integral monodromy invariant $\lambda\in L_e$ and the additional marked root $r\in L_e$, with $\lambda\cdot r=0$, and define the full @{term:def:group-orbit/stabilizer} of these marked cusp data by
+The @{term:def:numerical-polarization/polarization} and level conditions are already part of $\Gamma$. Fix the integral monodromy invariant $\lambda\in L_e$ and the additional @{term:def:coble-marked-root/marked-root} $r\in L_e$, with $\lambda\cdot r=0$, and define the full @{term:def:group-orbit/stabilizer} of these marked cusp data by
 $$
 G_{e,\lambda,r}=\{g\in G_e:g\lambda=\lambda,\ gr=r\}.
 $$
@@ -424,7 +424,7 @@ $$
 G_{e,\lambda,r}\longrightarrow
 \operatorname{Aut}_{\mathrm{IA}}(B,R_{\mathrm{IA}},\mathcal G_r),
 $$
-where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed @{term:def:lattice/lattice} action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full @{term:def:group-orbit/stabilizer} action under the [mirror]{.other-sense} and specialization [comparisons]{.other-sense}. Determine its @{term:def:kernel-cokernel} and whether its @{term:def:codomain-of-a-map/image} is finite.
+where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected @{term:def:coble-integral-affine-tuple/full-lift} compatibly with the prescribed @{term:def:lattice/lattice} action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full @{term:def:group-orbit/stabilizer} action under the [mirror]{.other-sense} and specialization [comparisons]{.other-sense}. Determine its @{term:def:kernel-cokernel} and whether its @{term:def:codomain-of-a-map/image} is finite.
 
 For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite @{term:def:base-scheme/base-change} and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
 

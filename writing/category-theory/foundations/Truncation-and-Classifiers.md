@@ -12,7 +12,7 @@ Let $U\colon\mcs\to\mcc$ be a forgetful functor.
 
 - If $U$ is @{term:def:faithful-functor/faithful}, it describes at most @{term:def:property-structure-stuff/structure-on-objects} of $\mcc$.
 
-- A general $U$ may forget stuff [@BS07, §2; @nlab:stuff_structure_property].
+- A general $U$ may forget @{term:def:property-structure-stuff/stuff} (see [@BS07, §2; @nlab:stuff_structure_property]).
 
 Repleteness is separate from these conditions.
 If $U$ is @{term:def:faithful-functor/fully-faithful}, then it induces an @{term:def:equivalence-of-objects} from $\mcs$ to its @{term:def:replete-subcategory/replete} full @{term:def:replete-subcategory/essential-image} in $\mcc$.
@@ -64,7 +64,7 @@ The @{term:def:axiom-through-functor} along $F$ is the upper left category in th
 \mathcal D \arrow[r,"F"'] & \mathcal C
 \end{tikzcd}
 
-If $U$ is a @{term:def:replete-subcategory/replete} full inclusion, it is an isofibration, and the strict @{term:def:pullback-square} presents this pseudo-pullback up to @{term:def:equivalence-of-objects} (@sec-pullback-cat).
+If $U$ is a @{term:def:replete-subcategory/replete} full inclusion, it is an isofibration, and the [strict]{.other-sense} @{term:def:pullback-square} presents this pseudo-pullback up to @{term:def:equivalence-of-objects} (@sec-pullback-cat).
 Its objects are exactly the $D\in\mcd$ for which $F(D)$ satisfies the stated property.
 :::
 
@@ -98,7 +98,7 @@ Categories of algebras instead use operations and structure-preserving @{term:de
 
 ## Equations and coherence {#sec-filled-diagrams}
 
-An equation between terms is equality of two parallel @{term:def:cells/morphisms} obtained by composing the specified operations.
+An equation between terms is equality of two @{term:def:globular-boundary/parallel} @{term:def:cells/morphisms} obtained by composing the specified operations.
 In a 2-category, a weak version may instead include a chosen @{term:def:equivalence-of-categories/invertible} 2-cell between the composites; its coherence laws are further equations between 2-cells.
 
 An operad $\mathcal O$ specifies operations, symmetric-group actions, units, and composition.

@@ -143,7 +143,7 @@ Let $d\geq 1$ and let $\mathcal G(d)$ be the genus of $\langle -2d\rangle\oplus 
 
 ::: {.proof}
 Primitivity in the @{term:def:dualizable-object/dual} says that the pairing map $\lkttd\to E^*$ is onto.
-Choose dual vectors and subtract integral combinations of a @{term:def:based-module} of $E$ to kill their Gram matrix, using evenness on the diagonal.
+Choose @{term:def:lattice-discriminant-class/dual-vectors} and subtract integral combinations of a @{term:def:based-module} of $E$ to kill their Gram matrix, using evenness on the diagonal.
 This @{term:def:lattice-split/splits} off $U^2$ with residual @{term:def:lattice/lattice} $E^\perp/E$.
 The genus and the converse realization are [@Sca87, equation (5.0.1)].
 The rank-twenty-four assertion is the Niemeier classification in [@Sca87, Theorem 3.5.1], including the rootless case.

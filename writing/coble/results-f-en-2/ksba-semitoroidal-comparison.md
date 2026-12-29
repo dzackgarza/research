@@ -23,15 +23,15 @@ of @{term:def:semitoroidal-compactification/semifans}, one for each $0$-cusp of 
 
 The proof is [@AEGS25, proof of Thm. 5.9].
 For a @{term:def:recognizable-divisor} $R$, the normalization of the @{term:def:ksba-compactification/ksba-compactification} of K3 pairs $(X, \eps R)$ is semitoroidal (@thm:recognizable-semitoroidal).
-The ramification divisor of a nonsymplectic @{term:def:endomorphism-monoid/involution} is recognizable (@ex:recognizable-divisors; [@AEH24, Thm. 3.24]).
+The ramification divisor of a nonsymplectic @{term:def:endomorphism-monoid/involution} is @{term:def:recognizable-divisor/recognizable} (@ex:recognizable-divisors; [@AEH24, Thm. 3.24]).
 For $\fttz$ the @{term:def:semitoroidal-compactification/semifan} of this compactification is the ramification @{term:def:semitoroidal-compactification/semifan} $\semifan{F}_{\ram}$ [@AE22, Thm. 9.10].
 
 Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ in $\ksbacpt{\fttz}$.
 The @{term:def:ksba-compactification/stable} K3 family and its @{term:def:enriques-surface/enriques-involution} are defined over the normalized stack $\mathfrak E$ with coarse space $B^\nu$ in @prop:enriques-involution-extends. The same proposition gives the coarse classifying @{term:def:cells/morphism} $\normalize{B}\to\ksbacpt{\fentwo}$.
 The normalization $\normalize{B}$ is the @{term:def:semitoroidal-compactification} induced by $\semifan{F}_{\ram}$ (@prop:normalized-nl-closure-semitoroidal), with the collection $\semitorfan$ of @prop:enriques-semifan-coarsening [@AEGS25, Def. 5.3, Lem. 5.5].
 
-By @prop:enriques-semifan-coarsening(1,2), finiteness of the classifying @{term:def:cells/morphism} follows once the @{term:def:maximal-cone-of-fan/maximal-cones} of the coarsening $\semifan{G}_k$ are the @{term:def:maximal-cone-of-fan/maximal-cones} of $\semifan{F}_k$.
-If the coarsening were strict, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the [maximal]{.other-sense} number of double curves.
+By @prop:enriques-semifan-coarsening(1,2), finiteness of the classifying @{term:def:cells/morphism} follows once the @{term:def:maximal-cone-of-fan/maximal-cones} of the @{term:def:refinement-coarsening-of-fan/coarsening} $\semifan{G}_k$ are the @{term:def:maximal-cone-of-fan/maximal-cones} of $\semifan{F}_k$.
+If the @{term:def:refinement-coarsening-of-fan/coarsening} were @{term:def:refinement-coarsening-of-fan/strict}, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the [maximal]{.other-sense} number of double curves.
 This contradicts @prop:enriques-semifan-coarsening(3).
 The toroidal and strictly semitoroidal cusps are given by [@AEGS25, Lem. 5.7].
 :::

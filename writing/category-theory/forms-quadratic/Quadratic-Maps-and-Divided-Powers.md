@@ -1,6 +1,6 @@
 # Quadratic maps and divided powers {#sec-quadratic-divided-powers}
 
-Fix a commutative ring $R$ and let $M,W\in R\text{-}\mathbf{Mod}$.
+Fix a @{term:def:operation-axioms/commutative} ring $R$ and let $M,W\in R\text{-}\mathbf{Mod}$.
 
 ::: {.definition #def:R-quadratic-maps title="Quadratic maps of modules" defines="cross-effect; d-q|$d_q$; second scalar cross-action; q-r|$q_{[r]}$; r-quadratic-map|$R$-quadratic map; homogeneous quadratic map; rquad-r-m-w|$\operatorname{RQuad}_R(M,W)$; hquad-r-m-w|$\operatorname{HQuad}_R(M,W)$; homogeneous-quadratic-maps|homogeneous quadratic maps; r-quadratic|$R$-quadratic; homogeneous quadratic"}
 

@@ -13,7 +13,7 @@ Fixing one component $C_L^+$ identifies $L_\RR$ with a model of @{term:def:hyper
 
 ## Reflections and the Weyl group
 
-::: {.definition #def:reflection title="The full integral reflection group" defines="full reflection group; w-r-l|$W_r(L)$; reflection group; reflection groups"}
+::: {.definition #def:reflection title="The full integral reflection group" defines="full reflection group; w-r-l|$W_r(L)$; reflection group; reflection groups; full reflection groups"}
 For a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} $L$, its @{term:def:reflection} is
 $$
 W_r(L)\definedas\generators{ s_v\mid v\in L,\ v^2<0,\ s_v\in\Orth(L)}\leq\Orth(L),
@@ -139,7 +139,7 @@ For linearly independent unit normals $v,w$ (so $v^2=w^2=-1$), put $v\cdot w \de
 
 - $|v\cdot w| < 1$: the hyperplanes meet (@def:replete-full-meet) in the interior of $\HH^n_L$; their smaller unoriented angle $\theta$ satisfies $\cos\theta=|v\cdot w|$;
 
-- $|v\cdot w| = 1$: the hyperplanes are asymptotically parallel, meeting at an ideal point of the boundary $\partial\HH^n_L$;
+- $|v\cdot w| = 1$: the hyperplanes are asymptotically @{term:def:coxeter-vinberg-diagram/parallel}, meeting at an ideal point of the boundary $\partial\HH^n_L$;
 
 - $|v\cdot w| > 1$: the hyperplanes are ultraparallel (divergent), at distance $d$ with $\cosh d=|v\cdot w|$.
 :::
@@ -195,7 +195,7 @@ A @{term:def:weyl-chamber/simple-system} is a set of roots whose @{term:not:hype
 
 ## Coxeter--Vinberg diagrams
 
-::: {.definition #def:coxeter-vinberg-diagram defines="Coxeter--Vinberg diagram; g-ij|$g_{ij}$; coxeter--vinberg-diagrams|Coxeter--Vinberg diagrams; multiple-or-labeled-lines|multiple (or labeled) lines; thick-bold|thick / bold; dotted; white; black; initial-dotted|Dotted" title="Coxeter–Vinberg diagrams"}
+::: {.definition #def:coxeter-vinberg-diagram defines="Coxeter--Vinberg diagram; g-ij|$g_{ij}$; coxeter--vinberg-diagrams|Coxeter--Vinberg diagrams; multiple-or-labeled-lines|multiple (or labeled) lines; thick-bold|thick / bold; dotted; white; black; initial-dotted|Dotted; parallel; initial-white|White; initial-black|Black" title="Coxeter–Vinberg diagrams"}
 
 The @{term:def:coxeter-vinberg-diagram} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} is a graph whose vertices correspond to the simple roots $r_i$ (equivalently, to the hyperplanes $H_i = r_i^{\perp}$ bounding the fundamental chamber (@def:weyl-chamber)), and whose @{term:def:coxeter-diagram-edge/edges} encode the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors} $H_i, H_j$ through the normalized pairing
 $$
@@ -220,11 +220,13 @@ where $d(H_i,H_j)>0$ in the last case is their distance. In both disjoint cases 
 
 - @{term:def:coxeter-vinberg-diagram/multiple-or-labeled-lines} if $3\leq m_{ij}<\infty$, when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect in the interior of $\HH^n_L$;
 
-- @{term:def:coxeter-vinberg-diagram/thick-bold} if $g_{ij}=1$ (asymptotically parallel @{term:not:hyperbolic-polytope-setting/mirrors});
+- @{term:def:coxeter-vinberg-diagram/thick-bold} if $g_{ij}=1$ (asymptotically @{term:def:coxeter-vinberg-diagram/parallel} @{term:not:hyperbolic-polytope-setting/mirrors});
 
 - @{term:def:coxeter-vinberg-diagram/dotted}, with weight $g_{ij}=\cosh d(H_i,H_j)>1$, for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors}.
 
 For $2$-elementary @{term:def:lattice/lattices}, vertices are drawn @{term:def:coxeter-vinberg-diagram/white} for @{term:def:2elementary-roots/short-roots} ($v^2 = -2$, @def:2elementary-roots) and @{term:def:coxeter-vinberg-diagram/black} for @{term:def:2elementary-long-root/long-roots} ($v^2 = -4$).
+
+Two disjoint @{term:not:hyperbolic-polytope-setting/mirrors} whose closures meet in a point at infinity are asymptotically @{term:def:coxeter-vinberg-diagram/parallel}. We also call the corresponding pair of vertices @{term:def:coxeter-vinberg-diagram/parallel}.
 :::
 
 ## Elliptic and parabolic subdiagrams
@@ -300,7 +302,7 @@ Let $D$ be a @{term:def:coxeter-subdiagram} without @{term:def:coxeter-vinberg-d
 ::: {.proof}
 
 This is [@LM22, §3.4], stated there for the cosine matrix $C_W$ with diagonal entries $2$, which is $-G$ for the @{term:def:coxeter-gram-form} $G$ of @def:coxeter-gram-form.
-There a @{term:def:coxeter-group} is Lannér, respectively quasi-Lannér, if $\det C_W < 0$ and every proper subset of $S$ generates a spherical, respectively spherical or [irreducible]{.other-sense} affine, @{term:def:coxeter-group}; these are the @{term:def:elliptic-subdiagram/elliptic} and connected @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of @def:coxeter-system-type.
+There a @{term:def:coxeter-group} is Lannér, respectively quasi-Lannér, if $\det C_W < 0$ and every proper subset of $S$ generates a @{term:def:coxeter-system-type/spherical}, respectively @{term:def:coxeter-system-type/spherical} or [irreducible]{.other-sense} affine, @{term:def:coxeter-group}; these are the @{term:def:elliptic-subdiagram/elliptic} and connected @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of @def:coxeter-system-type.
 These conditions agree with those of @def:lanner-subgraph.
 A Lannér or quasi-Lannér @{term:def:coxeter-group} of @{term:def:coxeter-group/rank} $d+1$ has $C_W$ of @{term:def:signature} $(d,1)$ [@LM22, §3.4], so $D$ is @{term:def:definiteness/hyperbolic}.
 Conversely, if $G$ has @{term:def:signature} $(1,d)$, then $C_W$ has exactly one negative eigenvalue and $\det C_W < 0$.

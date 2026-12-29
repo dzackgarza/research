@@ -65,7 +65,7 @@ If this lies in $L$, then $\tfrac12 a^2 e\in L$, and since $e$ is @{term:def:sat
 
 ::: {.remark #rmk:eichler-transvections title="Eichler transvections"}
 
-On an @{term:def:even-lattice} every $a\in L$ has [even]{.other-sense} square, so @def:eichler-group is the generating family of [@GHS08, §3.3], whose @{term:def:lattice/lattice} is integral and @{term:def:even-lattice/even} by hypothesis.
+On an @{term:def:even-lattice} every $a\in L$ has [even]{.other-sense} square, so @def:eichler-group is the @{term:def:group/generating-family} of [@GHS08, §3.3], whose @{term:def:lattice/lattice} is integral and @{term:def:even-lattice/even} by hypothesis.
 The rational transvection formula is [@GHS08, §3.1, Lem. 3.1, eq. (4)]; @prop:eichler-integrality-criterion gives the integral criterion for @{term:def:saturation/primitive-vectors} of @{term:def:lattice-divisibility/divisibility} one.
 :::
 

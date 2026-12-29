@@ -182,7 +182,7 @@ For @{term:def:form-axioms/symmetric} $b$, the two @{term:def:metric-dual/duals}
 :::
 
 ::: {.proof}
-The @{term:def:pairing-adjoints} identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite @{term:def:free-module/free-modules} and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite @{term:def:module-of-finite-length/length}, and torsion duality [preserves]{.other-sense} its local @{term:def:module-of-finite-length/lengths} by @prop:torsion-duality-exact. The two injections into the opposite @{term:def:metric-dual/dual} therefore force equal [lengths]{.other-sense} and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
+The @{term:def:pairing-adjoints} identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite @{term:def:free-module/free-modules} and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite @{term:def:module-of-finite-length/length}, and @{term:def:torsion-module/torsion} duality [preserves]{.other-sense} its local @{term:def:module-of-finite-length/lengths} by @prop:torsion-duality-exact. The two injections into the opposite @{term:def:metric-dual/dual} therefore force equal [lengths]{.other-sense} and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
 ::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
@@ -306,7 +306,7 @@ Their bilinearizations are $\operatorname{polar}(A_{L,q})$ in the sense of @def:
 Write $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ for their full subgroupoid in the groupoid of quadratic modules fibred over their value modules.
 :::
 
-Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the @{term:def:subcategory} of @{term:def:form-axioms/symmetric} integral @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}. The two constructions are functors on its core: an integral isometry transports the metric @{term:def:metric-dual/dual}, the two denominator ideals and the descended forms, and this transport respects composition.
+Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the @{term:def:subcategory} of @{term:def:form-axioms/symmetric} integral @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}. The two constructions are functors on its @{term:def:core/core}: an integral isometry transports the metric @{term:def:metric-dual/dual}, the two denominator ideals and the descended forms, and this transport respects composition.
 $$
 \begin{aligned}
 \qty{\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}}^{\simeq}
@@ -443,7 +443,7 @@ M^{\mathrm{nd}}
 \Hom_R(M,R)
 $$
 is @{term:def:exact-complex/exact}.
-Thus the underlying $R$-module of $M^{\mathrm{nd}}$ is @{term:def:module-subcategories} and torsion-free, hence @{term:def:projective-module/projective} over the Dedekind [domain]{.other-sense} $R$.
+Thus the underlying $R$-module of $M^{\mathrm{nd}}$ is @{term:def:module-subcategories} and @{term:def:torsion-free-module/torsion-free}, hence @{term:def:projective-module/projective} over the Dedekind [domain]{.other-sense} $R$.
 The underlying @{term:def:exact-complex/short-exact-sequence} of $R$-modules therefore @{term:def:split-short-exact-sequence/splits}; choose
 $$
 s_M\colon M^{\mathrm{nd}}\too M,
@@ -525,7 +525,7 @@ Apply the long @{term:def:exact-pair/exact} Tor sequence to $0\to R\to K\to K/R\
 :::
 
 ::: {.theorem #thm:double-complex title="Discriminant comparison via localization"}
-Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and put $C_L:=\operatorname{coker}(b^\sharp\colon L\to L^*)$. The @{term:def:pairing-adjoints} $b^\sharp$ of @def:polarization and its scalar extension give the commutative (@def:commutative-diagram) diagram
+Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and put $C_L:=\operatorname{coker}(b^\sharp\colon L\to L^*)$. The @{term:def:pairing-adjoints} $b^\sharp$ of @def:polarization and its scalar extension give the @{term:def:commutative-diagram/commutative} diagram
 
 \begin{tikzcd}
 0 \arrow[r] &

@@ -1,6 +1,6 @@
 # Symmetric spaces and period domains {#sec-symmetric-spaces-period-domains}
 
-The [classical groups]{.other-sense} and their @{term:def:hsd-symmetric-space/symmetric-spaces} are as in [@Hel01, Chapters VIII and X]; the bounded [domains]{.other-sense} and their compact [duals]{.other-sense} are as in [@Viv14, §§2–3]. Complex Hermitian pairings are linear in the first argument. Pairings on right quaternionic vector spaces are conjugate-linear in the first argument.
+The [classical groups]{.other-sense} and their @{term:def:hsd-symmetric-space/symmetric-spaces} are as in [@Hel01, Chapters VIII and X]; the bounded [domains]{.other-sense} and their compact [duals]{.other-sense} are as in [@Viv14, §§2–3]. Complex @{term:def:ring-with-involution/hermitian} pairings are linear in the first argument. Pairings on right quaternionic vector spaces are conjugate-linear in the first argument.
 
 ## Sources
 

@@ -250,7 +250,7 @@ $$
 
 ::: {.proof}
 
-By @prop:primitive-characterization the quotient $L/P$ is @{term:def:free-module/free}, and $M/P$ is saturated in it because $M$ is saturated in $L$; choose a $\bZ$-basis (@def:based-module) $v_1,\dots,v_r$ of $P$, a $\bZ$-basis $\bar u_1,\dots,\bar u_s$ of $M/P$ with lifts $u_1,\dots,u_s\in M$, and lifts $w_1,\dots,w_r\in L$ completing to a @{term:def:based-module} of $L/P$.
+By @prop:primitive-characterization the quotient $L/P$ is @{term:def:free-module/free}, and $M/P$ is @{term:def:saturation/saturated} in it because $M$ is @{term:def:saturation/saturated} in $L$; choose a $\bZ$-basis (@def:based-module) $v_1,\dots,v_r$ of $P$, a $\bZ$-basis $\bar u_1,\dots,\bar u_s$ of $M/P$ with lifts $u_1,\dots,u_s\in M$, and lifts $w_1,\dots,w_r\in L$ completing to a @{term:def:based-module} of $L/P$.
 Then $(v,u,w)$ is a $\bZ$-basis of $L$, the pair $(v,u)$ is a $\bZ$-basis of $M$, and $s=\rank Q=\rank L-2r$.
 In this @{term:def:based-module} the Gram matrix of $L$ is
 $$
@@ -436,6 +436,6 @@ $$
 Here $r=1$ and $V=\bQ v$ in @not:isotropic-reduction-setup.
 An element $tv$ with $t\in\bQ$ lies in $N=L^{\#}$ exactly when $t\,\beta_L(v,x)\in\bZ$ for every $x\in L$.
 By @def:lattice-divisibility the values $\beta_L(v,x)$ for $x\in L$ form the ideal $\divisibility_L(v)\bZ$, so the condition is $t\,\divisibility_L(v)\in\bZ$, and $N_V=N\cap V=\bZ\,v/\divisibility_L(v)$.
-Hence $[N_V:P]=\divisibility_L(v)$, and $D(P)$, the @{term:def:codomain-of-a-map/image} of $N_V$ in $A_L$, is the cyclic @{term:def:group/group} $\generators{c}$.
+Hence $[N_V:P]=\divisibility_L(v)$, and $D(P)$, the @{term:def:codomain-of-a-map/image} of $N_V$ in $A_L$, is the @{term:def:group/cyclic} @{term:def:group/group} $\generators{c}$.
 Since $M=P^{\perp_L}=v^{\perp_L}$ and $Q=M/P=v^{\perp_L}/v$, the isometry is @thm:isotropic-reduction-discriminant.
 :::

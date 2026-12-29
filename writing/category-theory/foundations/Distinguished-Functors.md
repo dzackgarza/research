@@ -40,7 +40,7 @@ Creation is a statement about @{term:def:limit/limit-cones}: a subgroup of the u
 ## Parallel functors {#sec-parallel-functors}
 
 ::: {.definition #def:functor-comparison title="Comparison of parallel functors" defines="comparison of functors; comparison|comparison; comparisons"}
-For parallel functors $F,G\colon C\to D$, a @{term:def:functor-comparison/comparison} is a specified natural transformation $\eta\colon F\Rightarrow G$.
+For @{term:def:globular-boundary/parallel} functors $F,G\colon C\to D$, a @{term:def:functor-comparison/comparison} is a specified natural transformation $\eta\colon F\Rightarrow G$.
 :::
 
 ::: {.proposition #prop:pointwise-natural-isomorphism title="Invertible comparisons"}

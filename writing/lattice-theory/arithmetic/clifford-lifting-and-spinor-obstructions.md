@@ -8,7 +8,7 @@ is a theorem about a specified moduli problem and its integral variation $\mathc
 
 ## Quadratic modules and Clifford lifts
 
-Let $R$ be a commutative ring, let $M$ be a @{term:def:finitely-generated-projective-module} $R$-module, and let $q\colon M\to R$ be a quadratic form. Write
+Let $R$ be a @{term:def:operation-axioms/commutative} ring, let $M$ be a @{term:def:finitely-generated-projective-module} $R$-module, and let $q\colon M\to R$ be a quadratic form. Write
 $$
 b_q(x,y)=q(x+y)-q(x)-q(y),\qquad
 b_q^\sharp\colon M\longrightarrow M^\vee.
@@ -70,7 +70,7 @@ $$
 \longrightarrow\operatorname{Disc}(R)
 \longrightarrow\operatorname{Pic}(R)[2]\longrightarrow1.
 $$
-The last map forgets $f$. The first sends $[a]$ to the trivial line with pairing $f(1,1)=a$. The fppf Kummer sequence gives these statements for every commutative ring [@stacks-03PK, Lemmas 59.28.3 and 59.28.5].
+The last map forgets $f$. The first sends $[a]$ to the trivial line with pairing $f(1,1)=a$. The fppf Kummer sequence gives these statements for every @{term:def:operation-axioms/commutative} ring [@stacks-03PK, Lemmas 59.28.3 and 59.28.5].
 
 For $g\in O(M,q)$, define the graded intertwiner module by
 $$
@@ -144,7 +144,7 @@ For the norm-one Clifford map $p\colon G\to O(q)$ over an arbitrary ring, define
 $$
 K_{\mathrm{lift},R}(M)=\operatorname{im}\qty{G(R)\xrightarrow{p}O(M,q)(R)}.
 $$
-With $I$ and $K$ as in @prop:clifford-lift-obstruction, this is the inverse image of the trivial torsor under the pointed-set map $\delta\colon I(R)\to H^1_{\mathrm{fppf}}(R,K)$. Its [domain]{.other-sense} consists of the isometries admitting fppf-local lifts.
+With $I$ and $K$ as in @prop:clifford-lift-obstruction, this is the @{term:def:codomain-of-a-map/inverse-image} of the trivial torsor under the pointed-set map $\delta\colon I(R)\to H^1_{\mathrm{fppf}}(R,K)$. Its [domain]{.other-sense} consists of the isometries admitting fppf-local lifts.
 :::
 
 ::: {.definition #def:algebraic-spinor-kernels title="Full algebraic spinor kernel" defines="full algebraic spinor kernel; k-r-m|$K_R(M)$"}
@@ -445,7 +445,7 @@ $$
 For a moduli stack, use its orbifold fundamental @{term:def:group/group}. A different choice of @{term:def:fiber-cofiber} isometry conjugates $\Gamma_{\mathbb V}$ in $O(L)$.
 :::
 
-For a weight-two variation of K3 type, with @{term:def:polarized-integral-vhs/hodge-numbers} $(1,n,1)$ and the type-IV sign convention, the @{term:def:period-map/period-map} from the connected universal cover of $B$ lands in one component of $\Omega_L$. Equivariance implies $\Gamma_{\mathbb V}\subseteq O_{\mathrm{sp}}^+(L)$. If the induced discriminant local system is constant, then $\rho_L\circ m_{\mathbb V}=1$, and consequently
+For a weight-two variation of K3 type, with @{term:def:polarized-integral-vhs/hodge-numbers} $(1,n,1)$ and the type-IV sign convention, the @{term:def:period-map/period-map} from the connected universal cover of $B$ @{term:def:landing-factorization/lands-in} one component of $\Omega_L$. Equivariance implies $\Gamma_{\mathbb V}\subseteq O_{\mathrm{sp}}^+(L)$. If the induced discriminant local system is constant, then $\rho_L\circ m_{\mathbb V}=1$, and consequently
 $$
 \Gamma_{\mathbb V}\subseteq\widetilde O_{\mathrm{sp}}^+(L).
 $$
@@ -461,7 +461,7 @@ $$
 \qquad
 \operatorname{Stab}_{\Gamma_P}(\Omega_T^+)=\widetilde O_{\mathrm{sp}}^+(T).
 $$
-The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component @{term:def:group-orbit/stabilizer}. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the @{term:def:period-map/period} @{term:def:injective-map/fibres} is false for the original @{term:def:ample-line-bundle} and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the @{term:def:ample-line-bundle} condition of @def:lattice-polarization-k3, namely that the chosen @{term:def:weyl-chamber} contain some @{term:def:ample-line-bundle/ample-class}, does not in general determine a unique marked surface from its @{term:def:period-map/period}, [even]{.other-sense} after excluding the root hyperplanes of $T$.
+The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component @{term:def:group-orbit/stabilizer}. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the @{term:def:period-map/period} @{term:def:injective-map/fibres} is false for the original @{term:def:ample-line-bundle} and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the @{term:def:ample-line-bundle} condition of @def:lattice-polarization-k3, namely that the chosen @{term:def:weyl-chamber} contain some @{term:def:ample-line-bundle/ample-class}, does not in general determine a unique [marked surface]{.other-sense} from its @{term:def:period-map/period}, [even]{.other-sense} after excluding the root hyperplanes of $T$.
 
 For the corrected analytic moduli problem over $\mathbb C$, keep the @{term:def:primitive-embedding} fixed and choose a fixed very irrational positive vector $h\in P_{\mathbb R}$ (one lying in no proper rational subspace). Alexeev and Engel [@AE25, Definitions 4.1–4.2, Theorem 4.7 and Corollary 4.8] prove that the marked locus where the @{term:def:codomain-of-a-map/image} of $h$ is @{term:def:ample-line-bundle} maps isomorphically to
 $$

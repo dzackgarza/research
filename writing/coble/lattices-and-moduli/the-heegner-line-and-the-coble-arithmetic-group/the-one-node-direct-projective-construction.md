@@ -72,7 +72,7 @@ Let $B\subset\abs{\OO_Y(4,4)}^\tau$ be the set of $\tau$-invariant sections whos
 1. $\mathcal X^\sharp = \Spec_{\mathcal Y}(\OO_{\mathcal Y}\oplus\mathcal L^{-1})$, with algebra structure $z^2 = f_b$ for $z$ the coordinate on the $\mathcal L$-summand, is a @{term:def:flat-morphism/flat} family of surfaces, finite over $\mathcal Y$ and @{term:def:projective-morphism-of-schemes/projective} over $B$, smooth away from the section $\sigma$ over $p$; the blow-up $\beta\colon\widehat{\mathcal X}\to\mathcal X^\sharp$ of $\sigma(B)$ is smooth and proper over $B$ with K3 @{term:def:base-scheme/fibres};
 2. $\iota_\Co$ and $\iota_{\mathrm{dP}}$ act fibrewise, commute, and fix $\sigma$, hence lift to $\widehat{\mathcal X}$ commuting with $\beta$;
 3. $\mathcal H\definedas\pi^*\OO_Y(1,1)$ is a line bundle on $\widehat{\mathcal X}$ whose restriction to every @{term:def:base-scheme/fibre} is @{term:def:nef-cone/nef} of @{term:def:numerical-polarization/degree} $4$, hence big, and not @{term:def:ample-line-bundle}, its @{term:def:degree-line-bundle-curve/degree} on the exceptional curves being $0$; its class is $H_b$;
-4. the exceptional divisor $\mathcal D$ of $\beta$ is a smooth conic bundle over $B$ with $\mathcal D_b^2 = -2$ and $\mathcal H_b\cdot\mathcal D_b = 0$, and $c_1(\mathcal H)$ and $[\mathcal D]$ are sections of $R^2\widehat\pi_*\ZZ$ @{term:def:flat-morphism/flat} for the Gauss–Manin connection (@def:calculus-connection).
+4. the exceptional divisor $\mathcal D$ of $\beta$ is a smooth conic bundle over $B$ with $\mathcal D_b^2 = -2$ and $\mathcal H_b\cdot\mathcal D_b = 0$, and $c_1(\mathcal H)$ and $[\mathcal D]$ are sections of $R^2\widehat\pi_*\ZZ$ @{term:def:flat-morphism/flat} for the Gauss–Manin @{term:def:calculus-connection}.
 :::
 
 ::: {.proof}
@@ -86,14 +86,14 @@ Let $B\subset\abs{\OO_Y(4,4)}^\tau$ be the set of $\tau$-invariant sections whos
 
 ::: {.proposition #prop:one-node-connected title="Path connectedness of the one-node locus"}
 
-Let $H = \set{f(p) = 0}\subset\abs{\OO_Y(4,4)}^\tau$, of dimension $11$ since @{term:def:relative-evaluation/evaluation} at $p$ is a nonzero functional, and let $B\subset H$ be the members whose branch curve is smooth away from $p$ and has a @{term:def:polarization/nondegenerate} node at $p$, exactly the locus of @prop:one-node-family. Then $B$ is nonempty, and for any $f_0,f_1\in B$ the pencil through them meets the complement of $B$ in at most finitely many points, so $f_0$ and $f_1$ lie in one path-connected (@def:path-connectedness) subfamily of $B$.
+Let $H = \set{f(p) = 0}\subset\abs{\OO_Y(4,4)}^\tau$, of dimension $11$ since @{term:def:relative-evaluation/evaluation} at $p$ is a nonzero functional, and let $B\subset H$ be the members whose branch curve is smooth away from $p$ and has a @{term:def:polarization/nondegenerate} node at $p$, exactly the locus of @prop:one-node-family. Then $B$ is nonempty, and for any $f_0,f_1\in B$ the pencil through them meets the complement of $B$ in at most finitely many points, so $f_0$ and $f_1$ lie in one @{term:def:path-connectedness/path-connected} subfamily of $B$.
 :::
 
 ::: {.proof}
 
-For distinct $f_0,f_1$, their @{term:def:projective-morphism-of-schemes/projective} line $\ell$ lies in $H$ because vanishing at $p$ is linear. The complement of $B$ in $H$ is @{term:def:closed-subset/closed} by @prop:one-node-family. Its intersection with $\ell$ is proper since $f_0\in B$, hence finite. When $f_0=f_1$ the constant path suffices.
+For distinct $f_0,f_1$, their @{term:def:projective-morphism-of-schemes/projective} line $\ell$ lies in $H$ because vanishing at $p$ is linear. The complement of $B$ in $H$ is @{term:def:closed-subset/closed} by @prop:one-node-family. Its intersection with $\ell$ is proper since $f_0\in B$, hence finite. When $f_0=f_1$ the constant @{term:def:path-connectedness} suffices.
 
-A @{term:def:projective-morphism-of-schemes/projective} line with finitely many points removed is path-connected, so $f_0$ and $f_1$ are joined by a path (@def:path-connectedness) in $\ell\cap B$.
+A @{term:def:projective-morphism-of-schemes/projective} line with finitely many points removed is @{term:def:path-connectedness/path-connected}, so $f_0$ and $f_1$ are joined by a @{term:def:path-connectedness} in $\ell\cap B$.
 :::
 
 ::: {.question #qst:fixed-incidence-branch-singularities title="What does passage through specified fixed corners force on an invariant $(4,4)$-curve?"}
@@ -116,18 +116,18 @@ Start with an invariant $(4,4)$ curve with @{term:def:nodal-curve/ordinary-nodes
 
 ::: {.theorem #thm:a21-labels title="The labels of any two tuples of the one-node direct-projective construction are conjugate"}
 
-Let $\mathfrak L$, $\mathfrak L'$ be tuples of the direct @{term:def:projective-variety/projective} construction arising from one-node members, in the sense of @rmk:coble-rigidity. Then there is $\gamma\in\Orth(\lkt)$ mapping the @{term:def:endomorphism-monoid/involutions} to the @{term:def:endomorphism-monoid/involutions}, the degree-$4$ class to the degree-$4$ class, and the effective root to the effective root:
+Let $\mathfrak L$, $\mathfrak L'$ be tuples of the direct @{term:def:projective-variety/projective} construction arising from one-node members, in the sense of @rmk:coble-rigidity. Then there is $\gamma\in\Orth(\lkt)$ mapping the @{term:def:endomorphism-monoid/involutions} to the @{term:def:endomorphism-monoid/involutions}, the degree-$4$ class to the degree-$4$ class, and the @{term:def:effective-irreducible-root/effective-root} to the @{term:def:effective-irreducible-root/effective-root}:
 $$\gamma S_{\Co} = S'_{\Co},\qquad \gamma S_{\mathrm{dP}} = S'_{\mathrm{dP}},\qquad \gamma H = H',\qquad \gamma\alpha = \alpha'.$$
 :::
 
 ::: {.proof}
 
-By @prop:one-node-connected both parameter points lie in one connected $B$, so they are joined by a path (@def:path-connectedness); the family of @prop:one-node-family is smooth and proper over $B$ with $\mathcal H$ and $\mathcal D$ @{term:def:flat-morphism/flat}; @thm:one-node-transport applied to the path gives the conclusion.
+By @prop:one-node-connected both parameter points lie in one connected $B$, so they are joined by a @{term:def:path-connectedness}; the family of @prop:one-node-family is smooth and proper over $B$ with $\mathcal H$ and $\mathcal D$ @{term:def:flat-morphism/flat}; @thm:one-node-transport applied to the @{term:def:path-connectedness} gives the conclusion.
 :::
 
 ::: {.theorem #thm:one-node-transport title="Parallel transport preserves the lattice labels"}
 
-In the situation of @prop:one-node-family let $\theta$ be a path (@def:path-connectedness) in $B$ from $b$ to $b'$, and let $\psi_\theta\colon H^2(\widehat X_b,\ZZ)\iso H^2(\widehat X_{b'},\ZZ)$ be the Gauss–Manin @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic). Then $\psi_\theta H_b = H_{b'}$, $\psi_\theta\alpha_b = \alpha_{b'}$, and $\psi_\theta$ intertwines $\widehat\iota_{\Co,b},\widehat\iota_{\mathrm{dP},b}$ with $\widehat\iota_{\Co,b'},\widehat\iota_{\mathrm{dP},b'}$; hence, after markings, there is $\gamma\in\Orth(\lkt)$ with
+In the situation of @prop:one-node-family let $\theta$ be a @{term:def:path-connectedness} in $B$ from $b$ to $b'$, and let $\psi_\theta\colon H^2(\widehat X_b,\ZZ)\iso H^2(\widehat X_{b'},\ZZ)$ be the Gauss–Manin @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic). Then $\psi_\theta H_b = H_{b'}$, $\psi_\theta\alpha_b = \alpha_{b'}$, and $\psi_\theta$ intertwines $\widehat\iota_{\Co,b},\widehat\iota_{\mathrm{dP},b}$ with $\widehat\iota_{\Co,b'},\widehat\iota_{\mathrm{dP},b'}$; hence, after markings, there is $\gamma\in\Orth(\lkt)$ with
 $$\gamma S_{\Co,b} = S_{\Co,b'},\qquad \gamma S_{\mathrm{dP},b} = S_{\mathrm{dP},b'},\qquad \gamma H_b = H_{b'},\qquad \gamma\alpha_b = \alpha_{b'}.$$
 :::
 
@@ -208,7 +208,7 @@ For the last assertion: an isometry of $\lkt$ commuting with $I_\Co$ @{term:def:
 
 ::: {.remark #rmk:chamber-pinned-scope title="Picard lattices and effective chambers"}
 
-When $\Pic(\widehat X_b)=S_{\Co,b}$, the effective root set is determined by the labels: it consists of the roots pairing positively with $H_b$, together with $\alpha_b$.
+When $\Pic(\widehat X_b)=S_{\Co,b}$, the @{term:def:effective-irreducible-root/effective-root} set is determined by the labels: it consists of the roots pairing positively with $H_b$, together with $\alpha_b$.
 
 At a member whose Picard @{term:def:lattice/lattice} is larger than $S_{\Co,b}$ the extra classes are not functions of the labels, and they cut the chamber. For $\delta\in\Pic(\widehat X_b)\cap T_\Co$ effective of square $-2$ the @{term:def:reflection-in-a-vector/reflection} $s_\delta$ fixes $H_b$ and $\alpha_b$ and @{term:def:commutative-diagram/commutes} with both @{term:def:endomorphism-monoid/involutions}, since $I_\Co$ and $I_{\mathrm{dP}}$ both act on $\delta\in T_\Co$ by $-1$; it acts trivially on $A_{T_\Co}$, so the pair $(\id_{S_\Co},s_\delta)$ is an element of $Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ (@thm:automorphism-lifting-criterion); and it negates the effective class $\delta$, whose sign is constant and positive on $\mcc_b$, so it @{term:def:group-orbit/preserves} neither $\Delta_b$ nor $\mcc_b$. But no such $\delta$ exists at a member of the construction: by @thm:B24, no @{term:def:period-map/period} of the construction lies on a @{term:not:coxeter-polytope-faces} $\delta^\perp$ of a class of square $-2$ in $T_\Co$, that is $\Pic(\widehat X_b)\cap T_\Co$ contains no class of square $-2$ at any member. The extra classes of the members with larger Picard @{term:def:lattice/lattice} are therefore not of that shape — at the member of @thm:chamber-clause-fails they are the two $H_b$-degree-one components $C_\pm$ of a ruling @{term:def:base-scheme/fibre}, of square $-2$ but with $C_++C_-$ the @{term:def:base-scheme/fibre} class in $S_{\Co,b}$, and $C_+-C_-$ of square $-8$ — and @thm:chamber-subscript-is-a-condition gives a @{term:def:reflection-in-a-vector/reflection} in a class of $T_\Co$ that is *not* algebraic at the member, applied to a class of the member's own Picard @{term:def:lattice/lattice}.
 The equality of centralizers in @thm:chamber-pinned-by-labels is therefore a statement about the members whose Picard @{term:def:lattice/lattice} is exactly the @{term:def:invariant_coinvariant_lattices/invariant-lattice}, which exist by @prop:one-node-period-image, part 3; at a member with a larger one the chamber subscript is a genuine condition, and @thm:chamber-subscript-is-a-condition is the element that witnesses it.
@@ -292,9 +292,9 @@ $$
 
 ::: {.proof}
 
-An effective root $\gamma$ has nonnegative $H_b$-degree. If the @{term:def:degree-line-bundle-curve/degree} is positive and $g\gamma$ is algebraic, Riemann--Roch on the @{term:def:k3-surface/k3-surface} makes one of $\pm g\gamma$ effective, and nefness of $H_b$ excludes the negative sign. Algebraicity is equivalent to $(\omega_b,g\gamma)=(g^{-1}\omega_b,\gamma)=0$. If the @{term:def:degree-line-bundle-curve/degree} is zero then $\gamma=\alpha_b$ by @lem:face-at-H, part 4, and the root label is fixed.
+An @{term:def:effective-irreducible-root/effective-root} $\gamma$ has nonnegative $H_b$-degree. If the @{term:def:degree-line-bundle-curve/degree} is positive and $g\gamma$ is algebraic, Riemann--Roch on the @{term:def:k3-surface/k3-surface} makes one of $\pm g\gamma$ effective, and nefness of $H_b$ excludes the negative sign. Algebraicity is equivalent to $(\omega_b,g\gamma)=(g^{-1}\omega_b,\gamma)=0$. If the @{term:def:degree-line-bundle-curve/degree} is zero then $\gamma=\alpha_b$ by @lem:face-at-H, part 4, and the root label is fixed.
 
-The chamber is nonempty and open in the real Picard space, so an isometry preserving it @{term:def:group-orbit/preserves} that space and hence its intersection with the integral K3 @{term:def:lattice/lattice}, namely $N_b$. Conversely if $gN_b=N_b$ then both $g$ and $g^{-1}$ preserve effective roots by the preceding argument, and $gH_b=H_b$ keeps the positive component fixed; therefore the chamber is preserved. Finally the integral $(1,1)$ criterion identifies $N_b=\omega_b^\perp\cap\lkt$; orthogonality of $g^{-1}\omega_b$ to $N_b$ implies $gN_b\subseteq N_b$. Both sublattices are @{term:def:saturation/primitive} of the same @{term:def:rank-of-free-module/rank}, hence equal. The converse is immediate. Orthogonality to the span of effective roots alone would suffice only if it forced preservation of the Picard space.
+The chamber is nonempty and open in the real Picard space, so an isometry preserving it @{term:def:group-orbit/preserves} that space and hence its intersection with the integral K3 @{term:def:lattice/lattice}, namely $N_b$. Conversely if $gN_b=N_b$ then both $g$ and $g^{-1}$ preserve @{term:def:effective-irreducible-root/effective-roots} by the preceding argument, and $gH_b=H_b$ keeps the positive component fixed; therefore the chamber is preserved. Finally the integral $(1,1)$ criterion identifies $N_b=\omega_b^\perp\cap\lkt$; orthogonality of $g^{-1}\omega_b$ to $N_b$ implies $gN_b\subseteq N_b$. Both sublattices are @{term:def:saturation/primitive} of the same @{term:def:rank-of-free-module/rank}, hence equal. The converse is immediate. Orthogonality to the span of @{term:def:effective-irreducible-root/effective-roots} alone would suffice only if it forced preservation of the Picard space.
 :::
 
 ::: {.corollary #cor:chamber-preserved-by-picard-stabilizer title="The chamber stabilizer is exactly the Picard stabilizer"}
@@ -315,7 +315,7 @@ In the situation of @prop:one-node-family the @{term:def:transport-and-monodromy
 
 ::: {.proof}
 
-Monodromy is @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) along loops (@def:loops-suspension), which by @thm:one-node-transport @{term:def:group-orbit/preserves} each of the four pieces.
+Monodromy is @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) along @{term:def:based-loop/loops} (@def:loops-suspension), which by @thm:one-node-transport @{term:def:group-orbit/preserves} each of the four pieces.
 :::
 
 ::: {.corollary #cor:d1-minus-two-half title="The excluded $(-2)$ mirrors"}
@@ -347,7 +347,7 @@ for the normalized family of @prop:one-node-family.
 
 The two-node invariant sections exist by @prop:node-count-invariant. The corner monomial @{term:def:group-orbit/preserves} the node at $p$, and smooths the node at $r$ with a nonzero first-order smoothing parameter. Smoothness elsewhere and nondegeneracy at $p$ persist after shrinking the disc.
 
-First use the unnormalized equations $z^2=f_s$ and resolve the persistent node at $p$. The central @{term:def:base-scheme/fibre} has one remaining $A_1$ singularity, at $r$. Its vanishing sphere has square $-2$, and the Picard--Lefschetz formula gives transport $s_\delta:x\mapsto x+(x,\delta)\delta$ [@Huy16, author's draft, Chapter 7, §5.4, proof of Proposition 5.5]. In local Morse coordinates, $\iota_\Co$ negates all three coordinates of the vanishing sphere. Its restriction to that sphere is the antipodal map of $S^2$, of [degree]{.other-sense} $-1$. Thus $\iota_\Co^*\delta=-\delta$, so $\delta\in T_\Co$.
+First use the unnormalized equations $z^2=f_s$ and resolve the persistent node at $p$. The central @{term:def:base-scheme/fibre} has one remaining $A_1$ singularity, at $r$. Its vanishing @{term:def:path-connectedness/sphere} has square $-2$, and the Picard--Lefschetz formula gives transport $s_\delta:x\mapsto x+(x,\delta)\delta$ [@Huy16, author's draft, Chapter 7, §5.4, proof of Proposition 5.5]. In local Morse coordinates, $\iota_\Co$ negates all three coordinates of the vanishing @{term:def:path-connectedness/sphere}. Its restriction to that @{term:def:path-connectedness/sphere} is the antipodal map of $S^2$, of [degree]{.other-sense} $-1$. Thus $\iota_\Co^*\delta=-\delta$, so $\delta\in T_\Co$.
 
 If $r=q$, then $f_s(q)=s$, and the normalized family has equation $z'^2=f_s/s$. Over the double cover on which $\sqrt s$ is single-valued, the @{term:def:isomorphism-of-objects/isomorphism} to the unnormalized family is $z=\sqrt s\,z'$. After one meridian, this @{term:def:isomorphism-of-objects/isomorphism} changes by $\iota_{\mathrm{dP}}$. Since $\iota_{\mathrm{dP}}$ acts as $-\id$ on $T_\Co$, the normalized transport is $-s_\delta$. If $r\ne q$, then $f_s(q)=f_0(q)\ne0$ is constant. Its square root gives an @{term:def:isomorphism-of-objects/isomorphism} over the entire disc, so the transport remains $s_\delta$.
 :::
@@ -359,7 +359,7 @@ $$
 W(T_\Co)=\langle s_\delta:\delta\in T_\Co,\ \delta^2=-2\rangle
 \subseteq\Gamma_B?
 $$
-For each integral root $\delta$, does a loop of this same family have transport $s_\delta$? Determine the @{term:def:codomain-of-a-map/image} $\Gamma_B\subseteq\Gamma_{\rm lab}$ and whether it contains $-\id_{T_\Co}$. The meridian at the normalization corner in @prop:monodromy-contains-root-reflections gives $-s_\delta$; its @{term:def:projective-action/projective} @{term:def:codomain-of-a-map/image} alone does not determine either of these integral membership questions.
+For each integral root $\delta$, does a @{term:def:based-loop} of this same family have transport $s_\delta$? Determine the @{term:def:codomain-of-a-map/image} $\Gamma_B\subseteq\Gamma_{\rm lab}$ and whether it contains $-\id_{T_\Co}$. The meridian at the normalization corner in @prop:monodromy-contains-root-reflections gives $-s_\delta$; its @{term:def:projective-action/projective} @{term:def:codomain-of-a-map/image} alone does not determine either of these integral membership questions.
 :::
 
 ::: {.theorem #thm:d1-minus-four-half title="The $(-4)$ mirrors met by the period image"}
@@ -459,7 +459,7 @@ Then $S\cap S' = S'$, so $S'\subseteq S$; taking @{term:def:descent-class/isotro
 
 ::: {.proof}
 
-$\rank(S\cap S') = 2 = \rank S'$ and $S\cap S'$ is saturated in $S'$, so the two coincide and $S' = \langle a_1,a_2\rangle$ with $a_i$ @{term:def:isotropic-subspace/isotropic} and $a_1\cdot a_2 = 2$. Writing $H = ma_1+na_2$ gives $H^2 = 4mn = 4$, so $(m,n) = \pm(1,1)$.
+$\rank(S\cap S') = 2 = \rank S'$ and $S\cap S'$ is @{term:def:saturation/saturated} in $S'$, so the two coincide and $S' = \langle a_1,a_2\rangle$ with $a_i$ @{term:def:isotropic-subspace/isotropic} and $a_1\cdot a_2 = 2$. Writing $H = ma_1+na_2$ gives $H^2 = 4mn = 4$, so $(m,n) = \pm(1,1)$.
 Decompose $\alpha$ over $\bQ$ as $\alpha = (pa_1+qa_2)+\beta$ with $\beta\perp S'$; then $\alpha\cdot H = 2(p+q) = 0$, so $q = -p$ and the $S'$-component of $\alpha$ is $p(a_1-a_2)$, of square $-4p^2$; the cross terms with $\beta$ vanish, so $\beta^2 = \alpha^2+4p^2 = -2+4p^2$.
 $\beta$ lies in $S\otimes\bQ$ and is @{term:def:orthogonal-complement/orthogonal} to $H$, so $\beta^2\le0$ by the proof of @prop:no-rank-one-automorphism, giving $p^2\le\tfrac12$; and $\alpha\cdot a_1 = -2p$ is an integer because both classes lie in the @{term:def:lattice/lattice}, leaving $\alpha\cdot a_1\in\set{-1,0,1}$.
 Since $\iota'$ is $\id$ on $S'$ and $-\id$ on $S'^{\perp}$, $\iota'(\alpha) = p(a_1-a_2)-\beta$, which equals $-\alpha$ exactly when $p = 0$, that is exactly when $\alpha\cdot a_1 = 0$. The effectivity argument of @prop:no-rank-one-automorphism then shows that no automorphism induces $\iota'$.

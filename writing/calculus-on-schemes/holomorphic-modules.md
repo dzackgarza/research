@@ -21,7 +21,7 @@ Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calcul
 $$
 (\bar\partial\bar\partial f)\otimes s=0\qquad\forall f\in\mathcal O_{X_{\mathbb C}},\ s\in E_J.
 $$
-If $E_J$ is @{term:def:finite-locally-free-module/finite-locally-free} of positive @{term:def:finite-locally-free-module/rank} on an open subset $U\subseteq X$, with $X$ as in @conv:calculus-complex-setting, then $J_X$ is integrable (@def:calculus-integrable) on $U$.
+If $E_J$ is @{term:def:finite-locally-free-module/finite-locally-free} of positive @{term:def:finite-locally-free-module/rank} on an open subset $U\subseteq X$, with $X$ as in @conv:calculus-complex-setting, then $J_X$ is @{term:def:calculus-integrable/integrable} on $U$.
 :::
 
 ::: {.proof}
@@ -29,11 +29,11 @@ The extension of $\bar\partial_E$ satisfies $\bar\partial_E(f.\beta)=\bar\partia
 $$
 \bar\partial_E^2(f.s)=(\bar\partial\bar\partial f)\otimes s-\bar\partial(f)\wedge\bar\partial_E(s)+\bar\partial(f)\wedge\bar\partial_E(s)+f.\bar\partial_E^2(s)=(\bar\partial\bar\partial f)\otimes s+f.\bar\partial_E^2(s).
 $$
-Both squares are zero. For $s$ in a local frame of $E_J$ this gives $\bar\partial\bar\partial f=0$ on $U$, and $J_X$ is integrable on $U$ by @prop:calculus-integrable-criteria. $\square$
+Both squares are zero. For $s$ in a local frame of $E_J$ this gives $\bar\partial\bar\partial f=0$ on $U$, and $J_X$ is @{term:def:calculus-integrable/integrable} on $U$ by @prop:calculus-integrable-criteria. $\square$
 :::
 
 ::: {.remark #rmk:calculus-compatible-holomorphic title="Connections compatible with a holomorphic structure" defines="$\nabla^{1,0}$; nabla-0-1|$\nabla^{0,1}$; connection compatible with the holomorphic structure"}
-Let $\nabla$ be a real connection (@def:calculus-connection, relative to $\mathbb R$) on a complex $\mathcal O_X$-module $(E,J_E)$ in the setting of @conv:calculus-complex-setting. Under the natural identification
+Let $\nabla$ be a real @{term:def:calculus-connection} (@def:calculus-connection, relative to $\mathbb R$) on a complex $\mathcal O_X$-module $(E,J_E)$ in the setting of @conv:calculus-complex-setting. Under the natural identification
 $$
 \Omega_X\otimes_{\mathcal O_X}E\cong\Omega_{X_{\mathbb C}}\otimes_{\mathcal O_{X_{\mathbb C}}}E_J,
 $$
@@ -41,7 +41,7 @@ the splitting of $\Omega_{X_{\mathbb C}}$ (@rmk:calculus-types) gives
 $$
 \nabla=\nabla^{1,0}+\nabla^{0,1},\qquad\nabla^{1,0}\colon E_J\to\Omega^{1,0}_{X_{\mathbb C}}(E_J),\quad\nabla^{0,1}\colon E_J\to\Omega^{0,1}_{X_{\mathbb C}}(E_J).
 $$
-These projections are maps of sheaves of real vector spaces. They are the two complex-linear differential operators of a complex connection precisely when $\nabla$ [preserves]{.other-sense} $J_E$:
+These projections are maps of sheaves of real vector spaces. They are the two complex-linear differential operators of a complex @{term:def:calculus-connection} precisely when $\nabla$ [preserves]{.other-sense} $J_E$:
 $$
 \nabla\circ J_E=(1\otimes J_E)\circ\nabla.
 $$
@@ -50,13 +50,13 @@ $$
 \nabla((a+ib)s)=da\otimes s+db\otimes J_Es+a\nabla s+b(1\otimes J_E)\nabla s
 =d_{\mathbb C}(a+ib)\otimes s+(a+ib)\nabla s.
 $$
-Conversely the complex Leibniz rule applied to the constant $i$ gives preservation of $J_E$. Both projections commute with multiplication by $i$ on the @{term:def:codomain-of-a-map/target}, so projecting the complex Leibniz rule gives the Leibniz rules with $\partial$ and $\bar\partial$, respectively. If both projections are complex-linear, their sum [preserves]{.other-sense} $J_E$. This is the usual notion of a connection on a complex vector bundle [@Kob14, Section 1.1, equation (1.1.1)].
+Conversely the complex Leibniz rule applied to the constant $i$ gives preservation of $J_E$. Both projections commute with multiplication by $i$ on the @{term:def:codomain-of-a-map/target}, so projecting the complex Leibniz rule gives the Leibniz rules with $\partial$ and $\bar\partial$, respectively. If both projections are complex-linear, their sum [preserves]{.other-sense} $J_E$. This is the usual notion of a @{term:def:calculus-connection} on a complex vector bundle [@Kob14, Section 1.1, equation (1.1.1)].
 
-A connection $\nabla$ is *compatible with the holomorphic structure on $E$* (@def:calculus-holomorphic-module) if it [preserves]{.other-sense} $J_E$ and
+A @{term:def:calculus-connection} $\nabla$ is *compatible with the holomorphic structure on $E$* (@def:calculus-holomorphic-module) if it [preserves]{.other-sense} $J_E$ and
 $$
 \nabla^{0,1}=\bar\partial_E.
 $$
-For complex connections the second condition alone is the condition of [@Huy05, Definition 4.2.12].
+For complex @{term:def:calculus-connection/connections} the second condition alone is the condition of [@Huy05, Definition 4.2.12].
 :::
 
 ::: {.definition #def:calculus-holomorphic-connection title="Holomorphic connections" defines="holomorphic connection; partial-e|$\partial_E$"}
@@ -72,15 +72,15 @@ We write this as a tuple $(E,J_E,\partial_E,\bar\partial_E)$.
 :::
 
 ::: {.remark #rmk:calculus-holomorphic-and-smooth-connections title="Holomorphic connections and $C^\infty_X$ connections"}
-Given a holomorphic $\mathcal O_X$-module with connection $(E,J_E,\bar\partial_E,\partial_E)$ (@def:calculus-holomorphic-connection), one can construct a $C^\infty_X$ connection (@def:calculus-connection) on $E$ by setting $\nabla:=\partial_E\oplus\bar\partial_E$. Here $\partial_E$ is extended to $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h$ by $\partial_E(f\otimes s):=\partial(f)\otimes s+f.\partial_E(s)$, and $\nabla$ is defined on $E_J$ when the multiplication $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J$ is an @{term:def:isomorphism-of-objects/isomorphism}. For a complex vector bundle on a complex manifold it is one [@Huy05, Theorem 2.6.26].
+Given a holomorphic $\mathcal O_X$-module with @{term:def:calculus-connection} $(E,J_E,\bar\partial_E,\partial_E)$ (@def:calculus-holomorphic-connection), one can construct a $C^\infty_X$ @{term:def:calculus-connection} on $E$ by setting $\nabla:=\partial_E\oplus\bar\partial_E$. Here $\partial_E$ is extended to $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h$ by $\partial_E(f\otimes s):=\partial(f)\otimes s+f.\partial_E(s)$, and $\nabla$ is defined on $E_J$ when the multiplication $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J$ is an @{term:def:isomorphism-of-objects/isomorphism}. For a complex vector bundle on a complex manifold it is one [@Huy05, Theorem 2.6.26].
 
-Suppose $X$ is as in @conv:calculus-complex-setting, $J_X$ is integrable, and $E_J$ is @{term:def:finite-locally-free-module/finite-locally-free}. The subcase of [@Huy05, Definition 4.2.17] is characterized by
+Suppose $X$ is as in @conv:calculus-complex-setting, $J_X$ is @{term:def:calculus-integrable/integrable}, and $E_J$ is @{term:def:finite-locally-free-module/finite-locally-free}. The subcase of [@Huy05, Definition 4.2.17] is characterized by
 $$
 \partial_E(E^h)\subseteq\ker\qty{\bar\partial\colon\Omega^{1,0}_{X_{\mathbb C}}\to\Omega^{1,1}_{X_{\mathbb C}}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h.
 $$
-For a local holomorphic frame $e_a$, write $\partial_E(e_a)=\sum_b A_{ba}\otimes e_b$. The containment holds if and only if every smooth $(1,0)$-form $A_{ba}$ is holomorphic, equivalently $\bar\partial A_{ba}=0$ (@rmk:calculus-types). The Leibniz rule then makes $\partial_E$ a connection with values in the sheaf of holomorphic $1$-forms tensored with $E^h$.
+For a local holomorphic frame $e_a$, write $\partial_E(e_a)=\sum_b A_{ba}\otimes e_b$. The containment holds if and only if every smooth $(1,0)$-form $A_{ba}$ is holomorphic, equivalently $\bar\partial A_{ba}=0$ (@rmk:calculus-types). The Leibniz rule then makes $\partial_E$ a @{term:def:calculus-connection} with values in the sheaf of holomorphic $1$-forms tensored with $E^h$.
 
-Conversely, let $(X,J_X)$ be a @{term:def:calculus-integrable/complex-scheme}, and let $\nabla$ be a @{term:def:calculus-flat/flat} $C^\infty_X$ connection on an $\mathcal O_X$-module $E$ which admits a complex structure $J^E$ with $\nabla\circ J^E=(1\otimes J^E)\circ\nabla$. Setting $\bar\partial_E:=\nabla^{0,1}$ defines a holomorphic structure on $E$, and $\partial_E:=\nabla^{1,0}$ defines a holomorphic connection on $E$. The condition on $J^E$ gives the Leibniz rule of $\nabla^{0,1}$ for $f\in\mathcal O_{X_{\mathbb C}}$; since $d=\partial+\bar\partial$ (@prop:calculus-integrable-criteria), the component of $R_\nabla$ in $\Omega^{0,2}_{X_{\mathbb C}}(E_J)$ is $(\nabla^{0,1})^2$, which is zero.
+Conversely, let $(X,J_X)$ be a @{term:def:calculus-integrable/complex-scheme}, and let $\nabla$ be a @{term:def:calculus-flat/flat} $C^\infty_X$ @{term:def:calculus-connection} on an $\mathcal O_X$-module $E$ which admits a complex structure $J^E$ with $\nabla\circ J^E=(1\otimes J^E)\circ\nabla$. Setting $\bar\partial_E:=\nabla^{0,1}$ defines a holomorphic structure on $E$, and $\partial_E:=\nabla^{1,0}$ defines a @{term:def:calculus-holomorphic-connection} on $E$. The condition on $J^E$ gives the Leibniz rule of $\nabla^{0,1}$ for $f\in\mathcal O_{X_{\mathbb C}}$; since $d=\partial+\bar\partial$ (@prop:calculus-integrable-criteria), the component of $R_\nabla$ in $\Omega^{0,2}_{X_{\mathbb C}}(E_J)$ is $(\nabla^{0,1})^2$, which is zero.
 
 In the smooth setting, let $s\in E^h$ and write $\nabla^{1,0}s=\sum_j dz_j\otimes s_j$ in local holomorphic coordinates. The $(1,1)$-component of $R_\nabla(s)=0$ and the graded Leibniz rule (@def:calculus-exterior-connection) give $0=\bar\partial_E(\nabla^{1,0}s)=-\sum_j dz_j\wedge\bar\partial_E(s_j)$, hence $\bar\partial_E(s_j)=0$ for each $j$. Thus $\partial_E(s)=\sum_j dz_j\otimes s_j$ takes values in the displayed tensor product with the sheaf of holomorphic $1$-forms. This argument uses local freeness of the cotangent sheaf and applies to arbitrary $E$.
 :::

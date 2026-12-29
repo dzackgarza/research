@@ -5,14 +5,14 @@
 Valery Alexeev, Adrian Brunyate, Philip Engel. *Compactifications of moduli of elliptic K3 surfaces: Stable Pair and toroidal* (2022). [@ABE22] [Source](<file:///home/dzack/Zotero/storage/ZUT7F5F3/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20of%20elliptic%20K3%20surfaces%20-%20Stable%20pair%20and%20toroidal.pdf>).
 
 - Cuts the Coxeter chamber of [elliptic]{.other-sense} K3 @{term:def:period-map/periods} into nine @{term:def:maximal-cone-of-fan/maximal-cones} for the rational-curve fan, three choices at each end. Interchanging the ends leaves six @{term:def:group-orbit/orbits}. §4C, “The rational curve fan.”
-- Lists the allowed end and interior symbols of the integral-affine sphere in §7A, table “All allowable combinatorial types.” For the resulting @{term:def:coble-divisor-model}, §7B, table “Divisors on each @{term:def:anticanonical-pair},” gives the actual curve on each component: an outer $Y_2$ carries $2f_1+2f_2$.
+- Lists the allowed end and interior symbols of the integral-affine @{term:def:singular-integral-affine-surface/sphere} in §7A, table “All allowable combinatorial types.” For the resulting @{term:def:coble-divisor-model}, §7B, table “Divisors on each @{term:def:anticanonical-pair},” gives the actual curve on each component: an outer $Y_2$ carries $2f_1+2f_2$.
 
 ## AEGS25 {#sec-coble-extracted-aegs25}
 
 Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of Enriques surfaces of degree 2* (2025). [@AEGS25] [Source](../papers/AEGS23.pdf).
 
 - Folds a del Pezzo cusp diagram by retaining folded vectors that are roots in the @{term:def:invariant_coinvariant_lattices/invariant-lattice}. A maximal-dimensional intersection of a chamber with the invariant subspace is a fundamental chamber of the Enriques cusp @{term:def:reflection/reflection-group}. Def. 3.7 and Lem. 3.8. Cor. 3.12 identifies the five folded diagrams as the [complete]{.other-sense} list.
-- At the two zero-cusps of $F_{(2,2,0)}$, evaluates the [length]{.other-sense} coordinates $\ell_i=\lambda\cdot\alpha_i$ on the roots drawn in Fig. 5. Def. 4.1. Prop. 4.5 describes the folding symmetry on the polarized integral-affine sphere.
+- At the two zero-cusps of $F_{(2,2,0)}$, evaluates the [length]{.other-sense} coordinates $\ell_i=\lambda\cdot\alpha_i$ on the roots drawn in Fig. 5. Def. 4.1. Prop. 4.5 describes the @{term:def:folding-bc} symmetry on the polarized integral-affine @{term:def:singular-integral-affine-surface/sphere}.
 - Deletes @{term:def:coxeter-subdiagram/subdiagrams} having a connected component made entirely of irrelevant vertices. This gives six Type II and twenty-one Type III boundary divisors of the semitoroidal model. Lems. 5.2 and 5.8. Thm. 5.9 identifies that model with the normalization of stable-pair moduli.
 
 ## AET23 {#sec-coble-extracted-aet23}
@@ -20,7 +20,7 @@ Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of 
 Valery Alexeev, Philip Engel, Alan Thompson. *Stable Pair compactification of moduli of K3 surfaces of Degree 2* (2023). [@AET23] [Source](../papers/AET23/1903.09742v3.pdf).
 
 - For degree-two @{term:def:k3-surface/k3-surfaces} polarized by their ramification divisor, constructs the @{term:def:semitoroidal-compactification/semifan} coarsened from the Coxeter fan whose compactification normalizes KSBA moduli. Thm. 1.2.
-- Builds the @{term:conv:stable-subgroup/stable} boundary surfaces from involution pairs specified by [elliptic]{.other-sense} or [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} Coxeter @{term:def:coxeter-subdiagram/subdiagrams}. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
+- Builds the @{term:conv:stable-subgroup/stable} boundary surfaces from @{term:def:dlt-involution-pair/involution-pairs} specified by [elliptic]{.other-sense} or [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} Coxeter @{term:def:coxeter-subdiagram/subdiagrams}. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
 
 ## AN06 {#sec-coble-extracted-an06}
 
@@ -34,7 +34,7 @@ Valery Alexeev, Viačeslav Valentinovič Nikulin. *Del Pezzo and K3 surfaces* (2
 Michela Artebani, Alessandra Sarti. *Symmetries of Order four on K3 surfaces* (2015). [@AS15] [Source](<file:///home/dzack/Zotero/storage/4GVKFINM/%5BArtebani%202015%5D%20Symmetries%20of%20order%20four%20on%20K3%20surfaces.pdf>).
 
 - For a purely nonsymplectic automorphism $\sigma$ of order four whose square fixes $\operatorname{Pic}(X)$ pointwise, obtains $n=2\alpha+4$ isolated fixed points, with $\alpha=\sum_{C\subset\mathrm{Fix}(\sigma)}(1-g(C))$ summed over curve components. Thm. 0.1 also lists the possible invariants when a fixed curve has positive genus.
-- Constructs a $\sigma$-invariant [elliptic]{.other-sense} fibration when the invariant sublattice in $H^2(X,\mathbf Z)$ has @{term:def:rank-of-free-module/rank} greater than four. §2, Prop. 3.
+- Constructs a $\sigma$-invariant [elliptic]{.other-sense} fibration when the @{term:not:invariant-coinvariant-sublattices} in $H^2(X,\mathbf Z)$ has @{term:def:rank-of-free-module/rank} greater than four. §2, Prop. 3.
 
 ## BHO+12 {#sec-coble-extracted-bho-plus-12}
 
@@ -104,7 +104,7 @@ Igor Dolgachev. *Salem numbers and Enriques surfaces* (2017). [@Dol17] [Source](
 I. Dolgachev, D. -Q. Zhang. *Coble Rational Surfaces* (1999). [@DZ99] [Source](<file:///home/dzack/Zotero/storage/JJQ3M4P9/%5BDolgachev%201999%5D%20Coble%20rational%20surfaces.pdf>).
 
 - Classifies the construction from a chosen exceptional curve $E$ on a @{term:def:minimal-coble-surface} $X$ by the mobile part $\lvert M\rvert$ of $\lvert-2K_X+2E\rvert$. When $p_a(M)=1$ and $M^2=0$, Thm. 2.5 recovers $X$ by blowing up a singular point of a nonmultiple @{term:def:base-scheme/fiber} of an index-two Halphen surface.
-- Lists plane-sextic configurations for basic surfaces of rational type. §5, Thm. 5.4.
+- Lists plane-sextic configurations for basic surfaces of @{term:def:coble-elliptic-rational-type/rational-type}. §5, Thm. 5.4.
 
 ## GK20 {#sec-coble-extracted-gk20}
 
@@ -131,7 +131,7 @@ Peter Kiernan, Shoshichi Kobayashi. *Satake compactification and Extension of Ho
 
 David R. Morrison. *Semistable degenerations of Enriques’ and Hyperelliptic surfaces* (1981). [@Mor81] [Source](<file:///home/dzack/Zotero/storage/I3UT2AJN/%5BMorrison%201981%5D%20Semistable%20degenerations%20of%20Enriques%E2%80%99%20and%20hyperelliptic%20surfaces.pdf>).
 
-- Uses the triple-point, normal-bundle, and canonical-bundle formulas to constrain the components and double curves of a semistable @{term:def:base-scheme/fiber}. §§1.1–1.4.
+- Uses the triple-point, normal-bundle, and canonical-bundle formulas to constrain the components and double curves of a @{term:def:kulikov-model/semistable} @{term:def:base-scheme/fiber}. §§1.1–1.4.
 - Classifies the configurations for degenerations of surfaces with $2K\sim0$; the double cover distinguishes the disk and real-projective-plane cases. §§5–6.
 
 ## Nik80 {#sec-coble-extracted-nik80}
@@ -139,7 +139,7 @@ David R. Morrison. *Semistable degenerations of Enriques’ and Hyperelliptic su
 V. V. Nikulin. *Integral symmetric Bilinear forms and some of Their applications* (1980). [@Nik80] [Source](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf>).
 
 - Classifies finite-index @{term:def:even-lattice/even} @{term:def:overlattice/overlattices} of $L$ by @{term:def:discriminant/isotropic-subgroups} of $A_L=L^\vee/L$. Props. 1.4.1–1.4.2 give the correspondence and its isometry criterion.
-- Classifies @{term:def:primitive-embedding/primitive-embeddings} into a specified @{term:def:even-lattice} using gluing data. Prop. 1.15.1. Thm. 1.14.2 gives local discriminant-form hypotheses for uniqueness in the @{term:def:definiteness/indefinite} genus and surjectivity of $O(L)\to O(q_L)$.
+- Classifies @{term:def:primitive-embedding/primitive-embeddings} into a specified @{term:def:even-lattice} using [gluing data]{.other-sense}. Prop. 1.15.1. Thm. 1.14.2 gives local discriminant-form hypotheses for uniqueness in the @{term:def:definiteness/indefinite} genus and surjectivity of $O(L)\to O(q_L)$.
 
 ## Nue15 {#sec-coble-extracted-nue15}
 
@@ -152,8 +152,8 @@ Howard Nuer. *Unirationality of moduli spaces of special Cubic fourfolds and K3 
 
 Martin C Olsson. *Semistable degenerations and Period spaces for polarized K3 surfaces* (2004). [@Ols04] [Source](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf>).
 
-- Represents the functor of semistable log structures by a log @{term:def:scheme-as-lrs/scheme} with a finite-type monomorphism to the @{term:def:base-scheme/base}. Thm. 2.5. Rem. 2.6 identifies nonemptiness over an @{term:def:algebraically-closed-field} with $d$-semistability.
-- For a special log semistable @{term:def:cells/morphism} cohomologically @{term:def:flat-morphism/flat} in dimension zero in the sense of §4, the sheaf of @{term:def:isomorphism-of-objects/isomorphism} classes of log line bundles is an algebraic space. Def. 4.5 and Cor. 4.6.
+- Represents the functor of [semistable]{.other-sense} log structures by a log @{term:def:scheme-as-lrs/scheme} with a finite-type monomorphism to the @{term:def:base-scheme/base}. Thm. 2.5. Rem. 2.6 identifies nonemptiness over an @{term:def:algebraically-closed-field} with $d$-semistability.
+- For a special log @{term:def:kulikov-model/semistable} @{term:def:cells/morphism} cohomologically @{term:def:flat-morphism/flat} in dimension zero in the sense of §4, the sheaf of @{term:def:isomorphism-of-objects/isomorphism} classes of log line bundles is an algebraic space. Def. 4.5 and Cor. 4.6.
 
 ## PS71 {#sec-coble-extracted-ps71}
 

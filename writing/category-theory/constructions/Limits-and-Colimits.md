@@ -52,13 +52,13 @@ Limits of $D$ are unique up to a unique @{term:def:isomorphism-of-objects/isomor
 
 Fix the diagram shape $J$. Two constructions of the homotopy @{term:def:limit/colimit} agree up to @{term:def:equivalence-of-objects} on each diagram. What compares these choices as the diagram varies?
 
-In an [ordinary]{.other-sense} category, choose a universal cocone $\eta_D\colon D\to\Delta C_D$ for each $D$. A natural transformation $u\colon D\to E$ gives the cocone $\eta_Eu$. Universality gives a unique arrow $C_u\colon C_D\to C_E$ with $\Delta(C_u)\eta_D=\eta_Eu$. The identity and composition laws follow by applying the same uniqueness to $\eta_D$ and to $\eta_Fvu$. Two choices of universal cocones consequently give a unique natural @{term:def:isomorphism-of-objects/isomorphism} compatible with their legs.
+In an [ordinary]{.other-sense} category, choose a universal cocone $\eta_D\colon D\to\Delta C_D$ for each $D$. A natural transformation $u\colon D\to E$ gives the cocone $\eta_Eu$. Universality gives a unique arrow $C_u\colon C_D\to C_E$ with $\Delta(C_u)\eta_D=\eta_Eu$. The identity and composition laws follow by applying the same uniqueness to $\eta_D$ and to $\eta_Fvu$. Two choices of universal cocones consequently give a unique natural @{term:def:isomorphism-of-objects/isomorphism} compatible with their @{term:def:cone/legs}.
 
 In an $\infty$-category admitting $J$-shaped @{term:def:limit/colimits}, the corresponding structure is the @{term:def:adjunction}
 $
 \adj{\operatorname{Fun}(J,\mcc)}{\mcc}{\operatorname{colim}_J}{\Delta}.
 $
-Its mapping-space @{term:def:equivalence-of-objects} is natural in both the diagram and the @{term:def:globular-boundary/target} (see [@Lur18c, Definition 7.1.1.18, Tag 05Q9]). The @{term:def:subcategory} of universal cocones is contractible: its objects are @{term:def:initial-terminal/initial-objects} of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the @{term:def:adjunction/left-adjoint}?
+Its mapping-space @{term:def:equivalence-of-objects} is natural in both the diagram and the @{term:def:globular-boundary/target} (see [@Lur18c, Definition 7.1.1.18, Tag 05Q9]). The @{term:def:subcategory} of universal cocones is @{term:def:initial-terminal/contractible}: its objects are @{term:def:initial-terminal/initial-objects} of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a [strict]{.other-sense} functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the @{term:def:adjunction/left-adjoint}?
 :::
 
 ## Named shapes {#sec-named-shapes}
@@ -69,14 +69,14 @@ Each standard construction is the limit or @{term:def:limit/colimit} of a diagra
 | --- | --- | --- |
 | empty | @{term:def:initial-terminal} | @{term:def:initial-terminal/initial-object} |
 | discrete on a set $I$ | product $\prod_{i\in I}D_i$ | coproduct $\coprod_{i\in I}D_i$ |
-| parallel pair $\bullet\rightrightarrows\bullet$ | equalizer | coequalizer |
+| @{term:def:globular-boundary/parallel} pair $\bullet\rightrightarrows\bullet$ | equalizer | coequalizer |
 | $\bullet\to\bullet\from\bullet$ | @{term:def:pullback-square} | — |
 | $\bullet\from\bullet\to\bullet$ | — | @{term:def:pullback-square/pushout} |
 | $\omega^{\opop}$ | inverse limit of a tower | — |
 | $\omega$ | — | @{term:def:limit/colimit} of a sequence |
 
 A @{term:def:cone/cone} over the empty diagram is an object with no further data, so the category of such @{term:def:cone/cones} is $\mcc$ itself and the limit is a @{term:def:initial-terminal} of $\mcc$ [@Mac98, §III.4].
-A @{term:def:cone/cone} over a parallel pair $f,g\colon A\to B$ is determined by a single @{term:def:cells/morphism} $a\colon C\to A$ with $fa=ga$, its leg at $B$ being the common composite [@Rie16, Definition 3.1.13].
+A @{term:def:cone/cone} over a @{term:def:globular-boundary/parallel} pair $f,g\colon A\to B$ is determined by a single @{term:def:cells/morphism} $a\colon C\to A$ with $fa=ga$, its leg at $B$ being the common composite [@Rie16, Definition 3.1.13].
 
 ::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; x-times-z-y|$X\times_Z Y$; pushout; x-amalg-z-y|$X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback; fibre product; fiber product; base change; initial-base-change|Base change; base changes; pushouts"}
 
@@ -130,36 +130,36 @@ Equivalently $F\colon P\to Q^{\opop}$ is @{term:def:adjunction/left-adjoint} to 
 :::
 
 The shapes for products, @{term:def:pullback-square/pullbacks}, @{term:def:pullback-square/pushouts}, and towers are @{term:def:preorder-category/posets}.
-The parallel pair is not a @{term:def:preorder-category}, since it has two distinct @{term:def:cells/morphisms} between the same pair of objects; it is the @{term:def:free-category/free-category} on a graph with two parallel @{term:def:free-category/edges}.
+The @{term:def:globular-boundary/parallel} pair is not a @{term:def:preorder-category}, since it has two distinct @{term:def:cells/morphisms} between the same pair of objects; it is the @{term:def:free-category/free-category} on a graph with two @{term:def:free-category/parallel} @{term:def:free-category/edges}.
 
-::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths; edge; undirected graph; loop; edges; source; target"}
+::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths; edge; undirected graph; loop; edges; source; target; parallel; loops"}
 
 A @{term:def:free-category} $G$ consists of a set $O$ of vertices, a set $A$ of @{term:def:free-category/edges}, and functions $\del_0,\del_1\colon A\to O$ assigning to each @{term:def:free-category/edge} its @{term:def:free-category/source} and @{term:def:free-category/target}; a @{term:def:cells/morphism} of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
 Every category $\mcc$ has an @{term:def:free-category/underlying-graph} $U\mcc$ with the same objects and @{term:def:cells/morphisms}, and this defines $U\colon\mathbf{Cat}\to\mathbf{Grph}$.
 
 A directed @{term:def:free-category/path} is a finite sequence of @{term:def:free-category/edges} in which the @{term:def:free-category/target} of each @{term:def:free-category/edge} is the @{term:def:free-category/source} of the next. At each vertex we also allow the empty sequence.
 
-The @{term:def:free-category/free-category} $F(G)$ on a graph $G$ has the vertices of $G$ as objects and finite directed @{term:def:free-category/paths} in $G$ as @{term:def:cells/morphisms}, with composition given by concatenation and the empty path at a vertex as its identity.
-The insertion $\eta\colon G\to UF(G)$ is universal: every @{term:def:cells/morphism} of graphs $G\to U\mcc$ extends along $\eta$ to a unique functor $F(G)\to\mcc$, so that
+The @{term:def:free-category/free-category} $F(G)$ on a graph $G$ has the vertices of $G$ as objects and finite directed @{term:def:free-category/paths} in $G$ as @{term:def:cells/morphisms}, with composition given by concatenation and the empty @{term:def:free-category/path} at a vertex as its identity.
+The @{term:def:free-category/insertion} $\eta\colon G\to UF(G)$ is universal: every @{term:def:cells/morphism} of graphs $G\to U\mcc$ extends along $\eta$ to a unique functor $F(G)\to\mcc$, so that
 $$
 \adj{\mathbf{Grph}}{\mathbf{Cat}}{F}{U},
 \qquad F\dashv U
 $$
 [@Mac98, §II.7].
 
-For an @{term:def:free-category/undirected-graph} the incidence map assigns to each @{term:def:free-category/edge} an unordered pair of vertices, with repetition allowed. Different @{term:def:free-category/edges} may have the same endpoints. A @{term:def:free-category/loop} has both endpoints equal. Forgetting the direction sends an @{term:def:free-category/edge} $a$ to the pair $\{\del_0 a,\del_1 a\}$ with multiplicities. In an undirected path one may traverse an @{term:def:free-category/edge} in either direction.
+For an @{term:def:free-category/undirected-graph} the incidence map assigns to each @{term:def:free-category/edge} an unordered pair of vertices, with repetition allowed. Different @{term:def:free-category/edges} may have the same endpoints. A @{term:def:free-category/loop} has both endpoints equal. Forgetting the direction sends an @{term:def:free-category/edge} $a$ to the pair $\{\del_0 a,\del_1 a\}$ with multiplicities. In an undirected @{term:def:free-category/path} one may traverse an @{term:def:free-category/edge} in either direction.
 :::
 
 ::: {.definition #def:presented-category title="Presented categories" defines="presented category"}
 
-Let $G$ be a graph and let $R$ be a set of pairs of parallel @{term:def:free-category/paths} of $G$.
-The category presented by $(G,R)$ is the quotient of $F(G)$ by the congruence generated by $R$: its @{term:def:cells/morphisms} are the classes of paths under the smallest @{term:def:equivalence-of-objects} relation containing $R$ and compatible with composition [@Mac98, §II.8].
+Let $G$ be a graph and let $R$ be a set of pairs of @{term:def:free-category/parallel} @{term:def:free-category/paths} of $G$.
+The category presented by $(G,R)$ is the quotient of $F(G)$ by the congruence generated by $R$: its @{term:def:cells/morphisms} are the classes of @{term:def:free-category/paths} under the smallest @{term:def:equivalence-of-objects} relation containing $R$ and compatible with composition [@Mac98, §II.8].
 A functor out of the @{term:def:presented-category} is a graph @{term:def:cells/morphism} $G\to U\mcc$ whose extension identifies the two sides of each pair in $R$.
 :::
 
 In $\mathbf{Cat}$ the walking arrow $[1]$ is the @{term:def:free-category/free-category} on the graph with two vertices and one @{term:def:free-category/edge}, and the ordinal category $[n]$ of @def:walking-arrow is the @{term:def:free-category/free-category} on the linear graph with $n$ @{term:def:free-category/edges}; the walking @{term:def:isomorphism-of-objects/isomorphism} is presented by two @{term:def:free-category/edges} $f,g$ in opposite directions with the relations $gf=\id$ and $fg=\id$.
-Each of these represents a functor on $\mathbf{Cat}$: $[0]$ represents the object functor, $[1]$ the @{term:def:cells/morphism} functor, and $[n]$ the functor sending a small category to its set of paths of $n$ composable @{term:def:cells/morphisms} (see [@Rie16, Example 2.1.5]).
-A commutative square is presented by the four-edge square graph with the relation identifying its two paths; the @{term:def:free-category/free-category} on that graph, without the relation, has two distinct @{term:def:cells/morphisms} between the opposite corners.
+Each of these represents a functor on $\mathbf{Cat}$: $[0]$ represents the object functor, $[1]$ the @{term:def:cells/morphism} functor, and $[n]$ the functor sending a small category to its set of @{term:def:free-category/paths} of $n$ composable @{term:def:cells/morphisms} (see [@Rie16, Example 2.1.5]).
+A @{term:def:commutative-diagram/commutative} square is presented by the four-edge square graph with the relation identifying its two @{term:def:free-category/paths}; the @{term:def:free-category/free-category} on that graph, without the relation, has two distinct @{term:def:cells/morphisms} between the opposite corners.
 
 ## Existence {#sec-completeness}
 
@@ -171,7 +171,7 @@ It is @{term:def:complete/finitely-complete} when every diagram of finite shape 
 
 ::: {.theorem #thm:limits-from-products-equalizers title="Limits from products and equalizers"}
 
-Let $\mcc$ have equalizers of all parallel pairs and products indexed by $\operatorname{ob}J$ and $\operatorname{ar}J$.
+Let $\mcc$ have equalizers of all @{term:def:globular-boundary/parallel} pairs and products indexed by $\operatorname{ob}J$ and $\operatorname{ar}J$.
 Then every diagram $D\colon J\to\mcc$ has a limit, namely the equalizer of the two @{term:def:cells/morphisms}
 $$
 f,g\colon\prod_{j\in J}D_j\too\prod_{u\in\operatorname{ar}J}D_{\operatorname{cod}u},

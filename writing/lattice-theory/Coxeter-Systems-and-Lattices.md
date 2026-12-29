@@ -27,7 +27,7 @@ has order $2$, fixes the hyperplane $b$-orthogonal to $\alpha_s$, sends $\alpha_
 
 ::: {.proposition #prop:canonical-form-cartan-matrix title="The canonical form and the Cartan matrix"}
 
-The canonical form of @def:coxeter-form has $b(\alpha_s,\alpha_s)=-2$ for every $s$, so in the notation of @def:cartan-matrix every $d_j$ equals $-1$ and
+The @{term:def:coxeter-form} of @def:coxeter-form has $b(\alpha_s,\alpha_s)=-2$ for every $s$, so in the notation of @def:cartan-matrix every $d_j$ equals $-1$ and
 $$
 A=-G
 $$
@@ -45,7 +45,7 @@ So $A_{ij}=-b(\alpha_i,\alpha_j)=-G_{ij}$, which is the displayed identity, and 
 Let $(W,S)$ be @{term:def:irreducible-closed-subset/irreducible}, so that its @{term:def:coxeter-diagram/coxeter-graph} is connected, and write $n=|S|$.
 
 $W$ is finite if and only if $b$ is @{term:def:definiteness/negative-definite}, and in that case $W$ is a finite @{term:def:reflection-group} (see [@Hum90, §6.4]).
-Such a system is spherical (@{term:def:coxeter-system-type/elliptic}), in the sense of @def:coxeter-system-type.
+Such a system is @{term:def:coxeter-system-type/spherical} (@{term:def:coxeter-system-type/elliptic}), in the sense of @def:coxeter-system-type.
 
 If $b$ is negative semidefinite and @{term:def:definiteness}, its @{term:def:two-witnesses} has @{term:def:rank-of-free-module/rank} exactly $1$ [@Hum90, §2.6], so the @{term:def:signature} is $(0,n-1,1)$ and $b$ is [parabolic]{.other-sense} in the sense of @def:definiteness.
 Such a system is @{term:def:euclidean-structure/euclidean-2} (@{term:def:elliptic-subdiagram/parabolic}), in the sense of @def:euclidean-coxeter-system.
@@ -117,7 +117,7 @@ Choose coordinates in which $b(x,x)=x_0^2-x_1^2-\cdots-x_{n-1}^2$. A component $
 
 ::: {.definition #def:coxeter-system-in-lattice title="The category $\mathbf{Cox}_R$" defines="Coxeter system in a lattice; cox-r|$\mathbf{Cox}_R$"}
 
-Let $R$ be a subring of $\mathbb R$ containing the entries $2\cos(\pi/m(s,t))$ of the Gram matrix of @def:coxeter-form, so that the canonical form takes values in $R$.
+Let $R$ be a subring of $\mathbb R$ containing the entries $2\cos(\pi/m(s,t))$ of the Gram matrix of @def:coxeter-form, so that the @{term:def:coxeter-form} takes values in $R$.
 
 A @{term:def:coxeter-system-in-lattice} (@def:coxeter-group) over $R$ is a triple $(\Phi,L,\iota)$ consisting of
 
@@ -160,6 +160,6 @@ by @prop:embedding-index, and equals $1$ exactly when $\iota$ is an isometry. If
 The determinant formula and the criterion are @prop:embedding-index applied to $f=\iota$, with its injectivity and equal-rank hypotheses.
 
 For @{term:def:saturation/primitive} $\iota$, let $Q\definedas L/\iota(\langle\Phi\rangle)$.
-Primitivity of $\iota$ in the sense of @def:primitive-embedding is exactly that $Q$ is torsion-free, and equal @{term:def:rank-of-free-module/ranks} give $\rank Q=\rank L-\rank\langle\Phi\rangle=0$, the @{term:def:rank-of-free-module/ranks} being additive in a @{term:def:exact-complex/short-exact-sequence} of @{term:def:cyclic-module/finitely-generated-modules} over the [domain]{.other-sense} $\ZZ$.
-A finitely generated @{term:def:torsion-free-module} of @{term:def:rank-of-free-module/rank} $0$ is $0$, hence $Q=0$ and $\iota$ is surjective, so it is an isometry by the criterion above.
+Primitivity of $\iota$ in the sense of @def:primitive-embedding is exactly that $Q$ is @{term:def:torsion-free-module/torsion-free}, and equal @{term:def:rank-of-free-module/ranks} give $\rank Q=\rank L-\rank\langle\Phi\rangle=0$, the @{term:def:rank-of-free-module/ranks} being additive in a @{term:def:exact-complex/short-exact-sequence} of @{term:def:cyclic-module/finitely-generated-modules} over the [domain]{.other-sense} $\ZZ$.
+A @{term:def:group/finitely-generated} @{term:def:torsion-free-module} of @{term:def:rank-of-free-module/rank} $0$ is $0$, hence $Q=0$ and $\iota$ is surjective, so it is an isometry by the criterion above.
 :::

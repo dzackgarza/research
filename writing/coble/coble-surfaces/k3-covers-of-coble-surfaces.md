@@ -112,7 +112,7 @@ $$
 
 ::: {.proof}
 
-The @{term:def:canonical-bundle} formula for a cyclic double cover branched along $B\in\abs{\mcl^{\tensor_{\OO_S} 2}}$ gives
+The @{term:def:canonical-bundle} formula for a [cyclic]{.other-sense} double cover branched along $B\in\abs{\mcl^{\tensor_{\OO_S} 2}}$ gives
 $$
 K_X = \pi^{*}(K_S + \mcl) = \pi^{*}(K_S - K_S) = 0
 ,
@@ -159,7 +159,7 @@ $$
 
 ::: {.proof}
 
-If $f^*D = 0$ then $2D = f_* f^* D = 0$, and $\Pic(S)\cong\latI_{1, 10}$ is torsion-free, so $D = 0$; thus $f^*$ is @{term:def:injective-map/injective}.
+If $f^*D = 0$ then $2D = f_* f^* D = 0$, and $\Pic(S)\cong\latI_{1, 10}$ is @{term:def:torsion-free-module/torsion-free}, so $D = 0$; thus $f^*$ is @{term:def:injective-map/injective}.
 As $f$ has @{term:def:graded-object/degree} $2$, one has $f_* f^* = 2$, and the projection formula gives, for all $D, D'\in\Pic(S)$,
 $$
 \qty{f^*D \cdot f^*D'} = D \cdot f_* f^* D' = D\cdot 2D' = 2\qty(D\cdot D')
@@ -231,7 +231,7 @@ By [@Har77, V.3.3], $K_{S_N} = \pi_N^*K_{S_{N-1}} + E_N = -3e_0 + e_1 + \cdots +
 
 For (3), the divisor $C\in\abs{-2K_S}$ is the disjoint union of the smooth curves $C_i$, so it is smooth, and $S$ is a smooth rational surface.
 So @prop:double-cover-is-k3 applies to $f$ and gives $f^*D\cdot f^*D' = 2(D\cdot D')$ for all $D, D'\in\Pic(S)$.
-If $f^*D = 0$ then $2D = f_*f^*D = 0$, and $\Pic(S)$ is torsion-free by (1), so $D = 0$.
+If $f^*D = 0$ then $2D = f_*f^*D = 0$, and $\Pic(S)$ is @{term:def:torsion-free-module/torsion-free} by (1), so $D = 0$.
 Thus $f^*$ is @{term:def:injective-map/injective}, and by (1) the Gram matrix of $f^*e_0, \ldots, f^*e_N$ is $\diag(2, -2, \ldots, -2)$, which is the Gram matrix of $\latI_{1,N}(2)$.
 
 :::

@@ -1,6 +1,6 @@
 # Chain complexes, forms, and derived functors {#sec-chain-complexes}
 
-Let $\mca$ be an @{term:def:preadditive/additive-category}, let $R$ be a commutative ring, and let $W$ be an $R$-module.
+Let $\mca$ be an @{term:def:preadditive/additive-category}, let $R$ be a @{term:def:operation-axioms/commutative} ring, and let $W$ be an $R$-module.
 @{term:def:chain-complexes/initial-chain-complexes} in $\mca$, @{term:def:chain-complexes/chain-maps}, and the @{term:def:preadditive/additive-category} $\mathbf{Ch}(\mca)$ are @def:chain-complexes; @{term:def:abelian-category/abelian-categories} are @def:abelian-category.
 Write $d^C_n\colon C_n\to C_{n-1}$ for the differentials of $C$.
 
@@ -35,7 +35,7 @@ Since @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokerne
 
 Assume $\mca$ abelian for the remainder of the chapter.
 
-::: {.definition #def:homology title="Cycles, boundaries, and homology" defines="$n$-cycle; n-boundary|$n$-boundary; homology; z-n-c|$Z_n(C)$; b-n-c|$B_n(C)$; h-n-c|$H_n(C)$; n--cycles|$n$-cycles; n--boundaries|$n$-boundaries"}
+::: {.definition #def:homology title="Cycles, boundaries, and homology" defines="$n$-cycle; n-boundary|$n$-boundary; homology; z-n-c|$Z_n(C)$; b-n-c|$B_n(C)$; h-n-c|$H_n(C)$; n--cycles|$n$-cycles; n--boundaries|$n$-boundaries; singular homology"}
 
 The @{term:def:homology/n--cycles} and @{term:def:homology/n--boundaries} of $C\in\mathbf{Ch}(\mca)$ are
 $$
@@ -44,11 +44,13 @@ Z_n(C)=\ker d^C_n,
 B_n(C)=\im d^C_{n+1},
 $$
 and $d^C_nd^C_{n+1}=0$ gives $B_n(C)\iscontainedin Z_n(C)\iscontainedin C_n$.
-The homology functor of @def:chain-complexes takes the value
+The @{term:def:homology/homology} functor of @def:chain-complexes takes the value
 $$
 H_n(C)=Z_n(C)/B_n(C)
 $$
 [@Wei94, Def. 1.1.1]; a @{term:def:chain-complexes/chain-map} sends cycles to cycles and boundaries to boundaries, which is what makes $H_n$ a functor [@Wei94, Ex. 1.1.2].
+
+For a space $X$ the @{term:def:homology/singular-homology} with integral coefficients is the @{term:def:homology/homology} of the complex whose @{term:def:graded-object/degree} $n$ term is @{term:def:free-module/free} abelian on continuous maps $\Delta^n\to X$, with differential the [alternating]{.other-sense} sum of face restrictions [@Hat02, §2.1].
 :::
 
 ::: {.definition #def:exact-complex title="Exactness" defines="exact at $n$; exact; short exact sequence; short-exact-sequences|short exact sequences"}
@@ -114,7 +116,7 @@ Every @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence} is a @{t
 :::
 
 ::: {.proof}
-Homotopic maps induce the same map on homology, proving the first assertion. For the converse, the @{term:def:mapping-cone} of a @{term:def:quasi-isomorphism} is acyclic by @def:mapping-cone and remains bounded below and degreewise @{term:def:projective-module/projective}. Every such acyclic complex $E$ is contractible: starting at its lowest @{term:def:graded-object/degree}, [split]{.other-sense}
+Homotopic maps induce the same map on @{term:def:homology/homology}, proving the first assertion. For the converse, the @{term:def:mapping-cone} of a @{term:def:quasi-isomorphism} is acyclic by @def:mapping-cone and remains bounded below and degreewise @{term:def:projective-module/projective}. Every such acyclic complex $E$ is @{term:def:chain-homotopy-equivalence/contractible}: starting at its lowest @{term:def:graded-object/degree}, [split]{.other-sense}
 $$0\to Z_n(E)\to E_n\to Z_{n-1}(E)\to0$$
 inductively. The first cycle module is @{term:def:projective-module/projective}; each succeeding one is a direct summand of a @{term:def:projective-module}. In the resulting coordinates $E_n=Z_n(E)\oplus Z_{n-1}(E)$ the differential is $(x,y)\mapsto(y,0)$, and $(x,y)\mapsto(0,x)$ is a contracting homotopy. For the sign convention of @def:mapping-cone, the negative of the upper-right block of a contracting homotopy of $\cone(f)$ is a @{term:def:chain-complexes/chain-map} $g:D\to C$; the two diagonal equations in $dh+hd=1$ say $gf\simeq1_C$ and $fg\simeq1_D$. Thus $f$ is a @{term:def:chain-homotopy-equivalence/chain-equivalence}.
 :::
@@ -125,7 +127,7 @@ $$
 0\to\ZZ/2\xrightarrow{\,1\mapsto2\,}\ZZ/4
  \xrightarrow{\ \mathrm{mod}\,2\ }\ZZ/2\to0
 $$
-is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has @{term:def:abelian-category/image} in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a @{term:def:quasi-isomorphism} but not a @{term:def:chain-homotopy-equivalence/chain-equivalence}. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ homology at both ends.
+is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has @{term:def:abelian-category/image} in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a @{term:def:quasi-isomorphism} but not a @{term:def:chain-homotopy-equivalence/chain-equivalence}. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ @{term:def:homology/homology} at both ends.
 :::
 
 ## Translation, truncation, and the mapping cone {#sec-translation-cone}
@@ -239,7 +241,7 @@ $$
 $$
 Then $\beta\mapsto\beta^{\sharp}$ is a bijection from the bilinear forms of @{term:def:graded-object/degree} $n$ on $C$ to the @{term:def:chain-complexes/chain-maps} $C\to C^{n-*}$.
 
-The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}. A Poincaré complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading [equivalence]{.other-sense} alone does not supply those coherence data.
+The nondegeneracy condition for this [strict]{.other-sense} form is that $\beta^\sharp$ be a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}. A @{term:def:poincare-complex/poincare} complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading [equivalence]{.other-sense} alone does not supply those coherence data.
 :::
 
 ::: {.proof}
@@ -373,7 +375,7 @@ A surjection $F_0\twoheadrightarrow M$ determines its @{term:def:kernel-cokernel
 ::: {.theorem #thm:hilbert-syzygy title="The Hilbert syzygy theorem"}
 
 Let $k$ be a field and $R=k[x_1,\dots,x_r]$.
-Every @{term:def:module-subcategories} graded $R$-module has a graded @{term:def:resolution/free-resolution} of [length]{.other-sense} at most $r$ by finitely generated @{term:def:free-module/free} modules [@Eis95, Thm. 1.13].
+Every @{term:def:module-subcategories} graded $R$-module has a graded @{term:def:resolution/free-resolution} of [length]{.other-sense} at most $r$ by @{term:def:module-subcategories} @{term:def:free-module/free} modules [@Eis95, Thm. 1.13].
 :::
 
 ::: {.proof}
@@ -385,16 +387,16 @@ With those, the bound is $\Tor^R_i(M,k)\cong F_i\tensor_Rk$ for the @{term:def:m
 
 ::: {.definition #def:minimal-resolution title="Minimal free resolutions" defines="minimal free resolution; minimal|minimal; minimal resolution"}
 
-Let $(R,\mathfrak m)$ be a commutative local ring, or a nonnegatively graded commutative algebra over a field $k$ with $R_0=k$ and $\mathfrak m=R_{>0}$ (in the latter case all modules and maps in the resolution are graded).
+Let $(R,\mathfrak m)$ be a @{term:def:operation-axioms/commutative} local ring, or a nonnegatively graded @{term:def:operation-axioms/commutative} algebra over a field $k$ with $R_0=k$ and $\mathfrak m=R_{>0}$ (in the latter case all modules and maps in the resolution are graded).
 A @{term:def:resolution/free-resolution} $F$ of $M$ is @{term:def:minimal-resolution/minimal} if $\im\varphi_n\iscontainedin\mathfrak mF_{n-1}$ for every $n\geq1$, equivalently if every differential of the unaugmented complex $F\tensor_R R/\mathfrak m$ is zero [@Eis95, §19.1, Definition before Lem. 19.4, pp. 472–473].
 
 :::
 
 ::: {.theorem #thm:minimal-free-resolution-existence-splitting title="Existence, uniqueness, and splitting of finite-term minimal free resolutions"}
 
-Let $(R,\mathfrak m)$ be a commutative Noetherian local ring and $M$ a @{term:def:module-subcategories} $R$-module. There exists a @{term:def:minimal-resolution} $F\to M$ with every $F_i$ finite @{term:def:free-module/free}. More generally, the construction works over an arbitrary commutative local ring whenever $M$ and all successive @{term:def:kernel-cokernel/kernels} in the construction are @{term:def:module-subcategories}.
+Let $(R,\mathfrak m)$ be a @{term:def:operation-axioms/commutative} Noetherian local ring and $M$ a @{term:def:module-subcategories} $R$-module. There exists a @{term:def:minimal-resolution} $F\to M$ with every $F_i$ finite @{term:def:free-module/free}. More generally, the construction works over an arbitrary @{term:def:operation-axioms/commutative} local ring whenever $M$ and all successive @{term:def:kernel-cokernel/kernels} in the construction are @{term:def:module-subcategories}.
 
-The same existence statement holds in the graded category when $R$ is a Noetherian nonnegatively graded commutative $k$-algebra, $R_0=k$ is a field, $\mathfrak m=R_{>0}$, and $M$ is @{term:def:module-subcategories} as a graded module.
+The same existence statement holds in the graded category when $R$ is a Noetherian nonnegatively graded @{term:def:operation-axioms/commutative} $k$-algebra, $R_0=k$ is a field, $\mathfrak m=R_{>0}$, and $M$ is @{term:def:module-subcategories} as a graded module.
 
 In either the local or graded setting, if $M$ admits a degreewise finite @{term:def:free-module/free} @{term:def:minimal-resolution/minimal-resolution} $F\to M$, then every @{term:def:resolution/free-resolution} $G\to M$ (with no finite-rank requirement on $G_i$) is isomorphic, as an augmented complex, to $F\oplus C$, where $C$ is a @{term:def:chain-homotopy-equivalence/contractible-complex} of @{term:def:free-module/free-modules} resolving zero. Every @{term:def:minimal-resolution} is therefore isomorphic to $F$. This is the conditional splitting principle of [@Eis95, Thm. 20.2, p. 491]; the finiteness condition on $F_i$ is part of the argument.
 
@@ -408,7 +410,7 @@ For splitting, use @thm:resolution-comparison to choose @{term:def:chain-complex
 
 A @{term:def:split-short-exact-sequence/split} injection $F_i\to G_i$ remains @{term:def:injective-map/injective} modulo $\mathfrak m$. The @{term:def:abelian-category/images} of a finite @{term:def:based-module} of $F_i$ have finite support in a @{term:def:based-module} of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is @{term:def:equivalence-of-categories/invertible} modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space @{term:def:degree-of-polynomial/degree}, with homogeneous coordinates of the same @{term:def:degree-of-polynomial/degrees} as the @{term:def:globular-boundary} generators; the selected @{term:def:free-module/free} summand then has the same multiset of generator @{term:def:graded-object/degrees} as $F_i$. Its projection matrix has determinant of @{term:def:graded-object/degree} zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected @{term:def:free-module/free} summand is therefore an @{term:def:isomorphism-of-objects/isomorphism}. In the decomposition of $G_i$ into the selected summand and the span of the remaining @{term:def:based-module} vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining @{term:def:based-module} vectors, so is @{term:def:free-module/free} (graded @{term:def:free-module/free} in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
 
-The augmentations of $F$ and $G$ agree under $a$, hence $C$ is @{term:def:exact-complex/exact}, with zero augmentation. A bounded-below @{term:def:exact-complex/exact} complex of @{term:def:projective-module/projective-modules} is contractible: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the @{term:def:exact-pair/exact-sequences} $0\to Z_i\to C_i\to Z_{i-1}\to0$ @{term:def:split-short-exact-sequence/split} inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is @{term:def:projective-module/projective} and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is [minimal]{.other-sense}, its direct summand $C$ is [minimal]{.other-sense}. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero @{term:def:free-module}, of any @{term:def:rank-of-free-module/rank}, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the @{term:def:minimal-resolution/minimal-resolution} is unique up to @{term:def:isomorphism-of-objects/isomorphism}.
+The augmentations of $F$ and $G$ agree under $a$, hence $C$ is @{term:def:exact-complex/exact}, with zero augmentation. A bounded-below @{term:def:exact-complex/exact} complex of @{term:def:projective-module/projective-modules} is @{term:def:chain-homotopy-equivalence/contractible}: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the @{term:def:exact-pair/exact-sequences} $0\to Z_i\to C_i\to Z_{i-1}\to0$ @{term:def:split-short-exact-sequence/split} inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is @{term:def:projective-module/projective} and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is [minimal]{.other-sense}, its direct summand $C$ is [minimal]{.other-sense}. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero @{term:def:free-module}, of any @{term:def:rank-of-free-module/rank}, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the @{term:def:minimal-resolution/minimal-resolution} is unique up to @{term:def:isomorphism-of-objects/isomorphism}.
 
 :::
 

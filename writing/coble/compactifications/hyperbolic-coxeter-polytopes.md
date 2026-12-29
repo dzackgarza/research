@@ -129,12 +129,12 @@ Parts (1) and (2) are [@Bou08, Ch. V §4 no. 6, Prop. 6 and Cor. of Prop. 5; @Hu
 ::: {.proposition #prop:tits-cone-spherical title="The Tits cone of a spherical system"}
 
 Let $(W,S)$ be an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} with @{term:def:tits-cone/tits-cone} @{term:def:tits-cone/u}.
-Then $(W,S)$ is spherical if and only if $U = V^*$.
+Then $(W,S)$ is @{term:def:coxeter-system-type/spherical} if and only if $U = V^*$.
 :::
 
 ::: {.proof}
 
-By @thm:coxeter-type-and-geometry(1), $(W,S)$ is spherical if and only if $W$ is finite, and $W$ is finite if and only if $U = V^*$ [@Hum90, §5.13, Exercise, and §6.4].
+By @thm:coxeter-type-and-geometry(1), $(W,S)$ is @{term:def:coxeter-system-type/spherical} if and only if $W$ is finite, and $W$ is finite if and only if $U = V^*$ [@Hum90, §5.13, Exercise, and §6.4].
 :::
 
 ::: {.proposition #prop:euclidean-affine-hyperplane title="The affine action of a euclidean system"}
@@ -290,7 +290,7 @@ $$
 \end{cases}
 $$
 In the @{term:def:definiteness/hyperbolic} case the triangle has area $\pi\qty{1 - \tfrac1p - \tfrac1q - \tfrac1r}$ by the Gauss--Bonnet theorem, so every @{term:def:definiteness/hyperbolic} triangle @{term:def:group/group} has finite @{term:def:covolume}; it is cocompact exactly when $p,q,r$ are all finite, and each entry equal to $\infty$ contributes one ideal vertex.
-The spherical solutions are $(2,2,r)$, $(2,3,3)$, $(2,3,4)$ and $(2,3,5)$, which are the rank-three entries $I_2(r)\times A_1$, $A_3$, $B_3$ and $H_3$ of @thm:spherical-classification; the @{term:def:euclidean-structure/euclidean-2} solutions are $(2,3,6)$, $(2,4,4)$ and $(3,3,3)$, which are $\tilde G_2$, $\tilde C_2$ and $\tilde A_2$.
+The @{term:def:coxeter-system-type/spherical} solutions are $(2,2,r)$, $(2,3,3)$, $(2,3,4)$ and $(2,3,5)$, which are the rank-three entries $I_2(r)\times A_1$, $A_3$, $B_3$ and $H_3$ of @thm:spherical-classification; the @{term:def:euclidean-structure/euclidean-2} solutions are $(2,3,6)$, $(2,4,4)$ and $(3,3,3)$, which are $\tilde G_2$, $\tilde C_2$ and $\tilde A_2$.
 :::
 
 ::: {.corollary #cor:coxeter-polytope-acute title="Coxeter polytopes are acute-angled"}
@@ -350,7 +350,7 @@ By @prop:polytope-vertex-subdiagram(2), $\RR\eta = A_K^{\perp}$, and $A_K$ is sp
 Hence $\RR\eta\intersect L$ is a @{term:def:saturation/primitive-sublattice} of @{term:def:coxeter-group/rank} $1$ of $L$, spanned by $\pm\eta_0$ with $\eta_0$ @{term:def:saturation/primitive} and @{term:def:isotropic-subspace/isotropic}, and exactly one of $\pm\eta_0$ lies in the closure of $C_L^+$.
 
 (3) A @{term:def:isotropic-subspace/totally-isotropic} $J\containing I$ lies in $I^{\perp M}$, and the form of $L$ is induced from that of $I^{\perp M}$, so $J/I$ is @{term:def:isotropic-subspace/isotropic}.
-The sublattice $I^{\perp M}$ is @{term:def:saturation/primitive} in $M$, so $J$ is @{term:def:saturation/primitive} in $M$ if and only if it is @{term:def:saturation/primitive} in $I^{\perp M}$, that is, $I^{\perp M}/J\cong L/(J/I)$ is torsion-free, that is, $J/I$ is @{term:def:saturation/primitive} in $L$.
+The sublattice $I^{\perp M}$ is @{term:def:saturation/primitive} in $M$, so $J$ is @{term:def:saturation/primitive} in $M$ if and only if it is @{term:def:saturation/primitive} in $I^{\perp M}$, that is, $I^{\perp M}/J\cong L/(J/I)$ is @{term:def:group/torsion-free}, that is, $J/I$ is @{term:def:saturation/primitive} in $L$.
 Conversely the preimage in $I^{\perp M}$ of a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} sublattice $\ell\iscontainedin L$ of @{term:def:coxeter-group/rank} $1$ is a sublattice $J$ of @{term:def:coxeter-group/rank} $2$ containing $I$; the product of two vectors of $J$ equals the product of their @{term:def:codomain-of-a-map/images} in $\ell$, which is $0$, so $J$ is @{term:def:isotropic-subspace/totally-isotropic}, and it is @{term:def:saturation/primitive} by the previous sentence.
 The two constructions are inverse to each other.
 

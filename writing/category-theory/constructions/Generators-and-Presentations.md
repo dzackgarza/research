@@ -1,6 +1,6 @@
 # Generating families, presentations, and finiteness {#sec-generators-presentations}
 
-Fix a commutative ring $R$.
+Fix a @{term:def:operation-axioms/commutative} ring $R$.
 
 ## Generating frames {#sec-generating-frames}
 
@@ -13,7 +13,7 @@ $$
 \operatorname{GenFrame}_I(R)\iscontainedin\qty{R^{(I)}\downarrow R\text{-}\mathbf{Mod}}
 $$
 be the @{term:def:subcategory} on the pairs with $s$ surjective.
-A @{term:def:generating-frame/generating-frame} on $M$ indexed by $I$ is an object $(M,s)$ of this category; the @{term:def:codomain-of-a-map/image} $s(e_i)$ of the $i$th standard generator is the $i$th member of the generating family.
+A @{term:def:generating-frame/generating-frame} on $M$ indexed by $I$ is an object $(M,s)$ of this category; the @{term:def:codomain-of-a-map/image} $s(e_i)$ of the $i$th standard generator is the $i$th member of the @{term:def:generating-frame/generating-family}.
 :::
 
 ::: {.proposition #prop:generating-frame-homsets title="Hom-sets of $\operatorname{GenFrame}
@@ -41,7 +41,7 @@ Hence a @{term:def:generating-frame/generating-frame} is a chosen object of a @{
 A @{term:def:cells/morphism} of $\operatorname{GenFrame}_I(R)$ is an $R$-linear map subject to a condition, so $U_I$ is @{term:def:injective-map/injective} on @{term:def:cells/morphisms} and @{term:def:faithful-functor/faithful}.
 Suppose $I\neq\varnothing$ and $R\neq0$. Choose $i\in I$ and let $s=t\colon R^{(I)}\twoheadrightarrow R$ be projection onto the $i$th coordinate. The zero $R$-linear endomorphism of $R$ is not a @{term:def:cells/morphism} $(R,s)\to(R,t)$, since $0\circ s\neq t$; hence $U_I$ is not full.
 If $I=\varnothing$, any surjection $R^{(I)}=0\twoheadrightarrow M$ forces $M=0$. If $R=0$, every $R$-module is zero. In either case all @{term:def:cells/morphisms} between the available framed objects are the unique zero-module @{term:def:cells/morphisms}, so $U_I$ is full.
-An object of the homotopy @{term:def:fiber-over-point/fibre} is $((N,t),\varphi)$ with $\varphi\colon N\xrightarrow{\sim}M$. Send it to the surjection $\varphi t\colon R^{(I)}\twoheadrightarrow M$. A @{term:def:cells/morphism} to $((N',t'),\varphi')$ is a map $f$ with $ft=t'$ and $\varphi'f=\varphi$. The second equality forces $f=(\varphi')^{-1}\varphi$, and the first then holds exactly when $\varphi t=\varphi't'$. Every surjection $s$ is the @{term:def:codomain-of-a-map/image} of $((M,s),\id_M)$, so this is an @{term:def:equivalence-of-objects} with the discrete category of surjections. The strict @{term:def:fiber-over-point/fibre} consists of these representatives and their identity @{term:def:cells/morphisms}.
+An object of the homotopy @{term:def:fiber-over-point/fibre} is $((N,t),\varphi)$ with $\varphi\colon N\xrightarrow{\sim}M$. Send it to the surjection $\varphi t\colon R^{(I)}\twoheadrightarrow M$. A @{term:def:cells/morphism} to $((N',t'),\varphi')$ is a map $f$ with $ft=t'$ and $\varphi'f=\varphi$. The second equality forces $f=(\varphi')^{-1}\varphi$, and the first then holds exactly when $\varphi t=\varphi't'$. Every surjection $s$ is the @{term:def:codomain-of-a-map/image} of $((M,s),\id_M)$, so this is an @{term:def:equivalence-of-objects} with the discrete category of surjections. The [strict]{.other-sense} @{term:def:fiber-over-point/fibre} consists of these representatives and their identity @{term:def:cells/morphisms}.
 :::
 
 ::: {.definition #def:coordinatized-module title="The two morphism conventions" defines="$\operatorname{Coord}_I(R)$"}
@@ -92,7 +92,7 @@ Finite generation is the property of @def:module-subcategories that asserts that
 ::: {.definition #def:finite-module title="Finiteness of the underlying set" defines="finite underlying set"}
 
 Finiteness of the @{term:def:concrete-category/underlying-set} is a @{term:def:property-structure-stuff} of objects (@def:property-structure-stuff) of $\mathbf{Set}$; the modules with @{term:def:finite-module} are its @{term:def:pullback-square} along the underlying-set functor $R\text{-}\mathbf{Mod}\to\mathbf{Set}$ in the sense of @def:axiom-through-functor.
-A module with @{term:def:finite-module} is finitely generated: its entire @{term:def:concrete-category/underlying-set} is a finite generating set. The converse fails.
+A module with @{term:def:finite-module} is @{term:def:module-subcategories}: its entire @{term:def:concrete-category/underlying-set} is a finite generating set. The converse fails.
 Over $R=\bZ$: the module $\bZ$ is @{term:def:module-subcategories} and has infinite @{term:def:concrete-category/underlying-set}, $\bQ/\bZ$ has infinite @{term:def:concrete-category/underlying-set} and admits no finite @{term:def:generating-frame/generating-frame}, and $\bZ/n\bZ$ has both properties.
 :::
 
@@ -136,7 +136,7 @@ Every $R$-linear map $f\colon M\to N$ is the @{term:def:codomain-of-a-map/image}
 
 ::: {.proof}
 Since $R^{n}$ is @{term:def:projective-module/projective} and $q_N$ is surjective, $fq_M\colon R^{n}\to N$ factors as $q_NA_0$ for some $A_0\colon R^{n}\to R^{n'}$.
-Then $q_NA_0d_M=fq_Md_M=0$, so $A_0d_M$ lands in $\ker q_N=\im d_N$; since $R^{m}$ is @{term:def:projective-module/projective} and $R^{m'}\to\im d_N$ is surjective, $A_0d_M$ factors as $d_NA_1$ for some $A_1\colon R^{m}\to R^{m'}$.
+Then $q_NA_0d_M=fq_Md_M=0$, so $A_0d_M$ @{term:def:landing-factorization/lands-in} $\ker q_N=\im d_N$; since $R^{m}$ is @{term:def:projective-module/projective} and $R^{m'}\to\im d_N$ is surjective, $A_0d_M$ factors as $d_NA_1$ for some $A_1\colon R^{m}\to R^{m'}$.
 :::
 
 ::: {.example #ex:presentation-lift-not-unique title="Lifts to presentations are not unique"}
@@ -161,7 +161,7 @@ In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m
 
 The extensions exist: by @def:resolution the modules $\ker d_M$ and $\ker d_N$ have @{term:def:resolution/projective-resolutions}, and splicing them onto the presentations gives $P$ and $Q$.
 The pair $(A_1,A_0)$ is a @{term:def:chain-complexes/chain-map} $P\to Q$ in @{term:def:graded-object/degrees} (@def:chain-complexes) $0$ and $1$ over $f$, because the two squares of @def:presentation-category commute.
-For @{term:def:graded-object/degree} $2$, the composite $A_1d^P_2$ satisfies $d_NA_1d^P_2=A_0d_Md^P_2=0$, so it lands in $\ker d_N=\im d^Q_2$, by exactness of $Q$.
+For @{term:def:graded-object/degree} $2$, the composite $A_1d^P_2$ satisfies $d_NA_1d^P_2=A_0d_Md^P_2=0$, so it @{term:def:landing-factorization/lands-in} $\ker d_N=\im d^Q_2$, by exactness of $Q$.
 Since $P_2$ is @{term:def:projective-module/projective}, it lifts along $Q_2\twoheadrightarrow\im d^Q_2$ to $f_2$ with $d^Q_2f_2=A_1d^P_2$.
 The higher @{term:def:graded-object/degrees} follow by the same induction as in the proof of @thm:resolution-comparison.
 The same argument extends $(A_1',A_0')$.
@@ -183,7 +183,7 @@ A chosen partial resolution @{term:def:module-subcategories} through @{term:def:
 ## Finite presentations over the integers: mixed modules and selected maps {#sec-integral-presentation-examples}
 
 ::: {.example #ex:mixed-integral-presentation title="A mixed free and torsion module"}
-Let $F=\bZ^3$, $T=\bZ/2\bZ$, and $M=F\oplus T$, presented by the single relation $2e_4$ in $\bZ^4$. The torsion submodule is the @{term:def:kernel-cokernel} of the projection $M\to F$, and has two elements. The @{term:def:free-module/free} @{term:def:rank-of-free-module/rank} of $M$ is three. The nonunit, nonzero torsion invariant factor is $2$; a Smith presentation padded to four diagonal entries has one $2$ and three zeros, not three units. Indeed a unit diagonal relation kills its generator and a zero relation leaves it @{term:def:free-module/free}.
+Let $F=\bZ^3$, $T=\bZ/2\bZ$, and $M=F\oplus T$, presented by the single relation $2e_4$ in $\bZ^4$. The @{term:def:torsion-module/torsion} submodule is the @{term:def:kernel-cokernel} of the projection $M\to F$, and has two elements. The @{term:def:free-module/free} @{term:def:rank-of-free-module/rank} of $M$ is three. The nonunit, nonzero @{term:def:torsion-module/torsion} invariant factor is $2$; a Smith presentation padded to four diagonal entries has one $2$ and three zeros, not three units. Indeed a unit diagonal relation kills its generator and a zero relation leaves it @{term:def:free-module/free}.
 
 The quotient $M/T$ is canonically identified with $F$ using the displayed projection. The choice of a section of the quotient is additional data: in general sections of $M\to M/T$ form a torsor under $\operatorname{Hom}_{\bZ}(M/T,T)$ when nonempty. In this example both $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,0)$ and $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,\bar x_1)$ are sections, since both are linear and compose with the quotient to the identity. Their @{term:def:codomain-of-a-map/images} differ.
 
@@ -208,7 +208,7 @@ For $A=B=\bZ$, multiplication by $2$ is an endomorphism but not an automorphism:
 :::
 
 ::: {.example #ex:integral-submodules-invariants title="Submodule inclusions and invariants versus coinvariants"}
-Inside $N=\bZ^2$, the subset $E=\{(x,y):x+y\in2\bZ\}$ contains $(1,-1)$ and $(1,1)$; its @{term:def:based-module} $(1,1),(0,2)$ follows from $(x,y)=x(1,1)+\frac{y-x}{2}(0,2)$. Its quotient is $\bZ/2\bZ$ under $(x,y)\mapsto\overline{x+y}$, so its @{term:def:index} is two and its saturation is $N$. For the element-swap @{term:def:endomorphism-monoid/involution} $s(a)=b$, $s(b)=a$ on $N=\bZ a\oplus\bZ b$, the invariant submodule is $\bZ(a+b)$, while the coinvariant quotient is $N/\bZ(a-b)$, with $a,b$ mapping to the same generator. The map from invariants to coinvariants sends $a+b$ to twice that generator and is not an @{term:def:isomorphism-of-objects/isomorphism} over $\bZ$. Indeed the equal-coordinate equations give the invariants, and $(s-1)N=\bZ(a-b)$ gives the coinvariants.
+Inside $N=\bZ^2$, the subset $E=\{(x,y):x+y\in2\bZ\}$ contains $(1,-1)$ and $(1,1)$; its @{term:def:based-module} $(1,1),(0,2)$ follows from $(x,y)=x(1,1)+\frac{y-x}{2}(0,2)$. Its quotient is $\bZ/2\bZ$ under $(x,y)\mapsto\overline{x+y}$, so its @{term:def:index} is two and its @{term:def:saturation} is $N$. For the element-swap @{term:def:endomorphism-monoid/involution} $s(a)=b$, $s(b)=a$ on $N=\bZ a\oplus\bZ b$, the invariant submodule is $\bZ(a+b)$, while the coinvariant quotient is $N/\bZ(a-b)$, with $a,b$ mapping to the same generator. The map from invariants to coinvariants sends $a+b$ to twice that generator and is not an @{term:def:isomorphism-of-objects/isomorphism} over $\bZ$. Indeed the equal-coordinate equations give the invariants, and $(s-1)N=\bZ(a-b)$ gives the coinvariants.
 
 For submodules $2\bZ,3\bZ\subset\bZ$, their intersection is $6\bZ$ and their sum inside the ambient module is $\bZ$ by $3-2=1$. The abstract direct sum is instead a @{term:def:free-module} of @{term:def:rank-of-free-module/rank} two; the addition map from it has nonzero @{term:def:kernel-cokernel} generated by $(6,-6)$.
 :::

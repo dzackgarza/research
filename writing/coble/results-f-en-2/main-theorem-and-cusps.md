@@ -108,7 +108,7 @@ The toroidal and semitoroidal cusps are those of @thm:fen2_main(2).
 
 4. Cusp 4: Toroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
-   $4$ Type II rays, $7$ Type III. IAS @{term:def:endomorphism-monoid/involution}: horizontal flip.
+   $4$ Type II rays, $7$ Type III. IAS @{term:def:endomorphism-monoid/involution}: [horizontal]{.other-sense} flip.
 
 5. Cusp 5: Semitoroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
@@ -145,7 +145,7 @@ The five @{term:def:endomorphism-monoid/involutions} $J$ below are numbered by t
 | $1$ | $(18,2,0)_1$ | rotation of the diagram by $180^\circ$ | $U(2)\oplus E_8(2)$ |
 | $2$ | $(18,0,0)_1$ | @{term:def:reflection-in-a-vector/reflection} $\alpha_k\mapsto\alpha_{20-k}$ of the diagram about the vertical line | $U\oplus E_8(2)$ |
 | $3$ | $(18,2,0)_1$ | [reflection]{.other-sense} of the diagram about the diagonal, followed by the @{term:def:reflection-in-a-vector/reflection} in the root $\alpha_{20}$ | $U\oplus E_8(2)$ |
-| $4$ | $(18,2,0)_1$ | [reflection]{.other-sense} of the diagram about a horizontal line | $U\oplus E_8(2)$ |
+| $4$ | $(18,2,0)_1$ | [reflection]{.other-sense} of the diagram about a [horizontal]{.other-sense} line | $U\oplus E_8(2)$ |
 | $5$ | $(18,2,0)_1$ | composition of the $8$ commuting @{term:def:reflection-in-a-vector/reflections} in the roots $\alpha_1,\alpha_3,\dots,\alpha_{15}$ | $U\oplus E_8(2)$ |
 
 [@AEGS25, Lem. 3.9, Lem. 3.10].
@@ -206,7 +206,7 @@ d={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19),\\
 h={}&(1,5)(2,4)(6,16)(7,15)(8,14)(9,13)(10,12)(17,18)(19,20)(21,22).
 \end{aligned}
 $$
-The generators preserve the @{term:not:lattice-basic-invariants} marks and all $25$ weighted @{term:def:coxeter-diagram-edge/edges} of the diagram. The cusp foldings use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lemmas 3.9--3.10].
+The generators preserve the @{term:not:lattice-basic-invariants} marks and all $25$ weighted @{term:def:coxeter-diagram-edge/edges} of the diagram. The cusp @{term:def:folding-bc/foldings} use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lemmas 3.9--3.10].
 :::
 
 ### Root coordinates behind the cusp diagrams
@@ -235,7 +235,7 @@ $\alpha_{i-1}$ in the numbering of [@AEGS25, Fig. 5].
 | $v_{11}$ | $\alpha'_1$ | $v_{22}$ | $5e'+3f'+2\bar\alpha_2+2\bar\alpha'_2$ |
 
 The $19$ roots of the other K3 cusp, with boundary @{term:def:lattice/lattice}
-$U\oplus E_8\oplus E_8$, have a parallel coordinate list:
+$U\oplus E_8\oplus E_8$, have a [parallel]{.other-sense} coordinate list:
 
 | Roots | Vectors |
 | --- | --- |

@@ -17,7 +17,7 @@ real embeddings and $r_2$ counts conjugate pairs of complex embeddings.
 
 ## Classification theorem
 
-Zhang's classification [@Zha26, Theorem 1.1] says that for cyclic extensions
+Zhang's classification [@Zha26, Theorem 1.1] says that for [cyclic]{.other-sense} extensions
 $K,L$ of $\mathbb Q$,
 
 $$
@@ -51,7 +51,7 @@ different @{term:def:lattice/lattice}. If $\mathbb Z[\alpha]\subseteq\mathcal O_
 the two trace determinants differ by the factor $m^2$, from the determinant
 rule for a change of @{term:def:lattice/lattice} @{term:def:based-module}.
 
-For cyclic extensions, @{term:def:degree-of-finite-morphism/degree}, @{term:def:signature} and field discriminant therefore decide integral trace-lattice isometry.
+For [cyclic]{.other-sense} extensions, @{term:def:degree-of-finite-morphism/degree}, @{term:def:signature} and field discriminant therefore decide integral trace-lattice isometry.
 
 In integral @{term:def:based-module/bases} with Gram matrices $A$ and $B$, an isometry is an integral matrix $P$ with
 
