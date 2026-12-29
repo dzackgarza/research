@@ -2,9 +2,9 @@
 
 Let $R$ be a Dedekind domain with fraction field $K$.
 
-::: {.definition #def:reflection-in-a-vector title="Reflection in an anisotropic vector" defines="reflection in $v$; $s_v$"}
+::: {.definition #def:reflection-in-a-vector title="Reflection in an anisotropic vector" defines="reflection in $v$; s-v|$s_v$"}
 
-Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The @{term:def:reflection-in-a-vector} is the $K$-linear morphism
+Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The *reflection in $v$* is the $K$-linear morphism
 $$
 \begin{aligned}
 s_v\colon L_K&\longrightarrow L_K,\\
@@ -16,7 +16,7 @@ where $L_K$ is the scalar extension of @def:module-base-change.
 
 ::: {.proposition #prop:reflection-rational-isometry title="The reflection is an involutive isometry"}
 
-The reflection $s_v$ is an involution in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement @{term:def:kernel-cokernel} $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
+Suppose that $\beta_L$ is symmetric. The reflection $s_v$ is an involution in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement @{term:def:kernel-cokernel} $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
 :::
 
 ::: {.proof}
@@ -41,7 +41,7 @@ Thus $s_v\in\Orth(L_K)$.
 
 ::: {.proposition #prop:reflection-integrality title="Integral reflections and their obstruction"}
 
-Let $L\in\mathbf{Lat}_R$ and let $v\in L$ be anisotropic. Write the @{term:def:exact-complex/exact} sequence in $R\text{-}\mathbf{Mod}$
+Let $L\in\mathbf{Lat}_R$ have symmetric pairing, and let $v\in L$ be anisotropic. Write the @{term:def:exact-complex/exact} sequence in $R\text{-}\mathbf{Mod}$
 $$
 0\too U(L)\xrightarrow{\iota_L}L_K
 \longrightarrow\operatorname{coker}(\iota_L)\too0.

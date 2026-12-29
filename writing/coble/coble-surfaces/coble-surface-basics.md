@@ -65,7 +65,7 @@ The unique boundary component $C$ satisfies $C^2=-4$ by @lem:coble-boundary-self
 :::
 
 
-::: {.definition #def:cremona-special title="Cremona-special point sets" defines="$\Aut(S)^*$; $W_S$; Cremona special point set"}
+::: {.definition #def:cremona-special title="Cremona-special point sets" defines="$\Aut(S)^*$; w-s|$W_S$; Cremona special point set"}
 
 Let $\mathcal{P} = \theset{p_1, \ldots, p_n}\iscontainedin\PP^2$ be a set of points, some possibly infinitely near, and let $S$ be the blowup of $\PP^2$ at $\mathcal{P}$.
 Let @{term:def:cremona-special} be the image of $\Aut(S)$ in $\Orth(\Pic(S))$.

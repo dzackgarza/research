@@ -41,7 +41,7 @@ At rank $9$ the Sterk 1 diagram has $4$ spherical subdiagrams of type $A_1 \oplu
 ::: {.proposition #prop:aegs-coxeter-ray-counts title="Rays of the Coxeter fans and of the semifans"}
 
 For $k = 1,\dots,5$ let $G^k$ be the folded @{term:def:coxeter-vinberg-diagram} of the $0$-cusp $k$ of $\fentwo$, and let $\Gamma_k = \operatorname{Aut}(G^k)\ltimes W(G^k)$ be the group induced on $e^{\perp}/e$.
-The Type II rays of the Coxeter fan correspond to the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G^k$, and the Type III @{term:def:closed-cone/cones} to its @{term:def:elliptic-subdiagram/elliptic-subdiagrams}&#32;[@AEGS25, §5.1].
+The Type II rays of the Coxeter fan correspond to the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G^k$, and the Type III @{term:def:closed-cone/cones} to its elliptic subdiagrams (@def:elliptic-subdiagram) [@AEGS25, §5.1].
 The numbers of Type II and Type III rays modulo $\Gamma_k$ are $4+4$, $2+8$, $3+15$, $4+12$, $5+17$ for $k = 1,\dots,5$ [@AEGS25, Lem. 5.2].
 After removal of every @{term:def:coxeter-subdiagram} with a connected component of @{term:def:generalized-coxeter-semifan/irrelevant-roots}, the numbers of Type II and Type III divisors at the cusps of the @{term:def:semitoroidal-compactification} are $2+0$, $2+7$, $2+7$, $4+7$, $3+0$ [@AEGS25, Lem. 5.8].
 :::
@@ -95,5 +95,3 @@ The numbers of connected @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of
 The types that occur are the mixed-norm systems $A_n(2)$, $B_n(2)$, $D_n(2)$, $E_n(2)$ and $G_2$.
 At rank $8$ the Sterk 1 diagram has $4$ subdiagrams of type $A_8(2)$, $4$ of type $E_8(2)$ and $8$ of type $D_8(2)$.
 :::
-
-Related: [root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams), [computational toolchain and recipe](#sec-computational-toolchain-and-recipe), [Sterk root counts and computed chambers](#sec-sterk-root-counts-and-computed-chambers).

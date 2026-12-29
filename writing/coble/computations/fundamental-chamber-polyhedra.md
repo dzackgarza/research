@@ -15,10 +15,10 @@ notes: |-
 
 ## The half-space presentation in coordinates
 
-::: {.construction #cons:chamber-cone title="The chamber of a root set" defines="$R$; chamber of a root set; $C$"}
+::: {.construction #cons:chamber-cone title="The chamber of a root set" defines="$R$; chamber of a root set; c|$C$"}
 
-Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let $R=\theset{r_1,\dots,r_k}\subset L$ be a set of roots. The set @{term:cons:chamber-cone} is the root set used in the following chamber construction.
-The @{term:def:closed-cone/cone} they bound is
+Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let $R = \theset{r_1,\dots,r_k}\subset L$ be a set of roots.
+The cone (@def:closed-cone) they bound is
 $$
 C \definedas \theset{\, x\in L_\RR \;:\; \beta_L(r_i, x)\geq 0 \ \textfor i = 1,\dots,k \,}
 \iscontainedin L_\RR ,
@@ -62,7 +62,7 @@ Condition (2) is what makes $C$ lie on one side of the hyperplane perpendicular 
 Condition (3) is needed because a nontrivial lineality space means $C$ contains a line, and a line in $\overline{C_L^+}$ is null, again giving infinite volume.
 
 *They are sufficient.*
-Under (1)--(3) the cone $C$ has finitely many extremal rays, all in $\overline{C_L^+}$ and all in one half, so its projectivization $C\cap\HH^n_L$ is the convex hull in the projective model of the finitely many points $[v]$ determined by the extremal rays — this is the standard dictionary between a pointed polyhedral cone and a polytope in the projective model of hyperbolic (@def:hyperbolic-model) space, and it makes the identification with @thm:coxeter-polytope-volume(1) explicit.
+Under (1)--(3) the cone $C$ has finitely many extremal rays, all in $\overline{C_L^+}$ and all in one half, so its projectivization $C\cap\HH^n_L$ is the convex hull in the projective model of the finitely many points $[v]$ determined by the extremal rays (@thm:coxeter-polytope-volume(1)).
 A convex hull of finitely many points has finite volume, so the volume is finite.
 
 *The vertex classification.*
@@ -82,7 +82,6 @@ From the presentation of @cons:chamber-cone one reads off:
 
 - the @{term:cons:chamber-integral-data/hilbert-basis} of the @{term:def:semigroup-monoid/monoid} $C\intersect L$, that is, its unique minimal generating set as a monoid, together with generators for its integral points.
 
-The last two are the data of the chamber (@cons:chamber-cone) as a subset of $L$, and are what a computation inside $C\intersect L$ requires.
 :::
 
 ::: {#ex:chamber-of-phi-18-2-0 .example title="The chamber of the $22$ roots of $\Phi_{(18,2,0)}$"}
@@ -93,34 +92,106 @@ In both cases $C$ is full-dimensional, closed and non-compact.
 
 ## An exact invariant for a pair of walls
 
-::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; $t(v,w)$; t-v-w|$t(v,w)$"}
+::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; t-v-w-2|$t(v,w)$; t-v-w|$t(v,w)$"}
 
-For roots $v,w$ of an integral lattice $L$ with $v^2, w^2 \neq 0$, set @{term:def:bond-invariant/t-v-w} as follows:
+For negative roots $v,w$ (@def:k-root) of a nondegenerate symmetric integral lattice $L$, set
 $$
-t(v,w) \definedas \frac{4\,\beta_L(v,w)^2}{v^2\, w^2} = 4\,g_{vw}^2 ,
+g_{vw} \definedas \frac{\beta_L(v,w)}{\sqrt{v^2w^2}},
+\qquad
+t(v,w) \definedas \frac{4\,\beta_L(v,w)^2}{v^2w^2}=4g_{vw}^2.
 $$
-where $g_{vw}$ is the normalized pairing of @def:coxeter-vinberg-diagram.
-For a bond of @{term:def:coxeter-exponent/coxeter-exponent} (@def:coxeter-matrix) $m$ one has $t = 4\cos^2(\pi/m)$, so
-$$
-m = 2,\ 3,\ 4,\ 6,\ \infty
-\quad\longleftrightarrow\quad
-t = 0,\ 1,\ 2,\ 3,\ 4 ,
-$$
-and $t > 4$ is the ultraparallel case, with $t = 4\cosh^2 d$ for $d$ the distance between the @{term:not:hyperbolic-polytope-setting/mirrors} (@def:hyperbolic-model).
+For inward normals to walls of a hyperbolic Coxeter polytope (@def:coxeter-vinberg-diagram), this is the square of the normalized Gram entry multiplied by $4$.
 :::
 
-::: {.proposition #prop:bond-invariant-rational title="The bond invariant is rational"}
+::: {.proposition #prop:bond-invariant-rational title="Integral bond values and pairwise reflection orders"}
 
-Let $v,w$ be roots of an integral lattice $L$ with $v^2,w^2\neq0$.
-Then $t(v,w)\in\QQ$, and $v,w$ do not span a bond of @{term:def:coxeter-exponent/coxeter-exponent} (@def:coxeter-matrix) $5$.
-For $v^2 = -2$, $w^2 = -4$ and $\beta_L(v,w) = \pm1$ the normalized pairing $g_{vw} = \pm1/(2\sqrt2)$ is irrational.
+Let $L$ be a nondegenerate symmetric integral lattice and $v,w$ linearly independent negative roots (@def:k-root).
+Then $t=t(v,w)\in\ZZ_{\geq0}$ and the order $m=\operatorname{ord}(s_vs_w)$ is determined by $t$ as follows.
+For inward normals to distinct walls of a hyperbolic Coxeter polytope, the last column gives the relative position of the mirrors.
+
+| $t$ | $m$ | Relative position |
+|:---:|:---:|:---|
+| $0$ | $2$ | Perpendicular |
+| $1$ | $3$ | Dihedral angle $\pi/3$ |
+| $2$ | $4$ | Dihedral angle $\pi/4$ |
+| $3$ | $6$ | Dihedral angle $\pi/6$ |
+| $4$ | $\infty$ | Asymptotically parallel |
+| $>4$ | $\infty$ | Ultraparallel |
+
+In the ultraparallel case $t=4\cosh^2 d$, where $d$ is the distance between the mirrors (@def:hyperbolic-model).
 :::
 
 ::: {.proof}
 
-The numbers $\beta_L(v,w)$, $v^2$ and $w^2$ are integers, so $t(v,w)\in\QQ$ by @def:bond-invariant.
-A bond of exponent $5$ has $t = 4\cos^2(\pi/5) = (3+\sqrt5)/2$, because $\cos(\pi/5) = (1+\sqrt5)/4$, and this value is irrational.
-For the last statement, $g_{vw} = \beta_L(v,w)/\sqrt{v^2w^2} = \pm1/\sqrt8$.
+By @prop:primitive-root-integrality,
+$$
+a=\frac{2\beta_L(v,w)}{v^2}\in\ZZ,
+\qquad
+b=\frac{2\beta_L(v,w)}{w^2}\in\ZZ,
+\qquad
+t=ab\in\ZZ_{\geq0}.
+$$
+The matrices of the reflections and their product on the rational span of $v,w$, in the ordered basis $(v,w)$, are
+$$
+s_v=\begin{pmatrix}-1&-a\\0&1\end{pmatrix},
+\qquad
+s_w=\begin{pmatrix}1&0\\-b&-1\end{pmatrix},
+\qquad
+s_vs_w=\begin{pmatrix}t-1&a\\-b&-1\end{pmatrix}.
+$$
+The product has determinant $1$ and trace $t-2$.
+
+If $t<4$, the Gram determinant of the span is $v^2w^2(1-t/4)>0$, so the span is negative definite. Both reflections fix its orthogonal complement pointwise. For $t=0$, one has $a=b=0$ and the product on the span is $-I$, of order $2$. For $t=1,2,3$, the characteristic polynomials of the product are respectively $X^2+X+1$, $X^2+1$, and $X^2-X+1$. Each has distinct roots of unity of exact orders $3,4,6$, respectively, giving these orders on the span and hence on $L$.
+
+If $t=4$, the product on the span is a nonidentity unipotent matrix: its characteristic polynomial is $(X-1)^2$ and $a,b\neq0$. Its order is infinite in characteristic zero. If $t>4$, the trace exceeds $2$ and the two real eigenvalues are reciprocal, one strictly greater than $1$, so the order is again infinite.
+
+For the hyperbolic wall pair the relative position follows from $g_{vw}\geq0$, $t=4g_{vw}^2$, and @def:coxeter-vinberg-diagram.
 :::
 
-Related: [reflection groups and Vinberg](#sec-reflection-groups-and-vinberg), [hyperbolic Coxeter polytopes](#sec-hyperbolic-coxeter-polytopes), [CoxIter results for cusp lattices](#sec-coxiter-results-for-cusp-lattices), [Sterk root counts and computed chambers](#sec-sterk-root-counts-and-computed-chambers), [lattice and diagram conventions](#sec-lattice-and-diagram-conventions).
+If two negative roots are proportional, their reflections coincide and their product has order $1$, although $t=4$. The independence hypothesis in @prop:bond-invariant-rational excludes this case.
+
+::: {.proposition #prop:two-elementary-bond-values title="Bond values for even two-elementary lattices"}
+
+Let $L$ be a nondegenerate even $2$-elementary lattice and $v,w$ linearly independent negative roots. Write $p=\beta_L(v,w)$.
+The possible numerical families for their bond invariant are
+
+| $(v^2,w^2)$ up to interchange | Pairing | $t$ |
+|:---|:---|:---|
+| $(-2,-2)$ | $p\in\ZZ$ | $p^2$ |
+| $(-2,-4)$ | $p=2k$, $k\in\ZZ$ | $2k^2$ |
+| $(-4,-4)$ | $p=2k$, $k\in\ZZ$ | $k^2$ |
+
+Consequently the only finite orders of $s_vs_w$ are $2,3,4$. Order $3$ requires roots of equal square; order $4$ requires roots of different squares.
+In the hyperbolic case a mixed-length pair of distinct mirrors cannot be asymptotically parallel. A nonorthogonal mixed-length wall pair meets at angle $\pi/4$ when $|k|=1$, and is ultraparallel when $|k|\geq2$.
+:::
+
+::: {.proof}
+
+By @thm:2elementary-roots-characterization, a negative root has square $-2$ or $-4$, with divisibility $2$ in the latter case. Thus whenever one of the roots is long, $p$ is even. Substitution into @def:bond-invariant gives the three families. In particular $t=1$ occurs only in the equal-square families, $t=2$ only in the mixed-square family, and $t=3$ in none of them. For mixed lengths, $t=4$ would require $k^2=2$. The order and geometric assertions follow from @prop:bond-invariant-rational.
+:::
+
+These are necessary pairwise conditions on the Gram matrices of the folded and cusp wall systems; they do not assert the existence of roots with a specified pairing in a given lattice, nor that such roots bound a chamber of a specified reflection group.
+
+::: {.example #ex:mixed-length-integral-bond title="An irrational normalized entry for integral roots"}
+
+Let $L=\langle2\rangle\perp\langle-2\rangle\perp\langle-2\rangle$, an even $2$-elementary hyperbolic lattice with $A_L\simeq(\ZZ/2)^3$. In its diagonal basis take $v=(0,1,0)$ and $w=(0,-1,1)$. Both vectors are primitive, $v^2=-2$, $w^2=-4$, and $\beta_L(v,w)=2$. Since $\divisibility_L(w)=2$, both are roots by @thm:2elementary-roots-characterization.
+Their normalized Gram entry and bond invariant are
+$$
+g_{vw}=\frac{1}{\sqrt2},
+\qquad
+t(v,w)=2.
+$$
+The inward halfspaces of the two intersecting mirrors bound a wedge of angle $\pi/4$. An odd pairing with the long root is impossible, by @prop:two-elementary-bond-values.
+:::
+
+::: {.example #ex:ultraparallel-integral-bond title="Infinite reflection order with bond value greater than four"}
+
+Let $L=U\perp\langle-2\rangle$, with basis $e,f,g$ satisfying $e^2=f^2=0$, $\beta_L(e,f)=1$, $g^2=-2$, and $g$ orthogonal to $e,f$. This is an even lattice of signature $(1,2)$ with $A_L\simeq\ZZ/2$.
+The primitive vectors $v=e-f$ and $w=3f+g$ have squares $-2$, hence are roots, and $\beta_L(v,w)=3$.
+On the sheet of the hyperboloid containing the positive ray of $v+w$ (whose square is $2$), the two halfspaces $\beta_L(v,x)\geq0$ and $\beta_L(w,x)\geq0$ contain that ray and bound the strip between the ultraparallel mirrors. Their normalized pairing is $3/2$ and $t(v,w)=9$.
+The product on the span of $v,w$ has matrix
+$$
+\begin{pmatrix}8&-3\\3&-1\end{pmatrix}
+$$
+and characteristic polynomial $X^2-7X+1$, hence infinite order.
+:::

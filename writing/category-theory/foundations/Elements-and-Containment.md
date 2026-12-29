@@ -6,7 +6,7 @@ A @{term:def:generalized-element} of $X$ with domain $T$ is a morphism $T\to X$ 
 If $F\colon C^{\opop}\to\mathbf{Set}$ is a presheaf, an element $x\in F(T)$ is the object $(T,x)$ of $\int_C F$ defined in @def:category-of-elements.
 
 ::: {.definition #def:element-functor title="Elements as maps from a corepresenting object" defines="corepresenting object; corepresenting-objects|corepresenting objects"}
-If a concrete functor $U\colon C\to\mathbf{Set}$ is corepresented by $P$, a specified natural @{term:def:isomorphism-of-objects/isomorphism}
+If a concrete functor $U\colon C\to\mathbf{Set}$ is corepresented by $P$, a specified natural isomorphism (@def:isomorphism-of-objects)
 $$
 U\cong\Hom_C(P,-)
 $$
@@ -21,15 +21,12 @@ Categories of objects with @{term:def:chosen-structure} are instead described by
 ## Subobjects {#sec-containment}
 
 ::: {.definition #def:subobject-relation title="Subobjects as monomorphisms up to isomorphism" defines="subobject; subobjects|subobjects"}
-A @{term:def:subobject-relation} of $M\in C$ is an @{term:def:isomorphism-of-objects/isomorphism} class of monomorphisms $i\colon N\hookrightarrow M$.
+A @{term:def:subobject-relation} of $M\in C$ is an isomorphism (@def:isomorphism-of-objects) class of monomorphisms $i\colon N\hookrightarrow M$.
 A representative of the subobject is a specific monomorphism.
 Two representatives $i\colon N\hookrightarrow M$ and $i'\colon N'\hookrightarrow M$ define the same subobject when there is an isomorphism $u\colon N\isoto N'$ with $i=i'\circ u$ [@MM12, I.5].
 :::
 
 A factorization from the subobject represented by $i\colon N\hookrightarrow M$ to the one represented by $j\colon P\hookrightarrow M$ is a morphism $f\colon N\to P$ with $i=j\circ f$.
-
-The assertion that some monomorphism $A\to B$ exists is a proposition.
-A construction that uses an embedding names a particular monomorphism.
 
 ::: {.example #ex:real-subsets-ambient-and-components title="A real subset and its interval components"}
 
@@ -39,20 +36,20 @@ $$
 $$
 Indeed a neighborhood of $x\in X$ in $X$ is the intersection with $X$ of an ambient neighborhood of $x$, and since $A\subseteq X$, either neighborhood meets $A$ exactly when its intersection with $X$ meets $A$. In particular $[0,1]$ is open in itself and has empty boundary there, whereas its boundary in $\mathbb R$ is $\{0,1\}$.
 
-For a subset represented as a finite union of intervals, its maximal connected intervals form a finite set of components; these components are not the points of the subset. The subset $(0,1)\cup(2,3)$ has two interval components, but infinitely many points. The [Sage RealSet reference](https://doc.sagemath.org/html/en/reference/sets/sage/sets/real_set.html) provides interval-component iteration. The distinction between the two sets and their enumerations is the requirement recorded in the original [RealSet discussion](https://github.com/dzackgarza/research/blob/main/archives/provenance/lattice-research/realset_update_session.md). In the absolute real-line topology the boundary of the normalized union is the union of the component boundaries: the finite union of their closures is the closure, and a shared finite endpoint at which the union is a neighborhood would join the intervals into a single connected component.
+For a subset represented as a finite union of intervals, its maximal connected intervals form a finite set of components; these components are not the points of the subset. The subset $(0,1)\cup(2,3)$ has two interval components, but infinitely many points. In the absolute real-line topology the boundary of the normalized union is the union of the component boundaries: the finite union of their closures is the closure, and a shared finite endpoint at which the union is a neighborhood would join the intervals into a single connected component.
 
-The measure of a measurable subset is evaluated using a specified measure, here Lebesgue measure on $\mathbb R$; a sigma-algebra alone does not select such a measure. These requirements are recorded with their original constructor examples in [lean-categories #230](https://github.com/dzackgarza/lean-categories/issues/230).
+The measure of a measurable subset is evaluated using a specified measure, here Lebesgue measure on $\mathbb R$; a sigma-algebra alone does not select such a measure.
 :::
 
 ## Fibers of a morphism {#sec-fibers}
 
 ::: {.definition #def:fiber-over-point title="The fiber over a point" defines="fiber of $f$ over $y$"}
 
-Let $C$ have a @{term:def:initial-terminal} $1$ and the relevant @{term:def:pullback-square/pullbacks}, let $f\colon X\to Y$, and let $y\colon 1\to Y$ be a point.
-Choose a @{term:def:pullback-square} $P$ of $f$ along $y$:
+Let $C$ have a @{term:def:initial-terminal} $1$ and the relevant @{term:def:pullback-square/pullbacks}, let $f\colon X\to Y$, and let $y\colon 1\to Y$ be a global point.
+Choose a pullback $F_y$ of $f$ along $y$:
 
 \begin{tikzcd}
-P
+F_y
   \arrow[r]
   \arrow[d]
   \arrow[dr,phantom,very near start,"\lrcorner"] &
@@ -60,20 +57,42 @@ X \arrow[d,"f"]\\
 1 \arrow[r,"y"'] & Y
 \end{tikzcd}
 
-The @{term:def:fiber-over-point}, denoted $f^{-1}(y)$, is $P$.
-
-In a @{term:def:concrete-category} whose underlying-set functor is corepresented as in @def:element-functor, its points are the elements of $X$ sent by $f$ to $y$.
+The *fiber of $f$ over $y$*, denoted $f^{-1}(y)$, is $F_y$.
 When $C$ is pointed and $y$ is the zero point, this is the fiber of @def:fiber-cofiber.
 :::
 
-For $R$-modules the fiber over $y$ is empty unless $y$ lies in the image of $f$, and a point $x_0$ of it determines an isomorphism
+Let $U\colon C\to\mathbf{Set}$ be an underlying-set functor corepresented by $P$ as in @def:element-functor, and represent an element $y\in U(Y)$ by $y\colon P\to Y$. Form the pullback
+
+\begin{tikzcd}
+E_y \arrow[r,"a"] \arrow[d,"q"'] \arrow[dr,phantom,very near start,"\lrcorner"] & X \arrow[d,"f"]\\
+P \arrow[r,"y"'] & Y
+\end{tikzcd}
+
+so that $E_y=X\times_Y P$. Under the specified corepresenting isomorphism, there is a natural bijection
 $$
-\ker f\;\xrightarrow{\ \sim\ }\;f^{-1}(y),
-\qquad
-k\longmapsto x_0+k .
+U(f)^{-1}(y)=\{x\colon P\to X:fx=y\}
+\;\xrightarrow{\ \sim\ }\;
+\{s\colon P\to E_y:qs=\id_P\}.
 $$
-The elements of $\ker f$ act freely and transitively on the elements of $f^{-1}(y)$ by translation, so the fiber is a torsor under $\ker f$ [@nlab:torsor] and has no distinguished point.
-Selecting a preimage of $y$ is therefore a choice in the sense of @sec-witnesses; the object that is choice-free is the fiber, and a construction that consumes a preimage names the one it uses.
+By the pullback universal property [@stacks-001V], $x$ determines the unique $s$ satisfying $as=x$ and $qs=\id_P$. Conversely, a section $s$ gives $x=as$, with $fx=yqs=y$. These assignments are inverse by uniqueness. For a commuting square from $f\colon X\to Y$ to $f'\colon X'\to Y'$ with $u\colon X\to X'$, $v\colon Y\to Y'$ and $vf=f'u$, set $y'=vy$; the induced map $E_y\to E_{y'}$ over $P$ takes the section for $x$ to that for $ux$, since its composite with the projection to $X'$ is $ua$.
+
+Thus the underlying fiber is the set of sections of $q$, not in general the set of all $P$-points of $E_y$. When $P=1$, every such point is a section and this recovers the description by global points of the categorical fiber.
+
+In the category of left modules over a unital ring $R$, the terminal object is $0$, so the only global point of $Y$ is zero and its categorical fiber is $\ker f$, whose underlying set contains zero. In contrast, $P=R$ corepresents the underlying-set functor. For example, multiplication by $2$ on $\bZ$ has an empty underlying fiber over $1$, whereas its global-zero fiber is the zero module.
+
+For $y\in Y$ represented by $r\mapsto ry$, the pullback above is
+$$
+E_y=\{(x,r)\in X\oplus R:f(x)=ry\},
+\qquad q(x,r)=r.
+$$
+A section is determined by its value at $1$, and has the form $s(r)=(rx_0,r)$ for a unique $x_0$ with $f(x_0)=y$. Hence the underlying fiber is nonempty precisely when $y\in\operatorname{im} f$, equivalently when $q$ is surjective: surjectivity gives a preimage $(x_0,1)$, and such a preimage defines a section by the displayed formula.
+
+The inclusion $k\mapsto(k,0)$ identifies $\ker f$ with $\ker q$. When a section exists, the sequence $0\to\ker f\to E_y\xrightarrow{q}R\to0$ is split exact. Its sections form a torsor under $\Hom_R(R,\ker f)\cong\ker f$: the difference of two sections takes values in $\ker q$, and adding any such kernel-valued map to a section gives another section. On the underlying fiber this is the translation action of $\ker f$, which is free by cancellation and transitive since $f(x'-x)=0$ for any two preimages of $y$ [@nlab:torsor]. Choosing a preimage $x_0$ gives the affine bijection
+$$
+\ker f\;\xrightarrow{\ \sim\ }\;U(f)^{-1}(y),
+\qquad k\longmapsto x_0+k.
+$$
+For $y=0$ the fiber is the underlying set of $\ker f$ with its canonical zero; for $y\ne0$, the fiber, if nonempty, is an affine torsor and not a submodule of $X$, since it does not contain $0_X$.
 
 ## Comparison after a named functor
 
@@ -83,7 +102,7 @@ A relation or morphism involving the images is formed in $E$ and does not identi
 
 ## Solution functors {#sec-solution-functors}
 
-::: {.definition #def:solution-presheaf title="Solution presheaves as equalizers" defines="solution presheaf; $\operatorname{Sol}$; universal solution"}
+::: {.definition #def:solution-presheaf title="Solution presheaves as equalizers" defines="solution presheaf; sol|$\operatorname{Sol}$; universal solution"}
 Let $A,B\colon C^{\opop}\to\mathbf{Set}$ be presheaves and let $\alpha,\beta\colon A\Rightarrow B$ be natural transformations.
 Their equalizer
 $$
@@ -110,5 +129,4 @@ L\tensor_{\bZ}\bZ_p
 \projectivelim_n L/p^nL
 $$
 is an isomorphism, so this scalar extension computes the $p$-adic completion of $L$.
-Without the finite-generation hypothesis, scalar extension and completion are distinct constructions.
-A conclusion about $L$ from either image requires a stated descent or local-to-global theorem with its hypotheses.
+Without the finite-generation hypothesis, scalar extension and completion need not agree.

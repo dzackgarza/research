@@ -1,0 +1,93 @@
+# The AEGS framework {#sec-aegs-framework}
+
+## The projective Klein-four diagram {#sec-aegs-projective}
+
+Let $Y=\bP^1\cross\bP^1$ and $\tau(x,y)=(-x,-y)$ on the dense torus.
+Let $B\in|-2K_Y|=|\mathcal O_Y(4,4)|$ be $\tau$-invariant, with at worst ADE singularities, and assume that $B$ avoids the four fixed points of $\tau$.
+The double cover $\pi:X\too Y$ branched along $B$ is a K3 surface with at worst ADE singularities.
+Writing $X$ as $z^2+f(x,y)=0$, one has three commuting involutions
+
+$$
+\iota_{\mathrm{dP}}(x,y,z)=(x,y,-z),
+$$
+
+$$
+\iota_{\mathrm{En}}(x,y,z)=(-x,-y,-z),
+$$
+
+$$
+\iota_{\mathrm{Nik}}(x,y,z)=(-x,-y,z)
+  =\iota_{\mathrm{dP}}\iota_{\mathrm{En}}.
+$$
+
+The first two are nonsymplectic and the product is symplectic.
+The quotient $Z=X/\iota_{\mathrm{En}}$ is generically Enriques, while $X/\iota_{\mathrm{Nik}}$ is a K3 surface with eight $A_1$ singularities.
+The AEGS stable-pair divisor is the ramification of the del Pezzo involution [@AEGS25, §§2.1, 2.4].
+
+## Lattice conventions of AEGS {#sec-aegs-lattices}
+
+The involutions act on $L_{K3}=U^3\oplus E_8^2$ with eigenspaces
+
+$$
+S_{\mathrm{dP}}\cong U(2),
+\qquad
+T_{\mathrm{dP}}\cong U\oplus U(2)\oplus E_8^2,
+$$
+
+$$
+S_{\mathrm{En}}\cong U(2)\oplus E_8(2),
+\qquad
+T_{\mathrm{En}}\cong U\oplus U(2)\oplus E_8(2).
+$$
+
+The degree-$4$ K3 polarization is a vector $H\in S_{\mathrm{dP}}\subset S_{\mathrm{En}}$ with $H^2=4$.
+
+::: {.theorem #thm:aegs-rigidity title="AEGS embedding rigidity"}
+The primitive embedding (@def:primitive-embedding) chain
+
+$$
+T_{\mathrm{En}}\embeds T_{\mathrm{dP}}
+  \embeds L_{K3}
+$$
+
+is unique up to $O(L_{K3})$.
+:::
+
+::: {.proof}
+
+This is [@AEGS25, Lem. 2.4].
+:::
+
+## AEGS arithmetic groups and period maps {#sec-aegs-groups}
+
+For a chosen period component, the AEGS group is
+
+$$
+\Gamma_{\mathrm{En},2}
+ =\im\qty{
+   \{g\in O(L_{K3}):gI_{\mathrm{En}}=I_{\mathrm{En}}g,
+                         \ g(H)=H,\ g(\bD(T_{\mathrm{En}}))=\bD(T_{\mathrm{En}})\}
+   \too O(T_{\mathrm{En}})
+  }.
+$$
+
+They prove that this is the stabilizer of the Enriques period subdomain inside the del Pezzo arithmetic quotient.
+Consequently the period-domain inclusion gives a finite generically injective map $\mcf_{\mathrm{En},2} \too \mcf_{(2,2,0)}$.
+
+::: {.proposition #prop:coble-and-unigonal-heegner-divisors title="The Coble divisor and the unigonal divisor"}
+With the full group $\Gamma^K_{\mathrm{En}}=O(T_{\mathrm{En}})$ of @def:gamma-co-groups, the quotient $\mcf_{(10,10,0)}$ of the two-component domain by $\Gamma^K_{\mathrm{En}}$ is equivalently the quotient of $\bD(T_{\mathrm{En}})$ by the component stabilizer $O^+(T_{\mathrm{En}})$, as in @thm:normalization.
+
+1. Up to $\Gamma^K_{\mathrm{En}}$ there is a unique $(-2)$-vector $\alpha\in T_{\mathrm{En}}$. The discriminant divisor $\Delta=\alpha^\perp\subset\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$ parameterizes quotients of nodal K3 surfaces (@def:nodal-k3-surface) by an involution that fixes a node. These quotients are rational Coble surfaces (@def:coble-surface) with a $\frac{1}{4}(1,1)$ singularity.
+
+2. Namikawa (1985, Thm. 2.15 and Prop. 6.2), as recalled by [Gritsenko--Hulek, §3, p. 8](https://arxiv.org/pdf/1502.02723#page=8), distinguishes two full-group orbits of $(-4)$-vectors in $T_{\mathrm{En}}$ by divisibility. The even orbit has divisibility two and complement $\langle4\rangle\oplus U\oplus E_8(2)$; away from the $(-2)$ arrangement its divisor parameterizes nodal Enriques surfaces (@def:nodal-enriques-surface). The odd orbit has divisibility one and complement $\langle4\rangle\oplus U(2)\oplus E_8(2)$; its general point is unnodal. It must not be identified with the quadric-cone model.
+
+3. Alexeev--Engel--Garza--Schaffler [@AEGS25, §2.2] describe the special projective diagram with $(Y,L)=(\bP(1,1,2),\mathcal O(4))$. In the smooth Enriques resolution of the general cone presentation, the polarization is nef but not ample: the double cover of the quadric cone is the contracted K3 model, not the Enriques quotient. The Horikawa construction (as described by Creutz--Viray [@CV15, §7.1]) has branch avoiding the vertex, so on the resolved K3 the exceptional section of the ruled resolution lifts to two disjoint rational curves $C_1,C_2$ interchanged by the free involution. Their difference $r=C_1-C_2$ is a primitive anti-invariant vector of square $-4$ with $(r,t)=2(C_1,t)$ for all anti-invariant $t$. Thus $r$ has divisibility two in the 2-elementary lattice. For the pulled-back hyperplane class $H$, one has $H=C_1+C_2+2F$, where $F$ is the pullback of the ruling fibre. Hence $H\cdot C_i=0$ and unimodular gluing identifies $[r/2]$ with the image of $[H/2]$ in the anti-invariant discriminant group. This is a polarization-null component of the even arrangement, in the sense of [Gritsenko--Hulek, §3, eqs. (9)--(11) and Remark 3.3](https://arxiv.org/pdf/1502.02723#page=9).
+
+Item 1 is [@AEGS25, §2.3]. Item 3 corrects the identification in §2.3 after Def. 2.7, using the authors' §2.2 projective diagram and the cited antecedents; see the [source comparison and dated correction in research#910](https://github.com/dzackgarza/research/issues/910#issuecomment-7678429660). The exact geometric monodromy and compactification comparison are not consequences of this necessary orbit identification.
+:::
+
+## The AEGS compactification theorem {#sec-aegs-main-theorem}
+
+AEGS define stable pairs $(Z,\epsilon R_Z)$, where $R_Z$ is the divisorial ramification of the descended del Pezzo involution.
+Their main theorem identifies the normalization of the KSBA closure with a semitoroidal compactification described by five explicit semifans.
+The stable strata are determined by the generalized Coxeter semifans of the five cusp lattices [@AEGS25, Thm. 5.9]. The proof constructs integral-affine divisor models, extends their involutions, and takes dlt quotients; the resulting stable contractions determine the relevant walls.

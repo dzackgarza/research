@@ -5,7 +5,7 @@ The tensor-hom adjunction of $R\text{-}\mathbf{Mod}$ identifies $R$-bilinear map
 
 ## Associative unital $R$-algebras {#sec-r-algebras}
 
-::: {.definition #def:r-algebra title="Associative unital $R$-algebras" defines="associative unital $R$-algebra; $R\text{-}\mathbf{Alg}$; $U$; $R\text{-}\mathbf{CAlg}$; r-text---mathbf-alg|$R\text{-}\mathbf{Alg}$"}
+::: {.definition #def:r-algebra title="Associative unital $R$-algebras" defines="associative unital $R$-algebra; r-alg|$R\text{-}\mathbf{Alg}$; u|$U$; r-calg|$R\text{-}\mathbf{CAlg}$; r-text---mathbf-alg|$R\text{-}\mathbf{Alg}$"}
 
 An *associative (@def:operation-axioms) unital $R$-algebra* is a @{term:def:semigroup-monoid/monoid} in $(R\text{-}\mathbf{Mod},\tensor_R,R)$: an $R$-module $A$ together with $R$-linear maps
 $$
@@ -16,7 +16,7 @@ $$
 satisfying the associativity and unitality diagrams [@nlab:associative_algebra].
 Equivalently, $A$ is a ring equipped with a ring homomorphism $R\to A$ whose image lies in the centre of $A$.
 A homomorphism of associative unital $R$-algebras is an $R$-linear map preserving $\mu$ and $\eta$.
-Write @{term:def:r-algebra/r-text---mathbf-alg} for the resulting category, and
+Write $R\text{-}\mathbf{Alg}$ for the resulting category, and
 $$
 U\colon R\text{-}\mathbf{Alg}\too R\text{-}\mathbf{Mod}
 $$
@@ -38,7 +38,7 @@ By the tensor-hom adjunction this Hom-module is $\Bil_{R,R}(M)$ (@def:form-presh
 
 ::: {.definition #def:algebra-bilinear-form title="Algebra bilinear forms" defines="algebra bilinear form; algebra-bilinear-forms|algebra bilinear forms"}
 
-Let $A$ be an @{term:def:operation-axioms} unital $R$-algebra.
+Let $A$ be an associative (@def:operation-axioms) unital $R$-algebra.
 The tensor product $A\tensor_R A$ in $R\text{-}\mathbf{Alg}$ is the @{term:def:semigroup-monoid/monoid} in $R\text{-}\mathbf{Mod}$ whose underlying module is $U(A)\tensor_R U(A)$ and whose multiplication is
 $$
 (a\tensor_R b)(c\tensor_R d)=ac\tensor_R bd
@@ -55,8 +55,8 @@ The forgetful functor $U$ sends an @{term:def:algebra-bilinear-form} $\phi$ to a
 
 ::: {.definition #def:algebra-generating-set title="Algebra generating sets and module bases" defines="$R\langle S\rangle$; module basis; algebra generating set"}
 
-Let $A$ be an @{term:def:operation-axioms} unital $R$-algebra.
-The @{term:def:free-module/free} unital associative $R$-algebra @{term:def:algebra-generating-set} on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of @{term:def:concrete-category/underlying-sets} extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
+Let $A$ be an associative (@def:operation-axioms) unital $R$-algebra.
+The @{term:def:free-module/free} unital associative $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of @{term:def:concrete-category/underlying-sets} extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
 
 - $A$ is free as an $R$-module on a set $E=\{e_i\}_{i\in I}$ when $U(A)\cong R^{(I)}$ on that @{term:def:based-module}.
   Every $v\in A$ is then uniquely $v=\Sum_{i\in I} v^i e_i$ with finite support in $I$.
@@ -71,7 +71,7 @@ The polynomial ring $R[x]$ is generated as a unital $R$-algebra by $\{x\}$, and 
 
 ::: {.definition #def:associative-bilinear-form title="Associative bilinear forms" defines="associative bilinear form"}
 Let $B$ be a @{term:def:module-bilinear-form} on $U(A)$.
-The form $B$ is an @{term:def:associative-bilinear-form} if
+The form $B$ is *associative (@def:operation-axioms)* if
 $$
 B\circ(\mu\tensor_R\id_A)
 =
@@ -104,7 +104,7 @@ From (2) to (1): if $B(x,y)=\eps(xy)$ then $B(xy,z)=\eps((xy)z)=\eps(x(yz))=B(x,
 :::
 
 ::: {.definition #def:frobenius-form title="Frobenius forms" defines="Frobenius form"}
-A linear form $\eps\colon A\to R$ is a @{term:def:frobenius-form} when $(x,y)\mapsto\eps(xy)$ is perfect in the sense of @def:polarization: both @{term:def:adjoint-morphism/adjoint} maps $A\to\Hom_R(A,R)$ are isomorphisms [@nlab:frobenius_algebra].
+A linear form $\eps\colon A\to R$ is a @{term:def:frobenius-form} when $(x,y)\mapsto\eps(xy)$ is perfect in the sense of @def:polarization: both adjoint (@def:pairing-adjoints) maps $A\to\Hom_R(A,R)$ are isomorphisms [@nlab:frobenius_algebra].
 :::
 
 ::: {.proposition #prop:structure-constants title="Structure constants"}
@@ -126,7 +126,7 @@ $$
 G_{ij}=B(e_i,e_j)=\eps\qty{\Sum_k\mu^k_{ij}e_k}=\Sum_k\mu^k_{ij}\eps(e_k),
 $$
 a finite sum by the support condition on $\mu$.
-So the Gram matrix is over-determined by the single family $\eps(e_k)_{k\in I}$, and $\eps$ is determined by that family because $E$ is a @{term:def:based-module}.
+So the Gram matrix is determined by the family $\eps(e_k)_{k\in I}$, and $\eps$ is determined by that family because $E$ is a @{term:def:based-module}.
 
 The displayed identity is associativity evaluated on a triple of basis vectors: with $z=e_l$,
 $$
@@ -141,9 +141,9 @@ and $B(xy,z)=B(x,yz)$ for all $x,y,z$ is equivalent to its holding on the basis,
 
 ::: {.example #ex:polynomial-forms title="Forms on $R[x]$"}
 
-Let $A=R[x]$, generated as a unital $R$-algebra by $\{x\}$ and free as an $R$-module on $\{x^n:n\ge 0\}$.
-Let $B_1$ be the zero @{term:def:module-bilinear-form}, and let $B_2$ be the @{term:def:module-bilinear-form} with $B_2(x^i,x^j)=5$ if $(i,j)=(2,2)$ and $B_2(x^i,x^j)=0$ otherwise.
-Then $B_1$ and $B_2$ agree on $\operatorname{Span}_R\{1,x\}$, while $B_2(x^2,x^2)=5\neq 0$.
+Let $R\ne0$ and $A=R[x]$, generated as a unital $R$-algebra by $\{x\}$ and free as an $R$-module on $\{x^n:n\ge 0\}$.
+Let $B_1$ be the zero @{term:def:module-bilinear-form}, and let $B_2$ be the @{term:def:module-bilinear-form} with $B_2(x^i,x^j)=1$ if $(i,j)=(2,2)$ and $B_2(x^i,x^j)=0$ otherwise.
+Then $B_1$ and $B_2$ agree on $\operatorname{Span}_R\{1,x\}$, while $B_2(x^2,x^2)=1\neq 0$.
 
 If $B$ is associative, @thm:associative-is-trace gives $B(x,y)=\eps(xy)$.
 The values of $B$ on $\operatorname{Span}_R\{1,x\}$ determine $\eps$ on $\{1,x,x^2\}$, and leave $\eps(x^n)$ for $n\ge 3$ free, so $B(x^2,x^2)=\eps(x^4)$ is not determined by those values.
@@ -152,13 +152,13 @@ The values of $B$ on $\operatorname{Span}_R\{1,x\}$ determine $\eps$ on $\{1,x,x
 ::: {.proposition #prop:generators-insufficient title="Algebra generators do not determine module bilinear forms"}
 
 Suppose $U(A)$ is @{term:def:free-module/free} on a @{term:def:based-module} $E$ that is not finite, and let $M\subseteq U(A)$ be a @{term:def:module-subcategories} submodule.
-Then there are distinct @{term:def:module-bilinear-form/module-bilinear-forms} on $U(A)$ that agree on $M\times M$.
-In particular the values of $B$ on pairs drawn from a finite @{term:def:algebra-generating-set/algebra-generating-set} do not determine $B$.
+There are distinct @{term:def:module-bilinear-form/module-bilinear-forms} on $U(A)$ that agree on $M\times M$ if and only if $R\ne0$.
+For $R\ne0$, the values of $B$ on pairs drawn from a finite @{term:def:algebra-generating-set/algebra-generating-set} do not determine $B$.
 :::
 
 ::: {.proof}
 
-A @{term:def:module-subcategories} submodule of a @{term:def:free-module} is contained in the span of a finite subset $E_0\subseteq E$, since each of finitely many generators involves finitely many basis vectors; so it suffices to treat $M\subseteq\operatorname{Span}_R E_0$.
+If $R=0$, there is only the zero bilinear form. Assume $R\ne0$. A @{term:def:module-subcategories} submodule of a @{term:def:free-module} is contained in the span of a finite subset $E_0\subseteq E$, since each of finitely many generators involves finitely many basis vectors; so it suffices to treat $M\subseteq\operatorname{Span}_R E_0$.
 Choose $e\in E\setminus E_0$.
 The forms
 $$
@@ -198,13 +198,13 @@ Write $\iota_L(a)\definedas a\tensor_R1_A$, $\iota_R(b)\definedas1_A\tensor_Rb$ 
 
 The factorization $a\tensor_Rb=(a\tensor_R1_A)(1_A\tensor_Rb)=\iota_L(a)\iota_R(b)$ holds in $A\tensor_RA$ by the multiplication of @def:algebra-bilinear-form, hence
 $$
-\phi(a\tensor_Rb)=\phi\bigl(\iota_L(a)\iota_R(b)\bigr)=\phi(\iota_L a)\phi(\iota_R b)=\chi_L(a)\chi_R(b).
+\phi(a\tensor_Rb)=\phi\qty{\iota_L(a)\iota_R(b)}=\phi(\iota_L a)\phi(\iota_R b)=\chi_L(a)\chi_R(b).
 $$
 So $\phi$ is determined by the pair, and $\chi_L(1_A)=\phi(1_A\tensor_R1_A)=1_R$ by unitality of $\phi$.
 
 Each $\chi$ is multiplicative, because the tensor product is that of $R\text{-}\mathbf{Alg}$ and the @{term:def:codomain-of-a-map/codomain} $R$ is commutative:
 $$
-\chi_L(ab)=\phi\bigl(ab\tensor_R1_A\bigr)=\phi\bigl(\iota_L(a)\iota_L(b)\bigr)=\phi(\iota_La)\phi(\iota_Lb)=\chi_L(a)\chi_L(b),
+\chi_L(ab)=\phi\qty{ab\tensor_R1_A}=\phi\qty{\iota_L(a)\iota_L(b)}=\phi(\iota_La)\phi(\iota_Lb)=\chi_L(a)\chi_L(b),
 $$
 and likewise for $\chi_R$; conversely a pair of $R$-algebra homomorphisms defines $\phi(a\tensor_Rb)\definedas\chi_L(a)\chi_R(b)$, which is multiplicative because both factors are and $R$ is commutative.
 :::
@@ -239,11 +239,11 @@ For the coproduct, let $f\colon A\to C$ and $g\colon B\to C$ be homomorphisms.
 The map $(a,b)\mapsto f(a)g(b)$ is $R$-bilinear, so it induces an $R$-linear map $h\colon A\tensor_RB\to C$ with $h(a\tensor_Rb)=f(a)g(b)$.
 On pure tensors,
 $$
-h\bigl((a\tensor_Rb)(a'\tensor_Rb')\bigr)=f(aa')g(bb')=f(a)g(b)\,f(a')g(b'),
+h\qty{(a\tensor_Rb)(a'\tensor_Rb')}=f(aa')g(bb')=f(a)g(b)\,f(a')g(b'),
 $$
 because $C$ is commutative, and $R$-bilinearity of the multiplication extends this to all elements; also $h(1_A\tensor_R1_B)=1_C$.
 The inclusions $a\mapsto a\tensor_R1_B$ and $b\mapsto1_A\tensor_Rb$ are homomorphisms, and their composites with $h$ are $f$ and $g$.
-Any homomorphism $h'$ with these composites satisfies $h'(a\tensor_Rb)=h'\bigl((a\tensor_R1_B)(1_A\tensor_Rb)\bigr)=f(a)g(b)$, and pure tensors span $A\tensor_RB$, so $h'=h$.
+Any homomorphism $h'$ with these composites satisfies $h'(a\tensor_Rb)=h'\qty{(a\tensor_R1_B)(1_A\tensor_Rb)}=f(a)g(b)$, and pure tensors span $A\tensor_RB$, so $h'=h$.
 The algebra $A\tensor_RB$ is commutative because $A$ and $B$ are.
 :::
 
@@ -253,12 +253,12 @@ In the setting of @prop:characters-pair, if $\phi\circ\tau=\phi$ for the flip $\
 
 ::: {.proof}
 
-For $a\in A$, $\chi_R(a)=\phi(1_A\tensor_Ra)=\phi\bigl(\tau(a\tensor_R1_A)\bigr)=\phi(a\tensor_R1_A)=\chi_L(a)$, by the definitions of $\chi_L$ and $\chi_R$ in @prop:characters-pair.
+For $a\in A$, $\chi_R(a)=\phi(1_A\tensor_Ra)=\phi\qty{\tau(a\tensor_R1_A)}=\phi(a\tensor_R1_A)=\chi_L(a)$, by the definitions of $\chi_L$ and $\chi_R$ in @prop:characters-pair.
 :::
 
 ::: {.example #ex:two-characters-polynomials title="Evaluation at two points"}
 
-Let $A=R[x]$ and define $\phi(f\tensor_R g)=f(0)\,g(1)$.
+Let $R\ne0$, let $A=R[x]$, and define $\phi(f\tensor_R g)=f(0)\,g(1)$.
 Multiplicativity is $\phi(fh\tensor_R gk)=f(0)h(0)\,g(1)k(1)=\phi(f\tensor_R g)\phi(h\tensor_R k)$, so $\phi$ is an @{term:def:algebra-bilinear-form} on $A$.
 Here $\chi_L(f)=f(0)$ and $\chi_R(g)=g(1)$.
 These characters are distinct: $\chi_L(x)=0$ and $\chi_R(x)=1$.

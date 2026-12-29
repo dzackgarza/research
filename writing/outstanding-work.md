@@ -2,7 +2,7 @@
 unit: reference
 ---
 
-# Outstanding Work {#sec-outstanding-work}
+# Outstanding work {#sec-outstanding-work}
 
 Questions and conjectures in book order. Each entry links to its statement.
 

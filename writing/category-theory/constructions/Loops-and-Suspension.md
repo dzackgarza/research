@@ -2,7 +2,7 @@
 
 Let $\mcc$ be a pointed $\infty$-category, with zero object $*$, and suppose that it has the finite limits and colimits required below.
 
-::: {.definition #def:fiber-cofiber title="Fibers and cofibers" defines="fiber; cofiber; $\operatorname{Fib}(f)$; $\operatorname{Cof}(f)$; fibers|fibers"}
+::: {.definition #def:fiber-cofiber title="Fibers and cofibers" defines="fiber; cofiber; fib-f|$\operatorname{Fib}(f)$; cof-f|$\operatorname{Cof}(f)$; fibers|fibers"}
 []{#sec-cobase-changes}
 
 For $f\colon X\to Y$, its fiber over the zero morphism $0\colon *\to Y$ is defined by the cartesian square
@@ -38,9 +38,9 @@ $$
 These definitions specialize in pointed spaces to the usual homotopy @{term:def:fiber-cofiber} and homotopy cofiber.
 :::
 
-::: {.definition #def:loops-suspension title="Loops and suspension" defines="loop object; suspension object; $\Omega X$; $\Sigma X$"}
+::: {.definition #def:loops-suspension title="Loops and suspension" defines="loop object; suspension object; omega-x|$\Omega X$; sigma-x|$\Sigma X$"}
 
-For an object $X$ of $\mcc$, the @{term:def:loops-suspension} is defined by the @{term:def:pullback-square} square
+For an object $X$ of $\mcc$, loops (@def:based-loop) are defined by the pullback (@def:pullback-square) square
 
 \begin{tikzcd}
 \Omega X
@@ -51,7 +51,7 @@ For an object $X$ of $\mcc$, the @{term:def:loops-suspension} is defined by the 
 * \arrow[r,"0"'] & X
 \end{tikzcd}
 
-Suspension is defined by the @{term:def:pullback-square/pushout} square
+Suspension is defined by the pushout (@def:pullback-square) square
 
 \begin{tikzcd}
 X
@@ -85,7 +85,7 @@ Over a point $f\colon1\to B^A$ corresponding to $\bar f\colon A\to B$, the fibre
 External global points $\Gamma=\operatorname{Hom}_{\mathcal C}(1,-)$ preserve pullbacks. Applied to the defining square of $E_b$, this gives
 $$
 \Gamma(E_b)\cong
-\bigl(\operatorname{Hom}_{\mathcal C}(A,B)\times\Gamma(A)\bigr)
+\qty{\operatorname{Hom}_{\mathcal C}(A,B)\times\Gamma(A)}
 \times_{\Gamma(B)}\Gamma(1).
 $$
 Here $\Gamma(B^A)\cong\operatorname{Hom}_{\mathcal C}(A,B)$ by adjunction. The two maps to $\Gamma(B)$ send $(f,a)$ to $f\circ a$ and the unique element of $\Gamma(1)$ to $b$, respectively. In a cartesian closed $\infty$-category with pullbacks, external points form mapping spaces and the displayed pullback is a homotopy pullback. A point of this fibre includes a path from $f\circ a$ to $b$.
@@ -99,8 +99,7 @@ $$
 [[1],C]\too C\times C.
 $$
 
-The fiber over $(x,y)$ is the hom-category $[x,y]_C$; applying $\Pi_\infty$ gives $\operatorname{Map}_C(x,y)$.
-The fiber over $(x,x)$ is the endomorphism category of $x$, and its full subcategory on the invertible objects is the automorphism category of $x$.
+For ordinary categories the strict endpoint fibre is the discrete Hom-set. In a higher model, identifying an endpoint fibre with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its **core** gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
 
 ::: {.question #qst:arrow-fibre-fullness title="In what sense does the arrow category contain a hom-category?"}
 
@@ -133,7 +132,7 @@ $$
 \pi_{-n}\operatorname{map}(A,A)=\Hom_{D(R)}(A,A[n])=\operatorname{Ext}^n_R(A,A),\qquad n\ge0 .
 $$
 
-What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components invertible under composition. Thus shifting an object, taking @{term:def:homotopy-groups/homotopy-groups} of its endomorphism spectrum, and following an equivalence around a loop at that object answer different questions.
+What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components invertible under composition.
 :::
 
 ::: {.definition #def:fiber-sequence title="Fiber sequences" defines="fiber sequence"}
@@ -146,7 +145,7 @@ Its component-level portion is the pointed-set sequence of @sec-pi0-fiber.
 ## The spaces of the sphere spectrum {#sec-sphere-spectrum-spaces}
 
 ::: {.definition #def:q-construction title="The infinite loop space $QX$" defines="$QX$"}
-For a based CW complex $X$, put @{term:def:q-construction} as follows:
+For a based CW complex $X$, put
 $$
 QX=\operatorname*{colim}_{r\geq 0}\Omega^r\Sigma^r X .
 $$
@@ -160,6 +159,8 @@ $$
 =\pi_k^{\mathrm s}(S^0).
 $$
 For which $k$ can one compute the left side from a geometric model of $QS^n$ (@def:q-construction)? In a model by configurations of points labelled in $S^n$, which attaching maps or operations determine a homotopy class and its order? For $n=0$, which positive stems can one obtain from the ordinary homotopy of the degree-zero component $Q_0S^0$ after group completion?
+
+Research question: [research#879](https://github.com/dzackgarza/research/issues/879).
 :::
 
 ::: {.example #ex:qs-zero-first-stem title="The first stable stem from permutations"}
@@ -187,12 +188,12 @@ X\xrightarrow{\;f\;}Y\too
 $$
 each stage being the fiber or cofiber of the preceding morphism [@nlab:fiber_sequence].
 
-::: {.definition #def:homotopy-groups title="Homotopy groups of a pointed space" defines="homotopy group; $\pi_n(X,x)$; $\Omega^n_xX$; homotopy-groups|homotopy groups"}
+::: {.definition #def:homotopy-groups title="Homotopy groups of a pointed space" defines="homotopy group; pi-n-x-x|$\pi_n(X,x)$; omega-n-x-x|$\Omega^n_xX$; homotopy-groups|homotopy groups"}
 
 Let $\mcs_*$ be the $\infty$-category of pointed spaces.
 For $(X,x)\in\mcs_*$ and $n\geq0$, set
 $$
-\pi_n(X,x):=\pi_0\bigl(\Omega^n_xX\bigr),
+\pi_n(X,x):=\pi_0\qty{\Omega^n_xX},
 $$
 where $\Omega^0_xX:=X$ and $\Omega^{n}_xX:=\Omega_x\Omega^{n-1}_xX$, each @{term:def:bicomplete-cat-infinity} taken at the basepoint supplied by the previous stage.
 For $n\geq1$ the composition of @{term:def:based-loop/loops} (@def:loops-suspension) makes $\pi_n(X,x)$ a @{term:def:group/group}, and for $n\geq2$ an abelian group.

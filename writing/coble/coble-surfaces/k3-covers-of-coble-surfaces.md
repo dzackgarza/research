@@ -7,11 +7,11 @@ Then $M\definedas\Pic(X)^{\sigma^*}$ is a $2$-elementary lattice that contains a
 Let $(r,a,\delta)$ be its invariants, with $a$ as in @def:p-elementary.
 The fixed locus of $\sigma$ is
 $$
-X^{\sigma}=\left\{\begin{array}{ll}
+X^{\sigma}=\begin{cases}
 \emptyset & \text { if }(r, a, \delta)=\EnriquesInvariants, \\
 C_{1}^{(1)}+C_{2}^{(1)} & \text { if }(r, a, \delta)=(10,8,0), \\
 C^{(g)}+\Sum_{i=1}^{k} R_{i} & \text { otherwise, }
-\end{array}\right.
+\end{cases}
 $$
 where $C^{(g)}$ is a curve of genus $g \geq 0$, the $R_{i}$ are disjoint $(-2)$-curves, and
 $$
@@ -23,7 +23,7 @@ $$
 
 ::: {.proposition #prop:coble-k3-cover title="The K3 cover of a terminal Coble surface"}
 
-Let $S$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$, where $C_1,\dots,C_n$ are disjoint $(-4)$-curves.
+Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$, where $C_1,\dots,C_n$ are disjoint $(-4)$-curves.
 Let $\mcl \definedas \OO_S(-K_S)$, let $s\in H^0(S, \mcl^{\tensor_{\OO_S} 2})$ have $Z(s) = C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
 Let $\sigma$ be the covering involution of $f$.
 
@@ -68,7 +68,7 @@ Both lattices are $2$-elementary, so $\abs{\det\Pic(X)} = 2^{12-n} = \abs{\det M
 Let $S$ be a smooth rational surface, let $\mcl\definedas\OO_S(-K_S)$, and let $s\in H^0(S, \mcl^{\tensor_{\OO_S} 2})$ have smooth divisor $B\in\abs{-2K_S}$.
 Let
 $$
-\pi\colon X \definedas \Spec_S\bigl(\OO_S\oplus\inverseof{\mcl}\bigr)\to S
+\pi\colon X \definedas \Spec_S\qty{\OO_S\oplus\inverseof{\mcl}}\to S
 $$
 be the double cover determined by $s$, branched along $B$.
 Then $X$ is a K3 surface, and for divisors $D, D'$ on $S$,
@@ -108,9 +108,11 @@ $$
 $$
 :::
 
-::: {.proposition #prop:coble-invariant-lattice}
+Cantat and Dolgachev [@CD12, Remark 3.12] state that the pullback of the Coble Picard lattice to its K3 double cover is primitive and isometric to $\generators{-2}\oplus E_{10}(2)$. In the geometric blowup basis, Nikulin’s fixed-locus formulas identify it with the invariant lattice.
 
-Let $f: X\to S$ be the @{term:not:coble-ten-point-blowup/k3-double-cover} of a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $\sigma$ be the covering involution.
+::: {.proposition #prop:coble-invariant-lattice title="The invariant lattice in the blowup basis"}
+
+Let $f: X\to S$ be the K3 double cover (@not:coble-ten-point-blowup) of a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $\sigma$ be the covering involution.
 Write $\Pic(S) = \generators{H, E_1, \ldots, E_{10}} \cong \latI_{1, 10}$, where $H$ is the pullback of a line and the $E_i$ are the exceptional curves of $S = \Bl_{p_1, \ldots, p_{10}} \PP^2$, so that $H^2 = 1$, $E_i^2 = -1$, and $H\cdot E_i = E_i\cdot E_j = 0$ for $i\neq j$.
 Then $f^*: \Pic(S)\to \Pic(X)$ is @{term:def:injective-map/injective}, its image
 $$
@@ -167,7 +169,7 @@ The fixed locus $R$ is nonempty and is not a union of two elliptic curves, so it
 A single smooth rational curve gives $g = 0$ and $k = 0$, so $22-r-a = 0$ and $r-a = 0$, that is $r = a = 11$.
 As $M$ is $2$-elementary with $a = 11$, $\abs{\det H^2(X, \bZ)^\sigma} = 2^{11}$.
 Since $S_\Co \iscontainedin H^2(X, \bZ)^\sigma$ have equal rank $11$ and equal absolute determinant $2^{11}$, the index $[H^2(X, \bZ)^\sigma : S_\Co]$ is $1$: the two coincide, and by @thm:invariants-coinvariants-integral the invariant lattice -- hence $S_\Co$ -- is primitive in $H^2(X, \bZ)$.
-That the invariants $(11, 11, 1)_1$ determine the isometry class $\generators{2}\oplus\generators{-2}^{10}\cong\generators{-2}\oplus E_{10}(2)$ is Nikulin's classification of @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} $2$-elementary lattices [@Nik80, Thm. 3.6.2].
+That the invariants $(11, 11, 1)_1$ determine the isometry class $\generators{2}\oplus\generators{-2}^{10}\cong\generators{-2}\oplus E_{10}(2)$ is Nikulin's classification of indefinite (@def:definiteness) even (@def:even-bilinear-form) $2$-elementary lattices [@Nik80, Thm. 3.6.2].
 :::
 
 ::: {.proposition #prop:blowup-geometric-basis title="Geometric basis of a blowup of the plane"}
@@ -181,9 +183,9 @@ Let $e_0\in\Pic(S)$ be the pullback of the class of a line in $\PP^2$, and for $
 
 1. The classes $e_0, e_1, \ldots, e_N$ form a @{term:def:based-module} of $\Pic(S)$ with $e_0^2 = 1$, $e_i^2 = -1$ for $i\geq 1$, and $e_i\cdot e_j = 0$ for $i\neq j$. So $\Pic(S)\cong\latI_{1,N}$, and $\rho(S) = N+1$.
 2. $K_S = -3e_0 + e_1 + \cdots + e_N$.
-3. If $S$ is a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) and $f\colon X\to S$ is the double cover of @prop:coble-k3-cover, then $f^*$ is injective (@def:injective-map) and $f^*\Pic(S)\cong\latI_{1,N}(2)$, with basis $f^*e_0,\dots,f^*e_N$.
+3. If $S$ is a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) and $f\colon X\to S$ is the double cover of @prop:coble-k3-cover, then $f^*$ is injective (@def:injective-map) and $f^*\Pic(S)\cong\latI_{1,N}(2)$, with basis $f^*e_0,\dots,f^*e_N$.
 
-A choice of such a basis is a marking of $S$, and it defines an @{term:def:isomorphism-of-objects/isomorphism} of lattices $\Pic(S)\to\latI_{1,N}$ [@CDL25, §5.4, p. 552].
+A choice of such a basis is a marking of $S$, and it defines an isomorphism (@def:isomorphism-of-objects) of lattices $\Pic(S)\to\latI_{1,N}$ [@CDL25, §5.4, p. 552].
 
 :::
 

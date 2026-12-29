@@ -1,6 +1,6 @@
 # The cusps of $D(T_\Co)/R$ over Sterk's cusps {#sec-cusps-over-sterk-cusps}
 
-For the restricted arithmetic group $R$ of @def:gamma-co-groups(4), statements B2 and B4 of research#786 (Part I) and research#789 are the correspondence of isotropic sublattices with Enriques cusp root orbits and the resulting incidence diagram. The boundary groups and labels of [@Ste91, §§4.2--4.4] are identified directly from the published conventions of [@AEGS25, Defs. 2.3, 2.5--2.7, 2.9 and Fig. 4, printed pp. 586--590] in @prop:b2-sterk-labels. The line fibres are computed from the discriminant-kernel action on $U\perp E_8(2)$; the plane fibres are computed from the action of the Enriques plane stabilizer on the eight root pairs in $D_8^*(2)$. These calculations do not use a Coble cusp-orbit count. All counts on this page are for $R$ or its positive subgroup (which has the same cusp and flag orbits by @thm:o2-positive-parabolic-families(1)). Transfer to the period quotient for the @{term:def:geometric-monodromy} $\Gamma_{\Co,2}$ requires research#779; the proof here does not assume that identification.
+For the restricted arithmetic group $R$ of @def:gamma-co-groups(4), primitive isotropic sublattices of $T_\Co$ correspond to Enriques cusp root orbits (@thm:b2-zero-cusps and @thm:b2-one-cusps). The line fibres are determined by the discriminant-kernel action on $U\perp E_8(2)$, and the plane fibres by the Enriques plane stabilizer's action on the eight root pairs in $D_8^*(2)$. This gives four $0$-cusps, seven $1$-cusps and thirteen incidences (@thm:cusp-diagram-tco), with the Sterk labels identified in @prop:b2-sterk-labels. The positive subgroup of $R$ has the same cusp and flag orbits by @thm:o2-positive-parabolic-families(1), and equals the @{term:def:geometric-monodromy} $\Gamma_{\Co,2}$ of @def:coble-family-degree-two by @thm:gamma-co-is-the-stack-monodromy.
 
 ## Setting
 
@@ -78,7 +78,7 @@ More generally $T_\Co$ is saturated in $\ten$: if $mw\in T_\Co$ for $0\ne m\in\Z
 ## The correspondence
 
 ::: {.theorem #thm:b2-zero-cusps title="B2 for $0$-cusps: the $0$-cusps of $D(T_\Co)/R$ are the $\gent$-orbits of pairs $(\ell,\alpha)$"}
-Let $\mathcal P_0$ be the set of pairs $(\ell,\alpha)$ in which $\ell\subset\ten$ is a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} line and $\alpha\in\ten$ is a $(-2)$-vector with $\alpha\perp\ell$, and let $\gent$ act on $\mathcal P_0$ by $g(\ell,\alpha) = (g\ell,g\alpha)$. Then:
+Let $\mathcal P_0$ be the set of pairs $(\ell,\alpha)$ in which $\ell\subset\ten$ is a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line and $\alpha\in\ten$ is a $(-2)$-vector with $\alpha\perp\ell$, and let $\gent$ act on $\mathcal P_0$ by $g(\ell,\alpha) = (g\ell,g\alpha)$. Then:
 
 1. The forgetful map $\ell\mapsto\ell$ induces a well defined map of cusp sets
 $$
@@ -103,7 +103,7 @@ $(2)$ Let $\mathcal Y_k$ be the set of primitive isotropic lines $\ell\subset T_
 $$
 \Psi_k\colon\tilde Y_k\longrightarrow L_k\definedas\{\alpha\in\ten : \alpha^2 = -2,\ \alpha\perp e_k\},\qquad \gamma\longmapsto \gamma^{-1}\delta .
 $$
-The target is right: $(\gamma^{-1}\delta)\cdot e_k = \delta\cdot(\gamma e_k) = 0$ because $\gamma e_k\in T_\Co = \delta^{\perp}$, and $\delta^2 = -2$. The map is invariant under left multiplication by $\Stab_{\gent}(\delta)$, because $(r\gamma)^{-1}\delta = \gamma^{-1}r^{-1}\delta = \gamma^{-1}\delta$; and it is equivariant for right multiplication by $s\in\Stab_{\gent}(e_k)$, with $s e_k = \pm e_k$, acting on $L_k$ by $\alpha\mapsto s^{-1}\alpha$, which preserves $L_k$ because $(s^{-1}\alpha)\cdot e_k = \alpha\cdot(s e_k) = \pm\alpha\cdot e_k = 0$. It is surjective: for $\alpha\in L_k$, transitivity of $\gent$ on the $(-2)$-vectors of $\ten$ (@thm:coble-root-orbit-uniqueness-published, from [@Ste91, 2.10, 3.3, 3.6]) gives $\gamma\in\gent$ with $\gamma\alpha = \delta$, and then $\gamma e_k\perp\delta$ and $\Psi_k(\gamma) = \gamma^{-1}\delta = \alpha$. It is @{term:def:injective-map/injective} on $\Stab_{\gent}(\delta)$-orbits: if $\gamma^{-1}\delta = \gamma'^{-1}\delta$ then $\gamma'\gamma^{-1}\delta = \delta$, so $\gamma'\gamma^{-1}\in\Stab_{\gent}(\delta)$ and $\gamma'$ lies in that stabilizer's orbit of $\gamma$. Hence $\Psi_k$ induces a bijection
+The target (@def:globular-boundary) is right: $(\gamma^{-1}\delta)\cdot e_k = \delta\cdot(\gamma e_k) = 0$ because $\gamma e_k\in T_\Co = \delta^{\perp}$, and $\delta^2 = -2$. The map is invariant under left multiplication by $\Stab_{\gent}(\delta)$, because $(r\gamma)^{-1}\delta = \gamma^{-1}r^{-1}\delta = \gamma^{-1}\delta$; and it is equivariant for right multiplication by $s\in\Stab_{\gent}(e_k)$, with $s e_k = \pm e_k$, acting on $L_k$ by $\alpha\mapsto s^{-1}\alpha$, which preserves $L_k$ because $(s^{-1}\alpha)\cdot e_k = \alpha\cdot(s e_k) = \pm\alpha\cdot e_k = 0$. It is surjective: for $\alpha\in L_k$, transitivity of $\gent$ on the $(-2)$-vectors of $\ten$ (@thm:coble-root-orbit-uniqueness-published, from [@Ste91, 2.10, 3.3, 3.6]) gives $\gamma\in\gent$ with $\gamma\alpha = \delta$, and then $\gamma e_k\perp\delta$ and $\Psi_k(\gamma) = \gamma^{-1}\delta = \alpha$. It is @{term:def:injective-map/injective} on $\Stab_{\gent}(\delta)$-orbits: if $\gamma^{-1}\delta = \gamma'^{-1}\delta$ then $\gamma'\gamma^{-1}\delta = \delta$, so $\gamma'\gamma^{-1}\in\Stab_{\gent}(\delta)$ and $\gamma'$ lies in that stabilizer's orbit of $\gamma$. Hence $\Psi_k$ induces a bijection
 $$
 \Stab_{\gent}(\delta)\backslash\tilde Y_k/\Stab_{\gent}(e_k)\ \cong\ \Stab_{\gent}(e_k)\backslash L_k,
 $$
@@ -113,7 +113,7 @@ $(3)$ The $0$-cusps of $F_{\En,2}$ are the $\gent$-orbits of primitive isotropic
 :::
 
 ::: {.theorem #thm:b2-one-cusps title="B2 for $1$-cusps"}
-The same statement with "line" replaced by "plane": the $1$-cusps of $D(T_\Co)/R$ are the $\gent$-orbits of pairs $(\Pi,\alpha)$ in which $\Pi\subset\ten$ is a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} plane and $\alpha\in\ten$ is a $(-2)$-vector with $\alpha\perp\Pi$; the fibre over Sterk's $1$-cusp $[\Pi]$ is the set of $\Stab_{\gent}(\Pi)$-orbits of $(-2)$-vectors $\alpha\perp\Pi$, the @{term:def:group-orbit/stabilizer} being taken in the plane $[\Pi]$.
+The same statement with "line" replaced by "plane": the $1$-cusps of $D(T_\Co)/R$ are the $\gent$-orbits of pairs $(\Pi,\alpha)$ in which $\Pi\subset\ten$ is a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) plane and $\alpha\in\ten$ is a $(-2)$-vector with $\alpha\perp\Pi$; the fibre over Sterk's $1$-cusp $[\Pi]$ is the set of $\Stab_{\gent}(\Pi)$-orbits of $(-2)$-vectors $\alpha\perp\Pi$, the @{term:def:group-orbit/stabilizer} being taken in the plane $[\Pi]$.
 
 For such a $\Pi$ the quotient $\Pi^{\perp\ten}/\Pi$ is @{term:def:definiteness/negative-definite}, so there are finitely many $(-2)$-classes in $\Pi^{\perp\ten}/\Pi$; that the fibre itself is finite is @lem:one-cusp-fibre-finite.
 :::
@@ -123,7 +123,7 @@ Every step of the proof of @thm:b2-zero-cusps uses only that $\ell$ is a primiti
 :::
 
 ::: {.lemma #lem:one-cusp-fibre-finite title="The fibre over a $1$-cusp is finite"}
-Let $\Pi\subset\ten$ be a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} plane with a @{term:def:based-module} $u,v$ of @{term:def:isotropic-subspace/isotropic-vectors}, and let $\alpha\in\ten$ have $\alpha^2 = -2$ and $\alpha\perp\Pi$. For $z\in u^{\perp\ten}$ the Eichler transvection
+Let $\Pi\subset\ten$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) plane with a @{term:def:based-module} $u,v$ of @{term:def:isotropic-subspace/isotropic-vectors}, and let $\alpha\in\ten$ have $\alpha^2 = -2$ and $\alpha\perp\Pi$. For $z\in u^{\perp\ten}$ the Eichler transvection
 $$
 E_{u,z}(x) \definedas x+(x,u)z-(x,z)u-\tfrac{z^2}{2}(x,u)u
 $$
@@ -147,7 +147,11 @@ Let $[\Pi]$ be one of the four $1$-cusps of $F_{\En,2}$ whose closure contains S
 :::
 
 ::: {.proof}
-In the marked form this is @thm:coble-cusp-admissibility(3), whose four $1$-cusps carrying no marking are exactly these; the unmarked statement below is what the $1$-cusp map of @thm:b2-one-cusps needs. Sterk computes the four one-dimensional boundary components (@rmk:hsd-boundary-components) whose closure contains the $0$-cusp $e$ [@Ste91, 4.3.5]: "These four classes are not distinguished by the @{term:def:isomorphism-of-objects/isomorphism} type of $F^{\perp}/F$ ... In all cases we even (@def:even-bilinear-form) find the same isomorphism type, namely $E_8(-2)$" [@Ste91, 4.3.5], and the four types are listed in [@Ste91, 4.3.16]. In the notation of this page $E_8(-2)$ is $E_8(2)$. Its Gram matrix is $-2C(E_8)$, with diagonal (@def:polarization-functors) entries $-4$ and off-diagonal entries $0$ or $2$, so for $x = \sum x_i\alpha_i$ one has $x^2 = -4\sum x_i^2+4\sum_{i<j,\ \alpha_i\cdot\alpha_j = 2}x_ix_j$, a multiple of $4$; in particular $-2$ does not occur. Since $\Pi$ is @{term:def:orthogonal-complement/isotropic}, the class of a vector $\alpha\perp\Pi$ in $\Pi^{\perp}/\Pi$ has square $\alpha^2$, so an $\alpha$ with $\alpha^2 = -2$ cannot exist. The fibre, which is the set of $\Stab_{\gent}(\Pi)$-orbits of such $\alpha$ (@thm:b2-one-cusps), is therefore empty. The case $\Pi = \langle e,e'\rangle$ of the type $\{1,2\}$ is checked directly in `computations/reports/coble_789-one-cusp-empty.py`: $\Pi^{\perp\ten} = \langle e,e'\rangle\oplus E_8(2)$.
+The four plane orbits incident to Sterk's cusp $e$ all have quotient $E_8(-2)$ in his positive-definite $E_8$ convention [@Ste91, §§4.3.5, 4.3.16], hence $E_8(2)$ in the present convention. Its Gram matrix is $-2C(E_8)$, with diagonal entries $-4$ and off-diagonal entries $0$ or $2$. For $x = \sum x_i\alpha_i$ one therefore has
+$$
+x^2 = -4\sum x_i^2+4\sum_{\substack{i<j\\ \alpha_i\cdot\alpha_j = 2}}x_ix_j\in4\ZZ.
+$$
+Since $\Pi$ is isotropic, the class of $\alpha\in\Pi^\perp$ in $\Pi^\perp/\Pi$ has square $\alpha^2$. No such $\alpha$ can have square $-2$, so the fibre described in @thm:b2-one-cusps is empty. This also gives the four unmarked plane types of @thm:coble-cusp-admissibility(3). For example, the type $\{1,2\}$ has representative $\Pi=\langle e,e'\rangle$ and $\Pi^{\perp\ten}=\langle e,e'\rangle\oplus E_8(2)$, as in `computations/reports/coble_789-one-cusp-empty.py`.
 :::
 
 ::: {.lemma #lem:minus-id-in-gent title="$-\id_{T_\En}$ identifies opposite root classes"}
@@ -275,8 +279,8 @@ These are orbits of the actual integral stabilizers by the first paragraph, not 
 
 Keep $J,V,M$ of @thm:b2-plane-root-pair-orbits, and write $P_J$ for its computed image on $V$. Let $L_J\leq\GL(J)$ be the stabilizer of the labels $A,B,C,D$ on $J\setminus0$ of @ex:gco-finite-orbits. Then the joint image is
 $$
-\operatorname{im}\bigl(\Stab_M(J)\longrightarrow
-\GL(J)\times\Orth(V)\bigr)=L_J\times P_J.
+\operatorname{im}\qty{\Stab_M(J)\longrightarrow
+\GL(J)\times\Orth(V)}=L_J\times P_J.
 $$
 In the order $ABC,ACC,ADD,CCD,AAA$, the groups $L_J$ are $1,C_2,C_2,C_2,S_3$, with each $C_2$ interchanging the two classes of repeated type.
 
@@ -298,8 +302,8 @@ Hence the joint image contains $L_J\times1$. For every $p\in P_J$ it contains so
 
 Let $\Pi$ be a primitive isotropic plane of $T_\En$, and let $\alpha\in\Pi^\perp$ have square $-2$. Put $G=\gent\cap\Orth^+(T_\En)$ and $G_\alpha=\Stab_G(\alpha)$. The restriction images of the two integral stabilizers on the actual plane agree:
 $$
-\operatorname{im}\bigl(\Stab_{G_\alpha}(\Pi)\to\GL(\Pi)\bigr)
-=\operatorname{im}\bigl(\Stab_G(\Pi)\to\GL(\Pi)\bigr)
+\operatorname{im}\qty{\Stab_{G_\alpha}(\Pi)\to\GL(\Pi)}
+=\operatorname{im}\qty{\Stab_G(\Pi)\to\GL(\Pi)}
 =\{A\in\SL(\Pi):\bar A\in L_J\},
 \qquad J=D(\Pi).
 $$
@@ -429,7 +433,7 @@ Then $E\in\gent$, $E(e') = e'$, $E(\delta) = \delta+e'$ and $E^k(\delta) = \delt
 :::
 
 ::: {.corollary #cor:fibre-cusp-two title="The fibre over Sterk's cusp $2$ is a single point"}
-The fibre of $\Phi_0$ over Sterk's cusp $2$ is a single point, represented by the pair $(\ZZ e',\,\delta)$: by the $(-2)$-vector $\delta = e-f$ of $\ten$, and by the @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} line $\ZZ e'$ of $T_\Co$ that the pair carries. (The vector $\delta$ itself is not a vector of $T_\Co$: $\delta^2 = -2\neq0$.)
+The fibre of $\Phi_0$ over Sterk's cusp $2$ is a single point, represented by the pair $(\ZZ e',\,\delta)$: by the $(-2)$-vector $\delta = e-f$ of $\ten$, and by the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line $\ZZ e'$ of $T_\Co$ that the pair carries. (The vector $\delta$ itself is not a vector of $T_\Co$: $\delta^2 = -2\neq0$.)
 :::
 
 ::: {.proof}
@@ -548,20 +552,20 @@ The argument uses the integral Enriques cusp stabilizers and their actual action
 
 :::
 
-::: {.remark #rmk:plane-stabilizer-orbit-attempt title="The library's plane-stabilizer family, and the orbits it gives"}
-The computation the $1$-cusp route needs — the image of $\Stab_{\gent}(\Pi)$ in $\Orth(K_\Pi)$ and its orbits on the eight pairs — was run with the library's own call: `TEn.Aut().setwise_stabilizer` on the plane $\Pi$ of each of the five types, in `NamedLattices.TEn`, the generators then filtered to those of $\gent$ by their discriminant action (AEGS Def. 2.6, Sterk Prop. 2.7). The computation is `computations/reports/coble_789-plane-stabilizer-orbits.py`, whose transcript is printed beside it; every generator retained is verified to be an isometry, to preserve $A_{U(2)}$ and to carry $\Pi$ to itself.
+::: {.remark #rmk:plane-stabilizer-orbit-attempt title="Subgroups of the integral plane stabilizers"}
+Let $H_\Pi\leq\Stab_{\gent}(\Pi)$ be the subgroup generated by those elements returned by `TEn.Aut().setwise_stabilizer` for $\Pi$ whose discriminant actions preserve $A_{U(2)}$. Here $\Pi$ runs over representatives of the five plane types in `NamedLattices.TEn`, and $\gent$ is the discriminant-block stabilizer of [@AEGS25, Definition 2.6; @Ste91, Proposition 2.7]. The calculation `computations/reports/coble_789-plane-stabilizer-orbits.py` verifies the isometry, plane-stabilizer and discriminant-block conditions for every retained generator.
 
-The orbits it returns on the eight antipodal pairs are, for the types $(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\})$, the tuple $(1,4,2,2,3)$. A subgroup's orbits refine the whole stabilizer's, so these are UPPER BOUNDS for the five fibres, obtained from a generator family that is not complete: the independently computed values of @thm:one-cusp-multiplicities are $(1,1,2,1,2)$. The two agree at $\{2,4,5\}$ and $\{3,5\}$ and disagree at $\{4,5\}$, $\{3,4\}$ and $\{5,5\}$, so the family the library returns generates a proper subgroup of the stabilizer there: it is not certified complete, which is the same deficit that `vector_stabilizer_generators` is documented with for the vector case.
+For the types $(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\})$, the numbers of $H_\Pi$-orbits on the eight antipodal root pairs are $(1,4,2,2,3)$, whereas the full stabilizer has $(1,1,2,1,2)$ orbits by @thm:b2-plane-root-pair-orbits. Since subgroup orbits refine full-group orbits, $H_\Pi$ is a proper subgroup at the types $\{4,5\}$, $\{3,4\}$ and $\{5,5\}$. Equality of the orbit counts at the other two types does not imply equality of groups.
 
-The exact action on root pairs is now obtained from the discriminant image of the integral Enriques plane stabilizer in @thm:b2-plane-root-pair-orbits, without requiring the incomplete library family to generate the whole stabilizer. The request for a certified-complete plane-stabilizer family is written out in `computations/reports/coble_789-sage-extensions-request.md`, with this run as the witness; the connected GitHub connection is read-only for issues, so it is recorded there rather than posted.
+The finite action in @thm:b2-plane-root-pair-orbits determines the cusp multiplicities. The integral generation problem is stronger: for each of the five planes, determine additional integral isometries which, together with $H_\Pi$, generate $\Stab_{\gent}(\Pi)$, and prove completeness of the resulting generators. The corresponding vector problem is to determine the full integral stabilizer of a primitive isotropic vector, including the kernel of its action on the boundary quotient.
 :::
 
-::: {.remark #rmk:certified-versus-printed-chamber title="The certified cusp-$2$ chamber and Sterk's printed roots"}
-The ten walls used in the earlier chamber proof of @thm:ou-e8-transitive are $\alpha_1,\dots,\alpha_8$, $-e+f$ and $\bar\alpha_8-2f$ in the coordinates of `computations/reports/coble_TEn-chambers-run.txt`. Sterk prints the last of them as $\alpha_9 = \bar\alpha_8+2f$ [@Ste91, 4.3.6], a different vector: the two differ by $4f$, and the record `computations/reports/coble_sterk-reflection-subgroups-run.txt` reports that nine of his ten printed roots are walls of the certified chamber. The count of $(-2)$-walls is one in both cases, since $-2f-\omega_8$ has square $-4$; what the printed set cannot be used for is the chamber-translate principle, which needs a fundamental chamber and was therefore applied in that argument to the computed chamber. The proof of @thm:ou-e8-transitive uses the odd unimodular realization, not a chamber certificate. The identification of Sterk's ten printed roots with the white nodes of [@AEGS25, Figs.~7--8] is unaffected: it concerns the simple $(-2)$- and $(-4)$-roots at each cusp, and the white node at cusp $2$ is $e-f$ in both lists.
+::: {.remark #rmk:certified-versus-printed-chamber title="The cusp-$2$ chamber and Sterk's roots"}
+The chamber in `computations/reports/coble_TEn-chambers-run.txt` has wall normals $\alpha_1,\dots,\alpha_8$, $-e+f$ and $\bar\alpha_8-2f$. Sterk's list instead contains $\alpha_9=\bar\alpha_8+2f$ [@Ste91, §4.3.6], differing by $4f$. The comparison in `computations/reports/coble_sterk-reflection-subgroups-run.txt` identifies nine common walls. Each list has one $(-2)$-wall, namely $(e-f)^\perp$; the remaining normals have square $-4$. This is the white wall at cusp $2$ in [@AEGS25, Figures 7--8]. Using a wall list in the chamber-translate theorem requires that it bound a fundamental chamber; the norm list alone does not establish this. The transitivity statement @thm:ou-e8-transitive follows from the odd unimodular realization.
 :::
 
 ::: {.remark #rmk:cusp-fibre-what-remains title="The local stabilizers in B2 and B4"}
 
-The discriminant-kernel action on each divisibility-two line quotient suffices for the zero-cusp fibres (@thm:b2-all-line-fibres), including the three cases where the image of the marked Enriques stabilizer in the full orthogonal group of the cusp lattice is proper [@Ste91, §§4.3.7--4.3.9]. For planes the published modular subgroups of [@Ste91, §§4.3.16--4.3.17] act on $\Pi$ rather than on $K_\Pi$. The required additional action on the root pairs is computed in @thm:b2-plane-root-pair-orbits from the exact discriminant image of the Enriques plane stabilizer and its induced action on $D(\Pi)^\perp/D(\Pi)$. The resulting B4 graph is @thm:cusp-diagram-tco. These are statements about $D(T_\Co)/R$; their transfer to the geometric monodromy quotient requires the separate identification of research#779.
+The discriminant-kernel action on each divisibility-two line quotient determines the zero-cusp fibres (@thm:b2-all-line-fibres), including the three cases where the image of the marked Enriques stabilizer in the full orthogonal group of the cusp lattice is proper [@Ste91, §§4.3.7--4.3.9]. For planes, the modular subgroups of [@Ste91, §§4.3.16--4.3.17] act on $\Pi$. Their action on $K_\Pi$, and hence on its root pairs, is a separate representation. The latter is determined in @thm:b2-plane-root-pair-orbits from the exact discriminant image of the Enriques plane stabilizer on $D(\Pi)^\perp/D(\Pi)$. The resulting graph is @thm:cusp-diagram-tco. It is also the cusp graph for the geometric monodromy quotient: @thm:gamma-co-is-the-stack-monodromy identifies $\Gamma_{\Co,2}$ with the positive subgroup of $R$, and @thm:o2-positive-parabolic-families(1) identifies its cusp and flag orbits with those of $R$.
 
 :::

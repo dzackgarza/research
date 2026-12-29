@@ -2,7 +2,7 @@
 
 Fix a commutative ring $R$ and let $M,W\in R\text{-}\mathbf{Mod}$.
 
-::: {.definition #def:R-quadratic-maps title="Quadratic maps of modules" defines="cross-effect; $d_q$; second scalar cross-action; $q_{[r]}$; $R$-quadratic map; homogeneous quadratic map; $\operatorname{RQuad}_R(M,W)$; $\operatorname{HQuad}_R(M,W)$; homogeneous-quadratic-maps|homogeneous quadratic maps"}
+::: {.definition #def:R-quadratic-maps title="Quadratic maps of modules" defines="cross-effect; d-q|$d_q$; second scalar cross-action; q-r|$q_{[r]}$; r-quadratic-map|$R$-quadratic map; homogeneous quadratic map; rquad-r-m-w|$\operatorname{RQuad}_R(M,W)$; hquad-r-m-w|$\operatorname{HQuad}_R(M,W)$; homogeneous-quadratic-maps|homogeneous quadratic maps"}
 
 For a map $q\colon M\to W$, define its cross-effect and its @{term:def:R-quadratic-maps/second-scalar-cross-action} by
 $$
@@ -17,7 +17,7 @@ $$
 The map $q$ is *$R$-quadratic* when $d_q$ is $R$-bilinear and $q_{[r]}$ is a morphism in $R\text{-}\mathbf{Mod}$ for every $r\in R$. It is *homogeneous quadratic* when $q_{[r]}=0$ for every $r\in R$. Denote the corresponding $R$-modules of maps by $\operatorname{RQuad}_R(M,W)$ and $\operatorname{HQuad}_R(M,W)$, respectively.
 :::
 
-::: {.definition #def:quadratic-representing-modules title="Universal quadratic modules" defines="universal $R$-quadratic module; $P_R^2(M)$; $p_M$; degree-two divided-power module; $\Gamma_R^2(M)$; $\gamma_M$"}
+::: {.definition #def:quadratic-representing-modules title="Universal quadratic modules" defines="universal $R$-quadratic module; p-r-2-m|$P_R^2(M)$; p-m|$p_M$; degree-two divided-power module; gamma-r-2-m|$\Gamma_R^2(M)$; gamma-m|$\gamma_M$"}
 
 The @{term:def:quadratic-representing-modules} $P_R^2(M)$ and the @{term:def:quadratic-representing-modules/degree-two-divided-power-module} $\Gamma_R^2(M)$ are the representing objects in $R\text{-}\mathbf{Mod}$ for the two functors of @def:R-quadratic-maps. Their universal quadratic maps are $p_M\colon M\to P_R^2(M)$ and $\gamma_M\colon M\to\Gamma_R^2(M)$, with natural @{term:def:isomorphism-of-objects/isomorphisms}
 $$
@@ -76,6 +76,6 @@ In particular the module $\Gamma_R^2(M)$ of @def:form-presheaves and the one of 
 
 For $f\colon M\to N$ and $g\in\operatorname{Quad}_{R,W}(N)$, the definition $\Gamma_R^2(f)[x]=[f(x)]$ gives $\Gamma_R^2(f)\circ\gamma_M=\gamma_N\circ f$, so
 $$
-\bigl(f^*g\bigr)\circ\gamma_M=g\circ\Gamma_R^2(f)\circ\gamma_M=(g\circ\gamma_N)\circ f.
+\qty{f^*g}\circ\gamma_M=g\circ\Gamma_R^2(f)\circ\gamma_M=(g\circ\gamma_N)\circ f.
 $$
 :::

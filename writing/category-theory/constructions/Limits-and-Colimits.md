@@ -6,38 +6,38 @@ Throughout, $\mcc$ is a category and $J$ is a small category, the *shape* of the
 
 ::: {.definition #def:diagram title="Diagrams and the diagonal functor" defines="diagram of shape $J$; constant functor; diagonal functor"}
 
-A @{term:def:diagram} in $\mcc$ is a functor $D\colon J\to\mcc$.
+A *diagram of shape $J$* in $\mcc$ is a functor $D\colon J\to\mcc$.
 For an object $c\in\mcc$, the @{term:def:diagram/constant-functor} $\Delta c\colon J\to\mcc$ sends every object of $J$ to $c$ and every morphism of $J$ to $\id_c$.
-The assignment $c\mapsto\Delta c$, together with the constant natural transformation on a morphism $f\colon c\to c'$, is the @{term:def:diagram/diagonal-functor}
+The assignment $c\mapsto\Delta c$, together with the constant natural transformation on a morphism $f\colon c\to c'$, is the *diagonal functor*
 $$
 \Delta\colon\mcc\too\mcc^{J}
 $$
 [@Rie16, Definition 3.1.1].
 :::
 
-::: {.definition #def:cone title="Cones and cocones" defines="cone over $D$ with apex $c$; legs; cocone under $D$ with nadir $c$; category of cones over $D$; cocone-under-d-with-nadir-c|cocone under $D$ with nadir $c$; category-of-cones-over-d|category of cones over $D$"}
+::: {.definition #def:cone title="Cones and cocones" defines="cone over $D$ with apex $c$; legs; cocone-under-d-with-nadir-c-2|cocone under $D$ with nadir $c$; category-of-cones-over-d-2|category of cones over $D$; cocone-under-d-with-nadir-c|cocone under $D$ with nadir $c$; category-of-cones-over-d|category of cones over $D$"}
 
-A @{term:def:cone} is a natural transformation $\lambda\colon\Delta c\Rightarrow D$.
+A *cone over $D$ with apex $c$* is a natural transformation $\lambda\colon\Delta c\Rightarrow D$.
 Its components $\lambda_j\colon c\to D(j)$ are its @{term:def:cone/legs}, and naturality says that
 $$
 D(u)\circ\lambda_j=\lambda_k
 \qquad\text{for every }u\colon j\to k\text{ in }J.
 $$
-A @{term:def:cone/cocone-under-d-with-nadir-c} is a natural transformation $\mu\colon D\Rightarrow\Delta c$, so that $\mu_k\circ D(u)=\mu_j$ for every $u\colon j\to k$ [@Rie16, Definition 3.1.2; @Mac98, §III.4].
+A *cocone under $D$ with nadir $c$* is a natural transformation $\mu\colon D\Rightarrow\Delta c$, so that $\mu_k\circ D(u)=\mu_j$ for every $u\colon j\to k$ [@Rie16, Definition 3.1.2; @Mac98, §III.4].
 
 Precomposition with $h\colon c'\to c$ sends a cone with apex $c$ to one with apex $c'$, so the cones over $D$ assemble into a presheaf
 $$
 \operatorname{Cone}(-,D)\colon\mcc^{\opop}\too\mathbf{Set},
 $$
 and dually the cocones under $D$ into a covariant functor $\operatorname{Cone}(D,-)$.
-The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @def:category-of-elements is the @{term:def:cone/category-of-cones-over-d}: its objects are the cones, and a morphism from $\lambda$ with apex $c$ to $\lambda'$ with apex $c'$ is a morphism $h\colon c\to c'$ with $\lambda'_j\circ h=\lambda_j$ for every $j$.
+The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @def:category-of-elements is the *category of cones over $D$*: its objects are the cones, and a morphism from $\lambda$ with apex $c$ to $\lambda'$ with apex $c'$ is a morphism $h\colon c\to c'$ with $\lambda'_j\circ h=\lambda_j$ for every $j$.
 :::
 
 ## Limits {#sec-limits}
 
 ::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones"}
 
-A @{term:def:limit} is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a cone (@def:cone) $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural @{term:def:isomorphism-of-objects/isomorphism}
+A *limit of $D$* is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a cone (@def:cone) $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural isomorphism (@def:isomorphism-of-objects)
 $$
 \Hom_{\mcc}(-,\lim D)\;\cong\;\operatorname{Cone}(-,D).
 $$
@@ -58,7 +58,7 @@ In an $\infty$-category admitting $J$-shaped colimits, the corresponding structu
 $
 \adj{\operatorname{Fun}(J,\mcc)}{\mcc}{\operatorname{colim}_J}{\Delta}.
 $
-Its mapping-space equivalence is natural in both the diagram and the target. A chosen colimit with its cocone has a contractible space of compatible universal choices. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint? A list of representatives of the values leaves those questions open [@Lur18c, Def. 7.1.1.18, Tag 05Q9].
+Its mapping-space equivalence is natural in both the diagram and the target [@Lur18c, Definition 7.1.1.18, Tag 05Q9]. The full subcategory of universal cocones is contractible: its objects are initial objects of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint?
 :::
 
 ## Named shapes {#sec-named-shapes}
@@ -78,7 +78,7 @@ Each standard construction is the limit or colimit of a diagram of a specific sh
 A cone over the empty diagram is an object with no further data, so the category of such cones is $\mcc$ itself and the limit is a @{term:def:initial-terminal} of $\mcc$ [@Mac98, §III.4].
 A cone over a parallel pair $f,g\colon A\to B$ is determined by a single morphism $a\colon C\to A$ with $fa=ga$, its leg at $B$ being the common composite [@Rie16, Definition 3.1.13].
 
-::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; $X\times_Z Y$; pushout; $X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback"}
+::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; x-times-z-y|$X\times_Z Y$; pushout; x-amalg-z-y|$X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback"}
 
 For morphisms $f\colon X\to Z$ and $g\colon Y\to Z$, the limit of the diagram they form has apex written $X\times_ZY$ and @{term:def:cone/legs} $p,q$, displayed by the cartesian square
 
@@ -129,14 +129,16 @@ Equivalently $F\colon P\to Q^{\opop}$ is left adjoint to $G\colon Q^{\opop}\to P
 :::
 
 The shapes for products, pullbacks, pushouts, and towers are posets.
-The parallel pair is not a preorder, since it has two distinct morphisms between the same pair of objects; it is obtained instead by the following construction.
+The parallel pair is not a preorder, since it has two distinct morphisms between the same pair of objects; it is the free category on a graph with two parallel edges.
 
-::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion"}
+::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths"}
 
 A @{term:def:free-category} $G$ consists of a set $O$ of vertices, a set $A$ of edges, and functions $\del_0,\del_1\colon A\to O$ assigning to each edge its source and target; a morphism of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
 Every category $\mcc$ has an @{term:def:free-category/underlying-graph} $U\mcc$ with the same objects and morphisms, and this defines $U\colon\mathbf{Cat}\to\mathbf{Grph}$.
 
-The @{term:def:free-category/free-category} $F(G)$ on a graph $G$ has the vertices of $G$ as objects and the finite @{term:def:path-connectedness/paths} of $G$ as morphisms, with composition given by concatenation and the empty path at a vertex as its identity.
+A directed @{term:def:free-category/path} is a finite sequence of edges in which the target of each edge is the source of the next. At each vertex we also allow the empty sequence.
+
+The @{term:def:free-category/free-category} $F(G)$ on a graph $G$ has the vertices of $G$ as objects and finite directed @{term:def:free-category/paths} in $G$ as morphisms, with composition given by concatenation and the empty path at a vertex as its identity.
 The insertion $\eta\colon G\to UF(G)$ is universal: every morphism of graphs $G\to U\mcc$ extends along $\eta$ to a unique functor $F(G)\to\mcc$, so that
 $$
 \adj{\mathbf{Grph}}{\mathbf{Cat}}{F}{U},
@@ -147,7 +149,7 @@ $$
 
 ::: {.definition #def:presented-category title="Presented categories" defines="presented category"}
 
-Let $G$ be a graph and let $R$ be a set of pairs of parallel @{term:def:path-connectedness/paths} of $G$.
+Let $G$ be a graph and let $R$ be a set of pairs of parallel @{term:def:free-category/paths} of $G$.
 The category presented by $(G,R)$ is the quotient of $F(G)$ by the congruence generated by $R$: its morphisms are the classes of paths under the smallest @{term:def:equivalence-of-objects} relation containing $R$ and compatible with composition [@Mac98, §II.8].
 A functor out of the @{term:def:presented-category} is a graph morphism $G\to U\mcc$ whose extension identifies the two sides of each pair in $R$.
 :::
@@ -176,7 +178,7 @@ p_uf=p_{\operatorname{cod}u},
 p_ug=D(u)\circ p_{\dom u},
 $$
 with @{term:def:limit/limit-cone} $\lambda_j=p_j\circ e$ for the equalizer $e$.
-Consequently a category with equalizers and all small products is complete (@def:complete), and a category with a @{term:def:initial-terminal}, binary products, and equalizers is @{term:def:complete/finitely-complete}&#32;[@Mac98, §V.2, Theorem 1 and Corollaries 1–2].
+Consequently a category with equalizers and all small products is complete (@def:complete), and a category with a @{term:def:initial-terminal}, binary products, and equalizers is finitely complete (@def:complete) [@Mac98, §V.2, Theorem 1 and Corollaries 1–2].
 :::
 
 ::: {.proof}
@@ -195,24 +197,24 @@ Let $F\colon\mcc\to\mcd$ and fix a class of diagrams in $\mcc$.
 $F$ @{term:def:preserve-reflect-create/preserves} those limits when the image of a @{term:def:limit/limit-cone} over $K$ is a @{term:def:limit/limit-cone} over $FK$.
 $F$ @{term:def:preserve-reflect-create/reflects} them when a cone (@def:cone) over $K$ whose image is a @{term:def:limit/limit-cone} over $FK$ is already a @{term:def:limit/limit-cone}.
 $F$ @{term:def:preserve-reflect-create/creates} them when, whenever $FK$ has a limit in $\mcd$, some @{term:def:limit/limit-cone} over $FK$ lifts to a @{term:def:limit/limit-cone} over $K$, and $F$ reflects those limits.
-The dual conditions define preservation, reflection, and creation of @{term:def:limit/colimits}&#32;[@Rie16, Definition 3.3.1].
+The dual conditions define preservation, reflection, and creation of colimits (@def:limit) [@Rie16, Definition 3.3.1].
 
 If $F$ creates limits of a class of diagrams and $\mcd$ has those limits, then $\mcc$ has them and $F$ preserves them [@Rie16, Proposition 3.3.3].
 :::
 
 ## Kan extensions {#sec-kan}
 
-::: {.definition #def:kan-extension title="Right and left Kan extensions" defines="$\mca^{K}$; right Kan extension of $T$ along $K$; left Kan extension; right-kan-extension-of-t-along-k|right Kan extension of $T$ along $K$"}
+::: {.definition #def:kan-extension title="Right and left Kan extensions" defines="$\mca^{K}$; right-kan-extension-of-t-along-k-2|right Kan extension of $T$ along $K$; left Kan extension; right-kan-extension-of-t-along-k|right Kan extension of $T$ along $K$"}
 
 Let $K\colon M\to\mcc$ and $T\colon M\to\mca$ be functors, and let $\mca^{K}\colon\mca^{\mcc}\to\mca^{M}$ be the functor given by precomposition with $K$.
-A @{term:def:kan-extension/right-kan-extension-of-t-along-k} is a pair
+A *right Kan extension of $T$ along $K$* is a pair
 $$
-\bigl(\operatorname{Ran}_KT\in\mca^{\mcc},\quad
-\eps\colon(\operatorname{Ran}_KT)\circ K\Rightarrow T\bigr)
+\qty{\operatorname{Ran}_KT\in\mca^{\mcc},\quad
+\eps\colon(\operatorname{Ran}_KT)\circ K\Rightarrow T}
 $$
 that is universal among arrows from $\mca^{K}$ to $T$: every pair $(S,\sigma\colon S\circ K\Rightarrow T)$ factors as $\sigma=\eps\cdot(\alpha K)$ for a unique $\alpha\colon S\Rightarrow\operatorname{Ran}_KT$.
 Dually, a @{term:def:kan-extension/left-kan-extension} is a pair $(\operatorname{Lan}_KT,\;\eta\colon T\Rightarrow(\operatorname{Lan}_KT)\circ K)$ universal among arrows from $T$ to $\mca^{K}$ [@Mac98, §X.3].
-When these exist for every $T$, they are the @{term:def:adjoint-morphism/adjoints} of precomposition:
+When these exist for every $T$, they are the adjoints of precomposition:
 $$
 \adj{\mca^{M}}{\mca^{\mcc}}{\operatorname{Lan}_K}{\mca^{K}},
 \qquad
@@ -223,7 +225,7 @@ $$
 
 When the relevant limits exist, the right Kan extension is computed pointwise as
 $$
-(\operatorname{Ran}_KT)(c)\;=\;\lim\bigl((c\downarrow K)\too M\xrightarrow{\;T\;}\mca\bigr),
+(\operatorname{Ran}_KT)(c)\;=\;\lim\qty{(c\downarrow K)\too M\xrightarrow{\;T\;}\mca},
 $$
 the limit over the @{term:def:comma-category} $(c\downarrow K)$ of @def:comma-category, and dually $(\operatorname{Lan}_KT)(c)$ is the @{term:def:limit/colimit} over $(K\downarrow c)$ [@Mac98, §X.3, Theorem 1 and §X.5].
 :::

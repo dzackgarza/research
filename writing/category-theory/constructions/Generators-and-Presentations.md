@@ -7,10 +7,10 @@ Fix a commutative ring $R$.
 ::: {.definition #def:generating-frame title="Generating frames" defines="$\operatorname{GenFrame}_I(R)$; generating frame; generating family; generating-frames|generating frames"}
 
 Fix a set $I$ and write $R^{(I)}$ for the @{term:def:free-module/free} $R$-module on $I$.
-The @{term:def:comma-category} $\bigl(R^{(I)}\downarrow R\text{-}\mathbf{Mod}\bigr)$ has objects the pairs $(M,s)$ with $s\colon R^{(I)}\to M$ an $R$-linear map, and a morphism $(M,s)\to(N,t)$ is an $R$-linear map $f\colon M\to N$ satisfying $fs=t$.
+The under-category (@def:comma-category) $\qty{R^{(I)}\downarrow R\text{-}\mathbf{Mod}}$ has objects the pairs $(M,s)$ with $s\colon R^{(I)}\to M$ an $R$-linear map, and a morphism $(M,s)\to(N,t)$ is an $R$-linear map $f\colon M\to N$ satisfying $fs=t$ [@stacks-001H].
 Let
 $$
-\operatorname{GenFrame}_I(R)\iscontainedin\bigl(R^{(I)}\downarrow R\text{-}\mathbf{Mod}\bigr)
+\operatorname{GenFrame}_I(R)\iscontainedin\qty{R^{(I)}\downarrow R\text{-}\mathbf{Mod}}
 $$
 be the @{term:def:subcategory} on the pairs with $s$ surjective.
 A @{term:def:generating-frame/generating-frame} on $M$ indexed by $I$ is an object $(M,s)$ of this category; the image $s(e_i)$ of the $i$th standard generator is the $i$th member of the generating family.
@@ -32,7 +32,7 @@ For emptiness take $R=\bZ$, $I=\{1,2\}$, $M=N=\bZ$, $s(a,b)=a$ and $t(a,b)=b$: b
 
 ::: {.proposition #prop:generating-frame-is-structure title="A generating frame is chosen structure"}
 Write $U_I\colon\operatorname{GenFrame}_I(R)\to R\text{-}\mathbf{Mod}$ for the comma-category projection $(M,s)\mapsto M$.
-Then $U_I$ is faithful, and its fibre over $M$ is the discrete category on the set of surjections $R^{(I)}\twoheadrightarrow M$.
+Then $U_I$ is faithful, and its homotopy fibre over $M$ is equivalent to the discrete category on the set of surjections $R^{(I)}\twoheadrightarrow M$.
 Moreover, $U_I$ is not full if $I\neq\varnothing$ and $R\neq0$; it is full if $I=\varnothing$ or $R=0$.
 Hence a @{term:def:generating-frame/generating-frame} is a chosen object of a fibre of $U_I$, and $M$ admits one exactly when that set is nonempty.
 :::
@@ -41,21 +41,45 @@ Hence a @{term:def:generating-frame/generating-frame} is a chosen object of a fi
 A morphism of $\operatorname{GenFrame}_I(R)$ is an $R$-linear map subject to a condition, so $U_I$ is @{term:def:injective-map/injective} on morphisms and faithful.
 Suppose $I\neq\varnothing$ and $R\neq0$. Choose $i\in I$ and let $s=t\colon R^{(I)}\twoheadrightarrow R$ be projection onto the $i$th coordinate. The zero $R$-linear endomorphism of $R$ is not a morphism $(R,s)\to(R,t)$, since $0\circ s\neq t$; hence $U_I$ is not full.
 If $I=\varnothing$, any surjection $R^{(I)}=0\twoheadrightarrow M$ forces $M=0$. If $R=0$, every $R$-module is zero. In either case all morphisms between the available framed objects are the unique zero-module morphisms, so $U_I$ is full.
-A morphism $(M,s)\to(M,s')$ over $\id_M$ is the identity of $M$ together with the requirement $s=s'$, so the fibre has no morphisms other than identities.
+An object of the homotopy fibre is $((N,t),\varphi)$ with $\varphi\colon N\xrightarrow{\sim}M$. Send it to the surjection $\varphi t\colon R^{(I)}\twoheadrightarrow M$. A morphism to $((N',t'),\varphi')$ is a map $f$ with $ft=t'$ and $\varphi'f=\varphi$. The second equality forces $f=(\varphi')^{-1}\varphi$, and the first then holds exactly when $\varphi t=\varphi't'$. Every surjection $s$ is the image of $((M,s),\id_M)$, so this is an equivalence with the discrete category of surjections. The strict fibre consists of these representatives and their identity morphisms.
 :::
 
 ::: {.definition #def:coordinatized-module title="The two morphism conventions" defines="$\operatorname{Coord}_I(R)$"}
 
-Let @{term:def:coordinatized-module} be the category with the same objects as $\operatorname{GenFrame}_I(R)$ in which a morphism $(M,s)\to(N,t)$ is an arbitrary $R$-linear map $M\to N$.
-Its projection to $R\text{-}\mathbf{Mod}$ is fully faithful, so it is an @{term:def:equivalence-of-objects} onto the replete full subcategory of modules admitting an $I$-indexed @{term:def:generating-frame/generating-frame}, and by @def:property-structure-stuff it describes a property.
+Let $\operatorname{Coord}_I(R)$ be the category with the same objects as $\operatorname{GenFrame}_I(R)$ in which a morphism $(M,s)\to(N,t)$ is an arbitrary $R$-linear map $M\to N$.
+Its projection to $R\text{-}\mathbf{Mod}$ is fully faithful, so it is an equivalence (@def:equivalence-of-objects) onto the replete full subcategory of modules admitting an $I$-indexed @{term:def:generating-frame/generating-frame}, and by @def:property-structure-stuff it describes a property.
 The identity on objects and the inclusion on morphisms give a faithful functor
 $$
 \operatorname{GenFrame}_I(R)\too\operatorname{Coord}_I(R).
 $$
 
 The frame-preserving one classifies a chosen frame as structure, by @prop:generating-frame-is-structure.
-The coordinatized one is the setting for matrix calculus: a morphism there has a matrix relative to the two chosen frames, and change of frame acts by the congruence of @prop:gram-congruence.
 The basis case of the pair is @def:based-module and @prop:basis-is-structure.
+:::
+
+::: {.proposition #prop:generating-frame-matrix-lifts title="Matrix lifts and change of generating frame"}
+
+Let $(M,s)$ and $(N,t)$ be objects of $\operatorname{Coord}_I(R)$.
+Every morphism $f\colon(M,s)\to(N,t)$ admits a lift $A\colon R^{(I)}\to R^{(I)}$ satisfying $tA=fs$.
+In the standard basis, $A$ is a matrix whose columns have finite support.
+Two lifts of $f$ differ by a map with image in $\ker t$.
+If $s$ and $t$ are isomorphisms, the lift is unique and equals $t^{-1}fs$.
+
+Let $b$ be an $R$-valued bilinear form on $M$.
+The pullback $s^*b$ has Gram matrix $G_s=(b(s(e_i),s(e_j)))_{i,j\in I}$.
+For $u\in\Aut_R(R^{(I)})$ with matrix $P$, the generating frame $su$ satisfies
+$$
+G_{su}=P^{\mathsf T}G_sP.
+$$
+:::
+
+::: {.proof}
+
+Projectivity of $R^{(I)}$ lifts $fs$ through the surjection $t$; in the finite case this is [@stacks-07JX]. Each $A(e_i)$ has finite support, giving the stated matrix. For two lifts, $t(A-A')=0$, so $A-A'$ factors uniquely through $\ker t$. If $t$ is invertible, $A=t^{-1}fs$ is forced.
+
+For nonuniqueness take $R\ne0$, $I=\{1,2\}$, $M=N=R$, $s=t\colon(a,b)\mapsto a$, and $f=\id_R$. Both $A=\id_{R^2}$ and $A'=\operatorname{diag}(1,0)$ lift $f$.
+For the Gram identity, bilinearity gives $b(su(e_i),su(e_j))=\sum_{k,l}P_{ki}G_{s,kl}P_{lj}$. Each sum is finite because the $i$th and $j$th columns of $P$ have finite support. Thus the identity holds for arbitrary $I$; its finite case is @prop:gram-congruence.
+Generating frames need not lie in one $\Aut_R(R^{(I)})$-orbit: for $R=\bZ$, $I=\{1\}$ and $M=\bZ/5\bZ$, the surjections $s(1)=\bar1$ and $s'(1)=\bar2$ cannot satisfy $s'=su$, since $u=\pm1$.
 :::
 
 ::: {.definition #def:cyclic-module title="Cyclic and finitely generated modules" defines="cyclic module; finitely generated module; cyclic-modules|cyclic modules; finitely-generated-modules|finitely generated modules"}
@@ -67,8 +91,8 @@ Finite generation is the property of @def:module-subcategories that asserts that
 
 ::: {.definition #def:finite-module title="Finiteness of the underlying set" defines="finite underlying set"}
 
-Finiteness of the @{term:def:concrete-category/underlying-set} is a @{term:def:property-structure-stuff} of $\mathbf{Set}$; the modules with @{term:def:finite-module} are its @{term:def:pullback-square} along the underlying-set functor $R\text{-}\mathbf{Mod}\to\mathbf{Set}$ in the sense of @def:axiom-through-functor.
-This property and finite generation are independent.
+Finiteness of the @{term:def:concrete-category/underlying-set} is a @{term:def:property-structure-stuff} of objects (@def:property-structure-stuff) of $\mathbf{Set}$; the modules with @{term:def:finite-module} are its @{term:def:pullback-square} along the underlying-set functor $R\text{-}\mathbf{Mod}\to\mathbf{Set}$ in the sense of @def:axiom-through-functor.
+A module with finite underlying set is finitely generated: its entire underlying set is a finite generating set. The converse fails.
 Over $R=\bZ$: the module $\bZ$ is @{term:def:module-subcategories} and has infinite underlying set, $\bQ/\bZ$ has infinite underlying set and admits no finite @{term:def:generating-frame/generating-frame}, and $\bZ/n\bZ$ has both properties.
 :::
 
@@ -85,9 +109,9 @@ It consists of a finite @{term:def:generating-frame/generating-frame} $q_M$ toge
 The module $M$ is @{term:def:finite-presentation/finitely-presented} if it admits a finite presentation.
 :::
 
-::: {.definition #def:presentation-category title="The category of finite presentations" defines="category of finite presentations; $\operatorname{FinPres}(R)$; operatorname-finpres-r|$\operatorname{FinPres}(R)$"}
+::: {.definition #def:presentation-category title="The category of finite presentations" defines="category of finite presentations; fin-pres-r|$\operatorname{FinPres}(R)$; operatorname-finpres-r|$\operatorname{FinPres}(R)$"}
 
-Let @{term:def:presentation-category/operatorname-finpres-r} be the category whose objects are the finite presentations of @def:finite-presentation and whose morphisms are the @{term:def:commutative-diagram/commutative-diagrams}
+Let $\operatorname{FinPres}(R)$ be the category whose objects are the finite presentations of @def:finite-presentation and whose morphisms are the commutative diagrams
 
 \begin{tikzcd}
 R^{m} \arrow[r,"d_M"] \arrow[d,"A_1"'] &
@@ -129,7 +153,7 @@ So the pair $(A_1,A_0)$ of @prop:presentation-lift is not determined by $f$.
 
 Let $(A_1,A_0)$ and $(A_1',A_0')$ be morphisms of $\operatorname{FinPres}(R)$ between the same two finite presentations, both over $f\colon M\to N$.
 Extend the presentation of $M$ to a @{term:def:resolution/projective-resolution} $P$ of $M$ with $P_1\to P_0$ equal to $d_M$, and the presentation of $N$ to a resolution $Q$ of $N$ with $Q_1\to Q_0$ equal to $d_N$.
-Then each of the two morphisms extends to a @{term:def:chain-complexes/chain-map} $P\to Q$ over $f$, and any two such @{term:def:chain-complexes/chain-maps} are chain homotopic.
+Then each of the two morphisms extends to a @{term:def:chain-complexes/chain-map} $P\to Q$ over $f$, and any two such chain maps are chain homotopic.
 In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m'}$.
 :::
 
@@ -147,7 +171,7 @@ A chain homotopy $s$ satisfies $f_0-f_0'=d^Q_1s_0$ in degree $0$, because $P_{-1
 
 ::: {.definition #def:fp-n title="Modules of type $FP_n$" defines="type $FP_n$"}
 
-For $n\ge0$, an $R$-module $M$ is of @{term:def:fp-n} if it admits a @{term:def:resolution/projective-resolution}
+For $n\ge0$, an $R$-module $M$ is of *type $FP_n$* if it admits a projective resolution (@def:resolution)
 $$
 \cdots\too P_1\too P_0\too M\too0
 $$
@@ -158,14 +182,12 @@ A chosen partial resolution @{term:def:module-subcategories} through @{term:def:
 
 ## Finite presentations over the integers: mixed modules and selected maps {#sec-integral-presentation-examples}
 
-The historical lattice-research [module expectations](https://github.com/dzackgarza/research/blob/889f214f54198fb4e46fce69be1d80a84b062230/computations/scripts/lattice-research/specs/sage_spec/module_methods.sage) contain several incompatible assertions. The following calculations give the mathematical expectations independently of a particular representation or software interface.
-
 ::: {.example #ex:mixed-integral-presentation title="A mixed free and torsion module"}
 Let $F=\bZ^3$, $T=\bZ/2\bZ$, and $M=F\oplus T$, presented by the single relation $2e_4$ in $\bZ^4$. The torsion submodule is the kernel of the projection $M\to F$, and has two elements. The free rank of $M$ is three. The nonunit, nonzero torsion invariant factor is $2$; a Smith presentation padded to four diagonal entries has one $2$ and three zeros, not three units. Indeed a unit diagonal relation kills its generator and a zero relation leaves it free.
 
-The quotient $M/T$ is canonically identified with $F$ using the displayed projection. The choice of a section of the quotient is additional data: in general sections of $M\to M/T$ form a torsor under $\operatorname{Hom}_{\bZ}(M/T,T)$ when nonempty. In this example both $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,0)$ and $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,\bar x_1)$ are sections, since both are linear and compose with the quotient to the identity. Their images differ. A free summand should therefore not be identified with a canonical submodule independently of the selected splitting.
+The quotient $M/T$ is canonically identified with $F$ using the displayed projection. The choice of a section of the quotient is additional data: in general sections of $M\to M/T$ form a torsor under $\operatorname{Hom}_{\bZ}(M/T,T)$ when nonempty. In this example both $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,0)$ and $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,\bar x_1)$ are sections, since both are linear and compose with the quotient to the identity. Their images differ.
 
-Writing $k=\bZ/2\bZ$, the actual derived objects (with the displayed splitting) are
+Writing $k=\bZ/2\bZ$, the tensor products and dual with respect to the displayed splitting are
 $$
  M\otimes_{\bZ} k\simeq k^4,\qquad
  M\otimes_{\bZ}M\simeq\bZ^9\oplus k^7,\qquad
@@ -175,28 +197,28 @@ For the first identity, tensor the displayed direct sum with $k$ and use $k\otim
 :::
 
 ::: {.example #ex:integral-morphism-two-choices title="Two distinct integral maps and their subquotients"}
-Let $A=\bZ a_1\oplus\bZ a_2$ and $B=\bZ b_1\oplus\bZ b_2$ be separately specified @{term:def:based-module/based-modules}. The assignment $f(a_1)=b_1$, $f(a_2)=2b_1$ has matrix $\left(\begin{smallmatrix}1&2\\0&0\end{smallmatrix}\right)$ in these bases. Direct evaluation gives
+Let $A=\bZ a_1\oplus\bZ a_2$ and $B=\bZ b_1\oplus\bZ b_2$ be separately specified @{term:def:based-module/based-modules}. The assignment $f(a_1)=b_1$, $f(a_2)=2b_1$ has matrix $\qty{\begin{smallmatrix}1&2\\0&0\end{smallmatrix}}$ in these bases. Direct evaluation gives
 $$
  \ker f=\bZ(a_2-2a_1),\qquad \im f=\bZ b_1,\qquad
  \operatorname{coker} f\simeq\bZ b_2.
 $$
-In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is injective, and has image $\bZ b_1\oplus2\bZ b_2$. This image is free of rank two (not $\bZ\oplus\bZ/2\bZ$). Its inclusion in $B$ has index two, and its cokernel is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the kernel inclusion, image inclusion, and quotient maps. The index and torsion cokernel of $g$ do not transfer to $f$.
+In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is injective, and has image $\bZ b_1\oplus2\bZ b_2$. This image is free of rank two. Its inclusion in $B$ has index two, and its cokernel is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the kernel inclusion, image inclusion, and quotient maps.
 
-A formula on coordinates does not alone specify its domain and codomain: a map $A\to B$ between separately specified modules is not an endomorphism of $A$ until an identification has been selected. Even when $A=B=\bZ$, multiplication by $2$ is an endomorphism but not an automorphism: its image omits $1$.
+For $A=B=\bZ$, multiplication by $2$ is an endomorphism but not an automorphism: its image omits $1$.
 :::
 
 ::: {.example #ex:integral-submodules-invariants title="Submodule inclusions and invariants versus coinvariants"}
 Inside $N=\bZ^2$, the subset $E=\{(x,y):x+y\in2\bZ\}$ contains $(1,-1)$ and $(1,1)$; its basis $(1,1),(0,2)$ follows from $(x,y)=x(1,1)+\frac{y-x}{2}(0,2)$. Its quotient is $\bZ/2\bZ$ under $(x,y)\mapsto\overline{x+y}$, so its index is two and its saturation is $N$. For the element-swap involution $s(a)=b$, $s(b)=a$ on $N=\bZ a\oplus\bZ b$, the invariant submodule is $\bZ(a+b)$, while the coinvariant quotient is $N/\bZ(a-b)$, with $a,b$ mapping to the same generator. The map from invariants to coinvariants sends $a+b$ to twice that generator and is not an isomorphism over $\bZ$. Indeed the equal-coordinate equations give the invariants, and $(s-1)N=\bZ(a-b)$ gives the coinvariants.
 
-For submodules $2\bZ,3\bZ\subset\bZ$, their intersection is $6\bZ$ and their sum inside the ambient module is $\bZ$ by $3-2=1$. The abstract direct sum is instead a @{term:def:free-module} of rank two; the addition map from it has nonzero kernel generated by $(6,-6)$. Thus an ambient sum, an intersection, and an external direct sum must not be conflated.
+For submodules $2\bZ,3\bZ\subset\bZ$, their intersection is $6\bZ$ and their sum inside the ambient module is $\bZ$ by $3-2=1$. The abstract direct sum is instead a @{term:def:free-module} of rank two; the addition map from it has nonzero kernel generated by $(6,-6)$.
 :::
 
 ## Automorphisms acting on frames {#sec-frames-and-automorphisms}
 
 ::: {.proposition #prop:automorphisms-act-on-frames title="The action on the fibre"}
 Let $I$ be a set and let $M$ be an $R$-module.
-Precomposition, $(M,s)\cdot u=(M,su)$ for $u$ in the @{term:def:endomorphism-monoid/automorphism-group} $\Aut_R\bigl(R^{(I)}\bigr)$ of @def:endomorphism-monoid, is a right action of $\Aut_R\bigl(R^{(I)}\bigr)$ on the fibre $U_I^{-1}(M)$ of @prop:generating-frame-is-structure.
-The @{term:def:group-orbit/stabilizer} of $(M,s)$ is the subgroup of those $u$ with $(u-\id)\bigl(R^{(I)}\bigr)\subseteq\ker s$.
+Precomposition, $(M,s)\cdot u=(M,su)$ for $u$ in the @{term:def:endomorphism-monoid/automorphism-group} $\Aut_R\qty{R^{(I)}}$ of @def:endomorphism-monoid, is a right action on the set of surjections $R^{(I)}\twoheadrightarrow M$, which is the discrete model of the fibre $U_I^{-1}(M)$ in @prop:generating-frame-is-structure.
+The @{term:def:group-orbit/stabilizer} of $(M,s)$ is the subgroup of those $u$ with $(u-\id)\qty{R^{(I)}}\subseteq\ker s$.
 If $s$ and $s'$ are both @{term:def:isomorphism-of-objects/isomorphisms}, then $u=s^{-1}s'$ is the unique element with $su=s'$.
 :::
 
@@ -215,7 +237,7 @@ Since $su(a,b)=a=s(a,b)$, the element $u$ fixes $(M,s)$, so the action of @prop:
 
 ## The free module functor {#sec-free-module-functor}
 
-::: {.definition #def:free-module-functor title="Free modules on a set" defines="$R^{(-)}$; $\eta_I$; eta-i|$\eta_I$"}
+::: {.definition #def:free-module-functor title="Free modules on a set" defines="$R^{(-)}$; eta-i-2|$\eta_I$; eta-i|$\eta_I$"}
 
 Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines a functor $R^{(-)}\colon\mathbf{Set}\to R\text{-}\mathbf{Mod}$, left adjoint to the underlying-set functor $U$:
 $$
@@ -223,11 +245,11 @@ $$
 \qquad
 R^{(-)}\dashv U.
 $$
-The unit $\eta_I\colon I\to U\bigl(R^{(I)}\bigr)$ sends $i$ to $e_i$, and the adjunction states that composition with @{term:def:free-module-functor/eta-i} is a bijection
+The unit $\eta_I\colon I\to U\qty{R^{(I)}}$ sends $i$ to $e_i$, and the adjunction states that composition with $\eta_I$ is a bijection
 $$
-\Hom_{R\text{-}\mathbf{Mod}}\bigl(R^{(I)},M\bigr)
+\Hom_{R\text{-}\mathbf{Mod}}\qty{R^{(I)},M}
 \xrightarrow{\ \sim\ }
-\Hom_{\mathbf{Set}}\bigl(I,U(M)\bigr).
+\Hom_{\mathbf{Set}}\qty{I,U(M)}.
 $$
 Under this bijection a @{term:def:generating-frame/generating-frame} indexed by $I$ (@def:generating-frame) is a family $(x_i)_{i\in I}$ of elements of $M$ whose associated $R$-linear map is surjective.
 :::

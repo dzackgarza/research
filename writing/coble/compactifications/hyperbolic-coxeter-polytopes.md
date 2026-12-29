@@ -1,6 +1,6 @@
 # Hyperbolic Coxeter polytopes and finite covolume {#sec-hyperbolic-coxeter-polytopes}
 
-::: {#not:hyperbolic-polytope-setting .notation defines="$C_L^+$; $\HH^n_L$; mirror; $H_v$; mirrors|mirrors"}
+::: {#not:hyperbolic-polytope-setting .notation defines="$C_L^+$; hh-n-l|$\HH^n_L$; mirror; h-v|$H_v$; mirrors|mirrors" title="The ambient hyperbolic space and its walls"}
 
 Throughout, $L$ is a hyperbolic lattice of @{term:def:signature} $(1,n)$, @{term:not:hyperbolic-polytope-setting} is a fixed component of its @{term:not:reflection-groups-sign-convention/positive-cone}, and $\HH^n_L$ is the associated hyperbolic (@def:hyperbolic-model) $n$-space of @def:hyperbolic-model.
 Roots are negative-definite directions, so a mirror $H_v = v^{\perp}\intersect\HH^n_L$ is nonempty exactly when $v^2 < 0$.
@@ -92,7 +92,7 @@ Two subgroups of a group are *commensurable* when their intersection has finite 
 
 ## The Tits cone
 
-::: {.definition #def:tits-cone defines="closed fundamental chamber; $\oC$; Tits cone; $U$; u|$U$"}
+::: {.definition #def:tits-cone defines="closed fundamental chamber; o-c|$\oC$; Tits cone; u-2|$U$; u|$U$" title="The Tits cone"}
 
 Let $(W,S)$ be a @{term:def:coxeter-group/coxeter-system} with @{term:def:coxeter-gram-form} $G$ (@def:coxeter-gram-form) on $V \definedas \RR^S$ and simple roots $\theset{\alpha_s}_{s\in S}$, and let $W$ act on the dual space $V^*$ by the contragredient of its action on $V$.
 The @{term:def:tits-cone} is
@@ -102,7 +102,7 @@ $$
 $$
 and the @{term:def:tits-cone/tits-cone} of $(W,S)$ is
 $$
-U \definedas \Union_{w\in W} w\!\left(\oC\right) \iscontainedin V^*
+U \definedas \Union_{w\in W} w\!\qty{\oC} \iscontainedin V^*
 .
 $$
 When $G$ is @{term:def:polarization/nondegenerate} it identifies $V$ with $V^*$, and $\oC$ becomes the @{term:def:closed-cone/cone} $\theset{v\in V \mid \beta(v,\alpha_s)\geq 0}$ over the closure of a @{term:def:weyl-chamber} in the sense of @def:weyl-chamber.
@@ -151,7 +151,7 @@ This is [@Hum90, §6.5], where the vector $\lambda$ spanning the @{term:def:two-
 
 ## Vertices of a Coxeter polytope
 
-::: {#not:coxeter-polytope-faces .notation defines="wall; $H_s$; $A_I$; walls|walls"}
+::: {#not:coxeter-polytope-faces .notation defines="wall; h-s|$H_s$; a-i|$A_I$; walls|walls" title="Faces of a Coxeter polytope"}
 
 Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} with @{term:not:coxeter-polytope-faces/walls} $H_s = \alpha_s^{\perp}$ indexed by a finite set $S$, and @{term:def:coxeter-vinberg-diagram} $\Sigma$ (@def:coxeter-vinberg-diagram).
 For $I\iscontainedin S$ write
@@ -194,7 +194,7 @@ The intersection $\Intersect_{s\in I}\overline{H_s}$ is the image of $A_I^\perp$
 Since $\eta$ is isotropic and $L$ has signature $(1,n)$, the form induced on $\eta^{\perp}/\eta$ is @{term:def:definiteness/negative-definite} of rank $n-1$; and $A_I\iscontainedin\eta^{\perp}$, with $A_I/\RR\eta$ of dimension $n-1$, so $W_I$ acts on $\eta^{\perp}/\eta$ as the @{term:def:reflection-group} of $\Sigma_I$, which is euclidean by @def:coxeter-system-type.
 :::
 
-::: {.corollary #cor:ideal-vertices-are-parabolic}
+::: {.corollary #cor:ideal-vertices-are-parabolic title="Parabolic diagrams at ideal vertices"}
 
 Sending an ideal vertex $[\eta]$ of $P$ to the set $I$ of all @{term:not:coxeter-polytope-faces/walls} of $P$ through $[\eta]$ is a bijection from the ideal vertices of $P$ onto a set of @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of $\Sigma$ of rank $n-1$, and each such $\Sigma_I$ is maximal (@def:parabolic-subdiagram) among the @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of $\Sigma$, in the sense of @def:parabolic-subdiagram.
 :::
@@ -209,7 +209,7 @@ By the choice of $I$ this gives $J = I$.
 
 ## Covolume, compactness, and finite volume
 
-::: {.definition #def:covolume defines="covolume"}
+::: {.definition #def:covolume defines="covolume" title="Covolume"}
 
 Let $\Gamma\leq\Isom(\HH^n_L)$ be a discrete subgroup.
 Its @{term:def:covolume} is the @{term:def:hyperbolic-volume} $\vol(\HH^n_L/\Gamma)$ of the @{term:def:orbifold-quotient-structure/quotient-orbifold}.
@@ -289,7 +289,7 @@ $$
 < 1 & \text{hyperbolic, and the triangle lies in } \HH^2.
 \end{cases}
 $$
-In the hyperbolic case the triangle has area $\pi\left(1 - \tfrac1p - \tfrac1q - \tfrac1r\right)$ by the Gauss--Bonnet theorem, so every hyperbolic triangle group has finite covolume; it is cocompact exactly when $p,q,r$ are all finite, and each entry equal to $\infty$ contributes one ideal vertex.
+In the hyperbolic case the triangle has area $\pi\qty{1 - \tfrac1p - \tfrac1q - \tfrac1r}$ by the Gauss--Bonnet theorem, so every hyperbolic triangle group has finite covolume; it is cocompact exactly when $p,q,r$ are all finite, and each entry equal to $\infty$ contributes one ideal vertex.
 The spherical solutions are $(2,2,r)$, $(2,3,3)$, $(2,3,4)$ and $(2,3,5)$, which are the rank-three entries $I_2(r)\times A_1$, $A_3$, $B_3$ and $H_3$ of @thm:spherical-classification; the euclidean solutions are $(2,3,6)$, $(2,4,4)$ and $(3,3,3)$, which are $\tilde G_2$, $\tilde C_2$ and $\tilde A_2$.
 :::
 

@@ -2,11 +2,11 @@
 
 ## The main theorem
 
-The degree-six polarized Enriques model arising from Enriques' original construction has a stable-pair compactification described for a four-dimensional subfamily [@Sch22]. The full family has dimension ten, and the larger polarization complicates its boundary. Numerical degree two is the smallest positive degree for an Enriques polarization. Its universal K3 cover also has a nonsymplectic involution whose fixed locus contains a curve, so the stable-pair theory of K3 surfaces with such involutions applies [@AE22].
+The degree-six polarized Enriques model arising from Enriques' original construction has a stable-pair compactification described for a four-dimensional subfamily [@Sch22]. The full family has dimension ten. Numerical degree two is the smallest positive degree for an Enriques polarization. Its universal K3 cover also has a nonsymplectic involution whose fixed locus contains a curve, so the stable-pair theory of K3 surfaces with such involutions applies [@AE22].
 
 ::: {.theorem #thm:fen2_main title="Compactification of $\fentwo$"}
 
-Let $\ksbacpt{\fentwo}$ denote the @{term:def:ksba-compactification/ksba-compactification} of the moduli space $\fentwo$ of numerically polarized @{term:def:enriques-surface/enriques-surfaces} of @{term:def:numerical-polarization/degree} $2$.
+Let $\ksbacpt{\fentwo}$ denote the @{term:def:ksba-compactification/ksba-compactification} of the moduli space $\fentwo$ of numerically polarized @{term:def:enriques-surface/enriques-surfaces} of degree (@def:numerical-polarization) $2$.
 Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded semifans for the $0$-cusps.
 
 1. The normalization $\normksbacpt{\fentwo}$ is isomorphic to the @{term:def:semitoroidal-compactification} $\semifancpt{\fentwo}{\semitorfan}$ [@AEGS25, Thm. 1.1].
@@ -19,7 +19,7 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded s
 
 ::: {.notation #not:sterk-cusp-labels title="Two indexings of the boundary" defines="$i_1\dots i_k$"}
 
-The $0$-cusps carry Sterk's numbering $1,\dots,5$, as in the five-cusp example (@ex:fen2_five_cusps). A $1$-cusp is denoted @{term:not:sterk-cusp-labels} when its closure contains the $0$-cusps $i_1,\dots,i_k$ [@AEGS25 Not. 3.1]; there are nine of them,
+The $0$-cusps carry Sterk's numbering $1,\dots,5$, as in the five-cusp example (@ex:fen2_five_cusps). A $1$-cusp is denoted $i_1\dots i_k$ when its closure contains the $0$-cusps $i_1,\dots,i_k$ [@AEGS25 Not. 3.1]; there are nine of them,
 $$
 12,\quad 13,\quad 14,\quad 15,\quad 245,\quad 34,\quad 35,\quad 45,\quad 55 .
 $$
@@ -110,7 +110,7 @@ The toroidal and semitoroidal cusps are those of @thm:fen2_main(2).
 
 ::: {.lemma #lem:enriques-embedding-chain title="Uniqueness of the period-lattice embedding chain"}
 
-The chain of @{term:def:primitive-embedding/primitive-embeddings}
+The chain of primitive embeddings (@def:primitive-embedding)
 $$
 \ten=U\oplus U(2)\oplus E_8(2)
 \hookrightarrow \tdp=U\oplus U(2)\oplus E_8^2
@@ -121,14 +121,14 @@ is unique up to the action of $\Orth(\lkt)$ [@AEGS25, Lem. 2.4].
 
 ::: {.proof}
 
-Taking orthogonal complements turns this into the chain $U(2)\hookrightarrow U(2)\oplus E_8(2)\hookrightarrow\lkt$. Nikulin's primitive embedding theorem gives uniqueness of the second inclusion [@Nik79, Thm. 1.14.4]. After scaling by $2$, uniqueness of the first reduces to the embedding $U\hookrightarrow U\oplus E_8$: its perpendicular is $E_8$, which determines the embedding up to isometry. Every isometry of $\tdp$ extends to one of $\lkt$ by the gluing and surjectivity results of [@Nik79, Props. 1.5.2, 3.6.3]. Thus an isometry taking one embedded copy of $\ten$ to another extends over the full chain [@AEGS25, proof of Lem. 2.4].
+Taking orthogonal complements turns this into the chain $U(2)\hookrightarrow U(2)\oplus E_8(2)\hookrightarrow\lkt$. Nikulin's primitive embedding theorem gives uniqueness of the second inclusion [@Nik80, Thm. 1.14.4]. After scaling by $2$, uniqueness of the first reduces to the embedding $U\hookrightarrow U\oplus E_8$: its perpendicular is $E_8$, which determines the embedding up to isometry. Every isometry of $\tdp$ extends to one of $\lkt$ by the gluing and surjectivity results of [@Nik80, Cor. 1.5.2 and Thm. 3.6.3]. Thus an isometry taking one embedded copy of $\ten$ to another extends over the full chain [@AEGS25, proof of Lem. 2.4].
 :::
 
-::: {.construction #cons:fen2-cusp-involutions title="The five cusp folding involutions" defines="cusp folding involution; $\overline{T}_{\mathrm{En}}$; $\overline{T}_{\mathrm{dP}}$; $J$; overline-t-mathrm-dp|$\overline{T}_{\mathrm{dP}}$"}
+::: {.construction #cons:fen2-cusp-involutions title="The five cusp folding involutions" defines="cusp folding involution; overline-t-en|$\overline{T}_{\mathrm{En}}$; overline-t-d-p|$\overline{T}_{\mathrm{dP}}$; j|$J$"}
 
-Let $e\in\ten$ be a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} vector.
+Let $e\in\ten$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector.
 Let $\overline{T}_{\mathrm{En}} = e^\perp/e$ in $\ten$ and $\overline{T}_{\mathrm{dP}} = e^\perp/e$ in $\tdp$, so that $\overline{T}_{\mathrm{En}}\subset\overline{T}_{\mathrm{dP}}$.
-Let $J = -\overline{I}_{\mathrm{En}}$ be the involution of @{term:cons:fen2-cusp-involutions/overline-t-mathrm-dp} induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
+Let $J = -\overline{I}_{\mathrm{En}}$ be the involution of $\overline{T}_{\mathrm{dP}}$ induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
 The five involutions $J$ below are numbered by the $0$-cusps in Sterk's numbering, and the simple roots $\alpha_k$ of the @{term:def:coxeter-vinberg-diagram} $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) are numbered as in [@AEGS25, Fig. 5].
 
 | Cusp | $\overline{T}_{\mathrm{dP}}$ | Involution $J$ | $\overline{T}_{\mathrm{dP}}^{J=1}$ |
@@ -151,7 +151,7 @@ For each of the five involutions $J$ of $\overline T_{\mathrm{dP}}$ in @cons:fen
 
 At cusp $2$, decompose $\tdp=U(2)\oplus\overline T_{\mathrm{dP}}$ and act trivially on the first factor. At cusp $1$, use $\tdp=U\oplus\overline T_{\mathrm{dP}}$ in the same way. At cusps $3$, $4$, and $5$, $\overline T_{\mathrm{dP}}=U(2)\oplus E_8^2$ has fixed lattice $U\oplus E_8(2)$, and the trivial extension does not have the required fixed lattice.
 
-Write $U=\langle e,f\rangle$, with $e^2=f^2=0$ and $e\cdot f=1$. A section of $\overline T_{\mathrm{dP}}$ into $\ZZ e\oplus\overline T_{\mathrm{dP}}$ is given by $a\in\overline T_{\mathrm{dP}}^*$, sending $x$ to $x+a(x)e$. Its perpendicular in $\tdp$ is $\langle e,2f-2a\rangle$ when $a\notin\overline T_{\mathrm{dP}}$; here $(2f-2a)^2=4a^2$. Choose $a=e'/2$ for a standard @{term:def:orthogonal-complement/isotropic} @{term:def:based-module} vector $e'$ of the $U(2)$ summand of $\overline T_{\mathrm{dP}}$. Its discriminant value is integral, so this perpendicular is $U(2)$. Act by $J$ on the chosen section and trivially on its perpendicular. The resulting fixed lattice is
+Write $U=\langle e,f\rangle$, with $e^2=f^2=0$ and $e\cdot f=1$. A section of $\overline T_{\mathrm{dP}}$ into $\ZZ e\oplus\overline T_{\mathrm{dP}}$ is given by $a\in\overline T_{\mathrm{dP}}^*$, sending $x$ to $x+a(x)e$. Its perpendicular in $\tdp$ is $\langle e,2f-2a\rangle$ when $a\notin\overline T_{\mathrm{dP}}$; here $(2f-2a)^2=4a^2$. Choose $a=e'/2$ for a standard isotropic (@def:orthogonal-complement) basis (@def:based-module) vector $e'$ of the $U(2)$ summand of $\overline T_{\mathrm{dP}}$. Its discriminant value is integral, so this perpendicular is $U(2)$. Act by $J$ on the chosen section and trivially on its perpendicular. The resulting fixed lattice is
 $$
 \tdp^{I=1}\cong U(2)\oplus\overline T_{\mathrm{dP}}^{J=1}
 \cong U\oplus U(2)\oplus E_8(2)=\ten.
@@ -179,9 +179,9 @@ The root-folding criterion @lem:root-folding-tdp identifies the folded @{term:no
 Each $J$ lifts to $\tdp$ by @lem:enriques-folding-lifts, so the five chambers correspond to Enriques cusp @{term:def:reflection-group/reflection-groups}. Sterk's classification gives exactly five $0$-cusps [@Ste91, §4.3]; hence the list is exhaustive [@AEGS25, proof of Cor. 3.12].
 :::
 
-::: {#rmk:archived-diagram-symmetries .remark title="The diagram symmetries in the archived computation"}
+::: {#rmk:archived-diagram-symmetries .remark title="Diagram symmetries"}
 
-The $22$ nodes of the $(18,2,0)_1$ diagram in @fig-k3-cusp-18-2-0-vinberg are numbered $v_1,\ldots,v_{22}$, where $v_i=\alpha_{i-1}$ in the canonical root coordinates. Its diagram @{term:def:endomorphism-monoid/automorphism-group} is the dihedral group $D_4$, generated by the following permutations:
+The $22$ nodes of the $(18,2,0)_1$ diagram in @fig-k3-cusp-18-2-0-vinberg are numbered $v_1,\ldots,v_{22}$, where $v_i=\alpha_{i-1}$ in the canonical root coordinates. Its diagram automorphism group is the dihedral group $D_4$, generated by the following permutations:
 $$
 \begin{aligned}
 \rho={}&(5,9,13,1)(6,10,14,2)(7,11,15,3)\\
@@ -189,7 +189,7 @@ $$
 s={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19).
 \end{aligned}
 $$
-The three involutions used in the archived folding calculation are $r=\rho^2$, $d=s$, and $h=s\rho$, with permutation products read from right to left. The source lists them as
+Three involutions are $r=\rho^2$, $d=s$, and $h=s\rho$, with permutation products read from right to left. Their cycle decompositions are
 $$
 \begin{aligned}
 r={}&(1,9)(2,10)(3,11)(4,12)(5,13)(6,14)(7,15)(8,16)(17,19)(18,20),\\
@@ -197,12 +197,12 @@ d={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19),\\
 h={}&(1,5)(2,4)(6,16)(7,15)(8,14)(9,13)(10,12)(17,18)(19,20)(21,22).
 \end{aligned}
 $$
-The generators preserve the norm marks and all $25$ weighted edges of the canonical diagram. The archive's geometric labels for the direction of $\rho$ and the intended @{term:def:lattice-involutions-k3/lattice-involutions} were left under review; the cusp foldings above use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lems. 3.9–3.10, printed p. 594].
+The generators preserve the norm marks and all $25$ weighted edges of the diagram. The cusp foldings use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lemmas 3.9--3.10].
 :::
 
 ### Root coordinates behind the cusp diagrams
 
-The archived coordinate calculation uses the @{term:def:definiteness/negative-definite} $E_8$ root basis
+Use the @{term:def:definiteness/negative-definite} $E_8$ root basis
 $\alpha_1,\ldots,\alpha_8$ and a second copy $\alpha'_1,\ldots,\alpha'_8$.
 Write $\bar\alpha_i$ and $\bar\alpha'_i$ for their pairing-dual bases,
 and let $e\cdot f=1$ in $U$ and $e'\cdot f'=2$ in $U(2)$.
@@ -235,30 +235,32 @@ $U\oplus E_8\oplus E_8$, have a parallel coordinate list:
 | $w_{11},\ldots,w_{17}$ | $\alpha'_8,\alpha'_7,\alpha'_6,\alpha'_5,\alpha'_4,\alpha'_3,\alpha'_1$ |
 | $w_{18},w_{19}$ | $\alpha_2,\alpha'_2$ |
 
-The archived row for $v_{10}$ has $f$ in place of $f'$ and $\alpha'_1$
-in place of $\bar\alpha'_1$. The corrected vector above has square
-$-2$ and lies in $U(2)\oplus E_8^2$; the archived one has square $-4$
-and pairs nontrivially with $e$, so it cannot be this boundary root.
-The corrected lists agree with the root construction in
+The vector $v_{10}=e'+f'+\bar\alpha_8+\bar\alpha'_1$ has square $-2$.
+In contrast,
+$$
+v'=e'+f+\bar\alpha_8+\alpha'_1,\qquad
+(v')^2=-4,\qquad (v',e)=1,
+$$
+so $v'$ does not lie in the boundary lattice $e^\perp/\ZZ e$.
+The root lists agree with the construction in
 `sage_extensions.sterk.Sterk` and with all $231$ pairings of the
 $22$-root diagram and all $171$ pairings of the $19$-root diagram
 against [@AEGS25, Fig. 5] (`computations/reports/sterk_figure5_adjacency.py`).
 
-For cusp $1$, the first seven @{term:def:folded-root/folded-roots} are the paired simple roots
+For cusp $1$, the first seven folded roots are the paired simple roots
 $\alpha_i+\alpha'_i$ for $i=1,3,4,5,6,7,8$. The next two are
 $v_2+v_{10}=2e'+2f'+\bar\alpha_1+\bar\alpha'_1+\bar\alpha_8+\bar\alpha'_8$
 and $v_{17}+v_{19}=2e'+\bar\alpha_8+\bar\alpha'_8$.
 The remaining roots are $v_{21}$, $v_{22}$, and $v_{18}+v_{20}$.
-Thus the archived cusp-$1$ table's use of $e,f$ in those two middle
-rows is a coordinate error. For cusp $2$, the corresponding folded
+For cusp $2$, the corresponding folded
 roots are $w_1+w_{17},\ldots,w_8+w_{10}$, then $w_9$ and
-$w_{18}+w_{19}$. For cusps $3$--$5$, the corrected fold sums are
-recorded in the exact pairing audit, and the published parabolic
-incidences appear in @sec-cusp-diagrams-by-moduli-space. The archived
-partial tables have unresolved
-entries and do not determine those foldings.
+$w_{18}+w_{19}$. For cusps $3$--$5$, the fold sums are
+computed in `computations/reports/sterk_figure5_adjacency.py`, and the published parabolic
+incidences are those of @sec-cusp-diagrams-by-moduli-space.
 
-::: {#rmk:nagoya-completeness-calculation .remark title="The alternate completeness calculation in the Nagoya draft"}
+::: {#rmk:nagoya-completeness-calculation .remark title="Enumeration of cusp involutions"}
 
-The earlier manuscript also attempts to enumerate the five cusp involutions without Sterk's cusp count. It starts with involutions $J$ of the boundary lattices $U\oplus E_8^2$ and $U(2)\oplus E_8^2$ whose fixed lattice has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$. Up to the cases constructed in [@AEGS25, Lems. 3.9–3.10, printed p. 594], its remaining candidates are: eight commuting root reflections in $U\oplus E_8^2$; a diagonal symmetry of $U(2)\oplus E_8^2$ followed by reflection in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$; and eight commuting root reflections in $U(2)\oplus E_8^2$. The draft reports a SageMath fixed-lattice check that rejects the first case and retains only $\alpha_{20}$ in the second and $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the third. That calculation is recorded in the draft but has no independently checked computation here; the completeness assertion in @prop:fen2-folded-coxeter uses Sterk's classification.
+Can the five cusp involutions of @prop:fen2-folded-coxeter be enumerated directly from the boundary lattices, without using Sterk's cusp count? Classify the involutions $J$ of $L=U\oplus E_8^2$ and $L=U(2)\oplus E_8^2$ whose fixed lattice has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$, up to conjugacy in $\Orth(L)$, and compare them with [@AEGS25, Lemmas 3.9--3.10].
+
+For the configurations outside the displayed constructions, determine the fixed lattices of products of eight commuting root reflections in either $L$, and of the diagonal symmetry of $U(2)\oplus E_8^2$ composed with reflection in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$. Do the fixed-lattice conditions exclude the first lattice's eight-reflection case, retain only $\alpha_{20}$ in the diagonal case, and retain only $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the second lattice's eight-reflection case? Prove that these configurations exhaust the remaining possibilities.
 :::

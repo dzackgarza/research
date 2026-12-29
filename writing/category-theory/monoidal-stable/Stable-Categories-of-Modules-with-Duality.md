@@ -2,10 +2,10 @@
 
 ## Rings with involution and duality {#sec-ring-with-involution}
 
-::: {.definition #def:ring-with-involution title="Involutions and the duality functor" defines="ring with involution; $\bar a$; duality functor; $(-)^{*}$; $f^{*}$; $\operatorname{can}_M$"}
+::: {.definition #def:ring-with-involution title="Involutions and the duality functor" defines="ring with involution; bar-a|$\bar a$; duality functor; star|$(-)^{*}$; f-star|$f^{*}$; can-m|$\operatorname{can}_M$"}
 
 An *involution* on a ring $A$ is a ring @{term:def:isomorphism-of-objects/isomorphism} $A\to A^{\opop}$, written $a\mapsto\bar a$, with $\overline{\bar a}=a$ for every $a\in A$.
-It defines the @{term:def:ring-with-involution/duality-functor}
+It defines the *duality functor*
 $$
 (-)^{*}\colon A\text{-}\mathbf{Mod}\too A\text{-}\mathbf{Mod},
 \qquad
@@ -21,10 +21,10 @@ $$
 is an isomorphism [@Ran98, §20A, paragraph before Def. 20.1].
 :::
 
-::: {.definition #def:epsilon-symmetric-form title="$\epsilon$-symmetric and $\epsilon$-quadratic forms" defines="$\epsilon$-symmetric form; nonsingular $\epsilon$-symmetric form; $\epsilon$-quadratic form; $\epsilon$-symmetrization; epsilon--quadratic-form|$\epsilon$-quadratic form"}
+::: {.definition #def:epsilon-symmetric-form title="$\epsilon$-symmetric and $\epsilon$-quadratic forms" defines="$\epsilon$-symmetric form; nonsingular-epsilon-symmetric-form|nonsingular $\epsilon$-symmetric form; epsilon-quadratic-form|$\epsilon$-quadratic form; epsilon-symmetrization|$\epsilon$-symmetrization; epsilon--quadratic-form|$\epsilon$-quadratic form"}
 
 Let $\epsilon\in A$ be a central unit with $\bar\epsilon=\epsilon^{-1}$.
-An @{term:def:epsilon-symmetric-form} $(M,\phi)$ is a @{term:def:finitely-generated-projective-module} $A$-module $M$ together with an $A$-module morphism $\phi\colon M\to M^{*}$ making the triangle
+An *$\epsilon$-symmetric form* $(M,\phi)$ is a @{term:def:finitely-generated-projective-module} $A$-module $M$ together with an $A$-module morphism $\phi\colon M\to M^{*}$ making the triangle
 
 \begin{tikzcd}
 M
@@ -38,7 +38,7 @@ M^{**} \arrow[d,"\epsilon\,\phi^{*}"]
 
 commute.
 The form is *nonsingular* if $\phi$ is an @{term:def:isomorphism-of-objects/isomorphism}.
-An @{term:def:epsilon-symmetric-form/epsilon--quadratic-form} $(M,\psi)$ is a @{term:def:finitely-generated-projective-module} $A$-module $M$ together with a class of morphisms $\psi\colon M\to M^{*}$ modulo the relation $\psi\sim\psi+\chi-\epsilon\chi^{*}$ for $\chi\in\Hom_A(M,M^{*})$; its *$\epsilon$-symmetrization* is $(M,\psi+\epsilon\psi^{*})$ [@Ran98, Def. 20.1].
+An *$\epsilon$-quadratic form* $(M,\psi)$ is a @{term:def:finitely-generated-projective-module} $A$-module $M$ together with a class of morphisms $\psi\colon M\to M^{*}$ modulo the relation $\psi\sim\psi+\chi-\epsilon\chi^{*}$ for $\chi\in\Hom_A(M,M^{*})$; its *$\epsilon$-symmetrization* is $(M,\psi+\epsilon\psi^{*})$ [@Ran98, Def. 20.1].
 In both formulas the dual $\chi^{*}\colon M^{**}\to M^{*}$ of a morphism $M\to M^{*}$ is precomposed with $\operatorname{can}_M$, as in the triangle above.
 :::
 
@@ -48,7 +48,7 @@ For $M$ @{term:def:finitely-generated-projective-module}, the hyperbolic form of
 
 ## Complexes, duality, and $L$-groups {#sec-poincare-complexes}
 
-::: {.definition #def:chain-complexes title="Chain complexes in an additive category" defines="chain complex; chain map; $\mathbf{Ch}(\mca)$; chain-maps|chain maps; initial-chain-maps|Chain maps; chain-complexes|chain complexes; initial-chain-complexes|Chain complexes"}
+::: {.definition #def:chain-complexes title="Chain complexes in an additive category" defines="chain complex; chain map; ch-mca|$\mathbf{Ch}(\mca)$; chain-maps|chain maps; initial-chain-maps|Chain maps; chain-complexes|chain complexes; initial-chain-complexes|Chain complexes"}
 
 Let $\mca$ be an @{term:def:preadditive/additive-category}.
 A @{term:def:chain-complexes} in $\mca$ is a family of objects $C_n$ together with morphisms $d_n\colon C_n\to C_{n-1}$ satisfying $d_{n-1}d_n=0$.
@@ -60,10 +60,10 @@ A @{term:def:chain-complexes} in $\mca$ is a family of objects $C_n$ together wi
 Let $\mca$ be an @{term:def:abelian-category} and let $X$ be a simplicial object of $\mca$, with face maps $d_i$.
 The *normalized chain complex (@def:chain-complexes)* has
 $$
-N(X)_n=\bigcap_{i=1}^{n}\ker\bigl(d_i\colon X_n\to X_{n-1}\bigr)
+N(X)_n=\bigcap_{i=1}^{n}\ker\qty{d_i\colon X_n\to X_{n-1}}
 $$
 and differential induced by $d_0$.
-Then $N$ is an @{term:def:equivalence-of-objects} between the category of simplicial objects of $\mca$ and $\mathbf{Ch}_{\geq0}(\mca)$ [@Wei94, Thm. 8.4.1].
+Then $N$ is an equivalence (@def:equivalence-of-objects) between the category of simplicial objects of $\mca$ and $\mathbf{Ch}_{\geq0}(\mca)$ [@Wei94, Thm. 8.4.1].
 :::
 
 ::: {.proof}
@@ -73,9 +73,7 @@ Normalization throws away the @{term:def:definiteness} simplices: the quotient o
 Enough projectives (@def:module-subcategories) is not used; the statement is for any abelian $\mca$.
 :::
 
-::: {.definition #def:comonad-resolution title="Comonad resolutions and the bar construction" defines="comonad resolution; $\bot$; bar resolution"}
-
-The @{term:def:comonad-resolution} associated to an adjunction is constructed as follows.
+::: {.definition #def:comonad-resolution title="Comonad resolutions and the bar construction" defines="comonad resolution; bot|$\bot$; bar resolution"}
 
 Let $F\colon\mcc\to\mca$ be left adjoint to $U\colon\mca\to\mcc$.
 The composite $\bot=FU$, with counit $\eps\colon\bot\Rightarrow\id_{\mca}$ and comultiplication built from the unit, is a comonad on $\mca$ [@Wei94, Def. 8.6.1, Main Application 8.6.2].
@@ -84,16 +82,14 @@ If $\mca$ is abelian, its alternating-face @{term:def:chain-complexes} is define
 The general result is that the augmented simplicial object becomes left contractible *after applying $U$* [@Wei94, Prop. 8.6.10]; exactness of the augmented @{term:def:chain-complexes} in $\mca$ follows, for example, when $X$ is $\bot$-projective [@Wei94, Prop. 8.6.8].
 For a counterexample to unconditional exactness, take $\mcc=\mca=\mathbf{Ab}$, $F(V)=(\bZ/2)\tensor_{\bZ}V$, $U(M)=\Hom_{\bZ}(\bZ/2,M)$, and $X=\bZ$. The tensor–Hom adjunction gives $\bot X=0$, so the augmented complex $0\to X\to0$ is not exact.
 
-There are two distinct module specializations.
 For a ring homomorphism $k\to R$, the forgetful functor $U:R\text{-}\mathbf{Mod}\to k\text{-}\mathbf{Mod}$ with left adjoint $F(V)=R\tensor_kV$ yields the *relative bar resolution*: its degree-$n$ term is $R^{\tensor_k(n+1)}\tensor_kM$, and the augmented complex is exact over $R$ and split exact over $k$; its terms need not be projective $R$-modules [@Wei94, 8.6.12].
 In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module left adjoint $F(S)=R^{(S)}$, the cotriple yields an *ordinary free resolution* of every $R$-module, suitable for computing ordinary left-derived functors of additive functors [@Wei94, 8.6.14].
-The two cotriples must not be identified.
 :::
 
-::: {.definition #def:n-dual-complex title="The $n$-dual of a complex" defines="$C^{r}$; $n$-dual; n--dual|$n$-dual"}
+::: {.definition #def:n-dual-complex title="The $n$-dual of a complex" defines="$C^{r}$; n-dual|$n$-dual; n--dual|$n$-dual"}
 
 Let $A$ be a @{term:def:ring-with-involution} and $C$ an $A$-module @{term:def:chain-complexes}, and write $C^{r}=(C_r)^{*}$.
-The @{term:def:n-dual-complex/n--dual} $C^{n-*}$ is the $A$-module @{term:def:chain-complexes} with
+The *$n$-dual* $C^{n-*}$ is the $A$-module @{term:def:chain-complexes} with
 $$
 (C^{n-*})_r=C^{\,n-r},
 \qquad
@@ -102,68 +98,106 @@ $$
 [@Ran98, §20A, paragraph after Def. 20.1].
 :::
 
-::: {.definition #def:poincare-complex title="Algebraic Poincaré complexes and $L$-groups" defines="$n$-dimensional $\epsilon$-symmetric Poincaré complex; $\epsilon$-transposition involution; $T_{\epsilon}$; $n$-dimensional $U$-intermediate $\epsilon$-symmetric $L$-group; $L^{n}_{U}(A,\epsilon)$; $L^{U}_{n}(A,\epsilon)$"}
+::: {.definition #def:poincare-complex title="Algebraic Poincaré complexes and decorated $L$-groups" defines="$n$-dimensional $\epsilon$-symmetric Poincaré complex; epsilon-transposition-involution|$\epsilon$-transposition involution; t-epsilon|$T_{\epsilon}$; l-n-u-a-epsilon|$L^n_U(A,\epsilon)$; l-u-n-a-epsilon|$L^U_n(A,\epsilon)$"}
 
-An @{term:def:poincare-complex} over a @{term:def:ring-with-involution} $A$ is a pair $(C,\phi)$ consisting of an $n$-dimensional $A$-module @{term:def:chain-complexes} $C$ and an $\epsilon$-symmetric structure $\phi$ on $C$ whose component $\phi_0\colon C^{n-*}\to C$ is a chain @{term:def:equivalence-of-objects}; the $\epsilon$-quadratic case replaces $\phi$ by an $\epsilon$-quadratic structure $\psi$ and requires $(1+T_{\epsilon})\psi_0$ to be a chain equivalence, where $T_{\epsilon}$ is the $\epsilon$-transposition involution on $C\tensor_AC$ given by $x\tensor_A y\mapsto(-1)^{pq}\epsilon\,y\tensor_A x$ for $x\in C_p$ and $y\in C_q$ [@Ran98, Def. 20.2].
-For a $*$-invariant subgroup $U\iscontainedin\widetilde K_0(A)$, the *$n$-dimensional $U$-intermediate $\epsilon$-symmetric $L$-group* $L^{n}_{U}(A,\epsilon)$ and its $\epsilon$-quadratic counterpart $L^{U}_{n}(A,\epsilon)$ are the cobordism @{term:def:group/groups} of such complexes with $[C]\in U$ [@Ran98, Def. 20.10].
+Let $C$ be a bounded complex of finitely generated projective $A$-modules. The involution on $A$ makes the first factor of $C\tensor_A C$ a right module; its $\epsilon$-transposition is
+$$T_\epsilon(x\tensor y)=(-1)^{pq}\epsilon\,y\tensor x
+\quad(x\in C_p,\ y\in C_q).$$
+For a free resolution $W\to\ZZ$ over $\ZZ[\ZZ/2]$, an $n$-dimensional symmetric structure is a degree-$n$ cycle in $\Hom_{\ZZ[\ZZ/2]}(W,C\tensor_A C)$; a quadratic structure is a degree-$n$ cycle in $W\tensor_{\ZZ[\ZZ/2]}(C\tensor_A C)$, with the total-complex conventions of [@Ran98, Def. 20.2, pp. 209–210]. Thus the structure includes its higher components.
+
+The symmetric complex $(C,\phi)$ is *Poincaré* when $\phi_0:C^{n-*}\to C$ is a chain homotopy equivalence (@def:chain-homotopy-equivalence); the quadratic condition uses $(1+T_\epsilon)\psi_0$. For a duality-invariant subgroup $U\subseteq\widetilde K_0(A)$, the groups $L^n_U(A,\epsilon)$ and $L^U_n(A,\epsilon)$ use these Poincaré complexes with Euler class $[C]\in U$, and the correspondingly decorated cobordisms [@Ran98, Def. 20.10, pp. 213–214]. The choice $U=\widetilde K_0(A)$ is the unrestricted projective decoration. Decorations imposing freeness or a Whitehead-torsion condition are different data and are not dropped on passing to dimension zero.
 :::
 
-::: {.theorem #thm:l-zero-is-witt title="The zero-dimensional $L$-group"}
-
-$L^{0}_{U}(A,\epsilon)$ is the Witt @{term:def:group/group} of nonsingular $\epsilon$-symmetric forms over $A$, and $L^{U}_{0}(A,\epsilon)$ the Witt group of nonsingular $\epsilon$-quadratic forms; a form admitting a lagrangian is zero in it [@Ran98, Ex. 20.11].
+::: {.theorem #thm:l-zero-is-witt title="The zero-dimensional projective $L$-group"}
+For $U=\widetilde K_0(A)$, the symmetric group $L^0_U(A,\epsilon)$ is the Witt group of nonsingular $\epsilon$-symmetric forms on finitely generated projective $A$-modules. The quadratic group $L^U_0(A,\epsilon)$ uses nonsingular $\epsilon$-quadratic forms and their quadratic lagrangians. A form with a lagrangian in the corresponding theory is zero. For a proper subgroup $U$, both the allowed Euler classes and the decorated cobordism relation of @def:poincare-complex must be retained.
 :::
 
 ::: {.proof}
-
-This is [@Ran98, Ex. 20.11].
-In dimension $0$ a Poincaré complex of @def:poincare-complex is a @{term:def:chain-complexes} concentrated in @{term:def:graded-object/degree} $0$ together with a symmetric or quadratic structure whose component $\phi_0\colon C^0\to C_0$ is a chain @{term:def:equivalence-of-objects}, which is exactly a nonsingular form on $C_0$ in the sense of @def:polarization; cobordism of such complexes is @{term:def:witt-class/witt-equivalence} of @def:witt-class, and the intermediate $L$-group is the quotient by the forms admitting a lagrangian, which is @def:lagrangian.
-A @{term:def:hyperbolic-form/hyperbolic-form} admits a lagrangian, so its class in $L^0$ is zero, as is its @{term:def:witt-class} by @prop:metabolic-witt-trivial.
+In degree zero, a chain homotopy equivalence is an isomorphism of the single module. The symmetric and quadratic structures therefore give the respective nonsingular forms. The identification of their projective Poincaré cobordisms with the corresponding Witt relations is [@Ran98, Ex. 20.11, p. 214]. The restriction on $U$ records exactly the data in Definition 20.10.
 :::
 
-For $A=R$ a Dedekind domain with the identity involution and $\epsilon=1$, the group $L^{0}_{\widetilde K_0(R)}(R,1)$ is the additive group of the Witt ring $W(R)$ of @thm:witt-ring, and by @prop:hyperbolic-metabolic every hyperbolic form of @def:hyperbolic-form has the zero class in it.
+For a commutative Dedekind domain $R$, identity involution and $\epsilon=1$, this is the classical Witt group of **symmetric** unimodular forms. Hyperbolic forms are zero by their displayed lagrangians (@prop:hyperbolic-metabolic).
+
 
 ## Model presentation {#sec-model-presentation}
 
 ::: {.definition #def:model-category title="Model categories" defines="model category; homotopy category"}
 
-A @{term:def:model-category} is a category together with three classes of maps in it, the fibrations, the cofibrations, and the weak @{term:def:equivalence-of-objects/equivalences}, satisfying the axioms of [@Qui67, Ch. I §1, Def. 1].
+A *model category* is a category together with three classes of maps in it, the fibrations, the cofibrations, and the weak equivalences (@def:equivalence-of-objects), satisfying the axioms of [@Qui67, Ch. I §1, Def. 1].
 Its @{term:def:model-category/homotopy-category} is the localization at the weak equivalences [@Qui67, Ch. I §1, Def. 6].
 :::
 
 ::: {.theorem #thm:projective-model-structure title="The projective model structure on complexes"}
 
-Let $\mca$ be an @{term:def:abelian-category} with enough projectives (@def:module-subcategories) and let $C_{+}(\mca)$ be the category of @{term:def:chain-complexes/chain-complexes} in $\mca$ that are bounded below.
+Let $\mca$ be an abelian category (@def:abelian-category) with enough projectives (@def:module-subcategories) and let $C_{+}(\mca)$ be the category of @{term:def:chain-complexes/chain-complexes} in $\mca$ that are bounded below.
 Then $C_{+}(\mca)$ is a @{term:def:model-category} in which
 
 - the weak @{term:def:equivalence-of-objects/equivalences} are the maps inducing @{term:def:isomorphism-of-objects/isomorphisms} on @{term:def:homology/homology},
 
 - the fibrations are the epimorphisms, and
 
-- the cofibrations are the @{term:def:injective-map/injective-maps} $i$ for which $\coker i$ has a projective object of $\mca$ in each @{term:def:graded-object/degree}
+- the cofibrations are the @{term:def:injective-map/injective-maps} $i$ for which $\coker i$ has a projective object of $\mca$ in each degree (@def:graded-object)
 
 [@Qui67, Ch. I §1, Ex. B].
-The cofibrant replacement of an object of $\mca$ concentrated in degree $0$ is a @{term:def:resolution/projective-resolution} of that object.
+For $M\in\mca$, write $M[0]$ for the complex with $M$ in degree $0$ and zero elsewhere.
+Every @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M[0]$.
+Conversely, if $\epsilon:P\to M[0]$ is a cofibrant replacement, the good truncation (@def:good-truncation) $\tau_{\ge0}P$ with the restricted augmentation is a @{term:def:resolution/projective-resolution} of $M$, and its inclusion into $P$ is a quasi-isomorphism and a chain homotopy equivalence (@def:chain-homotopy-equivalence).
+The construction and inclusion are natural in the replacement.
 :::
 
 ::: {.proof}
 
 The model structure is [@Qui67, Ch. I §1, Ex. B]; the axioms are checked there for the three classes named.
 
-A cofibrant object is one for which $\varnothing\to C$ is a cofibration, that is, @{term:def:injective-map/injective} with a projective @{term:def:kernel-cokernel/cokernel} in each degree; a complex concentrated in degree $0$ in $\mca$ is not cofibrant in general, because its cokernel is the object itself and need not be projective.
-A cofibrant replacement $P\to A$ is a degreewise map from such a $P$ to $A$ in degree $0$ and to $0$ elsewhere, a weak equivalence by hypothesis; being a degreewise epimorphism with projective terms it is a @{term:def:resolution/projective-resolution} of $A$, and exactness of the augmented complex is the vanishing of homology above degree $0$ required by the weak equivalence.
+The map $0\to C$ is a cofibration precisely when every term of $C$ is projective; in particular, $M[0]$ need not be cofibrant.
+A projective resolution of $M$ is degreewise projective and its augmentation to $M[0]$ is a degreewise epimorphism and quasi-isomorphism, by exactness of the augmented complex.
+It is therefore a cofibrant replacement.
+
+The converse requires truncation because a cofibrant replacement can have nonzero negative terms.
+For example, over $\ZZ$, let $D$ have $D_{-1}=D_{-2}=\ZZ$ and $d_{-1}=\id$, with all other terms zero.
+The complex $D$ is contractible, so $D\to0$ is a cofibrant replacement but not a projective resolution in the sense of @def:resolution.
+For any projective resolution $Q$ of a $\ZZ$-module $M$, the augmentation $Q\oplus D\to M[0]$ (zero on $D$) gives the same obstruction.
+
+Let $\epsilon:P\to M[0]$ be a cofibrant replacement and write $Z_i(P)=\ker(d_i:P_i\to P_{i-1})$.
+Choose $a<0$ such that $P_i=0$ for $i<a$.
+Then $Z_a(P)=P_a$ is projective, and for $a\le i<0$ the vanishing of $H_i(P)$ gives short exact sequences
+$$0\to Z_{i+1}(P)\to P_{i+1}\to Z_i(P)\to0.$$
+Inductively each sequence splits because $Z_i(P)$ is projective; its kernel $Z_{i+1}(P)$ is a direct summand of the projective object $P_{i+1}$ and hence projective.
+In particular $Z_0(P)$ is projective.
+
+The good truncation $T=\tau_{\ge0}P$ has terms $T_i=P_i$ for $i>0$, $T_0=Z_0(P)$, and $T_i=0$ for $i<0$.
+The differential $d_1$ factors through $Z_0(P)$ because $d_0d_1=0$.
+The restricted augmentation $\epsilon_0|_{Z_0(P)}$ induces the isomorphism $Z_0(P)/\im d_1=H_0(P)\xrightarrow{\sim}M$, so it is an epimorphism with kernel $\im d_1$.
+Exactness in positive degrees follows from $H_i(P)=0$ for $i>0$.
+Thus $T$ is a projective resolution, and a cofibrant replacement already supported in nonnegative degrees is itself such a resolution.
+
+The inclusion $j:T\to P$ is a quasi-isomorphism, since good truncation preserves homology in nonnegative degrees and both complexes have zero homology in negative degrees.
+Its mapping cone (@def:mapping-cone) $E$ is a bounded-below acyclic complex of projective objects.
+The sequences $0\to Z_i(E)\to E_i\to Z_{i-1}(E)\to0$ split inductively, starting with zero cycles below the lower bound.
+In the resulting decompositions $E_i\cong Z_i(E)\oplus Z_{i-1}(E)$, the differential is $(z,w)\mapsto(w,0)$ and the degree-$1$ maps $(z,w)\mapsto(0,z)$ form a contracting homotopy.
+The mapping-cone argument of @prop:projective-quasi-isomorphism-homotopy uses only biproducts and morphism identities, so applies in $\mca$: the negative upper-right block of this contracting homotopy is a chain homotopy inverse to $j$, with the diagonal identities giving the two required homotopies.
+
+A chain map of replacements over a morphism $M\to N$ restricts in degree $0$ to a map of cycles, commuting with the factored differential and restricted augmentation.
+These restrictions preserve identities and composition and commute with the inclusions into the original complexes, establishing naturality.
 :::
 
-In a pointed @{term:def:model-category} the loop and suspension functors and the fibration and cofibration sequences are constructed on the @{term:def:model-category/homotopy-category}&#32;[@Qui67, Ch. I §§2–3].
+In a pointed @{term:def:model-category} the loop and suspension functors and the fibration and cofibration sequences are constructed on the homotopy category [@Qui67, Ch. I §§2–3].
 The corresponding $\infty$-categorical constructions are @def:loops-suspension, and their adjunction is @sec-adjunctions.
 
 ## Stabilization {#sec-stabilization-of-modules}
 
-::: {.definition #def:stable-infinity-category title="Stable $\infty$-categories" defines="stable $\infty$-category; stable|stable"}
+::: {.definition #def:stable-infinity-category title="Stable $\infty$-categories" defines="stable $\infty$-category; fiber; cofiber; exact triangle; coexact triangle; stable|stable"}
 
-An $\infty$-category $\mcc$ is @{term:def:stable-infinity-category/stable} if it has a @{term:def:preadditive/zero-object}, every morphism of $\mcc$ admits a @{term:def:kernel-cokernel} and a @{term:def:kernel-cokernel/cokernel}, and a triangle in $\mcc$ is @{term:def:exact-complex/exact} if and only if it is coexact [@Lur09, Def. 2.9].
-The @{term:def:model-category/homotopy-category} of a stable $\infty$-category is triangulated [@Lur09, Thm. 3.11], a stable $\infty$-category admits all finite limits and @{term:def:limit/colimits}&#32;[@Lur09, Prop. 4.4], and on it the suspension and loop (@def:based-loop) functors of @def:loops-suspension are mutually inverse @{term:def:equivalence-of-objects/equivalences}&#32;[@Lur09, §3, paragraph before Rmk. 3.3].
-The hypothesis of the first is weaker than stability: it asks that $\mcc$ be pointed, admit cokernels, and have the suspension an equivalence.
-That hypothesis holds for every stable $\mcc$, and is in fact equivalent to stability, by [@Lur09, Rmk. 3.12].
+Here all universal properties are homotopy coherent. A zero object $0$ is both initial and terminal, so every mapping space to or from it is contractible. For $f:X\to Y$, its fiber is the pullback $X\times_Y0$, and its cofiber is the pushout $Y\amalg_X0$. In particular the fiber represents
+$$
+T\longmapsto\operatorname{Map}(T,X)
+ \times^h_{\operatorname{Map}(T,Y)}*.
+$$
+These are not ordinary kernels and cokernels in the homotopy category.
+
+A triangle is a coherent square with vertices $X,Y,0,Z$ and maps $X\to Y\to Z$, including the nullhomotopy of the composite. It is *exact* when that square is a pullback and *coexact* when it is a pushout. An $\infty$-category is @{term:def:stable-infinity-category/stable} when it has a zero object, every morphism has a fiber and cofiber, and these two classes of triangles coincide [@Lur09, Defs. 2.1, 2.4, 2.6, 2.9 and Rmk. 2.5, pp. 3–5].
+
+Its homotopy category is triangulated, it admits finite limits and colimits, and suspension and loops are inverse equivalences [@Lur09, Thm. 3.11 and Prop. 4.4]. The equivalent suspension criterion requires a pointed category with the indicated cofibers and suspension an equivalence [@Lur09, Rmk. 3.12].
 :::
 
 For a pointed $\infty$-category $\mcc$ admitting the relevant finite limits and colimits, @sec-adjunctions gives
@@ -173,11 +207,12 @@ $$
 $$
 A pointed $\mcc$ is stable if and only if it admits finite limits and colimits and a square in $\mcc$ is a pushout if and only if it is a pullback [@Lur09, Prop. 4.4].
 
-::: {.definition #def:prespectrum title="Prespectrum and spectrum objects" defines="prespectrum object; $E_n$; structure map; $\sigma_n$; $\eps_n$; spectrum object; $\mathrm{Sp}(\mcc)$; structure-maps|structure maps; spectrum-objects|spectrum objects"}
+::: {.definition #def:prespectrum title="Prespectrum objects" defines="prespectrum object; plural|prespectrum objects; initial|Prespectrum objects; e-n|$E_n$; structure map; sigma-n|$\sigma_n$; eps-n|$\eps_n$; psp-mcc|$\mathrm{PSp}(\mcc)$; structure-maps|structure maps; spectrum-objects|spectrum objects"}
 
 Let $\mcc$ be an $\infty$-category.
-A @{term:def:prespectrum} of $\mcc$ is a functor $X\colon\mathrm N(\mathbf Z\times\mathbf Z)\to\mcc$ whose value $X(i,j)$ is a @{term:def:preadditive/zero-object} of $\mcc$ whenever $i\neq j$; write $E_n=X(n,n)$ [@Lur09, Def. 8.1, Rmk. 8.3].
-The square of $X$ on the corners $(n,n)$, $(n,n+1)$, $(n+1,n)$, $(n+1,n+1)$ is
+A @term:def:prespectrum of $\mcc$ is a functor $X\colon\mathrm N(\mathbf Z\times\mathbf Z)\to\mcc$ whose value $X(i,j)$ is a zero object (@def:stable-infinity-category) of $\mcc$ whenever $i\neq j$; write $E_n=X(n,n)$ [@Lur09, Def. 8.1, Rmk. 8.3].
+@term:def:prespectrum/initial form the full subcategory $\mathrm{PSp}(\mcc)$ of $\operatorname{Fun}(\mathrm N(\mathbf Z\times\mathbf Z),\mcc)$.
+For each $n\in\mathbf Z$, the coherent square of $X$ on the corners $(n,n)$, $(n,n+1)$, $(n+1,n)$, $(n+1,n+1)$ is
 
 \begin{tikzcd}
 E_n
@@ -189,37 +224,105 @@ E_n
 0 \arrow[r] & E_{n+1}
 \end{tikzcd}
 
-By @def:loops-suspension the @{term:def:pullback-square/pushout} of the span $0\from E_n\to0$ is $\Sigma E_n$, and the @{term:def:pullback-square} of the cospan $0\to E_{n+1}\from0$ is $\Omega E_{n+1}$, so the square determines the @{term:def:prespectrum/structure-maps}
+If the loop object $\Omega E_{n+1}$ exists, the universal property of the pullback (@def:loops-suspension) determines the structure map
 $$
-\sigma_n\colon\Sigma E_n\too E_{n+1},
-\qquad
-\eps_n\colon E_n\too\Omega E_{n+1},
+\eps_n\colon E_n\too\Omega E_{n+1}.
 $$
-which correspond to one another under $\Sigma\dashv\Omega$.
-The prespectrum is a @{term:def:prespectrum/spectrum-object} when every $\eps_n$ is an @{term:def:equivalence-of-objects}; the @{term:def:prespectrum/spectrum-objects} span a @{term:def:subcategory} $\mathrm{Sp}(\mcc)\iscontainedin\mathrm{PSp}(\mcc)$ [@Lur09, Def. 8.4].
+If the pushout of $0\from E_n\to0$ exists, its universal property also gives the structure map
+$$
+\sigma_n\colon\Sigma E_n\too E_{n+1}.
+$$
+:::
+
+::: {.definition #def:spectrum-object title="Spectrum objects" defines="spectrum object; plural|spectrum objects; initial|Spectrum objects; sp-mcc|$\mathrm{Sp}(\mcc)$"}
+
+A @term:def:prespectrum in a pointed $\infty$-category is a @term:def:spectrum-object if every adjacent square of @def:prespectrum is a pullback. @term:def:spectrum-object/initial span a @{term:def:subcategory} $\mathrm{Sp}(\mcc)\iscontainedin\mathrm{PSp}(\mcc)$ [@Lur09, Def. 8.4].
+:::
+
+::: {.proposition #prop:spectrum-loop-criterion title="Structure maps of spectra"}
+
+In a pointed $\infty$-category with finite limits a @term:def:prespectrum is a @term:def:spectrum-object precisely when every $\eps_n$ is an @{term:def:equivalence-of-objects}. When the category also admits the suspension functor, the structure maps correspond under $\Sigma\dashv\Omega$.
+:::
+
+::: {.proof}
+Finite limits supply each $\Omega E_{n+1}$. The pullback universal property says that the defining square is a pullback precisely when the induced map into its pullback is an equivalence. The adjunction identifies the two structure maps because both are induced by the same coherent square [@Lur09, Rmk. 8.3].
+:::
+
+::: {.example #ex:finite-limits-without-suspensions title="Finite limits do not imply the existence of suspensions"}
+
+Let $\mathcal F$ be the full $\infty$-subcategory of spaces consisting of $\pi$-finite spaces: those with finitely many components, finite homotopy groups at each basepoint, and vanishing homotopy groups above some finite degree. It contains the terminal space and is closed under homotopy pullbacks. Indeed, the long exact homotopy sequence of a homotopy fiber of a map between such spaces gives finite homotopy groups, vanishing in sufficiently high degrees, and finitely many components (the components of the fiber over a component of the source form an orbit of the finite fundamental group of the target). Applying the same sequence to the projection from a homotopy pullback proves the assertion. Thus $\mathcal F$ has finite limits. The category $\mathcal F_*$ of pointed objects is also pointed and has finite limits, computed on underlying spaces with the induced basepoint.
+
+Suppose that the pointed two-element discrete space $S^0$ has a reduced suspension $Y$ in $\mathcal F_*$. Its pushout universal property gives, for every $D\in\mathcal F_*$,
+$$
+\operatorname{Map}_*(Y,D)\simeq
+\Omega\operatorname{Map}_*(S^0,D)\simeq\Omega D.
+$$
+With $D=S^0$, the right side is contractible; the components of the left side are the pointed maps $\pi_0(Y)\to\pi_0(S^0)$. Consequently $Y$ is connected. Choose a prime $p$ not dividing the order of the finite group $\pi_1(Y)$ and take $D=K(\ZZ/p,1)$. The based homotopy classes of maps from the connected space $Y$ to $D$ are the homomorphisms $\pi_1(Y)\to\ZZ/p$ [@Hat02, Prop. 1B.9], of which there is only the trivial one by Lagrange's theorem. But $\pi_0(\Omega D)\cong\ZZ/p$, a contradiction. Thus $\Sigma S^0$ does not exist in $\mathcal F_*$, although its loop functor exists.
+:::
+
+::: {.definition #def:stabilization title="Stabilization" defines="stabilization; stab-mcc|$\mathrm{Stab}(\mcc)$"}
+
+For an $\infty$-category $\mcc$ with terminal object $1$, write $\mcc_*:=\mcc_{1/}$ for its category of pointed objects. The @term:def:stabilization of $\mcc$ is $\mathrm{Stab}(\mcc):=\mathrm{Sp}(\mcc_*)$ [@Lur09, Def. 8.4]. The functor $\Omega^\infty\colon\mathrm{Stab}(\mcc)\to\mcc$ evaluates a spectrum at $E_0$ and forgets the point.
+:::
+
+::: {.proposition #prop:stabilization-finite-limits title="Stability and the loop tower"}
+
+If $\mcc$ admits finite limits, $\mcc_*$ is pointed with finite limits, $\mathrm{Stab}(\mcc)$ is stable, and
+$$
+\mathrm{Stab}(\mcc)\simeq\varprojlim\qty{
+\cdots\xrightarrow{\Omega}\mcc_*\xrightarrow{\Omega}\mcc_*\xrightarrow{\Omega}\mcc_*
+}
+$$
+in the $\infty$-category of $\infty$-categories. If $\mcc$ is presentable, $\mathrm{Stab}(\mcc)$ is presentable and $\Omega^\infty$ admits a left adjoint $\Sigma^\infty\colon\mcc\to\mathrm{Stab}(\mcc)$.
+:::
+
+::: {.proof}
+The object $\operatorname{id}_1$ is initial in the undercategory $\mcc_*$ and terminal because $1$ is terminal in $\mcc$. Finite limits in $\mcc_*$ are computed in $\mcc$ with the induced point, by the limit universal property applied to the compatible maps from $1$. Now apply [@Lur09, Props. 8.14 and 8.27(3)] to $\mcc_*$. Presentability and the adjunction follow from [@Lur09, Prop. 15.4(1–2)].
+:::
+
+::: {.definition #def:reduced-excisive-functor title="Reduced excisive functors" defines="reduced excisive functor"}
+
+For $\infty$-categories $\mathcal A$ with finite colimits and $\mcc$, a @term:def:reduced-excisive-functor $F\colon\mathcal A\to\mcc$ sends the initial object of $\mathcal A$ to a terminal object of $\mcc$ and pushout squares to pullback squares. Write $\mathrm{Exc}(\mathcal A,\mcc)$ for the full subcategory spanned by these functors. This is the reduced convention of [@Lur09, Def. 10.1 and Warning 10.2].
+:::
+
+::: {.definition #def:category-of-spectra title="The category of spectra" defines="category of spectra; sp|$\mathrm{Sp}$"}
+
+The @term:def:category-of-spectra is the $\infty$-category $\mathrm{Sp}:=\mathrm{Sp}(\mcs_*)=\mathrm{Stab}(\mcs)$ [@Lur09, Def. 9.1].
+:::
+
+::: {.definition #def:sphere-spectrum title="The sphere spectrum" defines="sphere spectrum; s|$\mathbb S$"}
+
+Let $\Sigma^\infty\colon\mcs\to\mathrm{Sp}$ be the left adjoint to $\Omega^\infty$ given by @prop:stabilization-finite-limits. The @term:def:sphere-spectrum is $\mathbb S:=\Sigma^\infty(*)$ [@Lur09, before Cor. 15.6].
 :::
 
 ::: {.theorem #thm:stabilization-universal title="The universal property of the stabilization"}
 
-For an $\infty$-category $\mcc$ admitting finite limits, the stabilization $\mathrm{Stab}(\mcc)$ satisfies the following universal property [@Lur09, Prop. 10.12]: for every pointed $\infty$-category $\mathcal A$ admitting finite colimits, composition with the canonical functor $\mathrm{Stab}(\mcc)\to\mcc$ induces an equivalence
-\[
-\mathrm{Exc}(\mathcal A,\mathrm{Stab}(\mcc))\simeq\mathrm{Exc}(\mathcal A,\mcc),
-\]
-where $\mathrm{Exc}$ denotes the $\infty$-category of excisive functors.
-The $\infty$-category of spectra is $\mathrm{Sp}=\mathrm{Sp}(\mcs_{*})=\mathrm{Stab}(\mcs)$ [@Lur09, Def. 9.1], and it is freely generated under @{term:def:limit/colimits}, as a stable $\infty$-category, by the @{term:def:spheres} spectrum [@Lur09, Cor. 15.6].
+For an $\infty$-category $\mcc$ admitting finite limits and a pointed $\infty$-category $\mathcal A$ admitting finite colimits, composition with $\Omega^\infty$ induces an equivalence
+$$
+\mathrm{Exc}(\mathcal A,\mathrm{Stab}(\mcc))\simeq\mathrm{Exc}(\mathcal A,\mcc)
+$$
+of the reduced excisive functor categories of @def:reduced-excisive-functor [@Lur09, Prop. 10.12].
+Moreover, $\mathrm{Sp}=\mathrm{Stab}(\mcs)$ is stable and presentable. For every stable presentable $\infty$-category $\mathcal D$, evaluation at the @term:def:sphere-spectrum induces
+$$
+\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal D)\simeq\mathcal D
+$$
+where the left side is the $\infty$-category of colimit-preserving functors [@Lur09, Cor. 15.6]. In this sense the @term:def:sphere-spectrum freely generates $\mathrm{Sp}$ as a presentable stable $\infty$-category.
 :::
 
 ::: {.proof}
 
-$\mathrm{Stab}(\mcc)=\mathrm{Sp}(\mcc_{*})$ is [@Lur09, Def. 8.4].
-$\mathrm{Sp}=\mathrm{Sp}(\mcs_*)=\mathrm{Stab}(\mcs)$ follows directly by applying [@Lur09, Def. 8.4] to $\mcs$ and using [@Lur09, Def. 9.1]. **No equivalence $\mcs_*\simeq\mcs$ is used:** $\mcs_*$ has a zero object, while $\mcs$ has distinct initial and @{term:def:initial-terminal/terminal-objects} $\varnothing$ and $*$. The trivial-fibration statement of [@Lur09, Rem. 8.5] applies only when its input $\infty$-category is already pointed.
-The displayed equivalence of excisive-functor $\infty$-categories is exactly [@Lur09, Prop. 10.12], with its hypotheses: the source $\mathcal A$ is pointed with finite colimits, and the target $\mcc$ has finite limits.
-@{term:def:free-module/initial-free} generation by the sphere spectrum is [@Lur09, Cor. 15.6]: @{term:def:dualizable-object/evaluation} on the sphere spectrum induces $\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal{D})\simeq\mathcal{D}$ for stable presentable $\mathcal{D}$.
+$\mathrm{Sp}=\mathrm{Sp}(\mcs_*)=\mathrm{Stab}(\mcs)$ follows directly by applying [@Lur09, Def. 8.4] to $\mcs$ and using [@Lur09, Def. 9.1]. $\mcs_*$ and $\mcs$ are inequivalent: the former has a zero object, while the latter has distinct initial and @{term:def:initial-terminal/terminal-objects} $\varnothing$ and $*$. The trivial-fibration statement of [@Lur09, Rem. 8.5] applies only when its input $\infty$-category is already pointed.
+The first equivalence is [@Lur09, Prop. 10.12] with the convention of Definition 10.1. The category of spaces is presentable, so @prop:stabilization-finite-limits gives stability and presentability of $\mathrm{Sp}$ (see also [@Lur09, Prop. 9.2(1)]). For the second equivalence, composition with $\Sigma^\infty$ gives $\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal D)\simeq\operatorname{Pr}^{\mathrm L}(\mcs,\mathcal D)$ by [@Lur09, Cor. 15.5]. Evaluation at the terminal space gives an equivalence of the latter category with $\mathcal D$ by the universal property of spaces as the free presentable $\infty$-category on a point [@Lur09, Cor. 15.6, proof]. The composite evaluates at $\mathbb S$.
+:::
+
+::: {.example #ex:reduced-excision-necessary title="The reduction condition is essential"}
+
+If $\mathcal A$ is the terminal category and $\mcc=\mcs$, every functor from $\mathcal A$ carries pushouts to pullbacks. Without the reduction condition in @def:reduced-excisive-functor, the first equivalence of @thm:stabilization-universal would assert that $\Omega^\infty\colon\mathrm{Sp}\to\mcs$ is an equivalence. But the empty space cannot belong to its essential image, since each zeroth space admits a point.
 :::
 
 ::: {.theorem #thm:derived-category-heart title="The derived $\infty$-category"}
 
-Let $\mca$ be an @{term:def:abelian-category} with enough projectives (@def:module-subcategories).
+Let $\mca$ be an abelian category (@def:abelian-category) with enough projectives (@def:module-subcategories).
 Then $\mcd^{-}(\mca)$ is a stable $\infty$-category, the subcategories of complexes with vanishing @{term:def:homology/homology} in negative and in positive @{term:def:graded-object/degrees} determine a $t$-structure on it, and its heart is equivalent to the nerve of $\mca$ [@Lur09, Prop. 13.10].
 :::
 
@@ -228,18 +331,26 @@ Then $\mcd^{-}(\mca)$ is a stable $\infty$-category, the subcategories of comple
 The three clauses are the three numbered parts of [@Lur09, Prop. 13.10]: stability, the $t$-structure given by the vanishing conditions on homology in negative and positive degrees, and the identification of the heart with the nerve of $\mca$.
 :::
 
-Taking $\mca=A\text{-}\mathbf{Mod}$ places the complexes of @def:poincare-complex in the stable $\infty$-category $\mcd^{-}(A\text{-}\mathbf{Mod})$, whose heart is $A\text{-}\mathbf{Mod}$, and the @{term:def:ring-with-involution/duality-functor} of @def:ring-with-involution extends to complexes by @def:n-dual-complex.
+::: {.proposition #prop:perfect-derived-duality title="The duality lives on perfect complexes"}
+For a ring $A$ with involution, the bounded finite-projective complexes of @def:poincare-complex define the perfect derived category $\operatorname{Perf}(A)$. The signed dual $D(C)=C^{0-*}$ gives an exact contravariant equivalence on this category, with signed bidual evaluation an equivalence. This assertion is about the perfect subcategory, not an involutive endofunctor of all $\mcd^{-}(A\text{-}\mathbf{Mod})$.
+:::
+
+::: {.proof}
+The dual of a finite projective module is finite projective: exhibit it as a direct summand of a finite free module and dualize the splitting. A quasi-isomorphism between bounded projective complexes is a chain homotopy equivalence by @prop:projective-quasi-isomorphism-homotopy, and dualizing preserves a chain homotopy inverse. Thus this chain dual descends to the perfect derived category. Its bidual evaluation is an isomorphism degreewise by @def:ring-with-involution; the sign $(-1)^r$ in degree $r$ makes it commute with the double-dual differential. Duality takes cone triangles to the reversed cone triangles, with the usual shifts, so is exact as a functor to the opposite stable category.
+
+The unrestricted assertions fail even over $\ZZ$. The ordinary dual of $\ZZ/2$ is zero, whereas dualizing its two-term free resolution gives nonzero $\operatorname{Ext}^1_{\ZZ}(\ZZ/2,\ZZ)=\ZZ/2$. Hence termwise duality does not preserve arbitrary quasi-isomorphisms. Even derived duality changes boundedness: in cohomological grading let $C^i=\ZZ$ for all $i\leq0$, zero for $i>0$, and all differentials zero. It is bounded above and projective, so its derived dual is represented by its ordinary Hom complex, with $\ZZ$ in every degree $i\geq0$. That is not bounded above.
+:::
 
 ## Ring spectra and trace invariants {#sec-ring-spectra-trace}
 
-::: {.definition #def:ring-spectrum title="Ring spectra and their modules" defines="$B$-algebra; module spectrum; enveloping $B$-algebra; $A^{e}$; enveloping-b--algebra|enveloping $B$-algebra"}
+::: {.definition #def:ring-spectrum title="Ring spectra and their modules" defines="$B$-algebra; module spectrum; enveloping-b-algebra|enveloping $B$-algebra; a-e|$A^{e}$; enveloping-b--algebra|enveloping $B$-algebra"}
 
 Let $B$ be a @{term:def:operation-axioms/commutative} $S$-algebra.
-A @{term:def:ring-spectrum} is a @{term:def:semigroup-monoid/monoid} in the @{term:def:braided-symmetric/symmetric-monoidal-category} of $B$-modules under $\wedge_B$, and a @{term:def:ring-spectrum/module-spectrum} over it is a module for that monoid [@EKMM07, Def. VII.1.1].
-The @{term:def:ring-spectrum/enveloping-b--algebra} of a $B$-algebra $A$ is $A^{e}=A\wedge_B A^{\opop}$.
+A *$B$-algebra* is a @{term:def:semigroup-monoid/monoid} in the @{term:def:braided-symmetric/symmetric-monoidal-category} of $B$-modules under $\wedge_B$, and a module spectrum over it is a module for that monoid [@EKMM07, Def. VII.1.1].
+The *enveloping $B$-algebra* of a $B$-algebra $A$ is $A^{e}=A\wedge_B A^{\opop}$.
 :::
 
-::: {.definition #def:thh title="Topological Hochschild homology" defines="topological Hochschild homology; $THH^{B}(A;M)$"}
+::: {.definition #def:thh title="Topological Hochschild homology" defines="topological Hochschild homology; thh-b-a|$THH^{B}(A; m|M)$"}
 
 For a $B$-algebra $A$ and an $(A,A)$-bimodule $M$, the @{term:def:thh} of $A$ with coefficients in $M$ is the derived smash product
 $$
@@ -247,26 +358,137 @@ THH^{B}(A;M)=M\wedge_{A^{e}}A
 $$
 [@EKMM07, Def. IX.1.1].
 When $B$ is a discrete @{term:def:operation-axioms/commutative} ring and $A$ is a $B$-algebra that is flat as a $B$-module, $\pi_n THH^{B}(A;M)\cong HH^{B}_n(A;M)$ [@EKMM07, Thm. IX.1.7].
-The simplicial construction of $THH^{B}(A)$ is cyclic, and $THH^{B}(A)$ is an $S^{1}$-equivariant $B$-module [@EKMM07, Rem. IX.3.9].
+For the regular coefficient write $THH^B(A)=THH^B(A;A)$. Its cyclic bar construction gives the usual $S^1$-action [@EKMM07, §IX.2 and Remark IX.3.9]. Arbitrary bimodule coefficients give a simplicial bar construction, without a coefficient-natural extension of this cyclic action. Additional cyclic coefficient structure, if supplied, is part of a different functor.
+:::
+
+::: {.proposition #prop:thh-coefficients-no-natural-circle title="The usual circle action is not natural in all coefficient maps"}
+There is no circle action on $M\mapsto THH^{Hk}(HD;HM)$, natural in all $D$-bimodule maps, agreeing with the usual action at $M=D$, for $k=\mathbb Q$ and $D=k[t]$.
+:::
+
+::: {.proof}
+The flat discrete comparison [@EKMM07, Theorem IX.1.7] identifies the homotopy groups with $HH_*^k(D;M)$. The circle's degree-one operator at the regular coefficient is Connes' operator
+$B:HH_0(D)=D\to HH_1(D)=\Omega^1_{D/k}$, $a\mapsto da$, up to orientation sign (Loday, *Cyclic Homology*, second edition, Propositions 2.3.3–2.3.4). In normalized Hochschild chains this is represented by $1\otimes a$, which maps to $da$; in particular $B(1)=0$ and $B(t)=\pm dt\ne0$. Multiplication by $t$ is a bimodule endomorphism of the regular coefficient. On $HH_0$ and $HH_1$ its induced map multiplies by $t$, since it acts on the coefficient factor of the chain complex. Naturality would imply $B(t)=tB(1)=0$, a contradiction. The usual action is functorial in algebra maps, not in arbitrary endomorphisms of the coefficient bimodule.
 :::
 
 Algebraic $K$-theory of a ring and of an exact category, and the groups $K_n(A)=\pi_nK(A)$, are those of [@Wei13].
 
-## Open statements {#sec-open-statements}
+## Stabilization, tensor-invertible forms, and algebraic boundaries {#sec-open-statements}
 
-A stabilization of $\mathbf{Lat}_R$ by an endofunctor $F_M$ of @def:hyperbolic-stabilization is asked to do two things at once: to become invertible, so that it presents a stable category, and to move the @{term:def:witt-class}, so that it shifts an invariant.
-@thm:invertible-summand shows that on $\mathbf{Lat}_R$ these two demands are incompatible: an $M$ with $[M]\neq0$ has $b_M\neq0$ and so $F_M$ is not an equivalence, while an $M$ for which $F_M$ is an equivalence has $[M]=0$ and induces the identity on $W(R)$.
-
-::: {#qst:stable-infinity-category-of-lattices .question}
-Let $R$ be a Dedekind domain with $4\cdot1_R\neq0$ and let $S=F_{H(R)}$ be the @{term:def:hyperbolic-stabilization/hyperbolic-stabilization} of $\mathbf{Lat}_R$ (@def:hyperbolic-stabilization).
-Is there a pointed $\infty$-category $\mcc$, a functor $\iota\colon\mathbf{Lat}_R^{\simeq}\to\mcc^{\simeq}$, and an equivalence $\iota\circ S\simeq\Sigma\circ\iota$ with $\Sigma$ the suspension of @def:loops-suspension?
+::: {#prop:stable-infinity-category-of-lattices .proposition title="The literal stabilization equation"}
+Let $R$ be a Dedekind domain with $4\cdot1_R\ne0$ and let $S=F_{H(R)}$ on $\mathbf{Lat}_R^\simeq$. There exists a functor $\iota$ to the core of a stable infinity-category with $\iota S\simeq\Sigma\iota$. This equation alone requires no retention of lattices or isometries. Such a functor cannot be fully faithful on the unstabilized lattice groupoid.
 :::
 
-::: {#qst:invertible-lattice-nonzero-witt-class .question}
-Is there a symmetric monoidal structure on a category built from $\mathbf{Lat}_R$, other than the @{term:def:orthogonal-sum} of @def:orthogonal-sum, with an invertible object $M$ whose class in $W(R)$ is nonzero?
-@thm:invertible-summand answers this for $(\mathbf{Lat}_R,\perp,0)$ itself.
+::: {.proof}
+The constant functor at a zero object satisfies the equation, since suspension preserves zero. If $\iota$ were fully faithful, invertibility of suspension would make $S$ fully faithful: identify the mapping spaces using $\iota$, suspension, and $\iota S\simeq\Sigma\iota$. But $S$ sends the zero lattice, whose automorphism group is trivial, to $H(R)$, which has the nonidentity isometry $-\id$. The assumption on $R$ ensures $2\cdot1_R\ne0$.
 :::
 
-::: {#qst:discriminant-through-poincare-complexes .question}
-Does the discriminant construction of @sec-lattices-discriminant factor through the $\epsilon$-quadratic Poincaré complexes of @def:poincare-complex over $\bZ$, and through which functor?
+::: {#prop:invertible-lattice-nonzero-witt-class .proposition title="Tensor-invertible lattices with nonzero Witt class"}
+Tensor product of symmetric forms gives a symmetric monoidal structure on symmetric integral lattices over a Dedekind domain $R$, with unit $\langle1\rangle$. Its invertible objects are exactly the rank-one projective modules $P$ with a perfect pairing $P\otimes_RP\xrightarrow{\sim}R$. Every such form has nonzero Witt class and is its own tensor inverse. Over $\ZZ$, $\langle-1\rangle$ is an invertible object not isometric to the unit.
+:::
+
+::: {.proof}
+Tensor product of forms is @def:form-tensor; the module associator, unitors and symmetry preserve its product pairing. If $(P,b)\otimes(Q,c)\cong\langle1\rangle$, extension to the fraction field forces both ranks to equal one. At each maximal ideal the two Gram entries multiply to a unit, so each pairing is perfect. Conversely a perfect line pairing $\alpha:P^{\otimes2}\simeq R$ is an isometry from its tensor square to $\langle1\rangle$: in a local generator with Gram entry $a$, the tensor-square Gram entry is $a^2$ and $\alpha(e\otimes e)=a$. This equality is local and hence global.
+
+Rank modulo two descends to the Witt quotient, since a metabolic perfect form has twice the rank of its lagrangian after passage to the fraction field. A rank-one form therefore has nonzero Witt class. Over $\ZZ$, the form $\langle-1\rangle$ squares to $\langle1\rangle$ and is not isometric to it because changing an integral generator changes the Gram entry by a unit square.
+
+Equivalently, the perfect lines are pairs $(P,\alpha:P^{\otimes2}\simeq R)$, classified by $H^1_{\mathrm{fppf}}(\operatorname{Spec}R,\mu_2)$; the fppf Kummer sequence gives
+$$
+1\longrightarrow R^\times/(R^\times)^2
+\longrightarrow\operatorname{Pic}_{\otimes}(\mathbf{Lat}_R)
+\longrightarrow\operatorname{Pic}(R)[2]\longrightarrow1.
+$$
+Here $\operatorname{Pic}_{\otimes}$ means tensor-invertible isometry classes. This is the classification in the Stacks Project, Lemmas 59.28.3 and 59.28.5 [@stacks-03PK], and does not require $2$ invertible in $R$.
+:::
+
+Tensoring by a perfect line acts multiplicatively on the Witt ring; over $\ZZ$, tensoring by $\langle-1\rangle$ negates the signature. It sends zero to zero and is not additive translation by a nonzero Witt class.
+
+::: {#rmk:discriminant-through-poincare-complexes .remark title="The discriminant-boundary factorization"}
+On even symmetric integral lattices and their isometries, the full discriminant quadratic-form functor factors through the ordinary quadratic Poincare homotopy groupoid by @prop:even-discriminant-algebraic-boundary, with the coefficients and morphisms specified there. On odd symmetric lattices the canonical invariant is the bilinear linking form; @prop:odd-discriminant-refinement-obstruction disproves an isometry-natural choice of nonsingular quadratic refinement. A lattice with a chosen characteristic class includes additional data. The nonsymmetric descent obstruction is separate: a self-pairing on one dual quotient cannot be assumed to exist on arbitrary nonsymmetric forms. A lift retaining higher quadratic morphism coherences is a further question.
+:::
+
+::: {.proposition #prop:even-discriminant-algebraic-boundary title="The discriminant of an even lattice is its algebraic boundary"}
+Let $\mathcal E$ be the groupoid of finite-rank free abelian groups $L$ with even symmetric integral Gram form $B$ of nonzero determinant, and integral isometries. Its full discriminant-form functor factors as
+$$
+\mathcal E\xrightarrow{\partial}
+\mathcal P_{\QQ\text{-acyclic}}^{-1,+}(\ZZ)
+\xrightarrow{\mathrm{link}}\mathcal Q_{\mathrm{fin}}^\simeq.
+$$
+Here $\mathcal P$ is the following ordinary homotopy groupoid. Its objects are rationally acyclic two-term boundary complexes $K$ of finite free abelian groups in degrees $0,-1$, equipped with a Poincare quadratic class $\eta\in Q_{-1}(K,+1)$. A morphism is a chain-homotopy class $[f]$ of chain equivalences for which $f_\%\eta=\eta'$. The maps on $Q$-groups are invariant under chain homotopy [@Ran98, Definition 20.2 and the following discussion, printed pp. 209--211], so composition is well defined; a chain-homotopy inverse also preserves the class.
+
+The full quadratic class, represented by a cycle with all its quadratic components as in @def:poincare-complex, is retained. Morphism cochains witnessing equality of two such classes are not additional morphism data in this groupoid. In particular this statement does not assert a lift to the full infinity-core retaining those cochains and their higher homotopies, or to the groupoid of homotopy classes of Ranicki's pairs $(f,\chi)$ from Definition 20.4. The specified ordinary factorization retains the full finite quadratic linking form and all its isometries, rather than passing to Witt classes.
+:::
+
+::: {.proof}
+The intrinsic quadratic function is $x\mapsto B(x,x)/2\in\ZZ$. In Ranicki's form convention it determines the unique class
+$
+[\psi]\in\operatorname{Hom}(L,L^*)/
+\{\chi-\chi^*:\chi\in\operatorname{Hom}(L,L^*)\},
+\qquad \psi+\psi^*=B.
+$
+Existence follows by writing half the diagonal and one triangular half of the off-diagonal of $B$; uniqueness follows because every skew-symmetric integral matrix is $\chi-\chi^*$. The class, unlike such a triangular representative, is basis independent. See [@Ran98, Definition 20.1, printed p. 208](https://webhomes.maths.ed.ac.uk/~v1ranick/books/knot.pdf#page=241).
+
+Put $K=(L\xrightarrow{B}L^*)$ in degrees $0,-1$. In the quadratic chain model $W\otimes_{\ZZ[C_2]}(K\otimes K)$ of [@Ran98, Definition 20.2], a representative of its boundary class has $\Psi_0:L=K^{-1}\to K_0=L$ equal to the identity, its other component of index zero equal to zero, and $\Psi_1:L\to L^*$ equal to $-\psi$; the higher components vanish. The cycle equation is $B-\psi-\psi^*=0$. Its symmetrized index-zero duality is the identity on both terms, so it is Poincare. Since $B$ is rationally invertible, $K$ is rationally acyclic, and its only homology is the finite group $\operatorname{coker}B$.
+
+Replacing $\psi$ by $\psi+\chi-\chi^*$ changes this quadratic cycle by a boundary: take the degree-zero quadratic chain whose only nonzero component is the index-two map $-\chi:L\to L^*$. In the displayed quadratic chain model the differential on that component is $-\chi+\chi^*$, because interchange of the two degree-$(-1)$ factors has a minus sign. Thus the class $\eta_B=[\Psi]\in Q_{-1}(K,+1)$ is independent of every triangular or basis choice. For an integral isometry $f:L\to L'$, the canonical chain isomorphism is $(f,(f^{-1})^*)$. It preserves $\Psi_0$, and its transported representative of $\psi$ differs from $\psi'$ by $\chi-\chi^*$; the same calculation gives $f_\%\eta_B=\eta_{B'}$. These chain maps compose strictly. Consequently $B\mapsto(K,\eta_B)$ and $f\mapsto[(f,(f^{-1})^*)]$ define the asserted functor to the explicitly specified groupoid, without selecting any morphism coherence $\chi$.
+
+This is the algebraic boundary construction in [@Ran98, Proposition 20.21 and Definition 20.22, printed pp. 219--220](https://webhomes.maths.ed.ac.uk/~v1ranick/books/knot.pdf#page=252). Its linking identification is given by [@COP25, Definitions 7.24--7.25, 7.29 and 7.38, Proposition 7.41](https://www.maths.gla.ac.uk/~mpowell/Z2-Uniqueness.pdf#page=38).
+
+Identify $\operatorname{coker}B$ with $L^\#/L$ by $[x]\mapsto[B^{-1}x]$. In dual coordinates the output is
+$$
+b([x],[y])=x^{\mathsf T}B^{-1}y\bmod\ZZ,\qquad
+\nu([x])=\tfrac12x^{\mathsf T}B^{-1}x\bmod\ZZ .
+$$
+The quadratic refinement in the lattice convention is $q=2\nu\in\QQ/2\ZZ$, where doubling is the isomorphism $\QQ/\ZZ\to\QQ/2\ZZ$. Replacing $x$ by $x+Bz$ changes $q$ by $2z^{\mathsf T}x+z^{\mathsf T}Bz\in2\ZZ$. If $b([x],-)=0$, then $B^{-1}x\in L$, so the finite pairing is perfect. For an isometry $f:L\to L'$, the maps on the two terms are $f$ and $(f^{-1})^*$; the identity $B'f=(f^{-1})^*B$ proves that the induced linking isometry is the usual discriminant action. These maps preserve composition and orthogonal sum.
+
+The boundary object is essential. Rationalization already identifies $\langle2\rangle$ and $\langle8\rangle$, whereas their discriminant groups have orders two and eight. Nor is the functor defined on arbitrary isometric embeddings: the primitive inclusion $\langle2\rangle\to U$, $v\mapsto e+f$, sends $v/2$ outside $U^\#=U$.
+:::
+
+::: {.proposition #prop:odd-discriminant-refinement-obstruction title="No natural quadratic refinement on the odd domain"}
+There is no assignment to every odd nondegenerate symmetric integral lattice $L$ of a function $Q_L:A_L\to\QQ/\ZZ$ with polar form $b_L$ which is preserved by every lattice isometry.
+:::
+
+::: {.proof}
+Take $L=\langle1\rangle\perp U(2)\perp U(2)$, with unit vector $e_0$, hyperbolic bases $e_i,f_i$, and $(e_i,f_i)=2$. The discriminant is $(\ZZ/2)^4$. Put $a=[e_1/2]$, $c=[e_2/2]$; they are independent and $b(a,c)=0$.
+
+For $u=e_1,e_2,e_1+e_2$ the vector $r=2e_0+u$ has square four and pairs evenly with $L$. Thus $s_r(v)=v-(v,r)r/2$ is an integral reflection. Its discriminant action is $x\mapsto x+B(x,t)t$, where $t=[u/2]$ and $B$ identifies the values $0,1/2$ of $b$ with $\mathbf F_2$. Choose $x$ with $B(x,t)=1$. Invariance under this reflection forces $Q_L(t)=1/2$. Applied to $a,c,a+c$, this contradicts
+$Q_L(a+c)=Q_L(a)+Q_L(c)+b(a,c)=0$.
+
+The canonical replacement is the entire characteristic-refinement torsor. For
+$$
+C(L)=\{w\in L^\#:(w,z)\equiv z^2\pmod{2\ZZ}\ \text{for all }z\in L\},
+$$
+put $Q_w([x])=(x^2-(w,x))/2\bmod\ZZ$. The characteristic condition makes this independent of the representative of $[x]$; its polar form is $b_L$. The difference for $w$ and $w+2v$ is $-b_L([v],-)$. Since the pairing is perfect,
+$C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [@DM05, Theorem 2.10 and Corollary 2.11](https://arxiv.org/pdf/math/0301040#page=7). A chosen characteristic class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
+:::
+
+::: {.proposition #prop:stable-realization-of-hyperbolic-localization title="The stabilized lattice core is not a full stable core"}
+For $R=\ZZ$, the sequential homotopy colimit of lattice isometry groupoids under $L\mapsto L\perp U$ does not embed as a full sub-groupoid of the core of any stable infinity-category. This already fails on even nondegenerate lattices and does not require compatibility with suspension.
+:::
+
+::: {.proof}
+The homotopy category of a stable infinity-category is additive [@Lur09, Lemma 3.6]. Hence the components of the self-equivalence space of an object are $E^\times$ for the ring $E$ of its endomorphisms in the homotopy category. A nontrivial centerless such group forces $\operatorname{char}E=2$, because the central unit $-1$ must be $1$. For any subset $T\subset E^\times$, its group centralizer is the unit group of the unital subring $E_T$ commuting with $T$.
+
+A characteristic-two unital ring containing a unit $c$ of order five must have a unit of order three: its unital subring $\mathbf F_2[c]$ is a quotient of
+$\mathbf F_2[t]/(t^5-1)=\mathbf F_2\times\mathbf F_{16}$, and $c\ne1$ forces the $\mathbf F_{16}$ factor to survive. Its multiplicative group contains an element of order fifteen.
+
+Now take the positive even root lattice
+$A_4=\{(x_0,\ldots,x_4)\in\ZZ^5:\sum x_i=0\}$.
+Its automorphism group in the sequential colimit is
+$$
+G=\varinjlim_n\Orth(A_4\perp U^{\perp n}),\qquad g\longmapsto g\perp1.
+$$
+Filtered colimits of spaces commute with finite limits, hence with based loop spaces ([Kerodon, Theorem 9.1.5.1](https://kerodon.net/tag/05XR)); the inclusions here are injective. Realize $G$ on $A_4\perp\bigperp_{i\ge1}U_i$, with each element fixing a tail. Let $K$ be the analogous stabilized orthogonal group of the hyperbolic complement, acting trivially on $A_4$.
+
+Both $G$ and $K$ are centerless. For a central element, exchange the finitely many planes on which it is supported with disjoint tail planes. Centrality forces it to fix the entire hyperbolic complement. For $G$, its remaining restriction to $A_4$ must commute with every integral transvection
+$$
+t_a(e)=e,\qquad t_a(f)=f+a-\frac{a^2}{2}e,\qquad
+t_a(x)=x-(a,x)e\quad(x,a\in A_4).
+$$
+These preserve pairings and have inverse $t_{-a}$. Evaluating commutation at $f$ forces it to fix every $a\in A_4$. For $K$ the disjoint-support argument already gives identity.
+
+The sublattice fixed by $K$ is precisely $A_4$, since sign change on each individual $U_i$ belongs to $K$. Thus an element centralizing $K$ preserves $A_4$ and its complement, and on the latter lies in $Z(K)=1$. Therefore $C_G(K)=\Orth(A_4)$.
+
+Let $c$ cyclically permute the five coordinates of $A_4$. The group $C_{\Orth(A_4)}(c)$ contains an element of order five and no element of order three. Indeed it acts freely on the twenty roots $e_i-e_j$: the five translates of any one root under $c$ span $A_4\otimes\QQ$, as they are the edges of a connected five-cycle. An element centralizing $c$ and fixing one root therefore fixes a rational basis. Its centralizer order consequently divides twenty.
+
+If $G=E^\times$ for an object in a stable category, $E$ has characteristic two, and the subring centralizing $K\cup\{c\}$ would have unit group $C_{\Orth(A_4)}(c)$. That group contains an element of order five and none of order three, contradicting the ring calculation. A full core embedding is therefore impossible.
 :::

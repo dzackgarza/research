@@ -6,7 +6,7 @@ part of the data. A fibration with a section is called Jacobian.
 ::: {.proposition #prop:halphen-surface-fibres title="Fibres of Halphen surfaces"}
 
 A relatively minimal @{term:def:halphen-surface-index} $V$ is a **Halphen surface of index (@def:index) $n$** if the class of its fibre is $-nK_V$.
-Every relatively minimal @{term:def:halphen-surface-index} is a Halphen surface of some index $n$.
+Every relatively minimal rational elliptic surface is a Halphen surface of some index $n$.
 
 1. A Halphen surface of index $1$ is a Jacobian @{term:def:halphen-surface-index}: its fibration has no @{term:def:multiple-fibre/multiple-fibres}, equivalently it has a section.
 
@@ -43,23 +43,21 @@ Table (VI.2.1)].
 
 | Fibre | Monodromy representative | Reducible-fibre diagram |
 | --- | --- | --- |
-| $I_0$ | $\left(\begin{smallmatrix}1&0\\0&1\end{smallmatrix}\right)$ | smooth elliptic curve |
-| $I_n$, $n\geq1$ | $\left(\begin{smallmatrix}1&n\\0&1\end{smallmatrix}\right)$ | $\widetilde A_{n-1}$ for $n\geq2$ |
-| $II$ | $\left(\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}\right)$ | cuspidal irreducible curve |
-| $III$ | $\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ | $\widetilde A_1$ |
-| $IV$ | $\left(\begin{smallmatrix}0&1\\-1&-1\end{smallmatrix}\right)$ | $\widetilde A_2$ |
-| $I_n^*$, $n\geq0$ | $\left(\begin{smallmatrix}-1&-n\\0&-1\end{smallmatrix}\right)$ | $\widetilde D_{n+4}$ |
-| $IV^*$ | $\left(\begin{smallmatrix}-1&-1\\1&0\end{smallmatrix}\right)$ | $\widetilde E_6$ |
-| $III^*$ | $\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$ | $\widetilde E_7$ |
-| $II^*$ | $\left(\begin{smallmatrix}0&-1\\1&1\end{smallmatrix}\right)$ | $\widetilde E_8$ |
+| $I_0$ | $\qty{\begin{smallmatrix}1&0\\0&1\end{smallmatrix}}$ | smooth elliptic curve |
+| $I_n$, $n\geq1$ | $\qty{\begin{smallmatrix}1&n\\0&1\end{smallmatrix}}$ | $\widetilde A_{n-1}$ for $n\geq2$ |
+| $II$ | $\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$ | cuspidal irreducible curve |
+| $III$ | $\qty{\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}}$ | $\widetilde A_1$ |
+| $IV$ | $\qty{\begin{smallmatrix}0&1\\-1&-1\end{smallmatrix}}$ | $\widetilde A_2$ |
+| $I_n^*$, $n\geq0$ | $\qty{\begin{smallmatrix}-1&-n\\0&-1\end{smallmatrix}}$ | $\widetilde D_{n+4}$ |
+| $IV^*$ | $\qty{\begin{smallmatrix}-1&-1\\1&0\end{smallmatrix}}$ | $\widetilde E_6$ |
+| $III^*$ | $\qty{\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}}$ | $\widetilde E_7$ |
+| $II^*$ | $\qty{\begin{smallmatrix}0&-1\\1&1\end{smallmatrix}}$ | $\widetilde E_8$ |
 
 The $I_1$ fibre is an irreducible nodal curve; $I_n$ for $n\geq2$ is a
 cycle of $n$ rational curves, with $I_2$ having two intersection points.
 The $III$ fibre has two tangent components and the $IV$ fibre has three
 components meeting at one point [@Mir89, Lecture II, Table (II.3.1)].
-Changing the homology basis conjugates every displayed matrix. In
-particular, the matrices are representatives, not canonical matrices
-attached to the fibre.
+Changing the homology basis conjugates every displayed matrix.
 
 ::: {.question #qst:genus-one-monodromy-types title="How does the genus-one degeneration classification read directly from $M\in\mathrm{SL}_2(\ZZ)$?"}
 Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a base change $t=u^e$ making $M^e$ unipotent, what is the @{term:def:nilpotency-index} of $N=\log(M^e)$? Within each resulting type, which powers of the modular generators $S$, $ST$, or $T$, with which central sign, represent the integral conjugacy class of the original $M$?
@@ -72,7 +70,7 @@ S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
 T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
 R=ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix}.
 $$
-Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\left(\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}\right)$. Substitution in the Kodaira table gives the following representatives on the first homology of the elliptic fibre. For comparison, in a Kulikov degeneration of K3 surfaces the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
+Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first homology of the elliptic fibre. For comparison, in a Kulikov degeneration of K3 surfaces the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
 
 | Nilpotency index of $N$ | Representative of $M$ | Kodaira fibre, in the same order |
 | --- | --- | --- |
@@ -87,7 +85,7 @@ For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nil
 
 ::: {.proposition #prop:terminal-coble-halphen-blowup title="Terminal Coble surfaces as blowups of Halphen surfaces"}
 
-Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type).
+Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type).
 Then $V$ is isomorphic to one of the following:
 
 1. the blowup of a Halphen surface of @{term:def:index} $1$ at singular points of two simple reduced fibres;
@@ -100,10 +98,10 @@ In case 2 the fibre is of type $\tilde A_k$ with $k\leq8$, and in case 1 the two
 
 ::: {.proposition #prop:coble-sextic-halphen-pencil title="The Halphen pencil of a Coble sextic"}
 
-Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the irreducible plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
+Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the irreducible plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
 Choose $9$ of the $10$ double points of $W$.
 Then a plane cubic $V(F_3)$ passes through them, and the pencil $V(\lambda F_6 + \mu F_3^2)$ is a Halphen pencil of @{term:def:index} $2$.
-The @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of its @{term:def:base-point-linear-system/base-points} is a Halphen surface of index $2$, and $V$ is the blowup of a singular point of an irreducible simple fibre of this pencil.
+The minimal resolution (@def:minimal-resolution-of-surface-singularity) of its base points (@def:base-point-linear-system) is a Halphen surface of index $2$, and $V$ is the blowup of a singular point of an irreducible simple fibre of this pencil.
 
 Let $F$ be a reducible simple fibre of the pencil.
 The blowup of a singular point of $F$ is a non-terminal @{term:def:coble-surface} of K3 type with $n = 1$, whose anti-bicanonical curve is the @{term:def:strict-transform/proper-transform} of $F$.
@@ -113,7 +111,7 @@ The blowup of the singular points of this curve is a @{term:def:terminal-coble-s
 ::: {.proposition #prop:terminal-coble-deformations title="Deformations of terminal Coble surfaces"}
 
 Let $k$ be the base field, of characteristic $p\neq2$.
-Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
+Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
 Then
 $$
 h^i(\Theta_{V/k}) = \begin{cases} 10 + 2n & i = 1, \\ 0 & \text{otherwise} \end{cases}

@@ -4,11 +4,11 @@ Let $(W,S)$ be a @{term:def:coxeter-group/coxeter-system} with $S$ finite, prese
 
 ## The canonical form {#sec-coxeter-form}
 
-::: {.definition #def:coxeter-form title="The form of a Coxeter system" defines="canonical form; $G$; Coxeter graph; $\sigma_s$"}
+::: {.definition #def:coxeter-form title="The form of a Coxeter system" defines="canonical form; g|$G$; Coxeter graph; sigma-s|$\sigma_s$"}
 
 The @{term:def:coxeter-form} of $(W,S)$ is the symmetric bilinear form on $V$ with
 $$
-b(\alpha_s,\alpha_t)=2\cos\!\left(\frac{\pi}{m(s,t)}\right),
+b(\alpha_s,\alpha_t)=2\cos\!\qty{\frac{\pi}{m(s,t)}},
 $$
 read as $-2$ when $s=t$ and as $2$ when $m(s,t)=\infty$.
 Its Gram matrix in the @{term:def:based-module} $\{\alpha_s\}$ is $G$ with $G_{st}=2\cos(\pi/m(s,t))$, so the diagonal entries are $-2$ and the off-diagonal entries are nonnegative.
@@ -16,7 +16,7 @@ Its Gram matrix in the @{term:def:based-module} $\{\alpha_s\}$ is $G$ with $G_{s
 The source [@Hum90, §5.3] uses $B(\alpha_s,\alpha_t)=-\cos(\pi/m(s,t))$, so $B(\alpha_s,\alpha_s)=1$ and $b=-2B$.
 Every definiteness statement quoted from that source is therefore read here with the sign reversed, in the convention of @def:definiteness.
 
-The data are those of a @{term:def:coxeter-form/coxeter-graph}: a finite undirected graph on $S$ whose edges are labelled by integers at least $3$ or by $\infty$, with $m(s,t)=2$ for distinct vertices joined by no edge and $m(s,s)=1$ [@Hum90, §2.3].
+The data are those of a *Coxeter graph*: a finite undirected graph on $S$ whose edges are labelled by integers at least $3$ or by $\infty$, with $m(s,t)=2$ for distinct vertices joined by no edge and $m(s,s)=1$ [@Hum90, §2.3].
 
 For each $s$ the reflection
 $$
@@ -44,7 +44,7 @@ So $A_{ij}=-b(\alpha_i,\alpha_j)=-G_{ij}$, which is the displayed identity, and 
 
 Let $(W,S)$ be irreducible, so that its @{term:def:coxeter-diagram/coxeter-graph} is connected, and write $n=|S|$.
 
-$W$ is finite if and only if $b$ is @{term:def:definiteness/negative-definite}, and in that case $W$ is a finite @{term:def:reflection-group}&#32;[@Hum90, §6.4].
+$W$ is finite if and only if $b$ is @{term:def:definiteness/negative-definite}, and in that case $W$ is a finite reflection group (@def:reflection-group) [@Hum90, §6.4].
 Such a system is spherical (elliptic), in the sense of @def:coxeter-system-type.
 
 If $b$ is negative semidefinite and degenerate, its @{term:def:two-witnesses} has rank exactly $1$ [@Hum90, §2.6], so the @{term:def:signature} is $(0,n-1,1)$ and $b$ is parabolic in the sense of @def:definiteness.
@@ -75,7 +75,6 @@ The action of $W$ on the affine hyperplane $\{f\in V^{*}\mid f(\delta)=1\}$ is f
 
 This is [@Hum90, §2.6] for the radical and [@Hum90, §6.5] for the affine realization.
 
-Two of the clauses follow from @def:polarization and @def:signature rather than from the citation.
 Since $b$ is negative semidefinite with radical of rank $1$, the quotient $V/\radic(V)$ carries a well-defined form, which is nondegenerate and still negative semidefinite, hence @{term:def:definiteness/negative-definite}, of dimension $n-1$.
 Every simple reflection $\sigma_s$ fixes every $x\in\radic(V)$ because $b(x,\alpha_s)=0$ in the reflection formula of @def:coxeter-form. Since the simple reflections generate the action of $W$, the entire radical is fixed pointwise.
 :::
@@ -87,9 +86,7 @@ $$
 C=\{\lambda\in V\mid b(\lambda,\alpha_s)<0\ \text{for all}\ s\in S\}.
 $$
 
-Two conditions on $(W,S)$ are used below, and they cut out different classes.
-
-- *The signature (@def:signature) condition.* The form $b$ is hyperbolic, equivalently of @{term:def:definiteness/lorentzian-signature}, when its signature is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a lattice is called hyperbolic.
+- *The signature (@def:signature) condition.* The form $b$ is hyperbolic, equivalently of Lorentzian signature, when its signature is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a lattice is called hyperbolic.
   The term @{term:def:hyperbolic-coxeter/lorentzian} for a form with exactly one positive square is the usage of [@CS10, Ch. 27].
 
 - *The condition of [@Hum90, §6.8].* The system $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} when $b$ has signature $(1,n-1,0)$ and, in addition, $b(\lambda,\lambda)>0$ for every $\lambda\in C$.
@@ -103,7 +100,7 @@ The condition on $C$ is a further restriction, and the two classes differ: @{ter
 
 ::: {.proposition #prop:hyperbolic-covolume title="Covolume"}
 
-Give the homogeneous space $O(V,b)/W$ the measure induced by the Haar measure of the @{term:def:real-lie-group} $O(V,b)$.
+Assume that $(W,S)$ is irreducible and $b$ is nondegenerate. Give the homogeneous space $O(V,b)/W$ the measure induced by the Haar measure of the @{term:def:real-lie-group} $O(V,b)$.
 That measure is finite exactly when $b$ is @{term:def:definiteness/negative-definite}, in which case $W$ is finite, or when $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} in the sense of @def:hyperbolic-coxeter, the condition on the @{term:def:closed-cone/cone} $C$ included [@Hum90, §6.8].
 
 When $b$ has @{term:def:signature} $(1,n-1,0)$, one component of $\{\lambda\in V\mid b(\lambda,\lambda)=2\}$ is a model of hyperbolic space of dimension $n-1$ [@Hum90, §6.8].
@@ -113,15 +110,12 @@ When $b$ has @{term:def:signature} $(1,n-1,0)$, one component of $\{\lambda\in V
 
 The finiteness criterion is [@Hum90, §6.8]: the @{term:def:covolume} is finite exactly for the finite and the hyperbolic systems, with the cone condition of @def:hyperbolic-coxeter included, and not for the merely Lorentzian ones.
 
-The hyperboloid claim reduces to @def:hyperbolic-model.
-Let $S^{n-1}\subseteq V$ be a component of $\{v\mid b(v,v)=1\}$; the orthogonal projection $v\mapsto v-\tfrac12b(v,v)\lambda$ for $\lambda$ the model point gives a well-defined @{term:def:definiteness/positive-definite} metric on each tangent space, and $\{b=1\}$ with it is the hyperboloid model.
-Rescaling by $\lambda\mapsto\sqrt2\,\lambda$ identifies $\{b=2\}$ with $\{b=1\}$ up to the constant factor $2$, and a homothety is an isometry of the two models up to a constant, so one component of $\{b=2\}$ is the same hyperbolic space.
-Since $b$ has signature $(1,n-1,0)$, its restriction to a tangent space of the hyperboloid is definite, of the opposite sign to $b$ on the model points.
+Choose coordinates in which $b(x,x)=x_0^2-x_1^2-\cdots-x_{n-1}^2$. A component $H$ of $\{x:b(x,x)=1\}$ is the hyperboloid model of @def:hyperbolic-model. At $x\in H$, differentiating the defining equation gives $T_xH=x^\perp$, on which $b$ is negative definite; its Riemannian metric is $-b|_{T_xH}$. The map $x\mapsto\sqrt2x$ carries $H$ to a component of $\{b(x,x)=2\}$. It is an isometry when the latter has tangent metric $-\tfrac12b$. Both components have dimension $n-1$.
 :::
 
 ## Coxeter systems in a lattice {#sec-coxeter-in-lattice}
 
-::: {.definition #def:coxeter-system-in-lattice title="The category $\mathbf{Cox}_R$" defines="Coxeter system in a lattice; $\mathbf{Cox}_R$"}
+::: {.definition #def:coxeter-system-in-lattice title="The category $\mathbf{Cox}_R$" defines="Coxeter system in a lattice; cox-r|$\mathbf{Cox}_R$"}
 
 Let $R$ be a subring of $\mathbb R$ containing the entries $2\cos(\pi/m(s,t))$ of the Gram matrix of @def:coxeter-form, so that the canonical form takes values in $R$.
 
@@ -153,19 +147,19 @@ are functors to $\mathbf{Lat}_R$.
 
 ::: {.proposition #prop:coxeter-embedding-index title="The index of the root embedding"}
 
-Let $\iota\colon\langle\Phi\rangle\to L$ be a morphism of $\mathbf{Lat}_R$ with $R=\mathbb Z$ and with the two lattices of equal rank.
+Let $\iota\colon\langle\Phi\rangle\to L$ be a morphism of $\mathbf{Lat}_R$ whose underlying module map is injective, with $R=\mathbb Z$ and with the two lattices of equal rank.
 Its index $[L:\iota(\langle\Phi\rangle)]$ of @def:index satisfies
 $$
 \det\qty{b_{\langle\Phi\rangle}}=[L:\iota(\langle\Phi\rangle)]^{2}\det(b_L)
 $$
-by @prop:embedding-index, and equals $1$ exactly when $\iota$ is an isometry.
+by @prop:embedding-index, and equals $1$ exactly when $\iota$ is an isometry. If $\iota$ is primitive, its index is $1$.
 :::
 
 ::: {.proof}
 
-The determinant formula and the criterion are @prop:embedding-index applied to $f=\iota$, which needs only that the two lattices have equal rank.
+The determinant formula and the criterion are @prop:embedding-index applied to $f=\iota$, with its injectivity and equal-rank hypotheses.
 
-For the vanishing, let $Q\definedas L/\iota(\langle\Phi\rangle)$.
+For primitive $\iota$, let $Q\definedas L/\iota(\langle\Phi\rangle)$.
 Primitivity of $\iota$ in the sense of @def:primitive-embedding is exactly that $Q$ is torsion-free, and equal ranks give $\rank Q=\rank L-\rank\langle\Phi\rangle=0$, the ranks being additive in a @{term:def:exact-complex/short-exact-sequence} of @{term:def:cyclic-module/finitely-generated-modules} over the domain $\ZZ$.
-A @{term:def:module-subcategories} @{term:def:torsion-free-module} of rank $0$ is $0$, hence $Q=0$ and $\iota$ is surjective, so it is an isometry by the criterion above.
+A finitely generated torsion-free module of rank $0$ is $0$, hence $Q=0$ and $\iota$ is surjective, so it is an isometry by the criterion above.
 :::

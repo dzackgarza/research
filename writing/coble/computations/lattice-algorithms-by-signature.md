@@ -20,7 +20,7 @@ notes: |-
 1. Let $L$ be a @{term:def:definiteness/definite} lattice of rank $n$ with Gram matrix $G$ in a @{term:def:based-module}, let $\varepsilon = 1$ if $L$ is @{term:def:definiteness/positive-definite} and $\varepsilon = -1$ if it is @{term:def:definiteness/negative-definite}, and let $\lambda > 0$ be the smallest eigenvalue of $\varepsilon G$.
    Then for every $c\geq 0$
    $$
-   \#\theset{v\in L : \varepsilon v^2 \leq c} \leq \left(2\sqrt{c/\lambda}+1\right)^{n} ,
+   \#\theset{v\in L : \varepsilon v^2 \leq c} \leq \qty{2\sqrt{c/\lambda}+1}^{n} ,
    $$
    so the set $\theset{v\in L : v^2 = c}$ of vectors of square $c$ is finite for every $c\in\ZZ$.
 
@@ -92,7 +92,7 @@ Hence the type of $\Sigma_I$ in @def:coxeter-system-type, and the type of the @{
 
 ::: {.proof}
 
-Let $D = \operatorname{diag}(\lvert r_i^2\rvert)_{i\in I}$, a diagonal (@def:polarization-functors) matrix with positive entries.
+Let $D = \operatorname{diag}(\lvert r_i^2\rvert)_{i\in I}$, a diagonal matrix with positive entries.
 For $i\neq j$, $G[I,I]_{ij} = 2\cos(\pi/m_{ij}) = 2g_{ij}$ by @def:coxeter-gram-form and @def:coxeter-vinberg-diagram, so $r_i\cdot r_j = g_{ij}\sqrt{r_i^2r_j^2} = \tfrac12 G[I,I]_{ij}\sqrt{\lvert r_i^2\rvert\,\lvert r_j^2\rvert}$.
 For $i = j$, $r_i^2 = -\lvert r_i^2\rvert = \tfrac12 G[I,I]_{ii}\,\lvert r_i^2\rvert$, since $G[I,I]_{ii} = -2$ (@def:coxeter-gram-form).
 So $R_I = \tfrac12 D^{1/2}\, G[I,I]\, D^{1/2}$, a congruence by an invertible real matrix followed by a positive scalar.
@@ -102,10 +102,10 @@ Over $\QQ$, the form $R_I$ has an orthogonal @{term:def:based-module} (@thm:orth
 
 ## Recognizing a lattice as a sum of standard blocks
 
-::: {.construction #cons:decomposition-search title="Search over signature-additive multisets" defines="catalogue of standard blocks; $\mathcal B$; mathcal-b|$\mathcal B$"}
+::: {.construction #cons:decomposition-search title="Search over signature-additive multisets" defines="catalogue of standard blocks; b|$\mathcal B$"}
 
 @{term:def:signature/initial-signature} is additive over orthogonal direct sums, so a decomposition $L\cong\bigoplus_i L_i$ satisfies $\Sum_i (p_i,q_i) = (p,q)$ where $(p,q)$ is the signature of $L$.
-Fixing a catalogue @{term:cons:decomposition-search/mathcal-b} of standard blocks, a decomposition of $L$ within $\mathcal B$ is found by
+Fixing a catalogue $\mathcal B$ of standard blocks, a decomposition of $L$ within $\mathcal B$ is found by
 
 1. grouping $\mathcal B$ by signature;
 
@@ -119,5 +119,3 @@ The catalogue $\mathcal B$ is $A_n$, $D_n$ and $E_n$ up to rank $20$, the odd an
 The even @{term:def:unimodular/unimodular-lattices} are indexed by the signatures with $p\equiv q \bmod 8$.
 When $L$ and the sum are @{term:def:definiteness/indefinite}, even and $2$-elementary, step 4 is the comparison of signature, $a$ and $\delta$, by @thm:two-elementary-classification.
 :::
-
-Related: [Toolchain and recipe for a hyperbolic 2-elementary lattice](#sec-computational-toolchain-and-recipe), [Orbits of isotropic vectors and the Tits building of a cusp configuration](#sec-isotropic-orbits-and-tits-buildings), [CoxIter results for the Sterk cusps and the 0-cusp lattices](#sec-coxiter-results-for-cusp-lattices), [Open problems and technical gaps](#sec-open-problems).

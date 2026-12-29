@@ -88,4 +88,3 @@ $N$. The Leech lattice is the remaining class and has no roots.
 Isometry-class numbers of positive-definite @{term:def:unimodular/unimodular-lattices}, including the combined total [@CS10, Table 2.2].
 
 :::
-

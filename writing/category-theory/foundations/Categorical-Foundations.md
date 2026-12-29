@@ -50,7 +50,7 @@ Conversely, a homomorphism $\varphi\colon G\to S_A$ defines the action $g\cdot a
 
 ::: {.definition #def:commutative-diagram title="Commutative diagrams" defines="commutative diagram; commutes; commutative-diagrams|commutative diagrams"}
 
-A diagram (@def:diagram) presented as a @{term:def:free-category} of morphisms in a category @{term:def:commutative-diagram/commutes} if any two @{term:def:path-connectedness/paths} of composable arrows in the graph with the same @{term:def:codomain-of-a-map/source} and the same @{term:def:codomain-of-a-map/target} have the same composite; the diagram is then a @{term:def:commutative-diagram}&#32;[@Rie16, §1.6].
+A diagram (@def:diagram) presented as a directed graph (@def:free-category) of morphisms in a category *commutes* if any two paths (@def:path-connectedness) of composable arrows in the graph with the same source (@def:globular-boundary) and the same target (@def:globular-boundary) have the same composite; the diagram is then a *commutative diagram* [@Rie16, §1.6].
 :::
 
 ::: {.definition #def:diagonal-morphism title="The diagonal morphism" defines="diagonal morphism; diagonal map; diagonal-maps|diagonal maps"}
@@ -86,7 +86,7 @@ A sheaf, and in particular a local system, has a stalk at each point by this def
 
 ::: {.definition #def:algebraic-signature title="Signatures of one-sorted algebraic theories" defines="algebraic signature; signature of an algebraic theory; operation symbol; operation-symbols|operation symbols"}
 
-A @{term:def:signature} is a pair $\Omega=(|\Omega|,\operatorname{ari})$ where $|\Omega|$ is a set of @{term:def:algebraic-signature/operation-symbols} and $\operatorname{ari}$ assigns to each $\alpha\in|\Omega|$ a nonnegative integer, the arity of $\alpha$.
+A *signature* is a pair $\Omega=(|\Omega|,\operatorname{ari})$ where $|\Omega|$ is a set of @{term:def:algebraic-signature/operation-symbols} and $\operatorname{ari}$ assigns to each $\alpha\in|\Omega|$ a nonnegative integer, the arity of $\alpha$.
 An $\Omega$-algebra is a set $|A|$ with, for each $\alpha\in|\Omega|$, an $\operatorname{ari}(\alpha)$-ary operation $\alpha_A$ on $|A|$ [@Ber15, §2.7].
 The signature is *one-sorted* because all operations act on a single set.
 :::
@@ -148,15 +148,13 @@ The objects of $\mcc$ satisfying an isomorphism-invariant condition span a full 
 
 ::: {.definition #def:concrete-category title="Concrete categories" defines="concrete category; underlying set; underlying-sets|underlying sets"}
 
-A @{term:def:concrete-category} is a category $C$ equipped with a faithful functor $U\colon C\to\mathbf{Set}$.
+A *concrete category* is a category $C$ equipped with a faithful functor $U\colon C\to\mathbf{Set}$.
 The set $U(X)$ is the underlying set of $X$.
-Any further underlying-set construction is stated as a factorization through this functor.
 :::
 
-For a @{term:def:concrete-category}, a morphism whose underlying function is injective is monic, and one whose underlying function is surjective is epic; each converse is a separate claim about $U$.
+For a @{term:def:concrete-category}, a morphism whose underlying function is injective is monic, and one whose underlying function is surjective is epic.
 When $U$ is corepresented by an object $P$ as in @def:element-functor, $U(f)=\Hom_C(P,f)$ and $f$ is monic exactly when $U(f)$ is injective: one direction applies the definition of a monomorphism to $P$, the other uses faithfulness.
 The corresponding claim for epimorphisms fails: the inclusion $\bZ\hookrightarrow\bQ$ is monic and epic in $\mathbf{Ring}$, and it is neither surjective nor invertible [@Rie16, Example 1.2.10].
-Invertibility is asked of the morphism, by exhibiting a two-sided inverse in $C$.
 
 ## Comma categories and universal arrows {#sec-comma}
 
@@ -174,25 +172,25 @@ Taking $T$ or $S$ to be a functor $\mathbf 1\to\mcc$, that is an object of $\mcc
 
 For a $1$-category $C$, the arrow category is also $[[1],C]$, and evaluation at the source and target gives a functor to $C\times C$.
 
-::: {.definition #def:universal-arrow title="Universal arrows" defines="universal from $c$ to $S$; couniversal from $S$ to $c$"}
+::: {.definition #def:universal-arrow title="Universal arrows" defines="universal from $c$ to $S$; couniversal-from-s-to-c|couniversal from $S$ to $c$"}
 
 Let $S\colon\mcd\to\mcc$ and $c\in\mcc$.
-A morphism $u\colon c\to Sr$ is @{term:def:universal-arrow} when, for every $d\in\mcd$ and every $f\colon c\to Sd$, there is a unique $g\colon r\to d$ with $Sg\circ u=f$.
-Equivalently, $\langle r,u\rangle$ is an @{term:def:initial-terminal/initial-object} of the @{term:def:comma-category} $(c\downarrow S)$, so it is unique up to a unique @{term:def:isomorphism-of-objects/isomorphism} of $(c\downarrow S)$ and $r$ is unique up to isomorphism in $\mcd$ [@Mac98, §III.1].
-Dually, a morphism $v\colon Sr\to c$ is couniversal when $\langle r,v\rangle$ is @{term:def:terminal-coble-surface/terminal} in $(S\downarrow c)$.
+A morphism $u\colon c\to Sr$ is *universal from $c$ to $S$* when, for every $d\in\mcd$ and every $f\colon c\to Sd$, there is a unique $g\colon r\to d$ with $Sg\circ u=f$.
+Equivalently, $\langle r,u\rangle$ is an @{term:def:initial-terminal/initial-object} of the @{term:def:comma-category} $(c\downarrow S)$, so it is unique up to a unique isomorphism (@def:isomorphism-of-objects) of $(c\downarrow S)$ and $r$ is unique up to isomorphism in $\mcd$ [@Mac98, §III.1].
+Dually, a morphism $v\colon Sr\to c$ is couniversal when $\langle r,v\rangle$ is terminal (@def:initial-terminal) in $(S\downarrow c)$.
 :::
 
-Free constructions are of this form: the insertion of a graph into the @{term:def:free-category/underlying-graph} of the @{term:def:free-category/free-category} on it is universal from the graph to the forgetful functor $U\colon\mathbf{Cat}\to\mathbf{Grph}$ (@def:free-category).
+Free constructions are of this form: the insertion of a graph into the underlying graph of the free category on it is universal from the graph to the forgetful functor $U\colon\mathbf{Cat}\to\mathbf{Grph}$ (@def:free-category).
 The @{term:def:element-functor/corepresenting-objects} listed in @def:element-functor are the values of the corresponding free constructions on a one-element set, and the universal arrow is the choice of that element.
 
 ## Additive and abelian categories {#sec-abelian}
 
-::: {.definition #def:preadditive title="Preadditive and additive categories" defines="preadditive category; zero morphisms; zero object; biproduct diagram; biproduct; $a\oplus b$; additive category; biproducts|biproducts; zero-objects|zero objects"}
+::: {.definition #def:preadditive title="Preadditive and additive categories" defines="preadditive category; zero morphisms; zero object; biproduct diagram; biproduct; a-oplus-b|$a\oplus b$; additive category; biproducts|biproducts; zero-objects|zero objects"}
 
 A @{term:def:preadditive}, or $\mathbf{Ab}$-category, is a category $\mca$ in which each $\Hom_{\mca}(b,c)$ is an abelian @{term:def:group/group} and composition is bilinear.
 Its zero elements are the @{term:def:preadditive/zero-morphisms} $0\colon b\to c$, and a composite with a zero morphism is zero.
 
-In a @{term:def:preadditive} an object $z$ is initial exactly when it is terminal (@def:initial-terminal), exactly when $1_z=0$, and exactly when $\Hom_{\mca}(z,z)$ is the zero group; such a $z$ is a @{term:def:preadditive/zero-object}&#32;[@Mac98, §VIII.2, Proposition 1].
+In a @{term:def:preadditive} an object $z$ is initial exactly when it is terminal (@def:initial-terminal), exactly when $1_z=0$, and exactly when $\Hom_{\mca}(z,z)$ is the zero group; such a $z$ is a *zero object* [@Mac98, §VIII.2, Proposition 1].
 
 A @{term:def:preadditive/biproduct-diagram} for $a,b\in\mca$ consists of an object $c$ and morphisms
 $$
@@ -219,11 +217,11 @@ An @{term:def:abelian-category} is an @{term:def:preadditive/additive-category} 
 $$
 \operatorname{Coim}(f)\too\operatorname{Im}(f)
 $$
-is an @{term:def:isomorphism-of-objects/isomorphism}&#32;[@The25, Tag 0109].
+is an isomorphism (@def:isomorphism-of-objects) [@The25, Tag 0109].
 In an @{term:def:abelian-category}, a morphism is monic exactly when its kernel is zero and epic exactly when its cokernel is zero.
 
 An equivalent axiomatization asks for a @{term:def:preadditive/zero-object}, binary @{term:def:preadditive/biproducts}, kernels and cokernels of every morphism, and that every monomorphism be a kernel and every epimorphism a cokernel [@Mac98, §VIII.3].
-Kernels and cokernels then supply the remaining finite limits and @{term:def:limit/colimits}: the equalizer of $f,g$ is the kernel of $f-g$, and biproducts are the finite products, so an @{term:def:abelian-category} is @{term:def:complete/finitely-complete} and @{term:def:complete/finitely-cocomplete}&#32;[@Mac98, §VIII.3].
+Kernels and cokernels then supply the remaining finite limits and @{term:def:limit/colimits}: the equalizer of $f,g$ is the kernel of $f-g$, and biproducts are the finite products, so an @{term:def:abelian-category} is @{term:def:complete/finitely-complete} and finitely cocomplete (@def:complete) [@Mac98, §VIII.3].
 :::
 
 ::: {.theorem #thm:canonical-factorization title="The canonical factorization"}
@@ -235,7 +233,7 @@ m=\ker(\coker f),
 e=\coker(\ker f),
 $$
 and the factorization is functorial: a commutative square from $f$ to $f'$ induces a unique morphism between the two factorizations commuting with both halves.
-The object $\operatorname{Im}(f)$ is the domain of $m$ and $\operatorname{Coim}(f)$ the @{term:def:codomain-of-a-map/codomain} of $e$ [@Mac98, §VIII.3, Proposition 1].
+The object $\operatorname{Im}(f)$ is the domain of $m$ and $\operatorname{Coim}(f)$ the codomain (@def:codomain-of-a-map) of $e$ [@Mac98, §VIII.3, Proposition 1].
 :::
 
 ::: {.proof}
@@ -293,7 +291,6 @@ $$
 \too\pi_0(B).
 $$
 Consequently, the fiber of $\pi_0(E)\to\pi_0(B)$ need not equal $\pi_0(F)$ [@May99, Ch. 9 §3, last display].
-A set-valued invariant formed from this sequence must specify whether it uses the fiber after $\pi_0$ or the components of the homotopy fiber.
 
 ::: {.definition #def:generalized-element title="Generalized elements" defines="generalized element"}
 
@@ -317,9 +314,9 @@ The dual convention applies to corepresentable covariant functors.
 ::: {.theorem #thm:yoneda title="The Yoneda lemma"}
 
 Let $C$ be locally small, $F\colon C\to\mathbf{Set}$ a functor, and $c\in C$.
-@{term:def:dualizable-object/initial-evaluation} of a natural transformation at $\id_c$ is a bijection
+Evaluation of a natural transformation at $\id_c$ is a bijection
 $$
-\operatorname{Nat}\bigl(\Hom_C(c,-),\,F\bigr)
+\operatorname{Nat}\qty{\Hom_C(c,-),\,F}
 \;\cong\;
 F(c),
 \qquad
@@ -353,11 +350,10 @@ Evaluating at $\id_X$ gives $F(\varphi)(v)=u$.
 ::: {.definition #def:el-convention title="The $\int_C F$ convention" defines="$\int_C F$"}
 []{#sec-el}
 
-For every presheaf $F\colon C^{\opop}\to\mathbf{Set}$, use the @{term:def:category-of-elements} and discrete-fibration convention of @def:category-of-elements.
-Thus the projection $\int_C F\to C$ is a discrete fibration; no additional opposite category is taken after forming @{term:def:el-convention}.
+For a presheaf $F\colon C^{\opop}\to\mathbf{Set}$, $\int_C F$ denotes the category of elements of @def:category-of-elements, with its discrete fibration $\int_C F\to C$.
 :::
 
-::: {.definition #def:smooth-manifold title="Smooth manifolds as locally ringed spaces" defines="$\mathsf{LRS}_{\bR}$; standard local model; $M_n$; smooth atlas; smooth manifold; smooth-manifolds|smooth manifolds"}
+::: {.definition #def:smooth-manifold title="Smooth manifolds as locally ringed spaces" defines="$\mathsf{LRS}_{\bR}$; standard local model; m-n|$M_n$; smooth atlas; smooth manifold; smooth-manifolds|smooth manifolds"}
 
 Let $\mathsf{LRS}_{\bR}$ denote the category of locally $\bR$-ringed spaces: topological spaces equipped with a sheaf of $\bR$-algebras whose @{term:def:stalk/stalks} are local rings [@nlab:locally_ringed_space].
 The @{term:def:smooth-manifold/standard-local-model} of dimension $n$ is
@@ -372,21 +368,20 @@ A @{term:def:smooth-manifold/smooth-atlas} for an object $X \in \mathsf{LRS}_{\b
 
 2. For every component inclusion $\iota_i\colon M_{n_i} \hookrightarrow U$, the composite $p \circ \iota_i\colon M_{n_i} \to X$ is an open immersion.
 
-3. $p$ is an effective epimorphism: it is the coequalizer of its @{term:def:kernel-cokernel} pair $$ U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
-$$
+3. $p$ is an effective epimorphism: it is the coequalizer of its kernel pair
+   $$
+   U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
+   $$
 
-A *smooth manifold* is an object $X \in \mathsf{LRS}_{\bR}$ that admits a smooth atlas [@nlab:effective_epimorphism; @nlab:smooth_manifold].
+A *smooth manifold* is an object $X \in \mathsf{LRS}_{\bR}$ whose underlying topological space is Hausdorff and second countable and which admits a smooth atlas [@nlab:effective_epimorphism; @nlab:smooth_manifold].
 
-The data encode the classical construction as follows.
 The object $U$ is the disjoint union of charts.
 The fibered product $U \times_X U$ represents the pairwise intersections of charts in $X$.
 The two projections $\pi_1, \pi_2\colon U \times_X U \to U$ encode the transition functions.
-The coequalizer condition forces $X$ to be the colimit obtained from charts glued along their transitions: the classical manifold, recovered without point-set intersections.
+The coequalizer condition forces $X$ to be the colimit obtained from charts glued along their transitions.
 :::
 
-::: {.definition #def:scheme-as-lrs title="Schemes as locally ringed spaces" defines="$\mathsf{LRS}$; $M_A$; Zariski atlas; scheme; schemes|schemes"}
-
-The smooth manifold definition of @def:smooth-manifold transfers to algebraic geometry by substituting the ambient category and local models.
+::: {.definition #def:scheme-as-lrs title="Schemes as locally ringed spaces" defines="$\mathsf{LRS}$; m-a|$M_A$; Zariski atlas; scheme; schemes|schemes"}
 
 Let $\mathsf{LRS}$ denote the category of all locally ringed spaces.
 The local models are affine schemes: for a commutative (@def:operation-axioms) ring $A$, write
@@ -399,28 +394,137 @@ A @{term:def:scheme-as-lrs/zariski-atlas} for an object $X \in \mathsf{LRS}$ is 
 
 2. For every component inclusion $\iota_i\colon M_{A_i} \hookrightarrow U$, the composite $p \circ \iota_i\colon M_{A_i} \to X$ is an open immersion.
 
-3. $p$ is an effective epimorphism: it is the coequalizer of its kernel (@def:kernel-cokernel) pair $$ U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
-$$
+3. $p$ is an effective epimorphism: it is the coequalizer of its kernel pair
+   $$
+   U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
+   $$
 
 A @{term:def:scheme-as-lrs/scheme} is an object $X \in \mathsf{LRS}$ that admits a Zariski atlas.
 
-The coequalizer is essential in algebraic geometry because the intersection of two affine open subschemes need not be affine.
+The intersection of two affine open subschemes need not be affine.
 The fibered product $U \times_X U$ encodes the scheme-theoretic intersections of the affine covers without requiring the intersections themselves to be local models.
 :::
 
-::: {.definition #def:grothendieck-topology-generalization title="Generalization by Grothendieck topology" defines="admissible morphism; $\mca$-atlas; mca--atlas|$\mca$-atlas"}
+::: {.proposition #prop:lrs-open-atlas title="Open gluing in locally ringed spaces"}
 
-The formulation of @def:smooth-manifold and @def:scheme-as-lrs admits a uniform generalization.
+Let $X$ be a locally ringed space (respectively a locally $\bR$-ringed space), and let $p\colon U=\coprod_i U_i\to X$ have open-immersion components $U_i\to X$.
+The following are equivalent:
+
+1. The images of the $U_i$ cover $X$.
+2. $p$ is an effective epimorphism.
+3. $p$ is an epimorphism.
+:::
+
+::: {.proof}
+
+If the images cover, a morphism $U\to Y$ equalizing the projections of $U\times_X U$ is a family of morphisms $U_i\to Y$ agreeing on $U_i\times_X U_j$.
+The continuous maps and the homomorphisms of structure sheaves glue uniquely on the open cover.
+The homomorphism on each stalk is local because it is local on a chart containing that point.
+This gives the unique morphism $X\to Y$ factoring the family, hence (1) implies (2).
+Every coequalizer is an epimorphism, so (2) implies (3).
+
+For (3) implies (1), write $V=\bigcup_i p(U_i)$ and suppose $V\ne X$.
+Glue two copies of $X$ along the open subspace $V$, identifying their structure sheaves by the identity on $V$.
+The resulting space $Y$ is locally ringed (and locally $\bR$-ringed in the relative case): every point lies in an open copy of $X$, with the same stalk.
+The two inclusions $X\rightrightarrows Y$ agree after composition with $p$ but differ at every point of $X\setminus V$, contradicting epimorphy.
+:::
+
+Thus the Zariski atlas of @def:scheme-as-lrs is equivalent to an affine open covering, and the smooth atlas of @def:smooth-manifold is equivalent to an open covering by smooth local models.
+Hausdorffness and second countability do not follow from this atlas condition: the line with two origins, obtained by gluing two copies of $M_1$ along $\bR\setminus\{0\}$, admits such an atlas but its two origins have no disjoint neighborhoods.
+An uncountable disjoint union of copies of $M_1$ is Hausdorff and admits such an atlas, but a countable basis cannot meet every nonempty open component with a basis element contained in that component.
+
+::: {.definition #def:grothendieck-topology-generalization title="Generalization by Grothendieck topology" defines="admissible morphism; mca-atlas|$\mca$-atlas; mca--atlas|$\mca$-atlas"}
+
 Fix a category $\mcc$ of locally ringed spaces, a class $\mcl$ of local models, and a class $\mca$ of admissible morphisms.
-A @{term:def:grothendieck-topology-generalization/mca--atlas} for $X \in \mcc$ is an effective epimorphism $p\colon \coprod_{i \in I} L_i \to X$ with each $L_i \in \mcl$ and each component an $\mca$-morphism.
-Different choices of $\mca$ yield different Grothendieck topologies and geometric objects:
+A *$\mca$-atlas* for $X \in \mcc$ is an effective epimorphism $p\colon \coprod_{i \in I} L_i \to X$ with each $L_i \in \mcl$ and each component an $\mca$-morphism.
+The smooth atlas uses $\mcl = \{M_n\}_{n \geq 0}$ and $\mca =$ open immersions in $\mathsf{LRS}_{\bR}$.
+:::
 
-| Admissible morphisms $\mca$ | Topology | Geometric objects |
-| --- | --- | --- |
-| Open immersions | Zariski | Schemes |
-| Étale morphisms | Étale | Algebraic spaces, Deligne–Mumford stacks |
-| Faithfully flat morphisms of finite presentation | fppf | Artin stacks |
-| Faithfully flat quasi-compact morphisms | fpqc | fpqc sheaves |
+A Grothendieck pretopology requires a choice of covering families satisfying the isomorphism, base-change and composition axioms [@stacks-03NH], not just a class of admissible morphisms.
+For algebraic spaces and stacks, the ambient category and the reconstruction of the object from its atlas also change.
 
-The smooth manifold case uses $\mcl = \{M_n\}_{n \geq 0}$ and $\mca =$ open immersions in $\mathsf{LRS}_{\bR}$.
+Fix a base scheme $S$. Write $\mathrm{Sch}/S$ for the category of schemes over $S$ and use the fppf topology for the descent of algebraic spaces and algebraic stacks.
+The scheme, algebraic-space and stack atlas conditions are:
+
+| Geometric object | Ambient category | Diagonal | Atlas |
+| --- | --- | --- | --- |
+| Scheme | Locally ringed spaces | — | Zariski atlas by affine schemes |
+| Algebraic space over $S$ | fppf sheaves of sets on $\mathrm{Sch}/S$ | Representable by schemes | Representable, surjective étale map from a scheme |
+| Deligne–Mumford stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective étale map from a scheme |
+| Algebraic (Artin) stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective smooth map from a scheme |
+
+The last three rows use the definitions in [@stacks-025X; @stacks-03YO; @stacks-026O].
+Representability of a diagonal is tested by pullback along maps from schemes into its target; the stated properties of atlas morphisms are tested after base change by schemes.
+An fpqc sheaf, by contrast, means a sheaf on the fpqc site, whose coverings include single faithfully flat quasi-compact morphisms [@stacks-022B]; the sheaf condition does not impose an atlas or a representable diagonal.
+
+::: {.proposition #prop:etale-equivalence-relation-atlas title="Reconstruction of algebraic spaces"}
+
+For an algebraic space $X$ over $S$ with surjective étale atlas $U\to X$ from a scheme, the fibre product $R=U\times_X U$ is a scheme and
+$$
+(s,t)\colon R \hookrightarrow U\times_S U
+$$
+is an étale equivalence relation. The comparison $U/R\to X$ from the quotient sheaf is an isomorphism.
+Conversely, every étale equivalence relation $R\rightrightarrows U$ in schemes over $S$ presents an algebraic space $U/R$ with surjective étale atlas $U\to U/R$.
+:::
+
+::: {.proof}
+
+Representability of the diagonal makes $R$ a scheme, and since $X$ is a sheaf of sets the relation on $U(T)$ is equality of the images in $X(T)$ for every test scheme $T$.
+Both projections are étale by base change.
+Every section of $X$ admits local lifts to $U$ for the fppf topology, and two lifts of a section are related by $R$.
+Therefore the fppf sheafification of the presheaf $T\mapsto U(T)/R(T)$, where the quotient is by this equivalence relation, maps bijectively onto $X$: local surjectivity gives surjectivity as a sheaf, and equality of local lifts modulo $R$ gives injectivity as a sheaf.
+The converse is [@stacks-02WW].
+:::
+
+::: {.proposition #prop:stack-atlas-groupoid title="Reconstruction of algebraic stacks"}
+
+Let $\mathcal X$ be an algebraic stack over $S$ and $U\to\mathcal X$ a surjective smooth atlas from a scheme (étale if $\mathcal X$ is Deligne–Mumford).
+The $2$-fibre product
+$$
+R=U\times_{\mathcal X}U
+$$
+is an algebraic space, and $R\rightrightarrows U$ is a smooth (respectively étale) groupoid in algebraic spaces over $S$.
+The comparison from the quotient stack
+$$
+[U/R]\longrightarrow\mathcal X
+$$
+is an equivalence.
+Conversely, a groupoid $R\rightrightarrows U$ in algebraic spaces over $S$ with $U$ a scheme and with both projections smooth (respectively étale) presents an algebraic stack (respectively Deligne–Mumford stack) with atlas $U\to[U/R]$.
+:::
+
+::: {.proof}
+
+Representability of the diagonal gives the algebraic space $R$.
+For a scheme $T$, an element of $R(T)$ consists of $a,b\colon T\to U$ and an isomorphism between their images in $\mathcal X(T)$; composition, identities and inverses are those of the isomorphisms.
+Base change of the atlas gives the stated properties of $s,t$.
+In contrast to the sheaf-of-sets case, the morphism $(s,t)\colon R\to U\times_S U$ need not be a monomorphism.
+
+The quotient stack is the fppf stackification of the groupoid-valued prestack with objects $U(T)$ and arrows $R(T)$.
+Every object of $\mathcal X(T)$ lifts fppf-locally to $U$, by surjectivity and smoothness of the atlas.
+The isomorphisms identifying the lifts on overlaps are arrows of $R$, and their cocycle identity is exactly the composition law of the groupoid.
+Effectivity of descent for objects in a stack yields a global object from such local data.
+Moreover, the isomorphisms between two local lifts are precisely the arrows of $R$ with their prescribed endpoints; these satisfy sheaf descent, so compatible local isomorphisms glue uniquely.
+It follows that the comparison is essentially surjective and fully faithful on each fibre groupoid.
+
+For the converse, the diagonal of $[U/R]$ is representable by algebraic spaces and $U\to[U/R]$ is representable, smooth and surjective by [@stacks-04TJ].
+When $s,t$ are étale, the atlas is étale as well: after the surjective smooth base change by the atlas itself its pullback is a projection $R\to U$, and étaleness is local on the target for the fppf topology.
+This gives the Deligne–Mumford case.
+:::
+
+The smoothness assumption in the groupoid presentation can also be relaxed: if $R\rightrightarrows U$ is a groupoid in algebraic spaces with both projections flat and locally of finite presentation, then $[U/R]$ is an algebraic stack [@stacks-06FI].
+This is a theorem about the fppf quotient stack; it does not assert an ordinary coequalizer in locally ringed spaces.
+
+::: {.example #ex:classifying-stack-atlas title="An étale atlas whose ordinary coequalizer loses automorphisms"}
+
+Over $k=\bC$, let $G$ be the constant group scheme associated to $C_2$, and let $BG$ denote the stack of $G$-torsors and equivariant isomorphisms, equivalently $[\Spec k/G]$ [@stacks-04UV].
+The map $U=\Spec k\to BG$ classifying the trivial torsor is a surjective étale atlas: its base change along a morphism $T\to BG$ classifying a torsor $P$ is the scheme of trivializations of $P$, itself a $G$-torsor and hence finite étale and surjective over $T$.
+Its Čech groupoid is
+$$
+U\times_{BG}U\cong G \;\rightrightarrows\; \Spec k.
+$$
+Both structure maps are the same, so their ordinary coequalizer in locally ringed spaces is $\Spec k$, with coequalizer map the identity.
+But the trivial torsor has automorphism group $G(k)\cong C_2$ in $BG(k)$.
+Any functor represented by a locally ringed space is set-valued, and its values regarded as groupoids have only identity automorphisms.
+Since equivalences of groupoids preserve automorphism groups, $BG$ is not represented by any locally ringed space.
+The quotient stack of this groupoid is $BG$, not the ordinary coequalizer.
 :::

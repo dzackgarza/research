@@ -128,7 +128,7 @@ in @sec-abcde-surfaces.
 For an ADE quotient pair $(Y,C)$, put $L=-2(K_Y+C)$. A branch
 divisor $B\in|L|$ gives the stable pair
 $$
-\left(Y,C+\frac{1+\epsilon}{2}B\right),\qquad 0<\epsilon\ll1,
+\qty{Y,C+\frac{1+\epsilon}{2}B},\qquad 0<\epsilon\ll1,
 $$
 provided it is log canonical. Its double-cover construction is the
 one in @sec-abcde-surfaces. The boundary $C$ is not an extra arbitrary

@@ -22,7 +22,7 @@ Substituting $\mcl = -K_Y$ gives $K_X = \pi^*(K_Y - K_Y) = \OO_X$.
 
 ::: {.proposition #prop:coble-canonical-cover title="The canonical cover of a terminal Coble surface"}
 
-Let $S$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
+Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
 Let $\mcl = \OO_S(-K_S)$, let $s\in H^0(\mcl^{\tensor_{\OO_S} 2})$ be a section with zero locus $C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
 Then $X$ is a smooth K3 surface [@DK25, Prop. 9.1.1].
 For a general such $S$, $\Pic(X)$ is a $2$-elementary lattice of rank $10+n$ whose discriminant @{term:def:group/group} has rank $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
@@ -48,7 +48,6 @@ Thus the induced K3 @{term:def:lattice-polarization-k3/lattice-polarization} is 
 period-domain description must also impose the Enriques open locus
 of @prop:enriques-period-domain.
 
-The diagonal model makes the factor of $2$ in the pullback explicit.
 Set $M=U\oplus E_8$ and identify $H^2(X,\ZZ)$ with
 $M\oplus M\oplus U$. In this marking, the @{term:def:enriques-surface/enriques-involution} acts by
 $$
@@ -58,7 +57,6 @@ Its invariant lattice is the diagonal copy
 $\{(m,m,0):m\in M\}\cong M(2)$, since
 $(m,m,0)^2=2m^2$. Its anti-invariant lattice is
 $\{(m,-m,u):m\in M,\ u\in U\}\cong M(2)\oplus U$.
-The negative sign on the third $U$ is required by these eigenspaces.
 
 ::: {.proposition #prop:k3-cover-p1xp1-involutions title="The K3 double cover of $\PP^1\times\PP^1$ and its involutions"}
 
@@ -75,7 +73,7 @@ Then the following hold [@AEGS25, Sec. 2.1].
 1. $X$ is a K3 surface. The deck involution of $\pi$ is the **del Pezzo** involution $\idp(x,y,z) = (x,y,-z)$, and $X/\idp = Y$.
 
 2. The involution $\tau$ has two lifts to $X$:
-   - the **Enriques** involution $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an @{term:def:enriques-surface};
+   - the **Enriques** involution $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an Enriques surface (@def:enriques-surface);
    - the **Nikulin** involution $\inik(x,y,z) = (-x,-y,z)$, whose quotient $Z' = X/\inik$ has eight $A_1$ singularities and a K3 @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}.
 
 3. The involutions $\idp$, $\ien$ and $\inik$ commute, and with the identity they form a Klein four-group in $\Aut(X)$.
@@ -122,8 +120,7 @@ Y=\operatorname{Spec}_W(\OO_W\oplus M),\qquad
 X=\operatorname{Norm}(Y\times_W Z).
 $$
 The algebra multiplication is the composite
-$M\otimes M\to M^{[2]}\cong\OO_W$. This specifies the missing
-multiplication data in the degree-two cover. Over $\CC$, rescaling the
+$M\otimes M\to M^{[2]}\cong\OO_W$. Over $\CC$, rescaling the
 chosen trivialization gives an isomorphic cover.
 
 Normalization in the second formula is necessary. Near an $A_1$ point
@@ -139,7 +136,7 @@ ADE singularities, its minimal resolution gives the smooth K3 surface.
 
 If the branch divisor has ADE singularities, the double cover can be singular:
 its minimal resolution is a smooth K3 surface. The involutions lift to that
-resolution. The quotient by the @{term:def:enriques-surface/enriques-involution} is then a smooth Enriques
+resolution. The quotient by the Enriques involution is then a smooth Enriques
 surface, while the quotient of the unresolved cover is its ADE model
 [@AEGS25, Sec. 2.1].
 
@@ -161,14 +158,14 @@ This is the smooth Horikawa family of [@BHPV04, Chapter VIII, §15;
 ::: {.proposition #prop:horikawa-monomials-normalizer title="Invariant monomials and coordinate changes"}
 The invariant monomials are those with $(a,b)$ in
 $$
-\bigl(\{0,2,4\}\times\{0,2,4\}\bigr)
+\qty{\{0,2,4\}\times\{0,2,4\}}
 \;\amalg\;
-\bigl(\{1,3\}\times\{1,3\}\bigr).
+\qty{\{1,3\}\times\{1,3\}}.
 $$
 The centralizer of $\tau$ in $\Aut(\PP^1\times\PP^1)$ is
 $$
 G=(\mathbb G_m^2)\rtimes
-\bigl((\ZZ/2\ZZ)^2\rtimes\ZZ/2\ZZ\bigr).
+\qty{(\ZZ/2\ZZ)^2\rtimes\ZZ/2\ZZ}.
 $$
 The finite factor is the dihedral @{term:def:group/group} of order $8$: its generators
 invert either coordinate and interchange the two factors. The generic
@@ -193,9 +190,9 @@ For $0<\epsilon\ll1$,
 $$
 \begin{aligned}
 K_X+\epsilon R
- &=\pi^*\left(K_Y+\frac{1+\epsilon}{2}B\right)
+ &=\pi^*\qty{K_Y+\frac{1+\epsilon}{2}B}
  =q^*(K_Z+\epsilon R_Z),\\
-\left(K_Y+\frac{1+\epsilon}{2}B\right)^2&=8\epsilon^2,\\
+\qty{K_Y+\frac{1+\epsilon}{2}B}^2&=8\epsilon^2,\\
 (K_X+\epsilon R)^2&=16\epsilon^2,\\
 (K_Z+\epsilon R_Z)^2&=8\epsilon^2.
 \end{aligned}
@@ -208,11 +205,11 @@ $\pi^*B=2R$. The map $q$ is étale and $q^*R_Z=R$
 [@AEGS25, §2.1], so $K_X=q^*K_Z$ and the second covering equality
 follows. On $Y$, $K_Y=(-2,-2)$ and $B=(4,4)$; hence
 $K_Y+(1+\epsilon)B/2=(2\epsilon,2\epsilon)$ has square $8\epsilon^2$.
-@{term:def:pullback-square/initial-pullback} multiplies intersections by the degree of the cover, which
+Pullback of divisors (@def:pullback-of-divisor) multiplies intersections by the [degree]{.other-sense} of the cover, which
 gives the remaining equalities.
 :::
 
-Let $\mathfrak U$ be the parameter stack on which the square-root line bundle of the universal branch divisor is chosen. Write $\mathcal X$, $\mathcal T$, and $\mathcal S$ for the branch-surface, K3-cover, and Enriques-quotient families over $\mathfrak U$. If $\mathcal B$ is the branch divisor, $\mathcal R$ its ramification preimage, and $\mathcal R_{\mathcal S}$ the reduced image on the Enriques family, the source-native covering square is:
+Let $\mathfrak U$ be the parameter stack on which the square-root line bundle of the universal branch divisor is chosen. Write $\mathcal X$, $\mathcal T$, and $\mathcal S$ for the branch-surface, K3-cover, and Enriques-quotient families over $\mathfrak U$. If $\mathcal B$ is the branch divisor, $\mathcal R$ its ramification preimage, and $\mathcal R_{\mathcal S}$ the reduced image on the Enriques family, the covering square is:
 
 ::: {#fig-horikawa-family-cover-square .figure}
 \input{tikz/dissertation/horikawa-family-cover-square.tex}
@@ -235,10 +232,10 @@ is developed in @sec-abcde-surfaces and the classifying map in
 
 ## Induced lattice involutions on $H^2$
 
-::: {.definition #def:lattice-involutions-k3 title="Lattice involutions for K3 covers" defines="lattice involution; $\Idp$; $\Ien$; $\Inik$; lattice-involutions|lattice involutions; idp|$\Idp$"}
+::: {.definition #def:lattice-involutions-k3 title="Lattice involutions for K3 covers" defines="lattice involution; idp-2|$\Idp$; ien|$\Ien$; inik|$\Inik$; lattice-involutions|lattice involutions; idp|$\Idp$"}
 
 Fix a @{term:def:based-module} of the K3 lattice $\lkt$ corresponding to the decomposition $U^3 \oplus E_8^2$, and write a general vector as $(u_1, u_2, u_3, \alpha_1, \alpha_2)$ with $u_i \in U$ and $\alpha_j \in E_8$.
-The three geometric involutions $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted @{term:def:lattice-involutions-k3/idp}, $\Ien$, and $\Inik$ respectively, given in this basis by
+The three geometric involutions $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted $\Idp$, $\Ien$, and $\Inik$ respectively, given in this basis by
 $$
 \begin{aligned}
     \Idp(u_1, u_2, u_3, \alpha_1, \alpha_2)        &= (-u_1,\, u_3,\, u_2,\, -\alpha_1,\, -\alpha_2), \\
@@ -271,7 +268,7 @@ The three involutions are distinct and nontrivial: $\Idp$ and $\Ien$ send $(u_1,
 A @{term:def:group/group} of order $4$ in which every element has order at most $2$ is isomorphic to $\ZZ_2^2$.
 :::
 
-::: {#not:invariant-coinvariant-sublattices .notation title="Invariant and coinvariant sublattices of the lattice involutions" defines="invariant sublattice; coinvariant sublattice; $S_\star$; $T_\star$; $L_{\Nik}^{+}$; $L_{\Nik}^{-}$; coinvariant-sublattices|coinvariant sublattices"}
+::: {#not:invariant-coinvariant-sublattices .notation title="Invariant and coinvariant sublattices of the lattice involutions" defines="invariant sublattice; coinvariant sublattice; s-star|$S_\star$; t-star|$T_\star$; l-nik-plus|$L_{\Nik}^{+}$; l-nik|$L_{\Nik}^{-}$; coinvariant sublattices"}
 
 For $\star\in\theset{\dP, \En, \Nik}$, write $S_\star \definedas \lkt^{I_\star = 1}$ for the @{term:not:invariant-coinvariant-sublattices} and $T_\star \definedas \lkt^{I_\star = -1}$ for the @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattice} of $I_\star$, in the sense of @def:invariant_coinvariant_lattices.
 For the Nikulin involution these are also written $L_{\Nik}^{+} = S_{\Nik}$ and $L_{\Nik}^{-} = T_{\Nik}$.

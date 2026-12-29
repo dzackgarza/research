@@ -7,7 +7,7 @@ H=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
 $$
 The bilinear convention gives $q(x+y)=q(x)+2b(x,y)+q(y)$ [Conrad, *Bilinear Forms*, §§2, 6](https://kconrad.math.uconn.edu/blurbs/linmultialg/bilinearform.pdf).
 
-::: {.definition #def:integral-hyperbolic-index title="Integral hyperbolic index" defines="integral hyperbolic index; $h_{\bZ}(L)$"}
+::: {.definition #def:integral-hyperbolic-index title="Integral hyperbolic index" defines="integral hyperbolic index; h-b-z-l|$h_{\bZ}(L)$"}
 
 For an integral lattice $L$, its @{term:def:integral-hyperbolic-index} is
 $$
@@ -61,7 +61,7 @@ The zero module has index zero; the empty basis change has determinant one.
 Suppose $e_1,f_1,\ldots,e_r,f_r\in L$ satisfy
 $$b(e_i,e_j)=b(f_i,f_j)=0,\qquad b(e_i,f_j)=\delta_{ij}.$$
 Let $S$ be their span. Then addition gives an isometry $S\perp S^\perp\xrightarrow{\sim}L$, with complementary projection
-$$\pi_{S^\perp}(x)=x-\sum_{i=1}^r\bigl(b(x,f_i)e_i+b(x,e_i)f_i\bigr). \tag{2}$$
+$$\pi_{S^\perp}(x)=x-\sum_{i=1}^r\qty{b(x,f_i)e_i+b(x,e_i)f_i}. \tag{2}$$
 In particular an isometric integral embedding $U_{\bZ}^{\perp r}\to L$ has @{term:def:primitive-embedding/primitive} image.
 :::
 
@@ -92,7 +92,7 @@ The bounded searches of @sec-effective-integral-embedding-bounds give a finite e
 
 Rank zero and one have index zero. A nondegenerate rank-two integral form has index one exactly when it is even and has determinant $-1$. Necessity follows from $H$. Conversely, the determinant makes the binary form indefinite and rationally isotropic. Clear denominators of a rational zero and divide by its coordinate gcd to get a primitive integral isotropic $e$. Unimodularity makes $Ge$ primitive, and (4) supplies an integral partner.
 
-For $L\cong U^{\perp r}\perp M$, the discriminant group of $L$ is that of $M$, so its minimum number of generators is at most $\operatorname{rank}(L)-2r$. If $2r=\operatorname{rank}(L)$, then $L$ is even. These are useful exclusions before an embedding decision; neither substitutes for a witness in the remaining cases.
+For $L\cong U^{\perp r}\perp M$, the discriminant group of $L$ is that of $M$, so its minimum number of generators is at most $\operatorname{rank}(L)-2r$. If $2r=\operatorname{rank}(L)$, then $L$ is even.
 
 Genus equality is not a general isometry decision. Peters's [*Primitive lattices*, Theorem 2.3](https://www-fourier.ujf-grenoble.fr/~peters/Articles/PrimLats.pdf) gives a uniqueness range for an indefinite lattice of rank $n$: discriminant length at most $n-2$ for @{term:def:even-lattice/plural} and at most $n-3$ for @{term:def:odd-lattice/plural}. Since $U^r$ is unimodular, a comparison with $U^r\perp M$ lies in that range when the lattice is even and $r\ge1$, or odd and $r\ge2$. The odd $r=1$ case requires an actual embedding or isometry decision.
 

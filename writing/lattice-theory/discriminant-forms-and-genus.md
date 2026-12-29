@@ -1,22 +1,23 @@
 # Discriminant forms and the genus {#sec-discriminant-genus}
 
-::: {.convention #conv:discriminant-lattice-notation title="Discriminant-form notation" defines="$A_L$; $A_{L,q}$"}
+::: {.convention #conv:discriminant-lattice-notation title="Discriminant-form notation" defines="$A_L$; a-l-q|$A_{L,q}$"}
 
 Throughout, $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
-Write @{term:conv:discriminant-lattice-notation} and $A_{L,q}$ for the bilinear and quadratic discriminant objects of @def:discriminant.
+Write $A_L$ and $A_{L,q}$ for the bilinear and quadratic discriminant objects of @def:discriminant.
 :::
 
 ::: {.definition #def:rank-of-free-module title="Rank of a free module" defines="rank of a free module; rank|rank"}
 
-Let $R$ be a commutative ring with identity.
+Let $R$ be a nonzero commutative ring with identity.
 Any two @{term:def:based-module/bases} of a free $R$-module have the same cardinality [@Hun74, Ch. IV, Cor. 2.12].
-This cardinality is the @{term:def:rank-of-free-module/rank} of the @{term:def:free-module}&#32;[@Hun74, Ch. IV, Def. 2.8].
+This cardinality is the @{term:def:rank-of-free-module/rank} of the free module (@def:free-module) [@Hun74, Ch. IV, Def. 2.8].
+For the zero ring, $R^{(I)}=0$ for every set $I$, so the cardinality of a chosen basis is not an invariant of the underlying module.
 :::
 
 ::: {.definition #def:module-of-finite-length title="Module of finite length" defines="module of finite length; length of a module; of-finite-length|of finite length; length|length"}
 
 A module $M$ over a ring is @{term:def:module-of-finite-length/of-finite-length} if $M=0$ or $M$ admits a finite filtration $M=M_1\supset M_2\supset\cdots\supset M_r=0$ in which each quotient $M_i/M_{i+1}$ is simple, meaning nonzero with no submodules other than $0$ and itself.
-By the Jordan–Hölder theorem the number $r$ of steps of such a filtration is uniquely determined by $M$; it is the @{term:def:module-of-finite-length/length} of $M$ [@Lan05, Ch. III, §8].
+By the Jordan–Hölder theorem the number of simple factors in such a filtration is uniquely determined by $M$; it is the @{term:def:module-of-finite-length/length} of $M$ [@Lan05, Ch. III, §8].
 :::
 
 ::: {.definition #def:exponent-of-abelian-group title="Exponent of a finite abelian group" defines="exponent of a finite abelian group; exponent of a group; exponent|exponent"}
@@ -52,19 +53,19 @@ A field $k$ is @{term:def:algebraically-closed-field/algebraically-closed} if ev
 For a nonzero polynomial $f=\sum_{i=0}^{n}a_iX^i$ with $a_n\ne0$, the @{term:def:degree-of-polynomial/degree} of $f$ is $n$, the largest exponent occurring in $f$ [@Lan05, Ch. II, §3].
 :::
 
-::: {.definition #def:degree-of-field-extension title="Degree of a field extension" defines="degree of a field extension; $[E:F]$; degree|degree"}
+::: {.definition #def:degree-of-field-extension title="Degree of a field extension" defines="degree of a field extension; e-f|$[E:F]$; degree|degree"}
 
 For an extension field $E$ of a field $F$, the @{term:def:degree-of-field-extension/degree} $[E:F]$ is the dimension of $E$ as a vector space over $F$, possibly infinite [@Lan05, Ch. V, §1].
 :::
 
-::: {.definition #def:primitive-root-of-unity title="Primitive root of unity" defines="primitive root of unity; primitive $m$-th root of unity; $m$-th root of unity; primitive-m--th-root-of-unity|primitive $m$-th root of unity"}
+::: {.definition #def:primitive-root-of-unity title="Primitive root of unity" defines="primitive root of unity; primitive-m-th-root-of-unity|primitive $m$-th root of unity; m-th-root-of-unity|$m$-th root of unity; primitive-m--th-root-of-unity|primitive $m$-th root of unity"}
 
 Let $k$ be a field.
 An element $\zeta\in k$ with $\zeta^m=1$ for some integer $m\ge1$ is an $m$-th root of unity.
-If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a @{term:def:primitive-root-of-unity/primitive-m--th-root-of-unity}, that is, an $m$-th root of unity of @{term:def:exact-complex/exact} multiplicative order $m$ [@Lan05, Ch. VI, §3].
+If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a *primitive $m$-th root of unity*, that is, an $m$-th root of unity of exact multiplicative order $m$ [@Lan05, Ch. VI, §3].
 :::
 
-::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; $K^+$; maximal-real-subfield|maximal real subfield"}
+::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; k-plus|$K^+$; maximal-real-subfield|maximal real subfield"}
 
 Let $\zeta_n$ be a primitive $n$-th root of unity (@def:primitive-root-of-unity) in $\bC$ and let $K=\bQ(\zeta_n)$ be the cyclotomic field of $n$-th roots of unity.
 Complex conjugation restricts to the automorphism $\zeta_n\mapsto\zeta_n^{-1}$ of $K$.
@@ -73,21 +74,21 @@ The subfield of real elements of $K$ is $K^+=\bQ(\zeta_n+\zeta_n^{-1})$, the @{t
 
 ::: {.definition #def:norm-element title="Norm element of a group ring" defines="norm element of a group ring; norm element"}
 
-Let $G$ be a finite @{term:def:group/group}.
-The @{term:def:norm-element/norm-element} of the group ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
+Let $G$ be a finite group (@def:group).
+The *norm element* of the group ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
 It is central in $\bZ G$ and satisfies $hN=N=Nh$ for every $h\in G$ [@Wei94, 6.1.8].
 :::
 
 ::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices"}
 
 An element $z$ of a ring is *nilpotent* if $z^t=0$ for some $t\ge1$.
-The @{term:def:nilpotency-index/index-of-nilpotency} of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
+The @{term:def:nilpotency-index/index-of-nilpotency} of nilpotency* of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
 For an endomorphism $N$ of a module, this is the least $t$ with $N^t=0$ in the ring of endomorphisms.
 :::
 
 ::: {.definition #def:minimal-prime-ideal title="Minimal prime ideal" defines="minimal prime ideal; minimal-prime-ideals|minimal prime ideals"}
 
-A prime ideal of a @{term:def:operation-axioms/commutative} ring $A$ is a @{term:def:minimal-prime-ideal} if it is a minimal element, for inclusion, of the set of prime ideals of $A$.
+A prime ideal of a @{term:def:operation-axioms/commutative} ring $A$ is a *minimal prime ideal* if it is a minimal element, for inclusion, of the set of prime ideals of $A$.
 If $A\ne0$, this set has minimal elements [@AM18, Ch. 1, Ex. 8].
 :::
 
@@ -97,7 +98,7 @@ An element of the field of fractions $K$ of an integral domain $A$ is integral o
 The domain $A$ is @{term:def:integrally-closed-ring/integrally-closed} if every element of $K$ integral over $A$ lies in $A$ [@AM18, Ch. 5].
 :::
 
-::: {.definition #def:coble-discriminant-forms title="Discriminant generator length" defines="generator length; minimal number of generators of a finite abelian group; $\ell(A)$; discriminant generator length; $\ell(L)$; generator-lengths|generator lengths"}
+::: {.definition #def:coble-discriminant-forms title="Discriminant generator length" defines="generator length; minimal number of generators of a finite abelian group; ell-a|$\ell(A)$; discriminant generator length; ell-l|$\ell(L)$; generator-lengths|generator lengths"}
 
 For a finite $\bZ$-module $A$, its @{term:def:coble-discriminant-forms} $\ell(A)$ is the minimal cardinality of a set of module generators of $A$ [@Nik80, §1.9].
 The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a lattice $L$ is $\ell(L)\definedas\ell(A_L)$. It is not the composition length of $A_L$ (@def:module-of-finite-length): for example, $\bZ/4\bZ$ has @{term:def:coble-discriminant-forms} $1$ and composition length $2$.
@@ -105,7 +106,7 @@ The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a latt
 
 ::: {.proposition #prop:discriminant-nondegenerate title="Nondegeneracy and polarization of discriminant forms"}
 
-The @{term:def:discriminant/bilinear-discriminant-form} $A_L$ is @{term:def:polarization/nondegenerate}.
+For a symmetric nondegenerate integral lattice $L$, the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ is @{term:def:polarization/nondegenerate}, by @prop:metric-mixed-biduality and @thm:metric-discriminant-perfect-linking.
 For @{term:def:even-lattice/even} $L$, the quadratic refinement $A_{L,q}$ has bilinearization given by postcomposition of $\bar{\beta}_L$ with
 $$
 d_L\colon
@@ -149,12 +150,12 @@ $$
 
 ::: {.proof}
 The first two @{term:def:isomorphism-of-objects/isomorphisms} follow by applying the metric-dual @{term:def:pullback-square} of @def:metric-dual to the orthogonal-sum and twist functors of @def:form-twist.
-The determinant of the twisted @{term:def:adjoint-morphism/adjoint} is $m^{\rank L}$ times the determinant of the original adjoint, which gives the discriminant identity.
+The determinant of the twisted adjoint (@def:polarization) is $m^{\rank L}$ times the determinant of the original adjoint, which gives the discriminant identity.
 :::
 
 ## The genus, class set, and spinor genera
 
-::: {.definition #def:spinor-genus-partition title="Spinor genera" defines="$V$; $\mathbb A_{K,f}$; $\widehat R$; $\widehat L$; $V_{\mathbb A_f}$; $\spinornorm_{\mathbb A_f}$; adelic spinor kernel; $\Theta_{\mathbb A_f}(V)$; spinor genus; $\operatorname{SpinGen}(L)$"}
+::: {.definition #def:spinor-genus-partition title="Spinor genera" defines="$V$; a-k-f|$\mathbb A_{K,f}$; widehat-r|$\widehat R$; widehat-l|$\widehat L$; v-a-f|$V_{\mathbb A_f}$; spinornorm-a-f|$\spinornorm_{\mathbb A_f}$; adelic spinor kernel; theta-a-f-v|$\Theta_{\mathbb A_f}(V)$; spinor genus; spin-gen-l|$\operatorname{SpinGen}(L)$"}
 
 Let $R$ be the ring of integers of a global field $K$ of characteristic different from $2$, let
 $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ have symmetric pairing, and put $V\definedas L\tensor_RK$.
@@ -174,13 +175,13 @@ $$
 \too
 \mathbb A_{K,f}^{\times}/(\mathbb A_{K,f}^{\times})^2.
 $$
-For spinor genera the @{term:def:spinor-genus-partition/adelic-spinor-kernel} is the kernel on the *special* orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor kernel:
+For spinor genera the adelic spinor kernel is the kernel on the *special* orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor kernel:
 $$
 \Theta_{\mathbb A_f}(V)
 \definedas
-\ker\left(\spinornorm_{\mathbb A_f}\big|_{\SO(V_{\mathbb A_f})}\right).
+\ker\qty{\spinornorm_{\mathbb A_f}\vert_{\SO(V_{\mathbb A_f})}}.
 $$
-Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm is a different construction and must not replace this intersection. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
+Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
 For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, *Algebraic Number Theory (II)*, Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
 Under this identification regard $M$ and $L$ as full lattices in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
@@ -238,7 +239,7 @@ $$
 =
 \theset{[E_8^{\perp2}],[D_{16}^+]}.
 $$
-The genus of an even unimodular $\bZ$-lattice is a single @{term:def:spinor-genus-partition/spinor-genus}&#32;[@CS10, Ch. 15], so
+The genus of an even unimodular $\bZ$-lattice is a single spinor genus [@CS10, Ch. 15], so
 $$
 \operatorname{SpinGen}(L_{16})
 =
@@ -257,14 +258,14 @@ Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in
 :::
 ## Mass
 
-::: {.definition #def:mass title="Mass of a lattice genus" defines="mass of a lattice genus; $m(L)$; mass|mass"}
+::: {.definition #def:mass title="Mass of a lattice genus" defines="mass of a lattice genus; m-l|$m(L)$; mass|mass"}
 
-When the @{term:def:genus} $\operatorname{Gen}(L)$ is @{term:def:groupoid-cardinality} in the sense of @def:groupoid-cardinality, its @{term:def:mass/mass} is the @{term:def:groupoid-cardinality/groupoid-cardinality}
+When the @{term:def:genus} $\operatorname{Gen}(L)$ is @{term:def:groupoid-cardinality} in the sense of @def:groupoid-cardinality, its @{term:def:mass/mass} is the groupoid cardinality
 $m(L)\definedas\cardinality{\operatorname{Gen}(L)}$.
 :::
 ## Brown invariant and Milgram's formula
 
-::: {.definition #def:brown-invariant title="Brown invariant" defines="normalized Gauss sum; $\gamma(A,q)$; Brown invariant; $\operatorname{Br}(A,q)$; normalized-gauss-sums|normalized Gauss sums; brown-invariants|Brown invariants"}
+::: {.definition #def:brown-invariant title="Brown invariant" defines="normalized Gauss sum; gamma-a-q|$\gamma(A,q)$; Brown invariant; br-a-q|$\operatorname{Br}(A,q)$; normalized-gauss-sums|normalized Gauss sums; brown-invariants|Brown invariants"}
 
 Let $(A,q)$ be a @{term:def:polarization/nondegenerate} finite quadratic module with $q\colon A\too\bQ/2\bZ$.
 Its @{term:def:brown-invariant} is
@@ -286,7 +287,7 @@ $$
 
 ::: {.theorem #thm:milgram title="Milgram's formula"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:even-lattice} of @{term:def:signature} $(n_+,n_-)$.
+Let $L$ be a nondegenerate (@def:polarization) even lattice (@def:even-lattice) of @{term:def:signature} $(n_+,n_-)$.
 Then
 $$
 \operatorname{Br}(A_{L,q})
@@ -318,5 +319,5 @@ and @thm:milgram gives $\signature{S}+\signature{T}\equiv0\pmod8$.
 
 ::: {.proof}
 
-The signature of a primitive complement is the difference of signatures, which is additivity of @def:signature over the @{term:def:lattice-split} of @thm:orthogonal-decomposition, applied to the embedding whose complement is primitive.
+The restricted form on $S_{\bR}$ is nondegenerate, hence perfect. Applying @thm:orthogonal-decomposition after extension of scalars gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so signatures add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
 :::

@@ -1,9 +1,9 @@
 # Classification of $2$-elementary discriminant forms {#sec-two-elementary-discriminant-classification}
 
-::: {.definition #def:twoelementary-finite-quadratic-generators title="The elementary quadratic forms" defines="elementary quadratic form; $C_2$; $W$; $p$; $q$; $u$; $v$; elementary-quadratic-forms|elementary quadratic forms; c-2|$C_2$"}
+::: {.definition #def:twoelementary-finite-quadratic-generators title="The elementary quadratic forms" defines="elementary quadratic form; c-2-2|$C_2$; w|$W$; p|$p$; q|$q$; u|$u$; v|$v$; elementary-quadratic-forms|elementary quadratic forms; c-2|$C_2$"}
 Write $C_2\definedas\bZ/2\bZ$ and $W\definedas\tfrac12\bZ/2\bZ$. The following are @{term:def:polarization/nondegenerate} finite quadratic modules with value module $W$ in the form category of @def:form-categories.
 
-The rank-one forms $p,q$ have underlying module @{term:def:twoelementary-finite-quadratic-generators/c-2} with generator $e$ and quadratic values
+The rank-one forms $p,q$ have underlying module $C_2$ with generator $e$ and quadratic values
 $$
 p(e)=\tfrac12+2\bZ,\qquad
 q(e)=-\tfrac12+2\bZ.
@@ -35,7 +35,7 @@ $\delta(A_1)=1$.
 
 
 ::: {.theorem #thm:2elementary-decomposition title="Presentation of the $2$-elementary quadratic-form monoid"}
-Let $W=\tfrac12\bZ/2\bZ$, and let $\mathsf Q_{2,W}$ be the @{term:def:operation-axioms/commutative} @{term:def:semigroup-monoid/monoid} of isometry classes of @{term:def:polarization/nondegenerate} $W$-valued quadratic forms on finite $2$-elementary $\bZ$-modules, with @{term:def:orthogonal-sum} as its operation. Let
+Let $W=\tfrac12\bZ/2\bZ$, and let $\mathsf Q_{2,W}$ be the commutative (@def:operation-axioms) monoid (@def:semigroup-monoid) of isometry classes of @{term:def:polarization/nondegenerate} $W$-valued quadratic forms on finite $2$-elementary $\bZ$-modules, with @{term:def:orthogonal-sum} as its operation. Let
 $$
 \mathsf F\definedas\bN^{(\{p,q,u,v\})}
 $$
@@ -50,7 +50,7 @@ v+p&\sim_{\mathcal R}3q,&
 v+q&\sim_{\mathcal R}3p.
 \end{aligned}
 $$
-The orthogonal-sum morphism $\mathsf F\too\mathsf Q_{2,W}$ induces an @{term:def:isomorphism-of-objects/isomorphism} of commutative monoids
+The orthogonal-sum morphism $\mathsf F\too\mathsf Q_{2,W}$ induces an isomorphism (@def:isomorphism-of-objects) of commutative monoids
 $$
 \mathsf F/\sim_{\mathcal R}\xrightarrow{\sim}\mathsf Q_{2,W}.
 $$
@@ -62,7 +62,7 @@ For a finite quadratic form $q$ on a $2$-elementary @{term:def:group/group} $A$,
 $$
 Q(x+y)=Q(x)+Q(y)+2B(x,y).
 $$
-Therefore $Q$ is determined by its values on an ordered @{term:def:based-module} and on all pairwise sums of basis vectors.
+Therefore $Q$ is determined by its values on an ordered basis (@def:based-module) and on all pairwise sums of basis vectors.
 
 The six displayed relations are actual isometries. Relative to the ordered standard @{term:def:based-module/bases} of their two sides, explicit matrices in $\operatorname{GL}_r(\bF_2)$ witnessing the first two relations and the four rank-three relations are, respectively,
 $$
@@ -90,7 +90,7 @@ $$
 $$
 The @{term:def:brown-invariant/brown-invariant} of $a p+(n-a)q$ is $2a-n$ modulo $8$. Two such normal forms of the same rank and @{term:def:brown-invariant/brown-invariant} have $a\equiv a'\pmod4$ and are related by $4p\cong4q$.
 
-If all the quadratic values lie in $\bZ/2\bZ$, the decomposition contains only $u,v$. Its rank is $2m$; $2u\cong2v$ reduces it to either $m u$ or $(m-1)u+v$ for $m\ge1$. Their @{term:def:brown-invariant/brown-invariants} are respectively $0$ and $4$, so they are inequivalent. The zero-rank form is unique. Hence the stated relations give a unique normal form for each possible triple of rank, integral-valuedness, and @{term:def:brown-invariant/brown-invariant}. As these three quantities are invariant under isometry, no additional relations hold.
+If all the quadratic values lie in $\bZ/2\bZ$, the decomposition contains only $u,v$. Its rank is $2m$; $2u\cong2v$ reduces it to either $m u$ or $(m-1)u+v$ for $m\ge1$. Their @{term:def:brown-invariant/brown-invariants} are respectively $0$ and $4$, so they are inequivalent. The zero-rank form is unique. Hence the stated relations give a unique normal form for each possible triple of rank, integral-valuedness, and Brown invariant. As these three quantities are invariant under isometry, no additional relations hold.
 :::
 
 ::: {.corollary #cor:twoelementary-monoidal-k0 title="The monoidal Grothendieck group of $2$-elementary quadratic forms"}
@@ -100,7 +100,7 @@ K_0(\mathcal Q_{2,W}^{\simeq})
 \cong\bZ\langle[q]\rangle\oplus
 (\bZ/4\bZ)\langle[p]-[q]\rangle.
 $$
-In particular, $[q]$ has infinite order and $[p]-[q]$ has exact order $4$. This computes monoidal $K_0$, not a Grothendieck group associated with an unspecified exact structure.
+In particular, $[q]$ has infinite order and $[p]-[q]$ has exact order $4$.
 :::
 
 ::: {.proof}
@@ -133,4 +133,3 @@ The last congruence is the Brown-invariant obstruction of @thm:milgram; these ar
 ::: {.proof}
 The rank-one discriminant forms contribute length $1$ and half-integral quadratic values; the rank-two forms contribute length $2$ and integral values. The @{term:def:brown-invariant/normalized-gauss-sums}, evaluated in the proof of @thm:2elementary-decomposition, give @{term:def:brown-invariant/brown-invariants} $1,-1,0,4$ for $p,q,u,v$, respectively. Additivity under @{term:def:orthogonal-sum/orthogonal-sums} and @thm:milgram give the displayed congruence.
 :::
-

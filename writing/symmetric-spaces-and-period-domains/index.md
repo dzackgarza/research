@@ -1,0 +1,12 @@
+# Symmetric spaces and period domains {#sec-symmetric-spaces-period-domains}
+
+The classical groups and their symmetric spaces are as in [@Hel01, Chapters VIII and X]; the bounded domains and their compact duals are as in [@Viv14, §§2–3]. Complex Hermitian pairings are linear in the first argument. Pairings on right quaternionic vector spaces are conjugate-linear in the first argument.
+
+## Sources
+
+- [@Hel01, Chapters IV, VIII and X]: symmetric spaces, classical real forms, and classification.
+- [@Viv14, §§2–3 and Corollary 4.45]: Hermitian symmetric domains, compact duals, and tube types.
+- [@BB66; @GHS13, §2; @AE23, §§2–3]: arithmetic quotients, K3 periods, and degenerations.
+- [@Mil05, §§1 and 5]: the circle action on a pointed Hermitian symmetric domain and the rational Shimura datum. The [revised notes](https://www.jmilne.org/math/xnotes/svi.pdf) retain the section numbering of the published version.
+- Tobias Strubel, *Basics on Hermitian Symmetric Spaces* (ETH Zürich diploma thesis, 2006/2007), pp. 1 and 27; [Looijenga's Kyoto lectures](https://webspace.science.uu.nl/~looij101/kyoto2013.pdf), [Laza's Vancouver lectures](https://www.math.stonybrook.edu/~rlaza/vancouver_lect_final.pdf), and [Charlotte Chan's Borcherds notes, page 3](https://web.math.princeton.edu/~charchan/learning/borcherds2.pdf#page=3&zoom=170,67,500).
+- [@CDL25]: Enriques surfaces.

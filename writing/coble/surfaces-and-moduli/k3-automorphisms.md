@@ -1,4 +1,4 @@
-# K3 Automorphisms {#sec-k3-automorphisms}
+# K3 automorphisms {#sec-k3-automorphisms}
 
 ## Finite groups
 
@@ -12,7 +12,7 @@ the same order as the automorphism.
 Let $G$ be a finite @{term:def:group/group} acting faithfully on a complex K3 surface.
 If every element acts symplectically, then $|G|\leq960$; equality is
 attained by the Mathieu group $M_{20}$ [@Muk88, Thm. 0.6 and Ex. 0.4].
-Without the symplectic condition, $|G|\leq3840$, and the maximal group
+Without the symplectic condition, $|G|\leq3840$, and the [maximal]{.other-sense} group
 contains $M_{20}$ with @{term:def:index} $4$ [@Kon99].
 These are bounds on **finite subgroups**; $\Aut(X)$ itself can be
 infinite.
@@ -33,11 +33,11 @@ itself need not be smooth [@Muk88, Prop. 8.10].
 
 ## Gluing and the automorphism group
 
-::: {.notation #not:k3-automorphism-data title="Lattice data of a K3 surface" defines="$L$; Néron–Severi lattice; $S$; $\rho$; transcendental lattice; $T$; $C_X$; $\Amp(X)$; $\mathcal C_S$; Hodge isometry; $G_X$; $P_S$; $\Orth^+(S)$; $W(S)$; $\widetilde\Orth(S)$; $\widetilde\Orth^+(S)$; $\bar u_q$; $\gamma_q$; $Q$; $a$; $b$; n-ron-severi-lattice|Néron–Severi lattice"}
+::: {.notation #not:k3-automorphism-data title="Lattice data of a K3 surface" defines="$L$; neron-severi-lattice-2|Néron–Severi lattice; s|$S$; rho|$\rho$; transcendental lattice; t|$T$; c-x|$C_X$; amp-x|$\Amp(X)$; c-s|$\mathcal C_S$; Hodge isometry; g-x|$G_X$; p-s|$P_S$; orth-plus-s|$\Orth^+(S)$; w-s|$W(S)$; widetilde-orth-s|$\widetilde\Orth(S)$; widetilde-orth-plus-s|$\widetilde\Orth^+(S)$; bar-u-q|$\bar u_q$; gamma-q|$\gamma_q$; q|$Q$; a|$a$; b|$b$; neron-severi-lattice|Néron–Severi lattice"}
 
-Let $X$ be a @{term:def:k3-surface}.
+Let $X$ be a $K3$ surface (@def:k3-surface).
 Put $L\definedas H^2(X;\ZZ)$ with its cup-product pairing; it is even and unimodular by @prop:k3-lattice.
-Let $S\definedas\NS(X)$ be the @{term:not:k3-automorphism-data/n-ron-severi-lattice}, of rank $\rho=\rho(X)$, and let $T\definedas S^{\perp L}$ be the @{term:not:k3-automorphism-data/transcendental-lattice}.
+Let $S\definedas\NS(X)$ be the @{term:not:k3-automorphism-data/neron-severi-lattice}, of rank $\rho=\rho(X)$, and let $T\definedas S^{\perp L}$ be the @{term:not:k3-automorphism-data/transcendental-lattice}.
 Let $C_X\iscontainedin H^{1,1}(X)\intersect H^2(X;\RR)$ be the positive cone and $\Amp(X)\iscontainedin S\tensor\RR$ the @{term:def:ample-cone} of [@PS24, §19.1] (@def:ample-cone).
 Put $\mathcal C_S\definedas C_X\intersect(S\tensor\RR)$.
 
@@ -127,7 +127,7 @@ An isometry preserves $P_0$ if and only if it preserves both components of $P$, 
 
 ::: {.theorem #thm:k3-aut-fibre-product title="The automorphism group is a fibre product"}
 
-In @not:k3-automorphism-data, the assignment $f\mapsto(f_*|_S,f_*|_T)$ is an isomorphism of @{term:def:group/groups}
+In @not:k3-automorphism-data, the assignment $f\mapsto(f_*|_S,f_*|_T)$ is an isomorphism of groups (@def:group)
 $$
 \Aut(X)\isoto P_S\times_Q G_X\definedas\theset{(s,t)\in P_S\times G_X\st a(s)=b(t)}.
 $$
@@ -226,12 +226,12 @@ Hence $\rho_{S,q}(g)=\rho_{S,q}(wg)=a(wg)$.
 ::: {.lemma #lem:k3-sign-structure title="Positive sign structures on the Néron–Severi lattice"}
 
 In @not:k3-automorphism-data, suppose $\rho\geq2$.
-Then the subgroup of $\Orth(S)$ that preserves @{term:def:positive-sign-structure/positive-sign-structures}&#32;[@AD15, §3.7] is $\Orth^+(S)$.
+Then the subgroup of $\Orth(S)$ that preserves positive sign structures (@def:positive-sign-structure) [@AD15, §3.7] is $\Orth^+(S)$.
 :::
 
 ::: {.proof}
 
-A @{term:def:positive-sign-structure} on $S$ is an @{term:def:free-module-orientation/orientation} of a maximal positive-definite subspace of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry preserves or reverses it [@AD15, §3.7].
+A @{term:def:positive-sign-structure} on $S$ is an @{term:def:free-module-orientation/orientation} of a maximal positive-definite subspace (@def:maximal-positive-definite-subspace) of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry preserves or reverses it [@AD15, §3.7].
 The same definition gives a homomorphism $\det_+\colon\Orth(S\tensor\RR)\to\theset{\pm1}$.
 Let $w\in S\tensor\RR$ with $w^2\neq0$.
 If $w^2<0$, then $w^\perp$ has @{term:def:signature} $(1,\rho-2)$, so it contains a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee}, which $s_w$ fixes; hence $\det_+(s_w)=1$.
@@ -252,11 +252,11 @@ $$
 The group $\operatorname{MM}^+(N)$ is $\mathrm E_+(N)$ in [@AD15, §3.7, equation (3.18)], and $\rho_{N,q}$ is the homomorphism $d$ of [@AD15, §3.2].
 :::
 
-::: {.definition #def:k3-mm-obstruction title="The signed Miranda–Morrison obstruction of a K3 surface" defines="signed Miranda–Morrison obstruction; $\operatorname{ob}_X$; $A_2$; operatorname-ob-x|$\operatorname{ob}_X$"}
+::: {.definition #def:k3-mm-obstruction title="The signed Miranda–Morrison obstruction of a K3 surface" defines="signed Miranda–Morrison obstruction; ob-x|$\operatorname{ob}_X$; a-2|$A_2$; operatorname-ob-x|$\operatorname{ob}_X$"}
 
 In @not:k3-automorphism-data, suppose $\rho\geq3$.
 Then $S$ is @{term:def:polarization/nondegenerate}, @{term:def:definiteness/indefinite}, even and of rank $\rho\geq3$ by @prop:k3-ns-transcendental, and its @{term:def:group/group} $\Orth^+(S)$ in @thm:signed-miranda-morrison is the group $\Orth^+(S)$ of @not:k3-automorphism-data by @lem:k3-sign-structure.
-Define @{term:def:k3-mm-obstruction/operatorname-ob-x} as follows:
+Define
 $$
 \operatorname{ob}_X\definedas e_S^+\circ b|_{G_X}\colon G_X\too\operatorname{MM}^+(S),
 \qquad
@@ -331,14 +331,14 @@ Then $a\colon P_S\to Q$ is @{term:def:injective-map/injective}, so $A_1=1$ and $
 
 ## Computing the pullback
 
-::: {.construction #cons:k3-aut-group-generators title="Group generators of $\Aut(X)$ from the fibre product" defines="$H$; $K$; $N$; $A_1$; $Y_N$; $r_h$; $s_i$"}
+::: {.construction #cons:k3-aut-group-generators title="Group generators of $\Aut(X)$ from the fibre product" defines="$H$; k|$K$; n|$N$; a-1|$A_1$; y-n|$Y_N$; r-h|$r_h$; s-i|$s_i$"}
 
 Take @not:k3-automorphism-data.
 Let $Y\iscontainedin P_S$ be a symmetric set of @{term:def:group/group} generators of $P_S$ and let $Z\iscontainedin G_X$ be a set of group generators of $G_X$, given as isometries of $S$ and of $T$; let $\gamma_q$ be given.
 
 1. Put $H\definedas a(P_S)=\generators{a(Y)}\le Q$. It is finite because $A_{S,q}$ is finite.
 2. Put $K\definedas b|_{G_X}^{-1}(H)\le G_X$. The group $G_X$ is finite cyclic [@MS24, §2.2], so $K$ is finite cyclic.
-3. Put $N\definedas\ker a=A_1$. Let $P_S$ act on @{term:cons:k3-aut-group-generators} by $g\cdot h=a(g)h$. For each $h\in H$ choose $r_h\in P_S$ with $a(r_h)=h$, as a word in $Y$, with $r_1=\id$. Put
+3. Put $N\definedas\ker a=A_1$. Let $P_S$ act on $H$ by $g\cdot h=a(g)h$. For each $h\in H$ choose $r_h\in P_S$ with $a(r_h)=h$, as a word in $Y$, with $r_1=\id$. Put
    $$
    Y_N\definedas\theset{r_{a(y)h}^{-1}\,y\,r_h\st y\in Y,\ h\in H}.
    $$
@@ -413,7 +413,7 @@ If $K=1$, then $F=N\times\theset{1}$ by @prop:k3-aut-pullback-group-generators (
 
 ::: {.proposition #prop:k3-aut-marking title="The automorphism group in a marking"}
 
-In @not:k3-automorphism-data, let $(X,\varphi)$ be a @{term:def:marked-k3-surface}.
+In @not:k3-automorphism-data, let $(X,\varphi)$ be a marked $K3$ surface (@def:marked-k3-surface).
 Put $\ell\definedas\varphi_\CC(H^{2,0}(X))$ and $\mathcal A\definedas\varphi_\RR(\Amp(X))$.
 Then $f\mapsto\varphi\circ f_*\circ\varphi^{-1}$ is an isomorphism
 $$

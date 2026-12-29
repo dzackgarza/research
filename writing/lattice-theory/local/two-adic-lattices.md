@@ -2,29 +2,29 @@
 
 ## Nikulin's $2$-adic lattices $V_k$ and $U_k$
 
-::: {.definition #def:nikulin-Vk-Uk title="Nikulin's lattices $V_k$ and $U_k$" defines="$V_k$; $U_k$; u-k|$U_k$"}
+::: {.definition #def:nikulin-Vk-Uk title="Nikulin's lattices $V_k$ and $U_k$" defines="$V_k$; u-k-2|$U_k$; u-k|$U_k$"}
 
 For $k\in\bZ_{\geq0}$ define the rank-two $\padiccompletion{\bZ}{2}$-lattices @{term:def:nikulin-Vk-Uk} and @{term:def:nikulin-Vk-Uk/u-k} by
 $$
 V_k
 \definedas
-\left(
+\qty{
 \padiccompletion{\bZ}{2}^{\,2},
 \begin{bmatrix}
 2^{k+1}&2^k\\
 2^k&2^{k+1}
 \end{bmatrix}
-\right),
+},
 \qquad
 U_k
 \definedas
-\left(
+\qty{
 \padiccompletion{\bZ}{2}^{\,2},
 \begin{bmatrix}
 0&2^k\\
 2^k&0
 \end{bmatrix}
-\right).
+}.
 $$
 Thus
 $$

@@ -5,10 +5,10 @@ Each category of structured objects comes with a specified forgetful functor.
 
 ## Properties and structures {#sec-property-structure}
 
-::: {.definition #def:property-structure-stuff title="Property, structure, and stuff" defines="property of objects; structure on objects; stuff; replete full subcategory; $\mcc_P$"}
+::: {.definition #def:property-structure-stuff title="Property, structure, and stuff" defines="property of objects; structure on objects; stuff; replete full subcategory; mcc-p|$\mcc_P$"}
 Let $U\colon\mcs\to\mcc$ be a forgetful functor.
 
-- If $U$ is fully faithful, it describes at most a @{term:def:property-structure-stuff} of $\mcc$.
+- If $U$ is fully faithful, it describes at most a @{term:def:property-structure-stuff} of objects of $\mcc$.
 
 - If $U$ is faithful, it describes at most @{term:def:property-structure-stuff/structure-on-objects} of $\mcc$.
 
@@ -53,8 +53,6 @@ The structured objects of $\mcd$ obtained from $U$ are given by the pseudo-pullb
 
 ::: {.definition #def:axiom-through-functor title="Pulling back structured objects" defines="pullback of structured objects"}
 
-The @{term:def:axiom-through-functor} is specified by the following square:
-
 \begin{tikzcd}
 \mathcal P
   \arrow[r,"\operatorname{pr}_{\mathcal S}"]
@@ -71,16 +69,15 @@ Its objects are exactly the $D\in\mcd$ for which $F(D)$ satisfies the stated pro
 ## Classifying objects and families {#sec-axiom-classifiers-general}
 
 ::: {.definition #def:classifying-object title="Classifying objects and universal families" defines="represented functor; classifying object; universal family; represented-functors|represented functors"}
-A functor $H\colon\mcc^{\opop}\to\mcs$ is *represented* by $B\in\mcc$ when there is a natural @{term:def:equivalence-of-objects}
+A functor $H\colon\mcc^{\opop}\to\mcs$ is *represented* by $B\in\mcc$ when there is a natural equivalence (@def:equivalence-of-objects)
 $$
 \eta\colon H(-)\simeq\operatorname{Map}_{\mcc}(-,B).
 $$
-Only then is $B$ called a @{term:def:classifying-object/classifying-object} for $H$.
+The object $B$ is a @{term:def:classifying-object/classifying-object} for $H$.
 
 Suppose $H(X)$ is the space of families of a specified kind over $X$.
 The @{term:def:classifying-object/universal-family} $p\colon E\to B$ is the family corresponding under $\eta_B^{-1}$ to $\id_B$.
 Naturality identifies @{term:def:pullback-square} of $p$ along $f\colon X\to B$ with the family corresponding to $f$.
-Thus the equivalence $\eta$ records existence, equivalences between presentations, and automorphisms of families; mere existence of some pullback presentation is not a universal property.
 :::
 
 ## Operations and endomorphism operads {#sec-operations}

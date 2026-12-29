@@ -2,7 +2,7 @@
 
 ## Kulikov degenerations
 
-::: {.definition #def:kulikov-model title="Kulikov models" defines="Kulikov model; semistable; $K$-trivial; kulikov-models|Kulikov models; k--trivial|$K$-trivial"}
+::: {.definition #def:kulikov-model title="Kulikov models" defines="Kulikov model; semistable; k-trivial|$K$-trivial; kulikov-models|Kulikov models; k--trivial|$K$-trivial"}
 
 A @{term:def:kulikov-model} is a degeneration $\mcx \to \Delta$ of K3 surfaces where:
 
@@ -12,15 +12,15 @@ A @{term:def:kulikov-model} is a degeneration $\mcx \to \Delta$ of K3 surfaces w
 
 3. The relative dualizing sheaf is trivial: $\omega_{\mcx/\Delta} \cong \OO_{\mcx}$.
 
-Such a model is @{term:def:kulikov-model/semistable} by conditions (1) and (2) and @{term:def:kulikov-model/k--trivial} by condition (3).
+Such a model is @{term:def:kulikov-model/semistable} by conditions (1) and (2) and *$K$-trivial* by condition (3).
 :::
 
 ::: {.theorem #thm:kulikov-existence title="Existence of $K$-trivial semistable modifications"}
 
 Let $\pi\colon X\to\Delta$ be a proper flat morphism from a complex manifold $X$ of dimension $3$ to the unit disc, with nonsingular @{term:def:fiber-cofiber/fibers} $X_t$ for $t\neq 0$.
 
-1. Assume that $\pi$ is projective, that the general fiber is a K3 surface ($m = 1$) or an @{term:def:enriques-surface} ($m = 2$), and that $X_0 = V_1 + \cdots + V_n$ is a normal crossings divisor whose components $V_i$ are smooth and of multiplicity $1$.
-   Then $\pi$ has a modification $\pi_1\colon X'\to\Delta$ such that $X_0'$ is a normal crossings divisor with smooth components of multiplicity $1$ and $mK_{X'}$ is trivial [@Kul77, Thm. I].
+1. Assume that $\pi$ is projective, that the general fiber is a K3 surface, and that $X_0 = V_1 + \cdots + V_n$ is a normal crossings divisor whose components $V_i$ are smooth and of multiplicity $1$.
+   Then $\pi$ has a modification $\pi_1\colon X'\to\Delta$ such that $X_0'$ is a normal crossings divisor with smooth components of multiplicity $1$ and $K_{X'}$ is trivial [@Kul77, Thm. I, subject to the translator's correction on p. 958].
 
 2. Assume that every component of $X_0$ has multiplicity $1$, that $X_0$ has local normal crossings, that $K_{X_t}$ is trivial for $t\neq0$, and that every component of $X_0$ is algebraic.
    Then $\pi$ has a modification $\pi'\colon X'\to\Delta$ such that every component of $X_0'$ has multiplicity $1$, $X_0'$ has local normal crossings, and $K_{X'}$ is trivial [@PP81, Theorem].
@@ -28,19 +28,21 @@ Let $\pi\colon X\to\Delta$ be a proper flat morphism from a complex manifold $X$
 Here a modification of $\pi$ is a degeneration $\pi'\colon X'\to\Delta$ with a bimeromorphic map $X \dashrightarrow X'$ over $\Delta$ that is biholomorphic away from $X_0$ and $X_0'$.
 :::
 
-::: {.definition #def:kulikov-types title="Type I, II, III Kulikov degenerations" defines="log monodromy; Type $\latI$; Type $\latII$; Type $\mathrm{III}$; type-lati|Type $\latI$; type-latii|Type $\latII$; type-mathrm-iii|Type $\mathrm{III}$"}
+**Correction (2026-12-13).** The Enriques case ($m=2$) of Kulikov's original Theorem I is false, as the translator's note on p. 958 of [@Kul77] explicitly records, citing Persson's flower-pot counterexamples (1977, §3.3 and Appendix 2). The erroneous Enriques conclusion cannot be used to infer the existence of a semistable modification with trivial bicanonical bundle. Alexeev–Engel–Garza–Schaffler [@AEGS25, Proposition 4.8 and Remarks 4.11–4.12] instead treat dlt quotient models. See the [source and provenance correction](https://github.com/dzackgarza/research/issues/950#issuecomment-7673769562) for the distinction and the outstanding Enriques question.
+
+::: {.definition #def:kulikov-types title="Type I, II, III Kulikov degenerations" defines="log monodromy; type-lat-i|Type $\latI$; type-lat-ii|Type $\latII$; type-iii|Type $\mathrm{III}$; type-lati|Type $\latI$; type-latii|Type $\latII$; type-mathrm-iii|Type $\mathrm{III}$"}
 
 Let $T$ be the unipotent Picard--Lefschetz monodromy of a @{term:def:kulikov-model} and let $N = \log T$ be the associated @{term:def:kulikov-types} operator, a nilpotent endomorphism.
 Depending on the @{term:def:nilpotency-index} of $N$, @{term:def:kulikov-model/kulikov-models} are classified into three types [@Kul77, Thm. II]:
 
-- @{term:def:kulikov-types/type-lati} ($N = 0$): $\mcx_0$ is a smooth K3 surface.
+- *Type $\latI$* ($N = 0$): $\mcx_0$ is a smooth K3 surface.
 
-- @{term:def:kulikov-types/type-latii} ($N^2 = 0$, $N \neq 0$): $\mcx_0 = V_1 + \cdots + V_n$ is a chain of surfaces glued along elliptic curves $V_i\cap V_{i+1}$.
+- *Type $\latII$* ($N^2 = 0$, $N \neq 0$): $\mcx_0 = V_1 + \cdots + V_n$ is a chain of surfaces glued along elliptic curves $V_i\cap V_{i+1}$.
   The ends $V_1$ and $V_n$ are rational surfaces and $V_2, \dots, V_{n-1}$ are elliptic ruled surfaces.
   The dual complex is an interval.
 
-- @{term:def:kulikov-types/type-mathrm-iii} ($N^3 = 0$, $N^2 \neq 0$): $\mcx_0$ is a union of rational surfaces glued along rational curves, forming an anticanonical cycle on each component.
-  The dual complex is a triangulation of the @{term:def:spheres} $S^2$; with the integral affine structure of @def:singular_ias it is an $\ias$.
+- *Type $\mathrm{III}$* ($N^3 = 0$, $N^2 \neq 0$): $\mcx_0$ is a union of rational surfaces glued along rational curves, forming an anticanonical cycle on each component.
+  The dual complex is a triangulation of the @{term:def:spheres} $S^2$; the component intersection data give it the structure of an integral affine sphere (@def:singular-integral-affine-surface) [@Eng18, Proposition 3.10; @AEGS25, Theorem 4.4].
 :::
 
 ## Anticanonical components and the dual complex
@@ -51,7 +53,7 @@ Consider the pencil in $\PP^3\times\Delta$ given by
 $$
 x_0x_1x_2x_3=t(x_0^4+x_1^4+x_2^4+x_3^4).
 $$
-For $t=0$ the fiber is the union of the four coordinate planes, with tetrahedral dual complex. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ @{term:def:ordinary-double-point/ordinary-double-points}. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth semistable model; different choices can be related by flops. With a symmetric distribution of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its dual complex remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. This example is a degree-four K3 degeneration and illustrates the Type III geometry independently of the degree-two construction in @cons:degree-two-k3-affine-sphere.
+For $t=0$ the fiber is the union of the four coordinate planes, with tetrahedral dual complex. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ @{term:def:ordinary-double-point/ordinary-double-points}. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth semistable model; different choices can be related by flops. With a symmetric distribution of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its dual complex remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. The general fibre has degree four.
 :::
 
 ![The four planes $H_i$ give the vertices of the tetrahedral dual complex; their pairwise lines $L_{ij}$ give its edges and their triple points give its triangular faces.](/rendered/dual_complex.jpg){#fig-tetrahedral-quartic-dual-complex}
@@ -62,6 +64,9 @@ The dimension of the dual complex distinguishes the three Kulikov types: it is $
 
 ::: {.question #qst:monodromy-recovery-dual-complex title="What does integral local monodromy recover about a Kulikov dual complex?"}
 
+
+Research: [research#740](https://github.com/dzackgarza/research/issues/740).
+
 Let $\mathbb V$ be the integral cohomology local system on the moduli stack of polarized K3 surfaces. A family over a punctured disc pulls $\mathbb V$ back. A positive loop about the puncture determines a conjugacy class of an operator $T$ in the image of the @{term:def:transport-and-monodromy/monodromy-representation} of this local system (@def:transport-and-monodromy). The image of the fundamental group of this disc is the cyclic group generated by $T$. After finite base change to unipotent monodromy, the nilpotency of $N=\log T$ distinguishes the Kulikov types (@def:kulikov-types). In Type III the underlying dual complex is a sphere.
 
 In Type III the integral monodromy also determines the number of triangular faces. On the integral K3 lattice $\Lambda$, @prop:type-iii-monodromy-triple-points gives $N^2x=-\lambda^2(x,\delta)\delta$, where $\delta$ is primitive and $\lambda^2$ counts triple points. Unimodularity gives $(\Lambda,\delta)=\ZZ$. Thus the index of $N^2\Lambda$ in its saturation $\ZZ\delta$ counts the faces. In the tetrahedral family of @ex:tetrahedral-quartic-degeneration, however, switching a small resolution at a point of a double line transfers a blowup from one adjacent component to the other. The self-intersection of the strict transform of that line drops by one on the component receiving the blowup. The punctured family, hence $T$, stays the same.
@@ -71,7 +76,7 @@ Which further data can be recovered from the integral conjugacy class of $T$ for
 
 ::: {.proposition #prop:kulikov-ias-gluing title="Integral affine gluing from a Type III central fiber"}
 
-Let $\mcx_0=\Union_iV_i$ be a $d$-semistable Type III Kulikov surface, and let $D_i=\Sum_jD_{ij}$ be the cycle of double curves on $V_i$. The dual complex is assembled from the @{term:def:ias-pseudofan/pseudofans} of the @{term:def:anticanonical-pair/anticanonical-pairs} $(V_i,D_i)$. Each face is a unit lattice triangle. For consecutive @{term:def:primitive-embedding/primitive} edge vectors $e_{i,j-1},e_{ij},e_{i,j+1}$ in the @{term:def:plane-star} of the vertex of $V_i$, the integral affine gluing rule is
+Let $\mcx_0=\Union_iV_i$ be a $d$-semistable Type III Kulikov surface, and let $D_i=\Sum_jD_{ij}$ be the cycle of double curves on $V_i$. The dual complex is assembled from the @{term:def:ias-pseudofan/pseudofans} of the @{term:def:anticanonical-pair/anticanonical-pairs} $(V_i,D_i)$. Each face is a unit lattice triangle. For consecutive primitive edge vectors $e_{i,j-1},e_{ij},e_{i,j+1}$ in the star of the vertex corresponding to $V_i$ in the dual simplicial complex, the integral affine gluing rule is
 $$
 e_{i,j-1}+e_{i,j+1}=-D_{ij}^{2}e_{ij}.
 $$
@@ -101,7 +106,7 @@ For a normal crossings Type III surface $X_0$, its infinitesimal smoothing sheaf
 $$
 T^1_{X_0}=\mathcal{E}xt^1_{\OO_{X_0}}(\Omega^1_{X_0},\OO_{X_0}),
 $$
-an invertible sheaf on the double locus $(X_0)_{\mathrm{sing}}$. The surface is @{term:def:d-semistability} if $T^1_{X_0}\simeq\OO_{(X_0)_{\mathrm{sing}}}$ [@AET23, §2A].
+an invertible sheaf on the double locus $(X_0)_{\mathrm{sing}}$. The surface is *$d$-semistable* if $T^1_{X_0}\simeq\OO_{(X_0)_{\mathrm{sing}}}$ [@AET23, §2A].
 :::
 
 ::: {.theorem #thm:type-iii-d-semistable-smoothing title="Smoothing a Type III surface"}
@@ -121,7 +126,7 @@ $$
 Nx=(x\cdot\delta)\lambda-(x\cdot\lambda)\delta,
 \qquad \lambda^2=\#\{\text{triple points of }X_0\}.
 $$
-Here $N=\log T$ is the @{term:def:kulikov-types}&#32;[@FS86, Lem. 1.1 and Prop. 7.1; @AET23, §2A].
+Here $N=\log T$ is the log monodromy (@def:kulikov-types) [@FS86, Lem. 1.1 and Prop. 7.1; @AET23, §2A].
 :::
 
 ::: {.proof}

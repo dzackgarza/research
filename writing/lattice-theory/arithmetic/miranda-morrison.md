@@ -4,7 +4,7 @@ Let $L$ be a nondegenerate indefinite even integral lattice of rank at least $3$
 
 ## Adelic determinant and spinor data
 
-::: {.definition #def:mm-adelic-det-spinor title="Adelic determinant–spinor character" defines="$\Gamma_p$; $\Gamma_{p,0}$; adelic determinant–spinor group; $\Gamma_{\mathbb A_f}$; $\sigma_{\mathbb A_f}$; $\Gamma_\bQ$; adelic-determinant-spinor-group|adelic determinant–spinor group"}
+::: {.definition #def:mm-adelic-det-spinor title="Adelic determinant–spinor character" defines="$\Gamma_p$; gamma-p-0|$\Gamma_{p,0}$; adelic-determinant-spinor-group-2|adelic determinant–spinor group; gamma-a-f|$\Gamma_{\mathbb A_f}$; sigma-a-f|$\sigma_{\mathbb A_f}$; gamma-b-q|$\Gamma_\bQ$; adelic-determinant-spinor-group|adelic determinant–spinor group"}
 
 For each prime $p$, write
 $$
@@ -24,13 +24,13 @@ $$
 \sigma_{\mathbb A_f}\colon\Orth(V_{\mathbb A_f})
 \longrightarrow\Gamma_{\mathbb A_f}.
 $$
-Write $\Gamma_\bQ\hookrightarrow\Gamma_{\mathbb A_f}$ for the diagonal (@def:polarization-functors) image of
+Write $\Gamma_\bQ\hookrightarrow\Gamma_{\mathbb A_f}$ for the diagonal image of
 $\Gamma_\bQ:=\theset{\pm1}\times\bQ^\times/(\bQ^\times)^2$.
 :::
 
-::: {.definition #def:mm-integral-spinor-data title="Integral determinant–spinor images" defines="discriminant kernel; $\widetilde\Orth(\widehat L)$; $\Sigma(L)$; $\Sigma^\sharp(L)$; $K_L$"}
+::: {.definition #def:mm-integral-spinor-data title="Integral determinant–spinor images" defines="discriminant kernel; widetilde-orth-widehat-l|$\widetilde\Orth(\widehat L)$; sigma-l|$\Sigma(L)$; sigma-sharp-l|$\Sigma^\sharp(L)$; k-l|$K_L$"}
 
-The action of $\Orth(\widehat L)$ on the @{term:def:discriminant/quadratic-discriminant-form} defines the @{term:def:mm-integral-spinor-data}
+The action of $\Orth(\widehat L)$ on the @{term:def:discriminant/quadratic-discriminant-form} defines the discriminant kernel
 $$
 \widetilde\Orth(\widehat L)\definedas
 \ker\qty{\Orth(\widehat L)\longrightarrow\Orth(A_{L,q})}.
@@ -39,13 +39,13 @@ Define the two subgroups of $\Gamma_{\mathbb A_f}$ by the image factorizations
 $$
 \Sigma(L)\hookrightarrow\Gamma_{\mathbb A_f},
 \qquad
-\Sigma(L)=\operatorname{im}\qty{\sigma_{\mathbb A_f}\big|_{\Orth(\widehat L)}},
+\Sigma(L)=\operatorname{im}\qty{\sigma_{\mathbb A_f}\vert_{\Orth(\widehat L)}},
 $$
 and
 $$
 \Sigma^\sharp(L)\hookrightarrow\Sigma(L),
 \qquad
-\Sigma^\sharp(L)=\operatorname{im}\qty{\sigma_{\mathbb A_f}\big|_{\widetilde\Orth(\widehat L)}}.
+\Sigma^\sharp(L)=\operatorname{im}\qty{\sigma_{\mathbb A_f}\vert_{\widetilde\Orth(\widehat L)}}.
 $$
 The subgroup $K_L\hookrightarrow\Sigma(L)$ is the @{term:def:pullback-square} in $\mathbf{Ab}$
 
@@ -59,7 +59,7 @@ In particular, $K_L=\Gamma_\bQ\cap\Sigma(L)$ inside $\Gamma_{\mathbb A_f}$ [@MM0
 
 ## The obstruction and genus groups
 
-::: {.definition #def:mm-obstruction-group title="Miranda–Morrison group" defines="Miranda–Morrison obstruction group; $\operatorname{MM}(L)$"}
+::: {.definition #def:mm-obstruction-group title="Miranda–Morrison group" defines="Miranda–Morrison obstruction group; mm-l|$\operatorname{MM}(L)$"}
 
 Define the @{term:def:mm-obstruction-group} $\operatorname{MM}(L)$ by the @{term:def:kernel-cokernel/cokernel} sequence in $\mathbf{Ab}$
 $$
@@ -69,10 +69,9 @@ $$
 \twoheadrightarrow\operatorname{MM}(L)
 \too0.
 $$
-Thus $\operatorname{MM}(L)$ retains the adelic determinant–spinor obstruction after rational and discriminant-trivial integral isometries are accounted for.
 :::
 
-::: {.definition #def:mm-genus-group title="Genus group" defines="genus group; $g(L)$; genus-groups|genus groups"}
+::: {.definition #def:mm-genus-group title="Genus group" defines="genus group; g-l|$g(L)$; genus-groups|genus groups"}
 
 Define the @{term:def:mm-genus-group} $g(L)$ by the @{term:def:kernel-cokernel/cokernel} sequence in $\mathbf{Ab}$
 $$
@@ -117,7 +116,7 @@ The local lifting theorem and strong approximation for the spin @{term:def:group
 
 For the final sequence, the kernel of the canonical epimorphism $\operatorname{MM}(L)\to g(L)$ is the image of $\Sigma(L)$ under the cokernel projection. Its kernel on $\Sigma(L)$ is
 $$
-\Sigma(L)\cap\bigl(\Gamma_\bQ\Sigma^\sharp(L)\bigr)
+\Sigma(L)\cap\qty{\Gamma_\bQ\Sigma^\sharp(L)}
 =
 \qty{\Sigma(L)\cap\Gamma_\bQ}\Sigma^\sharp(L)
 =K_L\Sigma^\sharp(L).
@@ -136,7 +135,7 @@ $$
 
 ::: {.corollary #cor:nikulin-mm-vanishing title="Nikulin's criterion for vanishing obstructions"}
 
-Let $L$ be an @{term:def:even-lattice/even} @{term:def:definiteness/indefinite} integral lattice of rank at least $3$. Write $\ell_p(A_L)$ for the length (@def:coble-discriminant-forms) of its $p$-primary discriminant module and $q_{L,2}$ for its $2$-primary @{term:def:discriminant/quadratic-discriminant-form}. Assume
+Let $L$ be an even (@def:even-lattice) indefinite (@def:definiteness) integral lattice of rank at least $3$. Write $\ell_p(A_L)$ for the length (@def:coble-discriminant-forms) of its $p$-primary discriminant module and $q_{L,2}$ for its $2$-primary @{term:def:discriminant/quadratic-discriminant-form}. Assume
 1. $\rank L\geq\ell_p(A_L)+2$ for every odd prime $p$;
 2. if $\rank L=\ell_2(A_L)$, then $q_{L,2}$ has an orthogonal summand isometric to the rank-two form $u$ or $v$ of @thm:2elementary-decomposition.
 

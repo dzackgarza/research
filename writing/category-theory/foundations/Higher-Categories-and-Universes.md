@@ -1,6 +1,8 @@
 # Higher categories and universes {#sec-higher-categories-universes}
 
-::: {.definition #def:universe title="Universe and decoded objects" defines="$\mcu$-small morphism; decoded object; decoding functor $\operatorname{Dec}_{\mcu}$; $[x,y]_{\mcu}$"}
+The unbounded universe and classifier are assumed to satisfy the structures and compatibilities of @def:universe and @def:family-classifier. Their simultaneous construction is @qst:unbounded-higher-family-classifier; @thm:strong-cocartesian-classifier gives the finite-dimensional classifiers.
+
+::: {.definition #def:universe title="Universe and decoded objects" defines="$\mcu$-small morphism; decoded object; decoding-functor-dec-mcu|decoding functor $\operatorname{Dec}_{\mcu}$; x-y-mcu|$[x,y]_{\mcu}$"}
 
 Work in an external cartesian closed (@def:closed-monoidal) $(\infty,\infty)$-category $\mck$ with @{term:def:pullback-square/pullbacks} and @{term:def:initial-terminal} $*$.
 Fix a monoidal closed $(\infty,\infty)$-category $\mcu$ internal to $\mck$, and use its canonical self-enrichment.
@@ -25,13 +27,13 @@ B
 \mathcal U.
 \end{tikzcd}
 
-The universe fibration classifies these morphisms: @{term:def:module-base-change/base-change} induces an @{term:def:equivalence-of-objects} of @{term:def:higher-category/higher-categories}
+The universe fibration classifies these morphisms: @{term:def:module-base-change/base-change} induces an equivalence (@def:equivalence-of-objects) of higher categories
 $$
 [B,\mcu]_{\mck}
 \simeq
 \mck^{\mcu\text{-small}}_{/B},
 $$
-where the right-hand side is the @{term:def:replete-subcategory/replete} full higher subcategory of $\mck_{/B}$ on the $\mcu$-small morphisms.
+where the right-hand side is the specified higher category of $\mcu$-small arrows over $B$ and their allowed morphisms and higher cells. These morphisms and cells are part of the universe data, are preserved by base change, and agree with those transported by the displayed equivalence. The inclusion into the slice is not assumed full. For categorical families the allowed maps preserve the cocartesian structure, as in @def:family-classifier.
 
 For a point $h_A\colon *\to\mcu$, define its @{term:def:universe/decoded-object} by the cartesian square
 
@@ -84,7 +86,7 @@ Its external decoding, denoted $[x,y]_{\mcu}$, is defined by the cartesian squar
 The size convention, the universe fibration, and the decoding functor are interpreted in the fixed external category $\mck$.
 :::
 
-::: {.definition #def:family-classifier title="Families and classifiers" defines="family over $b$; decoded arrow; $G^{\sharp}$; $\mathcal M$-family over $b$; $\mathcal M(b)$; classifier for $\mathcal M$; mathcal-m--family-over-b|$\mathcal M$-family over $b$; classifier-for-mathcal-m|classifier for $\mathcal M$"}
+::: {.definition #def:family-classifier title="Families and classifiers" defines="family over $b$; decoded arrow; g-sharp|$G^{\sharp}$; m-family-over-b|$\mathcal M$-family over $b$; m-b|$\mathcal M(b)$; classifier-for-m|classifier for $\mathcal M$; mathcal-m--family-over-b|$\mathcal M$-family over $b$; classifier-for-mathcal-m|classifier for $\mathcal M$"}
 
 For points $b,c\colon *\to\mcu$, a *family over $b$* is a $1$-cell
 $$
@@ -97,14 +99,14 @@ $$
 G^{\sharp}:=\operatorname{Dec}_{\mcu}(G)\colon C\too B.
 $$
 Let $\mathcal M$ be a @{term:def:replete-subcategory/replete} class of $1$-cells in $\mcu$ that is stable under @{term:def:module-base-change/base-change}.
-An @{term:def:family-classifier/mathcal-m--family-over-b} is a family $G\colon c\to b$ that belongs to $\mathcal M$.
-Write $\mathcal M(b)$ for the replete full higher subcategory of $\mcu_{/b}$ on the $\mathcal M$-families.
+An *$\mathcal M$-family over $b$* is a family $G\colon c\to b$ that belongs to $\mathcal M$.
+The family data include allowed morphisms and higher cells between its members, closed under composition and base change. Write $\mathcal M(b)$ for this higher category over $b$; its inclusion into $\mcu_{/b}$ need not be full. For cocartesian families the morphisms are strong: in the $(\infty,1)$ case they are functors over the base preserving cocartesian edges; in the finite higher-dimensional model they satisfy the recursive conditions of @thm:strong-cocartesian-classifier. Write $\mathcal M_{\mathrm{lax}}(b)$ for the full subcategory of the slice on the same objects.
 
-A @{term:def:family-classifier/classifier-for-mathcal-m} is a $1$-cell
+A *classifier for $\mathcal M$* is a $1$-cell
 $$
 p_{\mathcal M}\colon e_{\mathcal M}\too b_{\mathcal M}
 $$
-for which base change induces an @{term:def:equivalence-of-objects}
+for which base change induces an equivalence (@def:equivalence-of-objects)
 $$
 [b,b_{\mathcal M}]_{\mcu}
 \simeq
@@ -127,16 +129,36 @@ b
 &
 b_{\mathcal M}.
 \end{tikzcd}
-
-The representing equivalence includes arrows and all @{term:def:cells/higher-cells} between families, not only the existence of $F$.
 :::
 
-::: {.definition #def:cat-infty title="The category of higher categories" defines="$\mathbf{Cat}_{\infty,\infty}$; $\widetilde{\mathbf{Cat}}_{\infty,\infty}$; $p_{\mathcal V}$"}
+::: {.proposition #prop:no-full-slice-cocartesian-classifier title="The full-slice cocartesian family functor is not representable"}
+Already for $(\infty,1)$-categories, the functor taking a base $B$ to the full subcategory of $\mathrm{Cat}_{\infty/B}$ on small cocartesian fibrations is not naturally of the form $\operatorname{Fun}(B,K)$.
+:::
 
-The higher category @{term:def:cat-infty} is specified by the following data.
+::: {.proof}
+Let $B=D=[1]$. Over a point, the mapping space from $*\to *$ to $D\to *$ is the discrete two-point core of $D$. Their pullbacks over $B$ are $p=\mathrm{id}_B$ and $q:B\times D\to B$. In the full slice the mapping space from $p$ to $q$ is $\operatorname{Fun}(B,D)^\simeq$, the discrete three-point space consisting of the two constant functors and the identity. These functors have no nonidentity natural isomorphisms.
 
-Let $\mathcal M_{\mathrm{cocart}}$ be the base-change-stable class of $1$-cells $G$ in $\mcu$ for which $\operatorname{Dec}_{\mcu}(G)$ is a $\mcu$-small cocartesian fibration in $\mck$.
-Assume that it has a classifier
+If a natural representation by $K$ existed, pullback along $B\to *$ would correspond to the constant-diagram functor $K\to\operatorname{Fun}(B,K)$. This functor is fully faithful: a constant diagram on $[1]$ has its value as colimit, so the colimit adjunction identifies the mapping spaces between constant diagrams with those in $K$. It cannot change the above two-point space into a three-point space. This contradiction proves the claim.
+
+The extra full-slice map is the diagonal section $i\mapsto(i,i)$. An arrow $(u,v)$ in $B\times D$ is cocartesian over $B$ exactly when $v$ is invertible: compare it with the available cocartesian arrow $(u,\mathrm{id})$ using the universal property. The diagonal does not preserve this structure.
+:::
+
+::: {.theorem #thm:strong-cocartesian-classifier title="The classifier with strong morphisms"}
+For each finite $d$ in Nuiten's Segal-space model, the $(d+1)$-category of $d$-cocartesian fibrations over an $(\infty,d+1)$-category $B$, with strong morphisms, is naturally equivalent to
+$$
+\operatorname{Fun}_{d+1}(B,\mathrm{Cat}_d).
+$$
+The fibrations and strong maps are those of [@Nui23, Definition 5.10(b),(d), arXiv v2, p. 46]; the equivalence and its naturality are Theorem 6.20, and the size-restricted version is Theorem 6.25. In the usual $(\infty,1)$ specialization this is $\operatorname{Fun}(B,\mathrm{Cat}_\infty)\simeq\operatorname{Cocart}(B)$ with cocartesian-edge-preserving maps.
+:::
+
+::: {.question #qst:unbounded-higher-family-classifier title="Construct the compatible unbounded classifier"}
+Does there exist an $(\infty,\infty)$ model with the universe, decoding, strong-family classifier, local hom-objects, reversible cells and core of these definitions, compatible with the finite-$d$ classifiers of @thm:strong-cocartesian-classifier, base change, and the universe and decoding squares? Which higher transformations do its strong and lax constructions retain? The full-slice version is excluded by @prop:no-full-slice-cocartesian-classifier. [Research #858](https://github.com/dzackgarza/research/issues/858).
+:::
+
+::: {.definition #def:cat-infty title="The category of higher categories" defines="$\mathbf{Cat}_{\infty,\infty}$; widetilde-cat-infty-infty|$\widetilde{\mathbf{Cat}}_{\infty,\infty}$; p-v|$p_{\mathcal V}$"}
+
+Let $\mathcal M_{\mathrm{cocart}}$ have the base-change-stable objects $G$ in $\mcu$ for which $\operatorname{Dec}_{\mcu}(G)$ is a $\mcu$-small cocartesian fibration in $\mck$, with the specified strong morphisms and compatible higher cells of @def:family-classifier.
+Assume, as part of the unbounded model sought in @qst:unbounded-higher-family-classifier, that this strong family theory has a classifier
 $$
 p_{\mathcal M_{\mathrm{cocart}}}\colon
 e_{\mathcal M_{\mathrm{cocart}}}
@@ -239,9 +261,9 @@ When $C=\mathbf{Cat}_{\infty,\infty}$, such a point is itself the classifying po
 More generally, a functor $R\colon C\to\mathbf{Cat}_{\infty,\infty}$ sends a point $x\colon *\to C$ to the classifying point $R\circ x$ of a @{term:def:higher-category}.
 :::
 
-::: {.definition #def:grothendieck-construction title="Categorical families and categories of elements" defines="$F^{\sharp}$; $\int_B F^{\sharp}$; fiber over $s$"}
+::: {.definition #def:grothendieck-construction title="Categorical families and categories of elements" defines="$F^{\sharp}$; int-b-f-sharp|$\int_B F^{\sharp}$; fiber-over-s|fiber over $s$"}
 
-Let $G\colon c\to b$ be a family in $\mcu$, and write @{term:def:grothendieck-construction} as follows:
+Let $G\colon c\to b$ be a family in $\mcu$, and write
 $$
 C:=\operatorname{Dec}_{\mcu}(c),
 \qquad
@@ -275,7 +297,7 @@ B
 \mathbf{Cat}_{\infty,\infty}.
 \end{tikzcd}
 
-Decoding the classifier square identifies $G^{\sharp}$ with $q_{F^{\sharp}}$ over $B$, and hence identifies
+Under the chosen strong-classifier and decoding hypotheses, decoding the classifier square identifies $G^{\sharp}$ with $q_{F^{\sharp}}$ over $B$, and hence identifies
 $$
 C\simeq_B\int_BF^{\sharp}.
 $$
@@ -284,10 +306,10 @@ A point of the family over $s$ is a point
 $$
 x\colon *\too\int_*(F^{\sharp}\circ s).
 $$
-For $B=*$ and $F^{\sharp}=h_C$, this recovers the points $x\colon *\to C$ of @def:higher-category and [@nlab:grothendieck_construction].
+For $B=*$ and $F^{\sharp}=h_C$, this recovers the points $x\colon *\to C$ of @def:higher-category. On morphisms the construction transports natural transformations to strong maps of families.
 :::
 
-::: {.definition #def:internal-hom title="Local hom-objects" defines="local hom-object; $[x,y]_C$; hom bifunctor $[-,-]_C$; identity point $\id_x$; composition functor; functor higher category $[C,D]_{\mathbf{Cat}_{\infty,\infty}}$; composition-functors|composition functors"}
+::: {.definition #def:internal-hom title="Local hom-objects" defines="local hom-object; x-y-c|$[x,y]_C$; hom-bifunctor-c|hom bifunctor $[-,-]_C$; identity-point-id-x|identity point $\id_x$; composition functor; functor-higher-category-c-d-cat-infty-infty|functor higher category $[C,D]_{\mathbf{Cat}_{\infty,\infty}}$; composition-functors|composition functors"}
 
 For every @{term:def:decoded-higher-category} (@def:higher-category) $C$ and points $x,y\colon *\to C$, fix a classifying point
 $$
@@ -312,7 +334,7 @@ They have identity points
 $$
 \id_x\colon *\too[x,x]_C
 $$
-and @{term:def:internal-hom/composition-functors}
+and composition functors
 $$
 [y,z]_C\times[x,y]_C
 \too
@@ -343,7 +365,7 @@ $$
 $$
 :::
 
-::: {.definition #def:cells title="Higher cells" defines="$0$-cell; $1$-cell; $2$-cell; $3$-cell; higher cell; higher-cells|higher cells"}
+::: {.definition #def:cells title="Higher cells" defines="$0$-cell; value-1-cell|$1$-cell; value-2-cell|$2$-cell; value-3-cell|$3$-cell; higher cell; higher-cells|higher cells"}
 
 A $0$-cell of $C$ is a point $x\colon *\to C$.
 For $0$-cells $x,y$, a $1$-cell is a point
@@ -371,7 +393,7 @@ Iterating the same point and @{term:def:internal-hom} constructions defines all 
 
 Write $[x,y]^{(1)}_C:=[x,y]_C$ and, for a choice of parallel $k$-cells $u,v$ of $C$, write $[u,v]^{(k+1)}_C$ for the @{term:def:internal-hom} formed at the $k$-th stage of @def:cells.
 By construction the $n$-cells of $[u,v]^{(k)}_C$ are the $(n+k)$-cells of $C$ that are parallel over the chosen $u,v$; in particular its $0$-cells are the $k$-cells of $C$ between them.
-Passing from $C$ to a @{term:def:internal-hom} therefore lowers the dimension of every cell by one, and its @{term:def:adjoint-morphism/adjoint} (@def:pairing-adjoints) direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
+Passing from $C$ to a @{term:def:internal-hom} therefore lowers the dimension of every cell by one, and its adjoint direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
 :::
 
 ::: {.proof}
@@ -415,11 +437,11 @@ $$
 [f\circ g,\id_y]_{[y,y]_C}
 $$
 in $\mcr$.
-A cell is *invertible* if it belongs to a @{term:def:equivalence-of-categories}&#32;[@OR23, Definition 1.5.1].
+A cell is *invertible* if it belongs to a structure of reversibility [@OR23, Definition 1.5.1].
 
 :::
 
-::: {.definition #def:core title="Underlying homotopy type and core" defines="underlying homotopy type; $\Pi_\infty$; core; $C^{\simeq}$"}
+::: {.definition #def:core title="Underlying homotopy type and core" defines="underlying homotopy type; pi-infty|$\Pi_\infty$; core; c-simeq|$C^{\simeq}$"}
 
 Let $\mcs=\mathbf{Types}$ and let
 $$
@@ -430,15 +452,15 @@ Assume the adjunctions
 $$
 \Pi_\infty\dashv i\dashv(-)^\simeq.
 $$
-The @{term:def:pairing-adjoints}
+The left adjoint
 $$
 \Pi_\infty\colon\mathbf{Cat}_{\infty,\infty}\too\mcs
 $$
 is the @{term:def:core} obtained by inverting every morphism.
-The @{term:def:pairing-adjoints/right-adjoint} $C\mapsto C^\simeq$ is the core obtained by retaining every object and only the @{term:def:equivalence-of-objects/equivalences}&#32;[@Lur18c, Tags 01DQ and 02F5].
+The right adjoint $C\mapsto C^\simeq$ is the core obtained by retaining every object and only the equivalences (@def:equivalence-of-objects) [@Lur18c, Tags 01DQ and 02F5].
 :::
 
-::: {.definition #def:bicomplete-cat-infinity title="Limits, loops, and suspensions" defines="loop object; $\Omega_xX$; $\Sigma A$; sigma-a|$\Sigma A$"}
+::: {.definition #def:bicomplete-cat-infinity title="Limits, loops, and suspensions" defines="loop object; omega-x-x|$\Omega_xX$; sigma-a-2|$\Sigma A$; sigma-a|$\Sigma A$"}
 
 The @{term:def:higher-category} $\mathbf{Cat}_{\infty,\infty}$ has an @{term:def:initial-terminal/initial-object} $\varnothing$ and a @{term:def:initial-terminal} $*$, and it is bicomplete (@def:complete).
 For a pointed @{term:def:higher-category} $(X,x)$, where $x\colon *\to X$, define
@@ -462,12 +484,12 @@ A
 \Sigma A.
 \end{tikzcd}
 
-The two coprojections $*\to\Sigma A$ make @{term:def:bicomplete-cat-infinity/sigma-a} bipointed.
+The two coprojections $*\to\Sigma A$ make $\Sigma A$ bipointed.
 :::
 
-::: {.definition #def:spheres title="Spheres" defines="sphere; $S^{-1}$; $S^{n}$; spheres|spheres; s--1|$S^{-1}$"}
+::: {.definition #def:spheres title="Spheres" defines="sphere; s-1|$S^{-1}$; s-n|$S^{n}$; spheres|spheres; s--1|$S^{-1}$"}
 
-Define @{term:def:spheres/s--1} as follows:
+Define
 $$
 S^{-1}:=\varnothing,
 \qquad
@@ -478,7 +500,7 @@ Since the @{term:def:pullback-square/pushout} of $*\from\varnothing\to*$ is the 
 
 ::: {.example #ex:initial-terminal-cat title="The initial and terminal higher categories"}
 
-Closedness makes $-\times C$ a @{term:def:pairing-adjoints}, so it preserves colimits and in particular the @{term:def:initial-terminal/initial-object}:
+Closedness makes $-\times C$ a left adjoint, so it preserves colimits and in particular the initial object:
 $$
 \varnothing\times C\simeq\varnothing,
 \qquad
@@ -487,12 +509,12 @@ $$
 \varnothing\amalg C\simeq C.
 $$
 For hom-objects, $[\varnothing,C]\simeq*$ for every $C$, since $\varnothing$ is initial; $[C,\varnothing]\simeq\varnothing$ whenever $C$ has a point, since evaluating a point of $[C,\varnothing]$ at a point of $C$ would give a point of $\varnothing$, and a @{term:def:higher-category} with no points is $\varnothing$; and $[\varnothing,\varnothing]\simeq*$.
-The coproduct $*\amalg*$ is neither initial nor terminal, so $\mathbf{Cat}_{\infty,\infty}$ has no zero object.
+The initial category is the empty category $\varnothing$, and the terminal category is the one-object category $*$. They are not equivalent: there is no functor $*\to\varnothing$. A zero object would be equivalent to both the initial and terminal objects, which would give such a functor. Hence $\mathbf{Cat}_{\infty,\infty}$ has no zero object.
 :::
 
-::: {.definition #def:B01-construction title="The $B_{01}$ construction" defines="bipointed higher category; endpoint hom functor; $\Omega_{01}$; $B_{01}$; bipointed-higher-categories|bipointed higher categories"}
+::: {.definition #def:B01-construction title="The $B_{01}$ construction" defines="bipointed higher category; endpoint hom functor; omega-01|$\Omega_{01}$; b-01|$B_{01}$; bipointed-higher-categories|bipointed higher categories"}
 
-The @{term:def:higher-category} of @{term:def:B01-construction/bipointed-higher-categories} is the @{term:def:comma-category}
+The @{term:def:higher-category} of @{term:def:B01-construction/bipointed-higher-categories} is the comma category (@def:comma-category)
 $$
 ((*\amalg *)\downarrow\id_{\mathbf{Cat}_{\infty,\infty}}).
 $$
@@ -508,7 +530,7 @@ $$
 \qquad
 (X;x_0,x_1)\longmapsto[x_0,x_1]_X.
 $$
-Assume that $\Omega_{01}$ has a @{term:def:pairing-adjoints}
+Assume that $\Omega_{01}$ has a left adjoint
 $$
 B_{01}\dashv\Omega_{01}.
 $$
@@ -529,7 +551,7 @@ The suspension (@def:loops-suspension) $\Sigma A$ is the @{term:def:pullback-squ
 The object $B_{01}A$ is characterized by the adjunction $B_{01}\dashv\Omega_{01}$.
 :::
 
-::: {.definition #def:walking-arrow title="Walking arrows and ordinal categories" defines="$[0]$; $[1]$; $s$; $t$; ordinal category $[n]$; walking chain"}
+::: {.definition #def:walking-arrow title="Walking arrows and ordinal categories" defines="$[0]$; value-1|$[1]$; s|$s$; t|$t$; ordinal-category-n|ordinal category $[n]$; walking chain"}
 
 Define
 $$
@@ -551,7 +573,7 @@ $$
 is the @{term:def:higher-category} of functors $[n]\to C$ and their @{term:def:cells/higher-cells}.
 :::
 
-::: {.definition #def:mapping-spaces title="Walking-arrow presentation and mapping types" defines="underlying mapping type; $\operatorname{Map}_C(x,y)$; $\operatorname{Map}_{\mathbf{Cat}_{\infty,\infty}}(C,D)$"}
+::: {.definition #def:mapping-spaces title="Walking-arrow presentation and mapping types" defines="underlying mapping type; map-c-x-y|$\operatorname{Map}_C(x,y)$; map-cat-infty-infty-c-d|$\operatorname{Map}_{\mathbf{Cat}_{\infty,\infty}}(C,D)$"}
 
 Precomposition with $s$ and $t$ gives
 $$
@@ -564,7 +586,7 @@ $$
 \simeq
 C\times C.
 $$
-For points $x,y\colon*\to C$, the @{term:def:internal-hom} $[x,y]_C$ is the cartesian fiber
+For points $x,y\colon*\to C$, the local hom-object is the specified object of @def:internal-hom. Its presentation by an endpoint fibre requires an arrow object with the correct transformations: in an ordinary category the strict fibre of the functor category is its discrete Hom-set; in a higher category an ordinary cartesian internal functor object need not retain the noninvertible higher cells of the local hom. The following square is a required comparison to be constructed in the chosen higher model, not a consequence of cartesian closedness alone:
 
 \begin{tikzcd}
 {[x,y]_C}
@@ -581,21 +603,36 @@ For points $x,y\colon*\to C$, the @{term:def:internal-hom} $[x,y]_C$ is the cart
 C\times C.
 \end{tikzcd}
 
-Its @{term:def:mapping-spaces} is
+Its equivalence-sensitive mapping type is the core
 $$
-\operatorname{Map}_C(x,y):=\Pi_\infty[x,y]_C.
+\operatorname{Map}_C(x,y):=[x,y]_C^\simeq.
 $$
 Likewise,
 $$
 \operatorname{Map}_{\mathbf{Cat}_{\infty,\infty}}(C,D)
 :=
-\Pi_\infty[C,D]_{\mathbf{Cat}_{\infty,\infty}}.
+[C,D]_{\mathbf{Cat}_{\infty,\infty}}^\simeq.
 $$
+The **groupoid-completed homotopy type** $\Pi_\infty[x,y]_C$ need not agree with the mapping type, as @prop:completion-is-not-mapping-core shows. For the established $(\infty,1)$ category of categories, this mapping-space formula is [Kerodon, Construction 5.5.3.1 and Remark 5.5.3.5](https://kerodon.net/tag/0208).
+:::
+
+::: {.proposition #prop:completion-is-not-mapping-core title="Completion changes equivalence components"}
+The core and groupoid completion of a functor category can have different components, and completion can connect an equivalence to a non-equivalence.
+:::
+
+::: {.proof}
+For $D=[1]$, the natural transformation $\mathrm{id}_D\to c_1$ connects the identity to the terminal constant functor. The latter is not fully faithful, since it sends $\operatorname{Hom}_D(1,0)=\varnothing$ to a singleton. Completion makes this transformation a path, whereas the core does not: the two functors are not naturally isomorphic. Moreover $\operatorname{Fun}(*,D)^\simeq$ has two points, while $\Pi_\infty D$ is contractible. For every ordinary $A$, $c_1$ is terminal in $\operatorname{Fun}(A,D)$, so all its groupoid completions are contractible; those completions would falsely pass the terminal-object test for $D$.
+:::
+
+::: {.question #qst:higher-arrow-and-truncation-model title="Compare the arrow presentation and truncation tower in the chosen higher model"}
+Which arrow object and which transformations over identity endpoints recover every specified local hom-object? How do the answers differ for strict, pseudonatural and lax squares? Do the truncation adjunctions of @def:infinity-category-universe exist compatibly with the finite-dimensional core construction, and how do they relate local cell dimension to mapping-space truncation? The unbounded model is the one sought in @qst:unbounded-higher-family-classifier. [Research #843](https://github.com/dzackgarza/research/issues/843).
 :::
 
 ::: {.definition #def:initial-terminal title="Initial, terminal, and contractible objects" defines="terminal object; initial object; contractible higher category; terminal-objects|terminal objects; initial-objects|initial objects; contractible|contractible"}
 
-An object $t\colon*\to C$ is terminal (@def:initial-terminal) if $\operatorname{Map}_C(x,t)$ is contractible for every $x\colon*\to C$.
+The following mapping-space tests concern the underlying $(\infty,1)$ category formed from the specified hom-cores. An enriched terminal object additionally requires each whole local hom-object to be terminal in the enriching category; a contractible core alone does not assert this stronger property.
+
+An object $t\colon*\to C$ is terminal in the underlying $(\infty,1)$ category if $\operatorname{Map}_C(x,t)$ is contractible for every $x\colon*\to C$.
 An object $i\colon*\to C$ is initial if $\operatorname{Map}_C(i,x)$ is contractible for every $x\colon*\to C$.
 A @{term:def:higher-category} is @{term:def:initial-terminal/contractible} when it is equivalent to $*$.
 :::
@@ -604,17 +641,17 @@ A @{term:def:higher-category} is @{term:def:initial-terminal/contractible} when 
 
 Must one test $\operatorname{Map}_{\mathcal C}(Y,X)$ for every $Y$ to recognize a @{term:def:initial-terminal} $X$? If $\mathcal C$ has a @{term:def:initial-terminal} $1$, global points test just $Y=1$. This suffices when $\operatorname{Map}_{\mathcal C}(1,-)$ reflects equivalences of maps $X\to1$. Indeed, a contractible space of points then makes the image of $X\to1$ an equivalence, and reflection makes $X$ terminal. More generally, a family of test objects suffices if their mapping-space functors jointly detect these equivalences.
 
-For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the @{term:def:terminal-category}. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has terminal core, since only $0$ is invertible. Its endomorphism set prevents the category itself from being terminal up to equivalence. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows. The examples identify precisely where each proposed test loses information.
+For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the terminal category. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has terminal core, since only $0$ is invertible. Its endomorphism set prevents the category itself from being terminal up to equivalence. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows.
 :::
 
-::: {.definition #def:truncated title="Truncated objects and morphisms" defines="$n$-truncated object; $C_{/Y}$; $n$-truncated morphism; $n$-truncated type; $\tau_{\leq n}^C$; n--truncated|$n$-truncated"}
+::: {.definition #def:truncated title="Truncated objects and morphisms" defines="$n$-truncated object; c-y|$C_{/Y}$; n-truncated-morphism|$n$-truncated morphism; n-truncated-type|$n$-truncated type; tau-leq-n-c|$\tau_{\leq n}^C$; n--truncated|$n$-truncated"}
 
 Let $C$ be a @{term:def:higher-category}.
-For an integer $n\geq-2$, an object $X\colon*\to C$ is @{term:def:truncated/n--truncated} if $\operatorname{Map}_C(Y,X)$ is an $n$-truncated type for every $Y\colon*\to C$.
+For an integer $n\geq-2$, an object $X\colon*\to C$ is *$n$-truncated* if $\operatorname{Map}_C(Y,X)$ is an $n$-truncated type for every $Y\colon*\to C$.
 The $(-2)$-truncated objects are the @{term:def:initial-terminal/terminal-objects}.
 
-For an object $Y\colon*\to C$, write $C_{/Y}:=(\id_C\downarrow Y)$ for the slice.
-A morphism $f\colon X\to Y$ is @{term:def:truncated/n--truncated} if it is an $n$-truncated object of $C_{/Y}$.
+Work in the underlying $(\infty,1)$-category whose mapping spaces are the hom-cores $\operatorname{Map}_C(-,-)$. For an object $Y\colon*\to C$, write $C_{/Y}$ for its slice in this underlying category. All pullbacks and mapping-space fibres in this definition are taken in that category; a higher lax comma category is a different construction.
+A morphism $f\colon X\to Y$ is *$n$-truncated* if it is an $n$-truncated object of $C_{/Y}$.
 Equivalently, for every $Z\colon*\to C$ and every point of $\operatorname{Map}_C(Z,Y)$, the corresponding @{term:def:fiber-cofiber} of
 $$
 \operatorname{Map}_C(Z,X)
@@ -632,12 +669,12 @@ f\text{ is }n\text{-truncated}
 $$
 [@Lur18c, Tags 05F8 and 05FS].
 
-For a type $S$, $n$-truncation means $\pi_k(S,s)=0$ for every point $s$ and every $k>n$.
+For $n\geq0$ and a type $S$, $n$-truncation means $\pi_k(S,s)=0$ for every point $s$ and every $k>n$.
 A $(-2)$-truncated type is contractible, a $(-1)$-truncated type is empty or contractible, and a $0$-truncated type is a set.
 When the inclusion of $n$-truncated objects of $C$ admits a left adjoint, write its reflector as $\tau_{\leq n}^C$.
 :::
 
-::: {.definition #def:infinity-category-universe title="The truncation tower" defines="$T_{\leq n}$; $\mathbf{Cat}_n$; $\iota_n$; $\tau_{\leq n}$; $\tau_{\leq n}^{\mathrm R}$; $n$-category structure; $\mathbf{Cat}_n^{\mathrm{loc}}$; $[C,D]_{\mathbf{Cat}_{\infty,\infty}}^{\leq n}$; n--category-structure|$n$-category structure"}
+::: {.definition #def:infinity-category-universe title="The truncation tower" defines="$T_{\leq n}$; cat-n|$\mathbf{Cat}_n$; iota-n|$\iota_n$; tau-leq-n|$\tau_{\leq n}$; tau-leq-n-r|$\tau_{\leq n}^{\mathrm R}$; n-category-structure|$n$-category structure; cat-n-loc|$\mathbf{Cat}_n^{\mathrm{loc}}$; c-d-cat-infty-infty-leq-n|$[C,D]_{\mathbf{Cat}_{\infty,\infty}}^{\leq n}$; n--category-structure|$n$-category structure"}
 
 For each integer $n\geq-2$, assume an idempotent truncation endomorphism
 $$
@@ -671,7 +708,7 @@ Assume
 $$
 \tau_{\leq n}\dashv\iota_n.
 $$
-If $\iota_n$ also has a @{term:def:pairing-adjoints/right-adjoint}, write
+If $\iota_n$ also has a right adjoint, write
 $$
 \iota_n\dashv\tau_{\leq n}^{\mathrm R}.
 $$
@@ -684,7 +721,7 @@ $$
 \mathbf{Cat}_n\too\cdots\too
 \mathbf{Cat}_{\infty,\infty}.
 $$
-An @{term:def:infinity-category-universe/n--category-structure} on a @{term:def:higher-category} $C=\int_*h_C$ is a lift
+An *$n$-category structure* on a @{term:def:higher-category} $C=\int_*h_C$ is a lift
 
 \begin{tikzcd}
 &
@@ -700,15 +737,17 @@ An @{term:def:infinity-category-universe/n--category-structure} on a @{term:def:
 
 together with a specified @{term:def:equivalence-of-objects} $\iota_n\circ\widetilde h_C\simeq h_C$.
 
-For $n\geq0$, a second construction begins with the full @{term:def:replete-subcategory/replete} subcategory
+For $n\geq0$, a second construction begins with the full replete (@def:replete-subcategory) subcategory
 $$
 \mathbf{Cat}_n^{\mathrm{loc}}
 \iscontainedin
 \mathbf{Cat}_{\infty,\infty}
 $$
-on the locally $(n-1)$-truncated @{term:def:higher-category/higher-categories}&#32;[@Lur18c, Tag 05EA].
+on the locally $(n-1)$-truncated higher categories [@Lur18c, Tag 05EA].
 Its inclusion supplies $\iota_n$ after an equivalence $\mathbf{Cat}_n^{\mathrm{loc}}\simeq\mathbf{Cat}_n$ has been established.
 Its left and right adjoints, when they exist, supply $\tau_{\leq n}$ and $\tau_{\leq n}^{\mathrm R}$.
+
+This local-dimension construction is not the subcategory of categorically $n$-truncated objects from @def:truncated. Even for $\mathrm{Cat}_\infty$, the exact criterion is local $n$-truncation **and** an $n$-truncated core [Kerodon, Corollary 5.5.3.19](https://kerodon.net/tag/0208). The relation to the unbounded truncation tower is @qst:higher-arrow-and-truncation-model.
 
 For @{term:def:higher-category/higher-categories} $C,D$, define
 $$
@@ -717,17 +756,17 @@ $$
 [C,D]_{\mathbf{Cat}_{\infty,\infty}}
 $$
 to be the full @{term:def:replete-subcategory} on the $n$-truncated objects of $[C,D]_{\mathbf{Cat}_{\infty,\infty}}$.
-These objects are the $n$-truncated morphisms $C\to D$ internal to the mapping @{term:def:higher-category}.
+These are the $n$-truncated **objects of the functor category**. They are not, by this definition, the morphisms $C\to D$ that are $n$-truncated in the ambient category of categories: that latter predicate is tested in its slice, as in @def:truncated.
 :::
 
 ::: {.example #ex:low-levels title="The bottom of the tower"}
 
-By @def:truncated the $(-2)$-truncated objects of $\mathbf{Cat}_{\infty,\infty}$ are its @{term:def:initial-terminal/terminal-objects}, so $\mathbf{Cat}_{-2}$ is spanned by $*$ and is contractible.
+In the established underlying category $\mathrm{Cat}_\infty$, the $(-2)$-truncated objects are precisely its terminal objects by @def:truncated. Thus their full subcategory is contractible and is spanned by $*$. This identifies the proposed $\mathbf{Cat}_{-2}$ only after the truncation-tower comparison has been proved.
 Both $\varnothing$ and $*$ are $(-1)$-truncated: $\operatorname{Map}(Y,*)$ is contractible for every $Y$, and $\operatorname{Map}(Y,\varnothing)$ is empty unless $Y\simeq\varnothing$, in which case it is contractible.
-So $\mathbf{Cat}_{-1}$ contains the two truth values $\varnothing$ and $*$, and the map $\mathbf{Cat}_{-2}\to\mathbf{Cat}_{-1}$ of the tower is the inclusion of $*$.
+Thus the categorically $(-1)$-truncated subcategory contains $\varnothing$ and $*$. Its identification with the proposed level $\mathbf{Cat}_{-1}$ is a separate requirement of the tower. The walking arrow is excluded even from categorical $(-1)$-truncation, because its mapping space from $*$ consists of two points.
 :::
 
-::: {.definition #def:equivalence-of-objects title="Equivalence of objects" defines="equivalence; $\operatorname{Equiv}_C(X,Y)$; $X\simeq Y$; equivalences|equivalences"}
+::: {.definition #def:equivalence-of-objects title="Equivalence of objects" defines="equivalence; equiv-c-x-y|$\operatorname{Equiv}_C(X,Y)$; x-simeq-y|$X\simeq Y$; equivalences|equivalences"}
 
 Let $C$ be a @{term:def:higher-category} and let $X,Y\colon*\to C$ be objects.
 A morphism $f\colon X\to Y$ is an @{term:def:equivalence-of-objects} if the cell $f\colon*\to[X,Y]_C$ is invertible in the sense of @def:equivalence-of-categories.
@@ -735,13 +774,13 @@ Let
 $$
 \operatorname{Equiv}_C(X,Y)\subseteq\operatorname{Map}_C(X,Y)
 $$
-be the union of the components that consist of equivalences.
+be the union of components containing equivalences. This is well-defined for the specified reversible-cell core: a reversible $2$-cell from $f$ to $f'$ transports an inverse and its reversible unit and counit by composition and whiskering. Thus $f$ is an equivalence if and only if $f'$ is. The argument applies successively along a path in the core; it fails for arbitrary noninvertible transformations, as @prop:completion-is-not-mapping-core shows.
 Write $X\simeq Y$ for the claim that $\operatorname{Equiv}_C(X,Y)$ is nonempty.
 :::
 
-::: {.remark #rmk:equivalence-of-higher-categories title="Equivalences of higher categories" defines="equivalence of higher categories; $C\simeq D$"}
+::: {.remark #rmk:equivalence-of-higher-categories title="Equivalences of higher categories" defines="equivalence of higher categories; c-simeq-d|$C\simeq D$"}
 
-An equivalence of @{term:def:higher-category/higher-categories} $C$ and $D$ is an @{term:def:equivalence-of-objects} in @{term:def:cat-infty}: an invertible point
+An equivalence of @{term:def:higher-category/higher-categories} $C$ and $D$ is an equivalence (@def:equivalence-of-objects) in $\mathbf{Cat}_{\infty,\infty}$ (@def:cat-infty): an invertible point
 $$
 F\colon
 *
@@ -751,13 +790,13 @@ $$
 Write $C\simeq D$ when such an equivalence has been chosen.
 :::
 
-::: {.definition #def:isomorphism-of-objects title="Isomorphisms and $n$-equivalences" defines="$0$-equivalence; $n$-equivalence; isomorphism; $\operatorname{Equiv}_{C,n}(X,Y)$; $\operatorname{Isom}_C(X,Y)$; $X\simeq_n Y$; $X\cong Y$; n--equivalence|$n$-equivalence; isomorphisms|isomorphisms"}
+::: {.definition #def:isomorphism-of-objects title="Isomorphisms and $n$-equivalences" defines="$0$-equivalence; n-equivalence|$n$-equivalence; isomorphism; equiv-c-n-x-y|$\operatorname{Equiv}_{C,n}(X,Y)$; isom-c-x-y|$\operatorname{Isom}_C(X,Y)$; x-simeq-n-y|$X\simeq_n Y$; x-cong-y|$X\cong Y$; n--equivalence|$n$-equivalence; isomorphisms|isomorphisms"}
 
 Let $C$ be a @{term:def:higher-category} and let $f\colon x\to y$ be a cell of $C$, with $x,y$ in an iterated hom-object of $C$.
 Define the $n$-equivalences by induction on $n\geq0$ [@OR23, Definitions 1.1.8 and 1.4.3]:
 
-- $f$ is a @{term:def:isomorphism-of-objects} if there is a cell $g\colon y\to x$ with $g\circ f=\id_x$ and $f\circ g=\id_y$;
-- for $n\geq1$, $f$ is an @{term:def:isomorphism-of-objects/n--equivalence} if there are a cell $g\colon y\to x$ and $(n-1)$-equivalences
+- $f$ is a *$0$-equivalence* if there is a cell $g\colon y\to x$ with $g\circ f=\id_x$ and $f\circ g=\id_y$;
+- for $n\geq1$, $f$ is an *$n$-equivalence* if there are a cell $g\colon y\to x$ and $(n-1)$-equivalences
 $$
 \eta\colon\id_x\too g\circ f\ \text{in}\ [x,x]_C,
 \qquad
@@ -766,17 +805,14 @@ $$
 
 The cell $f$ is an @{term:def:isomorphism-of-objects/isomorphism} if there is a cell $g\colon y\to x$ with $g\circ f=\id_x$ and $f\circ g=\id_y$ such that, for every $n\geq1$, $g$ together with the identity cells $\eta=\id_{\id_x}$ and $\epsilon=\id_{\id_y}$ exhibits $f$ as an $n$-equivalence.
 
-For objects $X,Y\colon*\to C$, let $\operatorname{Equiv}_{C,n}(X,Y)\subseteq\operatorname{Map}_C(X,Y)$ be the union of the components that consist of $n$-equivalences, and let
-$$
-\operatorname{Isom}_C(X,Y)\subseteq\bigcap_{n\geq0}\operatorname{Equiv}_{C,n}(X,Y)
-$$
-be the union of the components that consist of isomorphisms.
-Write $X\simeq_n Y$ when $\operatorname{Equiv}_{C,n}(X,Y)$ is nonempty, and $X\cong Y$ when $\operatorname{Isom}_C(X,Y)$ is nonempty.
+For objects $X,Y$, $\operatorname{Equiv}_{C,n}(X,Y)$ denotes the specified data $(f,g,\eta,\epsilon,\ldots)$ satisfying this finite recursive condition in the chosen presentation; $\operatorname{Isom}_C(X,Y)$ denotes strict inverse data. Their forgetful maps to $\operatorname{Map}_C(X,Y)$ are not asserted to be inclusions of unions of components. Write $X\simeq_nY$ or $X\cong Y$ when the respective data exist.
+
+Strict invertibility is not invariant under a path in the functor core. For the groupoid $D$ with two objects and exactly one morphism between each ordered pair, $\mathrm{id}_D$ is strictly invertible and is naturally isomorphic to a constant functor, which is not bijective on objects and hence has no strict inverse. The unbounded equivalence space of @def:equivalence-of-objects remains the component-invariant construction.
 :::
 
-::: {.definition #def:equality-of-objects title="Equality" defines="definitional equality; $\operatorname{Eq}(X,Y)$; $X=Y$; initial-definitional-equality|Definitional equality"}
+::: {.definition #def:equality-of-objects title="Equality" defines="definitional equality; eq-x-y|$\operatorname{Eq}(X,Y)$; x-y|$X=Y$; initial-definitional-equality|Definitional equality"}
 
-@{term:def:equality-of-objects/initial-definitional-equality} is judgmental equality in the chosen formal language.
+Definitional equality is judgmental equality in the chosen formal language.
 For objects $X,Y$, $\operatorname{Eq}(X,Y)$ is the proposition type of ways $X$ is equal to $Y$: a $(-1)$-truncated type (@def:truncated).
 The notation $X=Y$ records that $\operatorname{Eq}(X,Y)$ is inhabited.
 No univalence principle is assumed.

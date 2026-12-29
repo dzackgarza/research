@@ -1,6 +1,6 @@
 # Indefinite even $2$-elementary lattices {#sec-indefinite-two-elementary-lattices}
 
-::: {.definition #def:two-elementary-isotropic-types title="Primitive isotropic-vector types" defines="$j_L$; $r_L$; characteristic isotropic vector; ordinary isotropic vector; odd isotropic vector; even ordinary; even characteristic; characteristic-isotropic-vectors|characteristic isotropic vectors"}
+::: {.definition #def:two-elementary-isotropic-types title="Primitive isotropic-vector types" defines="$j_L$; r-l|$r_L$; characteristic isotropic vector; ordinary isotropic vector; odd isotropic vector; even ordinary; even characteristic; characteristic-isotropic-vectors|characteristic isotropic vectors"}
 
 Let $L$ be an @{term:def:even-lattice/even} $2$-elementary lattice.
 For every @{term:def:primitive-embedding/primitive} vector, $\divisibility_L(v)\in\theset{1,2}$.

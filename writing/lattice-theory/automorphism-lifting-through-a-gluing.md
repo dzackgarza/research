@@ -3,7 +3,7 @@
 
 ## The discriminant representation
 
-::: {.notation #not:discriminant-representation title="Notation for discriminant actions" defines="$\rho_L$; $\bar{\varphi}$; $\bar{\varphi}_q$"}
+::: {.notation #not:discriminant-representation title="Notation for discriminant actions" defines="$\rho_L$; bar-varphi|$\bar{\varphi}$; bar-varphi-q|$\bar{\varphi}_q$"}
 
 Let @{term:not:discriminant-representation} be the map $\rho_L\colon\Orth(L)\too\Orth(A_L)$, namely the @{term:def:discriminant-rep/bilinear-discriminant-representation} of @def:discriminant-rep.
 For $\varphi\in\Orth(L)$ write $\bar{\varphi}\definedas\rho_L(\varphi)$.
@@ -13,7 +13,7 @@ If $L$ is even, write $\bar{\varphi}_q\definedas\rho_{L,q}(\varphi)\in\Orth(A_{L
 
 ## The lifting criterion
 
-::: {.definition #def:gluing-datum-of-a-pair title="The gluing datum of a pair of primitive inclusions" defines="gluing datum; $j$; $h$"}
+::: {.definition #def:gluing-datum-of-a-pair title="The gluing datum of a pair of primitive inclusions" defines="gluing datum; j|$j$; h|$h$"}
 
 Let $\iota_M\colon M\injects L$ and $\iota_N\colon N\injects L$ be @{term:def:primitive-embedding/primitive-embeddings} with
 $\iota_N(N)=\iota_M(M)^{\perp L}$.
@@ -122,7 +122,7 @@ Let $L$ be a nondegenerate integral lattice, $v\in L$ with $v^2\ne0$, and $K=v^{
 Choose a basis of $L$ and let $P$ have columns $v$ followed by a basis of $K$. The orthogonal decomposition $L_\QQ=\QQ v\perp K_\QQ$ makes $P$ invertible over $\QQ$. The inclusion $dL\subseteq\ZZ v\oplus K$ is equivalent to integrality of $dP^{-1}$. The unique rational extension has matrix
 $$
 P\operatorname{diag}(1,F)P^{-1}
-=I+P\operatorname{diag}\!\left(0,\frac{F-I}{d}\right)(dP^{-1}).
+=I+P\operatorname{diag}\!\qty{0,\frac{F-I}{d}}(dP^{-1}).
 $$
 Both this matrix and the one obtained from $F^{-1}$ are integral, so the extension preserves $L$. The level can be read from the largest invariant factor of $P$.
 :::

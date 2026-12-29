@@ -40,7 +40,7 @@ satisfies $M^{\mathsf T}GM=G$, hence $M\in\Orth(L)$.
 Its real eigenvalue $3+2\sqrt2>1$ implies that $M$ has infinite order; therefore $\Orth(L)$ and the orbit $\theset{M^ne_1\st n\in\bZ}\subseteq L[1]$ are infinite.
 :::
 
-::: {.definition #def:definite-minimum-shell title="Minimum, minimal vectors, and kissing number" defines="minimum; $\mu(L)$; minimal shell; $\operatorname{Min}(L)$; kissing number; $\tau(L)$"}
+::: {.definition #def:definite-minimum-shell title="Minimum, minimal vectors, and kissing number" defines="minimum; mu-l|$\mu(L)$; minimal shell; min-l|$\operatorname{Min}(L)$; kissing number; tau-l|$\tau(L)$"}
 
 Let $L$ be @{term:def:definiteness/definite}.
 The @{term:def:definite-minimum-shell} is

@@ -1,7 +1,7 @@
 # Enriques to Coble correspondence {#sec-enriques-coble-correspondence}
 
 
-::: {.theorem #thm:cusp_correspondence}
+::: {.theorem #thm:cusp_correspondence title="The map of cusps induced by the lattice embedding"}
 
 Let $\eta\colon T_\Co\injects\ten$ be the @{term:def:primitive-embedding/primitive-embedding}, $v_1, v_2$ the @{term:def:isotropic-subspace/isotropic-vectors} of @lem:divisibilityTcoOne and $\tilde J = \generators{\eta(v_1), \eta(v_2)}$. Then $\tilde J$ is an isotropic plane, $\eta(v_1)$ is isotropic with $\divisibility_\ten(\eta(v_1)) = 2$, and
 $$\eta(v_1)^{\perp\ten}/\eta(v_1)\cong(10,8,0)_1, \qquad \tilde J^{\perp\ten}/\tilde J\cong(8,6,0)_0,$$
@@ -14,13 +14,14 @@ are the corresponding Coble boundary lattices.
 
 The vector $\eta(v_1)$ is isotropic with $\divisibility_\ten(\eta(v_1)) = 2$ by @lem:divisibilityTcoOne, and its boundary lattice is $(10,8,0)_1$ by @lem:w1_perp_calculation. The plane $\tilde J$ is isotropic with boundary lattice $(8,6,0)_0$ by @lem:1_cusp_correspondence. The Coble boundary lattices are computed in the proofs of @lem:divisibilityTcoOne and @lem:1_cusp_correspondence.
 :::
+
 ::: {#fig-enriques-coble-correspondence .figure}
 \input{tikz/fig_Cusp_Correspondence_Co_En.tex}
 
 Cusp correspondence between the boundary lattices of $F^{\mathrm{un}}_\Co$ and the cusps $(10,10,0)_1$, $(10,8,0)_1$, $(8,8,0)_0$, $(8,6,0)_0$ of the Enriques diagram of $F^K_\En$.
 :::
 
-::: {.lemma #lem:divisibilityAlwaysTwoTco}
+::: {.lemma #lem:divisibilityAlwaysTwoTco title="Even divisibility in the Coble lattice"}
 
 Every $v\in T_\Co$ has $\divisibility_{T_\Co}(v)$ even; and $\divisibility_{T_\Co}(v) = 2$ exactly when $\divisibility_L(v) = 1$ for $L=\generators{1}\oplus E_{10}$, that is when $v$ is @{term:def:primitive-embedding/primitive} in $L$, equivalently when its coordinates in a $\ZZ$-basis of $L$ have no common divisor.
 :::
@@ -31,7 +32,7 @@ Write $T_\Co=L(2)$ for $L\definedas\generators{1}\oplus E_{10}$, which is unimod
 $$
 T_\Co=\generators{2}\oplus E_{10}(2)=\qty{\generators{1}\oplus E_{10}}(2)
 $$
-of @prop:coble-transcendental, and twisting by a unit does not change the underlying module.
+of @prop:coble-transcendental. Rescaling the bilinear form does not change the underlying module.
 So $T_\Co$ and $L$ have the same underlying $\bZ$-module and $\beta_{T_\Co}=2\,\beta_L$.
 
 For $v,x\in T_\Co$ then $\beta_{T_\Co}(v,x)=2\beta_L(v,x)$, so every value is even, whether or not $v$ pairs nontrivially with something: $\divisibility_{T_\Co}(v)$ is even for every $v$.
@@ -40,10 +41,10 @@ For the second, $\divisibility_{T_\Co}(v)=2\divisibility_L(v)$, so $\divisibilit
 Because $L$ is unimodular, $\beta_L^{\sharp}\colon L\to L^{*}$ is an @{term:def:isomorphism-of-objects/isomorphism}, and $\beta_L(v,-)$ is divisible by $m$ exactly when $v\in mL$; so $\divisibility_L(v)=1$ is the indivisibility of the functional $\beta_L(v,-)$, equivalently the primitivity of $v$ in $L$, and in coordinates it is the statement that the gcd of the coordinates of $v$ is one.
 Evaluated in a $\ZZ$-basis with Gram matrix $G$, the divisibility is the gcd of the entries of $Gv$, which is the gcd of the coordinates of $v$ exactly when $G$ is unimodular; the two gcds are then related by the adjugate, whose entries are integral.
 The gcd of the coordinates is itself basis-independent, since one $\ZZ$-basis of $L$ changes to another by a unimodular matrix.
-For a form that is not unimodular the identification fails, and the rank-one lattice $\generators{2}$ shows both directions failing: its generator is primitive and has divisibility $2$, while $3$ is not primitive and has divisibility $6$.
+Divisibility one implies primitivity in every integral lattice: if $v=mw$ with $m>1$, then every pairing $(v,x)=m(w,x)$ is divisible by $m$. The converse can fail in a nonunimodular lattice; the generator of $\generators{2}$ is primitive and has divisibility $2$.
 :::
 
-::: {.lemma #lem:divisibilityTcoOne}
+::: {.lemma #lem:divisibilityTcoOne title="Representatives of isotropic lines"}
 
 Fixing notation,
 
@@ -61,7 +62,7 @@ We then have $\divisibility_{\ten}(w_1) = 2$.
 ::: {.proof}
 
 By @lem:divisibilityAlwaysTwoTco, $v_1$ has divisibility $2$ in $T_\Co$; moreover it is isotropic.
-By @thm:unpolarized-cusps and @prop:tco-split-maximal, $\Orth^+(T_\Co)$ is transitive on @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic-vectors}, with quotient $\latI_{1,8}(2)$ at any of them, so $v_1$ represents *the* $0$-cusp of $F^{\mathrm{un}}_\Co$ and $$(v_1)^{\perp T_\Co}/v_1 \cong \latI_{1,8}(2) = (9,9,1) \cong \generators{2} \oplus E_8(2).$$ The stable group (@def:group) $\widetilde\Orth^+(T_\Co)$ has $527$ orbits (@def:group-orbit) of primitive isotropic vectors (@thm:coble-zero-cusp-count(2), one orbit per nonzero isotropic class (@def:descent-class) by @thm:coble-integral-lifting-fibre(1), (2)); they lie in one $\Orth^+(T_\Co)$-orbit, so all $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ have boundary lattice $\latI_{1,8}(2)$.
+By @thm:unpolarized-cusps and @prop:tco-split-maximal, $\Orth^+(T_\Co)$ is transitive on primitive (@def:primitive-embedding) isotropic vectors (@def:isotropic-subspace), with quotient $\latI_{1,8}(2)$ at any of them, so $v_1$ represents *the* $0$-cusp of $F^{\mathrm{un}}_\Co$ and $$(v_1)^{\perp T_\Co}/v_1 \cong \latI_{1,8}(2) = (9,9,1) \cong \generators{2} \oplus E_8(2).$$ The stable group (@def:group) $\widetilde\Orth^+(T_\Co)$ has $527$ orbits (@def:group-orbit) of primitive isotropic vectors (@thm:coble-zero-cusp-count(2), one orbit per nonzero isotropic class (@def:descent-class) by @thm:coble-integral-lifting-fibre(1), (2)); they lie in one $\Orth^+(T_\Co)$-orbit, so all $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ have boundary lattice $\latI_{1,8}(2)$.
 
 Since $\tilde e' \tilde f' = 2$, and $\tilde e'$ is orthogonal to the remaining generators of $\ten$, we have
 
@@ -80,7 +81,7 @@ since $y\in U(2)$ and $\tilde e'\in (U\oplus E_8(2))^{\perp \ten}$.
 Thus $\beta_{\ten}(\tilde e', \ten) = \beta_{\ten}(\tilde e', U(2)) = 2\bZ$ since $\tilde e'\cdot\tilde f' = 2$.
 :::
 
-::: {.lemma #lem:w1_perp_calculation}
+::: {.lemma #lem:w1_perp_calculation title="The perpendicular quotient at the first cusp"}
 
 The 0-cusp $(9,9,1)_1$ in $F^{\mathrm{un}}_\Co$ maps to the 0-cusp $(10, 8, 0)_1$ in $F^K_\En$.
 :::
@@ -103,13 +104,13 @@ $$
 } \cong U \oplus E_{8}(2) \cong (10,8,0)_1.
 $$
 
-Alternatively, by [@AE22 Prop. 5.5], the @{term:def:isomorphism-of-objects/isomorphism} type of $w_1^{\perp \ten}/w_1$ is determined by $\mathrm{div}_{\ten}(w_1)$, which the divisibility calculation (@lem:divisibilityTcoOne) gives as $2$.
+Alternatively, by [@AE22 Prop. 5.5], the isomorphism (@def:isomorphism-of-objects) type of $w_1^{\perp \ten}/w_1$ is determined by $\mathrm{div}_{\ten}(w_1)$, which the divisibility calculation (@lem:divisibilityTcoOne) gives as $2$.
 So $\eta(v_1)$ sits at the $(10,8,0)_1$ cusp.
 :::
 
 Divisibility also distinguishes the two Enriques $0$-cusps: $(10,10,0)_1$ has divisibility $1$ and $(10,8,0)_1$ has divisibility $2$ [@AEGS25, §3.2 and Fig. 3].
 
-::: {.lemma #lem:1_cusp_correspondence}
+::: {.lemma #lem:1_cusp_correspondence title="Images of isotropic planes"}
 
 The isotropic plane $\tilde J = \generators{\eta(v_1), \eta(v_2)}$ lies at the Enriques $1$-cusp $(8,6,0)_0$, while $J = \generators{v_1, v_2}$ lies at the Coble $1$-cusp $(7,7,1)_0$.
 :::
@@ -117,7 +118,7 @@ The isotropic plane $\tilde J = \generators{\eta(v_1), \eta(v_2)}$ lies at the E
 ::: {.proof}
 
 Write $T_\Co = B(2)$ with $B = \latI_{2,9}$ (@prop:tco-as-twist), and let $J$ be a @{term:def:primitive-embedding/primitive} isotropic plane of $T_\Co$, for instance $J = \generators{v_1, v_2}$ with $v_1 = e'$ and $v_2 = 2h+\alpha_1+\alpha_2$ in the @{term:def:based-module} $\generators{2}\oplus U(2)\oplus E_8(2)$. For a primitive isotropic line $l\subset J$, the proof of @thm:plane-transitivity-tco gives $l^{\perp B}/l\cong\latI_{1,8}$, and $J/l$ is a primitive isotropic line of it; by the proof of @prop:rank-nine-line-transitivity, its quotient is $\latI_{0,7}$. So $J^{\perp T_\Co}/J\cong\latI_{0,7}(2)\cong A_1^{\oplus 7}$, of type $(7,7,1)$, and every $1$-cusp of $\fco$ has boundary lattice $(7,7,1)_0$.
-It remains to identify the @{term:def:isomorphism-of-objects/isomorphism} type of the image $\tilde J^{\perp \ten}/\tilde J$ in $\ten$.
+It remains to identify the isomorphism (@def:isomorphism-of-objects) type of the image $\tilde J^{\perp \ten}/\tilde J$ in $\ten$.
 Both $v_2$ and $w_2$ are isotropic: $v_2^2 = 4h^2+\alpha_1^2+\alpha_2^2 = 8-4-4 = 0$ and $w_2^2 = 8\,\tilde e\cdot\tilde f+\tilde\alpha_1^2+\tilde\alpha_2^2 = 8-4-4 = 0$, since $\alpha_1\perp\alpha_2$ and the roots of $E_8(2)$ have square $-4$. Also $v_2 \in v_1^{\perp T_\Co}/v_1$. So $J$ and $\tilde J$ are isotropic planes in $T_\Co$ and $\ten$ respectively.
 By [@AE22 Prop. 5.5, Lem. 5.9], it suffices to show
 
@@ -153,18 +154,18 @@ Let $\mcm_{\mathrm{Enr}}\subset\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)$ be the 
 Items 1 and 2 are the cited results. For item 3, $\tilde J^{\perp}/\tilde J\cong(8,6,0)_0$ by @lem:1_cusp_correspondence. Its discriminant @{term:def:group/group} has order $2^6$, and the discriminant group of $E_8(2)$ has order $2^8$. So $\tilde J$ is not in the @{term:def:group-orbit/orbit} of $P_1$, and by item 1 its boundary curve is $X$.
 :::
 
-::: {.lemma #lem:cusp_map_dP}
+::: {.lemma #lem:cusp_map_dP title="Images in the del Pezzo lattice"}
 
-Let $\tilde w_i$ be the images of $v_i$ in $\tdp$ under the embedding of @lem:sequence_of_embeddings. Then
+Let $\tilde w_i$ be the images of $v_i$ in $\tdp$ under the embedding of @lem:sequence_of_embeddings, and put $\tilde J_\dP=\generators{\tilde w_1,\tilde w_2}$. Then
 
 $$
 \begin{aligned}
 \tilde w_1^{\perp \tdp}/\tilde w_1 &\cong (18, 0, 0)_1 \cong U \oplus E_8^2 \\
-\tilde w_2^{\perp \tdp}/\tilde w_2 &\cong (16, 0, 0)_0
+\tilde J_\dP^{\perp \tdp}/\tilde J_\dP &\cong (16, 0, 0)_0
 \end{aligned}
 $$
 
-The first identification is forced: $(18,0,0)_1$ is the unique even @{term:def:unimodular/unimodular-lattice} of its (@{term:def:definiteness/indefinite}) signature.
+The first identification is forced: $(18,0,0)_1$ is the unique even @{term:def:unimodular/unimodular-lattice} of its (@{term:def:definiteness/indefinite})) signature.
 The second lattice is even, unimodular, and negative-definite of rank $16$, and is thus determined only up to the two such isometry classes.
 
 Under the composite from the mirror quotient for $\gent$ through $\fentwo$ to $\fttz$ (@cons:coble-embedding-extensions), the indicated representatives have the following boundary lattices:
@@ -197,16 +198,16 @@ However, observing that $\tilde w_2\cdot \alpha_3 = 1$, we immediately obtain th
 Thus $\tilde w_2$ is odd, and we apply case (a) of [@AE22 Thm. 5.10].
 :::
 
-::: {.proposition #prop:rank_16_cusp_D16}
+::: {.proposition #prop:rank_16_cusp_D16 title="The rank-sixteen lattice at the del Pezzo cusp"}
 
-The negative-definite lattice $\tilde w_2^{\perp \tdp}/\tilde w_2 \cong (16,0,0)_0$ of @lem:cusp_map_dP is isometric to $D_{16}^+$; among the two even negative-definite @{term:def:unimodular/unimodular-lattices} of rank $16$, this specifies the $D_{16}^+$ class.
+The negative-definite lattice $\tilde J_\dP^{\perp \tdp}/\tilde J_\dP \cong (16,0,0)_0$ of @lem:cusp_map_dP is isometric to $D_{16}^+$.
 :::
 
 ::: {.proof}
 
-The invariants $(r,a,\delta) = (16,0,0)$ do not by themselves determine the isometry class, since the even negative-definite @{term:def:unimodular/unimodular-lattices} of rank $16$ are exactly $E_8^{\oplus 2}$ and $D_{16}^+$.
+By @thm:definite-unimodular-class-numbers, the even negative-definite @{term:def:unimodular/unimodular-lattices} of rank $16$ are $E_8^{\oplus 2}$ and $D_{16}^+$.
 The @{term:def:root-system-base/root-system} of $E_8^{\oplus 2}$ has two orthogonal components, each of rank $8$; the @{term:def:root-system-base/root-system} of $D_{16}^+$ is the irreducible system $D_{16}$.
-So it suffices to exhibit a chain of roots of $\tilde J^\perp/\tilde J$, where $\tilde J = \generators{\tilde w_1, \tilde w_2}$, in which consecutive roots are not orthogonal and which spans a sublattice of rank greater than $8$.
+It therefore suffices to exhibit a chain of roots of $\tilde J_\dP^\perp/\tilde J_\dP$ in which consecutive roots are not orthogonal and which spans a sublattice of rank greater than $8$.
 
 Label the simple roots of each $E_8$ summand as in Bourbaki, so that $\alpha_1 \perp \alpha_2$, as $\tilde w_2^2 = 0$ requires, and $\alpha_3$ meets $\alpha_1$, as in the proof above.
 Put $s = \alpha_3 + \alpha_4$ and $\tilde s = \tilde\alpha_3 + \tilde\alpha_4$.
@@ -218,9 +219,9 @@ $$
 
 have square $-2$ and are orthogonal to $\tilde w_1 = e'$ and to $\tilde w_2 = 2e + 2f + \alpha_1 + \alpha_2 + \tilde\alpha_1 + \tilde\alpha_2$.
 Consecutive vectors in the list pair to $\pm 1$.
-Since $\tilde J$ is isotropic, it lies in the @{term:def:two-witnesses} of the form on $\tilde J^\perp$, so the images in $\tilde J^\perp/\tilde J$ are roots with the same pairings.
-The twelve vectors together with $\tilde J$ span a sublattice of rank $14$, so the images span a sublattice of rank $12$.
-The images therefore lie in one irreducible component of rank at least $12$, and $\tilde J^\perp/\tilde J \not\cong E_8^{\oplus 2}$.
+Since $\tilde J_\dP$ is isotropic, it lies in the @{term:def:two-witnesses} of the form on $\tilde J_\dP^\perp$, so the images in the quotient are roots with the same pairings.
+These twelve classes are independent. In a linear relation among the twelve vectors and $\tilde w_1,\tilde w_2$, the $e'$ and $\alpha_2$ coordinates first force the coefficients of $\tilde w_1,\tilde w_2$ to vanish. The coordinates $\alpha_3,\alpha_5,\ldots,\alpha_8$ and $\tilde\alpha_3,\tilde\alpha_5,\ldots,\tilde\alpha_8$ then eliminate all but $\tilde\alpha_1+f$ and $\tilde\alpha_1+e$; their $f$ and $e$ coordinates eliminate those two as well.
+The images thus span a rank-$12$ sublattice of one irreducible root component. Hence $\tilde J_\dP^\perp/\tilde J_\dP\not\cong E_8^{\oplus2}$, and the quotient is $D_{16}^+$.
 :::
 
 ## The orbit map on $0$-cusps {#sec-cusp-orbit-map}
@@ -233,14 +234,14 @@ $$\Phi\colon\widetilde\Orth^+(T_\Co)\backslash\{\text{primitive isotropic vector
 ::: {.theorem #thm:coble-strong-lifting title="The strong lifting over the Coble sublattice"}
 
 1. For every $\varphi\in\widetilde\Orth^+(T_\Co)$ there is exactly one $\mathrm{Ext}(\varphi)\in\Orth(\ten)$ with $\mathrm{Ext}(\varphi)\circ\eta = \eta\circ\varphi$ and $\mathrm{Ext}(\varphi)(k) = k$, and it lies in $\Gamma_\En$. The assignment is a @{term:def:group/group} homomorphism $\mathrm{Ext}\colon\widetilde\Orth^+(T_\Co)\to\Gamma_\En$ with $\mathrm{res}\circ\mathrm{Ext} = \id$, where $\mathrm{res}(\gamma)\definedas\eta^{-1}\gamma\eta$ for $\gamma\in\Orth(\ten)$ preserving $\eta(T_\Co)$; hence $\mathrm{Ext}$ is @{term:def:injective-map/injective} and $\eta$ is $\mathrm{Ext}$-equivariant, $\eta(\varphi v) = \mathrm{Ext}(\varphi)\,\eta(v)$.
-2. $\mathrm{Ext}\bigl(\widetilde\Orth^+(T_\Co)\bigr) = \theset{\gamma\in\Gamma_\En \st \gamma(k) = k} = \Stab_{\Gamma_\En}(k)$; the image of $\mathrm{res}\colon\Stab_{\Gamma_\En}(\eta(T_\Co))\to\Orth(T_\Co)$ is $\widetilde\Orth^+(T_\Co)$, and its @{term:def:kernel-cokernel} is $\{1,s_k\}$, $s_k$ the reflection in $k$. Hence
-$$\Stab_{\Gamma_\En}(\ZZ k) = \mathrm{Ext}\bigl(\widetilde\Orth^+(T_\Co)\bigr)\times\generators{s_k}\cong\widetilde\Orth^+(T_\Co)\times\ZZ/2.$$
+2. $\mathrm{Ext}\qty{\widetilde\Orth^+(T_\Co)} = \theset{\gamma\in\Gamma_\En \st \gamma(k) = k} = \Stab_{\Gamma_\En}(k)$; the image of $\mathrm{res}\colon\Stab_{\Gamma_\En}(\eta(T_\Co))\to\Orth(T_\Co)$ is $\widetilde\Orth^+(T_\Co)$, and its @{term:def:kernel-cokernel} is $\{1,s_k\}$, $s_k$ the reflection in $k$. Hence
+$$\Stab_{\Gamma_\En}(\ZZ k) = \mathrm{Ext}\qty{\widetilde\Orth^+(T_\Co)}\times\generators{s_k}\cong\widetilde\Orth^+(T_\Co)\times\ZZ/2.$$
 3. The map $\Phi$ is well defined.
 :::
 
 ::: {.proof}
 
-*The two lattices and the gluing.* By [@AEGS25, Def. 2.3], $\ten=U\oplus\Delta^-(U)\oplus\Delta^-(E_8)\cong U\oplus U(2)\oplus E_8(2)$ is the @{term:def:even-lattice/even} $2$-elementary lattice $(12,10,0)_2$ of @{term:def:signature} $(2,10)$; by [@DK13, (3.6)], the Coble lattice is $T_\Co = \generators{2}\oplus\mathbb{E}(2) = \generators{h}\oplus U(2)\oplus E_8(2)$, where $\mathbb{E} = E_8\oplus U$ is the @{term:def:enriques-lattice} --- of rank $10$, unimodular, so $A_{\mathbb E} = 0$, and doubled to give the $U(2)\oplus E_8(2)$ summand. The lattice $T_\Co$ is the even $2$-elementary lattice of signature $(2,9)$ of the same display [@DK13, (3.6)]. In the notation of @lem:primitive_embedding_eta, $\eta$ sends $h$ to $\tilde e+\tilde f$ and is the identity on $U(2)\oplus E_8(2)$, the vectors $\tilde e,\tilde f$ being the @{term:def:orthogonal-complement/isotropic} @{term:def:based-module} of $U$ with $\tilde e\cdot\tilde f = 1$. Then
+*The two lattices and the gluing.* By [@AEGS25, Def. 2.3], $\ten=U\oplus\Delta^-(U)\oplus\Delta^-(E_8)\cong U\oplus U(2)\oplus E_8(2)$ is the @{term:def:even-lattice/even} $2$-elementary lattice $(12,10,0)_2$ of @{term:def:signature} $(2,10)$; by [@DK13, (3.6)], the Coble lattice is $T_\Co = \generators{2}\oplus\mathbb{E}(2) = \generators{h}\oplus U(2)\oplus E_8(2)$, where $\mathbb{E} = E_8\oplus U$ is the @{term:def:enriques-lattice} --- of rank $10$, unimodular, so $A_{\mathbb E} = 0$, and doubled to give the $U(2)\oplus E_8(2)$ summand. The lattice $T_\Co$ is the even $2$-elementary lattice of signature $(2,9)$ of the same display [@DK13, (3.6)]. In the notation of @lem:primitive_embedding_eta, $\eta$ sends $h$ to $\tilde e+\tilde f$ and is the identity on $U(2)\oplus E_8(2)$, the vectors $\tilde e,\tilde f$ being the isotropic (@def:orthogonal-complement) basis (@def:based-module) of $U$ with $\tilde e\cdot\tilde f = 1$. Then
 $$k^2 = (\tilde e-\tilde f)^2 = -2,\qquad k\cdot\eta(T_\Co) = 0,\qquad \ten/(\eta(T_\Co)\oplus\ZZ k)\cong U/(\ZZ(\tilde e+\tilde f)\oplus\ZZ(\tilde e-\tilde f))\cong\ZZ/2,$$
 so $\eta(T_\Co)\subseteq k^{\perp\ten}$ with both of rank $11$ gives $\eta(T_\Co) = k^{\perp\ten}$, the vector $k$ is @{term:def:primitive-embedding/primitive}, and $\eta(T_\Co)\oplus\ZZ k$ has @{term:def:index} two in $\ten$.
 The gluing subgroup of [@Nik80, Prop. 1.5.1] is generated by the class of $\tfrac12(\eta(h)+k) = \tilde e$, that is by $(h/2,k/2)$: the class $h/2$ lies in the dual of $T_\Co$ because $h^2 = 2$ and $h\perp E_{10}(2)$, the class $k/2$ generates $A_K\cong\ZZ/2$ because $k^2 = -2$, and $q_{T_\Co}(h/2)+q_K(k/2) = \frac12-\frac12\equiv0\pmod{2\ZZ}$ is the isotropy of $H$ that an @{term:def:overlattice} of index two requires. Under the two projections $p_{T_\Co}\colon H\to A_{T_\Co}$ and $p_K\colon H\to A_K$ the gluing @{term:def:isomorphism-of-objects/isomorphism} is $\gamma = p_Kp_{T_\Co}^{-1}\colon h/2\mapsto k/2$, and $q_K\circ\gamma = -q_{T_\Co}$ on $H$.
@@ -250,16 +251,16 @@ The gluing subgroup of [@Nik80, Prop. 1.5.1] is generated by the class of $\tfra
 *Uniqueness and the homomorphism property.* Two automorphisms of $\ten$ that agree on $\eta(T_\Co)$ and fix $k$ agree on $\eta(T_\Co)\oplus\ZZ k$, a full-rank sublattice, hence everywhere. So $\mathrm{Ext}(\varphi)$ is unique, $\mathrm{Ext}(\varphi)\mathrm{Ext}(\varphi')$ and $\mathrm{Ext}(\varphi\varphi')$ agree on $\eta(T_\Co)$ and fix $k$, so $\mathrm{Ext}$ is a homomorphism, and $\mathrm{res}\circ\mathrm{Ext} = \id$ holds by construction; in particular $\mathrm{Ext}$ is injective, and $\eta(\varphi v) = \mathrm{Ext}(\varphi)\eta(v)$ is the identity $\mathrm{Ext}(\varphi)\circ\eta = \eta\circ\varphi$.
 
 *The lift lies in the stable group.* For $y\in\ten^\vee$ write $y = y_S+y_K$ with $y_S\in\eta(T_\Co)^\vee$ and $y_K\in K^\vee$, the dual splitting being that of the @{term:def:lattice-split} $\ten\otimes\QQ = \eta(T_\Co)\otimes\QQ\perp K\otimes\QQ$. Then $\mathrm{Ext}(\varphi)(y)-y = \varphi(y_S)-y_S$, which lies in $\eta(T_\Co)$ because $\bar\varphi = \id$; so $\mathrm{Ext}(\varphi)$ acts trivially on $A_\ten$ and lies in $\discriminantkernel{\ten}$. For the sign, the two $\Orth^+$ are the kernels of the real spinor @{term:not:lattice-basic-invariants} of @def:spinor-norm and @def:lattice-spinor-kernels; over $\RR$ the lift is $\varphi_\RR\perp\id_{K_\RR}$, so a Cartan--Dieudonné decomposition $\varphi_\RR = s_{u_1}\cdots s_{u_m}$ with $u_i\in\eta(T_\Co)\otimes\RR$ [@Mei13, Theorem 1.1] is one for $\mathrm{Ext}(\varphi)_\RR$ --- the reflection in $u_i$ does not see $K_\RR$, which is orthogonal to $u_i$ --- whence
-$$\spinornorm_\RR\bigl(\mathrm{Ext}(\varphi)\bigr) = \prod_{i=1}^m\Bigl[-\frac{u_i^2}{2}\Bigr] = \spinornorm_\RR(\varphi),$$
+$$\spinornorm_\RR\qty{\mathrm{Ext}(\varphi)} = \prod_{i=1}^m\bqty{-\frac{u_i^2}{2}} = \spinornorm_\RR(\varphi),$$
 and $\varphi\in\Orth^+$ exactly when $\mathrm{Ext}(\varphi)\in\Orth^+$. Both conditions being inherited, $\mathrm{Ext}$ lands in $\Gamma_\En$.
 
 *The stabilizer (@def:group-orbit) comparison.* Let $\gamma\in\Gamma_\En$ fix $k$. It then preserves $k^{\perp\ten} = \eta(T_\Co)$, so $\varphi = \mathrm{res}(\gamma)\in\Orth(T_\Co)$ is defined, and $\gamma = \mathrm{Ext}(\varphi)$ will follow from $\varphi\in\widetilde\Orth^+(T_\Co)$ and uniqueness both ways.
 For the sign, $\gamma = \mathrm{Ext}(\varphi)$ is one extension of $\varphi$, so the identity of the previous paragraph gives $\spinornorm_\RR(\varphi) = \spinornorm_\RR(\gamma) = 1$.
 For the discriminant action, let $x\in A_{E_{10}(2)}\subseteq A_{T_\Co}$ and take its representative $\tilde x\in E_{10}(2)^\vee\subseteq T_\Co^\vee$, orthogonal to $h$; the functional $y$ on $\eta(T_\Co)\oplus\ZZ k$ with $y(\eta s) = \beta_{T_\Co}(\tilde x,s)$ and $y(k) = 0$ vanishes on $\eta(h)+k = 2\tilde e$, so it is integral on $\ten$. Since $\gamma\in\discriminantkernel{\ten}$, $\gamma y - y\in\ten$, and restricting to $\eta(T_\Co)$ gives $\bar\varphi^{\,-1}(x) = x$: the class of $(\gamma y)|_{\eta(T_\Co)} = y\circ\gamma^{-1}|_{\eta(T_\Co)}$ is $\bar\varphi^{\,-1}(x)$, the class of $y|_{\eta(T_\Co)}$ is $x$, and their difference lies in $\eta(T_\Co)$. So $\bar\varphi$ fixes every class of $A_{E_{10}(2)}$. It also fixes the class $h/2$: the vector $\tilde e = \tfrac12(\eta(h)+k)$ lies in $\ten^\vee$ because $\tilde e\cdot\ten\subseteq\ZZ$, so $\gamma\tilde e-\tilde e\in\ten$, and
-$$\gamma\tilde e-\tilde e = \tfrac12\bigl(\eta\varphi(h)-\eta(h)\bigr),\qquad \beta_\ten\bigl(\gamma\tilde e-\tilde e,\,k\bigr) = \beta_\ten(\tilde e,k)-\beta_\ten(\tilde e,k) = 0,$$
-using $\gamma k = k$; a vector of $\ten$ orthogonal to $k$ lies in $\ten\intersect k^{\perp\ten} = \eta(T_\Co)$, both sides having rank $11$ and $k$ being primitive, so $\varphi(h)-h = 2(\gamma\tilde e-\tilde e)\in2T_\Co$, that is $\bar\varphi(h/2) = h/2$. As $A_{T_\Co} = A_{\generators{h}}\oplus A_{E_{10}(2)}$ is the discriminant group of the @{term:def:lattice-split} $T_\Co = \generators{h}\perp E_{10}(2)$, $\bar\varphi = \id$, so $\varphi\in\widetilde\Orth^+$, and $\gamma = \mathrm{Ext}(\varphi)$ by uniqueness. So $\mathrm{Ext}\bigl(\widetilde\Orth^+(T_\Co)\bigr) = \Stab_{\Gamma_\En}(k)$, and $\mathrm{res}$ carries $\Stab_{\Gamma_\En}(\eta(T_\Co))$ onto $\widetilde\Orth^+(T_\Co)$.
+$$\gamma\tilde e-\tilde e = \tfrac12\qty{\eta\varphi(h)-\eta(h)},\qquad \beta_\ten\qty{\gamma\tilde e-\tilde e,\,k} = \beta_\ten(\tilde e,k)-\beta_\ten(\tilde e,k) = 0,$$
+using $\gamma k = k$; a vector of $\ten$ orthogonal to $k$ lies in $\ten\intersect k^{\perp\ten} = \eta(T_\Co)$, both sides having rank $11$ and $k$ being primitive, so $\varphi(h)-h = 2(\gamma\tilde e-\tilde e)\in2T_\Co$, that is $\bar\varphi(h/2) = h/2$. As $A_{T_\Co} = A_{\generators{h}}\oplus A_{E_{10}(2)}$ is the discriminant group of the @{term:def:lattice-split} $T_\Co = \generators{h}\perp E_{10}(2)$, $\bar\varphi = \id$, so $\varphi\in\widetilde\Orth^+$, and $\gamma = \mathrm{Ext}(\varphi)$ by uniqueness. So $\mathrm{Ext}\qty{\widetilde\Orth^+(T_\Co)} = \Stab_{\Gamma_\En}(k)$, and $\mathrm{res}$ carries $\Stab_{\Gamma_\En}(\eta(T_\Co))$ onto $\widetilde\Orth^+(T_\Co)$.
 
-*The kernel of $\mathrm{res}$ and the line stabilizer.* Let $\gamma\in\Gamma_\En$ act trivially on $\eta(T_\Co)$. Then $\gamma(k) = \pm k$, since $K = \eta(T_\Co)^{\perp\ten}$ is preserved. If $\gamma(k) = k$ then $\gamma = \id$ by the uniqueness step; if $\gamma(k) = -k$ then $s_k\gamma$ fixes $k$ and acts trivially on $\eta(T_\Co)$, hence $s_k\gamma = \id$ and $\gamma = s_k$. Conversely $s_k\in\Gamma_\En$: it is the isometry $y\mapsto y+\beta_\ten(y,k)k$, integral because $k^2 = -2$, it acts trivially on $A_\ten$ because $\beta_\ten(y,k)k\in\ten$ for $y\in\ten^\vee$, and $\spinornorm_\RR(s_k) = [-k^2/2] = [1]$. So $\ker\mathrm{res} = \{1,s_k\}$. An element of $\Gamma_\En$ preserving the line $\ZZ k$ satisfies $\gamma(k) = \pm k$; in the first case $\gamma = \mathrm{Ext}(\mathrm{res}\,\gamma)$ and in the second $s_k\gamma = \mathrm{Ext}(\mathrm{res}\,\gamma)$, so $\Stab_{\Gamma_\En}(\ZZ k) = \mathrm{Ext}\bigl(\widetilde\Orth^+(T_\Co)\bigr)\generators{s_k}$ with trivial intersection, and $\generators{s_k}$ is centralized by the image because $s_{\gamma k} = \gamma s_k\gamma^{-1}$ and $\mathrm{Ext}(\varphi)k = k$. The product is thus direct.
+*The kernel of $\mathrm{res}$ and the line stabilizer.* Let $\gamma\in\Gamma_\En$ act trivially on $\eta(T_\Co)$. Then $\gamma(k) = \pm k$, since $K = \eta(T_\Co)^{\perp\ten}$ is preserved. If $\gamma(k) = k$ then $\gamma = \id$ by the uniqueness step; if $\gamma(k) = -k$ then $s_k\gamma$ fixes $k$ and acts trivially on $\eta(T_\Co)$, hence $s_k\gamma = \id$ and $\gamma = s_k$. Conversely $s_k\in\Gamma_\En$: it is the isometry $y\mapsto y+\beta_\ten(y,k)k$, integral because $k^2 = -2$, it acts trivially on $A_\ten$ because $\beta_\ten(y,k)k\in\ten$ for $y\in\ten^\vee$, and $\spinornorm_\RR(s_k) = [-k^2/2] = [1]$. So $\ker\mathrm{res} = \{1,s_k\}$. An element of $\Gamma_\En$ preserving the line $\ZZ k$ satisfies $\gamma(k) = \pm k$; in the first case $\gamma = \mathrm{Ext}(\mathrm{res}\,\gamma)$ and in the second $s_k\gamma = \mathrm{Ext}(\mathrm{res}\,\gamma)$, so $\Stab_{\Gamma_\En}(\ZZ k) = \mathrm{Ext}\qty{\widetilde\Orth^+(T_\Co)}\generators{s_k}$ with trivial intersection, and $\generators{s_k}$ is centralized by the image because $s_{\gamma k} = \gamma s_k\gamma^{-1}$ and $\mathrm{Ext}(\varphi)k = k$. The product is thus direct.
 
 *$\Phi$ is well defined.* If $v' = \varphi v$ with $\varphi\in\widetilde\Orth^+(T_\Co)$, then $\eta(v') = \mathrm{Ext}(\varphi)\eta(v)$ with $\mathrm{Ext}(\varphi)\in\Gamma_\En$, so $\eta(v)$ and $\eta(v')$ lie in one $\Gamma_\En$-orbit.
 :::
@@ -271,7 +272,7 @@ Let $\mathcal S\to B$ be a Coble family over a connected complex manifold with a
 
 ::: {.proof}
 
-@{term:cons:calculus-transport/initial-parallel-transport} is an isometry (@prop:local-system-of-lattices-monodromy). The @{term:def:period-map/period-map} on the connected universal cover of $B$ takes values in $D^+$. By equivariance (@eq-period-map-equivariance), a loop takes a period in $D^+$ to another point of $D^+$, hence its isometry preserves that component.
+@{term:def:transport-and-monodromy/initial-parallel-transport} is an isometry (@prop:local-system-of-lattices-monodromy). The @{term:def:period-map/period-map} on the connected universal cover of $B$ takes values in $D^+$. By equivariance (@eq-period-map-equivariance), a loop takes a period in $D^+$ to another point of $D^+$, hence its isometry preserves that component.
 
 *The component stabilizer (@def:group-orbit).* The lattice $T_\Co$ carries the weight-$2$ Hodge structure of its @{term:not:coble-ten-point-blowup/k3-double-cover}, with @{term:def:polarized-integral-vhs/hodge-numbers} $h^{2,0}=1$ --- a holomorphic $2$-form is anti-invariant under the non-symplectic involution --- and $h^{1,1}=9$, the signature being $(2,9)$ (@prop:coble-transcendental). So the case $h^{m,m}>0$ of @thm:period-domain-component-stabilizer applies with $m=1$ and $\epsilon=1$, and
 $$\Stab_{G_\bR}(D^+)=\Theta_\bR(T_\Co\otimes\bR).$$
@@ -372,32 +373,32 @@ On the arithmetic root mirror, restriction of the equivariant @{term:def:enrique
 
 The same argument applies to the other gluing of the Coble lattice, $S_\Co\oplus T_\Co\subset\lkt$: $\lkt$ is unimodular and the index is $2^{11} = \abs{A_{S_\Co}} = \abs{A_{T_\Co}}$, so the gluing subgroup is the graph of an anti-isometry $A_{S_\Co}\isoto A_{T_\Co}(-1)$ (@cor:lifting-unimodular), and a subgroup of $\Orth(\lkt)$ preserving both summands acts trivially on $A_{T_\Co}$ exactly when it acts trivially on $A_{S_\Co}$. The monodromy of the one-node construction lands in the stabilizer of the quadruple $(S_\Co,S_{\mathrm{dP}},H,\alpha)$ (@cor:construction-monodromy), so it preserves both summands, and the criterion for that family can be read on either side.
 
-::: {.proposition #prop:cusp-map-not-onto}
+::: {.proposition #prop:cusp-map-not-onto title="An orbit outside the image"}
 
 Every vector in the image of $\Phi$ has @{term:def:lattice-divisibility/divisibility} $2$ in $\ten$. Hence $\Phi$ is not surjective: the $\Gamma_\En$-orbit of $\tilde e$, which has divisibility $1$ and boundary lattice $\tilde e^{\perp\ten}/\tilde e\cong U(2)\oplus E_8(2) = (10,10,0)_1$, is not in the image.
 :::
 
 ::: {.proof}
 
-Divisibility is an isometry invariant, so it is constant on $\Gamma_\En$-orbits, and $\divisibility_\ten(\tilde e) = 1$ because $\tilde e\cdot\tilde f = 1$. So it suffices to show that $\divisibility_\ten(\eta(v))$ is even for every @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} $v\in T_\Co$.
+Divisibility is an isometry invariant, so it is constant on $\Gamma_\En$-orbits, and $\divisibility_\ten(\tilde e) = 1$ because $\tilde e\cdot\tilde f = 1$. So it suffices to show that $\divisibility_\ten(\eta(v))$ is even for every primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) $v\in T_\Co$.
 
 Since $\ten = \eta(T_\Co) + \ZZ\tilde e$,
-$$\divisibility_\ten(\eta(v)) = \gcd\bigl(\divisibility_{T_\Co}(v),\ \beta_\ten(\eta(v),\tilde e)\bigr), \qquad \beta_\ten(\eta(v),\tilde e) = \tfrac12\beta_{T_\Co}(v,h),$$
+$$\divisibility_\ten(\eta(v)) = \gcd\qty{\divisibility_{T_\Co}(v),\ \beta_\ten(\eta(v),\tilde e)}, \qquad \beta_\ten(\eta(v),\tilde e) = \tfrac12\beta_{T_\Co}(v,h),$$
 the second because $\tilde e = \tfrac12(h+k)$ with $\eta(v)\perp k$. Both entries of the gcd are even. $\divisibility_{T_\Co}$ is even for every vector, since the Gram matrix of $T_\Co$ is even entrywise; and if $v = ah + y$ with $y$ in the $U(2)\oplus E_8(2)$ summand, then $v^2 = 2a^2 + y^2$ with $y^2\equiv0 \pmod 4$, that summand being twice an @{term:def:even-lattice}, so $v^2 = 0$ forces $a$ even. Hence $\divisibility_\ten(\eta(v))$ is even, and since $\eta(v)$ is a primitive vector of a $2$-elementary lattice, it is $2$.
 :::
 
 *The fibres of $\Phi$.* The fibre of $\Phi$ over the class $[\tilde w]$ consists of the classes $[v]$ with $\gamma\eta(v) = \tilde w$ for some $\gamma\in\Gamma_\En$. Put
-$$Y = \{\gamma\in\Gamma_\En : \gamma^{-1}\tilde w\in\eta(T_\Co)\}, \qquad v_\gamma \definedas \eta^{-1}\bigl(\gamma^{-1}\tilde w\bigr).$$
+$$Y = \{\gamma\in\Gamma_\En : \gamma^{-1}\tilde w\in\eta(T_\Co)\}, \qquad v_\gamma \definedas \eta^{-1}\qty{\gamma^{-1}\tilde w}.$$
 Then the fibre is the double-coset set
-$$\Phi^{-1}\bigl([\tilde w]\bigr) = \Stab_{\Gamma_\En}(\tilde w)\,\backslash\, Y\, /\, \mathrm{Ext}(\widetilde\Orth^+(T_\Co)).$$
+$$\Phi^{-1}\qty{[\tilde w]} = \Stab_{\Gamma_\En}(\tilde w)\,\backslash\, Y\, /\, \mathrm{Ext}(\widetilde\Orth^+(T_\Co)).$$
 Both actions preserve $Y$. For $h\in\Stab_{\Gamma_\En}(\tilde w)$, $(h\gamma)^{-1}\tilde w = \gamma^{-1}h^{-1}\tilde w = \gamma^{-1}\tilde w$, so $v_{h\gamma} = v_\gamma$. For $\varphi\in\widetilde\Orth^+(T_\Co)$,
-$$\bigl(\gamma\,\mathrm{Ext}(\varphi)\bigr)^{-1}\tilde w = \mathrm{Ext}(\varphi)^{-1}\gamma^{-1}\tilde w = \mathrm{Ext}\bigl(\varphi^{-1}\bigr)\eta(v_\gamma) = \eta\bigl(\varphi^{-1}v_\gamma\bigr),$$
+$$\qty{\gamma\,\mathrm{Ext}(\varphi)}^{-1}\tilde w = \mathrm{Ext}(\varphi)^{-1}\gamma^{-1}\tilde w = \mathrm{Ext}\qty{\varphi^{-1}}\eta(v_\gamma) = \eta\qty{\varphi^{-1}v_\gamma},$$
 so $v_{\gamma \mathrm{Ext}(\varphi)} = \varphi^{-1}v_\gamma$.
 Conversely, if $[v_\gamma] = [v_{\gamma'}]$, say $v_{\gamma'} = \varphi v_\gamma$, then $\gamma'^{-1}\tilde w = \eta(\varphi v_\gamma) = \mathrm{Ext}(\varphi)\gamma^{-1}\tilde w$, that is $\gamma \mathrm{Ext}(\varphi)^{-1}\gamma'^{-1}\in\Stab_{\Gamma_\En}(\tilde w)$, which gives $\gamma' \in \Stab_{\Gamma_\En}(\tilde w)\,\gamma\,\mathrm{Ext}(\widetilde\Orth^+(T_\Co))$. So the double cosets are exactly the classes over $[\tilde w]$, and the fibre is empty exactly when $Y$ is.
 
-::: {.proposition #prop:cusp-map-separates-mod-two}
+::: {.proposition #prop:cusp-map-separates-mod-two title="Separation of orbits modulo two"}
 
-Let $v, v'$ be @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} vectors of $T_\Co$. If $\eta(v)$ and $\eta(v')$ lie in the same $\Gamma_\En$-orbit, then $v\equiv v'\pmod{2T_\Co}$.
+Let $v, v'$ be primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vectors of $T_\Co$. If $\eta(v)$ and $\eta(v')$ lie in the same $\Gamma_\En$-orbit, then $v\equiv v'\pmod{2T_\Co}$.
 :::
 
 ::: {.proof}
@@ -407,9 +408,9 @@ $$\bar x \definedas \tfrac12 x \bmod \ten \in A_\ten = \ten^\vee/\ten$$
 is defined, and isotropic because $x^2 = 0$. Then $\gamma(x/2) = x'/2$, and $\gamma$ acts trivially on $A_\ten$ because $\Gamma_\En\subseteq\discriminantkernel{\ten}$, so $\bar x = \overline{x'}$, that is $\tfrac12(x - x')\in\ten$ and $x\equiv x'\pmod{2\ten}$. Since $\eta(T_\Co)$ is primitive in $\ten$, $2\ten\intersect\eta(T_\Co) = 2\eta(T_\Co)$, so $v\equiv v'\pmod{2T_\Co}$.
 :::
 
-::: {.proposition #prop:cusp-map-injective}
+::: {.proposition #prop:cusp-map-injective title="Injectivity on orbits"}
 
-The @{term:def:group-orbit/orbit} map $\Phi$ is @{term:def:injective-map/injective}: if $v, v'$ are @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ and $\eta(v)$, $\eta(v')$ lie in one $\Gamma_\En$-orbit, then $v$ and $v'$ lie in one $\widetilde\Orth^+(T_\Co)$-orbit.
+The @{term:def:group-orbit/orbit} map $\Phi$ is @{term:def:injective-map/injective}: if $v, v'$ are primitive (@def:primitive-embedding) isotropic vectors (@def:isotropic-subspace) of $T_\Co$ and $\eta(v)$, $\eta(v')$ lie in one $\Gamma_\En$-orbit, then $v$ and $v'$ lie in one $\widetilde\Orth^+(T_\Co)$-orbit.
 :::
 
 ::: {.proof}
@@ -430,7 +431,7 @@ By @prop:cusp-map-surjective-on-classes, $v\mapsto[\eta(v)/2]$ identifies the st
 
 ::: {.proposition #prop:cusp-map-surjective-on-classes title="The divisibility-$2$ classes are exactly the classes of the image of $\Phi$"}
 
-The classes of the vectors in the image of $\Phi$ are exactly the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$: $v\mapsto[\eta(v)/2]$ is a bijection from the $\widetilde\Orth^+(T_\Co)$-orbits of @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ onto them.
+The classes of the vectors in the image of $\Phi$ are exactly the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$: $v\mapsto[\eta(v)/2]$ is a bijection from the $\widetilde\Orth^+(T_\Co)$-orbits of primitive (@def:primitive-embedding) isotropic vectors (@def:isotropic-subspace) of $T_\Co$ onto them.
 :::
 
 ::: {.proof}
@@ -447,7 +448,7 @@ Thus the image realizes every nonzero isotropic @{term:def:lattice-discriminant-
 :::
 
 So $\Phi$ embeds the $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ (@thm:coble-zero-cusp-count(2), one $0$-cusp per nonzero isotropic class, the fibre over one class being a single orbit, by @thm:coble-integral-lifting-fibre(1), (2)) into the set of $\Gamma_\En$-orbits of primitive @{term:def:isotropic-subspace/isotropic-vectors} of divisibility $2$ in $\ten$. The orbit of such a vector $\tilde w$ is in the image exactly when some $\gamma\in\Gamma_\En$ carries $\tilde w$ into $\eta(T_\Co)=k^{\perp\ten}$, that is, when
-$$\beta_\ten\bigl(\tilde w,\ \gamma^{-1}k\bigr) = 0$$
+$$\beta_\ten\qty{\tilde w,\ \gamma^{-1}k} = 0$$
 for some $\gamma\in\Gamma_\En$: when $\tilde w$ is orthogonal to a $(-2)$-vector in the $\Gamma_\En$-orbit of $k$.
 For example, by @lem:stable-orthogonal-not-transitive the isotropic generators $e'$ and $f'$ of the $U(2)$ summand lie in different $\widetilde\Orth^+(T_\Co)$-orbits, and $[\tilde e']\neq[\tilde f']$.
 

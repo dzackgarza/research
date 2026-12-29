@@ -1,5 +1,7 @@
 # Orthogonal complements of lattice embeddings {#sec-lattice-orthogonal-complements}
 
+All lattices in this section have symmetric pairing.
+
 For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement kernel.
 When $v$ is isotropic, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
 
@@ -7,7 +9,7 @@ When $v$ is isotropic, $v^{\perp_L}$ is degenerate with nondegenerate reduction 
 
 Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice and let $v\in L^{\mathrm{prim}}[0]$.
 Isotropy gives a unique monomorphism $\lambda_v\colon\generators{v}_{\bZ}\injects v^{\perp_L}$ with $\kappa_v\circ\lambda_v=\iota_v$.
-For the @{term:def:two-witnesses} monomorphism $\rho_v\colon\radic(v^{\perp_L})\injects v^{\perp_L}$, there is a unique @{term:def:isomorphism-of-objects/isomorphism}
+For the @{term:def:two-witnesses} monomorphism $\rho_v\colon\radic(v^{\perp_L})\injects v^{\perp_L}$, there is a unique isomorphism (@def:isomorphism-of-objects)
 $\bar{\lambda}_v\colon\generators{v}_{\bZ}\isoto\radic(v^{\perp_L})$ with $\rho_v\circ\bar{\lambda}_v=\lambda_v$.
 Consequently
 $$
@@ -21,7 +23,7 @@ v^{\perp_L}
 \too
 0
 $$
-is @{term:def:exact-complex/exact} in $\mathbf{BilMod}_{\bZ}$.
+is exact in $\mathbb Z$-modules and its quotient carries the induced integral bilinear form. In $\mathbf{BilMod}_{\mathbb Z}$ the corresponding kernel–cokernel sequence uses $(\mathbb Z v,0,0)$ as its first object and the identity on the value module $\mathbb Z$ for the quotient map; a zero-pairing lattice with value module $\mathbb Z$ is a different object.
 :::
 
 ::: {.proof}
@@ -37,12 +39,12 @@ L_\bQ .
 \end{tikzcd}
 
 Hence $\radic(v^{\perp_L})$ is the @{term:def:pullback-square} of $\bQ v\injects v^{\perp_{L_\bQ}}$ along $v^{\perp_L}\injects v^{\perp_{L_\bQ}}$, so $\bar{\lambda}_v$ is an isomorphism.
-The displayed sequence is the defining @{term:def:kernel-cokernel/cokernel} sequence of the nondegenerate reduction.
+The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its kernel is that same zero-value object.
 :::
 
 ::: {.proposition #prop:isotropic-complement-embedding title="Splitting an isotropic orthogonal complement"}
 
-Under the hypotheses of @prop:primitive-isotropic-complement, applying $U\colon\mathbf{BilMod}_{\bZ}\too\bZ\text{-}\mathbf{Mod}$ to its @{term:def:exact-complex/exact} sequence gives a @{term:def:split-short-exact-sequence/split-exact-sequence}, and $\qty{v^{\perp_L}}^{\mathrm{nd}}$ admits an embedding into $L$ in $\mathbf{Lat}_{\bZ}$.
+Under the hypotheses of @prop:primitive-isotropic-complement, the underlying module sequence in that proposition is a @{term:def:split-short-exact-sequence/split-exact-sequence}, and $\qty{v^{\perp_L}}^{\mathrm{nd}}$ admits an embedding into $L$ in $\mathbf{Lat}_{\bZ}$.
 :::
 
 ::: {.proof}
@@ -144,7 +146,7 @@ Hence $N_q(L)=\operatorname{lcm}_{1\leq i\leq n}N_q(L_i)$, and the quadratic dis
 
 A primitive totally isotropic sublattice $P\leq L$ determines the cusp lattice $Q=P^{\perp_L}/P$.
 
-::: {.notation #not:isotropic-reduction-setup title="The data of an isotropic reduction" defines="data of an isotropic reduction; $V$; $W$; $M$; $Q$; $N$; $N_V$; $D(P)$; $H$; v|$V$"}
+::: {.notation #not:isotropic-reduction-setup title="The data of an isotropic reduction" defines="data of an isotropic reduction; v|$V$; w|$W$; m|$M$; q|$Q$; n|$N$; n-v|$N_V$; d-p|$D(P)$; h|$H$"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $P\leq L$ be a @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} sublattice of rank $r\geq1$.
 Put
@@ -157,7 +159,7 @@ M\definedas P^{\perp_L}=L\cap W,
 \qquad
 Q\definedas M/P .
 $$
-Because @{term:not:isotropic-reduction-setup/v} is totally isotropic one has $V\subseteq W$, and because both are $\bQ$-subspaces of $L_{\bQ}$ the sublattices $P=L\cap V$ and $M=L\cap W$ are @{term:def:saturation/saturated} in $L$.
+Because $V$ is totally isotropic one has $V\subseteq W$, and because both are $\bQ$-subspaces of $L_{\bQ}$ the sublattices $P=L\cap V$ and $M=L\cap W$ are @{term:def:saturation/saturated} in $L$.
 Primitivity of $P$ is exactly the statement $L\cap V=P$, so $P\subseteq M$ and $Q$ is a lattice.
 Write $N\definedas L^{\#}$ for the metric dual of @def:metric-dual and set
 $$
@@ -187,7 +189,7 @@ The subgroup is determined by $V$ alone, and it is totally isotropic: every clas
 
 ::: {.lemma #lem:isotropic-reduction-pairing title="The pairing of the isotropic subspace with $L/M$, and the metric dual it computes"}
 
-With the data of @not:isotropic-reduction-setup, the pairing with $L$ induces an @{term:def:isomorphism-of-objects/isomorphism} of $\bQ$-vector spaces
+With the data of @not:isotropic-reduction-setup, the pairing with $L$ induces an isomorphism (@def:isomorphism-of-objects) of $\bQ$-vector spaces
 $$
 \theta\colon
 V\isoto\Hom_{\bZ\text{-}\mathbf{Mod}}(L/M,\bQ),
@@ -390,7 +392,7 @@ Its image modulo $D(gP)$ is $\rho_L(g)\qty(\hat y+D(P))$, because $g$ preserves 
 The commutativity of the square follows, and restricting to $g\in\Stab_{\Orth(L)}(P)$ gives the @{term:def:group-orbit/stabilizer} statement.
 :::
 
-::: {.corollary #cor:isotropic-reduction-stabilizer title="The exact image of the parabolic stabilizer, and the action on the subquotient"}
+::: {.corollary #cor:isotropic-reduction-stabilizer title="The parabolic stabilizer action on the discriminant subquotient"}
 
 Let the data and hypotheses be those of @thm:isotropic-reduction-discriminant, put $Q_0=\rho_L(\Orth(L))$ for the discriminant representation $\rho_L$ of @def:discriminant-rep, and let
 $$
@@ -398,7 +400,7 @@ C\definedas\ker\qty(\Stab_{Q_0}\qty(D(P))\too\Aut\qty(D(P)^{\perp}/D(P))).
 $$
 Then:
 
-1. the image of $\Stab_{\Orth(L)}(P)$ in $\Orth(A_L)$ is exactly $\rho_L(\Stab_{\Orth(L)}(P))$, and it is contained in $\Stab_{Q_0}(D(P))$; it consists of those elements of the finite @{term:def:group-orbit/stabilizer} that are realised by an integral isometry preserving $P$;
+1. $\rho_L(\Stab_{\Orth(L)}(P))\subseteq\Stab_{Q_0}(D(P))$;
 2. for $g\in\Stab_{\Orth(L)}(P)$ let $\bar g_D$ be the automorphism of $D(P)^{\perp}/D(P)$ induced by $\rho_L(g)$ through the representative action
    $$
    \bar g_D\qty(c+D(P))=\rho_L(g)(c)+D(P),
@@ -413,7 +415,7 @@ Then:
 
 ::: {.proof}
 
-Item 1 is the containment of @thm:isotropic-reduction-discriminant read as a statement about the image, together with the description of $\rho_L$ as the map that records the action on $A_L$.
+For item 1, naturality in @thm:isotropic-reduction-discriminant gives $\rho_L(g)D(P)=D(gP)=D(P)$ whenever $gP=P$.
 For item 2, the commuting square of @thm:isotropic-reduction-discriminant states $\bar g_D\circ\varphi_P=\varphi_{gP}\circ\bar g_Q$; when $g\in\Stab_{\Orth(L)}(P)$ one has $gP=P$ and $gQ=Q$, so it reads $\bar g_D\circ\varphi_P=\varphi_P\circ\bar g_Q$, that is the displayed formula, and composing with $\varphi_P$ identifies the two kernels.
 For item 3, the kernel of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ is $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)$ by item 2, and it contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:mm-integral-spinor-data} of @def:discriminant-rep: those isometries act trivially on $A_L$, hence on every subgroup and subquotient of it, and hence on $A_Q$ by item 2.
 So the action in item 2 is faithful exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and in particular it fails to be faithful whenever $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.

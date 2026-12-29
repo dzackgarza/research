@@ -1,12 +1,10 @@
 # Monoidal structure and internal algebraic objects {#sec-monoidal}
 
-A tensor product on a category is @{term:def:chosen-structure} on it (@def:chosen-structure).
-
 ## Monoidal, braided, and symmetric structures {#sec-monoidal-categories}
 
 ::: {.definition #def:monoidal-category title="Monoidal categories" defines="monoidal category; strict monoidal category"}
 
-A @{term:def:monoidal-category} is a tuple $\langle B,\otimes,e,\alpha,\lambda,\varrho\rangle$ consisting of a category $B$, a bifunctor $\tensor\colon B\times B\to B$, an object $e\in B$, and natural @{term:def:isomorphism-of-objects/isomorphisms}
+A @{term:def:monoidal-category} is a tuple $\langle B,\otimes,e,\alpha,\lambda,\varrho\rangle$ consisting of a category $B$, a bifunctor $\tensor\colon B\times B\to B$, an object $e\in B$, and natural isomorphisms (@def:isomorphism-of-objects)
 $$
 \alpha_{a,b,c}\colon a\tensor(b\tensor c)\;\cong\;(a\tensor b)\tensor c,
 \qquad
@@ -16,8 +14,8 @@ $$
 $$
 such that the pentagon diagram in $\alpha$ @{term:def:commutative-diagram/commutes} for all $a,b,c,d$, the triangle
 $$
-(1\tensor\lambda_c)\circ\alpha_{a,e,c}
-=\varrho_a\tensor 1_c
+(\varrho_a\tensor 1_c)\circ\alpha_{a,e,c}
+=1_a\tensor\lambda_c
 \colon a\tensor(e\tensor c)\too a\tensor c
 $$
 commutes for all $a,c$, and $\lambda_e=\varrho_e$.
@@ -26,7 +24,7 @@ The category is *strict* when $\tensor$ is @{term:def:operation-axioms} and unit
 
 ::: {.theorem #thm:coherence title="Coherence"}
 
-In a @{term:def:monoidal-category}, every diagram built from instances of $\alpha$, $\lambda$, $\varrho$, identities, and $\tensor$ @{term:def:commutative-diagram/commutes}; equivalently, every @{term:def:monoidal-category} is monoidally equivalent to a strict (@def:monoidal-category) one [@Mac98, §VII.2].
+In a monoidal category (@def:monoidal-category), every diagram built from instances of $\alpha$, $\lambda$, $\varrho$, identities, and $\tensor$ commutes (@def:commutative-diagram); equivalently, every monoidal category is monoidally equivalent to a strict (@def:monoidal-category) one [@Mac98, §VII.2].
 :::
 
 ::: {.proof}
@@ -34,14 +32,32 @@ In a @{term:def:monoidal-category}, every diagram built from instances of $\alph
 This is [@Mac98, §VII.2].
 :::
 
-Coherence is what licenses the notation $a_1\tensor\cdots\tensor a_n$ without parentheses.
-A construction that transports data along $\alpha$, $\lambda$, or $\varrho$ names the comparison it uses, in the sense of @sec-canonical-identification.
+By @thm:coherence, write $a_1\tensor\cdots\tensor a_n$ without parentheses.
 
 ::: {.example #ex:cartesian-monoidal title="Cartesian and cocartesian structures"}
 
-A category with finite products is monoidal with $a\tensor b$ a chosen product $a\times b$ and $e$ a @{term:def:initial-terminal}, the three isomorphisms being the unique ones commuting with the projections; this is the *cartesian* monoidal structure.
-Dually, finite coproducts and an @{term:def:initial-terminal/initial-object} give the *cocartesian* structure [@Mac98, §VII.1].
-For a commutative ring $R$, the tensor product and the direct sum give two different monoidal structures on $R\text{-}\mathbf{Mod}$, namely $(R\text{-}\mathbf{Mod},\tensor_R,R)$ and $(R\text{-}\mathbf{Mod},\oplus,0)$, and a statement about "the" monoidal structure names which one it uses.
+Let $B$ have finite products. Choose a product $a\times b$ for each pair of objects and a terminal object $e$. For morphisms $f\colon a\to a'$ and $g\colon b\to b'$, define
+$$
+f\times g=\langle f\pi_1,g\pi_2\rangle\colon a\times b\longrightarrow a'\times b',
+$$
+where $\pi_1,\pi_2$ denote the projections of the product in their domain. Uniqueness in the product universal property gives
+$(f'\times g')(f\times g)=(f'f)\times(g'g)$ and $1_a\times1_b=1_{a\times b}$, so these assignments define a bifunctor.
+
+The unit is $e$, and the constraint maps are
+$$
+\alpha_{a,b,c}
+=\langle\langle\pi_1,\pi_1\pi_2\rangle,\pi_2\pi_2\rangle
+\colon a\times(b\times c)\longrightarrow(a\times b)\times c,
+\qquad
+\lambda_a=\pi_2,\qquad\varrho_a=\pi_1.
+$$
+Their inverses are the corresponding product maps; for example
+$\lambda_a^{-1}=\langle !_a,1_a\rangle$ and
+$\varrho_a^{-1}=\langle1_a,!_a\rangle$.
+Naturality and the pentagon identity follow because the two composites have the same projection to every factor. The two sides of the triangle project to $a$ and $c$ in the same way, and $\lambda_e=\varrho_e$ because $e$ is terminal. This is the *cartesian* monoidal structure.
+
+Applying the construction to $B^{\opop}$ gives the *cocartesian* monoidal structure when $B$ has finite coproducts [@Mac98, §VII.1].
+For a commutative ring $R$, tensor product and direct sum give the monoidal structures $(R\text{-}\mathbf{Mod},\tensor_R,R)$ and $(R\text{-}\mathbf{Mod},\oplus,0)$. If $R\neq0$, these have nonisomorphic unit objects and hence are different structures.
 :::
 
 ::: {.definition #def:braided-symmetric title="Braided and symmetric structures" defines="braiding; symmetric monoidal category"}
@@ -54,7 +70,7 @@ $$
 \varrho_b=\lambda_b\circ\gamma_{b,e},
 $$
 together with the hexagon [@Mac98, §VII.7 and §XI.1].
-These conditions again imply that all diagrams built from $\alpha,\lambda,\varrho,\gamma$ commute.
+Two composites of $\alpha,\lambda,\varrho,\gamma$, their inverses and tensor products agree when they have the same source and target and induce the same permutation of the labelled factor occurrences [@Mac98, §XI.1]. Repeated occurrences of one object retain separate labels in this condition.
 A cartesian or cocartesian monoidal structure is symmetric, with $\gamma$ the isomorphism commuting with the projections or injections.
 :::
 
@@ -72,7 +88,7 @@ $$
 $$
 natural in $a$ and $c$.
 The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:def:operation-axioms/commutative} ring $R$, $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is closed with $[B,A]=\Hom_R(B,A)$, and $\mathbf{Set}$ and $\mathbf{Cat}$ are closed for their cartesian structures [@Mac98, §VII.7].
-The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$; that the canonical morphism $a\to[[a,e],e]$ is an @{term:def:isomorphism-of-objects/isomorphism} is a hypothesis on $a$, stated where it is used.
+The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The canonical morphism $a\to[[a,e],e]$ need not be an isomorphism (@def:isomorphism-of-objects).
 :::
 
 ::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation"}
@@ -103,12 +119,12 @@ $$
 \qquad
 \varepsilon_A(a)(f)=f(a),
 $$
-is an @{term:def:isomorphism-of-objects/isomorphism}&#32;[@Lam99, (2.9) and (2.11)].
+is an @{term:def:isomorphism-of-objects/isomorphism} by [@Lam99, (2.9) and (2.11)].
 :::
 
 ::: {.proof}
 
-By the dual @{term:def:based-module} lemma for a @{term:def:finitely-generated-projective-module} module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
+By the dual basis (@def:based-module) lemma for a finitely generated projective module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
 $$
 a=\sum_{i=1}^n a_i\,f_i(a)
 \qquad\text{for all }a\in A.
@@ -128,7 +144,7 @@ If $\varepsilon_A(a)=0$, then $f_i(a)=0$ for every $i$, so $a=\sum_i a_if_i(a)=0
 Given $\varphi\in A^{\vee\vee}$, put $a\definedas\sum_i a_i\,\varphi(f_i)$.
 For every $f\in A^\vee$,
 $$
-\varepsilon_A(a)(f)=\sum_{i=1}^n f(a_i)\,\varphi(f_i)=\varphi\Bigl(\sum_{i=1}^n f(a_i)f_i\Bigr)=\varphi(f),
+\varepsilon_A(a)(f)=\sum_{i=1}^n f(a_i)\,\varphi(f_i)=\varphi\qty{\sum_{i=1}^n f(a_i)f_i}=\varphi(f),
 $$
 so $\varepsilon_A(a)=\varphi$.
 Hence the $R$-linear map $\varepsilon_A$ is bijective, and so an isomorphism.
@@ -176,7 +192,7 @@ $$
 \qquad\text{and}\qquad
 \mu\circ(\zeta\times 1)\circ\delta=\eta\circ{!}_c,
 $$
-where $\delta\colon c\to c\times c$ is the diagonal (@def:polarization-functors) and $!_c\colon c\to 1$ [@Mac98, §III.6].
+where $\delta\colon c\to c\times c$ is the diagonal (@def:diagonal-morphism) and $!_c\colon c\to 1$ [@Mac98, §III.6].
 :::
 
 ::: {.remark #rmk:group-objects-of-set-top-man title="Classical, topological and Lie groups"}
@@ -189,7 +205,7 @@ The inverse axiom uses the diagonal, which the cartesian structure supplies; gro
 ## The Grothendieck group of a monoidal structure {#sec-k0}
 
 ::: {.construction #cons:monoidal-localization title="Quillen's symmetric monoidal localization" defines="$C^{-1}C$"}
-Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization @{term:cons:monoidal-localization} has objects $(x,y)$ with $x,y\in C$. A morphism $(x,y)\to(x',y')$ is represented by an object $t\in C$ and isomorphisms
+Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization $C^{-1}C$ has objects $(x,y)$ with $x,y\in C$. A morphism $(x,y)\to(x',y')$ is represented by an object $t\in C$ and isomorphisms
 $$
 f\colon t\tensor x\isoto x',\qquad g\colon t\tensor y\isoto y'.
 $$
@@ -200,7 +216,7 @@ Representatives $(t,f,g)$ and $(u,f',g')$ are equivalent if an isomorphism $a\co
 The @{term:def:monoidal-k-space/monoidal-k-theory-space} of $S$ is the classifying space $K(S)=B(C^{-1}C)$ of @cons:monoidal-localization [@Wei13, Ch. IV, Definition 4.3].
 :::
 
-::: {.definition #def:k0-monoidal title="Monoidal Grothendieck group" defines="monoidal Grothendieck group; $K_0(S)$"}
+::: {.definition #def:k0-monoidal title="Monoidal Grothendieck group" defines="monoidal Grothendieck group; k-0-s|$K_0(S)$"}
 The @{term:def:k0-monoidal} of $S$ is $K_0(S)=\pi_0K(S)$ (@def:monoidal-k-space), with its operation induced by the monoidal structure.
 :::
 

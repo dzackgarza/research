@@ -2,7 +2,7 @@
 
 ## Anticanonical pairs and their charge
 
-::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair; anticanonical-pairs|anticanonical pairs"}
+::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair; anticanonical-pairs|anticanonical pairs" title="Anticanonical pairs"}
 
 An @{term:def:anticanonical-pair} $(V, D)$ consists of a smooth rational surface $V$ and a divisor $D\in\abs{-K_V}$ that is a reduced cycle of rational curves $D = \sum_{i=1}^r D_i$, with $i$ taken mod $r$, together with an @{term:def:free-module-orientation/orientation} of $D$.
 For $r\geq 2$, each $D_i$ is a smooth rational curve, and $D_i$ meets $D_{i\pm1}$ transversally.
@@ -11,7 +11,7 @@ The integer $r = r(D)$ is the *length* of $D$.
 The pair is *labeled* if the components of $D$ are indexed as above [@Fri15, Sec. 1].
 :::
 
-::: {.definition #def:charge defines="charge; $Q(V,D)$; charges|charges"}
+::: {.definition #def:charge defines="charge; q-v-d|$Q(V,D)$; charges|charges" title="Charge of an anticanonical pair"}
 
 Let $V$ be a smooth surface and let $D$ be a reduced effective cycle of rational curves on $V$, with $r(D)$ irreducible components.
 The @{term:def:charge} of $(V, D)$ is
@@ -21,7 +21,7 @@ $$
 [@FM83, Def. 3.1; @Fri15, Def. 1.1].
 If $D = \Sum_{j=1}^{r} D_j$ is a cycle of $r\geq2$ smooth rational curves meeting transversally, then $D^2 = \Sum_j D_j^2 + 2r$, and so
 $$
-Q(V, D) = 12 - \Sum_j \left( D_j^2 + 3 \right)
+Q(V, D) = 12 - \Sum_j \qty{ D_j^2 + 3 }
 .
 $$
 :::
@@ -44,9 +44,9 @@ A @{term:def:toric-model-anticanonical} of an @{term:def:anticanonical-pair} $(V
 $$
 (V,D) \longleftarrow (V',D') \longrightarrow (\bar V,\bar D),
 $$
-where $(\bar V,\bar D)$ is a smooth toric surface with its toric boundary, $V'\to V$ is a sequence of corner blowups at nodes of $D$, and $V'\to\bar V$ is the contraction of the exceptional curves of a sequence of interior blowups at smooth points of the boundary. The boundary on the corner blowup is the reduced inverse image; on an interior blowup it is the @{term:def:strict-transform}&#32;[@AE22, §6.1].
+where $(\bar V,\bar D)$ is a smooth toric surface with its toric boundary, $V'\to V$ is a sequence of corner blowups at nodes of $D$, and $V'\to\bar V$ is the contraction of the exceptional curves of a sequence of interior blowups at smooth points of the boundary. The boundary on the corner blowup is the reduced inverse image; on an interior blowup it is the strict transform (@def:strict-transform) [@AE22, §6.1].
 
-The diagram gives a birational map $V\dashrightarrow\bar V$ through their common model $V'$. The intermediate $V'$ need not be toric: its map to the toric surface contracts curves created by interior blowups. Thus “@{term:def:toric-model-anticanonical}” names the toric @{term:def:codomain-of-a-map/target} of the diagram, rather than every surface in it [@AE22, §6.1].
+The diagram gives a birational map $V\dashrightarrow\bar V$ through their common model $V'$. The intermediate $V'$ need not be toric: its map to the toric surface contracts curves created by interior blowups.
 :::
 
 ::: {.theorem #thm:anticanonical-toric-model title="Existence of toric models"}
@@ -77,12 +77,12 @@ The toric pair $(\bar V,\bar D)$ has @{term:def:charge} $0$ by @prop:charge-unde
 
 ::: {.example #ex:nine-interior-blowups title="Nine interior blowups of $\PP^1\times\PP^1$"}
 
-Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine distinct smooth points of $D$, away from its nodes, and let $D'$ be its strict transform. The pair $(V',D')$ is anticanonical and has charge $9$ by @prop:charge-counts-interior-blowups. @fig-anticanonical-interior-blowups shows the blowup centers and exceptional curves.
+Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine distinct smooth points of $D$, away from its nodes, and let $D'$ be its strict transform. The pair $(V',D')$ is anticanonical and has charge $9$ by @prop:charge-counts-interior-blowups.
 :::
 
 ::: {.theorem #thm:friedman-miranda-charge title="Friedman--Miranda charge theorem"}
 
-Let $\mcx \to (C, 0)$ be a Type III Kulikov degeneration of $K3$ surfaces with central @{term:def:fiber-cofiber}
+Let $\mcx \to (C, 0)$ be a Type III Kulikov degeneration of $K3$ surfaces with central fiber (@def:fiber-cofiber)
 $$
 \mcx_0 = \Union_{i=1}^n V_i
 .
@@ -97,7 +97,7 @@ $$
 
 ## Singularities in the minimal model program
 
-::: {.definition #def:discrepancy defines="discrepancy; $a(E, X, D)$; $\operatorname{discrep}(X, D)$"}
+::: {.definition #def:discrepancy defines="discrepancy; a-e-x-d|$a(E, X, D)$; discrep-x-d|$\operatorname{discrep}(X, D)$" title="Discrepancies"}
 
 Let $(X, D)$ be a normal pair with $K_X + D$ $\QQ$-Cartier, and let $f\colon Y \to X$ be a birational morphism from a normal variety $Y$.
 The @{term:def:discrepancy} $a(E, X, D)$ of an $f$-exceptional prime divisor $E$ is defined by
@@ -113,7 +113,7 @@ $$
 [@KM98, Def. 2.28].
 :::
 
-::: {.definition #def:mmp-singularities defines="terminal pair; canonical pair; Kawamata log terminal (klt) pair; purely log terminal (plt) pair; log canonical (lc) pair; canonical|canonical; kawamata-log-terminal-klt|Kawamata log terminal (klt); purely-log-terminal-plt|purely log terminal (plt)"}
+::: {.definition #def:mmp-singularities defines="terminal pair; canonical pair; kawamata-log-terminal-klt-pair|Kawamata log terminal (klt) pair; purely-log-terminal-plt-pair|purely log terminal (plt) pair; log-canonical-lc-pair|log canonical (lc) pair; canonical|canonical; kawamata-log-terminal-klt|Kawamata log terminal (klt); purely-log-terminal-plt|purely log terminal (plt)" title="Singularities of pairs"}
 
 With discrepancies as in @def:discrepancy, write $D = \Sum_i a_i D_i$ with distinct prime divisors $D_i$.
 The pair $(X, D)$ is
@@ -134,7 +134,7 @@ The pair $(X, D)$ is
 ::: {.definition #def:divisorial-log-terminal title="Divisorial log terminal pairs" defines="divisorial log terminal (dlt) pair; divisorial-log-terminal|divisorial log terminal"}
 
 Let $X$ be a normal variety and let $D = \Sum_i a_i D_i$ be a sum of distinct prime divisors with $0\leq a_i\leq1$, such that $m(K_X + D)$ is Cartier for some $m > 0$.
-The pair $(X, D)$ is @{term:def:divisorial-log-terminal/divisorial-log-terminal} (dlt) if there is a @{term:def:closed-subset} $Z\subset X$ such that:
+The pair $(X, D)$ is @{term:def:divisorial-log-terminal/divisorial-log-terminal} (dlt)* if there is a @{term:def:closed-subset} $Z\subset X$ such that:
 
 1. $X\sm Z$ is smooth and $D|_{X\sm Z}$ is an snc divisor;
 
@@ -143,7 +143,7 @@ The pair $(X, D)$ is @{term:def:divisorial-log-terminal/divisorial-log-terminal}
 [@KM98, Def. 2.37].
 :::
 
-::: {.definition #def:demi-normal-slc defines="demi-normal scheme; semi-log canonical (slc) pair; demi-normal|demi-normal"}
+::: {.definition #def:demi-normal-slc defines="demi-normal scheme; semi-log-canonical-slc-pair|semi-log canonical (slc) pair; demi-normal|demi-normal" title="Demi-normality and semi-log-canonicity"}
 
 - A @{term:def:scheme-as-lrs/scheme} $X$ is @{term:def:demi-normal-slc/demi-normal} if it satisfies Serre's condition $S_2$ and each of its codimension-$1$ points is a regular (@def:regular-ternary-lattice) point or a node [@Kol23a, Def. 11.10].
 

@@ -1,6 +1,6 @@
 # Levels, modularity, and discriminant characters {#sec-lattice-levels-characters}
 
-::: {.definition #def:lattice-level title="Arithmetic level" defines="quadratic level; bilinear denominator; $N_q(L)$; $N_b(L)$"}
+::: {.definition #def:lattice-level title="Arithmetic level" defines="quadratic level; bilinear denominator; n-q-l|$N_q(L)$; n-b-l|$N_b(L)$"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice.
 Its @{term:def:lattice-level} is
@@ -14,7 +14,7 @@ N\,\beta_{L_\bQ}(x,x)\in2\bZ
 \text{ for every }x\in L^\#
 }.
 $$
-Equivalently, after choosing an ordered @{term:def:based-module} with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral with even (@def:even-bilinear-form) diagonal (@def:polarization-functors).
+Equivalently, after choosing an ordered @{term:def:based-module} with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral and its diagonal entries lie in $2\bZ$.
 For even $L$, this is the level used in the theory of theta series [@Han13; @SSP99].
 Its @{term:def:lattice-level/bilinear-denominator} is the exponent of the finite @{term:def:group/group} $L^\#/L$,
 $$
@@ -29,7 +29,7 @@ $$
 ::: {.definition #def:modular-lattice-global title="$N$-modular lattices" defines="$N$-modular lattice; n--modular|$N$-modular"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice and $N>0$.
-The lattice is @{term:def:modular-lattice-global/n--modular} when there exists an isometry
+The lattice is *$N$-modular* when there exists an isometry
 $$
 \phi\colon L^\#(N)\isoto L.
 $$
@@ -37,9 +37,9 @@ Equivalently, the rational quadratic space $L_\bQ$ admits a similarity of multip
 For $N=1$ this is unimodularity.
 :::
 
-::: {.definition #def:lattice-bad-primes title="Bad primes of an integral lattice" defines="bad prime; $\Sigma_L$; $L_{\bF_p}$; bad-primes|bad primes; sigma-l|$\Sigma_L$"}
+::: {.definition #def:lattice-bad-primes title="Bad primes of an integral lattice" defines="bad prime; sigma-l-2|$\Sigma_L$; l-b-f-p|$L_{\bF_p}$; bad-primes|bad primes; sigma-l|$\Sigma_L$"}
 
-For a @{term:def:polarization/nondegenerate} integral lattice $L$, define @{term:def:lattice-bad-primes/sigma-l} as follows:
+For a @{term:def:polarization/nondegenerate} integral lattice $L$, define
 $$
 \Sigma_L
 \definedas
@@ -52,19 +52,19 @@ $$
 is nondegenerate.
 :::
 
-::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; $\Delta_L$; $d_L$; $\chi_L$; d-l|$d_L$"}
+::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; delta-l|$\Delta_L$; d-l-2|$d_L$; chi-l|$\chi_L$; d-l|$d_L$"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice of even (@def:even-bilinear-form) rank $2m$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice of rank $2m$.
 Set
 $$
 \Delta_L\definedas(-1)^m\disc{L}.
 $$
-Let @{term:def:lattice-discriminant-character/d-l} be the fundamental discriminant of $\bQ(\sqrt{\Delta_L})$, with $d_L=1$ when $\Delta_L$ is a square.
+Let $d_L$ be the fundamental discriminant of $\bQ(\sqrt{\Delta_L})$, with $d_L=1$ when $\Delta_L$ is a square.
 Define
 $$
 \chi_L\colon(\bZ/|d_L|\bZ)^\times\too\theset{\pm1},
 \qquad
-\chi_L(a)\definedas\left(\frac{d_L}{a}\right),
+\chi_L(a)\definedas\qty{\frac{d_L}{a}},
 $$
 using the Kronecker symbol.
 :::
@@ -90,7 +90,7 @@ is split (@def:split-form) [@CS10, Ch. 15].
 
 The space $H^{\perp m}$ has discriminant $(-1)^m$, and nondegenerate quadratic spaces over $\bF_p$ are classified by dimension and discriminant [@Ser73, Ch. IV §1.7, Prop. 5].
 So $L_{\bF_p}$ is split exactly when $\Delta_L$ is a square modulo $p$.
-The quotient $\Delta_L/d_L$ is a rational square and $p\nmid d_L$, so this holds exactly when $\left(\frac{d_L}{p}\right)=1$, that is, when $\chi_L(p)=1$.
+The quotient $\Delta_L/d_L$ is a rational square and $p\nmid d_L$, so this holds exactly when $\qty{\frac{d_L}{p}}=1$, that is, when $\chi_L(p)=1$.
 :::
 
 ## Theta series
