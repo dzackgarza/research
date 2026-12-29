@@ -761,7 +761,7 @@ on the locally $(n-1)$-truncated @{term:def:higher-category/higher-categories} (
 Its inclusion supplies $\iota_n$ after an @{term:def:equivalence-of-objects} $\mathbf{Cat}_n^{\mathrm{loc}}\simeq\mathbf{Cat}_n$ has been established.
 Its left and @{term:def:adjunction/right-adjoints}, when they exist, supply $\tau_{\leq n}$ and $\tau_{\leq n}^{\mathrm R}$.
 
-This local-dimension construction is not the subcategory of categorically $n$-truncated objects from @def:truncated. [Even]{.other-sense} for $\mathrm{Cat}_\infty$, the [exact]{.other-sense} criterion is local $n$-truncation and an $n$-truncated core [Kerodon, Corollary 5.5.3.19](https://kerodon.net/tag/0208). The relation to the unbounded truncation tower is @qst:higher-arrow-and-truncation-model.
+This local-dimension construction is not the subcategory of categorically $n$-truncated objects from @def:truncated. [Even]{.other-sense} for $\mathrm{Cat}_\infty$, the [exact]{.other-sense} criterion is local $n$-truncation and an $n$-truncated @{term:def:core/core} [Kerodon, Corollary 5.5.3.19](https://kerodon.net/tag/0208). The relation to the unbounded truncation tower is @qst:higher-arrow-and-truncation-model.
 
 For @{term:def:higher-category/higher-categories} $C,D$, define
 $$

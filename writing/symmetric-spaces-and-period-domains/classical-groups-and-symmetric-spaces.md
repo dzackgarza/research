@@ -59,7 +59,7 @@ Write $G^0$ for the identity component of a @{term:def:real-lie-group}. For bloc
 
 ## Homogeneous spaces and Grassmannians {#sec-hsd-grassmannians}
 
-:::{.definition #def:hsd-symmetric-space title="Symmetric spaces" defines="symmetric space; Hermitian symmetric; symmetric; symmetric spaces; Hermitian"}
+:::{.definition #def:hsd-symmetric-space title="Symmetric spaces" defines="symmetric space; Hermitian symmetric; symmetric; symmetric spaces; Hermitian; hermitian-symmetric-2|Hermitian Symmetric"}
 A connected Riemannian manifold is @{term:def:hsd-symmetric-space/symmetric} if every point $x$ admits an isometry $s_x$ with $s_x(x)=x$ and $(ds_x)_x=-1$. It is @{term:def:hsd-symmetric-space/hermitian-symmetric} if it is @{term:def:hsd-symmetric-space/hermitian} and each $s_x$ can be chosen holomorphic [@Hel01, §IV.3 and §VIII.4; @Viv14, Definition 2.4].
 :::
 
@@ -70,9 +70,9 @@ An involutive holomorphic isometry fixing $x$ with $x$ isolated in its fixed loc
 :::
 
 :::{.remark #rmk:hsd-types title="Euclidean, compact, and noncompact types"}
-A @{term:def:hsd-symmetric-space/hermitian-symmetric} manifold of *Euclidean type* is $\mathbb C^m/\Lambda$ with its @{term:def:calculus-flat/flat} metric, for a discrete additive subgroup $\Lambda\subset\mathbb C^m$. A non-Euclidean one is *irreducible* if it has no nontrivial product decomposition. Every @{term:def:hsd-symmetric-space/hermitian-symmetric} manifold has a unique product decomposition into a @{term:def:euclidean-structure/euclidean} factor, a product of compact [irreducible]{.other-sense} factors, and a product of noncompact [irreducible]{.other-sense} factors [@Viv14, Definition 2.7 and Theorem 2.9]. The last factors are *Hermitian symmetric domains*. Their Borel embeddings are open embeddings into the corresponding compact [duals]{.other-sense} [@Viv14, §2.4].
+A @{term:def:hsd-symmetric-space/hermitian-symmetric} manifold of @{term:def:euclidean-coxeter-system/initial-euclidean} type is $\mathbb C^m/\Lambda$ with its @{term:def:calculus-flat/flat} metric, for a discrete additive subgroup $\Lambda\subset\mathbb C^m$. A non-Euclidean one is [irreducible]{.other-sense} if it has no nontrivial product decomposition. Every @{term:def:hsd-symmetric-space/hermitian-symmetric} manifold has a unique product decomposition into a @{term:def:euclidean-structure/euclidean} factor, a product of compact [irreducible]{.other-sense} factors, and a product of noncompact [irreducible]{.other-sense} factors [@Viv14, Definition 2.7 and Theorem 2.9]. The last factors are @{term:def:hsd-symmetric-space/hermitian-symmetric} [domains]{.other-sense}. Their Borel embeddings are open embeddings into the corresponding compact [duals]{.other-sense} [@Viv14, §2.4].
 
-A *bounded symmetric domain* is a connected bounded open set $D\subset\mathbb C^N$ with an involutive biholomorphism fixing each chosen point in isolation. Its Bergman metric makes it a @{term:def:hsd-symmetric-space/hermitian-symmetric} manifold of noncompact type; conversely, the Harish-Chandra embedding realizes each manifold of noncompact type as such a [domain]{.other-sense} [@Viv14, Theorems 2.25 and 2.27].
+A bounded @{term:def:hsd-symmetric-space/symmetric} [domain]{.other-sense} is a connected bounded open set $D\subset\mathbb C^N$ with an involutive biholomorphism fixing each chosen point in isolation. Its Bergman metric makes it a @{term:def:hsd-symmetric-space/hermitian-symmetric} manifold of noncompact type; conversely, the Harish-Chandra embedding realizes each manifold of noncompact type as such a [domain]{.other-sense} [@Viv14, Theorems 2.25 and 2.27].
 :::
 
 The quotients below are diffeomorphisms of homogeneous manifolds. Their invariant metrics have a choice of scale. For a transitive action, the map $G/G_x\to Gx$, $gG_x\mapsto gx$, gives the identification.
@@ -229,7 +229,7 @@ The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
 | CI | $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$ | $\operatorname{Sp}(n)/\operatorname U(n)$ |
 | CII | $\operatorname{Sp}(p,q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ | $\operatorname{Sp}(p+q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ |
 
-The @{term:def:hsd-symmetric-space/hermitian} families are AIII, DIII, CI, and BDI when one signature [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with [maximal]{.other-sense} compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with [maximal]{.other-sense} compact locally $E_6\times\operatorname U(1)$. Their compact [duals]{.other-sense} use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
+The @{term:def:hsd-symmetric-space/hermitian} families are AIII, DIII, CI, and BDI when one @{term:def:signature} [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with [maximal]{.other-sense} compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with [maximal]{.other-sense} compact locally $E_6\times\operatorname U(1)$. Their compact [duals]{.other-sense} use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
 :::
 
 ## Hyperbolic models {#sec-hsd-hyperbolic}

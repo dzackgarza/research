@@ -105,7 +105,7 @@ Enumerate them and test integrality of the extension and membership in $\Gamma$,
 
 In the second case $\Gamma$ is explicitly [arithmetic]{.other-sense} in the rational @{term:def:lattice-isometries}.
 Indeed the Gram matrix gives the rational defining equations, the @{term:def:index} in the integral @{term:def:group/group} is bounded by $\abs{\Orth(q_L)}$, and integral membership is decided by the action on the finite @{term:def:group/group} $L^\sharp/L$.
-Apply the Grunewald–Segal @{term:def:group-orbit/orbit} algorithm in the natural rational representation [Theorem 7.29](https://arxiv.org/pdf/1311.3937#page=70).
+Apply the Grunewald–Segal @{term:def:group-orbit/orbit} algorithm in the natural @{term:def:faithful-rational-representation/rational-representation} [Theorem 7.29](https://arxiv.org/pdf/1311.3937#page=70).
 This proves decidability independently of the choice of complement lifts in the discriminant calculation of [@Daw22, Algorithms 2.2 and 2.3].
 :::
 

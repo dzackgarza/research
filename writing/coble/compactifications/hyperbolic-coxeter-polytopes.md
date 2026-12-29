@@ -84,7 +84,7 @@ A @{term:def:hyperbolic-polyhedron} in @{term:def:hyperbolic-model/hh-n-l} is th
 A @{term:def:hyperbolic-polyhedron} has finite @{term:def:hyperbolic-volume} if and only if it is the convex hull of finitely many points, proper or improper; a @{term:def:hyperbolic-polyhedron} of finite volume is a @{term:def:hyperbolic-polyhedron/hyperbolic-polytope}&#32;[@Vin75, §2, item 4].
 :::
 
-::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group; commensurable; arithmetic groups"}
+::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group; commensurable; arithmetic groups; arithmetic-groups-2|Arithmetic Groups"}
 
 An @{term:def:arithmetic-group} is a @{term:def:group/group} $\Gamma$ that is an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} of $G(\mathbb Q)$ for a linear algebraic @{term:def:group-object/group} $G$ over $\mathbb Q$ with a fixed @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation}: $\Gamma$ is @{term:def:arithmetic-group/commensurable} with $G(\mathbb Z)$.
 Two subgroups of a @{term:def:group/group} are @{term:def:arithmetic-group/commensurable} when their intersection has finite @{term:def:index} in both [@BH62, §6.1; @Vin67, §5].
@@ -361,7 +361,7 @@ Since $\gamma I\iscontainedin\gamma' E$ implies $\delta\gamma I\iscontainedin\de
 
 ## Notions from Lie theory, linear algebra, graph theory and lattices
 
-::: {.definition #def:real-lie-group title="Real Lie group" defines="real Lie group; groups; group"}
+::: {.definition #def:real-lie-group title="Real Lie group" defines="real Lie group; groups; group; initial-groups|Groups"}
 
 A @{term:def:real-lie-group} is a @{term:def:group/group} $G$ that is a @{term:def:smooth-manifold/smooth-manifold} over $\RR$ such that the map $(\sigma,\tau)\mapsto\sigma\tau^{-1}$ from $G\times G$ to $G$ is smooth; then multiplication and inversion are smooth [@War11, §3.1].
 :::

@@ -27,7 +27,7 @@ $$
 E_{\IA}=(\mu:S\to B,\ \gamma,\ \chi),\qquad
 \chi:H_2(S,\ZZ)\xrightarrow{\sim}\lkt,\qquad \chi(f)=e,
 $$
-where $\mu$ is a Lagrangian [torus]{.other-sense} fibration of a symplectic @{term:def:k3-surface/k3-surface} $(S,\omega)$, $f$ is its @{term:def:base-scheme/fibre} class, and $\chi$ is an isometry. Here $\gamma=\sum_a(\gamma_a,v_a)$ is a local-system-valued one-cycle of [@AET23, Construction 2.39]: the $\gamma_a$ are oriented @{term:def:free-category/paths}, the $v_a$ are [parallel]{.other-sense} integral tangent vectors along them, their signed sum is zero at a [regular]{.other-sense} endpoint, and at an $I_1$ endpoint their sum belongs to the monodromy-invariant direction. The affine @{term:def:endomorphism-monoid/involutions} preserve this cycle, with their derivatives acting on its vector coefficients. The marking induces
+where $\mu$ is a @{term:def:lagrangian/initial-lagrangian} [torus]{.other-sense} fibration of a symplectic @{term:def:k3-surface/k3-surface} $(S,\omega)$, $f$ is its @{term:def:base-scheme/fibre} class, and $\chi$ is an isometry. Here $\gamma=\sum_a(\gamma_a,v_a)$ is a local-system-valued one-cycle of [@AET23, Construction 2.39]: the $\gamma_a$ are oriented @{term:def:free-category/paths}, the $v_a$ are [parallel]{.other-sense} integral tangent vectors along them, their signed sum is zero at a [regular]{.other-sense} endpoint, and at an $I_1$ endpoint their sum belongs to the monodromy-invariant direction. The affine @{term:def:endomorphism-monoid/involutions} preserve this cycle, with their derivatives acting on its vector coefficients. The marking induces
 $$
 \bar\chi:f^\perp/\ZZ f\xrightarrow{\sim}e^\perp/\ZZ e,
 \qquad
@@ -151,9 +151,9 @@ The $17$-node $\widetilde D_{16}$ of [@AEGS25, Figure 9] remains the @{term:def:
 The [regular]{.other-sense} Coble action and its compatible dlt contraction are sought in @prob:cusp2-equivariant-contraction. The @{term:def:dlt-model} of [@AEGS25, Remark 4.11] concerns the birational @{term:def:enriques-surface/enriques-involution}, whereas @cons:coble-involution specifies an isometry of the K3 @{term:def:lattice/lattice} and @thm:cusp2-no-regular-coble-involution gives an obstruction on a smooth model carrying three specified curve classes.
 
 ::: {.remark #rmk:cusp2-245-three-objects title="Three objects at 245"}
-(i) The *Kulikov half-divisor central fibre* $X_0=V_1\cup_E V_2$ of @prop:cusp2-245-typeii-model, under the regular-model hypothesis: one [elliptic]{.other-sense} double curve and two preserved end components.
+(i) The Kulikov half-divisor central @{term:def:base-scheme/fibre} $X_0=V_1\cup_E V_2$ of @prop:cusp2-245-typeii-model, under the regular-model hypothesis: one [elliptic]{.other-sense} double curve and two preserved end components.
 (ii) Its *nonnormal Enriques quotient* $Z_0=X_0/\iota_{\mathrm{En}}$, with normalization $W_1\sqcup W_2$, rational conductor $D$, four $A_1$ points on each normalized end, and the local indices proved in @prop:cusp2-typeii-normalization. [@AEGS25, Proposition 4.8] states for the total family that $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and @{term:def:nef-cone/nef} over $C$ and that $\mathcal R_{\mathcal Z}$ contains no log @{term:def:mmp-singularities/canonical} centre.
-(iii) The *retained stable output* of [@AEGS25, Corollary 4.9], namely the central @{term:def:base-scheme/fibre} of $\operatorname{Proj}_C\bigoplus_{n\ge0}H^0(\mathcal Z,n\mathcal R_{\mathcal Z})$, whose normalized Enriques stable-component type is supplied by @prop:cusp2-typeii-normalization from §7.4 and Lemma 6.5(3), not by identifying it with an end of (ii).
+(iii) The retained @{term:def:ksba-compactification/stable} output of [@AEGS25, Corollary 4.9], namely the central @{term:def:base-scheme/fibre} of $\operatorname{Proj}_C\bigoplus_{n\ge0}H^0(\mathcal Z,n\mathcal R_{\mathcal Z})$, whose normalized Enriques stable-component type is supplied by @prop:cusp2-typeii-normalization from §7.4 and Lemma 6.5(3), not by identifying it with an end of (ii).
 :::
 
 ::: {.proposition #prop:cusp2-245-central-section-ring title="The central section ring at 245"}

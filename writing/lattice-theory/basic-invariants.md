@@ -74,7 +74,7 @@ $$
 \|T\|\definedas\sup_{x\in X,\ x\ne0}\frac{\|Tx\|}{\|x\|},
 $$
 which is the smallest $c$ with $\|Tx\|\le c\|x\|$ for all $x\in X$; it is finite exactly when $T$ is bounded [@Kre78, §2.7, (2)].
-For a @{term:def:definiteness/positive-definite} @{term:def:lattice/lattice} (@def:definiteness) the @{term:not:lattice-basic-invariants} on its real span is $\|x\|=\sqrt{\beta(x,x)}$, the Euclidean [norm]{.other-sense} of @not:lattice-basic-invariants.
+For a @{term:def:definiteness/positive-definite} @{term:def:lattice/lattice} (@def:definiteness) the @{term:not:lattice-basic-invariants} on its real span is $\|x\|=\sqrt{\beta(x,x)}$, the @{term:def:euclidean-structure/euclidean} [norm]{.other-sense} of @not:lattice-basic-invariants.
 :::
 
 ::: {.definition #def:isotropic-subspace title="Isotropic subspaces" defines="isotropic subspace; totally isotropic subspace; isotropic vector; isotropic-subspaces|isotropic subspaces; isotropic-vectors|isotropic vectors; initial-isotropic-vectors|Isotropic vectors; isotropic; totally isotropic; maximal; isotropics; initial-isotropic|Isotropic; isotropic classes; isotropic class; totally isotropic subspaces"}

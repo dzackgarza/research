@@ -10,7 +10,7 @@ For a @{term:not:reflection-groups-sign-convention} $M$, $O^+(M)$ @{term:def:gro
 
 For an @{term:def:even-lattice} $M$, its @{term:def:metric-dual/discriminant-group} and @{term:def:discquad} are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
 
-A @{term:def:primitive-embedding} is an embedding whose @{term:def:kernel-cokernel/cokernel} is torsion [free]{.other-sense}.
+A @{term:def:primitive-embedding} is an embedding whose @{term:def:kernel-cokernel/cokernel} is @{term:def:torsion-free-module/torsion-free}.
 The classification and gluing theory of @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattices} are used in the sense of Nikulin [@Nik80].
 
 ## Surface singularities and covers {#sec-surface-terminology}

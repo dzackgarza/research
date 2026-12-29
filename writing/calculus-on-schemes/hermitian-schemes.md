@@ -140,11 +140,11 @@ $$
 \tilde\nabla_{Ch}(h)=0,\qquad
 \nabla_{Ch}^{0,1}=\bar\partial_E.
 $$
-It is the *Chern connection*: by @def:calculus-hermitian-connection and @rmk:calculus-compatible-holomorphic these are precisely the conditions of the existence and uniqueness theorem for complex @{term:def:calculus-connection/connections} on @{term:def:calculus-hermitian-metric/hermitian} holomorphic vector bundles [@Huy05, Proposition 4.2.14; @Kob14, Proposition 1.4.9].
+It is the Chern @{term:def:calculus-connection}: by @def:calculus-hermitian-connection and @rmk:calculus-compatible-holomorphic these are precisely the conditions of the existence and uniqueness theorem for complex @{term:def:calculus-connection/connections} on @{term:def:calculus-hermitian-metric/hermitian} holomorphic vector bundles [@Huy05, Proposition 4.2.14; @Kob14, Proposition 1.4.9].
 :::
 
 ::: {.example #ex:calculus-real-metric-not-chern title="Real metric connections with the same $(0,1)$ projection"}
-On a complex disc with $z=x+iy$, let $E$ be the trivial holomorphic bundle of @{term:def:finite-locally-free-module/rank} two, $J^E(s)=is$, and $h(s,t)=\operatorname{Re}(s_1\overline{t_1}+s_2\overline{t_2})$. Define the real-linear endomorphism $B(s_1,s_2)=(\overline{s_2},-\overline{s_1})$. It satisfies $BJ^E=-J^EB$ and $B^2=-1$. It [preserves]{.other-sense} the Euclidean [norm]{.other-sense}, so $B^t=B^{-1}=-B$, and $(J^EB)^t=BJ^E=-J^EB$. Thus the distinct real @{term:def:calculus-connection/connections}
+On a complex disc with $z=x+iy$, let $E$ be the trivial holomorphic bundle of @{term:def:finite-locally-free-module/rank} two, $J^E(s)=is$, and $h(s,t)=\operatorname{Re}(s_1\overline{t_1}+s_2\overline{t_2})$. Define the real-linear endomorphism $B(s_1,s_2)=(\overline{s_2},-\overline{s_1})$. It satisfies $BJ^E=-J^EB$ and $B^2=-1$. It [preserves]{.other-sense} the @{term:def:euclidean-structure/euclidean} [norm]{.other-sense}, so $B^t=B^{-1}=-B$, and $(J^EB)^t=BJ^E=-J^EB$. Thus the distinct real @{term:def:calculus-connection/connections}
 $$
 \nabla_0=d,\qquad \nabla_1=d+dx\otimes B+dy\otimes J^EB
 $$

@@ -64,7 +64,7 @@ A @{term:def:chain-complexes} in $\mca$ is a family of objects $C_n$ together wi
 ::: {.theorem #thm:dold-kan title="The Dold–Kan correspondence"}
 
 Let $\mca$ be an @{term:def:abelian-category} and let $X$ be a simplicial object of $\mca$, with face maps $d_i$.
-The *normalized chain complex (@def:chain-complexes)* has
+The normalized @{term:def:chain-complexes} has
 $$
 N(X)_n=\bigcap_{i=1}^{n}\ker\qty{d_i\colon X_n\to X_{n-1}}
 $$
@@ -175,7 +175,7 @@ The restricted augmentation $\epsilon_0|_{Z_0(P)}$ induces the @{term:def:isomor
 Exactness in positive @{term:def:graded-object/degrees} follows from $H_i(P)=0$ for $i>0$.
 Thus $T$ is a @{term:def:resolution/projective-resolution}, and a cofibrant replacement already supported in nonnegative @{term:def:graded-object/degrees} is itself such a resolution.
 
-The inclusion $j:T\to P$ is a @{term:def:quasi-isomorphism}, since good truncation [preserves]{.other-sense} @{term:def:homology/homology} in nonnegative @{term:def:graded-object/degrees} and both complexes have zero @{term:def:homology/homology} in negative @{term:def:graded-object/degrees}.
+The inclusion $j:T\to P$ is a @{term:def:quasi-isomorphism}, since @{term:def:good-truncation} [preserves]{.other-sense} @{term:def:homology/homology} in nonnegative @{term:def:graded-object/degrees} and both complexes have zero @{term:def:homology/homology} in negative @{term:def:graded-object/degrees}.
 Its @{term:def:mapping-cone} $E$ is a bounded-below acyclic complex of @{term:def:projective-module/projective} objects.
 The sequences $0\to Z_i(E)\to E_i\to Z_{i-1}(E)\to0$ @{term:def:split-short-exact-sequence/split} inductively, starting with zero cycles below the lower bound.
 In the resulting decompositions $E_i\cong Z_i(E)\oplus Z_{i-1}(E)$, the differential is $(z,w)\mapsto(w,0)$ and the degree-$1$ maps $(z,w)\mapsto(0,z)$ form a contracting homotopy.
@@ -264,7 +264,7 @@ $$
 With $D=S^0$, the right side is @{term:def:initial-terminal/contractible}; the components of the left side are the pointed maps $\pi_0(Y)\to\pi_0(S^0)$. Consequently $Y$ is connected. Choose a prime $p$ not dividing the order of the finite @{term:def:group/group} $\pi_1(Y)$ and take $D=K(\ZZ/p,1)$. The @{term:def:based-loop/based} homotopy classes of maps from the connected space $Y$ to $D$ are the homomorphisms $\pi_1(Y)\to\ZZ/p$ [@Hat02, Prop. 1B.9], of which there is only the trivial one by Lagrange's theorem. But $\pi_0(\Omega D)\cong\ZZ/p$, a contradiction. Thus $\Sigma S^0$ does not exist in $\mathcal F_*$, although its @{term:def:loops-suspension/loop} functor exists.
 :::
 
-::: {.definition #def:stabilization title="Stabilization" defines="stabilization; stab-mcc|$\mathrm{Stab}(\mcc)$"}
+::: {.definition #def:stabilization title="Stabilization" defines="stabilization; stab-mcc|$\mathrm{Stab}(\mcc)$; initial-stabilization|Stabilization"}
 
 For an $\infty$-category $\mcc$ with @{term:def:initial-terminal} $1$, write $\mcc_*:=\mcc_{1/}$ for its category of pointed objects. The @term:def:stabilization of $\mcc$ is $\mathrm{Stab}(\mcc):=\mathrm{Sp}(\mcc_*)$ [@Lur09, Def. 8.4]. The functor $\Omega^\infty\colon\mathrm{Stab}(\mcc)\to\mcc$ evaluates a spectrum at $E_0$ and forgets the point.
 :::
@@ -371,7 +371,7 @@ There is no circle action on $M\mapsto THH^{Hk}(HD;HM)$, natural in all $D$-bimo
 
 ::: {.proof}
 The [flat]{.other-sense} discrete [comparison]{.other-sense} [@EKMM07, Theorem IX.1.7] identifies the @{term:def:homotopy-groups/homotopy-groups} with $HH_*^k(D;M)$. The circle's degree-one operator at the [regular]{.other-sense} coefficient is Connes' operator
-$B:HH_0(D)=D\to HH_1(D)=\Omega^1_{D/k}$, $a\mapsto da$, up to @{term:def:orientation-classes/orientation} sign (Loday, *Cyclic Homology*, second edition, Propositions 2.3.3–2.3.4). In normalized Hochschild chains this is [represented]{.other-sense} by $1\otimes a$, which maps to $da$; in particular $B(1)=0$ and $B(t)=\pm dt\ne0$. Multiplication by $t$ is a bimodule endomorphism of the [regular]{.other-sense} coefficient. On $HH_0$ and $HH_1$ its induced map multiplies by $t$, since it acts on the coefficient factor of the @{term:def:chain-complexes}. Naturality would imply $B(t)=tB(1)=0$, a contradiction. The usual action is functorial in algebra maps, not in arbitrary endomorphisms of the coefficient bimodule.
+$B:HH_0(D)=D\to HH_1(D)=\Omega^1_{D/k}$, $a\mapsto da$, up to @{term:def:orientation-classes/orientation} sign (Loday, *[Cyclic]{.other-sense} [Homology]{.other-sense}*, second edition, Propositions 2.3.3–2.3.4). In normalized Hochschild chains this is [represented]{.other-sense} by $1\otimes a$, which maps to $da$; in particular $B(1)=0$ and $B(t)=\pm dt\ne0$. Multiplication by $t$ is a bimodule endomorphism of the [regular]{.other-sense} coefficient. On $HH_0$ and $HH_1$ its induced map multiplies by $t$, since it acts on the coefficient factor of the @{term:def:chain-complexes}. Naturality would imply $B(t)=tB(1)=0$, a contradiction. The usual action is functorial in algebra maps, not in arbitrary endomorphisms of the coefficient bimodule.
 :::
 
 Algebraic $K$-theory of a ring and of an [exact]{.other-sense} category, and the @{term:def:group/groups} $K_n(A)=\pi_nK(A)$, are those of [@Wei13].

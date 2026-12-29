@@ -13,9 +13,9 @@ $$
 b_q(x,y)=q(x+y)-q(x)-q(y),\qquad
 b_q^\sharp\colon M\longrightarrow M^\vee.
 $$
-The polar form is *perfect* if $b_q^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. For a @{term:def:free-module} of finite @{term:def:rank-of-free-module/rank}, perfectness is equivalent to the polar Gram determinant being a unit. Over an integral [domain]{.other-sense}, injectivity of $b_q^\sharp$ is equivalent to nondegeneracy over the fraction field.
+The polar form is @{term:def:polarization/perfect} if $b_q^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. For a @{term:def:free-module} of finite @{term:def:rank-of-free-module/rank}, perfectness is equivalent to the polar Gram determinant being a unit. Over an integral [domain]{.other-sense}, injectivity of $b_q^\sharp$ is equivalent to nondegeneracy over the fraction field.
 
-Hahn–O'Meara call the quadratic module *nonsingular* when its associated bilinear form is @{term:def:epsilon-symmetric-form/nonsingular}; their bilinear definition requires an @{term:def:isomorphism-of-objects/isomorphism} to the @{term:def:metric-dual/dual}. This is the hypothesis in their ring-valued spinor-norm construction, together with freeness of finite @{term:def:rank-of-free-module/rank} (see [@HO89, §5.1A, Proposition 5.1.5, §5.1D, and §7.2C, pp. 418–419]).
+Hahn–O'Meara call the quadratic module *[nonsingular]{.other-sense}* when its associated bilinear form is @{term:def:epsilon-symmetric-form/nonsingular}; their bilinear definition requires an @{term:def:isomorphism-of-objects/isomorphism} to the @{term:def:metric-dual/dual}. This is the hypothesis in their ring-valued spinor-norm construction, together with freeness of finite @{term:def:rank-of-free-module/rank} (see [@HO89, §5.1A, Proposition 5.1.5, §5.1D, and §7.2C, pp. 418–419]).
 
 The Clifford algebra is
 $$
@@ -82,7 +82,7 @@ $$
 f_g\colon L_g^{\otimes2}\longrightarrow R,\qquad
 d\otimes e\longmapsto d\bar e.
 $$
-The *spinor norm* is the homomorphism $\theta_R\colon O(M,q)(R)\to\operatorname{Disc}(R)$ defined by
+The spinor @{term:def:spinor-norm/norm} is the homomorphism $\theta_R\colon O(M,q)(R)\to\operatorname{Disc}(R)$ defined by
 $$
 \theta_R(g)=[L_g,f_g]\in\operatorname{Disc}(R).
 $$
@@ -204,8 +204,8 @@ $\operatorname{im}(\theta_R)\cap\ker(c)=\{1\}$.
 
 ::: {.proof}
 
-1. **Image.** The identity $\theta_A(j(g))=c(\theta_R(g))$ says that $j(g)\in K_A(M_A)$ exactly when $\theta_R(g)\in\ker c$. Thus the indicated restriction of $\theta_R$ maps onto $\operatorname{im}(\theta_R)\cap\ker c$.
-2. **Kernel.** The @{term:def:kernel-cokernel} of that restriction is $\ker\theta_R=K_R(M)$.
+1. @{term:def:codomain-of-a-map/initial-image}. The identity $\theta_A(j(g))=c(\theta_R(g))$ says that $j(g)\in K_A(M_A)$ exactly when $\theta_R(g)\in\ker c$. Thus the indicated restriction of $\theta_R$ maps onto $\operatorname{im}(\theta_R)\cap\ker c$.
+2. @{term:def:kernel-cokernel/initial-kernel}. The @{term:def:kernel-cokernel} of that restriction is $\ker\theta_R=K_R(M)$.
 :::
 
 For a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} $L$, set
@@ -283,8 +283,8 @@ For the @{term:def:reflection-in-a-vector/reflection} normalization and componen
 
 Assume @{term:def:signature} $(2,n)$.
 
-1. **Negative reflection vector.** If $q(v)<0$, then $v^\perp$ contains a positive two-plane. The @{term:def:reflection-in-a-vector/reflection} fixes that plane pointwise and hence fixes its oriented point in $\Omega_L$. It @{term:def:group-orbit/preserves} both components, so its component character is $+1=\operatorname{sgn}(-q(v))$.
-2. **Positive reflection vector.** If $q(v)>0$, choose a positive vector $w\in v^\perp$. On the positive plane $\langle v,w\rangle$, the @{term:def:reflection-in-a-vector/reflection} reverses @{term:def:free-module-orientation/orientation}. The two @{term:def:orientation-classes/orientations} lie in opposite components, so its component character is $-1=\operatorname{sgn}(-q(v))$.
+1. Negative @{term:def:reflection-in-a-vector/reflection} vector. If $q(v)<0$, then $v^\perp$ contains a positive two-plane. The @{term:def:reflection-in-a-vector/reflection} fixes that plane pointwise and hence fixes its oriented point in $\Omega_L$. It @{term:def:group-orbit/preserves} both components, so its component character is $+1=\operatorname{sgn}(-q(v))$.
+2. Positive @{term:def:reflection-in-a-vector/reflection} vector. If $q(v)>0$, choose a positive vector $w\in v^\perp$. On the positive plane $\langle v,w\rangle$, the @{term:def:reflection-in-a-vector/reflection} reverses @{term:def:free-module-orientation/orientation}. The two @{term:def:orientation-classes/orientations} lie in opposite components, so its component character is $-1=\operatorname{sgn}(-q(v))$.
 3. Real @{term:def:lattice-isometries/orthogonal} transformations are products of anisotropic @{term:def:reflection-in-a-vector/reflections} by Cartan–Dieudonné. Steps 1–2 identify the characters on generators; restriction to $O(L)$ and @{term:def:module-base-change/base-change} identify the asserted maps and @{term:def:kernel-cokernel/kernels}.
 :::
 
@@ -343,7 +343,7 @@ $$
 
 ### Kneser's comparison theorem
 
-For a prime $p$, define $\operatorname{rank}_p(L)$ as the [maximal]{.other-sense} @{term:def:rank-of-free-module/rank} of a sublattice whose Gram determinant is prime to $p$. Define the *rational spinorial kernel*
+For a prime $p$, define $\operatorname{rank}_p(L)$ as the [maximal]{.other-sense} @{term:def:rank-of-free-module/rank} of a sublattice whose Gram determinant is prime to $p$. Define the rational spinorial @{term:def:kernel-cokernel}
 $$
 O'(L)=SO(L)\cap K_{\mathbb Q}(L),\qquad
 \widetilde{SO}_{\mathrm{sp}}^+(L)=SO(L)\cap\widetilde O_{\mathrm{sp}}^+(L).
@@ -382,9 +382,9 @@ $$
 
 Assume the Kneser conditions and choose a root $a\in L$.
 
-1. **Root reflection.** The formula $s_a(x)=x+b(x,a)a$ gives an integral isometry. For $x\in L^\vee$, its difference from $x$ lies in $L$, so $\rho_L(s_a)=1$. Also $\det(s_a)=-1$ and $\theta_{\mathbb Q}(s_a)=[1]$.
-2. **Even parts (@def:even-odd-part-reflection-group).** The determinant-one parts of $K_{\mathbb Q}(L)$ and $\widetilde O_{\mathrm{sp}}^+(L)$ coincide and are generated by pairs of root @{term:def:reflection-in-a-vector/reflections}, by @thm:kneser-spinor-comparison.
-3. **Odd parts (@def:even-odd-part-reflection-group).** Multiplication by $s_a$ identifies the determinant-minus-one part of each of these two @{term:def:group/groups} with its determinant-one part, by step 1.
+1. Root @{term:def:reflection-in-a-vector/reflection}. The formula $s_a(x)=x+b(x,a)a$ gives an integral isometry. For $x\in L^\vee$, its difference from $x$ lies in $L$, so $\rho_L(s_a)=1$. Also $\det(s_a)=-1$ and $\theta_{\mathbb Q}(s_a)=[1]$.
+2. [Even parts]{.other-sense}. The determinant-one parts of $K_{\mathbb Q}(L)$ and $\widetilde O_{\mathrm{sp}}^+(L)$ coincide and are generated by pairs of root @{term:def:reflection-in-a-vector/reflections}, by @thm:kneser-spinor-comparison.
+3. [Odd parts]{.other-sense}. Multiplication by $s_a$ identifies the determinant-minus-one part of each of these two @{term:def:group/groups} with its determinant-one part, by step 1.
 4. **Integral lifts.** The Clifford vector $a$ has $a^2=q(a)=-1$ and $a\bar a=1$. It is an integral norm-one lift of $s_a$. Products of these vectors lift the @{term:def:group/group} generated by the root @{term:def:reflection-in-a-vector/reflections}; products of pairs lie in $\operatorname{Spin}(L)(\mathbb Z)$.
 5. Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the @{term:def:integral-clifford-lifting-subgroup}. For the [even]{.other-sense} subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the @{term:def:codomain-of-a-map/image} of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
 :::
@@ -425,7 +425,7 @@ Suppose $O_{M^\perp}(M,q)$ is generated by the $e$-reflections and Euler transfo
 Let $M=\mathbb Z^2$ with $q(x,y)=x^2-2y^2$. Its polar Gram matrix is $\operatorname{diag}(2,-4)$. The isometry $g(x,y)=(x,-y)$ is the @{term:def:reflection-in-a-vector/reflection} in $v=(0,1)$ over $\mathbb Q$.
 
 1. **Generic obstruction.** The @{term:def:reflection-in-a-vector/reflection} formula gives $\theta_{\mathbb Q}(g)=[-q(v)]=[2]$.
-2. **Integral discriminant classes.** Since $\operatorname{Pic}(\mathbb Z)=0$, the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$ in $\operatorname{Disc}(\mathbb Q)$ consists of $[1]$ and $[-1]$. Each has @{term:def:even-lattice/even} $2$-adic valuation, whereas $[2]$ has [odd]{.other-sense} valuation.
+2. Integral @{term:def:lattice-discriminant-class/discriminant-classes}. Since $\operatorname{Pic}(\mathbb Z)=0$, the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$ in $\operatorname{Disc}(\mathbb Q)$ consists of $[1]$ and $[-1]$. Each has @{term:def:even-lattice/even} $2$-adic valuation, whereas $[2]$ has [odd]{.other-sense} valuation.
 3. No element of $\operatorname{Disc}(\mathbb Z)$ specializes to this generic spinor obstruction. In particular, a $\operatorname{Disc}(\mathbb Z)$-valued invariant on all integral isometries, compatible with the stated generic spinor @{term:def:spinor-norm/norm}, cannot exist for this quadratic module.
 
 After passage to $\mathbb Z[1/2]$, the polar form is @{term:def:polarization/perfect} and $2$ is a unit. The class is then [represented]{.other-sense} by the discriminant line with pairing $2$, or equivalently by the $\mu_2$-torsor $t^2=2$.

@@ -36,10 +36,10 @@ $$
 T_{\Co}=\alpha^{\perp}_{T_{\mathrm{En}}}=\bZ\eta\oplus E(2)\cong\langle2\rangle\oplus U(2)\oplus E_8(2).
 $$
 
-*Rank and signature.*
-$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the twist (@def:form-twist), and $E_8(2)$ is @{term:def:definiteness/negative-definite} of @{term:def:rank-of-free-module/rank} $8$; by @def:signature @{term:def:signature/signatures} add over an @{term:def:orthogonal-sum} of @{term:def:polarization/nondegenerate} summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the @{term:def:rank-of-free-module/rank} is $1+2+8=11$.
+@{term:def:rank-of-free-module/initial-rank} and @{term:def:signature}.
+$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the @{term:def:form-twist}, and $E_8(2)$ is @{term:def:definiteness/negative-definite} of @{term:def:rank-of-free-module/rank} $8$; by @def:signature @{term:def:signature/signatures} add over an @{term:def:orthogonal-sum} of @{term:def:polarization/nondegenerate} summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the @{term:def:rank-of-free-module/rank} is $1+2+8=11$.
 
-*Discriminant group.*
+@{term:def:metric-dual/initial-discriminant-group}.
 Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its discriminant is a $2$-group; by @prop:discriminant-orthogonal-sum the discriminant of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the discriminants, and here
 $$
 \abs{A_{\langle2\rangle}}=2,\qquad \abs{A_{U(2)}}=4=2^2,\qquad \abs{A_{E_8(2)}}=2^8,
@@ -105,7 +105,7 @@ $$
 
 *The gluing, and the extension of the factors.* $S_\En\oplus T_\En\subseteq\lkt$ has @{term:def:index} $2^{10}$ with the full graph gluing of its two discriminant forms; $I_\En$ acts trivially on $A_{S_\En}\oplus A_{T_\En}$ because the forms are $2$-elementary and $-\id$ is the identity there, so the gluing subgroup is preserved and $I_\En$ extends to an integral isometry of $\lkt$. And $w_\alpha(x) = x+(x\cdot\alpha)\alpha$ is integral on $\lkt$ because $x\cdot\alpha\in\bZ$ for $x\in\lkt$. Hence $I_\Co = w_\alpha I_\En\in\Orth(\lkt)$.
 
-*The invariant lattice.* Write $y\in\lkt^{I_\Co}$ as $y = y_S+y_T$ over $\bQ$ with $y_S\in S_\En^\#$ and $y_T\in T_\En^\#$, possible because $S_\En$ is @{term:def:saturation/primitive}. Then
+The @{term:def:invariant_coinvariant_lattices/invariant-lattice}. Write $y\in\lkt^{I_\Co}$ as $y = y_S+y_T$ over $\bQ$ with $y_S\in S_\En^\#$ and $y_T\in T_\En^\#$, possible because $S_\En$ is @{term:def:saturation/primitive}. Then
 $$I_\Co y = y_S - w_\alpha(y_T) = y_S - y_T - (y_T\cdot\alpha)\,\alpha,$$
 so $y = I_\Co y$ forces $2y_T = -(y_T\cdot\alpha)\alpha$. Writing $y_T = q\alpha + r$ with $r$ in the $\alpha$-orthogonal part of $T_\En^\#$ gives $2r = 0$ and hence $r = 0$, so $y_T = q\alpha$; and testing $q\alpha\in T_\En^\#$ against the generator $e$ of the summand $U$ of $T_\En$ gives $q\,(\alpha\cdot e) = -q\in\bZ$, so $q\in\bZ$. Therefore
 $$L_{K3}^{I_\Co = 1} = S_\En\oplus\bZ\alpha,$$
@@ -221,7 +221,7 @@ The family is smooth and proper over the smooth @{term:def:projective-variety/qu
 The @{term:def:group/group} $\Gamma_{\mathrm{lab}}$ is @{term:def:hsd-arithmetic-subgroup/arithmetic}, being the @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of @{term:def:lattice/lattice} data, so $\Gamma_{\mathrm{lab}}\backslash\bD(T_\Co)$ is quasi-projective.
 After passage to a neat subgroup of finite @{term:def:index} and the corresponding finite étale cover of $B$, Borel's extension theorem [@Bor72, Thm. 3.10] makes $\mathcal P$ algebraic.
 
-*The fibres.* Let $b,b'\in B$ with $\mathcal P(b) = \mathcal P(b')$.
+The @{term:def:base-scheme/fibres}. Let $b,b'\in B$ with $\mathcal P(b) = \mathcal P(b')$.
 Then there is a @{term:not:k3-automorphism-data/hodge-isometry} $g\colon H^2(\widehat X_b,\bZ)\to H^2(\widehat X_{b'},\bZ)$ that carries the labels of $b$ to the labels of $b'$.
 Each @{term:def:endomorphism-monoid/involution} acts by $+1$ on its @{term:def:invariant_coinvariant_lattices/invariant-lattice} and by $-1$ on the @{term:def:orthogonal-complement/orthogonal-complement}, so $g$ intertwines the @{term:def:endomorphism-monoid/involutions} of $b$ and $b'$.
 Let $\sigma\colon\widehat Y=\Bl_{p_0}Y\to Y$ be the blow-up and $e$ its exceptional curve.
@@ -234,7 +234,7 @@ So $\varphi$ descends to an automorphism of $\widehat X_b/\widehat\iota_{\mathrm
 It therefore descends to an element of $G$ that carries $b'$ to $b$.
 Conversely, an element of $G$ that carries $b'$ to $b$ lifts to an @{term:def:isomorphism-of-objects/isomorphism} $\widehat X_{b'}\to\widehat X_b$ that @{term:def:commutative-diagram/commutes} with both @{term:def:endomorphism-monoid/involutions} and @{term:def:group-orbit/preserves} $H$ and $\alpha$, so $\mathcal P(b) = \mathcal P(b')$.
 
-*The image.* The identity component of the centralizer of $\tau$ in $\Aut(Y)$ is the product of the diagonal tori of the two factors $\mathrm{PGL}_2$, which fixes each $\tau$-fixed point.
+The @{term:def:codomain-of-a-map/image}. The identity component of the centralizer of $\tau$ in $\Aut(Y)$ is the product of the diagonal tori of the two factors $\mathrm{PGL}_2$, which fixes each $\tau$-fixed point.
 So $\dim G = 2$, and by (1) every @{term:def:base-scheme/fibre} of $\mathcal P$ has dimension at most $2$.
 By @prop:one-node-connected, $B$ is a nonempty open subset of a @{term:def:projective-morphism-of-schemes} of dimension $11$, so the closure of the @{term:def:codomain-of-a-map/image} of $\mathcal P$ has dimension at least $11-2 = 9$.
 The @{term:def:codomain-of-a-map/target} has dimension $\rank T_\Co-2 = 9$, so the closure of the @{term:def:codomain-of-a-map/image} is a component of the @{term:def:codomain-of-a-map/target}.

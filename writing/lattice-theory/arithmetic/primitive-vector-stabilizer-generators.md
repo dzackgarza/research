@@ -256,7 +256,7 @@ $$
 because the coefficient of $v$ is an integer by hypothesis and $v\in L$.
 So @eq-isotropic-integrality holds, and the two displayed conditions are equivalent.
 
-*The lattice $\tilde P_v$.* If $m_1,m_2\in\tilde P_v$ then $(m_1+m_2,M_v)\subseteq d\ZZ$, and $(m_1,m_2)\in(m_1,M_v)\subseteq d\ZZ$ together with
+The @{term:def:lattice/lattice} $\tilde P_v$. If $m_1,m_2\in\tilde P_v$ then $(m_1+m_2,M_v)\subseteq d\ZZ$, and $(m_1,m_2)\in(m_1,M_v)\subseteq d\ZZ$ together with
 $$
 (m_1+m_2,f)+\tfrac12(m_1+m_2)^2=\bqty{(m_1,f)+\tfrac12m_1^2}+\bqty{(m_2,f)+\tfrac12m_2^2}+(m_1,m_2)
 $$
@@ -277,12 +277,12 @@ $p_{\mathrm{unscaled}}=d\,p_{\mathrm{scaled}}$.
 Their @{term:def:codomain-of-a-map/images} are $dP_v\subseteq K_v$ and $P_v$, respectively, and the scaled map is an @{term:def:isomorphism-of-objects/isomorphism} $\tilde P_v/\ZZ v\simeq P_v$.
 The @{term:def:index} identity @eq-isotropic-kernel-index gives $[K_v:dP_v]\mid d^{n-2}$.
 
-*The isomorphism.* By @lem:isotropic-kernel-rational the map $a\mapsto t(v,a)$ is @{term:def:injective-map/injective} on $K_{v,\QQ}$, hence on $P_v$.
+The @{term:def:isomorphism-of-objects/isomorphism}. By @lem:isotropic-kernel-rational the map $a\mapsto t(v,a)$ is @{term:def:injective-map/injective} on $K_{v,\QQ}$, hence on $P_v$.
 An element $t(v,a)$ with $a\in P_v$ is integral by the [equivalence]{.other-sense} above and acts as $x\mapsto x-(\tilde a,x)v$ on $M_v$, hence trivially on $K_v$; so it lies in $U_v$.
 Conversely an element of $U_v$ is $t(v,a)$ for a unique $a\in K_{v,\QQ}$ by @lem:isotropic-kernel-rational, and it is integral, so $a\in P_v$.
 Therefore $U_v=\{t(v,a)\mid a\in P_v\}\cong P_v$.
 
-*The index.* The composite $\tilde P_v\to P_v\to P_v/K_v$ sends $m$ to the class of $\tfrac1dm$ modulo $M_v+\QQ v$, and its @{term:def:kernel-cokernel} is $\tilde P_v\cap(dM_v+\QQ v)=dM_v+\ZZ v$: the inclusion $\supseteq$ is clear, and an element of $\tilde P_v$ lying in $dM_v+\QQ v$ differs from an element of $dM_v$ by an element of $\tilde P_v\cap\QQ v=\ZZ v$.
+The @{term:def:index}. The composite $\tilde P_v\to P_v\to P_v/K_v$ sends $m$ to the class of $\tfrac1dm$ modulo $M_v+\QQ v$, and its @{term:def:kernel-cokernel} is $\tilde P_v\cap(dM_v+\QQ v)=dM_v+\ZZ v$: the inclusion $\supseteq$ is clear, and an element of $\tilde P_v$ lying in $dM_v+\QQ v$ differs from an element of $dM_v$ by an element of $\tilde P_v\cap\QQ v=\ZZ v$.
 This proves @eq-isotropic-kernel-index. The right-hand quotient is a subquotient of $M_v/(dM_v+\ZZ v)$, whose order is $d^{n-1}/d=d^{n-2}$; so $[P_v:K_v]$ divides $d^{n-2}$, and the multiplied identity
 $$
 [M_v:\tilde P_v]\cdot[P_v:K_v]=d^{n-2}
@@ -589,11 +589,11 @@ is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\O
 
 *Injectivity.* An isometry fixing $v$ and $M_v$ pointwise fixes the spanning set $\QQ v\perp M_{v,\QQ}=L_\QQ$ pointwise.
 
-*Image.* Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:primitive-embedding/primitive} @{term:def:subobject-relation/subobjects} of $L$ that are @{term:def:orthogonal-complement/orthogonal-complements}, and the gluing @{term:def:subobject-relation} is $H_v$ by @def:gluing-datum-of-a-pair.
+@{term:def:codomain-of-a-map/initial-image}. Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:primitive-embedding/primitive} @{term:def:subobject-relation/subobjects} of $L$ that are @{term:def:orthogonal-complement/orthogonal-complements}, and the gluing @{term:def:subobject-relation} is $H_v$ by @def:gluing-datum-of-a-pair.
 That theorem states that $\id_{\ZZ v}\perp\psi$ extends to an isometry of $L$ if and only if the induced discriminant automorphism $\id_{A_{\ZZ v}}\oplus\bar\psi$ @{term:def:group-orbit/preserves} the @{term:def:subobject-relation} $H_v$, which is the defining condition of $G_{v,\mathrm{glue}}$; the extension is then unique, and it is $\id_{\QQ v}\perp\psi$.
 This is Nikulin's criterion [@Nik80, Cor. 1.5.2] in the form used by @thm:automorphism-lifting-criterion.
 
-*Finite index.* The subgroup $H_v$ of the finite @{term:def:group/group} $A_{\ZZ v}\oplus A_{M_v}$ has finitely many @{term:def:codomain-of-a-map/images} under the finite @{term:def:group/group} $\Orth(A_{M_v})$, so its @{term:def:group-orbit/stabilizer} has finite @{term:def:index}; the preimage of a finite-index subgroup has finite @{term:def:index}.
+Finite @{term:def:index}. The subgroup $H_v$ of the finite @{term:def:group/group} $A_{\ZZ v}\oplus A_{M_v}$ has finitely many @{term:def:codomain-of-a-map/images} under the finite @{term:def:group/group} $\Orth(A_{M_v})$, so its @{term:def:group-orbit/stabilizer} has finite @{term:def:index}; the preimage of a finite-index subgroup has finite @{term:def:index}.
 
 :::
 

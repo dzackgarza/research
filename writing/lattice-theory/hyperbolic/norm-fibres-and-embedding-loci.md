@@ -2,7 +2,7 @@
 
 ## The loci and their maps {#sec-hyperbolic-loci}
 
-For a formed module $(L,b)$ and $a\in R$, the *norm fibre* is the equalizer
+For a formed module $(L,b)$ and $a\in R$, the @{term:not:lattice-basic-invariants} @{term:def:injective-map/fibre} is the equalizer
 $$
 q^{-1}(a)\longrightarrow L
 \underset{a}{\overset{q}{\rightrightarrows}} R.

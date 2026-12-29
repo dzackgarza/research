@@ -2,7 +2,7 @@
 
 ## Numerical polarizations
 
-::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization; degrees; polarizations; initial-degree|Degree; Numerical polarizations; numerical-polarizations-2|numerical polarizations; initial-numerical-polarization|Numerical polarization; polarizing"}
+::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization; degrees; polarizations; initial-degree|Degree; Numerical polarizations; numerical-polarizations-2|numerical polarizations; initial-numerical-polarization|Numerical polarization; polarizing; initial-polarizations|Polarizations"}
 
 A @{term:def:numerical-polarization} $[h]$ on an algebraic surface $Z$ --- for instance an @{term:def:enriques-surface} --- is the numerical class of $h \definedas c_1(\mcl)$ for an @{term:def:ample-line-bundle/ample-line-bundle} $\mcl\in\Pic(Z)$, often written $[\mcl]$.
 The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is its self-intersection $h^2$, computed in $\Num(Z)$.

@@ -31,7 +31,7 @@ Equivalently, the @{term:def:period-map/period} of $\widehat X_b$ is @{term:def:
 ::: {.proof}
 Let $\delta\in T\intersect\Pic(X)$ with $\delta^2=-2$.
 
-*The ample class is orthogonal to $\delta$.*
+The @{term:def:ample-line-bundle/ample-class} is @{term:def:orthogonal-complement/orthogonal} to $\delta$.
 The action $\iota^*$ is an isometry fixing $h$ and negating $\delta$, so
 $$h\cdot\delta=(\iota^*h)\cdot(\iota^*\delta)=-h\cdot\delta,$$
 an equality in $\ZZ$, hence $h\cdot\delta=0$.
@@ -50,7 +50,7 @@ Let $D\ne0$ be an effective divisor whose class is $\pm\delta$, so that $h\cdot 
 An @{term:def:ample-line-bundle/ample-class} meets every curve positively, this being the Nakai--Moishezon criterion in the form used in [@AN06], where ampleness is decided by $A^2>0$ and $A\cdot C>0$ for every curve $C$; it therefore meets every nonzero effective divisor positively.
 So $h\cdot D>0$, a contradiction.
 
-*From algebraicity to the period.*
+From algebraicity to the @{term:def:period-map/period}.
 A class of $T_{\Co,b}$ is @{term:def:orthogonal-complement/orthogonal} to the @{term:def:period-map/period} $\omega_b$ exactly when it lies in $H^{1,1}(\widehat X_b)$, and on a @{term:def:k3-surface/k3-surface} the integral classes of type $(1,1)$ are exactly the classes of divisors; this is the [equivalence]{.other-sense} by which [@DK13] reads membership of the @{term:def:period-map/period-point} in a Heegner divisor as the existence of the corresponding class in $\Pic$.
 So no $(-2)$-vector of $T_{\Co,b}$ is @{term:def:orthogonal-complement/orthogonal} to $\omega_b$.
 :::
@@ -83,14 +83,14 @@ Together with @thm:direct-period-misses-root-walls this says that the excluded l
 :::
 
 ::: {.proof}
-*The two split fibres.*
+The two [split]{.other-sense} @{term:def:base-scheme/fibres}.
 At $b_\star$ the restrictions of the branch curve to the two ruling @{term:def:base-scheme/fibres} are
 $$f_\star(1,y)=(y-3)^2(y-1)^2,\qquad f_\star(-1,y)=(y+1)^2(y+3)^2,$$
 so each @{term:def:base-scheme/fibre} meets the branch curve in two points of multiplicity two and nowhere else away from the node's own @{term:def:base-scheme/fibre} $x=0$ (@thm:chamber-clause-fails, and its record `computations/reports/coble_a21_chamber_fails-run.txt`, which prints these two factorisations and $\gcd(q,q')=x^2-1$ for the $x$-discriminant).
 Over such a @{term:def:injective-map/fibre} $F$ the covering surface is $z^2=\prod_i(y-a_i)^2$, which is the union of the two curves $z=\pm\prod_i(y-a_i)$: two smooth rational curves meeting in the two points $y=a_i$, so $\widehat\pi_b^{-1}(F)=D_+ + D_-$ with $D_+\cdot D_- = 2$.
 Each component is rational, so $D_\pm^2 = 2p_a-2 = -2$ by the genus formula [@AN06, display (10)].
 
-*The involution exchanges the two fibres.*
+The @{term:def:endomorphism-monoid/involution} exchanges the two @{term:def:base-scheme/fibres}.
 $\widehat\iota_{\Co,b_\star}$ covers $\tau$ (@prop:tuple-of-the-construction), and $\tau$ carries $\set{x=c}$ to $\set{x=-c}$; the point $p=(0,0)$ lies on neither of the @{term:def:base-scheme/fibres} $c=\pm1$, so on them $\tau$ acts as on $Y$.
 Hence $\widehat\iota_{\Co,b_\star}$ maps the two components over $x=1$ bijectively onto the two components over $x=-1$.
 Write $D_{1,\pm}$ for the components over $x=1$ and put $D_{-1,\pm}\definedas\widehat\iota_{\Co,b_\star}(D_{1,\pm})$.

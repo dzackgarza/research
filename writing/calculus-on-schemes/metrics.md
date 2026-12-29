@@ -91,7 +91,7 @@ $$
 \tilde\nabla(g)=0.
 $$
 
-This @{term:def:calculus-connection} is the *Levi-Civita connection* $\nabla_{LC}$ of $(X,g)$. It is determined by the formula
+This @{term:def:calculus-connection} is the Levi-Civita @{term:def:calculus-connection} $\nabla_{LC}$ of $(X,g)$. It is determined by the formula
 
 \begin{align*}
 2g(\nabla_uv,w)

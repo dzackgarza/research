@@ -1,6 +1,6 @@
 # Categorical constructions {#sec-constructions}
 
-::: {.definition #def:injective-map title="Injective maps and fibres" defines="injective map; injective; fibre of a map; injective-maps|injective maps; injectives|injectives; fibre; fiber; fibers; fibres; initial-fibres|Fibres"}
+::: {.definition #def:injective-map title="Injective maps and fibres" defines="injective map; injective; fibre of a map; injective-maps|injective maps; injectives|injectives; fibre; fiber; fibers; fibres; initial-fibres|Fibres; initial-injective|Injective"}
 
 Let $f\colon A\to B$ be a map of sets.
 The @{term:def:injective-map/fibre} of $f$ over $b\in B$ is the preimage $f^{-1}(\{b\})$ [@DF04, §0.1].
@@ -166,7 +166,7 @@ $$
 $$
 :::
 
-::: {.definition #def:replete-subcategory title="Replete subcategories" defines="replete subcategory; replete; essential image; essential images"}
+::: {.definition #def:replete-subcategory title="Replete subcategories" defines="replete subcategory; replete; essential image; essential images; initial-essential-image|Essential image"}
 A @{term:def:subcategory} is @{term:def:replete-subcategory/replete} if every object of $\mcc$ equivalent to an object of $\mcd$ also belongs to $\mcd$.
 The objects of $\mcc$ satisfying an isomorphism-invariant condition span a @{term:def:subcategory} that is @{term:def:replete-subcategory/replete} (see [@The25, Tag 001D; @nlab:replete_subcategory]).
 The @{term:def:replete-subcategory/essential-image} of a functor $F\colon\mcd\to\mcc$ is the @{term:def:subcategory} on the objects equivalent to some $F(d)$. It is @{term:def:replete-subcategory/replete} by transitivity of @{term:def:equivalence-of-objects}.
@@ -298,7 +298,7 @@ This is [@Mac98, §VIII.4, Lemmas 1, 4 and 5].
 
 ## Endomorphisms and automorphisms {#sec-endomorphisms}
 
-::: {.definition #def:endomorphism-monoid title="The endomorphism monoid and the automorphism group" defines="endomorphism monoid; automorphism group; automorphism-groups|automorphism groups; involution; involutions; initial-involution|Involution"}
+::: {.definition #def:endomorphism-monoid title="The endomorphism monoid and the automorphism group" defines="endomorphism monoid; automorphism group; automorphism-groups|automorphism groups; involution; involutions; initial-involution|Involution; initial-involutions|Involutions"}
 
 For an object $X$ of a category $\mcc$, composition makes $\Hom_{\mcc}(X,X)$ a @{term:def:semigroup-monoid/monoid} with unit $\id_X$.
 Its @{term:def:group/group} of @{term:def:equivalence-of-categories/invertible} elements is $\Aut_{\mcc}(X)$, the @{term:def:endomorphism-monoid/automorphism-group} of $X$, which is $\operatorname{Isom}_{\mcc}(X,X)$ in the notation of @sec-equivalence-spaces.

@@ -111,7 +111,7 @@ type of the KSBA @{term:def:ksba-compactification/stable} limit [@AE23, Theorem 
 and Corollary 8.13].
 
 The loci of monodromy invariants giving a fixed @{term:def:ksba-compactification/stable} combinatorial
-type determine the @{term:def:semitoroidal-compactification/semifan}. Cones [index]{.other-sense} boundary strata, with the
+type determine the @{term:def:semitoroidal-compactification/semifan}. @{term:def:closed-cone/initial-cones} [index]{.other-sense} boundary strata, with the
 @{term:def:hsd-arithmetic-subgroup/arithmetic} identifications of the compactification; a stratum is a
 moduli space, not the @{term:def:closed-cone/cone} itself [@AE23, §5C and Theorem 9.3;
 @AEGS25, Theorem 5.9]. Fixing the Picard--Lefschetz transformation and

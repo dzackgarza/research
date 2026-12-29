@@ -39,11 +39,11 @@ If $A\neq0$, then $X$ is a rational surface, $A^2=-2$, and its isolated singular
 
 ::: {.proof}
 
-*From strong to terminal.* By hypothesis $\abs{-2K_S}$ has the single member $D=B_1+\cdots+B_n$, which is reduced because the $B_i$ are distinct prime divisors and they are pairwise disjoint.
+From strong to @{term:def:terminal-coble-surface/terminal}. By hypothesis $\abs{-2K_S}$ has the single member $D=B_1+\cdots+B_n$, which is reduced because the $B_i$ are distinct prime divisors and they are pairwise disjoint.
 Intersecting $D\sim-2K_S$ with $B_i$ gives $-2K_S\cdot B_i=B_i^2$, that is $B_i\cdot K_S=-\tfrac12B_i^2$; @{term:not:divisor-adjunction/adjunction} on the smooth rational curve $B_i$ gives $-2=B_i^2+B_i\cdot K_S$, and the two together give $B_i^2=-4$ and $B_i\cdot K_S=2$.
 So $D$ is the only member of $\abs{-2K_S}$ and is a disjoint union of $(-4)$-curves, so it is smooth as required by @def:terminal-coble-k3-type.
 
-*From terminal to strong.* Conversely, @lem:coble-boundary-unique gives the unique smooth member $D$. Its components are disjoint by @lem:coble-boundary-disjoint and smooth rational by @lem:coble-boundary-rational. Thus they give the data of @def:strong-coble-surface.
+From @{term:def:terminal-coble-surface/terminal} to strong. Conversely, @lem:coble-boundary-unique gives the unique smooth member $D$. Its components are disjoint by @lem:coble-boundary-disjoint and smooth rational by @lem:coble-boundary-rational. Thus they give the data of @def:strong-coble-surface.
 
 The numerical invariants and the bound are those of @prop:terminal-coble-basic-rational. The separable smooth K3 cover for $p\neq2$ is [@Kon21, §1; @DK25, Proposition 9.1.1, the $p\neq2$ case of its proof; @KK21, Introduction], and the characteristic-$2$ statements are [@KK21, Introduction, Theorem 1.1, Theorem 3.1, Theorem 3.6, Proposition 3.17, Corollary 3.18].
 

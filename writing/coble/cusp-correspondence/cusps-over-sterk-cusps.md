@@ -133,7 +133,7 @@ lies in $\gent$, fixes $\Pi$ setwise, and acts on $\Pi^{\perp\ten}$ by $x\mapsto
 ::: {.proof}
 *Integrality and membership in $\gent$.* The vector $E_{u,z}(x)-x = (x,u)z-(x,z)u-\tfrac{z^2}{2}(x,u)u$ lies in $\ten$ for $x\in\ten$ because all three coefficients are integers, and $E_{u,z}(y)-y\in\ten$ for $y\in\ten^\vee$ for the same reason with $(y,u),(y,z)\in\ZZ$; so $E_{u,z}$ acts trivially on $A_{\ten}$ and lies in $\ker\rho_{\ten}\subseteq\gent$. The transformation is the Eichler transvection of [@GHS08, §3.1, Lemma 3.1 and the integrality assertion after (10)], of which the $E$ of @lem:ze-translates-in-gent is the case $u = e'$, $z = e$; the computation is `computations/reports/coble_789-one-cusp-finiteness.py`.
 
-*It preserves $\Pi$.* $E_{u,z}(u) = u+(u,u)z-(u,z)u-\tfrac{z^2}{2}(u,u)u = u$ because $u^2 = 0$ and $z\cdot u = 0$, and $E_{u,z}(v) = v-(v,z)u\in\Pi$.
+It @{term:def:group-orbit/preserves} $\Pi$. $E_{u,z}(u) = u+(u,u)z-(u,z)u-\tfrac{z^2}{2}(u,u)u = u$ because $u^2 = 0$ and $z\cdot u = 0$, and $E_{u,z}(v) = v-(v,z)u\in\Pi$.
 
 *It translates.* For $x\in\Pi^{\perp}$ one has $(x,u) = 0$, so $E_{u,z}(x) = x-(x,z)u$.
 
@@ -248,7 +248,7 @@ By B2 and @thm:five-one-cusps-nonempty the @{term:def:injective-map/fibre} cardi
 
 ::: {.proof}
 
-**Reduction of the actual stabilizer.** By @thm:enriques-integral-plane-stabilizers(1), the discriminant @{term:def:codomain-of-a-map/image} of the integral Enriques plane @{term:def:group-orbit/stabilizer} is exactly $\Stab_M(J)$, since $\gent=\rho^{-1}(M)$ by @prop:b2-sterk-labels. By @thm:isotropic-reduction-discriminant and @cor:isotropic-reduction-stabilizer(2), its action on $A_{K_\Pi}$ is equivariantly identified with its action on $V=J^\perp/J$. Both $W$ and $E$ are @{term:def:polarization/nondegenerate} and [split]{.other-sense}, of dimensions two and eight; $V$ is [split]{.other-sense} of dimension six. By the model $K_\Pi=D_8^*(2)$,
+Reduction of the actual @{term:def:group-orbit/stabilizer}. By @thm:enriques-integral-plane-stabilizers(1), the discriminant @{term:def:codomain-of-a-map/image} of the integral Enriques plane @{term:def:group-orbit/stabilizer} is exactly $\Stab_M(J)$, since $\gent=\rho^{-1}(M)$ by @prop:b2-sterk-labels. By @thm:isotropic-reduction-discriminant and @cor:isotropic-reduction-stabilizer(2), its action on $A_{K_\Pi}$ is equivariantly identified with its action on $V=J^\perp/J$. Both $W$ and $E$ are @{term:def:polarization/nondegenerate} and [split]{.other-sense}, of dimensions two and eight; $V$ is [split]{.other-sense} of dimension six. By the model $K_\Pi=D_8^*(2)$,
 $$
 A_{K_\Pi}\cong D_8/2D_8^*
 \cong

@@ -12,7 +12,7 @@ The classical bounded [domains]{.other-sense}, their transitive @{term:def:group
 
 Here $Q^n=\{[z]:\sum_{j=0}^{n+1}z_j^2=0\}$. The correspondence $[x+iy]\mapsto\langle x,y\rangle$ with its ordered @{term:def:orientation-classes/orientation} gives $Q^n\cong\operatorname{Gr}^{\mathrm{or}}_2(\mathbb R^{n+2})$. Its compact @{term:def:group/group} is $\operatorname{SO}(n+2)$: indeed $g^{\mathsf t}g=g^*g=1$ implies $g=\bar g$.
 
-The Helgason labels are respectively AIII, DIII, CI, and BDI with a signature [index]{.other-sense} two. The exceptional [domains]{.other-sense} $V$ and $VI$ have labels EIII and EVII. Their explicit models use complexified octonionic constructions [@Viv14, §§3.5–3.6]. Low-rank coincidences are listed in [@Viv14, Table 7]; in particular $IV_2$ is a product of discs rather than an irreducible [domain]{.other-sense}.
+The Helgason labels are respectively AIII, DIII, CI, and BDI with a @{term:def:signature} [index]{.other-sense} two. The exceptional [domains]{.other-sense} $V$ and $VI$ have labels EIII and EVII. Their explicit models use complexified octonionic constructions [@Viv14, §§3.5–3.6]. Low-rank coincidences are listed in [@Viv14, Table 7]; in particular $IV_2$ is a product of discs rather than an [irreducible]{.other-sense} [domain]{.other-sense}.
 
 On each @{term:def:irreducible-closed-subset/irreducible} non-Euclidean @{term:def:form-axioms/symmetric} factor, the invariant complex structure compatible with its @{term:def:form-axioms/symmetric} metric has two choices, $J$ and $-J$. The corresponding @{term:def:ring-with-involution/hermitian} metrics have the same Riemannian part and conjugate complex structures. In a product, the sign can be chosen independently on each factor [@Viv14, Theorem 2.16 and Definition 2.15; @Hel01, §VIII.4].
 
@@ -33,10 +33,10 @@ The [split]{.other-sense} real @{term:def:lattice-isometries} $\operatorname O(g
 :::
 
 :::{.definition #def:hsd-tube-type title="Tube domains" defines="tube domain; tube type; of tube type; tube types; initial-tube-domain|Tube domain"}
-A @{term:def:hsd-tube-type} is $V+iC\subset V_{\mathbb C}$, where $V$ is a real vector space and $C\subset V$ is an open @{term:def:closed-cone/cone}. A bounded symmetric [domain]{.other-sense} is @{term:def:hsd-tube-type/of-tube-type} if it is biholomorphic to such a [domain]{.other-sense}.
+A @{term:def:hsd-tube-type} is $V+iC\subset V_{\mathbb C}$, where $V$ is a real vector space and $C\subset V$ is an open @{term:def:closed-cone/cone}. A bounded @{term:def:hsd-symmetric-space/symmetric} [domain]{.other-sense} is @{term:def:hsd-tube-type/of-tube-type} if it is biholomorphic to such a [domain]{.other-sense}.
 :::
 
-The @{term:def:irreducible-closed-subset/irreducible} @{term:def:hsd-tube-type/tube-types} are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$, and $VI$ [@Viv14, Corollary 4.45]. The product $IV_2$ is also @{term:def:hsd-tube-type/of-tube-type}. In BDI this is the @{term:def:hsd-symmetric-space/hermitian} case, where one signature [index]{.other-sense} is two.
+The @{term:def:irreducible-closed-subset/irreducible} @{term:def:hsd-tube-type/tube-types} are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$, and $VI$ [@Viv14, Corollary 4.45]. The product $IV_2$ is also @{term:def:hsd-tube-type/of-tube-type}. In BDI this is the @{term:def:hsd-symmetric-space/hermitian} case, where one @{term:def:signature} [index]{.other-sense} is two.
 
 ## Siegel space and polarized tori {#sec-hsd-siegel}
 
@@ -129,7 +129,7 @@ The determinant identity follows by diagonalizing a transition matrix of $\mathc
 
 ## The circle action and Shimura data {#sec-hsd-shimura-circle}
 
-For an [irreducible]{.other-sense} Hermitian symmetric [domain]{.other-sense} $D$ and a point $o\in D$, let $H$ be its associated [adjoint]{.other-sense} real algebraic @{term:def:group-object/group}, so that $H(\mathbb R)^+=\operatorname{Hol}(D)^+$. The symmetry at $o$ belongs to the compact @{term:def:group-orbit/stabilizer} $K_o$. More precisely, there is a homomorphism
+For an [irreducible]{.other-sense} @{term:def:hsd-symmetric-space/hermitian-symmetric} [domain]{.other-sense} $D$ and a point $o\in D$, let $H$ be its associated [adjoint]{.other-sense} real algebraic @{term:def:group-object/group}, so that $H(\mathbb R)^+=\operatorname{Hol}(D)^+$. The symmetry at $o$ belongs to the compact @{term:def:group-orbit/stabilizer} $K_o$. More precisely, there is a homomorphism
 
 \begin{align*}
 u_o:U(1)&\longrightarrow H(\mathbb R),&u_o(z)(o)&=o,&(du_o(z))_o&=z\,\operatorname{id}_{T_oD}.
@@ -141,13 +141,13 @@ To pass from this real pair to a Shimura datum, one requires a reductive @{term:
 
 ## Symmetric cones and tube domains {#sec-hsd-jordan-tubes}
 
-A finite-dimensional real *Jordan algebra* is a @{term:def:operation-axioms/commutative} algebra $(J,\circ)$ satisfying $x^2\circ(x\circ y)=x\circ(x^2\circ y)$. It is *Euclidean* if its trace pairing $\operatorname{tr}(L_{x\circ y})$, where $L_x(y)=x\circ y$, is @{term:def:definiteness/positive-definite}. For a unital [Euclidean]{.other-sense} Jordan algebra, the @{term:def:closed-cone/cone}
+A finite-dimensional real *Jordan algebra* is a @{term:def:operation-axioms/commutative} algebra $(J,\circ)$ satisfying $x^2\circ(x\circ y)=x\circ(x^2\circ y)$. It is @{term:def:euclidean-structure/euclidean} if its trace pairing $\operatorname{tr}(L_{x\circ y})$, where $L_x(y)=x\circ y$, is @{term:def:definiteness/positive-definite}. For a unital [Euclidean]{.other-sense} Jordan algebra, the @{term:def:closed-cone/cone}
 
 \begin{align*}
 C_J&=\{x^2:x\in J\text{ invertible}\}\subset J,
 \end{align*}
 
-which is the component of the [invertible]{.other-sense} elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a @{term:def:base-point-linear-system/base-point} determines a @{term:def:euclidean-structure/euclidean} Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the [irreducible]{.other-sense} Hermitian symmetric [domains]{.other-sense} @{term:def:hsd-tube-type/of-tube-type} (see [@Viv14, §4.3 and Corollary 4.45]).
+which is the component of the [invertible]{.other-sense} elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a @{term:def:base-point-linear-system/base-point} determines a @{term:def:euclidean-structure/euclidean} Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the [irreducible]{.other-sense} @{term:def:hsd-symmetric-space/hermitian-symmetric} [domains]{.other-sense} @{term:def:hsd-tube-type/of-tube-type} (see [@Viv14, §4.3 and Corollary 4.45]).
 
 | [Euclidean]{.other-sense} Jordan algebra $J$ | @{term:def:closed-cone/initial-cone} $C_J$ | Tube-domain family |
 | --- | --- | --- |
@@ -161,7 +161,7 @@ In the Siegel case this recovers $\operatorname{Sym}_n(\mathbb R)+i\operatorname
 
 ## Marked Dynkin diagrams {#sec-hsd-marked-diagrams}
 
-A simple root is *cominuscule* if it occurs with coefficient one in the expansion of the highest positive root. Its [maximal]{.other-sense} @{term:def:hsd-parabolic-subgroup/parabolic} has abelian unipotent [radical]{.other-sense}. Marking this root on a Dynkin diagram determines the compact [dual]{.other-sense} as a cominuscule homogeneous variety. Its noncompact [dual]{.other-sense} is the corresponding Hermitian symmetric [domain]{.other-sense} [@Viv14, Definition 2.33, Remark 2.34, and Table 5]. The [marked roots]{.other-sense} are:
+A simple root is *cominuscule* if it occurs with coefficient one in the expansion of the highest positive root. Its [maximal]{.other-sense} @{term:def:hsd-parabolic-subgroup/parabolic} has abelian unipotent [radical]{.other-sense}. Marking this root on a Dynkin diagram determines the compact [dual]{.other-sense} as a cominuscule homogeneous variety. Its noncompact [dual]{.other-sense} is the corresponding @{term:def:hsd-symmetric-space/hermitian-symmetric} [domain]{.other-sense} [@Viv14, Definition 2.33, Remark 2.34, and Table 5]. The [marked roots]{.other-sense} are:
 
 | [Domain]{.other-sense} | Complex root diagram | Marked simple root | Compact [dual]{.other-sense} |
 | --- | --- | --- | --- |

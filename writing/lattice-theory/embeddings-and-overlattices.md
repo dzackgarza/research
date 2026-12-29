@@ -388,7 +388,7 @@ r_w(e)=e-\frac2u w,\qquad r_w(y)=y+\frac{\lambda(y)}u w.
 $$
 These formulas and $r_w^2=1$ show it is integral, including at $p=2$. The isometry $r_wr_e$ sends $e$ to $e$ and $y$ to $y+\lambda(y)e$ modulo $p$. It identifies the completed @{term:def:kernel-cokernel/kernels} of $\phi+\psi$ and $\phi$. Hence $\ker(\phi+\psi)$ and $(\ker\phi)\perp M$ are in the same global genus: at all other primes their index-$p$ @{term:def:kernel-cokernel/kernels} are the full modules, and their real spaces agree. By @lem:even-genus-hyperbolic-stability they become integrally isometric after adding $U$, proving the claim. One sufficiently large $N$ works simultaneously for finitely many pairs.
 
-Choose such $X$ for $Y$ and $2Y$. Applying (*) with base $Y$ and other terms $X,Y$ gives $f(2Y)=f(Y)$. Applying (*) next with @{term:def:based-module/bases} $X$ and $Y$ gives
+Choose such $X$ for $Y$ and $2Y$. Applying (*) with [base]{.other-sense} $Y$ and other terms $X,Y$ gives $f(2Y)=f(Y)$. Applying (*) next with [bases]{.other-sense} $X$ and $Y$ gives
 $$
 f(2X+Y)+f(X)=f(2X)+f(X+Y),\qquad
 f(2X+Y)+f(Y)=2f(X+Y).
@@ -766,7 +766,7 @@ For either the @{term:def:even-lattice/even} or unrestricted @{term:def:form-axi
 
 ::: {.proof}
 
-**Integralization and loops.** Every formed finite @{term:def:projective-module/projective} over $A$ has a formed $B$-lattice. Present the module by an idempotent in $M_m(A)$. Outside finitely many places the idempotent, pairing and inverse pairing are integral, giving unimodular local @{term:def:lattice/lattices}. At the other places choose full @{term:def:lattice/lattices} in the local formed spaces. Their product is finite @{term:def:projective-module/projective} over $B$: the bounded local @{term:def:rank-of-free-module/ranks} define a diagonal idempotent in $M_m(B)$. A single nonzero scalar in $R$ clears the finitely many pairing denominators; an additional factor of two enforces evenness. This proves surjectivity on components.
+Integralization and @{term:def:based-loop/loops}. Every formed finite @{term:def:projective-module/projective} over $A$ has a formed $B$-lattice. Present the module by an idempotent in $M_m(A)$. Outside finitely many places the idempotent, pairing and inverse pairing are integral, giving unimodular local @{term:def:lattice/lattices}. At the other places choose full @{term:def:lattice/lattices} in the local formed spaces. Their product is finite @{term:def:projective-module/projective} over $B$: the bounded local @{term:def:rank-of-free-module/ranks} define a diagonal idempotent in $M_m(B)$. A single nonzero scalar in $R$ clears the finitely many pairing denominators; an additional factor of two enforces evenness. This proves surjectivity on components.
 
 An adelic isometry $g$ is a product of a uniformly bounded number of involutive adelic isometries, each integral outside a finite set. To see this, at a good place of [odd]{.other-sense} residue @{term:def:characteristic-of-field/characteristic} use a vector $e$ of unit @{term:not:lattice-basic-invariants} in the @{term:def:unimodular/unimodular-lattice} and put $w=g(e)$. Since
 $$

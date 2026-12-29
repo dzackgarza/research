@@ -319,7 +319,7 @@ The actual restricted @{term:def:semitoroidal-compactification/semifans} $\mathc
 
 At cusp $3$ the cut node $5$ is relevant and adjacent to irrelevant node $11$ by a double bond. The projected @{term:not:coxeter-polytope-faces} $11$ is therefore relevant; deleting only the ambient $11$-wall does not join the opposite half-rays of the normal slice. At cusp $5$ the cut node $11$ itself is irrelevant: the dihedral criterion applies also in this case, and every other irrelevant ambient mark descends.
 
-**(2) The effective irrelevant groups.** At cusps $2,3,4$ their Gram matrices are $(-4)$, $\mathrm{diag}(-4,-4)$, $\mathrm{diag}(-4,-4)$, respectively, and their @{term:def:group/groups} are $S_2,S_2^2,S_2^2$. At cusp $5$, in order $9,10,12,13,14$, the Gram matrix is
+(2) The effective irrelevant @{term:def:group/groups}. At cusps $2,3,4$ their Gram matrices are $(-4)$, $\mathrm{diag}(-4,-4)$, $\mathrm{diag}(-4,-4)$, respectively, and their @{term:def:group/groups} are $S_2,S_2^2,S_2^2$. At cusp $5$, in order $9,10,12,13,14$, the Gram matrix is
 $$
 \begin{pmatrix}
 -2&0&0&0&2\\

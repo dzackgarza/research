@@ -21,7 +21,7 @@ in particular $g\in\discriminantkernel{T_\En}$ exactly when $\bar\rho_{T_\Co}(\v
 
 ::: {.proof}
 
-*The gluing data.* $S$ is @{term:def:even-lattice/even}, and $H$ has order $2$ and is @{term:def:isotropic-subspace/isotropic}: the element $(h/2,\delta/2)$ has
+The @{term:cons:embedding-gluing-data}. $S$ is @{term:def:even-lattice/even}, and $H$ has order $2$ and is @{term:def:isotropic-subspace/isotropic}: the element $(h/2,\delta/2)$ has
 $$
 q_S = q_{T_\Co}(h/2) + q_{\ZZ\delta}(\delta/2) = \tfrac12 - \tfrac12 = 0 \pmod{2\ZZ},
 $$
@@ -57,17 +57,17 @@ $$
 
 ::: {.proof}
 
-*Step 0: the two lattices and the gluing.* $T_\Co = \generators{h}\perp U(2)\perp E_8(2)$ and $T_\En = U\perp U(2)\perp E_8(2)$, and $\delta = \tilde e-\tilde f$ has $\delta^2 = -2$ and $\delta^{\perp T_\En} = \eta(T_\Co)$ (@lem:primitive_embedding_eta). By Nikulin's gluing theorem (@thm:nikulin-gluing, which is [@Nik80, Prop. 1.5.1]) an @{term:def:even-lattice/even} @{term:def:overlattice} of $T_\Co\perp\generators{\delta}$ is the same thing as an @{term:def:discriminant/isotropic-subgroup} $H\subseteq A_{T_\Co}\oplus A_{\generators{\delta}}$, and $A_{(T_\Co\perp\generators{\delta})_H} = H^{\perp}/H$ as quadratic forms, the form on the quotient being the one induced by $q_{T_\Co}\oplus q_{\generators{\delta}}$ on $H^{\perp}$; here $H = \generators{(h/2,\delta/2)}$. Isotropy of this $H$ is the single congruence
+Step 0: the two @{term:def:lattice/lattices} and the gluing. $T_\Co = \generators{h}\perp U(2)\perp E_8(2)$ and $T_\En = U\perp U(2)\perp E_8(2)$, and $\delta = \tilde e-\tilde f$ has $\delta^2 = -2$ and $\delta^{\perp T_\En} = \eta(T_\Co)$ (@lem:primitive_embedding_eta). By Nikulin's gluing theorem (@thm:nikulin-gluing, which is [@Nik80, Prop. 1.5.1]) an @{term:def:even-lattice/even} @{term:def:overlattice} of $T_\Co\perp\generators{\delta}$ is the same thing as an @{term:def:discriminant/isotropic-subgroup} $H\subseteq A_{T_\Co}\oplus A_{\generators{\delta}}$, and $A_{(T_\Co\perp\generators{\delta})_H} = H^{\perp}/H$ as quadratic forms, the form on the quotient being the one induced by $q_{T_\Co}\oplus q_{\generators{\delta}}$ on $H^{\perp}$; here $H = \generators{(h/2,\delta/2)}$. Isotropy of this $H$ is the single congruence
 $$
 q_{T_\Co}(h/2)+q_{\generators{\delta}}(\delta/2) = \tfrac12-\tfrac12\equiv 0 \pmod{2\bZ},
 $$
-and it is what makes $T_\En$ an *even* @{term:def:lattice/lattice} rather than merely an @{term:def:overlattice} glued along a subgroup of order $2$. Since $\abs{H} = 2$,
+and it is what makes $T_\En$ an @{term:def:even-lattice/even} @{term:def:lattice/lattice} rather than merely an @{term:def:overlattice} glued along a subgroup of order $2$. Since $\abs{H} = 2$,
 $$
 \abs{A_{T_\En}} = \abs{A_{T_\Co}}\cdot\abs{A_{\generators{\delta}}}/\abs{H}^2 = 2^{11}\cdot 2/4 = 2^{10},
 $$
 as the invariant $a = 10$ of $T_\En = (12,10,0)_2$ requires.
 
-*Step 1: the discriminant form of $T_\Co$, and its characteristic class.* On the @{term:def:orthogonal-sum/orthogonal} decomposition $A_{T_\Co} = \generators{h/2}\perp A_{U(2)}\perp A_{E_8(2)}$, which is @{term:def:orthogonal-complement/orthogonal} because $T_\Co = \generators{h}\perp E_{10}(2)$ is, the values of $q$ are these:
+*Step 1: the discriminant form of $T_\Co$, and its [characteristic]{.other-sense} class.* On the @{term:def:orthogonal-sum/orthogonal} decomposition $A_{T_\Co} = \generators{h/2}\perp A_{U(2)}\perp A_{E_8(2)}$, which is @{term:def:orthogonal-complement/orthogonal} because $T_\Co = \generators{h}\perp E_{10}(2)$ is, the values of $q$ are these:
 
 - $q(h/2) = h^2/4 = 1/2$, and $b(h/2,h/2) = 1/2$;
 - on $A_{U(2)}$, with the classes of $e'/2$ and $f'/2$ for the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} $e',f'$ of $U(2)$, $(e',f') = 2$: $q(e'/2) = q(f'/2) = 0$ and $q((e'+f')/2) = (e'+f')^2/4 = 1$, so the three nonzero classes have $q$-values $0,0,1$, all integers, and $q\bmod1$ vanishes on this block;
@@ -99,7 +99,7 @@ $\delta^2<0$ does not place every @{term:def:maximal-positive-definite-subspace}
 
 *Step 5: part (3).* By @prop:sterk-group-identification(2), $\gent = \rho^{-1}(M)$ with $M = \Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$ the subgroup of $\Orth(A_{T_\En},q)$ preserving the decomposition, the identification of $\gent$ with the @{term:def:group/group} of [@AEGS25, Def. 2.6] being @prop:sterk-group-identification(1) and the description by the two summands being [@Ste91, Prop. 2.7]. So $g = \varphi\oplus\id$ fixing $\delta$ lies in $\gent$ exactly when $\bar\rho(\varphi)$ @{term:def:group-orbit/preserves} $A_{U(2)}$ and $A_{E_8(2)}$, the summands of $A_{T_\En}$ being $\kappa$ of the summands of $A_{E_{10}(2)}$ (@lem:gluing-discriminant-identification(3)). Every $\sigma\in\Orth(q_{T_\Co})$ fixes $w = [h/2]$ (Step 1), hence @{term:def:group-orbit/preserves} $w^{\perp} = A_{U(2)}\oplus A_{E_8(2)}$, of dimension $10$; so restriction $\Orth(q_{T_\Co})\to\Orth(w^{\perp},q|_{w^{\perp}})$ is defined, and it is @{term:def:injective-map/injective} because an isometry fixing $w^{\perp}$ pointwise fixes $w$ too, $A_{T_\Co} = \generators{w}\oplus w^{\perp}$. The condition is therefore $\bar\rho(\varphi)\in P$, where $P$ is the @{term:def:group-orbit/stabilizer} in $\Orth(q_{T_\Co})$ of the decomposition $w^{\perp} = A_{U(2)}\oplus A_{E_8(2)}$, and $P = \Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$ by @lem:coble-discriminant-blocks(4). So $R_{\gent} = \bar\rho^{-1}(P)$, and it contains $\ker\bar\rho$.
 
-*Step 6: the index.* Because $\bar\rho$ is onto (Step 3), $[\Orth(T_\Co):R_{\gent}] = [\Orth(q_{T_\Co}):P]$, and by orbit--stabilizer the latter is the number of elements in the @{term:def:group-orbit/orbit} of the decomposition $D\colon w^{\perp} = A_{U(2)}\oplus A_{E_8(2)}$. Let $N$ be the number of decompositions of $w^{\perp}$ into a $2$-dimensional summand isometric to $A_{U(2)}$ and an $8$-dimensional one isometric to $A_{E_8(2)}$; the @{term:def:group-orbit/orbit} lies in that set, so $[\Orth(q_{T_\Co}):P]\leq N$. The two are computed separately, and they agree.
+Step 6: the @{term:def:index}. Because $\bar\rho$ is onto (Step 3), $[\Orth(T_\Co):R_{\gent}] = [\Orth(q_{T_\Co}):P]$, and by orbit--stabilizer the latter is the number of elements in the @{term:def:group-orbit/orbit} of the decomposition $D\colon w^{\perp} = A_{U(2)}\oplus A_{E_8(2)}$. Let $N$ be the number of decompositions of $w^{\perp}$ into a $2$-dimensional summand isometric to $A_{U(2)}$ and an $8$-dimensional one isometric to $A_{E_8(2)}$; the @{term:def:group-orbit/orbit} lies in that set, so $[\Orth(q_{T_\Co}):P]\leq N$. The two are computed separately, and they agree.
 
 *(i) $N = 67\,456$.* On $w^{\perp}$ the form $q$ is $\bZ$-valued (Step 1), so $(w^{\perp},q)$ is a quadratic space over $\bF_2$, and it is of plus type: $528$ of its classes have $q = 0$, the zero class included, and $496$ have $q = 1$ (@lem:coble-discriminant-blocks(2), whose count $3\cdot136+1\cdot120 = 528$ is this one). A $2$-dimensional subspace of $w^{\perp}$ is isometric to $A_{U(2)}$ exactly when it is spanned by classes $a,b$ with $q(a) = q(b) = 0$ and $b(a,b) = 1/2$, for then $q(a+b) = 1$ and $b$ is @{term:def:polarization/nondegenerate} on the span. There are $527$ choices for $a$; for fixed $a$ the classes with $b(a,b) = 1/2$ form an affine hyperplane of order $2^9 = 512$, and the translation $b\mapsto b+a$ @{term:def:group-orbit/preserves} it and sends $q(b)$ to $q(b)+q(a)+2b(a,b) = q(b)+1$, so exactly $256$ of them have $q(b) = 0$; each subspace is counted twice, through its two classes of value $0$. Hence
 $$
@@ -292,7 +292,7 @@ For such an $x$ the @{term:def:injective-map/fibre} computation allows only $M' 
 The @{term:def:injective-map/fibre} through $x$ is therefore a single point.
 Over $\CC$ the finite dominant map onto the reduced @{term:def:irreducible-closed-subset/irreducible} @{term:def:codomain-of-a-map/image} $Z$ has separable generic field extension. On a nonempty Zariski open subset of $Z$ it is finite étale of @{term:def:degree-of-field-extension/degree} equal to that field @{term:def:degree-of-field-extension/degree} (generic flatness and removal of the branch locus). The @{term:def:codomain-of-a-map/inverse-image} of this open is nonempty and open in the @{term:def:irreducible-closed-subset/irreducible} @{term:def:codomain-of-a-map/source}, so it meets the analytically dense locus above. Its @{term:def:injective-map/fibre} has exactly one point there, whence the @{term:def:degree-of-finite-morphism/degree} is one. The equality of function fields proves birationality.
 
-Finally $F^{\Gamma}_\Co$ is normal, being the quotient of a bounded symmetric [domain]{.other-sense} by a properly discontinuous @{term:def:group/group} of automorphisms.
+Finally $F^{\Gamma}_\Co$ is normal, being the quotient of a bounded @{term:def:hsd-symmetric-space/symmetric} [domain]{.other-sense} by a properly discontinuous @{term:def:group/group} of automorphisms.
 A finite birational @{term:def:cells/morphism} from a normal variety onto a reduced @{term:def:irreducible-closed-subset/irreducible} variety is its normalization, so $F^{\Gamma}_\Co$ is the normalization of $Z$.
 :::
 

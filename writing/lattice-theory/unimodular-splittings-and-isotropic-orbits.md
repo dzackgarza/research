@@ -159,7 +159,7 @@ Attwell-Duval; for smaller $n$, see also [@Nik80 Cor. 1.13.5].
 
 ::: {.theorem #thm:split-maximal-isotropic-transitivity title="Isotropic transitivity for an even maximal $U^{\oplus2}$-decomposable lattice"}
 
-Let $L'$ be an *even* (@def:form-axioms) @{term:def:maximal-lattice/maximal} $U^{\oplus2}$-decomposable @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$.
+Let $L'$ be an @{term:def:even-lattice/even} (@def:form-axioms) @{term:def:maximal-lattice/maximal} $U^{\oplus2}$-decomposable @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$.
 
 1. For any $x,y\in L'^{\mathrm{prim}}[0]$ there exists
    $\tau(x,y)\in\Orth^+(L')$ with $\tau(x,y)x=y$; hence $\Orth^+(L')$ acts

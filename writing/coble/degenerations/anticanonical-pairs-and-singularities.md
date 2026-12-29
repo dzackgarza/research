@@ -2,7 +2,7 @@
 
 ## Anticanonical pairs and their charge
 
-::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair; anticanonical-pairs|anticanonical pairs; length; labeled; boundary component; boundary components" title="Anticanonical pairs"}
+::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair; anticanonical-pairs|anticanonical pairs; length; labeled; boundary component; boundary components; anticanonical-pairs-2|Anticanonical Pairs" title="Anticanonical pairs"}
 
 An @{term:def:anticanonical-pair} $(V, D)$ consists of a smooth rational surface $V$ and a divisor $D\in\abs{-K_V}$ that is a reduced cycle of rational curves $D = \sum_{i=1}^r D_i$, with $i$ taken mod $r$, together with an @{term:def:free-module-orientation/orientation} of $D$.
 For $r\geq 2$, each $D_i$ is a smooth rational curve, and $D_i$ meets $D_{i\pm1}$ transversally.
@@ -46,7 +46,7 @@ Substitution in @def:charge gives the two changes.
 The nonnegativity and characterization of equality for a rational anticanonical cycle are [@Fri15, Lemma 2.7].
 :::
 
-::: {.definition #def:toric-model-anticanonical title="Toric models of anticanonical pairs" defines="toric model; toric-models|toric models"}
+::: {.definition #def:toric-model-anticanonical title="Toric models of anticanonical pairs" defines="toric model; toric-models|toric models; initial-toric-models|Toric models"}
 
 A @{term:def:toric-model-anticanonical} of an @{term:def:anticanonical-pair} $(V,D)$ is a diagram of pairs
 $$

@@ -72,7 +72,7 @@ the Néron–Severi @{term:def:group/group} is the algebraic Hodge [index]{.othe
 
 ## Orthogonal period domains {#sec-hsd-period-domains}
 
-:::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; omega-l|$\Omega_L$; omega-l-plus|$\Omega_L^+$; omega-l-2|$\Omega_L^-$; period domain; period domains; period; domain; domains; type IV period domains"}
+:::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; omega-l|$\Omega_L$; omega-l-plus|$\Omega_L^+$; omega-l-2|$\Omega_L^-$; period domain; period domains; period; domain; domains; type IV period domains; initial-period|Period"}
 Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly. The @{term:def:hsd-period-domain} of $L$ is
 
 \begin{align*}

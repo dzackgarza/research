@@ -37,8 +37,8 @@ restriction of $\Gamma_\rho$ [@AE22, §2]. The roots excluded here lie
 in $T$, not in $S$: every vector in $S$ is already perpendicular to
 the entire [domain]{.other-sense}.
 
-A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} cusp vector $e\in T$ is *odd* when
-$\operatorname{div}_T(e)=1$ and *even* when
+A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} cusp vector $e\in T$ is *[odd]{.other-sense}* when
+$\operatorname{div}_T(e)=1$ and *[even]{.other-sense}* when
 $\operatorname{div}_T(e)=2$. In the @{term:def:two-elementary-isotropic-types/even} case the class
 $e/2\in T^*/T$ can be @{term:def:characteristic-of-field/characteristic} or noncharacteristic; this
 distinction gives the two @{term:def:two-elementary-isotropic-types/even} @{term:def:mirror-move/mirror-moves} of [@AE22, §5A]. The

@@ -83,7 +83,7 @@ Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a
 :::
 
 ::: {.example #ex:genus-one-monodromy-powers title="The Kodaira matrices as powers of modular generators"}
-Use the @{term:def:homology/homology} @{term:def:based-module} and loop [orientation]{.other-sense} of the Kodaira table above. Put
+Use the @{term:def:homology/homology} @{term:def:based-module} and @{term:def:based-loop} [orientation]{.other-sense} of the Kodaira table above. Put
 $$
 S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
 T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad

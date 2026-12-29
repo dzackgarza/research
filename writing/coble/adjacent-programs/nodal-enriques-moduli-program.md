@@ -11,7 +11,7 @@ tags:
 
 ## Setting
 
-::: {#def:nodal-enriques-surface .definition title="Nodal and unnodal" defines="nodal Enriques surface; unnodal Enriques surface; nodal-enriques-surfaces|nodal Enriques surfaces; nodal|nodal; unnodal|unnodal; initial-nodal|Nodal"}
+::: {#def:nodal-enriques-surface .definition title="Nodal and unnodal" defines="nodal Enriques surface; unnodal Enriques surface; nodal-enriques-surfaces|nodal Enriques surfaces; nodal|nodal; unnodal|unnodal; initial-nodal|Nodal; initial-nodal-enriques-surfaces|Nodal Enriques surfaces"}
 
 An @{term:def:enriques-surface} $Y$ is @{term:def:nodal-enriques-surface/nodal} if it contains a smooth rational $(-2)$-curve, and @{term:def:nodal-enriques-surface/unnodal} otherwise [@CDL25, §5.6].
 :::

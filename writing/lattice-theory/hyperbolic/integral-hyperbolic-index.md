@@ -78,7 +78,7 @@ The specified inclusion $\iota_S:S\to L$ and complementary inclusion $\iota_M:M\
 
 ## Integral hyperbolic pairs {#sec-integral-hyperbolic-pairs}
 
-For $e\in L$, the *divisibility* $\operatorname{div}(e)$ is the positive generator of $b(e,L)$, equivalently the gcd of the entries of $Ge$. Suppose $q(e)=0$ and $\operatorname{div}(e)=1$. Bézout gives $v$ with $b(e,v)=1$; then
+For $e\in L$, the @{term:def:lattice-divisibility/divisibility} $\operatorname{div}(e)$ is the positive generator of $b(e,L)$, equivalently the gcd of the entries of $Ge$. Suppose $q(e)=0$ and $\operatorname{div}(e)=1$. Bézout gives $v$ with $b(e,v)=1$; then
 $$f=v-\frac{q(v)}2e,\qquad b(e,f)=1,\quad q(f)=0. \tag{4}$$
 This is integral precisely when $q(v)$ is [even]{.other-sense}. In an @{term:def:even-lattice} every such $e$ has a partner.
 

@@ -122,7 +122,7 @@ A local system with trivial @{term:def:transport-and-monodromy/monodromy-represe
 In this section $U$ is a connected and locally simply connected topological space, the standing hypothesis on $B$ of this chapter, hence locally @{term:def:path-connectedness/path-connected} and semilocally $1$-connected; $G$ is a discrete @{term:def:group/group} acting freely and properly discontinuously on $U$, by which we mean that every point of $U$ has a neighbourhood whose translates are pairwise disjoint; $X\definedas U/G$; and $\pi\colon U\to X$ is the quotient map.
 Then $\pi$ is a covering map with @{term:def:fiber-over-point/fibre} $G$: for such a neighbourhood $W$ of $u$ the restriction of $\pi$ to $W$ is @{term:def:injective-map/injective} with open @{term:def:codomain-of-a-map/image}, and $\pi^{-1}\pi(W)$ is the disjoint union of the translates of $W$.
 $X$ is @{term:def:path-connectedness/path-connected}, being the @{term:def:codomain-of-a-map/image} of the @{term:def:path-connectedness/path-connected} space $U$, and an automorphism of the covering $\pi$ carries $u'\in U$ to $g(u')u'$ for a unique $g(u')\in G$, the function $u'\mapsto g(u')$ being locally constant, hence constant as $U$ is connected; so the @{term:def:endomorphism-monoid/automorphism-group} of $\pi$ is $G$ acting on $U$.
-Local systems of @{term:def:lattice/lattices} on $X$, their transport and their @{term:def:transport-and-monodromy/monodromy-representation} are those of @def:local-system-of-lattices, @def:transport-and-monodromy and @prop:local-system-of-lattices-monodromy, and the *monodromy group* of one is the @{term:def:codomain-of-a-map/image} of its @{term:def:transport-and-monodromy/monodromy-representation}, the reading of @def:gamma-co-groups(1).
+Local systems of @{term:def:lattice/lattices} on $X$, their transport and their @{term:def:transport-and-monodromy/monodromy-representation} are those of @def:local-system-of-lattices, @def:transport-and-monodromy and @prop:local-system-of-lattices-monodromy, and the @{term:def:transport-and-monodromy/monodromy-group} of one is the @{term:def:codomain-of-a-map/image} of its @{term:def:transport-and-monodromy/monodromy-representation}, the reading of @def:gamma-co-groups(1).
 
 ::: {.lemma #lem:monodromy-of-a-descended-local-system title="The monodromy of a local system on a free quotient that descends the constant system on $U$"}
 
@@ -302,7 +302,7 @@ Statement (2) follows: $L_\RR=W^{\mathrm{odd}}_F\perp W^{\mathrm{ev}}_F$ with $\
 ## Period domains and their components {#sec-period-domain-components}
 
 Fix $k$, a $\ZZ$-lattice $(L,Q)$ as in @def:polarized-integral-vhs, and @{term:def:polarized-integral-vhs/hodge-numbers} $h^{p,q}$.
-The *period domain* $D$ is the set of Hodge structures of weight $k$ on $L$ polarized by $Q$ with these @{term:def:polarized-integral-vhs/hodge-numbers}.
+The @{term:def:hsd-period-domain/period-domain} $D$ is the set of Hodge structures of weight $k$ on $L$ polarized by $Q$ with these @{term:def:polarized-integral-vhs/hodge-numbers}.
 Put
 $$
 G_\RR\definedas\Aut(L_\RR,Q),
@@ -895,7 +895,7 @@ The set of [regular]{.other-sense} values of the pencil does satisfy it, so by @
 ### The Mumford--Tate group of a very general fibre {#sec-mumford-tate-monodromy}
 
 Let $V$ be a rational vector space with a polarizable Hodge structure, and let $h\colon\CC^\times\to\GL(V_\RR)$ be the @{term:def:permutation-representation/representation} in which $z$ acts on $V^{p,q}$ by $z^p\bar z^q$ [@Huy16, Ch. 3, Remark 1.8].
-The *Mumford--Tate group* $\MT(V)$ is the smallest algebraic subgroup of $\GL(V)$ over $\QQ$ whose @{term:def:group/group} of real points contains $h(\CC^\times)$ [@Huy16, Ch. 3, §3.4].
+The Mumford--Tate @{term:def:group/group} $\MT(V)$ is the smallest algebraic subgroup of $\GL(V)$ over $\QQ$ whose @{term:def:group/group} of real points contains $h(\CC^\times)$ [@Huy16, Ch. 3, §3.4].
 
 ::: {.proposition #prop:mumford-tate-sub-hodge-structures title="The Mumford--Tate group and sub-Hodge structures"}
 
@@ -911,7 +911,7 @@ If it contains the @{term:def:codomain-of-a-map/image} of $h$ on real points, it
 The converse follows from $h(\CC^\times)\subseteq\MT(V)(\RR)$.
 :::
 
-For a family of polarized @{term:def:k3-surface/k3-surfaces} $f\colon\mcx\to S$ over a smooth connected complex algebraic variety $S$, with @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(S,t)\to\Orth\qty{H^2(X_t,\QQ)}$, the *algebraic monodromy group* is the Zariski closure of $\rho\qty{\pi_1(S,t)}$ in $\Orth\qty{H^2(X_t,\QQ)}$ [@Huy16, Ch. 6, §4.3].
+For a family of polarized @{term:def:k3-surface/k3-surfaces} $f\colon\mcx\to S$ over a smooth connected complex algebraic variety $S$, with @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(S,t)\to\Orth\qty{H^2(X_t,\QQ)}$, the @{term:def:algebraic-monodromy-group} is the Zariski closure of $\rho\qty{\pi_1(S,t)}$ in $\Orth\qty{H^2(X_t,\QQ)}$ [@Huy16, Ch. 6, §4.3].
 
 ::: {.theorem #thm:mumford-tate-contains-monodromy title="The Mumford--Tate group contains the algebraic monodromy group up to finite index"}
 

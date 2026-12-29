@@ -100,7 +100,7 @@ Sterk compares this with full-group transitivity [@Nam85, Theorem 2.13]. Part (1
 
 Sterk's root set, @{term:def:group/group} and vectors agree with those in (1)--(2), as follows.
 
-**(i) Lattice and signs.** By [@Ste91, 1.3] the K3 @{term:def:lattice/lattice} is $L = \mathbf H^{\oplus 3}\oplus E_8(-1)^{\oplus 2}$ with the @{term:def:enriques-surface/enriques-involution} $I\colon (m,m',h)\mapsto (m',m,-h)$, and its anti-invariant @{term:def:lattice/lattice} is
+(i) @{term:def:lattice/initial-lattice} and signs. By [@Ste91, 1.3] the K3 @{term:def:lattice/lattice} is $L = \mathbf H^{\oplus 3}\oplus E_8(-1)^{\oplus 2}$ with the @{term:def:enriques-surface/enriques-involution} $I\colon (m,m',h)\mapsto (m',m,-h)$, and its anti-invariant @{term:def:lattice/lattice} is
 $$
 L_- = \theset{(m,-m,h) \st m\in M,\ h\in\mathbf H} \cong \mathbf H\oplus M(2) = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)
 $$
@@ -108,7 +108,7 @@ for $M = \mathbf H\oplus E_8(-1)$, of @{term:def:signature} $(2,10)$ [@Ste91, 1.
 That is $\ten = U\oplus U(2)\oplus E_8(2)$ summand by summand, with the same signs: $\mathbf H = U$, and $E_8(-2)$ is the negative-definite $E_8$ with its form doubled, which is $E_8(2)$ for the $E_8$ of @def:enriques-lattice, @{term:def:definiteness/negative-definite} as that definition says and as [@AEGS25, §2.3] repeats, where the same @{term:def:lattice/lattice} is written $T_\En = (12,10,0)_2$.
 $R_-$ is the set of $(-2)$ vectors of $\ten$ and the class of vectors in @qst:coble_root_orbit_uniqueness is the same class on both sides.
 
-**(ii) Group.** Sterk's $\Gamma$ is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of
+(ii) @{term:def:group/initial-group}. Sterk's $\Gamma$ is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of
 $$
 \theset{g\in\Orth(L) \st g\circ I = I\circ g,\quad g(e+f, e+f, 0) = (e+f, e+f, 0)},
 $$

@@ -49,7 +49,7 @@ For a @{term:def:finitely-generated-projective-module} $R$-module $M$, the bidua
 
 ::: {.proof}
 
-@{term:def:dualizable-object/initial-evaluation} commutes (@def:commutative-diagram) with finite @{term:def:preadditive/biproducts}: $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a @{term:def:preadditive/biproduct} is a pair of functionals and @{term:def:dualizable-object/evaluation} is componentwise.
+@{term:def:dualizable-object/initial-evaluation} @{term:def:commutative-diagram/commutes} with finite @{term:def:preadditive/biproducts}: $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a @{term:def:preadditive/biproduct} is a pair of functionals and @{term:def:dualizable-object/evaluation} is componentwise.
 For a @{term:def:free-module/free} module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and @{term:def:dualizable-object/evaluation} against the @{term:def:dualizable-object/dual} @{term:def:based-module} returns those values.
 
 A @{term:def:finitely-generated-projective-module} module is a summand of a @{term:def:module-subcategories} @{term:def:free-module}, $M\oplus M'\cong R^{n}$.
@@ -177,7 +177,7 @@ is a @{term:def:lagrangian/lagrangian}.
 
 ::: {.proof}
 
-This gives additive inverses in $W_{\mathrm{bil}}(R)$, and in $W(R)$ on the symmetric [domain]{.other-sense} [@MH73, Lem. I.6.2]: the diagonal (@def:diagonal-morphism) $N=\theset{(x,x)}$ is a direct summand with retraction $(x,y)\mapsto x$, it is @{term:def:orthogonal-complement/isotropic} because the two summands carry opposite forms, and an element of its @{term:def:orthogonal-complement/orthogonal-complement} satisfies $b_X(x,z)=b_X(y,z)$ for all $z$, so $x=y$ by perfection.
+This gives additive inverses in $W_{\mathrm{bil}}(R)$, and in $W(R)$ on the @{term:def:form-axioms/symmetric} [domain]{.other-sense} [@MH73, Lem. I.6.2]: the diagonal (@def:diagonal-morphism) $N=\theset{(x,x)}$ is a direct summand with retraction $(x,y)\mapsto x$, it is @{term:def:orthogonal-complement/isotropic} because the two summands carry opposite forms, and an element of its @{term:def:orthogonal-complement/orthogonal-complement} satisfies $b_X(x,z)=b_X(y,z)$ for all $z$, so $x=y$ by perfection.
 :::
 
 ## Hyperbolic stabilization {#sec-hyperbolic-stabilization}

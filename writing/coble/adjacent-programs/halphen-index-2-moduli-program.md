@@ -15,7 +15,7 @@ notes: |-
 
 ## Definitions and known moduli
 
-::: {#def:halphen-surface-index .definition title="Index, Halphen pencil, Halphen surface" defines="rational elliptic surface; rational genus-one surface; Halphen index; rational-elliptic-surfaces|rational elliptic surfaces; halphen-pencil-of-index-m|Halphen pencil of index $m$; halphen-surface-of-index-m|Halphen surface of index $m$; index"}
+::: {#def:halphen-surface-index .definition title="Index, Halphen pencil, Halphen surface" defines="rational elliptic surface; rational genus-one surface; Halphen index; rational-elliptic-surfaces|rational elliptic surfaces; halphen-pencil-of-index-m|Halphen pencil of index $m$; halphen-surface-of-index-m|Halphen surface of index $m$; index; initial-index|Index"}
 
 A @{term:def:halphen-surface-index/rational-genus-one-surface} is a smooth @{term:def:projective-variety/projective} rational surface $Y$ with a @{term:def:relatively-minimal-fibration} $\pi: Y\to\PP^1$ whose generic [fiber]{.other-sense} is a smooth geometrically integral curve of genus one. The term @{term:def:halphen-surface-index} is also used here without requiring a section; a section makes the fibration Jacobian.
 Its @{term:def:halphen-surface-index/index} is the [minimal]{.other-sense} $m$ with $\pi$ given by $|-mK_Y|$.

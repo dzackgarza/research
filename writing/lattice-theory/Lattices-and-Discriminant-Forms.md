@@ -92,7 +92,7 @@ $$
 The root @{term:def:lattice/lattices} are objects of $\mathbf{Def}_{\bZ}^{-}$.
 :::
 
-::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral; discriminant group; dual lattices; duals; dual; dual lattice; initial-duals|Duals; discriminant groups"}
+::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral; discriminant group; dual lattices; duals; dual; dual lattice; initial-duals|Duals; discriminant groups; initial-discriminant-group|Discriminant group"}
 
 Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and let $I\injects K$ be a nonzero fractional ideal.
 The coefficient @{term:def:exact-complex/exact} sequence is

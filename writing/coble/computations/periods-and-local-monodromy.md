@@ -16,7 +16,7 @@ notes: |-
 
 ## Periods and the period map
 
-::: {.definition #def:period-map title="Period matrix and period map" defines="period matrix; pi-t|$\Pi(t)$; period map; p|$\mathcal P$; omega-i|$\omega_i$; p-x|$P_X$; omega|$\omega$; projective period map; period-maps|period maps; period; period point; periods; initial-period|Period; period points"}
+::: {.definition #def:period-map title="Period matrix and period map" defines="period matrix; pi-t|$\Pi(t)$; period map; p|$\mathcal P$; omega-i|$\omega_i$; p-x|$P_X$; omega|$\omega$; projective period map; period-maps|period maps; period; period point; periods; initial-period|Period; period points; initial-periods|Periods"}
 
 Let $\pi\colon\mathcal X\to M$ be a smooth @{term:def:projective-morphism-of-schemes/projective} family of complex $m$-folds (or a smooth proper Kähler family) over a connected complex manifold $M$ or a connected complex quasi-projective [base]{.other-sense} taken in the analytic topology. Fix a reference @{term:def:fiber-over-point/fibre} $X=X_{t_0}$ and a @{term:def:based-module} $\Sigma_0,\ldots,\Sigma_{k-1}$ of $H_m(X,\ZZ)/\mathrm{tors}$. @{term:def:transport-and-monodromy/initial-parallel-transport} along a @{term:def:path-connectedness} from $t_0$ to $t$ gives cycles $\Sigma_i(t)$ on $X_t$. Integration identifies the de Rham class of a @{term:def:closed-subset/closed} $m$-form $\Omega$ with the functional
 $$

@@ -99,7 +99,7 @@ Let $L = U\perp U_1\perp\ZZ a$ with $a^2 = -1$, of @{term:def:signature} $(2,3)$
 Put $v \definedas a$ and $w \definedas a+e$.
 Both are @{term:def:saturation/primitive} of @{term:not:lattice-basic-invariants} $-1$ and of @{term:def:lattice-divisibility/divisibility} $1$, and $L$ is unimodular, so $A_L = 0$ and $v^* = w^*$: the two vectors satisfy the hypotheses of @thm:eichler-criterion other than evenness.
 Nevertheless no isometry of $L$ carries $v$ to $w$.
-An isometry @{term:def:group-orbit/preserves} the *characteristic* property $(x,y)\equiv y^2\pmod 2$ for all $y\in L$.
+An isometry @{term:def:group-orbit/preserves} the @{term:def:characteristic-of-field/characteristic} property $(x,y)\equiv y^2\pmod 2$ for all $y\in L$.
 For $y = me+nf+m'e_1+n'f_1+ta$ one has $(v,y) = -t\equiv -t^2 = y^2\pmod 2$, so $v$ is @{term:def:characteristic-of-field/characteristic}, while $(w,f) = 1$ and $f^2 = 0$, so $w$ is not.
 Hence $v$ and $w$ lie in different $\Orth(L)$-orbits.
 :::

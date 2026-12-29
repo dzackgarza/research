@@ -27,7 +27,7 @@ X=\operatorname{Spec}_S(\mathcal O_S\oplus\omega_S),
 $$
 with multiplication $\omega_S^{\otimes2}\to\mathcal O_S$ given by $C$, is a smooth @{term:def:k3-surface/k3-surface} branched along the full divisor $C$. The relative double-cover algebra, including its square root and descent @{term:def:isomorphism-of-objects/isomorphisms}, is part of the family datum.
 
-For the specified @{term:def:nodal-enriques-surface/nodal} Enriques specialization in @prop:coble-from-nodal-enriques-cover, this $X$ is the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of the central @{term:def:nodal-k3-surface/nodal} K3 cover. An Enriques involution [regular]{.other-sense} on the @{term:def:nodal-curve/nodal} model need not extend regularly to every simultaneous resolution or @{term:def:kulikov-model} (see [@AEGS25, Remark 4.11]).
+For the specified @{term:def:nodal-enriques-surface/nodal} Enriques specialization in @prop:coble-from-nodal-enriques-cover, this $X$ is the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of the central @{term:def:nodal-k3-surface/nodal} K3 cover. An @{term:def:enriques-surface/enriques-involution} [regular]{.other-sense} on the @{term:def:nodal-curve/nodal} model need not extend regularly to every simultaneous resolution or @{term:def:kulikov-model} (see [@AEGS25, Remark 4.11]).
 :::
 
 ::: {.proof}

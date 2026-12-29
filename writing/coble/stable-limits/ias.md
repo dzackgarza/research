@@ -70,7 +70,7 @@ at general singularities the definition retains the $L_i$
 
 Let $B$ be a generic @{term:def:singular-integral-affine-surface/integral-affine-sphere} triangulated into @{term:def:lattice/lattice}
 triangles of normalized volume $1$, and let
-$\mu\colon(S,\omega)\to B$ be its Lagrangian [torus]{.other-sense} fibration. The
+$\mu\colon(S,\omega)\to B$ be its @{term:def:lagrangian/initial-lagrangian} [torus]{.other-sense} fibration. The
 class $f=[\mu^{-1}(p)]$ for a [regular]{.other-sense} point $p\in B$ is the @{term:def:base-scheme/fiber} class.
 It is also [represented]{.other-sense} by a @{term:def:nodal-curve/nodal} $I_1$ @{term:def:base-scheme/fiber}, whose class is the
 specialization of the nearby smooth @{term:def:base-scheme/fibers}. For a Type III Kulikov
@@ -354,7 +354,7 @@ After fixing this embedding and a positive chamber, Dolgachev's [mirror]{.other-
 moduli space is the moduli of $\check M$-polarized @{term:def:k3-surface/k3-surfaces} (see [@Dol96, §6]). The summand is the scaled @{term:def:hyperbolic-plane} $U(m)$.
 
 For @{term:def:k3-surface/k3-surfaces} with a nonsymplectic @{term:def:endomorphism-monoid/involution}, the equivariant
-Lagrangian [torus]{.other-sense} fibrations of [@AE22, Theorem 7.4] use a [mirror]{.other-sense} @{term:def:invariant_coinvariant_lattices/invariant-lattice}
+@{term:def:lagrangian/initial-lagrangian} [torus]{.other-sense} fibrations of [@AE22, Theorem 7.4] use a [mirror]{.other-sense} @{term:def:invariant_coinvariant_lattices/invariant-lattice}
 $$
 \widehat S=(r,a,\delta)
 =\qty{10+k-(g-1),\ 10-k-(g-1),\ \delta}

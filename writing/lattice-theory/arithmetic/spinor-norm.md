@@ -210,7 +210,7 @@ $$
 -\beta(\phi x,\phi x)<\beta(x,x)
 \qquad\text{for all }0\neq x\in W_0,
 $$
-which says that $\phi$ has @{term:def:operator-norm} (@not:lattice-basic-invariants) less than $1$ for the Euclidean [norms]{.other-sense} $\beta|_{W_0}$ and $-\beta|_{W_0^\perp}$.
+which says that $\phi$ has @{term:def:operator-norm} (@not:lattice-basic-invariants) less than $1$ for the @{term:def:euclidean-structure/euclidean} [norms]{.other-sense} $\beta|_{W_0}$ and $-\beta|_{W_0^\perp}$.
 The map $W\mapsto\phi_W$ is therefore a homeomorphism from $\Gr^+(V)$ onto an open ball of $\Hom_\bR(W_0,W_0^\perp)$.
 A covering of a @{term:def:path-connectedness/contractible} space is trivial, so $\widetilde\Gr^+(V)$ has two components, and they are exchanged by $(W,o)\mapsto(W,-o)$.
 
