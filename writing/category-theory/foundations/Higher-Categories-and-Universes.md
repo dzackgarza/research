@@ -4,8 +4,8 @@ The unbounded universe and classifier are assumed to satisfy the structures and 
 
 ::: {.definition #def:universe title="Universe and decoded objects" defines="$\mcu$-small morphism; decoded object; decoding-functor-dec-mcu|decoding functor $\operatorname{Dec}_{\mcu}$; x-y-mcu|$[x,y]_{\mcu}$; mcu-small|$\mcu$-small"}
 
-Work in an external cartesian closed (@def:closed-monoidal) $(\infty,\infty)$-category $\mck$ with @{term:def:pullback-square/pullbacks} and @{term:def:initial-terminal} $*$.
-Fix a monoidal closed $(\infty,\infty)$-category $\mcu$ internal to $\mck$, and use its canonical self-enrichment.
+Work in an external cartesian @{term:def:closed-monoidal/closed} $(\infty,\infty)$-category $\mck$ with @{term:def:pullback-square/pullbacks} and @{term:def:initial-terminal} $*$.
+Fix a monoidal @{term:def:closed-monoidal/closed} $(\infty,\infty)$-category $\mcu$ internal to $\mck$, and use its [canonical]{.other-sense} self-enrichment.
 Fix a universe fibration
 $$
 p_{\mcu}\colon\widetilde{\mcu}\too\mcu.
@@ -33,7 +33,7 @@ $$
 \simeq
 \mck^{\mcu\text{-small}}_{/B},
 $$
-where the right-hand side is the specified higher category of $\mcu$-small arrows over $B$ and their allowed @{term:def:cells/morphisms} and higher cells. These @{term:def:cells/morphisms} and cells are part of the universe data, are preserved by base change, and agree with those transported by the displayed equivalence. The inclusion into the slice is not assumed full. For categorical families the allowed maps preserve the cocartesian structure, as in @def:family-classifier.
+where the right-hand side is the specified higher category of $\mcu$-small arrows over $B$ and their allowed @{term:def:cells/morphisms} and higher cells. These @{term:def:cells/morphisms} and cells are part of the universe data, are preserved by @{term:def:pullback-square/base-change}, and agree with those transported by the displayed equivalence. The inclusion into the slice is not assumed full. For categorical families the allowed maps preserve the cocartesian structure, as in @def:family-classifier.
 
 For a point $h_A\colon *\to\mcu$, define its @{term:def:universe/decoded-object} by the cartesian square
 
@@ -52,7 +52,7 @@ A:=\displaystyle\int_*h_A
 \mathcal U.
 \end{tikzcd}
 
-Assume that these pullbacks extend to a decoding functor
+Assume that these @{term:def:pullback-square/pullbacks} extend to a decoding functor
 $$
 \operatorname{Dec}_{\mcu}\colon\mcu\too\mck,
 \qquad
@@ -98,15 +98,15 @@ Writing $B:=\operatorname{Dec}_{\mcu}(b)$ and $C:=\operatorname{Dec}_{\mcu}(c)$,
 $$
 G^{\sharp}:=\operatorname{Dec}_{\mcu}(G)\colon C\too B.
 $$
-Let $\mathcal M$ be a @{term:def:replete-subcategory/replete} class of $1$-cells in $\mcu$ that is stable under @{term:def:module-base-change/base-change}.
+Let $\mathcal M$ be a @{term:def:replete-subcategory/replete} class of $1$-cells in $\mcu$ that is [stable]{.other-sense} under @{term:def:module-base-change/base-change}.
 An @{term:def:family-classifier/mathcal-m--family-over-b} is a family $G\colon c\to b$ that belongs to $\mathcal M$.
-The family data include allowed @{term:def:cells/morphisms} and higher cells between its members, closed under composition and base change. Write $\mathcal M(b)$ for this higher category over $b$; its inclusion into $\mcu_{/b}$ need not be full. For cocartesian families the @{term:def:cells/morphisms} are strong: in the $(\infty,1)$ case they are functors over the base preserving cocartesian edges; in the finite higher-dimensional model they satisfy the recursive conditions of @thm:strong-cocartesian-classifier. Write $\mathcal M_{\mathrm{lax}}(b)$ for the full subcategory of the slice on the same objects.
+The family data include allowed @{term:def:cells/morphisms} and higher cells between its members, closed under composition and @{term:def:pullback-square/base-change}. Write $\mathcal M(b)$ for this higher category over $b$; its inclusion into $\mcu_{/b}$ need not be full. For cocartesian families the @{term:def:cells/morphisms} are strong: in the $(\infty,1)$ case they are functors over the [base]{.other-sense} preserving cocartesian edges; in the finite higher-dimensional model they satisfy the recursive conditions of @thm:strong-cocartesian-classifier. Write $\mathcal M_{\mathrm{lax}}(b)$ for the full subcategory of the slice on the same objects.
 
 A @{term:def:family-classifier/classifier-for-mathcal-m} is a $1$-cell
 $$
 p_{\mathcal M}\colon e_{\mathcal M}\too b_{\mathcal M}
 $$
-for which base change induces an equivalence (@def:equivalence-of-objects)
+for which @{term:def:pullback-square/base-change} induces an equivalence (@def:equivalence-of-objects)
 $$
 [b,b_{\mathcal M}]_{\mcu}
 \simeq
@@ -132,15 +132,15 @@ b_{\mathcal M}.
 :::
 
 ::: {.proposition #prop:no-full-slice-cocartesian-classifier title="The full-slice cocartesian family functor is not representable"}
-Already for $(\infty,1)$-categories, the functor taking a base $B$ to the full subcategory of $\mathrm{Cat}_{\infty/B}$ on small cocartesian fibrations is not naturally of the form $\operatorname{Fun}(B,K)$.
+Already for $(\infty,1)$-categories, the functor taking a [base]{.other-sense} $B$ to the full subcategory of $\mathrm{Cat}_{\infty/B}$ on small cocartesian fibrations is not naturally of the form $\operatorname{Fun}(B,K)$.
 :::
 
 ::: {.proof}
-Let $B=D=[1]$. Over a point, the mapping space from $*\to *$ to $D\to *$ is the discrete two-point core of $D$. Their pullbacks over $B$ are $p=\mathrm{id}_B$ and $q:B\times D\to B$. In the full slice the mapping space from $p$ to $q$ is $\operatorname{Fun}(B,D)^\simeq$, the discrete three-point space consisting of the two constant functors and the identity. These functors have no nonidentity natural @{term:def:isomorphism-of-objects/isomorphisms}.
+Let $B=D=[1]$. Over a point, the mapping space from $*\to *$ to $D\to *$ is the discrete two-point core of $D$. Their @{term:def:pullback-square/pullbacks} over $B$ are $p=\mathrm{id}_B$ and $q:B\times D\to B$. In the full slice the mapping space from $p$ to $q$ is $\operatorname{Fun}(B,D)^\simeq$, the discrete three-point space consisting of the two constant functors and the identity. These functors have no nonidentity natural @{term:def:isomorphism-of-objects/isomorphisms}.
 
-If a natural representation by $K$ existed, pullback along $B\to *$ would correspond to the constant-diagram functor $K\to\operatorname{Fun}(B,K)$. This functor is fully faithful: a constant diagram on $[1]$ has its value as colimit, so the colimit adjunction identifies the mapping spaces between constant diagrams with those in $K$. It cannot change the above two-point space into a three-point space. This contradiction proves the claim.
+If a natural representation by $K$ existed, @{term:def:pullback-square} along $B\to *$ would correspond to the constant-diagram functor $K\to\operatorname{Fun}(B,K)$. This functor is fully faithful: a constant diagram on $[1]$ has its value as colimit, so the colimit adjunction identifies the mapping spaces between constant diagrams with those in $K$. It cannot change the above two-point space into a three-point space. This contradiction proves the claim.
 
-The extra full-slice map is the diagonal section $i\mapsto(i,i)$. An arrow $(u,v)$ in $B\times D$ is cocartesian over $B$ exactly when $v$ is invertible: compare it with the available cocartesian arrow $(u,\mathrm{id})$ using the universal property. The diagonal does not preserve this structure.
+The extra full-slice map is the diagonal section $i\mapsto(i,i)$. An arrow $(u,v)$ in $B\times D$ is cocartesian over $B$ exactly when $v$ is @{term:def:equivalence-of-categories/invertible}: compare it with the available cocartesian arrow $(u,\mathrm{id})$ using the universal property. The diagonal does not preserve this structure.
 :::
 
 ::: {.theorem #thm:strong-cocartesian-classifier title="The classifier with strong morphisms"}
@@ -153,15 +153,15 @@ In the usual $(\infty,1)$ specialization this is $\operatorname{Fun}(B,\mathrm{C
 
 ::: {.proof}
 By [@Nui23, Definition 5.10(b),(d)], the strong maps are precisely the maps used in forming Nuiten's functor $\operatorname{Cocart}_d$.
-Evaluate the natural equivalence of functors of the base in [@Nui23, Theorem 6.20] at $B$.
+Evaluate the natural equivalence of functors of the [base]{.other-sense} in [@Nui23, Theorem 6.20] at $B$.
 On objects this sends a fibration to its @{term:def:fiber-over-point/fibres} with transport along arrows of $B$.
-Since the equivalence is natural in $B$, pullback of a fibration corresponds to precomposition.
+Since the equivalence is natural in $B$, @{term:def:pullback-square} of a fibration corresponds to precomposition.
 Restricting the sizes of the @{term:def:fiber-over-point/fibres} gives the version in [@Nui23, Theorem 6.25].
-For $d=1$ and a base with invertible higher cells above dimension one, strong maps preserve cocartesian edges, giving the asserted specialization.
+For $d=1$ and a [base]{.other-sense} with @{term:def:equivalence-of-categories/invertible} higher cells above dimension one, strong maps preserve cocartesian edges, giving the asserted specialization.
 :::
 
 ::: {.question #qst:unbounded-higher-family-classifier title="Construct the compatible unbounded classifier"}
-Does there exist an $(\infty,\infty)$ model with the universe, decoding, strong-family classifier, local hom-objects, reversible cells and core of these definitions, compatible with the finite-$d$ classifiers of @thm:strong-cocartesian-classifier, base change, and the universe and decoding squares? Which higher transformations do its strong and lax constructions retain? The full-slice version is excluded by @prop:no-full-slice-cocartesian-classifier. [Research #858](https://github.com/dzackgarza/research/issues/858).
+Does there exist an $(\infty,\infty)$ model with the universe, decoding, strong-family classifier, local hom-objects, reversible cells and core of these definitions, compatible with the finite-$d$ classifiers of @thm:strong-cocartesian-classifier, @{term:def:pullback-square/base-change}, and the universe and decoding squares? Which higher transformations do its strong and lax constructions retain? The full-slice version is excluded by @prop:no-full-slice-cocartesian-classifier. [Research #858](https://github.com/dzackgarza/research/issues/858).
 :::
 
 ::: {.definition #def:cat-infty title="The category of higher categories" defines="$\mathbf{Cat}_{\infty,\infty}$; widetilde-cat-infty-infty|$\widetilde{\mathbf{Cat}}_{\infty,\infty}$; p-v|$p_{\mathcal V}$"}
@@ -651,7 +651,7 @@ A @{term:def:higher-category} is @{term:def:initial-terminal/contractible} when 
 
 Must one test $\operatorname{Map}_{\mathcal C}(Y,X)$ for every $Y$ to recognize a @{term:def:initial-terminal} $X$? If $\mathcal C$ has a @{term:def:initial-terminal} $1$, global points test just $Y=1$. This suffices when $\operatorname{Map}_{\mathcal C}(1,-)$ [reflects]{.other-sense} equivalences of maps $X\to1$. Indeed, a contractible space of points then makes the @{term:def:codomain-of-a-map/image} of $X\to1$ an equivalence, and @{term:def:preserve-reflect-create/reflection} makes $X$ terminal. More generally, a family of test objects suffices if their mapping-space functors jointly detect these equivalences.
 
-For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the terminal category. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has terminal core, since only $0$ is invertible. Its endomorphism set prevents the category itself from being terminal up to equivalence. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows.
+For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the terminal category. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has terminal core, since only $0$ is @{term:def:equivalence-of-categories/invertible}. Its endomorphism set prevents the category itself from being terminal up to equivalence. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows.
 :::
 
 ::: {.definition #def:truncated title="Truncated objects and morphisms" defines="$n$-truncated object; c-y|$C_{/Y}$; n-truncated-morphism|$n$-truncated morphism; n-truncated-type|$n$-truncated type; tau-leq-n-c|$\tau_{\leq n}^C$; n--truncated|$n$-truncated"}
@@ -660,7 +660,7 @@ Let $C$ be a @{term:def:higher-category}.
 For an integer $n\geq-2$, an object $X\colon*\to C$ is @{term:def:truncated/n--truncated} if $\operatorname{Map}_C(Y,X)$ is an $n$-truncated type for every $Y\colon*\to C$.
 The $(-2)$-truncated objects are the @{term:def:initial-terminal/terminal-objects}.
 
-Work in the underlying $(\infty,1)$-category whose mapping spaces are the hom-cores $\operatorname{Map}_C(-,-)$. For an object $Y\colon*\to C$, write $C_{/Y}$ for its slice in this underlying category. All pullbacks and mapping-space @{term:def:fiber-over-point/fibres} in this definition are taken in that category; a higher lax comma category is a different construction.
+Work in the underlying $(\infty,1)$-category whose mapping spaces are the hom-cores $\operatorname{Map}_C(-,-)$. For an object $Y\colon*\to C$, write $C_{/Y}$ for its slice in this underlying category. All @{term:def:pullback-square/pullbacks} and mapping-space @{term:def:fiber-over-point/fibres} in this definition are taken in that category; a higher lax comma category is a different construction.
 A @{term:def:cells/morphism} $f\colon X\to Y$ is @{term:def:truncated/n--truncated} if it is an $n$-truncated object of $C_{/Y}$.
 Equivalently, for every $Z\colon*\to C$ and every point of $\operatorname{Map}_C(Z,Y)$, the corresponding @{term:def:fiber-cofiber} of
 $$
@@ -779,7 +779,7 @@ Thus the categorically $(-1)$-truncated subcategory contains $\varnothing$ and $
 ::: {.definition #def:equivalence-of-objects title="Equivalence of objects" defines="equivalence; equiv-c-x-y|$\operatorname{Equiv}_C(X,Y)$; x-simeq-y|$X\simeq Y$; equivalences|equivalences"}
 
 Let $C$ be a @{term:def:higher-category} and let $X,Y\colon*\to C$ be objects.
-A @{term:def:cells/morphism} $f\colon X\to Y$ is an @{term:def:equivalence-of-objects} if the cell $f\colon*\to[X,Y]_C$ is invertible in the sense of @def:equivalence-of-categories.
+A @{term:def:cells/morphism} $f\colon X\to Y$ is an @{term:def:equivalence-of-objects} if the cell $f\colon*\to[X,Y]_C$ is @{term:def:equivalence-of-categories/invertible} in the sense of @def:equivalence-of-categories.
 Let
 $$
 \operatorname{Equiv}_C(X,Y)\subseteq\operatorname{Map}_C(X,Y)
@@ -790,7 +790,7 @@ Write $X\simeq Y$ for the claim that $\operatorname{Equiv}_C(X,Y)$ is nonempty.
 
 ::: {.remark #rmk:equivalence-of-higher-categories title="Equivalences of higher categories" defines="equivalence of higher categories; c-simeq-d|$C\simeq D$"}
 
-An equivalence of @{term:def:higher-category/higher-categories} $C$ and $D$ is an equivalence (@def:equivalence-of-objects) in $\mathbf{Cat}_{\infty,\infty}$ (@def:cat-infty): an invertible point
+An equivalence of @{term:def:higher-category/higher-categories} $C$ and $D$ is an equivalence (@def:equivalence-of-objects) in $\mathbf{Cat}_{\infty,\infty}$ (@def:cat-infty): an @{term:def:equivalence-of-categories/invertible} point
 $$
 F\colon
 *
@@ -817,7 +817,7 @@ The cell $f$ is an @{term:def:isomorphism-of-objects/isomorphism} if there is a 
 
 For objects $X,Y$, $\operatorname{Equiv}_{C,n}(X,Y)$ denotes the specified data $(f,g,\eta,\epsilon,\ldots)$ satisfying this finite recursive condition in the chosen presentation; $\operatorname{Isom}_C(X,Y)$ denotes strict inverse data. Their forgetful maps to $\operatorname{Map}_C(X,Y)$ are not asserted to be inclusions of unions of components. Write $X\simeq_nY$ or $X\cong Y$ when the respective data exist.
 
-Strict invertibility is not invariant under a path in the functor core. For the groupoid $D$ with two objects and exactly one @{term:def:cells/morphism} between each ordered pair, $\mathrm{id}_D$ is strictly invertible and is naturally isomorphic to a constant functor, which is not bijective on objects and hence has no strict inverse. The unbounded equivalence space of @def:equivalence-of-objects remains the component-invariant construction.
+Strict invertibility is not invariant under a path in the functor core. For the groupoid $D$ with two objects and exactly one @{term:def:cells/morphism} between each ordered pair, $\mathrm{id}_D$ is strictly @{term:def:equivalence-of-categories/invertible} and is naturally isomorphic to a constant functor, which is not bijective on objects and hence has no strict inverse. The unbounded equivalence space of @def:equivalence-of-objects remains the component-invariant construction.
 :::
 
 ::: {.definition #def:equality-of-objects title="Equality" defines="definitional equality; eq-x-y|$\operatorname{Eq}(X,Y)$; x-y|$X=Y$; initial-definitional-equality|Definitional equality"}

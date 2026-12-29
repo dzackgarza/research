@@ -108,7 +108,7 @@ $$
 :::
 
 ::: {.theorem #thm:integral-isotypic-decomposition title="Integral isotypic decomposition and its conductor"}
-Every nonzero $L_{\mathfrak p}$ is @{term:def:primitive-embedding/primitive}, @{term:def:polarization/nondegenerate}, and stable under $\bZ[G]$, and distinct components are @{term:def:orthogonal-complement/orthogonal}. Their orthogonal-sum map $j_\rho\colon\mathop{\perp}_{\mathfrak p\in\mathcal P_G}L_{\mathfrak p}\injects L$ has finite module-component @{term:def:kernel-cokernel/cokernel}, with
+Every nonzero $L_{\mathfrak p}$ is @{term:def:primitive-embedding/primitive}, @{term:def:polarization/nondegenerate}, and [stable]{.other-sense} under $\bZ[G]$, and distinct components are @{term:def:orthogonal-complement/orthogonal}. Their orthogonal-sum map $j_\rho\colon\mathop{\perp}_{\mathfrak p\in\mathcal P_G}L_{\mathfrak p}\injects L$ has finite module-component @{term:def:kernel-cokernel/cokernel}, with
 $$
 \operatorname{Ann}_{\bZ}(\coker\Delta_G)
 \subseteq\operatorname{Ann}_{\bZ}\qty{\coker(U_{\mathrm{mod}}(j_\rho))}.
@@ -130,7 +130,7 @@ The quotient $\bZ[G]/J_G=\bZ$ identifies $L_{J_G}=L^G$. The other components lie
 :::
 
 ::: {.example #ex:integral-cyclic-three-isotypic title="The regular lattice of a cyclic group of order three"}
-Let $G=C_3=\generators{g}$ and let $L=\bZ[G]$ carry the orthonormal integral bilinear form on the @{term:def:based-module} $(1,g,g^2)$. The regular left action @{term:def:form-categories/preserves} this form. The @{term:def:minimal-prime-ideal/minimal-prime-ideals} of $\bZ[C_3]\isoto\bZ[t]/(t^3-1)$ are $(t-1)$ and $(t^2+t+1)$. Their integral isotypic @{term:def:lattice/lattices} are
+Let $G=C_3=\generators{g}$ and let $L=\bZ[G]$ carry the orthonormal integral bilinear form on the @{term:def:based-module} $(1,g,g^2)$. The [regular]{.other-sense} left action @{term:def:form-categories/preserves} this form. The @{term:def:minimal-prime-ideal/minimal-prime-ideals} of $\bZ[C_3]\isoto\bZ[t]/(t^3-1)$ are $(t-1)$ and $(t^2+t+1)$. Their integral isotypic @{term:def:lattice/lattices} are
 $$
 L_{(t-1)}=\bZ(1+g+g^2),\qquad
 L_{(t^2+t+1)}=(g-1)\bZ[C_3]
@@ -148,7 +148,7 @@ $$
 \widehat H^0(G,L)=0,\qquad
 C_G\isoto\bZ/3\bZ.
 $$
-Thus [even]{.other-sense} for the regular integral module, the nontrivial index-three isotypic gluing cannot be recovered from the vanishing of either norm-cohomology @{term:def:group/group}.
+Thus [even]{.other-sense} for the [regular]{.other-sense} integral module, the nontrivial index-three isotypic gluing cannot be recovered from the vanishing of either norm-cohomology @{term:def:group/group}.
 :::
 
 
@@ -267,7 +267,7 @@ L_G
 \isoto
 L\mathbin{\times}_{L_\QQ}(L_G)_\QQ.
 $$
-Because $v_-\in L\cap(L_G)_\QQ$, this pullback (@def:pullback-square) @{term:def:isomorphism-of-objects/isomorphism} gives $v_-\in L_G$.
+Because $v_-\in L\cap(L_G)_\QQ$, this @{term:def:pullback-square} @{term:def:isomorphism-of-objects/isomorphism} gives $v_-\in L_G$.
 Adding the two expressions gives $v_+ + v_- = 2v$, and the summands are @{term:def:orthogonal-complement/orthogonal} since $v_+\in L^G$ and $v_-\in L_G = (L^G)^{\perp L}$.
 :::
 
@@ -305,14 +305,14 @@ $$
 $$
 therefore gives unique $a_w,b_w\in L$ with $\iota_L(a_w)=Iw-w$ and $\iota_L(b_w)=2w$.
 
-Primitivity of $L^\pm\injects L$ gives the pullback (@def:pullback-square) square
+Primitivity of $L^\pm\injects L$ gives the @{term:def:pullback-square} square
 
 \begin{tikzcd}
 L^\pm \arrow[r] \arrow[d] & L \arrow[d] \\
 (L^\pm)_\QQ \arrow[r] & L_\QQ .
 \end{tikzcd}
 
-Since $2x\in L$ and $2x\in(L^\pm)_\QQ$, the pullback square gives a unique element $y_\pm\in L^\pm$ mapping to $2x$.
+Since $2x\in L$ and $2x\in(L^\pm)_\QQ$, the @{term:def:pullback-square} square gives a unique element $y_\pm\in L^\pm$ mapping to $2x$.
 Thus multiplication by $2$ annihilates $A_{L^\pm}^\sharp$, so $L^\pm$ is $2$-elementary by @def:p-elementary.
 :::
 

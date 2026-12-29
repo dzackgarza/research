@@ -28,21 +28,21 @@ The relevant $(-2)$ roots of $T_\En$ form one $\gent$-orbit by @thm:coble-root-o
 
 Research: [research#666](https://github.com/dzackgarza/research/issues/666).
 
-Over the stack-theoretic normalization of the Heegner component, there is a universal family in which the fixed $A_1$ point, its simultaneous resolution after the required Weyl cover, the exceptional root, and the ramification divisor of the del Pezzo @{term:def:endomorphism-monoid/involution} are compatible with base change.
+Over the stack-theoretic normalization of the Heegner component, there is a universal family in which the fixed $A_1$ point, its simultaneous resolution after the required Weyl cover, the exceptional root, and the ramification divisor of the del Pezzo @{term:def:endomorphism-monoid/involution} are compatible with @{term:def:base-scheme/base-change}.
 :::
 
 ::: {.problem #prob:A3 title="A3. Coble-pair identification lemma"}
 
 Research: [research#666](https://github.com/dzackgarza/research/issues/666), [research#650](https://github.com/dzackgarza/research/issues/650).
 
-The restriction of the AEGS stable pair to the generic Heegner point is precisely $(V^\sharp,\epsilon R^\sharp)$ of @sec-canonical-contraction, with the same universal divisor.
+The restriction of the AEGS @{term:def:ksba-compactification/stable-pair} to the generic Heegner point is precisely $(V^\sharp,\epsilon R^\sharp)$ of @sec-canonical-contraction, with the same universal divisor.
 :::
 
 ::: {.problem #prob:A4 title="A4. Generic reconstruction and its family-level extension"}
 
 Research: [research#665](https://github.com/dzackgarza/research/issues/665), [research#666](https://github.com/dzackgarza/research/issues/666).
 
-On the common dense locus of contracted degree-two pairs $(Z,\eps\bar W)$, the pair recovers its minimal resolution $S$, exceptional curve $C$, strict transform $W$, and numerical class $h$ from $2h=W-K_S$; this is @cor:coble-degree-two-ksba-normalization. The canonical-cover root gerbe must be retained when comparing groupoids, rather than declaring a unique cover object over an arbitrary base.
+On the common dense locus of contracted degree-two pairs $(Z,\eps\bar W)$, the pair recovers its minimal resolution $S$, exceptional curve $C$, strict transform $W$, and numerical class $h$ from $2h=W-K_S$; this is @cor:coble-degree-two-ksba-normalization. The canonical-cover root gerbe must be retained when comparing groupoids, rather than declaring a unique cover object over an arbitrary @{term:def:base-scheme/base}.
 
 On the one-node $(4,4)$ locus, @thm:direct-projective-essential-image identifies the @{term:def:codomain-of-a-map/image} on complex geometric points, and @prop:second-involution-fibre recovers the auxiliary @{term:def:endomorphism-monoid/involution} and contraction from the polarized cover, with its full automorphism group. The presented family and its @{term:def:isomorphism-of-objects/isomorphism} sheaves are given by @thm:presented-universal-family and @thm:presented-tuple-automorphism-sheaf; @thm:unmarked-essential-image-and-two-fibres gives the intrinsic descent comparison under its marking-cover hypotheses. Prove the relative comparison with the independently specified functors of @prob:cover-singular-equivalence, including the contracted pair and its divisor. The reflected three-label comparison supplies the geometric auxiliary @{term:def:endomorphism-monoid/involution} on its stated [domain]{.other-sense}. The unreflected cohomological representative of @cor:no-del-pezzo-involution-coble-cover is a different choice.
 :::
@@ -77,7 +77,7 @@ At a neat level the torus map and induced @{term:def:closed-cone/cones} are thos
 :::
 
 ::: {.corollary #cor:A7 title="A7. Arithmetic semitoroidal compatibility"}
-For the normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} Coble Heegner closure, the local toroidal closures of @cor:A6 glue with the rank-two (Type II) boundary data and the AEGS semitoroidal contractions. Their resulting semifan has the full-dimensional intersections of the ambient semifan with the Coble cusp subspaces as its maximal cones. This is @thm:coble-semitoroidal-normalized-closure and its application @cor:coble-polarized-semitoroidal-closures, using [@AE23, Theorem 5.14] and [@AEGS25, Theorem 5.9]. The separate comparison with the independently defined direct Coble stable families remains @qst:ksba_semitoroidal_comparison_residual and research#650.
+For the normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} Coble Heegner closure, the local toroidal closures of @cor:A6 glue with the rank-two (Type II) boundary data and the AEGS semitoroidal contractions. Their resulting semifan has the full-dimensional intersections of the ambient semifan with the Coble cusp subspaces as its maximal cones. This is @thm:coble-semitoroidal-normalized-closure and its application @cor:coble-polarized-semitoroidal-closures, using [@AE23, Theorem 5.14] and [@AEGS25, Theorem 5.9]. The separate comparison with the independently defined direct Coble @{term:def:ksba-compactification/stable} families remains @qst:ksba_semitoroidal_comparison_residual and research#650.
 :::
 
 ::: {.proof}
@@ -93,7 +93,7 @@ This establishes the @{term:def:hsd-arithmetic-subgroup/arithmetic} closure stat
 
 Research: [research#650](https://github.com/dzackgarza/research/issues/650), [research#768](https://github.com/dzackgarza/research/issues/768).
 
-Prove that every @{term:not:coxeter-polytope-faces} retained by the induced Coble semifan changes the Coble stable pair, and that the resulting classifying map from the normalized Heegner closure to the Coble KSBA closure is finite.
+Prove that every @{term:not:coxeter-polytope-faces} retained by the induced Coble semifan changes the Coble @{term:def:ksba-compactification/stable-pair}, and that the resulting classifying map from the normalized Heegner closure to the Coble KSBA closure is finite.
 :::
 
 With A1--A8, the conclusion follows by normality and finite birationality.
@@ -110,7 +110,7 @@ The root-marked universal family of @prob:A2 and the reconstruction in @prob:A4 
 
 ### Autonomous outline {#sec-strategy-autonomous-outline}
 
-Start with the K3-cover functor of @def:resolved-coble-cover-tuple. Its @{term:def:period-map/period} theory, divisor models and stable contractions define the direct compactification; @prob:comparison-theorem asks for its relation to the Heegner closure.
+Start with the K3-cover functor of @def:resolved-coble-cover-tuple. Its @{term:def:period-map/period} theory, divisor models and @{term:def:ksba-compactification/stable} contractions define the direct compactification; @prob:comparison-theorem asks for its relation to the Heegner closure.
 
 ### Open moduli and periods {#sec-strategy-B-section2}
 
@@ -120,16 +120,16 @@ Research: [research#665](https://github.com/dzackgarza/research/issues/665).
 
 Determine the @{term:def:codomain-of-a-map/image} of the invariant $(4,4)$ presentation in the intrinsic degree-two family functors and compare its @{term:def:isomorphism-of-objects/isomorphism} sheaves with those of the moduli of all double covers of $Y\times B$ carrying a $\tau$-lift.
 
-On complex geometric points, the @{term:def:codomain-of-a-map/image} is the @{term:def:hsd-period-domain/period} locus $O$ of @thm:direct-projective-essential-image. The auxiliary one-node data are unique by @prop:second-involution-fibre. The presented quotient and its universal family are algebraic; the Coble quotient is projective, its relative degree-two class descends, and its covering arrows give all @{term:def:isomorphism-of-objects/isomorphisms} between presented tuples (@thm:presented-family-representability; @prop:quotient-family-projectivity; @prop:relative-class-descends; @thm:presented-tuple-automorphism-sheaf). The intrinsic enhancement descends under the finite-type and finite étale marking-cover hypotheses of @thm:unmarked-essential-image-and-two-fibres; without those hypotheses, @thm:larger-fppf-comparison gives the algebraic presentation, full finite-unramified enhancement scheme and exact general-base 2-fibres on the actual one-node locus.
+On complex geometric points, the @{term:def:codomain-of-a-map/image} is the @{term:def:hsd-period-domain/period} locus $O$ of @thm:direct-projective-essential-image. The auxiliary one-node data are unique by @prop:second-involution-fibre. The presented quotient and its universal family are algebraic; the Coble quotient is @{term:def:projective-variety/projective}, its relative degree-two class descends, and its covering arrows give all @{term:def:isomorphism-of-objects/isomorphisms} between presented tuples (@thm:presented-family-representability; @prop:quotient-family-projectivity; @prop:relative-class-descends; @thm:presented-tuple-automorphism-sheaf). The intrinsic enhancement descends under the finite-type and finite étale marking-cover hypotheses of @thm:unmarked-essential-image-and-two-fibres; without those hypotheses, @thm:larger-fppf-comparison gives the algebraic presentation, full finite-unramified enhancement @{term:def:scheme-as-lrs/scheme} and exact general-base 2-fibres on the actual one-node locus.
 
-For the broader groupoid of @def:resolved-coble-cover-tuple, essential surjectivity is decided in the negative on complex points by @thm:presentation-fails-on-complex-points: the retained @{term:def:endomorphism-monoid/involution} $k$ there has quotient canonical square $0$, against $8$ for every presented del Pezzo quotient. Hence the presented quotient cannot be an atlas for the entire target; its restriction to the actual one-node locus is the canonical clopen component of @thm:larger-fppf-comparison, and the presentation criterion is @thm:atlas-inputs-for-the-presented-locus(4). That larger comparison also determines the automorphism sheaves and the full bases and descent data on this locus, preserving the cover, auxiliary @{term:def:endomorphism-monoid/involution}, polarization, relative divisors and contraction. Construct projective models for the @{term:def:period-map/periods} on the excluded square-$(-4)$ @{term:not:coxeter-polytope-faces/walls} and determine the off-locus enhancement theory and any different atlas for the entire target.
+For the broader groupoid of @def:resolved-coble-cover-tuple, essential surjectivity is decided in the negative on complex points by @thm:presentation-fails-on-complex-points: the retained @{term:def:endomorphism-monoid/involution} $k$ there has quotient @{term:def:canonical-bundle/canonical} square $0$, against $8$ for every presented del Pezzo quotient. Hence the presented quotient cannot be an atlas for the entire target; its restriction to the actual one-node locus is the [canonical]{.other-sense} clopen component of @thm:larger-fppf-comparison, and the presentation criterion is @thm:atlas-inputs-for-the-presented-locus(4). That larger comparison also determines the automorphism sheaves and the full @{term:def:base-scheme/bases} and descent data on this locus, preserving the cover, auxiliary @{term:def:endomorphism-monoid/involution}, @{term:def:numerical-polarization/polarization}, relative divisors and contraction. Construct @{term:def:projective-variety/projective} models for the @{term:def:period-map/periods} on the excluded square-$(-4)$ @{term:not:coxeter-polytope-faces/walls} and determine the off-locus enhancement theory and any different atlas for the entire target.
 :::
 
 ::: {.problem #prob:B22 title="B2.2. Intrinsic reconstruction theorem"}
 
 Research: [research#666](https://github.com/dzackgarza/research/issues/666).
 
-The singular Coble pair recovers the quartic del Pezzo quotient, the two double-cover algebras, the nodal K3 cover, both @{term:def:endomorphism-monoid/involutions}, and the degree-$4$ class.
+The singular Coble pair recovers the quartic del Pezzo quotient, the two double-cover algebras, the @{term:def:nodal-k3-surface/nodal} K3 cover, both @{term:def:endomorphism-monoid/involutions}, and the degree-$4$ class.
 :::
 
 ::: {.remark #rmk:B23 title="B2.3. Labelled lattices and chamber stabilizers"}
@@ -162,7 +162,7 @@ The comparison with the intrinsic degree-two Coble functor identifies its @{term
 :::
 
 ::: {.proof}
-**The ample class and its exact root obstruction.** On an actual one-node member, the quotient by $I_{\mathrm{dP}}$ is $Y=\operatorname{Bl}_p(\PP^1\times\PP^1)$ and $A=\pi^*(-K_Y)$, hence $A$ is ample (@prop:one-node-period-image). In particular no root of $L$ perpendicular to $A$ is algebraic on such a member. Conversely the @{term:def:period-map/period} theorem for a primitively polarized K3 surface identifies the marked $A$-ample locus with the complement of the hyperplanes of all $d\in L$ satisfying $d^2=-2$ and $(d,A)=0$. See [@Huy16, Chapter 6, Theorem 3.4 and Remark 3.7]. The argument is surjectivity of the K3 @{term:def:period-map/period-map}, followed by root @{term:def:reflection-in-a-vector/reflections} to place $A$ in the ample chamber; a perpendicular root is precisely the obstruction. Restrict this locus to $D$, where every vector of $S$ is of type $(1,1)$.
+**The ample class and its exact root obstruction.** On an actual one-node member, the quotient by $I_{\mathrm{dP}}$ is $Y=\operatorname{Bl}_p(\PP^1\times\PP^1)$ and $A=\pi^*(-K_Y)$, hence $A$ is @{term:def:ample-line-bundle} (@prop:one-node-period-image). In particular no root of $L$ perpendicular to $A$ is algebraic on such a member. Conversely the @{term:def:period-map/period} theorem for a primitively polarized K3 surface identifies the marked $A$-ample locus with the complement of the hyperplanes of all $d\in L$ satisfying $d^2=-2$ and $(d,A)=0$. See [@Huy16, Chapter 6, Theorem 3.4 and Remark 3.7]. The argument is surjectivity of the K3 @{term:def:period-map/period-map}, followed by root @{term:def:reflection-in-a-vector/reflections} to place $A$ in the @{term:def:ample-line-bundle} chamber; a perpendicular root is precisely the obstruction. Restrict this locus to $D$, where every vector of $S$ is of type $(1,1)$.
 
 **The lattice calculation.** In $L_0$ put $k=3e_0-\sum_{i=1}^8e_i$, so $k^2=1$. The rank-nine summand spanned by $e_0,\ldots,e_8$ splits integrally as $\ZZ k\perp E_8$: $k$ is @{term:def:characteristic-of-field/characteristic} of @{term:not:lattice-basic-invariants} one, so its perpendicular is @{term:def:even-lattice/even} negative definite unimodular of @{term:def:rank-of-free-module/rank} eight. Equivalently, its standard roots $e_i-e_{i+1}$ and $e_0-e_1-e_2-e_3$ give the $E_8$ Gram matrix of determinant one. Thus
 $$
@@ -202,17 +202,17 @@ The finite set of $s$ above bounds $t^2$ to $-1$ or $-2$. The corresponding hype
 
 **Geometric reconstruction on the whole complement.** On each marked $A$-ample K3 surface over $O$, both fixed integral @{term:def:endomorphism-monoid/involutions} are Hodge isometries preserving $A$. Strong Torelli realizes them by unique automorphisms. They commute because their cohomological actions commute and the action of K3 automorphisms on $H^2$ is faithful. They act in the fine local families by the finite-group marked-moduli theorem [@AEH24, Theorem 5.5(1)] used in @thm:B25.
 
-The fixed loci of each @{term:def:endomorphism-monoid/involution} in these smooth local families are smooth and proper over the base: in @{term:def:characteristic-of-field/characteristic} zero a finite-order action is locally linearizable, and the fixed tangent space is the invariant direct summand. Hence their curve classes are locally constant in the full marking. The fixed-locus formula @prop:nikulin-fixed-locus says that $I_\Co$ has one rational fixed curve and $I_{\mathrm{dP}}$ has one genus-eight fixed curve. Since $O$ is connected and contains an actual one-node member, their classes everywhere are respectively $\alpha$ and $A$, as on that member.
+The fixed loci of each @{term:def:endomorphism-monoid/involution} in these smooth local families are smooth and proper over the @{term:def:base-scheme/base}: in @{term:def:characteristic-of-field/characteristic} zero a finite-order action is locally linearizable, and the fixed tangent space is the invariant direct summand. Hence their curve classes are locally constant in the full marking. The fixed-locus formula @prop:nikulin-fixed-locus says that $I_\Co$ has one rational fixed curve and $I_{\mathrm{dP}}$ has one genus-eight fixed curve. Since $O$ is connected and contains an actual one-node member, their classes everywhere are respectively $\alpha$ and $A$, as on that member.
 
-The quotient $\pi:X\to Y=X/I_{\mathrm{dP}}$ is smooth: near its fixed curve the local action is $(z_1,z_2)\mapsto(-z_1,z_2)$ and elsewhere it is @{term:def:free-module/free}. The double-cover canonical formula gives $\pi^*(-K_Y)=A$, so $Y$ is a smooth del Pezzo surface of degree $A^2/2=7$. Its classification is the blowup of the plane at two distinct points; see [@Dol12, §§8.1.3 and 8.4.1]. The rational fixed curve of $I_\Co$ is preserved by $I_{\mathrm{dP}}$, which acts on it nontrivially: otherwise it would be a component of the latter's irreducible genus-eight fixed curve. Its @{term:def:codomain-of-a-map/image} $e\subset Y$ is a smooth rational curve with $\pi^*e=\alpha$, hence $e^2=-1$.
+The quotient $\pi:X\to Y=X/I_{\mathrm{dP}}$ is smooth: near its fixed curve the local action is $(z_1,z_2)\mapsto(-z_1,z_2)$ and elsewhere it is @{term:def:free-module/free}. The double-cover @{term:def:canonical-bundle/canonical} formula gives $\pi^*(-K_Y)=A$, so $Y$ is a smooth del Pezzo surface of @{term:def:degree-of-del-pezzo-surface/degree} $A^2/2=7$. Its classification is the blowup of the plane at two distinct points; see [@Dol12, §§8.1.3 and 8.4.1]. The rational fixed curve of $I_\Co$ is preserved by $I_{\mathrm{dP}}$, which acts on it nontrivially: otherwise it would be a component of the latter's @{term:def:irreducible-closed-subset/irreducible} genus-eight fixed curve. Its @{term:def:codomain-of-a-map/image} $e\subset Y$ is a smooth rational curve with $\pi^*e=\alpha$, hence $e^2=-1$.
 
-Moreover $\pi^*\Pic(Y)=S_{\mathrm{dP}}$. Both have @{term:def:rank-of-free-module/rank} three and determinant eight: $\Pic(Y)$ is unimodular and the pullback doubles its pairing, while $S_{\mathrm{dP}}=U(2)\perp\ZZ\alpha$ is the actual invariant lattice of the labels. Equality follows by the @{term:def:index} formula. Therefore $e^\perp\subset\Pic(Y)$ is $U$, and contracting $e$ gives the degree-eight del Pezzo surface with @{term:def:even-lattice/even} Picard @{term:def:lattice/lattice}, namely $Q=\PP^1\times\PP^1$, rather than the odd-lattice Hirzebruch surface $\mathbb F_1$.
+Moreover $\pi^*\Pic(Y)=S_{\mathrm{dP}}$. Both have @{term:def:rank-of-free-module/rank} three and determinant eight: $\Pic(Y)$ is unimodular and the @{term:def:pullback-of-divisor/pullback} doubles its pairing, while $S_{\mathrm{dP}}=U(2)\perp\ZZ\alpha$ is the actual invariant lattice of the labels. Equality follows by the @{term:def:index} formula. Therefore $e^\perp\subset\Pic(Y)$ is $U$, and contracting $e$ gives the degree-eight del Pezzo surface with @{term:def:even-lattice/even} Picard @{term:def:lattice/lattice}, namely $Q=\PP^1\times\PP^1$, rather than the odd-lattice Hirzebruch surface $\mathbb F_1$.
 
 The branch curve on $Y$ is smooth. It meets $e$ in two distinct transverse points: the @{term:def:endomorphism-monoid/involution} on the rational curve of class $\alpha$ has exactly two fixed points, with tangent eigenvalue $-1$, whereas the fixed genus-eight curve has tangent eigenvalue $+1$. Thus these curves intersect transversely upstairs, and the induced degree-two branch divisor on $e$ is reduced. Blowing down $e$ consequently gives a $(4,4)$ curve on $Q$ with exactly one ordinary node and no other singularity.
 
-Finally $I_\Co$ induces an @{term:def:endomorphism-monoid/involution} $\tau$ of $Q$ with no fixed curve. Before contraction its only fixed curve on $Y$ is $e$: a fixed curve lifts either to a fixed curve of $I_\Co$ or to one of the product $I_\Co I_{\mathrm{dP}}$, and the latter is a nonidentity symplectic @{term:def:endomorphism-monoid/involution} and has no fixed curve. Indeed along such a curve its tangent eigenvalue is one, preservation of the holomorphic two-form forces the other eigenvalue to be one, and finite-order linearization would make it the identity. An @{term:def:endomorphism-monoid/involution} of $\PP^1\times\PP^1$ with no fixed curve @{term:def:group-orbit/preserves} the two rulings and acts nontrivially on both; an @{term:def:endomorphism-monoid/involution} exchanging the rulings has a graph as fixed curve. Thus $\tau$ is conjugate to $(x,y)\mapsto(-x,-y)$. Its node is a fixed corner. The other corners are off the branch curve, since any branch point there would lift to an additional fixed point of $I_\Co$, outside its sole fixed curve. This reconstructs exactly an actual one-node member, with the prescribed two @{term:def:endomorphism-monoid/involutions}, root and polarization.
+Finally $I_\Co$ induces an @{term:def:endomorphism-monoid/involution} $\tau$ of $Q$ with no fixed curve. Before contraction its only fixed curve on $Y$ is $e$: a fixed curve lifts either to a fixed curve of $I_\Co$ or to one of the product $I_\Co I_{\mathrm{dP}}$, and the latter is a nonidentity symplectic @{term:def:endomorphism-monoid/involution} and has no fixed curve. Indeed along such a curve its tangent eigenvalue is one, preservation of the holomorphic two-form forces the other eigenvalue to be one, and finite-order linearization would make it the identity. An @{term:def:endomorphism-monoid/involution} of $\PP^1\times\PP^1$ with no fixed curve @{term:def:group-orbit/preserves} the two rulings and acts nontrivially on both; an @{term:def:endomorphism-monoid/involution} exchanging the rulings has a graph as fixed curve. Thus $\tau$ is conjugate to $(x,y)\mapsto(-x,-y)$. Its node is a fixed corner. The other corners are off the branch curve, since any branch point there would lift to an additional fixed point of $I_\Co$, outside its sole fixed curve. This reconstructs exactly an actual one-node member, with the prescribed two @{term:def:endomorphism-monoid/involutions}, root and @{term:def:numerical-polarization/polarization}.
 
-Every @{term:def:period-map/period} of $O$ is therefore realized, and every member has $A$ ample and hence belongs to $O$. Marked Torelli makes the reconstruction unique as a fully marked tuple, and the local @{term:def:hsd-period-domain/period} charts identify the fine marked space with $O$. Forgetting markings gives the asserted @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and retains, on the stack, the actual label-action inertia.
+Every @{term:def:period-map/period} of $O$ is therefore realized, and every member has $A$ @{term:def:ample-line-bundle} and hence belongs to $O$. Marked Torelli makes the reconstruction unique as a fully marked tuple, and the local @{term:def:hsd-period-domain/period} charts identify the fine marked space with $O$. Forgetting markings gives the asserted @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and retains, on the stack, the actual label-action inertia.
 :::
 
 ::: {.lemma #lem:chamber-from-marked-period title="The chamber is a function of the marked period"}
@@ -222,7 +222,7 @@ In the situation of @prop:one-node-family, let $(X_b,\psi_b)$ and $(X_{b'},\psi_
 
 ::: {.proof}
 
-The transition isometry $g = \psi_{b'}^{-1}\psi_b\colon H^2(X_b,\ZZ)\iso H^2(X_{b'},\ZZ)$ is a Hodge isometry, the @{term:def:period-map/periods} agreeing. The class $A = 2H-\alpha\in\lkt$ is ample on every member of the construction: $H$ is nef and big and $\alpha$ is effective by @prop:tuple-of-the-construction, part 3, and in the model $2H_b-\alpha_b = \widehat\pi_b^*(-K_{\widehat Y})$ with $-K_{\widehat Y}$ ample and $\widehat\pi_b$ finite, as in the proof of @prop:one-node-period-image. So $g$ carries the ample class $\psi_b^{-1}A$ to the ample class $\psi_{b'}^{-1}A$, and the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] makes $g$ the pullback of an @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon X_{b'}\to X_b$, that is $g = \varphi^*$. Hence $\psi_{b'}^{-1}\psi_b = \varphi^*$ and $\psi_{b'} = \psi_b(\varphi^*)^{-1}$, so the two marked tuples agree and their chambers correspond.
+The transition isometry $g = \psi_{b'}^{-1}\psi_b\colon H^2(X_b,\ZZ)\iso H^2(X_{b'},\ZZ)$ is a Hodge isometry, the @{term:def:period-map/periods} agreeing. The class $A = 2H-\alpha\in\lkt$ is @{term:def:ample-line-bundle} on every member of the construction: $H$ is @{term:def:nef-cone/nef} and big and $\alpha$ is effective by @prop:tuple-of-the-construction, part 3, and in the model $2H_b-\alpha_b = \widehat\pi_b^*(-K_{\widehat Y})$ with $-K_{\widehat Y}$ @{term:def:ample-line-bundle} and $\widehat\pi_b$ finite, as in the proof of @prop:one-node-period-image. So $g$ carries the @{term:def:ample-line-bundle/ample-class} $\psi_b^{-1}A$ to the @{term:def:ample-line-bundle/ample-class} $\psi_{b'}^{-1}A$, and the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] makes $g$ the @{term:def:pullback-of-divisor/pullback} of an @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon X_{b'}\to X_b$, that is $g = \varphi^*$. Hence $\psi_{b'}^{-1}\psi_b = \varphi^*$ and $\psi_{b'} = \psi_b(\varphi^*)^{-1}$, so the two marked tuples agree and their chambers correspond.
 
 The chamber can differ at two @{term:def:period-map/periods} with the same labels, as in @thm:chamber-clause-fails.
 :::
@@ -264,7 +264,7 @@ The exact open set $O$ of @thm:B24 is connected, dense in the chosen component o
 :::
 
 ::: {.proof}
-Theorem @thm:B24 proves that the excluded hyperplanes are exactly the restrictions of K3 roots @{term:def:orthogonal-complement/orthogonal} to the invariant ample class $A=2H-\alpha$, and proves their local finiteness and the connectedness of their complement. A component-preserving label isometry fixes $A$ and permutes those roots, so its restriction [preserves]{.other-sense} $O$.
+Theorem @thm:B24 proves that the excluded hyperplanes are exactly the restrictions of K3 roots @{term:def:orthogonal-complement/orthogonal} to the invariant @{term:def:ample-line-bundle/ample-class} $A=2H-\alpha$, and proves their local finiteness and the connectedness of their complement. A component-preserving label isometry fixes $A$ and permutes those roots, so its restriction [preserves]{.other-sense} $O$.
 :::
 
 ::: {.theorem #thm:B25 title="B2.5. Universal monodromy of the one-node cover-tuple stack"}
@@ -281,13 +281,13 @@ At a member with $\Pic=S_\Co$, this @{term:def:group/group} also equals $\Gamma^
 
 ::: {.proof}
 
-Let $N_{\mathrm{lab}}$ be the fine analytic space of the tuples in $\mathfrak R_2^{\mathrm{node}}$ with a full integral K3 marking carrying their labels to the fixed ones. Full markings remove automorphisms because the action of K3 automorphisms on $H^2$ is faithful. The required local families with both @{term:def:endomorphism-monoid/involutions} are supplied by the finite-group version of the marked moduli theorem [@AEH24, arXiv:2110.13834v2, Theorem 5.5(1), manuscript pp. 16--17], together with marked local Torelli [@AE25, Theorems 3.9 and 3.11]. Here the @{term:def:group/group} is $\langle I_\Co,I_{\mathrm{dP}}\rangle\cong(\ZZ/2)^2$, and its Hodge character sends each indicated generator to $-1$. The simultaneous eigenspace is $T_\Co\otimes\CC$, since $T_\Co\subset T_{\mathrm{dP}}$ in the labelled construction. The class $A=2H-\alpha$ is invariant under both @{term:def:endomorphism-monoid/involutions} and ample on every one-node member, so the actual chamber meets the invariant lattice. Restrict the resulting fine local families to the open locus where $A$ remains ample and the one-node Horikawa model is defined. The prescribed relative contraction and quotient there are those of @prop:tuple-of-the-construction; the labels and the action are retained in the family.
+Let $N_{\mathrm{lab}}$ be the fine analytic space of the tuples in $\mathfrak R_2^{\mathrm{node}}$ with a full integral K3 marking carrying their labels to the fixed ones. Full markings remove automorphisms because the action of K3 automorphisms on $H^2$ is faithful. The required local families with both @{term:def:endomorphism-monoid/involutions} are supplied by the finite-group version of the marked moduli theorem [@AEH24, arXiv:2110.13834v2, Theorem 5.5(1), manuscript pp. 16--17], together with marked local Torelli [@AE25, Theorems 3.9 and 3.11]. Here the @{term:def:group/group} is $\langle I_\Co,I_{\mathrm{dP}}\rangle\cong(\ZZ/2)^2$, and its Hodge character sends each indicated generator to $-1$. The simultaneous eigenspace is $T_\Co\otimes\CC$, since $T_\Co\subset T_{\mathrm{dP}}$ in the labelled construction. The class $A=2H-\alpha$ is invariant under both @{term:def:endomorphism-monoid/involutions} and @{term:def:ample-line-bundle} on every one-node member, so the actual chamber meets the invariant lattice. Restrict the resulting fine local families to the open locus where $A$ remains @{term:def:ample-line-bundle} and the one-node Horikawa model is defined. The prescribed relative contraction and quotient there are those of @prop:tuple-of-the-construction; the labels and the action are retained in the family.
 
-The @{term:def:period-map/period-map} from $N_{\mathrm{lab}}$ is injective by @lem:chamber-from-marked-period: $A$ is ample on every member, so a period-preserving label isometry @{term:def:group-orbit/preserves} an ample class and is induced by a unique @{term:def:isomorphism-of-objects/isomorphism} of tuples. Its @{term:def:codomain-of-a-map/image} is exactly the open set $O$ proved in @thm:B24 by the invariant ample-class @{term:def:period-map/period} theorem, the full $121$-class gluing calculation and geometric reconstruction of the one-node quotient. The local @{term:def:hsd-period-domain/period} charts therefore identify $N_{\mathrm{lab}}$ with $O$ as a fine marked analytic space. In particular genuine local families cover paths in $O$.
+The @{term:def:period-map/period-map} from $N_{\mathrm{lab}}$ is injective by @lem:chamber-from-marked-period: $A$ is @{term:def:ample-line-bundle} on every member, so a period-preserving label isometry @{term:def:group-orbit/preserves} an @{term:def:ample-line-bundle/ample-class} and is induced by a unique @{term:def:isomorphism-of-objects/isomorphism} of tuples. Its @{term:def:codomain-of-a-map/image} is exactly the open set $O$ proved in @thm:B24 by the invariant ample-class @{term:def:period-map/period} theorem, the full $121$-class gluing calculation and geometric reconstruction of the one-node quotient. The local @{term:def:hsd-period-domain/period} charts therefore identify $N_{\mathrm{lab}}$ with $O$ as a fine marked analytic space. In particular genuine local families cover paths in $O$.
 
-Every loop in the cover-tuple stack @{term:def:group-orbit/preserves} the four labels and the @{term:def:hsd-period-domain/period} component, so its anti-invariant transport lies in $\Gamma_{\mathrm{lab}}$. Conversely choose $g\in\Gamma_{\mathrm{lab}}$ and an ambient label-preserving lift $\gamma$. Starting from a marked tuple with @{term:def:period-map/period} $x\in O$, re-marking by $\gamma$ gives another marked tuple with @{term:def:period-map/period} $gx\in O$. Since $O$ is connected and open in a complex manifold (@lem:b25-O-connected), choose a path from $x$ to $gx$. Lift it through the marked local families. Its endpoint is the re-marked starting tuple by the injectivity just proved. Forgetting the marking and using that endpoint identification closes the path in the actual stack. Its anti-invariant transport is $g$ or $g^{-1}$, according to the endpoint convention. This proves the reverse inclusion. In particular the argument also applies to an element acting trivially on projective @{term:def:period-map/periods}: the endpoint @{term:def:isomorphism-of-objects/isomorphism}, not a nontrivial path in the period domain, records its action on the integral @{term:def:base-scheme/fibre}.
+Every loop in the cover-tuple stack @{term:def:group-orbit/preserves} the four labels and the @{term:def:hsd-period-domain/period} component, so its anti-invariant transport lies in $\Gamma_{\mathrm{lab}}$. Conversely choose $g\in\Gamma_{\mathrm{lab}}$ and an ambient label-preserving lift $\gamma$. Starting from a marked tuple with @{term:def:period-map/period} $x\in O$, re-marking by $\gamma$ gives another marked tuple with @{term:def:period-map/period} $gx\in O$. Since $O$ is connected and open in a complex manifold (@lem:b25-O-connected), choose a path from $x$ to $gx$. Lift it through the marked local families. Its endpoint is the re-marked starting tuple by the injectivity just proved. Forgetting the marking and using that endpoint identification closes the path in the actual stack. Its anti-invariant transport is $g$ or $g^{-1}$, according to the endpoint convention. This proves the reverse inclusion. In particular the argument also applies to an element acting trivially on [projective]{.other-sense} @{term:def:period-map/periods}: the endpoint @{term:def:isomorphism-of-objects/isomorphism}, not a nontrivial path in the period domain, records its action on the integral @{term:def:base-scheme/fibre}.
 
-The equality of $\Gamma_{\mathrm{lab}}$ with the Heegner @{term:def:group/group} is the four-label calculation @thm:reflected-pair-integral-gluing; its identification with the positive half of the congruence group is @cor:gamma-hdg-is-congruence. The comparison with the generic and special chamber-preserving @{term:def:codomain-of-a-map/images} is @prop:direct-eq-heegner and @thm:chamber-subscript-image. Projectivization composes the integral representation with $\Orth(T)\to P\Orth(T)$. Its scalar @{term:def:kernel-cokernel} is $\{\pm\id_T\}$, and the deck @{term:def:endomorphism-monoid/involution} realizes $-\id_T$ (@thm:sign-is-isotropy), which gives the stated projective @{term:def:codomain-of-a-map/image}.
+The equality of $\Gamma_{\mathrm{lab}}$ with the Heegner @{term:def:group/group} is the four-label calculation @thm:reflected-pair-integral-gluing; its identification with the positive half of the congruence group is @cor:gamma-hdg-is-congruence. The comparison with the generic and special chamber-preserving @{term:def:codomain-of-a-map/images} is @prop:direct-eq-heegner and @thm:chamber-subscript-image. Projectivization composes the integral representation with $\Orth(T)\to P\Orth(T)$. Its scalar @{term:def:kernel-cokernel} is $\{\pm\id_T\}$, and the deck @{term:def:endomorphism-monoid/involution} realizes $-\id_T$ (@thm:sign-is-isotropy), which gives the stated [projective]{.other-sense} @{term:def:codomain-of-a-map/image}.
 :::
 
 ::: {.question #qst:b25-sign-holonomy title="Sign holonomy for the cover stack and for a chosen presentation"}
@@ -310,7 +310,7 @@ For an actual Enriques K3 cover, the analogous deck @{term:def:endomorphism-mono
 
 ::: {.theorem #thm:no-loop-carries-the-sign title="The deck sign in integral and projective monodromy"}
 
-On $\mathfrak R_2^{\mathrm{node}}$, the universal anti-invariant integral local system has a loop with transport $-\id_T$, represented by an actual family over $\CC^*$ whose underlying Coble surface family is constant. This integral local system does not descend to the stack obtained by forgetting the cover's deck subgroup, or to the coarse moduli space. Its projective frame system does descend through deck rigidification. Descent of that projective system to a coarse space requires the remaining inertia to act trivially.
+On $\mathfrak R_2^{\mathrm{node}}$, the universal anti-invariant integral local system has a loop with transport $-\id_T$, represented by an actual family over $\CC^*$ whose underlying Coble surface family is constant. This integral local system does not descend to the stack obtained by forgetting the cover's deck subgroup, or to the coarse moduli space. Its @{term:def:projective-action/projective} frame system does descend through deck rigidification. Descent of that @{term:def:projective-variety/projective} system to a coarse space requires the remaining inertia to act trivially.
 :::
 
 ::: {.proof}
@@ -319,7 +319,7 @@ Fix a tuple $(X\to S,h_S,j,c)$ in $\mathfrak R_2^{\mathrm{node}}$. Pull it back 
 $$
 (x,z)\longmapsto(\iota_\Co x,-z).
 $$
-All tuple data descend: $j$ commutes with $\iota_\Co$, the polarization is invariant, and the contraction is equivariant. This is finite étale descent in the defined stack. On the quotient surface $S$ the deck @{term:def:endomorphism-monoid/involution} is the identity, so its descended family is $S\times\CC^*$. Lifting a loop of winding number one in the $t$-line interchanges $z$ and $-z$; the descent @{term:def:isomorphism-of-objects/isomorphism} is $\iota_\Co$, whose action on $T$ is $-\id_T$. This is also the scalar-branch @{term:def:form-twist} of @rmk:d2b-sign-is-a-loop-of-a-family.
+All tuple data descend: $j$ commutes with $\iota_\Co$, the @{term:def:numerical-polarization/polarization} is invariant, and the contraction is equivariant. This is finite étale descent in the defined stack. On the quotient surface $S$ the deck @{term:def:endomorphism-monoid/involution} is the identity, so its descended family is $S\times\CC^*$. Lifting a loop of winding number one in the $t$-line interchanges $z$ and $-z$; the descent @{term:def:isomorphism-of-objects/isomorphism} is $\iota_\Co$, whose action on $T$ is $-\id_T$. This is also the scalar-branch @{term:def:form-twist} of @rmk:d2b-sign-is-a-loop-of-a-family.
 
 A local system pulled back along a @{term:def:cells/morphism} of stacks has trivial action by an automorphism mapped to the identity. Here the deck @{term:def:endomorphism-monoid/involution} maps to the identity after forgetting its subgroup and on the coarse space, but acts by $-\id_T\ne\id_T$. Thus the integral system cannot descend. Projectivizing kills this scalar action, and the descent argument of @prop:coble-cover-vhs-rigidification applies with the retained auxiliary labels.
 :::
@@ -340,7 +340,7 @@ The two @{term:def:endomorphism-monoid/involutions} are the commuting automorphi
 
 ::: {.remark #rmk:the-dichotomy-of-prob-b25-is-the-coarse-versus-stacky-distinction-and-both-branches-are-compute title="Integral and projective monodromy have different coefficient objects"}
 
-For the one-node cover-tuple stack, the integral @{term:def:codomain-of-a-map/image} is $\Gamma_{\mathrm{lab}}$ and the projective @{term:def:codomain-of-a-map/image} is $P\Gamma_{\mathrm{lab}}$. The latter kills deck inertia. It is not the monodromy of a descended integral @{term:def:lattice/lattice} local system on the coarse moduli space, and the quotient map from a period domain to its coarse @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient need not be an [ordinary]{.other-sense} covering when @{term:def:group-orbit/stabilizers} remain.
+For the one-node cover-tuple stack, the integral @{term:def:codomain-of-a-map/image} is $\Gamma_{\mathrm{lab}}$ and the [projective]{.other-sense} @{term:def:codomain-of-a-map/image} is $P\Gamma_{\mathrm{lab}}$. The latter kills deck inertia. It is not the monodromy of a descended integral @{term:def:lattice/lattice} local system on the coarse moduli space, and the quotient map from a period domain to its coarse @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient need not be an [ordinary]{.other-sense} covering when @{term:def:group-orbit/stabilizers} remain.
 
 For the intrinsic cover stacks, the universal @{term:def:codomain-of-a-map/images} are given by @thm:gamma-co-is-the-stack-monodromy. The functorial comparison of $\mathfrak R_2$ with those intrinsic stacks and with the contracted-pair functor is @prob:cover-singular-equivalence.
 :::
@@ -409,7 +409,7 @@ The first assertions are @thm:reflected-pair-integral-gluing and @thm:chamber-su
 
 Research: [research#666](https://github.com/dzackgarza/research/issues/666), [research#669](https://github.com/dzackgarza/research/issues/669).
 
-The universal divisor $R^\sharp$ is flat, uniformly $\bQ$-Cartier and ample, and the pairs $(V^\sharp,\epsilon R^\sharp)$ define a separated bounded KSBA moduli problem for $0<\epsilon\ll1$.
+The universal divisor $R^\sharp$ is @{term:def:flat-morphism/flat}, uniformly $\bQ$-Cartier and @{term:def:ample-line-bundle}, and the pairs $(V^\sharp,\epsilon R^\sharp)$ define a separated bounded KSBA moduli problem for $0<\epsilon\ll1$.
 :::
 
 ### Cusps and reflection chambers {#sec-strategy-B-section3}
@@ -430,7 +430,7 @@ Research: [research#768](https://github.com/dzackgarza/research/issues/768).
 
 At each zero-cusp, distinguish the full integral parabolic, its @{term:def:codomain-of-a-map/image} $G_v^+$ on $K_v$, its subgroup $W_v$ generated by all integral hyperplane @{term:def:reflection-in-a-vector/reflections} in that @{term:def:codomain-of-a-map/image}, and its chamber @{term:def:group-orbit/stabilizer}. The @{term:def:hsd-arithmetic-subgroup/arithmetic} determination, complete @{term:not:coxeter-polytope-faces/walls} and finite chamber symmetries are @thm:coble-four-arithmetic-cusp-groups and @prop:coble-recorded-facets-are-arithmetic-chambers. The root-orbit inference is @prop:coble-cusp-root-orbits, not the set of individual @{term:not:coxeter-polytope-faces} @{term:def:group-orbit/orbits} under the chamber @{term:def:group-orbit/stabilizer}.
 
-The remaining direct comparison identifies these @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:not:coxeter-polytope-faces/walls} with the actual marked curves and stable contractions, and proves which @{term:not:coxeter-polytope-faces/walls} preserve or change the stable pair (@prob:B52 and @prob:B53). The normalized restricted Enriques semifan is a proved [arithmetic]{.other-sense} input; equality with an intrinsic Coble stable-pair decomposition requires the realization and reconstruction theorems.
+The remaining direct comparison identifies these @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:not:coxeter-polytope-faces/walls} with the actual marked curves and @{term:def:ksba-compactification/stable} contractions, and proves which @{term:not:coxeter-polytope-faces/walls} preserve or change the @{term:def:ksba-compactification/stable-pair} (@prob:B52 and @prob:B53). The normalized restricted Enriques semifan is a proved [arithmetic]{.other-sense} input; equality with an intrinsic Coble stable-pair decomposition requires the realization and reconstruction theorems.
 :::
 
 ::: {.problem #prob:B33 title="B3.3. Full-lattice lift theorem"}
@@ -474,14 +474,14 @@ Characterize the direct Coble @{term:def:hsd-period-domain/period} locus exactly
 
 Research: [research#669](https://github.com/dzackgarza/research/issues/669).
 
-Promote the affine symmetries to commuting regular @{term:def:endomorphism-monoid/involutions} on general divisor models and control the birational-to-regular modification for special models.
+Promote the affine symmetries to commuting [regular]{.other-sense} @{term:def:endomorphism-monoid/involutions} on general divisor models and control the birational-to-regular modification for special models.
 :::
 
 ::: {.problem #prob:B45 title="B4.5. dlt quotient and relative-Proj theorem"}
 
 Research: [research#669](https://github.com/dzackgarza/research/issues/669).
 
-Prove the dlt and slc properties, canonical bundle formula, positivity, and exact stable contractions.
+Prove the dlt and slc properties, canonical bundle formula, positivity, and exact @{term:def:ksba-compactification/stable} contractions.
 :::
 
 ### Sections 5--7 analogues: semifans and boundary classification {#sec-strategy-B-section5}
@@ -490,14 +490,14 @@ Prove the dlt and slc properties, canonical bundle formula, positivity, and exac
 
 Research: [research#679](https://github.com/dzackgarza/research/issues/679).
 
-Prove that the divisor data of a direct Coble stable pair are recognizable from limiting Hodge and combinatorial data in the sense required by the Alexeev--Engel compactification theory.
+Prove that the divisor data of a direct Coble @{term:def:ksba-compactification/stable-pair} are recognizable from limiting Hodge and combinatorial data in the sense required by the Alexeev--Engel compactification theory.
 :::
 
 ::: {.problem #prob:B52 title="B5.2. Geometric relevance theorem"}
 
 Research: [research#768](https://github.com/dzackgarza/research/issues/768).
 
-Determine exactly which direct Coxeter @{term:not:coxeter-polytope-faces/walls} change the stable pair and hence which roots are relevant.
+Determine exactly which direct Coxeter @{term:not:coxeter-polytope-faces/walls} change the @{term:def:ksba-compactification/stable-pair} and hence which roots are relevant.
 :::
 
 ::: {.problem #prob:B53 title="B5.3. Generalized Coxeter semifan theorem"}
@@ -525,12 +525,12 @@ Classify all finite and affine component pairs, including equations, quotient @{
 
 Research: [research#671](https://github.com/dzackgarza/research/issues/671).
 
-List every Type II and Type III stable Coble surface and prove compatibility with the Baily--Borel and semitoroidal incidence diagrams.
+List every Type II and Type III @{term:def:ksba-compactification/stable} Coble surface and prove compatibility with the Baily--Borel and semitoroidal incidence diagrams.
 :::
 
 ### Direct geometric inputs {#sec-strategy-B-assessment}
 
-The direct construction requires a recognizable divisor (@prob:B51), algebraic realization of the marked root and @{term:def:endomorphism-monoid/involutions} (@prob:B42, @prob:B43, @prob:B44), and the stable contractions of @prob:B45. These determine the intrinsic relevance marking in @prob:B52.
+The direct construction requires a recognizable divisor (@prob:B51), algebraic realization of the marked root and @{term:def:endomorphism-monoid/involutions} (@prob:B42, @prob:B43, @prob:B44), and the @{term:def:ksba-compactification/stable} contractions of @prob:B45. These determine the intrinsic relevance marking in @prob:B52.
 
 ## Strategy C: direct K3-to-Coble folding or composition with a root reflection {#sec-strategy-folding}
 
@@ -585,14 +585,14 @@ The integral orbit-fibre theorem @thm:o2-orbit-fibres reduces cusp enumeration t
 
 ### Geometric realization {#sec-strategy-D-invalid}
 
-The @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp and chamber calculations provide the @{term:def:lattice/lattice} data for @prob:B41. Realization by integral-affine divisor models and recovery of the stable pair are the assertions of @prob:B42, @prob:B43, @prob:B44 and @prob:B45.
+The @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp and chamber calculations provide the @{term:def:lattice/lattice} data for @prob:B41. Realization by integral-affine divisor models and recovery of the @{term:def:ksba-compactification/stable-pair} are the assertions of @prob:B42, @prob:B43, @prob:B44 and @prob:B45.
 
 ## Strategy E: hybrid direct-open and inherited-boundary approach {#sec-strategy-hybrid}
 
-One can combine the direct open-period theorem with boundary models obtained from the AEGS stable family.
+One can combine the direct open-period theorem with boundary models obtained from the AEGS @{term:def:ksba-compactification/stable} family.
 The comparison with the Heegner divisor is made at the open level before the boundary is analyzed.
 
-1. direct projective coverage and labeled rigidity;
+1. direct @{term:def:projective-variety/projective} coverage and labeled rigidity;
 
 2. equality of direct monodromy with the Heegner @{term:def:group-orbit/stabilizer} @{term:def:group/group};
 

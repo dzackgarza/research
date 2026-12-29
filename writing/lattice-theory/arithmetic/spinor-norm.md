@@ -52,7 +52,7 @@ $$
 
 ::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral symmetric lattice" defines="spinor kernel of an integral lattice; theta-f-l|$\Theta_F(L)$; orth-plus-l|$\Orth^+(L)$; so-f-l|$\SO_F(L)$"}
 
-Let $L$ be a finite-rank @{term:def:free-module/free} integral module with a @{term:def:form-axioms/symmetric} pairing nonsingular over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines @{term:def:lattice-spinor-kernels/so-f-l} without a nondegeneracy assumption on the reduced form.
+Let $L$ be a finite-rank @{term:def:free-module/free} integral module with a @{term:def:form-axioms/symmetric} pairing @{term:def:regular-scheme/nonsingular} over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines @{term:def:lattice-spinor-kernels/so-f-l} without a nondegeneracy assumption on the reduced form.
 
 The spinor character is defined here only if $\operatorname{char}F\ne2$ and the scalar-extended symmetric form on $L_F$ is @{term:def:polarization/nondegenerate}, as required by @def:spinor-norm. Under these hypotheses, put
 $$
@@ -66,7 +66,7 @@ Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad [odd]{.other-sense} prime the loca
 
 ::: {.proposition #prop:odd-prime-graded-spinor-character title="Intrinsic odd-prime determinant and spinor characters"}
 
-Let $p$ be [odd]{.other-sense}, $R=\ZZ_p$, $k=\mathbf F_p$, and let $(L,b)$ be finite @{term:def:free-module/free} over $R$ with an integral @{term:def:form-axioms/symmetric} pairing nonsingular over $\QQ_p$. Set
+Let $p$ be [odd]{.other-sense}, $R=\ZZ_p$, $k=\mathbf F_p$, and let $(L,b)$ be finite @{term:def:free-module/free} over $R$ with an integral @{term:def:form-axioms/symmetric} pairing @{term:def:regular-scheme/nonsingular} over $\QQ_p$. Set
 $$
 L(i)=\{x\in L:b(x,L)\subset p^iR\},\qquad
 F_i=(L(i)+pL)/pL,\qquad
@@ -119,7 +119,7 @@ $L=\langle2\rangle\perp\langle6\rangle\perp\langle12\rangle$ at $p=3$. The sign 
 
 ::: {.convention #conv:spinor-positive-subgroup title="Spinor-positive subgroups" defines="spinor-positive subgroup; g-plus|$G^+$; so-plus-l|$\SO^+(L)$; widetilde-orth-plus-l|$\widetilde\Orth^+(L)$; spinor-positive subgroups"}
 
-For a subgroup $G\le\Orth(L)$, define @{term:conv:spinor-positive-subgroup/g-plus} by the pullback
+For a subgroup $G\le\Orth(L)$, define @{term:conv:spinor-positive-subgroup/g-plus} by the @{term:def:pullback-square}
 
 \begin{tikzcd}
 G^+ \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & G \arrow[d] \\
@@ -248,7 +248,7 @@ By @lem:positive-grassmannian (3), the points $(gW,g_*o)$ and $(W,o)$ lie in the
 An automorphism of a real vector space @{term:def:group-orbit/preserves} an orientation exactly when its determinant is positive.
 
 For (2), the subgroup is the @{term:def:kernel-cokernel} of the action on the two-element set of components, so its @{term:def:index} is at most $2$.
-For fixed $W$, the determinant in (1) is a continuous function of $g$, so the subgroup is open and closed in $\Orth(V)$; it contains $\id$, and hence it contains the connected component $\Orth(V)^\circ$.
+For fixed $W$, the determinant in (1) is a continuous function of $g$, so the subgroup is open and @{term:def:closed-subset/closed} in $\Orth(V)$; it contains $\id$, and hence it contains the connected component $\Orth(V)^\circ$.
 
 For (3), if $p=0$ then $W=0$ is the only point of $\Gr^+(V)$, and $\pi_W\circ g|_W$ is the identity of the zero space, of determinant $1$.
 :::
@@ -321,8 +321,8 @@ The inclusion $\supseteq$ is therefore @lem:orientation-classes-action (2) for $
 Let $g\in\SO(V)\cap\Theta_\bR(V)$, fix $W\in\Gr^+(V)$, and let $\phi\colon W\to W^\perp$ be the linear map whose graph is $gW$ (@lem:positive-grassmannian).
 For $t\in[0,1]$ let $W_t$ be the graph of $t\phi$; it lies in $\Gr^+(V)$, and $W_t^\perp$ is the graph of $t\phi^*\colon W^\perp\to W$, where $\beta(\phi x,y)=-\beta(x,\phi^*y)$.
 Choose @{term:def:based-module/bases} of $W$ and of $W^\perp$ that are orthonormal for $\beta$ and for $-\beta$.
-Applying the Gram--Schmidt process to their @{term:def:codomain-of-a-map/images} under $x\mapsto x+t\phi x$ and $y\mapsto y+t\phi^*y$ gives bases of $W_t$ and of $W_t^\perp$, orthonormal for $\beta$ and for $-\beta$, that depend continuously on $t$.
-Let $h_t\in\Orth(V)$ carry the chosen bases to these.
+Applying the Gram--Schmidt process to their @{term:def:codomain-of-a-map/images} under $x\mapsto x+t\phi x$ and $y\mapsto y+t\phi^*y$ gives @{term:def:based-module/bases} of $W_t$ and of $W_t^\perp$, orthonormal for $\beta$ and for $-\beta$, that depend continuously on $t$.
+Let $h_t\in\Orth(V)$ carry the chosen @{term:def:based-module/bases} to these.
 Then $h_0=\id$, so $h_1\in\Orth(V)^\circ$, and $h_1W=gW$.
 
 The isometry $h_1^{-1}g$ lies in $\SO(V)\cap\Theta_\bR(V)$ and @{term:def:group-orbit/preserves} $W$ and $W^\perp$; write it as $a\oplus b$ with $a\in\Orth(W)$ and $b\in\Orth(W^\perp)$.

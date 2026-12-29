@@ -4,8 +4,8 @@
 
 The local deformation space of a smooth K3 surface is smooth of dimension
 $20$; this local assertion does not provide a separated coarse moduli
-space of all unpolarized projective K3 surfaces. For a @{term:def:saturation/primitive}
-hyperbolic polarization @{term:def:lattice/lattice} $M\hookrightarrow\lkt$ of @{term:def:rank-of-free-module/rank} $r$,
+space of all unpolarized @{term:def:projective-variety/projective} K3 surfaces. For a @{term:def:saturation/primitive}
+hyperbolic @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} $M\hookrightarrow\lkt$ of @{term:def:rank-of-free-module/rank} $r$,
 fix the positive chamber and quasi-polarization data of
 [@AE23, Definition 2.6]. The marked quasi-polarized moduli space
 $\mathcal M_M$ is a possibly non-Hausdorff complex manifold of dimension
@@ -47,7 +47,7 @@ $$
 f\colon\mcx\too S
 $$
 whose @{term:def:base-scheme/fibers} $X_s$ are K3 surfaces, with @{term:def:cells/morphisms} the cartesian @{term:def:isomorphism-of-objects/isomorphisms} over $S$.
-No polarization, marking, or level structure is part of an object of $F_{\Kthree}$.
+No @{term:def:numerical-polarization/polarization}, marking, or level structure is part of an object of $F_{\Kthree}$.
 
 For $f\in F_{\Kthree}(S)$, set
 $$
@@ -108,7 +108,7 @@ s\longmapsto
 [\eta_{s,\CC}(\omega_s)],
 $$
 where $0\neq\omega_s\in H^{2,0}(X_s)$.
-The notation $[\omega]$ always denotes the projective class of a nonzero holomorphic @{term:def:calculus-symplectic} after the relevant marking.
+The notation $[\omega]$ always denotes the @{term:def:projective-action/projective} class of a nonzero holomorphic @{term:def:calculus-symplectic} after the relevant marking.
 
 Let $f\in F_{\Kthree}(S)$, choose $s_0\in S$, and choose a marking of the single @{term:def:base-scheme/fiber}
 $$
@@ -132,7 +132,7 @@ $$
 \too
 \Orth(\lkt).
 $$
-Define the @{term:def:k3-moduli-functors/monodromy-group-of-the-marked-base-fiber} of the marked base @{term:def:base-scheme/fiber} of the family by
+Define the @{term:def:k3-moduli-functors/monodromy-group-of-the-marked-base-fiber} of the marked @{term:def:base-scheme/base} @{term:def:base-scheme/fiber} of the family by
 $$
 \operatorname{Mon}(f,s_0,\eta_{s_0})
 \definedas
@@ -226,7 +226,7 @@ For a connected complex manifold $S$, an object of @{term:def:degree-2d-k3-perio
 $$
 \qty{f\colon\mcx\too S,\mcl}
 $$
-with $f\in F_{\Kthree}(S)$ and $\mcl$ a relatively ample @{term:def:saturation/primitive} line bundle satisfying
+with $f\in F_{\Kthree}(S)$ and $\mcl$ a @{term:def:ample-line-bundle/relatively-ample} @{term:def:saturation/primitive} line bundle satisfying
 $$
 c_1(\mcl_s)^2=2d
 $$

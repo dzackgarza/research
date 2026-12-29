@@ -2,7 +2,7 @@
 
 ::: {.definition #def:recognizable-divisor defines="recognizable divisor; recognizable" title="Recognizable divisors"}
 
-Fix the lattice-polarized K3 moduli problem and a canonical polarizing-divisor choice, given as a rational section of the appropriate relative linear-system bundle; let $U$ be its regular locus. It is @{term:def:recognizable-divisor/recognizable} if every quasipolarized Kulikov central surface $X_0$ of Type I, II or III has a divisor $R_0\subset X_0$ such that, for every smoothing with punctured base in $U$, the flat limit of the chosen divisors belongs to the $\operatorname{Aut}^0(X_0)$-orbit of $R_0$ [@AE23, Definitions 6.1--6.2, p. 15]. The automorphism group here belongs to the whole central surface, not independently to its normalization components. This is a quantified smoothing-independence property of the chosen divisor, not just extension along one family.
+Fix the lattice-polarized K3 moduli problem and a [canonical]{.other-sense} polarizing-divisor choice, given as a rational section of the appropriate relative linear-system bundle; let $U$ be its @{term:def:regular-scheme/regular} locus. It is @{term:def:recognizable-divisor/recognizable} if every quasipolarized Kulikov central surface $X_0$ of Type I, II or III has a divisor $R_0\subset X_0$ such that, for every smoothing with punctured @{term:def:base-scheme/base} in $U$, the @{term:def:flat-morphism/flat} limit of the chosen divisors belongs to the $\operatorname{Aut}^0(X_0)$-orbit of $R_0$ [@AE23, Definitions 6.1--6.2, p. 15]. The automorphism group here belongs to the whole central surface, not independently to its normalization components. This is a quantified smoothing-independence property of the chosen divisor, not just extension along one family.
 :::
 
 ::: {.theorem #thm:recognizable-semitoroidal title="Semitoroidal compactification from a recognizable divisor"}
@@ -19,12 +19,12 @@ This is [@AE23, Theorem 9.1], applied with the divisor and lattice-polarization 
 
 In @thm:recognizable-semitoroidal, let $\mathbb S_R$ be the stable-combinatorial-type function on integral monodromy invariants at the cusps. It is constant on the integral relative interior of each semifan @{term:def:closed-cone/cone}, and scaling a monodromy invariant does not change the combinatorial type. The maximal cones of $\mathfrak F_R$ are precisely the top-dimensional convex @{term:def:closed-cone/cones} [maximal]{.other-sense} for the property that their integral interior points have one value of $\mathbb S_R$ [@AE23, Corollaries 8.13 and 9.2; Theorem 9.3, p. 29].
 
-The function from @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbits} of @{term:def:closed-cone/cones} to stable combinatorial types need not be injective. A whole level set of $\mathbb S_R$ need not be one @{term:def:closed-cone/cone}; distinct strata can be separated by normalization. The theorem determines [maximal]{.other-sense} convex constancy regions, with their faces subsequently supplied by the semifan. It does not identify every pair with the same monodromy or combinatorial type: component @{term:def:period-map/periods} and gluing parameters remain part of its moduli stratum.
+The function from @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbits} of @{term:def:closed-cone/cones} to @{term:def:ksba-compactification/stable} combinatorial types need not be injective. A whole level set of $\mathbb S_R$ need not be one @{term:def:closed-cone/cone}; distinct strata can be separated by normalization. The theorem determines [maximal]{.other-sense} convex constancy regions, with their faces subsequently supplied by the semifan. It does not identify every pair with the same monodromy or combinatorial type: component @{term:def:period-map/periods} and gluing parameters remain part of its moduli stratum.
 :::
 
 ::: {.proof}
 
-The stable combinatorial type depends only on the projective monodromy invariant by [@AE23, Corollary 8.13]. It is constant on strata by [@AE23, Corollary 9.2]. Applying [@AE23, Theorem 9.3] gives the maximal-convex-cone criterion. The paragraph immediately preceding that theorem explicitly allows noninjectivity of the stratum function. @{term:def:hsd-arithmetic-subgroup/initial-arithmetic} equivariance is part of the fixed moduli problem and its admissible semifan.
+The @{term:def:ksba-compactification/stable} combinatorial type depends only on the @{term:def:projective-action/projective-monodromy} invariant by [@AE23, Corollary 8.13]. It is constant on strata by [@AE23, Corollary 9.2]. Applying [@AE23, Theorem 9.3] gives the maximal-convex-cone criterion. The paragraph immediately preceding that theorem explicitly allows noninjectivity of the stratum function. @{term:def:hsd-arithmetic-subgroup/initial-arithmetic} equivariance is part of the fixed moduli problem and its admissible semifan.
 :::
 
 ::: {.example #ex:recognizable-divisors title="Examples of recognizable divisors"}
@@ -87,7 +87,7 @@ Let $\Sigma$ be a semifan invariant under a @{term:def:reflection/reflection-gro
 $$
 \Sigma=\{w\tau:w\in W,\ \tau\in\Sigma,\ \operatorname{relint}(\tau)\cap\mathfrak C\ne\varnothing\}.
 $$
-Thus the whole @{term:def:closed-cone/cones} whose relative interiors meet the closed chamber give @{term:def:group-orbit/orbit} representatives. Their intersections $\tau\cap\mathfrak C$ alone need not determine how @{term:def:closed-cone/cones} continue across its @{term:not:coxeter-polytope-faces/walls}.
+Thus the whole @{term:def:closed-cone/cones} whose relative interiors meet the @{term:def:closed-subset/closed} chamber give @{term:def:group-orbit/orbit} representatives. Their intersections $\tau\cap\mathfrak C$ alone need not determine how @{term:def:closed-cone/cones} continue across its @{term:not:coxeter-polytope-faces/walls}.
 
 At a degree-$2d$ K3 cusp this applies to $\Sigma=\mathfrak F_{R_{\mathrm{rc}},\eta}$ and $W=W_2(K)$, by @lem:minus-two-reflections-lift. Finitely many @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbits} do not imply finitely many $W$-orbits without an additional argument. Finite @{term:def:index} of $W$ in the actual @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:codomain-of-a-map/image} is a sufficient extra hypothesis.
 :::
@@ -116,7 +116,7 @@ K=\delta^\perp/\ZZ\delta,\qquad
 $$
 The vector @{term:def:group-orbit/stabilizer} fixes the positive ray; if one starts with a line @{term:def:group-orbit/stabilizer}, the induced positive-cone action includes the corresponding sign convention. This @{term:def:codomain-of-a-map/image}, rather than all of $O(K)$ by definition, acts on the cusp semifan.
 
-For a @{term:def:saturation/primitive} pointwise-fixed polarization @{term:def:lattice/lattice} $M\subset\Lambda_{K3}$, the @{term:def:period-map/period} @{term:def:group/group} is the restriction @{term:def:codomain-of-a-map/image} of its @{term:def:group-orbit/stabilizer} in $O(\Lambda_{K3})$ preserving the chosen [domain]{.other-sense} component. It is $\widetilde O^+(T)$ for $T=M^\perp$ in this convention: unimodular gluing forces the action on $A_T$ to match the identity on $A_M$, and conversely a discriminant-trivial isometry extends by the identity on $M$. Other marking or numerical-polarization functors require their own @{term:def:group/group} comparison.
+For a @{term:def:saturation/primitive} pointwise-fixed @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} $M\subset\Lambda_{K3}$, the @{term:def:period-map/period} @{term:def:group/group} is the restriction @{term:def:codomain-of-a-map/image} of its @{term:def:group-orbit/stabilizer} in $O(\Lambda_{K3})$ preserving the chosen [domain]{.other-sense} component. It is $\widetilde O^+(T)$ for $T=M^\perp$ in this convention: unimodular gluing forces the action on $A_T$ to match the identity on $A_M$, and conversely a discriminant-trivial isometry extends by the identity on $M$. Other marking or numerical-polarization functors require their own @{term:def:group/group} comparison.
 
 Let $W\leq O^+(K)$ be the specified integral @{term:def:reflection/reflection-group} with simple roots $(r_i)_{i\in V}$ and chamber $\mathfrak C$, whose Coxeter semifan has support $C^+$. Assume that $\Sigma=\mathfrak F_{R,\eta}$ is $W$-invariant; containment $W\subseteq\Gamma_\eta^{\mathrm{lin}}$ is sufficient. Assume:
 
@@ -154,7 +154,7 @@ The following are equivalent.
 2. The identity on $F_S$ extends to a @{term:def:cells/morphism} $\overline F^{\mcf^{\mathrm{cox}}}\to\overline F^{\mcf_R}$ over the Baily--Borel compactification.
 3. The classifying map for the pairs $(X,\eps R)$ extends to a @{term:def:cells/morphism} $\overline F^{\mcf^{\mathrm{cox}}}\to Y_R$.
 
-In particular, failure of the coarsening at [even]{.other-sense} one $0$-cusp rules out an extension of the family of stable pairs over the Coxeter toroidal compactification.
+In particular, failure of the coarsening at [even]{.other-sense} one $0$-cusp rules out an extension of the family of @{term:def:ksba-compactification/stable-pairs} over the Coxeter toroidal compactification.
 
 :::
 
@@ -168,7 +168,7 @@ For (3) implies (2), the classifying map is dominant, since it is the identity o
 
 For (2) implies (1), apply the proof of [@AE23, Thm. 5.14] to the specified @{term:def:cells/morphism} from the toroidal compactification for $\mcf^{\mathrm{cox}}$. In that proof the semifan of the normal target is constructed by merging maximal cones of the given source fan along the codimension-one faces whose corresponding boundary curves are contracted; it is a coarsening of the given fan. The uniqueness of the semifan for the normalization of $Y_R$ in [@AE23, Thm. 9.1] identifies that coarsening with $\mcf_R$.
 
-An extending stable family would induce the @{term:def:cells/morphism} of item 3 by composition of its map to the stack of stable pairs with the coarse moduli @{term:def:cells/morphism}. Consequently failure of item 1 at one cusp precludes such a family.
+An extending @{term:def:ksba-compactification/stable} family would induce the @{term:def:cells/morphism} of item 3 by composition of its map to the stack of @{term:def:ksba-compactification/stable-pairs} with the coarse moduli @{term:def:cells/morphism}. Consequently failure of item 1 at one cusp precludes such a family.
 
 :::
 
@@ -198,7 +198,7 @@ The proportionality is [@ABE22, Intro.]: "each curve $C_i$ specializes to a sum 
 
 ::: {.proposition #prop:recognizability-restricts title="Recognizability under a specified lattice-polarization restriction"}
 
-Let $S\subseteq S'\subset\Lambda_{K3}$ be the @{term:def:saturation/primitive} polarization @{term:def:lattice/lattices} of [@AE23, Proposition 9.4], retaining the same polarizing class and canonical divisor. Then the restriction of a recognizable divisor for $F_S$ to $F_{S'}$ is recognizable, and its semifan is the restriction to the corresponding cusp subspaces. Use the natural map of the specified moduli stacks; it need not be a literal inclusion of unmarked objects.
+Let $S\subseteq S'\subset\Lambda_{K3}$ be the @{term:def:saturation/primitive} @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattices} of [@AE23, Proposition 9.4], retaining the same polarizing class and canonical divisor. Then the restriction of a recognizable divisor for $F_S$ to $F_{S'}$ is recognizable, and its semifan is the restriction to the corresponding cusp subspaces. Use the natural map of the specified moduli stacks; it need not be a literal inclusion of unmarked objects.
 :::
 
 ::: {.proof}
@@ -212,23 +212,23 @@ Let $F_U$ be the moduli of elliptic K3 surfaces with section, and let
 $$D_m=s+m\sum_{i=1}^{24}f_i,\qquad m\in\ZZ_{\ge1},$$
 where singular @{term:def:base-scheme/fibres} are counted with their discriminant multiplicities. The section and @{term:def:injective-map/fibre} satisfy $s^2=-2$, $s\cdot f=1$, $f^2=0$, and span $U$ of @{term:def:rank-of-free-module/rank} two; no extra rank-one summand is required.
 
-This divisor is recognizable. Set $d=24m-1$ and $L=s+(d+1)f$. Then $L$ is @{term:def:saturation/primitive} with $L^2=2d$ and is big and nef on the $U$-quasipolarized locus; it is ample after the usual ADE contraction. The inclusion $\ZZ L\subset U$ is @{term:def:saturation/primitive}. On that locus [@AE23, Proposition 10.10, p. 35] gives an equality of canonical divisors
+This divisor is recognizable. Set $d=24m-1$ and $L=s+(d+1)f$. Then $L$ is @{term:def:saturation/primitive} with $L^2=2d$ and is big and @{term:def:nef-cone/nef} on the $U$-quasipolarized locus; it is @{term:def:ample-line-bundle} after the usual ADE contraction. The inclusion $\ZZ L\subset U$ is @{term:def:saturation/primitive}. On that locus [@AE23, Proposition 10.10, p. 35] gives an equality of canonical divisors
 $$R_{\mathrm{rc}}|_{F_U}=n_d\qty{s+\frac{d+1}{24}\sum_i f_i}=n_dD_m.$$
-By Theorem 10.11 and Proposition 9.4 of the same paper, the left-hand divisor is recognizable. Taking the closure of a relative divisor and its flat limit commutes with multiplying all divisor multiplicities by the fixed positive integer $n_d$. Equality of the limits after an automorphism is likewise equivalent before and after this multiplication. The recognizability condition therefore holds for $D_m$.
+By Theorem 10.11 and Proposition 9.4 of the same paper, the left-hand divisor is recognizable. Taking the closure of a relative divisor and its @{term:def:flat-morphism/flat} limit commutes with multiplying all divisor multiplicities by the fixed positive integer $n_d$. Equality of the limits after an automorphism is likewise equivalent before and after this multiplication. The recognizability condition therefore holds for $D_m$.
 
 Its nine-cone fan is given by [@ABE22, Theorem 1.2 and §4C]. For other coefficients, numerical proportionality alone is not a proof that two pair compactifications coincide. In particular at the degree-two unigonal locus the coefficient is $1/12$, not an arbitrary integer $m$. The identification used in @lem:rcop-refinement-criterion comes from [@AE23, Theorem 10.16 and its proof, pp. 37--38], which compares the stratum functions for that coefficient. It gives the rational-curve semifan on the unigonal hyperplane.
 :::
 
 ::: {.remark #rmk:rcop-split-computation title="Reflection chambers and stable-limit strata"}
 
-At the $F_2$ cusp the Coxeter chamber is given in @thm:cone-inventory-printed, while @lem:rcop-refinement-criterion shows that the rational-curve semifan does not coarsen it. In other degrees, identifying a @{term:def:reflection-in-a-vector/reflection} chamber with a region of constant stable combinatorial type requires the geometric constancy or wall-crossing theorem for the chosen rational-curve divisor. The full rational-curve stable-limit decomposition is the problem of @qst:recognizable-semifan.
+At the $F_2$ cusp the Coxeter chamber is given in @thm:cone-inventory-printed, while @lem:rcop-refinement-criterion shows that the rational-curve semifan does not coarsen it. In other @{term:def:numerical-polarization/degrees}, identifying a @{term:def:reflection-in-a-vector/reflection} chamber with a region of constant @{term:def:ksba-compactification/stable} combinatorial type requires the geometric constancy or wall-crossing theorem for the chosen rational-curve divisor. The full rational-curve stable-limit decomposition is the problem of @qst:recognizable-semifan.
 :::
 
 ::: {.remark #rmk:missing-stable-limit title="Stable combinatorial type from monodromy and divisor data"}
 
-Fix a degree-$2d$ moduli problem and its canonical rational-curve divisor. Given its cusp @{term:def:lattice/lattice}, an integral monodromy invariant $\lambda$, and the marking, @{term:not:hyperbolic-polytope-setting/mirror} and component data of the realization theorem, determine the stable combinatorial type: component and conductor incidence, genera, limiting-divisor multiplicities, and contraction. Prove which of these inputs determine that type. Reconstructing an individual stable pair also requires its @{term:def:period-map/periods} and gluing parameters. A whole Coxeter @{term:def:closed-cone/cone} determines the type only if geometric constancy on that @{term:def:closed-cone/cone} has been proved.
+Fix a degree-$2d$ moduli problem and its [canonical]{.other-sense} rational-curve divisor. Given its cusp @{term:def:lattice/lattice}, an integral monodromy invariant $\lambda$, and the marking, @{term:not:hyperbolic-polytope-setting/mirror} and component data of the realization theorem, determine the @{term:def:ksba-compactification/stable} combinatorial type: component and conductor incidence, genera, limiting-divisor multiplicities, and contraction. Prove which of these inputs determine that type. Reconstructing an individual @{term:def:ksba-compactification/stable-pair} also requires its @{term:def:period-map/periods} and gluing parameters. A whole Coxeter @{term:def:closed-cone/cone} determines the type only if geometric constancy on that @{term:def:closed-cone/cone} has been proved.
 
-The construction uses the Kulikov divisor model and its dlt and stable contractions [@AET23, Theorem 7.5; @AE22, §§8--9; @ABE22, §§7B,7G]. For the ramification divisor, reproduce the eighteen-component degeneration of [@AET23, Example 7.4, p. 48]. The corresponding operation for the rational-curve divisor requires its own realization and stable-limit theorem; the ramification example concerns a different divisor.
+The construction uses the Kulikov divisor model and its dlt and @{term:def:ksba-compactification/stable} contractions [@AET23, Theorem 7.5; @AE22, §§8--9; @ABE22, §§7B,7G]. For the ramification divisor, reproduce the eighteen-component degeneration of [@AET23, Example 7.4, p. 48]. The corresponding operation for the rational-curve divisor requires its own realization and stable-limit theorem; the ramification example concerns a different divisor.
 :::
 
 ::: {.theorem #thm:cone-inventory-printed title="The Coxeter semifan at the $F_2$ cusp"}
@@ -284,7 +284,7 @@ The generalized Coxeter identification, including the necessary @{term:def:group
 
 1. For two-elementary K3 moduli with a fixed component $C_g$ of genus $g\ge2$, excluding the exceptional fixed-locus case $(10,8,0)$, [@AE22, Definition 9.5 and Theorem 9.10, pp. 54,56] gives the normalized KSBA compactification of $(X,\epsilon C_g)$. In the initial @{term:not:hyperbolic-polytope-setting/mirror} diagram the relevant vertices are those on the $2\bar k$-cycle; under the specified mirror moves relevance is inherited from those relevant vertices, rather than from every vertex of the initial diagram. This includes the hyperelliptic quartic problem.
 2. For degree-two K3 surfaces and their ramification divisor $R\in|3L|$, the relevant vertices are $0,\ldots,17$ and the irrelevant vertices $18,\ldots,23$ of the twenty-four-root diagram. The normalization and Coxeter refinement are [@AET23, Theorem 1.2, p. 3; §4D and Theorem 8.2].
-3. For degree-two numerical Enriques polarizations and their canonical ramification divisor, the five folded generalized semifans are [@AEGS25, Definition 5.4 and Lemma 5.5, p. 611]. Their identification with the normalized KSBA closure is Theorem 5.9, pp. 611--612. Relevance comes from the boundary vertices of the corresponding square or triangle and their specified foldings.
+3. For degree-two numerical Enriques @{term:def:numerical-polarization/polarizations} and their [canonical]{.other-sense} ramification divisor, the five folded generalized semifans are [@AEGS25, Definition 5.4 and Lemma 5.5, p. 611]. Their identification with the normalized KSBA closure is Theorem 5.9, pp. 611--612. Relevance comes from the boundary vertices of the corresponding square or triangle and their specified foldings.
 :::
 
 ::: {.proof}
@@ -304,14 +304,14 @@ For elliptic K3 surfaces with section and singular @{term:def:base-scheme/fibres
 
 ::: {.remark #rmk:two-questions-are-one title="Known examples and the remaining rational-curve computation"}
 
-The preceding examples do not exhaust recognizable divisors. The source results used here establish the fixed-component cases under their genus hypotheses, the canonical rational-curve divisor in every positive degree, and the elliptic restriction and rescaling proved in @rmk:recognizable-gap. For the remaining two-elementary fixed-locus cases the genus-at-least-two theorem does not apply: rational fixed components have square $-2$ by adjunction, while elliptic components have square $0$, and some cases have empty fixed locus. These facts do not preclude a different chosen polarizing divisor.
+The preceding examples do not exhaust recognizable divisors. The source results used here establish the fixed-component cases under their genus hypotheses, the [canonical]{.other-sense} rational-curve divisor in every positive @{term:def:numerical-polarization/degree}, and the elliptic restriction and rescaling proved in @rmk:recognizable-gap. For the remaining two-elementary fixed-locus cases the genus-at-least-two theorem does not apply: rational fixed components have square $-2$ by adjunction, while elliptic components have square $0$, and some cases have empty fixed locus. These facts do not preclude a different chosen polarizing divisor.
 
-For $R_{\mathrm{rc}}$ on $F_2$, @lem:rcop-refinement-criterion disproves global coarsening, but determines only the specified unigonal trace. Thus the full ambient rational-curve semifan is still a target [even]{.other-sense} in degree two, as are the other cusp systems in higher degree. The Coble divisor and its semifan remain separate geometric construction and comparison questions.
+For $R_{\mathrm{rc}}$ on $F_2$, @lem:rcop-refinement-criterion disproves global coarsening, but determines only the specified unigonal trace. Thus the full ambient rational-curve semifan is still a target [even]{.other-sense} in @{term:def:numerical-polarization/degree} two, as are the other cusp systems in higher @{term:def:numerical-polarization/degree}. The Coble divisor and its semifan remain separate geometric construction and comparison questions.
 :::
 
 ::: {.lemma #lem:rcop-refinement-criterion title="The rational-curve divisor does not coarsen the Coxeter semifan at the $F_2$ cusp"}
 
-Let $d=1$ and let $\eta$ be the unique $0$-cusp of $F_2$, with boundary @{term:def:lattice/lattice} $N=U\oplus E_8(-1)^{\oplus2}\oplus A_1(-1)$ and Coxeter diagram of twenty-four roots as in [@AET23, Def. 4.1] and @thm:cone-inventory-printed. Then the rational-curve divisor $R_{\rcop}$ has a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$ that is not a union of @{term:def:closed-cone/cones} of $\mcf^{\mathrm{cox}}$. Consequently the classifying map of the pairs $(X,\eps R_{\rcop})$ does not extend over the Coxeter toroidal compactification, and neither does a family of stable pairs inducing that map.
+Let $d=1$ and let $\eta$ be the unique $0$-cusp of $F_2$, with boundary @{term:def:lattice/lattice} $N=U\oplus E_8(-1)^{\oplus2}\oplus A_1(-1)$ and Coxeter diagram of twenty-four roots as in [@AET23, Def. 4.1] and @thm:cone-inventory-printed. Then the rational-curve divisor $R_{\rcop}$ has a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$ that is not a union of @{term:def:closed-cone/cones} of $\mcf^{\mathrm{cox}}$. Consequently the classifying map of the pairs $(X,\eps R_{\rcop})$ does not extend over the Coxeter toroidal compactification, and neither does a family of @{term:def:ksba-compactification/stable-pairs} inducing that map.
 
 :::
 
@@ -329,7 +329,7 @@ If $a=0$, the @{term:not:hyperbolic-polytope-setting/mirror} restricts to the @{
 
 By [@ABE22, §4C, Fig. 2 and (4.2)], the elliptic rational-curve fan cuts $P$ into nine distinct full-dimensional @{term:def:closed-cone/cones} $\sigma_{LR}$, with $L,R\in\{1,2,3\}$. In particular $\sigma_{22}$ is a proper subcone of $P$ and its relative interior meets the relative interior of $P$ in the positive cone. Choose $x$ in that intersection. The only relative-interior stratum of the ambient Coxeter fan containing $x$ is the relative interior of the @{term:def:closed-cone/cone} $P$ (within the positive cone). If $\sigma_{22}$ were a union of @{term:def:closed-cone/cones} of the ambient Coxeter fan, one of those @{term:def:closed-cone/cones} containing $x$ would have $P$ as a face, and hence would contain all of $P$. This contradicts $\sigma_{22}\subsetneq P$. Thus $\sigma_{22}$ is an actual @{term:def:closed-cone/cone} of the rational-curve semifan which is not such a union.
 
-The nonextension of the coarse classifying map, and hence of any stable family inducing it, follows from @prop:semifan-coarsening-extension.
+The nonextension of the coarse classifying map, and hence of any @{term:def:ksba-compactification/stable} family inducing it, follows from @prop:semifan-coarsening-extension.
 
 :::
 
@@ -370,7 +370,7 @@ the $p>1$ analogue of the last sentence of [@AE23, Thm. 10.16, printed p. 38], w
 
 ::: {.proof}
 
-One has $z^2=-2k<0$, so $z^\perp$ has @{term:def:signature} $(1,17)$ and $z^\perp\cap C^+$ is a nonempty open subset of it. By $(\mathrm H_p)$ that set is a locally finite union of closed convex @{term:def:closed-cone/cones} of $\mcf_{R_{\rcop},\eta}$, each of them contained in the closure of $C^+$ and hence, being contained in $z^\perp$, of dimension at most $18$. A @{term:def:closed-cone/cone} of dimension at most $17$ has empty interior in $z^\perp$, and a locally finite union of closed sets (@def:closed-subset) with empty interior has empty interior, so one of the @{term:def:closed-cone/cones} has dimension $18$ and spans $z^\perp$. By @lem:generalized-unigonal-hyperplane the vectors of $\bar T$ whose @{term:not:hyperbolic-polytope-setting/mirror} is $z^\perp$ are the multiples $cz$, of square $-2kc^2$, and $-2kc^2\in\{-2,-4\}$ requires $k\in\{1,2\}$ because $c^2\ge1$. So for $k\notin\{1,2\}$ the span $z^\perp$ is not the @{term:not:hyperbolic-polytope-setting/mirror} of a vector of $\bar T$ of square $-2$ or $-4$, and @lem:wall-criterion gives the failure of (W).
+One has $z^2=-2k<0$, so $z^\perp$ has @{term:def:signature} $(1,17)$ and $z^\perp\cap C^+$ is a nonempty open subset of it. By $(\mathrm H_p)$ that set is a locally finite union of @{term:def:closed-subset/closed} convex @{term:def:closed-cone/cones} of $\mcf_{R_{\rcop},\eta}$, each of them contained in the closure of $C^+$ and hence, being contained in $z^\perp$, of dimension at most $18$. A @{term:def:closed-cone/cone} of dimension at most $17$ has empty interior in $z^\perp$, and a locally finite union of closed sets (@def:closed-subset) with empty interior has empty interior, so one of the @{term:def:closed-cone/cones} has dimension $18$ and spans $z^\perp$. By @lem:generalized-unigonal-hyperplane the vectors of $\bar T$ whose @{term:not:hyperbolic-polytope-setting/mirror} is $z^\perp$ are the multiples $cz$, of square $-2kc^2$, and $-2kc^2\in\{-2,-4\}$ requires $k\in\{1,2\}$ because $c^2\ge1$. So for $k\notin\{1,2\}$ the span $z^\perp$ is not the @{term:not:hyperbolic-polytope-setting/mirror} of a vector of $\bar T$ of square $-2$ or $-4$, and @lem:wall-criterion gives the failure of (W).
 :::
 
 ::: {.lemma #lem:cusp-census title="The census of $0$-cusps by $(p,a,k)$"}
@@ -475,11 +475,11 @@ Write $x=A g+be_1+cf_1+de_2+ef_2+w$ with $w\in E_8^{\oplus2}$. Then $x\cdot e_2=
 
 Research: [research#679](https://github.com/dzackgarza/research/issues/679).
 
-For every $d\ge1$ and every $0$-cusp of the fixed degree-$2d$ K3 moduli problem, determine the complete semifan of the recognizable rational-curve divisor $R_{\mathrm{rc}}$. This includes the part of the $F_2$ semifan off its unigonal hyperplanes, not only the higher-degree cusps. Determine stable combinatorial types, [maximal]{.other-sense} convex constancy regions and their faces, with the actual @{term:def:hsd-arithmetic-subgroup/arithmetic} action and isotropic-plane compatibility.
+For every $d\ge1$ and every $0$-cusp of the fixed degree-$2d$ K3 moduli problem, determine the complete semifan of the recognizable rational-curve divisor $R_{\mathrm{rc}}$. This includes the part of the $F_2$ semifan off its unigonal hyperplanes, not only the higher-degree cusps. Determine @{term:def:ksba-compactification/stable} combinatorial types, [maximal]{.other-sense} convex constancy regions and their faces, with the actual @{term:def:hsd-arithmetic-subgroup/arithmetic} action and isotropic-plane compatibility.
 
 The existence of the semifan and recognizability are established by [@AE23, Theorems 9.1 and 10.11]. At cusps with $p^*(\delta)=1$, Theorem 10.16 identifies its restriction to each specified unigonal hyperplane with the elliptic fan and proves that this hyperplane is a union of actual @{term:def:closed-cone/cones}. At the $F_2$ cusp, @lem:rcop-refinement-criterion consequently disproves coarsening by the Coxeter fan.
 
 Compare the full result with the Coxeter decomposition of the specified @{term:def:reflection/reflection-group}: prove refinement, coarsening or the precise regions of incomparability. If coarsening holds, determine and prove the equivariant irrelevant-root rule of @thm:semifan-recognizable-divisor. If it fails, determine the extra cuts from the stable-limit geometry. Treat the non-unigonal cusp cases with the constraints of @lem:generalized-unigonal-constraint and @lem:wall-criterion, under their exact @{term:def:lattice/lattice} and restriction hypotheses. Compare the divisors and semifans under any boundary-lattice isometry used.
 
-Construct the rational-curve stable limits described in @rmk:missing-stable-limit. When using the known ramification compactifications in @cor:semifan-computed-cases, compare their divisors with the rational-curve divisor.
+Construct the rational-curve @{term:def:ksba-compactification/stable} limits described in @rmk:missing-stable-limit. When using the known ramification compactifications in @cor:semifan-computed-cases, compare their divisors with the rational-curve divisor.
 :::

@@ -34,14 +34,14 @@ They hold whenever $\beta_L$ is @{term:def:form-axioms/symmetric}. If $L$ is @{t
 :::
 
 ::: {.proof}
-The two adjoints of the finite projective unimodular module $S$ are @{term:def:isomorphism-of-objects/isomorphisms}: locally they are represented by an invertible matrix and its transpose. Preservation of the restricted form gives
+The two adjoints of the finite @{term:def:projective-module/projective} unimodular module $S$ are @{term:def:isomorphism-of-objects/isomorphisms}: locally they are represented by an @{term:def:equivalence-of-categories/invertible} matrix and its transpose. Preservation of the restricted form gives
 $r_{\mathrm L}\iota=r_{\mathrm R}\iota=\mathrm{id}_S$.
 Their @{term:def:kernel-cokernel/kernels} are the stated annihilators by definition, so each sequence
 $$
 0\longrightarrow\ker r_\bullet\longrightarrow L
 \xrightarrow{r_\bullet}S\longrightarrow0
 $$
-splits by $\iota$. The @{term:def:kernel-cokernel/kernels} are finite projective; hence $L/\iota S$ is torsion-free.
+splits by $\iota$. The @{term:def:kernel-cokernel/kernels} are finite @{term:def:projective-module/projective}; hence $L/\iota S$ is torsion-free.
 
 Two retractions with this common section are equal exactly when their @{term:def:kernel-cokernel/kernels} agree. If they agree, both mixed pairings between $\iota S$ and their common @{term:def:kernel-cokernel} vanish, so the module decomposition is @{term:def:orthogonal-complement/orthogonal}. Conversely, an @{term:def:orthogonal-sum/orthogonal} decomposition with the left @{term:def:kernel-cokernel} makes every vector of that @{term:def:kernel-cokernel} right-orthogonal too. If $x=\iota s+k$ is right-orthogonal, with $k$ in the left @{term:def:kernel-cokernel}, then $\beta_S(S,s)=0$ and unimodularity gives $s=0$. Thus the two @{term:def:kernel-cokernel/kernels} agree. Symmetry identifies the two adjoints and restriction maps, proving that special case.
 
@@ -49,7 +49,7 @@ Locally on $\operatorname{Spec}R$, the module decomposition by the left @{term:d
 $$
 \begin{pmatrix}A&B\\0&C\end{pmatrix},
 $$
-where $A$ is invertible over $R$. Its determinant is $\det A\det C$. Nondegeneracy over the fraction field, or unimodularity over $R$, therefore passes from $L$ to the restricted form $C$. The right @{term:def:kernel-cokernel} gives the transposed block pattern and the same conclusion.
+where $A$ is @{term:def:equivalence-of-categories/invertible} over $R$. Its determinant is $\det A\det C$. Nondegeneracy over the fraction field, or unimodularity over $R$, therefore passes from $L$ to the restricted form $C$. The right @{term:def:kernel-cokernel} gives the transposed block pattern and the same conclusion.
 :::
 
 ::: {.example #ex:nonsymmetric-unimodular-splitting title="Unimodularity does not force a two-sided splitting"}
@@ -317,7 +317,7 @@ suffices to treat $L=\latI_{1,8}$.
 
 Let $\ZZ v$ and $\ZZ v'$ be @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines. By @lem:odd-unimodular-isotropic-splitting(2),
 $L=P\perp M=P'\perp M'$ with $v\in P$, $v'\in P'$, $P\cong P'\cong\latI_{1,1}$ and $M\cong M'\cong\latI_{0,7}$,
-and $v=\pm(e+f)$, $v'=\pm(e'+f')$ in @{term:def:orthogonal-complement/orthogonal} bases of $P$ and $P'$ as there. The isometry $P\to P'$ with
+and $v=\pm(e+f)$, $v'=\pm(e'+f')$ in @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module/bases} of $P$ and $P'$ as there. The isometry $P\to P'$ with
 $e\mapsto e'$, $f\mapsto f'$ and an isometry $M\to M'$ together give $g\in\Orth(L)$ with $g(\ZZ v)=\ZZ v'$.
 So $\Orth(L)$ is transitive on lines.
 

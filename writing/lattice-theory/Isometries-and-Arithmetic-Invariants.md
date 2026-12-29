@@ -28,7 +28,7 @@ $$
 \bar{\varphi}([x])=[\varphi_\QQ(x)].
 $$
 The @{term:def:discriminant-rep/bilinear-discriminant-representation} is $\rho_L\colon\Orth(L)\too\Orth(A_L)$, $\varphi\longmapsto\bar{\varphi}$.
-Define the @{term:def:discriminant-rep/discriminant-kernel} $\widetilde\Orth(L)$ by the pullback
+Define the @{term:def:discriminant-rep/discriminant-kernel} $\widetilde\Orth(L)$ by the @{term:def:pullback-square}
 
 \begin{tikzcd}
 \widetilde\Orth(L) \arrow[r] \arrow[d] & \Orth(L) \arrow[d,"\rho_L"] \\
@@ -68,9 +68,9 @@ $$
 is exact.
 :::
 
-::: {.convention #conv:stable-subgroup title="Stable subgroups" defines="stable subgroup; widetilde-g|$\widetilde G$; stable subgroups"}
+::: {.convention #conv:stable-subgroup title="Stable subgroups" defines="stable subgroup; widetilde-g|$\widetilde G$; stable subgroups; stable; initial-stable|Stable"}
 
-For a subgroup $G\le\Orth(L)$, define @{term:conv:stable-subgroup/widetilde-g} by the pullback (@def:pullback-square)
+For a subgroup $G\le\Orth(L)$, define @{term:conv:stable-subgroup/widetilde-g} by the @{term:def:pullback-square}
 
 \begin{tikzcd}
 \widetilde G \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & G \arrow[d] \\
@@ -121,7 +121,7 @@ Write $\operatorname{PrimEmb}(L,M)$ for the set of @{term:def:cells/morphisms} s
 A subobject of $M$ (@def:subobject-relation) is @{term:def:primitive-embedding/primitive} when any representing monomorphism has this property.
 
 Identities are @{term:def:primitive-embedding/primitive}, and primitivity is @{term:def:closed-under-composition/closed-under-composition}.
-For @{term:def:primitive-embedding/primitive} $f\colon L\to M$ and $g\colon M\to P$, the canonical @{term:def:kernel-cokernel/cokernel} maps fit into the short exact sequence (@def:exact-complex)
+For @{term:def:primitive-embedding/primitive} $f\colon L\to M$ and $g\colon M\to P$, the [canonical]{.other-sense} @{term:def:kernel-cokernel/cokernel} maps fit into the short exact sequence (@def:exact-complex)
 $$
 0\too Q_f\too Q_{gf}\too Q_g\too0.
 $$
@@ -185,7 +185,7 @@ If $b_M$ is @{term:def:polarization/perfect}, it exists and equals $(b_M^\sharp)
 ::: {.proposition #prop:adjoint-matrix title="The adjoint in coordinates"}
 
 Let $(M,b_M),(N,b_N)\in\mathcal B_{R,R}$ have finite @{term:def:free-module/free} underlying $R$-modules.
-Choose ordered bases $B_M,B_N$ and write
+Choose ordered @{term:def:based-module/bases} $B_M,B_N$ and write
 $$
 G_M\definedas[b_M]_{B_M},\qquad G_N\definedas[b_N]_{B_N},\qquad
 A\definedas[f]_{B_N\leftarrow B_M}.
@@ -200,9 +200,9 @@ Let $x\in M$ and $y\in N$ have coordinate columns $u,v$, and let $B$ be the matr
 $$
 G_M^{\mathsf T}B=A^{\mathsf T}G_N^{\mathsf T}.
 $$
-Equivalently, $b_M(f^*y,x)=b_N(y,fx)$. Perfectness makes $G_M^{\mathsf T}$ invertible and gives the stated formula.
+Equivalently, $b_M(f^*y,x)=b_N(y,fx)$. Perfectness makes $G_M^{\mathsf T}$ @{term:def:equivalence-of-categories/invertible} and gives the stated formula.
 
-An invertible $f$ @{term:def:form-categories/preserves} the form exactly when $(Au)^{\mathsf T}G_M(Av)=u^{\mathsf T}G_Mv$ for all $u,v$, which is $A^{\mathsf T}G_MA=G_M$. If $G_M$ is invertible, this equation gives $(G_M^{-1}A^{\mathsf T}G_M)A=I$. Taking determinants shows that $\det A$ is a unit, so $A$ is invertible and its inverse is the displayed left inverse.
+An @{term:def:equivalence-of-categories/invertible} $f$ @{term:def:form-categories/preserves} the form exactly when $(Au)^{\mathsf T}G_M(Av)=u^{\mathsf T}G_Mv$ for all $u,v$, which is $A^{\mathsf T}G_MA=G_M$. If $G_M$ is @{term:def:equivalence-of-categories/invertible}, this equation gives $(G_M^{-1}A^{\mathsf T}G_M)A=I$. Taking determinants shows that $\det A$ is a unit, so $A$ is [invertible]{.other-sense} and its inverse is the displayed left inverse.
 :::
 
 ::: {.definition #def:similarity title="Similarity morphisms" defines="$\operatorname{Sim}_\lambda(M,N)$; similarity-morphism-of-multiplier-lambda|similarity morphism of multiplier $\lambda$"}
@@ -214,7 +214,7 @@ $$
 \Hom_{\mathcal B_{R,W}}\qty{M(\lambda),N},
 $$
 where $M(\lambda)$ is the @{term:def:form-twist} of @def:form-twist.
-An element of this Hom-set is a @{term:def:similarity/similarity-morphism-of-multiplier-lambda}. For $W=R$, finite @{term:def:free-module/free} $M,N$, and chosen bases $B_M,B_N$, a @{term:def:cells/morphism} $f\in\operatorname{Sim}_\lambda(M,N)$ with matrix $A=[f]_{B_N\leftarrow B_M}$ satisfies $A^{\mathsf T}G_NA=\lambda G_M$.
+An element of this Hom-set is a @{term:def:similarity/similarity-morphism-of-multiplier-lambda}. For $W=R$, finite @{term:def:free-module/free} $M,N$, and chosen @{term:def:based-module/bases} $B_M,B_N$, a @{term:def:cells/morphism} $f\in\operatorname{Sim}_\lambda(M,N)$ with matrix $A=[f]_{B_N\leftarrow B_M}$ satisfies $A^{\mathsf T}G_NA=\lambda G_M$.
 If $M$ and $N$ have equal @{term:def:rank-of-free-module/rank} $n$, then $\det(A)^2\det(G_N)=\lambda^n\det(G_M)$.
 :::
 
@@ -227,7 +227,7 @@ $$
 $$
 has a @{term:def:module-subcategories} torsion $\bZ$-module $Q_f$.
 Its cardinality is the @{term:def:index} $[M:f(L)]$ of @def:index, and $\det(b_L)=[M:f(L)]^{2}\det(b_M)$.
-Choose ordered bases $B_L,B_M$ and write $G_L=[b_L]_{B_L}$, $G_M=[b_M]_{B_M}$, and $A=[f]_{B_M\leftarrow B_L}$.
+Choose ordered @{term:def:based-module/bases} $B_L,B_M$ and write $G_L=[b_L]_{B_L}$, $G_M=[b_M]_{B_M}$, and $A=[f]_{B_M\leftarrow B_L}$.
 Then $G_L=A^{\mathsf T}G_MA$ and $\abs{\det A}=[M:f(L)]$.
 @{term:def:index/initial-index} $1$ holds exactly for the isometries.
 :::
@@ -240,7 +240,7 @@ The identity $G_L=A^{\mathsf T}G_MA$ is the coordinate form of $b_M(fx,fy)=b_L(x
 Then $\det G_L=\det(A)^{2}\det G_M$, and by @def:determinant-class $\det b_L$ and $\det b_M$ are the classes of these determinants up to squares of units, so $\det(b_L)=\det(b_M)[M:f(L)]^{2}$ once $\abs{\det A}=[M:f(L)]$ is known.
 That last equality is the @{term:def:index} formula for a map of @{term:def:free-module/free} $\bZ$-modules of equal @{term:def:rank-of-free-module/rank}: $Q_f\cong\bZ^{n}/A\bZ^{n}$, of order $\abs{\det A}$.
 
-@{term:def:index/initial-index} $1$ is $\abs{\det A}=1$, that is $A\in\GL_n(\bZ)$, that is $A$ invertible over $\bZ$; and $G_L=A^{\mathsf T}G_MA$ with $A$ invertible is exactly the condition that $f$ be an isometry $L\to M$.
+@{term:def:index/initial-index} $1$ is $\abs{\det A}=1$, that is $A\in\GL_n(\bZ)$, that is $A$ @{term:def:equivalence-of-categories/invertible} over $\bZ$; and $G_L=A^{\mathsf T}G_MA$ with $A$ @{term:def:equivalence-of-categories/invertible} is exactly the condition that $f$ be an isometry $L\to M$.
 :::
 
 ## Matrix realizations
@@ -264,7 +264,7 @@ $$
 
 ::: {.proof}
 
-Conjugation by the coordinate @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:group/groups}, and it carries $f$ to a matrix $A$; $f$ @{term:def:group-orbit/preserves} $b_L$ exactly when $A^{\mathsf T}G_LA=G_L$ by @prop:adjoint-matrix, and $f$ invertible exactly when $A\in\GL_n(R)$.
+Conjugation by the coordinate @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:group/groups}, and it carries $f$ to a matrix $A$; $f$ @{term:def:group-orbit/preserves} $b_L$ exactly when $A^{\mathsf T}G_LA=G_L$ by @prop:adjoint-matrix, and $f$ @{term:def:equivalence-of-categories/invertible} exactly when $A\in\GL_n(R)$.
 Changing the @{term:def:based-module} replaces $G_L$ by $P^{\mathsf T}G_LP$ for $P$ the change-of-basis matrix, by @prop:gram-congruence, so the subgroup is carried to a conjugate one.
 
 For the endomorphism ring, $\Hom_\bZ(\bZ/d_j\bZ,\bZ/d_i\bZ)\cong\{a\in\bZ/d_i\bZ:d_ja=0\}$ with the @{term:def:cells/morphism} determined by the @{term:def:codomain-of-a-map/image} of $1$, which must be killed by $d_j$; that is the condition $d_j a_{ij}=0$ in $\bZ/d_i\bZ$, and composition is matrix multiplication under it.
@@ -299,9 +299,9 @@ The subgroup fixing $\radic(M)$ pointwise is the inverse image of $\{\id_{\radic
 $M^{\mathrm{nd}}$ is the @{term:def:kernel-cokernel/cokernel} of the @{term:def:two-witnesses} and $s_M$ a section of it, by @def:nondegenerate-reduction and @thm:radical-splits; that $\rho_M\perp s_M$ is an isometry is the vanishing of every pairing involving $\radic(M)$ in @def:polarization.
 
 An isometry $g$ @{term:def:group-orbit/preserves} the @{term:def:two-witnesses}: if $x\in\radic(M)$ then $b(gx,y)=b(x,g^{-1}y)=0$ for all $y$, so $gx\in\radic(M)$.
-In the decomposition its matrix is therefore block upper triangular with entries $a=g|_{\radic(M)}$, $d$ the induced map on $M^{\mathrm{nd}}$ and $\varphi$ the remaining block, and $a$ is invertible because $g$ is.
+In the decomposition its matrix is therefore block upper triangular with entries $a=g|_{\radic(M)}$, $d$ the induced map on $M^{\mathrm{nd}}$ and $\varphi$ the remaining block, and $a$ is @{term:def:equivalence-of-categories/invertible} because $g$ is.
 
-Conversely a block $\begin{pmatrix}a&\varphi\\0&d\end{pmatrix}$ with $a,d$ invertible @{term:def:form-categories/preserves} the form: on a pair of vectors in $\radic(M)\perp M^{\mathrm{nd}}$ the cross terms vanish and the @{term:def:two-witnesses} component is @{term:def:orthogonal-complement/isotropic}, so only $d$ is tested, and $d\in\Orth(M^{\mathrm{nd}})$ is the hypothesis.
+Conversely a block $\begin{pmatrix}a&\varphi\\0&d\end{pmatrix}$ with $a,d$ @{term:def:equivalence-of-categories/invertible} @{term:def:form-categories/preserves} the form: on a pair of vectors in $\radic(M)\perp M^{\mathrm{nd}}$ the cross terms vanish and the @{term:def:two-witnesses} component is @{term:def:orthogonal-complement/isotropic}, so only $d$ is tested, and $d\in\Orth(M^{\mathrm{nd}})$ is the hypothesis.
 The multiplication law of block upper triangular matrices is $(\varphi,a,d)(\varphi',a',d')=(a\varphi'+\varphi d',\,aa',\,dd')$, which exhibits the semidirect product with the normal subgroup of those with $a=\id$ and $d=\id$, isomorphic to $\Hom_R(M^{\mathrm{nd}},\radic(M))$ additively.
 
 Fixing $\radic(M)$ pointwise is $a=\id$, and fixing it also as a set is what the block form already encodes; so the subgroup in question is the inverse image stated, which is $\Hom(M^{\mathrm{nd}},\radic(M))\rtimes\Orth(M^{\mathrm{nd}})$.
@@ -340,7 +340,7 @@ $$
 :::
 
 ::: {.remark #rmk:integral-local-isometry-cannot-be-replaced-by-rational-local-isometry title="Integral local isometry cannot be replaced by rational local isometry"}
-Over $\bZ$, let $L$ have @{term:def:rank-of-free-module/rank} $r>0$ and nonsingular Gram matrix $B$. For $m>1$, the @{term:def:lattice/lattice} $mL$ has Gram matrix $m^2B$ in its scaled @{term:def:based-module}, so its determinant is $m^{2r}\det B$. It cannot lie in $\operatorname{Gen}(L)$: at a prime $p\mid m$, an integral local isometry changes the Gram determinant by the square of a $\bZ_p^\times$-unit, preserving its valuation, whereas the scaled determinant has valuation greater by $2r\operatorname{ord}_p(m)$. Nevertheless $mL$ and $L$ span the same rational space and hence have isometric fraction-field extensions at every place. Thus the fraction-field-only condition would give infinitely many different integral classes [even]{.other-sense} for a positive-definite @{term:def:lattice/lattice}.
+Over $\bZ$, let $L$ have @{term:def:rank-of-free-module/rank} $r>0$ and [nonsingular]{.other-sense} Gram matrix $B$. For $m>1$, the @{term:def:lattice/lattice} $mL$ has Gram matrix $m^2B$ in its scaled @{term:def:based-module}, so its determinant is $m^{2r}\det B$. It cannot lie in $\operatorname{Gen}(L)$: at a prime $p\mid m$, an integral local isometry changes the Gram determinant by the square of a $\bZ_p^\times$-unit, preserving its valuation, whereas the scaled determinant has valuation greater by $2r\operatorname{ord}_p(m)$. Nevertheless $mL$ and $L$ span the same rational space and hence have isometric fraction-field extensions at every place. Thus the fraction-field-only condition would give infinitely many different integral classes [even]{.other-sense} for a positive-definite @{term:def:lattice/lattice}.
 :::
 
 
@@ -348,14 +348,14 @@ Over $\bZ$, let $L$ have @{term:def:rank-of-free-module/rank} $r>0$ and nonsingu
 
 For the Hermitian version of @def:genus, the completions must be taken at the places of the specified fixed field. Let $K$ be a characteristic-zero nonarchimedean local field with integer ring $R$, [maximal]{.other-sense} ideal $\mathfrak p$, and residue cardinality $q$. Let $E/K$ be quadratic étale with its nontrivial $K$-involution $\sigma$, and let $B$ be the [maximal]{.other-sense} order of $E$. Write $I$ for the [maximal]{.other-sense} ideal if $E$ is a field, and $I=\mathfrak p B$ if $E=K\times K$. In the latter case $\sigma$ exchanges the factors; neither individual factor with the identity @{term:def:endomorphism-monoid/involution} models this Hermitian problem. Put $P^*=\sigma(P)^{\mathsf T}$ and use the conjugate-linear-first convention, so the transporter from a Gram matrix $H$ to a Gram matrix $G$ satisfies $P^*GP=H$. For the linear-first convention conjugate both Gram matrices. In every quotient $B/I^k$ the @{term:def:endomorphism-monoid/involution} is induced by the actual $\sigma$, [even]{.other-sense} when its action on $B/I$ is trivial.
 
-The local @{term:def:lattice/lattice} bases used below are bases of the completed @{term:def:lattice/lattice}, including its fractional-ideal coefficients, not merely bases of its scalar extension to $E$.
+The local @{term:def:lattice/lattice} @{term:def:based-module/bases} used below are @{term:def:based-module/bases} of the completed @{term:def:lattice/lattice}, including its fractional-ideal coefficients, not merely @{term:def:based-module/bases} of its scalar extension to $E$.
 
 ### An unweighted finite precision criterion
 
 The correction method below is the Hermitian version of the linear Gram-error correction used for quadratic forms by Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, §4, Algorithm 1 and its proof](https://arxiv.org/pdf/2303.11981v2#page=13). Their result concerns symmetric forms over the $p$-adic integers; the relative trace-one factor and the precision bound below are the corresponding Hermitian argument.
 
 ::: {.proposition #prop:hermitian-unweighted-lift title="Finite precision criterion for an integral Hermitian transporter"}
-Let $G,H$ be nonsingular integral Hermitian Gram matrices of equal @{term:def:rank-of-free-module/rank}. Choose integers $b,a\geq0$ such that $I^b G^{-1}\subseteq\operatorname{Mat}_n(B)$ and some $t\in I^{-a}$ satisfies $t+\sigma(t)=1$. For $k\geq1$ put
+Let $G,H$ be [nonsingular]{.other-sense} integral Hermitian Gram matrices of equal @{term:def:rank-of-free-module/rank}. Choose integers $b,a\geq0$ such that $I^b G^{-1}\subseteq\operatorname{Mat}_n(B)$ and some $t\in I^{-a}$ satisfies $t+\sigma(t)=1$. For $k\geq1$ put
 $$
 N=\max(b+2a+1,b+a+k).
 $$
@@ -366,15 +366,15 @@ $$
 :::
 
 ::: {.proof}
-An invertible matrix over $B/I^N$ has an integral invertible representative $P$. Put $A=P^*GP$, $D=H-A$ and $Z=tA^{-1}D$. Since $I^b A^{-1}$ is integral, $Z$ has entries in $I^{N-b-a}\subseteq I^k$. The replacement $P(1+Z)$ is invertible, agrees with $P$ modulo $I^k$, and has error
+An @{term:def:equivalence-of-categories/invertible} matrix over $B/I^N$ has an integral @{term:def:equivalence-of-categories/invertible} representative $P$. Put $A=P^*GP$, $D=H-A$ and $Z=tA^{-1}D$. Since $I^b A^{-1}$ is integral, $Z$ has entries in $I^{N-b-a}\subseteq I^k$. The replacement $P(1+Z)$ is @{term:def:equivalence-of-categories/invertible}, agrees with $P$ modulo $I^k$, and has error
 $$
 (1+Z)^*A(1+Z)-H=Z^*AZ
 =\sigma(t)tDA^{-1}D\in I^{2N-b-2a}\operatorname{Mat}_n(B).
 $$
-Iterating at error depths $N_{j+1}=2N_j-b-2a$ gives depths tending to infinity; the inverse bound remains $b$ because all matrices $P$ remain integral invertible. Completeness gives the required limit, still invertible modulo $I$. Conversely an exact transporter reduces to a solution at depth $N$. The split case uses the same calculation componentwise.
+Iterating at error depths $N_{j+1}=2N_j-b-2a$ gives depths tending to infinity; the inverse bound remains $b$ because all matrices $P$ remain integral @{term:def:equivalence-of-categories/invertible}. Completeness gives the required limit, still @{term:def:equivalence-of-categories/invertible} modulo $I$. Conversely an exact transporter reduces to a solution at depth $N$. The split case uses the same calculation componentwise.
 :::
 
-The choice $t=1/2$ always exists. At an unramified field place the residue trace is surjective, so the trace of an integral element can be a unit; dividing by that trace gives $a=0$. The same bound holds at a nondyadic place, and at a split place use $t=(1,0)$. Thus for a unimodular Gram matrix at these places every invertible Gram solution lifts at its original positive depth.
+The choice $t=1/2$ always exists. At an unramified field place the residue trace is surjective, so the trace of an integral element can be a unit; dividing by that trace gives $a=0$. The same bound holds at a nondyadic place, and at a split place use $t=(1,0)$. Thus for a unimodular Gram matrix at these places every @{term:def:equivalence-of-categories/invertible} Gram solution lifts at its original positive depth.
 
 ::: {.example #ex:hermitian-dyadic-gram-image title="A unimodular dyadic Gram image need not lift"}
 Over $B=\mathbb Z_2[\pi]$ with $\pi^2=-2$ and $\sigma(\pi)=-\pi$, take $H=\bqty{\begin{smallmatrix}4&1\\1&4\end{smallmatrix}}$. This Gram matrix is unimodular at $2$ and defines a positive-definite form over $\mathbb Q(\sqrt{-2})$. Its residue matrix is alternating, so the residue Gram @{term:def:group/group} over $\mathbb F_2$ has order six. However, for $x=a+b\pi$ and $y=c+d\pi$, the divided @{term:not:lattice-basic-invariants} is
@@ -386,7 +386,7 @@ Consequently an integral isometry must preserve $ac$ on $\mathbb F_2^2$. It can 
 
 ### Direct lifting from ordinary residue matrices in Jordan bases
 
-By Ronald Jacobowitz, *Hermitian forms over local fields* (1962), Proposition 4.3, as cited in Markus Kirschmer, [*Determinant groups of hermitian lattices over local fields*, Definition 2.1 and Proposition 3.2](https://arxiv.org/pdf/1904.04518v1#page=3), the local @{term:def:lattice/lattice} admits an @{term:def:orthogonal-sum/orthogonal} decomposition into modular summands. @{term:def:group/initial-group} the summands by their scale $I^i$. A Gram block $H_i$ of an $I^i$-modular summand has entries in $I^i$, with inverse entries in $I^{-i}$. In particular these are [ordinary]{.other-sense} @{term:def:lattice/lattice} bases, including in the ramified dyadic case. Equality of Jordan scale multiplicities for two isometric @{term:def:lattice/lattices} is necessary: the elementary divisors of their Gram maps agree under invertible left and right transformations (in the split case use either factor). The following criterion decides liftability of a specified residue matrix; the determinant-group classification in Kirschmer's Theorem 3.7 alone does not decide it. Brandhorst–Veniani, [§4, Definitions 4.1–4.2, equations (11)–(13), and Algorithms 2–3 with their proofs](https://arxiv.org/pdf/2303.11981v2#page=13), already use the corresponding scale-weighted matrix and Gram-error conditions for quadratic forms, with the transposed matrix convention. The argument below treats the Hermitian case using conjugate transpose, the relative trace ideal in place of diagonal halving, and inverse-transporter reconstruction from [ordinary]{.other-sense} residue data. The quadratic algorithms do not themselves establish this Hermitian criterion.
+By Ronald Jacobowitz, *Hermitian forms over local fields* (1962), Proposition 4.3, as cited in Markus Kirschmer, [*Determinant groups of hermitian lattices over local fields*, Definition 2.1 and Proposition 3.2](https://arxiv.org/pdf/1904.04518v1#page=3), the local @{term:def:lattice/lattice} admits an @{term:def:orthogonal-sum/orthogonal} decomposition into modular summands. @{term:def:group/initial-group} the summands by their scale $I^i$. A Gram block $H_i$ of an $I^i$-modular summand has entries in $I^i$, with inverse entries in $I^{-i}$. In particular these are [ordinary]{.other-sense} @{term:def:lattice/lattice} @{term:def:based-module/bases}, including in the ramified dyadic case. Equality of Jordan scale multiplicities for two isometric @{term:def:lattice/lattices} is necessary: the elementary divisors of their Gram maps agree under @{term:def:equivalence-of-categories/invertible} left and right transformations (in the split case use either factor). The following criterion decides liftability of a specified residue matrix; the determinant-group classification in Kirschmer's Theorem 3.7 alone does not decide it. Brandhorst–Veniani, [§4, Definitions 4.1–4.2, equations (11)–(13), and Algorithms 2–3 with their proofs](https://arxiv.org/pdf/2303.11981v2#page=13), already use the corresponding scale-weighted matrix and Gram-error conditions for quadratic forms, with the transposed matrix convention. The argument below treats the Hermitian case using conjugate transpose, the relative trace ideal in place of diagonal halving, and inverse-transporter reconstruction from [ordinary]{.other-sense} residue data. The quadratic algorithms do not themselves establish this Hermitian criterion.
 
 The following trace-ideal identity is a direct consequence of the standard inverse-different definition, recalled in [Kirschmer, §2, p. 2](https://arxiv.org/pdf/1904.04518v1#page=2).
 
@@ -405,7 +405,7 @@ In the field case $\operatorname{Tr}(I^m)\subseteq\mathfrak p^a$ holds precisely
 :::
 
 ::: {.theorem #thm:hermitian-direct-residue-lifting title="Direct Hermitian residue lifting above the relative different threshold"}
-Let $G=\bigoplus_iG_i$ and $H=\bigoplus_iH_i$ be nonsingular Hermitian Gram matrices in local Jordan bases, with matching multiplicities $n_i$ of their scales $I^i$; the block entries and their inverses satisfy the bounds above. A common nonzero fixed-field scalar may first be used to make both matrices integral. Let $c$ be as in @lem:hermitian-trace-ideal and $k>c$.
+Let $G=\bigoplus_iG_i$ and $H=\bigoplus_iH_i$ be [nonsingular]{.other-sense} Hermitian Gram matrices in local Jordan @{term:def:based-module/bases}, with matching multiplicities $n_i$ of their scales $I^i$; the block entries and their inverses satisfy the bounds above. A common nonzero fixed-field scalar may first be used to make both matrices integral. Let $c$ be as in @lem:hermitian-trace-ideal and $k>c$.
 
 For $U\in\operatorname{GL}_n(B/I^k)$ compute $Y=U^{-1}$ in that quotient. Construct an integral matrix $X$ in blocks as follows. For $i\geq j$ choose any lift of $U_{ij}$ modulo $I^k$. For $i<j$, choose
 $$
@@ -423,11 +423,11 @@ There is no search over extensions of $U$ to higher residue depth. The threshold
 :::
 
 ::: {.proof}
-Define the order $\mathcal A$ of block matrices $Z$ with $Z_{ij}$ in $I^{\max(0,j-i)}$. It is closed under multiplication since $\max(0,j-i)\leq\max(0,h-i)+\max(0,j-h)$. It is stable under each @{term:def:endomorphism-monoid/involution} $Z\mapsto H^{-1}Z^*H$ and $Z\mapsto G^{-1}Z^*G$: on block $(i,j)$ the latter operations change the lower bound to $-i+\max(0,i-j)+j=\max(0,j-i)$. Every integral invertible element of $\mathcal A$ has inverse in $\mathcal A$ by Cayley–Hamilton and the unit determinant.
+Define the order $\mathcal A$ of block matrices $Z$ with $Z_{ij}$ in $I^{\max(0,j-i)}$. It is [closed]{.other-sense} under multiplication since $\max(0,j-i)\leq\max(0,h-i)+\max(0,j-h)$. It is [stable]{.other-sense} under each @{term:def:endomorphism-monoid/involution} $Z\mapsto H^{-1}Z^*H$ and $Z\mapsto G^{-1}Z^*G$: on block $(i,j)$ the latter operations change the lower bound to $-i+\max(0,i-j)+j=\max(0,j-i)$. Every integral @{term:def:equivalence-of-categories/invertible} element of $\mathcal A$ has inverse in $\mathcal A$ by Cayley–Hamilton and the unit determinant.
 
-For any $l\geq0$, let $\mathcal M_l=H I^l\mathcal A=G I^l\mathcal A$. These equalities follow from the modular block bounds: $\mathcal M_l$ consists precisely of matrices with block $(i,j)$ in $I^{l+\max(i,j)}$. In particular it is stable under star. Multiplication on the right by $I^s\mathcal A$ or on the left by $(I^s\mathcal A)^*$ takes $\mathcal M_l$ into $\mathcal M_{l+s}$. The ideal $I^l\mathcal A$ is defined entrywise, so no choice of generator of $I$ enters these assertions.
+For any $l\geq0$, let $\mathcal M_l=H I^l\mathcal A=G I^l\mathcal A$. These equalities follow from the modular block bounds: $\mathcal M_l$ consists precisely of matrices with block $(i,j)$ in $I^{l+\max(i,j)}$. In particular it is [stable]{.other-sense} under star. Multiplication on the right by $I^s\mathcal A$ or on the left by $(I^s\mathcal A)^*$ takes $\mathcal M_l$ into $\mathcal M_{l+s}$. The ideal $I^l\mathcal A$ is defined entrywise, so no choice of generator of $I$ enters these assertions.
 
-An exact transporter $P$ satisfies $P=G^{-1}(P^{-1})^*H$. Since $P^{-1}$ is integral, $P\in\mathcal A$ and the formula determines its upper blocks modulo $I^{k+j-i}$ from its [ordinary]{.other-sense} residue inverse. Thus reconstruction does not reject and $X-P\in I^k\mathcal A$. Conversely the reconstruction, whenever it does not reject, produces an element $X\in\mathcal A\cap\operatorname{GL}_n(B)$, since its upper blocks have the required @{term:def:lattice-divisibility/divisibility} and $X\bmod I=U\bmod I$ is invertible.
+An exact transporter $P$ satisfies $P=G^{-1}(P^{-1})^*H$. Since $P^{-1}$ is integral, $P\in\mathcal A$ and the formula determines its upper blocks modulo $I^{k+j-i}$ from its [ordinary]{.other-sense} residue inverse. Thus reconstruction does not reject and $X-P\in I^k\mathcal A$. Conversely the reconstruction, whenever it does not reject, produces an element $X\in\mathcal A\cap\operatorname{GL}_n(B)$, since its upper blocks have the required @{term:def:lattice-divisibility/divisibility} and $X\bmod I=U\bmod I$ is @{term:def:equivalence-of-categories/invertible}.
 
 Let $\mathcal W_l$ be the Hermitian elements of $\mathcal M_l$ with each individual diagonal entry in block $i$ belonging to $T_{l+i}$. The linear map
 $$
@@ -438,7 +438,7 @@ is surjective. Indeed, for a prescribed $D'\in\mathcal W_l$, choose $C\in\mathca
 
 For necessity write $X=P+F$, where $F\in I^k\mathcal A$. Then $P^*GF\in\mathcal M_k$, so $P^*GF+F^*GP\in\mathcal W_k$. The remaining term $F^*GF$ is Hermitian in $\mathcal M_{2k}$; its individual diagonal entry in block $i$ lies in $K\cap I^{2k+i}\subseteq T_{k+i}$ by @lem:hermitian-trace-ideal and $k\geq c$. Hence $X^*GX-H\in\mathcal W_k$.
 
-For sufficiency start with $D\in\mathcal W_k$ and solve $HZ+Z^*H=-D$ with $Z\in I^k\mathcal A$. The new matrix $X(1+Z)$ is integral invertible and has the same [ordinary]{.other-sense} residue. Its error is
+For sufficiency start with $D\in\mathcal W_k$ and solve $HZ+Z^*H=-D$ with $Z\in I^k\mathcal A$. The new matrix $X(1+Z)$ is integral @{term:def:equivalence-of-categories/invertible} and has the same [ordinary]{.other-sense} residue. Its error is
 $$
 DZ+Z^*D+Z^*(H+D)Z.
 $$
@@ -503,7 +503,7 @@ P=\begin{pmatrix}a&-\lambda\sigma(z)u\\ z&\sigma(a)u\end{pmatrix},
 $$
 Indeed $u=\det P$ has @{term:not:lattice-basic-invariants} one, and comparing the adjugate formula for $P^{-1}$ with $H^{-1}P^*H$ gives the second column. Conversely the two scalar [norm]{.other-sense} equations give $P^*HP=H$ directly.
 
-To enumerate the exact @{term:def:codomain-of-a-map/image} modulo $I^k$, take $N=\max(2m+5,2m+2+k)$, enumerate $a,z,u$ in $B/I^N$ satisfying these scalar equations modulo $I^N$, form $P$, and project modulo $I^k$. Every such matrix has unit determinant and satisfies the raw Gram equation modulo $I^N$, hence lifts by @prop:hermitian-unweighted-lift; every exact matrix occurs. This gives a distinct finite oracle for the direct criterion. Represent an element of $B/I^r$ by $a+b\pi$ with $0\leq a<2^{\lceil r/2\rceil}$ and $0\leq b<2^{\lfloor r/2\rfloor}$, multiplying by $\pi^2=-2$ and taking the @{term:not:lattice-basic-invariants} $a^2+2b^2$. For the direct test enumerate the [ordinary]{.other-sense} invertible residues at depth $k$, reconstruct their upper block using the inverse, and check the weighted entry and trace ideals. Exact integer enumeration of the two sets, not just their cardinalities, gives the same @{term:def:codomain-of-a-map/images} for the following parameters:
+To enumerate the exact @{term:def:codomain-of-a-map/image} modulo $I^k$, take $N=\max(2m+5,2m+2+k)$, enumerate $a,z,u$ in $B/I^N$ satisfying these scalar equations modulo $I^N$, form $P$, and project modulo $I^k$. Every such matrix has unit determinant and satisfies the raw Gram equation modulo $I^N$, hence lifts by @prop:hermitian-unweighted-lift; every exact matrix occurs. This gives a distinct finite oracle for the direct criterion. Represent an element of $B/I^r$ by $a+b\pi$ with $0\leq a<2^{\lceil r/2\rceil}$ and $0\leq b<2^{\lfloor r/2\rfloor}$, multiplying by $\pi^2=-2$ and taking the @{term:not:lattice-basic-invariants} $a^2+2b^2$. For the direct test enumerate the [ordinary]{.other-sense} @{term:def:equivalence-of-categories/invertible} residues at depth $k$, reconstruct their upper block using the inverse, and check the weighted entry and trace ideals. Exact integer enumeration of the two sets, not just their cardinalities, gives the same @{term:def:codomain-of-a-map/images} for the following parameters:
 
 | $m$ | Depth $3$ | Depth $4$ | Depth $5$ |
 | ---: | ---: | ---: | ---: |

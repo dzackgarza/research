@@ -53,7 +53,7 @@ In both cases $S_{\mathrm{bin}}(M)$ generates $\Orth(M)$.
 
 ::: {.proof}
 
-Scaling by $k$ does not change the isometry @{term:def:group/group}. In the square-discriminant case, @{term:def:saturation/primitive} integral @{term:def:isotropic-subspace/isotropic-vectors} exist, and extending one to a @{term:def:based-module} gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are @{term:def:saturation/primitive} irreducible linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the @{term:def:group/group}; in particular it is finite.
+Scaling by $k$ does not change the isometry @{term:def:group/group}. In the square-discriminant case, @{term:def:saturation/primitive} integral @{term:def:isotropic-subspace/isotropic-vectors} exist, and extending one to a @{term:def:based-module} gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are @{term:def:saturation/primitive} [irreducible]{.other-sense} linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the @{term:def:group/group}; in particular it is finite.
 
 In the non-square case, $q_0$ is @{term:def:saturation/primitive}, as required by the cited Pell parametrization. Its proper @{term:def:endomorphism-monoid/automorphism-group} is infinite cyclic modulo $\pm\id$, and the cited proposition selects a generator by the least positive Pell second coordinate. Every automorphism of determinant $+1$ is taken care of by $-\id$ and $A(t,u)$. If $g$ has determinant $-1$, then $H=gJ$ has determinant $+1$ and $H^TB_0H=J^TB_0J$, so the cycle comparison finds an $H$. Conversely, such an $H$ gives $R^TB_0R=B_0$ for $R=HJ$, with $\det R=-1$. Thus the improper elements are either empty or the single coset $R\langle-\id,A(t,u)\rangle$. The cycle theorem applies because $\det B_0=-D$ is nonzero and not a square, and its tracked steps are integral unimodular transformations.
 :::
@@ -131,7 +131,7 @@ Every section differs from $s$ by a homomorphism $\lambda\colon K_v\too\ZZ$, the
 
 ::: {.lemma #lem:isotropic-complement-structure title="The orthogonal complement of a primitive isotropic vector"}
 
-With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is @{term:def:saturation/primitive} of @{term:def:rank-of-free-module/rank} $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n-2$ with @{term:def:polarization/nondegenerate} polarization, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
+With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is @{term:def:saturation/primitive} of @{term:def:rank-of-free-module/rank} $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n-2$ with @{term:def:polarization/nondegenerate} @{term:def:numerical-polarization/polarization}, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
 Moreover $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$.
 :::
 
@@ -140,7 +140,7 @@ Moreover $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$.
 The functional $\beta_L(v,-)\colon L\to\ZZ$ has @{term:def:codomain-of-a-map/image} $d\ZZ$, so its @{term:def:kernel-cokernel} $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L/M_v\cong d\ZZ$; in particular $M_v$ is @{term:def:saturation/primitive} in $L$.
 The @{term:def:two-witnesses} of the restriction of $\beta_L$ to $M_v$ is $(M_{v,\QQ})^{\perp}\cap M_v$, and the orthogonal complement of $M_{v,\QQ}$ in $L_\QQ$ is $\QQ v$ because $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L$ is @{term:def:polarization/nondegenerate}; so the @{term:def:two-witnesses} is $\QQ v\cap L=\ZZ v$, by primitivity of $v$.
 Again by primitivity, $\QQ v\cap M_v=\ZZ v$, so $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$ and $K_v$ is torsion-free of @{term:def:rank-of-free-module/rank} $n-2$.
-The polarization of $K_v$ is the restriction of $\beta_L$ to $M_v$ modulo its @{term:def:two-witnesses}, hence integral and @{term:def:polarization/nondegenerate}, and its values are [even]{.other-sense} because $L$ is @{term:def:even-lattice/even} and $v^2=0$.
+The @{term:def:numerical-polarization/polarization} of $K_v$ is the restriction of $\beta_L$ to $M_v$ modulo its @{term:def:two-witnesses}, hence integral and @{term:def:polarization/nondegenerate}, and its values are [even]{.other-sense} because $L$ is @{term:def:even-lattice/even} and $v^2=0$.
 
 :::
 

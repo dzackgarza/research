@@ -4,7 +4,7 @@
 
 ::: {.convention #conv:calculus-complex-setting title="The complexification $X_{\mathbb C}$" defines="$X_{\mathbb C}$; o-x-c|$\mathcal O_{X_{\mathbb C}}$; complexification-of-a-scheme-over-r|complexification of a scheme over $\mathbb R$"}
 - $c\colon\operatorname{Spec}\mathbb C\to\operatorname{Spec}\mathbb R$ is the étale double cover induced by the inclusion $\mathbb R\hookrightarrow\mathbb C\cong\mathbb R[x]/(x^2+1)$ of $\mathbb R$-algebras,
-- $(X,\mathcal O_X)$ is a scheme over $\operatorname{Spec}(\mathbb R)$ where $\mathcal O_X:=C^\infty_X:=C^\infty(X,\mathbb R)$ is the sheaf of smooth real-valued functions on $X$ (@conv:calculus-manifold-as-scheme),
+- $(X,\mathcal O_X)$ is a @{term:def:scheme-as-lrs/scheme} over $\operatorname{Spec}(\mathbb R)$ where $\mathcal O_X:=C^\infty_X:=C^\infty(X,\mathbb R)$ is the sheaf of smooth real-valued functions on $X$ (@conv:calculus-manifold-as-scheme),
 - @{term:conv:calculus-complex-setting} is the @{term:conv:calculus-complex-setting/complexification-of-a-scheme-over-r} given by $X_{\mathbb C}:=X\times_{\operatorname{Spec}\mathbb R}\operatorname{Spec}\mathbb C$,
 - $\pi\colon X_{\mathbb C}\to X$ the natural projection,
 - $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ the automorphism induced by complex conjugation $\tau\colon\operatorname{Spec}\mathbb C\to\operatorname{Spec}\mathbb C$ where $i\mapsto-i$,
@@ -26,7 +26,7 @@ Let $T$ be a locally ringed space. A @{term:def:cells/morphism} $T\to\operatorna
 ## Complex structures {#sec-calculus-complex-structures}
 
 ::: {.definition #def:calculus-module-complex-structure title="Almost complex structures" defines="complex structure on an $\mathcal O_X$-module; complex-o-x-module|complex $\mathcal O_X$-module; e-j|$E_J$; almost complex scheme; almost complex structure; complex-structure-on-e|complex structure on $E$; almost-complex-scheme-x-c|almost complex scheme $X_{\mathbb C}$"}
-Let $(X,\mathcal O_X)$ be a scheme over $\operatorname{Spec}\mathbb R$ and let $E$ be an $\mathcal O_X$-module. A @{term:def:calculus-module-complex-structure/complex-structure-on-e} is an endomorphism
+Let $(X,\mathcal O_X)$ be a @{term:def:scheme-as-lrs/scheme} over $\operatorname{Spec}\mathbb R$ and let $E$ be an $\mathcal O_X$-module. A @{term:def:calculus-module-complex-structure/complex-structure-on-e} is an endomorphism
 $$
 J_E\in\operatorname{End}_{\mathcal O_X}(E),\qquad J_E^2=-\operatorname{id}_E.
 $$
@@ -40,7 +40,7 @@ $$
 $$
 so the action respects multiplication and its unit acts as $\operatorname{id}_E$. We call the pair $(E,J_E)$ a @{term:def:calculus-module-complex-structure/complex-o-x-module} and denote the resulting module by $E_J$. Its underlying sheaf of abelian @{term:def:group/groups} is $E$. In the setting of @conv:calculus-complex-setting, $\mathcal O_X\otimes_{\mathbb R}\mathbb C=\mathcal O_{X_{\mathbb C}}$ on the same underlying space, so $E_J$ is an $\mathcal O_{X_{\mathbb C}}$-module.
 
-An @{term:def:calculus-module-complex-structure/almost-complex-scheme-x-c} is a scheme $(X,\mathcal O_X)$ with a complex structure $J$ on its tangent sheaf $\mathcal T_X$ over $(X,\mathcal O_X)$, and we write this as a pair $(X,J)$. We call $J$ an @{term:def:calculus-module-complex-structure/almost-complex-structure} on $X$.
+An @{term:def:calculus-module-complex-structure/almost-complex-scheme-x-c} is a @{term:def:scheme-as-lrs/scheme} $(X,\mathcal O_X)$ with a complex structure $J$ on its tangent sheaf $\mathcal T_X$ over $(X,\mathcal O_X)$, and we write this as a pair $(X,J)$. We call $J$ an @{term:def:calculus-module-complex-structure/almost-complex-structure} on $X$.
 For a smooth real manifold with $\mathcal O_X=C^\infty_X$, this specializes to an almost complex structure on the tangent bundle [@Hel01, Ch. VIII, §1].
 :::
 
@@ -62,15 +62,15 @@ s\otimes\lambda&\mapsto\lambda.s,
 
 with inverse $s\mapsto\tfrac12(s+\tau(s))\otimes1+\tfrac1{2i}(s-\tau(s))\otimes i$.
 
-Note that if $E$ is an $\mathcal O_X$-module, then $E_{\mathbb C}:=E\otimes_{\mathcal O_X}\mathcal O_{X_{\mathbb C}}$ has a canonical real structure given by $\tau(s\otimes\lambda):=s\otimes\bar\lambda$. Similarly, $X_{\mathbb C}:=X\times_{\operatorname{Spec}\mathbb R}\operatorname{Spec}\mathbb C$ has a natural real structure given by $\tau_X:=\operatorname{id}_X\times\sigma$.
+Note that if $E$ is an $\mathcal O_X$-module, then $E_{\mathbb C}:=E\otimes_{\mathcal O_X}\mathcal O_{X_{\mathbb C}}$ has a [canonical]{.other-sense} real structure given by $\tau(s\otimes\lambda):=s\otimes\bar\lambda$. Similarly, $X_{\mathbb C}:=X\times_{\operatorname{Spec}\mathbb R}\operatorname{Spec}\mathbb C$ has a natural real structure given by $\tau_X:=\operatorname{id}_X\times\sigma$.
 
-For an algebraic $\mathbb C$-scheme $V$ with real structure $\tau$, the descent datum is effective in schemes if and only if $V$ has a cover by $\tau$-invariant affine open subschemes. Indeed, if $V\cong Y_{\mathbb C}$ compatibly with the descent datum, the inverse images of affine opens of $Y$ give such a cover. Conversely, each invariant affine open $\operatorname{Spec}A$ descends to $\operatorname{Spec}(A^\tau)$ by affine faithfully flat descent [@stacks-0245], and the descended opens glue by [@stacks-0AP4]. Here $A^\tau\otimes_{\mathbb R}\mathbb C\cong A$ by the fixed-section decomposition above applied to the conjugate-linear ring @{term:def:endomorphism-monoid/involution}. In particular, quasi-projective $\mathbb C$-schemes with real structures descend to schemes [@stacks-0CCJ].
+For an algebraic $\mathbb C$-scheme $V$ with real structure $\tau$, the descent datum is effective in @{term:def:scheme-as-lrs/schemes} if and only if $V$ has a cover by $\tau$-invariant affine open subschemes. Indeed, if $V\cong Y_{\mathbb C}$ compatibly with the descent datum, the inverse images of affine opens of $Y$ give such a cover. Conversely, each invariant affine open $\operatorname{Spec}A$ descends to $\operatorname{Spec}(A^\tau)$ by affine faithfully @{term:def:flat-morphism/flat} descent [@stacks-0245], and the descended opens glue by [@stacks-0AP4]. Here $A^\tau\otimes_{\mathbb R}\mathbb C\cong A$ by the fixed-section decomposition above applied to the conjugate-linear ring @{term:def:endomorphism-monoid/involution}. In particular, quasi-projective $\mathbb C$-schemes with real structures descend to @{term:def:scheme-as-lrs/schemes} (see [@stacks-0CCJ]).
 
-In general, the quotient of $V$ as an fppf sheaf over $\mathbb R$ by the descent relation has complex base change $V$, since $\mathbb C\otimes_{\mathbb R}\mathbb C\cong\mathbb C\times\mathbb C$ splits the descent cover. Thus the quotient is a real algebraic space [@stacks-04SK], but it need not be a scheme. For example, let $V$ be the affine line over $\mathbb C$ with doubled origin, glued along the two punctured affine lines. Exchange the two copies and conjugate coefficients. This is a real structure, but its descended algebraic space is not a scheme [@stacks-03FN]. Indeed, any invariant open containing one origin contains both; an open containing both is not separated over $\mathbb C$, as the two inclusions of $\operatorname{Spec}\mathbb C[t]_{(t)}$ agree on the generic point and differ at the closed point. Such an open cannot be affine. The invariant affine cover criterion therefore fails.
+In general, the quotient of $V$ as an fppf sheaf over $\mathbb R$ by the descent relation has complex @{term:def:base-scheme/base-change} $V$, since $\mathbb C\otimes_{\mathbb R}\mathbb C\cong\mathbb C\times\mathbb C$ splits the descent cover. Thus the quotient is a real algebraic space [@stacks-04SK], but it need not be a @{term:def:scheme-as-lrs/scheme}. For example, let $V$ be the affine line over $\mathbb C$ with doubled origin, glued along the two punctured affine lines. Exchange the two copies and conjugate coefficients. This is a real structure, but its descended algebraic space is not a @{term:def:scheme-as-lrs/scheme} (see [@stacks-03FN]). Indeed, any invariant open containing one origin contains both; an open containing both is not separated over $\mathbb C$, as the two inclusions of $\operatorname{Spec}\mathbb C[t]_{(t)}$ agree on the generic point and differ at the @{term:def:closed-subset/closed} point. Such an open cannot be affine. The invariant affine cover criterion therefore fails.
 
 In contrast, for $X_{\mathbb C}$ in @conv:calculus-complex-setting, the real locally ringed space recovered by coefficient invariants is $(X,\mathcal O_{X_{\mathbb C}}^{\tau_X})=(X,\mathcal O_X)$ (@prop:calculus-complexification-space).
 
-For an algebraic $\mathbb R$-scheme $Y$, let $p\colon Y_{\mathbb C}\to Y$ be the projection and $\tau_Y=\operatorname{id}_Y\times\sigma$. Galois descent gives an equivalence between quasi-coherent $\mathcal O_Y$-modules and quasi-coherent $\mathcal O_{Y_{\mathbb C}}$-modules $E$ with a real structure, namely an @{term:def:isomorphism-of-objects/isomorphism} $\eta\colon E\to\tau_Y^*E$ satisfying $(\tau_Y^*\eta)\circ\eta=\operatorname{id}_E$ under the canonical identification $(\tau_Y^*)^2E\cong E$ [@stacks-0CDR]. The corresponding semilinear operation sends sections over $U$ to sections over $\tau_Y^{-1}(U)$, with scalars transported by $\tau_Y^\#$. The descended module is the invariant subsheaf of $p_*E$; its inverse construction is pullback along $p$. In particular the fixed-section decomposition is a same-open formula on invariant opens, not an identification of the Zariski spaces of $Y$ and $Y_{\mathbb C}$.
+For an algebraic $\mathbb R$-scheme $Y$, let $p\colon Y_{\mathbb C}\to Y$ be the projection and $\tau_Y=\operatorname{id}_Y\times\sigma$. Galois descent gives an equivalence between quasi-coherent $\mathcal O_Y$-modules and quasi-coherent $\mathcal O_{Y_{\mathbb C}}$-modules $E$ with a real structure, namely an @{term:def:isomorphism-of-objects/isomorphism} $\eta\colon E\to\tau_Y^*E$ satisfying $(\tau_Y^*\eta)\circ\eta=\operatorname{id}_E$ under the [canonical]{.other-sense} identification $(\tau_Y^*)^2E\cong E$ [@stacks-0CDR]. The corresponding semilinear operation sends sections over $U$ to sections over $\tau_Y^{-1}(U)$, with scalars transported by $\tau_Y^\#$. The descended module is the invariant subsheaf of $p_*E$; its inverse construction is [pullback]{.other-sense} along $p$. In particular the fixed-section decomposition is a same-open formula on invariant opens, not an identification of the Zariski spaces of $Y$ and $Y_{\mathbb C}$.
 
 In the smooth setting of @conv:calculus-complex-setting the same cocycle condition on an arbitrary $\mathcal O_{X_{\mathbb C}}$-module identifies with the additive semilinear @{term:def:endomorphism-monoid/involution} on the common underlying space: $\tau_X^*E$ is identified with the sections of $E$ with scalar action $f.s:=\bar f.s$. The fixed-section decomposition gives the equivalence with $\mathcal O_X$-modules, by $E\mapsto\operatorname{Re}(E)$ and complexification as inverse. Indeed, the displayed decomposition and its inverse commute with restriction; for a real module the invariants of its complexification identify with the original module.
 
@@ -78,9 +78,9 @@ In this smooth setting, given an $\mathcal O_{X_{\mathbb C}}$-module $E$, set $F
 $$
 E\oplus\tau_X^*E\to\tau_X^*E\oplus\tau_X^*(\tau_X^*E)\cong\tau_X^*E\oplus E
 $$
-that swaps the two factors. This satisfies $(\tau_X^*\eta)\circ\eta=\operatorname{id}_F$, so we let $E_{\mathbb R}$ be the corresponding $\mathcal O_X$-module. The same exchange descent datum gives a quasi-coherent module on an algebraic real scheme $Y$ when $E$ is quasi-coherent on $Y_{\mathbb C}$.
+that swaps the two factors. This satisfies $(\tau_X^*\eta)\circ\eta=\operatorname{id}_F$, so we let $E_{\mathbb R}$ be the corresponding $\mathcal O_X$-module. The same exchange descent datum gives a quasi-coherent module on an algebraic real @{term:def:scheme-as-lrs/scheme} $Y$ when $E$ is quasi-coherent on $Y_{\mathbb C}$.
 
-For an algebraic real scheme $Y$, one has the natural bijection $Y(\mathbb R)\cong Y_{\mathbb C}(\mathbb C)^{\tau_Y}$, where the action on complex points is $x\mapsto\tau_Y\circ x\circ\sigma$. A real @{term:def:cells/morphism} from $\operatorname{Spec}\mathbb R$ base changes to a complex point satisfying the descent condition, and conversely @{term:def:cells/morphisms} descend uniquely by faithfully flat descent. The fixed locus of complex points is not the descended scheme.
+For an algebraic real @{term:def:scheme-as-lrs/scheme} $Y$, one has the natural bijection $Y(\mathbb R)\cong Y_{\mathbb C}(\mathbb C)^{\tau_Y}$, where the action on complex points is $x\mapsto\tau_Y\circ x\circ\sigma$. A real @{term:def:cells/morphism} from $\operatorname{Spec}\mathbb R$ @{term:def:base-scheme/base-changes} to a complex point satisfying the descent condition, and conversely @{term:def:cells/morphisms} descend uniquely by faithfully @{term:def:flat-morphism/flat} descent. The fixed locus of complex points is not the descended @{term:def:scheme-as-lrs/scheme}.
 :::
 
 ## The splitting into types {#sec-calculus-types}
@@ -202,7 +202,7 @@ The sections $v+i.J(v)=2\bar\eta(v)$, $v\in\mathcal T_X$, generate $\mathcal T^{
 $$
 [f.Z_1,g.Z_2]=fg.[Z_1,Z_2]+f\partial_{Z_1}(g).Z_2-g\partial_{Z_2}(f).Z_1,
 $$
-so $\mathcal T^{0,1}_{X_{\mathbb C}}$ is closed under the bracket if and only if it contains the brackets of these sections. Now
+so $\mathcal T^{0,1}_{X_{\mathbb C}}$ is [closed]{.other-sense} under the bracket if and only if it contains the brackets of these sections. Now
 $$
 [v+i.J(v),w+i.J(w)]=a+i.b,\qquad a:=[v,w]-[J(v),J(w)],\quad b:=[J(v),w]+[v,J(w)],
 $$
@@ -236,7 +236,7 @@ where $df\in\operatorname{Hom}_{\mathcal O_{X_1}}(\mathcal T_{X_1},f^*\mathcal T
 $$
 f^*J_2\in f^*\operatorname{End}_{\mathcal O_{X_2}}(\mathcal T_{X_2})\cong\operatorname{End}_{f^*\mathcal O_{X_2}}(f^*\mathcal T_{X_2})\cong\operatorname{End}_{\mathcal O_{X_1}}(f^*\mathcal T_{X_2})
 $$
-is the induced endomorphism under pullback, where we have used that $f^*\mathcal O_{X_2}:=f^{-1}\mathcal O_{X_2}\otimes_{f^{-1}\mathcal O_{X_2}}\mathcal O_{X_1}\cong\mathcal O_{X_1}$. If $J_1$ and $J_2$ are integrable (@def:calculus-integrable), a @{term:def:calculus-holomorphic-map/holomorphic-map} is simply a @{term:def:cells/morphism} of $\mathbb C$-schemes $(f,f^\#)\colon(X_{1,\mathbb C},\mathcal O^h_{X_{1,\mathbb C}})\to(X_{2,\mathbb C},\mathcal O^h_{X_{2,\mathbb C}})$.
+is the induced endomorphism under [pullback]{.other-sense}, where we have used that $f^*\mathcal O_{X_2}:=f^{-1}\mathcal O_{X_2}\otimes_{f^{-1}\mathcal O_{X_2}}\mathcal O_{X_1}\cong\mathcal O_{X_1}$. If $J_1$ and $J_2$ are integrable (@def:calculus-integrable), a @{term:def:calculus-holomorphic-map/holomorphic-map} is simply a @{term:def:cells/morphism} of $\mathbb C$-schemes $(f,f^\#)\colon(X_{1,\mathbb C},\mathcal O^h_{X_{1,\mathbb C}})\to(X_{2,\mathbb C},\mathcal O^h_{X_{2,\mathbb C}})$.
 :::
 
 ::: {.definition #def:calculus-holomorphic-function title="Holomorphic functions" defines="$\bar\partial_J$; j-holomorphic-function|$J$-holomorphic function; o-j-x-c|$\mathcal O^J_{X_{\mathbb C}}$; j-holomorphic|$J$-holomorphic; sheaf-of-j-holomorphic-holomorphic-functions-on-x|sheaf of $J$-holomorphic (holomorphic) functions on $X$"}

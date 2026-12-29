@@ -20,7 +20,7 @@ Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of 
 Valery Alexeev, Philip Engel, Alan Thompson. *Stable Pair compactification of moduli of K3 surfaces of Degree 2* (2023). [@AET23] [Source](../papers/AET23/1903.09742v3.pdf).
 
 - For degree-two K3 surfaces polarized by their ramification divisor, constructs the semifan coarsened from the Coxeter fan whose compactification normalizes KSBA moduli. Thm. 1.2.
-- Builds the stable boundary surfaces from involution pairs specified by elliptic or [maximal]{.other-sense} parabolic Coxeter subdiagrams. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
+- Builds the @{term:conv:stable-subgroup/stable} boundary surfaces from involution pairs specified by elliptic or [maximal]{.other-sense} parabolic Coxeter subdiagrams. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
 
 ## AN06 {#sec-coble-extracted-an06}
 
@@ -40,14 +40,14 @@ Michela Artebani, Alessandra Sarti. *Symmetries of Order four on K3 surfaces* (2
 
 Grigoriy Blekherman, Jonathan Hauenstein, John Christian Ottem, Kristian Ranestad, Bernd Sturmfels. *Algebraic boundaries of Hilbert’s SOS cones* (2012). [@BHO+12] [Source](<file:///home/dzack/Zotero/storage/ECK574NP/Blekherman%20et%20al.%20-%202011%20-%20Algebraic%20boundaries%20of%20Hilbert%27s%20SOS%20cones.pdf>).
 
-- Identifies the Zariski closure of the extreme nonnegative ternary sextics outside the sums-of-squares @{term:def:closed-cone/cone} with the Severi variety of rational plane sextics. Computes its dimension $17$ and degree $26\,312\,976$ in $\mathbf P^{27}$. Thm. 2.
-- Determines the unique nondiscriminant component of the algebraic boundary of each SOS @{term:def:closed-cone/cone} for ternary sextics and quaternary quartics. Their degrees are $83\,200$ and $38\,475$, respectively. Thm. 1.
+- Identifies the Zariski closure of the extreme nonnegative ternary sextics outside the sums-of-squares @{term:def:closed-cone/cone} with the Severi variety of rational plane sextics. Computes its dimension $17$ and [degree]{.other-sense} $26\,312\,976$ in $\mathbf P^{27}$. Thm. 2.
+- Determines the unique nondiscriminant component of the algebraic boundary of each SOS @{term:def:closed-cone/cone} for ternary sextics and quaternary quartics. Their [degrees]{.other-sense} are $83\,200$ and $38\,475$, respectively. Thm. 1.
 
 ## CD12 {#sec-coble-extracted-cd12}
 
 Serge Cantat, Igor Dolgachev. *Rational surfaces with a Large group of automorphisms* (2012). [@CD12] [Source](<file:///home/dzack/Zotero/storage/NHGMTEJQ/%5BCantat%202012%5D%20Rational%20surfaces%20with%20a%20large%20group%20of%20automorphisms.pdf>).
 
-- Relates contraction of a $(-1)$-curve on a Coble surface, in the paper's convention, to a Halphen surface of @{term:def:halphen-surface-index/index} two. Conversely, the blowup at a singular point of an irreducible nonmultiple @{term:def:base-scheme/fiber} gives a Coble surface. Prop. 3.1.
+- Relates contraction of a $(-1)$-curve on a Coble surface, in the paper's convention, to a Halphen surface of @{term:def:halphen-surface-index/index} two. Conversely, the blowup at a singular point of an @{term:def:irreducible-closed-subset/irreducible} nonmultiple @{term:def:base-scheme/fiber} gives a Coble surface. Prop. 3.1.
 - Characterizes the configurations of nine Cremona-special points by their Halphen pencils. §4, especially §4.3 on sets of nine points.
 
 ## CDL25 {#sec-coble-extracted-cdl25}
@@ -55,34 +55,34 @@ Serge Cantat, Igor Dolgachev. *Rational surfaces with a Large group of automorph
 François Cossec, Igor Dolgachev, Christian Liedtke. *Enriques Surfaces I* (2025). [@CDL25] [Source](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf>).
 
 - Defines @{term:def:terminal-coble-surface/terminal-coble-surfaces} of K3 type by their disjoint boundary curves $C_i^2=-4$ in $\lvert-2K_V\rvert$. Def. 5.4.3 and the paragraphs following it. Table 5.1 gives the invariant lattices by boundary count $n$, including both parities at $n=8$.
-- For the first @{term:def:lattice/lattice} $M_1$ of Table 5.1, constructs the open embedding of ample $M_1$-polarized K3 moduli into the $E_{10}(2)$-polarized locus, with @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} open in Coble moduli. Prop. 5.4.6.
+- For the first @{term:def:lattice/lattice} $M_1$ of Table 5.1, constructs the open embedding of @{term:def:ample-line-bundle} $M_1$-polarized K3 moduli into the $E_{10}(2)$-polarized locus, with @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} open in Coble moduli. Prop. 5.4.6.
 
 ## Cob19 {#sec-coble-extracted-cob19}
 
 Arthur B. Coble. *The Ten Nodes of the rational Sextic and of the Cayley Symmetroid* (1919). [@Cob19] [Source](<file:///home/dzack/Zotero/storage/854CRIX2/%5BCoble%201919%5D%20The%20Ten%20Nodes%20of%20the%20Rational%20Sextic%20and%20of%20the%20Cayley%20Symmetroid.pdf>).
 
 - Determines discriminant conditions on an ordered set of ten plane points capable of occurring as the nodes of a rational sextic. Part I, §2, “The Discriminant Conditions.”
-- Studies the transformations of the Cayley symmetroid induced by regular Cremona transformations. Part II, §§4–5, especially “The Transforms of the Symmetroid.”
+- Studies the transformations of the Cayley symmetroid induced by [regular]{.other-sense} Cremona transformations. Part II, §§4–5, especially “The Transforms of the Symmetroid.”
 
 ## Cob29 {#sec-coble-extracted-cob29}
 
 Arthur Coble. *Algebraic geometry and Theta functions* (1929). [@Cob29] [Source](<file:///home/dzack/Zotero/storage/C3NPGDPZ/%5BCoble%201929%5D%20Algebraic%20Geometry%20and%20Theta%20Functions.pdf>).
 
-- Counts the projectively distinct sextics obtained from a general ten-nodal rational plane sextic by Cremona transformations (§52, result (5)). For a Cayley symmetroid, projection from one node sends the other nine to the base points of a pencil of plane cubics (§53, cases (c)–(d)).
+- Counts the projectively distinct sextics obtained from a general ten-nodal rational plane sextic by Cremona transformations (§52, result (5)). For a Cayley symmetroid, projection from one node sends the other nine to the @{term:def:base-point-linear-system/base-points} of a pencil of plane cubics (§53, cases (c)–(d)).
 - Given two general space cubics and eight of their ten common bisecants, constructs the unique quartic Jacobian through the cubics and these lines. Shows that the parameter pairs of eight nodes determine a rational plane sextic up to projectivity. §55(a)–(b), following the web construction in §54.
 
 ## DK25 {#sec-coble-extracted-dk25}
 
 Igor Dolgachev, Shigeyuki Kondō. *Enriques Surfaces II* (2025). [@DK25] [Source](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf>).
 
-- Constructs the canonical double cover of a terminal Coble surface of K3 type and gives the plane-sextic and Halphen models. Props. 9.1.1, 9.1.3 and 9.1.4. Cor. 9.1.5 bounds the number of boundary components.
+- Constructs the [canonical]{.other-sense} double cover of a terminal Coble surface of K3 type and gives the plane-sextic and Halphen models. Props. 9.1.1, 9.1.3 and 9.1.4. Cor. 9.1.5 bounds the number of boundary components.
 - For an unnodal Coble surface $V$, proves that $\operatorname{Aut}(V)$ acts faithfully on the Coble–Mukai @{term:def:lattice/lattice} and its @{term:def:codomain-of-a-map/image} contains $W(E_{10})(2)$. Thm. 9.6.1.
 
 ## DM20 {#sec-coble-extracted-dm20}
 
 Igor Dolgachev, Dimitri Markushevich. *Lagrangian Tens of planes, Enriques surfaces and Holomorphic symplectic fourfolds* (2020). [@DM20] [Source](<file:///home/dzack/Zotero/storage/7F39RBI4/%5BDolgachev%202020%5D%20Lagrangian%20tens%20of%20planes%2C%20Enriques%20surfaces%20and%20holomorphic%20symplectic%20fourfolds.pdf>).
 
-- Tests ampleness of a Fano polarization via nondegeneracy of its canonical @{term:def:isotropic-subspace/isotropic} ten-sequence. Prop. 2.7. Thm. 2.8 constructs the ten half-fibers from a @{term:def:polarization/nondegenerate} supermarking.
+- Tests ampleness of a Fano @{term:def:numerical-polarization/polarization} via nondegeneracy of its [canonical]{.other-sense} @{term:def:isotropic-subspace/isotropic} ten-sequence. Prop. 2.7. Thm. 2.8 constructs the ten half-fibers from a @{term:def:polarization/nondegenerate} supermarking.
 - In §5, “Coble surfaces,” takes a plane model of a terminal Coble surface of K3 type and identifies the @{term:def:codomain-of-a-map/image} of its anti-bicanonical divisor as a sextic. The one-component case gives a blowup of ten points.
 
 ## Dol12 {#sec-coble-extracted-dol12}
@@ -96,7 +96,7 @@ Igor V. Dolgachev. *Classical algebraic geometry: A Modern View* (2012). [@Dol12
 
 Igor Dolgachev. *Salem numbers and Enriques surfaces* (2017). [@Dol17] [Source](<file:///home/dzack/Zotero/storage/7XDQ2H42/%5BDolgachev%202017%5D%20Salem%20numbers%20and%20Enriques%20surfaces.pdf>).
 
-- Computes dynamical degrees for products of double-plane @{term:def:endomorphism-monoid/involutions} on Enriques surfaces. §§2.2 and 3.1–3.2 specify the @{term:def:endomorphism-monoid/involutions} and the products used in the computations.
+- Computes dynamical [degrees]{.other-sense} for products of double-plane @{term:def:endomorphism-monoid/involutions} on Enriques surfaces. §§2.2 and 3.1–3.2 specify the @{term:def:endomorphism-monoid/involutions} and the products used in the computations.
 - Constructs Coble surfaces of Hessian type by specializing a Hessian quartic to acquire an additional singular point fixed by the @{term:def:endomorphism-monoid/involution}. §5.2 treats the Cayley cubic at $t=1/4$.
 
 ## DZ99 {#sec-coble-extracted-dz99}
@@ -110,8 +110,8 @@ I. Dolgachev, D. -Q. Zhang. *Coble Rational Surfaces* (1999). [@DZ99] [Source](<
 
 Marco Golla, Fabien Kütle. *Symplectic Isotopy of rational Cuspidal Sextics and Septics* (2020). [@GK20] [Source](<file:///home/dzack/Zotero/storage/3W2XQ532/Golla%20and%20K%C3%BCtle%20-%202020%20-%20Symplectic%20isotopy%20of%20rational%20cuspidal%20sextics%20and%20septics.pdf>).
 
-- Classifies symplectic rational cuspidal curves of degrees six and seven up to symplectic isotopy by their degree and equisingularity type, and proves each is isotopic to a complex curve. Thm. 1.1.
-- Reduces symplectic rational cuspidal curves of degree at most seven to a line by Cremona transformations. Prop. 1.2. Cor. 1.3 gives the diffeomorphism consequence for complements of equisingular complex curves.
+- Classifies symplectic rational cuspidal curves of @{term:def:degree-line-bundle-curve/degrees} six and seven up to symplectic isotopy by their @{term:def:degree-of-plane-pencil/degree} and equisingularity type, and proves each is isotopic to a complex curve. Thm. 1.1.
+- Reduces symplectic rational cuspidal curves of @{term:def:degree-line-bundle-curve/degree} at most seven to a line by Cremona transformations. Prop. 1.2. Cor. 1.3 gives the diffeomorphism consequence for complements of equisingular complex curves.
 
 ## Hor77 {#sec-coble-extracted-hor77}
 
@@ -146,14 +146,14 @@ V. V. Nikulin. *Integral symmetric Bilinear forms and some of Their applications
 Howard Nuer. *Unirationality of moduli spaces of special Cubic fourfolds and K3 surfaces* (2015). [@Nue15] [Source](<file:///home/dzack/Zotero/storage/SNZAVNUD/%5BNuer%202015%5D%20Unirationality%20of%20moduli%20spaces%20of%20special%20cubic%20fourfolds%20and%20K3%20surfaces.pdf>).
 
 - For admissible discriminants $12\le d\le38$, constructs plane blowup models for a rational surface on the general cubic in $\mathcal C_d$; Table 1 specifies the embedding systems. For $d=44$ obtains a Fano-embedded Enriques surface. Thm. 1.1.
-- Proves unirationality of the special cubic fourfold divisors $\mathcal C_d$ in the range $12\le d\le44$, $d\ne42$, for admissible $d$. Thm. 1.2. §5 treats the associated K3 moduli in degrees $14,26,38$.
+- Proves unirationality of the special cubic fourfold divisors $\mathcal C_d$ in the range $12\le d\le44$, $d\ne42$, for admissible $d$. Thm. 1.2. §5 treats the associated K3 moduli in @{term:def:numerical-polarization/degrees} $14,26,38$.
 
 ## Ols04 {#sec-coble-extracted-ols04}
 
 Martin C Olsson. *Semistable degenerations and Period spaces for polarized K3 surfaces* (2004). [@Ols04] [Source](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf>).
 
-- Represents the functor of semistable log structures by a log scheme with a finite-type monomorphism to the base. Thm. 2.5. Rem. 2.6 identifies nonemptiness over an algebraically closed field with $d$-semistability.
-- For a special log semistable @{term:def:cells/morphism} cohomologically flat in dimension zero in the sense of §4, the sheaf of @{term:def:isomorphism-of-objects/isomorphism} classes of log line bundles is an algebraic space. Def. 4.5 and Cor. 4.6.
+- Represents the functor of semistable log structures by a log @{term:def:scheme-as-lrs/scheme} with a finite-type monomorphism to the @{term:def:base-scheme/base}. Thm. 2.5. Rem. 2.6 identifies nonemptiness over an algebraically closed field with $d$-semistability.
+- For a special log semistable @{term:def:cells/morphism} cohomologically @{term:def:flat-morphism/flat} in dimension zero in the sense of §4, the sheaf of @{term:def:isomorphism-of-objects/isomorphism} classes of log line bundles is an algebraic space. Def. 4.5 and Cor. 4.6.
 
 ## PS71 {#sec-coble-extracted-ps71}
 
@@ -166,7 +166,7 @@ I. I. Piatetski-Shapiro, I. R. Shafarevich. *Torelli’s theorem for algebraic s
 
 Jayant Shah. *Projective degenerations of Enriques’ surfaces* (1981). [@Sha81a] [Source](<file:///home/dzack/Zotero/storage/8E98D4KS/%5BShah%201981%5D%20Projective%20degenerations%20of%20enriques%27%20surfaces.pdf>).
 
-- After projective modification of a degenerating involutive double cover with smooth Enriques generic quotient, obtains a double cover of $\Sigma_0$ or $\Sigma_2^0$ with insignificant limit singularities and lists the possible quotient surfaces. §3, Main Theorem.
+- After @{term:def:projective-variety/projective} modification of a degenerating involutive double cover with smooth Enriques generic quotient, obtains a double cover of $\Sigma_0$ or $\Sigma_2^0$ with insignificant limit singularities and lists the possible quotient surfaces. §3, Main Theorem.
 - Analyzes stability of the branch curve in each of the two double-cover presentations. §§5–6, divided according to the ruled surface carrying the branch divisor.
 
 ## Ste91 {#sec-coble-extracted-ste91}

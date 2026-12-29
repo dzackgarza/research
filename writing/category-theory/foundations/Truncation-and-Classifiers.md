@@ -99,7 +99,7 @@ Categories of algebras instead use operations and structure-preserving @{term:de
 ## Equations and coherence {#sec-filled-diagrams}
 
 An equation between terms is equality of two parallel @{term:def:cells/morphisms} obtained by composing the specified operations.
-In a 2-category, a weak version may instead include a chosen invertible 2-cell between the composites; its coherence laws are further equations between 2-cells.
+In a 2-category, a weak version may instead include a chosen @{term:def:equivalence-of-categories/invertible} 2-cell between the composites; its coherence laws are further equations between 2-cells.
 
 An operad $\mathcal O$ specifies operations, symmetric-group actions, units, and composition.
 An $\mathcal O$-algebra is defined by a @{term:def:cells/morphism} of operads $\mathcal O\to\Endo_{\mcc}(X)$.

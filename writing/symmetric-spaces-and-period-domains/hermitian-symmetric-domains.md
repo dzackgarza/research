@@ -14,7 +14,7 @@ Here $Q^n=\{[z]:\sum_{j=0}^{n+1}z_j^2=0\}$. The correspondence $[x+iy]\mapsto\la
 
 The Helgason labels are respectively AIII, DIII, CI, and BDI with a signature [index]{.other-sense} two. The exceptional [domains]{.other-sense} $V$ and $VI$ have labels EIII and EVII. Their explicit models use complexified octonionic constructions [@Viv14, §§3.5–3.6]. Low-rank coincidences are listed in [@Viv14, Table 7]; in particular $IV_2$ is a product of discs rather than an irreducible [domain]{.other-sense}.
 
-On each irreducible non-Euclidean @{term:def:form-axioms/symmetric} factor, the invariant complex structure compatible with its @{term:def:form-axioms/symmetric} metric has two choices, $J$ and $-J$. The corresponding Hermitian metrics have the same Riemannian part and conjugate complex structures. In a product, the sign can be chosen independently on each factor [@Viv14, Theorem 2.16 and Definition 2.15; @Hel01, §VIII.4].
+On each @{term:def:irreducible-closed-subset/irreducible} non-Euclidean @{term:def:form-axioms/symmetric} factor, the invariant complex structure compatible with its @{term:def:form-axioms/symmetric} metric has two choices, $J$ and $-J$. The corresponding Hermitian metrics have the same Riemannian part and conjugate complex structures. In a product, the sign can be chosen independently on each factor [@Viv14, Theorem 2.16 and Definition 2.15; @Hel01, §VIII.4].
 
 For $q=1$, $I_{p,1}$ is the unit ball in $\mathbb C^p$. For type IV, the real graph [domain]{.other-sense} in @rmk:hsd-positive-graphs is a real-analytic model of a component. Its real matrix entries are not the holomorphic Harish-Chandra coordinates $z$ in the table.
 :::
@@ -36,7 +36,7 @@ The split real orthogonal group $\operatorname O(g,g)$ does not give type $II_g$
 A @{term:def:hsd-tube-type} is $V+iC\subset V_{\mathbb C}$, where $V$ is a real vector space and $C\subset V$ is an open @{term:def:closed-cone/cone}. A bounded symmetric [domain]{.other-sense} is @{term:def:hsd-tube-type/of-tube-type} if it is biholomorphic to such a [domain]{.other-sense}.
 :::
 
-The irreducible tube types are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$, and $VI$ [@Viv14, Corollary 4.45]. The product $IV_2$ is also of tube type. In BDI this is the Hermitian case, where one signature [index]{.other-sense} is two.
+The @{term:def:irreducible-closed-subset/irreducible} tube types are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$, and $VI$ [@Viv14, Corollary 4.45]. The product $IV_2$ is also of tube type. In BDI this is the Hermitian case, where one signature [index]{.other-sense} is two.
 
 ## Siegel space and polarized tori {#sec-hsd-siegel}
 
@@ -88,18 +88,18 @@ Let $(\Lambda,\omega)$ be an integral unimodular symplectic @{term:def:lattice/l
 X_J&=(\Lambda_{\mathbb R},J)/\Lambda.
 \end{align*}
 
-The integral alternating form $\omega$, with $\omega(Ju,Jv)=\omega(u,v)$ and $\omega(u,Ju)>0$, is a Riemann form, so $X_J$ is projective [@Huy05, Corollary 5.3.5]. It defines a principal polarization: unimodularity makes the induced homomorphism $\Lambda\to\Lambda^\vee$ an @{term:def:isomorphism-of-objects/isomorphism}. Conversely, the marking $\Lambda\xrightarrow{\sim}H_1(X,\mathbb Z)$ of a principally polarized abelian variety is required to preserve its polarization pairing; pulling back its complex structure recovers $J$. These constructions are inverse, so $\mathfrak H_n$ parametrizes the marked @{term:def:isomorphism-of-objects/isomorphism} classes. The form $g_J$ is the associated positive symmetric form; the integral Riemann form is $\omega$. Forgetting the symplectic marking gives $\operatorname{Sp}(2n,\mathbb Z)\backslash\mathfrak H_n$ [@Kon20, Remark 5.7].
+The integral alternating form $\omega$, with $\omega(Ju,Jv)=\omega(u,v)$ and $\omega(u,Ju)>0$, is a Riemann form, so $X_J$ is @{term:def:projective-variety/projective} (see [@Huy05, Corollary 5.3.5]). It defines a principal @{term:def:polarized-integral-vhs/polarization}: unimodularity makes the induced homomorphism $\Lambda\to\Lambda^\vee$ an @{term:def:isomorphism-of-objects/isomorphism}. Conversely, the marking $\Lambda\xrightarrow{\sim}H_1(X,\mathbb Z)$ of a principally polarized abelian variety is required to preserve its @{term:def:polarized-integral-vhs/polarization} pairing; pulling back its complex structure recovers $J$. These constructions are inverse, so $\mathfrak H_n$ parametrizes the marked @{term:def:isomorphism-of-objects/isomorphism} classes. The form $g_J$ is the associated positive symmetric form; the integral Riemann form is $\omega$. Forgetting the symplectic marking gives $\operatorname{Sp}(2n,\mathbb Z)\backslash\mathfrak H_n$ [@Kon20, Remark 5.7].
 :::
 
 :::{.remark #rmk:hsd-polarization-types title="Period matrices for general polarization type"}
-For an ample line bundle $L$ on a complex torus $X=\mathbb C^n/\Lambda$, use Hermitian forms linear in the first argument, as in @rmk:hsd-siegel-complex-structures, and set $E_L=-\operatorname{Im}H_L$. Then $E_L(u,Ju)>0$. It has a @{term:def:based-module} $\lambda_1,\ldots,\lambda_n,\mu_1,\ldots,\mu_n$ in which its matrix is
+For an @{term:def:ample-line-bundle/ample-line-bundle} $L$ on a complex torus $X=\mathbb C^n/\Lambda$, use Hermitian forms linear in the first argument, as in @rmk:hsd-siegel-complex-structures, and set $E_L=-\operatorname{Im}H_L$. Then $E_L(u,Ju)>0$. It has a @{term:def:based-module} $\lambda_1,\ldots,\lambda_n,\mu_1,\ldots,\mu_n$ in which its matrix is
 
 \begin{align*}
 J_D&=\begin{pmatrix}0&D\\-D&0\end{pmatrix},&
 D&=\operatorname{diag}(d_1,\ldots,d_n),\qquad 0<d_1\mid\cdots\mid d_n.
 \end{align*}
 
-The tuple $(d_1,\ldots,d_n)$ is the polarization type. A @{term:def:based-module} $\omega_1,\ldots,\omega_n$ of $H^0(X,\Omega_X^1)$ gives the $n\times2n$ @{term:def:period-map} $\Pi_{ij}=\int_{\gamma_j}\omega_i$, where $\gamma_j$ are the homology cycles corresponding to the chosen @{term:def:based-module} of $\Lambda$. Normalizing the @{term:def:based-module} of forms gives
+The tuple $(d_1,\ldots,d_n)$ is the @{term:def:polarized-integral-vhs/polarization} type. A @{term:def:based-module} $\omega_1,\ldots,\omega_n$ of $H^0(X,\Omega_X^1)$ gives the $n\times2n$ @{term:def:period-map} $\Pi_{ij}=\int_{\gamma_j}\omega_i$, where $\gamma_j$ are the homology cycles corresponding to the chosen @{term:def:based-module} of $\Lambda$. Normalizing the @{term:def:based-module} of forms gives
 
 \begin{align*}
 \Pi&=(D,Z),&Z^{\mathsf t}&=Z,&\operatorname{Im}Z&>0.
@@ -108,7 +108,7 @@ The tuple $(d_1,\ldots,d_n)$ is the polarization type. A @{term:def:based-module
 Conversely $Z\in\mathfrak H_n$ gives $X_Z=\mathbb C^n/(D,Z)\mathbb Z^{2n}$ and the positive Hermitian form $H_Z(v,w)=v^{\mathsf t}(\operatorname{Im}Z)^{-1}\bar w$, whose negative imaginary part has matrix $J_D$ on the displayed @{term:def:lattice/lattice}. Thus $\mathfrak H_n$ parametrizes polarized complex tori of type $D$ with symplectic @{term:def:based-module}. The integral change-of-basis @{term:def:group/group} is $\Gamma_D=\{M\in\operatorname{GL}(2n,\mathbb Z):M^{\mathsf t}J_DM=J_D\}$; forgetting the @{term:def:based-module} gives $\Gamma_D\backslash\mathfrak H_n$ with its induced action. For $D=I_n$ this is the principal case of @rmk:hsd-ppav. Birkenhake–Lange use $E_L=\operatorname{Im}H_L$ and order the @{term:def:based-module} so the @{term:def:period-map} is $(Z,D)$; exchanging the two blocks and using $-\operatorname{Im}H_L$ gives the convention here [@BL04, §4.2 and §8.1, Propositions 8.1.1–8.1.3].
 :::
 
-For a polarization of type $(d_1,\ldots,d_n)$, the abelian variety has trivial canonical bundle. Kodaira vanishing and Riemann--Roch therefore give $h^0(X,L)=\chi(X,L)=c_1(L)^n/n!=d_1\cdots d_n$. Thus $L$ is principal exactly when $h^0(X,L)=1$; on an abelian surface, $L^2=2h^0(X,L)$ [@BL04, §3.6].
+For a @{term:def:polarized-integral-vhs/polarization} of type $(d_1,\ldots,d_n)$, the abelian variety has trivial canonical bundle. Kodaira vanishing and Riemann--Roch therefore give $h^0(X,L)=\chi(X,L)=c_1(L)^n/n!=d_1\cdots d_n$. Thus $L$ is principal exactly when $h^0(X,L)=1$; on an abelian surface, $L^2=2h^0(X,L)$ [@BL04, §3.6].
 
 :::{.remark #rmk:hsd-hodge-line title="The Hodge line and the tangent bundle"}
 Use the cohomological realization $W=H^1(X,\mathbb R)$ of a marked polarized torus, with its alternating polarization form $Q$. A point of $\mathfrak H_n$ is a weight-one Hodge decomposition
@@ -117,7 +117,7 @@ Use the cohomological realization $W=H^1(X,\mathbb R)$ of a marked polarized tor
 W_{\mathbb C}&=F\oplus\bar F,&F&=H^{1,0}(X),&Q_{\mathbb C}(F,F)&=0,&iQ_{\mathbb C}(v,\bar v)&>0\quad(v\in F\setminus0).
 \end{align*}
 
-Let $\mathcal F$ be the tautological rank-$n$ Hodge bundle and $\lambda=\det\mathcal F$ [@Huy05, §3.C, Definition 3.C.5 and Proposition 3.C.10]. The polarization identifies $W_{\mathbb C}/F\cong F^\vee$. A tangent vector to the Lagrangian Grassmannian is a map $F\to W_{\mathbb C}/F$ whose induced bilinear form is @{term:def:form-axioms/symmetric}. Consequently
+Let $\mathcal F$ be the tautological rank-$n$ Hodge bundle and $\lambda=\det\mathcal F$ [@Huy05, §3.C, Definition 3.C.5 and Proposition 3.C.10]. The @{term:def:polarized-integral-vhs/polarization} identifies $W_{\mathbb C}/F\cong F^\vee$. A tangent vector to the Lagrangian Grassmannian is a map $F\to W_{\mathbb C}/F$ whose induced bilinear form is @{term:def:form-axioms/symmetric}. Consequently
 
 \begin{align*}
 T_{\mathfrak H_n}&\cong\operatorname{Sym}^2\mathcal F^\vee,&
@@ -129,13 +129,13 @@ The determinant identity follows by diagonalizing a transition matrix of $\mathc
 
 ## The circle action and Shimura data {#sec-hsd-shimura-circle}
 
-For an irreducible Hermitian symmetric [domain]{.other-sense} $D$ and a point $o\in D$, let $H$ be its associated adjoint real algebraic @{term:def:group-object/group}, so that $H(\mathbb R)^+=\operatorname{Hol}(D)^+$. The symmetry at $o$ belongs to the compact @{term:def:group-orbit/stabilizer} $K_o$. More precisely, there is a homomorphism
+For an [irreducible]{.other-sense} Hermitian symmetric [domain]{.other-sense} $D$ and a point $o\in D$, let $H$ be its associated adjoint real algebraic @{term:def:group-object/group}, so that $H(\mathbb R)^+=\operatorname{Hol}(D)^+$. The symmetry at $o$ belongs to the compact @{term:def:group-orbit/stabilizer} $K_o$. More precisely, there is a homomorphism
 
 \begin{align*}
 u_o:U(1)&\longrightarrow H(\mathbb R),&u_o(z)(o)&=o,&(du_o(z))_o&=z\,\operatorname{id}_{T_oD}.
 \end{align*}
 
-The @{term:def:group-orbit/stabilizer} $K_o$ is the centralizer of $u_o(U(1))$ in $H(\mathbb R)^+$, and $D\cong H(\mathbb R)^+/K_o$. The pair $(H,u_o)$ describes the pointed [domain]{.other-sense}. Conjugating $u_o$ by $H(\mathbb R)^+$ moves the base point [@Mil05, Theorem 1.9].
+The @{term:def:group-orbit/stabilizer} $K_o$ is the centralizer of $u_o(U(1))$ in $H(\mathbb R)^+$, and $D\cong H(\mathbb R)^+/K_o$. The pair $(H,u_o)$ describes the pointed [domain]{.other-sense}. Conjugating $u_o$ by $H(\mathbb R)^+$ moves the @{term:def:base-point-linear-system/base-point} (see [@Mil05, Theorem 1.9]).
 
 To pass from this real pair to a Shimura datum, one requires a reductive @{term:def:group/group} over $\mathbb Q$ and a conjugacy class of homomorphisms from the Deligne torus $\mathbb S=\operatorname{Res}_{\mathbb C/\mathbb R}\mathbb G_m$ satisfying the Shimura axioms. The circle $U(1)$ is a real subgroup of $\mathbb S(\mathbb R)=\mathbb C^\times$. In Milne's normalization the restriction of the Shimura homomorphism acts on $T_oD$ by $z^2$, whereas $u_o(z)$ above acts by $z$. The rational @{term:def:group/group} and the remaining axioms are additional [arithmetic]{.other-sense} data [@Mil05, §§1.5–1.7 and 5].
 
@@ -147,7 +147,7 @@ A finite-dimensional real *Jordan algebra* is a commutative algebra $(J,\circ)$ 
 C_J&=\{x^2:x\in J\text{ invertible}\}\subset J,
 \end{align*}
 
-which is the component of the invertible elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a base point determines a Euclidean Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the irreducible Hermitian symmetric [domains]{.other-sense} of tube type [@Viv14, §4.3 and Corollary 4.45].
+which is the component of the [invertible]{.other-sense} elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a @{term:def:base-point-linear-system/base-point} determines a Euclidean Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the [irreducible]{.other-sense} Hermitian symmetric [domains]{.other-sense} of tube type [@Viv14, §4.3 and Corollary 4.45].
 
 | Euclidean Jordan algebra $J$ | @{term:def:closed-cone/initial-cone} $C_J$ | Tube-domain family |
 | --- | --- | --- |

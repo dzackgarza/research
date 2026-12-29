@@ -95,7 +95,7 @@ Hence the type of $\Sigma_I$ in @def:coxeter-system-type, and the type of the @{
 Let $D = \operatorname{diag}(\lvert r_i^2\rvert)_{i\in I}$, a diagonal matrix with positive entries.
 For $i\neq j$, $G[I,I]_{ij} = 2\cos(\pi/m_{ij}) = 2g_{ij}$ by @def:coxeter-gram-form and @def:coxeter-vinberg-diagram, so $r_i\cdot r_j = g_{ij}\sqrt{r_i^2r_j^2} = \tfrac12 G[I,I]_{ij}\sqrt{\lvert r_i^2\rvert\,\lvert r_j^2\rvert}$.
 For $i = j$, $r_i^2 = -\lvert r_i^2\rvert = \tfrac12 G[I,I]_{ii}\,\lvert r_i^2\rvert$, since $G[I,I]_{ii} = -2$ (@def:coxeter-gram-form).
-So $R_I = \tfrac12 D^{1/2}\, G[I,I]\, D^{1/2}$, a congruence by an invertible real matrix followed by a positive scalar.
+So $R_I = \tfrac12 D^{1/2}\, G[I,I]\, D^{1/2}$, a congruence by an [invertible]{.other-sense} real matrix followed by a positive scalar.
 Both preserve the @{term:def:signature} by @thm:sylvester, and both preserve the zero pattern of the off-diagonal entries, hence the connected components.
 Over $\QQ$, the form $R_I$ has an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} (@thm:orthogonal-decomposition), and a $\QQ$-orthogonal @{term:def:based-module} is an $\RR$-orthogonal @{term:def:based-module} of $R_I\otimes\RR$, so the @{term:def:signature} over $\QQ$ equals the @{term:def:signature} over $\RR$.
 :::

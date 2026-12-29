@@ -51,9 +51,9 @@ different @{term:def:lattice/lattice}. If $\mathbb Z[\alpha]\subseteq\mathcal O_
 the two trace determinants differ by the factor $m^2$, from the determinant
 rule for a change of @{term:def:lattice/lattice} @{term:def:based-module}.
 
-For cyclic extensions, degree, @{term:def:signature} and field discriminant therefore decide integral trace-lattice isometry.
+For cyclic extensions, @{term:def:degree-of-finite-morphism/degree}, @{term:def:signature} and field discriminant therefore decide integral trace-lattice isometry.
 
-In integral bases with Gram matrices $A$ and $B$, an isometry is an integral matrix $P$ with
+In integral @{term:def:based-module/bases} with Gram matrices $A$ and $B$, an isometry is an integral matrix $P$ with
 
 $$
 \det(P)\in\{-1,1\},\qquad P^{\mathsf T}BP=A.

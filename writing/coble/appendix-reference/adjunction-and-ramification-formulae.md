@@ -2,9 +2,9 @@
 
 ## Divisors and intersection numbers
 
-For a @{term:def:cells/morphism} $f:Y\to X$ and a Cartier divisor $D$ whose pullback is
+For a @{term:def:cells/morphism} $f:Y\to X$ and a Cartier divisor $D$ whose @{term:def:pullback-of-divisor/pullback} is
 defined, $f^*\OO_X(D)\cong\OO_Y(f^*D)$. If $f$ is a finite surjective
-@{term:def:cells/morphism} of @{term:def:smooth-projective-surface/smooth-projective-surfaces} of degree $d$, then
+@{term:def:cells/morphism} of @{term:def:smooth-projective-surface/smooth-projective-surfaces} of @{term:def:degree-of-finite-morphism/degree} $d$, then
 $$
 f_*f^*D=dD,\qquad (f^*D\cdot f^*E)_Y=d(D\cdot E)_X.
 $$
@@ -15,7 +15,7 @@ For a smooth curve $C\subset X$, $(D\cdot C)=\deg\OO_X(D)|_C$
 If distinct curves have local equations $a,b$ at an isolated intersection
 point $p$ on a smooth surface, their local intersection multiplicity is
 $\operatorname{length}(\OO_{X,p}/(a,b))$. It equals one precisely when
-$a,b$ form a regular system of parameters, which means the curves are
+$a,b$ form a [regular]{.other-sense} system of parameters, which means the curves are
 smooth and transverse at $p$ [@Bea96, Chapter I].
 
 For a rank-$r$ vector bundle $E$ on a @{term:def:smooth-projective-surface},
@@ -42,7 +42,7 @@ $q(X)$; the @{term:def:codomain-of-a-map/image} of integral cohomology is a full
 
 ::: {.proposition #prop:canonical-class-of-blowup title="Canonical class of a blowup"}
 
-Let $X$ be a nonsingular variety, let $V\iscontainedin X$ be a nonsingular @{term:def:closed-subvariety/subvariety} of codimension $r\geq 2$, let $f\colon Y = \Bl_V X\to X$ be the blowup of $X$ along $V$, and let $E = f^{-1}(V)$.
+Let $X$ be a @{term:def:regular-scheme/nonsingular} variety, let $V\iscontainedin X$ be a @{term:def:regular-scheme/nonsingular} @{term:def:closed-subvariety/subvariety} of codimension $r\geq 2$, let $f\colon Y = \Bl_V X\to X$ be the blowup of $X$ along $V$, and let $E = f^{-1}(V)$.
 Then
 $$
 K_Y = f^* K_X + (r - 1)E
@@ -53,12 +53,12 @@ If $X$ is a @{term:def:smooth-projective-surface/nonsingular-projective-surface}
 
 ::: {.proof}
 
-Work locally in smooth coordinates $x_1,\ldots,x_n$ with $V$ defined by $x_1=\cdots=x_r=0$. On the blowup chart $x_i=x_1t_i$ for $2\le i\le r$, the pullback of $dx_1\wedge\cdots\wedge dx_n$ is $x_1^{r-1}\,dx_1\wedge dt_2\wedge\cdots\wedge dt_r\wedge dx_{r+1}\wedge\cdots\wedge dx_n$. The charts with the other distinguished coordinates give the same order $r-1$ along $E$; off $E$ the blowup is an @{term:def:isomorphism-of-objects/isomorphism}. Thus the relative canonical divisor is $(r-1)E$. For a surface blown up at a point, $E\simeq\mathbf P^1$, its normal bundle is $\mathcal O_{\mathbf P^1}(-1)$ from the blowup charts, and the restriction of any pulled-back line bundle to $E$ is trivial. Consequently $E^2=-1$ and $f^*K_X\cdot E=0$, giving $(f^*K_X+E)^2=K_X^2-1$.
+Work locally in smooth coordinates $x_1,\ldots,x_n$ with $V$ defined by $x_1=\cdots=x_r=0$. On the blowup chart $x_i=x_1t_i$ for $2\le i\le r$, the @{term:def:pullback-of-divisor/pullback} of $dx_1\wedge\cdots\wedge dx_n$ is $x_1^{r-1}\,dx_1\wedge dt_2\wedge\cdots\wedge dt_r\wedge dx_{r+1}\wedge\cdots\wedge dx_n$. The charts with the other distinguished coordinates give the same order $r-1$ along $E$; off $E$ the blowup is an @{term:def:isomorphism-of-objects/isomorphism}. Thus the relative canonical divisor is $(r-1)E$. For a surface blown up at a point, $E\simeq\mathbf P^1$, its normal bundle is $\mathcal O_{\mathbf P^1}(-1)$ from the blowup charts, and the restriction of any pulled-back line bundle to $E$ is trivial. Consequently $E^2=-1$ and $f^*K_X\cdot E=0$, giving $(f^*K_X+E)^2=K_X^2-1$.
 :::
 
 ::: {.proposition #prop:ramification-formula-curves title="Canonical divisors under a finite separable morphism of curves"}
 
-Let $k$ be an @{term:def:algebraically-closed-field}, and let $f\colon Y\to X$ be a finite separable @{term:def:cells/morphism} of complete nonsingular curves over $k$.
+Let $k$ be an @{term:def:algebraically-closed-field}, and let $f\colon Y\to X$ be a finite separable @{term:def:cells/morphism} of complete @{term:def:regular-scheme/nonsingular} curves over $k$.
 The ramification divisor of $f$ is
 $$
 R \definedas \Sum_{p\in Y} \mathrm{len}\qty{\Omega_{Y/X, p}}\, p

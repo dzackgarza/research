@@ -44,11 +44,11 @@ For parallel functors $F,G\colon C\to D$, a @{term:def:functor-comparison/compar
 :::
 
 ::: {.proposition #prop:pointwise-natural-isomorphism title="Invertible comparisons"}
-A natural transformation of [ordinary]{.other-sense} categories is invertible if and only if every component is an @{term:def:isomorphism-of-objects/isomorphism}.
+A natural transformation of [ordinary]{.other-sense} categories is @{term:def:equivalence-of-categories/invertible} if and only if every component is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
-If the transformation has an inverse, evaluation at each object gives an inverse for the component. Conversely, if each $\eta_X$ is invertible, the naturality equation $G(f)\eta_X=\eta_YF(f)$ implies $F(f)\eta_X^{-1}=\eta_Y^{-1}G(f)$. The componentwise inverses therefore define an inverse natural transformation.
+If the transformation has an inverse, evaluation at each object gives an inverse for the component. Conversely, if each $\eta_X$ is @{term:def:equivalence-of-categories/invertible}, the naturality equation $G(f)\eta_X=\eta_YF(f)$ implies $F(f)\eta_X^{-1}=\eta_Y^{-1}G(f)$. The componentwise inverses therefore define an inverse natural transformation.
 :::
 
 ::: {.example #ex:ring-forgetful-functors title="Distinct functors from rings to monoids"}

@@ -15,9 +15,9 @@ With the natural descent linearization, there is a class $L\in\Pic(\wV)$ such th
 ::: {.proposition #prop:quasipolarization title="degree-$2$ quasipolarization"}
 The class $L$ satisfies $L^2=2$ and $L\cdot C=0$.
 
-Hence $L$ is not ample on $\wV$.
-On a general one-node member it is nef and big and its only null curve is $C$.
-After contracting the full $L$-null configuration, its descent is ample.
+Hence $L$ is not @{term:def:ample-line-bundle} on $\wV$.
+On a general one-node member it is @{term:def:nef-cone/nef} and big and its only null curve is $C$.
+After contracting the full $L$-null configuration, its descent is @{term:def:ample-line-bundle}.
 :::
 
 ::: {.proof}
@@ -29,7 +29,7 @@ $$
 $$
 Thus $L^2=2$, while $L\cdot C=0$ excludes ampleness.
 
-The class $H$ is nef because it is pulled back from $\mathcal O_Y(1,1)$, and nefness descends through the finite surjection $\psi$. Hence $L$ is nef; its positive square makes it big. On a general one-node member, the @{term:def:cells/morphism} $\wX\to Y$ contracts only $E$, so the only $L$-null curve is $C$. The descent of $L$ to its contraction has positive square and positive degree on every curve, hence is ample by Nakai--Moishezon.
+The class $H$ is @{term:def:nef-cone/nef} because it is pulled back from $\mathcal O_Y(1,1)$, and nefness descends through the finite surjection $\psi$. Hence $L$ is @{term:def:nef-cone/nef}; its positive square makes it big. On a general one-node member, the @{term:def:cells/morphism} $\wX\to Y$ contracts only $E$, so the only $L$-null curve is $C$. The descent of $L$ to its contraction has positive square and positive @{term:def:degree-line-bundle-curve/degree} on every curve, hence is @{term:def:ample-line-bundle} by Nakai--Moishezon.
 :::
 
 At intersections with other Heegner divisors, additional curves can become $L$-trivial.
@@ -101,7 +101,7 @@ Riemann--Hurwitz gives $\psi^*K_{\wV}\sim-E$, so
 $$
 \psi^*(2L+K_{\wV})\sim2H-E\sim\wR=\psi^*R_{\wV}.
 $$
-Pullback on $\Pic(\wV)$ is injective: its @{term:def:kernel-cokernel} is killed by the degree-two @{term:not:lattice-basic-invariants}, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion [free]{.other-sense}. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
+@{term:def:pullback-of-divisor/initial-pullback} on $\Pic(\wV)$ is injective: its @{term:def:kernel-cokernel} is killed by the degree-two @{term:not:lattice-basic-invariants}, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion [free]{.other-sense}. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
 
 Using $H^2=4$, $H\cdot E=0$, $E^2=-2$ and $C\sim-2K_{\wV}$ gives
 $$
@@ -134,7 +134,7 @@ K_{\wV}
  =\mu^*K_{V^\sharp}-\frac12C.
 $$
 
-Consequently $2K_{V^\sharp}\sim0$, with exact global canonical @{term:def:index} two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a terminal Coble surface whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different canonical class relation.
+Consequently $2K_{V^\sharp}\sim0$, with exact global [canonical]{.other-sense} @{term:def:index} two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a terminal Coble surface whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different canonical class relation.
 
 Let $R^\sharp=\mu_*R_{\wV}$.
 Then
@@ -159,10 +159,10 @@ $$
 0<\epsilon\ll1,
 $$
 
-where $V^\sharp$ is the singular canonical contraction and $R^\sharp$ is the divisorial ramification of the descended del Pezzo @{term:def:endomorphism-monoid/involution}.
+where $V^\sharp$ is the singular [canonical]{.other-sense} contraction and $R^\sharp$ is the divisorial ramification of the descended del Pezzo @{term:def:endomorphism-monoid/involution}.
 :::
 
-The log-crepant pullback is
+The log-crepant @{term:def:pullback-of-divisor/pullback} is
 
 $$
 \mu^*(K_{V^\sharp}+\epsilon R^\sharp)
@@ -173,4 +173,4 @@ $$
 
 For a general member, $C+R_{\wV}$ is simple normal crossing and the coefficients are less than one when $0<\epsilon<1$.
 Thus the resolved pair is klt, and so is the singular pair.
-If the descent of $L$ is ample, then $K_{V^\sharp}+\epsilon R^\sharp$ is ample.
+If the descent of $L$ is @{term:def:ample-line-bundle}, then $K_{V^\sharp}+\epsilon R^\sharp$ is @{term:def:ample-line-bundle}.

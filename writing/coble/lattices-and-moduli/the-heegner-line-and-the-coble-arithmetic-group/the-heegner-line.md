@@ -76,7 +76,7 @@ The double coset set controlling the split of the full $\Orth(\ten)$-orbit by th
 ::: {.question #qst:coble_root_orbit_uniqueness title="Are the $(-2)$ vectors of $\ten$ with Coble complement one $\gent$-orbit?"}
 
 A Coble root is a $(-2)$ vector $\alpha\in\ten$ with $\alpha^{\perp\ten}\cong T_\Co$, and $\delta$ is one, with $\delta^{\perp\ten} = T_\Co$ itself (@lem:coble-heegner-vector).
-The question is whether the Coble roots are one @{term:def:group-orbit/orbit} under $\gent$, the @{term:def:group/group} of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the discriminant representation (@def:discriminant-rep) and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7] define it as the @{term:def:codomain-of-a-map/image} of the isometries of the K3 @{term:def:lattice/lattice} that commute with the Enriques involution and fix the degree-$2$ polarization.
+The question is whether the Coble roots are one @{term:def:group-orbit/orbit} under $\gent$, the @{term:def:group/group} of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the discriminant representation (@def:discriminant-rep) and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7] define it as the @{term:def:codomain-of-a-map/image} of the isometries of the K3 @{term:def:lattice/lattice} that commute with the Enriques involution and fix the degree-$2$ @{term:def:numerical-polarization/polarization}.
 Sterk writes this @{term:def:group/group} $\Gamma$, and it is $\gent$ and not $\Orth(\ten)$ by @prop:sterk-group-identification(1); the full @{term:def:group/group} contains it with @{term:def:index} $2^7\cdot17\cdot31 = 67\,456$ (@prop:gamma-en-two-index).
 That difference is the whole content of the question, since a single $\Orth(\ten)$-orbit can split into several $\gent$-orbits, so the single $\Orth(\ten)$-orbit of $(-2)$ vectors [@Nam85, Thm. 2.13] is not an answer.
 
@@ -151,7 +151,7 @@ $$
 \operatorname{im}\qty{\operatorname{Stab}_{\gent}(\ZZ\delta)\to\Orth(T_\Co)}
 =R_{\gent}.
 $$
-The @{term:def:group/group} $R_{\gent}$ is not contained in $\Orth^+(T_\Co)$, and $R_{\gent}^{+}$ is not the stable @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$.
+The @{term:def:group/group} $R_{\gent}$ is not contained in $\Orth^+(T_\Co)$, and $R_{\gent}^{+}$ is not the @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$.
 :::
 
 ::: {.proof}
@@ -162,7 +162,7 @@ The @{term:def:reflection-in-a-vector/reflection} $s_\zeta$ in the square-two ve
 $$
 s_r(r'/2)-r'/2=-r/2\notin T_\Co.
 $$
-Its discriminant action is nontrivial, so it is outside the stable @{term:def:group/group}. These are the @{term:def:reflection-in-a-vector/reflection} criteria of @prop:gamma-co-reflective-set.
+Its discriminant action is nontrivial, so it is outside the @{term:conv:stable-subgroup/stable} @{term:def:group/group}. These are the @{term:def:reflection-in-a-vector/reflection} criteria of @prop:gamma-co-reflective-set.
 :::
 
 The universal degree-two monodromy is
@@ -196,12 +196,12 @@ Equivalently, the @{term:def:codomain-of-a-map/image} of $\gent$ in $\Orth(q_{\t
 
 By definition $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the isometries of $\lkt$ that commute with $\Ien$ and fix $h$ [@AEGS25 Def. 2.6].
 An isometry of $\lkt$ commuting with $\Ien$ is the same as a pair $(g_S, g_T)\in\Orth(\sen)\times\Orth(\ten)$ preserving the two eigenlattices, and by Nikulin's gluing theorem (@thm:nikulin-gluing) such a pair extends over the overlattice $\lkt$ of $\sen\oplus \ten$ exactly when it @{term:def:group-orbit/preserves} the graph of $\gamma$, that is when $\bar g_T\circ\gamma = \gamma\circ\bar g_S$.
-The polarization $h$ lies in $\sen$, so the condition $g(h) = h$ on $\lkt$ is the condition $g_S(h) = h$.
+The @{term:def:numerical-polarization/polarization} $h$ lies in $\sen$, so the condition $g(h) = h$ on $\lkt$ is the condition $g_S(h) = h$.
 :::
 
 ::: {.question #qst:enriques-polarization-ambient-lattice title="Can a polarization be absorbed into a change of ambient lattice?"}
 
-Let $\iota$ be an Enriques involution on the K3 @{term:def:lattice/lattice} $\Lambda$, and $h$ the @{term:def:saturation/primitive} invariant class of square four pulled back from a numerical polarization of degree two. Replace $\Lambda$ by $K=h^\perp$ *before* taking the centralizer of $\iota$. What happens to the @{term:def:period-map/period} @{term:def:lattice/lattice}, and what happens to the @{term:def:group/group} acting on it?
+Let $\iota$ be an Enriques involution on the K3 @{term:def:lattice/lattice} $\Lambda$, and $h$ the @{term:def:saturation/primitive} invariant class of square four pulled back from a numerical polarization of @{term:def:numerical-polarization/degree} two. Replace $\Lambda$ by $K=h^\perp$ *before* taking the centralizer of $\iota$. What happens to the @{term:def:period-map/period} @{term:def:lattice/lattice}, and what happens to the @{term:def:group/group} acting on it?
 
 The anti-invariant @{term:def:lattice/lattice} $T=\ker(1+\iota)$ is unchanged, @{term:def:even-lattice/even} integrally. For $x\in T$, the identity $(x,h)=(\iota x,\iota h)=-(x,h)$ gives $x\in K$. For the @{term:def:group/groups}, restriction gives
 $$
@@ -215,7 +215,7 @@ Do the two @{term:def:group/groups} have the same @{term:def:codomain-of-a-map/i
 
 ::: {.proposition #prop:polarization-stabilizer-enriques title="The integral stabilizer of the degree-$2$ polarization"}
 
-Write $\sen = C(2)$ with $C = U\oplus E_8$ @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$, and let $h\in \sen$ be the polarization (@def:numerical-polarization) vector of the discriminant description of $\gent$ (@prop:gamma-en-two-gluing), so that $h = u_0 + w_0$ for a @{term:def:based-module} $u_0, w_0$ of the $U$ summand of $C$ with $u_0\cdot w_0 = 1$.
+Write $\sen = C(2)$ with $C = U\oplus E_8$ @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$, and let $h\in \sen$ be the @{term:def:numerical-polarization/polarization} vector of the discriminant description of $\gent$ (@prop:gamma-en-two-gluing), so that $h = u_0 + w_0$ for a @{term:def:based-module} $u_0, w_0$ of the $U$ summand of $C$ with $u_0\cdot w_0 = 1$.
 After identifying $\Orth(\sen)=\Orth(C)$, restriction to $h^{\perp C}$ gives an @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \Stab_{\Orth(\sen)}(h)
@@ -277,7 +277,7 @@ With the notation of @prop:polarization-stabilizer-enriques and @lem:coble-heegn
    [\,1,\ 2,\ 120,\ 135,\ 270\,]
    ;$$
 
-3. let $c\in A_{T_\Co}$ be the class of the transported polarization, the @{term:def:codomain-of-a-map/image} of the class $[h/2]\in A_{\sen}$ under $\gamma$; the finite @{term:def:group-orbit/stabilizer} $H\definedas\Stab_{\Orth(q_{T_\Co})}(c)$ has order $94\,755\,225\,600$, contains $G_\Co$ with @{term:def:index} $136$, and acts on the same $528$ @{term:def:descent-class/isotropic-classes} with @{term:def:group-orbit/orbit} lengths $[\,1,\ 255,\ 272\,]$.
+3. let $c\in A_{T_\Co}$ be the class of the transported @{term:def:numerical-polarization/polarization}, the @{term:def:codomain-of-a-map/image} of the class $[h/2]\in A_{\sen}$ under $\gamma$; the finite @{term:def:group-orbit/stabilizer} $H\definedas\Stab_{\Orth(q_{T_\Co})}(c)$ has order $94\,755\,225\,600$, contains $G_\Co$ with @{term:def:index} $136$, and acts on the same $528$ @{term:def:descent-class/isotropic-classes} with @{term:def:group-orbit/orbit} lengths $[\,1,\ 255,\ 272\,]$.
 :::
 
 ::: {.proof}
@@ -294,8 +294,8 @@ So the @{term:def:codomain-of-a-map/images} of these isometries generate $G$, an
 Each of these isometries @{term:def:group-orbit/preserves} the splitting $A_{\sen} = A_{U(2)}\perp A_{E_8(2)}$, so $G\leq P\definedas\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$; by @prop:gamma-cong-eq-heegner(1), $\abs{P} = \abs{W(E_8)} = \abs{G}$, hence $G = P$.
 
 (2) By the proof of @prop:gamma-cong-eq-heegner(1), $q_{U(2)}$ takes the values $0, 0, 1$ on the nonzero classes $[u_0/2]$, $[w_0/2]$, $[h/2]$, and $\Orth(q_{U(2)})$ has the @{term:def:group-orbit/orbits} $\theset{0}$, $\theset{[h/2]}$ and $\theset{[u_0/2], [w_0/2]}$.
-By the proof of @prop:coble-q-fibers, $q_{E_8(2)}$ is a @{term:def:polarization/nondegenerate} quadratic form of plus type on the $8$-dimensional $\bF_2$-space $E_8/2E_8$ with $136$ zeros, so it has $135$ nonzero singular vectors and $256 - 136 = 120$ nonsingular vectors.
-Witt's extension theorem, applied as in the proof of @thm:coble-isotropic-class-orbits, makes $\Orth(q_{E_8(2)})$ transitive on each of these two sets; its @{term:def:group-orbit/orbits} are $\theset{0}$, the $135$ nonzero singular vectors and the $120$ nonsingular vectors.
+By the proof of @prop:coble-q-fibers, $q_{E_8(2)}$ is a @{term:def:polarization/nondegenerate} quadratic form of plus type on the $8$-dimensional $\bF_2$-space $E_8/2E_8$ with $136$ zeros, so it has $135$ nonzero singular vectors and $256 - 136 = 120$ [nonsingular]{.other-sense} vectors.
+Witt's extension theorem, applied as in the proof of @thm:coble-isotropic-class-orbits, makes $\Orth(q_{E_8(2)})$ transitive on each of these two sets; its @{term:def:group-orbit/orbits} are $\theset{0}$, the $135$ nonzero singular vectors and the $120$ [nonsingular]{.other-sense} vectors.
 The @{term:def:group-orbit/orbits} of the product $P$ on $A_{U(2)}\perp A_{E_8(2)}$ are the products of these @{term:def:group-orbit/orbits}, and a class $(a,y)$ is @{term:def:isotropic-subspace/isotropic} exactly when $q_{U(2)}(a) = q_{E_8(2)}(y)$.
 The @{term:def:isotropic-subspace/isotropic} @{term:def:group-orbit/orbits} are therefore
 
@@ -303,7 +303,7 @@ The @{term:def:isotropic-subspace/isotropic} @{term:def:group-orbit/orbits} are 
 | --- | --- | --- |
 | $0$ | $0$ | $1$ |
 | $[u_0/2]$ or $[w_0/2]$ | $0$ | $2$ |
-| $[h/2]$ | nonsingular | $120$ |
+| $[h/2]$ | [nonsingular]{.other-sense} | $120$ |
 | $0$ | nonzero singular | $135$ |
 | $[u_0/2]$ or $[w_0/2]$ | nonzero singular | $2\cdot 135 = 270$ |
 

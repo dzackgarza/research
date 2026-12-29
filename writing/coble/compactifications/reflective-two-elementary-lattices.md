@@ -254,7 +254,7 @@ In @not:reflective-fundamental-polytope:
 ::: {.proof}
 
 (1) The @{term:def:group/group} $\Orth^+(S)$ is a discrete @{term:def:group/group} of motions of $\HH^{r-1}_S$ with a @{term:def:fundamental-domain} of finite volume [@Vin85, Introduction, no. 6].
-The set of @{term:def:reflection-in-a-vector/reflections} in roots of $S$ is stable under conjugation by $\Orth^+(S)$, since $g s_\alpha g^{-1} = s_{g\alpha}$ and $g\alpha$ is a root.
+The set of @{term:def:reflection-in-a-vector/reflections} in roots of $S$ is [stable]{.other-sense} under conjugation by $\Orth^+(S)$, since $g s_\alpha g^{-1} = s_{g\alpha}$ and $g\alpha$ is a root.
 So $\Orth^+(S) = W_r(S)\rtimes\Sym(P_r)$, and $P_r$ has finite volume because $W_r(S)$ has finite @{term:def:index} in $\Orth^+(S)$ [@Vin83, §1.1].
 
 (2) An element $h\in\Sym(P_r)$ permutes the @{term:not:coxeter-polytope-faces/walls} of $P_r$, say $h(H_s) = H_{\bar h(s)}$.
@@ -330,7 +330,7 @@ So $\eta\in K$, and it is the only vector of the @{term:def:group-orbit/orbit} i
 
 The point $[\eta]$ lies in $\overline{P_r}\intersect\del\HH^{r-1}_S$.
 By @prop:reflective-semidirect(1) and @thm:coxeter-polytope-volume(1), $\overline{P_r}$ is the convex hull of its finitely many [ordinary]{.other-sense} and ideal vertices.
-In an affine chart $\overline{\HH^{r-1}_S}$ is a closed ellipsoid, which is strictly convex, so a point of $\del\HH^{r-1}_S$ in this convex hull is one of the vertices; hence $[\eta]$ is an ideal vertex.
+In an affine chart $\overline{\HH^{r-1}_S}$ is a @{term:def:closed-subset/closed} ellipsoid, which is strictly convex, so a point of $\del\HH^{r-1}_S$ in this convex hull is one of the vertices; hence $[\eta]$ is an ideal vertex.
 By @prop:maximal-parabolic-ideal-vertices, sending an ideal vertex to its set of @{term:not:coxeter-polytope-faces/walls} is a bijection onto the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams}, and each ideal vertex is $[\eta]$ for a unique $\eta\in\mathcal I$, which lies in $K$.
 Composing with $\mathcal I/W_r(S)\to K\intersect\mathcal I$ gives the bijection of (1).
 
@@ -472,9 +472,9 @@ For $n=7$, $n=8$ with $\delta=1$, and $n=9$, the generic invariant/Picard @{term
 
 The cusp @{term:def:lattice/lattice} is a different object. Put $N=M^{\perp\lkt}$ and, for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $\eta\in N$, put $K_\eta=\eta^{\perp N}/\ZZ\eta$. By @prop:coble-table-cusp-boundary-lattices the actual cusp @{term:def:lattice/lattices} are $(3,3,1)$; $(2,2,1)$ and $(2,2,0)$; and $\langle2\rangle$, respectively. They are reflective, with finite Coxeter data; $\langle2\rangle$ is rootless and its positive ray gives the cusp fan. Non-reflectivity of $M$ does not imply non-reflectivity of $K_\eta$ or refute a compactification theorem for the @{term:def:hsd-period-domain/period} space.
 
-For each of these three families, fix the actual family functor, the polarization or added structure, and the relative stable divisor. Construct its stable-pair compactification, prove the required recognizability and semitoroidal comparison, and determine its compatible semifans at every actual cusp, under the actual parabolic @{term:def:codomain-of-a-map/images}. Decide by proof whether each is described by a generalized Coxeter construction or a folding of specified ambient diagrams. The @{term:def:hsd-arithmetic-subgroup/arithmetic} chamber alone does not specify the stable divisor or its relevance marking.
+For each of these three families, fix the actual family functor, the @{term:def:numerical-polarization/polarization} or added structure, and the relative @{term:def:ksba-compactification/stable} divisor. Construct its stable-pair compactification, prove the required recognizability and semitoroidal comparison, and determine its compatible semifans at every actual cusp, under the actual parabolic @{term:def:codomain-of-a-map/images}. Decide by proof whether each is described by a generalized Coxeter construction or a folding of specified ambient diagrams. The @{term:def:hsd-arithmetic-subgroup/arithmetic} chamber alone does not specify the @{term:def:ksba-compactification/stable} divisor or its relevance marking.
 
-The raw fixed rational-curve divisor does not satisfy the positive-genus hypothesis of [@AE22, Theorem 9.10, printed p. 56]; its positivity obstruction is @thm:coble-n-recognizable-verdict. This does not disprove the target for another specified stable divisor.
+The raw fixed rational-curve divisor does not satisfy the positive-genus hypothesis of [@AE22, Theorem 9.10, printed p. 56]; its positivity obstruction is @thm:coble-n-recognizable-verdict. This does not disprove the target for another specified @{term:def:ksba-compactification/stable} divisor.
 :::
 
 ## Reflection groups and automorphisms of the K3 cover
@@ -491,7 +491,7 @@ This is [@Ale22, proof of Lem. 4.1].
 
 ::: {.theorem #thm:k3-automorphism-sequence title="The automorphism group of a two-elementary K3 surface"}
 
-Let $S\neq\EnriquesInvariants$ be an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention} admitting a @{term:def:primitive-embedding/primitive-embedding} into $\lkt$, let $X$ be a K3 surface with $S_X = S$, let $\iota$ be the canonical nonsymplectic @{term:def:endomorphism-monoid/involution} of $X$, let $Y = X/\iota$ with branch divisor $B$, and let $\Aut'(Y, B)$ be the subgroup of automorphisms of the pair $(Y, B)$ acting trivially on $\Pic Y$.
+Let $S\neq\EnriquesInvariants$ be an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention} admitting a @{term:def:primitive-embedding/primitive-embedding} into $\lkt$, let $X$ be a K3 surface with $S_X = S$, let $\iota$ be the [canonical]{.other-sense} nonsymplectic @{term:def:endomorphism-monoid/involution} of $X$, let $Y = X/\iota$ with branch divisor $B$, and let $\Aut'(Y, B)$ be the subgroup of automorphisms of the pair $(Y, B)$ acting trivially on $\Pic Y$.
 Then there is an @{term:def:exact-complex/exact} sequence
 $$
 0 \to \generators{\iota}\times\Aut'(Y, B) \to \Aut(X) \to
@@ -553,9 +553,9 @@ By @thm:reflection-group-quotient, $W_r(S_\Co)/W_2(S_\Co)\cong W(T_{2,3,7})$ is 
 
 ::: {.theorem #thm:elliptic-fibrations-isotropic title="Elliptic fibrations and isotropic vectors"}
 
-Let $X$ be a complex projective K3 surface with Picard @{term:def:lattice/lattice} $S_X$.
+Let $X$ be a complex @{term:def:projective-variety/projective} K3 surface with Picard @{term:def:lattice/lattice} $S_X$.
 
-1. Sending an elliptic fibration $\pi\colon X\to\PP^1$ to the class of its @{term:def:base-scheme/fibre} is a bijection from the elliptic fibrations of $X$, taken up to automorphisms of $\PP^1$, onto the nonzero @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-classes} $v\in S_X$ that are nef.
+1. Sending an elliptic fibration $\pi\colon X\to\PP^1$ to the class of its @{term:def:base-scheme/fibre} is a bijection from the elliptic fibrations of $X$, taken up to automorphisms of $\PP^1$, onto the nonzero @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-classes} $v\in S_X$ that are @{term:def:nef-cone/nef}.
 
 2. For every nonzero @{term:def:orthogonal-complement/isotropic} $v\in S_X$, one of $\pm v$ is mapped to a @{term:def:nef-cone/nef-class} by a product of @{term:def:reflection-in-a-vector/reflections} in classes of $(-2)$-curves.
 :::
@@ -563,21 +563,21 @@ Let $X$ be a complex projective K3 surface with Picard @{term:def:lattice/lattic
 ::: {.proof}
 
 (1) Let $F$ be the class of a @{term:def:base-scheme/fibre} of $\pi$.
-The @{term:def:base-scheme/fibres} are the members of the base-point-free pencil $\pi^*\abs{\OO_{\PP^1}(1)}$, so $F^2 = 0$ and $F\cdot C\geq 0$ for every curve $C$, that is, $F$ is nef.
+The @{term:def:base-scheme/fibres} are the members of the base-point-free pencil $\pi^*\abs{\OO_{\PP^1}(1)}$, so $F^2 = 0$ and $F\cdot C\geq 0$ for every curve $C$, that is, $F$ is @{term:def:nef-cone/nef}.
 A smooth @{term:def:base-scheme/fibre} is an integral curve of [arithmetic]{.other-sense} genus one [@Huy16, Def. 11.1.1], so $F$ is @{term:def:saturation/primitive} and $h^0(X,\OO(F)) = 2$ [@Huy16, Rem. 2.3.13(i)]; hence $\abs{F}$ is the pencil of @{term:def:base-scheme/fibres}, and $\pi$ is the @{term:def:cells/morphism} defined by $\abs{F}$, up to an automorphism of $\PP^1$, so the map is @{term:def:injective-map/injective}.
-Conversely let $v\neq 0$ be @{term:def:saturation/primitive}, @{term:def:isotropic-subspace/isotropic} and nef, and let $L$ be the line bundle of class $v$.
+Conversely let $v\neq 0$ be @{term:def:saturation/primitive}, @{term:def:isotropic-subspace/isotropic} and @{term:def:nef-cone/nef}, and let $L$ be the line bundle of class $v$.
 By [@Huy16, Prop. 2.3.10], $L$ is base-point-free (@def:base-point-free-linear-system) and $L\cong\OO(mE)$ for a smooth @{term:def:base-scheme/fibre} $E$ of an elliptic fibration $X\to\PP^1$ and some $m > 0$.
 Since $v$ is @{term:def:saturation/primitive}, $m = 1$, so $v$ is the @{term:def:base-scheme/fibre} class of that fibration and the map is surjective.
 
-(2) Replacing $v$ by $-v$ we may take $v$ in the closure of the @{term:not:reflection-groups-sign-convention/positive-cone}; then a finite product of @{term:def:reflection-in-a-vector/reflections} $s_{[C]}$ in $(-2)$-curves $C$ maps $v$ to a nef class [@Huy16, Rem. 8.2.13].
+(2) Replacing $v$ by $-v$ we may take $v$ in the closure of the @{term:not:reflection-groups-sign-convention/positive-cone}; then a finite product of @{term:def:reflection-in-a-vector/reflections} $s_{[C]}$ in $(-2)$-curves $C$ maps $v$ to a @{term:def:nef-cone/nef-class} (see [@Huy16, Rem. 8.2.13]).
 :::
 
 ## The ample cone
 
 ::: {.definition #def:ample-cone title="Ample cone" defines="ample cone; a-x|$A(X)$; ample-cones|ample cones"}
 
-Let $X$ be a projective K3 surface with Picard @{term:def:lattice/lattice} $S_X$.
-The @{term:def:ample-cone} $A(X)\iscontainedin S_X\tensor_\ZZ\RR$ is the set of ample classes.
+Let $X$ be a @{term:def:projective-variety/projective} K3 surface with Picard @{term:def:lattice/lattice} $S_X$.
+The @{term:def:ample-cone} $A(X)\iscontainedin S_X\tensor_\ZZ\RR$ is the set of @{term:def:ample-line-bundle/ample-classes}.
 It is one connected component of
 $$
 \theset{ x\in S_X\tensor_\ZZ\RR \;\middle|\; x^2 > 0,\ x\cdot d \neq 0 \text{ for every short root } d \text{ of } S_X }
@@ -586,10 +586,10 @@ $$
 that is, one chamber (@def:weyl-chamber) of the complement of the @{term:not:hyperbolic-polytope-setting/mirrors} of the roots inside the @{term:not:reflection-groups-sign-convention/positive-cone}, in the sense of @def:weyl-chamber.
 :::
 
-For an integral divisor class $L$ on a projective K3 surface,
+For an integral divisor class $L$ on a @{term:def:projective-variety/projective} K3 surface,
 Nakai--Moishezon gives
-$L$ ample if and only if $L^2>0$ and $L\cdot C>0$ for every
-irreducible curve $C$. A @{term:def:nef-cone/nef-class} satisfies $L\cdot C\geq0$ instead.
+$L$ @{term:def:ample-line-bundle} if and only if $L^2>0$ and $L\cdot C>0$ for every
+@{term:def:irreducible-closed-subset/irreducible} curve $C$. A @{term:def:nef-cone/nef-class} satisfies $L\cdot C\geq0$ instead.
 The strict inequality distinguishes ampleness from nefness [even]{.other-sense} when
 $L^2>0$ [@Huy16, §8.1].
 
@@ -597,9 +597,9 @@ $L^2>0$ [@Huy16, §8.1].
 Let $X\to\PP^1$ be an elliptic K3 surface with @{term:def:base-scheme/fibre} $E$ and a
 section $\Gamma$. Then $E^2=0$, $\Gamma^2=-2$ and $E\cdot\Gamma=1$.
 The class $L=2E+\Gamma$ has $L^2=2$ and $L\cdot\Gamma=0$.
-It is nef: for any irreducible $C\neq\Gamma$, both $E\cdot C$ and
+It is @{term:def:nef-cone/nef}: for any @{term:def:irreducible-closed-subset/irreducible} $C\neq\Gamma$, both $E\cdot C$ and
 $\Gamma\cdot C$ are nonnegative; the remaining curve is $\Gamma$.
-Thus $L$ is big and nef. But
+Thus $L$ is big and @{term:def:nef-cone/nef}. But
 $|L|=\Gamma+|2E|$, so $\Gamma$ is fixed and $|L|$ is not
 basepoint-free. Indeed $h^0(2E)=3=h^0(L)$, the latter by
 Riemann--Roch and Kawamata--Viehweg vanishing in @{term:def:characteristic-of-field/characteristic} zero

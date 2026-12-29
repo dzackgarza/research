@@ -34,14 +34,14 @@ $$
 [rx+y]-[rx]-[y]&=r\qty{[x+y]-[x]-[y]}.
 \end{aligned}
 $$
-The map $\gamma_M\colon M\to\Gamma_R^2(M)$, $x\mapsto[x]$, is universal among maps $q\colon M\to W$ satisfying $q(rx)=r^2q(x)$ and having $R$-bilinear polarization (@def:polarization-functors).
+The map $\gamma_M\colon M\to\Gamma_R^2(M)$, $x\mapsto[x]$, is universal among maps $q\colon M\to W$ satisfying $q(rx)=r^2q(x)$ and having $R$-bilinear @{term:def:polarization-functors/polarization}.
 Hence
 $$
 \operatorname{Quad}_{R,W}(M)
 \definedas
 \Hom_{R\text{-}\mathbf{Mod}}\qty{\Gamma_R^2(M),W}.
 $$
-For $f\colon M\to N$, the @{term:def:cells/morphism} $\Gamma_R^2(f)[x]=[f(x)]$ gives pullback by precomposition, so
+For $f\colon M\to N$, the @{term:def:cells/morphism} $\Gamma_R^2(f)[x]=[f(x)]$ gives @{term:def:pullback-square} by precomposition, so
 $$
 \operatorname{Quad}_{R,W}\colon(R\text{-}\mathbf{Mod})^{\opop}\too R\text{-}\mathbf{Mod}
 $$
@@ -93,7 +93,7 @@ $(\ker f,\ker u,b|_{\ker f})$. These constructions do not make this category abe
 Bilinearity makes the form descend to $V/J$ in both arguments. If a form @{term:def:cells/morphism} $(g,v)$ kills $(f,u)$, then $g f=0$ and $v u=0$, and
 $v c(fm,n)=c'(gfm,gn)=0$, with the analogous equality in the other argument. Thus both components factor uniquely through the displayed quotients, and the factored maps still preserve the form. This is the @{term:def:kernel-cokernel/cokernel} universal property. The @{term:def:kernel-cokernel} follows because $u b(x,y)=c(fx,fy)=0$ on $\ker f$; every @{term:def:cells/morphism} killed by $(f,u)$ factors through both module @{term:def:kernel-cokernel/kernels}.
 
-For nonadditivity, let $A=(\mathbb Z,0,0)$ and $P=(\mathbb Z^2,0,0)$. Maps from any object to $A$ are arbitrary maps of its module to $\mathbb Z$, so $P=A\times A$. Let $H=(\mathbb Z^2,\mathbb Z,c)$, with $c(x,y)=x_1y_2+x_2y_1$. The two coordinate inclusions $A\to H$ are form @{term:def:cells/morphisms}, but no map $P\to H$ restricts to both: its module map would be identity and its value map zero, contradicting $c(e_1,e_2)=1$. The product with its canonical inclusions is therefore not a biproduct. In particular the @{term:def:kernel-cokernel/cokernel} of $A\to H$, $1\mapsto e_1$, has value module zero, not $\mathbb Z$. Componentwise quotients are valid only when the mixed pairings already lie in $\operatorname{im}u$.
+For nonadditivity, let $A=(\mathbb Z,0,0)$ and $P=(\mathbb Z^2,0,0)$. Maps from any object to $A$ are arbitrary maps of its module to $\mathbb Z$, so $P=A\times A$. Let $H=(\mathbb Z^2,\mathbb Z,c)$, with $c(x,y)=x_1y_2+x_2y_1$. The two coordinate inclusions $A\to H$ are form @{term:def:cells/morphisms}, but no map $P\to H$ restricts to both: its module map would be identity and its value map zero, contradicting $c(e_1,e_2)=1$. The product with its [canonical]{.other-sense} inclusions is therefore not a biproduct. In particular the @{term:def:kernel-cokernel/cokernel} of $A\to H$, $1\mapsto e_1$, has value module zero, not $\mathbb Z$. Componentwise quotients are valid only when the mixed pairings already lie in $\operatorname{im}u$.
 :::
 
 ::: {.notation #not:form-diagonal title="Diagonal and switch of a bilinear form" defines="$U$; delta-m|$\Delta_M$; q-b|$q_b$; tau|$\tau$"}
@@ -135,7 +135,7 @@ Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmet
 :::
 
 ::: {.proof}
-For an @{term:def:alternating-form}, $0=q_b(x+y)-q_b(x)-q_b(y)=b(x,y)+b(y,x)$ by bilinearity. If $b$ is skew-symmetric, then $2b(x,x)=0$, hence $b(x,x)=0$ when multiplication by $2$ is injective. If $2W=W$, take $\widetilde q_b=q_b$; the diagonal of a bilinear form is quadratic since $q_b(rx)=r^2q_b(x)$ and its polarization is bilinear.
+For an @{term:def:alternating-form}, $0=q_b(x+y)-q_b(x)-q_b(y)=b(x,y)+b(y,x)$ by bilinearity. If $b$ is skew-symmetric, then $2b(x,x)=0$, hence $b(x,x)=0$ when multiplication by $2$ is injective. If $2W=W$, take $\widetilde q_b=q_b$; the diagonal of a bilinear form is quadratic since $q_b(rx)=r^2q_b(x)$ and its @{term:def:polarization-functors/polarization} is bilinear.
 :::
 
 ::: {.definition #def:polarization title="Adjoints, radicals, and nondegeneracy" defines="$b^\sharp$; sharp-b|${}^\sharp b$; nondegenerate; perfect; coradicals; radical; coradical; initial-perfect|Perfect"}
@@ -399,7 +399,7 @@ $$
 \iota\colon T\injects M
 $$
 be a bilinear submodule on which the restricted form is @{term:def:polarization/perfect}.
-Then the canonical orthogonal-sum @{term:def:cells/morphism}
+Then the [canonical]{.other-sense} orthogonal-sum @{term:def:cells/morphism}
 $$
 T\perp T^{\perp_b}
 \too
@@ -437,7 +437,7 @@ This is the standard bijection between forms and matrices on a free module [@MH7
 ::: {.proposition #prop:gram-congruence title="Congruence"}
 
 Let $M$ be @{term:def:free-module/free} with @{term:def:based-module} $e_1,\dots,e_n$ and Gram matrix $G=\qty{b(e_i,e_j)}$ as in @prop:gram-matrix-free-module.
-Let $e'_1,\dots,e'_n$ be a second @{term:def:based-module} and let $P$ be the invertible matrix whose $j$-th column holds the coordinates of $e'_j$ in the @{term:def:based-module} $e$.
+Let $e'_1,\dots,e'_n$ be a second @{term:def:based-module} and let $P$ be the @{term:def:equivalence-of-categories/invertible} matrix whose $j$-th column holds the coordinates of $e'_j$ in the @{term:def:based-module} $e$.
 Then the Gram matrix in the @{term:def:based-module} $e'$ is
 $$
 G'=P^{\mathsf T}GP,
@@ -451,12 +451,12 @@ If $e'_j=\Sum_iP_{ij}e_i$ then
 $$
 G'_{ij}=b(e'_i,e'_j)=\Sum_{k,l}P_{ki}\,G_{kl}\,P_{lj}=(P^{\mathsf T}GP)_{ij}
 $$
-by bilinearity; and conversely an invertible $P$ defines a second @{term:def:based-module} $e'$ of the same form, so congruent matrices are the Gram matrices of one form in two bases (@prop:gram-matrix-free-module) [@MH73, I §2.3].
+by bilinearity; and conversely an @{term:def:equivalence-of-categories/invertible} $P$ defines a second @{term:def:based-module} $e'$ of the same form, so congruent matrices are the Gram matrices of one form in two @{term:def:based-module/bases} (@prop:gram-matrix-free-module) [@MH73, I §2.3].
 :::
 
 ::: {.definition #def:cartan-matrix title="The Cartan matrix" defines="Cartan matrix; Cartan integer; d-j|$d_j$; cartan-integers|Cartan integers"}
 
-Let $b$ be a @{term:def:form-axioms/symmetric} bilinear form on $M$ with values in $R$, and let $\alpha_1,\dots,\alpha_\ell$ be an ordered family in $M$ with each $b(\alpha_j,\alpha_j)$ invertible in $R$.
+Let $b$ be a @{term:def:form-axioms/symmetric} bilinear form on $M$ with values in $R$, and let $\alpha_1,\dots,\alpha_\ell$ be an ordered family in $M$ with each $b(\alpha_j,\alpha_j)$ @{term:def:equivalence-of-categories/invertible} in $R$.
 The @{term:def:cartan-matrix} of the family is
 $$
 A_{ij}=\frac{2\,b(\alpha_i,\alpha_j)}{b(\alpha_j,\alpha_j)} ,
@@ -745,7 +745,7 @@ For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard @{term:def:orthogona
 
 ::: {.example #ex:witt-index-over-Q title="Witt index and signature"}
 
-Over a real closed field every positive element is a square, so by @thm:sylvester a @{term:def:polarization/perfect} @{term:def:form-axioms} of @{term:def:signature} $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
+Over a real @{term:def:closed-subset/closed} field every positive element is a square, so by @thm:sylvester a @{term:def:polarization/perfect} @{term:def:form-axioms} of @{term:def:signature} $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
 Each summand $\langle1\rangle\perp\langle-1\rangle$ is split [@MH73, I §6.1], so the @{term:def:witt-index} is $\min(p,q)$.
 
 Over $\bQ$ the @{term:def:witt-index} can be strictly smaller.
@@ -760,8 +760,8 @@ For a @{term:def:polarization/nondegenerate} symmetric form (@def:form-axioms) o
 
 ## Diagonal and polarization {#sec-polarization-functors}
 
-::: {.definition #def:polarization-functors title="Diagonal and polarization functors" defines="$\diag$; diagonal functor; polar|$\operatorname{polar}$; polarization functor; symbil-r-w|$\Symbil_{R,W}$"}
-Diagonal and polarization define natural transformations
+::: {.definition #def:polarization-functors title="Diagonal and polarization functors" defines="$\diag$; diagonal functor; polar|$\operatorname{polar}$; polarization functor; symbil-r-w|$\Symbil_{R,W}$; polarization"}
+Diagonal and @{term:def:polarization-functors/polarization} define natural transformations
 $$
 \diag\colon\Symbil_{R,W}
 \Longrightarrow\operatorname{Quad}_{R,W},
@@ -782,7 +782,7 @@ $$
 \qquad
 \diag(\operatorname{polar}(q))=2q.
 $$
-If $2$ is invertible on $W$, division by $2$ gives inverse @{term:def:equivalence-of-objects/equivalences} between @{term:def:form-axioms/symmetric} bilinear forms and quadratic forms.
+If $2$ is @{term:def:equivalence-of-categories/invertible} on $W$, division by $2$ gives inverse @{term:def:equivalence-of-objects/equivalences} between @{term:def:form-axioms/symmetric} bilinear forms and quadratic forms.
 For a general value module, they define parallel functors whose composites are multiplication by $2$.
 
 For discriminant forms, the @{term:def:isomorphism-of-objects/isomorphism}
@@ -790,5 +790,5 @@ $$
 \bQ/2\bZ\too\bQ/\bZ,
 \qquad w\longmapsto w/2,
 $$
-followed by polarization gives the bilinearization functor from $\bQ/2\bZ$-valued quadratic forms to $\bQ/\bZ$-valued @{term:def:form-axioms/symmetric} bilinear forms.
+followed by @{term:def:polarization-functors/polarization} gives the bilinearization functor from $\bQ/2\bZ$-valued quadratic forms to $\bQ/\bZ$-valued @{term:def:form-axioms/symmetric} bilinear forms.
 :::

@@ -66,7 +66,7 @@ Two lifts of $f$ differ by a map with @{term:def:codomain-of-a-map/image} in $\k
 If $s$ and $t$ are @{term:def:isomorphism-of-objects/isomorphisms}, the lift is unique and equals $t^{-1}fs$.
 
 Let $b$ be an $R$-valued bilinear form on $M$.
-The pullback $s^*b$ has Gram matrix $G_s=(b(s(e_i),s(e_j)))_{i,j\in I}$.
+The @{term:def:pullback-square} $s^*b$ has Gram matrix $G_s=(b(s(e_i),s(e_j)))_{i,j\in I}$.
 For $u\in\Aut_R(R^{(I)})$ with matrix $P$, the generating frame $su$ satisfies
 $$
 G_{su}=P^{\mathsf T}G_sP.
@@ -75,7 +75,7 @@ $$
 
 ::: {.proof}
 
-Projectivity of $R^{(I)}$ lifts $fs$ through the surjection $t$; in the finite case this is [@stacks-07JX]. Each $A(e_i)$ has finite support, giving the stated matrix. For two lifts, $t(A-A')=0$, so $A-A'$ factors uniquely through $\ker t$. If $t$ is invertible, $A=t^{-1}fs$ is forced.
+Projectivity of $R^{(I)}$ lifts $fs$ through the surjection $t$; in the finite case this is [@stacks-07JX]. Each $A(e_i)$ has finite support, giving the stated matrix. For two lifts, $t(A-A')=0$, so $A-A'$ factors uniquely through $\ker t$. If $t$ is @{term:def:equivalence-of-categories/invertible}, $A=t^{-1}fs$ is forced.
 
 For nonuniqueness take $R\ne0$, $I=\{1,2\}$, $M=N=R$, $s=t\colon(a,b)\mapsto a$, and $f=\id_R$. Both $A=\id_{R^2}$ and $A'=\operatorname{diag}(1,0)$ lift $f$.
 For the Gram identity, bilinearity gives $b(su(e_i),su(e_j))=\sum_{k,l}P_{ki}G_{s,kl}P_{lj}$. Each sum is finite because the $i$th and $j$th columns of $P$ have finite support. Thus the identity holds for arbitrary $I$; its finite case is @prop:gram-congruence.
@@ -98,7 +98,7 @@ Over $R=\bZ$: the module $\bZ$ is @{term:def:module-subcategories} and has infin
 
 ## Presentations {#sec-presentations}
 
-::: {.definition #def:finite-presentation title="Finite presentations" defines="finite presentation; finitely presented; finite-presentations|finite presentations"}
+::: {.definition #def:finite-presentation title="Finite presentations" defines="finite presentation; finitely presented; finite-presentations|finite presentations; locally of finite presentation"}
 
 A @{term:def:finite-presentation} of an $R$-module $M$ is an @{term:def:exact-complex/exact} sequence
 $$
@@ -106,12 +106,12 @@ R^{m}\xrightarrow{\ d_M\ }R^{n}\xrightarrow{\ q_M\ }M\too0
 $$
 with $m,n$ finite [@Wei94, §3.3].
 It consists of a finite @{term:def:generating-frame/generating-frame} $q_M$ together with a finite @{term:def:generating-frame/generating-frame} for the module of relations $\ker q_M$.
-The module $M$ is @{term:def:finite-presentation/finitely-presented} if it admits a finite presentation.
+The module $M$ is @{term:def:finite-presentation/finitely-presented} if it admits a @{term:def:finite-presentation}.
 :::
 
 ::: {.definition #def:presentation-category title="The category of finite presentations" defines="category of finite presentations; operatorname-finpres-r|$\operatorname{FinPres}(R)$"}
 
-Let @{term:def:presentation-category/operatorname-finpres-r} be the category whose objects are the finite presentations of @def:finite-presentation and whose @{term:def:cells/morphisms} are the commutative diagrams
+Let @{term:def:presentation-category/operatorname-finpres-r} be the category whose objects are the @{term:def:finite-presentation/finite-presentations} of @def:finite-presentation and whose @{term:def:cells/morphisms} are the commutative diagrams
 
 \begin{tikzcd}
 R^{m} \arrow[r,"d_M"] \arrow[d,"A_1"'] &
@@ -136,13 +136,13 @@ Every $R$-linear map $f\colon M\to N$ is the @{term:def:codomain-of-a-map/image}
 
 ::: {.proof}
 Since $R^{n}$ is @{term:def:projective-module/projective} and $q_N$ is surjective, $fq_M\colon R^{n}\to N$ factors as $q_NA_0$ for some $A_0\colon R^{n}\to R^{n'}$.
-Then $q_NA_0d_M=fq_Md_M=0$, so $A_0d_M$ lands in $\ker q_N=\im d_N$; since $R^{m}$ is projective and $R^{m'}\to\im d_N$ is surjective, $A_0d_M$ factors as $d_NA_1$ for some $A_1\colon R^{m}\to R^{m'}$.
+Then $q_NA_0d_M=fq_Md_M=0$, so $A_0d_M$ lands in $\ker q_N=\im d_N$; since $R^{m}$ is @{term:def:projective-module/projective} and $R^{m'}\to\im d_N$ is surjective, $A_0d_M$ factors as $d_NA_1$ for some $A_1\colon R^{m}\to R^{m'}$.
 :::
 
 ::: {.example #ex:presentation-lift-not-unique title="Lifts to presentations are not unique"}
 
 Let $R\neq0$.
-Take the finite presentation $R\xrightarrow{\ \id\ }R\too0\too0$ of the zero module, with $m=n=1$, as both source and target, and let $f=0$.
+Take the @{term:def:finite-presentation} $R\xrightarrow{\ \id\ }R\too0\too0$ of the zero module, with $m=n=1$, as both source and target, and let $f=0$.
 For every $r\in R$ the pair $(A_1,A_0)=(r,r)$ is a @{term:def:cells/morphism} of $\operatorname{FinPres}(R)$ over $f$.
 The left square commutes because $\id\circ r=r\circ\id$, and the right square commutes because both composites $R\to0$ are zero.
 Since $0\neq1$ in $R$, the pairs $(0,0)$ and $(1,1)$ are two different lifts of $f$.
@@ -151,7 +151,7 @@ So the pair $(A_1,A_0)$ of @prop:presentation-lift is not determined by $f$.
 
 ::: {.proposition #prop:presentation-lifts-homotopic title="Two lifts of one map are chain homotopic"}
 
-Let $(A_1,A_0)$ and $(A_1',A_0')$ be @{term:def:cells/morphisms} of $\operatorname{FinPres}(R)$ between the same two finite presentations, both over $f\colon M\to N$.
+Let $(A_1,A_0)$ and $(A_1',A_0')$ be @{term:def:cells/morphisms} of $\operatorname{FinPres}(R)$ between the same two @{term:def:finite-presentation/finite-presentations}, both over $f\colon M\to N$.
 Extend the presentation of $M$ to a @{term:def:resolution/projective-resolution} $P$ of $M$ with $P_1\to P_0$ equal to $d_M$, and the presentation of $N$ to a resolution $Q$ of $N$ with $Q_1\to Q_0$ equal to $d_N$.
 Then each of the two @{term:def:cells/morphisms} extends to a @{term:def:chain-complexes/chain-map} $P\to Q$ over $f$, and any two such chain maps are chain homotopic.
 In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m'}$.
@@ -161,12 +161,12 @@ In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m
 
 The extensions exist: by @def:resolution the modules $\ker d_M$ and $\ker d_N$ have @{term:def:resolution/projective-resolutions}, and splicing them onto the presentations gives $P$ and $Q$.
 The pair $(A_1,A_0)$ is a @{term:def:chain-complexes/chain-map} $P\to Q$ in @{term:def:graded-object/degrees} (@def:chain-complexes) $0$ and $1$ over $f$, because the two squares of @def:presentation-category commute.
-For degree $2$, the composite $A_1d^P_2$ satisfies $d_NA_1d^P_2=A_0d_Md^P_2=0$, so it lands in $\ker d_N=\im d^Q_2$, by exactness of $Q$.
+For @{term:def:graded-object/degree} $2$, the composite $A_1d^P_2$ satisfies $d_NA_1d^P_2=A_0d_Md^P_2=0$, so it lands in $\ker d_N=\im d^Q_2$, by exactness of $Q$.
 Since $P_2$ is @{term:def:projective-module/projective}, it lifts along $Q_2\twoheadrightarrow\im d^Q_2$ to $f_2$ with $d^Q_2f_2=A_1d^P_2$.
-The higher degrees follow by the same induction as in the proof of @thm:resolution-comparison.
+The higher @{term:def:graded-object/degrees} follow by the same induction as in the proof of @thm:resolution-comparison.
 The same argument extends $(A_1',A_0')$.
 Both @{term:def:chain-complexes/chain-maps} lift $f$, so they are chain homotopic by @thm:resolution-comparison.
-A chain homotopy $s$ satisfies $f_0-f_0'=d^Q_1s_0$ in degree $0$, because $P_{-1}=0$, and this is the last assertion with $h_0=s_0$.
+A chain homotopy $s$ satisfies $f_0-f_0'=d^Q_1s_0$ in @{term:def:graded-object/degree} $0$, because $P_{-1}=0$, and this is the last assertion with $h_0=s_0$.
 :::
 
 ::: {.definition #def:fp-n title="Modules of type $FP_n$" defines="type $FP_n$"}
@@ -197,7 +197,7 @@ For the first identity, tensor the displayed direct sum with $k$ and use $k\otim
 :::
 
 ::: {.example #ex:integral-morphism-two-choices title="Two distinct integral maps and their subquotients"}
-Let $A=\bZ a_1\oplus\bZ a_2$ and $B=\bZ b_1\oplus\bZ b_2$ be separately specified @{term:def:based-module/based-modules}. The assignment $f(a_1)=b_1$, $f(a_2)=2b_1$ has matrix $\qty{\begin{smallmatrix}1&2\\0&0\end{smallmatrix}}$ in these bases. Direct evaluation gives
+Let $A=\bZ a_1\oplus\bZ a_2$ and $B=\bZ b_1\oplus\bZ b_2$ be separately specified @{term:def:based-module/based-modules}. The assignment $f(a_1)=b_1$, $f(a_2)=2b_1$ has matrix $\qty{\begin{smallmatrix}1&2\\0&0\end{smallmatrix}}$ in these @{term:def:based-module/bases}. Direct evaluation gives
 $$
  \ker f=\bZ(a_2-2a_1),\qquad \im f=\bZ b_1,\qquad
  \operatorname{coker} f\simeq\bZ b_2.

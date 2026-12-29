@@ -11,19 +11,19 @@ tags:
 
 ## Setting
 
-::: {#def:nodal-enriques-surface .definition title="Nodal and unnodal" defines="nodal Enriques surface; unnodal Enriques surface; nodal-enriques-surfaces|nodal Enriques surfaces; nodal|nodal; unnodal|unnodal"}
+::: {#def:nodal-enriques-surface .definition title="Nodal and unnodal" defines="nodal Enriques surface; unnodal Enriques surface; nodal-enriques-surfaces|nodal Enriques surfaces; nodal|nodal; unnodal|unnodal; initial-nodal|Nodal"}
 
 An @{term:def:enriques-surface} $Y$ is @{term:def:nodal-enriques-surface/nodal} if it contains a smooth rational $(-2)$-curve, and @{term:def:nodal-enriques-surface/unnodal} otherwise [@CDL25, §5.6].
 :::
 
 ::: {.definition #def:nodal-enriques-family title="Families of nodal Enriques surfaces" defines="nodal Enriques family; mc-m-nod|$\mcM_{\Nod}$"}
 
-Over a complex scheme $B$, a @term:def:nodal-enriques-family is a smooth proper family of algebraic spaces $Y\to B$ with every geometric fibre a nodal Enriques surface. These families, with cartesian @{term:def:isomorphism-of-objects/isomorphisms}, define $\mcM_{\Nod}$ on the fppf site. A chosen nodal curve, polarization, and K3 cover are separate extra data.
+Over a complex scheme $B$, a @term:def:nodal-enriques-family is a smooth proper family of algebraic spaces $Y\to B$ with every @{term:def:base-scheme/geometric-fibre} a nodal Enriques surface. These families, with cartesian @{term:def:isomorphism-of-objects/isomorphisms}, define $\mcM_{\Nod}$ on the fppf site. A chosen nodal curve, @{term:def:numerical-polarization/polarization}, and K3 cover are separate extra data.
 :::
 
 ::: {.definition #def:nodal-enriques-curve-family title="A chosen nodal curve in a family" defines="nodal Enriques family with a chosen curve; mc-m-nod-curve|$\mcM_{\Nod}^{\mathrm{curve}}$"}
 
-A @term:def:nodal-enriques-curve-family is $(Y\to B,C\subset Y)$, where $Y\to B$ is a @term:def:nodal-enriques-family and $C$ is a relative effective Cartier divisor, smooth and proper over $B$, whose geometric fibres are rational $(-2)$-curves. Denote its stack by $\mcM_{\Nod}^{\mathrm{curve}}$; @{term:def:isomorphism-of-objects/isomorphisms} preserve $C$. Forgetting $C$ gives
+A @term:def:nodal-enriques-curve-family is $(Y\to B,C\subset Y)$, where $Y\to B$ is a @term:def:nodal-enriques-family and $C$ is a relative effective Cartier divisor, smooth and proper over $B$, whose @{term:def:base-scheme/geometric-fibres} are rational $(-2)$-curves. Denote its stack by $\mcM_{\Nod}^{\mathrm{curve}}$; @{term:def:isomorphism-of-objects/isomorphisms} preserve $C$. Forgetting $C$ gives
 $$
 \mcM_{\Nod}^{\mathrm{curve}}\longrightarrow\mcM_{\Nod}.
 $$
@@ -31,12 +31,12 @@ $$
 
 ::: {.definition #def:nodal-enriques-numerical-family title="A relative numerical polarization" defines="numerically polarized nodal Enriques family; mc-m-nod-h-num|$\mcM_{\Nod,h}^{\mathrm{num}}$"}
 
-Fix an $\Orth(E_{10})$-orbit of a @{term:def:saturation/primitive} positive class $h\in E_{10}$. For a family $Y\to B$, put $\operatorname{Num}_{Y/B}=\operatorname{Pic}_{Y/B}/\operatorname{Pic}^{\tau}_{Y/B}$, the fppf quotient by fibrewise numerically trivial classes. A @term:def:nodal-enriques-numerical-family of type $h$ is $(Y\to B,\eta)$ with $Y\to B$ a @term:def:nodal-enriques-family and $\eta\in\operatorname{Num}_{Y/B}(B)$ ample of type $h$ on every geometric fibre. Its stack is $\mcM_{\Nod,h}^{\mathrm{num}}$; @{term:def:isomorphism-of-objects/isomorphisms} preserve $\eta$. Requiring $\eta$ to be big and nef instead defines the corresponding numerically quasipolarized problem. The distinction between ample and big and nef is the one in @def:numerical-polarization and [@GH15, §3, Lemma 3.1].
+Fix an $\Orth(E_{10})$-orbit of a @{term:def:saturation/primitive} positive class $h\in E_{10}$. For a family $Y\to B$, put $\operatorname{Num}_{Y/B}=\operatorname{Pic}_{Y/B}/\operatorname{Pic}^{\tau}_{Y/B}$, the fppf quotient by fibrewise numerically trivial classes. A @term:def:nodal-enriques-numerical-family of type $h$ is $(Y\to B,\eta)$ with $Y\to B$ a @term:def:nodal-enriques-family and $\eta\in\operatorname{Num}_{Y/B}(B)$ @{term:def:ample-line-bundle} of type $h$ on every @{term:def:base-scheme/geometric-fibre}. Its stack is $\mcM_{\Nod,h}^{\mathrm{num}}$; @{term:def:isomorphism-of-objects/isomorphisms} preserve $\eta$. Requiring $\eta$ to be big and @{term:def:nef-cone/nef} instead defines the corresponding numerically quasipolarized problem. The distinction between @{term:def:ample-line-bundle} and big and @{term:def:nef-cone/nef} is the one in @def:numerical-polarization and [@GH15, §3, Lemma 3.1].
 :::
 
 ::: {.definition #def:nodal-enriques-line-bundle-family title="A line-bundle polarization" defines="line-bundle polarized nodal Enriques family; mc-m-nod-h-lb|$\mcM_{\Nod,h}^{\mathrm{lb}}$"}
 
-A @term:def:nodal-enriques-line-bundle-family of type $h$ is $(Y\to B,L)$ with $Y\to B$ a @term:def:nodal-enriques-family and $L$ a relatively ample line bundle whose numerical class has type $h$. Its stack is $\mcM_{\Nod,h}^{\mathrm{lb}}$; an @{term:def:isomorphism-of-objects/isomorphism} includes an @{term:def:isomorphism-of-objects/isomorphism} of the line bundles. Sending $L$ to its relative Picard class, and then to its numerical class, gives forgetful @{term:def:cells/morphisms} to the relative-Picard-class problem and to $\mcM_{\Nod,h}^{\mathrm{num}}$. Scalar automorphisms of $L$ are retained in the first stack. A section of the relative Picard sheaf is not the choice of a representing line bundle on $Y$.
+A @term:def:nodal-enriques-line-bundle-family of type $h$ is $(Y\to B,L)$ with $Y\to B$ a @term:def:nodal-enriques-family and $L$ a @{term:def:ample-line-bundle/relatively-ample} line bundle whose numerical class has type $h$. Its stack is $\mcM_{\Nod,h}^{\mathrm{lb}}$; an @{term:def:isomorphism-of-objects/isomorphism} includes an @{term:def:isomorphism-of-objects/isomorphism} of the line bundles. Sending $L$ to its relative Picard class, and then to its numerical class, gives forgetful @{term:def:cells/morphisms} to the relative-Picard-class problem and to $\mcM_{\Nod,h}^{\mathrm{num}}$. Scalar automorphisms of $L$ are retained in the first stack. A section of the relative Picard sheaf is not the choice of a representing line bundle on $Y$.
 :::
 
 The fibrewise polarized and numerically polarized objects are those of [@GH15, §§1 and 3]. @{term:def:isomorphism-of-objects/initial-isomorphisms} of polarized objects preserve the chosen class.
@@ -47,7 +47,7 @@ Let $\mch_{-4,\mathrm{ev}}$ be the union of hyperplanes in the Enriques period d
 $$
 F_{\Nod}=\qty{\mch_{-4,\mathrm{ev}}\setminus\mch_{-2}}/\Orth(\ten),
 $$
-with the two-component period-domain convention. It is irreducible and quasiprojective of dimension nine [@CDL25, Theorem 5.6.2; @GH15, §3]. For a very general nodal Enriques surface, the Picard @{term:def:lattice/lattice} of its K3 cover and its orthogonal complement are
+with the two-component period-domain convention. It is @{term:def:irreducible-closed-subset/irreducible} and quasiprojective of dimension nine [@CDL25, Theorem 5.6.2; @GH15, §3]. For a very general nodal Enriques surface, the Picard @{term:def:lattice/lattice} of its K3 cover and its orthogonal complement are
 $$
 S_{\Nod} = \generators{-4}\oplus U \oplus E_8(2),
 \qquad
@@ -98,7 +98,7 @@ A composite of a primitive embedding with isometries of the @{term:def:codomain-
 
 ::: {#qst:nodal-enriques-baily-borel-boundary .question title="The complete nodal boundary and compactification programme"}
 
-Determine the Baily--Borel boundary, all cusp incidences, dlt models, polarized integral-affine structures, and KSBA stable limits for the nodal Enriques moduli problem and its specified polarized enhancements. The degree-two construction must be compared with the stable-pair compactification of [@AEGS25]; the @{term:def:lattice/lattice} embedding @prop:nodal-embedding-forms supplies a period-lattice input, while the family, @{term:def:group/group}, and stable-model comparisons are the questions below.
+Determine the Baily--Borel boundary, all cusp incidences, dlt models, polarized integral-affine structures, and KSBA @{term:def:ksba-compactification/stable} limits for the @{term:def:nodal-enriques-surface/nodal} Enriques moduli problem and its specified polarized enhancements. The degree-two construction must be compared with the stable-pair compactification of [@AEGS25]; the @{term:def:lattice/lattice} embedding @prop:nodal-embedding-forms supplies a period-lattice input, while the family, @{term:def:group/group}, and stable-model comparisons are the questions below.
 :::
 
 ::: {.question #qst:nodal-family-period-comparison title="The nodal stack and its period presentation"}
@@ -106,7 +106,7 @@ Determine the Baily--Borel boundary, all cusp incidences, dlt models, polarized 
 
 Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
 
-Compare the family stacks above with families of K3 covers with Enriques involution and with Cayley-lattice-polarized K3 families. Determine the @{term:def:base-scheme/fibres} and inertia of the forgetful @{term:def:cells/morphisms}, the descent of the cover and its cohomology, and the role of choosing a curve or only its class. Relate these stacks to the @{term:def:hsd-period-domain/period} locus of @prop:nodal-enriques-period-locus and its normalization, including points with several nodal curves. A nodal Enriques surface here is smooth and contains a $(-2)$-curve; a surface with an ordinary double point is a different object.
+Compare the family stacks above with families of K3 covers with Enriques involution and with Cayley-lattice-polarized K3 families. Determine the @{term:def:base-scheme/fibres} and inertia of the forgetful @{term:def:cells/morphisms}, the descent of the cover and its cohomology, and the role of choosing a curve or only its class. Relate these stacks to the @{term:def:hsd-period-domain/period} locus of @prop:nodal-enriques-period-locus and its normalization, including points with several nodal curves. A nodal Enriques surface here is smooth and contains a $(-2)$-curve; a surface with an @{term:def:ordinary-double-point} is a different object.
 
 For a chosen hyperplane $v^\perp$, compare the actual universal monodromy with the restriction @{term:def:codomain-of-a-map/image}
 $$
@@ -130,9 +130,9 @@ For the @{term:def:group/groups} obtained in @qst:nodal-family-period-comparison
 
 Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
 
-For the degree-two numerical problem, specify the actual nodal locus inside the AEGS family of Enriques stable pairs and construct its reduced closure and normalization. Determine how smooth quasipolarized nodal surfaces, their ADE contractions, and the ample models in [@AEGS25, §2] compare on families. State which data the stable pair remembers and whether its normalization is the compactification of the same moduli problem identified above.
+For the degree-two numerical problem, specify the actual @{term:def:nodal-enriques-surface/nodal} locus inside the AEGS family of Enriques @{term:def:ksba-compactification/stable-pairs} and construct its reduced closure and normalization. Determine how smooth quasipolarized @{term:def:nodal-enriques-surface/nodal} surfaces, their ADE contractions, and the @{term:def:ample-line-bundle} models in [@AEGS25, §2] compare on families. State which data the @{term:def:ksba-compactification/stable-pair} remembers and whether its normalization is the compactification of the same moduli problem identified above.
 
-For every cusp and admissible monodromy invariant $\lambda$, use the polarized integral-affine construction and the equivariant Kulikov/dlt models of [@AEGS25, §4] to determine the stable pair, its gluing data, and its stratum. Identify the relevant and irrelevant @{term:not:coxeter-polytope-faces/walls} by constancy of the stable combinatorial type; prove compatibility at one-dimensional cusps and determine the semifan of the normalized closure. Compare the resulting compactification with $\mcM_{\Nod}$ under the forgetful @{term:def:cells/morphism}.
+For every cusp and admissible monodromy invariant $\lambda$, use the polarized integral-affine construction and the equivariant Kulikov/dlt models of [@AEGS25, §4] to determine the @{term:def:ksba-compactification/stable-pair}, its gluing data, and its stratum. Identify the relevant and irrelevant @{term:not:coxeter-polytope-faces/walls} by constancy of the @{term:def:ksba-compactification/stable} combinatorial type; prove compatibility at one-dimensional cusps and determine the semifan of the normalized closure. Compare the resulting compactification with $\mcM_{\Nod}$ under the forgetful @{term:def:cells/morphism}.
 :::
 
 ::: {.proposition #prop:nodal-transcendental-not-two-elementary title="$T_{\Nod}$ is not $2$-elementary"}
@@ -171,7 +171,7 @@ $$
 Then $K^\vee=\langle1\rangle\perp U\perp E_8(2)$ and its even-norm sublattice is $N$. Thus every isometry of $K$ @{term:def:group-orbit/preserves} $N$. Conversely $N^\vee=\langle1/4\rangle\perp U\perp E_8(1/2)$, and $K/N$ consists exactly of the classes of integral discriminant @{term:not:lattice-basic-invariants}: the $\ZZ/4$ generator has @{term:not:lattice-basic-invariants} $1/4$, while the $E_8(2)$ discriminant @{term:not:lattice-basic-invariants/norms} are integral. This characterizes $K$ intrinsically inside $N^\vee$, so every isometry of $N$ @{term:def:group-orbit/preserves} $K$. Therefore $\Orth(N)=\Orth(K)$ in the common rational space. Scaling $K$ by two gives $N'$ and changes neither its isometries nor its isotropic subspaces or period domain. The same @{term:def:group/group} therefore has the same @{term:def:group-orbit/orbits} and incidence on the common rational isotropic subspaces. @{term:def:saturation/initial-primitive} integral representatives are recovered separately by intersecting those subspaces with $N$ and $N'$.
 :::
 
-This supplies an [arithmetic]{.other-sense} method for the full-group nodal quotient. For a smaller monodromy or marking subgroup, transport that specified subgroup and its @{term:def:group-orbit/stabilizers} through the rational identification; full-group @{term:def:group-orbit/orbit} counts cannot replace them. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:isomorphism-of-objects/isomorphism} is not a comparison of nodal family stacks, polarization chambers, hyperplane arrangements or KSBA compactifications. Those are the remaining questions @qst:nodal-family-period-comparison, @qst:nodal-cusp-incidence and @qst:nodal-ksba-comparison.
+This supplies an [arithmetic]{.other-sense} method for the full-group @{term:def:nodal-enriques-surface/nodal} quotient. For a smaller monodromy or marking subgroup, transport that specified subgroup and its @{term:def:group-orbit/stabilizers} through the rational identification; full-group @{term:def:group-orbit/orbit} counts cannot replace them. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:isomorphism-of-objects/isomorphism} is not a comparison of @{term:def:nodal-k3-surface/nodal} family stacks, @{term:def:numerical-polarization/polarization} chambers, hyperplane arrangements or KSBA compactifications. Those are the remaining questions @qst:nodal-family-period-comparison, @qst:nodal-cusp-incidence and @qst:nodal-ksba-comparison.
 
 
 ## Known results on nodal Enriques surfaces
@@ -179,11 +179,11 @@ This supplies an [arithmetic]{.other-sense} method for the full-group nodal quot
 ::: {.proposition #prop:nodal-enriques-known-results title="Automorphisms, Reye congruences, derived categories and rationality"}
 
 1. Let $Q$ be the quadratic form of @{term:def:coxeter-subdiagram/rank} $10$ of the Dynkin diagram $T_{2,4,6}$, let $W$ be its @{term:def:weyl-group}, and let $\overline W(2)$ be the unique normal subgroup of $W$ that contains the $2$-congruence subgroup $W(2)$ and has $W/\overline W(2)\cong\mathrm{Sp}(8,\mathbb F_2)$.
-   Over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\notin\theset{2,3,5,7,17}$, the @{term:def:endomorphism-monoid/automorphism-group} of a generic nodal (@def:nodal-enriques-surface) @{term:def:enriques-surface} is isomorphic to $\overline W(2)$, and any two nonsingular rational curves on a generic nodal Enriques surface differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
+   Over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\notin\theset{2,3,5,7,17}$, the @{term:def:endomorphism-monoid/automorphism-group} of a generic @{term:def:nodal-enriques-surface/nodal} @{term:def:enriques-surface} is isomorphic to $\overline W(2)$, and any two [nonsingular]{.other-sense} rational curves on a generic nodal Enriques surface differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
 
-2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano polarization (@def:numerical-polarization) $H$ whose @{term:def:cells/morphism} $\varphi_H\colon X\to\PP^5$ maps $X$ onto a @{term:def:polarization/nondegenerate} surface (@def:nondegenerate-projective-variety) of [degree]{.other-sense} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
+2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano @{term:def:numerical-polarization/polarization} $H$ whose @{term:def:cells/morphism} $\varphi_H\colon X\to\PP^5$ maps $X$ onto a @{term:def:polarization/nondegenerate} surface (@def:nondegenerate-projective-variety) of [degree]{.other-sense} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
 
-3. Let $S$ be the @{term:def:nodal-enriques-surface} of a quartic symmetroid $D\subset\PP^3$, let $X$ be the nodal quartic double solid ramified in $D$, and let $X^+$ be a small resolution of $X$.
+3. Let $S$ be the @{term:def:nodal-enriques-surface} of a quartic symmetroid $D\subset\PP^3$, let $X$ be the @{term:def:nodal-enriques-surface/nodal} quartic double solid ramified in $D$, and let $X^+$ be a small resolution of $X$.
    Let $\mathcal A_S\subset D^b(S)$ be the @{term:def:orthogonal-complement/orthogonal} subcategory of the completely @{term:def:orthogonal-complement/orthogonal} exceptional collection $\theset{\mathcal O_S(-F_i^+)}_{i=1}^{10}$, where $F_i^+$ is the half-fibre of the $i$-th elliptic pencil on $S$ corresponding to $X^+$ as in [@IK15, Remark 4.4].
    There is a semiorthogonal decomposition $D^b(X^+) = \generators{\mathcal A_{X^+},\ \mathcal O_{X^+}(-h),\ \mathcal O_{X^+}}$, with $\mathcal O_{X^+}(h)=p^*\mathcal O_{\PP^3}(1)$ for the natural @{term:def:cells/morphism} $p:X^+\to\PP^3$ and $\mathcal A_{X^+} = \generators{\mathcal O_{X^+}(-h),\mathcal O_{X^+}}^\perp$, and $\mathcal A_{X^+}\cong\mathcal A_S$ [@IK15, §1, Prop. 3.8 and Thm. 4.3].
 
@@ -191,15 +191,15 @@ This supplies an [arithmetic]{.other-sense} method for the full-group nodal quot
 :::
 
 ::: {.proof}
-For the generic nodal case the @{term:def:characteristic-of-field/characteristic} exclusions are those of [@CD85, Theorems 1 and 3].
-The first @{term:def:group/group} identification uses the inverse image of the indicated congruence quotient, and the @{term:def:group-orbit/orbit} assertion is transitivity on the nonsingular rational curves.
-For a classical nodal surface [@MMV24, Theorem 1.1] gives a Reye congruence.
+For the generic @{term:def:nodal-enriques-surface/nodal} case the @{term:def:characteristic-of-field/characteristic} exclusions are those of [@CD85, Theorems 1 and 3].
+The first @{term:def:group/group} identification uses the inverse image of the indicated congruence quotient, and the @{term:def:group-orbit/orbit} assertion is transitivity on the [nonsingular]{.other-sense} rational curves.
+For a classical @{term:def:nodal-k3-surface/nodal} surface [@MMV24, Theorem 1.1] gives a Reye congruence.
 Its Fano system and the quadric factorization are the description in [@MMV24, Definition 3.1].
 
 For the symmetroid construction take the ten choices of half-fibres corresponding to the chosen small resolution as in [@IK15, Remark 4.4].
 The exceptional pair on $X^+$ has the displayed @{term:def:orthogonal-sum/orthogonal} decomposition by [@IK15, Proposition 3.8].
 With those compatible choices [@IK15, Theorem 4.3] identifies the remaining category with the @{term:def:orthogonal-complement/orthogonal} to the ten line bundles on $S$.
-Finally the nodal case of [@DK13, Theorem 6.3] is birational to the second cuspidal-quintic locus of [@DK13, Theorem 4.1].
+Finally the @{term:def:nodal-enriques-surface/nodal} case of [@DK13, Theorem 6.3] is birational to the second cuspidal-quintic locus of [@DK13, Theorem 4.1].
 This gives rationality over $\CC$.
 :::
 

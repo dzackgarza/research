@@ -7,7 +7,7 @@
 
 For the degree-two K3 moduli space $F_2$, put $N=U\oplus E_8(-1)^2\oplus A_1(-1)$ and let $K$ be a fundamental chamber (@not:coxeter-polytope-faces) of the Coxeter fan in $N\otimes\RR$. An integral class $\lambda\in K\cap N$ determines a @{term:def:nef-cone/nef-class} $L$ on the rational surface $T$ used in [@AET23, §§5–6]. First take $\lambda$ in the open chamber, with all length parameters positive. Start with the moment polygon of a @{term:def:toric-model-anticanonical} of $(T,L)$. It has eighteen sides, indexed $0,\ldots,17$. Perform Symington surgeries of positive sizes $b_{18},b_{19},b_{20}$ on sides $0,6,12$. The resulting @{term:cons:degree-two-k3-affine-sphere} has three interior $I_1$ singularities [@AET23, Construction 6.1].
 
-The construction uses twenty-four nonnegative root pairings $a_i=\lambda\cdot r_i$, indexed $0,\ldots,23$. In the normalization of [@AET23, §6A], their associated length parameters $b_i$ satisfy $a_i=b_i$ for [even]{.other-sense} $0\leq i<18$ and $a_i=2b_i$ for the other indices. The roots span the rank-$19$ cusp @{term:def:lattice/lattice}, so these numbers satisfy linear relations; arbitrary twenty-four positive parameters do not define a closed polygon. In particular, if $u_0,\ldots,u_{17}$ are the oriented @{term:def:primitive-embedding/primitive} tangent vectors of its sides and $\ell_i$ their affine lengths, closure requires $\sum_{i=0}^{17}\ell_i u_i=0$. The first eighteen parameters control the equator. The three surgery sizes $b_{18},b_{19},b_{20}$ measure the distances of the interior singularities from sides $0,6,12$; $b_{21},b_{22},b_{23}$ measure the distances of those same singularities to the opposite sides $9,15,3$. Doubling copies the three singularities into the other hemisphere. Thus the six latter parameters describe three singularities from both sides of the same disc, subject to the rank-$19$ relations, rather than six independent surgery sizes [@AET23, Construction 6.1 and Remark 6.4].
+The construction uses twenty-four nonnegative root pairings $a_i=\lambda\cdot r_i$, indexed $0,\ldots,23$. In the normalization of [@AET23, §6A], their associated length parameters $b_i$ satisfy $a_i=b_i$ for [even]{.other-sense} $0\leq i<18$ and $a_i=2b_i$ for the other indices. The roots span the rank-$19$ cusp @{term:def:lattice/lattice}, so these numbers satisfy linear relations; arbitrary twenty-four positive parameters do not define a @{term:def:closed-subset/closed} polygon. In particular, if $u_0,\ldots,u_{17}$ are the oriented @{term:def:primitive-embedding/primitive} tangent vectors of its sides and $\ell_i$ their affine lengths, closure requires $\sum_{i=0}^{17}\ell_i u_i=0$. The first eighteen parameters control the equator. The three surgery sizes $b_{18},b_{19},b_{20}$ measure the distances of the interior singularities from sides $0,6,12$; $b_{21},b_{22},b_{23}$ measure the distances of those same singularities to the opposite sides $9,15,3$. Doubling copies the three singularities into the other hemisphere. Thus the six latter parameters describe three singularities from both sides of the same disc, subject to the rank-$19$ relations, rather than six independent surgery sizes [@AET23, Construction 6.1 and Remark 6.4].
 
 ::: {#fig-k3-coxeter-19-1-1 .figure}
 \begin{tikzpicture}[scale=0.56]
@@ -38,35 +38,35 @@ is an @{term:def:singular-integral-affine-surface/integral-affine-sphere} with t
 ![The paired triangulations on the integral affine sphere.](/rendered/IASdoubletriang.jpg){#fig-k3-doubled-triangulation}
 :::
 
-When length coordinates reach zero, the singularities of $B(\lambda)$ can collide: a vertex of larger charge then corresponds to an anticanonical component with several interior blowups. On @{term:def:isotropic-subspace/isotropic} boundary rays the sphere can collapse to an interval. The Coxeter fan divides the positive cone by the combinatorial type of $(B(\lambda),R_{\mathrm{IA}})$ [@AET23, Intro. and §§6A–6B]. This construction supplies the combinatorial type of a Kulikov central @{term:def:base-scheme/fiber}. Its stable pair is obtained by the subsequent contraction in [@AET23, §7].
+When length coordinates reach zero, the singularities of $B(\lambda)$ can collide: a vertex of larger charge then corresponds to an anticanonical component with several interior blowups. On @{term:def:isotropic-subspace/isotropic} boundary rays the sphere can collapse to an interval. The Coxeter fan divides the positive cone by the combinatorial type of $(B(\lambda),R_{\mathrm{IA}})$ [@AET23, Intro. and §§6A–6B]. This construction supplies the combinatorial type of a Kulikov central @{term:def:base-scheme/fiber}. Its @{term:def:ksba-compactification/stable-pair} is obtained by the subsequent contraction in [@AET23, §7].
 
-The @{term:def:endomorphism-monoid/involution} determines the ramification divisor in the generic equatorial components, but the flat limit $R_0$ need not equal the scheme-theoretic fixed locus $\operatorname{Fix}(\iota_0)$ on a nongeneric Kulikov central @{term:def:base-scheme/fiber}. It is the Cartier divisor obtained by pulling back the fixed divisors from the stable equatorial models. [Even]{.other-sense} when the @{term:def:endomorphism-monoid/involution} extends only birationally across the total family, [@AET23, Remark 6.22, Lemma 6.34, and Theorem 6.35] proves that this $R_0$ is the flat limit of the ramification divisors. This is the precise recognizability statement used to identify the ramification semifan.
+The @{term:def:endomorphism-monoid/involution} determines the ramification divisor in the generic equatorial components, but the @{term:def:flat-morphism/flat} limit $R_0$ need not equal the scheme-theoretic fixed locus $\operatorname{Fix}(\iota_0)$ on a nongeneric Kulikov central @{term:def:base-scheme/fiber}. It is the Cartier divisor obtained by pulling back the fixed divisors from the @{term:def:ksba-compactification/stable} equatorial models. [Even]{.other-sense} when the @{term:def:endomorphism-monoid/involution} extends only birationally across the total family, [@AET23, Remark 6.22, Lemma 6.34, and Theorem 6.35] proves that this $R_0$ is the @{term:def:flat-morphism/flat} limit of the ramification divisors. This is the precise recognizability statement used to identify the ramification semifan.
 
-For $\lambda$ in the open Coxeter chamber, the degree-two K3 stable limit is the @{term:def:maximally-degenerate-family/maximal-degeneration} made from eighteen copies of $(\PP^2,L+C)$, with a line $L$ and a conic $C$ on each. Successive gluings identify lines with lines and conics with conics, while the fixed lines form a Cartier ramification divisor [@AET23, Example 7.4]. On boundary rays, four Type II possibilities correspond to the $\widetilde A_{17}$, $\widetilde D_{10}\widetilde E_7$, $\widetilde E_8^2\widetilde A_1$, and $\widetilde D_{16}\widetilde A_1$ parabolic subdiagrams [@AET23, §3B and Thm. 7.5]. These are stable-pair types; a choice of @{term:def:kulikov-model} can still change by flops before contraction.
+For $\lambda$ in the open Coxeter chamber, the degree-two K3 @{term:def:ksba-compactification/stable} limit is the @{term:def:maximally-degenerate-family/maximal-degeneration} made from eighteen copies of $(\PP^2,L+C)$, with a line $L$ and a conic $C$ on each. Successive gluings identify lines with lines and conics with conics, while the fixed lines form a Cartier ramification divisor [@AET23, Example 7.4]. On boundary rays, four Type II possibilities correspond to the $\widetilde A_{17}$, $\widetilde D_{10}\widetilde E_7$, $\widetilde E_8^2\widetilde A_1$, and $\widetilde D_{16}\widetilde A_1$ parabolic subdiagrams [@AET23, §3B and Thm. 7.5]. These are stable-pair types; a choice of @{term:def:kulikov-model} can still change by flops before contraction.
 
 For the $2$-elementary @{term:def:lattice/lattices} $T=(10+k,10-k,\delta)$ with $1\leq k\leq9$, the equatorial cycle of the @{term:def:coxeter-diagram} has $2k$ white vertices, alternating single and double circles. Each edge of the cycle gives a component $(\PP^2,D_1+D_2)$ with $D_1$ a line and $D_2$ a conic. An [odd]{.other-sense} single-circle vertex gives the line side; an [even]{.other-sense} double-circle vertex gives the conic side. If $\alpha_i$ is its root and $\lambda$ an integral class in the open chamber, the pairing $\ell_i=\lambda\cdot\alpha_i$ is the length of the corresponding equatorial chain. The odd-indexed chains are of toric @{term:def:endomorphism-monoid/involution} type E1, with fixed locus a @{term:def:base-scheme/fiber} and two points; the even-indexed chains are of type E2, with two fixed @{term:def:base-scheme/fibers}. The remaining pairings locate the non-toric surfaces in the hemispheres, which contain $12-k$ exchanged pairs of single-blowup anticanonical components. The chosen invariant triangulation fixes the remaining toric components and their incidence data [@AE22, §8, Lemma on equatorial toric pairs and "Models for $T=(10+k,10-k,\delta)$"].
 
-The unique limit asserted by separatedness of the stable-pair moduli problem is the stable pair after contraction, not a unique normal-crossings central @{term:def:base-scheme/fiber} or smoothing family. The same integral affine triangulation permits different @{term:cons:embedding-gluing-data}, and @{term:def:kulikov-model/kulikov-models} of a given punctured degeneration may differ by flops [@AE22, §6.2; @AET23, §§6–7]. The @{term:def:recognizable-divisor} controls the stable contraction across these choices.
+The unique limit asserted by separatedness of the stable-pair moduli problem is the @{term:def:ksba-compactification/stable-pair} after contraction, not a unique normal-crossings central @{term:def:base-scheme/fiber} or smoothing family. The same integral affine triangulation permits different @{term:cons:embedding-gluing-data}, and @{term:def:kulikov-model/kulikov-models} of a given punctured degeneration may differ by flops [@AE22, §6.2; @AET23, §§6–7]. The @{term:def:recognizable-divisor} controls the @{term:def:ksba-compactification/stable} contraction across these choices.
 
 For Enriques degenerations the quotient complexes are $\RP^2$ and a disc in Type III, and a segment in Type II (@prop:enriques-quotient-dual-complex). The degree-two Enriques stable-limit components are read from the folded @{term:def:coxeter-diagram/coxeter-diagrams} (@prop:fen2-stable-limit-strata). The @{term:def:hsd-arithmetic-subgroup/arithmetic} test for marked Coble roots is @thm:coble-cusp-admissibility.
 
-For a K3 quotient $\pi\colon X\to Y$ by a nonsymplectic @{term:def:endomorphism-monoid/involution}, the exceptional curves on $Y$ (irreducible curves of negative self-intersection) have square $-4$, $-2$, or $-1$. A $(-4)$-curve is the @{term:def:codomain-of-a-map/image} of a pointwise fixed $(-2)$-curve on $X$ and lies in the branch divisor. A $(-2)$-curve lifts to two disjoint $(-2)$-curves exchanged by the @{term:def:endomorphism-monoid/involution} and misses the branch divisor. A $(-1)$-curve has two possible lifts: one invariant curve meeting the ramification divisor twice, or two exchanged curves meeting once [@AE22, Lemma 4.2]. This distinction matters when a @{term:not:coxeter-polytope-faces} of the K3 @{term:def:nef-cone} descends to a @{term:not:coxeter-polytope-faces} of a quotient stable model.
+For a K3 quotient $\pi\colon X\to Y$ by a nonsymplectic @{term:def:endomorphism-monoid/involution}, the exceptional curves on $Y$ (@{term:def:irreducible-closed-subset/irreducible} curves of negative self-intersection) have square $-4$, $-2$, or $-1$. A $(-4)$-curve is the @{term:def:codomain-of-a-map/image} of a pointwise fixed $(-2)$-curve on $X$ and lies in the branch divisor. A $(-2)$-curve lifts to two disjoint $(-2)$-curves exchanged by the @{term:def:endomorphism-monoid/involution} and misses the branch divisor. A $(-1)$-curve has two possible lifts: one invariant curve meeting the ramification divisor twice, or two exchanged curves meeting once [@AE22, Lemma 4.2]. This distinction matters when a @{term:not:coxeter-polytope-faces} of the K3 @{term:def:nef-cone} descends to a @{term:not:coxeter-polytope-faces} of a quotient @{term:def:ksba-compactification/stable} model.
 
-The degree-two K3 model also gives concrete boundary questions for the Enriques and Coble loci. At each Enriques cusp, which folded Coxeter @{term:not:coxeter-polytope-faces/walls} survive the quotient by the @{term:def:enriques-surface/enriques-involution}? Can the K3 integral affine sphere be quotiented to an integral affine $\RP^2$ while keeping the divisor that determines its stable pair? For the Coble locus, how do the commuting Enriques and covering @{term:def:endomorphism-monoid/involutions} act on the affine complex, and how does the intersection of their ramification data mark the Coble root? Which collisions of affine singularities and equator edges change the stable surface, and which are changes of @{term:def:kulikov-model} by flops? The folded Coxeter strata below answer the component question for degree-two @{term:def:enriques-surface/enriques-surfaces}, and @thm:coble-cusp-admissibility supplies the @{term:def:hsd-arithmetic-subgroup/arithmetic} marking test. The geometric contraction question for a specified stable-pair family remains part of @prob:restricted-semifan, rather than of the now-proved normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} restriction. A triangulated affine complex alone does not determine a unique smoothing or stable contraction, by @def:d-semistability and [@AET23, §§6–7].
+The degree-two K3 model also gives concrete boundary questions for the Enriques and Coble loci. At each Enriques cusp, which folded Coxeter @{term:not:coxeter-polytope-faces/walls} survive the quotient by the @{term:def:enriques-surface/enriques-involution}? Can the K3 integral affine sphere be quotiented to an integral affine $\RP^2$ while keeping the divisor that determines its @{term:def:ksba-compactification/stable-pair}? For the Coble locus, how do the commuting Enriques and covering @{term:def:endomorphism-monoid/involutions} act on the affine complex, and how does the intersection of their ramification data mark the Coble root? Which collisions of affine singularities and equator edges change the @{term:def:ksba-compactification/stable} surface, and which are changes of @{term:def:kulikov-model} by flops? The folded Coxeter strata below answer the component question for degree-two @{term:def:enriques-surface/enriques-surfaces}, and @thm:coble-cusp-admissibility supplies the @{term:def:hsd-arithmetic-subgroup/arithmetic} marking test. The geometric contraction question for a specified stable-pair family remains part of @prob:restricted-semifan, rather than of the now-proved normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} restriction. A triangulated affine complex alone does not determine a unique smoothing or @{term:def:ksba-compactification/stable} contraction, by @def:d-semistability and [@AET23, §§6–7].
 
 ::: {.proposition #prop:fen2-limits-are-k3-quotients title="Enriques stable limits are quotients of K3 stable limits"}
 
 Let $(Z, \eps R_Z)$, $0 < \eps \ll 1$, be the pair of a degree-$2$ numerically polarized @{term:def:enriques-surface} $Z \in \fentwo$.
-Every KSBA stable limit of such pairs is the quotient of a KSBA stable limit of K3 pairs $(X, \eps R)$, $X \in \fttz$, by an Enriques involution [@AEGS25, §7.3].
+Every KSBA @{term:def:ksba-compactification/stable} limit of such pairs is the quotient of a KSBA @{term:def:ksba-compactification/stable} limit of K3 pairs $(X, \eps R)$, $X \in \fttz$, by an Enriques involution [@AEGS25, §7.3].
 :::
 
 ::: {.proof}
 Choose a one-parameter degeneration realizing the limit.
-After finite base change take the covering family with the two labelled @{term:def:endomorphism-monoid/involutions}.
+After finite @{term:def:base-scheme/base-change} take the covering family with the two labelled @{term:def:endomorphism-monoid/involutions}.
 The equivariant divisor models of [@AEGS25, Proposition 4.5 and Theorem 4.6] supply the @{term:def:endomorphism-monoid/involution} on the limiting K3 model.
-By [@AEGS25, Proposition 4.8 and Corollary 4.9] the half-divisor contraction gives the Enriques stable model.
+By [@AEGS25, Proposition 4.8 and Corollary 4.9] the half-divisor contraction gives the Enriques @{term:def:ksba-compactification/stable} model.
 The contraction commutes with the quotient because the section algebra downstairs is obtained by invariants after passing to a divisible Veronese.
-The quotient of the K3 stable limit is therefore the given limit by separatedness of stable pairs.
+The quotient of the K3 @{term:def:ksba-compactification/stable} limit is therefore the given limit by separatedness of @{term:def:ksba-compactification/stable-pairs}.
 :::
 
 ::: {.proposition #prop:fen2-stable-limit-strata title="Boundary strata of $\ksbacpt{\fentwo}$ from folded Coxeter--Vinberg diagrams"}
@@ -77,9 +77,9 @@ For $k = 1, \dots, 5$ let $G_k$ be the folded @{term:def:coxeter-vinberg-diagram
 
 2. The faces of the Coxeter fan of $G_k$ are of two types: Type II rays, in bijection with the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G_k$, and Type III @{term:def:closed-cone/cones}, in bijection with the @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of $G_k$ [@AEGS25, §5.1].
 
-3. For a Type III stable limit $Z = X/\ien$ at the $0$-cusp $k$, the largest irreducible components of $X$ and of $Z$ are described by the [maximal]{.other-sense} connected @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of the @{term:def:coxeter-vinberg-diagram} at that cusp. Every other irreducible component corresponds to a @{term:def:coxeter-subdiagram} of one of these that is preserved by the folding symmetry, and the components are glued according to the Coxeter--Vinberg diagram [@AEGS25, §7.3].
+3. For a Type III @{term:def:ksba-compactification/stable} limit $Z = X/\ien$ at the $0$-cusp $k$, the largest @{term:def:irreducible-closed-subset/irreducible} components of $X$ and of $Z$ are described by the [maximal]{.other-sense} connected @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of the @{term:def:coxeter-vinberg-diagram} at that cusp. Every other @{term:def:irreducible-closed-subset/irreducible} component corresponds to a @{term:def:coxeter-subdiagram} of one of these that is preserved by the folding symmetry, and the components are glued according to the Coxeter--Vinberg diagram [@AEGS25, §7.3].
 
-4. The irreducible components of a Type II stable limit are described by the relevant connected components of the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G_k$ [@AEGS25, §7.4].
+4. The @{term:def:irreducible-closed-subset/irreducible} components of a Type II @{term:def:ksba-compactification/stable} limit are described by the relevant connected components of the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G_k$ [@AEGS25, §7.4].
 :::
 
 ::: {.proof}
@@ -101,7 +101,7 @@ Write $B_k(\ell)$ for a folding-symmetric polarized integral affine sphere
 at the $k$-th Enriques $0$-cusp. In the following examples
 $\widetilde V_i$ is a component of the K3 Kulikov central @{term:def:base-scheme/fiber},
 $V_i$ its component in the Enriques dlt quotient, and $\overline V_i$
-the component after stable contraction [@AEGS25, §4.4].
+the component after @{term:def:ksba-compactification/stable} contraction [@AEGS25, §4.4].
 
 ::: {.example #ex:ias-cusp-three-stable-limit title="The diagonal cusp-three model"}
 At cusp $3$ take
@@ -146,8 +146,8 @@ The quotient ramification divisor is supported on
 $V_1\cup_{D_{18}}V_8$, with $R\cdot D_{18}=1$,
 $R_1^2=0$ and $R_8^2=8$; its K3 preimage on
 $\widetilde V_8$ has square $16$.
-Stable contraction sends $V_2,\ldots,V_7$ to points and contracts
-$V_1$ along a ruling. The stable surface has one irreducible
+@{term:def:ksba-compactification/initial-stable} contraction sends $V_2,\ldots,V_7$ to points and contracts
+$V_1$ along a ruling. The @{term:def:ksba-compactification/stable} surface has one @{term:def:irreducible-closed-subset/irreducible}
 component, with normalization $\overline V_8$ and anticanonical
 boundary $\overline D_8\cong\PP^1$ self-glued by an @{term:def:endomorphism-monoid/involution}
 fixing $0$ and $\infty$ [@AEGS25, Ex. 4.13].
@@ -178,7 +178,7 @@ $$
 \widetilde R_1^2=0,\qquad \widetilde R_2^2=8,\qquad
 \widetilde R_3^2=\widetilde R_4^2=4.
 $$
-In the stable Enriques limit only $V_1$ is contracted, along
+In the @{term:def:ksba-compactification/stable} Enriques limit only $V_1$ is contracted, along
 a ruling. The surviving $V_3,V_4$ have type
 $D_4:2={}_2'B_2^-$ and $V_2$ has type
 $D_8:2={}_2'B_4^-$ [@AEGS25, Ex. 4.14 and §6].
@@ -189,8 +189,8 @@ At cusp $2$ take
 $$
 \ell=(0,1,0^7,2,0^7,1,0)\in(\ZZ_{\geq0})^{19}.
 $$
-The successive vectors $(0,1),(-2,0),(0,-1)$ are closed by a
-horizontal base of vector $(2,0)$; no positive-size Symington
+The successive vectors $(0,1),(-2,0),(0,-1)$ are @{term:def:closed-subset/closed} by a
+horizontal @{term:def:base-scheme/base} of vector $(2,0)$; no positive-size Symington
 surgery is needed. The central horizontal segment is fixed by
 the del Pezzo affine @{term:def:endomorphism-monoid/involution} but is outside the support of
 $R_{\IA}$, as required by the non-simple @{term:not:hyperbolic-polytope-setting/mirror} (see [@AEGS25, §4.2 and Ex. 4.15]).
@@ -207,7 +207,7 @@ The other two quotient pairs are @{term:def:codomain-of-a-map/images} of the Enr
 and are toric @{term:def:endomorphism-monoid/involution} quotients for
 $(x,y)\mapsto(x^{-1},-y)$.
 
-Only $V_3$ survives the stable contraction. Its normalization has
+Only $V_3$ survives the @{term:def:ksba-compactification/stable} contraction. Its normalization has
 double locus $\overline D_3\cong\PP^1\cup\PP^1$, a banana curve;
 each component is self-glued by an @{term:def:endomorphism-monoid/involution} fixing its two nodes.
 The surviving ramification divisor has square $\overline R_3^2=8$
@@ -235,7 +235,7 @@ The @{term:def:enriques-surface/enriques-involution} flips the segment $\Gamma(\
 The quotient central @{term:def:base-scheme/fiber} $\mcz_0$ is nonnormal. Its normalization is
 $(\wV_1,E)$, and the conductor curve $E$ is self-glued by translation
 by the nonzero $2$-torsion point. In this example the dlt quotient is
-already the stable model: $\overline{\mcz}_0=\mcz_0$
+already the @{term:def:ksba-compactification/stable} model: $\overline{\mcz}_0=\mcz_0$
 [@AEGS25, Ex. 4.16].
 :::
 
@@ -295,22 +295,22 @@ So the map factors through the quotient by $\Stab_{\gent}(\ZZ\delta)$.
 
 ::: {.theorem #thm:fen2-ksba-pair title="The degree-$2$ Enriques stable pair"}
 
-Let $Z$ be an @{term:def:enriques-surface} with ADE singularities and $[\mcl_Z] \in \Pic Z/\ZZ_2$ an ample @{term:def:numerical-polarization} of degree $2$, and put $M = \mcl_Z^{\tensor 2}$.
+Let $Z$ be an @{term:def:enriques-surface} with ADE singularities and $[\mcl_Z] \in \Pic Z/\ZZ_2$ an @{term:def:ample-line-bundle} @{term:def:numerical-polarization} of @{term:def:numerical-polarization/degree} $2$, and put $M = \mcl_Z^{\tensor 2}$.
 The linear system $\abs{M}$ is base-point-free (@def:complete-linear-system) and defines a double cover $\rho \colon Z \to W$ of a quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} with $4A_1$ or $A_3 + 2A_1$ singularities.
-The ramification divisor $R_Z \in \abs{M}$ of $\rho$ is ample, and the pair $(Z, \eps R_Z)$ is log canonical for $0 < \eps \ll 1$.
-Hence $\fentwo$ has a compactification $\ksbacpt{\fentwo}$ in the KSBA moduli space of pairs $(Z, \eps R_Z)$ with semi log canonical singularities, $K_Z \equiv 0$ and $R_Z$ an ample $\QQ$-Cartier divisor [@AEGS25, Def. 2.10].
+The ramification divisor $R_Z \in \abs{M}$ of $\rho$ is @{term:def:ample-line-bundle}, and the pair $(Z, \eps R_Z)$ is log @{term:def:mmp-singularities/canonical} for $0 < \eps \ll 1$.
+Hence $\fentwo$ has a compactification $\ksbacpt{\fentwo}$ in the KSBA moduli space of pairs $(Z, \eps R_Z)$ with semi log @{term:def:mmp-singularities/canonical} singularities, $K_Z \equiv 0$ and $R_Z$ an @{term:def:ample-line-bundle} $\QQ$-Cartier divisor [@AEGS25, Def. 2.10].
 :::
 
 ::: {.proof}
 The system and branch assertions are @prop:polarized-enriques-double-cover.
-Since $K_Z$ is numerically trivial, $K_Z+\eps R_Z$ is ample for every positive rational $\eps$.
-The log canonical pair is therefore stable for the stated small coefficients.
-Taking the closure of the resulting locus of stable pairs gives the KSBA compactification of [@AEGS25, Definition 2.10].
+Since $K_Z$ is numerically trivial, $K_Z+\eps R_Z$ is @{term:def:ample-line-bundle} for every positive rational $\eps$.
+The log canonical pair is therefore @{term:def:ksba-compactification/stable} for the stated small coefficients.
+Taking the closure of the resulting locus of @{term:def:ksba-compactification/stable-pairs} gives the KSBA compactification of [@AEGS25, Definition 2.10].
 :::
 
 ::: {.definition #def:coble-descended-ramification title="The boundary divisor in a specified stable-pair family" defines="$R_{\bar S}$; r-bar-s|$R_{\bar S}$"}
 
-Let $(\overline{\mathcal S},\eps\mathcal R)\to B$ be a family in the KSBA stack of degree-two Enriques pairs and their stable limits [@AEGS25, Def. 2.10 and §5.3]. Its boundary on the Enriques locus is the ramification divisor of @thm:fen2-ksba-pair. For a @{term:def:base-scheme/fibre} $\bar S$ over $b\in B$, write @{term:def:coble-descended-ramification} for the restriction of the relative boundary to that @{term:def:base-scheme/fibre}.
+Let $(\overline{\mathcal S},\eps\mathcal R)\to B$ be a family in the KSBA stack of degree-two Enriques pairs and their @{term:def:ksba-compactification/stable} limits [@AEGS25, Def. 2.10 and §5.3]. Its boundary on the Enriques locus is the ramification divisor of @thm:fen2-ksba-pair. For a @{term:def:base-scheme/fibre} $\bar S$ over $b\in B$, write @{term:def:coble-descended-ramification} for the restriction of the relative boundary to that @{term:def:base-scheme/fibre}.
 $
 R_{\bar S}=\mathcal R|_{\bar S}.
 $$

@@ -42,7 +42,7 @@ So $A_{ij}=-b(\alpha_i,\alpha_j)=-G_{ij}$, which is the displayed identity, and 
 
 ::: {.theorem #thm:coxeter-signature-type title="Signature type of a connected diagram"}
 
-Let $(W,S)$ be irreducible, so that its @{term:def:coxeter-diagram/coxeter-graph} is connected, and write $n=|S|$.
+Let $(W,S)$ be @{term:def:irreducible-closed-subset/irreducible}, so that its @{term:def:coxeter-diagram/coxeter-graph} is connected, and write $n=|S|$.
 
 $W$ is finite if and only if $b$ is @{term:def:definiteness/negative-definite}, and in that case $W$ is a finite @{term:def:reflection-group} (see [@Hum90, §6.4]).
 Such a system is spherical (elliptic), in the sense of @def:coxeter-system-type.
@@ -56,12 +56,12 @@ For $n=3$ the remaining possibility is @{term:def:signature} $(1,2,0)$ [@Hum90, 
 
 ::: {.proof}
 
-The finiteness criterion is [@Hum90, §6.4], with the sign reversed since $b=-2B$. For the semidefinite assertion, write $G=-2I+A$, with $A$ @{term:def:form-axioms/symmetric}, entrywise nonnegative and zero on the diagonal. The connected Coxeter graph makes $A$ irreducible. If $G$ is negative semidefinite and degenerate, the largest eigenvalue of $A$ is $2$; its eigenspace is one-dimensional by the Perron--Frobenius theorem, so $G$ has @{term:def:signature} $(0,n-1,1)$. If $G$ is not negative semidefinite, it has a positive eigenvalue and a negative eigenvalue, the latter since each diagonal entry is negative. For $n=3$, whenever some $m(s,t)$ is finite, the corresponding principal two-by-two matrix is @{term:def:definiteness/negative-definite}, so $G$ has at least two negative eigenvalues. Together with its positive eigenvalue this gives @{term:def:signature} $(1,2,0)$. If every off-diagonal exponent is infinite, $G=2J-4I$ with $J$ the all-ones matrix, and its eigenvalues are $2,-4,-4$.
+The finiteness criterion is [@Hum90, §6.4], with the sign reversed since $b=-2B$. For the semidefinite assertion, write $G=-2I+A$, with $A$ @{term:def:form-axioms/symmetric}, entrywise nonnegative and zero on the diagonal. The connected Coxeter graph makes $A$ @{term:def:irreducible-closed-subset/irreducible}. If $G$ is negative semidefinite and degenerate, the largest eigenvalue of $A$ is $2$; its eigenspace is one-dimensional by the Perron--Frobenius theorem, so $G$ has @{term:def:signature} $(0,n-1,1)$. If $G$ is not negative semidefinite, it has a positive eigenvalue and a negative eigenvalue, the latter since each diagonal entry is negative. For $n=3$, whenever some $m(s,t)$ is finite, the corresponding principal two-by-two matrix is @{term:def:definiteness/negative-definite}, so $G$ has at least two negative eigenvalues. Together with its positive eigenvalue this gives @{term:def:signature} $(1,2,0)$. If every off-diagonal exponent is infinite, $G=2J-4I$ with $J$ the all-ones matrix, and its eigenvalues are $2,-4,-4$.
 :::
 
 ::: {.theorem #thm:parabolic-radical title="The radical of a parabolic system"}
 
-Let $(W,S)$ be irreducible and parabolic (@def:euclidean-coxeter-system) and let $n=|S|$.
+Let $(W,S)$ be @{term:def:irreducible-closed-subset/irreducible} and parabolic (@def:euclidean-coxeter-system) and let $n=|S|$.
 Then $\radic(V)$ is spanned by a vector
 $$
 \delta=\sum_{s\in S}c_s\alpha_s
@@ -81,7 +81,7 @@ Every simple @{term:def:reflection-in-a-vector/reflection} $\sigma_s$ fixes ever
 
 ::: {.definition #def:hyperbolic-coxeter title="Hyperbolic Coxeter systems" defines="$C$; Lorentzian; hyperbolic Coxeter system; compact hyperbolic; hyperbolic-coxeter-systems|hyperbolic Coxeter systems"}
 
-Let $(W,S)$ be irreducible with $b$ @{term:def:polarization/nondegenerate}, and set
+Let $(W,S)$ be @{term:def:irreducible-closed-subset/irreducible} with $b$ @{term:def:polarization/nondegenerate}, and set
 $$
 C=\{\lambda\in V\mid b(\lambda,\alpha_s)<0\ \text{for all}\ s\in S\}.
 $$
@@ -100,7 +100,7 @@ The condition on $C$ is a further restriction, and the two classes differ: @{ter
 
 ::: {.proposition #prop:hyperbolic-covolume title="Covolume"}
 
-Assume that $(W,S)$ is irreducible and $b$ is @{term:def:polarization/nondegenerate}. Give the homogeneous space $O(V,b)/W$ the measure induced by the Haar measure of the @{term:def:real-lie-group} $O(V,b)$.
+Assume that $(W,S)$ is @{term:def:irreducible-closed-subset/irreducible} and $b$ is @{term:def:polarization/nondegenerate}. Give the homogeneous space $O(V,b)/W$ the measure induced by the Haar measure of the @{term:def:real-lie-group} $O(V,b)$.
 That measure is finite exactly when $b$ is @{term:def:definiteness/negative-definite}, in which case $W$ is finite, or when $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} in the sense of @def:hyperbolic-coxeter, the condition on the @{term:def:closed-cone/cone} $C$ included [@Hum90, §6.8].
 
 When $b$ has @{term:def:signature} $(1,n-1,0)$, one component of $\{\lambda\in V\mid b(\lambda,\lambda)=2\}$ is a model of hyperbolic space of dimension $n-1$ [@Hum90, §6.8].

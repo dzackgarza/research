@@ -6,14 +6,14 @@
 
 An @{term:def:anticanonical-pair} $(V, D)$ consists of a smooth rational surface $V$ and a divisor $D\in\abs{-K_V}$ that is a reduced cycle of rational curves $D = \sum_{i=1}^r D_i$, with $i$ taken mod $r$, together with an @{term:def:free-module-orientation/orientation} of $D$.
 For $r\geq 2$, each $D_i$ is a smooth rational curve, and $D_i$ meets $D_{i\pm1}$ transversally.
-For $r = 1$, $D = D_1$ is an irreducible nodal (@def:nodal-enriques-surface) curve.
+For $r = 1$, $D = D_1$ is an @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-enriques-surface/nodal} curve.
 The integer $r = r(D)$ is the @{term:def:anticanonical-pair/length} of $D$.
 The pair is @{term:def:anticanonical-pair/labeled} if the components of $D$ are indexed as above [@Fri15, Sec. 1].
 :::
 
 ::: {.definition #def:charge defines="charge; q-v-d|$Q(V,D)$; charges|charges" title="Charge of an anticanonical pair"}
 
-Let $V$ be a smooth surface and let $D$ be a reduced effective cycle of rational curves on $V$, with $r(D)$ irreducible components.
+Let $V$ be a smooth surface and let $D$ be a reduced effective cycle of rational curves on $V$, with $r(D)$ @{term:def:irreducible-closed-subset/irreducible} components.
 The @{term:def:charge} of $(V, D)$ is
 $$
 Q(V, D) \definedas 12 - D^2 - r(D)
@@ -105,7 +105,7 @@ $$
 
 ::: {.proof}
 Noether's formula on the rational surface $\tilde V_i$ gives $e(\tilde V_i)=12-\tilde D_i^2$.
-A cycle of $r$ rational curves has Euler [characteristic]{.other-sense} $2r-r=r$, also for an irreducible nodal rational curve.
+A cycle of $r$ rational curves has Euler [characteristic]{.other-sense} $2r-r=r$, also for an @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} rational curve.
 Thus $Q(\tilde V_i,\tilde D_i)=e(\tilde V_i\setminus\tilde D_i)$.
 In a reduced normal crossing degeneration the nearby @{term:def:base-scheme/fibre} over a stratum where $j$ branches meet has local homotopy @{term:def:fiber-over-point/fibre} $(S^1)^{j-1}$.
 Only the open component strata have nonzero Euler contribution.
@@ -155,16 +155,16 @@ The pair $(X, D)$ is @{term:def:divisorial-log-terminal/divisorial-log-terminal}
 
 1. $X\sm Z$ is smooth and $D|_{X\sm Z}$ is an snc divisor;
 
-2. if $f\colon Y\to X$ is birational and $E\subset Y$ is an irreducible divisor with $\operatorname{center}_X E\subset Z$, then $a(E, X, D) > -1$
+2. if $f\colon Y\to X$ is birational and $E\subset Y$ is an @{term:def:irreducible-closed-subset/irreducible} divisor with $\operatorname{center}_X E\subset Z$, then $a(E, X, D) > -1$
 
 [@KM98, Def. 2.37].
 :::
 
 ::: {.definition #def:demi-normal-slc defines="demi-normal scheme; semi-log-canonical-slc-pair|semi-log canonical (slc) pair; demi-normal|demi-normal; semi-log-canonical-slc|semi-log canonical (slc)" title="Demi-normality and semi-log-canonicity"}
 
-- A @{term:def:scheme-as-lrs/scheme} $X$ is @{term:def:demi-normal-slc/demi-normal} if it satisfies Serre's condition $S_2$ and each of its codimension-$1$ points is a regular (@def:regular-ternary-lattice) point or a node [@Kol23a, Def. 11.10].
+- A @{term:def:scheme-as-lrs/scheme} $X$ is @{term:def:demi-normal-slc/demi-normal} if it satisfies Serre's condition $S_2$ and each of its codimension-$1$ points is a @{term:def:regular-ternary-lattice/regular} point or a node [@Kol23a, Def. 11.10].
 
 - Let $X$ be demi-normal, with normalization $\pi\colon\bar X\to X$ and conductors $\Sigma\subset X$ and $\bar\Sigma\subset\bar X$.
-  Let $D$ be an effective $\RR$-divisor on $X$ whose support contains no irreducible component of $\Sigma$, and let $\bar D$ be the divisorial part of $\pi^{-1}(D)$.
-  The pair $(X, D)$ is @{term:def:demi-normal-slc/semi-log-canonical-slc} if $K_X + D$ is $\RR$-Cartier and $(\bar X, \bar\Sigma + \bar D)$ is log canonical [@Kol23a, Def. 11.11].
+  Let $D$ be an effective $\RR$-divisor on $X$ whose support contains no @{term:def:irreducible-closed-subset/irreducible} component of $\Sigma$, and let $\bar D$ be the divisorial part of $\pi^{-1}(D)$.
+  The pair $(X, D)$ is @{term:def:demi-normal-slc/semi-log-canonical-slc} if $K_X + D$ is $\RR$-Cartier and $(\bar X, \bar\Sigma + \bar D)$ is log @{term:def:mmp-singularities/canonical} (see [@Kol23a, Def. 11.11]).
 :::

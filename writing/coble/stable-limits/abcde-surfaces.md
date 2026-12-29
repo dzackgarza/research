@@ -2,12 +2,12 @@
 
 ## Anticanonical and del Pezzo ADE surfaces
 
-An irreducible component of a stable K3 pair with a nonsymplectic @{term:def:endomorphism-monoid/involution} is an anticanonical @{term:def:ade-surfaces} of the form
+An @{term:def:irreducible-closed-subset/irreducible} component of a @{term:def:ksba-compactification/stable} K3 pair with a nonsymplectic @{term:def:endomorphism-monoid/involution} is an anticanonical @{term:def:ade-surfaces} of the form
 $$
 \pi\colon (X,D+\eps R)\longrightarrow
 \qty{Y,C+\frac{1+\eps}{2}B}.
 $$
-Here $(Y,C)$ is a log del Pezzo pair of @{term:def:index} at most $2$ with reduced boundary and nonempty non-klt locus, $B\in\abs{-2(K_Y+C)}$ is ample Cartier, and
+Here $(Y,C)$ is a log del Pezzo pair of @{term:def:index} at most $2$ with reduced boundary and nonempty non-klt locus, $B\in\abs{-2(K_Y+C)}$ is @{term:def:ample-line-bundle} Cartier, and
 $$
 X=\operatorname{Spec}_Y\qty{\mathcal O_Y\oplus\mathcal O_Y(K_Y+C)},
 \qquad R=\tfrac12\pi^*B,\quad D=\pi^*C.
@@ -21,7 +21,7 @@ The two kinds of pair correspond bijectively [@AT17, Lem. 2.3; @AEGS25, (6.1)]. 
 
 ## Type III equations and priming
 
-For the toric examples, let $Q\subset\RR^2$ be the @{term:def:lattice/lattice} polygon with vertices in $\ZZ^2$ of the del Pezzo pair $(Y,C)$ and $L_Q$ its ample line bundle. The torus-invariant prime divisors $C_1,C_2$ corresponding to the two sides at a distinguished vertex give $C=C_1+C_2$. A section $f$ of $L_Q$ has coefficient $1$ at the three distinguished vertices, coefficients $a_i$ at the Dynkin nodes, and zero at the other @{term:def:lattice/lattice} points. In the examples of [@AEGS25, §6.1], the equations are
+For the toric examples, let $Q\subset\RR^2$ be the @{term:def:lattice/lattice} polygon with vertices in $\ZZ^2$ of the del Pezzo pair $(Y,C)$ and $L_Q$ its @{term:def:ample-line-bundle/ample-line-bundle}. The torus-invariant prime divisors $C_1,C_2$ corresponding to the two sides at a distinguished vertex give $C=C_1+C_2$. A section $f$ of $L_Q$ has coefficient $1$ at the three distinguished vertices, coefficients $a_i$ at the Dynkin nodes, and zero at the other @{term:def:lattice/lattice} points. In the examples of [@AEGS25, §6.1], the equations are
 
 | Type | Section $f$ |
 | --- | --- |
@@ -54,7 +54,7 @@ The two ends of the distinguished boundary segment have coefficient $1$; its int
 | $\widetilde E_8^-$ | $y^3+\lambda x^2y^2+x^6+a_1xy+a_2y^2+a_3y+\sum_{i=0}^{5}a_{4+i}x^i$ |
 | $\widetilde D_8^-$ | $y^2+\lambda x^2y^2+x^4y^2+a_1xy+a_2x^3y+a_4x^4y+\sum_{i=0}^{4}a_{i+5}x^i$ |
 
-The nonzero tuple $(a_i)$ has weighted projective coordinates with weights equal to @{term:def:lattice/lattice} distances from the distinguished segment. For fixed $\lambda$ the parameter spaces are, respectively,
+The nonzero tuple $(a_i)$ has weighted @{term:def:projective-action/projective} coordinates with weights equal to @{term:def:lattice/lattice} distances from the distinguished segment. For fixed $\lambda$ the parameter spaces are, respectively,
 $$
 \PP(1^2,2^3,3^2,4),\qquad
 \PP(1,2^2,3^2,4^2,5,6),\qquad
@@ -62,7 +62,7 @@ $$
 $$
 The section on the distinguished segment defines a double cover of $\PP^1$ by an elliptic curve. Varying $\lambda$ gives a family of weighted projective spaces over the $j$-line; its @{term:def:base-scheme/fiber} over $j(E)$ is the Weyl quotient of $\operatorname{Hom}(\Lambda,E)$ [@AEGS25, §6.3].
 
-The affine $\widetilde A_{2d-1}$ case uses a @{term:def:closed-cone/cone} over an elliptic curve. The analytic formulas require a specified line bundle and automorphy factor; a degree alone does not fix the equivariant construction.
+The affine $\widetilde A_{2d-1}$ case uses a @{term:def:closed-cone/cone} over an elliptic curve. The analytic formulas require a specified line bundle and automorphy factor; a @{term:def:degree-line-bundle-curve/degree} alone does not fix the equivariant construction.
 
 ::: {.proposition #prop:affine-a-theta-automorphy title="An equivariant theta basis on the Tate curve"}
 Fix $E_q=\CC^*/q^\ZZ$, $0<|q|<1$, a logarithm of $q$, $d>0$ and $m=2d$. Let $L$ be the degree-$d$ bundle defined by $(x,y)\sim(qx,x^{-d}y)$. Then
@@ -83,7 +83,7 @@ has the del Pezzo @{term:def:endomorphism-monoid/involution} $(x,y,z)\mapsto(x,y
 :::
 
 ::: {.proof}
-The positive quadratic term in $k$ gives normal convergence on compact annuli. For $a(k)=q^{k(k-m)/(2m)}$, the identities $a(k+m)=q^ka(k)$ and $q^ka(k)=a(-k)$ give the three transformations by reindexing. The transition factor $x^{-r}$ has winding number giving degree $r$; equivalently, the argument principle on a fundamental annulus counts $r$ zeros of a nonzero section. Thus $\deg L=d$. The classical Laurent-coefficient argument of Tate ([*A review of non-Archimedean elliptic functions*, 1995, author manuscript p. 14](https://people.math.harvard.edu/~ctm/home/text/others/tate/tate-unif/tate-unif.pdf#page=14)), applied here over $\CC$, gives the @{term:def:based-module} assertion: Laurent expansion of a section with factor $x^{-m}$ forces its coefficients to satisfy $a_{k+m}=q^ka_k$, and they are determined by one coefficient per residue class. The convergence here follows from the quadratic exponent; the zero count uses the complex argument principle rather than Tate's nonarchimedean Newton polygon.
+The positive quadratic term in $k$ gives normal convergence on compact annuli. For $a(k)=q^{k(k-m)/(2m)}$, the identities $a(k+m)=q^ka(k)$ and $q^ka(k)=a(-k)$ give the three transformations by reindexing. The transition factor $x^{-r}$ has winding number giving [degree]{.other-sense} $r$; equivalently, the argument principle on a fundamental annulus counts $r$ zeros of a nonzero section. Thus $\deg L=d$. The classical Laurent-coefficient argument of Tate ([*A review of non-Archimedean elliptic functions*, 1995, author manuscript p. 14](https://people.math.harvard.edu/~ctm/home/text/others/tate/tate-unif/tate-unif.pdf#page=14)), applied here over $\CC$, gives the @{term:def:based-module} assertion: Laurent expansion of a section with factor $x^{-m}$ forces its coefficients to satisfy $a_{k+m}=q^ka_k$, and they are determined by one coefficient per residue class. The convergence here follows from the quadratic exponent; the zero count uses the complex argument principle rather than Tate's nonarchimedean Newton polygon.
 
 For the translation lift, comparison with $(x,y,z)\sim(qx,x^{-d}y,x^{-d}z)$ gives the condition $(-1)^d=1$; the displayed parity formula then gives exactly the odd-coefficient condition. For inversion, applying the lift after the $q$ identification differs by the inverse identification at $q/x$, so it descends. Its action on the @{term:def:based-module} gives exactly $c_i=c_{-i}$.
 :::
@@ -94,13 +94,13 @@ For the $\widetilde A_{4n-1}$ rows below, take $d=2n$ and $m=4n$. The two invari
 $$
 Z^2+Y^2+h(u)=0,\qquad h(x^2)=x^2g(x)
 $$
-over $E_{q^2}$, where the descended degree-$n$ line bundle has factor $q\,u^{-n}$. This follows directly by applying $x\mapsto qx$ to $xy$ and $xz$; changing the chosen square root of $u$ is precisely the translation @{term:def:endomorphism-monoid/involution}. The other lift $(x,y,z)\mapsto(-x,-y,z)$ instead gives the factor $u^{-n}$ for the $z$ coordinate, differing by the nontrivial order-two bundle of constant factor $q$. Their formed quotient families cannot be identified solely from a shared Dynkin label. Moreover on the smooth chart the residue generator $\omega=(dx/x)\wedge dy/z$ is invariant under $(x,y,z)\mapsto(-x,-y,-z)$, since the two @{term:def:base-scheme/fiber} signs cancel, but changes sign under $(x,y,z)\mapsto(-x,-y,z)$. Thus the equal-bundle chart above is the symplectic intermediate quotient $Z'$, and the distinct-bundle chart is the nonsymplectic quotient $Z$. This corrects the assignment of the translation lift in [AEGS25, §6.5, Lemma 6.2(6)](https://arxiv.org/html/2312.03638v2#S6.SS5); see also the dated correction to [research#875](https://github.com/dzackgarza/research/issues/875#issuecomment-7347965100). In contrast, the inversion lift $(x,y,z)\mapsto(q/x,-y,-z)$ is nonsymplectic because the base logarithmic differential changes sign. The corrected translation character alone does not establish the global marked Coble realization.
+over $E_{q^2}$, where the descended degree-$n$ line bundle has factor $q\,u^{-n}$. This follows directly by applying $x\mapsto qx$ to $xy$ and $xz$; changing the chosen square root of $u$ is precisely the translation @{term:def:endomorphism-monoid/involution}. The other lift $(x,y,z)\mapsto(-x,-y,z)$ instead gives the factor $u^{-n}$ for the $z$ coordinate, differing by the nontrivial order-two bundle of constant factor $q$. Their formed quotient families cannot be identified solely from a shared Dynkin label. Moreover on the smooth chart the residue generator $\omega=(dx/x)\wedge dy/z$ is invariant under $(x,y,z)\mapsto(-x,-y,-z)$, since the two @{term:def:base-scheme/fiber} signs cancel, but changes sign under $(x,y,z)\mapsto(-x,-y,z)$. Thus the equal-bundle chart above is the symplectic intermediate quotient $Z'$, and the distinct-bundle chart is the nonsymplectic quotient $Z$. This corrects the assignment of the translation lift in [AEGS25, §6.5, Lemma 6.2(6)](https://arxiv.org/html/2312.03638v2#S6.SS5); see also the dated correction to [research#875](https://github.com/dzackgarza/research/issues/875#issuecomment-7347965100). In contrast, the inversion lift $(x,y,z)\mapsto(q/x,-y,-z)$ is nonsymplectic because the [base]{.other-sense} logarithmic differential changes sign. The corrected translation character alone does not establish the global marked Coble realization.
 
-The @{term:def:closed-cone/cone} compactification, extension of these lifts across its boundary and vertex, all branch multiplicities, and the decorated shapes in the two affine rows remain part of @qst:abcde-two-covers. A correct open chart is an input to that full projective classification, not a substitute for it.
+The @{term:def:closed-cone/cone} compactification, extension of these lifts across its boundary and vertex, all branch multiplicities, and the decorated shapes in the two affine rows remain part of @qst:abcde-two-covers. A correct open chart is an input to that full @{term:def:projective-action/projective} classification, not a substitute for it.
 
 ## Two commuting involutions
 
-For a normal projective log @{term:def:mmp-singularities/canonical-pair} $(X,D)$ with reduced $D$
+For a normal @{term:def:projective-variety/projective} log @{term:def:mmp-singularities/canonical-pair} $(X,D)$ with reduced $D$
 and $K_X+D\sim0$, call an @{term:def:endomorphism-monoid/involution} preserving $D$ symplectic or
 nonsymplectic according as it acts by $+1$ or $-1$ on
 $H^0(X,\mathcal O_X(K_X+D))$. At a general smooth point of $D$, an
@@ -145,8 +145,8 @@ conclusions are:
    $2(K_Z+D_Z)\sim0$ while $K_Z+D_Z\not\sim0$.
 2. The maps $\psi,\psi',\rho,\rho'$ satisfy the logarithmic
    Hurwitz identities of Proposition 6.1(5), with the ramification multiplicities in the
-   pullbacks of $D_Z,D_{Z'},C_W$ recorded explicitly. The Cartier or
-   reflexive status of every descended polarization and boundary
+   @{term:def:pullback-of-divisor/pullbacks} of $D_Z,D_{Z'},C_W$ recorded explicitly. The Cartier or
+   reflexive status of every descended @{term:def:numerical-polarization/polarization} and boundary
    class must be determined.
 3. The branch loci over $B_W$, over the boundary $C_W$, and over
    isolated quotient points give the ADE and folded shapes in the
@@ -162,7 +162,7 @@ $\tau$ to have finite fixed loci would exclude that example.
 
 The published Proposition 6.1, on pp. 615--616, requires
 $\iota_{\mathrm{dP}}$ to have finite fixed locus, although its fixed
-locus contains the nonzero ample divisor $R$. This is incompatible
+locus contains the nonzero @{term:def:ample-line-bundle} divisor $R$. This is incompatible
 with the definition of the anticanonical cover
 [@AT17, Definition 2.1]. Merely replacing that symbol by
 $\iota_{\mathrm{En}}$ does not reconcile the statement with Example
@@ -183,8 +183,8 @@ $$
 with $C=(U=0)+(V=0)$, $D=\pi^{-1}C=D_U+D_V$, and $R=(Z=0)$.
 The conic $B=(U^2+V^2+W^2=0)$ is smooth, meets $C$ transversely, and
 avoids its node. The quadric is smooth, $D\sim2H=-K_X$, and $R\sim H$
-is ample Cartier. The three curves have normal crossings and no
-triple intersection, so $(X,D+\eps R)$ is log canonical for
+is @{term:def:ample-line-bundle} Cartier. The three curves have normal crossings and no
+triple intersection, so $(X,D+\eps R)$ is log @{term:def:mmp-singularities/canonical} for
 $0<\eps\leq1$.
 
 Take
@@ -198,9 +198,9 @@ $$
 On $W=1$, the logarithmic residue form
 $\omega=du\wedge dv/(2zuv)$ generates $K_X+D$. Substitution gives
 $\sigma^*\omega=\eta^*\omega=-\omega$ and $\nu^*\omega=\omega$.
-The two projective eigenspaces of $\eta$ each meet the quadric in
+The two @{term:def:projective-variety/projective} eigenspaces of $\eta$ each meet the quadric in
 two points, so $\eta$ has four fixed points. The fixed locus of
-$\nu$ is the conic $D_V$; its other projective eigenspace is a point
+$\nu$ is the conic $D_V$; its other @{term:def:projective-variety/projective} eigenspace is a point
 outside $X$. The induced @{term:def:endomorphism-monoid/involution}
 $\tau[U:V:W]=[U:-V:W]$ fixes the boundary line $(V=0)$ and one
 isolated point.
@@ -219,9 +219,9 @@ The quotient is ramified along $D_V$, whence
 $$
 \psi'^*D_{Z'}=D_U+2D_V\neq D_U+D_V=D.
 $$
-Thus the boundary pullback in the printed Proposition 6.1(3) fails in
+Thus the boundary @{term:def:pullback-of-divisor/pullback} in the printed Proposition 6.1(3) fails in
 this example. The logarithmic identity nevertheless holds: Hurwitz
-and the displayed pullback give
+and the displayed @{term:def:pullback-of-divisor/pullback} give
 $$
 K_X=\psi'^*K_{Z'}+D_V,\qquad
 K_X+D=\psi'^*(K_{Z'}+D_{Z'}).
@@ -231,7 +231,7 @@ line plus a conic. More generally, for a double quotient $f$ of normal surfaces 
 @{term:def:characteristic-of-field/characteristic} zero, suppose the reduced ramification divisor $F$ is
 contained in an invariant reduced boundary $D$. The codimension-one
 ramification indices give
-$f^*D_T=D+F$ for the reduced @{term:def:codomain-of-a-map/image} $D_T$. Interpreting pullbacks of Weil divisors in codimension one and choosing
+$f^*D_T=D+F$ for the reduced @{term:def:codomain-of-a-map/image} $D_T$. Interpreting @{term:def:pullback-of-divisor/pullbacks} of Weil divisors in codimension one and choosing
 compatible canonical divisors, $K_X=f^*K_T+F$ gives the same logarithmic
 Hurwitz identity.
 
@@ -283,8 +283,8 @@ In the first row $Y=\PP(1,1,2n)$ and its minimal resolution is $\mathbb F_{2n}$.
 
 For the $(18,2,0)_1$ cusp of the degree-four hyperelliptic K3 moduli space, the [maximal]{.other-sense} Type III degeneration has sixteen $A_0^-$ components; the other degenerations arise by smoothing double curves according to relevant @{term:def:elliptic-subdiagram/elliptic-subdiagrams}. The $C_3$ drawing in the third row of [@AEGS25, Fig. 19] must be read as a primed $A_3$ diagram when passing from the full @{term:def:reflection-in-a-vector/reflection} diagram, with both $(-2)$- and $(-4)$-roots, to the $(-2)$ @{term:def:reflection-in-a-vector/reflection} diagram that labels components [@AE22, Fig. 15]. For the $(18,0,0)_1$ cusp, the [maximal]{.other-sense} model starts with eighteen $A_0^-$ components. The blowup at $R\cap D_1$ on adjacent components, followed by contraction of the resulting @{term:def:base-scheme/fiber} classes, produces the partially collapsed “@{term:def:smashed-pumpkin-model}” model. This edge contracts in every non-maximal degeneration; its adjacent components contract only when their $A_0^-$ conic sides have not been smoothed. Relevant @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} determine Type II components of affine ADE type [@AEGS25, §§7.1–7.2].
 
-The Enriques quotient of a Type III K3 stable model is determined by the folding @{term:def:endomorphism-monoid/involution} $J$ at each of the five cusps (@cons:fen2-cusp-involutions). At cusp $1$ the action on the spherical dual complex is antipodal, and the quotient has dual complex $\RP^2$; its components occur in exchanged pairs. At cusps $2$, $3$, and $4$ the action is a @{term:def:reflection-in-a-vector/reflection}, giving both exchanged components and fixed components of B type. At cusp $5$ the action agrees on the dual complex with the del Pezzo @{term:def:endomorphism-monoid/involution}: every component is fixed and its quotient belongs to the torus-involution family above. The ramification divisor forms a cycle at cusps $1$ and $5$ and a chain at cusps $2$, $3$, and $4$. Type II components correspond to relevant connected parts of @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams}, with the same folding rule [@AEGS25, §7C–D].
+The Enriques quotient of a Type III K3 @{term:def:ksba-compactification/stable} model is determined by the folding @{term:def:endomorphism-monoid/involution} $J$ at each of the five cusps (@cons:fen2-cusp-involutions). At cusp $1$ the action on the spherical dual complex is antipodal, and the quotient has dual complex $\RP^2$; its components occur in exchanged pairs. At cusps $2$, $3$, and $4$ the action is a @{term:def:reflection-in-a-vector/reflection}, giving both exchanged components and fixed components of B type. At cusp $5$ the action agrees on the dual complex with the del Pezzo @{term:def:endomorphism-monoid/involution}: every component is fixed and its quotient belongs to the torus-involution family above. The ramification divisor forms a cycle at cusps $1$ and $5$ and a chain at cusps $2$, $3$, and $4$. Type II components correspond to relevant connected parts of @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams}, with the same folding rule [@AEGS25, §7C–D].
 
-An exchanged pair of K3 components contributes one Enriques component whose normalization is either member of that pair. A fixed component contributes its quotient by the restricted @{term:def:endomorphism-monoid/involution}. In the first [maximal]{.other-sense} connected diagram of [@AEGS25, Fig. 19], the folded component is irreducible with normalization of type ${}^-E_8^-$; its two boundary sides are identified with each other. The gluing of all components follows the incidence edges of the folded Coxeter diagram [@AEGS25, §7C].
+An exchanged pair of K3 components contributes one Enriques component whose normalization is either member of that pair. A fixed component contributes its quotient by the restricted @{term:def:endomorphism-monoid/involution}. In the first [maximal]{.other-sense} connected diagram of [@AEGS25, Fig. 19], the folded component is @{term:def:irreducible-closed-subset/irreducible} with normalization of type ${}^-E_8^-$; its two boundary sides are identified with each other. The gluing of all components follows the incidence edges of the folded Coxeter diagram [@AEGS25, §7C].
 
 The @{term:def:coxeter-diagram} and its folded elliptic or @{term:def:elliptic-subdiagram/parabolic-subdiagram} therefore specify which component shapes and double curves survive. The invariant root coordinates $\ell_i$ specify the corresponding @{term:def:singular-integral-affine-surface/integral-affine-sphere} or its Type II segment (@sec-ias-degenerations). An equivariant @{term:def:coble-divisor-model} realizes that affine data; quotienting by the Enriques involution gives the dlt Enriques model, and contracting by the @{term:def:coble-descended-ramification} gives its KSBA pair [@AEGS25, §§4, 7]. On the moduli space, an irrelevant @{term:def:folded-root/folded-root} labels a @{term:not:coxeter-polytope-faces} that this contraction erases. The union of Coxeter chambers under the subgroup generated by irrelevant @{term:def:reflection-in-a-vector/reflections} is a [maximal]{.other-sense} generalized chamber. Its translates and their faces form the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} of @thm:ksba_semitoroidal_En2 [@AEGS25, Def. 5.4, Lem. 5.5] (@def:generalized-coxeter-semifan).

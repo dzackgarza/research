@@ -62,7 +62,7 @@ We then have $\divisibility_{\ten}(w_1) = 2$.
 ::: {.proof}
 
 By @lem:divisibilityAlwaysTwoTco, $v_1$ has @{term:def:lattice-divisibility/divisibility} $2$ in $T_\Co$; moreover it is @{term:def:isotropic-subspace/isotropic}.
-By @thm:unpolarized-cusps and @prop:tco-split-maximal, $\Orth^+(T_\Co)$ is transitive on @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace), with quotient $\latI_{1,8}(2)$ at any of them, so $v_1$ represents *the* $0$-cusp of $F^{\mathrm{un}}_\Co$ and $$(v_1)^{\perp T_\Co}/v_1 \cong \latI_{1,8}(2) = (9,9,1) \cong \generators{2} \oplus E_8(2).$$ The stable @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$ has $527$ @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} isotropic vectors (@thm:coble-zero-cusp-count(2), one @{term:def:group-orbit/orbit} per nonzero @{term:def:descent-class/isotropic-class} by @thm:coble-integral-lifting-fibre(1), (2)); they lie in one $\Orth^+(T_\Co)$-orbit, so all $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ have boundary @{term:def:lattice/lattice} $\latI_{1,8}(2)$.
+By @thm:unpolarized-cusps and @prop:tco-split-maximal, $\Orth^+(T_\Co)$ is transitive on @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace), with quotient $\latI_{1,8}(2)$ at any of them, so $v_1$ represents *the* $0$-cusp of $F^{\mathrm{un}}_\Co$ and $$(v_1)^{\perp T_\Co}/v_1 \cong \latI_{1,8}(2) = (9,9,1) \cong \generators{2} \oplus E_8(2).$$ The @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$ has $527$ @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} isotropic vectors (@thm:coble-zero-cusp-count(2), one @{term:def:group-orbit/orbit} per nonzero @{term:def:descent-class/isotropic-class} by @thm:coble-integral-lifting-fibre(1), (2)); they lie in one $\Orth^+(T_\Co)$-orbit, so all $527$ $0$-cusps of the @{term:conv:stable-subgroup/stable} quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ have boundary @{term:def:lattice/lattice} $\latI_{1,8}(2)$.
 
 Since $\tilde e' \tilde f' = 2$, and $\tilde e'$ is @{term:def:orthogonal-complement/orthogonal} to the remaining generators of $\ten$, we have
 
@@ -142,7 +142,7 @@ The first term is [even]{.other-sense}. The second term is [even]{.other-sense} 
 
 ::: {.proposition #prop:enriques-bb-boundary-curves title="The one-dimensional boundary components of the Enriques and Coble moduli spaces"}
 
-Let $\mcm_{\mathrm{Enr}}\subset\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)$ be the moduli space of @{term:def:enriques-surface/enriques-surfaces} in the @{term:def:hsd-period-domain/period} quotient of [@CDL25, Thm. 5.9.8], with @{term:def:period-map/period} @{term:def:lattice/lattice} $\ten = U\oplus U(2)\oplus E_8(2)$, and let $\overline{\mcm}_{\mathrm{Enr}}$ be its Baily--Borel compactification. The complement $\mcm_{\mathrm{Cob}}\definedas\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)\setminus\mcm_{\mathrm{Enr}}$ is an irreducible divisor, isomorphic to the moduli space of @{term:def:coble-surface/coble-surfaces} of K3 type [@CDL25, Thm. 5.9.8(1)]. Let $X\definedas\overline{\SL_2(\bZ)\backslash\bH}$.
+Let $\mcm_{\mathrm{Enr}}\subset\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)$ be the moduli space of @{term:def:enriques-surface/enriques-surfaces} in the @{term:def:hsd-period-domain/period} quotient of [@CDL25, Thm. 5.9.8], with @{term:def:period-map/period} @{term:def:lattice/lattice} $\ten = U\oplus U(2)\oplus E_8(2)$, and let $\overline{\mcm}_{\mathrm{Enr}}$ be its Baily--Borel compactification. The complement $\mcm_{\mathrm{Cob}}\definedas\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)\setminus\mcm_{\mathrm{Enr}}$ is an @{term:def:irreducible-closed-subset/irreducible} divisor, isomorphic to the moduli space of @{term:def:coble-surface/coble-surfaces} of K3 type [@CDL25, Thm. 5.9.8(1)]. Let $X\definedas\overline{\SL_2(\bZ)\backslash\bH}$.
 
 1. The boundary $\overline{\mcm}_{\mathrm{Enr}}\setminus(\mcm_{\mathrm{Enr}}\cup\mcm_{\mathrm{Cob}})$ is the union of two curves that meet in one point. They are the boundary components of the two $\Gamma_{\mathrm{Enr}}$-orbits of @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic} planes of $\ten$. The curve of an @{term:def:isotropic-subspace/isotropic} plane $P_1$ with $P_1^{\perp}/P_1\cong E_8(2)$ is the modular curve $X_0(2)$, and the other curve is $X$ [@CDL25, Thm. 5.9.8 and its proof].
 2. The boundary of the closure of $\mcm_{\mathrm{Cob}}$ in $\overline{\mcm}_{\mathrm{Enr}}$ has exactly one $0$-dimensional component and exactly one $1$-dimensional component, and the $1$-dimensional component is isomorphic to $X$ [@CDL25, Cor. 5.9.10].
@@ -206,7 +206,7 @@ The negative-definite @{term:def:lattice/lattice} $\tilde J_\dP^{\perp \tdp}/\ti
 ::: {.proof}
 
 By @thm:definite-unimodular-class-numbers, the @{term:def:even-lattice/even} negative-definite @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $16$ are $E_8^{\oplus 2}$ and $D_{16}^+$.
-The @{term:def:root-system-base/root-system} of $E_8^{\oplus 2}$ has two @{term:def:orthogonal-complement/orthogonal} components, each of @{term:def:rank-of-free-module/rank} $8$; the @{term:def:root-system-base/root-system} of $D_{16}^+$ is the irreducible system $D_{16}$.
+The @{term:def:root-system-base/root-system} of $E_8^{\oplus 2}$ has two @{term:def:orthogonal-complement/orthogonal} components, each of @{term:def:rank-of-free-module/rank} $8$; the @{term:def:root-system-base/root-system} of $D_{16}^+$ is the [irreducible]{.other-sense} system $D_{16}$.
 It therefore suffices to exhibit a chain of roots of $\tilde J_\dP^\perp/\tilde J_\dP$ in which consecutive roots are not @{term:def:orthogonal-complement/orthogonal} and which spans a sublattice of @{term:def:rank-of-free-module/rank} greater than $8$.
 
 Label the simple roots of each $E_8$ summand as in Bourbaki, so that $\alpha_1 \perp \alpha_2$, as $\tilde w_2^2 = 0$ requires, and $\alpha_3$ meets $\alpha_1$, as in the proof above.
@@ -221,12 +221,12 @@ have square $-2$ and are @{term:def:orthogonal-complement/orthogonal} to $\tilde
 Consecutive vectors in the list pair to $\pm 1$.
 Since $\tilde J_\dP$ is @{term:def:isotropic-subspace/isotropic}, it lies in the @{term:def:two-witnesses} of the form on $\tilde J_\dP^\perp$, so the @{term:def:codomain-of-a-map/images} in the quotient are roots with the same pairings.
 These twelve classes are independent. In a linear relation among the twelve vectors and $\tilde w_1,\tilde w_2$, the $e'$ and $\alpha_2$ coordinates first force the coefficients of $\tilde w_1,\tilde w_2$ to vanish. The coordinates $\alpha_3,\alpha_5,\ldots,\alpha_8$ and $\tilde\alpha_3,\tilde\alpha_5,\ldots,\tilde\alpha_8$ then eliminate all but $\tilde\alpha_1+f$ and $\tilde\alpha_1+e$; their $f$ and $e$ coordinates eliminate those two as well.
-The @{term:def:codomain-of-a-map/images} thus span a rank-$12$ sublattice of one irreducible root component. Hence $\tilde J_\dP^\perp/\tilde J_\dP\not\cong E_8^{\oplus2}$, and the quotient is $D_{16}^+$.
+The @{term:def:codomain-of-a-map/images} thus span a rank-$12$ sublattice of one @{term:def:effective-irreducible-root/irreducible} root component. Hence $\tilde J_\dP^\perp/\tilde J_\dP\not\cong E_8^{\oplus2}$, and the quotient is $D_{16}^+$.
 :::
 
 ## The orbit map on $0$-cusps {#sec-cusp-orbit-map}
 
-Throughout, $\Gamma_\En\definedas\widetilde\Orth^+(\ten)=\Orth^+(\ten)\intersect\discriminantkernel{\ten}$ is the stable @{term:def:group/group} of @def:gamma-co-groups, $\discriminantkernel{L}$ being the @{term:def:kernel-cokernel} of the map $\phi\colon\Orth(L)\to\Orth(A_L)$ of [@DK13, (2.1)], and $\Gamma^K_\En\definedas\Orth(\ten)$ is the @{term:def:group/group} that [@AEGS25, Def. 2.6] writes $\Gamma_\En$.
+Throughout, $\Gamma_\En\definedas\widetilde\Orth^+(\ten)=\Orth^+(\ten)\intersect\discriminantkernel{\ten}$ is the @{term:conv:stable-subgroup/stable} @{term:def:group/group} of @def:gamma-co-groups, $\discriminantkernel{L}$ being the @{term:def:kernel-cokernel} of the map $\phi\colon\Orth(L)\to\Orth(A_L)$ of [@DK13, (2.1)], and $\Gamma^K_\En\definedas\Orth(\ten)$ is the @{term:def:group/group} that [@AEGS25, Def. 2.6] writes $\Gamma_\En$.
 
 Let $K\definedas T_\Co^{\perp\ten}=\ZZ k$, with $k = \tilde e-\tilde f$ and $k^2 = -2$. Then $\eta(T_\Co) = k^{\perp\ten}$ and $\ten/(\eta(T_\Co)\oplus K)\cong\ZZ/2$, so that the gluing subgroup of $\eta(T_\Co)\oplus K\subset\ten$ is the order-two @{term:def:discriminant/isotropic-subgroup} $H = \generators{(h/2,\,k/2)}\leq A_{T_\Co}\oplus A_K$. The embedding $\eta$ carries representatives of the $0$-cusps of $T_\Co$ to representatives of $0$-cusps of $\ten$, on which $\Gamma_\En$ acts, and the induced map of @{term:def:group-orbit/orbit} sets is
 $$\Phi\colon\widetilde\Orth^+(T_\Co)\backslash\{\text{primitive isotropic vectors of }T_\Co\}\ \longrightarrow\ \Gamma_\En\backslash\{\text{primitive isotropic vectors of }\ten\}.$$
@@ -283,7 +283,7 @@ For the unmarked stack the @{term:def:codomain-of-a-map/image} is all of $\Orth^
 
 ::: {.remark #rmk:coble-strong-lifting-group title="The group in the strong lifting"}
 
-The homomorphism $\mathrm{Ext}$ of @thm:coble-strong-lifting fixes $k$ and restricts on $\eta(T_\Co)$ to the given isometry of $T_\Co$. Its [domain]{.other-sense} is the stable positive @{term:def:group/group}. For a particular Coble family over a connected base $B$, write $G_B$ for the @{term:def:codomain-of-a-map/image} of its anti-invariant monodromy in $\Orth^+(T_\Co)$ (@lem:monodromy-is-spinor-positive). The following criterion determines when all elements of $G_B$ admit such a lift.
+The homomorphism $\mathrm{Ext}$ of @thm:coble-strong-lifting fixes $k$ and restricts on $\eta(T_\Co)$ to the given isometry of $T_\Co$. Its [domain]{.other-sense} is the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group}. For a particular Coble family over a connected @{term:def:base-scheme/base} $B$, write $G_B$ for the @{term:def:codomain-of-a-map/image} of its anti-invariant monodromy in $\Orth^+(T_\Co)$ (@lem:monodromy-is-spinor-positive). The following criterion determines when all elements of $G_B$ admit such a lift.
 :::
 
 ::: {.proposition #prop:gamma-co-strong-lifting title="Criterion for lifting a subgroup to the stable Enriques group"}
@@ -303,7 +303,7 @@ On the component of the invariant-marked Coble stack of @cor:coble-invariant-mar
 
 ::: {.proof}
 
-The invariant marking gives precisely the stable positive @{term:def:codomain-of-a-map/image} by @cor:coble-invariant-marking-monodromy. The unmarked @{term:def:codomain-of-a-map/image} is the full positive @{term:def:group/group} and has nontrivial discriminant action by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has @{term:def:codomain-of-a-map/image} contained in the stable positive @{term:def:group/group} by @thm:gamma-co-is-stable(1). Apply @prop:gamma-co-strong-lifting to each @{term:def:group/group}.
+The invariant marking gives precisely the @{term:conv:stable-subgroup/stable} positive @{term:def:codomain-of-a-map/image} by @cor:coble-invariant-marking-monodromy. The unmarked @{term:def:codomain-of-a-map/image} is the full positive @{term:def:group/group} and has nontrivial discriminant action by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has @{term:def:codomain-of-a-map/image} contained in the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} by @thm:gamma-co-is-stable(1). Apply @prop:gamma-co-strong-lifting to each @{term:def:group/group}.
 :::
 
 ::: {.proposition #prop:cusp-correspondence-descends title="Descent of the isotropic-line map to orbit sets"}
@@ -353,7 +353,7 @@ The isometry $g$ @{term:def:group-orbit/preserves} $M\oplus N$ and $\lkt$, hence
 
 ::: {.corollary #cor:gamma-co-lifting-criterion title="What decides the lifting for the monodromy group"}
 
-Fix the plane frame of the @{term:not:coble-ten-point-blowup/k3-double-cover} in @lem:coble-discriminant-actions-conjugate, with invariant lattice $M=\generators{e_0,\dots,e_{10}}$ and anti-invariant @{term:def:lattice/lattice} $N=M^{\perp\lkt}\cong T_\Co$ [@DK13, (3.6)]. For a Coble family over a connected base $B$, let $G_B$ be its monodromy on $N$. Then
+Fix the plane frame of the @{term:not:coble-ten-point-blowup/k3-double-cover} in @lem:coble-discriminant-actions-conjugate, with invariant lattice $M=\generators{e_0,\dots,e_{10}}$ and anti-invariant @{term:def:lattice/lattice} $N=M^{\perp\lkt}\cong T_\Co$ [@DK13, (3.6)]. For a Coble family over a connected @{term:def:base-scheme/base} $B$, let $G_B$ be its monodromy on $N$. Then
 $$G_B\subseteq\discriminantkernel{T_\Co}\quad\Longleftrightarrow\quad\text{the monodromy on }A_M\text{ is trivial}.$$
 :::
 
@@ -366,7 +366,7 @@ The equality of the two actions follows from the commuting square for the gluing
 
 ::: {.remark #rmk:coble-lifting-criterion-not-lattice title="Restriction on the period mirror and transport in a family"}
 
-By @thm:two-elementary-surjectivity and @cor:lifting-unimodular, every permutation of the ten exceptional classes extends to an isometry of the K3 @{term:def:lattice/lattice}. Realization by a loop is a statement about the base of the family. For instance, on a base with the ten nodes named, their exceptional classes have trivial permutation monodromy (@thm:gamma-co-is-stable).
+By @thm:two-elementary-surjectivity and @cor:lifting-unimodular, every permutation of the ten exceptional classes extends to an isometry of the K3 @{term:def:lattice/lattice}. Realization by a loop is a statement about the @{term:def:base-scheme/base} of the family. For instance, on a @{term:def:base-scheme/base} with the ten nodes named, their exceptional classes have trivial permutation monodromy (@thm:gamma-co-is-stable).
 
 On the @{term:def:hsd-arithmetic-subgroup/arithmetic} root @{term:not:hyperbolic-polytope-setting/mirror}, restriction of the equivariant @{term:def:enriques-lattice} to $k^\perp$ gives the local system with action $R_\Gamma$. The smooth Enriques @{term:def:hsd-period-domain/period} locus omits this @{term:not:hyperbolic-polytope-setting/mirror} (see [@DK13, §3, (3.2)]). For Coble families the anti-invariant local system comes from the cohomology of the K3 cover with its @{term:def:endomorphism-monoid/involution} (@prop:coble-enriques-maps-and-the-vhs). Its monodromy on each stack is computed by transport around loops in that stack (@thm:gamma-co-is-the-stack-monodromy, @cor:coble-invariant-marking-monodromy).
 :::
@@ -420,12 +420,12 @@ By @prop:cusp-map-separates-mod-two, $v\equiv v'\pmod{2T_\Co}$, so $\tfrac12 v -
 
 ::: {.proposition #prop:cusp-map-onto-criterion title="Stable Coble cusps over the divisibility-two Enriques lines"}
 
-The stable cusp map $\Phi$ is a bijection onto the divisibility-$2$ cusps of $\bD(\ten)/\Gamma_\En$. Its composite with passage to the full Enriques quotient has a single @{term:def:codomain-of-a-map/image} point.
+The @{term:conv:stable-subgroup/stable} cusp map $\Phi$ is a bijection onto the divisibility-$2$ cusps of $\bD(\ten)/\Gamma_\En$. Its composite with passage to the full Enriques quotient has a single @{term:def:codomain-of-a-map/image} point.
 :::
 
 ::: {.proof}
 
-By @prop:cusp-map-surjective-on-classes, $v\mapsto[\eta(v)/2]$ identifies the stable Coble line @{term:def:group-orbit/orbits} with the nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$. For the @{term:def:mm-integral-spinor-data} in $\Orth(\ten)$, @thm:sterk-line-fibres identifies the divisibility-$2$ line @{term:def:group-orbit/orbits} with the same classes. Passing to its positive subgroup $\Gamma_\En$ @{term:def:group-orbit/preserves} these line @{term:def:group-orbit/orbits} by @thm:enriques-spinor-orbit-agreement. In both @{term:def:lattice/lattices} $-\mathrm{id}$ @{term:def:group-orbit/preserves} the component of the period domain and acts trivially on the exponent-two discriminant group, so the two @{term:def:saturation/primitive} generators of a line define the same stable @{term:def:group-orbit/orbit}. Under the two identifications $\Phi$ sends each divided class to the corresponding Enriques class. In the full @{term:def:group/group} the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of @{term:def:lattice-divisibility/divisibility} $2$ form one @{term:def:group-orbit/orbit} (see [@Ste91, Prop. 4.5]).
+By @prop:cusp-map-surjective-on-classes, $v\mapsto[\eta(v)/2]$ identifies the @{term:conv:stable-subgroup/stable} Coble line @{term:def:group-orbit/orbits} with the nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$. For the @{term:def:mm-integral-spinor-data} in $\Orth(\ten)$, @thm:sterk-line-fibres identifies the divisibility-$2$ line @{term:def:group-orbit/orbits} with the same classes. Passing to its positive subgroup $\Gamma_\En$ @{term:def:group-orbit/preserves} these line @{term:def:group-orbit/orbits} by @thm:enriques-spinor-orbit-agreement. In both @{term:def:lattice/lattices} $-\mathrm{id}$ @{term:def:group-orbit/preserves} the component of the period domain and acts trivially on the exponent-two discriminant group, so the two @{term:def:saturation/primitive} generators of a line define the same @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbit}. Under the two identifications $\Phi$ sends each divided class to the corresponding Enriques class. In the full @{term:def:group/group} the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of @{term:def:lattice-divisibility/divisibility} $2$ form one @{term:def:group-orbit/orbit} (see [@Ste91, Prop. 4.5]).
 
 :::
 
@@ -447,9 +447,9 @@ The classes of the vectors in the @{term:def:codomain-of-a-map/image} of $\Phi$ 
 Thus the @{term:def:codomain-of-a-map/image} realizes every nonzero @{term:def:discriminant/isotropic} @{term:def:lattice-discriminant-class/discriminant-class}.
 :::
 
-So $\Phi$ embeds the $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ (@thm:coble-zero-cusp-count(2), one $0$-cusp per nonzero @{term:def:descent-class/isotropic-class}, the @{term:def:injective-map/fibre} over one class being a single @{term:def:group-orbit/orbit}, by @thm:coble-integral-lifting-fibre(1), (2)) into the set of $\Gamma_\En$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of @{term:def:lattice-divisibility/divisibility} $2$ in $\ten$. The @{term:def:group-orbit/orbit} of such a vector $\tilde w$ is in the @{term:def:codomain-of-a-map/image} exactly when some $\gamma\in\Gamma_\En$ carries $\tilde w$ into $\eta(T_\Co)=k^{\perp\ten}$, that is, when
+So $\Phi$ embeds the $527$ $0$-cusps of the @{term:conv:stable-subgroup/stable} quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ (@thm:coble-zero-cusp-count(2), one $0$-cusp per nonzero @{term:def:descent-class/isotropic-class}, the @{term:def:injective-map/fibre} over one class being a single @{term:def:group-orbit/orbit}, by @thm:coble-integral-lifting-fibre(1), (2)) into the set of $\Gamma_\En$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of @{term:def:lattice-divisibility/divisibility} $2$ in $\ten$. The @{term:def:group-orbit/orbit} of such a vector $\tilde w$ is in the @{term:def:codomain-of-a-map/image} exactly when some $\gamma\in\Gamma_\En$ carries $\tilde w$ into $\eta(T_\Co)=k^{\perp\ten}$, that is, when
 $$\beta_\ten\qty{\tilde w,\ \gamma^{-1}k} = 0$$
 for some $\gamma\in\Gamma_\En$: when $\tilde w$ is @{term:def:orthogonal-complement/orthogonal} to a $(-2)$-vector in the $\Gamma_\En$-orbit of $k$.
 For example, by @lem:stable-orthogonal-not-transitive the @{term:def:isotropic-subspace/isotropic} generators $e'$ and $f'$ of the $U(2)$ summand lie in different $\widetilde\Orth^+(T_\Co)$-orbits, and $[\tilde e']\neq[\tilde f']$.
 
-For the stable Enriques @{term:def:group/group}, the source of the @{term:not:hyperbolic-polytope-setting/mirror} normalization is $\bD(T_\Co)/R_{\Gamma_\En}$, with $R_{\Gamma_\En}=\widetilde\Orth^+(T_\Co)$ (@prop:gamma-co-images). Passing to $F^K_\En$ identifies the divisibility-$2$ cusps in its @{term:def:codomain-of-a-map/image}. The two line @{term:def:group-orbit/orbits} in [@AEGS25, Fig. 3] belong to this full Enriques quotient.
+For the @{term:conv:stable-subgroup/stable} Enriques @{term:def:group/group}, the source of the @{term:not:hyperbolic-polytope-setting/mirror} normalization is $\bD(T_\Co)/R_{\Gamma_\En}$, with $R_{\Gamma_\En}=\widetilde\Orth^+(T_\Co)$ (@prop:gamma-co-images). Passing to $F^K_\En$ identifies the divisibility-$2$ cusps in its @{term:def:codomain-of-a-map/image}. The two line @{term:def:group-orbit/orbits} in [@AEGS25, Fig. 3] belong to this full Enriques quotient.

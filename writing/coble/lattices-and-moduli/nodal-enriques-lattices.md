@@ -1,6 +1,6 @@
 # Nodal Enriques surfaces {#sec-nodal-enriques-lattices}
 
-Use the negative-definite convention for $E_8$. The @{term:def:lattice/lattices} of a general nodal Enriques K3 cover are
+Use the negative-definite convention for $E_8$. The @{term:def:lattice/lattices} of a general @{term:def:nodal-enriques-surface/nodal} Enriques K3 cover are
 $$
 S_{\Nod}=\langle-4\rangle\perp U\perp E_8(2),
 \qquad
@@ -14,7 +14,7 @@ $$
 S_{\En}=U(2)\perp E_8(2)\longrightarrow
 U\perp\langle-4\rangle\perp E_8(2),
 $$
-take bases $e,f$ of $U(2)$, $\widetilde e,\widetilde f$ of $U$, and $h^2=-4$ @{term:def:orthogonal-complement/orthogonal} to $U$. One presentation sends
+take @{term:def:based-module/bases} $e,f$ of $U(2)$, $\widetilde e,\widetilde f$ of $U$, and $h^2=-4$ @{term:def:orthogonal-complement/orthogonal} to $U$. One presentation sends
 $$
 e\longmapsto2\widetilde f+\widetilde e+h,\qquad
 f\longmapsto\widetilde e

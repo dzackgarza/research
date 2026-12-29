@@ -6,7 +6,7 @@
 
 A @{term:def:kulikov-model} is a degeneration $\mcx \to \Delta$ of K3 surfaces where:
 
-1. The total space $\mcx$ is regular (smooth as a threefold).
+1. The total space $\mcx$ is [regular]{.other-sense} (smooth as a threefold).
 
 2. The central @{term:def:fiber-cofiber} $\mcx_0$ is a reduced simple normal crossings (snc) divisor.
 
@@ -17,9 +17,9 @@ Such a model is @{term:def:kulikov-model/semistable} by conditions (1) and (2) a
 
 ::: {.theorem #thm:kulikov-existence title="Existence of $K$-trivial semistable modifications"}
 
-Let $\pi\colon X\to\Delta$ be a proper flat morphism from a complex manifold $X$ of dimension $3$ to the unit disc, with nonsingular @{term:def:fiber-cofiber/fibers} $X_t$ for $t\neq 0$.
+Let $\pi\colon X\to\Delta$ be a proper flat morphism from a complex manifold $X$ of dimension $3$ to the unit disc, with [nonsingular]{.other-sense} @{term:def:fiber-cofiber/fibers} $X_t$ for $t\neq 0$.
 
-1. Assume that $\pi$ is projective, that the general @{term:def:base-scheme/fiber} is a K3 surface, and that $X_0 = V_1 + \cdots + V_n$ is a normal crossings divisor whose components $V_i$ are smooth and of multiplicity $1$.
+1. Assume that $\pi$ is @{term:def:projective-variety/projective}, that the general @{term:def:base-scheme/fiber} is a K3 surface, and that $X_0 = V_1 + \cdots + V_n$ is a normal crossings divisor whose components $V_i$ are smooth and of multiplicity $1$.
    Then $\pi$ has a modification $\pi_1\colon X'\to\Delta$ such that $X_0'$ is a normal crossings divisor with smooth components of multiplicity $1$ and $K_{X'}$ is trivial [@Kul77, Thm. I, subject to the translator's correction on p. 958].
 
 2. Assume that every component of $X_0$ has multiplicity $1$, that $X_0$ has local normal crossings, that $K_{X_t}$ is trivial for $t\neq0$, and that every component of $X_0$ is algebraic.
@@ -29,7 +29,7 @@ Here a modification of $\pi$ is a degeneration $\pi'\colon X'\to\Delta$ with a b
 :::
 
 ::: {.proof}
-In the first case the smooth components, normal crossings and multiplicity-one conditions make this a good projective degeneration in the terminology of [@Kul77, Theorem I].
+In the first case the smooth components, normal crossings and multiplicity-one conditions make this a good @{term:def:projective-variety/projective} degeneration in the terminology of [@Kul77, Theorem I].
 For K3 surfaces the integer $m$ of that theorem is one, so its conclusion $mK_{X'}\sim0$ gives the assertion.
 
 In the second case the reduced local normal crossing condition on the central @{term:def:base-scheme/fibre} in a smooth total space is the semistability hypothesis of the Persson–Pinkham theorem cited above.
@@ -63,25 +63,25 @@ Consider the pencil in $\PP^3\times\Delta$ given by
 $$
 x_0x_1x_2x_3=t(x_0^4+x_1^4+x_2^4+x_3^4).
 $$
-For $t=0$ the @{term:def:base-scheme/fiber} is the union of the four coordinate planes, with tetrahedral dual complex. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ @{term:def:ordinary-double-point/ordinary-double-points}. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth semistable model; different choices can be related by flops. With a @{term:def:form-axioms/symmetric} distribution of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its dual complex remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. The general @{term:def:base-scheme/fibre} has degree four.
+For $t=0$ the @{term:def:base-scheme/fiber} is the union of the four coordinate planes, with tetrahedral dual complex. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ @{term:def:ordinary-double-point/ordinary-double-points}. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth semistable model; different choices can be related by flops. With a @{term:def:form-axioms/symmetric} distribution of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its dual complex remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. The general @{term:def:base-scheme/fibre} has @{term:def:degree-of-finite-morphism/degree} four.
 :::
 
 ![The four planes $H_i$ give the vertices of the tetrahedral dual complex; their pairwise lines $L_{ij}$ give its edges and their triple points give its triangular faces.](/rendered/dual_complex.jpg){#fig-tetrahedral-quartic-dual-complex}
 
-For a proper variety $X$ and an effective $\QQ$-divisor $D$, a *log Calabi–Yau pair* has log canonical singularities and $K_X+D\sim_{\QQ}0$ [@KX16, Introduction]. If a $K$-trivial degeneration has a dlt pair $(\mcx,\mcx_0)$, adjunction gives $K_{V_i}+D_i\sim_{\QQ}0$ on the normalization of each central-fiber component $V_i$, where $D_i$ is its conductor. Thus the @{term:def:anticanonical-pair/anticanonical-pairs} below are the surface components of a log Calabi–Yau degeneration. The definition of a @{term:def:kulikov-model} above is the smooth-total-space, normal-crossings case.
+For a proper variety $X$ and an effective $\QQ$-divisor $D$, a *log Calabi–Yau pair* has log @{term:def:mmp-singularities/canonical} singularities and $K_X+D\sim_{\QQ}0$ [@KX16, Introduction]. If a $K$-trivial degeneration has a dlt pair $(\mcx,\mcx_0)$, adjunction gives $K_{V_i}+D_i\sim_{\QQ}0$ on the normalization of each central-fiber component $V_i$, where $D_i$ is its conductor. Thus the @{term:def:anticanonical-pair/anticanonical-pairs} below are the surface components of a log Calabi–Yau degeneration. The definition of a @{term:def:kulikov-model} above is the smooth-total-space, normal-crossings case.
 
-The dimension of the dual complex distinguishes the three Kulikov types: it is $0$ in Type I, $1$ in Type II, and $2$ in Type III. In particular, only Type III has the maximal-dimensional dual complex $S^2$. For a simply connected strict Calabi–Yau general @{term:def:base-scheme/fiber} of dimension $n$, Kollár and Xu call a dlt Calabi–Yau degeneration *maximal* when its dual complex has dimension $n$; they prove that this dual complex is a simply connected rational homology sphere and is homeomorphic to $S^n$ for $n\leq3$, as well as for $n=4$ with simple normal crossings central @{term:def:base-scheme/fiber} (see [@KX16, §4, Question 7 and Proposition 8]). Their question asks whether the sphere conclusion holds in general. The proposed mirror-symmetry relation is that this dual complex supplies the base of a limiting torus fibration, whose dual torus fibration produces a @{term:not:hyperbolic-polytope-setting/mirror}; the integral affine structures and their discrete Legendre transform make that relation more precise [@GS03]. This relation is a mirror-symmetry proposal, rather than an identification supplied by the Kulikov classification.
+The dimension of the dual complex distinguishes the three Kulikov types: it is $0$ in Type I, $1$ in Type II, and $2$ in Type III. In particular, only Type III has the maximal-dimensional dual complex $S^2$. For a simply connected strict Calabi–Yau general @{term:def:base-scheme/fiber} of dimension $n$, Kollár and Xu call a dlt Calabi–Yau degeneration *maximal* when its dual complex has dimension $n$; they prove that this dual complex is a simply connected rational homology sphere and is homeomorphic to $S^n$ for $n\leq3$, as well as for $n=4$ with simple normal crossings central @{term:def:base-scheme/fiber} (see [@KX16, §4, Question 7 and Proposition 8]). Their question asks whether the sphere conclusion holds in general. The proposed mirror-symmetry relation is that this dual complex supplies the @{term:def:base-scheme/base} of a limiting torus fibration, whose dual torus fibration produces a @{term:not:hyperbolic-polytope-setting/mirror}; the integral affine structures and their discrete Legendre transform make that relation more precise [@GS03]. This relation is a mirror-symmetry proposal, rather than an identification supplied by the Kulikov classification.
 
 ::: {.question #qst:monodromy-recovery-dual-complex title="What does integral local monodromy recover about a Kulikov dual complex?"}
 
 
 Research: [research#740](https://github.com/dzackgarza/research/issues/740).
 
-Let $\mathbb V$ be the integral cohomology local system on the moduli stack of polarized K3 surfaces. A family over a punctured disc pulls $\mathbb V$ back. A positive loop about the puncture determines a conjugacy class of an operator $T$ in the @{term:def:codomain-of-a-map/image} of the @{term:def:transport-and-monodromy/monodromy-representation} of this local system (@def:transport-and-monodromy). The @{term:def:codomain-of-a-map/image} of the fundamental @{term:def:group/group} of this disc is the cyclic @{term:def:group/group} generated by $T$. After finite base change to unipotent monodromy, the nilpotency of $N=\log T$ distinguishes the Kulikov types (@def:kulikov-types). In Type III the underlying dual complex is a sphere.
+Let $\mathbb V$ be the integral cohomology local system on the moduli stack of polarized K3 surfaces. A family over a punctured disc pulls $\mathbb V$ back. A positive loop about the puncture determines a conjugacy class of an operator $T$ in the @{term:def:codomain-of-a-map/image} of the @{term:def:transport-and-monodromy/monodromy-representation} of this local system (@def:transport-and-monodromy). The @{term:def:codomain-of-a-map/image} of the fundamental @{term:def:group/group} of this disc is the cyclic @{term:def:group/group} generated by $T$. After finite @{term:def:base-scheme/base-change} to unipotent monodromy, the nilpotency of $N=\log T$ distinguishes the Kulikov types (@def:kulikov-types). In Type III the underlying dual complex is a sphere.
 
 In Type III the integral monodromy also determines the number of triangular faces. On the integral K3 @{term:def:lattice/lattice} $\Lambda$, @prop:type-iii-monodromy-triple-points gives $N^2x=-\lambda^2(x,\delta)\delta$, where $\delta$ is @{term:def:saturation/primitive} and $\lambda^2$ counts triple points. Unimodularity gives $(\Lambda,\delta)=\ZZ$. Thus the @{term:def:nilpotency-index/index} of $N^2\Lambda$ in its saturation $\ZZ\delta$ counts the faces. In the tetrahedral family of @ex:tetrahedral-quartic-degeneration, however, switching a small resolution at a point of a double line transfers a blowup from one adjacent component to the other. The self-intersection of the strict transform of that line drops by one on the component receiving the blowup. The punctured family, hence $T$, stays the same.
 
-Which further data can be recovered from the integral conjugacy class of $T$ for a fixed base parameter? In particular, which features of the integral affine structure, the triangulation, and the incidences survive modifications of the @{term:def:kulikov-model} inducing the identity on the punctured disc? The construction in @prop:kulikov-ias-gluing starts from the central @{term:def:base-scheme/fibre} and uses the self-intersections on its individual components.
+Which further data can be recovered from the integral conjugacy class of $T$ for a fixed @{term:def:base-scheme/base} parameter? In particular, which features of the integral affine structure, the triangulation, and the incidences survive modifications of the @{term:def:kulikov-model} inducing the identity on the punctured disc? The construction in @prop:kulikov-ias-gluing starts from the central @{term:def:base-scheme/fibre} and uses the self-intersections on its individual components.
 :::
 
 ::: {.proposition #prop:kulikov-ias-gluing title="Integral affine gluing from a Type III central fiber"}
@@ -98,7 +98,7 @@ The structure extends across the vertex exactly when $Q(V_i,D_i)=0$, equivalentl
 The displayed relation fixes the transition between adjacent unit triangles. In the simple normal crossings @{term:def:kulikov-model}, each $D_{ij}$ is a smooth rational curve. The relations from its two sides agree precisely when the triple point formula $D_{ij}^2+D_{ji}^2=-2$ holds [@AE22, §6.2, citing Engel, Prop. 2.2]. At a vertex, the pseudofan is a toric fan precisely when the @{term:def:anticanonical-pair} has @{term:def:charge} zero by @prop:charge-under-blowup. Thus positive charge is the obstruction to extending the affine chart over that vertex [@AE22, §6.2].
 :::
 
-For a general anticanonical pseudofan with an irreducible nodal rational boundary component $D_j$, the local coefficient is $-D_j^2+2$ rather than $-D_j^2$ [@AE22, §6.2]. The proposition applies to the smooth double curves of a simple normal crossings Kulikov central @{term:def:base-scheme/fiber}. The more general double-curve relation is $D_{ij}^2+D_{ji}^2=-2+2g$ for [arithmetic]{.other-sense} genus $g$ [@AE23, Prop. 3.3].
+For a general anticanonical pseudofan with an @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} rational boundary component $D_j$, the local coefficient is $-D_j^2+2$ rather than $-D_j^2$ [@AE22, §6.2]. The proposition applies to the smooth double curves of a simple normal crossings Kulikov central @{term:def:base-scheme/fiber}. The more general double-curve relation is $D_{ij}^2+D_{ji}^2=-2+2g$ for [arithmetic]{.other-sense} genus $g$ [@AE23, Prop. 3.3].
 
 The triangulation specifies which component pairs meet along double curves and which triples meet at triple points. It does not select the gluing @{term:def:isomorphism-of-objects/isomorphisms} or a smoothing: for a fixed triangulated sphere, the $d$-semistable central @{term:def:base-scheme/fibers} form a torus described in [@AE22, §6.2].
 
@@ -183,7 +183,7 @@ The limiting mixed Hodge structure of a degeneration is the subject of the nilpo
 
 ::: {.theorem #thm:lmhs title="Limiting mixed Hodge structure and degenerations"}
 
-For a one-parameter degeneration of polarized K3 surfaces over a punctured disk, the unipotent monodromy operator $T \in \Orth(T_{2d})$ and its nilpotent logarithm $N = \log T$ induce a canonical monodromy weight filtration $W^{\bullet}$.
+For a one-parameter degeneration of polarized K3 surfaces over a punctured disk, the unipotent monodromy operator $T \in \Orth(T_{2d})$ and its nilpotent logarithm $N = \log T$ induce a [canonical]{.other-sense} monodromy weight filtration $W^{\bullet}$.
 
 The boundary components of $\bbcpt{\ftd}$ are classified by the @{term:def:nilpotency-index} of $N$:
 

@@ -12,24 +12,24 @@ An integral module @{term:def:isomorphism-of-objects/isomorphism} $\phi:L\to L'$
 
 | Cited input | Integral comparison |
 |:---|:---|
-| Dawes' Example 2.2 and the @{term:def:group-orbit/orbit} method | @prop:dawes-example-22 proves the stated equivalence in the specified $U\oplus A_3$ and stable positive @{term:def:group/group} with the actual signs and integral data. @prop:dawes-orbit-decision distinguishes the definite-complement algorithm from the indefinite algorithm with its discriminant-surjectivity hypothesis; @cor:dawes-orbit-decision-two-elementary verifies that hypothesis for the Coble application. @prop:dawes-building-descent proves the subsequent finite-index building descent. |
-| Scattone versus AET | @prop:eighteen-two-zero-vinberg-diagram proves the full $22$-root chamber for $(18,2,0)$. Its @{term:def:lattice/lattice}, the degree-two $(19,1,1)$ @{term:def:lattice/lattice} and the quartic @{term:def:lattice/lattice} $L_4=\langle-4\rangle\oplus U\oplus E_8^2$ have different integral forms. Scattone §6.3 distinguishes the square-$-2$ @{term:def:group/group} from all integral @{term:def:reflection-in-a-vector/reflections} and asserts a finite-volume six-root completion for the latter, while [@AEGS25, Remark 3.15, p. 598] calls $L_4$ nonreflective without naming the @{term:def:group/group} in that sentence. @lem:quartic-stable-reflections proves the stable and full @{term:def:reflection-in-a-vector/reflection} subgroups differ. @qst:scattone-quartic-reflection-comparison retains the actual cusp-group/projective-action comparison and the integral root realization and completeness test. |
+| Dawes' Example 2.2 and the @{term:def:group-orbit/orbit} method | @prop:dawes-example-22 proves the stated equivalence in the specified $U\oplus A_3$ and @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} with the actual signs and integral data. @prop:dawes-orbit-decision distinguishes the definite-complement algorithm from the indefinite algorithm with its discriminant-surjectivity hypothesis; @cor:dawes-orbit-decision-two-elementary verifies that hypothesis for the Coble application. @prop:dawes-building-descent proves the subsequent finite-index building descent. |
+| Scattone versus AET | @prop:eighteen-two-zero-vinberg-diagram proves the full $22$-root chamber for $(18,2,0)$. Its @{term:def:lattice/lattice}, the degree-two $(19,1,1)$ @{term:def:lattice/lattice} and the quartic @{term:def:lattice/lattice} $L_4=\langle-4\rangle\oplus U\oplus E_8^2$ have different integral forms. Scattone §6.3 distinguishes the square-$-2$ @{term:def:group/group} from all integral @{term:def:reflection-in-a-vector/reflections} and asserts a finite-volume six-root completion for the latter, while [@AEGS25, Remark 3.15, p. 598] calls $L_4$ nonreflective without naming the @{term:def:group/group} in that sentence. @lem:quartic-stable-reflections proves the @{term:conv:stable-subgroup/stable} and full @{term:def:reflection-in-a-vector/reflection} subgroups differ. @qst:scattone-quartic-reflection-comparison retains the actual cusp-group/projective-action comparison and the integral root realization and completeness test. |
 | Enriques cusp classification | The discriminant group is $A_{T_\En}\cong(\ZZ/2)^{10}$. By [the classification of its 0-cusps](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/450-scattone.md#prop:fen-two-zero-cusps), the full Enriques quotient has two zero-dimensional cusps, represented by divisibility-one and divisibility-two primitive vectors, with quotients $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ respectively. |
-| The two nodal Enriques embeddings | @prop:nodal-embedding-forms gives $j_2=\tau j_1\sigma$, where $\sigma$ swaps the @{term:def:based-module} of $U(2)$ and $\tau$ swaps the @{term:def:based-module} of $U$; the displayed integral minor also proves primitivity. This proves equivalence of the two embeddings. @prop:nodal-two-elementary-arithmetic-model separately transports the full integral orthogonal group through the scaled dual. The discriminant of $T_\Nod$ retains a $\ZZ/4$ factor. |
+| The two @{term:def:nodal-enriques-surface/nodal} Enriques embeddings | @prop:nodal-embedding-forms gives $j_2=\tau j_1\sigma$, where $\sigma$ swaps the @{term:def:based-module} of $U(2)$ and $\tau$ swaps the @{term:def:based-module} of $U$; the displayed integral minor also proves primitivity. This proves equivalence of the two embeddings. @prop:nodal-two-elementary-arithmetic-model separately transports the full integral orthogonal group through the scaled dual. The discriminant of $T_\Nod$ retains a $\ZZ/4$ factor. |
 | The nine $D_{17}$-genus @{term:def:lattice/lattices} | [The explicit gluing theorem](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/450-scattone.md#thm:d17-genus-explicit-gluings) constructs every row, including the extra rank-one factors when the root part has @{term:def:rank-of-free-module/rank} $16$. For each embedded @{term:def:isotropic-subspace/isotropic} glue it computes the actual @{term:def:index}, the discriminant quadratic form and the complete root part. The exhaustion is the nine-class genus classification of [@LO21, Appendix A, Theorem A.6(9) and Remark A.8]; the cusp interpretation uses the primitive-embedding results in that appendix. |
 
 ### Exactness, degree conventions, and categories of forms
 
 * **Connecting maps.** For a short exact sequence of chain complexes in an abelian category, @thm:homology-les constructs the natural long exact homology sequence [@Wei94, Theorem 1.3.1]. In the module case a cycle in the quotient is lifted, its differential is lifted through the subcomplex, and the resulting homology class is independent of both choices: changing the first lift adds a differential from the subcomplex, and changing the representative adds a boundary. The proof uses the right-exact quotient row and left-exact cycle row.
 
-* **A form of degree $n$.** With $C[p]_i=C_{i+p}$ and differential $(-1)^p d$, a value module in homological degree $n$ is $W\langle n\rangle=W[-n]$, not $W[n]$ (@def:translation and @def:value-complex). A form is a chain map $\beta:C\otimes C\to W\langle n\rangle$ (@def:complex-form). Its only nonzero components have $p+q=n$, and the chain-map equation is
+* **A form of degree $n$.** With $C[p]_i=C_{i+p}$ and differential $(-1)^p d$, a value module in homological @{term:def:graded-object/degree} $n$ is $W\langle n\rangle=W[-n]$, not $W[n]$ (@def:translation and @def:value-complex). A form is a chain map $\beta:C\otimes C\to W\langle n\rangle$ (@def:complex-form). Its only nonzero components have $p+q=n$, and the chain-map equation is
   $$
   \beta_{p-1,q}(dx,y)+(-1)^p\beta_{p,q-1}(x,dy)=0
   \qquad(p+q=n+1).
   $$
   Consequently boundaries pair trivially with cycles, so the form descends to $H_p(C)\otimes H_q(C)\to W$; @prop:form-on-homology proves this and the vanishing of a null-homotopic form.
 
-* **Cotriple resolutions.** An adjunction $F\dashv U$ produces an augmented simplicial object from $G=FU$, but does not by itself give an exact or projective resolution (@def:comonad-resolution). The augmentation is contractible after $U$ under the stated cotriple construction [@Wei94, Proposition 8.6.10], and the applicable relative projectivity and exactness hypotheses must be checked [@Wei94, Proposition 8.6.8]. For $F=(\ZZ/2)\otimes-$ and $U=\operatorname{Hom}(\ZZ/2,-)$ on abelian @{term:def:group/groups}, $G(\ZZ)=0$, so the augmentation to $\ZZ$ is not exact. The relative bar resolution is split over the base ring; its terms need not be projective over the target ring [@Wei94, §8.6.12]. The free-on-sets example has the additional freeness required for an [ordinary]{.other-sense} free resolution [@Wei94, §8.6.14].
+* **Cotriple resolutions.** An adjunction $F\dashv U$ produces an augmented simplicial object from $G=FU$, but does not by itself give an exact or projective resolution (@def:comonad-resolution). The augmentation is contractible after $U$ under the stated cotriple construction [@Wei94, Proposition 8.6.10], and the applicable relative projectivity and exactness hypotheses must be checked [@Wei94, Proposition 8.6.8]. For $F=(\ZZ/2)\otimes-$ and $U=\operatorname{Hom}(\ZZ/2,-)$ on abelian @{term:def:group/groups}, $G(\ZZ)=0$, so the augmentation to $\ZZ$ is not exact. The relative bar resolution is split over the [base]{.other-sense} ring; its terms need not be @{term:def:projective-morphism-of-schemes/projective} over the target ring [@Wei94, §8.6.12]. The free-on-sets example has the additional freeness required for an [ordinary]{.other-sense} free resolution [@Wei94, §8.6.14].
 
 * **Stabilization.** If $\mcc$ has finite limits and $\mca$ is pointed with finite colimits, evaluation induces the stated equivalence between excisive functors $\mca\to\operatorname{Stab}(\mcc)$ and $\mca\to\mcc$ (@thm:stabilization-universal; [@Lur09, Proposition 10.12]). Spectra are formed from pointed spaces; the equivalence with the stabilization of spaces is supplied by the pointed-object construction [@Lur09, Definition 9.1 and Corollary 15.6].
 
@@ -66,22 +66,22 @@ Valery Alexeev, Philip Engel. *Compactifications of moduli spaces of K3 surfaces
 - [Prop. 5.13, PDF p. 25](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=25>) — Identifies the one-cusp modular curve as $\mathbb H/\mathrm{SL}_2(\mathbf Z)$ or $\mathbb H/\Gamma_0(2)$ according as it meets one or two zero-cusps.
 - [Thm. 5.16, PDF p. 27](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=27>) — Index-one or index-two sublattices of the integral-affine @{term:def:lattice/lattice} classify mirror-move sources.
 - [§8, PDF p. 41](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=41>) — Constructs Type III Kulikov surfaces with @{term:def:endomorphism-monoid/involution} realizing the prescribed monodromy ray at a zero-cusp.
-- [§9, opening paragraph, PDF p. 53](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=53>) — The system $\lvert m C_g\rvert$ contracts curves @{term:def:orthogonal-complement/orthogonal} to the positive-genus component. Its @{term:def:codomain-of-a-map/image} is an ample Cartier divisor on the contracted K3 surface and gives a stable pair for $0<\epsilon\ll1$.
+- [§9, opening paragraph, PDF p. 53](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=53>) — The system $\lvert m C_g\rvert$ contracts curves @{term:def:orthogonal-complement/orthogonal} to the positive-genus component. Its @{term:def:codomain-of-a-map/image} is an @{term:def:ample-line-bundle} Cartier divisor on the contracted K3 surface and gives a @{term:def:ksba-compactification/stable-pair} for $0<\epsilon\ll1$.
 - Thm. 9.10, p. 56 (arXiv:2208.10383v2) — In the 50 cases with $g\geq 2$ the normalization of $\overline{F_S}$ is semitoroidal, its ramification semifan a coarsening of the Coxeter fan of $W_2$, which coarsens that of $W_r$.
-- At a zero-cusp $e$, constructs an adapted Kulikov model for a given monodromy invariant in $e^\perp/e$. Prop. 8.1 distinguishes the adapted-model assertion from the stable stratum function for $g\ge2,\ S\ne(10,8,0)$.
+- At a zero-cusp $e$, constructs an adapted Kulikov model for a given monodromy invariant in $e^\perp/e$. Prop. 8.1 distinguishes the adapted-model assertion from the @{term:def:ksba-compactification/stable} stratum function for $g\ge2,\ S\ne(10,8,0)$.
 
 ## AE23
 
 Valery Alexeev, Philip Engel. *Compact moduli of K3 surfaces* (2023). [@AE23] [Open in Zotero](zotero://select/library/items/Y7U29DDU).
 
 - [Def. 4.14, PDF p. 12](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=12>) — Enlarges the period domain along $\lambda$ using the toric ray $\mathbf R_{\ge0}\lambda$ in Type III and the disk bundle extending the punctured disk bundle in Type II.
-- [Prop. 8.1, PDF p. 25](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=25>) — For recognizable $R$, proves its closure is a flat family of curves over an $M$-quasipolarized $\lambda$-family; gives the converse flat-extension criterion.
-- [Def. 8.3, PDF p. 26](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=26>) — $\lambda$-recognizable means flat extension over every $\lambda$-family.
+- [Prop. 8.1, PDF p. 25](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=25>) — For recognizable $R$, proves its closure is a @{term:def:flat-morphism/flat} family of curves over an $M$-quasipolarized $\lambda$-family; gives the converse flat-extension criterion.
+- [Def. 8.3, PDF p. 26](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=26>) — $\lambda$-recognizable means @{term:def:flat-morphism/flat} extension over every $\lambda$-family.
 - [Prop. 8.5, PDF p. 26](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=26>) — Proves that weak $\lambda$-recognizability implies $\lambda$-recognizability by passing between $\lambda$-families through GM modifications.
 - [Prop. 8.9, PDF p. 27](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=27>) — Tests recognizability in a family of smoothings with constant Kulikov central @{term:def:base-scheme/fiber} by comparing the limiting curves inside that fixed surface.
 - [Thm. 8.11, PDF p. 28](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=28>) — Characterizes recognizability by constancy of the limiting curve, up to $\operatorname{Aut}^0(X_0)$, under deformations of a divisor model with fixed central surface.
 - [Def. 8.12, PDF p. 28](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=28>) — slc type = resolved component types + singular-strata incidence.
-- [Cor. 8.13, PDF p. 29](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=29>) — For recognizable $R$, proves that the slc combinatorial type of the stable limit depends only on the positive ray $[\lambda]$.
+- [Cor. 8.13, PDF p. 29](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=29>) — For recognizable $R$, proves that the slc combinatorial type of the @{term:def:ksba-compactification/stable} limit depends only on the positive ray $[\lambda]$.
 - [Thm. 9.1, PDF p. 29](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=29>) — For recognizable $R$, identifies the normalization of the KSBA closure with the semitoroidal compactification for a unique semifan.
 - [Thm. 9.3, PDF p. 30](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=30>) — Recovers the maximal cones from regions whose integral interior points have constant slc combinatorial type.
 - [Prop. 9.4, PDF p. 30](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=30>) — If $M\subset M'$, a recognizable divisor restricts to a recognizable divisor on the $M'$-quasipolarized locus. Its semifan is the intersection of the original semifan with the smaller cusp spaces.
@@ -92,8 +92,8 @@ Valery Alexeev, Philip Engel. *Compact moduli of K3 surfaces* (2023). [@AE23] [O
 
 Valery Alexeev, Philip Engel. *On Lattice-Polarized K3 Surfaces* (2025). [@AE25] [Open in Zotero](zotero://select/library/items/WKIE5K7X).
 
-- [§4, PDF p. 5](<file:///home/dzack/Zotero/storage/JKI4QZJB/%5BAlexeev%202025%5D%20On%20lattice-polarized%20K3%20surfaces.pdf#page=5>) — Fixes a very irrational positive vector $h\in\Lambda_{\mathbf R}$ and requires $j(h)$ to be big and nef for the primitive embedding $j\colon\Lambda\hookrightarrow\operatorname{NS}(X)$. Def. 4.2 and Thm. 4.7 give an étale @{term:def:period-map/period-map} whose @{term:def:base-scheme/fiber} at $x$ is a torsor under $W_x(\Lambda^\perp)$.
-- [§5, PDF p. 11](<file:///home/dzack/Zotero/storage/JKI4QZJB/%5BAlexeev%202025%5D%20On%20lattice-polarized%20K3%20surfaces.pdf#page=11>) — ADE model = ample model of quasipolarized K3.
+- [§4, PDF p. 5](<file:///home/dzack/Zotero/storage/JKI4QZJB/%5BAlexeev%202025%5D%20On%20lattice-polarized%20K3%20surfaces.pdf#page=5>) — Fixes a very irrational positive vector $h\in\Lambda_{\mathbf R}$ and requires $j(h)$ to be big and @{term:def:nef-cone/nef} for the primitive embedding $j\colon\Lambda\hookrightarrow\operatorname{NS}(X)$. Def. 4.2 and Thm. 4.7 give an étale @{term:def:period-map/period-map} whose @{term:def:base-scheme/fiber} at $x$ is a torsor under $W_x(\Lambda^\perp)$.
+- [§5, PDF p. 11](<file:///home/dzack/Zotero/storage/JKI4QZJB/%5BAlexeev%202025%5D%20On%20lattice-polarized%20K3%20surfaces.pdf#page=11>) — ADE model = @{term:def:ample-line-bundle} model of quasipolarized K3.
 - Constructs the fine analytic moduli space of marked K3 surfaces as a non-Hausdorff complex manifold of dimension twenty with étale @{term:def:period-map/period-map}. Thm. 3.11.
 
 ## AEGS25
@@ -113,8 +113,8 @@ Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of 
 - [Prop. 4.5, PDF p. 21](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=21>) — Characterizes the Enriques divisor-model dual complexes by the additional folding symmetry on the polarized integral-affine sphere $B(\ell)$, including the marked-node conditions at cusps 3 and 5.
 - [Thm. 4.4, PDF p. 21](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=21>) — Realizes the triangulated polarized sphere $(B(\ell),R_{\rm IA})$ as the dual complex of a divisor model of the pair.
 - [Thm. 4.6, PDF p. 23](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=23>) — For $\lambda\in C^J$, extends the Enriques involution to the general divisor model with invariant $\lambda$, preserving the divisor $R$.
-- [Def. 4.7; Prop. 4.8, PDF p. 23](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=23>) — Enriques quotient has slc @{term:def:base-scheme/fibers} and $K_Z+\varepsilon R_Z$ big and nef.
-- [Cor. 4.9, PDF p. 25](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=25>) — Stable limit = $\operatorname{Proj}_C\bigoplus_n H^0(Z,nR_Z)$.
+- [Def. 4.7; Prop. 4.8, PDF p. 23](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=23>) — Enriques quotient has slc @{term:def:base-scheme/fibers} and $K_Z+\varepsilon R_Z$ big and @{term:def:nef-cone/nef}.
+- [Cor. 4.9, PDF p. 25](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=25>) — @{term:def:ksba-compactification/initial-stable} limit = $\operatorname{Proj}_C\bigoplus_n H^0(Z,nR_Z)$.
 - [Lem. 5.2, PDF p. 30](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=30>) — Counts nine Type II and fifty-six Type III boundary divisors by enumerating [maximal]{.other-sense} parabolic and elliptic subdiagrams.
 - [Lemmas 5.6–5.7, PDF p. 31](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=31>) — Proves toroidality over zero-cusps 2 and 4, their adjacent one-cusps, and one-cusp 35; determines where the local @{term:def:closed-cone/cones} have infinitely many generators.
 - [Lem. 5.8, PDF p. 31](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=31>) — Discards subgraphs having a component entirely of irrelevant vertices and counts six Type II and twenty-one Type III boundary divisors.
@@ -130,12 +130,12 @@ Valery Alexeev, Philip Engel, Changho Han. *Compact moduli of K3 surfaces with a
 
 **Version note.** The numbered PDF locators below follow [arXiv:2110.13834v1](https://arxiv.org/pdf/2110.13834v1) (26 October 2021). The fixed-$j$ proof uses the [author manuscript dated 13 September 2022](https://hanchangho.github.io/Papers/nonsympK3.pdf): v1 Theorem 3.24, p. 12, corresponds to Theorem 3.26, p. 15; v1 Theorem 3.23, p. 11, corresponds to Theorem 3.24, p. 13. Definition 3.7, p. 9, in the author manuscript defines the normalized stable-pair compactification.
 
-- [Def. 3.1, PDF p. 6](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=6>) — Stable K3 pair requires $\omega_S\cong\mathcal O_S$, ample $D$, and no log centers in $D$.
+- [Def. 3.1, PDF p. 6](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=6>) — @{term:def:ksba-compactification/initial-stable} K3 pair requires $\omega_S\cong\mathcal O_S$, @{term:def:ample-line-bundle} $D$, and no log centers in $D$.
 - [Definitions 3.17–3.18, PDF p. 9](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=9>) — For @{term:def:endomorphism-monoid/involutions}, tests compatibility at an @{term:def:isotropic-subspace/isotropic} plane $J'$ by checking that the sublattice cut out in $(J')^\perp/J'$ is independent of the @{term:def:isotropic-subspace/isotropic} line $J\subset J'$ used to compute it.
 - [Def. 3.22 and Theorem 3.23, PDF p. 11](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=11>) — If $R$ is recognizable, identifies the stable-pair compactification of $F_\rho$ with the semitoroidal compactification for a unique semifan $\mathfrak F_R$.
 - [Thm. 3.24, PDF p. 12](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=12>) — Takes the fixed curve $C_1$ of genus at least two as $R$ and proves it is recognizable on $F_\rho$.
 - [Prop. 3.25, PDF p. 13](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=13>) — Extends the automorphism to the slc K3 model, identifies its fixed divisor, and determines its character on $H^0(\omega)$.
-- [§4, PDF p. 13](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=13>) — Thm. 4.2 constructs the quotient $Y=X/\mu_n$ with branch divisor $B$ satisfying $nK_Y+(n-1)B\sim0$. The index-one cover recovers the stable pair $(X,\epsilon R)$.
+- [§4, PDF p. 13](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=13>) — Thm. 4.2 constructs the quotient $Y=X/\mu_n$ with branch divisor $B$ satisfying $nK_Y+(n-1)B\sim0$. The index-one cover recovers the @{term:def:ksba-compactification/stable-pair} $(X,\epsilon R)$.
 - [Cor. 4.3, PDF p. 14](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=14>) — Identifies the coarse stable-pair space for $F_\rho$ with the normalization of the KSBA component of quotient pairs $(Y,\frac{n-1+\epsilon}{n}B)$. The K3 stack is a $\mu_n$-gerbe over the quotient stack.
 - For the fixed curve $C_1$ of genus at least two, proves recognizability on $F_\rho$ by controlling the fixed locus on Kulikov models. Thm. 3.24 and its proof.
 
@@ -144,10 +144,10 @@ Valery Alexeev, Philip Engel, Changho Han. *Compact moduli of K3 surfaces with a
 Valery Alexeev, Philip Engel, Alan Thompson. *Stable Pair compactification of moduli of K3 surfaces of Degree 2* (2023). [@AET23] [Open in Zotero](zotero://select/library/items/WF4TTBF2).
 
 - [Introduction, PDF p. 5](<file:///home/dzack/Zotero/storage/CU5QMF4K/%5BAlexeev%202023%5D%20Stable%20pair%20compactification%20of%20moduli%20of%20K3%20surfaces%20of%20degree%202.pdf#page=5>) — The Coxeter decomposition records the combinatorial type of the polarized integral-affine sphere; integral parameters satisfying the parity condition admit the triangulation used for the Kulikov model.
-- [Proof of Thm. 3.17, PDF p. 21](<file:///home/dzack/Zotero/storage/CU5QMF4K/%5BAlexeev%202023%5D%20Stable%20pair%20compactification%20of%20moduli%20of%20K3%20surfaces%20of%20degree%202.pdf#page=21>) — Recovers the Baily–Borel type from the stable central @{term:def:base-scheme/fiber}. In Type II the elliptic double curve or the exceptional curve resolving an elliptic singularity supplies the $j$-invariant.
+- [Proof of Thm. 3.17, PDF p. 21](<file:///home/dzack/Zotero/storage/CU5QMF4K/%5BAlexeev%202023%5D%20Stable%20pair%20compactification%20of%20moduli%20of%20K3%20surfaces%20of%20degree%202.pdf#page=21>) — Recovers the Baily–Borel type from the @{term:def:ksba-compactification/stable} central @{term:def:base-scheme/fiber}. In Type II the elliptic double curve or the exceptional curve resolving an elliptic singularity supplies the $j$-invariant.
 - [§6, PDF p. 30](<file:///home/dzack/Zotero/storage/CU5QMF4K/%5BAlexeev%202023%5D%20Stable%20pair%20compactification%20of%20moduli%20of%20K3%20surfaces%20of%20degree%202.pdf#page=30>) — The Coxeter fan parametrizes polarized integral-affine spheres with fixed combinatorial type.
 - [Proof immediately preceding §7, PDF p. 46](<file:///home/dzack/Zotero/storage/CU5QMF4K/%5BAlexeev%202023%5D%20Stable%20pair%20compactification%20of%20moduli%20of%20K3%20surfaces%20of%20degree%202.pdf#page=46>) — Uses negative definiteness of the equatorial $(-2)$-curves to show that their correction coefficients in the limiting ramification divisor vanish.
-- Describes the irreducible pieces of the stable degree-two K3 pairs from the elliptic or maximal parabolic subdiagrams. Def. 7.3 and Thm. 7.5.
+- Describes the @{term:def:irreducible-closed-subset/irreducible} pieces of the @{term:def:ksba-compactification/stable} degree-two K3 pairs from the elliptic or maximal parabolic subdiagrams. Def. 7.3 and Thm. 7.5.
 
 ## Ale22
 
@@ -176,26 +176,26 @@ Valery Alexeev, Viačeslav Valentinovič Nikulin. *Del Pezzo and K3 surfaces* (2
 
 Valery Alexeev, Alan Thompson. *ADE surfaces and Their moduli* (2017). [@AT17] [Open in Zotero](zotero://select/library/items/5FL98PR8).
 
-- [Theorem C, PDF p. 5](<file:///home/dzack/Zotero/storage/SWZZXUS2/%5BAlexeev%202017%5D%20ADE%20surfaces%20and%20their%20moduli.pdf#page=5>) — Stable ADE-pair moduli are proper and their normalized pure-shape loci are toric Weyl quotients.
+- [Theorem C, PDF p. 5](<file:///home/dzack/Zotero/storage/SWZZXUS2/%5BAlexeev%202017%5D%20ADE%20surfaces%20and%20their%20moduli.pdf#page=5>) — @{term:def:ksba-compactification/initial-stable} ADE-pair moduli are proper and their normalized pure-shape loci are toric Weyl quotients.
 - [Thm. 4.10, PDF p. 24](<file:///home/dzack/Zotero/storage/SWZZXUS2/%5BAlexeev%202017%5D%20ADE%20surfaces%20and%20their%20moduli.pdf#page=24>) — Index-two genus-one log del Pezzo pairs reduce to specified ADE shapes by allowable primings.
-- [§6A, PDF p. 29](<file:///home/dzack/Zotero/storage/SWZZXUS2/%5BAlexeev%202017%5D%20ADE%20surfaces%20and%20their%20moduli.pdf#page=29>) — Stable ADE pairs satisfy the semi-log-canonical conditions used in their moduli problem.
+- [§6A, PDF p. 29](<file:///home/dzack/Zotero/storage/SWZZXUS2/%5BAlexeev%202017%5D%20ADE%20surfaces%20and%20their%20moduli.pdf#page=29>) — @{term:def:ksba-compactification/initial-stable} ADE pairs satisfy the semi-log-canonical conditions used in their moduli problem.
 - [Thm. 6.38, PDF p. 37](<file:///home/dzack/Zotero/storage/SWZZXUS2/%5BAlexeev%202017%5D%20ADE%20surfaces%20and%20their%20moduli.pdf#page=37>) — Identifies the normalized stable-pair moduli for a fixed ADE shape with a Weyl-group quotient of the toric variety of the generalized Coxeter fan.
-- Classifies log canonical, non-klt del Pezzo pairs with reduced boundary and $2(K_Y+C)$ Cartier by pure or primed ADE and affine ADE shapes. Thm. A.
+- Classifies log @{term:def:mmp-singularities/canonical}, non-klt del Pezzo pairs with reduced boundary and $2(K_Y+C)$ Cartier by pure or primed ADE and affine ADE shapes. Thm. A.
 
 ## BB66
 
 W. L. Baily Jr., A. Borel. *Compactification of arithmetic quotients of Bounded symmetric Domains* (1966). [@BB66] [Open in Zotero](zotero://select/library/items/Z9PM5MMD).
 
 - [§3.1, PDF p. 29](<file:///home/dzack/Zotero/storage/DEJ8UBVN/%5BBaily,%20Jr.%201966%5D%20Compactification%20of%20arithmetic%20quotients%20of%20bounded%20symmetric%20domains.pdf#page=29>) — Arithmetic subgroups remain @{term:def:hsd-arithmetic-subgroup/arithmetic} under surjective rational-group @{term:def:cells/morphisms}.
-- [§10, PDF p. 79](<file:///home/dzack/Zotero/storage/DEJ8UBVN/%5BBaily,%20Jr.%201966%5D%20Compactification%20of%20arithmetic%20quotients%20of%20bounded%20symmetric%20domains.pdf#page=79>) — Constructs the normal analytic structure on the compactification in (10.4), then proves projective normality for an embedding given by automorphic forms in (10.11).
+- [§10, PDF p. 79](<file:///home/dzack/Zotero/storage/DEJ8UBVN/%5BBaily,%20Jr.%201966%5D%20Compactification%20of%20arithmetic%20quotients%20of%20bounded%20symmetric%20domains.pdf#page=79>) — Constructs the normal analytic structure on the compactification in (10.4), then proves [projective]{.other-sense} normality for an embedding given by automorphic forms in (10.11).
 
 ## CD12
 
 Serge Cantat, Igor Dolgachev. *Rational surfaces with a Large group of automorphisms* (2012). [@CD12] [Open in Zotero](zotero://select/library/items/PMC33V8M).
 
-- [§2, PDF p. 6](<file:///home/dzack/Zotero/storage/NHGMTEJQ/%5BCantat%202012%5D%20Rational%20surfaces%20with%20a%20large%20group%20of%20automorphisms.pdf#page=6>) — Unnodal Halphen point sets are Cremona special.
-- [Prop. 3.1, PDF p. 15](<file:///home/dzack/Zotero/storage/NHGMTEJQ/%5BCantat%202012%5D%20Rational%20surfaces%20with%20a%20large%20group%20of%20automorphisms.pdf#page=15>) — Blowing down a $(-1)$-curve on a Coble surface in the authors’ convention produces an index-two Halphen surface. Conversely, blowing up a singular point of an irreducible nonmultiple @{term:def:base-scheme/fiber} gives a Coble surface.
-- Determines the translations on the Picard @{term:def:lattice/lattice} furnished by automorphisms of an unnodal Halphen surface of @{term:def:halphen-surface-index/index} $m$: the @{term:def:codomain-of-a-map/image} contains the translations by $mE_8$. Thm. 2.10.
+- [§2, PDF p. 6](<file:///home/dzack/Zotero/storage/NHGMTEJQ/%5BCantat%202012%5D%20Rational%20surfaces%20with%20a%20large%20group%20of%20automorphisms.pdf#page=6>) — @{term:def:unnodal-coble-point-set/initial-unnodal} Halphen point sets are Cremona special.
+- [Prop. 3.1, PDF p. 15](<file:///home/dzack/Zotero/storage/NHGMTEJQ/%5BCantat%202012%5D%20Rational%20surfaces%20with%20a%20large%20group%20of%20automorphisms.pdf#page=15>) — Blowing down a $(-1)$-curve on a Coble surface in the authors’ convention produces an index-two Halphen surface. Conversely, blowing up a singular point of an @{term:def:irreducible-closed-subset/irreducible} nonmultiple @{term:def:base-scheme/fiber} gives a Coble surface.
+- Determines the translations on the Picard @{term:def:lattice/lattice} furnished by automorphisms of an @{term:def:unnodal-coble-point-set/unnodal} Halphen surface of @{term:def:halphen-surface-index/index} $m$: the @{term:def:codomain-of-a-map/image} contains the translations by $mE_8$. Thm. 2.10.
 
 ## CDL25
 
@@ -206,7 +206,7 @@ François Cossec, Igor Dolgachev, Christian Liedtke. *Enriques Surfaces I* (2025
 - [Lem. 5.4.1, PDF p. 567](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf#page=567>) — For @{term:def:even-lattice/even} unimodular $M$, constructs an odd lattice in the same real quadratic space as $M(2)\oplus U$ and identifies $O(M(2)\oplus U)\cong O(M\oplus I_{1,1})$.
 - [Def. 5.4.3, PDF p. 568](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf#page=568>) — Defines a Coble surface by $\lvert-K_V\rvert=\varnothing$ and $\lvert-2K_V\rvert\ne\varnothing$; the discussion after the definition describes the branched cover in @{term:def:characteristic-of-field/characteristic} different from two.
 - [Table 5.1, PDF p. 569](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf#page=569>) — Tabulates the invariant lattice of the K3 cover by the number $n$ of Coble boundary components, with two parities when $n=8$.
-- [Prop. 5.4.6, PDF p. 570](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf#page=570>) — Embeds the ample $M_1$-polarized locus for the first @{term:def:lattice/lattice} of Table 5.1 in the $E_{10}(2)$-polarized locus, with @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} open in Coble moduli.
+- [Prop. 5.4.6, PDF p. 570](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf#page=570>) — Embeds the @{term:def:ample-line-bundle} $M_1$-polarized locus for the first @{term:def:lattice/lattice} of Table 5.1 in the $E_{10}(2)$-polarized locus, with @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} open in Coble moduli.
 - Constructs explicit Coble examples starting on the degree-five del Pezzo surface, where $\lvert-2K\rvert$ is represented by plane sextics with assigned double points at four blowup centers. Ex. 5.4.4, following Table 5.1.
 
 ## Daw22
@@ -227,27 +227,27 @@ I. Dolgachev, S. Kondo. *The Rationality of the moduli spaces of Coble surfaces 
 - [Thm. 4.1, PDF p. 5](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=5>) — Proves rationality and dimension nine for the two marked cuspidal-quintic spaces $\mathcal M_{5,\mathrm{cusp}}^\prime,\mathcal M_{5,\mathrm{cusp}}^{\prime\prime}$.
 - [Thm. 5.2, PDF p. 8](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=8>) — Realizes $\mathcal M'_{5,\mathrm{cusp}}$ as an open subset of the @{term:def:hsd-period-domain/period} quotient for $\langle4\rangle\oplus U\oplus E_8$.
 - [Thm. 5.4, PDF p. 9](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=9>) — Realizes $\mathcal M''_{5,\mathrm{cusp}}$ as an open subset of the @{term:def:hsd-period-domain/period} quotient for $\langle2\rangle\oplus U(2)\oplus E_8$.
-- [Thm. 6.3, PDF p. 10](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=10>) — Birational comparison of Coble and nodal Enriques moduli with quintic spaces.
-- [Thm. 6.4, PDF p. 10](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=10>) — Rationality of Coble and nodal Enriques moduli.
-- [§8, PDF p. 13](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=13>) — For an unnodal Coble surface with degree-two polarization $h=[F_1+F_2]$, maps the surface by $\lvert 2h\rvert$ to a four-nodal quartic del Pezzo surface in $\mathbf P^4$. The deck @{term:def:endomorphism-monoid/involution} fixes a genus-four curve and three isolated points.
+- [Thm. 6.3, PDF p. 10](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=10>) — Birational comparison of Coble and @{term:def:nodal-enriques-surface/nodal} Enriques moduli with quintic spaces.
+- [Thm. 6.4, PDF p. 10](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=10>) — Rationality of Coble and @{term:def:nodal-enriques-surface/nodal} Enriques moduli.
+- [§8, PDF p. 13](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=13>) — For an unnodal Coble surface with degree-two @{term:def:numerical-polarization/polarization} $h=[F_1+F_2]$, maps the surface by $\lvert 2h\rvert$ to a four-nodal quartic del Pezzo surface in $\mathbf P^4$. The deck @{term:def:endomorphism-monoid/involution} fixes a genus-four curve and three isolated points.
 - Constructs the birational correspondence with cuspidal plane quintics via their associated K3 surfaces. Thm. 6.3 distinguishes the three quintic spaces for Enriques, Coble, and nodal Enriques surfaces; §8 gives the geometric map in the Coble case.
 
 ## DK25
 
 Igor Dolgachev, Shigeyuki Kondō. *Enriques Surfaces II* (2025). [@DK25] [Open in Zotero](zotero://select/library/items/8ER9XSAF).
 
-- [Prop. 9.1.1, PDF p. 294](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=294>) — Proves that the canonical double cover of a terminal Coble surface of K3 type is a K3 surface. In @{term:def:characteristic-of-field/characteristic} different from two it is smooth, branched along the disjoint boundary curves, and has Euler number $24$.
+- [Prop. 9.1.1, PDF p. 294](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=294>) — Proves that the [canonical]{.other-sense} double cover of a terminal Coble surface of K3 type is a K3 surface. In @{term:def:characteristic-of-field/characteristic} different from two it is smooth, branched along the disjoint boundary curves, and has Euler number $24$.
 - [Prop. 9.1.3, PDF p. 294](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=294>) — Proves that a terminal Coble surface of K3 type is a basic rational surface and describes the plane @{term:def:codomain-of-a-map/image} of its anti-bicanonical curve.
 - [Prop. 9.1.4, PDF p. 295](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=295>) — Recovers every terminal Coble surface of K3 type by blowing up singular points of two simple reduced @{term:def:base-scheme/fibers} in @{term:def:index} one or one such @{term:def:base-scheme/fiber} in @{term:def:index} two.
 - [Cor. 9.1.5, PDF p. 296](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=296>) — Bounds $K_V^2$ below by $-10$; a terminal Coble surface of K3 type has at most ten boundary components.
 - [Prop. 9.1.8, PDF p. 297](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=297>) — For a terminal Coble surface of K3 type with $K_V^2=-n$ in @{term:def:characteristic-of-field/characteristic} different from two, computes $h^1(V,\Theta_V)=10+2n$ and $h^0=h^2=0$.
-- [Cor. 9.1.11, PDF p. 300](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=300>) — In @{term:def:characteristic-of-field/characteristic} different from two, constructs a projective flat family over a smooth curve whose special @{term:def:base-scheme/fiber} is the contraction of the boundary components of a Coble surface of K3 type and whose general @{term:def:base-scheme/fiber} is Enriques.
+- [Cor. 9.1.11, PDF p. 300](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=300>) — In @{term:def:characteristic-of-field/characteristic} different from two, constructs a @{term:def:projective-morphism-of-schemes/projective} @{term:def:flat-morphism/flat} family over a smooth curve whose special @{term:def:base-scheme/fiber} is the contraction of the boundary components of a Coble surface of K3 type and whose general @{term:def:base-scheme/fiber} is Enriques.
 - [§9.2, PDF p. 302](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=302>) — Coble–Mukai effective roots replace Enriques $(-2)$-curves.
 - [Lem. 9.2.1, PDF p. 303](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=303>) — Identifies the two possibilities: the class of a $(-2)$-curve or $2[E]+([C_j]+[C_k])/2$ for a $(-1)$-curve meeting distinct boundary components.
 - [Prop. 9.2.3, PDF p. 304](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=304>) — Proves unnodality for a surface of K3 type is equivalent to having a single boundary component and no $(-2)$-curves.
 - [Prop. 9.2.2, PDF p. 304](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=304>) — For $x$ in the positive cone of the Coble–Mukai @{term:def:lattice/lattice}, characterizes nefness by $x\cdot r\ge0$ for every effective root.
 - [Thm. 9.2.14, PDF p. 312](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=312>) — Proves $\mathrm{CM}(V)\cong E_{10}$ for a complex Coble surface $V$.
-- [Thm. 9.6.1, PDF p. 343](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=343>) — For unnodal $V$, the action on $\mathrm{CM}(V)$ is faithful and its @{term:def:codomain-of-a-map/image} contains $W(E_{10})(2)$.
+- [Thm. 9.6.1, PDF p. 343](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=343>) — For @{term:def:nodal-enriques-surface/unnodal} $V$, the action on $\mathrm{CM}(V)$ is faithful and its @{term:def:codomain-of-a-map/image} contains $W(E_{10})(2)$.
 - Thm. 10.1.6 classifies @{term:def:even-lattice/even} hyperbolic $p$-elementary @{term:def:lattice/lattices} by @{term:def:rank-of-free-module/rank} and discriminant group for [odd]{.other-sense} $p$ and @{term:def:rank-of-free-module/rank} $n>2$. For $p=2$ and $n>4$, the type of the discriminant quadratic form is the additional invariant.
 
 ## Dol96
@@ -294,8 +294,8 @@ Philip Engel. *Looijenga’s Conjecture via Integral-affine Geometry* (2018). [@
 Robert Friedman. *On the geometry of Anticanonical Pairs* (2015). [@Fri15] [Open in Zotero](zotero://select/library/items/D96WVF2E).
 
 - [§3, PDF p. 17](<file:///home/dzack/Zotero/storage/JWKCB2V5/%5BFriedman%202015%5D%20On%20the%20geometry%20of%20anticanonical%20pairs.pdf#page=17>) — Families of anticanonical pairs keep the boundary divisor locally trivial and carry an orientation.
-- [Prop. 4.2, PDF p. 26](<file:///home/dzack/Zotero/storage/JWKCB2V5/%5BFriedman%202015%5D%20On%20the%20geometry%20of%20anticanonical%20pairs.pdf#page=26>) — Negative-definite curve sets are exposed by nef and big divisors.
-- Reconstructs a labeled anticanonical pair from an admissible isometry preserving the boundary classes, closed ample cone, and @{term:def:period-map/period} homomorphism. Thm. 8.5.
+- [Prop. 4.2, PDF p. 26](<file:///home/dzack/Zotero/storage/JWKCB2V5/%5BFriedman%202015%5D%20On%20the%20geometry%20of%20anticanonical%20pairs.pdf#page=26>) — Negative-definite curve sets are exposed by @{term:def:nef-cone/nef} and big divisors.
+- Reconstructs a labeled anticanonical pair from an admissible isometry preserving the boundary classes, @{term:def:closed-subset/closed} ample cone, and @{term:def:period-map/period} homomorphism. Thm. 8.5.
 
 ## FS86
 
@@ -321,7 +321,7 @@ D. Zack Garza. *Complete moduli spaces of Coble surfaces* (2024). [@Gar24] [Open
 Valery Gritsenko, Klaus Hulek. *Moduli of polarized Enriques surfaces* (2015). [@GH15] [Open in Zotero](zotero://select/library/items/XBLLVN35).
 
 - [§3, PDF p. 6](<file:///home/dzack/Zotero/storage/85R28K3T/%5BGritsenko%202015%5D%20Moduli%20of%20polarized%20Enriques%20surfaces.pdf#page=6>) — Numerical polarizations of Enriques surfaces give ten-dimensional @{term:def:hsd-orthogonal-modular-form/orthogonal} modular varieties.
-- [Cor. 3.5, PDF p. 11](<file:///home/dzack/Zotero/storage/85R28K3T/%5BGritsenko%202015%5D%20Moduli%20of%20polarized%20Enriques%20surfaces.pdf#page=11>) — Proves finiteness of the @{term:def:isomorphism-of-objects/isomorphism} classes of polarized Enriques moduli spaces as the polarization varies.
+- [Cor. 3.5, PDF p. 11](<file:///home/dzack/Zotero/storage/85R28K3T/%5BGritsenko%202015%5D%20Moduli%20of%20polarized%20Enriques%20surfaces.pdf#page=11>) — Proves finiteness of the @{term:def:isomorphism-of-objects/isomorphism} classes of polarized Enriques moduli spaces as the @{term:def:numerical-polarization/polarization} varies.
 - Uses automorphic forms to obtain negative Kodaira dimension for moduli of numerically polarized Enriques surfaces when $h^2\le32$. Cor. 5.6.
 
 ## GHS08
@@ -343,24 +343,24 @@ Peter Kiernan, Shoshichi Kobayashi. *Satake compactification and Extension of Ho
 
 János Kollár, Shigefumi Mori. *Birational Geometry of Algebraic Varieties* (1998). [@KM98] [Open in Zotero](zotero://select/library/items/HK4YINH2).
 
-- [§2.3, PDF p. 58](<file:///home/dzack/Zotero/storage/D3SS5USG/%5BKoll%C3%A1r%201998%5D%20Birational%20Geometry%20of%20Algebraic%20Varieties.pdf#page=58>) — Defines the discrepancy conditions for pairs on a log resolution and distinguishes klt, log canonical, canonical, and terminal singularities.
+- [§2.3, PDF p. 58](<file:///home/dzack/Zotero/storage/D3SS5USG/%5BKoll%C3%A1r%201998%5D%20Birational%20Geometry%20of%20Algebraic%20Varieties.pdf#page=58>) — Defines the discrepancy conditions for pairs on a log resolution and distinguishes klt, log @{term:def:mmp-singularities/canonical}, @{term:def:mmp-singularities/canonical}, and terminal singularities.
 - [§4.1, PDF p. 122](<file:///home/dzack/Zotero/storage/D3SS5USG/%5BKoll%C3%A1r%201998%5D%20Birational%20Geometry%20of%20Algebraic%20Varieties.pdf#page=122>) — Exceptional-curve negativity determines discrepancies.
-- Classifies log canonical surface singularities by resolving the pair and computing discrepancies on the exceptional curves. Ch. 4, §4.1.
+- Classifies log @{term:def:mmp-singularities/canonical} surface singularities by resolving the pair and computing discrepancies on the exceptional curves. Ch. 4, §4.1.
 
 ## Kol23a
 
 János Kollár. *Families of varieties of general Type* (2023). [@Kol23a] [Open in Zotero](zotero://select/library/items/MP8BN2QR).
 
 - [Thm. 2.4, PDF pp. 68–69](<file:///home/dzack/Zotero/storage/SIYEIMZQ/Families%20of%20Varieties%20of%20General%20Type%20-%20Kollar.pdf#page=68>) — For a family of pairs over a smooth characteristic-zero curve with effective $\Delta$, tests local stability at $p\in X_c$ by requiring $K_{X/C}+\Delta$ to be $\mathbf R$-Cartier at $p$ and $(X_c,\Delta_c)$ to be slc near $p$. The third criterion uses the normalization of the @{term:def:base-scheme/fiber} and the different.
-- [Ex. 2.43, PDF p. 92](<file:///home/dzack/Zotero/storage/SIYEIMZQ/Families%20of%20Varieties%20of%20General%20Type%20-%20Kollar.pdf#page=92>) — Constructs a flat family of normal varieties whose special @{term:def:base-scheme/fiber} has locally free dualizing sheaf [even]{.other-sense} though the relative dualizing sheaf fails to be locally free along that @{term:def:base-scheme/fiber}.
-- Formulates stable reduction and singles out the resulting @{term:def:base-scheme/fibers} by semi-log-canonical singularities and ample dualizing class. §1.15, especially (1.15.1) and Principle 1.15.3.
+- [Ex. 2.43, PDF p. 92](<file:///home/dzack/Zotero/storage/SIYEIMZQ/Families%20of%20Varieties%20of%20General%20Type%20-%20Kollar.pdf#page=92>) — Constructs a @{term:def:flat-morphism/flat} family of normal varieties whose special @{term:def:base-scheme/fiber} has locally free dualizing sheaf [even]{.other-sense} though the relative dualizing sheaf fails to be locally free along that @{term:def:base-scheme/fiber}.
+- Formulates @{term:def:ksba-compactification/stable} reduction and singles out the resulting @{term:def:base-scheme/fibers} by semi-log-canonical singularities and @{term:def:ample-line-bundle} dualizing class. §1.15, especially (1.15.1) and Principle 1.15.3.
 
 ## Kul77
 
 Vik. S. Kulikov. *Degenerations of K3 surfaces and Enriques surfaces* (1977). [@Kul77] [Open in Zotero](zotero://select/library/items/RLBWHHMT).
 
 - [§3, PDF p. 10](<file:///home/dzack/Zotero/storage/RAVU7VWH/local-write-api-1781870775597-RLBWHHMT.pdf#page=10>) — Classifies the possible central @{term:def:base-scheme/fibers} after modification; for K3 surfaces distinguishes a smooth @{term:def:base-scheme/fiber}, an elliptic chain, and a rational union with spherical dual complex.
-- Produces a good modification with $mK_{X'}$ trivial for good projective degenerations of K3 surfaces ($m=1$) and Enriques surfaces ($m=2$). Thm. I; §4 gives the proof.
+- Produces a good modification with $mK_{X'}$ trivial for good @{term:def:projective-variety/projective} degenerations of K3 surfaces ($m=1$) and Enriques surfaces ($m=2$). Thm. I; §4 gives the proof.
 
 ## Loo02
 
@@ -370,8 +370,8 @@ Eduard Looijenga. *Compactifications Defined by Arrangements II: Locally symmetr
 - [§1B, PDF p. 8](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=8>) — The @{term:def:group-orbit/stabilizer} of an @{term:def:isotropic-subspace/isotropic} plane has a Heisenberg unipotent [radical]{.other-sense}.
 - [End of §3, PDF p. 16](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=16>) — A @{term:def:saturation/primitive} degree-$2g-2$ vector has @{term:def:orthogonal-complement/orthogonal} @{term:def:lattice/lattice} $E_8(-1)^2\oplus U^2\oplus\langle 2-2g\rangle$.
 - [Prop. 5.11, PDF p. 28](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=28>) — For a reflective arrangement, the closure of $D$ in $Z^{\mathrm{bb}}$ supports an effective Cartier divisor precisely when each chamber $\sigma$ admits a nonzero rational vector $v_\sigma\in\sigma$ off all arrangement hyperplanes, chosen $\Gamma$-equivariantly.
-- [Thm. 9.3, PDF p. 42](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=42>) — Identifies the GIT quotient for the Enriques model with the compactified arrangement complement by the refined @{term:def:period-map/period-map}. Pullback identifies its graded ring of invariants with the ring of automorphic forms on the complement.
-- Identifies the refined Enriques @{term:def:period-map/period-map} with an @{term:def:isomorphism-of-objects/isomorphism} from a projective GIT quotient onto the arrangement compactification, together with the corresponding @{term:def:isomorphism-of-objects/isomorphism} of graded rings. Thm. 9.3.
+- [Thm. 9.3, PDF p. 42](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=42>) — Identifies the GIT quotient for the Enriques model with the compactified arrangement complement by the refined @{term:def:period-map/period-map}. @{term:def:pullback-square/initial-pullback} identifies its graded ring of invariants with the ring of automorphic forms on the complement.
+- Identifies the refined Enriques @{term:def:period-map/period-map} with an @{term:def:isomorphism-of-objects/isomorphism} from a @{term:def:projective-variety/projective} GIT quotient onto the arrangement compactification, together with the corresponding @{term:def:isomorphism-of-objects/isomorphism} of graded rings. Thm. 9.3.
 
 ## Loo85
 
@@ -407,7 +407,7 @@ V. V. Nikulin. *Integral symmetric Bilinear forms and some of Their applications
 
 Martin C Olsson. *Semistable degenerations and Period spaces for polarized K3 surfaces* (2004). [@Ols04] [Open in Zotero](zotero://select/library/items/B99KVK3J).
 
-- [Thm. 2.5 and Rem. 2.6, PDF p. 9](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf#page=9>) — Represents the functor of semistable log structures on a given family by a log scheme whose underlying map to the base is a finite-type monomorphism. Over an algebraically closed field it is nonempty precisely when the @{term:def:base-scheme/fiber} is $d$-semistable.
+- [Thm. 2.5 and Rem. 2.6, PDF p. 9](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf#page=9>) — Represents the functor of semistable log structures on a given family by a log @{term:def:scheme-as-lrs/scheme} whose underlying map to the @{term:def:base-scheme/base} is a finite-type monomorphism. Over an algebraically closed field it is nonempty precisely when the @{term:def:base-scheme/fiber} is $d$-semistable.
 - [§4, PDF p. 18](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf#page=18>) — Def. 4.5 and Cor. 4.6 give the log Picard functor and its algebraic-space representability under logarithmic cohomological flatness in dimension zero.
 
 ## PP81
@@ -432,16 +432,16 @@ Chris Peters, Hans Sterk. *On K3 Double Planes Covering Enriques Surfaces* (2020
 Francesco Scattone. *On the compactification of moduli spaces for algebraic K3 surfaces* (1987). [@Sca87] [Open in Zotero](zotero://select/library/items/SF7T3C8G).
 
 - [§2.1, PDF p. 24](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=24>) — Describes the boundary strata for degree-$2k$ K3 @{term:def:period-map/periods} in terms of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and planes for the polarized @{term:def:lattice/lattice}.
-- [Thm. 4.0.1, PDF p. 70](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=70>) — For @{term:def:saturation/primitive} polarization of degree $2k$, writes $k=\tilde kN^2$ with $\tilde k$ squarefree and obtains $\lfloor(N+2)/2\rfloor$ zero-cusps.
+- [Thm. 4.0.1, PDF p. 70](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=70>) — For @{term:def:saturation/primitive} @{term:def:numerical-polarization/polarization} of @{term:def:numerical-polarization/degree} $2k$, writes $k=\tilde kN^2$ with $\tilde k$ squarefree and obtains $\lfloor(N+2)/2\rfloor$ zero-cusps.
 - [Lemmas 4.1.1–4.1.2, PDF p. 71](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=71>) — If $L$ contains $U$, every @{term:def:discriminant/isotropic-class} of $A_L$ lifts to $v/\operatorname{div}(v)+L$ for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$. If $L$ contains $2U$, the class determines the @{term:def:group-orbit/orbit} under the elementary isometry @{term:def:group/group}.
 - [Prop. 4.1.3, PDF p. 72](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=72>) — If $L$ contains $2U$ and $\Gamma$ contains the elementary isometries, classifies $\Gamma$-orbits of @{term:def:saturation/primitive} @{term:def:discriminant/isotropic} lines by @{term:def:discriminant/isotropic} elements of $A_L$ modulo $\{\pm1\}\operatorname{im}(\Gamma\to O(A_L))$.
 - [Theorems 5.0.2–5.0.3, PDF p. 80](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=80>) — For squarefree $k$, identifies the boundary curves of the full $O_-(L_k)$ quotient with the isometry classes of the boundary genus $G(k)$; treats the general @{term:def:group-orbit/orbit} count separately.
 - [Lem. 5.1.3, PDF p. 83](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=83>) — For a plane of type $e$ in $L_k$, computes the discriminant form of $E^\perp/E$ as that of $\langle-2k/e^2\rangle$.
 - [Lem. 5.2.1, PDF p. 84](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=84>) — When $\gcd(e,2k/e^2)=1$, gives a @{term:def:based-module} adapted to $E\subset E^\perp\subset L_k$ and a block Gram matrix in that @{term:def:based-module}.
 - [Prop. 5.4.7, PDF p. 93](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=93>) — For planes of type $e=1$, proves that $E\mapsto E^\perp/E$ induces a bijection from $O(L_k)$-orbits to classes in $G(k)$.
-- [Prop. 5.5.3, PDF p. 96](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=96>) — For a plane of type $e$ with $\gcd(e,2k/e^2)=1$, computes the induced action of the stable @{term:def:lattice-isometries/orthogonal} @{term:def:group-orbit/stabilizer} on the plane as $\Gamma^1(e)$. Its boundary curve is $Y_1(e)$.
+- [Prop. 5.5.3, PDF p. 96](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=96>) — For a plane of type $e$ with $\gcd(e,2k/e^2)=1$, computes the induced action of the @{term:conv:stable-subgroup/stable} @{term:def:lattice-isometries/orthogonal} @{term:def:group-orbit/stabilizer} on the plane as $\Gamma^1(e)$. Its boundary curve is $Y_1(e)$.
 - §6.3, Figures 6.3.1–6.3.2, dissertation microfilm printed p. 101 (PDF p. 116) — Distinguishes the square-$-2$ and full integral-reflection @{term:def:group/groups} of the quartic cusp @{term:def:lattice/lattice}. The asserted six-root finite-volume completion must be compared with the actual @{term:def:group/group} intended by AEGS Remark 3.15; @qst:scattone-quartic-reflection-comparison records the exact unresolved comparison. These page locators refer to the attached dissertation version, not the pagination of the published memoir.
-- Works out the Baily–Borel compactifications in degrees two and four. In each case one cusp point lies on all boundary curves; the curves are indexed by isometry classes in the boundary-lattice genus. §6, applying Thms. 4.0.1 and 5.0.2.
+- Works out the Baily–Borel compactifications in @{term:def:numerical-polarization/degrees} two and four. In each case one cusp point lies on all boundary curves; the curves are indexed by isometry classes in the boundary-lattice genus. §6, applying Thms. 4.0.1 and 5.0.2.
 
 ## SH23
 
@@ -450,16 +450,16 @@ Mathieu Dutour Sikirić, Klaus Hulek. *Moduli of polarized Enriques surfaces –
 - [§3.6, PDF p. 22](<file:///home/dzack/Zotero/storage/ZQ6EXCC6/%5BSikiri%C4%87%202023%5D%20Moduli%20of%20polarized%20Enriques%20surfaces%20%E2%80%93%20computational%20aspects.pdf#page=22>) — Tits building = @{term:def:isotropic-subspace/isotropic} line–plane incidence.
 - [§3.7.1, PDF p. 23](<file:///home/dzack/Zotero/storage/ZQ6EXCC6/%5BSikiri%C4%87%202023%5D%20Moduli%20of%20polarized%20Enriques%20surfaces%20%E2%80%93%20computational%20aspects.pdf#page=23>) — A finite orthogonal-group quotient reduces degree-two cusp-orbit splitting to double cosets.
 - [§4, PDF p. 26](<file:///home/dzack/Zotero/storage/ZQ6EXCC6/%5BSikiri%C4%87%202023%5D%20Moduli%20of%20polarized%20Enriques%20surfaces%20%E2%80%93%20computational%20aspects.pdf#page=26>) — Compute $O(A)$, form equivalence, and fixed-norm vector @{term:def:group-orbit/orbits}.
-- Tabulates, for each polarization @{term:def:group/group} $\Gamma_h$, the @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and incident flags, together with the smallest realizing degree. Table 1.
+- Tabulates, for each @{term:def:numerical-polarization/polarization} @{term:def:group/group} $\Gamma_h$, the @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and incident flags, together with the smallest realizing [degree]{.other-sense}. Table 1.
 
 ## Ste91
 
 Hans Sterk. *Compactifications of the Period space of Enriques surfaces. I* (1991). [@Ste91] [Open in Zotero](zotero://select/library/items/SW47ULJ5).
 
-- [§3, PDF p. 8](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf#page=8>) — $(-2)$-root hyperplanes give one @{term:def:group-orbit/orbit} and an irreducible divisor.
+- [§3, PDF p. 8](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf#page=8>) — $(-2)$-root hyperplanes give one @{term:def:group-orbit/orbit} and an @{term:def:irreducible-closed-subset/irreducible} divisor.
 - [§4.2, PDF p. 15](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf#page=15>) — Boundary components from rational parabolic subgroups.
 - [§4.3, PDF p. 17](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf#page=17>) — One-cusps = @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes.
-- Lists representatives of the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines in Prop. 4.2.3; Rem. 4.2.4 counts five cusps. §5 matches the @{term:def:period-map/period} boundary with Shah's projective degenerations.
+- Lists representatives of the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines in Prop. 4.2.3; Rem. 4.2.4 counts five cusps. §5 matches the @{term:def:period-map/period} boundary with Shah's @{term:def:projective-variety/projective} degenerations.
 
 ## Vin72
 
@@ -481,7 +481,7 @@ Hans Sterk. *Compactifications of the Period space of Enriques surfaces. I* (199
 
 Chenglong Yu, Zhiwei Zheng, Yiming Zhong. *Moduli spaces of sextic curves with simple singularities and their compactifications* (2025). [@YZZ25] [Open in Zotero](zotero://select/library/items/AHHQ9LS5).
 
-- [§2, PDF p. 4](<file:///home/dzack/Zotero/storage/GCXFSSRK/Yu%20et%20al.%20-%202025%20-%20Moduli%20spaces%20of%20sextic%20curves%20with%20simple%20singularities%20and%20their%20compactifications.pdf#page=4>) — Generic Picard @{term:def:lattice/lattice} = @{term:def:saturation/primitive} hull of polarization and roots.
+- [§2, PDF p. 4](<file:///home/dzack/Zotero/storage/GCXFSSRK/Yu%20et%20al.%20-%202025%20-%20Moduli%20spaces%20of%20sextic%20curves%20with%20simple%20singularities%20and%20their%20compactifications.pdf#page=4>) — Generic Picard @{term:def:lattice/lattice} = @{term:def:saturation/primitive} hull of @{term:def:numerical-polarization/polarization} and roots.
 - [§2.3, PDF p. 6](<file:///home/dzack/Zotero/storage/GCXFSSRK/Yu%20et%20al.%20-%202025%20-%20Moduli%20spaces%20of%20sextic%20curves%20with%20simple%20singularities%20and%20their%20compactifications.pdf#page=6>) — Resolving the double cover of a plane sextic with ADE singularities gives a smooth K3 surface.
 - [Cor. 3.9, PDF p. 11](<file:///home/dzack/Zotero/storage/GCXFSSRK/Yu%20et%20al.%20-%202025%20-%20Moduli%20spaces%20of%20sextic%20curves%20with%20simple%20singularities%20and%20their%20compactifications.pdf#page=11>) — The generic K3 cover of a sextic of type $T$ has Picard @{term:def:lattice/lattice} $P_F$.
 - [§5.1, PDF p. 15](<file:///home/dzack/Zotero/storage/GCXFSSRK/Yu%20et%20al.%20-%202025%20-%20Moduli%20spaces%20of%20sextic%20curves%20with%20simple%20singularities%20and%20their%20compactifications.pdf#page=15>) — The branch components enter the calculation of the invariant cohomology @{term:def:lattice/lattice} of a double cover.
@@ -492,7 +492,7 @@ Chenglong Yu, Zhiwei Zheng, Yiming Zhong. *Moduli spaces of sextic curves with s
 
 Aline Zanardini. *Explicit constructions of Halphen Pencils* (2020). [@Zan20] [Open in Zotero](zotero://select/library/items/ITQLJ6QL).
 
-- [§3.1, PDF p. 7](<file:///home/dzack/Zotero/storage/SMAI4P9V/%5BZanardini%202020%5D%20Explicit%20constructions%20of%20Halphen%20pencils.pdf#page=7>) — Describes an index-$m$ pencil by degree-$3m$ plane curves and the nine base points of multiplicity $m$, allowing infinitely near points.
+- [§3.1, PDF p. 7](<file:///home/dzack/Zotero/storage/SMAI4P9V/%5BZanardini%202020%5D%20Explicit%20constructions%20of%20Halphen%20pencils.pdf#page=7>) — Describes an index-$m$ pencil by degree-$3m$ plane curves and the nine @{term:def:base-point-linear-system/base-points} of multiplicity $m$, allowing infinitely near points.
 - [Thm. 5.17, PDF p. 25](<file:///home/dzack/Zotero/storage/SMAI4P9V/%5BZanardini%202020%5D%20Explicit%20constructions%20of%20Halphen%20pencils.pdf#page=25>) — Lists twelve possibilities for the plane sextic $B$ in an index-two Halphen pencil when its corresponding nonmultiple @{term:def:base-scheme/fiber} has type $\mathrm{IV}^*$.
 - Constructs examples realizing the twelve plane configurations for an $\mathrm{IV}^*$ @{term:def:base-scheme/fiber} in an index-two pencil; they range from a double conic plus a conic to a triple line plus a cubic. §7, Exs. 7.33–7.44.
 
@@ -501,7 +501,7 @@ Aline Zanardini. *Explicit constructions of Halphen Pencils* (2020). [@Zan20] [O
 Aline Zanardini. *Stability of Pencils of plane Sextics and Halphen Pencils of Index two* (2023). [@Zan23] [Open in Zotero](zotero://select/library/items/TQLWSKLG).
 
 - [§2, PDF p. 3](<file:///home/dzack/Zotero/storage/5ERJNJUQ/%5BZanardini%202023%5D%20Stability%20of%20pencils%20of%20plane%20sextics%20and%20Halphen%20pencils%20of%20index%20two.pdf#page=3>) — Applies the numerical criterion to a pencil via the Plücker coordinates of its two sextic generators.
-- [Prop. 4.9, PDF p. 14](<file:///home/dzack/Zotero/storage/5ERJNJUQ/%5BZanardini%202023%5D%20Stability%20of%20pencils%20of%20plane%20sextics%20and%20Halphen%20pencils%20of%20index%20two.pdf#page=14>) — Prop. 4.9 proves that if the index-two Halphen pencil fails to be GIT stable, its rational elliptic surface has a nonreduced @{term:def:base-scheme/fiber}. From $\operatorname{lct}(\mathbf P^2,2C)=1/2$, Lem. 4.5 gives a member $B$ with $\operatorname{lct}(\mathbf P^2,B)\le1/2$. Lem. 4.1(i) then gives a nonreduced @{term:def:base-scheme/fiber}.
+- [Prop. 4.9, PDF p. 14](<file:///home/dzack/Zotero/storage/5ERJNJUQ/%5BZanardini%202023%5D%20Stability%20of%20pencils%20of%20plane%20sextics%20and%20Halphen%20pencils%20of%20index%20two.pdf#page=14>) — Prop. 4.9 proves that if the index-two Halphen pencil fails to be GIT [stable]{.other-sense}, its rational elliptic surface has a nonreduced @{term:def:base-scheme/fiber}. From $\operatorname{lct}(\mathbf P^2,2C)=1/2$, Lem. 4.5 gives a member $B$ with $\operatorname{lct}(\mathbf P^2,B)\le1/2$. Lem. 4.1(i) then gives a nonreduced @{term:def:base-scheme/fiber}.
 - Gives separate GIT stability criteria for index-two pencils according as the cubic of the double member is smooth or singular. Thms. 1.4–1.5 express the criteria in terms of the @{term:def:base-scheme/fiber} types and simultaneous destabilization of the plane members.
 
 ## The literature tree behind AEGS {#sec-coble-literature-tree}
@@ -513,7 +513,7 @@ Enriques surfaces in [@AEGS25, Theorem 5.9]. Its construction joins
 recognizable divisors.
 
 - **[Objects, markings, and period quotients](#sec-coble-literature-objects).**
-  AEGS §2 uses the Enriques @{term:def:period-map/period} and polarization framework of
+  AEGS §2 uses the Enriques @{term:def:period-map/period} and @{term:def:numerical-polarization/polarization} framework of
   [@Ste91; @GH15]. The later [@AE25] supplies the corrected
   lattice-quasipolarized and ADE stack constructions needed when
   interpreting quotient presentations.
@@ -560,7 +560,7 @@ the current source.
 |---|---|---|
 | [@AEGS25] | Published Nagoya Mathematical Journal article, 2025 | The proof of Theorem 5.9 includes recovery of the Type II elliptic $j$-invariant; this paragraph is absent from 2312.03638v2. |
 | [@AE23] | 2101.12186v3 | The intermediate-compactification theorem is Theorem 5.14; older references to Theorem 7.18 refer to an earlier numbering. |
-| [@AET23] | 1903.09742v3 | Extension to divisor and stable models is Theorem 3.14; AEGS cites an earlier Theorem 3.12. |
+| [@AET23] | 1903.09742v3 | Extension to divisor and @{term:def:ksba-compactification/stable} models is Theorem 3.14; AEGS cites an earlier Theorem 3.12. |
 | [@AE22] | 2208.10383v2 | Construction 6.16 is the Symington construction; Theorems 7.4 and 8.3 supply the equivariant @{term:not:hyperbolic-polytope-setting/mirror} and Kulikov constructions. |
 | [@AEH24] | arXiv:2110.13834v1 for the bibliography's PDF locators; author manuscript dated 13 September 2022 for the fixed-$j$ proof | Fixed-curve recognizability is v1 Theorem 3.24, p. 12, and author-manuscript Theorem 3.26, p. 15. The general semitoroidal theorem is respectively Theorem 3.23, p. 11, and Theorem 3.24, p. 13. The fixed-$j$ proof also uses author-manuscript Definition 3.7, p. 9. |
 | [@EF21] | 1609.08031v2 | The almost-toric existence statement is Theorem 5.4, cited with the earlier number 5.3 in AE22. |
@@ -576,7 +576,7 @@ and mathematical content.
 ## Objects and period presentations {#sec-coble-literature-objects}
 
 **Enriques polarizations and periods.** Gritsenko--Hulek,
-*Moduli of polarized Enriques surfaces*, distinguishes polarizations
+*Moduli of polarized Enriques surfaces*, distinguishes @{term:def:numerical-polarization/polarizations}
 from numerical polarizations and constructs the corresponding
 @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients [@GH15, §§2--3]. Sterk supplies the boundary
 components and @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp analysis [@Ste91, §§3--4]. Together
@@ -590,7 +590,7 @@ with AEGS §2, these feed the
 of quasipolarized families, the marked and unmarked moduli stacks,
 and the ADE contraction [@AE25, Propositions 4.17--4.18, Definition
 4.21, and Theorem 4.22]. The separated ADE stack uses the modified
-Weyl-group quotient of Theorem 5.5; @{term:not:coxeter-polytope-faces} polarizations require the
+Weyl-group quotient of Theorem 5.5; @{term:not:coxeter-polytope-faces} @{term:def:numerical-polarization/polarizations} require the
 partial-resolution data of Definition 5.8 and Theorem 5.9. Remark
 5.11 expressly corrects the earlier stack claim in *Compact moduli of
 K3 surfaces*. This is the source for distinguishing a coarse [domain]{.other-sense}
@@ -602,7 +602,7 @@ quotient from the stack that carries the universal family; see
 
 **Symplectic surgery.** Symington, *Four dimensions from two in
 symplectic topology*, develops almost-toric fibrations, affine and
-topological monodromy, and nodal slides and trades [@Sym03, §§2, 4--6].
+topological monodromy, and @{term:def:nodal-curve/nodal} slides and trades [@Sym03, §§2, 4--6].
 These operations construct a @term:def:symington_polytope from a
 toric model. The book's
 [affine atlases](#sec-affine-atlases) and
@@ -635,21 +635,21 @@ Remark 5.20]. The corresponding definitions are in
 
 **The degree-two construction.** Alexeev--Engel--Thompson,
 *Stable pair compactification of moduli of K3 surfaces of degree 2*,
-constructs the spheres, singularity collisions, polarizations, and
+constructs the spheres, singularity collisions, @{term:def:numerical-polarization/polarizations}, and
 Type II limits in §§6A--6G. Theorem 2.43 compares visible classes and
 monodromy, Theorems 6.27 and 6.29 control the monodromy calculation
 and nongeneric collisions, and Theorem 6.35 supplies the realization
-of degenerations after base change [@AET23]. These results connect
+of degenerations after @{term:def:base-scheme/base-change} (see [@AET23]). These results connect
 [monodromy](#sec-ias-monodromy-volume) to the
 [stable models](#sec-ksba).
 
 **Involutions and pumpkin models.** Alexeev--Engel,
 *Compactifications of moduli spaces of K3 surfaces with a
 nonsymplectic involution*, constructs the @{term:not:hyperbolic-polytope-setting/mirror} spheres from
-Symington polytopes, relates nodal slides to modifications, and
+Symington polytopes, relates @{term:def:nodal-curve/nodal} slides to modifications, and
 builds equivariant Kulikov models [@AE22, Construction 6.16, Theorem
 7.4, and Theorem 8.3]. Definition 9.8, Figure 15, and Theorem 9.9
-organize the pumpkin and smashed-pumpkin stable models. The book
+organize the pumpkin and smashed-pumpkin @{term:def:ksba-compactification/stable} models. The book
 uses this branch in the
 [mirror-lattice and half-twist discussion](#sec-mirror-lattices-half-twist)
 and [nonsymplectic K3 stable models](#sec-nonsymplectic-k3-models).
@@ -658,17 +658,17 @@ and [nonsymplectic K3 stable models](#sec-nonsymplectic-k3-models).
 @{term:def:endomorphism-monoid/involution} on the general divisor model; Definition 4.7 forms the
 dlt and half-divisor quotients. Proposition 4.8 proves the required
 singularity and positivity properties, and Corollary 4.9 takes the
-stable contraction [@AEGS25]. The regularity issue on nongeneric
+@{term:def:ksba-compactification/stable} contraction [@AEGS25]. The regularity issue on nongeneric
 models is treated in Remark 4.11. This is the construction used in
 [Divisor models and dlt degenerations](#sec-divisor-dlt-models).
 
 ## Recognizability, hyperbolic regions, and KSBA strata {#sec-coble-literature-semifans}
 
 **The general compactification theorem.** Alexeev--Engel,
-*Compact moduli of K3 surfaces*, defines a canonical choice of polarizing divisor on a
+*Compact moduli of K3 surfaces*, defines a [canonical]{.other-sense} choice of polarizing divisor on a
 polarized moduli problem and its recognizability under degeneration
 [@AE23, Definitions 6.1--6.2]. Theorem 8.11 and Corollary 8.13 connect
-recognizability to stable combinatorial type; Theorem 9.3 recovers
+recognizability to @{term:def:ksba-compactification/stable} combinatorial type; Theorem 9.3 recovers
 semifan regions from that type. Definition 8.12 specifies the type in
 terms of resolved component pairs and singular-strata incidence.
 Theorem 9.12 describes the @{term:def:hsd-period-domain/period} quotients of polarized ADE component
@@ -693,7 +693,7 @@ separate argument. This is a specific input to AEGS §4.1 and to the
 semitoric type-IV construction [@Loo02, §6, Lemma 6.6, and Theorem
 6.7]. AEGS §5 determines the relevant coarsening of the folded
 Coxeter decomposition. The proof of its Theorem 5.9 uses recovery of
-the Type II elliptic parameter and the stable component geometry to
+the Type II elliptic parameter and the @{term:def:ksba-compactification/stable} component geometry to
 exclude an additional coarsening [@AEGS25]. The
 [KSBA discussion](#sec-ksba) uses this comparison after the models
 have been constructed.
@@ -711,7 +711,7 @@ provides the reflective-lattice and Coxeter-diagram classification
 and [K3 covers and involutions](#sec-k3-covers-involutions).
 
 **Local stable pairs.** Alexeev--Thompson, *ADE surfaces and their
-moduli*, classifies the specified log canonical, non-klt index-at-most-two
+moduli*, classifies the specified log @{term:def:mmp-singularities/canonical}, non-klt index-at-most-two
 log del Pezzo pairs and develops their stable-pair moduli
 [@AT17, Theorem A and §6]. The named ADE shapes carry boundary and
 branch data; the name does not designate every surface with ADE
@@ -735,7 +735,7 @@ chosen; see [Gluing and triangulation](#sec-ias-gluing).
 Definition 4.2 defines the admissible @{term:def:group/group} using @{term:def:lattice/lattice} and @{term:def:closed-cone/cone}
 data. Theorem 5.15 proves both the containment of family monodromy
 in that @{term:def:group/group} and its realization as the monodromy of an analytic
-family with smooth base. Theorem 6.1 separately describes marked,
+family with smooth @{term:def:base-scheme/base}. Theorem 6.1 separately describes marked,
 unmarked, and rigidified moduli presentations. These are distinct
 statements with geometric hypotheses. Their role here is a model
 for the comparisons required in
@@ -769,8 +769,7 @@ its hypotheses. These distinctions enter
 
 For the last row, §1.1 of version 2402.15117v3 assumes a [maximal]{.other-sense}
 log Calabi--Yau pair with reduced, nonempty singular
-anticanonical boundary $D$ and an ample line bundle $L$; its stable
-pairs have boundary $D+\epsilon C$ with $C\in|L|$. A proposed Coble
+anticanonical boundary $D$ and an @{term:def:ample-line-bundle/ample-line-bundle} $L$; its @{term:def:ksba-compactification/stable-pairs} have boundary $D+\epsilon C$ with $C\in|L|$. A proposed Coble
 pair with fractional boundary $\tfrac12 C$ does not satisfy that
 stated hypothesis. An application therefore requires a comparison with that pair type [@AAB24a, §1.1 and Theorem 8.13].
 
@@ -779,7 +778,7 @@ stated hypothesis. An application therefore requires a comparison with that pair
 The [research goals](#sec-coble-goals-and-dependencies) begin with the
 objects and their @{term:def:cells/morphisms}: the family-theoretic Coble stack, the
 cover-with-involution stack, the contracted quotient surfaces, and
-their polarization data. The literature branches above supply inputs
+their @{term:def:numerical-polarization/polarization} data. The literature branches above supply inputs
 to these comparisons in the following order.
 
 1. The [moduli functor](#sec-coble-moduli-functor) and
@@ -788,17 +787,17 @@ to these comparisons in the following order.
    The AE25 and GHK distinctions above separate the stack, its coarse
    quotient, the @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate, and geometric monodromy.
 2. A [polarizing divisor](#sec-coble-polarizing-divisors) is chosen on
-   that fixed moduli problem. A canonical choice of polarizing divisor in the sense of
+   that fixed moduli problem. A [canonical]{.other-sense} choice of polarizing divisor in the sense of
    [@AE23, Definition 6.1] is attached to polarized objects; this
    does not impose invariance under every automorphism of an
    unpolarized surface.
 3. The [integral-affine construction](#sec-ias-degenerations)
    uses the resulting [mirror]{.other-sense} @{term:def:lattice/lattice}, chamber, and divisor data to
    build components and gluings. Equivariance and the @{term:def:period-map/period} condition
-   enter the [dlt quotient](#sec-divisor-dlt-models), before its stable
+   enter the [dlt quotient](#sec-divisor-dlt-models), before its @{term:def:ksba-compactification/stable}
    contraction.
 4. The [compactification comparison](#sec-toroidal-and-semitoroidal)
-   identifies which regions of monodromy space have constant stable
+   identifies which regions of monodromy space have constant @{term:def:ksba-compactification/stable}
    type and then compares their moduli strata. A @{term:def:lattice/lattice} calculation
    contributes to this argument through a specified @{term:def:group/group}, chamber,
    realization, or stratum comparison.
@@ -806,6 +805,6 @@ to these comparisons in the following order.
 - []{#sec-coble-bibliography-geometry}Coble geometry and moduli — [DK25](#dk25), [CD12](#cd12), [Gar24](#gar24), [CDL25](#cdl25), [DZ99](#dz99), [AD18](#ad18), [DK13](#dk13), [PS20](#ps20), [GH15](#gh15).
 - []{#sec-coble-bibliography-lattices}@{term:def:lattice/initial-lattices}, @{term:def:period-map/periods}, and @{term:def:endomorphism-monoid/involutions} — [Nik80](#nik80), [AN06](#an06), [AE25](#ae25), [AE22](#ae22), [Dol96](#dol96), [Gar24](#gar24), [PS20](#ps20), [GHS08](#ghs08).
 - []{#sec-coble-bibliography-cusps}Cusps, arithmetic groups, and @{term:def:reflection-in-a-vector/reflection} diagrams — [AE22](#ae22), [Sca87](#sca87), [Gar24](#gar24), [Ste91](#ste91), [Vin85](#vin85), [Ale22](#ale22), [Vin72](#vin72), [SH23](#sh23), [Daw22](#daw22).
-- []{#sec-coble-bibliography-compactifications}Compactifications and stable pairs — [Loo85](#loo85), [BB66](#bb66), [Loo02](#loo02), [AE23](#ae23), [AMRT10](#amrt10), [AE22](#ae22), [KK72](#kk72), [AET23](#aet23), [AEGS25](#aegs25), [AEH24](#aeh24), [Kol23a](#kol23a).
+- []{#sec-coble-bibliography-compactifications}Compactifications and @{term:def:ksba-compactification/stable-pairs} — [Loo85](#loo85), [BB66](#bb66), [Loo02](#loo02), [AE23](#ae23), [AMRT10](#amrt10), [AE22](#ae22), [KK72](#kk72), [AET23](#aet23), [AEGS25](#aegs25), [AEH24](#aeh24), [Kol23a](#kol23a).
 - []{#sec-coble-bibliography-degenerations}Degenerations and integral-affine geometry — [FS86](#fs86), [Kul77](#kul77), [Mor81](#mor81), [EF21](#ef21), [AE22](#ae22), [AET23](#aet23), [Eng18](#eng18), [Ols04](#ols04), [KM98](#km98), [AT17](#at17), [PP81](#pp81), [Fri15](#fri15), [DK25](#dk25).
 - []{#sec-coble-bibliography-sextics}Sextics, Halphen pencils, and adjacent moduli problems — [YZZ25](#yzz25), [Zan23](#zan23), [Zan20](#zan20).

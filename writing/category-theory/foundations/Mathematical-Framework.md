@@ -47,7 +47,7 @@ The functor $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full: a sem
 
 A @{term:def:group} (a @{term:def:group/group}) is a @{term:def:group-object} of $\mathbf{Set}$ for its cartesian structure: a @{term:def:semigroup-monoid/monoid} $(G,\mu,e)$ in $\mathbf{Set}$ with a map $\zeta\colon G\to G$ that satisfies the inverse axiom of @def:group-object.
 The inverse is unique and is preserved by every @{term:def:semigroup-monoid/monoid-homomorphism}.
-Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is fully faithful, with @{term:def:replete-subcategory/replete} essential image the monoids in which every element is invertible.
+Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is fully faithful, with @{term:def:replete-subcategory/replete} essential image the monoids in which every element is @{term:def:equivalence-of-categories/invertible}.
 :::
 
 ## Commutative algebraic categories

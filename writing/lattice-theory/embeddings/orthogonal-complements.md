@@ -27,7 +27,7 @@ is exact in $\mathbb Z$-modules and its quotient carries the induced integral bi
 :::
 
 ::: {.proof}
-Flat @{term:def:module-base-change/base-change} along $\bZ\to\bQ$ sends the @{term:def:kernel-cokernel} defining $v^{\perp_L}$ to the @{term:def:kernel-cokernel} defining $v^{\perp_{L_\bQ}}$.
+@{term:def:flat-morphism/initial-flat} @{term:def:module-base-change/base-change} along $\bZ\to\bQ$ sends the @{term:def:kernel-cokernel} defining $v^{\perp_L}$ to the @{term:def:kernel-cokernel} defining $v^{\perp_{L_\bQ}}$.
 Nondegeneracy of $L_\bQ$ and isotropy of $v$ give $\radic\qty{v^{\perp_{L_\bQ}}}=\bQ v$.
 Primitivity of $\iota_v$ gives the Cartesian square
 
@@ -87,7 +87,7 @@ N\definedas\operatorname{lcm}_{1\leq i\leq n}N_b(L_i),
 W\definedas\tfrac1N\bZ/\bZ.
 $$
 Then $N_b(L)=N$.
-For the canonical value-module monomorphisms
+For the [canonical]{.other-sense} value-module monomorphisms
 $u_i\colon\tfrac1{N_b(L_i)}\bZ/\bZ\injects W$,
 $$
 A_L
@@ -104,7 +104,7 @@ N_q'\definedas\operatorname{lcm}_{1\leq i\leq n}N_q(L_i),
 \qquad
 W_q\definedas\tfrac2{N_q'}\bZ/2\bZ.
 $$
-For the canonical monomorphisms
+For the [canonical]{.other-sense} monomorphisms
 $u_{q,i}\colon\tfrac2{N_q(L_i)}\bZ/2\bZ\injects W_q$,
 $$
 N_q(L)=N_q',
@@ -263,10 +263,10 @@ B^{\mathsf T} & C^{\mathsf T} & E
 B_{ij}=\beta_{L_{\bQ}}(v_i,w_j),
 $$
 where the $v$–$v$ block vanishes by isotropy, the $v$–$u$ block vanishes because $u\subseteq M=P^{\perp_L}$, and $G_Q$ is the Gram matrix of the @{term:def:based-module} $\bar u$ of $Q$.
-Since $\det G\neq0$, an element $x=\sum_i\lambda_i v_i$ with $B^{\mathsf T}\lambda=0$ satisfies $\beta_{L_{\bQ}}(x,w_j)=0$ for every $j$, while $\beta_{L_{\bQ}}(x,u)=0$ because $u\subseteq M=P^{\perp_L}$ and $\beta_{L_{\bQ}}(x,v)=0$ by isotropy; then $x$ is @{term:def:orthogonal-complement/orthogonal} to $L_{\bQ}$ and is zero by nondegeneracy, so $\lambda=0$ and $B$ is invertible.
+Since $\det G\neq0$, an element $x=\sum_i\lambda_i v_i$ with $B^{\mathsf T}\lambda=0$ satisfies $\beta_{L_{\bQ}}(x,w_j)=0$ for every $j$, while $\beta_{L_{\bQ}}(x,u)=0$ because $u\subseteq M=P^{\perp_L}$ and $\beta_{L_{\bQ}}(x,v)=0$ by isotropy; then $x$ is @{term:def:orthogonal-complement/orthogonal} to $L_{\bQ}$ and is zero by nondegeneracy, so $\lambda=0$ and $B$ is @{term:def:equivalence-of-categories/invertible}.
 
 Over $\bQ$, first replace $w_j$ by $w_j-\sum_\ell\qty(G_Q^{-1}C_{\cdot j})_\ell u_\ell$, which is legitimate because $\det G_Q=\pm\disc Q\neq0$. Indeed, on the subspace $W$ the @{term:def:two-witnesses} of the restricted form is $W\cap W^{\perp_{L_{\bQ}}}=W\cap V=V$, since $V\subseteq W$ is totally @{term:def:orthogonal-complement/isotropic}, so the @{term:def:two-witnesses} of the quotient $Q_{\bQ}=W/V$ is $V/V=0$ and the induced form on $Q_{\bQ}$ is @{term:def:polarization/nondegenerate}. This kills the $u$–$w$ block while preserving the $v$–$u$ and $v$–$v$ blocks.
-Then replace the new $w_j$ by $w_j-\tfrac12\sum_k\qty(B^{-\mathsf T}E'_{\cdot j})_k v_k$, where $E'$ is the resulting $w$–$w$ block; this is legitimate because $B$ is invertible, it kills $E'$ because $E'$ is @{term:def:form-axioms/symmetric}, and it does not disturb the other blocks since $V$ is @{term:def:isotropic-subspace/totally-isotropic} and $\beta_{L_{\bQ}}(u,v)=0$.
+Then replace the new $w_j$ by $w_j-\tfrac12\sum_k\qty(B^{-\mathsf T}E'_{\cdot j})_k v_k$, where $E'$ is the resulting $w$–$w$ block; this is legitimate because $B$ is @{term:def:equivalence-of-categories/invertible}, it kills $E'$ because $E'$ is @{term:def:form-axioms/symmetric}, and it does not disturb the other blocks since $V$ is @{term:def:isotropic-subspace/totally-isotropic} and $\beta_{L_{\bQ}}(u,v)=0$.
 In the resulting $\bQ$-basis $(v,u,w'')$ the Gram matrix is $\begin{pmatrix}0&B&0\\B^{\mathsf T}&0&0\\0&0&G_Q\end{pmatrix}$ after reordering, so
 $$
 \abs{\det G}=\det(B)^2\,\abs{\det G_Q}.

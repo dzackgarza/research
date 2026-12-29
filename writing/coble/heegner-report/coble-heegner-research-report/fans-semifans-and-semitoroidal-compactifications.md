@@ -16,14 +16,14 @@ C_{\mathrm{gen}}
 $$
 
 Its $W$-translates form the generalized Coxeter semifan.
-Geometrically, a root is relevant only if crossing its @{term:not:coxeter-polytope-faces} changes the stable pair after the relative Proj.
+Geometrically, a root is relevant only if crossing its @{term:not:coxeter-polytope-faces} changes the @{term:def:ksba-compactification/stable-pair} after the relative Proj.
 
 ## Direct Coble semifans {#sec-direct-semifans}
 
 Assume that the direct cusp @{term:def:group/groups} and Coxeter chambers have been computed.
-For each direct Coble $0$-cusp, define a root to be relevant if a general crossing of its @{term:not:coxeter-polytope-faces} changes at least one of the following stable data:
+For each direct Coble $0$-cusp, define a root to be relevant if a general crossing of its @{term:not:coxeter-polytope-faces} changes at least one of the following @{term:def:ksba-compactification/stable} data:
 
-1. the support or degree distribution of $R^\sharp$;
+1. the support or @{term:def:degree-line-bundle-curve/degree} distribution of $R^\sharp$;
 
 2. the branch curve or exceptional-root contraction;
 
@@ -37,7 +37,7 @@ For each direct Coble $0$-cusp, define a root to be relevant if a general crossi
 
 Research: [research#768](https://github.com/dzackgarza/research/issues/768), [research#740](https://github.com/dzackgarza/research/issues/740), [research#679](https://github.com/dzackgarza/research/issues/679).
 
-The [maximal]{.other-sense} regions of combinatorial constancy of direct Coble stable pairs are exactly the @{term:def:closed-cone/cones} of the generalized Coxeter semifan obtained from the direct Coble Coxeter diagram of @prob:coxeter-completeness and the intrinsic relevance marking.
+The [maximal]{.other-sense} regions of combinatorial constancy of direct Coble @{term:def:ksba-compactification/stable-pairs} are exactly the @{term:def:closed-cone/cones} of the generalized Coxeter semifan obtained from the direct Coble Coxeter diagram of @prob:coxeter-completeness and the intrinsic relevance marking.
 
 Construct the actual degenerations and recover their divisor, component, branch and conductor data (@prob:algebraic-extension and @prob:component-classification; research#669/#740). Prove constancy and separation on the claimed [maximal]{.other-sense} convex @{term:def:closed-cone/cones} (research#768). Determine cusp by cusp whether the irrelevant @{term:def:reflection/reflection-group} is finite, whether the semifan is an actual fan, and whether any Type II parabolic component consists entirely of irrelevant roots.
 :::
@@ -92,6 +92,6 @@ At cusp $3$ the projected @{term:not:coxeter-polytope-faces} coming from the amb
 
 Research: [research#768](https://github.com/dzackgarza/research/issues/768), [research#740](https://github.com/dzackgarza/research/issues/740), [research#679](https://github.com/dzackgarza/research/issues/679).
 
-For a specified direct Coble stable-pair family, identify the induced semitoroidal contractions with combinatorial constancy. Construct the regular action and stable divisor and prove the required Heegner-specialization and normal-form identities. Realize the @{term:def:hsd-arithmetic-subgroup/arithmetic} root as a decoration of the actual stable limit, with the ambient marking and remaining degeneration data fixed, as in @qst:cusp-five-stable-pairs. Determine whether the resulting comparison identifies the direct compactification with the normalized Heegner closure of @prob:comparison-theorem.
+For a specified direct Coble stable-pair family, identify the induced semitoroidal contractions with combinatorial constancy. Construct the [regular]{.other-sense} action and @{term:def:ksba-compactification/stable} divisor and prove the required Heegner-specialization and normal-form identities. Realize the @{term:def:hsd-arithmetic-subgroup/arithmetic} root as a decoration of the actual @{term:def:ksba-compactification/stable} limit, with the ambient marking and remaining degeneration data fixed, as in @qst:cusp-five-stable-pairs. Determine whether the resulting comparison identifies the direct compactification with the normalized Heegner closure of @prob:comparison-theorem.
 
 :::

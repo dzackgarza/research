@@ -46,7 +46,7 @@ The measure of a measurable subset is evaluated using a specified measure, here 
 ::: {.definition #def:fiber-over-point title="The fiber over a point" defines="fiber of $f$ over $y$; fibres; fibre; fiber; fibers"}
 
 Let $C$ have a @{term:def:initial-terminal} $1$ and the relevant @{term:def:pullback-square/pullbacks}, let $f\colon X\to Y$, and let $y\colon 1\to Y$ be a global point.
-Choose a pullback $F_y$ of $f$ along $y$:
+Choose a @{term:def:pullback-square} $F_y$ of $f$ along $y$:
 
 \begin{tikzcd}
 F_y
@@ -61,7 +61,7 @@ The @{term:def:fiber-over-point}, denoted $f^{-1}(y)$, is $F_y$.
 When $C$ is pointed and $y$ is the zero point, this is the @{term:def:fiber-over-point/fiber} of @def:fiber-cofiber.
 :::
 
-Let $U\colon C\to\mathbf{Set}$ be an underlying-set functor corepresented by $P$ as in @def:element-functor, and represent an element $y\in U(Y)$ by $y\colon P\to Y$. Form the pullback
+Let $U\colon C\to\mathbf{Set}$ be an underlying-set functor corepresented by $P$ as in @def:element-functor, and represent an element $y\in U(Y)$ by $y\colon P\to Y$. Form the @{term:def:pullback-square}
 
 \begin{tikzcd}
 E_y \arrow[r,"a"] \arrow[d,"q"'] \arrow[dr,phantom,very near start,"\lrcorner"] & X \arrow[d,"f"]\\
@@ -74,13 +74,13 @@ U(f)^{-1}(y)=\{x\colon P\to X:fx=y\}
 \;\xrightarrow{\ \sim\ }\;
 \{s\colon P\to E_y:qs=\id_P\}.
 $$
-By the pullback universal property [@stacks-001V], $x$ determines the unique $s$ satisfying $as=x$ and $qs=\id_P$. Conversely, a section $s$ gives $x=as$, with $fx=yqs=y$. These assignments are inverse by uniqueness. For a commuting square from $f\colon X\to Y$ to $f'\colon X'\to Y'$ with $u\colon X\to X'$, $v\colon Y\to Y'$ and $vf=f'u$, set $y'=vy$; the induced map $E_y\to E_{y'}$ over $P$ takes the section for $x$ to that for $ux$, since its composite with the projection to $X'$ is $ua$.
+By the @{term:def:pullback-square} universal property [@stacks-001V], $x$ determines the unique $s$ satisfying $as=x$ and $qs=\id_P$. Conversely, a section $s$ gives $x=as$, with $fx=yqs=y$. These assignments are inverse by uniqueness. For a commuting square from $f\colon X\to Y$ to $f'\colon X'\to Y'$ with $u\colon X\to X'$, $v\colon Y\to Y'$ and $vf=f'u$, set $y'=vy$; the induced map $E_y\to E_{y'}$ over $P$ takes the section for $x$ to that for $ux$, since its composite with the projection to $X'$ is $ua$.
 
 Thus the underlying @{term:def:injective-map/fiber} is the set of sections of $q$, not in general the set of all $P$-points of $E_y$. When $P=1$, every such point is a section and this recovers the description by global points of the categorical @{term:def:fiber-over-point/fiber}.
 
 In the category of left modules over a unital ring $R$, the terminal object is $0$, so the only global point of $Y$ is zero and its categorical @{term:def:fiber-over-point/fiber} is $\ker f$, whose underlying set contains zero. In contrast, $P=R$ corepresents the underlying-set functor. For example, multiplication by $2$ on $\bZ$ has an empty underlying @{term:def:injective-map/fiber} over $1$, whereas its global-zero @{term:def:injective-map/fiber} is the zero module.
 
-For $y\in Y$ represented by $r\mapsto ry$, the pullback above is
+For $y\in Y$ represented by $r\mapsto ry$, the @{term:def:pullback-square} above is
 $$
 E_y=\{(x,r)\in X\oplus R:f(x)=ry\},
 \qquad q(x,r)=r.
@@ -92,7 +92,7 @@ $$
 \ker f\;\xrightarrow{\ \sim\ }\;U(f)^{-1}(y),
 \qquad k\longmapsto x_0+k.
 $$
-For $y=0$ the @{term:def:fiber-over-point/fiber} is the underlying set of $\ker f$ with its canonical zero; for $y\ne0$, the @{term:def:fiber-over-point/fiber}, if nonempty, is an affine torsor and not a submodule of $X$, since it does not contain $0_X$.
+For $y=0$ the @{term:def:fiber-over-point/fiber} is the underlying set of $\ker f$ with its [canonical]{.other-sense} zero; for $y\ne0$, the @{term:def:fiber-over-point/fiber}, if nonempty, is an affine torsor and not a submodule of $X$, since it does not contain $0_X$.
 
 ## Comparison after a named functor
 
@@ -122,7 +122,7 @@ For @{term:def:chosen-structure/chosen-structures}, a coproduct or union of thei
 
 @{term:def:extension-of-scalars/initial-extension-of-scalars} along $\bZ\to\bZ_{(p)}$ is localization at the prime ideal $(p)$.
 @{term:def:extension-of-scalars/initial-extension-of-scalars} along $\bZ\to\bZ_p$ sends a $\bZ$-module $L$ to $L\tensor_{\bZ}\bZ_p$.
-If $L$ is @{term:def:module-subcategories}, the canonical map
+If $L$ is @{term:def:module-subcategories}, the [canonical]{.other-sense} map
 $$
 L\tensor_{\bZ}\bZ_p
 \too

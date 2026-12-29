@@ -17,7 +17,7 @@ The empty fixed locus occurs for the @{term:def:enriques-surface/enriques-involu
 invariant lattice $E_{10}(2)$, of type $(10,10,0)$.
 The genus-$g$ ramification construction below lies in the elliptic
 case of this terminology. The table classifies the *smooth fixed
-locus*; the pumpkin descriptions below concern its Type III stable
+locus*; the pumpkin descriptions below concern its Type III @{term:def:ksba-compactification/stable}
 limits.
 
 ## Equivariant periods and cusp parity
@@ -51,8 +51,8 @@ chamber used to construct the degeneration.
 Consider the Type III @{term:def:kulikov-model/kulikov-models} with nonsymplectic @{term:def:endomorphism-monoid/involution}
 constructed in [@AE22, §8], and suppose the ramification divisor has
 a component $C_g$ of genus $g\ge2$. Write
-$C_{g,i}=C_g|_{V_i}$ on each normalized component. The stable model
-contracts by this nef divisor after the modifications making it nef.
+$C_{g,i}=C_g|_{V_i}$ on each normalized component. The @{term:def:ksba-compactification/stable} model
+contracts by this @{term:def:nef-cone/nef} divisor after the modifications making it @{term:def:nef-cone/nef}.
 
 In the doubled @{term:def:singular-integral-affine-surface/integral-affine-sphere} $B=P\cup P^{\mathrm{op}}$ of the
 construction, the component $V_i$ corresponds to a @{term:def:lattice/lattice} point $i$.
@@ -64,7 +64,7 @@ The numerical dimension of $C_{g,i}$ on these components is respectively
 $0$, $1$, and $2$ [@AE22, Lemma 9.7].
 
 ::: {.definition #def:pumpkin-model title="Pumpkin type" defines="pumpkin type"}
-A stable surface is of @{term:def:pumpkin-model} if its normalized components
+A @{term:def:ksba-compactification/stable} surface is of @{term:def:pumpkin-model} if its normalized components
 $\bar V_i$ have two boundary sides
 $\bar D_{i,\mathrm{left}}+\bar D_{i,\mathrm{right}}$, glued cyclically,
 and every side joins the same two points, the north and south poles
@@ -72,7 +72,7 @@ and every side joins the same two points, the north and south poles
 :::
 
 ::: {.definition #def:smashed-pumpkin-model title="Smashed-pumpkin type" defines="smashed pumpkin"}
-A @{term:def:smashed-pumpkin-model} is the stable surface obtained from a pumpkin by
+A @{term:def:smashed-pumpkin-model} is the @{term:def:ksba-compactification/stable} surface obtained from a pumpkin by
 contracting a short side, thereby identifying the two poles
 [@AE22, Definition 9.8].
 :::
@@ -83,7 +83,7 @@ contracting a short side, thereby identifying the two poles
 
 Here short and long sides are measured on the K3 component by
 $C_{g,i}\cdot D=1$ and $2$, respectively. This differs from the
-polarization $-2(K_Y+C)$ on the quotient @{term:def:ade-surfaces}.
+@{term:def:numerical-polarization/polarization} $-2(K_Y+C)$ on the quotient @{term:def:ade-surfaces}.
 
 The contraction has two local forms. If
 $$
@@ -98,7 +98,7 @@ is normal in codimension one, with the two poles identified
 [@AE22, Definition 9.8].
 
 For these constructed @{term:def:kulikov-model/kulikov-models}, [@AE22, Theorem 9.9] identifies
-the normalizations of the stable components with the @{term:def:ade-surfaces/ade-surfaces}
+the normalizations of the @{term:def:ksba-compactification/stable} components with the @{term:def:ade-surfaces/ade-surfaces}
 with @{term:def:endomorphism-monoid/involution} of [@AT17, Table 2]. An @{term:def:two-elementary-isotropic-types/odd} cusp gives @{term:def:pumpkin-model};
 an @{term:def:two-elementary-isotropic-types/even} cusp gives smashed-pumpkin type. The assertion follows by
 applying the contraction defined by $C_{g,i}$ to the components in
@@ -126,11 +126,11 @@ in @sec-abcde-surfaces.
 ## ADE quotients and priming
 
 For an ADE quotient pair $(Y,C)$, put $L=-2(K_Y+C)$. A branch
-divisor $B\in|L|$ gives the stable pair
+divisor $B\in|L|$ gives the @{term:def:ksba-compactification/stable-pair}
 $$
 \qty{Y,C+\frac{1+\epsilon}{2}B},\qquad 0<\epsilon\ll1,
 $$
-provided it is log canonical. Its double-cover construction is the
+provided it is log @{term:def:mmp-singularities/canonical}. Its double-cover construction is the
 one in @sec-abcde-surfaces. The boundary $C$ is not an extra arbitrary
 choice of branch divisor; the cover and its boundary obey that
 construction.

@@ -1,6 +1,6 @@
 # Integral lattices and their arithmetic {#sec-lattice-theory}
 
-Throughout, $R$ is a Dedekind [domain]{.other-sense} with fraction field $K$, and the main case is $R=\bZ$ with $K=\bQ$; a statement that names $\bZ$ is not available for a general base.
+Throughout, $R$ is a Dedekind [domain]{.other-sense} with fraction field $K$, and the main case is $R=\bZ$ with $K=\bQ$; a statement that names $\bZ$ is not available for a general [base]{.other-sense}.
 The sign convention is that of @conv:root-sign, and $L^\#$ and $A_L^\sharp$ are as in @def:metric-dual.
 The @{term:def:group-orbit/stabilizer} of a primitive vector, and the explicit finite generating family it carries, are in @sec-primitive-vector-stabilizers.
 

@@ -35,7 +35,7 @@ Q_v\tensor_{\bZ}\bR
 \too
 0,
 $$
-since $\bR$ is flat over $\bZ$.
+since $\bR$ is @{term:def:flat-morphism/flat} over $\bZ$.
 :::
 
 
@@ -123,7 +123,7 @@ L_K
 \isoto
 \Hom_R(L,K).
 $$
-The @{term:def:metric-dual} $L^{\# I}$ is the pullback
+The @{term:def:metric-dual} $L^{\# I}$ is the @{term:def:pullback-square}
 
 \begin{tikzcd}
 L^{\# I} \arrow[r] \arrow[d] &
@@ -164,7 +164,7 @@ For $R=\ZZ$ the quotient $A_L^\sharp=L^\#/L$ is the @{term:def:metric-dual/discr
 :::
 
 ::: {.proposition #prop:metric-mixed-biduality title="Left and right metric duals and their perfect linking pairing"}
-Let $(V,b)$ be a finite-dimensional @{term:def:polarization/nondegenerate} bilinear space over $K$, and $P\subset V$ a full finite projective $R$-lattice, without an integrality assumption on the restriction. Define
+Let $(V,b)$ be a finite-dimensional @{term:def:polarization/nondegenerate} bilinear space over $K$, and $P\subset V$ a full finite @{term:def:projective-module/projective} $R$-lattice, without an integrality assumption on the restriction. Define
 $$
 D_\ell(P)=\{x:b(x,P)\subset R\},\qquad
 D_r(P)=\{y:b(P,y)\subset R\}.
@@ -173,7 +173,7 @@ The metric dual of @def:metric-dual is $D_\ell$. One has
 $$
 D_rD_\ell(P)=P=D_\ell D_r(P).
 $$
-If $L$ is integral, there is a canonical perfect pairing
+If $L$ is integral, there is a [canonical]{.other-sense} perfect pairing
 $$
 (D_\ell(L)/L)\times(D_r(L)/L)\longrightarrow K/R,\qquad
 (\bar x,\bar y)\longmapsto b(x,y)+R.
@@ -279,7 +279,7 @@ A_{L,q}
 \definedas
 \qty{A_L^\sharp,\tfrac2{N_q(L)}\bZ/J_L,q_L}.
 $$
-Descent follows from $b(x+z,x+z)-b(x,x)=2b(x,z)+b(z,z)\in J_L$ for $z\in L$. If $L$ is @{term:def:even-lattice/even}, $J_L=2\mathbb Z$, giving the usual @{term:def:even-bilinear-form/even} quadratic discriminant form [@Nik80, §1.1]. If $L$ is @{term:def:odd-lattice/odd}, $J_L=\mathbb Z$ and this diagonal modulo $\mathbb Z$ has polarization $2\bar b$, not $\bar b$. It is not a choice of quadratic refinement with polar form $\bar b$, and need not be @{term:def:polarization/nondegenerate} as a quadratic object. The natural-refinement obstruction is @prop:odd-discriminant-refinement-obstruction.
+Descent follows from $b(x+z,x+z)-b(x,x)=2b(x,z)+b(z,z)\in J_L$ for $z\in L$. If $L$ is @{term:def:even-lattice/even}, $J_L=2\mathbb Z$, giving the usual @{term:def:even-bilinear-form/even} quadratic discriminant form [@Nik80, §1.1]. If $L$ is @{term:def:odd-lattice/odd}, $J_L=\mathbb Z$ and this diagonal modulo $\mathbb Z$ has @{term:def:numerical-polarization/polarization} $2\bar b$, not $\bar b$. It is not a choice of quadratic refinement with polar form $\bar b$, and need not be @{term:def:polarization/nondegenerate} as a quadratic object. The natural-refinement obstruction is @prop:odd-discriminant-refinement-obstruction.
 
 For the quadratic discriminant form, an @{term:def:discriminant/isotropic-class} is a class $c$ with $q_L(c)=0$. A subgroup $H$ is an @{term:def:discriminant/isotropic-subgroup} if every class in it is @{term:def:discriminant/isotropic}. For the bilinear discriminant form alone, isotropy of $H$ means that the pairing vanishes on $H\times H$.
 :::
@@ -301,7 +301,7 @@ for the full subgroupoid spanned by these @{term:def:kernel-cokernel/cokernels}.
 ::: {.definition #def:discquad title="Discriminant quadratic forms" defines="discriminant quadratic form; disc-quad-b-z-simeq|$\mathbf{DiscQuad}_{\bZ}^{\simeq}$; discriminant-quadratic-forms|discriminant quadratic forms"}
 
 The @{term:def:discquad/discriminant-quadratic-forms} are the objects isomorphic to
-$A_{L,q}$ for some @{term:def:form-axioms/symmetric} integral $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$, with the @{term:def:even-lattice/even}/@{term:def:odd-lattice/odd} coefficient and polarization conventions in @def:discriminant.
+$A_{L,q}$ for some @{term:def:form-axioms/symmetric} integral $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$, with the @{term:def:even-lattice/even}/@{term:def:odd-lattice/odd} coefficient and @{term:def:numerical-polarization/polarization} conventions in @def:discriminant.
 Their bilinearizations are $\operatorname{polar}(A_{L,q})$ in the sense of @def:polarization-functors.
 Write $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ for their full subgroupoid in the groupoid of quadratic modules fibred over their value modules.
 :::
@@ -346,7 +346,7 @@ The condition defines a @{term:def:property-structure-stuff/replete-full-subcate
 
 ::: {.definition #def:lattice-coparity title="Coparity of an even 2-elementary lattice" defines="coparity; delta-l|$\delta(L)$"}
 Let $L$ be a @{term:def:form-axioms/symmetric} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} (@def:p-elementary).
-Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. The @{term:def:lattice-coparity} is $\delta(L)=0$ when the @{term:def:codomain-of-a-map/image} of the composite $j_{q,L}\circ q_L$ lies in the canonical submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
+Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. The @{term:def:lattice-coparity} is $\delta(L)=0$ when the @{term:def:codomain-of-a-map/image} of the composite $j_{q,L}\circ q_L$ lies in the [canonical]{.other-sense} submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
 Equivalently, $\delta(L)=0$ when the submodule generated by the values of $j_{q,L}\circ q_L$ is contained in $\bZ/2\bZ$: containment of the generators is equivalent to containment of their span.
 :::
 
@@ -521,7 +521,7 @@ again because $L$ is @{term:def:projective-module/projective}.
 
 ::: {.proof}
 
-Apply the long exact Tor sequence to $0\to R\to K\to K/R\to0$. Localization is flat, so $\Tor_1^R(M,K)=0$; the resulting segment is @eq-module-localization. If $M=L$ is projective, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq-lattice-localization. Projectivity also makes $\Hom_R(L,-)$ exact, which gives @eq-dual-localization.
+Apply the long exact Tor sequence to $0\to R\to K\to K/R\to0$. Localization is @{term:def:flat-morphism/flat}, so $\Tor_1^R(M,K)=0$; the resulting segment is @eq-module-localization. If $M=L$ is @{term:def:projective-module/projective}, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq-lattice-localization. Projectivity also makes $\Hom_R(L,-)$ exact, which gives @eq-dual-localization.
 :::
 
 ::: {.theorem #thm:double-complex title="Discriminant comparison via localization"}
@@ -552,7 +552,7 @@ L\tensor_R(K/R)
 \too
 0
 $$
-and the canonical @{term:def:isomorphism-of-objects/isomorphism}
+and the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism}
 $$
 C_L
 \isoto
@@ -563,5 +563,5 @@ When $b$ is @{term:def:form-axioms/symmetric}, $C_L=\operatorname{corad}_b(L)$ b
 
 ::: {.proof}
 
-Both rows are exact by @thm:localization-les. Nondegeneracy makes $b^\sharp$ injective and $b_K^\sharp$ an @{term:def:isomorphism-of-objects/isomorphism}. The snake lemma (@thm:diagram-lemmas) therefore identifies $\ker\bar b$ with $C_L$ and gives $\operatorname{coker}\bar b=0$, yielding the displayed exact sequence. By the pullback definition of $L^\#$ (@def:metric-dual), $b_K^\sharp$ restricts to an @{term:def:isomorphism-of-objects/isomorphism} $L^\#\to L^*$ carrying $L$ to $b^\sharp(L)$. It induces $A_L^\sharp=L^\#/L\cong L^*/b^\sharp(L)=C_L$. The inverse sends the class of $\varphi\in L^*$ to the class of $(b_K^\sharp)^{-1}(\varphi)$ modulo $L$.
+Both rows are exact by @thm:localization-les. Nondegeneracy makes $b^\sharp$ injective and $b_K^\sharp$ an @{term:def:isomorphism-of-objects/isomorphism}. The snake lemma (@thm:diagram-lemmas) therefore identifies $\ker\bar b$ with $C_L$ and gives $\operatorname{coker}\bar b=0$, yielding the displayed exact sequence. By the @{term:def:pullback-square} definition of $L^\#$ (@def:metric-dual), $b_K^\sharp$ restricts to an @{term:def:isomorphism-of-objects/isomorphism} $L^\#\to L^*$ carrying $L$ to $b^\sharp(L)$. It induces $A_L^\sharp=L^\#/L\cong L^*/b^\sharp(L)=C_L$. The inverse sends the class of $\varphi\in L^*$ to the class of $(b_K^\sharp)^{-1}(\varphi)$ modulo $L$.
 :::

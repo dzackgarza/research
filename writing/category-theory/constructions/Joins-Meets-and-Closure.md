@@ -9,7 +9,7 @@ Equivalently, its elements are isomorphism-invariant properties of objects of $C
 ::: {.definition #def:replete-full-meet title="Meets" defines="meet of replete full subcategories"}
 
 The @{term:def:replete-full-meet} $A,B\in\operatorname{RFull}(C)$ is the @{term:def:property-structure-stuff/replete-full-subcategory} on the objects lying in both $A$ and $B$.
-It is represented by the pullback
+It is represented by the @{term:def:pullback-square}
 
 \begin{tikzcd}
 A\cap B
@@ -33,7 +33,7 @@ Thus disjunction of two object properties is a valid property and defines a @{te
 ## Closure under specified operations
 
 Suppose a family of operations on subcategories has been specified.
-The closure of a family $\{A_i\}$ is the meet in $\operatorname{RFull}(C)$ of all replete full subcategories containing every $A_i$ and closed under those operations.
+The closure of a family $\{A_i\}$ is the meet in $\operatorname{RFull}(C)$ of all replete full subcategories containing every $A_i$ and [closed]{.other-sense} under those operations.
 Since $C$ is $\mathcal U$-small, this collection is a $\mathcal U$-set.
 
 ## Partitions of a fixed set

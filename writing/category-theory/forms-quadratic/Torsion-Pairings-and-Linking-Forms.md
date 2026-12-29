@@ -39,7 +39,7 @@ is exact, and $T^\dagger$ has the same finite length as $T$ at each nonzero prim
 :::
 
 ::: {.proof}
-The module $K/R$ is injective. Indeed, every nonzero ideal $I$ is projective [@stacks-0AUW], so a map $I\to K/R$ lifts to a map $g\colon I\to K$. Choose $0\ne a\in I$; linearity gives $a g(x)=x g(a)$ for $x\in I$, so $g(x)=cx$ with $c=g(a)/a\in K$. Multiplication by $c$ extends $g$ to $R$, and composition with $K\to K/R$ extends the original map. Baer's criterion [@stacks-0AVF] gives injectivity, hence exactness of $\Hom_R(-,K/R)$.
+The module $K/R$ is injective. Indeed, every nonzero ideal $I$ is @{term:def:projective-module/projective} (see [@stacks-0AUW]), so a map $I\to K/R$ lifts to a map $g\colon I\to K$. Choose $0\ne a\in I$; linearity gives $a g(x)=x g(a)$ for $x\in I$, so $g(x)=cx$ with $c=g(a)/a\in K$. Multiplication by $c$ extends $g$ to $R$, and composition with $K\to K/R$ extends the original map. Baer's criterion [@stacks-0AVF] gives injectivity, hence exactness of $\Hom_R(-,K/R)$.
 
 A finite-length torsion module is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The dual of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same length. The evaluation pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the cyclic module with its double dual. Finite direct sums give $\eta_T$ and the asserted local lengths.
 
@@ -80,11 +80,11 @@ $$
 (\pi_L(x),\pi_L(y))&\longmapsto\beta_{L_K}(x,y)+R.
 \end{aligned}
 $$
-This is a @{term:def:pairing-adjoints/perfect} @{term:def:form-axioms/symmetric} @{term:def:torsion-pairing/torsion-linking-pairing}. For $R=\bZ$, it is the composite of the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ of @def:discriminant with the canonical value-module inclusion $W_b(L)\injects\bQ/\bZ$.
+This is a @{term:def:pairing-adjoints/perfect} @{term:def:form-axioms/symmetric} @{term:def:torsion-pairing/torsion-linking-pairing}. For $R=\bZ$, it is the composite of the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ of @def:discriminant with the [canonical]{.other-sense} value-module inclusion $W_b(L)\injects\bQ/\bZ$.
 :::
 
 ::: {.proof}
-The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual @{term:def:pullback-square}. If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$ by @prop:metric-mixed-biduality, so the adjoint (@def:polarization) of $\overline\beta_L$ has zero @{term:def:kernel-cokernel}. By @prop:torsion-perfectness it is an @{term:def:isomorphism-of-objects/isomorphism}. The value-module comparison for $R=\bZ$ is the universal property of the bilinear-module @{term:def:kernel-cokernel/cokernel} of @def:discriminant and the canonical embedding of its value module in $\bQ/\bZ$.
+The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual @{term:def:pullback-square}. If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$ by @prop:metric-mixed-biduality, so the adjoint (@def:polarization) of $\overline\beta_L$ has zero @{term:def:kernel-cokernel}. By @prop:torsion-perfectness it is an @{term:def:isomorphism-of-objects/isomorphism}. The value-module comparison for $R=\bZ$ is the universal property of the bilinear-module @{term:def:kernel-cokernel/cokernel} of @def:discriminant and the [canonical]{.other-sense} embedding of its value module in $\bQ/\bZ$.
 :::
 
 ::: {.example #ex:rank-one-discriminant-linking title="The linking form of a rank-one lattice"}

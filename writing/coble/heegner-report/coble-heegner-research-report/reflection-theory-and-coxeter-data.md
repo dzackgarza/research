@@ -99,7 +99,7 @@ It does not imply that $b_{\operatorname{link}}$ is a root of the @{term:def:ort
 ## The composite involution at a cusp {#sec-cusp-coble-involution}
 
 At the full K3-lattice level one has the composite @{term:def:endomorphism-monoid/involution} $I_{\Co}=w_\alpha I_{\mathrm{En}}$.
-If a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $e$ is stable under $I_{\mathrm{En}}$ and @{term:def:orthogonal-complement/orthogonal} to $\alpha$, it is also stable under $I_\Co$. The induced actions on $e^\perp/e$ satisfy $J_{\Co}=w_{\bar\alpha}J_{\mathrm{En}}$, where $\bar\alpha$ is the @{term:def:codomain-of-a-map/image} of $\alpha$ in the cusp @{term:def:lattice/lattice}, since $w_\alpha$ fixes $e$ and descends to $w_{\bar\alpha}$.
+If a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $e$ is [stable]{.other-sense} under $I_{\mathrm{En}}$ and @{term:def:orthogonal-complement/orthogonal} to $\alpha$, it is also [stable]{.other-sense} under $I_\Co$. The induced actions on $e^\perp/e$ satisfy $J_{\Co}=w_{\bar\alpha}J_{\mathrm{En}}$, where $\bar\alpha$ is the @{term:def:codomain-of-a-map/image} of $\alpha$ in the cusp @{term:def:lattice/lattice}, since $w_\alpha$ fixes $e$ and descends to $w_{\bar\alpha}$.
 
 For which geometric cusps is this action compatible with the full discriminant gluing and the geometric @{term:def:endomorphism-monoid/involution}? This compatibility is required for a folding theorem.
 
@@ -229,7 +229,7 @@ All four chambers have finite hyperbolic volume. For the full @{term:def:group/g
 $$
 G_v=\{\pm1_K\}\times G_v^+.
 $$
-The action of $S_v^+$ on inward facet normals is faithful. The full @{term:def:group/group}'s projective action factors through its quotient by the central sign.
+The action of $S_v^+$ on inward facet normals is faithful. The full @{term:def:group/group}'s @{term:def:projective-action} factors through its quotient by the central sign.
 :::
 
 ::: {.proof}

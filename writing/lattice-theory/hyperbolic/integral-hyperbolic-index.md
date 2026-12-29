@@ -70,7 +70,7 @@ In particular an isometric integral embedding $U_{\bZ}^{\perp r}\to L$ has @{ter
 Pairing (2) with any $e_j$ or $f_j$ gives zero. The difference $x-\pi_{S^\perp}(x)$ lies in $S$, and pairing an element of $S\cap S^\perp$ with $f_j$ and $e_j$ kills every coefficient. Thus $L=S\oplus S^\perp$, with vanishing cross pairing. The integral formula makes this a direct sum of integral modules, so the quotient by $S$ is @{term:def:free-module/free}.
 :::
 
-In selected bases, let $X$ have the hyperbolic columns, $X^TGX=H^{\oplus r}$. A *full* @{term:def:based-module} $Y$ of $\ker_R(X^TG)$ gives
+In selected @{term:def:based-module/bases}, let $X$ have the hyperbolic columns, $X^TGX=H^{\oplus r}$. A *full* @{term:def:based-module} $Y$ of $\ker_R(X^TG)$ gives
 $$P=(X\mid Y),\qquad G_M=Y^TGY,\qquad P^TGP=H^{\oplus r}\oplus G_M. \tag{3}$$
 Over $\bZ$, a Smith decomposition $W(X^TG)V=D$ provides the full integer @{term:def:kernel-cokernel} from the columns of unimodular $V$ corresponding to zero columns of $D$. Clearing denominators of a rational @{term:def:kernel-cokernel} @{term:def:based-module} may yield a proper sublattice. @prop:hyperbolic-summand-splits proves that $P$ is unimodular.
 

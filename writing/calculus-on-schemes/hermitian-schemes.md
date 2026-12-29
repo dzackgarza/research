@@ -1,6 +1,6 @@
 # Hermitian schemes {#sec-calculus-hermitian-schemes}
 
-The scheme $X$, its complexification $X_{\mathbb C}$ and the maps $\pi$, $\tau$ are as in @conv:calculus-complex-setting.
+The @{term:def:scheme-as-lrs/scheme} $X$, its complexification $X_{\mathbb C}$ and the maps $\pi$, $\tau$ are as in @conv:calculus-complex-setting.
 
 ## Sesquilinear pairings {#sec-calculus-sesquilinear}
 
@@ -13,11 +13,11 @@ Here $\overline H$ is the conjugate of @def:calculus-conjugate, for $H$ a comple
 :::
 
 ::: {.definition #def:calculus-flat-sesquilinear title="Flat sesquilinear pairings" defines="flat sesquilinear pairing; flat"}
-Let $(X,J)$ be an almost complex scheme and $(H,\nabla)$ a flat $\mathcal O_X$-module (@def:calculus-flat). A sesquilinear pairing $h$ (@def:calculus-sesquilinear) is @{term:def:calculus-flat-sesquilinear/flat} if
+Let $(X,J)$ be an almost complex scheme and $(H,\nabla)$ a @{term:def:calculus-flat-sesquilinear/flat} $\mathcal O_X$-module (@def:calculus-flat). A sesquilinear pairing $h$ (@def:calculus-sesquilinear) is @{term:def:calculus-flat-sesquilinear/flat} if
 $$
 d(h(a,\overline b))=h(\nabla a,\overline b)+h(a,\overline{\nabla b}).
 $$
-In the complex-valued case let $H$ have complex structure $J^H$, let $h$ be an $\mathcal O_{X_{\mathbb C}}$-linear pairing on $H_J\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{H_J}$, and require the flat real connection to preserve $J^H$ so that it induces a complex connection on $H_J$ and its conjugate connection on $\overline{H_J}$ (@rmk:calculus-compatible-holomorphic). Extend $h$ to forms by $h(\alpha\otimes a,\overline b):=\alpha.h(a,\overline b)$ and $h(a,\overline{\beta\otimes b}):=\overline\beta.h(a,\overline b)$. Then the condition is equivalent to
+In the complex-valued case let $H$ have complex structure $J^H$, let $h$ be an $\mathcal O_{X_{\mathbb C}}$-linear pairing on $H_J\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{H_J}$, and require the @{term:def:calculus-flat-sesquilinear/flat} real connection to preserve $J^H$ so that it induces a complex connection on $H_J$ and its conjugate connection on $\overline{H_J}$ (@rmk:calculus-compatible-holomorphic). Extend $h$ to forms by $h(\alpha\otimes a,\overline b):=\alpha.h(a,\overline b)$ and $h(a,\overline{\beta\otimes b}):=\overline\beta.h(a,\overline b)$. Then the condition is equivalent to
 
 \begin{align*}
 \partial(h(a,\overline b))&=h(\partial^Ha,\overline b)+h(a,\overline{\bar\partial^Hb}),\\
@@ -46,7 +46,7 @@ Let $E$ be an $\mathcal O_{X_{\mathbb C}}$-module. A pairing
 $$
 h\in\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline E,\mathcal O_{X_{\mathbb C}})
 $$
-is @{term:def:calculus-hermitian-metric/hermitian} if it is positive definite and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the pullback of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is @{term:def:calculus-hermitian-metric/positive-definite} if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the Hermitian form $p^*h$ on the $\mathbb C$-module $p^*E$ is positive definite.
+is @{term:def:calculus-hermitian-metric/hermitian} if it is positive definite and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the [pullback]{.other-sense} of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is @{term:def:calculus-hermitian-metric/positive-definite} if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the Hermitian form $p^*h$ on the $\mathbb C$-module $p^*E$ is positive definite.
 
 We call $h$ a @{term:def:calculus-hermitian-metric/hermitian-metric-on-e}, and call the tuple $(E,h)$ a @{term:def:calculus-hermitian-metric/hermitian-o-x-c-module}.
 :::
@@ -96,7 +96,7 @@ The map $\overline b\mapsto\tau^*b$ is an @{term:def:isomorphism-of-objects/isom
 :::
 
 ::: {.remark #rmk:calculus-hermitian-pullback title="The pullback of $h_2$ along $\tau$"}
-The pullback of $h_2$ along $\tau$ (@def:calculus-hermitian-metric) is given by
+The [pullback]{.other-sense} of $h_2$ along $\tau$ (@def:calculus-hermitian-metric) is given by
 
 \begin{align*}
 \tau^*h_2
@@ -120,7 +120,7 @@ Similarly, the positive definite condition enforces $h(s,\overline s)>0$ for all
 $$
 h_x\colon E(x)\otimes_{\kappa(x)}\overline{E(x)}\to\kappa(x)
 $$
-for all closed points $x\in X_{\mathbb C}$.
+for all @{term:def:closed-subset/closed} points $x\in X_{\mathbb C}$.
 :::
 
 ## Hermitian connections {#sec-calculus-hermitian-connections}
@@ -162,23 +162,23 @@ Let $E$ be an $\mathcal O_X$-module. A @{term:def:calculus-symplectic/symplectic
 $$
 \omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
 $$
-which induces a @{term:def:calculus-real-positivity/nondegenerate} form on the @{term:def:finite-locally-free-module/fiber} $E(x)$ for all closed points $x\in X$, as in @def:calculus-metric-module.
+which induces a @{term:def:calculus-real-positivity/nondegenerate} form on the @{term:def:finite-locally-free-module/fiber} $E(x)$ for all @{term:def:closed-subset/closed} points $x\in X$, as in @def:calculus-metric-module.
 
 A @{term:def:calculus-symplectic/closed-2-form-on-x} is a class
 $$
 \omega\in H^2(X,\sigma_{\geq2}\Omega^\bullet_X),
 $$
-where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0118, Section 12.15; @stacks-0FM8, Definition 50.7.1]. The @{term:def:calculus-symplectic/underlying-2-form} of $\omega$ is its @{term:def:codomain-of-a-map/image} under the map
+where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in @{term:def:graded-object/degree} $2$ [@stacks-0118, Section 12.15; @stacks-0FM8, Definition 50.7.1]. The @{term:def:calculus-symplectic/underlying-2-form} of $\omega$ is its @{term:def:codomain-of-a-map/image} under the map
 $$
 H^2(X,\sigma_{\geq2}\Omega^\bullet_X)\to H^0(X,\Omega^2_X)
 $$
 induced by the quotient $\sigma_{\geq2}\Omega^\bullet_X\to\Omega^2_X[-2]$ by $\sigma_{\geq3}\Omega^\bullet_X$.
 
-A @{term:def:calculus-symplectic/symplectic-form-on-x} is a closed $2$-form $\omega$ on $X$ whose underlying $2$-form is @{term:def:calculus-real-positivity/nondegenerate}: the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an @{term:def:isomorphism-of-objects/isomorphism}. Then $(X,\omega)$ is a @{term:def:calculus-symplectic/symplectic-scheme}. This is the case $n=0$ of an $n$-shifted symplectic structure [@PTVV11, Definition 1.18]; the classical form of the definition is in @rmk:calculus-symplectic-classical.
+A @{term:def:calculus-symplectic/symplectic-form-on-x} is a @{term:def:closed-subset/closed} $2$-form $\omega$ on $X$ whose underlying $2$-form is @{term:def:calculus-real-positivity/nondegenerate}: the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an @{term:def:isomorphism-of-objects/isomorphism}. Then $(X,\omega)$ is a @{term:def:calculus-symplectic/symplectic-scheme}. This is the case $n=0$ of an $n$-shifted symplectic structure [@PTVV11, Definition 1.18]; the classical form of the definition is in @rmk:calculus-symplectic-classical.
 :::
 
 ::: {.remark #rmk:calculus-symplectic-classical title="Closed $2$-forms, the condition $d\omega=0$, and shifted symplectic structures"}
-The complex $\sigma_{\geq2}\Omega^\bullet_X$ is zero in degrees less than $2$, and its cohomology sheaf in degree $2$ is $\Omega^{2,cl}_X:=\ker(d\colon\Omega^2_X\to\Omega^3_X)$. Hence
+The complex $\sigma_{\geq2}\Omega^\bullet_X$ is zero in @{term:def:graded-object/degrees} less than $2$, and its cohomology sheaf in @{term:def:graded-object/degree} $2$ is $\Omega^{2,cl}_X:=\ker(d\colon\Omega^2_X\to\Omega^3_X)$. Hence
 $$
 H^2(X,\sigma_{\geq2}\Omega^\bullet_X)=H^0(X,\Omega^{2,cl}_X),
 $$
@@ -187,13 +187,13 @@ and the map to the underlying $2$-form is the inclusion of the $2$-forms $\omega
 1. $d\omega=0$, and
 2. $\omega_1\colon\mathcal T_X\to\Omega_X$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 
-Condition (2) holds if and only if $\omega$ is a symplectic form on the $\mathcal O_X$-module $\mathcal T_X$ (@prop:calculus-metric-perfect). For a smooth scheme this is the symplectic form of [@PTVV11, Introduction], and for a smooth manifold it is the symplectic form of [@Huy05, Exercise 3.1.13].
+Condition (2) holds if and only if $\omega$ is a symplectic form on the $\mathcal O_X$-module $\mathcal T_X$ (@prop:calculus-metric-perfect). For a smooth @{term:def:scheme-as-lrs/scheme} this is the symplectic form of [@PTVV11, Introduction], and for a smooth manifold it is the symplectic form of [@Huy05, Exercise 3.1.13].
 
-Let $k$ be a noetherian ring of residual @{term:def:characteristic-of-field/characteristic} zero, let $F$ be a derived Artin stack that is locally of finite presentation over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of closed $2$-forms of degree $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of degree $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy @{term:def:finite-locally-free-module/fiber} of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a closed $2$-form is a $2$-form together with a key, and "closed" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a closed $2$-form of degree $n$ whose underlying $2$-form induces an @{term:def:isomorphism-of-objects/isomorphism} $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth scheme $X$ over $k$,
+Let $k$ be a noetherian ring of residual @{term:def:characteristic-of-field/characteristic} zero, let $F$ be a derived Artin stack that is @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of @{term:def:closed-subset/closed} $2$-forms of @{term:def:graded-object/degree} $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of @{term:def:graded-object/degree} $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy @{term:def:finite-locally-free-module/fiber} of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a @{term:def:closed-subset/closed} $2$-form is a $2$-form together with a key, and "@{term:def:closed-subset/closed}" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a @{term:def:closed-subset/closed} $2$-form of @{term:def:graded-object/degree} $n$ whose underlying $2$-form induces an @{term:def:isomorphism-of-objects/isomorphism} $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth @{term:def:scheme-as-lrs/scheme} $X$ over $k$,
 $$
 \mathcal A^{2,cl}(X,n)\simeq|R\Gamma(X,\Omega^{\geq2}_{X/k})[n]|,
 $$
-with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete set $H^0(X,\Omega^{2,cl}_{X/k})$, and the key of a $2$-form with $d\omega=0$ is unique [@PTVV11, §1.2, "Smooth schemes"]. For this $X$, $L_X=\Omega_{X/k}$ and $T_X=\mathcal T_{X/k}$ are finite locally free sheaves in degree $0$, so an @{term:def:isomorphism-of-objects/isomorphism} $T_X\to L_X[n]$ with $n\neq0$ exists only where both are zero. Hence a smooth scheme of positive dimension at each point has no $n$-shifted symplectic structure for $n\neq0$ [@PTVV11, Introduction].
+with $\Omega^2_{X/k}$ in @{term:def:graded-object/degree} $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete set $H^0(X,\Omega^{2,cl}_{X/k})$, and the key of a $2$-form with $d\omega=0$ is unique [@PTVV11, §1.2, "Smooth schemes"]. For this $X$, $L_X=\Omega_{X/k}$ and $T_X=\mathcal T_{X/k}$ are finite locally free sheaves in @{term:def:graded-object/degree} $0$, so an @{term:def:isomorphism-of-objects/isomorphism} $T_X\to L_X[n]$ with $n\neq0$ exists only where both are zero. Hence a smooth @{term:def:scheme-as-lrs/scheme} of positive dimension at each point has no $n$-shifted symplectic structure for $n\neq0$ [@PTVV11, Introduction].
 :::
 
 ::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; omega-of-an-almost-hermitian-scheme|$\omega$ of an almost Hermitian scheme"}

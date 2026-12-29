@@ -97,7 +97,7 @@ $$
 $$
 over an open set $O\iscontainedin B$, and @{term:def:dualizable-object/evaluation} at $\tilde s$ is an @{term:def:isomorphism-of-objects/isomorphism} $\bL_s\iso L$ [@Voi07, proof of Corollary 3.10, (3.1)].
 For two such sections, the function $u\mapsto\beta_L(\sigma(u),\tau(u))$ on $\pi^{-1}(O)$ is locally constant, and it is invariant under $\pi_1(B,s)$ because each $\rho(\gamma)$ is an isometry.
-It is therefore the pullback of a unique locally constant function $O\to\ZZ$, and this defines $\beta$; evaluation at $\tilde s$ is an isometry by construction.
+It is therefore the @{term:def:pullback-square} of a unique locally constant function $O\to\ZZ$, and this defines $\beta$; evaluation at $\tilde s$ is an isometry by construction.
 :::
 
 When the stalks are @{term:def:form-axioms/symmetric}, $\Aut(\bL_s,\beta_s)$ is the orthogonal group $\Orth(\bL_s)$ of @sec-isometry-groups; when they are alternating and @{term:def:polarization/nondegenerate}, it is the symplectic @{term:def:group/group} $\Sp(\bL_s)$.
@@ -133,7 +133,7 @@ $$\psi(\gamma\delta)=\psi(\delta)\psi(\gamma).$$
 $$1\longrightarrow\pi_1(U,u)\longrightarrow\pi_1(X,x)\longrightarrow G\longrightarrow1$$
    is exact.
 
-2. Let $\bL$ be a @{term:def:local-system-of-lattices} on $X$ with stalk $\Lambda\definedas\bL_x$, @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(X,x)\to\Orth(\Lambda)$ (@def:transport-and-monodromy), and pullback $\pi^{-1}\bL$ to $U$.
+2. Let $\bL$ be a @{term:def:local-system-of-lattices} on $X$ with stalk $\Lambda\definedas\bL_x$, @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(X,x)\to\Orth(\Lambda)$ (@def:transport-and-monodromy), and @{term:def:pullback-of-local-system/pullback} $\pi^{-1}\bL$ to $U$.
    Then $\pi^{-1}\bL$ is constant if and only if $\rho$ kills $\pi_*\pi_1(U,u)$.
    If $\tau\colon\underline\Lambda_U\iso\pi^{-1}\bL$ is a trivialisation with $\tau_u=\id_\Lambda$, then every loop $\gamma$ at $x$ and every lift $s$ of $\gamma$ with $s(0)=u$ satisfy
 $$\rho(\gamma)=\tau_{s(1)}\tau_u^{-1},$$
@@ -183,7 +183,7 @@ Then $X$ is the space $\CC/\ZZ$; the descended system is the constant local syst
 :::
 
 ::: {.remark #rmk:monodromy-of-the-coble-lattice title="Application to the universal Coble local system"}
-The free-quotient corollary does not apply to the Coble cover stack $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor. The @{term:def:endomorphism-monoid/involution} moduli has a fine space of full K3 markings with its Kähler chambers, by [@AEH24, Definition 2.2 and Lemma 2.8]; its quotient by changes of marking is @thm:coble-chamber-stack-presentations. By @thm:coble-vhs-marking-cover the universal integral anti-invariant local system on this cover stack is the pullback of the tautological one on the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient stack, and its monodromy-kernel covering is the quotient of the full marked space by the @{term:def:kernel-cokernel} of restriction to $T_\Co$. It retains nontrivial fundamental @{term:def:group/group}. The marked-path theorem @thm:gamma-co-is-the-stack-monodromy yields $\Gamma_\Co=\Orth^+(T_\Co)$ and the polarized @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ for the universal cover families of @def:gamma-co-groups(1) and @def:gamma-co-groups(5), without equating the moduli and @{term:def:period-map/period} stacks.
+The free-quotient corollary does not apply to the Coble cover stack $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor. The @{term:def:endomorphism-monoid/involution} moduli has a fine space of full K3 markings with its Kähler chambers, by [@AEH24, Definition 2.2 and Lemma 2.8]; its quotient by changes of marking is @thm:coble-chamber-stack-presentations. By @thm:coble-vhs-marking-cover the universal integral anti-invariant local system on this cover stack is the @{term:def:pullback-of-local-system/pullback} of the tautological one on the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient stack, and its monodromy-kernel covering is the quotient of the full marked space by the @{term:def:kernel-cokernel} of restriction to $T_\Co$. It retains nontrivial fundamental @{term:def:group/group}. The marked-path theorem @thm:gamma-co-is-the-stack-monodromy yields $\Gamma_\Co=\Orth^+(T_\Co)$ and the polarized @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ for the universal cover families of @def:gamma-co-groups(1) and @def:gamma-co-groups(5), without equating the moduli and @{term:def:period-map/period} stacks.
 :::
 
 ## The sheaves of orientation classes {#sec-orientation-sheaf}
@@ -233,7 +233,7 @@ Neither $\operatorname{Or}^+_{\bL}$ nor $\operatorname{Or}^-_{\bL}$ has a global
 
 ## Polarized variations of Hodge structure {#sec-polarized-vhs}
 
-::: {.definition #def:polarized-integral-vhs title="Polarized integral variation of Hodge structure" defines="Hodge structure of weight $k$ on $L$ polarized by $Q$; h-p-q|$H^{p,q}$; Hodge numbers; h-p-q-2|$h^{p,q}$; polarization form; s|$S$; polarized-integral-variation-of-hodge-structure-of-weight-k|polarized integral variation of Hodge structure of weight $k$"}
+::: {.definition #def:polarized-integral-vhs title="Polarized integral variation of Hodge structure" defines="Hodge structure of weight $k$ on $L$ polarized by $Q$; h-p-q|$H^{p,q}$; Hodge numbers; h-p-q-2|$h^{p,q}$; polarization form; s|$S$; polarized-integral-variation-of-hodge-structure-of-weight-k|polarized integral variation of Hodge structure of weight $k$; polarization; polarizations"}
 
 Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ @{term:def:polarization/nondegenerate}, @{term:def:form-axioms/symmetric} if $k$ is [even]{.other-sense} and @{term:def:alternating-form/alternating} if $k$ is [odd]{.other-sense}.
 A @{term:def:polarized-integral-vhs} is a decreasing filtration $F^\bullet$ of $L_\CC$ by complex subspaces such that the subspaces
@@ -498,7 +498,7 @@ $$
 F^p\mathcal H^k_{\mathrm{prim}}\definedas F^p\mathcal H^k\cap\qty{\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B}
 $$
 is a holomorphic subbundle of $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$.
-The @{term:def:calculus-connection} $\nabla$ @{term:def:group-orbit/preserves} the flat subbundle $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$, so condition (2) of @def:polarized-integral-vhs for $F^\bullet\mathcal H^k_{\mathrm{prim}}$ follows from the inclusion $\nabla F^p\mathcal H^k\iscontainedin F^{p-1}\mathcal H^k\tensor\Omega_B$.
+The @{term:def:calculus-connection} $\nabla$ @{term:def:group-orbit/preserves} the @{term:def:calculus-horizontal-section/flat} subbundle $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$, so condition (2) of @def:polarized-integral-vhs for $F^\bullet\mathcal H^k_{\mathrm{prim}}$ follows from the inclusion $\nabla F^p\mathcal H^k\iscontainedin F^{p-1}\mathcal H^k\tensor\Omega_B$.
 Condition (1) is the pair of Hodge--Riemann bilinear relations for the @{term:def:primitive-cohomology} of each @{term:def:fiber-over-point/fibre} (see [@Voi07a, Theorem 6.32, §7.1.2]).
 :::
 
@@ -544,7 +544,7 @@ for $L$, and it is $\epsilon\cdot\epsilon=+1$ for $L(\epsilon)$ and $-1$ for $L(
 Thus $T\in\Orth^+(L(\epsilon))$ and $T\notin\Orth^+(L(-\epsilon))$.
 
 A generic pencil of hyperplane sections of a smooth @{term:def:projective-variety} $Y\iscontainedin\PP^N$ of dimension $2m+1$ is a Lefschetz pencil [@Voi07, Corollary 2.10], and near each of its critical values it is a Lefschetz degeneration whose vanishing class is @{term:def:saturation/primitive} (see [@Voi07, Corollary 2.25, Lemma 2.26]).
-Such a $T$ is therefore a monodromy operator of the variation $\bV^{2m}_{\mathrm{prim}}$ of @prop:primitive-cohomology-vhs over the set of regular values of the pencil.
+Such a $T$ is therefore a monodromy operator of the variation $\bV^{2m}_{\mathrm{prim}}$ of @prop:primitive-cohomology-vhs over the set of [regular]{.other-sense} values of the pencil.
 For $m$ [even]{.other-sense}, $\epsilon=-1$ and $T\notin\Orth^+(L)$, so the conclusion of @cor:middle-cohomology-monodromy (2) fails for $n=2m\ge4$ with $m$ [even]{.other-sense}.
 :::
 
@@ -676,7 +676,7 @@ $$
 ::: {.proof}
 
 For (1), let $x\in S$, let $e$ be a global section of $\bL$ with $e(s)=x$, and let $\gamma$ be a loop at $s$.
-The pullback of $e$ is a section of $\gamma^{-1}\bL$ over $[0,1]$ with value $x$ at both endpoints, so $\gamma^*x=x$ by @def:transport-and-monodromy.
+The @{term:def:pullback-square} of $e$ is a section of $\gamma^{-1}\bL$ over $[0,1]$ with value $x$ at both endpoints, so $\gamma^*x=x$ by @def:transport-and-monodromy.
 The transport $\gamma^*=\rho(\gamma)$ is an isometry of $\Lambda$ by @prop:local-system-of-lattices-monodromy (1).
 Statement (2) follows from (1) and @thm:pointwise-stabilizer-is-discriminant-kernel.
 
@@ -724,7 +724,7 @@ For $F\in D$, an *automorphism of the polarized Hodge structure* $F$ is an eleme
 
 ::: {.proposition #prop:k3-primitive-hodge-automorphisms title="Automorphisms of the primitive Hodge structure of a polarized K3 surface"}
 
-Let $X$ be a K3 surface, let $h\in H^2(X,\ZZ)$ be a @{term:def:saturation/primitive} ample class with $h^2=2d$, and let $G_h$ be the @{term:def:group/group} of Hodge isometries of $H^2(X,\ZZ)$ (@sec-k3-automorphisms) that fix $h$.
+Let $X$ be a K3 surface, let $h\in H^2(X,\ZZ)$ be a @{term:def:saturation/primitive} @{term:def:ample-line-bundle/ample-class} with $h^2=2d$, and let $G_h$ be the @{term:def:group/group} of Hodge isometries of $H^2(X,\ZZ)$ (@sec-k3-automorphisms) that fix $h$.
 Give $h^\perp$ the Hodge structure (@def:polarized-integral-vhs) with $(p,q)$-part $H^{p,q}(X)\cap h^\perp_\CC$.
 
 1. Restriction to $h^\perp$ is an @{term:def:injective-map/injective} @{term:def:group/group} @{term:def:cells/morphism} from $G_h$ to the @{term:def:group/group} of isometries of $h^\perp$ that preserve this Hodge structure.
@@ -795,13 +795,13 @@ for the space of invariants.
 
 ::: {.lemma #lem:flat-sections-invariants title="Flat global sections are the invariants"}
 
-1. @{term:def:dualizable-object/initial-evaluation} at $s$ is a bijection from the set of flat global sections of $\bL\tensor\CC$ onto $L_\CC^\rho$.
+1. @{term:def:dualizable-object/initial-evaluation} at $s$ is a bijection from the set of @{term:def:flat-morphism/flat} global sections of $\bL\tensor\CC$ onto $L_\CC^\rho$.
 2. $L_\CC^\rho=L_\QQ^\rho\tensor_\QQ\CC$.
 :::
 
 ::: {.proof}
 
-A flat global section $e$ of $\bL\tensor\CC$ is a global section of the local system $\bL\tensor_\ZZ\underline\CC_B$.
+A @{term:def:flat-morphism/flat} global section $e$ of $\bL\tensor\CC$ is a global section of the local system $\bL\tensor_\ZZ\underline\CC_B$.
 For a @{term:def:path-connectedness} $\gamma$ from $s$ to $b$, the @{term:def:pullback-square} of $e$ is a section of $\gamma^{-1}\qty{\bL\tensor\underline\CC}$ over $[0,1]$, so $e(b)=\gamma^*e(s)$.
 Hence $e$ is determined by $e(s)$, and $e(s)$ is fixed by the transport along every @{term:def:based-loop} at $s$.
 Conversely, for $v\in L_\CC^\rho$ the vector $\gamma^*v\in\bL_b\tensor\CC$ does not depend on the path $\gamma$ from $s$ to $b$, and $b\mapsto\gamma^*v$ is a global section, because on a simply connected open set on which $\bL$ is constant the transport is the identification of the @{term:def:stalk/stalks}.
@@ -814,18 +814,18 @@ The functor $-\tensor_\QQ\CC$ is @{term:def:exact-complex/exact}, and the inters
 
 ::: {.theorem #thm:fixed-part title="Theorem of the fixed part"}
 
-Let $e$ be a flat global section of $\bL\tensor\CC$.
+Let $e$ be a @{term:def:flat-morphism/flat} global section of $\bL\tensor\CC$.
 
-1. The Hodge components $e^{p,q}$ of $e$ are flat global sections [@Sch73, Theorem (7.22)].
+1. The Hodge components $e^{p,q}$ of $e$ are @{term:def:flat-morphism/flat} global sections [@Sch73, Theorem (7.22)].
 2. If $e(b)$ has type $(p,q)$ at one point $b\in B$, then it has type $(p,q)$ at every point [@Sch73, Corollary (7.23)].
 :::
 
 ::: {.proof}
 Apply [@Sch73, Theorem (7.22)] to the given polarized variation on $B$.
 The required embedding of $B$ as a Zariski-open subset of a compact analytic space is the hypothesis of this section.
-Thus the projections of $e$ to all the Hodge summands are flat.
+Thus the projections of $e$ to all the Hodge summands are @{term:def:flat-morphism/flat}.
 If $e(b)$ has type $(p,q)$, the projections of the other types vanish at $b$.
-A flat section on a connected base is determined by its value at one point, so they vanish everywhere.
+A flat section on a connected [base]{.other-sense} is determined by its value at one point, so they vanish everywhere.
 :::
 
 ::: {.corollary #cor:invariants-sub-hodge-structure title="The invariants are a constant sub-Hodge structure"}
@@ -840,8 +840,8 @@ is a decomposition into $\pi_1(B,s)$-stable sub-Hodge structures of $\widetilde\
 
 ::: {.proof}
 
-Let $v\in L_\CC^\rho$ and let $e$ be the flat global section with $e(s)=v$.
-By @thm:fixed-part (1) each $e^{p,q}$ is flat, so its @{term:def:pullback-square} to $\widetilde B$ is a constant vector $v^{p,q}\in L_\CC^\rho$, and $v^{p,q}$ is the $(p,q)$-component of $v$ for the Hodge structure $\widetilde\Phi(\tilde t)$, for every $\tilde t$.
+Let $v\in L_\CC^\rho$ and let $e$ be the @{term:def:flat-morphism/flat} global section with $e(s)=v$.
+By @thm:fixed-part (1) each $e^{p,q}$ is @{term:def:flat-morphism/flat}, so its @{term:def:pullback-square} to $\widetilde B$ is a constant vector $v^{p,q}\in L_\CC^\rho$, and $v^{p,q}$ is the $(p,q)$-component of $v$ for the Hodge structure $\widetilde\Phi(\tilde t)$, for every $\tilde t$.
 Hence $L_\CC^\rho=\bigoplus_{p+q=k}\qty{L_\CC^\rho\cap H^{p,q}_{\widetilde\Phi(\tilde t)}}$, and the summands do not depend on $\tilde t$.
 This proves (1).
 
@@ -853,7 +853,7 @@ Apply this to $W=L_\QQ^\rho$; the complement is $\pi_1(B,s)$-stable because $\rh
 
 ::: {.theorem #thm:global-invariant-cycles title="Global invariant cycle theorem"}
 
-Let $f\colon\mcx\to B$ be a smooth projective morphism (@def:projective-morphism-of-schemes) of smooth @{term:def:projective-variety/quasi-projective-varieties}, let $s\in B$, and let $\overline{\mcx}$ be a smooth projective compactification of $\mcx$.
+Let $f\colon\mcx\to B$ be a smooth projective morphism (@def:projective-morphism-of-schemes) of smooth @{term:def:projective-variety/quasi-projective-varieties}, let $s\in B$, and let $\overline{\mcx}$ be a smooth @{term:def:projective-variety/projective} compactification of $\mcx$.
 
 1. The space $H^k(X_s,\QQ)^\rho$ of monodromy invariants is the @{term:def:codomain-of-a-map/image} of the restriction map $H^k\qty{\overline{\mcx},\QQ}\to H^k(X_s,\QQ)$ [@Voi07, Proposition 4.23, Theorem 4.24 and its proof].
 2. The space $H^k(X_s,\QQ)^\rho$ is a sub-Hodge structure (@def:polarized-integral-vhs) of $H^k(X_s,\QQ)$ [@Voi07, Proposition 3.14, Corollary 4.25].
@@ -864,8 +864,8 @@ The Leray edge map takes a class on $\mcx$ to the flat section of $R^kf_*\QQ$ gi
 For a smooth projective morphism this map is onto by degeneration of the Leray spectral sequence [@Voi07, Proposition 4.23].
 Evaluation at $s$ identifies its target with the monodromy invariants by @lem:flat-sections-invariants.
 The compactification step of [@Voi07, Theorem 4.24] identifies the @{term:def:codomain-of-a-map/image} on the @{term:def:fiber-over-point/fibre} with the @{term:def:codomain-of-a-map/image} from $\overline{\mcx}$.
-The inclusion $X_s\to\overline{\mcx}$ is a @{term:def:cells/morphism} of smooth projective varieties.
-Its pullback respects the Hodge decompositions, so its rational @{term:def:codomain-of-a-map/image} is a sub-Hodge structure.
+The inclusion $X_s\to\overline{\mcx}$ is a @{term:def:cells/morphism} of smooth @{term:def:projective-variety/projective} varieties.
+Its @{term:def:pullback-square} respects the Hodge decompositions, so its rational @{term:def:codomain-of-a-map/image} is a sub-Hodge structure.
 :::
 
 ::: {.theorem #thm:monodromy-semisimple title="Deligne's semisimplicity theorem"}
@@ -875,19 +875,19 @@ The representation (@def:transport-and-monodromy) $\rho$ of $\pi_1(B,s)$ on $L_\
 
 ::: {.proof}
 The given integral variation complexifies to a polarizable complex local system on $B$.
-The compact analytic ambient space for $B$ ensures the base hypothesis of Deligne's theorem in [@Sch73, Theorem (7.25)].
-It gives a direct sum decomposition into irreducible local systems.
-Taking the @{term:def:stalk/fibre} at $s$ takes each summand to an irreducible representation, since invariant subspaces extend by transport to sub-local systems.
+The compact analytic ambient space for $B$ ensures the [base]{.other-sense} hypothesis of Deligne's theorem in [@Sch73, Theorem (7.25)].
+It gives a direct sum decomposition into @{term:def:irreducible-closed-subset/irreducible} local systems.
+Taking the @{term:def:stalk/fibre} at $s$ takes each summand to an [irreducible]{.other-sense} representation, since invariant subspaces extend by transport to sub-local systems.
 This is the required complete reducibility.
 :::
 
 ::: {.example #ex:unipotent-monodromy-not-global title="No unipotent global monodromy group"}
 
 Let $T\in\Aut(L,Q)$ be unipotent with $T\neq\id$.
-The cyclic @{term:def:group/group} generated by $T$ is not the @{term:def:transport-and-monodromy/monodromy-group} of a polarized integral variation of Hodge structure on a base $B$ as above: the subspace $\ker(T-\id)\iscontainedin L_\CC$ is stable, nonzero and proper, and it has no stable complement, because $T$ would act on a complement with no fixed vector, whereas a unipotent operator on a nonzero space fixes a nonzero vector.
+The cyclic @{term:def:group/group} generated by $T$ is not the @{term:def:transport-and-monodromy/monodromy-group} of a polarized integral variation of Hodge structure on a [base]{.other-sense} $B$ as above: the subspace $\ker(T-\id)\iscontainedin L_\CC$ is [stable]{.other-sense}, nonzero and proper, and it has no [stable]{.other-sense} complement, because $T$ would act on a complement with no fixed vector, whereas a unipotent operator on a nonzero space fixes a nonzero vector.
 For @{term:def:fiber-over-point/fibres} of [odd]{.other-sense} dimension, the operator $T\neq\id$ of @ex:picard-lefschetz-not-hodge is unipotent: $\langle\delta,\delta\rangle=0$, so $(T-\id)^2=0$.
 It is the monodromy operator of a variation on the punctured disc $\Delta^*$, which does not satisfy the hypothesis on $B$.
-The set of regular values of the pencil does satisfy it, so by @thm:monodromy-semisimple the @{term:def:transport-and-monodromy/monodromy-group} of the pencil is not generated by $T$.
+The set of [regular]{.other-sense} values of the pencil does satisfy it, so by @thm:monodromy-semisimple the @{term:def:transport-and-monodromy/monodromy-group} of the pencil is not generated by $T$.
 :::
 
 ### The Mumford--Tate group of a very general fibre {#sec-mumford-tate-monodromy}
@@ -904,7 +904,7 @@ A rational subspace of a tensor space $\bigoplus_iV^{\tensor n_i}\tensor(V^*)^{\
 Let $W$ be the rational subspace in question.
 The real action of $h$ complexifies on each tensor space with joint character spaces the $(p,q)$ summands.
 Thus $W$ is a sub-Hodge structure precisely when $h(\CC^\times)$ @{term:def:group-orbit/preserves} $W_\RR$.
-The @{term:def:group-orbit/stabilizer} of $W$ in $\GL(V)$ for this tensor action is a closed algebraic subgroup defined over $\QQ$.
+The @{term:def:group-orbit/stabilizer} of $W$ in $\GL(V)$ for this tensor action is a @{term:def:closed-subset/closed} algebraic subgroup defined over $\QQ$.
 If it contains the @{term:def:codomain-of-a-map/image} of $h$ on real points, it contains $\MT(V)$ by minimality.
 The converse follows from $h(\CC^\times)\subseteq\MT(V)(\RR)$.
 :::
@@ -914,17 +914,17 @@ For a family of polarized K3 surfaces $f\colon\mcx\to S$ over a smooth connected
 ::: {.theorem #thm:mumford-tate-contains-monodromy title="The Mumford--Tate group contains the algebraic monodromy group up to finite index"}
 
 Let $f\colon\mcx\to S$ be a family of polarized K3 surfaces over a smooth connected complex algebraic variety.
-There is a countable union $S'\subsetneq S$ of proper closed subvarieties such that for $t\in S\sm S'$ the @{term:def:group/group} $\MT\qty{H^2(X_t,\QQ)}$ is constant and contains a subgroup of finite @{term:def:index} of the @{term:def:algebraic-monodromy-group} (@def:k3-moduli-functors); it contains the identity component of the algebraic monodromy group [@Huy16, Ch. 6, Theorem 4.9].
+There is a countable union $S'\subsetneq S$ of proper @{term:def:closed-subset/closed} subvarieties such that for $t\in S\sm S'$ the @{term:def:group/group} $\MT\qty{H^2(X_t,\QQ)}$ is constant and contains a subgroup of finite @{term:def:index} of the @{term:def:algebraic-monodromy-group} (@def:k3-moduli-functors); it contains the identity component of the algebraic monodromy group [@Huy16, Ch. 6, Theorem 4.9].
 :::
 
 ::: {.proof}
 The smooth polarized family gives the variation $R^2 f_*\QQ$ to which [@Huy16, Chapter 6, Theorem 4.9] applies.
 The exceptional sets in its proof are the proper Hodge loci for the tensor powers.
 There are countably many of them, and their complement is nonempty since $S$ is a connected smooth complex variety.
-On that complement the Hodge tensors are constant under local flat identification, hence so is their Mumford--Tate @{term:def:group/group}.
+On that complement the Hodge tensors are constant under local @{term:def:flat-morphism/flat} identification, hence so is their Mumford--Tate @{term:def:group/group}.
 The theorem places a finite-index subgroup of the algebraic monodromy group in this @{term:def:group/group}.
 Taking the Zariski closure of that subgroup still gives a subgroup of the Mumford--Tate @{term:def:group/group}.
-Its finitely many cosets are closed and open in the algebraic monodromy group, so the coset of the identity contains the entire identity component.
+Its finitely many cosets are @{term:def:closed-subset/closed} and open in the algebraic monodromy group, so the coset of the identity contains the entire identity component.
 :::
 
 ::: {.corollary #cor:finite-index-monodromy-hodge-tensors title="Monodromy at a very general fibre of a family of polarized K3 surfaces"}
@@ -945,7 +945,7 @@ Let $M$ be the @{term:def:algebraic-monodromy-group} (@def:k3-moduli-functors) a
 The map $\Gamma/\qty{\Gamma\cap H(\QQ)}\to M(\overline\QQ)/H(\overline\QQ)$ is @{term:def:injective-map/injective} and its @{term:def:codomain-of-a-map/target} is finite, so $\Gamma\cap H(\QQ)$ has finite @{term:def:index} in $\Gamma$; it is contained in $\Gamma'$.
 This proves (1), and (2) is @prop:mumford-tate-sub-hodge-structures.
 
-For (3), let $h\in H^2(X_t,\ZZ)$ be the class of the polarization (@def:numerical-polarization).
+For (3), let $h\in H^2(X_t,\ZZ)$ be the class of the @{term:def:numerical-polarization/polarization}.
 It is the value of a flat section, so every $g\in\Gamma$ is an isometry of $H^2(X_t,\ZZ)$ with $g(h)=h$, and $g$ is determined by its restriction to $h^\perp$.
 An isometry $g$ of $H^2(X_t,\ZZ)$ with $g_\CC H^{2,0}(X_t)=H^{2,0}(X_t)$ @{term:def:group-orbit/preserves} $H^{0,2}(X_t)=\overline{H^{2,0}(X_t)}$ and $H^{1,1}(X_t)=\qty{H^{2,0}(X_t)\oplus H^{0,2}(X_t)}^\perp$.
 The restrictions to $h^\perp$ of the elements $g$ in (3) therefore lie in the @{term:def:group/group} $G_\ZZ\cap V_F$ for the polarized Hodge structure $F$ on $h^\perp$, which is finite by @prop:monodromy-hodge-automorphism (1).

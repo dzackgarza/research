@@ -48,15 +48,15 @@ For a very general @{term:def:period-map/period} this is the whole Picard @{term
 
 ## Geometric involutions on the double cover
 
-For a smooth complex @{term:def:enriques-surface} $Z$, the canonical cover $q\colon X\to Z$ has the
+For a smooth complex @{term:def:enriques-surface} $Z$, the [canonical]{.other-sense} cover $q\colon X\to Z$ has the
 intrinsic form
 $$
 X=\operatorname{Spec}_Z(\OO_Z\oplus\omega_Z),
 $$
 with multiplication determined by $\omega_Z^{\otimes2}\cong\OO_Z$.
 It is étale. A *marking* of $Z$ is an isometry
-$\phi\colon\operatorname{Num}(Z)\to E_{10}$. Pullback kills the
-canonical torsion class and induces an isometric embedding
+$\phi\colon\operatorname{Num}(Z)\to E_{10}$. @{term:def:pullback-of-divisor/initial-pullback} kills the
+[canonical]{.other-sense} torsion class and induces an isometric embedding
 $$
 q^*\colon\operatorname{Num}(Z)(2)\hookrightarrow H^2(X,\ZZ),
 \qquad \operatorname{im}(q^*)=H^2(X,\ZZ)^{\iota^*=1}
@@ -112,7 +112,7 @@ A fixed point of either lift lies over a fixed point of $\tau$.
 The linearization of $\OO_Y(2,2)$ acts trivially over each of the four corners, where $f$ is nonzero.
 The lift changing the sign of $z$ interchanges the two points over each corner and has Enriques quotient.
 The other fixes all eight points, with tangent action $-1$ in both directions.
-Its quotient has eight ordinary double points.
+Its quotient has eight @{term:def:ordinary-double-point/ordinary-double-points}.
 On the affine chart the form $dx\wedge dy/z$ extends across the branch by the residue formula.
 The three sign changes act on it as asserted.
 In particular the invariant form descends through the quotient by $\inik$ and extends without zeros on its crepant resolution.
@@ -125,7 +125,7 @@ The finite symmetries of the square leave the dimension unchanged, so the quotie
 
 ## Recovering the quotient diagram {#sec-intrinsic-enriques-quotients}
 
-The double-cover diagram is related to the projective models of
+The double-cover diagram is related to the @{term:def:projective-variety/projective} models of
 [@Cos83, §6.3.1; @CD89, Corollary 4.7.2] and to Horikawa's explicit
 @{term:def:period-map/period} construction [@Hor78]. Its double-plane antecedent is Enriques'
 construction [@Enr07]; [@CDL25] gives the broader historical account.
@@ -136,7 +136,7 @@ surface over $\PP^1\times\PP^1$. Its branch divisor consists of two
 curve $B_E^0$ with prescribed singularities and tangencies on those
 @{term:def:base-scheme/fibres}. Thus the total branch class is $(4,6)$ in Horikawa's bidegree
 convention. To construct the K3 cover, he
-pulls $B_E^0$ back under the degree-two map of the base ramified at
+pulls $B_E^0$ back under the degree-two map of the @{term:def:base-scheme/base} ramified at
 $\Gamma_1,\Gamma_2$ and applies two elementary transformations. The
 resulting birational K3 model is a double cover of
 $\PP^1\times\PP^1$ branched in a bidegree-$(4,4)$ curve. The two
@@ -144,7 +144,7 @@ branch classes describe different double covers; the $(4,6)$ class
 does not equal $\OO(4,4)$ [@Hor77, pp. 54--55].
 
 Let $(Z,[L])$ be a degree-two numerically polarized @{term:def:enriques-surface} in
-this construction, and work with its normal projective models. The
+this construction, and work with its normal @{term:def:projective-variety/projective} models. The
 linear system $|L^{\otimes2}|$ determines the quotient surface $W$.
 It is independent of the choice between $L$ and $L\otimes K_Z$, since
 $2K_Z=0$. In the non-special case $W$ has four $A_1$ singularities;
@@ -214,7 +214,7 @@ quotient of $U$ by $G$ has dimension $10$.
 
 ::: {.proof}
 The @{term:def:endomorphism-monoid/involution} acts on the displayed monomial by $(-1)^{a+b}$, which gives
-the two sets of exponent pairs. A projective transformation of $\PP^1$
+the two sets of exponent pairs. A @{term:def:projective-action/projective} transformation of $\PP^1$
 commuting with $x\mapsto-x$ @{term:def:group-orbit/preserves} its fixed set $\{0,\infty\}$,
 so it is $x\mapsto ax$ or $x\mapsto a/x$. Applying this to each factor,
 and adjoining their interchange, gives $G$. A general branch curve has
@@ -245,7 +245,7 @@ $\pi^*B=2R$. The map $q$ is étale and $q^*R_Z=R$
 [@AEGS25, §2.1], so $K_X=q^*K_Z$ and the second covering equality
 follows. On $Y$, $K_Y=(-2,-2)$ and $B=(4,4)$; hence
 $K_Y+(1+\epsilon)B/2=(2\epsilon,2\epsilon)$ has square $8\epsilon^2$.
-Pullback of divisors (@def:pullback-of-divisor) multiplies intersections by the [degree]{.other-sense} of the cover, which
+@{term:def:pullback-of-divisor/initial-pullback} of divisors (@def:pullback-of-divisor) multiplies intersections by the [degree]{.other-sense} of the cover, which
 gives the remaining equalities.
 :::
 
@@ -257,13 +257,13 @@ Let $\mathfrak U$ be the parameter stack on which the square-root line bundle of
 The double cover and Enriques quotient over the square-root parameter stack; the coefficients agree with @prop:horikawa-pair-volumes.
 :::
 
-The branch family defines a @{term:def:cells/morphism} from $U$ to the stack of stable
+The branch family defines a @{term:def:cells/morphism} from $U$ to the stack of @{term:def:ksba-compactification/stable}
 surface pairs with coefficient $(1+\epsilon)/2$ and volume
 $8\epsilon^2$. The K3 and Enriques families define the corresponding
 maps with coefficients $\epsilon$ and volumes $16\epsilon^2$ and
 $8\epsilon^2$. For families of double covers these maps are taken on
 the parameter stack where the square-root line bundle is part of the
-data; the universal branch equation over projective coefficient space
+data; the universal branch equation over [projective]{.other-sense} coefficient space
 alone does not choose that square root. Taking the closure of each
 @{term:def:codomain-of-a-map/image} in the coarse KSBA moduli space, then normalizing, gives the
 branch, K3, and Enriques compactifications. The finite-cover comparison

@@ -70,7 +70,7 @@ An involutive holomorphic isometry fixing $x$ with $x$ isolated in its fixed loc
 :::
 
 :::{.remark #rmk:hsd-types title="Euclidean, compact, and noncompact types"}
-A Hermitian symmetric manifold of *Euclidean type* is $\mathbb C^m/\Lambda$ with its flat metric, for a discrete additive subgroup $\Lambda\subset\mathbb C^m$. A non-Euclidean one is *irreducible* if it has no nontrivial product decomposition. Every Hermitian symmetric manifold has a unique product decomposition into a Euclidean factor, a product of compact irreducible factors, and a product of noncompact irreducible factors [@Viv14, Definition 2.7 and Theorem 2.9]. The last factors are *Hermitian symmetric domains*. Their Borel embeddings are open embeddings into the corresponding compact duals [@Viv14, §2.4].
+A Hermitian symmetric manifold of *Euclidean type* is $\mathbb C^m/\Lambda$ with its @{term:def:calculus-flat/flat} metric, for a discrete additive subgroup $\Lambda\subset\mathbb C^m$. A non-Euclidean one is *irreducible* if it has no nontrivial product decomposition. Every Hermitian symmetric manifold has a unique product decomposition into a Euclidean factor, a product of compact [irreducible]{.other-sense} factors, and a product of noncompact [irreducible]{.other-sense} factors [@Viv14, Definition 2.7 and Theorem 2.9]. The last factors are *Hermitian symmetric domains*. Their Borel embeddings are open embeddings into the corresponding compact duals [@Viv14, §2.4].
 
 A *bounded symmetric domain* is a connected bounded open set $D\subset\mathbb C^N$ with an involutive biholomorphism fixing each chosen point in isolation. Its Bergman metric makes it a Hermitian symmetric manifold of noncompact type; conversely, the Harish-Chandra embedding realizes each manifold of noncompact type as such a [domain]{.other-sense} [@Viv14, Theorems 2.25 and 2.27].
 :::
@@ -272,7 +272,7 @@ $$
 The hyperboloid equation gives $\lVert\phi(x)\rVert<1$ and verifies the
 inverse formula. In this model geodesics are diameters or circular arcs
 @{term:def:orthogonal-complement/orthogonal} to $\partial B^n$. Central projection $x\mapsto(x_1,\ldots,x_n)/x_0$
-instead gives the projective (Klein) ball model; it is not the Poincaré
+instead gives the @{term:def:hyperbolic-model/projective} (Klein) ball model; it is not the Poincaré
 projection.
 :::
 
@@ -289,7 +289,7 @@ The following models are diffeomorphic, with invariant metrics matched by a scal
 \end{align*}
 
 The Cayley transform $z\mapsto(z-i)/(z+i)$ gives the unit disc, also $\mathbb H_{\mathbb C}^1\cong\operatorname{SU}(1,1)/S(\operatorname U(1)\times\operatorname U(1))$.
-Among the spaces $\operatorname{SL}(n,\mathbb R)/\operatorname{SO}(n)$ with $n\geq2$, only $n=2$ is Hermitian symmetric: the irreducible Hermitian families in @rmk:hsd-type-dictionary contain the rank-one coincidence $AI_2\cong CI_1$, but no higher-rank $AI_n$ [@Hel01, §X.6.3 and Table V].
+Among the spaces $\operatorname{SL}(n,\mathbb R)/\operatorname{SO}(n)$ with $n\geq2$, only $n=2$ is Hermitian symmetric: the @{term:def:irreducible-closed-subset/irreducible} Hermitian families in @rmk:hsd-type-dictionary contain the rank-one coincidence $AI_2\cong CI_1$, but no higher-rank $AI_n$ [@Hel01, §X.6.3 and Table V].
 :::
 
 :::{.example #ex:hsd-one-dimensional title="The disc, projective line, and flat quotients"}
@@ -300,5 +300,5 @@ On $\mathfrak H_1=\{x+iy:y>0\}$, the metric $y^{-2}(dx^2+dy^2)$ has curvature $-
 \begin{pmatrix}a&b\\\bar b&\bar a\end{pmatrix}\cdot z&=\frac{az+b}{\bar bz+\bar a}.
 \end{align*}
 
-The complex projective line, with a Fubini–Study metric scaled to make $\mathbb P^1(\mathbb C)\cong S^2$ the unit round sphere, is the compact counterpart. Its holomorphic isometry $[z_0:z_1]\mapsto[z_0:-z_1]$ fixes $[1:0]$ in isolation; $\operatorname{PSU}(2)\cong\operatorname{SO}(3)$ moves this symmetry to every point. Finally, $\mathbb C^m/\Lambda$ is of Euclidean type: translations are transitive and $[z]\mapsto[2a-z]$ is the symmetry at $[a]$ [@Viv14, Example 2.6].
+The complex @{term:def:projective-morphism-of-schemes/projective} line, with a Fubini–Study metric scaled to make $\mathbb P^1(\mathbb C)\cong S^2$ the unit round sphere, is the compact counterpart. Its holomorphic isometry $[z_0:z_1]\mapsto[z_0:-z_1]$ fixes $[1:0]$ in isolation; $\operatorname{PSU}(2)\cong\operatorname{SO}(3)$ moves this symmetry to every point. Finally, $\mathbb C^m/\Lambda$ is of Euclidean type: translations are transitive and $[z]\mapsto[2a-z]$ is the symmetry at $[a]$ [@Viv14, Example 2.6].
 :::

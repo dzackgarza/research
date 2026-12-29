@@ -43,7 +43,7 @@ after interchanging the half-fibres if necessary [@CD89].
 
 ::: {.proof}
 Adjunction and numerical triviality of $K_Z$ give $E^2=0$.
-Distinct smooth integral members have no common component, so their zero intersection number rules out base points.
+Distinct smooth integral members have no common component, so their zero intersection number rules out @{term:def:base-point-linear-system/base-points}.
 The general member is connected, hence the pencil gives a genus-one fibration.
 Over $\CC$ the surface is classical and [@CDL25, Proposition 2.2.8 and Corollary 2.2.9] give exactly two double @{term:def:base-scheme/fibres}.
 Since $2F_1\sim2F_2$, the difference is torsion.
@@ -64,7 +64,7 @@ Table (VI.2.1)].
 | --- | --- | --- |
 | $I_0$ | $\qty{\begin{smallmatrix}1&0\\0&1\end{smallmatrix}}$ | smooth elliptic curve |
 | $I_n$, $n\geq1$ | $\qty{\begin{smallmatrix}1&n\\0&1\end{smallmatrix}}$ | $\widetilde A_{n-1}$ for $n\geq2$ |
-| $II$ | $\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$ | cuspidal irreducible curve |
+| $II$ | $\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$ | cuspidal @{term:def:irreducible-closed-subset/irreducible} curve |
 | $III$ | $\qty{\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}}$ | $\widetilde A_1$ |
 | $IV$ | $\qty{\begin{smallmatrix}0&1\\-1&-1\end{smallmatrix}}$ | $\widetilde A_2$ |
 | $I_n^*$, $n\geq0$ | $\qty{\begin{smallmatrix}-1&-n\\0&-1\end{smallmatrix}}$ | $\widetilde D_{n+4}$ |
@@ -72,14 +72,14 @@ Table (VI.2.1)].
 | $III^*$ | $\qty{\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}}$ | $\widetilde E_7$ |
 | $II^*$ | $\qty{\begin{smallmatrix}0&-1\\1&1\end{smallmatrix}}$ | $\widetilde E_8$ |
 
-The $I_1$ @{term:def:base-scheme/fibre} is an irreducible nodal curve; $I_n$ for $n\geq2$ is a
+The $I_1$ @{term:def:base-scheme/fibre} is an @{term:def:irreducible-closed-subset/irreducible} nodal curve; $I_n$ for $n\geq2$ is a
 cycle of $n$ rational curves, with $I_2$ having two intersection points.
 The $III$ @{term:def:injective-map/fibre} has two tangent components and the $IV$ @{term:def:base-scheme/fibre} has three
 components meeting at one point [@Mir89, Lecture II, Table (II.3.1)].
 Changing the homology @{term:def:based-module} conjugates every displayed matrix.
 
 ::: {.question #qst:genus-one-monodromy-types title="How does the genus-one degeneration classification read directly from $M\in\mathrm{SL}_2(\ZZ)$?"}
-Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a base change $t=u^e$ making $M^e$ unipotent, what is the @{term:def:nilpotency-index} of $N=\log(M^e)$? Within each resulting type, which powers of the modular generators $S$, $ST$, or $T$, with which central sign, represent the integral conjugacy class of the original $M$?
+Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a @{term:def:base-scheme/base-change} $t=u^e$ making $M^e$ unipotent, what is the @{term:def:nilpotency-index} of $N=\log(M^e)$? Within each resulting type, which powers of the modular generators $S$, $ST$, or $T$, with which central sign, represent the integral conjugacy class of the original $M$?
 :::
 
 ::: {.example #ex:genus-one-monodromy-powers title="The Kodaira matrices as powers of modular generators"}
@@ -99,7 +99,7 @@ Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\
 | $1$ | $R^{-2},\ R^2$ | $IV,\ IV^*$ |
 | $2$ | $T^n,\ -T^n$ for $n>0$ | $I_n,\ I_n^*$ |
 
-For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nilpotency-index} one. For $M=\pm T^n$, write $E=T-I$. Since $E^2=0$, one has $\log(T^n)=nE$ and $\log((-T^n)^2)=2nE$. Both have @{term:def:nilpotency-index} two. Before base change, the trace distinguishes the signs. The @{term:def:index} of $(M\mp I)\ZZ^2$ in its saturation is $n$ for $M=\pm T^n$, so integral conjugacy also @{term:def:group-orbit/preserves} the shear parameter.
+For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nilpotency-index} one. For $M=\pm T^n$, write $E=T-I$. Since $E^2=0$, one has $\log(T^n)=nE$ and $\log((-T^n)^2)=2nE$. Both have @{term:def:nilpotency-index} two. Before @{term:def:base-scheme/base-change}, the trace distinguishes the signs. The @{term:def:index} of $(M\mp I)\ZZ^2$ in its saturation is $n$ for $M=\pm T^n$, so integral conjugacy also @{term:def:group-orbit/preserves} the shear parameter.
 :::
 
 ::: {.proposition #prop:terminal-coble-halphen-blowup title="Terminal Coble surfaces as blowups of Halphen surfaces"}
@@ -128,10 +128,10 @@ The bounds on their total @{term:def:rank-of-free-module/rank} and the allowed @
 
 ::: {.proposition #prop:coble-sextic-halphen-pencil title="The Halphen pencil of a Coble sextic"}
 
-Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the irreducible plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
+Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the @{term:def:irreducible-closed-subset/irreducible} plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
 Choose $9$ of the $10$ double points of $W$, taking each infinitely near centre after its predecessors.
 Then a plane cubic $V(F_3)$ passes through them, and the pencil $V(\lambda F_6 + \mu F_3^2)$ is a Halphen pencil of @{term:def:index} $2$.
-The minimal resolution (@def:minimal-resolution-of-surface-singularity) of its base points (@def:base-point-linear-system) is a Halphen surface of @{term:def:halphen-surface-index/index} $2$, and $V$ is the blowup of a singular point of an irreducible simple @{term:def:base-scheme/fibre} of this pencil.
+The minimal resolution (@def:minimal-resolution-of-surface-singularity) of its @{term:def:base-point-linear-system/base-points} is a Halphen surface of @{term:def:halphen-surface-index/index} $2$, and $V$ is the blowup of a singular point of an @{term:def:irreducible-closed-subset/irreducible} simple @{term:def:base-scheme/fibre} of this pencil.
 
 Let $F$ be a reduced reducible simple @{term:def:base-scheme/fibre} of the pencil with ordinary nodes.
 The blowup of a singular point of $F$ is a non-terminal @{term:def:coble-surface} of K3 type with $K^2=-1$, whose anti-bicanonical curve is the @{term:def:strict-transform/proper-transform} of $F$.
@@ -141,11 +141,11 @@ The blowup of the singular points of this curve is a @{term:def:terminal-coble-s
 ::: {.proof}
 On the blowup of the nine chosen centres the strict transform of the sextic has class $-2K$ and square zero.
 Nine linear conditions on the ten cubic coefficients leave a nonzero cubic.
-Its double and the irreducible sextic have no common component and zero intersection after resolving the nine base points.
-They therefore generate a pencil without residual base points.
+Its double and the @{term:def:irreducible-closed-subset/irreducible} sextic have no common component and zero intersection after resolving the nine @{term:def:base-point-linear-system/base-points}.
+They therefore generate a pencil without residual @{term:def:base-point-linear-system/base-points}.
 There cannot be two independent cubics through the nine centres, since a linear combination could then pass through the tenth as well, contrary to the empty anticanonical system on $V$.
 This proves minimality of the @{term:def:index} two pencil of [@DK25, Example 9.1.7].
-The omitted centre lies on the irreducible simple @{term:def:base-scheme/fibre} and blowing it up recovers $V$.
+The omitted centre lies on the @{term:def:irreducible-closed-subset/irreducible} simple @{term:def:base-scheme/fibre} and blowing it up recovers $V$.
 
 At a double point of a reduced reducible @{term:def:base-scheme/fibre} the total transform less twice the exceptional divisor is its strict transform.
 The unique anticanonical divisor on the Halphen surface is supported on the multiple fibre by @prop:halphen-surface-fibres, so the blowup has no anticanonical member.
@@ -156,7 +156,7 @@ Thus the number of final boundary components is the original number of component
 
 ::: {.proposition #prop:terminal-coble-deformations title="Deformations of terminal Coble surfaces"}
 
-Let $k$ be the base field, of @{term:def:characteristic-of-field/characteristic} $p\neq2$.
+Let $k$ be the [base]{.other-sense} field, of @{term:def:characteristic-of-field/characteristic} $p\neq2$.
 Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
 Then
 $$
@@ -172,7 +172,7 @@ For $n = 1$ it is $9$, the number of moduli of general Halphen surfaces of @{ter
 :::
 
 ::: {.proof}
-The vanishings in degrees zero and two are [@DK25, Proposition 9.1.8].
+The vanishings in @{term:def:degree-line-bundle-curve/degrees} zero and two are [@DK25, Proposition 9.1.8].
 Riemann--Roch gives $\chi(\Theta_{V/k})=2K_V^2-10\chi(\OO_V)=-2n-10$, giving the remaining dimension.
 For deformations preserving the branch divisor use the logarithmic tangent sequence
 $$
@@ -188,7 +188,7 @@ For one component this is nine.
 
 ::: {.lemma #lem:coble_halphen_blowdown title="Cobles to Halphens"}
 
-Let $X$ be a smooth rational surface with $\abs{-K_X} = \varnothing$, $K_X^2 = -1$, and $\abs{-2K_X} = \theset{C}$ with $C$ an irreducible curve.
+Let $X$ be a smooth rational surface with $\abs{-K_X} = \varnothing$, $K_X^2 = -1$, and $\abs{-2K_X} = \theset{C}$ with $C$ an @{term:def:irreducible-closed-subset/irreducible} curve.
 Let $\pi_{E}\colon X \to Y$ be the blowing down of a $(-1)$-curve $E$.
 Then
 
@@ -196,9 +196,9 @@ Then
 
 - $C$ is the @{term:def:strict-transform/proper-transform} of the @{term:def:fiber-cofiber} $F$ containing $y_{0}=\pi_{E}(E)$;
 
-- the @{term:def:base-scheme/fiber} $F$ is irreducible, and $y_{0}$ is its unique singular point.
+- the @{term:def:base-scheme/fiber} $F$ is @{term:def:irreducible-closed-subset/irreducible}, and $y_{0}$ is its unique singular point.
 
-Conversely, the blow-up of a singular point of an irreducible non-multiple @{term:def:base-scheme/fiber} of a Halphen surface of @{term:def:halphen-surface-index/index} 2 is a surface $X$ with these properties [@CD12, Prop. 3.1].
+Conversely, the blow-up of a singular point of an @{term:def:irreducible-closed-subset/irreducible} non-multiple @{term:def:base-scheme/fiber} of a Halphen surface of @{term:def:halphen-surface-index/index} 2 is a surface $X$ with these properties [@CD12, Prop. 3.1].
 :::
 
 ::: {.proof}
@@ -210,15 +210,15 @@ So $C$ is a smooth rational curve with $C^2 = 4K_X^2 = -4$.
 
 Since $K_X^2 = -1$, $K_Y^2 = 0$.
 Let $F = \pi_E(C)$.
-Since $C$ is irreducible, so is $F$.
+Since $C$ is @{term:def:irreducible-closed-subset/irreducible}, so is $F$.
 Since $C\cdot E = -2K_X\cdot E = 2$, the curve $F$ is singular at $y_0$, and $\pi_E^*(F) = C + 2E$.
 From $K_X = \pi_E^*K_Y + E$ and $C\sim-2K_X$,
 $$
 \pi_E^*(F) = C + 2E \sim -2\pi_E^*K_Y
 ,
 $$
-so $F$ is an irreducible curve in $\abs{-2K_Y}$.
-In particular $F^2 = 4K_Y^2 = 0$, and $-K_Y$ is nef.
+so $F$ is an @{term:def:irreducible-closed-subset/irreducible} curve in $\abs{-2K_Y}$.
+In particular $F^2 = 4K_Y^2 = 0$, and $-K_Y$ is @{term:def:nef-cone/nef}.
 The @{term:def:cells/morphism} $\pi_E$ is an @{term:def:isomorphism-of-objects/isomorphism} away from $E$, and $C$ is smooth, so $y_0$ is the unique singular point of $F$.
 
 By Riemann--Roch, $h^0(-K_Y) > 0$.
@@ -227,13 +227,13 @@ Then $\pi_E^*(G) - E$ is effective and lies in $\abs{-K_X}$, which contradicts $
 Thus $h^0(-K_Y) = 1$, and the unique effective divisor $F_0\in\abs{-K_Y}$ does not pass through $y_0$.
 So $\abs{-2K_Y}$ contains the two linearly independent divisors $2F_0$ and $F$, and $h^0(-2K_Y)\geq2$.
 Since $K_Y^2 = 0$, the divisors $2F_0$ and $F$ are disjoint, and $\abs{-2K_Y}$ has no fixed components.
-It contains the reduced irreducible curve $F$, so it is an irreducible pencil.
+It contains the reduced @{term:def:irreducible-closed-subset/irreducible} curve $F$, so it is an @{term:def:irreducible-closed-subset/irreducible} pencil.
 Thus $Y$ is a Halphen surface of @{term:def:halphen-surface-index/index} $2$, $F$ is a @{term:def:base-scheme/fibre} of its Halphen fibration through $y_0$, and $C$ is the proper transform of $F$.
 
-Conversely, let $Y$ be a Halphen surface of @{term:def:halphen-surface-index/index} $2$, let $F$ be an irreducible non-multiple @{term:def:base-scheme/fibre}, let $y_0$ be a singular point of $F$, and let $\pi_E\colon X\to Y$ be the blowup of $y_0$.
+Conversely, let $Y$ be a Halphen surface of @{term:def:halphen-surface-index/index} $2$, let $F$ be an @{term:def:irreducible-closed-subset/irreducible} non-multiple @{term:def:base-scheme/fibre}, let $y_0$ be a singular point of $F$, and let $\pi_E\colon X\to Y$ be the blowup of $y_0$.
 Then $K_X^2 = K_Y^2 - 1 = -1$.
 Since $F\in\abs{-2K_Y}$ and its singular point is blown up, $\abs{-2K_X}$ is not empty and contains the proper transform $C$ of $F$, which is a smooth rational curve.
-Since $C$ is irreducible and $C^2 = 4K_X^2 = -4 < 0$, every $D\in\abs{-2K_X}$ satisfies $D\cdot C = C^2 < 0$, so $C$ is a component of $D$ and $D - C\sim 0$ is effective; thus $\abs{-2K_X} = \theset{C}$.
+Since $C$ is @{term:def:irreducible-closed-subset/irreducible} and $C^2 = 4K_X^2 = -4 < 0$, every $D\in\abs{-2K_X}$ satisfies $D\cdot C = C^2 < 0$, so $C$ is a component of $D$ and $D - C\sim 0$ is effective; thus $\abs{-2K_X} = \theset{C}$.
 The linear system $\abs{-K_X}$ is empty, because $\abs{-K_Y}$ consists of the unique @{term:def:multiple-fibre} $F_0$ of $Y$, and $F_0$ does not pass through $y_0$.
 :::
 

@@ -62,7 +62,7 @@ g(X(\Gamma))=1+\frac{\mu}{12}-\frac{e_2}{4}
 -\frac{e_3}{3}-\frac{c}{2}.
 $$
 
-Here the @{term:def:index} is in the effective projective @{term:def:group/group}; the @{term:def:index} in
+Here the @{term:def:index} is in the effective @{term:def:projective-action/projective} @{term:def:group/group}; the @{term:def:index} in
 $\operatorname{SL}_2(\mathbb Z)$ can differ when $-I\notin\Gamma$.
 The formula is Riemann–Hurwitz for $X(\Gamma)\to X(1)$
 [@DS05, Theorem 3.1.1].
@@ -160,7 +160,7 @@ Z(X/\mathbb F_q,t)=
 \exp\qty{\sum_{r\geq1}\#X(\mathbb F_{q^r})\frac{t^r}{r}}.
 $$
 
-Thus point counts for a scheme over $\mathbb Z$ lead to local zeta functions;
+Thus point counts for a @{term:def:scheme-as-lrs/scheme} over $\mathbb Z$ lead to local zeta functions;
 they are not, without a specified cohomological factor, coefficients of one
 modular form [@Sil09, Thm. V.2.2; @DS05, §§8.1 and 8.8].
 
@@ -177,7 +177,7 @@ in its isogeny class [@DS05, §§6.6 and 8.8].
 An *isogeny* of elliptic curves is a surjective @{term:def:group/group} @{term:def:cells/morphism} with finite
 @{term:def:kernel-cokernel}. A finite subgroup determines a quotient $E\to E/K$; for a separable
 @{term:def:kernel-cokernel}, Vélu's formulas give explicit equations for this quotient. An isogeny
-$\phi:E\to E'$ of degree $d$ has a dual $\widehat\phi:E'\to E$ with
+$\phi:E\to E'$ of @{term:def:degree-of-finite-morphism/degree} $d$ has a dual $\widehat\phi:E'\to E$ with
 $\widehat\phi\phi=[d]$ and $\phi\widehat\phi=[d]$. Curves isogenous over
 $\mathbb Q$ have equal $a_p$ at their good primes [@Sil09, Prop. III.4.12, Thm. III.6.1 and Ex. V.5.4].
 
@@ -202,7 +202,7 @@ Let $\mathbb A_{\mathbb Q}$ be the adele ring of $\mathbb Q$. A weight-$k$
 modular form $f$ of level $\Gamma_0(N)$ and character $\chi$ adelizes to an
 automorphic form on $\operatorname{GL}_2(\mathbb A_{\mathbb Q})$. If $f$ is
 nonzero, cuspidal, and a Hecke eigenform, its adelization generates an
-irreducible cuspidal automorphic representation $\pi_f$
+@{term:def:irreducible-closed-subset/irreducible} cuspidal automorphic representation $\pi_f$
 [@Bum97, §3.6, Eq. (6.3) and Theorem 3.6.1]. At a prime $p\nmid N$, the spherical Hecke
 character of $\pi_f$ is determined by the classical Hecke eigenvalues and
 $\chi(p)$ [@Bum97, proof of Theorem 3.6.1]. In the unitary normalization,

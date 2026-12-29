@@ -40,7 +40,7 @@ These definitions specialize in pointed spaces to the usual homotopy @{term:def:
 
 ::: {.definition #def:loops-suspension title="Loops and suspension" defines="loop object; suspension object; omega-x|$\Omega X$; sigma-x|$\Sigma X$"}
 
-For an object $X$ of $\mcc$, the @{term:def:loops-suspension} @{term:def:loops-suspension/omega-x} is defined by the pullback (@def:pullback-square) square
+For an object $X$ of $\mcc$, the @{term:def:loops-suspension} @{term:def:loops-suspension/omega-x} is defined by the @{term:def:pullback-square} square
 
 \begin{tikzcd}
 \Omega X
@@ -73,24 +73,24 @@ In pointed spaces these are the usual loop-space and reduced-suspension construc
 
 ## Evaluation with a variable point {#sec-evaluation-variable-point}
 
-Let $\mathcal C$ be a cartesian closed category with pullbacks and @{term:def:initial-terminal} $1$. The identity of $B^A$ corresponds under the exponential adjunction (@def:closed-monoidal) to $\mathrm{ev}\colon B^A\times A\to B$. Equivalently, internal composition gives $B^A\times A^1\to B^1$ under the canonical @{term:def:isomorphism-of-objects/isomorphisms} $A^1\cong A$ and $B^1\cong B$. For any test object $U$, evaluation sends a pair $f\colon U\times A\to B$, $a\colon U\to A$ to $f\circ(\mathrm{id}_U,a)\colon U\to B$. This formula commutes with precomposition in $U$.
+Let $\mathcal C$ be a cartesian @{term:def:closed-monoidal/closed} category with @{term:def:pullback-square/pullbacks} and @{term:def:initial-terminal} $1$. The identity of $B^A$ corresponds under the exponential adjunction (@def:closed-monoidal) to $\mathrm{ev}\colon B^A\times A\to B$. Equivalently, internal composition gives $B^A\times A^1\to B^1$ under the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphisms} $A^1\cong A$ and $B^1\cong B$. For any test object $U$, evaluation sends a pair $f\colon U\times A\to B$, $a\colon U\to A$ to $f\circ(\mathrm{id}_U,a)\colon U\to B$. This formula commutes with precomposition in $U$.
 
-A point $a\colon1\to A$ alone gives $\mathrm{ev}_a\colon B^A\to B$ by restriction along $(\mathrm{id},a\circ !)$. A point $b\colon1\to B$ alone gives a pullback with two projections:
+A point $a\colon1\to A$ alone gives $\mathrm{ev}_a\colon B^A\to B$ by restriction along $(\mathrm{id},a\circ !)$. A point $b\colon1\to B$ alone gives a @{term:def:pullback-square} with two projections:
 $$
 B^A\xleftarrow{\ \mathrm{pr}_1\ } E_b=(B^A\times A)\times_B1
 \xrightarrow{\ \mathrm{pr}_2\ } A.
 $$
 Over a point $f\colon1\to B^A$ corresponding to $\bar f\colon A\to B$, the @{term:def:fiber-over-point/fibre} of $E_b\to B^A$ is $A\times_{B}1$ along $\bar f$ and $b$. Over $a\colon1\to A$, the @{term:def:fiber-over-point/fibre} of $E_b\to A$ is $B^A\times_{B}1$ along $\mathrm{ev}_a$ and $b$. These identifications follow by pasting @{term:def:pullback-square/pullbacks}. In sets, the first projection sends $(f,a)$ with $f(a)=b$ to $f$. Its @{term:def:codomain-of-a-map/image} consists of the maps that hit $b$, whereas its @{term:def:fiber-over-point/fibre} over $f$ retains every choice of preimage. The second projection has as its @{term:def:fiber-over-point/fibre} over $a$ the maps $(A,a)\to(B,b)$.
 
-External global points $\Gamma=\operatorname{Hom}_{\mathcal C}(1,-)$ preserve pullbacks. Applied to the defining square of $E_b$, this gives
+External global points $\Gamma=\operatorname{Hom}_{\mathcal C}(1,-)$ preserve @{term:def:pullback-square/pullbacks}. Applied to the defining square of $E_b$, this gives
 $$
 \Gamma(E_b)\cong
 \qty{\operatorname{Hom}_{\mathcal C}(A,B)\times\Gamma(A)}
 \times_{\Gamma(B)}\Gamma(1).
 $$
-Here $\Gamma(B^A)\cong\operatorname{Hom}_{\mathcal C}(A,B)$ by adjunction. The two maps to $\Gamma(B)$ send $(f,a)$ to $f\circ a$ and the unique element of $\Gamma(1)$ to $b$, respectively. In a cartesian closed $\infty$-category with pullbacks, external points form mapping spaces and the displayed pullback is a homotopy pullback. A point of this @{term:def:fiber-over-point/fibre} includes a path from $f\circ a$ to $b$.
+Here $\Gamma(B^A)\cong\operatorname{Hom}_{\mathcal C}(A,B)$ by adjunction. The two maps to $\Gamma(B)$ send $(f,a)$ to $f\circ a$ and the unique element of $\Gamma(1)$ to $b$, respectively. In a cartesian @{term:def:closed-monoidal/closed} $\infty$-category with @{term:def:pullback-square/pullbacks}, external points form mapping spaces and the displayed @{term:def:pullback-square} is a homotopy @{term:def:pullback-square}. A point of this @{term:def:fiber-over-point/fibre} includes a path from $f\circ a$ to $b$.
 
-For an interval presented by a factorization $1\amalg1\xrightarrow{j}I\to1$, its endpoints are $a_i=j\circ\iota_i$ for the coprojections $\iota_i\colon1\to1\amalg1$. Hence a path starting at $b$ is represented by the pullback of $\mathrm{ev}_{a_0}\colon B^I\to B$ along $b$. Letting the point of $I$ vary instead gives paths equipped with a point at which they take the value $b$.
+For an interval presented by a factorization $1\amalg1\xrightarrow{j}I\to1$, its endpoints are $a_i=j\circ\iota_i$ for the coprojections $\iota_i\colon1\to1\amalg1$. Hence a path starting at $b$ is represented by the @{term:def:pullback-square} of $\mathrm{ev}_{a_0}\colon B^I\to B$ along $b$. Letting the point of $I$ vary instead gives paths equipped with a point at which they take the value $b$.
 
 ## Arrow categories and path spaces {#sec-interval-presentations}
 
@@ -123,16 +123,16 @@ $$
 
 ::: {.question #qst:loops-derived-endomorphisms title="Which object is being looped when endomorphisms appear?"}
 
-In a stable $\infty$-category $\mathcal C$, the loop object $\Omega B=0\times_B0$ belongs to $\mathcal C$. The mapping spectrum $\operatorname{map}_{\mathcal C}(A,-)$ @{term:def:preserve-reflect-create/preserves} this pullback. Hence
+In a @{term:def:stable-infinity-category/stable} $\infty$-category $\mathcal C$, the loop object $\Omega B=0\times_B0$ belongs to $\mathcal C$. The mapping spectrum $\operatorname{map}_{\mathcal C}(A,-)$ @{term:def:preserve-reflect-create/preserves} this @{term:def:pullback-square}. Hence
 $$
 \operatorname{map}_{\mathcal C}(A,\Omega B)\simeq\Omega\operatorname{map}_{\mathcal C}(A,B).
 $$
-For the derived $\infty$-category of an [ordinary]{.other-sense} ring $R$, put a module $A$ in degree zero. With cohomological shift $[n]$, its derived endomorphisms give
+For the derived $\infty$-category of an [ordinary]{.other-sense} ring $R$, put a module $A$ in @{term:def:graded-object/degree} zero. With cohomological shift $[n]$, its derived endomorphisms give
 $$
 \pi_{-n}\operatorname{map}(A,A)=\Hom_{D(R)}(A,A[n])=\operatorname{Ext}^n_R(A,A),\qquad n\ge0 .
 $$
 
-What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components invertible under composition.
+What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components @{term:def:equivalence-of-categories/invertible} under composition.
 :::
 
 ::: {.definition #def:fiber-sequence title="Fiber sequences" defines="fiber sequence"}
@@ -164,14 +164,14 @@ Research question: [research#879](https://github.com/dzackgarza/research/issues/
 :::
 
 ::: {.example #ex:qs-zero-first-stem title="The first stable stem from permutations"}
-Under disjoint union, the groupoid of finite sets and bijections has classifying space $\coprod_{m\geq0}B\mathfrak S_m$. The Barratt–Priddy–Quillen theorem identifies its @{term:def:group/group} completion with $QS^0$ [@Seg74, Prop. 3.5 and §4]. On components, @{term:def:group/group} completion sends cardinality in $\mathbb N$ to degree in $\ZZ$. In degree zero it gives a homology @{term:def:isomorphism-of-objects/isomorphism} $B\mathfrak S_\infty\to Q_0S^0$, where $\mathfrak S_\infty=\bigcup_m\mathfrak S_m$ under the inclusions fixing the new letter.
+Under disjoint union, the groupoid of finite sets and bijections has classifying space $\coprod_{m\geq0}B\mathfrak S_m$. The Barratt–Priddy–Quillen theorem identifies its @{term:def:group/group} completion with $QS^0$ [@Seg74, Prop. 3.5 and §4]. On components, @{term:def:group/group} completion sends cardinality in $\mathbb N$ to @{term:def:degree-of-polynomial/degree} in $\ZZ$. In @{term:def:degree-of-polynomial/degree} zero it gives a homology @{term:def:isomorphism-of-objects/isomorphism} $B\mathfrak S_\infty\to Q_0S^0$, where $\mathfrak S_\infty=\bigcup_m\mathfrak S_m$ under the inclusions fixing the new letter.
 
 The transpositions generate $\mathfrak S_\infty$, are conjugate, and have order two. The sign map detects their common class in the abelianization. Hence $H_1(B\mathfrak S_\infty;\ZZ)=\ZZ/2$. The fundamental @{term:def:group/group} of the infinite loop space $Q_0S^0$ is abelian, so its degree-one Hurewicz map is an @{term:def:isomorphism-of-objects/isomorphism}. This computes $\pi_1(Q_0S^0)=\ZZ/2$ from permutations and gives $\pi_1^{\mathrm s}(S^0)=\ZZ/2$ by @qst:stable-stem-from-qs.
 :::
 
 ## Extending the sequences {#sec-extended-sequences}
 
-For $f\colon X\to Y$ the @{term:def:fiber-cofiber} square of @def:fiber-cofiber may be extended to the left, since the @{term:def:fiber-cofiber} of $\operatorname{Fib}(f)\to X$ is computed by a pasted pullback square and is $\Omega Y$:
+For $f\colon X\to Y$ the @{term:def:fiber-cofiber} square of @def:fiber-cofiber may be extended to the left, since the @{term:def:fiber-cofiber} of $\operatorname{Fib}(f)\to X$ is computed by a pasted @{term:def:pullback-square} square and is $\Omega Y$:
 $$
 \cdots\too
 \Omega X\too

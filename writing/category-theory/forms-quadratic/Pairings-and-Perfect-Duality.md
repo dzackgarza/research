@@ -21,7 +21,7 @@ The fixed-value @{term:def:module-pairing/category-of-pairings} $\mathbf{Pair}_{
 $$
 (f,g)\colon(A,B,b)\too(A',B',b')
 $$
-satisfying $b=b'\circ(f\tensor_Rg)$. Pullback along the diagonal (@def:diagonal-morphism) $M\mapsto(M,M)$ gives the bilinear-form presheaf $\Bil_{R,W}$ of @def:form-presheaves. A pairing of two possibly different modules does not require symmetry or a choice of identification between them.
+satisfying $b=b'\circ(f\tensor_Rg)$. @{term:def:pullback-square/initial-pullback} along the diagonal (@def:diagonal-morphism) $M\mapsto(M,M)$ gives the bilinear-form presheaf $\Bil_{R,W}$ of @def:form-presheaves. A pairing of two possibly different modules does not require symmetry or a choice of identification between them.
 :::
 
 ::: {.definition #def:pairing-adjoints title="The adjoints and their exact sequences" defines="left adjoint; right adjoint; b-ell|$b^\ell$; b-r|$b^r$; left radical; right radical; radic-ell-b|$\radic_\ell(b)$; radic-r-b|$\radic_r(b)$; left coradical; right coradical; corad-ell-b|$\operatorname{corad}_\ell(b)$; corad-r-b|$\operatorname{corad}_r(b)$; left nondegenerate pairing; right nondegenerate pairing; nondegenerate pairing; perfect pairing; radicals; coradical; nondegenerate; perfect; radical"}
@@ -63,7 +63,7 @@ $$
 B\xrightarrow{\sim}B^{\vee\vee}
 \xrightarrow{(b^\ell)^\vee}A^\vee.
 $$
-Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$, the left adjoint is $\id_{A^\vee}$ and the right adjoint (@def:pairing-adjoints) is the biduality @{term:def:isomorphism-of-objects/isomorphism} $A\xrightarrow{\sim}A^{\vee\vee}$.
+Thus $b^\ell$ is @{term:def:equivalence-of-categories/invertible} precisely when $b^r$ is. For $b=\operatorname{ev}_A$, the left adjoint is $\id_{A^\vee}$ and the right adjoint (@def:pairing-adjoints) is the biduality @{term:def:isomorphism-of-objects/isomorphism} $A\xrightarrow{\sim}A^{\vee\vee}$.
 :::
 
 ## Orthogonality for pairings {#sec-pairing-orthogonality}
@@ -94,7 +94,7 @@ $$
 b_S\colon(S\tensor_RA)\tensor_S(S\tensor_RB)
 \longrightarrow S\tensor_RW
 $$
-has adjoints (@def:pairing-adjoints) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the two exact sequences of @def:pairing-adjoints remain exact after @{term:def:module-base-change/base-change}, so their @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} commute with scalar extension. If $S$ is faithfully flat, $b$ is a @{term:def:pairing-adjoints/nondegenerate-pairing}, respectively a perfect pairing (@def:pairing-adjoints), if and only if $b_S$ is.
+has adjoints (@def:pairing-adjoints) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is [flat]{.other-sense} over $R$, the two exact sequences of @def:pairing-adjoints remain exact after @{term:def:module-base-change/base-change}, so their @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} commute with scalar extension. If $S$ is faithfully [flat]{.other-sense}, $b$ is a @{term:def:pairing-adjoints/nondegenerate-pairing}, respectively a perfect pairing (@def:pairing-adjoints), if and only if $b_S$ is.
 :::
 
 ::: {.proof}
@@ -104,7 +104,7 @@ S\tensor_R\Hom_R(A,W)
 \xrightarrow{\sim}
 \Hom_S(S\tensor_RA,S\tensor_RW)
 $$
-and the corresponding @{term:def:isomorphism-of-objects/isomorphisms} with $B$. They identify the adjoints after @{term:def:extension-of-scalars} with the stated tensor products. Flatness @{term:def:preserve-reflect-create/preserves} @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} of the two complete exact sequences. Faithfully flat scalar extension also [reflects]{.other-sense} zero modules, yielding the last equivalences.
+and the corresponding @{term:def:isomorphism-of-objects/isomorphisms} with $B$. They identify the adjoints after @{term:def:extension-of-scalars} with the stated tensor products. Flatness @{term:def:preserve-reflect-create/preserves} @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} of the two complete exact sequences. Faithfully [flat]{.other-sense} scalar extension also [reflects]{.other-sense} zero modules, yielding the last equivalences.
 :::
 
 ## Distributional kernels and pairings {#sec-distributional-kernel-pairings}

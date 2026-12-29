@@ -20,17 +20,17 @@ Let $\Lambda$ be the $(-1)$-eigenlattice of the covering @{term:def:endomorphism
 1. Let $X\to\Delta$ be a @{term:def:flower-pot-degeneration/flower-pot-degeneration}, with @{term:def:period-map/period-map} $\Phi\colon\Delta^*\to\Gamma\backslash D$.
    If $\Phi$ extends to $\Phi\colon\Delta\to\Gamma\backslash D$, then $\Phi(0)\in H_\lambda$ for some $\lambda$ [@Mor81, Lemma 7.1].
 
-2. Let $X\to\Delta$ be a weakly projective @{term:def:flower-pot-degeneration/flower-pot-degeneration}.
+2. Let $X\to\Delta$ be a weakly @{term:def:projective-variety/projective} @{term:def:flower-pot-degeneration/flower-pot-degeneration}.
    Then $2K_{\tilde X}\not\equiv 0$ for every @{term:def:kulikov-model/semistable} birational model $\tilde X$ of $X$ [@Mor81, Cor. 7.2].
 :::
 
 ::: {.proof}
-In the normalized double cover after the possible quadratic base change, Morrison constructs a limiting root for each flower [@Mor81, Lemma 7.1].
+In the normalized double cover after the possible quadratic @{term:def:base-scheme/base-change}, Morrison constructs a limiting root for each flower [@Mor81, Lemma 7.1].
 The two rulings of the lifted flower are exchanged, so their difference gives the anti-invariant sign.
 The limiting class has square $-2$ and is algebraic on the limiting K3 surface.
 Consequently the extended @{term:def:period-map/period} lies on the corresponding hyperplane.
 
-In the weakly projective case a semistable model with numerically trivial twice-canonical divisor would have smooth Enriques central @{term:def:base-scheme/fibre}, by the zero-monodromy argument of [@Mor81, Corollary 7.2].
+In the weakly @{term:def:projective-variety/projective} case a semistable model with numerically trivial twice-canonical divisor would have smooth Enriques central @{term:def:base-scheme/fibre}, by the zero-monodromy argument of [@Mor81, Corollary 7.2].
 Its @{term:def:period-map/period} would extend with value in the smooth Enriques locus.
 This contradicts the first assertion, since that locus omits the root @{term:not:hyperbolic-polytope-setting/mirrors} by @prop:enriques-period-domain.
 :::
@@ -55,6 +55,6 @@ The pots are the components of the @{term:def:dlt-model/dlt-models} along which 
 In [@AEGS25, Remark 4.12] the semistable resolution contracts the flowers and stalk assemblies to the indicated quotient singularities, leaving the pots as the attaching components.
 For a point as dual complex, the presence of the contracted flower separates the singular case (i b) from (i a).
 For an interval the two alternatives are distinguished by whether the endpoints are exchanged or fixed.
-For the sphere, @prop:enriques-quotient-dual-complex gives the projective plane for the @{term:def:free-group-action/free} antipodal action and the disc for the hemispherical action.
+For the sphere, @prop:enriques-quotient-dual-complex gives the @{term:def:projective-morphism-of-schemes/projective} plane for the @{term:def:free-group-action/free} antipodal action and the disc for the hemispherical action.
 These are respectively the first and the remaining four Type III cusps, giving the listed correspondence with [@Mor81, Corollary 6.2].
 :::

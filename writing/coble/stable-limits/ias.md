@@ -43,7 +43,7 @@ An @{term:def:integral-affine-divisor} $R_{\IA}$ consists of:
    pseudofan models the local singularity and contains all incident
    edge rays, and a line bundle $L_i\in\operatorname{Pic}(V_i)$.
    If $D_{ij}$ corresponds to the edge $v_{ij}$, then
-   $\deg(L_i|_{D_{ij}})=n_{ij}$; the degree is zero on every other
+   $\deg(L_i|_{D_{ij}})=n_{ij}$; the @{term:def:degree-line-bundle-curve/degree} is zero on every other
    component of $D_i$.
 
 This is the divisor datum of [@ABE22, Definition 5.17]. Compatibility
@@ -54,7 +54,7 @@ edges of that triangulation [@ABE22, Definition 5.21].
 ::: {.definition #def:polarizing-integral-affine-divisor title="Polarizing integral-affine divisor" defines="polarizing integral-affine divisor; polarizing"}
 
 An @term:def:integral-affine-divisor is @{term:def:polarizing-integral-affine-divisor/polarizing} if every $L_i$ is
-nef and at least one $L_i$ is big [@ABE22, Definition 5.18].
+@{term:def:nef-cone/nef} and at least one $L_i$ is big [@ABE22, Definition 5.18].
 :::
 
 The weighted graph alone describes the divisor when $B$ is generic,
@@ -71,8 +71,8 @@ at general singularities the definition retains the $L_i$
 Let $B$ be a generic @{term:def:singular-integral-affine-surface/integral-affine-sphere} triangulated into @{term:def:lattice/lattice}
 triangles of normalized volume $1$, and let
 $\mu\colon(S,\omega)\to B$ be its Lagrangian torus fibration. The
-class $f=[\mu^{-1}(p)]$ for a regular point $p\in B$ is the @{term:def:base-scheme/fiber} class.
-It is also represented by a nodal $I_1$ @{term:def:base-scheme/fiber}, whose class is the
+class $f=[\mu^{-1}(p)]$ for a [regular]{.other-sense} point $p\in B$ is the @{term:def:base-scheme/fiber} class.
+It is also represented by a @{term:def:nodal-curve/nodal} $I_1$ @{term:def:base-scheme/fiber}, whose class is the
 specialization of the nearby smooth @{term:def:base-scheme/fibers}. For a Type III Kulikov
 degeneration with dual complex $B$, the diffeomorphism of
 [@AET23, Theorem 2.43] carries $f$ to the @{term:cons:lefschetz-periods} $\delta$
@@ -89,7 +89,7 @@ $$
 $$
 [@AET23, proof of Theorem 2.43]. The volume is the sum of the
 normalized volumes of the triangles in the chosen integral affine
-triangulation. It varies with the degeneration and polarization; the
+triangulation. It varies with the degeneration and @{term:def:numerical-polarization/polarization}; the
 fixed total singularity charge $24$ is a different quantity.
 
 For an @term:def:integral-affine-divisor on this generic $B$, the
@@ -110,7 +110,7 @@ the identity as $t\to0$. This is the nilpotent @{term:def:group-orbit/orbit} app
 the translate $c$ records limiting @{term:def:period-map/period} data, and the cocharacter
 $\lambda$ records the monodromy direction.
 
-At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts freely on the Type III @{term:def:singular-integral-affine-surface/integral-affine-sphere} by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its @{term:def:period-map/period} condition, are given in [@AEGS25, Thm. 4.6]; the stable pair follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
+At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts freely on the Type III @{term:def:singular-integral-affine-surface/integral-affine-sphere} by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its @{term:def:period-map/period} condition, are given in [@AEGS25, Thm. 4.6]; the @{term:def:ksba-compactification/stable-pair} follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
 
 ## Symington polytopes and the mirror construction {#sec-symington-polytopes}
 
@@ -119,7 +119,7 @@ At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts fre
 Fix an anticanonical pair $(\widehat V,\widehat D)$, a
 @term:def:toric-model-anticanonical
 $\widehat V\xleftarrow{f}\widehat V'\xrightarrow{g}\overline V$,
-and a big and nef line bundle $L$ on $\widehat V$. Here $f$ is a
+and a big and @{term:def:nef-cone/nef} line bundle $L$ on $\widehat V$. Here $f$ is a
 sequence of corner blow-ups and $g$ contracts an exceptional collection
 outside the boundary to the toric pair $(\overline V,\overline D)$.
 Put $L'=f^*L$. In additive Picard-group notation write
@@ -141,7 +141,7 @@ singularities, is a @{term:def:symington_polytope} for these choices
 
 The existence of suitable toric models and surgeries is addressed in
 [@EF21, Theorem 5.4]. When the anticanonical boundary is smooth, the extension
-of the construction uses a degeneration to a nodal boundary followed
+of the construction uses a degeneration to a @{term:def:nodal-curve/nodal} boundary followed
 by node-smoothing surgery [@AE22, Construction 6.16].
 
 For the degree-two and @{term:def:endomorphism-monoid/involution} constructions, zero-length boundary
@@ -162,7 +162,7 @@ $$
 Here $\varphi$ is the boundary identification in the construction;
 both it and the divisor data $R_{\IA}$ must be specified. In the
 ramification construction the equator supports the divisor, with
-weights supplied by the polarization [@AE22, §7; @AEGS25, §4.2].
+weights supplied by the @{term:def:numerical-polarization/polarization} (see [@AE22, §7; @AEGS25, §4.2]).
 The equivariant Kulikov and divisor models realizing these spheres
 use the realization and @{term:def:period-map/period} arguments of [@AE22, Theorem 8.3] and
 [@AEGS25, Theorems 4.4 and 4.6]. The
@@ -361,14 +361,14 @@ $$
 \widehat S=(r,a,\delta)
 =\qty{10+k-(g-1),\ 10-k-(g-1),\ \delta}
 $$
-and an ample rational class $L\in\widehat S_\QQ$. Their base is the
+and an @{term:def:ample-line-bundle} rational class $L\in\widehat S_\QQ$. Their [base]{.other-sense} is the
 double of a Symington polygon $P$ for an anticanonical quotient pair,
 with symplectic class $[L]$. For the Halphen and Enriques cases
 $\widehat S=(10,10,1)$ and $(10,10,0)$, respectively, the equator is a
 smooth integral affine circle and each hemisphere has twelve $I_1$
 singularities. In the Halphen case the boundary identification is the
 identity. In the Enriques case it is a half-twist; the resulting
-@{term:def:endomorphism-monoid/involution} is @{term:def:free-group-action/free} and its quotient base is $\mathbb{RP}^2$.
+@{term:def:endomorphism-monoid/involution} is @{term:def:free-group-action/free} and its quotient [base]{.other-sense} is $\mathbb{RP}^2$.
 
 The half-twist has an algebraic counterpart. Let $Y$ be an index-two
 Halphen surface with multiple @{term:def:base-scheme/fiber} $2D$, and put
@@ -389,7 +389,7 @@ $$
 $$
 The invariant Picard @{term:def:lattice/lattice} of a generic smoothing is therefore
 $E_8(2)\oplus U(2)$, and the @{term:def:free-group-action/free} @{term:def:endomorphism-monoid/involution} extends to that smoothing.
-On the integral affine base, an [even]{.other-sense} equatorial @{term:def:lattice/lattice} length permits
+On the integral affine [base]{.other-sense}, an [even]{.other-sense} equatorial @{term:def:lattice/lattice} length permits
 the half-twist to preserve the marking; replacing $L$ by $2L$ achieves
 this condition [@AE22, §8E].
 
@@ -415,7 +415,7 @@ $$
 L_e=e^\perp/\ZZ e,\qquad
 G_e=\operatorname{im}\qty{\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)}.
 $$
-The polarization and level conditions are already part of $\Gamma$. Fix the integral monodromy invariant $\lambda\in L_e$ and the additional marked root $r\in L_e$, with $\lambda\cdot r=0$, and define the full @{term:def:group-orbit/stabilizer} of these marked cusp data by
+The @{term:def:numerical-polarization/polarization} and level conditions are already part of $\Gamma$. Fix the integral monodromy invariant $\lambda\in L_e$ and the additional marked root $r\in L_e$, with $\lambda\cdot r=0$, and define the full @{term:def:group-orbit/stabilizer} of these marked cusp data by
 $$
 G_{e,\lambda,r}=\{g\in G_e:g\lambda=\lambda,\ gr=r\}.
 $$
@@ -428,7 +428,7 @@ G_{e,\lambda,r}\longrightarrow
 $$
 where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed @{term:def:lattice/lattice} action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full @{term:def:group-orbit/stabilizer} action under the [mirror]{.other-sense} and specialization comparisons. Determine its @{term:def:kernel-cokernel} and whether its @{term:def:codomain-of-a-map/image} is finite.
 
-For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite base change and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
+For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite @{term:def:base-scheme/base-change} and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
 
-An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the @{term:def:kernel-cokernel} fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite @{term:def:codomain-of-a-map/image}. If the proposed @{term:def:group-orbit/stabilizer} action has infinite @{term:def:codomain-of-a-map/image}, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question.
+An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the @{term:def:kernel-cokernel} fixes each [regular]{.other-sense} triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite @{term:def:codomain-of-a-map/image}. If the proposed @{term:def:group-orbit/stabilizer} action has infinite @{term:def:codomain-of-a-map/image}, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question.
 :::

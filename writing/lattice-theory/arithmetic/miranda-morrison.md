@@ -114,7 +114,7 @@ In particular, the final quotient here is the @{term:def:kernel-cokernel} of the
 ::: {.proof}
 The local lifting theorem and strong approximation for the spin @{term:def:group/group} give the displayed sequence by [@MM09, Ch. VIII, Thms. 2.3 and 5.1]. Two adelic lifts of $\varphi$ differ by an element of $\widetilde\Orth(\widehat L)$, whose determinant–spinor @{term:def:codomain-of-a-map/image} belongs to $\Sigma^\sharp(L)$, proving independence of the lift.
 
-For the final sequence, the @{term:def:kernel-cokernel} of the canonical epimorphism $\operatorname{MM}(L)\to g(L)$ is the @{term:def:codomain-of-a-map/image} of $\Sigma(L)$ under the @{term:def:kernel-cokernel/cokernel} projection. Its @{term:def:kernel-cokernel} on $\Sigma(L)$ is
+For the final sequence, the @{term:def:kernel-cokernel} of the [canonical]{.other-sense} epimorphism $\operatorname{MM}(L)\to g(L)$ is the @{term:def:codomain-of-a-map/image} of $\Sigma(L)$ under the @{term:def:kernel-cokernel/cokernel} projection. Its @{term:def:kernel-cokernel} on $\Sigma(L)$ is
 $$
 \Sigma(L)\cap\qty{\Gamma_\bQ\Sigma^\sharp(L)}
 =

@@ -70,7 +70,7 @@ Each standard construction is the limit or colimit of a diagram of a specific sh
 | empty | terminal object | initial object |
 | discrete on a set $I$ | product $\prod_{i\in I}D_i$ | coproduct $\coprod_{i\in I}D_i$ |
 | parallel pair $\bullet\rightrightarrows\bullet$ | equalizer | coequalizer |
-| $\bullet\to\bullet\from\bullet$ | pullback | — |
+| $\bullet\to\bullet\from\bullet$ | @{term:def:pullback-square} | — |
 | $\bullet\from\bullet\to\bullet$ | — | pushout |
 | $\omega^{\opop}$ | inverse limit of a tower | — |
 | $\omega$ | — | colimit of a sequence |
@@ -78,7 +78,7 @@ Each standard construction is the limit or colimit of a diagram of a specific sh
 A @{term:def:cone/cone} over the empty diagram is an object with no further data, so the category of such @{term:def:cone/cones} is $\mcc$ itself and the limit is a @{term:def:initial-terminal} of $\mcc$ [@Mac98, §III.4].
 A @{term:def:cone/cone} over a parallel pair $f,g\colon A\to B$ is determined by a single @{term:def:cells/morphism} $a\colon C\to A$ with $fa=ga$, its leg at $B$ being the common composite [@Rie16, Definition 3.1.13].
 
-::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; x-times-z-y|$X\times_Z Y$; pushout; x-amalg-z-y|$X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback; fibre product; fiber product"}
+::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; x-times-z-y|$X\times_Z Y$; pushout; x-amalg-z-y|$X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback; fibre product; fiber product; base change; initial-base-change|Base change; base changes"}
 
 For @{term:def:cells/morphisms} $f\colon X\to Z$ and $g\colon Y\to Z$, the limit of the diagram they form has apex written $X\times_ZY$ and @{term:def:cone/legs} $p,q$, displayed by the cartesian square
 
@@ -108,6 +108,7 @@ X \arrow[r,"i_X"']
 X\amalg_Z Y
 \end{tikzcd}
 
+Viewed over $Y$, the @{term:def:pullback-square} $X\times_ZY\to Y$ is the @{term:def:pullback-square/base-change} of $X\to Z$ along $Y\to Z$.
 :::
 
 ## Shape categories {#sec-shape-categories}
@@ -128,7 +129,7 @@ $$
 Equivalently $F\colon P\to Q^{\opop}$ is left adjoint to $G\colon Q^{\opop}\to P$ [@Mac98, §IV.5, Thm. 1].
 :::
 
-The shapes for products, pullbacks, pushouts, and towers are posets.
+The shapes for products, @{term:def:pullback-square/pullbacks}, pushouts, and towers are posets.
 The parallel pair is not a preorder, since it has two distinct @{term:def:cells/morphisms} between the same pair of objects; it is the free category on a graph with two parallel edges.
 
 ::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths"}
@@ -186,7 +187,7 @@ Consequently a category with equalizers and all small products is complete (@def
 This is [@Mac98, §V.2, Theorem 1 and Corollaries 1-2].
 :::
 
-A @{term:def:initial-terminal} and pullbacks also suffice for finite completeness: the product $X\times Y$ is the pullback of $X\to *\from Y$, and the equalizer of $f,g\colon X\to Y$ is the pullback of $(\id,f)$ and $(\id,g)\colon X\to X\times Y$.
+A @{term:def:initial-terminal} and @{term:def:pullback-square/pullbacks} also suffice for finite completeness: the product $X\times Y$ is the @{term:def:pullback-square} of $X\to *\from Y$, and the equalizer of $f,g\colon X\to Y$ is the @{term:def:pullback-square} of $(\id,f)$ and $(\id,g)\colon X\to X\times Y$.
 Completeness is a stronger hypothesis than finite completeness, and a small category that is complete is a preorder with all small meets [@Mac98, §V.2, Proposition 3].
 
 ## Preservation, reflection, and creation {#sec-preservation}

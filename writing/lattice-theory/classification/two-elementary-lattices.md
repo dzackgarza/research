@@ -3,9 +3,9 @@
 ::: {.definition #def:two-elementary-isotropic-types title="Primitive isotropic-vector types" defines="$j_L$; r-l|$r_L$; characteristic isotropic vector; ordinary isotropic vector; odd isotropic vector; even ordinary; even characteristic; characteristic-isotropic-vectors|characteristic isotropic vectors; characteristic; ordinary; odd; even; initial-odd|Odd"}
 
 Let $L$ be an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice}.
-For a @{term:def:saturation/primitive-vector} $v$, set $d=\divisibility_L(v)$. The class of $v/d$ in the @{term:def:metric-dual/discriminant-group} has order $d$ by primitivity. Thus $d\mid 2$. We call $v$ @{term:def:two-elementary-isotropic-types/odd} if $d=1$ and @{term:def:two-elementary-isotropic-types/even} if $d=2$. This terminology also applies to the orbits of such vectors.
+For a @{term:def:saturation/primitive-vector} $v$, set $d=\divisibility_L(v)$. The class of $v/d$ in the @{term:def:metric-dual/discriminant-group} has order $d$ by primitivity. Thus $d\mid 2$. We call $v$ @{term:def:two-elementary-isotropic-types/odd} if $d=1$ and @{term:def:two-elementary-isotropic-types/even} if $d=2$. This terminology also applies to the @{term:def:group-orbit/orbits} of such vectors.
 Since multiplication by $2$ annihilates $A_L^\sharp$, one has $N_b(L)\mid2$.
-Hence the bilinear value module admits the canonical monomorphism
+Hence the bilinear value module admits the [canonical]{.other-sense} monomorphism
 $$
 j_L\colon
 \tfrac1{N_b(L)}\bZ/\bZ
@@ -19,7 +19,7 @@ r_L\colon
 \too
 \tfrac12\bZ/\bZ
 $$
-be the restriction of the canonical quotient $\bQ/2\bZ\to\bQ/\bZ$.
+be the restriction of the [canonical]{.other-sense} quotient $\bQ/2\bZ\to\bQ/\bZ$.
 
 For $v$ with $\divisibility_L(v)=2$, its @{term:def:lattice-discriminant-class/discriminant-class} $[v^*]\in A_L^\sharp$ from @def:lattice-discriminant-class is @{term:def:two-elementary-isotropic-types/characteristic} when
 $$

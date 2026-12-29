@@ -48,9 +48,10 @@ It is $0$ or a prime number $p$ [@Lan05, Ch. II, §1].
 A field $k$ is @{term:def:algebraically-closed-field/algebraically-closed} if every polynomial in $k[X]$ of @{term:def:degree-of-polynomial/degree} $\ge1$ has a root in $k$ [@Lan05, Ch. IV, §1].
 :::
 
-::: {.definition #def:degree-of-polynomial title="Degree of a polynomial" defines="degree of a polynomial; degree|degree"}
+::: {.definition #def:degree-of-polynomial title="Degree of a polynomial" defines="degree of a polynomial; degree|degree; degrees"}
 
 For a nonzero polynomial $f=\sum_{i=0}^{n}a_iX^i$ with $a_n\ne0$, the @{term:def:degree-of-polynomial/degree} of $f$ is $n$, the largest exponent occurring in $f$ [@Lan05, Ch. II, §3].
+In several variables the total @{term:def:degree-of-polynomial/degree} is the largest sum of exponents of a monomial with nonzero coefficient. For a homogeneous polynomial each such sum gives the same @{term:def:degree-of-polynomial/degree}.
 :::
 
 ::: {.definition #def:degree-of-field-extension title="Degree of a field extension" defines="degree of a field extension; e-f|$[E:F]$; degree|degree"}

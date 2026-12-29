@@ -78,7 +78,7 @@ Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} of finite volume.
 
 ::: {.proof}
 
-Fix $v_0\in C_L^+$ and use the affine chart $A\definedas\theset{v\in L_\RR \mid \beta_L(v,v_0) = 1}\cong\RR^n$ of $\PP(L_\RR)$. It meets every line of the closed @{term:not:reflection-groups-sign-convention/positive-cone} in one point, so the projective model $\BB^n_L$ of @def:hyperbolic-model is an open ball $B\iscontainedin A$ with boundary @{term:def:spheres} $\partial B$, the @{term:def:codomain-of-a-map/image} of the @{term:def:isotropic-subspace/isotropic} @{term:def:closed-cone/cone}. Let $\alpha_1,\dots,\alpha_k$ be the roots of the @{term:not:coxeter-polytope-faces/walls} of $P$ and $\ell_i\definedas\beta_L(\cdot,\alpha_i)$, affine functions on $A$, signed so that $P = B\intersect Q$ with $Q\definedas\theset{x\in A \mid \ell_i(x)\geq0 \text{ for all } i}$.
+Fix $v_0\in C_L^+$ and use the affine chart $A\definedas\theset{v\in L_\RR \mid \beta_L(v,v_0) = 1}\cong\RR^n$ of $\PP(L_\RR)$. It meets every line of the @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} in one point, so the @{term:def:projective-variety/projective} model $\BB^n_L$ of @def:hyperbolic-model is an open ball $B\iscontainedin A$ with boundary @{term:def:spheres} $\partial B$, the @{term:def:codomain-of-a-map/image} of the @{term:def:isotropic-subspace/isotropic} @{term:def:closed-cone/cone}. Let $\alpha_1,\dots,\alpha_k$ be the roots of the @{term:not:coxeter-polytope-faces/walls} of $P$ and $\ell_i\definedas\beta_L(\cdot,\alpha_i)$, affine functions on $A$, signed so that $P = B\intersect Q$ with $Q\definedas\theset{x\in A \mid \ell_i(x)\geq0 \text{ for all } i}$.
 
 *The closure is a polytope.* By @thm:coxeter-polytope-volume(1) the closure $\overline P$ of $P$ in $A$ is the convex hull of finitely many points, so it is a polytope [@Zie95, Thm. 2.15]. It is $n$-dimensional, because $P$ is a @{term:def:fundamental-domain} of a properly discontinuous action and so has nonempty interior.
 
@@ -100,7 +100,7 @@ $$
 
 ::: {.proof}
 
-By @thm:coxeter-polytope-volume(1) the closure $\overline P$ of the polytope in the projective model is a compact convex $9$-dimensional polytope with $10$ @{term:def:facet-maximal-face/facets}.
+By @thm:coxeter-polytope-volume(1) the closure $\overline P$ of the polytope in the @{term:def:projective-variety/projective} model is a compact convex $9$-dimensional polytope with $10$ @{term:def:facet-maximal-face/facets}.
 In an affine chart with an interior point of $\overline P$ as origin, the polar polytope of $\overline P$ is a $9$-dimensional polytope with one vertex for each facet of $\overline P$, so it has $10$ vertices.
 Ten points that span an affine space of dimension $9$ are affinely independent, so the polar polytope is a $9$-simplex, and $\overline P$, the polar of a simplex, is a $9$-simplex.
 The $k$-faces of a $9$-simplex correspond to the $(k+1)$-element subsets of its $10$ vertices, which gives $f_k = \binom{10}{k+1}$.

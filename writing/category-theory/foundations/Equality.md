@@ -24,7 +24,7 @@ Suppose $\operatorname{Way}(C,D)$ is a replete subspace of $E(C,D)$, meaning a u
 Choose $e\in\operatorname{Way}(C,D)$ and an inverse. For any $f\in E(C,D)$, the composite $f e^{-1}$ is an automorphism of $D$ and $(f e^{-1})e\simeq f$. Invariance and repleteness therefore put $f$ in $\operatorname{Way}(C,D)$. Thus the subspace is full on every component and equals $E(C,D)$.
 :::
 
-For identifications preserving maps to a base $W$, the endpoint automorphism spaces are taken over $W$.
+For identifications preserving maps to a [base]{.other-sense} $W$, the endpoint automorphism spaces are taken over $W$.
 
 ## The equality predicate {#sec-equality-predicate}
 
@@ -41,7 +41,7 @@ A proposed further construction would require specified equivariant endpoint map
 $$
 (\bar s,\bar t):Q(C,D)\longrightarrow Q(C,C)\times Q(D,D)
 $$
-and specified base points before the homotopy @{term:def:fiber-over-point/fibre}
+and specified @{term:def:base-point-linear-system/base-points} before the homotopy @{term:def:fiber-over-point/fibre}
 $$
 Q^0(C,D)=*\times_{Q(C,C)\times Q(D,D)}Q(C,D)
 $$
@@ -92,10 +92,10 @@ Requiring $E_W(C,D)$ itself to be contractible expresses uniqueness with all coh
 
 ## Objects over a fixed base {#sec-equality-universe}
 
-A map to $W$ is retained structure. The allowed equivalences and automorphisms must preserve it, including the specified homotopy to the base. Forgetting $W$ can enlarge both the equivalence space and its automorphisms.
+A map to $W$ is retained structure. The allowed equivalences and automorphisms must preserve it, including the specified homotopy to the [base]{.other-sense}. Forgetting $W$ can enlarge both the equivalence space and its automorphisms.
 
 ::: {.question #qst:canonical-equality-universe title="What determines the universe and the allowed identifications?"}
-Which base $W$ and functor $C\mapsto(p_C:C\to W)$ classify the retained structure of the intended mathematical objects? Is this assignment canonical, and under which changes of presentation is it invariant? How are its equivalence predicate $P_W$ and full identification spaces $E_W$ related to the predicate sought in @qst:equality-construction?
+Which [base]{.other-sense} $W$ and functor $C\mapsto(p_C:C\to W)$ classify the retained structure of the intended mathematical objects? Is this assignment [canonical]{.other-sense}, and under which changes of presentation is it invariant? How are its equivalence predicate $P_W$ and full identification spaces $E_W$ related to the predicate sought in @qst:equality-construction?
 
 Research question: [research#878](https://github.com/dzackgarza/research/issues/878).
 :::

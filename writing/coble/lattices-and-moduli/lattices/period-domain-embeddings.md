@@ -18,7 +18,7 @@ $$
 
 :::
 
-The geometric @{term:def:lattice/lattice} $S_\Co$ and its complement $T_\Co$ occur on the explicit double plane of @ex:explicit-ten-nodal-sextic, with a @{term:def:based-module} of $S_\Co$ supplied by the eleven geometric pullbacks.
+The geometric @{term:def:lattice/lattice} $S_\Co$ and its complement $T_\Co$ occur on the explicit double plane of @ex:explicit-ten-nodal-sextic, with a @{term:def:based-module} of $S_\Co$ supplied by the eleven geometric @{term:def:pullback-square/pullbacks}.
 
 ::: {.lemma #lem:primitive_embedding_eta title="The primitive embedding into the Enriques period lattice"}
 
@@ -112,7 +112,7 @@ Let an isometric @{term:def:lattice/lattice} inclusion induce a holomorphic map 
 
 ::: {.proof}
 
-The map on quotients has a holomorphic lift, namely the given inclusion of [domains]{.other-sense}. Apply [@KK72, §5, Thm. 2] on the identity components of the transformation @{term:def:group/groups}. For a finite extension of the arithmetic groups preserving the chosen [domains]{.other-sense}, pass first to compatible normal subgroups in the identity components. Uniqueness on the dense interior makes the extension equivariant under the finite quotient, so it descends. The compactifications are projective, hence the holomorphic extension is algebraic.
+The map on quotients has a holomorphic lift, namely the given inclusion of [domains]{.other-sense}. Apply [@KK72, §5, Thm. 2] on the identity components of the transformation @{term:def:group/groups}. For a finite extension of the arithmetic groups preserving the chosen [domains]{.other-sense}, pass first to compatible normal subgroups in the identity components. Uniqueness on the dense interior makes the extension equivariant under the finite quotient, so it descends. The compactifications are @{term:def:projective-variety/projective}, hence the holomorphic extension is algebraic.
 :::
 
 ## The groups of the Coble lattice
@@ -137,18 +137,18 @@ where the two factors preserve the displayed discriminant summands of $T_\En$. T
    $$
    \bT=\ker\qty{\iota^*+\id:R^2p_*\underline{\ZZ}\to R^2p_*\underline{\ZZ}}.
    $$
-   Choose a base object and an isometry of its stalk with $T_\Co$ carrying its @{term:def:period-map/period} into $D_{T_\Co}^+$. The universal geometric @{term:def:group/group} is
+   Choose a [base]{.other-sense} object and an isometry of its stalk with $T_\Co$ carrying its @{term:def:period-map/period} into $D_{T_\Co}^+$. The universal geometric @{term:def:group/group} is
    $$
    \Gamma_\Co=\operatorname{im}\qty{\pi_1(\mathcal K^{\mathrm{an}})
    \longrightarrow\Orth(T_\Co)}.
    $$
-   A change of base marking conjugates this subgroup. For a specified family $B\to\mathcal K^{\mathrm{an}}$, $\Gamma_\Co(B)$ is the @{term:def:codomain-of-a-map/image} of $\pi_1(B)$ under the induced representation. The symbols $B,\bar B$ in the plane-model computations refer to the presentations of @def:coble-family-unpolarized. Put $F_\Co=\fco=D_{T_\Co}^+/\Gamma_\Co$.
+   A change of @{term:def:base-scheme/base} marking conjugates this subgroup. For a specified family $B\to\mathcal K^{\mathrm{an}}$, $\Gamma_\Co(B)$ is the @{term:def:codomain-of-a-map/image} of $\pi_1(B)$ under the induced representation. The symbols $B,\bar B$ in the plane-model computations refer to the presentations of @def:coble-family-unpolarized. Put $F_\Co=\fco=D_{T_\Co}^+/\Gamma_\Co$.
 2. Put $\Gamma_\Co^{\mathrm{un}}=\Orth(T_\Co)$ and
    $$
    F_\Co^{\mathrm{un}}=\Omega_{T_\Co}/\Orth(T_\Co).
    $$
 
-3. The stable positive Coble @{term:def:group/group} is
+3. The @{term:conv:stable-subgroup/stable} positive Coble @{term:def:group/group} is
    $$
    \widetilde\Orth^+(T_\Co)=\Orth^+(T_\Co)\cap\ker\bar\rho,
    \qquad \bar\rho:\Orth(T_\Co)\to\Orth(q_{T_\Co}).
@@ -170,7 +170,7 @@ where the two factors preserve the displayed discriminant summands of $T_\En$. T
    F_{\Co,2}=D_{T_\Co}^+/\Gamma_{\Co,2}.
    $$
 
-For any of these @{term:def:group/groups} acting on the chosen component, its projective @{term:def:codomain-of-a-map/image} is
+For any of these @{term:def:group/groups} acting on the chosen component, its @{term:def:projective-action/projective} @{term:def:codomain-of-a-map/image} is
 $\operatorname P\Gamma=\operatorname{im}(\Gamma\to\operatorname{PO}(T))$.
 The @{term:def:codomain-of-a-map/image}, rather than the integral @{term:def:group/group}, acts effectively on @{term:def:hsd-period-domain/period} lines.
 :::
@@ -189,14 +189,14 @@ Fixing an invariant marking instead means requiring $g|_M=\id_M$. These are @{te
 
 ::: {.remark #rmk:gamma-co-groups-comparisons title="Arithmetic restrictions and universal VHS groups"}
 
-The Enriques root embedding induces the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:not:hyperbolic-polytope-setting/mirror} restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The universal integral anti-invariant VHS is defined on the cover stack $\mathcal K^{\mathrm{an}}$, and its unmarked @{term:def:codomain-of-a-map/image} is $\Orth^+(T_\Co)$; the relative-Picard degree-two cover stack has @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). Only the projective @{term:def:period-map/period} data descend to the bare surface stacks, since the deck @{term:def:endomorphism-monoid/involution} acts as $-\id$ on this integral local system (@prop:coble-cover-vhs-rigidification). The stable positive @{term:def:group/group} is the @{term:def:codomain-of-a-map/image} with an invariant-lattice marking in the stated component of @cor:coble-invariant-marking-monodromy. The projective @{term:def:codomain-of-a-map/images} of the chosen plane-model families and their independent integral sign question are @thm:gamma-co-is-stable.
+The Enriques root embedding induces the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:not:hyperbolic-polytope-setting/mirror} restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The universal integral anti-invariant VHS is defined on the cover stack $\mathcal K^{\mathrm{an}}$, and its unmarked @{term:def:codomain-of-a-map/image} is $\Orth^+(T_\Co)$; the relative-Picard degree-two cover stack has @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). Only the [projective]{.other-sense} @{term:def:period-map/period} data descend to the bare surface stacks, since the deck @{term:def:endomorphism-monoid/involution} acts as $-\id$ on this integral local system (@prop:coble-cover-vhs-rigidification). The @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} is the @{term:def:codomain-of-a-map/image} with an invariant-lattice marking in the stated component of @cor:coble-invariant-marking-monodromy. The [projective]{.other-sense} @{term:def:codomain-of-a-map/images} of the chosen plane-model families and their independent integral sign question are @thm:gamma-co-is-stable.
 
 Full and component-preserving arithmetic groups are related by their [domain]{.other-sense} actions:
 $$
 \Omega_{T_\Co}/\Orth(T_\Co)\cong
 D_{T_\Co}^+/\Orth^+(T_\Co)
 $$
-(@lem:period-quotient-full-domain). The @{term:def:group/group} $\Orth^+(T_\Co)$ is the index-two subgroup preserving the chosen component. A tilde imposes the condition of trivial discriminant action. The unmarked polarized denominators of [@GH15, §3, (5) and Theorem 3.2] are inverse images of the allowed action on the polarization @{term:def:lattice/lattice} under discriminant gluing, followed by intersection with the positive @{term:def:group/group}. The stack presentations are given in @thm:coble-chamber-stack-presentations.
+(@lem:period-quotient-full-domain). The @{term:def:group/group} $\Orth^+(T_\Co)$ is the index-two subgroup preserving the chosen component. A tilde imposes the condition of trivial discriminant action. The unmarked polarized denominators of [@GH15, §3, (5) and Theorem 3.2] are inverse images of the allowed action on the @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} under discriminant gluing, followed by intersection with the positive @{term:def:group/group}. The stack presentations are given in @thm:coble-chamber-stack-presentations.
 :::
 
 ::: {.remark #rmk:gamma-co-stable title="Universal and invariant-marked monodromy"}

@@ -4,7 +4,7 @@
 
 ::: {.definition #def:dlt-model title="dlt models and half-divisor models" defines="dlt model; half-divisor model; mcz|$\mcz$; mcz-mcr-mcz|$(\mcz,\mcr_{\mcz})$; half-divisor-models|half-divisor models; dlt-models|dlt models; initial-dlt-models|Dlt models"}
 
-Let $\mcx \to (C,0)$, resp. $(\mcx,\mcr)\to(C,0)$, be a @{term:def:kulikov-model}, resp. a @{term:def:coble-divisor-model}, of Enriques K3 surfaces on which the @{term:def:enriques-surface/enriques-involution} $\iota_\En$ is a regular @{term:def:endomorphism-monoid/involution} of $\mcx$, resp. a regular @{term:def:endomorphism-monoid/involution} that @{term:def:group-orbit/preserves} $\mcr$.
+Let $\mcx \to (C,0)$, resp. $(\mcx,\mcr)\to(C,0)$, be a @{term:def:kulikov-model}, resp. a @{term:def:coble-divisor-model}, of Enriques K3 surfaces on which the @{term:def:enriques-surface/enriques-involution} $\iota_\En$ is a [regular]{.other-sense} @{term:def:endomorphism-monoid/involution} of $\mcx$, resp. a [regular]{.other-sense} @{term:def:endomorphism-monoid/involution} that @{term:def:group-orbit/preserves} $\mcr$.
 The @{term:def:dlt-model}, resp. the @{term:def:dlt-model/half-divisor-model}, is the quotient by the @{term:def:enriques-surface/enriques-involution}:
 $$
 \mcz \definedas \mcx/\iota_\En,
@@ -20,26 +20,26 @@ degenerations. On a nongeneric @{term:def:kulikov-model} the @{term:def:enriques
 extend only birationally; this can happen already in Type I when the
 central @{term:def:base-scheme/fiber} acquires a $(-2)$-curve. Contracting the $ADE$
 configurations that form its indeterminacy locus makes the @{term:def:endomorphism-monoid/involution}
-regular on the resulting model. Its quotient is generally dlt rather
+[regular]{.other-sense} on the resulting model. Its quotient is generally dlt rather
 than a Kulikov-type normal crossings model.
 
 ::: {.definition #def:dlt-involution-pair title="Polarized involution pair" defines="$(K+D)$-trivial polarized involution pair; polarized involution pair; involution pair"}
 
 A @{term:def:dlt-involution-pair} $(X,D,\iota)$ consists
-of a normal projective surface $X$, a reduced effective divisor $D$,
+of a normal @{term:def:projective-variety/projective} surface $X$, a reduced effective divisor $D$,
 and an @{term:def:endomorphism-monoid/involution} preserving $D$, subject to three conditions:
 
 1. $K_X+D$ is Cartier and linearly equivalent to zero.
-2. The fixed locus consists of an ample Cartier divisor $R$ and
+2. The fixed locus consists of an @{term:def:ample-line-bundle} Cartier divisor $R$ and
    possibly isolated points.
-3. $(X,D+\eps R)$ is log canonical for $0<\eps\ll1$.
+3. $(X,D+\eps R)$ is log @{term:def:mmp-singularities/canonical} for $0<\eps\ll1$.
 
 These are the conditions of [@AT17, Definition 2.1].
 :::
 
 For such a pair, put $\pi\colon X\to Y=X/\iota$, $C=\pi(D)$, and
 $B=\pi(R)$. Then $(Y,C)$ is log del Pezzo of @{term:def:index} at most two,
-$B\in|-2(K_Y+C)|$ is ample Cartier, and the Hurwitz identity is
+$B\in|-2(K_Y+C)|$ is @{term:def:ample-line-bundle} Cartier, and the Hurwitz identity is
 $$
 K_X+D+\eps R
 =\pi^*\qty{K_Y+C+\frac{1+\eps}{2}B}
@@ -71,8 +71,8 @@ In Type $\latII$, $\Gamma(\mcz_0)$ is a segment [@AEGS25, Prop. 4.8].
 
 ::: {.proof}
 The cusp and @{term:def:endomorphism-monoid/involution} classification in [@AEGS25, §3.2] gives the two sphere actions in Type III and the two actions on the interval in Type II.
-The antipodal action identifies opposite points and hence gives the projective plane.
-A @{term:def:reflection-in-a-vector/reflection} exchanging the hemispheres leaves a closed hemisphere as fundamental domain, with the equator fixed, giving a disc.
+The antipodal action identifies opposite points and hence gives the @{term:def:projective-morphism-of-schemes/projective} plane.
+A @{term:def:reflection-in-a-vector/reflection} exchanging the hemispheres leaves a @{term:def:closed-subset/closed} hemisphere as fundamental domain, with the equator fixed, giving a disc.
 For an interval both the identity and @{term:def:reflection-in-a-vector/reflection} have an interval as quotient.
 For the indicated half-divisor models [@AEGS25, Proposition 4.8] identifies these quotients with the dual complexes downstairs and assigns the antipodal case to cusp $1$ and the hemisphere case to cusps $2$ through $5$.
 :::
@@ -82,10 +82,10 @@ For the indicated half-divisor models [@AEGS25, Proposition 4.8] identifies thes
 ::: {.definition #def:coble-divisor-model title="Divisor model" defines="divisor model; divisor-models|divisor models"}
 
 Let $\mcx^*\to C^*=C\setminus\{0\}$ be a family of smooth K3
-surfaces, let $L^*$ be a relatively big and nef line bundle on
+surfaces, let $L^*$ be a relatively big and @{term:def:nef-cone/nef} line bundle on
 $\mcx^*$, and let $\mcr^*\in|L^*|$ have no vertical components.
 A @{term:def:coble-divisor-model} is a Kulikov extension $\mcx\to(C,0)$ together
-with a relatively nef line bundle $L$ extending $L^*$ and an
+with a relatively @{term:def:nef-cone/nef} line bundle $L$ extending $L^*$ and an
 extension $\mcr\in|L|$ of $\mcr^*$ such that $\mcr_0$ contains no
 stratum of $\mcx_0$ [@AE23, Definitions 3.10--3.11].
 :::
@@ -96,7 +96,7 @@ with double curves. In Type III, restriction gives the associated
 @term:def:integral-affine-divisor by taking
 $L_i=L|_{V_i}$ on a component $V_i$, and taking the weight
 $n_{ij}=L_i\cdot D_{ij}$ [@ABE22, Definition 5.19]. Quotients by the
-regular Enriques involution are the separate half-divisor models of
+[regular]{.other-sense} Enriques involution are the separate half-divisor models of
 @def:dlt-model [@AEGS25, Definition 4.7].
 
 ::: {.theorem #thm:ia-data-verdict title="Combinatorial type and limiting periods"}
@@ -106,23 +106,23 @@ of [@AEGS25, §4.1]. The combinatorial data of their divisor models can
 be chosen constant for a fixed Picard--Lefschetz transformation. In
 Type III these data are represented by
 $(\Gamma(\mcx_0),R_{\IA})$: the triangulated integral-affine sphere,
-its component-pair deformation types, and the polarization classes
+its component-pair deformation types, and the @{term:def:numerical-polarization/polarization} classes
 under topological identifications. They determine the combinatorial
-type of the KSBA stable limit [@AE23, Theorem 8.11(5), Definition 8.12,
+type of the KSBA @{term:def:ksba-compactification/stable} limit [@AE23, Theorem 8.11(5), Definition 8.12,
 and Corollary 8.13].
 
-The loci of monodromy invariants giving a fixed stable combinatorial
+The loci of monodromy invariants giving a fixed @{term:def:ksba-compactification/stable} combinatorial
 type determine the semifan. Cones [index]{.other-sense} boundary strata, with the
 @{term:def:hsd-arithmetic-subgroup/arithmetic} identifications of the compactification; a stratum is a
 moduli space, not the @{term:def:closed-cone/cone} itself [@AE23, §5C and Theorem 9.3;
 @AEGS25, Theorem 5.9]. Fixing the Picard--Lefschetz transformation and
 these combinatorial data does not determine the @{term:def:isomorphism-of-objects/isomorphism} class of
-the stable limit: nonuniqueness already occurs in Type II.
+the @{term:def:ksba-compactification/stable} limit: nonuniqueness already occurs in Type II.
 :::
 
 ::: {.proof}
 
-The constancy and determination of stable combinatorial type are the
+The constancy and determination of @{term:def:ksba-compactification/stable} combinatorial type are the
 consequences of recognizability stated in [@AEGS25, §4.1], using
 [@AE23, Theorem 8.11(5) and Corollary 8.13]. The semifan is recovered
 from these loci by [@AE23, Theorem 9.3]. Its moduli strata retain
@@ -136,21 +136,20 @@ For nonuniqueness, fix a one-dimensional Baily--Borel boundary
 component. Its elliptic parameter has uncountably many $j$-values:
 the component is a modular curve, and its map to the $j$-line is
 nonconstant [@Ste91, §4.3.16--4.3.17]. The Enriques compactification
-maps onto this boundary component, and its stable pairs recover the
+maps onto this boundary component, and its @{term:def:ksba-compactification/stable-pairs} recover the
 elliptic $j$-invariant [@AEGS25, proof of Theorem 5.9]. Consequently
-there are stable limits with uncountably many distinct recovered
+there are @{term:def:ksba-compactification/stable} limits with uncountably many distinct recovered
 $j$-values. These are limits of one-parameter degenerations, by the
 construction of the stable-pair closure [@AEGS25, §5.3].
 
-For each such value choose a degeneration and, after finite base
-change, a divisor model and an identification of the integral
+For each such value choose a degeneration and, after finite @{term:def:base-scheme/base-change}, a divisor model and an identification of the integral
 cohomology of its general K3 @{term:def:base-scheme/fiber} with the K3 @{term:def:lattice/lattice}. The
 Picard--Lefschetz transformation is then an integral matrix on a
 fixed finite-rank @{term:def:lattice/lattice}. There are only countably many such
 matrices, since they form a subset of a finite Cartesian power of
 $\bZ$. Thus one transformation occurs for at least two distinct
 $j$-values. The constancy statement supplies divisor models with the
-same combinatorial data for those degenerations. Their stable limits
+same combinatorial data for those degenerations. Their @{term:def:ksba-compactification/stable} limits
 are non-isomorphic because their recovered $j$-invariants differ.
 This argument uses only transformations of actual degenerations;
 it requires no assertion that every @{term:def:isotropic-subspace/isotropic} @{term:def:lattice/lattice} vector is
@@ -171,21 +170,21 @@ component and gluing data [@AEGS25, §4 and Corollary 4.9].
 ::: {.proposition #prop:half-divisor-stable-limit title="Stable limits from half-divisor models"}
 
 Let $\pi\colon(\mcz,\mcr_\mcz)\to(C,0)$ be a half-divisor model (@def:dlt-model) for $\fentwo$ for the divisor models of [@AEGS25, Prop. 4.5].
-Then the @{term:def:fiber-cofiber/fibers} of $\mcz$ have slc singularities, $K_\mcz + \eps\mcr_\mcz$ is relatively big and nef over $C$, and $\mcr_\mcz$ contains no log canonical centers [@AEGS25, Prop. 4.8].
-The KSBA stable limit of the degeneration $(\mcz^*, \eps\mcr_\mcz^*)\to C^*$ is
+Then the @{term:def:fiber-cofiber/fibers} of $\mcz$ have slc singularities, $K_\mcz + \eps\mcr_\mcz$ is relatively big and @{term:def:nef-cone/nef} over $C$, and $\mcr_\mcz$ contains no log @{term:def:mmp-singularities/canonical} centers [@AEGS25, Prop. 4.8].
+The KSBA @{term:def:ksba-compactification/stable} limit of the degeneration $(\mcz^*, \eps\mcr_\mcz^*)\to C^*$ is
 $$
 \Proj_C \bigoplus_{n\geq0} \pi_*\OO_{\mcz}(n\mcr_\mcz)
 $$
 [@AEGS25, Cor. 4.9].
-This stable limit is a point of $\ksbacpt{\fentwo}$, whose points are the pairs $(Z, \eps R_Z)$ and their KSBA stable limits [@AEGS25, Sec. 5.3].
-These are pairs $(Z, \eps R_Z)$ with slc singularities and $K_Z\equiv 0$, in which $R_Z$ is an ample $\QQ$-Cartier divisor [@AEGS25, Sec. 1].
+This @{term:def:ksba-compactification/stable} limit is a point of $\ksbacpt{\fentwo}$, whose points are the pairs $(Z, \eps R_Z)$ and their KSBA @{term:def:ksba-compactification/stable} limits [@AEGS25, Sec. 5.3].
+These are pairs $(Z, \eps R_Z)$ with slc singularities and $K_Z\equiv 0$, in which $R_Z$ is an @{term:def:ample-line-bundle} $\QQ$-Cartier divisor [@AEGS25, Sec. 1].
 :::
 
 ::: {.proof}
 The divisor models of [@AEGS25, Proposition 4.5] satisfy precisely the hypotheses of [@AEGS25, Proposition 4.8].
-The latter gives the slc @{term:def:base-scheme/fibres}, the relative bigness and nefness and the avoidance of log canonical centres.
-Their relative log canonical contraction is therefore the relative Proj in [@AEGS25, Corollary 4.9].
+The latter gives the slc @{term:def:base-scheme/fibres}, the relative bigness and nefness and the avoidance of log @{term:def:mmp-singularities/canonical} centres.
+Their relative log @{term:def:mmp-singularities/canonical} contraction is therefore the relative Proj in [@AEGS25, Corollary 4.9].
 Replacing the section algebra by a positive Veronese to clear denominators leaves its Proj unchanged.
-The resulting divisor is ample on the contracted @{term:def:base-scheme/fibre}, and the pair is the stable extension of the given punctured family.
+The resulting divisor is @{term:def:ample-line-bundle} on the contracted @{term:def:base-scheme/fibre}, and the pair is the @{term:def:ksba-compactification/stable} extension of the given punctured family.
 It thus belongs to the closure defining $\ksbacpt{\fentwo}$.
 :::

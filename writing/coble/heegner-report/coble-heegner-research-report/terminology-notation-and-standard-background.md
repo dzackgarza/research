@@ -27,8 +27,8 @@ $$
 \zeta\cdot(u,v)=(\zeta u,\zeta v),
 $$
 
-has quotient @{term:def:group/group} of order $4$ and canonical @{term:def:index} $2$.
-Its canonical index-one cover is the $A_1$-singularity $\bA^2/\{\pm1\}$.
+has quotient @{term:def:group/group} of order $4$ and [canonical]{.other-sense} @{term:def:index} $2$.
+Its [canonical]{.other-sense} index-one cover is the $A_1$-singularity $\bA^2/\{\pm1\}$.
 The index-one map $\bA^2/\{\pm1\}\to\bA^2/\mu_4$ has residual @{term:def:endomorphism-monoid/involution} $(u,v)\mapsto(iu,iv)$; on $A_1=\{ac-b^2=0\}$ with $(a,b,c)=(u^2,uv,v^2)$ this is $(a,b,c)\mapsto(-a,-b,-c)$, fixing the vertex and acting freely elsewhere. It is étale away from the vertex.
 The smooth plane is instead the total space of the degree-$4$ quotient $\bA^2\to\bA^2/\mu_4$. Its fixed locus is the origin.
 
@@ -37,7 +37,7 @@ In particular, the $\frac{1}{4}(1,1)$-singularity is normal.
 Nonnormal surfaces can occur at the KSBA boundary through conductor self-gluings.
 
 The terms index-one cover, reflexive power, deminormal, semi-log-canonical, and divisorially log terminal are used in the standard MMP sense [@KM98; @Kol23a; @Stacks].
-In particular, an slc pair is tested by requiring the normalized pair with conductor to be log canonical, not klt.
+In particular, an slc pair is tested by requiring the normalized pair with conductor to be log @{term:def:mmp-singularities/canonical}, not klt.
 
 ## K3, Enriques, and Coble terminology {#sec-surface-classes}
 
@@ -67,10 +67,10 @@ On the specified one-node locus, the curve $C$ of @sec-anti-bicanonical is the e
 
 ## Polarizations {#sec-polarization-terminology}
 
-A quasipolarization is a nef and big line bundle.
-A polarization is ample.
-In the Coble setting, the natural class on $\wV$ is @{term:def:orthogonal-complement/orthogonal} to the anti-bicanonical $(-4)$-curve and is therefore not ample.
-It becomes ample after contracting the complete null locus.
+A quasipolarization is a @{term:def:nef-cone/nef} and big line bundle.
+A @{term:def:numerical-polarization/polarization} is @{term:def:ample-line-bundle}.
+In the Coble setting, the natural class on $\wV$ is @{term:def:orthogonal-complement/orthogonal} to the anti-bicanonical $(-4)$-curve and is therefore not @{term:def:ample-line-bundle}.
+It becomes @{term:def:ample-line-bundle} after contracting the complete null locus.
 
 ## Period domains and Heegner divisors {#sec-period-terminology}
 
@@ -112,16 +112,16 @@ The terminology and algorithms are those of Vinberg [@Vin72; @Vin75].
 
 A Kulikov model is a semistable $K$-trivial model of a degeneration of K3 surfaces [@Kul77; @PP81].
 Type II degenerations have dual complex a segment; Type III degenerations have dual complex a $2$-sphere.
-Type III dual complexes carry canonical integral-affine structures with singularities [@Eng18; @EF21; @GHK15a].
+Type III dual complexes carry [canonical]{.other-sense} integral-affine structures with singularities [@Eng18; @EF21; @GHK15a].
 
-A divisor model is a Kulikov or dlt model carrying a nef extension of the distinguished divisor.
-Its integral-affine polarization is a weighted balanced graph on the dual complex [@ABE22; @AE22].
+A divisor model is a Kulikov or dlt model carrying a @{term:def:nef-cone/nef} extension of the distinguished divisor.
+Its integral-affine @{term:def:numerical-polarization/polarization} is a weighted balanced graph on the dual complex [@ABE22; @AE22].
 A visible curve is a curve class represented by a path joining affine singularities with parallel monodromy.
 Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ singularity.
 
 ## KSBA and semitoroidal compactifications {#sec-compactification-terminology}
 
-A KSBA stable pair $(X,B)$ is a projective deminormal pair such that $(X,B)$ is slc and $K_X+B$ is ample and $\bQ$-Cartier [@Kol23a].
+A KSBA @{term:def:ksba-compactification/stable-pair} $(X,B)$ is a @{term:def:projective-variety/projective} deminormal pair such that $(X,B)$ is slc and $K_X+B$ is @{term:def:ample-line-bundle} and $\bQ$-Cartier [@Kol23a].
 For small-coefficient polarized Calabi--Yau pairs, boundedness and independence of sufficiently small $\epsilon$ are used in the form of [@KX20; @Bir23].
 
 A toroidal compactification is defined by compatible rational polyhedral fans at the rational boundary components.

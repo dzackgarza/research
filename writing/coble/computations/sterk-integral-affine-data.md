@@ -59,7 +59,7 @@ Determine these maps and their integral saturation for all five cases, and prove
 
 3. Walk the polygon by $p_{i+1} = p_i + \ell_i v_i$.
 
-4. Place surgery triangles: `edge_len = gcd(v)`, base offset $|\lfloor \text{edge\_len}/2\rfloor - \lfloor \text{surg\_size}/2\rfloor|$.
+4. Place surgery triangles: `edge_len = gcd(v)`, [base]{.other-sense} offset $|\lfloor \text{edge\_len}/2\rfloor - \lfloor \text{surg\_size}/2\rfloor|$.
 
 5. Recentre at the centroid and call `restricted_automorphism_group(output="matrix")` to obtain $\Aut(P)$.
 :::

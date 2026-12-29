@@ -86,7 +86,7 @@ In @not:k3-automorphism-data:
 (1) $S$ is the @{term:def:group/group} of classes of type $(1,1)$ [@PS24, Proposition B.2.5].
 If $nx\in S$ with $x\in L$ and $n\neq0$, then $x$ has type $(1,1)$, so $x\in S$; hence $S$ is @{term:def:saturation/primitive}.
 An orthogonal complement is @{term:def:saturation/primitive}.
-Since $X$ is projective, $S$ and $T$ are orthogonal complements of each other in $L$ [@PS24, Lemma B.2.7].
+Since $X$ is @{term:def:projective-variety/projective}, $S$ and $T$ are orthogonal complements of each other in $L$ [@PS24, Lemma B.2.7].
 
 (2) $S$ is @{term:def:even-lattice/even} because $L$ is @{term:def:even-lattice/even}.
 It is @{term:def:polarization/nondegenerate} (see [@PS24, Lemma B.2.7]), so $S\perp S^{\perp L}=S\perp T$ has finite @{term:def:index} in $L$.
@@ -118,13 +118,13 @@ For $\rho=1$ this holds because $S\tensor\RR$ is a line.
 For $\rho\geq2$, $S$ has @{term:def:signature} $(1,\rho-1)$ by @prop:k3-ns-transcendental, so $P$ has two components by @prop:spinor-plus-cone-components, each preserved by $\Orth^+(S)$; and $-\id_S\notin\Orth^+(S)$ by @lem:minus-identity-spinor-norm because the @{term:def:maximal-positive-definite-subspace/positive-index} of $S$ is $1$, so $-\id_S$ exchanges them.
 
 The positive cone $C_X$ is a connected component of the open set of classes of positive square in $H^{1,1}(X)\intersect H^2(X;\RR)$ [@PS24, §19.1].
-So $\mathcal C_S=C_X\intersect P$ is open and closed in $P$, and it is a union of components of $P$.
+So $\mathcal C_S=C_X\intersect P$ is open and @{term:def:closed-subset/closed} in $P$, and it is a union of components of $P$.
 It contains $\Amp(X)$ [@PS24, §19.1], so $P_0\iscontainedin\mathcal C_S$.
 
 A @{term:def:reflection-in-a-vector/reflection} $s_r$ with $r^2<0$ @{term:def:group-orbit/preserves} each component of $P$ (proof of @prop:spinor-plus-cone-components), so $W(S)$ @{term:def:group-orbit/preserves} $P_0$ and $-P_0$.
 Suppose $-P_0\iscontainedin\mathcal C_S$, and let $x\in-P_0$.
 The closure of $\Amp(X)$ is a @{term:def:fundamental-domain} for $W(S)$ on $\mathcal C_S$ [@PS24, Proposition 19.1.3(2)], so $wx$ lies in the closure of $\Amp(X)$ for some $w\in W(S)$.
-The closure of $\Amp(X)$ meets $P$ only in $P_0$, because $P_0$ is closed in $P$.
+The closure of $\Amp(X)$ meets $P$ only in $P_0$, because $P_0$ is @{term:def:closed-subset/closed} in $P$.
 But $wx\in-P_0$, which is disjoint from $P_0$.
 This contradiction gives $\mathcal C_S=P_0$.
 
@@ -138,7 +138,7 @@ In @not:k3-automorphism-data, the assignment $f\mapsto(f_*|_S,f_*|_T)$ is an @{t
 $$
 \Aut(X)\isoto P_S\times_Q G_X\definedas\theset{(s,t)\in P_S\times G_X\st a(s)=b(t)}.
 $$
-Equivalently, the following square of @{term:def:group/groups} is a pullback:
+Equivalently, the following square of @{term:def:group/groups} is a @{term:def:pullback-square}:
 
 \begin{tikzcd}
 \Aut(X) \arrow[r,"f\mapsto f_*|_T"] \arrow[d,"f\mapsto f_*|_S"'] \arrow[dr, phantom, "\lrcorner", very near start] & G_X \arrow[d,"b|_{G_X}"] \\
@@ -151,7 +151,7 @@ For an elliptic $K3$ surface of Picard @{term:def:rank-of-free-module/rank} $2$ 
 ::: {.proof}
 
 By the Torelli theorem [@MS24, Theorem 2.3] with $Y=X$, every @{term:not:k3-automorphism-data/hodge-isometry} $g$ of $L$ with $g(\Amp(X))=\Amp(X)$ equals $f_*$ for a unique $f\in\Aut(X)$.
-Each $f_*$ is a @{term:not:k3-automorphism-data/hodge-isometry} that @{term:def:group-orbit/preserves} $\Amp(X)$, because $f$ maps ample divisors to ample divisors.
+Each $f_*$ is a @{term:not:k3-automorphism-data/hodge-isometry} that @{term:def:group-orbit/preserves} $\Amp(X)$, because $f$ maps @{term:def:ample-line-bundle} divisors to @{term:def:ample-line-bundle} divisors.
 Since $(fg)_*=f_*g_*$, the map $f\mapsto f_*$ is an @{term:def:isomorphism-of-objects/isomorphism} from $\Aut(X)$ onto the @{term:def:group/group} of Hodge isometries of $L$ that preserve $\Amp(X)$.
 
 Let $g$ be such an isometry.
@@ -225,7 +225,7 @@ The isometry $g$ permutes these roots and @{term:def:group-orbit/preserves} $\ma
 Let $x\in\Amp(X)$.
 By [@PS24, Proposition 19.1.3(2)] there is $w\in W(S)$ with $wgx$ in the closure of $\Amp(X)$.
 The @{term:def:group/group} $W(S)$ permutes the @{term:not:hyperbolic-polytope-setting/mirrors}, so $wgx\in U$.
-A connected component of $U$ is closed in $U$, so $wgx\in\Amp(X)$.
+A connected component of $U$ is @{term:def:closed-subset/closed} in $U$, so $wgx\in\Amp(X)$.
 Then $wg(\Amp(X))$ is a component of $U$ that meets $\Amp(X)$, so $wg(\Amp(X))=\Amp(X)$ and $wg\in P_S$.
 Hence $\rho_{S,q}(g)=\rho_{S,q}(wg)=a(wg)$.
 :::
@@ -322,7 +322,7 @@ By @def:k3-mm-obstruction, $A_2=e_S^+(b(G_X))\iscontainedin\im e_S^+$.
 ::: {.corollary #cor:k3-aut-full-orthogonal title="The fibre product with the full orthogonal group of $T$"}
 
 In @not:k3-automorphism-data, the @{term:def:pullback-square/fibre-product} $P_S\times_Q\Orth(T)\definedas\theset{(s,t)\in P_S\times\Orth(T)\st a(s)=b(t)}$ is isomorphic, by extension of $s\perp t$, to the @{term:def:group/group} of isometries of $L$ that preserve $S$ and $\Amp(X)$.
-The @{term:def:group/group} $\Aut(X)$ is its pullback along the inclusion $G_X\injects\Orth(T)$:
+The @{term:def:group/group} $\Aut(X)$ is its @{term:def:pullback-square} along the inclusion $G_X\injects\Orth(T)$:
 
 \begin{tikzcd}
 \Aut(X) \arrow[r] \arrow[d] \arrow[dr, phantom, "\lrcorner", very near start] & G_X \arrow[d,hook] \\
@@ -348,7 +348,7 @@ Then $a\colon P_S\to Q$ is @{term:def:injective-map/injective}, so $A_1=1$ and $
 ::: {.proof}
 The two boundary rays of the positive cone of $S$ are rational because one of them is generated by a @{term:def:base-scheme/fibre} and $S$ has @{term:def:rank-of-free-module/rank} two.
 An isometry preserving the ample cone either fixes both @{term:def:saturation/primitive} generators and is the identity, or interchanges them.
-In the second case both rays are nef.
+In the second case both rays are @{term:def:nef-cone/nef}.
 The calculation in [@MS24, Lemma 3.2 and proof of Proposition 3.10, equation (3.8)] shows that the two generators divided by their common @{term:def:lattice-divisibility/divisibility} give distinct discriminant classes in this case.
 The interchange therefore acts nontrivially on the discriminant group of $S$.
 This proves $\ker a=1$.

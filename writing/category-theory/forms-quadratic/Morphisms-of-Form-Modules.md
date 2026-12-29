@@ -103,7 +103,7 @@ For $S=F_{H(R)}$ the hypothesis is $h_R\neq0$, which holds by @ex:hyperbolic-pla
 Let $R$ be a Dedekind [domain]{.other-sense}.
 The zero @{term:def:lattice/lattice} lies in $\mathbf{Lat}_R$ and an @{term:def:orthogonal-sum} of $R$-lattices is an $R$-lattice, so the @{term:def:braided-symmetric/symmetric} monoidal structure of @def:orthogonal-sum restricts to $(\mathbf{Lat}_R,\perp,0)$.
 
-1. The only invertible object of $(\mathbf{Lat}_R,\perp,0)$ is the unit, and $[0]=0$ in $W(R)$.
+1. The only @{term:def:equivalence-of-categories/invertible} object of $(\mathbf{Lat}_R,\perp,0)$ is the unit, and $[0]=0$ in $W(R)$.
 
 2. If $M$ is a unimodular $R$-lattice with $b_M=0$, then $M=0$.
 
@@ -138,7 +138,7 @@ Hence
 $$
 \Hom\qty{\langle1\rangle,(P,c)}\;\cong\;\{p\in P\mid c(p,p)=1\},
 $$
-and this set is stable under $p\mapsto-p$, since $c(-p,-p)=c(p,p)$.
+and this set is [stable]{.other-sense} under $p\mapsto-p$, since $c(-p,-p)=c(p,p)$.
 
 If $(P,c)$ were terminal (@def:initial-terminal), this hom-set would be a singleton, and in particular nonempty; taking $p$ in it, $-p$ is in it too, so $p=-p$ and $2p=0$.
 Then
@@ -169,14 +169,14 @@ An @{term:def:abelian-category} is additive by @def:abelian-category, so neither
 A @{term:def:chain-complexes} is a family $C_n$ with $d_{n-1}d_n=0$, an equation naming the zero @{term:def:cells/morphism}; the category $\mathbf{Ch}(\mca)$ and its homology functors are built for $\mca$ additive (@def:preadditive).
 Normalization is an intersection of @{term:def:kernel-cokernel/kernels} and the Dold–Kan correspondence is stated for $\mca$ abelian (@thm:dold-kan).
 The @{term:def:comonad-resolution/bar-resolution} is the augmented simplicial object of the comonad of an adjunction, in a module category, and it computes the derived functors of an additive functor out of that category (@def:comonad-resolution).
-The projective model structure is stated for bounded-below complexes in an @{term:def:abelian-category} with enough projectives (@thm:projective-model-structure).
-A stable $\infty$-category has a @{term:def:preadditive/zero-object}, and a @{term:def:prespectrum} is a diagram whose off-diagonal values are @{term:def:preadditive/zero-objects}.
+The @{term:def:projective-module/projective} model structure is stated for bounded-below complexes in an @{term:def:abelian-category} with enough @{term:def:projective-module/projectives} (@thm:projective-model-structure).
+A @{term:def:stable-infinity-category/stable} $\infty$-category has a @{term:def:preadditive/zero-object}, and a @{term:def:prespectrum} is a diagram whose off-diagonal values are @{term:def:preadditive/zero-objects}.
 
 ::: {.theorem #thm:no-heart title="Hearts of $t$-structures"}
 
-Let $\mcc$ be a stable $\infty$-category with a $t$-structure and let $\mcc^{\heartsuit}$ be its heart.
+Let $\mcc$ be a @{term:def:stable-infinity-category/stable} $\infty$-category with a $t$-structure and let $\mcc^{\heartsuit}$ be its heart.
 Then $\mcc^{\heartsuit}$ is equivalent to the nerve of its @{term:def:model-category/homotopy-category}, and that @{term:def:model-category/homotopy-category} is abelian [@Lur09, Def. 6.11 and Rmk. 6.12].
-Consequently, for $R$ with $4\cdot1_R\neq0$, no $t$-structure on a stable $\infty$-category has heart equivalent to the nerve of $\mathcal B_{R,R}$, or of $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, by @thm:form-not-additive.
+Consequently, for $R$ with $4\cdot1_R\neq0$, no $t$-structure on a @{term:def:stable-infinity-category/stable} $\infty$-category has heart equivalent to the nerve of $\mathcal B_{R,R}$, or of $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, by @thm:form-not-additive.
 :::
 
 ::: {.proof}

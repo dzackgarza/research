@@ -82,7 +82,7 @@ For a @{term:def:definiteness/positive-definite} @{term:def:lattice/lattice} (@d
 Let $(V,b)$ be a finite-dimensional @{term:def:form-axioms/symmetric} bilinear space over a field of @{term:def:characteristic-of-field/characteristic} not $2$ and set $q(v)=b(v,v)$.
 A nonzero vector $v$ is @{term:def:isotropic-subspace/isotropic} if $q(v)=0$.
 A subspace $W\subseteq V$ is @{term:def:isotropic-subspace/isotropic} (also @{term:def:isotropic-subspace/totally-isotropic}) if $q(w)=0$ for all $w\in W$, equivalently $b|_{W\times W}=0$ [@Ger08, Def. 2.3].
-The greatest dimension of an @{term:def:isotropic-subspace} of a regular space is its Witt index $i(V)$ (@def:witt-index) [@Ger08, Ch. 2, after Prop. 2.42].
+The greatest dimension of an @{term:def:isotropic-subspace} of a [regular]{.other-sense} space is its Witt index $i(V)$ (@def:witt-index) [@Ger08, Ch. 2, after Prop. 2.42].
 An @{term:def:isotropic-subspace} of this greatest dimension is @{term:def:isotropic-subspace/maximal}.
 :::
 
@@ -119,11 +119,11 @@ For a root @{term:def:lattice/lattice} $L$ it is the @{term:def:connection-index
 
 ::: {.definition #def:coxeter-exponent title="Coxeter elements and exponents" defines="Coxeter element; Coxeter number; Coxeter exponent; exponents of a finite reflection group; coxeter-elements|Coxeter elements; coxeter-numbers|Coxeter numbers; exponents"}
 
-Let $W$ be an irreducible essential finite @{term:def:reflection-group} (@def:coxeter-group) with simple @{term:def:reflection-in-a-vector/reflections} $s_1,\ldots,s_n$.
+Let $W$ be an @{term:def:irreducible-closed-subset/irreducible} essential finite @{term:def:reflection-group} (@def:coxeter-group) with simple @{term:def:reflection-in-a-vector/reflections} $s_1,\ldots,s_n$.
 A @{term:def:coxeter-exponent} is a product $s_1\cdots s_n$ in some order; all @{term:def:coxeter-exponent/coxeter-elements} are conjugate, and their common order is the @{term:def:coxeter-exponent/coxeter-number} $h$.
 Set $\zeta_h=\exp(2\pi i/h)$. The eigenvalues of a @{term:def:coxeter-exponent} are $\zeta_h^{m_1},\ldots,\zeta_h^{m_n}$ with $1\le m_1\le\cdots\le m_n<h$.
 The integers $m_i$ are the @{term:def:coxeter-exponent/exponents} of $W$ [@Hum90, §3.16, p. 75, as corrected in the second-printing errata; @Bou08, Ch. V, §6, no. 2, Def. 2].
-For another @{term:def:primitive-root-of-unity/primitive} root $\eta=\zeta_h^a$ with $\gcd(a,h)=1$, the eigenvalue labels $r_i\in\{1,\ldots,h-1\}$ satisfying $\eta^{r_i}=\zeta_h^{m_i}$ obey $ar_i\equiv m_i\pmod h$; they need not be the exponents. Convert the labels to the displayed normalization before using them as Coxeter exponents or invariant degrees.
+For another @{term:def:primitive-root-of-unity/primitive} root $\eta=\zeta_h^a$ with $\gcd(a,h)=1$, the eigenvalue labels $r_i\in\{1,\ldots,h-1\}$ satisfying $\eta^{r_i}=\zeta_h^{m_i}$ obey $ar_i\equiv m_i\pmod h$; they need not be the exponents. Convert the labels to the displayed normalization before using them as Coxeter exponents or invariant @{term:def:degree-of-polynomial/degrees}.
 For $I_2(5)$, the product of the two simple @{term:def:reflection-in-a-vector/reflections} in lines meeting at angle $\pi/5$ is a rotation through $\pm 2\pi/5$, with eigenvalues $\zeta_5,\zeta_5^{-1}$. Its exponents are $(1,4)$, whereas the increasing labels relative to $\zeta_5^2$ are $(2,3)$.
 :::
 
@@ -134,12 +134,13 @@ The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:d
 If $W$ is nontrivial, $W^+$ has @{term:def:index} $2$ and the @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an [odd]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections}. If $W$ is trivial, its odd part is empty.
 :::
 
-::: {.definition #def:nef-cone title="Nef cone" defines="nef cone; nef-x|$\operatorname{Nef}(X)$; nef class; nef-classes|nef classes; nef-cones|nef cones; nef"}
+::: {.definition #def:nef-cone title="Nef cone" defines="nef cone; nef-x|$\operatorname{Nef}(X)$; nef class; nef-classes|nef classes; nef-cones|nef cones; nef; initial-nef|Nef"}
 
 Let $X$ be a @{term:def:smooth-projective-surface}.
 A class $\alpha\in\operatorname{NS}(X)_{\bR}$ is @{term:def:nef-cone/nef} if $(\alpha\cdot C)\ge0$ for every curve $C\subset X$.
 The @{term:def:nef-cone} $\operatorname{Nef}(X)\subseteq\operatorname{NS}(X)_{\bR}$ is the @{term:def:closed-cone/cone} of @{term:def:nef-cone/nef-classes}; it is convex and is the closure of the ample cone [@Huy16, Ch. 8, Def. 1.1; @Laz04, Def. 1.4.20].
 For a @{term:def:k3-surface/k3-surface} the @{term:def:ample-cone} is that of @def:ample-cone.
+More generally, a $\QQ$-Cartier divisor on a proper variety is @{term:def:nef-cone/nef} when it has nonnegative intersection with every integral curve [@KM98, Notation 0.4(3)]. Over a @{term:def:base-scheme/base} one tests the curves contracted by the structure @{term:def:cells/morphism}.
 :::
 
 ::: {.definition #def:lattice-polarization-k3 title="Lattice polarization of a K3 surface" defines="lattice polarization of a K3 surface; lattice polarization; m--polarized-k3-surface|$M$-polarized K3 surface; ample"}
@@ -147,12 +148,12 @@ For a @{term:def:k3-surface/k3-surface} the @{term:def:ample-cone} is that of @d
 Let $M$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(1,t)$ and $X$ a @{term:def:k3-surface/k3-surface}.
 A @{term:def:lattice-polarization-k3/lattice-polarization} of $X$ by $M$ is a primitive embedding $j\colon M\hookrightarrow\operatorname{Pic}(X)$ (@def:primitive-embedding); the pair $(X,j)$ is an @{term:def:lattice-polarization-k3/m--polarized-k3-surface}.
 Let $C(M)^{+}$ be the set of vectors of $M$ in the @{term:not:reflection-groups-sign-convention/positive-cone} of $M$ that pair positively with a fixed set $\Delta(M)^{+}$ of positive roots, the vectors of @{term:not:lattice-basic-invariants} $-2$.
-The polarization is @{term:def:lattice-polarization-k3/ample} when $j(C(M)^{+})$ contains an ample class [@Dol96, §1, Definition].
+The @{term:def:numerical-polarization/polarization} is @{term:def:lattice-polarization-k3/ample} when $j(C(M)^{+})$ contains an @{term:def:ample-line-bundle/ample-class} (see [@Dol96, §1, Definition]).
 :::
 
 ::: {.definition #def:polarization-vector title="Polarization vector" defines="polarization vector"}
 
-Let $X$ be a @{term:def:k3-surface/k3-surface} with a polarization $L$, an ample line bundle that is @{term:def:saturation/primitive} in $\operatorname{Pic}(X)$ and has degree $2d=(L)^2$ [@Huy16, Ch. 2, Def. 4.1].
+Let $X$ be a @{term:def:k3-surface/k3-surface} with a @{term:def:numerical-polarization/polarization} $L$, an @{term:def:ample-line-bundle/ample-line-bundle} that is @{term:def:saturation/primitive} in $\operatorname{Pic}(X)$ and has @{term:def:numerical-polarization/degree} $2d=(L)^2$ [@Huy16, Ch. 2, Def. 4.1].
 The @{term:def:polarization-vector} is the class $h=c_1(L)\in\operatorname{Pic}(X)$, a vector of @{term:not:lattice-basic-invariants} $2d$ in the @{term:def:lattice/lattice} $\operatorname{Pic}(X)$.
 For a @{term:def:rank-of-free-module/rank} one @{term:def:lattice-polarization-k3/lattice-polarization} $j\colon\bZ\,h_0\hookrightarrow\operatorname{Pic}(X)$ (@def:lattice-polarization-k3) it is $j(h_0)$ [@Dol96, §1].
 :::

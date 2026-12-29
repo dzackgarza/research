@@ -2,7 +2,7 @@
 
 ## The open KSBA moduli functor {#sec-open-ksba}
 
-Let $\mathfrak M_{\Co,2}^{\circ}$ denote the @{term:def:codomain-of-a-map/image} of $\mathfrak S_2$ in the KSBA stack of pairs after forgetting the auxiliary @{term:def:endomorphism-monoid/involution} and polarization class, on the component under consideration. Determine this @{term:def:codomain-of-a-map/image} as part of @prob:cover-singular-equivalence; it is not asserted to retain all the original data. Define $\overline{\mathfrak M}_{\Co,2}\uksba$ as its reduced closure with the fixed coefficient, volume and other numerical invariants of those pairs.
+Let $\mathfrak M_{\Co,2}^{\circ}$ denote the @{term:def:codomain-of-a-map/image} of $\mathfrak S_2$ in the KSBA stack of pairs after forgetting the auxiliary @{term:def:endomorphism-monoid/involution} and @{term:def:numerical-polarization/polarization} class, on the component under consideration. Determine this @{term:def:codomain-of-a-map/image} as part of @prob:cover-singular-equivalence; it is not asserted to retain all the original data. Define $\overline{\mathfrak M}_{\Co,2}\uksba$ as its reduced closure with the fixed coefficient, volume and other numerical invariants of those pairs.
 
 Define the relative divisor $R^\sharp$ as the divisorial fixed locus of the descended del Pezzo @{term:def:endomorphism-monoid/involution}.
 
@@ -14,14 +14,14 @@ Research: [research#650](https://github.com/dzackgarza/research/issues/650), [re
 
 For the specified direct degree-two functor, determine its open @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and prove a coarse @{term:def:period-map/period} @{term:def:isomorphism-of-objects/isomorphism} with the quotient of that @{term:def:codomain-of-a-map/image} by its universal geometric monodromy group. Determine the corresponding stack presentation separately, retaining or rigidifying the stated inertia and resolving the chamber ambiguity. The @{term:def:group/group} cannot be defined as the denominator that makes the desired comparison work.
 
-Construct the direct KSBA compactification and prove that its normalization is the semitoroidal compactification for the explicit direct Coble semifans. Determine all cusps, @{term:def:group-orbit/stabilizer} chambers, Type II and Type III stable component pairs and their gluing, and the fan-versus-semifan loci. Prove the geometric realization and completeness of the boundary classification.
+Construct the direct KSBA compactification and prove that its normalization is the semitoroidal compactification for the explicit direct Coble semifans. Determine all cusps, @{term:def:group-orbit/stabilizer} chambers, Type II and Type III @{term:def:ksba-compactification/stable} component pairs and their gluing, and the fan-versus-semifan loci. Prove the geometric realization and completeness of the boundary classification.
 
 Complete the original unpolarized objective as well: construct the compactification and moduli interpretation of @qst:coble-unpolarized-compactification and prove its relationship to the degree-two and plane-presentation constructions.
 :::
 
 
 ::: {.theorem #thm:direct-period-misses-root-walls title="no period of the direct construction lies on a root divisor of $T_\Co$"}
-Let $X$ be a projective K3 surface, $\iota$ a nonsymplectic @{term:def:endomorphism-monoid/involution} of $X$, $h$ an ample class fixed by $\iota^*$, and $T\subset H^2(X,\ZZ)$ the $(-1)$-eigenspace of $\iota^*$.
+Let $X$ be a @{term:def:projective-variety/projective} K3 surface, $\iota$ a nonsymplectic @{term:def:endomorphism-monoid/involution} of $X$, $h$ an @{term:def:ample-line-bundle/ample-class} fixed by $\iota^*$, and $T\subset H^2(X,\ZZ)$ the $(-1)$-eigenspace of $\iota^*$.
 Then $T\intersect\Pic(X)$ contains no class of square $-2$.
 
 Consequently at every member $b$ of the direct one-node construction (@prop:one-node-family), with its Coble @{term:def:endomorphism-monoid/involution} $\widehat\iota_{\Co,b}$, its invariant lattice $S_{\Co,b}$, its anti-invariant @{term:def:lattice/lattice} $T_{\Co,b}=S_{\Co,b}^{\perp}$ and $A_b=2H_b-\alpha_b$, the @{term:def:lattice/lattice} $T_{\Co,b}\intersect\Pic(\widehat X_b)$ contains no class of square $-2$.
@@ -37,7 +37,7 @@ $$h\cdot\delta=(\iota^*h)\cdot(\iota^*\delta)=-h\cdot\delta,$$
 an equality in $\ZZ$, hence $h\cdot\delta=0$.
 At a member, $A_b$ is fixed by $\widehat\iota_{\Co,b}$, because $H_b$ and $\alpha_b$ are fixed by both @{term:def:endomorphism-monoid/involutions} of the tuple (@sec-labeled-lattice-data, and @prop:tuple-of-the-construction for the members of the construction).
 So $A_b\in S_{\Co,b}$, which is @{term:def:orthogonal-complement/orthogonal} to $T_{\Co,b}$: these are the two eigenspaces of an isometry, and for $s\in S_{\Co,b}$ and $t\in T_{\Co,b}$ one has $s\cdot t=(\widehat\iota_{\Co,b}^*s)\cdot(\widehat\iota_{\Co,b}^*t)=-s\cdot t$.
-And $A_b$ is ample: $2H_b-\alpha_b=\widehat\pi_b^*(-K_{\widehat Y})$ with $-K_{\widehat Y}$ ample and $\widehat\pi_b$ finite (@prop:one-node-period-image).
+And $A_b$ is @{term:def:ample-line-bundle}: $2H_b-\alpha_b=\widehat\pi_b^*(-K_{\widehat Y})$ with $-K_{\widehat Y}$ @{term:def:ample-line-bundle} and $\widehat\pi_b$ finite (@prop:one-node-period-image).
 
 *The class is effective up to sign.*
 Riemann–Roch on a K3 surface reads [@AN06, display (11)]
@@ -47,7 +47,7 @@ The same step is stated as a necessary condition on the @{term:def:period-map/pe
 
 *The contradiction.*
 Let $D\ne0$ be an effective divisor whose class is $\pm\delta$, so that $h\cdot D=0$.
-An ample class meets every curve positively, this being the Nakai--Moishezon criterion in the form used in [@AN06], where ampleness is decided by $A^2>0$ and $A\cdot C>0$ for every curve $C$; it therefore meets every nonzero effective divisor positively.
+An @{term:def:ample-line-bundle/ample-class} meets every curve positively, this being the Nakai--Moishezon criterion in the form used in [@AN06], where ampleness is decided by $A^2>0$ and $A\cdot C>0$ for every curve $C$; it therefore meets every nonzero effective divisor positively.
 So $h\cdot D>0$, a contradiction.
 
 *From algebraicity to the period.*
@@ -56,7 +56,7 @@ So no $(-2)$-vector of $T_{\Co,b}$ is @{term:def:orthogonal-complement/orthogona
 :::
 
 ::: {.remark #rmk:where-the-argument-stops-and-what-it-leaves-to-the-discriminant-form title="Root effectivity and the additional ample-class obstruction"}
-The Riemann--Roch argument above excludes all roots of $T_\Co$ and says nothing by itself about square $-4$ classes, which can be ineffective in both signs. The additional excluded divisors are determined by @thm:B24: project all roots of the full K3 @{term:def:lattice/lattice} @{term:def:orthogonal-complement/orthogonal} to the actual ample class $A=2H-\alpha$ through the fixed @{term:def:saturation/primitive} gluing. This gives precisely the square-$-4$ vectors whose half-classes belong to the explicitly defined $121$-element subset $\mathcal B$ of $\{q_T=1\}$. The full level set has $496$ elements. The bound on projected @{term:not:lattice-basic-invariants/norms} follows from the negative definiteness of $A^\perp$ on the invariant side; a finite search without that reduction would not prove completeness.
+The Riemann--Roch argument above excludes all roots of $T_\Co$ and says nothing by itself about square $-4$ classes, which can be ineffective in both signs. The additional excluded divisors are determined by @thm:B24: project all roots of the full K3 @{term:def:lattice/lattice} @{term:def:orthogonal-complement/orthogonal} to the actual @{term:def:ample-line-bundle/ample-class} $A=2H-\alpha$ through the fixed @{term:def:saturation/primitive} gluing. This gives precisely the square-$-4$ vectors whose half-classes belong to the explicitly defined $121$-element subset $\mathcal B$ of $\{q_T=1\}$. The full level set has $496$ elements. The bound on projected @{term:not:lattice-basic-invariants/norms} follows from the negative definiteness of $A^\perp$ on the invariant side; a finite search without that reduction would not prove completeness.
 :::
 
 The @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} of the auxiliary one-node cover-tuple stack is $O/\Gamma_{\mathrm{lab}}$ (@thm:B24; @thm:B25). The memberwise chamber subgroup varies with the member. Its comparison with the intrinsic degree-two stack identifies the @{term:def:codomain-of-a-map/image} on complex geometric points and recovers the one-node auxiliary data and automorphisms (@thm:direct-projective-essential-image; @prop:second-involution-fibre); the family comparison is @thm:unmarked-essential-image-and-two-fibres under its marking-cover hypotheses. The unpolarized classical Coble @{term:def:period-map/period} description is [@DK13, Proposition 3.2], with universal cover monodromy @thm:gamma-co-is-the-stack-monodromy. The direct [image]{.other-sense} omits classical @{term:def:period-map/periods} by @cor:direct-classical-coverage-fails. The relative contracted-pair, divisor and broader presentation comparisons are @prob:cover-singular-equivalence and @prob:B21.
@@ -109,7 +109,7 @@ So the @{term:def:period-map/period} of $b_\star$ is @{term:def:orthogonal-compl
 The actual member $b_\star$ meets the square-$-4$ hyperplane just constructed and meets no root hyperplane. Theorem @thm:B24 determines the complete excluded arrangement: the root hyperplanes and exactly the square-$-4$ hyperplanes with half-class in $\mathcal B$. Consequently the half-class of this @{term:def:saturation/primitive} square-$-4$ vector is outside $\mathcal B$; the integral class $[v]$ is zero but the relevant half-class $[v/2]$ is not. The comparison of the auxiliary one-node functor with the intrinsic surface and contracted-pair functors is @prob:cover-singular-equivalence.
 :::
 
-The four cusp @{term:def:lattice/lattices} are isometric to $I_{1,8}(2)$, by the invariants in `computations/reports/coble_671-four-cusps-run.txt` and [@Nik80, Thm. 3.6.2]. Their integral cusp @{term:def:codomain-of-a-map/images}, @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:reflection-in-a-vector/reflection} chambers and chamber symmetries are given by @lem:cusp-image-is-finite, @thm:coble-four-arithmetic-cusp-groups and @prop:coble-recorded-facets-are-arithmetic-chambers. These depend on the transported discriminant decomposition and the integral unipotent @{term:def:kernel-cokernel}. Identifying their @{term:not:coxeter-polytope-faces/walls} with effective curves, the direct relevance marking and stable contractions requires the degeneration models of @sec-coble-dlt and the comparison in @warn:coble-marking.
+The four cusp @{term:def:lattice/lattices} are isometric to $I_{1,8}(2)$, by the invariants in `computations/reports/coble_671-four-cusps-run.txt` and [@Nik80, Thm. 3.6.2]. Their integral cusp @{term:def:codomain-of-a-map/images}, @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:reflection-in-a-vector/reflection} chambers and chamber symmetries are given by @lem:cusp-image-is-finite, @thm:coble-four-arithmetic-cusp-groups and @prop:coble-recorded-facets-are-arithmetic-chambers. These depend on the transported discriminant decomposition and the integral unipotent @{term:def:kernel-cokernel}. Identifying their @{term:not:coxeter-polytope-faces/walls} with effective curves, the direct relevance marking and @{term:def:ksba-compactification/stable} contractions requires the degeneration models of @sec-coble-dlt and the comparison in @warn:coble-marking.
 
 ## Heegner comparison target {#sec-heegner-target}
 
@@ -123,9 +123,9 @@ Identify the actual direct degree-two @{term:def:period-map/period} @{term:def:c
 
 1. Identify the universal geometric monodromy group of the direct functor and compare it with the restricted Enriques @{term:def:group-orbit/stabilizer}. The chamber-free @{term:def:hsd-arithmetic-subgroup/arithmetic} equality is @cor:four-groups-decided; the memberwise chamber-inclusive equality fails at the member of @thm:chamber-subscript-image. Determine the actual geometric consequence without changing either definition.
 2. Construct the maps to $\mathcal F_{\mathrm{En}}$, $\mathcal F_{\mathrm{En},2}$, $\mathcal F_{(2,2,0)}$ and $\mathcal F_4$ with their necessary added structure, and prove that the @{term:def:period-map/period} diagram commutes.
-3. Prove that the direct projective construction and the Heegner specialization yield the compared geometric objects in families, on exactly the loci where this holds.
+3. Prove that the direct @{term:def:projective-variety/projective} construction and the Heegner specialization yield the compared geometric objects in families, on exactly the loci where this holds.
 4. Identify the direct integral cusps, their @{term:def:group-orbit/stabilizers} and chambers with the corresponding Enriques and K3 data.
-5. Compare the actual relative stable divisor with the AEGS ramification divisor $R_Z$, including its extension and contraction in degeneration.
+5. Compare the actual relative @{term:def:ksba-compactification/stable} divisor with the AEGS ramification divisor $R_Z$, including its extension and contraction in degeneration.
 6. Identify the normalization of the direct KSBA closure with the normalized Heegner closure in the AEGS compactification. Determine separately any stronger claim about the closure before normalization, boundary identifications or decorated-root separation.
 
 The sixth assertion uses the @{term:def:hsd-arithmetic-subgroup/arithmetic} restriction theorem @thm:coble-semitoroidal-normalized-closure together with the family, divisor and stable-limit comparisons.

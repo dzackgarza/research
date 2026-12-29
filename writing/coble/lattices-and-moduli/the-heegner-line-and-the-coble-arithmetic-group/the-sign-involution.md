@@ -33,14 +33,14 @@ For the last claim, an isometry commuting with an @{term:def:endomorphism-monoid
 
 ::: {.proposition #prop:unnodal-coble-polarization-nef title="The degree-$2$ polarization of an unnodal Coble surface is nef and big"}
 
-Let $S$ be an unnodal (@def:unnodal-coble-point-set) Coble surface (@def:coble-surface), that is one with no $(-2)$-curves, let $F_1\in\abs{f_1}$ and $F_2\in\abs{f_2}$ be half-fibres of its two Halphen fibrations of @{term:def:halphen-surface-index/index} $2$, and put $h = F_1+F_2$, so that $F_i^2 = 0$, $F_1\cdot F_2 = 1$ and $h^2 = 2$.
-Then $\abs{2h}$ has no base points (@def:base-point-linear-system), and $h$ is nef and big.
+Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} Coble surface (@def:coble-surface), that is one with no $(-2)$-curves, let $F_1\in\abs{f_1}$ and $F_2\in\abs{f_2}$ be half-fibres of its two Halphen fibrations of @{term:def:halphen-surface-index/index} $2$, and put $h = F_1+F_2$, so that $F_i^2 = 0$, $F_1\cdot F_2 = 1$ and $h^2 = 2$.
+Then $\abs{2h}$ has no @{term:def:base-point-linear-system/base-points}, and $h$ is @{term:def:nef-cone/nef} and big.
 :::
 
 ::: {.proof}
 
-By [@CD12, Lemma 3.7], $\abs{2h}$ has no base points; the proof there uses only the intersection numbers of $f_1, f_2, K_S$ and the equalities $\abs{f_i} = \set{F_i}$, and not the effectivity of $-2K_S$ [@CD12, Remark 3.8].
-A base-point-free class is nef, so $2h$ and hence $h$ are nef, and $h^2 = 2>0$ makes $h$ big by @prop:nef-big-finite-cover.
+By [@CD12, Lemma 3.7], $\abs{2h}$ has no @{term:def:base-point-linear-system/base-points}; the proof there uses only the intersection numbers of $f_1, f_2, K_S$ and the equalities $\abs{f_i} = \set{F_i}$, and not the effectivity of $-2K_S$ [@CD12, Remark 3.8].
+A base-point-free class is @{term:def:nef-cone/nef}, so $2h$ and hence $h$ are @{term:def:nef-cone/nef}, and $h^2 = 2>0$ makes $h$ big by @prop:nef-big-finite-cover.
 :::
 
 ::: {.construction #cons:cd12-double-plane title="The double-plane model of an unnodal Coble surface [@CD12, §3]" defines="double-plane model of an unnodal Coble surface; c|$\mathfrak C$; pi|$\pi$; widetilde-x|$\widetilde X$; i-co|$I_\Co$; r-pi|$R_\pi$; phi-h|$\phi_h$; mathsf-d|$\mathsf D$; bl-q|$\mathrm{bl}_q$; mathsf-d-prime|$\mathsf D'$; e-q|$E_q$; phi-prime|$\phi'$; tau|$\tau$; overline-w|$\overline W$; mathsf-h|$\mathsf H$; e-8|$E_8$"}
@@ -49,7 +49,7 @@ Let $S$ and $h$ be as in @prop:unnodal-coble-polarization-nef.
 
 1. Let @{term:cons:cd12-double-plane/c} be the unique curve in $\abs{-2K_S}$; it is a smooth rational curve with $\mathfrak C^2 = -4$ [@CD12, §3.2].
 2. $\pi\colon\widetilde X\to S$ is the K3 double cover (@not:coble-ten-point-blowup) branched along $\mathfrak C$, with $\pi_*\OO_{\widetilde X} = \OO_S\oplus\OO_S(K_S)$; $I_\Co$ is its deck @{term:def:endomorphism-monoid/involution}, and $R_\pi\definedas\pi^{-1}(\mathfrak C)$ is the fixed curve of $I_\Co$.
-3. $\phi_h\colon S\to\mathsf D\subset\PP^4$ is the @{term:def:cells/morphism} defined by $\abs{2h}$. It is $2$-to-$1$ onto a del Pezzo surface (@def:degree-of-del-pezzo-surface) $\mathsf D$ of degree $4$ with four ordinary double points (@def:ordinary-double-point) [@CD12, Lemmas 3.9, 3.10], and it contracts $\mathfrak C$ to one of them, $q$, because $h\cdot\mathfrak C = h\cdot(-2K_S) = 0$.
+3. $\phi_h\colon S\to\mathsf D\subset\PP^4$ is the @{term:def:cells/morphism} defined by $\abs{2h}$. It is $2$-to-$1$ onto a del Pezzo surface (@def:degree-of-del-pezzo-surface) $\mathsf D$ of @{term:def:degree-of-del-pezzo-surface/degree} $4$ with four @{term:def:ordinary-double-point/ordinary-double-points} (see [@CD12, Lemmas 3.9, 3.10]), and it contracts $\mathfrak C$ to one of them, $q$, because $h\cdot\mathfrak C = h\cdot(-2K_S) = 0$.
 4. $\mathrm{bl}_q\colon\mathsf D'\to\mathsf D$ is the blowup of $q$, with exceptional curve $E_q$, and $\phi'\colon S\to\mathsf D'$ is the induced finite double cover, so that $\mathfrak C = \phi'^{-1}(E_q)$; $\tau\in\Aut(S)$ is its deck @{term:def:endomorphism-monoid/involution}.
 5. The fixed locus of $\tau$ is a smooth curve $\overline W\subset S$ of genus $4$ together with three isolated points, and $\overline W$ meets $\mathfrak C$ in two points [@DK13, §8].
 6. $\mathsf H\definedas\langle f_1, f_2\rangle\subset K_S^{\perp}$ and $E_8\definedas\mathsf H^{\perp K_S^{\perp}}$. The classes $f_1, f_2, K_S$ are $\tau$-invariant, and $\tau^* = \id_{\mathsf H}\oplus(-\id_{E_8})$ on $K_S^{\perp}\otimes\QQ$ [@CD12, proof of Theorem 3.5].
@@ -69,7 +69,7 @@ Let $\tau\in\Aut(S)$ be an @{term:def:endomorphism-monoid/involution} with $\tau
 
 ::: {.proof}
 
-(1) The $\ZZ/2$-graded algebra $\mca = \OO_S\oplus\mcl^{-1}$ has $\Spec_S\mca = \widetilde X$. The action of $\tau$ on it is the identity in degree (@def:graded-object) $0$ and $\mcl^{-1}\to\tau_*\mcl^{-1} = \tau_*(\tau^*\mcl)^{-1}\xrightarrow{\lambda^{-1}}\tau_*\mcl^{-1}$ in degree $1$; it is multiplicative because $\lambda(\tau^*s) = cs$ sends the structure section to a scalar multiple of itself. Any two such actions agree on $\OO_S$, so their quotient is an automorphism over $\OO_S$, that is an element of the deck @{term:def:group/group} $\set{\id,\iota}$ ($\widetilde X$ being connected as $B\neq\emptyset$).
+(1) The $\ZZ/2$-graded algebra $\mca = \OO_S\oplus\mcl^{-1}$ has $\Spec_S\mca = \widetilde X$. The action of $\tau$ on it is the identity in @{term:def:graded-object/degree} $0$ and $\mcl^{-1}\to\tau_*\mcl^{-1} = \tau_*(\tau^*\mcl)^{-1}\xrightarrow{\lambda^{-1}}\tau_*\mcl^{-1}$ in @{term:def:degree-of-finite-morphism/degree} $1$; it is multiplicative because $\lambda(\tau^*s) = cs$ sends the structure section to a scalar multiple of itself. Any two such actions agree on $\OO_S$, so their quotient is an automorphism over $\OO_S$, that is an element of the deck @{term:def:group/group} $\set{\id,\iota}$ ($\widetilde X$ being connected as $B\neq\emptyset$).
 (2) $\tilde\tau^2$ satisfies $\pi\tilde\tau^2 = \pi$, so it is a deck transformation. Since $\iota$ is central in $\Aut(\widetilde X/S)$, $(\tilde\tau\iota)^2 = \tilde\tau\iota\tilde\tau\iota = \tilde\tau^2\iota^2 = \tilde\tau^2$.
 (3) Take coordinates $(u,v)$ at $p$ with $B = \set{u = 0}$ and $\mcl$ trivialized so that $s = u$; then $\widetilde X$ is $\set{w^2 = u}$ over that neighbourhood, and $\tau^*(u) = \sigma u + O(u^2)$ because $\tau$ fixes $p$ and @{term:def:group-orbit/preserves} $B$. A lift acts by $\tau^*(w) = \epsilon w$ with $\epsilon^2 w^2 = \tau^*(u)$, that is $\epsilon^2 = \sigma$. Then $\tilde\tau^2$ acts on $w$ by $\epsilon^2 = \sigma$, whereas $\iota$ acts by $-1$; so $\tilde\tau^2 = \id$ exactly when $\sigma = +1$, and when $\sigma = -1$ one has $\epsilon = \pm i$ and $\tilde\tau^2 = \iota$. If a fixed curve $C'$ of $\tau$ passes through $p$ transversally to $B$, then $T_pC' = N_{B/S,p}$ and $\tau$ fixes $C'$ pointwise, so $\sigma = +1$.
 :::
@@ -112,7 +112,7 @@ In @cons:cd12-double-plane let $\tilde\tau$ be a lift of $\tau$ (@cor:lift-in-cd
 (1) $I_\Co$ acts trivially on $\pi^*\Pic(S)$, and $\tilde\tau(\pi^*D) = \pi^*(\tau D)$ for every divisor class $D$ on $S$.
 So the two lifts act on $\pi^*\Pic(S)$ through $\tau^*$, which by @cons:cd12-double-plane(6) fixes $\mathsf H$ and $K_S$ and negates $E_8$.
 
-(2) Pullback (@def:pullback-square) along the double cover multiplies intersection numbers by $2$.
+(2) @{term:def:pullback-square/initial-pullback} along the double cover multiplies intersection numbers by $2$.
 So $(\pi^*f_i)^2 = 0$ and $\pi^*f_1\cdot\pi^*f_2 = 2$, which is $U(2)$, and $(\pi^*K_S)^2 = 2K_S^2 = -2$, because $K_S^2 = 9 - 10 = -1$ on the blowup of $\PP^2$ at ten points.
 The class $K_S$ is @{term:def:orthogonal-complement/orthogonal} to $\mathsf H\subset K_S^{\perp}$, so the sum is @{term:def:orthogonal-complement/orthogonal}, and its @{term:def:rank-of-free-module/rank} $3$ exceeds the @{term:def:rank-of-free-module/rank} $2$ of $\sdp$.
 
@@ -123,23 +123,23 @@ So $I_\Co$ acts by $-1$ on $H^{2,0}(\widetilde X)$, and the two lifts, which dif
 
 ::: {.proposition #prop:nef-big-finite-cover title="Nefness under a finite cover, and bigness on a projective surface"}
 
-Let $f\colon X\to S$ be a finite surjective @{term:def:cells/morphism} of projective varieties over $\CC$ and let $L$ be a line bundle on $S$.
-Then $f^*L$ is nef if and only if $L$ is nef.
-If $S$ is a projective surface and $D$ is a nef divisor class with $D^2>0$, then $D$ is big.
+Let $f\colon X\to S$ be a finite surjective @{term:def:cells/morphism} of @{term:def:projective-variety/projective} varieties over $\CC$ and let $L$ be a line bundle on $S$.
+Then $f^*L$ is @{term:def:nef-cone/nef} if and only if $L$ is @{term:def:nef-cone/nef}.
+If $S$ is a @{term:def:projective-variety/projective} surface and $D$ is a @{term:def:nef-cone/nef} divisor class with $D^2>0$, then $D$ is big.
 :::
 
 ::: {.proof}
 
-For a curve $C'\subset X$ the projection formula gives $f^*L\cdot C' = L\cdot f_*C'$, and $f_*C'$ is a nonzero effective $1$-cycle because $f$ is finite, so $L$ nef implies $f^*L$ nef.
-Conversely, for a curve $C\subset S$ one has $\deg(f)\,(L\cdot C) = f^*L\cdot f^*C$, where $f^*C$ is a nonzero effective $1$-cycle and $f^*L$ is nef, so $L\cdot C\ge 0$ and $L$ is nef.
-For the surface statement, $(K_S-nD)\cdot A<0$ against an ample $A$ once $n\gg0$, and a nonzero effective class has nonnegative intersection with $A$, so $K_S-nD$ is not effective and $h^2(nD) = h^0(K_S-nD) = 0$; Riemann–Roch then gives $h^0(nD)\ge\chi(nD) = \tfrac12D^2n^2 + O(n)$, which is unbounded because $D^2>0$.
+For a curve $C'\subset X$ the projection formula gives $f^*L\cdot C' = L\cdot f_*C'$, and $f_*C'$ is a nonzero effective $1$-cycle because $f$ is finite, so $L$ @{term:def:nef-cone/nef} implies $f^*L$ @{term:def:nef-cone/nef}.
+Conversely, for a curve $C\subset S$ one has $\deg(f)\,(L\cdot C) = f^*L\cdot f^*C$, where $f^*C$ is a nonzero effective $1$-cycle and $f^*L$ is @{term:def:nef-cone/nef}, so $L\cdot C\ge 0$ and $L$ is @{term:def:nef-cone/nef}.
+For the surface statement, $(K_S-nD)\cdot A<0$ against an @{term:def:ample-line-bundle} $A$ once $n\gg0$, and a nonzero effective class has nonnegative intersection with $A$, so $K_S-nD$ is not effective and $h^2(nD) = h^0(K_S-nD) = 0$; Riemann–Roch then gives $h^0(nD)\ge\chi(nD) = \tfrac12D^2n^2 + O(n)$, which is unbounded because $D^2>0$.
 :::
 
 ## The marking of the Coble cover and the del Pezzo slot
 
 ::: {.proposition #prop:coble-cover-marking title="The marking of the Coble cover and the del Pezzo slot"}
 
-In the model of [@DK13, §3] let $S$ be the blowup of $\PP^2$ at the ten nodes of an irreducible plane sextic $C$ and let $f\colon X\to S$ be the double cover branched along the proper transform (@def:strict-transform) $\tilde C\in\abs{-2K_S}$, so that $X$ is a K3 surface.
+In the model of [@DK13, §3] let $S$ be the blowup of $\PP^2$ at the ten nodes of an @{term:def:irreducible-closed-subset/irreducible} plane sextic $C$ and let $f\colon X\to S$ be the double cover branched along the proper transform (@def:strict-transform) $\tilde C\in\abs{-2K_S}$, so that $X$ is a K3 surface.
 Then the invariant lattice of the covering @{term:def:endomorphism-monoid/involution} is $f^*\Pic(S)$, spanned by $e_0 = f^*H$ and $e_i = f^*E_i$ for $i = 1,\dots,10$, with $e_0^2 = 2$ and $e_i^2 = -2$; this @{term:def:lattice/lattice} is $M_X$, it equals $S_\Co$, $N_X = T_\Co$, and the covering @{term:def:endomorphism-monoid/involution} acts on $H^2(X,\ZZ)\cong\lkt$ as $I_\Co^* = -\theta_\Co$ (@prop:theta-co-exists).
 In that @{term:def:based-module}
 $$
@@ -175,18 +175,18 @@ Then $\alpha = [R]$; so $\alpha$ is effective and $-\alpha$ is the class of no e
 
 The strict transform (@def:strict-transform) $\tilde C$ is smooth and $f$ is ramified along $R$ with @{term:def:index} $2$, so $f^*[\tilde C] = 2[R]$.
 With $[\tilde C] = 6H-2\Sum_iE_i = -2K_S$ this gives $2[R] = f^*(-2K_S) = 2\alpha$, and $H^2(X,\ZZ)$ is torsion-free, so $[R] = \alpha$.
-If $D$ were effective with $[D] = -\alpha$, then $R+D$ would be a nonzero effective divisor of class $0$, whose intersection with an ample class is $0$, which is impossible.
+If $D$ were effective with $[D] = -\alpha$, then $R+D$ would be a nonzero effective divisor of class $0$, whose intersection with an @{term:def:ample-line-bundle/ample-class} is $0$, which is impossible.
 :::
 
 ::: {.corollary #cor:coble-polarization-nef-big title="The degree-$4$ class is nef and big exactly when $h_\Co$ is nef"}
 
 In @prop:coble-cover-marking let $h_\Co = 6H-2\Sum_{i\le8}E_i-E_9-E_{10} = F_1+F_2\in\Pic(S)$ (@def:coble-polarization-classes), so that $\tilde h_\Co = f^*h_\Co$.
-Then $f^*h_\Co$ is nef and big if and only if $h_\Co$ is nef.
+Then $f^*h_\Co$ is @{term:def:nef-cone/nef} and big if and only if $h_\Co$ is @{term:def:nef-cone/nef}.
 :::
 
 ::: {.proof}
 
-By @prop:nef-big-finite-cover, $f^*h_\Co$ is nef if and only if $h_\Co$ is nef, and a nef class (@def:nef-cone) with $(f^*h_\Co)^2 = 2h_\Co^2 = 4>0$ is big.
+By @prop:nef-big-finite-cover, $f^*h_\Co$ is @{term:def:nef-cone/nef} if and only if $h_\Co$ is @{term:def:nef-cone/nef}, and a @{term:def:nef-cone/nef-class} with $(f^*h_\Co)^2 = 2h_\Co^2 = 4>0$ is big.
 :::
 
 ::: {.example #ex:coble-polarization-window title="$h_\Co$ against the exceptional curves, the branch curve and a window of $(-2)$-classes"}
@@ -200,13 +200,13 @@ Let $h_\Co$ be as in @cor:coble-polarization-nef-big.
 The $61$ classes of the last kind are the $45$ classes $-E_i-E_j$ with $i<j$, on which $h_\Co$ takes the values $-4$, $-3$ and $-2$, and the $16$ classes $E_i-E_j$ with $i\in\set{9,10}$ and $j\le8$, on which $h_\Co$ takes the value $-1$: these lie in $W$ with $a = 0$ and there are $45+16 = 61$ of them.
 None of them is effective.
 The class $-E_i-E_j$ is the negative of a nonzero effective class.
-An effective divisor $D$ with $H\cdot D = 0$ has only components contracted by the blowdown, because $H$ is nef, so it is a nonnegative combination of the $E_k$; the class $E_i-E_j$ is not.
+An effective divisor $D$ with $H\cdot D = 0$ has only components contracted by the blowdown, because $H$ is @{term:def:nef-cone/nef}, so it is a nonnegative combination of the $E_k$; the class $E_i-E_j$ is not.
 So no effective class of $W$ pairs negatively with $h_\Co$.
 :::
 
 ::: {.proposition #prop:coble-enriques-polarized-match title="The polarized Coble and Enriques embeddings are conjugate"}
 
-Let $S_\Co$, $T_\Co = S_\Co^{\perp\lkt}$ and $H = \tilde h_\Co$ be as in @prop:coble-cover-marking, and let $M\definedas S_\En\oplus\ZZ\delta$, with $h = e+f\in S_\En$ the polarization (@def:numerical-polarization) of @prop:gamma-en-two-gluing and $\delta$ the Heegner vector of @lem:coble-heegner-vector.
+Let $S_\Co$, $T_\Co = S_\Co^{\perp\lkt}$ and $H = \tilde h_\Co$ be as in @prop:coble-cover-marking, and let $M\definedas S_\En\oplus\ZZ\delta$, with $h = e+f\in S_\En$ the @{term:def:numerical-polarization/polarization} of @prop:gamma-en-two-gluing and $\delta$ the Heegner vector of @lem:coble-heegner-vector.
 Then $M = (\delta^{\perp\ten})^{\perp\lkt}$, and there is an isometry $\Phi\in\Orth(\lkt)$ with
 $$
 \Phi(S_\Co) = M,
@@ -228,7 +228,7 @@ Also $\abs{\det M} = \abs{\det S_\En}\cdot\abs{\delta^2} = 2^{10}\cdot 2 = 2^{11
 *An isometry $\psi\colon S_\Co\to M$ with $\psi(H) = h$.*
 $\Pic(S)\cong\latI_{1,10}$ is unimodular, and $K_S^2 = -1$, so $\Pic(S) = \ZZ K_S\perp K_S^{\perp}$ with $K_S^{\perp}\cong U\oplus E_8$ @{term:def:even-lattice/even} unimodular (@prop:canonical-perp-is-e10).
 The classes $F_1 = 3H_{\PP^2}-\Sum_{i\le9}E_i$ and $F_2 = 3H_{\PP^2}-\Sum_{i\le8}E_i-E_{10}$ of the plane model satisfy $\Sum_i b_i = 9 = 3a$, so they lie in $K_S^{\perp}$, and $F_i^2 = 0$, $F_1\cdot F_2 = 1$; so $\langle F_1,F_2\rangle\cong U$ is unimodular and $K_S^{\perp} = \langle F_1,F_2\rangle\perp E'$ with $E'$ @{term:def:even-lattice/even}, unimodular and negative definite (@def:definiteness) of @{term:def:rank-of-free-module/rank} $8$, hence $E'\cong E_8$.
-Pullback along $f$ multiplies the form by $2$ and $S_\Co = f^*\Pic(S)$ (@prop:coble-cover-marking), so
+@{term:def:pullback-square/initial-pullback} along $f$ multiplies the form by $2$ and $S_\Co = f^*\Pic(S)$ (@prop:coble-cover-marking), so
 $$
 S_\Co = \langle f^*F_1, f^*F_2\rangle\perp\ZZ f^*K_S\perp f^*E'
 \cong U(2)\oplus\generators{-2}\oplus E_8(2)
@@ -283,7 +283,7 @@ The integral coordinates are given in `computations/reports/coble_a21-ambient-ex
 
 ::: {.remark #rmk:scope-of-object title="Lattice labels and chambers"}
 
-In the abstract AEGS marking, part 3 identifies the polarization and the @{term:def:primitive-embedding/primitive} @{term:def:lattice/lattice} embeddings, and part 4 gives the sign change on the root. The labelled extension to the geometric one-node member is @thm:reflected-pair-integral-gluing, including the reflected rank-three del Pezzo invariant lattice and the full integral glue.
+In the abstract AEGS marking, part 3 identifies the @{term:def:numerical-polarization/polarization} and the @{term:def:primitive-embedding/primitive} @{term:def:lattice/lattice} embeddings, and part 4 gives the sign change on the root. The labelled extension to the geometric one-node member is @thm:reflected-pair-integral-gluing, including the reflected rank-three del Pezzo invariant lattice and the full integral glue.
 
 The @{term:def:lattice/lattice} labels do not determine the member's effective chamber (@thm:chamber-clause-fails). The multi-node strata also have different del Pezzo invariant @{term:def:rank-of-free-module/ranks}: $\rank S_{\mathrm{dP}}=k+2$ (@prop:tuple-of-the-construction(5)), so one-node and two-node tuples are not conjugate (@prop:node-count-invariant). The saturation identity for $k\ge2$ remains @prop:del-pezzo-saturation-higher-k. Both marked gluing anti-isometries are block-compatible by @prop:coble-block-compatibility.
 
@@ -329,7 +329,7 @@ P = \begin{pmatrix}0 & 1\\ 1 & 0\end{pmatrix},
 $$
 with $\Theta\in M_{22}(\bZ)$, $\Theta^2 = \id$, $\Theta^{\mathsf T}G\Theta = G$ for the Gram matrix $G$ of $\lkt$, $\trace\Theta = 0$ and $\det\Theta = -1$.
 
-Its eigenspaces have the following bases (@def:based-module) in the same coordinates:
+Its eigenspaces have the following @{term:def:based-module/bases} in the same coordinates:
 $$
 \lkt^{\theta_\Co} = T_\Co = \generators{e_0+e_1,\; e_2-e_4,\; e_3-e_5,\; e_{6+k}-e_{14+k}\ (k = 0,\dots,7)},
 $$
@@ -398,7 +398,7 @@ $$
 and $\det[s_1,\dots,s_{11},\,e_0,e_2,e_3,e_6,\dots,e_{13}] = 1$, so that $\lkt = \generators{S_\Co, e_0, e_2, e_3, e_6,e_7,\dots,e_{13}}$: the eleven values determine $\gamma_\Co$ on the whole of $A_{S_\Co}$ and not only up to a coset;
 3. $q_{T_\Co}\circ\gamma_\Co = -q_{S_\Co}$ on all $2048$ classes of $A_{S_\Co}$, and $b_{T_\Co}(\gamma_\Co x,\gamma_\Co x') = -b_{S_\Co}(x,x')$, so the displayed map is an anti-isometry;
 4. it is block-compatible in the sense of @def:congruence-group, with the two blocks and the remaining class explicit: $\gamma_\Co(A_{\Delta(U_2,U_3)}) = A_{\Delta^-(U_2,U_3)}$, $\gamma_\Co(A_{\Delta(E_{8,1},E_{8,2})}) = A_{\Delta^-(E_{8,1},E_{8,2})}$ and $\gamma_\Co([\alpha/2]) = [\zeta/2]$ for $\zeta = \beta$; this is the marked instance of @prop:coble-block-compatibility;
-5. the class of the degree-$4$ polarization (@def:numerical-polarization) goes to
+5. the class of the degree-$4$ @{term:def:numerical-polarization/polarization} goes to
 $$
 \gamma_\Co\qty{[H/2]} = [(e_2+e_3-e_4-e_5)/2],
 $$
@@ -506,7 +506,7 @@ Take $\tau = \sum_ic_ie_i$ with $c_i\in\set{0,1}$, in the @{term:def:based-modul
 
 ::: {.proposition #prop:no-rank-one-automorphism title="A rank-one del Pezzo slot is induced by no automorphism"}
 
-Let $\widetilde X$ be a projective K3 surface over $\CC$, let $\iota$ be a nonsymplectic @{term:def:endomorphism-monoid/involution} of it with invariant lattice (@def:invariant_coinvariant_lattices) $S \definedas H^2(\widetilde X,\bZ)^{\iota}$, and let $\iota'$ be an @{term:def:endomorphism-monoid/involution} commuting with $\iota$ whose invariant lattice $S'$ is isometric to $U(2)$.
+Let $\widetilde X$ be a @{term:def:projective-variety/projective} K3 surface over $\CC$, let $\iota$ be a nonsymplectic @{term:def:endomorphism-monoid/involution} of it with invariant lattice (@def:invariant_coinvariant_lattices) $S \definedas H^2(\widetilde X,\bZ)^{\iota}$, and let $\iota'$ be an @{term:def:endomorphism-monoid/involution} commuting with $\iota$ whose invariant lattice $S'$ is isometric to $U(2)$.
 Let $H\in S\cap S'$ with $H^2 = 4$, suppose $\rank(S\cap S') = 1$, and let $\alpha\in S$ be effective with $\alpha^2 = -2$ and $H\cdot\alpha = 0$.
 Then $\iota'(\alpha) = -\alpha$, and no automorphism of $\widetilde X$ induces $\iota'$.
 :::
@@ -520,5 +520,5 @@ By hypothesis $\rank A = 1$ and $H\in A$, so $A = \ZZ H$: $H$ is @{term:def:satu
 Therefore $\iota'$ is $+\id$ on $\ZZ H$ and $-\id$ on $H^{\perp S}$, which is its $(-1)$-eigenspace in $S$.
 The class $\alpha$ lies in $S$ and $\alpha\cdot H = 0$, so $\alpha\in H^{\perp S}$ and $\iota'(\alpha) = -\alpha$.
 If $g\in\Aut(\widetilde X)$ had $g^* = \iota'$, then $g_*\alpha = (g^*)^{-1}\alpha = -\alpha$ would be the class of the effective divisor $g(D)$, for any effective divisor $D$ of class $\alpha$.
-But $\alpha\cdot A_0>0$ for an ample class $A_0$, since $\alpha\neq0$ is effective and $\widetilde X$ is projective, whereas $(-\alpha)\cdot A_0<0$. Contradiction.
+But $\alpha\cdot A_0>0$ for an @{term:def:ample-line-bundle/ample-class} $A_0$, since $\alpha\neq0$ is effective and $\widetilde X$ is @{term:def:projective-variety/projective}, whereas $(-\alpha)\cdot A_0<0$. Contradiction.
 :::

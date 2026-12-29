@@ -26,11 +26,11 @@ $$
 These $F$'s are @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients. The notation $\mcM_\Co$ in their monodromy definitions means the analytic cover stack $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor; the degree-two @{term:def:group/group} uses $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ of @def:coble-family-degree-two. Their objects retain the double cover and its deck @{term:def:endomorphism-monoid/involution}, and the superscript $\mathrm{cl}$ requires a classical plane presentation without choosing one. The forgetful maps to the intrinsic surface stacks $\mathcal C^{\mathrm{an}}$ and $\mathcal C_2^{\mathrm{an},\mathrm{cl}}$ are the deck $\mu_2$-gerbes of @lem:coble-moduli-functor-stack and @prop:coble-relative-picard-cohomology.
 
 Here $\rho_{\ten}$ is the discriminant representation; the displayed factors preserve the two indicated discriminant summands (@def:gamma-co-groups; @prop:sterk-group-identification). The notation $\tdp$ means the $(-1)$-eigenlattice of $I_\dP$ [@AEGS25, Def. 2.3], and $\eta\colon T_\Co\injects\ten$ is the embedding of @lem:primitive_embedding_eta. The intersection notation $\Orth(\ten)\cap\Orth(\tdp)$ in the cited @{term:def:period-map/period} construction denotes the common ambient K3 isometries through their restriction @{term:def:codomain-of-a-map/image}; the two abstract orthogonal groups are not being embedded canonically in $\Orth(\lkt)$.
-The quotient $F^K_{\En} = \bD(\ten)/\Gamma^K_{\En}$, with $\Gamma^K_{\En} = \Orth(\ten)$ the @{term:def:group/group} $\Gamma_{\mathrm{Enr}}$ of [@AEGS25, Def. 2.6], has two $0$-cusps $(10,10,0)_1$, $(10,8,0)_1$ and two $1$-cusps $(8,8,0)_0$, $(8,6,0)_0$ [@AEGS25, §3.2, Fig. 3]. The quotient $\fentwo = \bD(\ten)/\gent$, with $\gent = \Gamma^K_{\En}\intersect\Gamma_{\dP}$, has five $0$-cusps [@AEGS25, §3]. Throughout, $\Gamma_\En$ denotes the stable @{term:def:group/group} $\widetilde\Orth^+(\ten)$, also written $\Orth^+(\ten)^*$ (@def:gamma-co-groups, @sec-heegner-line, @thm:normalization, @def:gamma-co-en).
-The @{term:def:group/group} $\Gamma_\Co$ is the monodromy group of the VHS on the universal family over the moduli stack $\mcM_\Co$ (@def:coble-moduli-functor, @def:gamma-co-groups(1)), and $\fco = \bD(T_\Co)/\Gamma_\Co$; the base $B=V/\PGL_3$ of @def:coble-family-unpolarized carries a family whose monodromy group is $\Gamma_\Co(B)$ (@def:gamma-co-groups(1)), and the @{term:def:cells/morphism} $B\to\mcM_\Co$ it induces carries $B$ into the open classical substack, is not full and is not injective on @{term:def:isomorphism-of-objects/isomorphism} classes, so it is not an equivalence (@prop:coble-plane-model-comparison(1)--(3)); by @prop:d2a-family-is-universal-nowhere it is universal over no open substack of $\mcM_\Co$.
+The quotient $F^K_{\En} = \bD(\ten)/\Gamma^K_{\En}$, with $\Gamma^K_{\En} = \Orth(\ten)$ the @{term:def:group/group} $\Gamma_{\mathrm{Enr}}$ of [@AEGS25, Def. 2.6], has two $0$-cusps $(10,10,0)_1$, $(10,8,0)_1$ and two $1$-cusps $(8,8,0)_0$, $(8,6,0)_0$ [@AEGS25, §3.2, Fig. 3]. The quotient $\fentwo = \bD(\ten)/\gent$, with $\gent = \Gamma^K_{\En}\intersect\Gamma_{\dP}$, has five $0$-cusps [@AEGS25, §3]. Throughout, $\Gamma_\En$ denotes the @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(\ten)$, also written $\Orth^+(\ten)^*$ (@def:gamma-co-groups, @sec-heegner-line, @thm:normalization, @def:gamma-co-en).
+The @{term:def:group/group} $\Gamma_\Co$ is the monodromy group of the VHS on the universal family over the moduli stack $\mcM_\Co$ (@def:coble-moduli-functor, @def:gamma-co-groups(1)), and $\fco = \bD(T_\Co)/\Gamma_\Co$; the @{term:def:base-scheme/base} $B=V/\PGL_3$ of @def:coble-family-unpolarized carries a family whose monodromy group is $\Gamma_\Co(B)$ (@def:gamma-co-groups(1)), and the @{term:def:cells/morphism} $B\to\mcM_\Co$ it induces carries $B$ into the open classical substack, is not full and is not injective on @{term:def:isomorphism-of-objects/isomorphism} classes, so it is not an equivalence (@prop:coble-plane-model-comparison(1)--(3)); by @prop:d2a-family-is-universal-nowhere it is universal over no open substack of $\mcM_\Co$.
 
-The objects and local systems are those of @sec-coble-families-d2. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient for the polarized @{term:def:group/group} is the normalization of the corresponding Heegner divisor, not the base of every degree-two family (@lem:d2-degree-two-base).
-The universal cover-stack monodromy is $\Gamma_\Co=\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has @{term:def:group/group} $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$, and the unlabelled presentation has @{term:def:group/group} $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, with relative @{term:def:index} $10!$ (@thm:gamma-co-sextic-group). Neither presentation realizes the whole universal @{term:def:codomain-of-a-map/image}. The equality of the labelled @{term:def:group/group} with the stable positive @{term:def:group/group} remains a separate question (@qst:gamma-co-sign-is-realised).
+The objects and local systems are those of @sec-coble-families-d2. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient for the polarized @{term:def:group/group} is the normalization of the corresponding Heegner divisor, not the @{term:def:base-scheme/base} of every degree-two family (@lem:d2-degree-two-base).
+The universal cover-stack monodromy is $\Gamma_\Co=\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has @{term:def:group/group} $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$, and the unlabelled presentation has @{term:def:group/group} $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, with relative @{term:def:index} $10!$ (@thm:gamma-co-sextic-group). Neither presentation realizes the whole universal @{term:def:codomain-of-a-map/image}. The equality of the labelled @{term:def:group/group} with the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} remains a separate question (@qst:gamma-co-sign-is-realised).
 The @{term:def:group/group} $\Gamma_{\Co,2}$ of the classical degree-two cover stack $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ is $R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. The full restricted Enriques @{term:def:group/group} $R_{\gent}=\bar\rho^{-1}(P)$ also contains a component-reversing @{term:def:reflection-in-a-vector/reflection} (@thm:coble-monodromy-versus-enriques(2)), so it is twice as large.
 The stable subgroup $\widetilde\Orth^+(T_\Co)$ is the @{term:def:kernel-cokernel} of the action on $A_{T_\Co}$ of each of the @{term:def:group/groups} $\Gamma^{\mathrm{Hdg}}_\Co$ and $\Gamma^\theta_\Co$ of @sec-gamma-co-comparison, and both inclusions are strict, of @{term:def:index} $\abs{W(E_8)} = 696\,729\,600$ (@prop:gamma-co-heegner-strict, @prop:theta-co-index).
 
@@ -54,25 +54,25 @@ F^K_{\mathrm{En}}
 \end{tikzcd}
 
 The tower relates the degree-two @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients $F_{\Co,2}$ and $\fentwo$, the full Coble and Enriques @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients $\fco$ and $F^K_\En$, and the degree-$(2,2,0)$ K3 quotient $\fttz\injects F_4$. The lower-right term is $F^K_\En=\bD(\ten)/\Orth^+(\ten)$, using @def:type-iv-period-domain. The inclusion $\gent\cap\Orth^+(\ten)\subseteq\Orth^+(\ten)$ gives the displayed Enriques forgetful map. The stable-group quotient $\fen$ instead maps to $\fentwo$, because $\widetilde\Orth^+(\ten)\subseteq\gent\cap\Orth^+(\ten)$ by @prop:sterk-group-identification(2); it is not the target of this forgetful map.
-The Coble forgetful @{term:def:hsd-arithmetic-subgroup/arithmetic} map is $F_{\Co,2}\to F_\Co$, in this direction: the actual @{term:def:group/group} inclusion is $R_{\gent}\cap\Orth^+(T_\Co)\subset\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. Its finite generic degree is $67\,456$, since the common central projective @{term:def:kernel-cokernel} $\{\pm\id\}$ belongs to both @{term:def:group/groups}. The inverse-direction quotient map induced by the identity of the @{term:def:codomain-of-a-map/domain} does not exist. This is a statement about @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients; the forgetful @{term:def:cells/morphism} of the actual smooth moduli stacks need not be identified with the whole finite map.
+The Coble forgetful @{term:def:hsd-arithmetic-subgroup/arithmetic} map is $F_{\Co,2}\to F_\Co$, in this direction: the actual @{term:def:group/group} inclusion is $R_{\gent}\cap\Orth^+(T_\Co)\subset\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. Its finite generic @{term:def:degree-of-finite-morphism/degree} is $67\,456$, since the common central @{term:def:projective-action/projective} @{term:def:kernel-cokernel} $\{\pm\id\}$ belongs to both @{term:def:group/groups}. The inverse-direction quotient map induced by the identity of the @{term:def:codomain-of-a-map/domain} does not exist. This is a statement about @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients; the forgetful @{term:def:cells/morphism} of the actual smooth moduli stacks need not be identified with the whole finite map.
 
 ## The GIT construction
 
 ::: {.proposition #prop:coble-moduli-git title="The GIT space of labelled plane presentations"}
 
-1. Let $U\subset(\PP^2)^{10}$ be the locus of ordered ten-tuples that are the ordinary nodes of an irreducible sextic, as in @not:d2-plane-sextic-base. Its geometric quotient $B_{\mathrm{pts}}=U/\PGL_3$ is a locally closed subvariety of the equal-weight GIT quotient. It classifies labelled plane presentations. The map forgetting the plane presentation to the intrinsic classical moduli space of @not:coble-classical-moduli-space is a different quotient.
+1. Let $U\subset(\PP^2)^{10}$ be the locus of ordered ten-tuples that are the ordinary nodes of an @{term:def:irreducible-closed-subset/irreducible} sextic, as in @not:d2-plane-sextic-base. Its geometric quotient $B_{\mathrm{pts}}=U/\PGL_3$ is a locally closed subvariety of the equal-weight GIT quotient. It classifies labelled plane presentations. The map forgetting the plane presentation to the intrinsic classical moduli space of @not:coble-classical-moduli-space is a different quotient.
 2. A general point of $(\PP^2)^{10}$ has trivial @{term:def:group-orbit/stabilizer} in $\PGL_3$, so its $\PGL_3$-orbit has dimension $\dim\PGL_3 = 3^2-1 = 8$ and codimension
 $$
 \dim (\PP^2)^{10} - \dim \PGL_3 = 2\cdot 10 - 8 = 12
 .
 $$
-3. The set of ten nodes of an irreducible plane sextic is subject to three conditions and contains nine absolute constants [@Cob19, §2, (10)].
+3. The set of ten nodes of an @{term:def:irreducible-closed-subset/irreducible} plane sextic is subject to three conditions and contains nine absolute constants [@Cob19, §2, (10)].
 
 :::
 
 ::: {.proof}
 
-For (1), a line contains at most three of the nodes: each node contributes at least two to its intersection with the irreducible sextic. No two nodes coincide. The point-configuration stability criterion [@DO88, Chapter II, Theorem 1] therefore holds strictly: a point contains fewer than $10/3$ entries and a line fewer than $20/3$. On the stable locus the GIT quotient is geometric [@DO88, Chapter II, Proposition 1]. The invariant locally closed locus $U$ descends to a locally closed locus of this quotient; this can be checked on the principal $\PGL_3$-bundle of ordered frames used in @lem:d2-plane-sextic-freeness. Its points retain the plane presentation. The additional forgetful map and its failure of injectivity are @prop:coble-plane-model-comparison.
+For (1), a line contains at most three of the nodes: each node contributes at least two to its intersection with the @{term:def:irreducible-closed-subset/irreducible} sextic. No two nodes coincide. The point-configuration stability criterion [@DO88, Chapter II, Theorem 1] therefore holds strictly: a point contains fewer than $10/3$ entries and a line fewer than $20/3$. On the [stable]{.other-sense} locus the GIT quotient is geometric [@DO88, Chapter II, Proposition 1]. The invariant locally closed locus $U$ descends to a locally closed locus of this quotient; this can be checked on the principal $\PGL_3$-bundle of ordered frames used in @lem:d2-plane-sextic-freeness. Its points retain the plane presentation. The additional forgetful map and its failure of injectivity are @prop:coble-plane-model-comparison.
 
 For (2), a general $10$-tuple contains four points $q_1, \ldots, q_4$, no three of them on a line.
 Choose coordinates with $q_1 = [1:0:0]$, $q_2 = [0:1:0]$, $q_3 = [0:0:1]$ and $q_4 = [1:1:1]$.
@@ -102,7 +102,7 @@ The branch singularities occur in pairs interchanged by $\tau$, so the lifted ac
 Its smooth quotient is Enriques.
 
 Now let the branch have an ordinary node at one fixed point and be smooth elsewhere, avoiding the remaining three corners as in [@AEGS25, §2.1].
-In local coordinates its double cover is an $A_1$ singularity, with $\ien$ negating the two base coordinates and the covering coordinate.
+In local coordinates its double cover is an $A_1$ singularity, with $\ien$ negating the two [base]{.other-sense} coordinates and the covering coordinate.
 On the quadratic @{term:def:closed-cone/cone} $ab=c^2$ this is induced via $(a,b,c)=(u^2,v^2,uv)$ by $(u,v)\mapsto(iu,iv)$.
 The quotient therefore has type $\tfrac14(1,1)$.
 Resolving the node upstairs gives an @{term:def:endomorphism-monoid/involution} fixing the exceptional conic pointwise.
@@ -115,7 +115,7 @@ Transitivity from @prop:enriques-period-domain identifies the @{term:def:codomai
 ## Period domains
 
 The K3 cover gives the @{term:def:period-map/period-map} to the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient of the nine-dimensional type-IV @{term:def:hsd-period-domain/domain} of $T_\Co$.
-Let $\lkt = U^3 \oplus E_8^2$ be the canonical K3 @{term:def:lattice/lattice}.
+Let $\lkt = U^3 \oplus E_8^2$ be the [canonical]{.other-sense} K3 @{term:def:lattice/lattice}.
 
 ::: {.definition #def:type-iv-period-domain title="Type IV period domain and its arithmetic quotients" defines="$\Omega_T$; b-d-t|$\bD(T)$; b-d-t-gamma|$\bD(T)/\Gamma$; orth-plus-t-star|$\Orth^+(T)^*$"}
 
@@ -206,14 +206,14 @@ $$
 
 ::: {.proposition #prop:enriques-nodal-coble-heegner title="Enriques, nodal Enriques and Coble surfaces in the Enriques period domain"}
 
-Let $\ten = U\oplus E_{10}(2)$ be the orthogonal complement in $\lkt$ of the pullback $E_{10}(2)$ of the numerical @{term:def:lattice/lattice} of an Enriques surface (@def:enriques-surface) to its K3 cover.
+Let $\ten = U\oplus E_{10}(2)$ be the orthogonal complement in $\lkt$ of the @{term:def:pullback-square} $E_{10}(2)$ of the numerical @{term:def:lattice/lattice} of an Enriques surface (@def:enriques-surface) to its K3 cover.
 The @{term:def:group/group} $\Orth(\ten)$ is the @{term:def:group/group} $\Gamma^K_\En$ of the opening display, and it contains the @{term:def:group/group} $\Orth^+(\ten)^*$ of $\fen$.
 
 1. The @{term:def:period-map/period-point} of the K3 cover of an Enriques surface does not lie in $\mch_{-2}$.
    The quotient $\bD(\ten)/\Orth(\ten)$ is a normal quasi-projective variety (@def:projective-variety) of dimension $10$, and $\qty{\bD(\ten)\sm\mch_{-2}}/\Orth(\ten)$ is the moduli space $\mcm_\En$ of Enriques surfaces [@DK13, §3].
 2. Namikawa (1985, Thm. 2.15 and Prop. 6.2), as recalled in [Gritsenko--Hulek, §3, p. 8](https://arxiv.org/pdf/1502.02723#page=8), distinguishes two $\Orth(\ten)$-orbits of $(-4)$-vectors in $\ten$ by @{term:def:lattice-divisibility/divisibility}.
    The @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit} consists of the vectors $\delta$ of @{term:def:lattice-divisibility/divisibility} two with $\delta^{\perp\ten}\cong T_\Nod = U\oplus\generators{4}\oplus E_8(2)$; let $\mch^{\mathrm{nod}}_{-4}\iscontainedin\mch_{-4}$ be the union of their hyperplanes.
-   The divisor $\mcm^{\mathrm{nod}}_\En \definedas \qty{\mch^{\mathrm{nod}}_{-4}\sm\mch_{-2}}/\Orth(\ten)$ parametrizes nodal (@def:nodal-enriques-surface) Enriques surfaces by Namikawa's Prop. 6.2.
+   The divisor $\mcm^{\mathrm{nod}}_\En \definedas \qty{\mch^{\mathrm{nod}}_{-4}\sm\mch_{-2}}/\Orth(\ten)$ parametrizes @{term:def:nodal-enriques-surface/nodal} Enriques surfaces by Namikawa's Prop. 6.2.
    The quotient $\bD(T_\Nod)/\Orth(T_\Nod)$ is a quasi-projective variety of dimension $9$, and $\mcm^{\mathrm{nod}}_\En$ is birationally isomorphic to it [@DK13, §3, Prop. 3.1].
    The @{term:def:two-elementary-isotropic-types/odd} @{term:def:group-orbit/orbit} has @{term:def:lattice-divisibility/divisibility} one and complement $U(2)\oplus\generators{4}\oplus E_8(2)$; it does not describe the unigonal degree-two quadric-cone presentation. The latter lies over the @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit}, on the polarization-null arrangement of Gritsenko--Hulek, §3, eqs. (9)--(11) and Remark 3.3, as explained in @prop:coble-and-unigonal-heegner-divisors. This corrects the @{term:def:group-orbit/orbit} identification in [@AEGS25, §2.3, after Def. 2.7]; the exact cone-family monodromy and stable-limit comparison remain separate questions.
 3. The quotient $\mch_{-2}/\Orth(\ten)$ is birationally isomorphic to the moduli space $\mcm_\Co$ of Coble surfaces (@def:coble-surface) (@prop:coble-moduli-heegner-divisor).
@@ -222,7 +222,7 @@ The @{term:def:group/group} $\Orth(\ten)$ is the @{term:def:group/group} $\Gamma
 ::: {.proof}
 The @{term:def:period-map/period} description and exclusion of the root @{term:not:hyperbolic-polytope-setting/mirrors} are @prop:enriques-period-domain.
 The dimension is $12-2$ by @prop:type-iv-dimension, and Baily--Borel gives normality and quasi-projectivity.
-The two @{term:def:group-orbit/orbits} and the nodal criterion are [@Nam85, Theorem 2.15 and Proposition 6.2].
+The two @{term:def:group-orbit/orbits} and the @{term:def:nodal-curve/nodal} criterion are [@Nam85, Theorem 2.15 and Proposition 6.2].
 For the @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit} take $e-f$ in the $U(2)$ summand, with $e\cdot f=2$.
 The perpendicular generator $e+f$ has square four and the original $U$ remains.
 For the @{term:def:two-elementary-isotropic-types/odd} @{term:def:group-orbit/orbit} take $u-2v$ in $U$ with $u\cdot v=1$.
@@ -233,7 +233,7 @@ The birational identification is [@DK13, Proposition 3.1].
 For the @{term:def:closed-cone/cone} model, the two disjoint lifts $C_1,C_2$ of the exceptional section are exchanged.
 Their difference has square $-4$ and pairs with every anti-invariant class $t$ by $2(C_1,t)$.
 It is @{term:def:saturation/primitive} by evenness, and the discriminant group has exponent two, so the @{term:def:lattice-divisibility/divisibility} is exactly two.
-The contracted curves are perpendicular to the polarization.
+The contracted curves are perpendicular to the @{term:def:numerical-polarization/polarization}.
 This places that model on the indicated @{term:def:two-elementary-isotropic-types/even} arrangement.
 The remaining divisor is identified in @prop:coble-moduli-heegner-divisor.
 :::
@@ -247,8 +247,8 @@ The quotient by $\Orth(\ten)$ of the union $\mch_{-2}$ of the hyperplanes of the
 
 ::: {.proposition #prop:coble-period-domain title="The period domain of Coble surfaces"}
 
-Let $C\iscontainedin\PP^2$ be an irreducible plane sextic with ten nodes $p_1, \ldots, p_{10}$, let $S$ be the blowup of $\PP^2$ at $p_1, \ldots, p_{10}$, and let $X$ be the double cover of $S$ branched along the proper transform (@def:strict-transform) of $C$.
-Let $E_0$ be the pullback to $X$ of a line in $\PP^2$, and let $E_1, \ldots, E_{10}$ be the inverse images in $X$ of the exceptional curves over $p_1, \ldots, p_{10}$.
+Let $C\iscontainedin\PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} plane sextic with ten nodes $p_1, \ldots, p_{10}$, let $S$ be the blowup of $\PP^2$ at $p_1, \ldots, p_{10}$, and let $X$ be the double cover of $S$ branched along the proper transform (@def:strict-transform) of $C$.
+Let $E_0$ be the @{term:def:pullback-of-divisor/pullback} to $X$ of a line in $\PP^2$, and let $E_1, \ldots, E_{10}$ be the inverse images in $X$ of the exceptional curves over $p_1, \ldots, p_{10}$.
 
 1. $X$ is a K3 surface, and the classes $e_0, e_1, \ldots, e_{10}$ of $E_0, E_1, \ldots, E_{10}$ span a sublattice of $\Pic(X)$ isometric to
 $$
@@ -267,7 +267,7 @@ $$
 The proper transform of the sextic is a smooth rational member of $\abs{-2K_S}$.
 There is no cubic through the ten nodes by Bézout, and the negative square of the strict transform makes it the unique anti-bicanonical member.
 Thus @prop:coble-canonical-cover gives the K3 surface.
-Pullback doubles the diagonal intersection matrix of the line and the ten exceptional classes, so the discriminant group and @{term:def:signature} follow immediately.
+@{term:def:pullback-of-divisor/initial-pullback} doubles the diagonal intersection matrix of the line and the ten exceptional classes, so the discriminant group and @{term:def:signature} follow immediately.
 Before scaling, the characteristic vector $K_S$ has square $-1$ and splits off with @{term:def:even-lattice/even} unimodular complement $E_{10}$.
 
 The invariant integral @{term:def:lattice/lattice} of this @{term:def:endomorphism-monoid/involution} is @{term:def:saturation/primitive}.
@@ -333,7 +333,7 @@ By [@DK13, Proposition 3.2] the classical moduli space is open in this latter qu
 
 ::: {.theorem #thm:coble-moduli-rational title="Rationality of the Coble moduli space"}
 
-Let $\mcm'_{5,\cusp}$ be the moduli space of plane quintics $C$ with a cusp $p$ such that the tangent line $L$ of $C$ at $p$ is tangent to $C$ at a nonsingular point $q$ of $C$.
+Let $\mcm'_{5,\cusp}$ be the moduli space of plane quintics $C$ with a cusp $p$ such that the tangent line $L$ of $C$ at $p$ is tangent to $C$ at a @{term:def:regular-scheme/nonsingular} point $q$ of $C$.
 Then $\mcm_\Co$ is birationally isomorphic to $\mcm'_{5,\cusp}$ [@DK13, §4, Thm. 6.3], and $\mcm_\Co$ is a rational variety [@DK13, Thm. 6.4].
 :::
 
@@ -348,13 +348,13 @@ Since [@DK13, Theorem 4.1] gives a rational nine-dimensional variety for Case 1,
 
 ::: {.notation #not:sextic-singular-type title="Moduli of sextics of a fixed singular type" defines="$\mcv_T$; mcm-t|$\mcm_T$; wh-x|$\wh X$; x|$X$; h|$H$; l|$L$; delta|$\Delta$; p|$P$; q|$Q$; singular type"}
 
-For an ADE root @{term:def:lattice/lattice} $R$, a @{term:not:sextic-singular-type/singular-type} $T$ is a chosen irreducible component of the stratum of reduced sextics whose singularities have root @{term:def:lattice/lattice} $R$, as in [@YZZ25, Introduction and §2.1]. Write $\mcv_T$ for the corresponding sextic forms, so $\PP\mcv_T$ is that component, and
+For an ADE root @{term:def:lattice/lattice} $R$, a @{term:not:sextic-singular-type/singular-type} $T$ is a chosen @{term:def:irreducible-closed-subset/irreducible} component of the stratum of reduced sextics whose singularities have root @{term:def:lattice/lattice} $R$, as in [@YZZ25, Introduction and §2.1]. Write $\mcv_T$ for the corresponding sextic forms, so $\PP\mcv_T$ is that component, and
 $$
 \mcm_T \definedas \PP\mcv_T \modmod \SL_3
 $$
 for the moduli space of such curves, the quotient being taken in the sense of geometric invariant theory [@YZZ25 §2.1].
-Let $\wh X$ be the double cover of $\PP^2$ branched along $Z$, let $X$ be its minimal resolution (@def:minimal-resolution-of-surface-singularity) --- a K3 surface --- and let $H\in\Pic(X)$ be the pullback of the line class, so $H^2 = 2$.
-The exceptional curves of $X\to\wh X$ span a copy $L\iscontainedin\Pic(X)$ of the root @{term:def:lattice/lattice} $R$, with the exceptional classes as a base (@def:root-system-base) $\Delta$.
+Let $\wh X$ be the double cover of $\PP^2$ branched along $Z$, let $X$ be its minimal resolution (@def:minimal-resolution-of-surface-singularity) --- a K3 surface --- and let $H\in\Pic(X)$ be the @{term:def:pullback-of-divisor/pullback} of the line class, so $H^2 = 2$.
+The exceptional curves of $X\to\wh X$ span a copy $L\iscontainedin\Pic(X)$ of the root @{term:def:lattice/lattice} $R$, with the exceptional classes as a @{term:def:root-system-base/base} $\Delta$.
 Write $P$ for the @{term:def:saturation/primitive} hull of $\generators H\oplus L$ in $H^2(X;\ZZ)$ and $Q \definedas P^{\perp H^2(X;\ZZ)}$, of @{term:def:signature/signatures} $(1,\rank R)$ and $(2, 19 - \rank R)$ [@YZZ25 §2.3].
 For a general member of $\mcv_T$ one has $\Pic(X) = P$ [@YZZ25 §3.3].
 
@@ -376,7 +376,7 @@ In particular $\dim D(Q) = 9$.
 
 ::: {.proof}
 
-The quotient of the @{term:def:saturation/primitive} hull $P$ by $\generators H\oplus L$ is $(\ZZ/2)^{l'-1}$, where $l'$ is the number of irreducible components of $Z$ [@YZZ25 §5.3]; for an irreducible sextic $l' = 1$, so no saturation occurs and $P = \generators H\oplus L$.
+The quotient of the @{term:def:saturation/primitive} hull $P$ by $\generators H\oplus L$ is $(\ZZ/2)^{l'-1}$, where $l'$ is the number of @{term:def:irreducible-closed-subset/irreducible} components of $Z$ [@YZZ25 §5.3]; for an @{term:def:irreducible-closed-subset/irreducible} sextic $l' = 1$, so no saturation occurs and $P = \generators H\oplus L$.
 With $H^2 = 2$ and $L = A_1^{\oplus 10} = \generators{-2}^{\oplus 10}$ this is $\generators 2\oplus\generators{-2}^{\oplus 10} = \latI_{1,10}(2)$, which is $S_\Co$ by @prop:coble-invariant-lattice.
 Taking orthogonal complements in $\lkt$ gives $Q = T_\Co$, and the polarized-K3 dimension corollary (@cor:m-polarized-k3-dimension) gives the dimension.
 :::
@@ -386,7 +386,7 @@ Over $\CC$, the reduced sextics with exactly ten ordinary nodes and no other sin
 :::
 
 ::: {.proof}
-Let $\Sigma_{10}\subset\mathbb P^{27}$ be the locus of reduced plane sextics with exactly ten ordinary nodes and no other singularities. Write $Z=\bigcup_{i=1}^l Z_i$ for the distinct irreducible components, $d_i=\deg Z_i$, and $\delta_i$ for their self-nodes. Every intersection between distinct components is transverse, no three components meet at a point, and no intersection is a self-node of a component (otherwise the total curve would not have an ordinary node). Bézout and the genus formula therefore give
+Let $\Sigma_{10}\subset\mathbb P^{27}$ be the locus of reduced plane sextics with exactly ten ordinary nodes and no other singularities. Write $Z=\bigcup_{i=1}^l Z_i$ for the distinct @{term:def:irreducible-closed-subset/irreducible} components, $d_i=\deg Z_i$, and $\delta_i$ for their self-nodes. Every intersection between distinct components is transverse, no three components meet at a point, and no intersection is a self-node of a component (otherwise the total curve would not have an ordinary node). Bézout and the genus formula therefore give
 
 $$
 \sum_i d_i=6,\qquad
@@ -396,7 +396,7 @@ $$
 
 The only partitions of 6 with $\sum_{i<j}d_id_j\le10$ are $6,5+1,4+2,3+3,4+1+1$. Indeed a largest part at most 3 gives at least 11 crossings except for $3+3$; the partitions with largest part 4 or greater are precisely those listed. The node equation determines the internal counts uniquely, up to exchanging the two cubics.
 
-| Component degrees | Self-node counts | Intersection nodes | Genera of normalized components |
+| Component @{term:def:degree-of-plane-pencil/degrees} | Self-node counts | Intersection nodes | Genera of normalized components |
 | --- | --- | ---: | --- |
 | $6$ | $10$ | 0 | $0$ |
 | $5+1$ | $5,0$ | 5 | $1,0$ |
@@ -404,18 +404,18 @@ The only partitions of 6 with $\sum_{i<j}d_id_j\le10$ are $6,5+1,4+2,3+3,4+1+1$.
 | $3+3$ | $1,0$ | 9 | $0,1$ |
 | $4+1+1$ | $1,0,0$ | 9 | $2,0,0$ |
 
-Each row is realized and gives exactly one irreducible component, as follows. For every $d_i,\delta_i$ in the table, the irreducible nodal Severi variety is nonempty, irreducible, and has dimension $\binom{d_i+2}{2}-1-\delta_i$. For an independent modern reference with the full nonemptiness bound, see [@CHT23, Proposition 6.3, pp. 36–37, and Theorem 7.1, p. 40]. Their decorated irreducible loci are nonempty for $0\le\delta_i\le p_a(d_i)$, and the general curve is nodal; the exactly-nodal locus is open in the decorated locus and its finite-fiber @{term:def:codomain-of-a-map/image} is the stated Severi variety. Lines and smooth conics are simply the corresponding open linear systems.
+Each row is realized and gives exactly one @{term:def:irreducible-closed-subset/irreducible} component, as follows. For every $d_i,\delta_i$ in the table, the @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} Severi variety is nonempty, @{term:def:irreducible-closed-subset/irreducible}, and has dimension $\binom{d_i+2}{2}-1-\delta_i$. For an independent modern reference with the full nonemptiness bound, see [@CHT23, Proposition 6.3, pp. 36–37, and Theorem 7.1, p. 40]. Their decorated @{term:def:irreducible-closed-subset/irreducible} loci are nonempty for $0\le\delta_i\le p_a(d_i)$, and the general curve is @{term:def:nodal-enriques-surface/nodal}; the exactly-nodal locus is open in the decorated locus and its finite-fiber @{term:def:codomain-of-a-map/image} is the stated Severi variety. Lines and smooth conics are simply the corresponding open linear systems.
 
-Take the product of these varieties and restrict to the nonempty open locus of transverse pairwise intersections, avoiding the finitely many self-nodes and all triple intersections. Such general position exists by general projective translates: the action on $\mathbb P^2$ is transitive, so general translates meet transversely along smooth loci and avoid the specified finite sets; then the next component can avoid all previous intersection points. Multiplication of the component equations maps this product to the indicated row of $\Sigma_{10}$. Its @{term:def:base-scheme/fibers} are finite by unique factorization, including when degrees repeat. The @{term:def:codomain-of-a-map/image} is constructible and irreducible, and its dimension is
+Take the product of these varieties and restrict to the nonempty open locus of transverse pairwise intersections, avoiding the finitely many self-nodes and all triple intersections. Such general position exists by general @{term:def:projective-variety/projective} translates: the action on $\mathbb P^2$ is transitive, so general translates meet transversely along smooth loci and avoid the specified finite sets; then the next component can avoid all previous intersection points. Multiplication of the component equations maps this product to the indicated row of $\Sigma_{10}$. Its @{term:def:base-scheme/fibers} are finite by unique factorization, including when @{term:def:degree-of-plane-pencil/degrees} repeat. The @{term:def:codomain-of-a-map/image} is constructible and @{term:def:irreducible-closed-subset/irreducible}, and its dimension is
 
 $$
 \sum_i\qty{\frac{d_i(d_i+3)}2-\delta_i}
 =\frac{6^2+3\cdot6}{2}-10=17.
 $$
 
-By YZZ, Introduction and §2.1, every component of $\Sigma_{10}$ has dimension 17. The closure within $\Sigma_{10}$ of each row is consequently a component. Different rows cannot be dense in the same irreducible component: disjoint dense constructible subsets of an irreducible Noetherian space would contain intersecting nonempty opens. The finite union of the five rows exhausts $\Sigma_{10}$, so there are exactly five components. In fact equisingular deformation [preserves]{.other-sense} the component degrees and internal genera, by simultaneous normalization of a nodal equisingular family.
+By YZZ, Introduction and §2.1, every component of $\Sigma_{10}$ has dimension 17. The closure within $\Sigma_{10}$ of each row is consequently a component. Different rows cannot be dense in the same @{term:def:irreducible-closed-subset/irreducible} component: disjoint dense constructible subsets of an @{term:def:irreducible-closed-subset/irreducible} Noetherian space would contain intersecting nonempty opens. The finite union of the five rows exhausts $\Sigma_{10}$, so there are exactly five components. In fact equisingular deformation [preserves]{.other-sense} the component @{term:def:degree-of-plane-pencil/degrees} and internal genera, by simultaneous normalization of a @{term:def:nodal-curve/nodal} equisingular family.
 
-Only the first row is the rational irreducible nodal Severi locus. The numerical equality in @cor:ten-nodal-sextic-dimension is valid for every row, but equality of the loci, @{term:def:saturation/primitive} @{term:def:lattice/lattices}, or @{term:def:period-map/period} @{term:def:group/groups} does not follow from that equality.
+Only the first row is the rational @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} Severi locus. The numerical equality in @cor:ten-nodal-sextic-dimension is valid for every row, but equality of the loci, @{term:def:saturation/primitive} @{term:def:lattice/lattices}, or @{term:def:period-map/period} @{term:def:group/groups} does not follow from that equality.
 
 
 :::
@@ -427,16 +427,16 @@ These are marked @{term:def:lattice/lattice} @{term:def:group-orbit/stabilizers}
 :::
 
 ::: {.proof}
-Let $H$ be the pullback of the line class on the resolved double sextic, and $r_j$, $1\le j\le10$, the effective exceptional roots above the nodes. Put
+Let $H$ be the @{term:def:pullback-of-divisor/pullback} of the line class on the resolved double sextic, and $r_j$, $1\le j\le10$, the effective exceptional roots above the nodes. Put
 
 $$
 B=\mathbb ZH\perp\bigoplus_{j=1}^{10}\mathbb Zr_j
  \simeq I_{1,10}(2),\qquad P=\operatorname{Sat}_{H^2(X,\mathbb Z)}B.
 $$
 
-Here $H^2=2,\ r_j^2=-2$. In the nodal case the covering @{term:def:endomorphism-monoid/involution} fixes $B$ pointwise; by [@YZZ25, v2, Corollary 5.4, Lemmas 5.6--5.7 and Proposition 5.9], $P/B\cong(\mathbb Z/2)^{l-1}$, generated by the classes of the ramification components. See also the original nodal result [@YZ23, Proposition 3.4]. This is a statement about the @{term:def:saturation/primitive} hull, not an assumption that every surface has generic Picard @{term:def:rank-of-free-module/rank}.
+Here $H^2=2,\ r_j^2=-2$. In the @{term:def:nodal-curve/nodal} case the covering @{term:def:endomorphism-monoid/involution} fixes $B$ pointwise; by [@YZZ25, v2, Corollary 5.4, Lemmas 5.6--5.7 and Proposition 5.9], $P/B\cong(\mathbb Z/2)^{l-1}$, generated by the classes of the ramification components. See also the original @{term:def:nodal-curve/nodal} result [@YZ23, Proposition 3.4]. This is a statement about the @{term:def:saturation/primitive} hull, not an assumption that every surface has generic Picard @{term:def:rank-of-free-module/rank}.
 
-Here is the explicit embedded glue. Blow up the ten nodes of $\mathbb P^2$; the branch components are their disjoint smooth proper transforms. For $Z_i$, the pullback of its proper transform is twice its ramification component class. Its class in $A_B=B^\vee/B\cong\mathbb F_2^{11}$, in the coordinates $H/2,r_1/2,\ldots,r_{10}/2$, is
+Here is the explicit embedded glue. Blow up the ten nodes of $\mathbb P^2$; the branch components are their disjoint smooth proper transforms. For $Z_i$, the [pullback]{.other-sense} of its proper transform is twice its ramification component class. Its class in $A_B=B^\vee/B\cong\mathbb F_2^{11}$, in the coordinates $H/2,r_1/2,\ldots,r_{10}/2$, is
 
 $$
 w_i=(d_i\bmod2,\ {\bf1}_{I_i}),
@@ -446,7 +446,7 @@ where $I_i$ consists of the intersection nodes of $Z_i$ with the other component
 
 More precisely, writing $\Delta=\{r_1,\dots,r_{10}\}$, the finite @{term:def:group/group} $O(P,H,\Delta)$ of isometries fixing $H$ and preserving $\Delta$ as a set is exactly the @{term:def:group-orbit/stabilizer} of $G$ under the node permutations $S_{10}$. An isometry in this @{term:def:group/group} is determined on $P_\mathbb Q=B_\mathbb Q$; conversely a permutation extends to $P$ iff it @{term:def:group-orbit/preserves} $G$, because $P$ is its full inverse image in $B^\vee$.
 
-| Degrees | $[P:B]$ | $\cardinality{A_P}=\cardinality{A_Q}$ | $O(P,H,\Delta)$ |
+| @{term:def:degree-of-plane-pencil/initial-degrees} | $[P:B]$ | $\cardinality{A_P}=\cardinality{A_Q}$ | $O(P,H,\Delta)$ |
 | --- | ---: | ---: | --- |
 | $6$ | 1 | $2^{11}$ | $S_{10}$ |
 | $5+1$ | 2 | $2^9$ | $S_5\times S_5$ |
@@ -461,7 +461,7 @@ In each two-component case there is a single nonzero glue word, with intersectio
 
 ::: {.proposition #prop:sextic-cover-involution-on-root-lattice title="The covering involution on the root lattice"}
 
-In the setting of @not:sextic-singular-type, let $\iota$ be the covering @{term:def:endomorphism-monoid/involution} of $X$, let $p\colon X\to S = X/\iota$ be the quotient map, and let $f\colon S\to\PP^2$ be the sequence of blowups in the canonical resolution of the branch curve, so the reduced branch divisor of $p$ is smooth.
+In the setting of @not:sextic-singular-type, let $\iota$ be the covering @{term:def:endomorphism-monoid/involution} of $X$, let $p\colon X\to S = X/\iota$ be the quotient map, and let $f\colon S\to\PP^2$ be the sequence of blowups in the [canonical]{.other-sense} resolution of the branch curve, so the reduced branch divisor of $p$ is smooth.
 Then $H^2(S,\ZZ)\cong\generators{f^*h}\oplus\Lambda_S$, where $h$ is the class of a line and $\Lambda_S$ is the @{term:def:lattice/lattice} that arises from the blowup $f$ [@YZZ25, §5.2].
 Let $L^\iota$ be the sublattice of $L$ fixed by $\iota$.
 
@@ -568,7 +568,7 @@ The source gives both quotients, in the same section. For @{term:def:lattice/lat
 $$\mcm_{\mathrm{K3},M} = \mathcal D(N)/\Orth(N)^*, \qquad \Orth(N)^* = \ker\qty{\Orth(N)\too\Orth(A_N)},$$
 with $N = M^{\perp L_{\mathrm{K3}}}$ [@DK13, §3]; for the pair $M = \generators{2}\oplus\generators{-2}^{\oplus 10}$, $N = T_\Co$ of [@DK13, (3.6)] this is $\bD(T_\Co)/\discriminantkernel{T_\Co}$, the quotient by the @{term:def:discriminant-rep/discriminant-kernel}. For *unpolarized* Coble surfaces the same source gives $\mcm_\Co$ as an open subset of $\bD(N)/\Orth(N)$ [@DK13, Prop. 3.2], the quotient by the full orthogonal group.
 
-The corrected marked ample theory is [@AE25, Theorem 4.7 and Corollary 4.8], with a fixed very irrational ample class in the invariant lattice; for the unpolarized @{term:def:endomorphism-monoid/involution} problem the actual marked space and its quotient are [@AEH24, Definition 2.2, Lemmas 2.7--2.8 and Theorem 2.10]. The discriminant condition for an ambient K3 isometry preserving $M$ is equality of the two discriminant actions under the gluing anti-isometry. Both actions are trivial when $M$ is fixed pointwise. Accordingly @cor:coble-invariant-marking-monodromy gives the stable positive @{term:def:group/group} for the invariant-marked stack on the specified component, whereas @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_\Co=\Orth^+(T_\Co)$ for the actual unmarked stack. The restriction to the *stable* Enriques arithmetic group in @prop:gamma-co-images(1) does not lift the full unmarked Coble monodromy. The comparison of @{term:def:lattice/lattice} systems on stacks is @thm:coble-vhs-marking-cover.
+The corrected marked @{term:def:ample-line-bundle} theory is [@AE25, Theorem 4.7 and Corollary 4.8], with a fixed very irrational @{term:def:ample-line-bundle/ample-class} in the invariant lattice; for the unpolarized @{term:def:endomorphism-monoid/involution} problem the actual marked space and its quotient are [@AEH24, Definition 2.2, Lemmas 2.7--2.8 and Theorem 2.10]. The discriminant condition for an ambient K3 isometry preserving $M$ is equality of the two discriminant actions under the gluing anti-isometry. Both actions are trivial when $M$ is fixed pointwise. Accordingly @cor:coble-invariant-marking-monodromy gives the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} for the invariant-marked stack on the specified component, whereas @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_\Co=\Orth^+(T_\Co)$ for the actual unmarked stack. The restriction to the *stable* Enriques arithmetic group in @prop:gamma-co-images(1) does not lift the full unmarked Coble monodromy. The comparison of @{term:def:lattice/lattice} systems on stacks is @thm:coble-vhs-marking-cover.
 :::
 
 ::: {.question #qst:sextic-group-comparison title="The presentation bases and the remaining resultant-family sign"}
@@ -576,12 +576,12 @@ The corrected marked ample theory is [@AE25, Theorem 4.7 and Corollary 4.8], wit
 
 Research: [research#663](https://github.com/dzackgarza/research/issues/663).
 
-$\fco$ is the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient of $D(T_\Co)$ by $\Gamma_\Co=\Orth^+(T_\Co)$ (@def:gamma-co-groups and @thm:gamma-co-is-the-stack-monodromy). On the effective labelled plane base $B=V/\PGL_3$ the specified family's @{term:def:codomain-of-a-map/image} $\Gamma_\Co(B)$ is contained in the stable positive @{term:def:group/group}, a proper subgroup of $\Gamma_\Co$. By @thm:gamma-co-is-stable(2), its @{term:def:index} in the stable @{term:def:group/group} is one or two; the remaining question is the central sign for this particular integral lift (@qst:gamma-co-sign-is-realised). The cusp counts for the stable quotient are therefore not counts for the universal unmarked @{term:def:group/group}.
+$\fco$ is the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient of $D(T_\Co)$ by $\Gamma_\Co=\Orth^+(T_\Co)$ (@def:gamma-co-groups and @thm:gamma-co-is-the-stack-monodromy). On the effective labelled plane @{term:def:base-scheme/base} $B=V/\PGL_3$ the specified family's @{term:def:codomain-of-a-map/image} $\Gamma_\Co(B)$ is contained in the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group}, a proper subgroup of $\Gamma_\Co$. By @thm:gamma-co-is-stable(2), its @{term:def:index} in the @{term:conv:stable-subgroup/stable} @{term:def:group/group} is one or two; the remaining question is the central sign for this particular integral lift (@qst:gamma-co-sign-is-realised). The cusp counts for the @{term:conv:stable-subgroup/stable} quotient are therefore not counts for the universal unmarked @{term:def:group/group}.
 The unlabelled base $\bar B$ has $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, and
 $$\widetilde\Orth^+(T_\Co)\;\iscontainedin\;\Gamma_{10A_1}\;\iscontainedin\;\Orth^+(T_\Co)$$
 with both inclusions strict (@lem:ten-a1-permutation-forces-strictness and the @{term:def:index} $12\,951\,552>1$ of @thm:gamma-co-sextic-group(3)); the @{term:def:index} of $\Gamma_\Co(B)$ in $\Gamma_\Co(\bar B)$ is $10!$ (@lem:gamma-co-labelled-index), the @{term:def:index} of $\Gamma_{10A_1}$ in $\Orth^+(T_\Co)$ is $12\,951\,552$ (@thm:gamma-co-sextic-group(3)), and that of $\Gamma_\Co(B)$ in $\Gamma_{10A_1}$ is $10!$ times the open @{term:def:index} $[\widetilde\Orth^+(T_\Co):\Gamma_\Co(B)]$, which is @qst:gamma-co-sign-is-realised.
 The ten nodes determine the sextic in a fixed plane by Bézout. The actual plane-model forgetful functor is not full and is not injective on @{term:def:isomorphism-of-objects/isomorphism} classes, by the explicit Bertini and Cremona comparisons in @prop:coble-plane-model-comparison. Thus plane presentations and intrinsic surfaces are already proved to be different moduli objects. The @{term:def:hsd-arithmetic-subgroup/arithmetic} model $\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ of $\Gamma_{\Co,2}$ is a different @{term:def:group/group} (@thm:coble-monodromy-versus-enriques).
-The actual polarized @{term:def:group/group} contains the stable positive @{term:def:group/group} and equals $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. It is not contained in the plane-presentation bound $\Gamma_{10A_1}$ (@prop:coble-monodromy-equality-false). The particular labelled polarized family has monodromy $\Gamma_\Co(B)$ and maps to the actual stack, so its @{term:def:codomain-of-a-map/image} is contained in the actual @{term:def:group/group}.
+The actual polarized @{term:def:group/group} contains the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} and equals $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. It is not contained in the plane-presentation bound $\Gamma_{10A_1}$ (@prop:coble-monodromy-equality-false). The particular labelled polarized family has monodromy $\Gamma_\Co(B)$ and maps to the actual stack, so its @{term:def:codomain-of-a-map/image} is contained in the actual @{term:def:group/group}.
 
 For the specified resultant-square-root family over $B$, the equality of integral @{term:def:codomain-of-a-map/images} is equivalent to realization of the central sign $-\id$ (@qst:gamma-co-sign-is-realised).
 :::
@@ -593,8 +593,8 @@ The [maximal]{.other-sense} @{term:def:rank-of-free-module/rank} of such an $R$ 
 :::
 
 ::: {.proof}
-On the resolved double plane the exceptional @{term:def:lattice/lattice} is negative definite and perpendicular to the positive pullback of a line.
-A projective K3 surface has Picard @{term:def:rank-of-free-module/rank} at most twenty, so the @{term:def:rank-of-free-module/rank} is at most nineteen.
+On the resolved double plane the exceptional @{term:def:lattice/lattice} is negative definite and perpendicular to the positive @{term:def:pullback-of-divisor/pullback} of a line.
+A @{term:def:projective-variety/projective} K3 surface has Picard @{term:def:rank-of-free-module/rank} at most twenty, so the @{term:def:rank-of-free-module/rank} is at most nineteen.
 Apply the realizability criterion for ADE graphs in [@Yan96, Theorem 2.1].
 The enumeration recalled in the introduction of Yang, Zhang and Zhang counts the resulting root @{term:def:lattice/lattices}, independently of the number of equisingular components with that @{term:def:lattice/lattice}.
 Its four highest @{term:def:rank-of-free-module/ranks} give the stated numbers, and the nonempty rank-nineteen list attains the bound.

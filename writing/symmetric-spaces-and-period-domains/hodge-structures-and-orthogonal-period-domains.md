@@ -21,30 +21,30 @@ For $k\in\ZZ$, the [twist]{.other-sense} $H(k)=H\tensor\ZZ(k)$ has weight $n-2k$
 and $H(k)^{p,q}=H^{p+k,q+k}$. Thus the first Chern class of a line
 bundle on a complex surface is naturally a @{term:def:cells/morphism} into
 $H^2(X,\ZZ(1))$, while its untwisted class has type $(1,1)$
-[@Del71]. A polarization is a bilinear form satisfying the
+[@Del71]. A @{term:def:polarized-integral-vhs/polarization} is a bilinear form satisfying the
 Hodge orthogonality and positivity conditions; for a K3 surface,
 the cup-product form polarizes the @{term:def:saturation/primitive} weight-two structure
 [@Huy16, §1.2].
 
 Two integral Hodge structures are *isogenous* when their rational
-Hodge structures are isomorphic. For a projective K3 surface $X$,
+Hodge structures are isomorphic. For a @{term:def:projective-variety/projective} K3 surface $X$,
 the first Chern class identifies
 $\operatorname{NS}(X)=H^2(X,\ZZ)\cap H^{1,1}(X)$, and its
 transcendental lattice is
 $T(X)=\operatorname{NS}(X)^\perp\subset H^2(X,\ZZ)$.
 It is an integral Hodge substructure; after tensoring with $\QQ$,
-the polarization splits $H^2(X,\QQ)$ into its algebraic and
+the @{term:def:polarized-integral-vhs/polarization} splits $H^2(X,\QQ)$ into its algebraic and
 transcendental parts. Integral @{term:def:orthogonal-complement/orthogonal} direct-sum splitting need
 not hold because the two primitive sublattices can be glued through
 their discriminant groups [@Huy16, §§1.2–1.3].
 For a nonprojective compact complex K3 surface, the same @{term:def:orthogonal-complement/orthogonal}
 definition of $T(X)$ is available, but $\operatorname{NS}(X)$ need not
 have hyperbolic @{term:def:signature}. Consequently its orthogonal complement
-need not be a polarizable, irreducible Hodge structure
+need not be a polarizable, @{term:def:irreducible-closed-subset/irreducible} Hodge structure
 [@Huy16, Ch. 3, §2].
 
-The Hodge conjecture asks, for a smooth projective complex variety
-$X$, whether every rational Hodge class of degree $2p$ is a rational
+The Hodge conjecture asks, for a smooth @{term:def:projective-variety/projective} complex variety
+$X$, whether every rational Hodge class of @{term:def:graded-object/degree} $2p$ is a rational
 linear combination of codimension-$p$ algebraic cycle classes:
 $$
 H^{2p}(X,\QQ)\cap H^{p,p}(X)
@@ -52,8 +52,8 @@ H^{2p}(X,\QQ)\cap H^{p,p}(X)
 \theset{[Z]\st Z\subset X\text{ has codimension }p}.
 $$
 The Lefschetz $(1,1)$ theorem proves this for $p=1$. Hence it holds
-for every Hodge class on a projective K3 surface, where the only
-degrees are $0$, $2$ and $4$ [@Voi07].
+for every Hodge class on a @{term:def:projective-variety/projective} K3 surface, where the only
+@{term:def:numerical-polarization/degrees} are $0$, $2$ and $4$ [@Voi07].
 
 For a compact Kähler manifold $X$ of complex dimension $n$ and a
 Kähler class $\ell$, write $L(\alpha)=\ell\smile\alpha$. Hard Lefschetz
@@ -158,7 +158,7 @@ R_{-2}(L)&=\{\delta\in L:(\delta,\delta)=-2\},&
 \mathcal H_L&=\bigcup_{\delta\in R_{-2}(L)}\qty{\delta^\perp\cap\Omega_L^+}.
 \end{align*}
 
-This is the root hyperplane arrangement, or *discriminant arrangement*. For polarized K3 surfaces the ample @{term:def:period-map/periods} form its complement in the appropriate [domain]{.other-sense}; the quasi-polarized @{term:def:period-map/periods} permit these hyperplanes [@GHS13, Thm. 2.9]. In other @{term:def:period-map/period} problems the excluded arrangement depends on the moduli problem and its Torelli theorem.
+This is the root hyperplane arrangement, or *discriminant arrangement*. For polarized K3 surfaces the @{term:def:ample-line-bundle} @{term:def:period-map/periods} form its complement in the appropriate [domain]{.other-sense}; the quasi-polarized @{term:def:period-map/periods} permit these hyperplanes [@GHS13, Thm. 2.9]. In other @{term:def:period-map/period} problems the excluded arrangement depends on the moduli problem and its Torelli theorem.
 
 The @{term:def:lattice-isometries/orthogonal} @{term:def:period-map/period} @{term:def:lattice/lattices} have the following @{term:def:signature/signatures} (see [@GHS13, Proposition 3.2 and §5.1]):
 
@@ -173,15 +173,15 @@ The @{term:def:lattice-isometries/orthogonal} @{term:def:period-map/period} @{te
 | Polarized manifolds of K3$^{[m]}$ type, $m\geq2$ | $(2,20)$ |
 | Polarized O'Grady tenfolds | $(2,21)$ |
 
-For lattice-polarized K3 surfaces the @{term:def:period-map/period} @{term:def:lattice/lattice} is the orthogonal complement of the prescribed polarization @{term:def:lattice/lattice} in $\Lambda_{\mathrm{K3}}$. For the irreducible symplectic examples, it is the orthogonal complement of a positive polarization class in the Beauville @{term:def:lattice/lattice}. Removing a positive direction explains the @{term:def:signature/signatures} in the table. These [domains]{.other-sense} supply @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients; the actual moduli @{term:def:codomain-of-a-map/image} and arithmetic group still depend on the marking and polarization data. In particular, the abelian and Kummer moduli problems need not have the same @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient [@GHS13, §3.2].
+For lattice-polarized K3 surfaces the @{term:def:period-map/period} @{term:def:lattice/lattice} is the orthogonal complement of the prescribed @{term:def:polarized-integral-vhs/polarization} @{term:def:lattice/lattice} in $\Lambda_{\mathrm{K3}}$. For the @{term:def:irreducible-closed-subset/irreducible} symplectic examples, it is the orthogonal complement of a positive @{term:def:polarized-integral-vhs/polarization} class in the Beauville @{term:def:lattice/lattice}. Removing a positive direction explains the @{term:def:signature/signatures} in the table. These [domains]{.other-sense} supply @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients; the actual moduli @{term:def:codomain-of-a-map/image} and arithmetic group still depend on the marking and @{term:def:polarized-integral-vhs/polarization} data. In particular, the abelian and Kummer moduli problems need not have the same @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient [@GHS13, §3.2].
 
 The marked complex K3 period domain has complex dimension $20$.
 Fixing a @{term:def:saturation/primitive} positive class $h$ of square $2d$ imposes the
 single @{term:def:period-map/period} equation $(\omega,h)=0$ and gives a type IV @{term:def:hsd-period-domain/domain} of
-dimension $19$. Its ample open locus modulo the appropriate arithmetic
+dimension $19$. Its @{term:def:ample-line-bundle} open locus modulo the appropriate arithmetic
 group is the quasiprojective moduli space of primitively polarized K3
-surfaces of degree $2d$. Varying over all possible polarizations does
-not give one $19$-dimensional moduli space of *all* projective K3
+surfaces of @{term:def:numerical-polarization/degree} $2d$. Varying over all possible @{term:def:polarized-integral-vhs/polarizations} does
+not give one $19$-dimensional moduli space of *all* @{term:def:projective-variety/projective} K3
 surfaces [@Huy16, Chs. 6--7].
 Inside a fixed polarized moduli space, a Noether--Lefschetz locus
 records @{term:def:period-map/periods} with an algebraic class independent of $h$; its
@@ -189,8 +189,8 @@ members have $\rho(X)\geq2$. The condition $\rho(X)\geq1$ is automatic
 for a polarized K3 surface.
 The moduli stack retains automorphisms of each polarized pair;
 its coarse space retains only @{term:def:isomorphism-of-objects/isomorphism} classes. In @{term:def:characteristic-of-field/characteristic}
-zero the stack of primitively polarized K3 surfaces of fixed degree is
+zero the stack of primitively polarized K3 surfaces of fixed @{term:def:numerical-polarization/degree} is
 Deligne--Mumford and its coarse space is quasiprojective. The @{term:def:hsd-period-domain/period}
-quotient describes the coarse space after the ample root hyperplanes
+quotient describes the coarse space after the @{term:def:ample-line-bundle} root hyperplanes
 are removed [@Huy16, Ch. 7; @GHS13, Thm. 2.9].
 :::

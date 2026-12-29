@@ -22,7 +22,7 @@ is an object of $\mathcal B_{R,R}$.
 ::: {.proposition #prop:hyperbolic-adjoint title="The adjoint map of a hyperbolic form"}
 
 Let $\operatorname{can}_M\colon M\to M^{**}$ be the biduality map of @def:closed-monoidal, $\operatorname{can}_M(x)(\psi)=\psi(x)$.
-Under the canonical @{term:def:isomorphism-of-objects/isomorphism} $(M\oplus M^{*})^{*}\cong M^{*}\oplus M^{**}$, the adjoint map of @def:polarization is
+Under the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} $(M\oplus M^{*})^{*}\cong M^{*}\oplus M^{**}$, the adjoint map of @def:polarization is
 $$
 h_M^{\sharp}\colon M\oplus M^{*}\too M^{*}\oplus M^{**},
 \qquad
@@ -53,7 +53,7 @@ Evaluation commutes (@def:commutative-diagram) with finite biproducts (@def:prea
 For a @{term:def:free-module/free} module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and evaluation against the dual @{term:def:based-module} returns those values.
 
 A @{term:def:finitely-generated-projective-module} module is a summand of a finitely generated (@def:module-subcategories) free module, $M\oplus M'\cong R^{n}$.
-Then $\operatorname{can}_M\oplus\operatorname{can}_{M'}\cong\operatorname{can}_{R^{n}}\cong\id$, and a summand of an @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism}: if $f\oplus g$ is invertible, its inverse has components $f^{-1}$ and $g^{-1}$ under the same biproduct decomposition.
+Then $\operatorname{can}_M\oplus\operatorname{can}_{M'}\cong\operatorname{can}_{R^{n}}\cong\id$, and a summand of an @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism}: if $f\oplus g$ is @{term:def:equivalence-of-categories/invertible}, its inverse has components $f^{-1}$ and $g^{-1}$ under the same biproduct decomposition.
 Hence $\operatorname{can}_M$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
@@ -218,7 +218,7 @@ The underlying module of an @{term:def:orthogonal-sum} of @{term:def:lattice/lat
 ::: {.proposition #prop:stabilization-discriminant title="Stabilization preserves the discriminant"}
 
 Let $R$ be a Dedekind [domain]{.other-sense} with fraction field $K$, and let $L$ be an $R$-lattice.
-The canonical @{term:def:isomorphism-of-objects/isomorphism} $(L\oplus H(R))^{*}\cong L^{*}\oplus H(R)^{*}$ identifies
+The [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} $(L\oplus H(R))^{*}\cong L^{*}\oplus H(R)^{*}$ identifies
 $$
 b_{S(L)}^{\sharp}=b_L^{\sharp}\oplus h_R^{\sharp}.
 $$
@@ -232,7 +232,7 @@ For $R=\bZ$ and $L$ @{term:def:form-axioms/symmetric} and @{term:def:polarizatio
 
 ::: {.proof}
 
-The adjoint (@def:polarization) of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the adjoints, as in @prop:orthogonal-sum-unimodular, and the canonical @{term:def:isomorphism-of-objects/isomorphism} of duals identifies $b_{S(L)}^{\sharp}$ with $b_L^{\sharp}\oplus h_R^{\sharp}$.
+The adjoint (@def:polarization) of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the adjoints, as in @prop:orthogonal-sum-unimodular, and the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} of duals identifies $b_{S(L)}^{\sharp}$ with $b_L^{\sharp}\oplus h_R^{\sharp}$.
 By @prop:hyperbolic-lattice, $h_R^{\sharp}$ is an @{term:def:isomorphism-of-objects/isomorphism}. @{term:def:kernel-cokernel/initial-cokernels} in $R\text{-}\mathbf{Mod}$ satisfy $\operatorname{coker}(f\oplus g)\cong\operatorname{coker}f\oplus\operatorname{coker}g$, so the asserted module @{term:def:isomorphism-of-objects/isomorphism} follows from $\operatorname{coker}h_R^{\sharp}=0$. For @{term:def:polarization/nondegenerate} $L$, @thm:double-complex identifies these @{term:def:kernel-cokernel/cokernels} with $A_{S(L)}^\sharp$ and $A_L^\sharp$.
 
 For the discriminant forms assume $R=\bZ$ and $L$ @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}. Then $H(R)$ is unimodular by @prop:hyperbolic-lattice, so $H(R)^{\#}=H(R)$ inside $H(R)\tensor_RK$ by @def:metric-dual, and
@@ -255,7 +255,7 @@ Consequently $S^{n}(L)$ is not unimodular, and $S^{n}(L)$ is not isometric to $H
 ::: {.proof}
 
 Iterating @prop:stabilization-discriminant identifies every $\operatorname{coker}b_{S^{n}(L)}^\sharp$ with the nonzero module $\operatorname{coker}b_L^\sharp$.
-A @{term:def:unimodular/unimodular-lattice} has invertible adjoint by @def:unimodular and @thm:double-complex, so $S^{n}(L)$ is not unimodular.
+A @{term:def:unimodular/unimodular-lattice} has @{term:def:equivalence-of-categories/invertible} adjoint by @def:unimodular and @thm:double-complex, so $S^{n}(L)$ is not unimodular.
 An isometry $f\colon L\to L'$ satisfies $b_L^\sharp=f^*b_{L'}^\sharp f$, where $f^*\colon (L')^*\to L^*$ is precomposition with $f$. Both $f$ and $f^*$ are @{term:def:isomorphism-of-objects/isomorphisms}, so they induce an @{term:def:isomorphism-of-objects/isomorphism} of the adjoint @{term:def:kernel-cokernel/cokernels}.
 If $S^{n}(L)$ were isometric to $H(P)$ for a @{term:def:finitely-generated-projective-module} $P$, its adjoint @{term:def:kernel-cokernel/cokernel} would therefore vanish by @prop:hyperbolic-lattice, a contradiction.
 :::
@@ -371,7 +371,7 @@ with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
 ::: {.proof}
 
 The @{term:def:isomorphism-of-objects/isomorphism} is [@MH73, Cor. II.4.4].
-Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} bases is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
+Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module/bases} is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
 Surjectivity is represented by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
 For injectivity, a @{term:def:form-axioms/symmetric} @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has @{term:def:rank-of-free-module/rank} zero or is indefinite with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both metabolic.
 :::
@@ -403,7 +403,7 @@ $B$ is @{term:def:form-axioms/symmetric}, and the cross-pairings give the transp
 $
 \det G=(-1)^n\det(A)^2.
 $
-Perfectness makes $\det G$ a unit, so $\det(A)^2$, hence $\det(A)$, is a unit. Thus $A$ is invertible over $R$; injectivity alone would not justify that conclusion.
+Perfectness makes $\det G$ a unit, so $\det(A)^2$, hence $\det(A)$, is a unit. Thus $A$ is @{term:def:equivalence-of-categories/invertible} over $R$; injectivity alone would not justify that conclusion.
 Put $\psi\definedas-\tfrac12A^{-T}B$ and $P\definedas\begin{pmatrix}I&\psi\\0&I\end{pmatrix}$; then $A^{T}\psi=-\tfrac12B=\psi^{T}A$, so
 $$
 P^{T}GP=\begin{pmatrix}0&A\\A^{T}&\psi^{T}A+A^{T}\psi+B\end{pmatrix}=\begin{pmatrix}0&A\\A^{T}&0\end{pmatrix},
@@ -428,7 +428,7 @@ In $\bZ$ the element $2$ is not a unit, and the hypothesis of @thm:metabolic-is-
 
 ::: {.definition #def:bilinear-witt-group title="Bilinear metabolic equivalence" defines="$W_{\mathrm{bil}}(R)$"}
 
-For a Dedekind [domain]{.other-sense} $R$, let @{term:def:bilinear-witt-group} be isometry classes of @{term:def:polarization/perfect} bilinear forms on finite projective $R$-modules, modulo the relation
+For a Dedekind [domain]{.other-sense} $R$, let @{term:def:bilinear-witt-group} be isometry classes of @{term:def:polarization/perfect} bilinear forms on finite @{term:def:projective-module/projective} $R$-modules, modulo the relation
 $$
 X\perp M\cong X'\perp M'
 $$
@@ -450,7 +450,7 @@ For a unimodular integral Gram matrix $G$, define its rational asymmetry
 $$
 T_G=G^{-1}G^{\mathsf T}.
 $$
-Congruence changes $T_G$ by similarity, and orthogonal sum changes it by direct sum. For a monic irreducible self-reciprocal polynomial $p\in\QQ[t]$ with nonzero constant term, let $\nu_p(G)\in\ZZ/2$ be its multiplicity in $\det(tI-T_G)$ modulo two. These invariants are additive and invariant under isometries.
+Congruence changes $T_G$ by similarity, and orthogonal sum changes it by direct sum. For a monic [irreducible]{.other-sense} self-reciprocal polynomial $p\in\QQ[t]$ with nonzero constant term, let $\nu_p(G)\in\ZZ/2$ be its multiplicity in $\det(tI-T_G)$ modulo two. These invariants are additive and invariant under isometries.
 
 They vanish on every metabolic @{term:def:polarization/perfect} bilinear form. Rationalize and choose a @{term:def:based-module} adapted to a lagrangian. The map to its dual is onto with @{term:def:kernel-cokernel} the lagrangian, so the latter has half the dimension. The Gram matrix and asymmetry have the block forms
 $$
@@ -458,7 +458,7 @@ G=\begin{pmatrix}0&A\\ C&D\end{pmatrix},
 \qquad
 T_G=\begin{pmatrix}C^{-1}A^{\mathsf T}&*\\0&A^{-1}C^{\mathsf T}\end{pmatrix},
 $$
-where $A,C$ are invertible. The second diagonal block is similar to the inverse transpose of the first. Their [characteristic]{.other-sense} polynomials therefore have reciprocal irreducible factors with matching multiplicities; a self-reciprocal factor occurs with [even]{.other-sense} total multiplicity. Thus $\nu_p$ is invariant under the actual stable metabolic relation of @def:bilinear-witt-group, without a cancellation assumption.
+where $A,C$ are @{term:def:equivalence-of-categories/invertible}. The second diagonal block is similar to the inverse transpose of the first. Their [characteristic]{.other-sense} polynomials therefore have reciprocal [irreducible]{.other-sense} factors with matching multiplicities; a self-reciprocal factor occurs with [even]{.other-sense} total multiplicity. Thus $\nu_p$ is invariant under the actual [stable]{.other-sense} metabolic relation of @def:bilinear-witt-group, without a cancellation assumption.
 
 For $n\ge3$, take
 $$
@@ -470,7 +470,7 @@ T_{G_n}=\begin{pmatrix}1-n^2&-n\\ n&1\end{pmatrix},
 \qquad
 p_n(t)=\det(tI-T_{G_n})=t^2+(n^2-2)t+1.
 $$
-The discriminant $n^2(n^2-4)$ is not a rational square, since $(n-1)^2<n^2-4<n^2$. Hence the $p_n$ are distinct monic irreducible self-reciprocal polynomials. The homomorphism $[G]\mapsto(\nu_{p_n}(G))_{n\ge3}$ has finite support for each finite-rank form, and $[G_n]$ maps to the $n$th standard @{term:def:based-module} vector. This proves surjectivity. For a symmetric form $G$, $T_G=I$, so every displayed invariant vanishes.
+The discriminant $n^2(n^2-4)$ is not a rational square, since $(n-1)^2<n^2-4<n^2$. Hence the $p_n$ are distinct monic [irreducible]{.other-sense} self-reciprocal polynomials. The homomorphism $[G]\mapsto(\nu_{p_n}(G))_{n\ge3}$ has finite support for each finite-rank form, and $[G_n]$ maps to the $n$th standard @{term:def:based-module} vector. This proves surjectivity. For a symmetric form $G$, $T_G=I$, so every displayed invariant vanishes.
 
 The asymmetry and reciprocal-primary decomposition are also the starting point in @CW01 [§1].
 :::

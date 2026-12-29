@@ -95,7 +95,7 @@ The unique @{term:def:parabolic-subdiagram} $\wB_7(2)$ of $(9, 9, 1)_1$, corresp
 
 By @thm:coble-cusp-chamber, exactly one of the nine one-node deletions of the @{term:def:coxeter-diagram} $G_{(9, 9, 1)_1}$ is parabolic, and it has type $\tilde B_7(2)$ (@fig-coble-cusp-9-9-1-parabolics).
 So, for the @{term:def:group/group} $\Orth^+(T_\Co)$, the $0$-cusp represented by $v_0$ is incident to exactly one $1$-cusp, and its boundary @{term:def:lattice/lattice} is $(7,7,1)_0$.
-For the stable @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$, the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$ form $527$ @{term:def:group-orbit/orbits}, one for each nonzero @{term:def:descent-class/isotropic-class} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2), one @{term:def:group-orbit/orbit} per class by @thm:coble-integral-lifting-fibre(1), (2)).
+For the @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$, the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$ form $527$ @{term:def:group-orbit/orbits}, one for each nonzero @{term:def:descent-class/isotropic-class} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2), one @{term:def:group-orbit/orbit} per class by @thm:coble-integral-lifting-fibre(1), (2)).
 At cusp $2$ of $\fentwo$, the facet of the unique white node $r_{10}$ has the nine-wall diagram $G_{(9,9,1)_1}$ with the induced bond $8-9$ double (@prop:facet-angles-aegs), and all nine white candidates of [@AEGS25, Fig. 7; @AEGS25, Fig. 8], have perpendicular @{term:def:lattice/lattice} $T_\Co$ (@prop:cusp-white-root-complements).
 
 :::
@@ -139,7 +139,7 @@ The degree-four K3 cusp with boundary @{term:def:lattice/lattice} $(18,0,0)_1\co
 \pic {object=coxeter/vinberg-18-0-0};
 \end{tikzpicture}
 
-The canonical Vinberg diagram of $(18,0,0)_1$.
+The [canonical]{.other-sense} Vinberg diagram of $(18,0,0)_1$.
 :::
 
 ::: {#fig-k3-cusp-18-0-0-parabolics .figure}
@@ -201,7 +201,7 @@ The cusp diagram of $\fentwo$ above that of $\fen$ under the forgetful map.
 The cusp diagram of $\fentwo$ above that of $\fttz$ under the forgetful map.
 :::
 
-The general polarized K3 moduli spaces of degrees two and four have different Baily–Borel boundaries. In both cases there is one zero-cusp. The degree-two space has four one-cusps (@prop:scattone-niemeier-complements); the degree-four space has nine, with generalized complement types listed in @sec-scattone-cusp-method.
+The general polarized K3 moduli spaces of @{term:def:numerical-polarization/degrees} two and four have different Baily–Borel boundaries. In both cases there is one zero-cusp. The degree-two space has four one-cusps (@prop:scattone-niemeier-complements); the degree-four space has nine, with generalized complement types listed in @sec-scattone-cusp-method.
 
 ::: {#fig-degree-two-k3-cusp-diagram .figure}
 \begin{tikzpicture}

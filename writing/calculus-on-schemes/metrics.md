@@ -1,11 +1,11 @@
 # Metrics on $\mathcal O_X$-modules and Riemannian schemes {#sec-calculus-metrics}
 
-The scheme $X$, its tangent sheaf $\mathcal T_{X/k}$ and its differentials are as in @conv:calculus-setting.
+The @{term:def:scheme-as-lrs/scheme} $X$, its tangent sheaf $\mathcal T_{X/k}$ and its differentials are as in @conv:calculus-setting.
 
 ## Pairings and positivity {#sec-calculus-pairings}
 
 ::: {.definition #def:calculus-real-positivity title="Symmetric, positive and nondegenerate pairings" defines="positive semidefinite; positive-definite-at-p|positive definite at $p$; nondegenerate-at-p|nondegenerate at $p$; symmetric; positive-semi-definite-at-p|positive (semi)definite at $p$; positive-semi-definite|positive (semi)definite; nondegenerate"}
-Let $X/\operatorname{Spec}\mathbb R$ be a scheme and let $E_1,E_2$ be $\mathcal O_X$-modules. A pairing $g\colon E_1\otimes_{\mathcal O_X}E_2\to\mathcal O_X$ induces two @{term:def:cells/morphisms} (see [@HK24, Definitions 3.1, 7.1 and 7.3])
+Let $X/\operatorname{Spec}\mathbb R$ be a @{term:def:scheme-as-lrs/scheme} and let $E_1,E_2$ be $\mathcal O_X$-modules. A pairing $g\colon E_1\otimes_{\mathcal O_X}E_2\to\mathcal O_X$ induces two @{term:def:cells/morphisms} (see [@HK24, Definitions 3.1, 7.1 and 7.3])
 $$
 g_1\colon E_1\to\operatorname{Hom}_{\mathcal O_X}(E_2,\mathcal O_X),\qquad g_2\colon E_2\to\operatorname{Hom}_{\mathcal O_X}(E_1,\mathcal O_X),
 $$
@@ -19,7 +19,7 @@ is @{term:def:calculus-real-positivity/symmetric} if $g_1=g_2$. Letting $p\colon
 ## Metrics and Riemannian schemes {#sec-calculus-riemannian-schemes}
 
 ::: {.definition #def:calculus-metric-module title="Metrics on $\mathcal O_X$-modules" defines="metric on an $\mathcal O_X$-module; metric-o-x-module|metric $\mathcal O_X$-module; Riemannian metric on a scheme; Riemannian scheme; riemannian-metric-on-e|(Riemannian) metric on $E$; riemannian-metric|(Riemannian) metric"}
-Let $X$ be a smooth scheme over $k$ and $E$ an $\mathcal O_X$-module on $X$. A @{term:def:calculus-metric-module/riemannian-metric-on-e} is a @{term:def:cells/morphism} of $\mathcal O_X$-modules
+Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} over $k$ and $E$ an $\mathcal O_X$-module on $X$. A @{term:def:calculus-metric-module/riemannian-metric-on-e} is a @{term:def:cells/morphism} of $\mathcal O_X$-modules
 $$
 g\in\operatorname{Hom}_{\mathcal O_X}(E\otimes_{\mathcal O_X}E,\mathcal O_X)=(E\otimes_{\mathcal O_X}E)^\vee
 $$
@@ -27,13 +27,13 @@ which induces a @{term:def:calculus-real-positivity/nondegenerate} bilinear form
 $$
 g_x\colon E(x)\otimes_{\kappa(x)}E(x)\to\kappa(x)
 $$
-for all closed points $x\in X$. We refer to $(E,g)$ as a @{term:def:calculus-metric-module/metric-o-x-module}. When $E$ is finite locally free (@def:finite-locally-free-module), $(E\otimes_{\mathcal O_X}E)^\vee\cong E^\vee\otimes_{\mathcal O_X}E^\vee$ (@rmk:calculus-duality), and $g$ is a section of $E^\vee\otimes_{\mathcal O_X}E^\vee$.
+for all @{term:def:closed-subset/closed} points $x\in X$. We refer to $(E,g)$ as a @{term:def:calculus-metric-module/metric-o-x-module}. When $E$ is finite locally free (@def:finite-locally-free-module), $(E\otimes_{\mathcal O_X}E)^\vee\cong E^\vee\otimes_{\mathcal O_X}E^\vee$ (@rmk:calculus-duality), and $g$ is a section of $E^\vee\otimes_{\mathcal O_X}E^\vee$.
 
-A @{term:def:calculus-metric-module/riemannian-metric} on a smooth scheme $X/k$ is a metric $g$ on $E:=\mathcal T_{X/k}$. We call $(X,g)$ a @{term:def:calculus-metric-module/riemannian-scheme}.
+A @{term:def:calculus-metric-module/riemannian-metric} on a smooth @{term:def:scheme-as-lrs/scheme} $X/k$ is a metric $g$ on $E:=\mathcal T_{X/k}$. We call $(X,g)$ a @{term:def:calculus-metric-module/riemannian-scheme}.
 :::
 
 ::: {.proposition #prop:calculus-metric-perfect title="A metric identifies a finite locally free module with its dual"}
-Let $X$ be a smooth scheme over $k$, or a smooth manifold regarded as a scheme (@conv:calculus-manifold-as-scheme). Let $E$ be a finite locally free (@def:finite-locally-free-module) $\mathcal O_X$-module and let $g\colon E\otimes_{\mathcal O_X}E\to\mathcal O_X$ be a pairing. The following are equivalent:
+Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} over $k$, or a smooth manifold regarded as a scheme (@conv:calculus-manifold-as-scheme). Let $E$ be a finite locally free (@def:finite-locally-free-module) $\mathcal O_X$-module and let $g\colon E\otimes_{\mathcal O_X}E\to\mathcal O_X$ be a pairing. The following are equivalent:
 
 1. $g$ is a metric on $E$ (@def:calculus-metric-module);
 2. $g_1\colon E\to E^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism};
@@ -44,21 +44,21 @@ Let $X$ be a smooth scheme over $k$, or a smooth manifold regarded as a scheme (
 ::: {.proof}
 The statements are local. Let $U\subseteq X$ be open with a frame $e_1,\ldots,e_r$ of $E|_U$, and let $G:=(g(e_i\otimes e_j))$. In the frame and its dual frame, the matrices of $g_1$ and $g_2$ are $G$ and its transpose, and the matrix of $g_x$ in the @{term:def:codomain-of-a-map/images} of the $e_i$ is the @{term:def:codomain-of-a-map/image} $G(x)$ of $G$ in $\kappa(x)$. Thus $g_x$ is @{term:def:calculus-real-positivity/nondegenerate} if and only if $\det G(x)\neq0$. Each of $g_1|_U$, $g_2|_U$ is an @{term:def:isomorphism-of-objects/isomorphism} if and only if $\det G$ is a unit of $\mathcal O_X(U)$. A section of $\mathcal O_X$ is a unit if and only if its @{term:def:codomain-of-a-map/image} in each residue field is not zero, because the stalks are local rings. So (2), (3) and (4) are equivalent, and (4) gives (1).
 
-Assume (1), and let $Z\subseteq U$ be the closed subset where $\det G(x)=0$. On a manifold each point is closed, so $Z=\emptyset$. Let $X$ be a smooth scheme over $k$. It is locally of finite type over a field, so its underlying space is Jacobson [@stacks-02J6, Lemma 29.16.10]. Then $U$ is Jacobson, and a closed point of $U$ is closed in $X$ [@stacks-005X, Lemma 5.18.5]. If $Z\neq\emptyset$, then $Z$ contains a closed point of $U$ [@stacks-005U, Definition 5.18.1]. At this closed point of $X$ the form $g_x$ is degenerate, which contradicts (1). Hence $Z=\emptyset$, which is (4). $\square$
+Assume (1), and let $Z\subseteq U$ be the closed subset where $\det G(x)=0$. On a manifold each point is @{term:def:closed-subset/closed}, so $Z=\emptyset$. Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} over $k$. It is locally of finite type over a field, so its underlying space is Jacobson [@stacks-02J6, Lemma 29.16.10]. Then $U$ is Jacobson, and a @{term:def:closed-subset/closed} point of $U$ is @{term:def:closed-subset/closed} in $X$ [@stacks-005X, Lemma 5.18.5]. If $Z\neq\emptyset$, then $Z$ contains a @{term:def:closed-subset/closed} point of $U$ [@stacks-005U, Definition 5.18.1]. At this @{term:def:closed-subset/closed} point of $X$ the form $g_x$ is degenerate, which contradicts (1). Hence $Z=\emptyset$, which is (4). $\square$
 :::
 
 ::: {.definition #def:calculus-isometric-endomorphism title="Endomorphisms compatible with metrics" defines="endomorphism compatible with a metric; compatible-with-g|compatible with $g$"}
-Let $X$ be a scheme and $F\in\operatorname{End}_{\mathcal O_X}(E)$ for $(E,g)$ a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say $F$ is @{term:def:calculus-isometric-endomorphism/compatible-with-g} if
+Let $X$ be a @{term:def:scheme-as-lrs/scheme} and $F\in\operatorname{End}_{\mathcal O_X}(E)$ for $(E,g)$ a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say $F$ is @{term:def:calculus-isometric-endomorphism/compatible-with-g} if
 $$
 g(F(s),F(t))=g(s,t)\qquad\forall s,t\in E,
 $$
-i.e. $F$ induces isometries on all @{term:def:finite-locally-free-module/fibers}. When $X$ is a smooth scheme over $k$ or a smooth manifold and $E$ is finite locally free (@def:finite-locally-free-module), the two conditions are equivalent: for a local frame $e_i$, the functions $g(F(e_i),F(e_j))-g(e_i,e_j)$ are zero in each residue field, and a section of $\mathcal O_X$ with this property is zero because $X$ is reduced.
+i.e. $F$ induces isometries on all @{term:def:finite-locally-free-module/fibers}. When $X$ is a smooth @{term:def:scheme-as-lrs/scheme} over $k$ or a smooth manifold and $E$ is finite locally free (@def:finite-locally-free-module), the two conditions are equivalent: for a local frame $e_i$, the functions $g(F(e_i),F(e_j))-g(e_i,e_j)$ are zero in each residue field, and a section of $\mathcal O_X$ with this property is zero because $X$ is reduced.
 :::
 
 ## Metric connections {#sec-calculus-metric-connections}
 
 ::: {.definition #def:calculus-metric-connection title="Metric connections on schemes" defines="compatible with $g$; connection compatible with a metric; orthogonal connection; compatible-with-the-metric-g|compatible with the metric $g$; orthogonal"}
-Let $X$ be a smooth scheme and let $(E,g)$ be a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say a connection (@def:calculus-connection) $\nabla$ on $E$ is @{term:def:calculus-metric-connection/compatible-with-the-metric-g} on $E$ if
+Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} and let $(E,g)$ be a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say a connection (@def:calculus-connection) $\nabla$ on $E$ is @{term:def:calculus-metric-connection/compatible-with-the-metric-g} on $E$ if
 $$
 \partial_v(g(s,t))=g(\nabla_v(s),t)+g(s,\nabla_v(t))\in\mathcal O_X\qquad\forall v\in\mathcal T_{X/k},\ \forall s,t\in E,
 $$
@@ -80,7 +80,7 @@ where $\tilde\nabla$ is the induced connection (@cons:calculus-induced-connectio
 ## The Levi-Civita connection of a Riemannian scheme {#sec-calculus-levi-civita}
 
 ::: {.theorem #thm:calculus-levi-civita title="Levi-Civita connection"}
-Let $(X,g)$ be a Riemannian scheme (@def:calculus-metric-module) over a field $k$ in which $2$ is invertible, or a smooth manifold regarded as a scheme (@conv:calculus-manifold-as-scheme) with a metric $g$ on $\mathcal T_{X/\mathbb R}$. Let $g$ be @{term:def:calculus-real-positivity/symmetric}, $g_1=g_2$. There exists a unique connection $\nabla$ on $X$ (@def:calculus-connection-on-scheme) which is
+Let $(X,g)$ be a Riemannian scheme (@def:calculus-metric-module) over a field $k$ in which $2$ is [invertible]{.other-sense}, or a smooth manifold regarded as a scheme (@conv:calculus-manifold-as-scheme) with a metric $g$ on $\mathcal T_{X/\mathbb R}$. Let $g$ be @{term:def:calculus-real-positivity/symmetric}, $g_1=g_2$. There exists a unique connection $\nabla$ on $X$ (@def:calculus-connection-on-scheme) which is
 
 1. torsion-free (@def:calculus-torsion):
 $$

@@ -18,10 +18,10 @@ notes: |-
 
 ::: {.definition #def:coble-boundary-family title="Families with $n$ Coble boundary components" defines="Coble family with $n$ boundary components; mc-m-co-n-bdry|$\mcM_{\Co,n}^{\mathrm{bdry}}$"}
 
-Over a complex scheme $B$, a @term:def:coble-boundary-family is a smooth proper family of algebraic spaces $S\to B$ whose geometric fibres are terminal Coble surfaces of K3 type (@def:terminal-coble-k3-type) with exactly $n$ boundary components (@def:coble-boundary-component). These families, with cartesian @{term:def:isomorphism-of-objects/isomorphisms}, define $\mcM_{\Co,n}^{\mathrm{bdry}}$ on the fppf site. An ordering of the boundary components, a double cover, and a polarization are separate extra data.
+Over a complex scheme $B$, a @term:def:coble-boundary-family is a smooth proper family of algebraic spaces $S\to B$ whose @{term:def:base-scheme/geometric-fibres} are terminal Coble surfaces of K3 type (@def:terminal-coble-k3-type) with exactly $n$ boundary components (@def:coble-boundary-component). These families, with cartesian @{term:def:isomorphism-of-objects/isomorphisms}, define $\mcM_{\Co,n}^{\mathrm{bdry}}$ on the fppf site. An ordering of the boundary components, a double cover, and a @{term:def:numerical-polarization/polarization} are separate extra data.
 :::
 
-Here $n$ in the source programme's notation $F_{\Co,n}$ counts boundary components; the subscript $2$ in the degree-two polarized space $F_{\Co,2}$ elsewhere in the book counts the degree of a polarization. We use $\mcM_{\Co,n}^{\mathrm{bdry}}$ for the surface-family problem and display the @{term:def:group/group} in each @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient.
+Here $n$ in the source programme's notation $F_{\Co,n}$ counts boundary components; the subscript $2$ in the degree-two polarized space $F_{\Co,2}$ elsewhere in the book counts the @{term:def:numerical-polarization/degree} of a @{term:def:numerical-polarization/polarization}. We use $\mcM_{\Co,n}^{\mathrm{bdry}}$ for the surface-family problem and display the @{term:def:group/group} in each @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient.
 
 ::: {#cons:coble-set-lattices .construction title="The lattices from a Coble set" defines="$M$; n|$N$"}
 
@@ -44,14 +44,14 @@ By @prop:coble-table-invariants, $r = 10+n$ and $a = 12-n$, so $22-r-a = 0$ and 
 
 ::: {.proposition #prop:coble-families-in-enriques-moduli title="The lattice-polarized Coble loci in Enriques period space"}
 
-In the notation of [@CDL25, §5.4], the ample lattice-polarized K3 functor $\mathrm{K3}_{M_1}^{a}$ for $M_1=E_{10}(2)\oplus A_1$ embeds into $\mathrm{K3}_{E_{10}(2)}$; its @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} is open in $\mcm_{\mathrm{Coble}}$, and its coarse space parametrizes marked @{term:def:coble-surface/coble-surfaces} with $n=1$ [@CDL25, Proposition 5.4.6]. The following paragraph records the analogous @{term:def:period-map/period} loci for every row $M$ of @{term:def:rank-of-free-module/rank} $10+n$: they are open in irreducible closed subsets of codimension $n-1$ in $\Gamma^\sharp_{\mathrm{Enr}}\backslash\mch(-2)$.
+In the notation of [@CDL25, §5.4], the @{term:def:ample-line-bundle} lattice-polarized K3 functor $\mathrm{K3}_{M_1}^{a}$ for $M_1=E_{10}(2)\oplus A_1$ embeds into $\mathrm{K3}_{E_{10}(2)}$; its @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} is open in $\mcm_{\mathrm{Coble}}$, and its coarse space parametrizes marked @{term:def:coble-surface/coble-surfaces} with $n=1$ [@CDL25, Proposition 5.4.6]. The following paragraph records the analogous @{term:def:period-map/period} loci for every row $M$ of @{term:def:rank-of-free-module/rank} $10+n$: they are open in irreducible closed subsets of codimension $n-1$ in $\Gamma^\sharp_{\mathrm{Enr}}\backslash\mch(-2)$.
 :::
 
 ::: {.proof}
 For the first row the extra $A_1$ imposes a single root hyperplane in the $E_{10}(2)$ period domain.
-Restricting to the ample locus gives the open @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and the marked interpretation of [@CDL25, Proposition 5.4.6].
+Restricting to the @{term:def:ample-line-bundle} locus gives the open @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and the marked interpretation of [@CDL25, Proposition 5.4.6].
 For the remaining rows apply the extension immediately after that proposition to the @{term:def:lattice/lattices} in [@CDL25, Table 5.1].
-The @{term:def:period-map/period} dimension of a @{term:def:saturation/primitive} @{term:def:rank-of-free-module/rank} $10+n$ polarization is $20-(10+n)=10-n$.
+The @{term:def:period-map/period} dimension of a @{term:def:saturation/primitive} @{term:def:rank-of-free-module/rank} $10+n$ @{term:def:numerical-polarization/polarization} is $20-(10+n)=10-n$.
 The enclosing root divisor has dimension nine, giving codimension $9-(10-n)=n-1$ there.
 The irreducibility and openness refer to each row separately.
 :::
@@ -61,15 +61,15 @@ The irreducibility and openness refer to each row separately.
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675), [research#870](https://github.com/dzackgarza/research/issues/870).
 
-**Established intrinsic period comparison.** Dai--Yoshikawa [@DY22, Definition 2.6, equation (2.2), and Theorem 2.10] identify the @{term:def:isomorphism-of-objects/isomorphism} classes of good index-two log Enriques surfaces with $n$ singular points (and fixed parity at $n=8$) with the @{term:def:hsd-arithmetic-subgroup/arithmetic} open @{term:def:hsd-period-domain/period} locus. By @thm:coble-log-enriques-resolution(3), contracting exactly the entire boundary of a terminal Coble surface of K3 type gives such a surface, and minimal resolution recovers it. Their proof uses the resolved canonical K3 cover and the inverse construction by quotient and contraction, citing Zhang [@Zha98, Lemmas 1.4 and 2.1] and Yoshikawa [@Yos04, Theorem 1.8]. In the notation of @prop:coble-n-twist-form, their half-form @{term:def:lattice/lattice} is $B_n$ and their norm-minus-one arrangement is the norm-minus-two arrangement in $N_n=B_n(2)$. Thus the set of unlabelled, unpolarized complex @{term:def:isomorphism-of-objects/isomorphism} classes is identified with
+**Established intrinsic period comparison.** Dai--Yoshikawa [@DY22, Definition 2.6, equation (2.2), and Theorem 2.10] identify the @{term:def:isomorphism-of-objects/isomorphism} classes of good index-two log Enriques surfaces with $n$ singular points (and fixed parity at $n=8$) with the @{term:def:hsd-arithmetic-subgroup/arithmetic} open @{term:def:hsd-period-domain/period} locus. By @thm:coble-log-enriques-resolution(3), contracting exactly the entire boundary of a terminal Coble surface of K3 type gives such a surface, and minimal resolution recovers it. Their proof uses the resolved [canonical]{.other-sense} K3 cover and the inverse construction by quotient and contraction, citing Zhang [@Zha98, Lemmas 1.4 and 2.1] and Yoshikawa [@Yos04, Theorem 1.8]. In the notation of @prop:coble-n-twist-form, their half-form @{term:def:lattice/lattice} is $B_n$ and their norm-minus-one arrangement is the norm-minus-two arrangement in $N_n=B_n(2)$. Thus the set of unlabelled, unpolarized complex @{term:def:isomorphism-of-objects/isomorphism} classes is identified with
 $$
 \Orth^+(N_n)\backslash\qty{\bD^+(N_n)\setminus\bigcup_{\substack{v\in N_n\\v^2=-2}}v^\perp},
 $$
 where $\bD^+(N_n)$ is one connected component and $\Orth^+(N_n)$ @{term:def:group-orbit/preserves} it. This includes both eight-boundary rows. The theorem also gives holomorphic @{term:def:period-map/period-maps} for holomorphic families of the contracted surfaces. For the smooth K3 pair moduli, Alexeev--Engel--Han, [*Compact moduli of K3 surfaces with a nonsymplectic automorphism*, arXiv:2110.13834v2, Theorem 2.9 and Remark 2.11](https://arxiv.org/pdf/2110.13834v2#page=6), distinguish the bijective @{term:def:period-map/period-map} from the coarse space of the separated quotient. Neither identification by itself determines integral monodromy, a family-level equivalence for the Coble surface functor, or the embedding-dependent and polarized @{term:def:group/groups}. The remaining comparisons below are not a request to reprove the published pointwise @{term:def:period-map/period} theorem.
 
-For every $n$, compare $\mcM_{\Co,n}^{\mathrm{bdry}}$ with the moduli problems retaining the K3 cover and @{term:def:endomorphism-monoid/involution}, an ordering of the boundary components, an invariant-lattice marking, or a chosen polarization. Construct the forgetful @{term:def:cells/morphisms} on families and determine their inertia and geometric fibres. In particular, establish formation of the relative anti-bicanonical divisor and its double cover under base change, and identify the descent obstruction for lifting a surface family to a cover family.
+For every $n$, compare $\mcM_{\Co,n}^{\mathrm{bdry}}$ with the moduli problems retaining the K3 cover and @{term:def:endomorphism-monoid/involution}, an ordering of the boundary components, an invariant-lattice marking, or a chosen @{term:def:numerical-polarization/polarization}. Construct the forgetful @{term:def:cells/morphisms} on families and determine their inertia and @{term:def:base-scheme/geometric-fibres}. In particular, establish formation of the relative anti-bicanonical divisor and its double cover under @{term:def:base-scheme/base-change}, and identify the descent obstruction for lifting a surface family to a cover family.
 
-For each resulting connected component, determine the open @{term:def:hsd-period-domain/period} locus, the universal integral or projective monodromy representation on the object on which it is defined, and its relation to the arithmetic group of @prop:coble-families-in-enriques-moduli. State separately any stack equivalence, rigidification, coarse-space identification, or normalization. At $n=8$, retain both coparities $(18,4,0)$ and $(18,4,1)$ and determine their geometric components. These comparisons are prerequisites for assigning cusp counts or a compactification to the surface-family problem.
+For each resulting connected component, determine the open @{term:def:hsd-period-domain/period} locus, the universal integral or @{term:def:projective-action/projective-monodromy} representation on the object on which it is defined, and its relation to the arithmetic group of @prop:coble-families-in-enriques-moduli. State separately any stack equivalence, rigidification, coarse-space identification, or normalization. At $n=8$, retain both coparities $(18,4,0)$ and $(18,4,1)$ and determine their geometric components. These comparisons are prerequisites for assigning cusp counts or a compactification to the surface-family problem.
 :::
 
 ## The row of Nikulin's triangle {#sec-coble-row}
@@ -82,7 +82,7 @@ For an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} 
 Nikulin's Theorem 3.6.2 [@Nik80, Thm. 3.6.2, printed pp. 144--145] gives the conditions for the existence of an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with prescribed $(\delta; t_+, t_-, a)$, and it determines the @{term:def:lattice/lattice} up to isometry once $t_+ > 0$ and $t_- > 0$.
 The two conditions used below read $a \leq t_+ + t_-$ and $t_+ + t_- + a \equiv 0 \pmod 2$.
 
-On the rows of @tbl-coble-lattices the @{term:def:lattice/lattice} $M$ is $\Pic(X)$ of the K3 cover, so it contains the ample class of @prop:nikulin-fixed-locus and lies in $H^{1,1}(X)$ of @{term:def:signature} $(1,19)$; hence $t_+ = 1$ and $t_- = r - 1$.
+On the rows of @tbl-coble-lattices the @{term:def:lattice/lattice} $M$ is $\Pic(X)$ of the K3 cover, so it contains the @{term:def:ample-line-bundle/ample-class} of @prop:nikulin-fixed-locus and lies in $H^{1,1}(X)$ of @{term:def:signature} $(1,19)$; hence $t_+ = 1$ and $t_- = r - 1$.
 With $t_+ = 1$ the two conditions become $a \leq r$ and $r + a \equiv 0 \pmod 2$, and the fixed-locus formula $g = \tfrac12(22 - r - a)$, $k = \tfrac12(r - a)$ of @prop:nikulin-fixed-locus, whose $g$ is a genus and so is not negative, adds
 $$
 a \leq r, \qquad r + a \leq 22 .
@@ -199,7 +199,7 @@ For every $n$ the covering @{term:def:endomorphism-monoid/involution} $\sigma$ o
 ::: {.proof}
 
 At a smooth point of the branch divisor $C_i\subset S$ the map $f$ is, in suitable coordinates, $(u,v)\mapsto (u,v^2)$, so $\sigma(u,w) = (u,-w)$ and $\sigma^*(\dd u\wedge \dd w) = -\dd u\wedge \dd w$.
-Over $\CC$, a nonzero global holomorphic two-form on the K3 surface is nowhere vanishing and spans $H^0(X,\Omega_X^2)$. Its pullback by $\sigma$ is therefore a scalar multiple. At a point of the branch curve the induced action on the cotangent determinant sends $\dd u\wedge\dd w$ to its negative; evaluating the global form at that fixed point forces the scalar to be $-1$. Thus the covering @{term:def:endomorphism-monoid/involution} is nonsymplectic.
+Over $\CC$, a nonzero global holomorphic two-form on the K3 surface is nowhere vanishing and spans $H^0(X,\Omega_X^2)$. Its [pullback]{.other-sense} by $\sigma$ is therefore a scalar multiple. At a point of the branch curve the induced action on the cotangent determinant sends $\dd u\wedge\dd w$ to its negative; evaluating the global form at that fixed point forces the scalar to be $-1$. Thus the covering @{term:def:endomorphism-monoid/involution} is nonsymplectic.
 :::
 
 ::: {.theorem #thm:coble-n-recognizable-verdict title="The fixed divisor alone does not polarize the $g=0$ rows"}
@@ -217,7 +217,7 @@ The description of $R$ is @prop:coble-k3-cover(3); disjointness and $K_X=0$ give
 $$
 -2m=D\cdot\bar C_i=-2a_i+(D-a_i\bar C_i)\cdot\bar C_i\geq-2a_i.
 $$
-Hence $a_i\geq m$ for every $i$. The effective divisor $D-mR$ is linearly trivial, so intersecting it with an ample divisor shows it is zero. Thus $h^0(X,\mathcal O_X(mR))=1$ for all $m>0$, proving that $R$ is not big. The KSBA ampleness condition is @def:ksba-compactification.
+Hence $a_i\geq m$ for every $i$. The effective divisor $D-mR$ is linearly trivial, so intersecting it with an @{term:def:ample-line-bundle} divisor shows it is zero. Thus $h^0(X,\mathcal O_X(mR))=1$ for all $m>0$, proving that $R$ is not big. The KSBA ampleness condition is @def:ksba-compactification.
 :::
 
 ::: {.remark #rmk:coble-g-zero-outside-ae22 title="The genus hypothesis in the ramification-divisor construction"}
@@ -229,13 +229,13 @@ The identification of the @{term:def:ksba-compactification/ksba-compactification
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
-For each row, construct a moduli problem of polarized pairs and an effective relative divisor whose K3 pullback is a recognizable polarizing divisor in the sense of @def:recognizable-divisor. Specify whether the polarization is a line bundle on the total space, a relative Picard class, or a numerical class, its degree and positivity, and whether the stable pair is formed on the smooth surface or a contraction. Prove the comparison with $\mcM_{\Co,n}^{\mathrm{bdry}}$ after forgetting these data; a chosen polarization need not be invariant under every automorphism of the surface without that polarization.
+For each row, construct a moduli problem of polarized pairs and an effective relative divisor whose K3 @{term:def:pullback-of-divisor/pullback} is a recognizable polarizing divisor in the sense of @def:recognizable-divisor. Specify whether the @{term:def:numerical-polarization/polarization} is a line bundle on the total space, a relative Picard class, or a numerical class, its @{term:def:numerical-polarization/degree} and positivity, and whether the @{term:def:ksba-compactification/stable-pair} is formed on the smooth surface or a contraction. Prove the comparison with $\mcM_{\Co,n}^{\mathrm{bdry}}$ after forgetting these data; a chosen @{term:def:numerical-polarization/polarization} need not be invariant under every automorphism of the surface without that @{term:def:numerical-polarization/polarization}.
 
 For a proposed divisor $R+a f^*H$, the projection formula gives
 $$
 (R+a f^*H)\cdot\bar C_i=-2+a(H\cdot C_i),
 $$
-because $f_*\bar C_i=C_i$. Choosing $a$ to make these intersections positive addresses these curves only. The construction must also establish the required global positivity, relative effective divisor, and recognizability. Then determine its stable limits through the integral-affine and dlt constructions, including the relevant hypotheses of @rmk:coble-g-zero-outside-ae22.
+because $f_*\bar C_i=C_i$. Choosing $a$ to make these intersections positive addresses these curves only. The construction must also establish the required global positivity, relative effective divisor, and recognizability. Then determine its @{term:def:ksba-compactification/stable} limits through the integral-affine and dlt constructions, including the relevant hypotheses of @rmk:coble-g-zero-outside-ae22.
 :::
 
 ### The semifans and the Coxeter fans {#sec-coble-n-semifans}
@@ -259,7 +259,7 @@ Each generalized @{term:def:closed-cone/cone} is the indicated union of @{term:d
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
-After the family and @{term:def:group/group} comparisons, cusp classification, and polarizing-divisor construction above, identify the normalized KSBA closure for each row with a @{term:def:semitoroidal-compactification} of its specified @{term:def:hsd-period-domain/period} quotient. For each cusp and monodromy invariant $\lambda$, construct the polarized integral-affine sphere or quotient, its Kulikov or dlt model, and the stable pair. Determine the regions on which the combinatorial type is constant and verify compatibility at @{term:def:isotropic-subspace/isotropic} planes and under the arithmetic group.
+After the family and @{term:def:group/group} comparisons, cusp classification, and polarizing-divisor construction above, identify the normalized KSBA closure for each row with a @{term:def:semitoroidal-compactification} of its specified @{term:def:hsd-period-domain/period} quotient. For each cusp and monodromy invariant $\lambda$, construct the polarized integral-affine sphere or quotient, its Kulikov or dlt model, and the @{term:def:ksba-compactification/stable-pair}. Determine the regions on which the combinatorial type is constant and verify compatibility at @{term:def:isotropic-subspace/isotropic} planes and under the arithmetic group.
 
 Compare this geometrically determined semifan with the Coxeter decomposition of the actual cusp @{term:def:lattice/lattice}: determine its relevant roots and every refinement, coarsening, or equality. Treat non-reflective cases with their @{term:def:reflection-in-a-vector/reflection} semifans; @thm:coble-n-boundaries-verdict(4) supplies no obstruction to the existence of a different polarized compactification. The compactification and boundary classification are required for all eleven rows, including the zero-dimensional endpoint. See also @qst:semifan-poset-position and @qst:coble-nonreflective-semifans.
 :::

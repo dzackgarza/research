@@ -125,11 +125,11 @@ The @{term:def:category-of-elements} is its $\mathbf{Set}$-valued special case [
 A general forgetful functor need not arise from a @{term:def:category-of-elements}.
 
 ::: {.proposition #prop:subobject-in-slice title="Representatives of subobjects as subterminal objects"}
-A representative $m\colon X\to Y$ of a @{term:def:subobject-relation} is a subterminal object of the slice $C_{/Y}$. Conversely each subterminal object in the slice represents a subobject. If the pullback $X\times_YX$ exists, this condition is equivalent to the diagonal $X\to X\times_YX$ being an @{term:def:isomorphism-of-objects/isomorphism}.
+A representative $m\colon X\to Y$ of a @{term:def:subobject-relation} is a subterminal object of the slice $C_{/Y}$. Conversely each subterminal object in the slice represents a subobject. If the @{term:def:pullback-square} $X\times_YX$ exists, this condition is equivalent to the diagonal $X\to X\times_YX$ being an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
-For each $t\colon T\to Y$, two maps from $t$ to $m$ are maps $u,v$ satisfying $mu=t=mv$. Thus there is at most one such map from each object of the slice exactly when $m$ is monic. For the pullback, monicity of $m$ implies equality of its projections, which makes the diagonal and either projection inverse by the pullback property. Conversely, if the diagonal is an @{term:def:isomorphism-of-objects/isomorphism} then the projections agree, so every pair $u,v$ with $mu=mv$ factors through equal projections and $u=v$.
+For each $t\colon T\to Y$, two maps from $t$ to $m$ are maps $u,v$ satisfying $mu=t=mv$. Thus there is at most one such map from each object of the slice exactly when $m$ is monic. For the @{term:def:pullback-square}, monicity of $m$ implies equality of its projections, which makes the diagonal and either projection inverse by the @{term:def:pullback-square} property. Conversely, if the diagonal is an @{term:def:isomorphism-of-objects/isomorphism} then the projections agree, so every pair $u,v$ with $mu=mv$ factors through equal projections and $u=v$.
 :::
 
 In [ordinary]{.other-sense} $\mathbf{Cat}$, a monic functor is injective on objects and faithful: cancellation against functors out of the @{term:def:terminal-category} tests injectivity, and cancellation against functors out of the walking arrow tests faithfulness. Conversely these two properties imply cancellation of arbitrary functors. In $\operatorname{Cat}_{\infty,\infty}$ the condition is the diagonal equivalence; the corresponding full equivalences between [image]{.other-sense} objects must be present.
@@ -156,7 +156,7 @@ The set $U(X)$ is the underlying set of $X$.
 
 For a @{term:def:concrete-category}, a @{term:def:cells/morphism} whose underlying function is injective is monic, and one whose underlying function is surjective is epic.
 When $U$ is corepresented by an object $P$ as in @def:element-functor, $U(f)=\Hom_C(P,f)$ and $f$ is monic exactly when $U(f)$ is injective: one direction applies the definition of a monomorphism to $P$, the other uses faithfulness.
-The corresponding claim for epimorphisms fails: the inclusion $\bZ\hookrightarrow\bQ$ is monic and epic in $\mathbf{Ring}$, and it is neither surjective nor invertible [@Rie16, Example 1.2.10].
+The corresponding claim for epimorphisms fails: the inclusion $\bZ\hookrightarrow\bQ$ is monic and epic in $\mathbf{Ring}$, and it is neither surjective nor @{term:def:equivalence-of-categories/invertible} (see [@Rie16, Example 1.2.10]).
 
 ## Comma categories and universal arrows {#sec-comma}
 
@@ -216,7 +216,7 @@ For a homomorphism of @{term:def:group/groups} the equalizer consists of the ele
 
 ::: {.definition #def:abelian-category title="Abelian categories" defines="abelian category; abelian-categories|abelian categories; image; images"}
 
-An @{term:def:abelian-category} is an @{term:def:preadditive/additive-category} in which every @{term:def:cells/morphism} has a @{term:def:kernel-cokernel} and a @{term:def:kernel-cokernel/cokernel} and, for every @{term:def:cells/morphism} $f$, the canonical map
+An @{term:def:abelian-category} is an @{term:def:preadditive/additive-category} in which every @{term:def:cells/morphism} has a @{term:def:kernel-cokernel} and a @{term:def:kernel-cokernel/cokernel} and, for every @{term:def:cells/morphism} $f$, the [canonical]{.other-sense} map
 $$
 \operatorname{Coim}(f)\too\operatorname{Im}(f)
 $$
@@ -270,7 +270,7 @@ Exactness is a property of a composable pair: $a\xrightarrow{f}b\xrightarrow{g}c
 ::: {.definition #def:endomorphism-monoid title="The endomorphism monoid and the automorphism group" defines="endomorphism monoid; automorphism group; automorphism-groups|automorphism groups; involution; involutions; initial-involution|Involution"}
 
 For an object $X$ of a category $\mcc$, composition makes $\Hom_{\mcc}(X,X)$ a @{term:def:semigroup-monoid/monoid} with unit $\id_X$.
-Its @{term:def:group/group} of invertible elements is $\Aut_{\mcc}(X)$, the @{term:def:endomorphism-monoid/automorphism-group} of $X$, which is $\operatorname{Isom}_{\mcc}(X,X)$ in the notation of @sec-equivalence-spaces.
+Its @{term:def:group/group} of @{term:def:equivalence-of-categories/invertible} elements is $\Aut_{\mcc}(X)$, the @{term:def:endomorphism-monoid/automorphism-group} of $X$, which is $\operatorname{Isom}_{\mcc}(X,X)$ in the notation of @sec-equivalence-spaces.
 An @{term:def:endomorphism-monoid/involution} of $X$ is an element $\iota\in\Aut_{\mcc}(X)$ with $\iota^2=\id_X$.
 When $\mcc$ is preadditive, $\Hom_{\mcc}(X,X)$ is a ring under composition and the @{term:def:group/group} addition, and $\Aut_{\mcc}(X)$ is its @{term:def:group/group} of units.
 :::
@@ -280,16 +280,16 @@ The arity-$1$ term of the endomorphism operad of @sec-operations is this monoid;
 ## Pseudo-pullbacks {#sec-pullback-cat}
 
 Given functors $F\colon A\to C$ and $G\colon B\to C$, their pseudo-pullback has objects $(a,b,\alpha)$ with $\alpha\colon F(a)\isoto G(b)$ and the evident compatible @{term:def:cells/morphisms}.
-It is the 2-categorical pullback up to equivalence [@nlab:2-pullback].
+It is the 2-categorical @{term:def:pullback-square} up to equivalence [@nlab:2-pullback].
 
-If one leg is an isofibration, its strict pullback presents the pseudo-pullback up to equivalence.
+If one leg is an isofibration, its strict @{term:def:pullback-square} presents the pseudo-pullback up to equivalence.
 A replete full inclusion is an isofibration [@nlab:isofibration].
-Thus strict pullbacks suffice for replete full subcategories, while forgetful functors from @{term:def:chosen-structure/chosen-structures} generally require pseudo-pullbacks.
+Thus strict @{term:def:pullback-square/pullbacks} suffice for replete full subcategories, while forgetful functors from @{term:def:chosen-structure/chosen-structures} generally require pseudo-pullbacks.
 
 ## Connected components and fibers {#sec-pi0-fiber}
 
 The functor $\pi_0\colon\mcs\to\mathbf{Set}$ sends a space to its set of components.
-It does not preserve arbitrary homotopy pullbacks.
+It does not preserve arbitrary homotopy @{term:def:pullback-square/pullbacks}.
 For a @{term:def:fiber-sequence} $F\to E\to B$, the associated exact sequence of pointed sets contains
 $$
 \pi_1(B,b)\too\pi_0(F)\too\pi_0(E)
@@ -386,16 +386,16 @@ The two projections $\pi_1, \pi_2\colon U \times_X U \to U$ encode the transitio
 The coequalizer condition forces $X$ to be the colimit obtained from charts glued along their transitions.
 :::
 
-::: {.definition #def:scheme-as-lrs title="Schemes as locally ringed spaces" defines="$\mathsf{LRS}$; m-a|$M_A$; Zariski atlas; scheme; schemes|schemes"}
+::: {.definition #def:scheme-as-lrs title="Schemes as locally ringed spaces" defines="$\mathsf{LRS}$; m-a|$M_A$; Zariski atlas; scheme; schemes|schemes; initial-scheme|Scheme"}
 
 Let $\mathsf{LRS}$ denote the category of all locally ringed spaces.
-The local models are affine schemes: for a commutative (@def:operation-axioms) ring $A$, write
+The local models are affine @{term:def:scheme-as-lrs/schemes}: for a commutative (@def:operation-axioms) ring $A$, write
 $$
 M_A := (\Spec(A),\, \mathcal{O}_{\Spec(A)}).
 $$
 A @{term:def:scheme-as-lrs/zariski-atlas} for an object $X \in \mathsf{LRS}$ is a @{term:def:cells/morphism} $p\colon U \to X$ such that:
 
-1. $U$ is isomorphic to a coproduct of affine schemes: $U \cong \coprod_{i \in I} M_{A_i}$.
+1. $U$ is isomorphic to a coproduct of affine @{term:def:scheme-as-lrs/schemes}: $U \cong \coprod_{i \in I} M_{A_i}$.
 
 2. For every component inclusion $\iota_i\colon M_{A_i} \hookrightarrow U$, the composite $p \circ \iota_i\colon M_{A_i} \to X$ is an open immersion.
 
@@ -448,34 +448,34 @@ The smooth atlas uses $\mcl = \{M_n\}_{n \geq 0}$ and $\mca =$ open immersions i
 A Grothendieck pretopology requires a choice of covering families satisfying the @{term:def:isomorphism-of-objects/isomorphism}, base-change and composition axioms [@stacks-03NH], not just a class of admissible morphisms.
 For algebraic spaces and stacks, the ambient category and the reconstruction of the object from its atlas also change.
 
-Fix a base scheme $S$. Write $\mathrm{Sch}/S$ for the category of schemes over $S$ and use the fppf topology for the descent of algebraic spaces and algebraic stacks.
-The scheme, algebraic-space and stack atlas conditions are:
+Fix a base scheme $S$. Write $\mathrm{Sch}/S$ for the category of @{term:def:scheme-as-lrs/schemes} over $S$ and use the fppf topology for the descent of algebraic spaces and algebraic stacks.
+The @{term:def:scheme-as-lrs/scheme}, algebraic-space and stack atlas conditions are:
 
 | Geometric object | Ambient category | Diagonal | Atlas |
 | --- | --- | --- | --- |
-| Scheme | Locally ringed spaces | — | Zariski atlas by affine schemes |
-| Algebraic space over $S$ | fppf sheaves of sets on $\mathrm{Sch}/S$ | Representable by schemes | Representable, surjective étale map from a scheme |
-| Deligne–Mumford stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective étale map from a scheme |
-| Algebraic (Artin) stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective smooth map from a scheme |
+| @{term:def:scheme-as-lrs/initial-scheme} | Locally ringed spaces | — | Zariski atlas by affine @{term:def:scheme-as-lrs/schemes} |
+| Algebraic space over $S$ | fppf sheaves of sets on $\mathrm{Sch}/S$ | Representable by @{term:def:scheme-as-lrs/schemes} | Representable, surjective étale map from a @{term:def:scheme-as-lrs/scheme} |
+| Deligne–Mumford stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective étale map from a @{term:def:scheme-as-lrs/scheme} |
+| Algebraic (Artin) stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective smooth map from a @{term:def:scheme-as-lrs/scheme} |
 
 The last three rows use the definitions in [@stacks-025X; @stacks-03YO; @stacks-026O].
-Representability of a diagonal is tested by pullback along maps from schemes into its target; the stated properties of atlas @{term:def:cells/morphisms} are tested after base change by schemes.
-An fpqc sheaf, by contrast, means a sheaf on the fpqc site, whose coverings include single faithfully flat quasi-compact @{term:def:cells/morphisms} (see [@stacks-022B]); the sheaf condition does not impose an atlas or a representable diagonal.
+Representability of a diagonal is tested by @{term:def:pullback-square} along maps from @{term:def:scheme-as-lrs/schemes} into its target; the stated properties of atlas @{term:def:cells/morphisms} are tested after @{term:def:pullback-square/base-change} by @{term:def:scheme-as-lrs/schemes}.
+An fpqc sheaf, by contrast, means a sheaf on the fpqc site, whose coverings include single faithfully [flat]{.other-sense} quasi-compact @{term:def:cells/morphisms} (see [@stacks-022B]); the sheaf condition does not impose an atlas or a representable diagonal.
 
 ::: {.proposition #prop:etale-equivalence-relation-atlas title="Reconstruction of algebraic spaces"}
 
-For an algebraic space $X$ over $S$ with surjective étale atlas $U\to X$ from a scheme, the @{term:def:pullback-square/fibre-product} $R=U\times_X U$ is a scheme and
+For an algebraic space $X$ over $S$ with surjective étale atlas $U\to X$ from a @{term:def:scheme-as-lrs/scheme}, the @{term:def:pullback-square/fibre-product} $R=U\times_X U$ is a @{term:def:scheme-as-lrs/scheme} and
 $$
 (s,t)\colon R \hookrightarrow U\times_S U
 $$
 is an étale equivalence relation. The comparison $U/R\to X$ from the quotient sheaf is an @{term:def:isomorphism-of-objects/isomorphism}.
-Conversely, every étale equivalence relation $R\rightrightarrows U$ in schemes over $S$ presents an algebraic space $U/R$ with surjective étale atlas $U\to U/R$.
+Conversely, every étale equivalence relation $R\rightrightarrows U$ in @{term:def:scheme-as-lrs/schemes} over $S$ presents an algebraic space $U/R$ with surjective étale atlas $U\to U/R$.
 :::
 
 ::: {.proof}
 
-Representability of the diagonal makes $R$ a scheme, and since $X$ is a sheaf of sets the relation on $U(T)$ is equality of the @{term:def:codomain-of-a-map/images} in $X(T)$ for every test scheme $T$.
-Both projections are étale by base change.
+Representability of the diagonal makes $R$ a @{term:def:scheme-as-lrs/scheme}, and since $X$ is a sheaf of sets the relation on $U(T)$ is equality of the @{term:def:codomain-of-a-map/images} in $X(T)$ for every test @{term:def:scheme-as-lrs/scheme} $T$.
+Both projections are étale by @{term:def:pullback-square/base-change}.
 Every section of $X$ admits local lifts to $U$ for the fppf topology, and two lifts of a section are related by $R$.
 Therefore the fppf sheafification of the presheaf $T\mapsto U(T)/R(T)$, where the quotient is by this equivalence relation, maps bijectively onto $X$: local surjectivity gives surjectivity as a sheaf, and equality of local lifts modulo $R$ gives injectivity as a sheaf.
 The converse is [@stacks-02WW].
@@ -483,7 +483,7 @@ The converse is [@stacks-02WW].
 
 ::: {.proposition #prop:stack-atlas-groupoid title="Reconstruction of algebraic stacks"}
 
-Let $\mathcal X$ be an algebraic stack over $S$ and $U\to\mathcal X$ a surjective smooth atlas from a scheme (étale if $\mathcal X$ is Deligne–Mumford).
+Let $\mathcal X$ be an algebraic stack over $S$ and $U\to\mathcal X$ a surjective smooth atlas from a @{term:def:scheme-as-lrs/scheme} (étale if $\mathcal X$ is Deligne–Mumford).
 The $2$-fibre product
 $$
 R=U\times_{\mathcal X}U
@@ -494,14 +494,14 @@ $$
 [U/R]\longrightarrow\mathcal X
 $$
 is an equivalence.
-Conversely, a groupoid $R\rightrightarrows U$ in algebraic spaces over $S$ with $U$ a scheme and with both projections smooth (respectively étale) presents an algebraic stack (respectively Deligne–Mumford stack) with atlas $U\to[U/R]$.
+Conversely, a groupoid $R\rightrightarrows U$ in algebraic spaces over $S$ with $U$ a @{term:def:scheme-as-lrs/scheme} and with both projections smooth (respectively étale) presents an algebraic stack (respectively Deligne–Mumford stack) with atlas $U\to[U/R]$.
 :::
 
 ::: {.proof}
 
 Representability of the diagonal gives the algebraic space $R$.
-For a scheme $T$, an element of $R(T)$ consists of $a,b\colon T\to U$ and an @{term:def:isomorphism-of-objects/isomorphism} between their @{term:def:codomain-of-a-map/images} in $\mathcal X(T)$; composition, identities and inverses are those of the @{term:def:isomorphism-of-objects/isomorphisms}.
-Base change of the atlas gives the stated properties of $s,t$.
+For a @{term:def:scheme-as-lrs/scheme} $T$, an element of $R(T)$ consists of $a,b\colon T\to U$ and an @{term:def:isomorphism-of-objects/isomorphism} between their @{term:def:codomain-of-a-map/images} in $\mathcal X(T)$; composition, identities and inverses are those of the @{term:def:isomorphism-of-objects/isomorphisms}.
+@{term:def:pullback-square/initial-base-change} of the atlas gives the stated properties of $s,t$.
 In contrast to the sheaf-of-sets case, the @{term:def:cells/morphism} $(s,t)\colon R\to U\times_S U$ need not be a monomorphism.
 
 The quotient stack is the fppf stackification of the groupoid-valued prestack with objects $U(T)$ and arrows $R(T)$.
@@ -512,17 +512,17 @@ Moreover, the @{term:def:isomorphism-of-objects/isomorphisms} between two local 
 It follows that the comparison is essentially surjective and fully faithful on each @{term:def:fiber-over-point/fibre} groupoid.
 
 For the converse, the diagonal of $[U/R]$ is representable by algebraic spaces and $U\to[U/R]$ is representable, smooth and surjective by [@stacks-04TJ].
-When $s,t$ are étale, the atlas is étale as well: after the surjective smooth base change by the atlas itself its pullback is a projection $R\to U$, and étaleness is local on the target for the fppf topology.
+When $s,t$ are étale, the atlas is étale as well: after the surjective smooth @{term:def:pullback-square/base-change} by the atlas itself its @{term:def:pullback-square} is a projection $R\to U$, and étaleness is local on the target for the fppf topology.
 This gives the Deligne–Mumford case.
 :::
 
-The smoothness assumption in the groupoid presentation can also be relaxed: if $R\rightrightarrows U$ is a groupoid in algebraic spaces with both projections flat and locally of finite presentation, then $[U/R]$ is an algebraic stack [@stacks-06FI].
+The smoothness assumption in the groupoid presentation can also be relaxed: if $R\rightrightarrows U$ is a groupoid in algebraic spaces with both projections [flat]{.other-sense} and @{term:def:finite-presentation/locally-of-finite-presentation}, then $[U/R]$ is an algebraic stack [@stacks-06FI].
 This is a theorem about the fppf quotient stack; it does not assert an [ordinary]{.other-sense} coequalizer in locally ringed spaces.
 
 ::: {.example #ex:classifying-stack-atlas title="An étale atlas whose ordinary coequalizer loses automorphisms"}
 
-Over $k=\bC$, let $G$ be the constant @{term:def:group-object/group} scheme associated to $C_2$, and let $BG$ denote the stack of $G$-torsors and equivariant @{term:def:isomorphism-of-objects/isomorphisms}, equivalently $[\Spec k/G]$ [@stacks-04UV].
-The map $U=\Spec k\to BG$ classifying the trivial torsor is a surjective étale atlas: its base change along a @{term:def:cells/morphism} $T\to BG$ classifying a torsor $P$ is the scheme of trivializations of $P$, itself a $G$-torsor and hence finite étale and surjective over $T$.
+Over $k=\bC$, let $G$ be the constant @{term:def:group-object/group} @{term:def:scheme-as-lrs/scheme} associated to $C_2$, and let $BG$ denote the stack of $G$-torsors and equivariant @{term:def:isomorphism-of-objects/isomorphisms}, equivalently $[\Spec k/G]$ [@stacks-04UV].
+The map $U=\Spec k\to BG$ classifying the trivial torsor is a surjective étale atlas: its @{term:def:pullback-square/base-change} along a @{term:def:cells/morphism} $T\to BG$ classifying a torsor $P$ is the @{term:def:scheme-as-lrs/scheme} of trivializations of $P$, itself a $G$-torsor and hence finite étale and surjective over $T$.
 Its Čech groupoid is
 $$
 U\times_{BG}U\cong G \;\rightrightarrows\; \Spec k.

@@ -82,7 +82,7 @@ With the notation of @thm:automorphism-lifting-criterion, fix $\varphi_N=\id_N$ 
 $\Gamma\injects\Orth(M)$ be a subgroup @{term:def:cells/morphism}.
 Let $\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M)$ be the @{term:def:group-orbit/stabilizer} of the bilinear gluing subobject
 $h\colon(H,0)\injects A_{M\perp N}$ under the action through the first summand of the common-value isometry of @prop:discriminant-orthogonal-sum.
-The @{term:def:group-orbit/stabilizer} $\Stab_\Gamma(h)$ is the pullback in $\mathbf{Grp}$
+The @{term:def:group-orbit/stabilizer} $\Stab_\Gamma(h)$ is the @{term:def:pullback-square} in $\mathbf{Grp}$
 
 \begin{tikzcd}
 \Stab_\Gamma(h) \arrow[r] \arrow[d] & \Gamma \arrow[d,"\rho_M|_\Gamma"] \\
@@ -90,7 +90,7 @@ The @{term:def:group-orbit/stabilizer} $\Stab_\Gamma(h)$ is the pullback in $\ma
 \end{tikzcd}
 
 Then the elements of $\Stab_\Gamma(h)$ are exactly the isometries of $M$ that extend over $L$ while fixing $N$ pointwise.
-The pullback defining $\Stab_\Gamma(h)$ induces the monomorphisms
+The @{term:def:pullback-square} defining $\Stab_\Gamma(h)$ induces the monomorphisms
 $$
 \widetilde\Orth(M)\mathbin{\times}_{\Orth(M)}\Gamma
 \injects
@@ -105,7 +105,7 @@ and the second has finite @{term:def:index}.
 
 By @thm:automorphism-lifting-criterion, an element $\varphi_M\in\Gamma$ lifts with
 $\varphi_N=\id_N$ exactly when $\rho_M(\varphi_M)$ lies in $\Stab_{\Orth(A_M)}(h)$.
-This is precisely the universal property of the displayed pullback.
+This is precisely the universal property of the displayed @{term:def:pullback-square}.
 The identity @{term:def:cells/morphism} of $A_M$ gives the induced monomorphism
 $\widetilde\Orth(M)\mathbin{\times}_{\Orth(M)}\Gamma\injects\Stab_\Gamma(h)$.
 The discriminant module $A_M^\sharp$ has finite length (@def:module-of-finite-length) over $\bZ$, hence finite cardinality; therefore $\Orth(A_M)$ is finite and $\Stab_\Gamma(h)\injects\Gamma$ has finite @{term:def:index}.
@@ -119,7 +119,7 @@ Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/
 
 ::: {.proof}
 
-Choose a @{term:def:based-module} of $L$ and let $P$ have columns $v$ followed by a @{term:def:based-module} of $K$. The @{term:def:orthogonal-sum/orthogonal} decomposition $L_\QQ=\QQ v\perp K_\QQ$ makes $P$ invertible over $\QQ$. The inclusion $dL\subseteq\ZZ v\oplus K$ is equivalent to integrality of $dP^{-1}$. The unique rational extension has matrix
+Choose a @{term:def:based-module} of $L$ and let $P$ have columns $v$ followed by a @{term:def:based-module} of $K$. The @{term:def:orthogonal-sum/orthogonal} decomposition $L_\QQ=\QQ v\perp K_\QQ$ makes $P$ @{term:def:equivalence-of-categories/invertible} over $\QQ$. The inclusion $dL\subseteq\ZZ v\oplus K$ is equivalent to integrality of $dP^{-1}$. The unique rational extension has matrix
 $$
 P\operatorname{diag}(1,F)P^{-1}
 =I+P\operatorname{diag}\!\qty{0,\frac{F-I}{d}}(dP^{-1}).
@@ -165,7 +165,7 @@ The displayed coset sets are @{term:def:group/groups} only when the correspondin
 :::
 
 ::: {.proof}
-By the pullback in @cor:liftable-automorphisms, $\Stab_\Gamma(h)=\rho_M^{-1}(J_h)\cap\Gamma$. The restriction of $\rho_M$ therefore has @{term:def:codomain-of-a-map/image} $I_\Gamma\cap J_h$ and @{term:def:kernel-cokernel} $\Gamma\cap\ker\rho_M=\Gamma\cap\widetilde\Orth(M)$, proving exactness. The coset bijection and @{term:def:index} equality follow by the same pullback and the first @{term:def:isomorphism-of-objects/isomorphism} theorem applied to the @{term:def:codomain-of-a-map/image} of $\Gamma$.
+By the @{term:def:pullback-square} in @cor:liftable-automorphisms, $\Stab_\Gamma(h)=\rho_M^{-1}(J_h)\cap\Gamma$. The restriction of $\rho_M$ therefore has @{term:def:codomain-of-a-map/image} $I_\Gamma\cap J_h$ and @{term:def:kernel-cokernel} $\Gamma\cap\ker\rho_M=\Gamma\cap\widetilde\Orth(M)$, proving exactness. The coset bijection and @{term:def:index} equality follow by the same @{term:def:pullback-square} and the first @{term:def:isomorphism-of-objects/isomorphism} theorem applied to the @{term:def:codomain-of-a-map/image} of $\Gamma$.
 :::
 
 

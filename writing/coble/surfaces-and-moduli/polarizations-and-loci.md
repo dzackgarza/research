@@ -2,14 +2,14 @@
 
 ## Numerical polarizations
 
-::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization"}
+::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization; degrees; polarizations; initial-degree|Degree"}
 
-A @{term:def:numerical-polarization} $[h]$ on an algebraic surface $Z$ --- for instance an @{term:def:enriques-surface} --- is the numerical class of $h \definedas c_1(\mcl)$ for an ample line bundle $\mcl\in\Pic(Z)$, often written $[\mcl]$.
+A @{term:def:numerical-polarization} $[h]$ on an algebraic surface $Z$ --- for instance an @{term:def:enriques-surface} --- is the numerical class of $h \definedas c_1(\mcl)$ for an @{term:def:ample-line-bundle/ample-line-bundle} $\mcl\in\Pic(Z)$, often written $[\mcl]$.
 The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is its self-intersection $h^2$, computed in $\Num(Z)$.
 :::
 
-An ample numerical polarization differs from a *numerical
-quasi-polarization*, for which the representative is big and nef.
+An @{term:def:ample-line-bundle} numerical polarization differs from a *numerical
+quasi-polarization*, for which the representative is big and @{term:def:nef-cone/nef}.
 The latter permits curves @{term:def:orthogonal-complement/orthogonal} to the class. For K3 surfaces the
 semiample contraction gives a polarized ADE surface; its behavior in
 families is part of the distinction between smooth quasipolarized and
@@ -20,7 +20,7 @@ $\frac14(1,1)$ singularity of @prop:coble-quarter-singularity.
 On a smooth complex Enriques
 surface, the two line bundles with a given numerical class differ by
 $K_Z$. Numerical polarization forgets this choice. For comparison,
-on an abelian variety $A$ an ample line bundle $L$ induces
+on an abelian variety $A$ an @{term:def:ample-line-bundle/ample-line-bundle} $L$ induces
 $$
 \lambda_L\colon A\longrightarrow A^\vee,\qquad
 x\longmapsto t_x^*L\otimes L^{-1},
@@ -31,9 +31,9 @@ the representative line bundle.
 For a @{term:def:saturation/primitive} positive class $h\in\operatorname{Num}(Z)\cong E_{10}$,
 the arithmetic group of the numerically polarized @{term:def:hsd-period-domain/period} space is the
 @{term:def:codomain-of-a-map/image} on $\ten$ of the isometries of $\lkt$ that commute with the
-@{term:def:enriques-surface/enriques-involution} and fix the pullback of $h$. Write this @{term:def:codomain-of-a-map/image} as $\Gamma_h^+$
+@{term:def:enriques-surface/enriques-involution} and fix the @{term:def:pullback-of-divisor/pullback} of $h$. Write this @{term:def:codomain-of-a-map/image} as $\Gamma_h^+$
 after restriction to the chosen component of the period domain. By
-discriminant gluing it contains the stable orthogonal group
+discriminant gluing it contains the @{term:conv:stable-subgroup/stable} orthogonal group
 $\widetilde\Orth^+(\ten)$ and lies in $\Orth^+(\ten)$, so there are
 finite maps
 $$
@@ -41,17 +41,17 @@ $$
 \longrightarrow \bD(\ten)/\Gamma_h^+
 \longrightarrow \bD(\ten)/\Orth^+(\ten).
 $$
-For degree two, this middle @{term:def:group/group} is $\gent^{+}$, described explicitly in
+For @{term:def:numerical-polarization/degree} two, this middle @{term:def:group/group} is $\gent^{+}$, described explicitly in
 @prop:gamma-en-two-gluing. The possible middle @{term:def:group/groups} are controlled
 by subgroups of the finite orthogonal group of the discriminant form;
 their inclusions form a finite partially ordered set. Gritsenko and
 Hulek prove that, as $h$ varies, there are only finitely many
 @{term:def:isomorphism-of-objects/isomorphism} classes of the numerically polarized Enriques moduli spaces
 [@GH15, §3 and Cor. 3.5]. The open moduli loci also depend on which
-nodal divisors are removed for $h$.
+@{term:def:nodal-enriques-surface/nodal} divisors are removed for $h$.
 
 Let $F^{\mathrm{pol}}_{\En,2}$ and $F^{\mathrm{num}}_{\En,2}$ denote
-the moduli spaces of smooth @{term:def:enriques-surface/enriques-surfaces} with an ample line bundle
+the moduli spaces of smooth @{term:def:enriques-surface/enriques-surfaces} with an @{term:def:ample-line-bundle/ample-line-bundle}
 of square $2$ and with its numerical class, respectively. Forgetting
 the representative gives the étale double cover
 $$
@@ -60,7 +60,7 @@ F^{\mathrm{pol}}_{\En,2}\longrightarrow F^{\mathrm{num}}_{\En,2},
 $$
 whose two lifts are $L$ and $L\otimes\omega_Z$
 [@GH15, Proposition 4.1; @Knu20, introduction]. The polarized space
-is irreducible: the numerical degree-two component is irreducible,
+is @{term:def:irreducible-closed-subset/irreducible}: the numerical degree-two component is @{term:def:irreducible-closed-subset/irreducible},
 and a class of square $2$ cannot be twice an integral class, so
 [@Knu20, Theorem 1.1] applies.
 
@@ -76,18 +76,18 @@ $$
 On an affine chart $\operatorname{Spec}A$ this means replacing $A$
 by its integral closure in the larger field. These integral closures
 glue and give a finite map extending the double cover. Normalizing
-$A$ in its own fraction field would instead leave the normal base
+$A$ in its own fraction field would instead leave the normal @{term:def:base-scheme/base}
 unchanged.
 
 ## Degree-four K3 models {#sec-degree-four-k3-models}
 
-For an ample line bundle $H$ with $H^2=4$ on a smooth K3 surface,
+For an @{term:def:ample-line-bundle/ample-line-bundle} $H$ with $H^2=4$ on a smooth K3 surface,
 the complete linear system has the following forms
 [@Sha81, introduction, pp. 271–272]:
 
 | Case | Linear system and @{term:def:codomain-of-a-map/image} |
 | --- | --- |
-| Very ample | $X\hookrightarrow\PP^3$ is a quartic surface. |
+| @{term:def:ample-line-bundle/initial-very-ample} | $X\hookrightarrow\PP^3$ is a quartic surface. |
 | Hyperelliptic | $|H|$ is base-point-free and maps two-to-one onto a smooth quadric or a quadric @{term:def:closed-cone/cone}. |
 | Unigonal | $H\sim3E+\Gamma$, with $|E|$ an elliptic pencil and $\Gamma$ a section; after removing the fixed component $\Gamma$, the @{term:def:codomain-of-a-map/image} is a twisted cubic. |
 
@@ -104,7 +104,7 @@ polarized by $U(2)$, of @{term:def:rank-of-free-module/rank} two, and
 
 ::: {.proposition #prop:enriques-cover-two-involutions title="The two involutions on the K3 cover of a degree-$2$ polarized Enriques surface"}
 
-Let $Z$ be an @{term:def:enriques-surface} with a numerical polarization $[\mcl_Z]$ of degree $2$ (@def:numerical-polarization), and let $\pi\colon X\to Z$ be its canonical double cover.
+Let $Z$ be an @{term:def:enriques-surface} with a numerical polarization $[\mcl_Z]$ of @{term:def:numerical-polarization/degree} $2$ (@def:numerical-polarization), and let $\pi\colon X\to Z$ be its [canonical]{.other-sense} double cover.
 Then the K3 surface $X$ has two commuting @{term:def:endomorphism-monoid/involutions}: the fixed-point-free Enriques involution $\ien$, which is the deck transformation of $\pi$, and the del Pezzo @{term:def:endomorphism-monoid/involution} $\idp$.
 The surface $X$ and both @{term:def:endomorphism-monoid/involutions} are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
 :::
@@ -116,12 +116,12 @@ The nonzero torsion class of $\operatorname{Cl}(W)$ determines a second double c
 By [@AEGS25, Remark 2.2], in both the general and special models the covering diagram is recovered from these two maps.
 On the common unramified locus their two deck transformations act independently on the two factors of the @{term:def:base-scheme/fibre-product}.
 They therefore commute, and their actions extend to the K3 cover by that diagram.
-The quotient maps to $Z$ and $Y$ distinguish $\ien$ and $\idp$, respectively, without a choice of representative of the polarization.
+The quotient maps to $Z$ and $Y$ distinguish $\ien$ and $\idp$, respectively, without a choice of representative of the @{term:def:numerical-polarization/polarization}.
 :::
 
 ::: {.definition #def:nl-locus-enriques title="Noether–Lefschetz locus \\mathrm{NL}_{S_{\\mathrm{En}}}" defines="Noether–Lefschetz locus; nl-s-en|$\mathrm{NL}_{S_{\mathrm{En}}}$; sen|$\sen$; b|$B$; noether-lefschetz-closure|Noether–Lefschetz closure"}
 
-The moduli space $\fentwo$ of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces} maps to the K3 moduli space $\fttz$ via the canonical @{term:def:cells/morphism} $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic [image]{.other-sense} is the normalization. The [image]{.other-sense} lies in the @{term:def:nl-locus-enriques} $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the @{term:def:primitive-embedding/primitive-embedding} of the invariant (algebraic) @{term:def:lattice/lattice} of $\ien$,
+The moduli space $\fentwo$ of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces} maps to the K3 moduli space $\fttz$ via the [canonical]{.other-sense} @{term:def:cells/morphism} $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic [image]{.other-sense} is the normalization. The [image]{.other-sense} lies in the @{term:def:nl-locus-enriques} $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the @{term:def:primitive-embedding/primitive-embedding} of the invariant (algebraic) @{term:def:lattice/lattice} of $\ien$,
 $$
 \sen = E_{10}(2) = U(2)\oplus E_8(2)
 ,
@@ -198,10 +198,10 @@ section is additional data.
 :::
 
 The orthogonality condition is the degree-two Coble construction of
-[@DK13, §8, p. 522], where on an unnodal surface
-$h_\Co=F_1+F_2$ for nef @{term:def:isotropic-subspace/isotropic-classes} with $F_1\cdot F_2=1$.
+[@DK13, §8, p. 522], where on an @{term:def:unnodal-coble-point-set/unnodal} surface
+$h_\Co=F_1+F_2$ for @{term:def:nef-cone/nef} @{term:def:isotropic-subspace/isotropic-classes} with $F_1\cdot F_2=1$.
 It selects the quasi-polarizations used in the contraction and
-Enriques comparison. An [ordinary]{.other-sense} ample polarization on $S$ is the
+Enriques comparison. An [ordinary]{.other-sense} @{term:def:ample-line-bundle} @{term:def:numerical-polarization/polarization} on $S$ is the
 different family datum of @def:coble-ample-family. The correspondence
 retaining both classes, and its comparison questions, are
 @qst:coble-ample-quasipolarized-comparison.
@@ -213,20 +213,19 @@ $$
 H^2=1,\quad e_0^2=2,\quad
 h_\Co^2=2,\quad \tilde h_\Co^2=4,\quad h_\Co\cdot C=0.
 $$
-The class $h_\Co$ is big and nef and is not ample. Relative semiampleness and Cartier descent are established in @thm:coble-relative-degree-two-contraction.
+The class $h_\Co$ is big and @{term:def:nef-cone/nef} and is not @{term:def:ample-line-bundle}. Relative semiampleness and Cartier descent are established in @thm:coble-relative-degree-two-contraction.
 :::
 
 ::: {.proof}
 
-The blowdown has degree one and the cover has degree two, so the
+The blowdown has @{term:def:degree-of-finite-morphism/degree} one and the cover has @{term:def:degree-of-finite-morphism/degree} two, so the
 projection formula gives the four self-intersections.
-The equality $C\sim-2K_S$ gives $h_\Co\cdot C=0$, whereas an ample
-class has positive degree on the effective curve $C$.
+The equality $C\sim-2K_S$ gives $h_\Co\cdot C=0$, whereas an @{term:def:ample-line-bundle/ample-class} has positive @{term:def:degree-line-bundle-curve/degree} on the effective curve $C$.
 For a line bundle $L$ with class $h_\Co$, Riemann--Roch on the
 rational surface gives
 $\chi(L^m)=1+\frac12(m^2h_\Co^2-mh_\Co K_S)=1+m^2$.
-For an ample class $A$ one has $h_\Co A>0$, since $h_\Co$ is
-nef of positive square. Thus $(K_S-mh_\Co)A<0$ for large $m$,
+For an @{term:def:ample-line-bundle/ample-class} $A$ one has $h_\Co A>0$, since $h_\Co$ is
+@{term:def:nef-cone/nef} of positive square. Thus $(K_S-mh_\Co)A<0$ for large $m$,
 so Serre duality gives $H^2(S,L^m)=0$ and
 $h^0(S,L^m)\geq 1+m^2$. Hence $h_\Co$ is big.
 :::
@@ -244,13 +243,13 @@ containing $\Amp(X)$.
 
 ::: {.example #ex:coble-polarization-small-degree title="$h_\Co$ against $(-2)$-classes of $H$-degree at most $3$"}
 Let $h_\Co = 6H-2\Sum_{i\le8}E_i-E_9-E_{10}$, as in @prop:coble-cover-marking.
-On unnodal members $\abs{2h_\Co}$ is base-point-free [@CD12, Lemmas 3.7--3.10].
+On @{term:def:unnodal-coble-point-set/unnodal} members $\abs{2h_\Co}$ is base-point-free [@CD12, Lemmas 3.7--3.10].
 
 The class $h_\Co$ meets the exceptional curves as $h_\Co\cdot E_i = 2$ for $i\le8$ and $h_\Co\cdot E_i = 1$ for $i = 9,10$, and it meets the anti-bicanonical curve $C = 6H-2\Sum_iE_i$ as $h_\Co\cdot C = 36-32-4 = 0$.
 
 Let $\delta = aH-\Sum_ib_iE_i\in\Pic(S)$ with $\delta^2 = -2$ and $0\le\delta\cdot H = a\le 3$, so that $\Sum_ib_i^2 = a^2+2$.
 For $a = 0,1,2,3$ there are $180$, $960$, $16\,320$ and $175\,680$ such classes, $193\,140$ in all.
-By Riemann--Roch, $\chi(\delta) = 1+\tfrac12\delta\cdot(\delta-K_S) = -\tfrac12\delta\cdot K_S$, and $h^0(K_S-\delta) = 0$ because $H$ is nef and $H\cdot(K_S-\delta) = -3-a<0$.
+By Riemann--Roch, $\chi(\delta) = 1+\tfrac12\delta\cdot(\delta-K_S) = -\tfrac12\delta\cdot K_S$, and $h^0(K_S-\delta) = 0$ because $H$ is @{term:def:nef-cone/nef} and $H\cdot(K_S-\delta) = -3-a<0$.
 So $\delta$ is effective when $\delta\cdot K_S = \Sum_ib_i-3a\le-2$.
 Among the $193\,140$ classes, those with $h_\Co\cdot\delta = 6a-2\Sum_{i\le8}b_i-b_9-b_{10}<0$ all have $\delta\cdot K_S\ge0$, and there are $61$ of them.
 

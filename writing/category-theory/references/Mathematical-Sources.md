@@ -16,7 +16,7 @@ The definition of an @{term:def:abelian-category} in @def:abelian-category and i
 ## Properties and chosen structure
 
 The fullness-and-faithfulness classification in @def:property-structure-stuff follows [@BS07, §2].
-Pseudo-pullbacks and their relation to strict pullbacks along isofibrations are treated in [@nlab:2-pullback; @nlab:isofibration].
+Pseudo-pullbacks and their relation to strict @{term:def:pullback-square/pullbacks} along isofibrations are treated in [@nlab:2-pullback; @nlab:isofibration].
 
 ## Forms, lattices, and arithmetic invariants
 

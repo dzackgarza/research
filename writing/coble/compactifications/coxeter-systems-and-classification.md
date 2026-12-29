@@ -73,7 +73,7 @@ The cited @{term:def:geometric-representation/geometric-representation} theorem 
 ::: {.proposition #prop:coxeter-normalized-pairing title="Normalized pairings of a Coxeter matrix"}
 
 Let $M$ be a @{term:def:coxeter-matrix} on $S$ and $s\neq t$ in $S$.
-The normalized pairing in the canonical Gram form of @def:coxeter-gram-form, for its @{term:def:based-module} vectors $\alpha_s,\alpha_t$, is
+The normalized pairing in the [canonical]{.other-sense} Gram form of @def:coxeter-gram-form, for its @{term:def:based-module} vectors $\alpha_s,\alpha_t$, is
 $$
 g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
 = \frac{G(M)_{st}}{2}
@@ -82,7 +82,7 @@ g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
 $$
 read as $g_{st} = 1$ when $m_{st} = \infty$.
 In particular $g_{st}\leq 1$.
-For actual @{term:not:coxeter-polytope-faces/walls} of a hyperbolic Coxeter polytope (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this canonical value when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect or are asymptotically parallel; for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors} the actual entry is $\cosh d>1$, where $d$ is their distance.
+For actual @{term:not:coxeter-polytope-faces/walls} of a hyperbolic Coxeter polytope (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this [canonical]{.other-sense} value when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect or are asymptotically parallel; for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors} the actual entry is $\cosh d>1$, where $d$ is their distance.
 :::
 
 ::: {.proof}
@@ -110,20 +110,20 @@ Then $C = -G(M)$, and the definiteness conditions of @def:coxeter-system-type ar
 ## Classification by definiteness
 
 ::: {.definition #def:coxeter-system-type title="Spherical Coxeter systems" defines="spherical Coxeter system; elliptic Coxeter system; spherical|spherical; elliptic|elliptic"}
-An irreducible @{term:def:coxeter-group/coxeter-system} is @{term:def:coxeter-system-type/spherical}, also called @{term:def:coxeter-system-type/elliptic}, if the @{term:def:coxeter-gram-form} of its @{term:def:coxeter-matrix} is @{term:def:definiteness/negative-definite}.
+An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is @{term:def:coxeter-system-type/spherical}, also called @{term:def:coxeter-system-type/elliptic}, if the @{term:def:coxeter-gram-form} of its @{term:def:coxeter-matrix} is @{term:def:definiteness/negative-definite}.
 :::
 
 ::: {.definition #def:euclidean-coxeter-system title="Euclidean Coxeter systems" defines="euclidean Coxeter system; parabolic Coxeter system; euclidean|euclidean; parabolic|parabolic"}
-An irreducible @{term:def:coxeter-group/coxeter-system} is @{term:def:euclidean-coxeter-system/euclidean}, also called @{term:def:euclidean-coxeter-system/parabolic}, if its @{term:def:coxeter-gram-form} is negative semidefinite with one-dimensional @{term:def:two-witnesses}.
+An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is @{term:def:euclidean-coxeter-system/euclidean}, also called @{term:def:euclidean-coxeter-system/parabolic}, if its @{term:def:coxeter-gram-form} is negative semidefinite with one-dimensional @{term:def:two-witnesses}.
 :::
 
-The @{term:def:definiteness/lorentzian-signature} condition on an irreducible @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ is $\operatorname{sig}(\RR^S,G)=(1,n-1,0)$. The more restrictive definition of a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system}, which imposes a condition on its chamber, is @def:hyperbolic-coxeter. A form with at least two positive directions satisfies none of the spherical, euclidean, or @{term:def:definiteness/lorentzian-signature} conditions.
+The @{term:def:definiteness/lorentzian-signature} condition on an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ is $\operatorname{sig}(\RR^S,G)=(1,n-1,0)$. The more restrictive definition of a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system}, which imposes a condition on its chamber, is @def:hyperbolic-coxeter. A form with at least two positive directions satisfies none of the spherical, euclidean, or @{term:def:definiteness/lorentzian-signature} conditions.
 
 For subdiagrams, @def:elliptic-subdiagram specifies the terminology for the corresponding conditions. If a @{term:def:elliptic-subdiagram/parabolic-subdiagram} has $k$ vertices in $c$ connected components, its Gram matrix is the direct sum of the component matrices. The @{term:def:two-witnesses} therefore has dimension $c$, and the @{term:def:coxeter-group/rank} is $k-c$.
 
 ::: {.proposition #prop:coxeter-type-signature title="The three types by signature"}
 
-Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of @{term:def:coxeter-group/rank} $n$ with @{term:def:coxeter-gram-form} $G$, and let $\operatorname{sig}(\RR^S, G) = (p,q,r)$ be the @{term:def:signature} of @def:signature.
+Let $(W,S)$ be an [irreducible]{.other-sense} Coxeter system (@def:coxeter-group) of @{term:def:coxeter-group/rank} $n$ with @{term:def:coxeter-gram-form} $G$, and let $\operatorname{sig}(\RR^S, G) = (p,q,r)$ be the @{term:def:signature} of @def:signature.
 Then $(W,S)$ is spherical if and only if $(p,q,r) = (0,n,0)$, euclidean if and only if $(p,q,r) = (0,n-1,1)$, and its form is @{term:def:definiteness/lorentzian} if and only if $(p,q,r) = (1,n-1,0)$.
 :::
 
@@ -137,7 +137,7 @@ It is @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,n-1)$ 
 
 ::: {.theorem #thm:coxeter-type-and-geometry title="The geometry of the three types"}
 
-Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of @{term:def:coxeter-group/rank} $n$ with @{term:def:coxeter-gram-form} $G$.
+Let $(W,S)$ be an [irreducible]{.other-sense} Coxeter system (@def:coxeter-group) of @{term:def:coxeter-group/rank} $n$ with @{term:def:coxeter-gram-form} $G$.
 
 1. $(W,S)$ is spherical if and only if $W$ is finite.
    In that case $W$ acts on the unit @{term:def:spheres} of the positive definite (@def:definiteness) space $(\RR^S, -G)$ as a finite @{term:def:reflection-group} (@def:group) whose @{term:def:fundamental-domain} is a spherical simplex [@Bou08, Ch. V §4 no. 8, Th. 2 and Prop. 9].
@@ -155,7 +155,7 @@ Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of @{term:def:
 
 All three follow from [@Hum90, §§6.4, 6.5 and 6.8] and the cited results of Bourbaki, with $G=-2B$ for their invariant form $B$. Thus positive definiteness for $B$ corresponds to negative definiteness for $G$.
 
-In (1), since $-G=2B$, the homothety $v\mapsto v/\sqrt2$ identifies the $B$-unit sphere with the $(-G)$-unit sphere and commutes with every @{term:def:reflection-in-a-vector/reflection}. The closed @{term:def:closed-cone/cone} $\overline{C}_0$ on which every $B(\alpha_s,-)$ is nonnegative is a fundamental domain [@Bou08, Ch. V §4 no. 8, Prop. 9]. It is a simplicial @{term:def:closed-cone/cone} because the $\alpha_s$ form a @{term:def:based-module}, so it meets the sphere in a spherical simplex.
+In (1), since $-G=2B$, the homothety $v\mapsto v/\sqrt2$ identifies the $B$-unit sphere with the $(-G)$-unit sphere and commutes with every @{term:def:reflection-in-a-vector/reflection}. The @{term:def:closed-subset/closed} @{term:def:closed-cone/cone} $\overline{C}_0$ on which every $B(\alpha_s,-)$ is nonnegative is a fundamental domain [@Bou08, Ch. V §4 no. 8, Prop. 9]. It is a simplicial @{term:def:closed-cone/cone} because the $\alpha_s$ form a @{term:def:based-module}, so it meets the sphere in a spherical simplex.
 In (2) the @{term:def:euclidean-structure/euclidean-space} is the affine hyperplane $A$ of [@Bou08, Ch. V §4 no. 9, Prop. 10]. Its translation space is dual to $\RR^S/\ker G$, and $G$ identifies it with $\RR^S/\ker G$, of dimension $n-1$. The affine [reflections]{.other-sense} are the restrictions of the contragredient @{term:def:reflection-in-a-vector/reflections} of the $s_{\alpha_s}$ to $A$, and discreteness is properness of the action.
 In (3) the hyperboloid inside the @{term:def:polarization/nondegenerate} space $(\RR^S,G)$ is the model of $\HH^{n-1}$ of @def:hyperbolic-model, and $P$ is the chamber of @def:coxeter-polytope.
 :::
@@ -183,13 +183,13 @@ The subdiagram $\Sigma_I$ is parabolic when each of its connected components is 
 ::: {.proposition #prop:parabolic-subdiagram-product title="The Coxeter system of a parabolic subdiagram"}
 
 Let $\Sigma_I$ be a @{term:def:elliptic-subdiagram/parabolic-subdiagram} with connected components $\Sigma_{I_1},\dots,\Sigma_{I_r}$.
-Then $W_I$ is the direct product of the @{term:def:coxeter-subdiagram/standard-parabolic-subgroups} $W_{I_1},\dots,W_{I_r}$, and each $(W_{I_j}, I_j)$ is an irreducible @{term:def:euclidean-coxeter-system} (@def:coxeter-group).
+Then $W_I$ is the direct product of the @{term:def:coxeter-subdiagram/standard-parabolic-subgroups} $W_{I_1},\dots,W_{I_r}$, and each $(W_{I_j}, I_j)$ is an [irreducible]{.other-sense} @{term:def:euclidean-coxeter-system} (@def:coxeter-group).
 :::
 
 ::: {.proof}
 
 By @def:coxeter-subdiagram, $(W_I, I)$ is a @{term:def:coxeter-group/coxeter-system} with @{term:def:coxeter-diagram} $\Sigma_I$.
-For any @{term:def:coxeter-group/coxeter-system}, $W$ is the direct product of the @{term:def:coxeter-subdiagram/standard-parabolic-subgroups} of the connected components of its @{term:def:coxeter-diagram}, and each of these is an irreducible Coxeter system [@Hum90, §6.1, Proposition].
+For any @{term:def:coxeter-group/coxeter-system}, $W$ is the direct product of the @{term:def:coxeter-subdiagram/standard-parabolic-subgroups} of the connected components of its @{term:def:coxeter-diagram}, and each of these is an [irreducible]{.other-sense} Coxeter system [@Hum90, §6.1, Proposition].
 Each $\Sigma_{I_j}$ is euclidean because $\Sigma_I$ is parabolic (@def:elliptic-subdiagram).
 :::
 
@@ -230,7 +230,7 @@ For (2), apply the upper bound of @prop:signature-under-restriction with $n_+(G)
 
 ::: {.theorem #thm:spherical-classification title="Classification of spherical Coxeter systems"}
 
-An irreducible @{term:def:coxeter-group/coxeter-system} is spherical if and only if its @{term:def:coxeter-diagram} is one of
+An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is spherical if and only if its @{term:def:coxeter-diagram} is one of
 $$
 A_n\ (n\geq 1),\quad
 B_n\ (n\geq 2),\quad
@@ -269,7 +269,7 @@ This is [@Hum90, §2.9].
 
 ::: {.theorem #thm:euclidean-classification title="Classification of euclidean Coxeter systems"}
 
-An irreducible @{term:def:coxeter-group/coxeter-system} is euclidean if and only if its @{term:def:coxeter-diagram} is one of
+An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is euclidean if and only if its @{term:def:coxeter-diagram} is one of
 $$
 \tilde A_1,\quad
 \tilde A_n\ (n\geq 2),\quad
@@ -292,7 +292,7 @@ This is the classification of the connected @{term:def:coxeter-diagram/coxeter-g
 
 ::: {.proposition #prop:euclidean-radical title="The radical of a euclidean diagram"}
 
-Let $\Sigma$ be an irreducible euclidean diagram on the vertex set $I$, with @{term:def:coxeter-gram-form} $G[I,I]$ and simple roots $\theset{\alpha_s}_{s\in I}$.
+Let $\Sigma$ be an [irreducible]{.other-sense} euclidean diagram on the vertex set $I$, with @{term:def:coxeter-gram-form} $G[I,I]$ and simple roots $\theset{\alpha_s}_{s\in I}$.
 Then $\ker G[I,I]$ is spanned by a vector
 $$
 \delta = \Sum_{s\in I} n_s\,\alpha_s
@@ -378,11 +378,11 @@ In particular $K(M) = \QQ$ exactly when $m_{st}\in\theset{2,3,\infty}$ for all $
 
 ::: {.proof}
 
-Choose $\zeta=\zeta_{2m}=\exp(\pi i/m)$. Then $\zeta+\zeta^{-1}=2\cos(\pi/m)$. Complex conjugation restricts to the order-two automorphism $\zeta\mapsto\zeta^{-1}$ of $\QQ(\zeta)$, whose degree over $\QQ$ is $\varphi(2m)$. The element $\zeta$ satisfies
+Choose $\zeta=\zeta_{2m}=\exp(\pi i/m)$. Then $\zeta+\zeta^{-1}=2\cos(\pi/m)$. Complex conjugation restricts to the order-two automorphism $\zeta\mapsto\zeta^{-1}$ of $\QQ(\zeta)$, whose [degree]{.other-sense} over $\QQ$ is $\varphi(2m)$. The element $\zeta$ satisfies
 $$
 T^2-(\zeta+\zeta^{-1})T+1=0
 $$
-over $\QQ(\zeta+\zeta^{-1})$. Since $m\ge2$, $\zeta$ is nonreal, whereas this latter field is real. The extension therefore has degree two, and $\QQ(\zeta+\zeta^{-1})$ is the fixed field of conjugation. Every conjugate of $\zeta+\zeta^{-1}$ has the form $\zeta^a+\zeta^{-a}$ and is real, so this is the [maximal]{.other-sense} totally real subfield. Its degree is $\varphi(2m)/2$.
+over $\QQ(\zeta+\zeta^{-1})$. Since $m\ge2$, $\zeta$ is nonreal, whereas this latter field is real. The extension therefore has [degree]{.other-sense} two, and $\QQ(\zeta+\zeta^{-1})$ is the fixed field of conjugation. Every conjugate of $\zeta+\zeta^{-1}$ has the form $\zeta^a+\zeta^{-a}$ and is real, so this is the [maximal]{.other-sense} totally real subfield. Its [degree]{.other-sense} is $\varphi(2m)/2$.
 
 For [even]{.other-sense} $n\ge4$, the equality $\varphi(n)=2$ holds exactly for $n=4,6$. Indeed, every prime $p\mid n$ has $p-1\mid\varphi(n)$, so $p\in\{2,3\}$. Writing $n=2^a3^b$ with $a\ge1$, Euler's formula gives $\varphi(n)=2^{a-1}$ if $b=0$, and $\varphi(n)=2^a3^{b-1}$ if $b\ge1$. These equal two only for $(a,b)=(2,0)$ and $(1,1)$. Thus the finite orders giving rational Gram entries are $m=2,3$, with entries $0,1$. The order $m=\infty$ contributes the entry $2$ of @def:coxeter-gram-form. This proves the criterion for $K(M)=\QQ$.
 :::
@@ -395,7 +395,7 @@ Among the @{term:def:coxeter-matrix/coxeter-matrices} with every $m_{st}$ finite
 
 ::: {.proof}
 The entries are the values $2\cos(\pi/m_{st})$ of @def:coxeter-gram-form (@ex:coxeter-form-values), and an entry lies in $\ZZ$ only if it lies in $\QQ$.
-By @prop:coxeter-base-field-degree the degree (@def:degree-of-field-extension) of $\QQ(2\cos(\pi/m))$ over $\QQ$ is $\tfrac12\#(\ZZ/2m\ZZ)^\times$, which equals $1$ exactly when $2m\in\theset{4,6}$, that is when $m\in\theset{2,3}$; the value at $m=\infty$ is $2$.
+By @prop:coxeter-base-field-degree the @{term:def:degree-of-field-extension/degree} of $\QQ(2\cos(\pi/m))$ over $\QQ$ is $\tfrac12\#(\ZZ/2m\ZZ)^\times$, which equals $1$ exactly when $2m\in\theset{4,6}$, that is when $m\in\theset{2,3}$; the value at $m=\infty$ is $2$.
 The remaining orders therefore give irrational entries, and the three admissible orders give $0$, $1$ and $2$.
 :::
 
@@ -410,13 +410,13 @@ $$
 \varphi^2 = \varphi + 1
 ,
 $$
-so $H_3$ and $H_4$ both have base field $K = \QQ(\sqrt5)$, and their @{term:def:coxeter-gram-form/gram-forms} have entries in the ring of integers $\ZZ[\varphi]$ of that field.
-For $m = 8$ the base field is $\QQ(\sqrt{2+\sqrt2})$, of degree $4$ over $\QQ$ by @prop:coxeter-base-field-degree.
+so $H_3$ and $H_4$ both have [base]{.other-sense} field $K = \QQ(\sqrt5)$, and their @{term:def:coxeter-gram-form/gram-forms} have entries in the ring of integers $\ZZ[\varphi]$ of that field.
+For $m = 8$ the [base]{.other-sense} field is $\QQ(\sqrt{2+\sqrt2})$, of @{term:def:degree-of-finite-morphism/degree} $4$ over $\QQ$ by @prop:coxeter-base-field-degree.
 :::
 
 ::: {.example #ex:galois-conjugate-gram-form title="Galois conjugates of a Gram form"}
 
-Let $M$ be a @{term:def:coxeter-matrix} with base field $K = K(M)$, a totally real number field, and let $\sigma\in\gal(K/\QQ)$.
+Let $M$ be a @{term:def:coxeter-matrix} with [base]{.other-sense} field $K = K(M)$, a totally real number field, and let $\sigma\in\gal(K/\QQ)$.
 Applying $\sigma$ entrywise to $G(M)$ produces a @{term:def:form-axioms/symmetric} $K$-valued form $\sigma(G(M))$ with the same diagonal $-2$.
 It has the same @{term:def:coxeter-group/rank} as $G(M)$, because $\sigma$ maps each minor of $G(M)$ to the corresponding minor of $\sigma(G(M))$ and maps only $0$ to $0$.
 Its @{term:def:signature} can differ from that of $G(M)$.
@@ -427,7 +427,7 @@ G(M) = \begin{pmatrix} -2 & 0 & 1 \\ 0 & -2 & c \\ 1 & c & -2 \end{pmatrix},
 \det G(M) = 2c^2 - 6 = 2\sqrt2 - 2 > 0
 .
 $$
-The base field is $K = \QQ(\sqrt{2+\sqrt2})$, which contains $\sqrt2 = c^2 - 2$, and there is $\sigma\in\gal(K/\QQ)$ with $\sigma(c) = \sqrt{2-\sqrt2}$, so $\sigma(\sqrt2) = -\sqrt2$.
+The [base]{.other-sense} field is $K = \QQ(\sqrt{2+\sqrt2})$, which contains $\sqrt2 = c^2 - 2$, and there is $\sigma\in\gal(K/\QQ)$ with $\sigma(c) = \sqrt{2-\sqrt2}$, so $\sigma(\sqrt2) = -\sqrt2$.
 Both forms are @{term:def:polarization/nondegenerate}, and on the span of the first two @{term:def:based-module} vectors both restrict to $\operatorname{diag}(-2,-2)$, so each has a @{term:def:definiteness/negative-definite} subspace of dimension $2$.
 By @thm:sylvester each form has an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}, in which its Gram matrix is $\operatorname{diag}(d_1,d_2,d_3)$, and $d_1d_2d_3$ differs from the determinant in the original @{term:def:based-module} by the square of a nonzero real number, so it has the same sign.
 Since $\det G(M) > 0$ and at least two of the $d_i$ are negative, exactly two are, and $G(M)$ has @{term:def:signature} $(1,2)$; its @{term:def:coxeter-gram-form} is Lorentzian in the sense of @def:definiteness.

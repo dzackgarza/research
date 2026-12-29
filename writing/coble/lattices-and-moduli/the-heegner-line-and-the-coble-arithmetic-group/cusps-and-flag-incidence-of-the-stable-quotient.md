@@ -9,7 +9,7 @@ Then
 
 2. the subgroups of $\Orth(v^{\perp T_\Co}/\generators{v})$ and of $\Orth((v')^{\perp T_\Co}/\generators{v'})$ induced by those @{term:def:group-orbit/stabilizers} are mapped onto one another by the isometry $\bar g$ that $g$ induces on the quotients;
 
-3. consequently the subgroups $G\leq\Orth(\latI_{1,8}(2))$ induced by those @{term:def:group-orbit/stabilizers} at the stable $0$-cusps are conjugate, and they have equal @{term:def:index}.
+3. consequently the subgroups $G\leq\Orth(\latI_{1,8}(2))$ induced by those @{term:def:group-orbit/stabilizers} at the @{term:conv:stable-subgroup/stable} $0$-cusps are conjugate, and they have equal @{term:def:index}.
 :::
 
 ::: {.proof}
@@ -88,7 +88,7 @@ $$
 
 2. the @{term:def:discriminant/isotropic-subgroups} of order $4$ of $A_{T_\Co}$ form the $\Orth(q_{T_\Co})$-orbit of $J$, of size $23\,715$, which the five $G_\Co$-orbits of @tbl-finite-plane-orbits, of sizes $1575, 270, 9450, 3780, 8640$, partition;
 
-3. hence the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ has $23\,715\cdot8=189\,720$ $1$-cusps, one @{term:def:injective-map/fibre} of eight over each liftable $J$. The quotient $F^{\mathrm{un}}_\Co=\bD(T_\Co)/\Orth(T_\Co)$ has one $1$-cusp (@thm:plane-transitivity-tco).
+3. hence the @{term:conv:stable-subgroup/stable} quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ has $23\,715\cdot8=189\,720$ $1$-cusps, one @{term:def:injective-map/fibre} of eight over each liftable $J$. The quotient $F^{\mathrm{un}}_\Co=\bD(T_\Co)/\Orth(T_\Co)$ has one $1$-cusp (@thm:plane-transitivity-tco).
 :::
 
 ::: {.proof}
@@ -105,7 +105,7 @@ An integral isometry preserving $P$ maps the classes of $\tfrac12 e_1$ and $\tfr
 
 ::: {.remark #rmk:plane-fibre-restricted-stabilizer title="The $1$-cusps of the restricted Enriques stabilizer"}
 
-The @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for $R_{\gent}\cap\Orth^+(T_\Co)$ has seven plane @{term:def:group-orbit/orbits} by @thm:coble-integral-lifting-fibre(4)(b) and @thm:o2-positive-parabolic-families. This is the @{term:def:group/group} of the actual degree-two stack by @thm:gamma-co-is-the-stack-monodromy. The actual unpolarized @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient instead has one plane @{term:def:group-orbit/orbit} by the same two theorems. The stable quotient’s 189,720 plane @{term:def:group-orbit/orbits} are distinct from both.
+The @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for $R_{\gent}\cap\Orth^+(T_\Co)$ has seven plane @{term:def:group-orbit/orbits} by @thm:coble-integral-lifting-fibre(4)(b) and @thm:o2-positive-parabolic-families. This is the @{term:def:group/group} of the actual degree-two stack by @thm:gamma-co-is-the-stack-monodromy. The actual unpolarized @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient instead has one plane @{term:def:group-orbit/orbit} by the same two theorems. The @{term:conv:stable-subgroup/stable} quotient’s 189,720 plane @{term:def:group-orbit/orbits} are distinct from both.
 :::
 
 ::: {.corollary #cor:coble-zero-one-cusp-incidence title="Incidence of the $0$-cusps and the plane classes"}
@@ -163,7 +163,7 @@ $$
 $$
 a single point. For the stated hypothesis on $\Gamma$, the @{term:def:injective-map/fibre} $\theset{y : D(y)=D}$ is a single @{term:def:group-orbit/orbit} of $\widetilde\Orth^+(T_\Co)$ and hence a single @{term:def:group-orbit/orbit} of the actual fibre-preserving @{term:def:group/group} $\Gamma_D=\Gamma\cap\rho^{-1}(F_D)$. It is a whole $\Gamma$-orbit exactly when $H$ fixes $D$; in general the whole $\Gamma$-orbit is the inverse image of $H\cdot D$.
 
-3. (Stable and full @{term:def:kernel-cokernel} containment.) Item 1 requires $\widetilde\Orth^+(T_\Co)\iscontainedin\Gamma$. For $\ker\rho$ every @{term:def:injective-map/fibre} of item 2 is already a single @{term:def:group-orbit/orbit}, and the spinor-negative @{term:def:group-orbit/stabilizer} witnesses of @thm:cusp-lifting(4), with the flag witnesses in @prop:coble-arithmetic-flag-incidence, keep it one on passing to $K\cap\Orth^+(T_\Co)$ and hence to $\Gamma_D$. The finite double-quotient formula in item 2 requires the stronger hypothesis $\ker\rho\iscontainedin\Gamma$ (@thm:descent-double-coset); the subgroup $\Gamma=\widetilde\Orth^+(T_\Co)$ satisfies only the first containment. Since $S_x=F_D$, the finite double quotient is a point for every subgroup and every datum. Under stable-group containment there is one $\Gamma_D$-orbit per fixed finite datum and one $\Gamma$-orbit per $H$-orbit of data. Without that containment the singleton finite double quotient need not imply integral transitivity.
+3. (@{term:conv:stable-subgroup/initial-stable} and full @{term:def:kernel-cokernel} containment.) Item 1 requires $\widetilde\Orth^+(T_\Co)\iscontainedin\Gamma$. For $\ker\rho$ every @{term:def:injective-map/fibre} of item 2 is already a single @{term:def:group-orbit/orbit}, and the spinor-negative @{term:def:group-orbit/stabilizer} witnesses of @thm:cusp-lifting(4), with the flag witnesses in @prop:coble-arithmetic-flag-incidence, keep it one on passing to $K\cap\Orth^+(T_\Co)$ and hence to $\Gamma_D$. The finite double-quotient formula in item 2 requires the stronger hypothesis $\ker\rho\iscontainedin\Gamma$ (@thm:descent-double-coset); the subgroup $\Gamma=\widetilde\Orth^+(T_\Co)$ satisfies only the first containment. Since $S_x=F_D$, the finite double quotient is a point for every subgroup and every datum. Under stable-group containment there is one $\Gamma_D$-orbit per fixed finite datum and one $\Gamma$-orbit per $H$-orbit of data. Without that containment the singleton finite double quotient need not imply integral transitivity.
 
 4. (The three subgroups, and the counts.) With $P\definedas\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})\leq Q$ the @{term:def:group-orbit/stabilizer} of the $U(2)$ block (@prop:coble-cong-point-stabilizer(1)):
    a. for $\Gamma=\widetilde\Orth^+(T_\Co)$ one has $H=1$, and the three counts are $527$, $189\,720$ and $569\,160$;
@@ -233,7 +233,7 @@ edges. Each summand is the number of classes of the relation on $J_0\sm\generato
 :::
 
 ::: {.proof}
-(1) A flag with plane in $\mathcal P$ is carried to one with plane $P_0$ by an element of $\Gamma$, so the $\Gamma$-orbits of flags over $\mathcal P$ are the @{term:def:group-orbit/orbits} of $\Stab_\Gamma(P_0)$ on the @{term:def:saturation/primitive} lines of $P_0$. By @prop:coble-planecusp-finite(1) the nonzero classes of $J_0$ are the classes $[L/2]$ of the @{term:def:saturation/primitive} lines of $P_0$, and by $[gv/2] = \rho(g)[v/2]$ the class map is $\Stab_\Gamma(P_0)$-equivariant onto $J_0\sm\generators{0}$. Its fixed-class @{term:def:injective-map/fibres} are single @{term:def:group-orbit/orbits} of the subgroup $\Stab_\Gamma(P_0)\cap\rho^{-1}(\Stab_Q(c))$ for the respective class $c$, because this subgroup contains the stable positive plane @{term:def:group-orbit/stabilizer} acting transitively there. The class map is equivariant, so the full @{term:def:group-orbit/orbits} of $\Stab_\Gamma(P_0)$ on lines correspond bijectively to the @{term:def:group-orbit/orbits} of $H_0$ on the classes, and summing over the plane @{term:def:group-orbit/orbits} gives the total.
+(1) A flag with plane in $\mathcal P$ is carried to one with plane $P_0$ by an element of $\Gamma$, so the $\Gamma$-orbits of flags over $\mathcal P$ are the @{term:def:group-orbit/orbits} of $\Stab_\Gamma(P_0)$ on the @{term:def:saturation/primitive} lines of $P_0$. By @prop:coble-planecusp-finite(1) the nonzero classes of $J_0$ are the classes $[L/2]$ of the @{term:def:saturation/primitive} lines of $P_0$, and by $[gv/2] = \rho(g)[v/2]$ the class map is $\Stab_\Gamma(P_0)$-equivariant onto $J_0\sm\generators{0}$. Its fixed-class @{term:def:injective-map/fibres} are single @{term:def:group-orbit/orbits} of the subgroup $\Stab_\Gamma(P_0)\cap\rho^{-1}(\Stab_Q(c))$ for the respective class $c$, because this subgroup contains the @{term:conv:stable-subgroup/stable} positive plane @{term:def:group-orbit/stabilizer} acting transitively there. The class map is equivariant, so the full @{term:def:group-orbit/orbits} of $\Stab_\Gamma(P_0)$ on lines correspond bijectively to the @{term:def:group-orbit/orbits} of $H_0$ on the classes, and summing over the plane @{term:def:group-orbit/orbits} gives the total.
 
 (2) For $g\in\Orth(B)$ and a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$ one has $[gv/2] = \rho(g)[v/2]$, and $\rho(g)$ @{term:def:group-orbit/preserves} isotropy and the nonzero classes. By @thm:cusp-lifting(1), (4), the @{term:def:injective-map/fibres} of this class map are single $\widetilde\Orth^+(T_\Co)$-orbits. Since that @{term:def:group/group} is contained in $\Gamma$, the $\Gamma$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines are therefore the $H$-orbits of classes. More explicitly, for an integral @{term:def:based-module} $p,q$ of any @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane $P$, the three @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) $p,q,p+q$ represent exactly the three nonzero classes of $J(P)$; their primitiveness follows from the coefficient pairs $(1,0)$, $(0,1)$, $(1,1)$ in the saturated plane. For any $\Gamma$-line cusp whose $H$-orbit of classes contains $c\in J(P)\sm\generators{0}$, choose a representative of that cusp with class $c$. Let $u$ be a primitive vector spanning the chosen line representative and $v\in\{p,q,p+q\}$ the vector of class $c$. By @lem:I29-plus-line-transitivity there is $g\in\Orth(B)$ with $gu=v$. Then $\rho(g)$ fixes $c$, so @lem:cusp-vector-stabilizer-image(1) supplies $h\in\Stab_{\Orth(B)}(u)$ with $\rho(h)=\rho(g)$. Consequently $k=gh^{-1}\in\ker\rho$ sends $u$ to $v$. If $k$ has negative real spinor @{term:def:spinor-norm/norm}, choose a spinor-negative $t\in\ker\rho\intersect\Stab_{\Orth(B)}(v)$ by @lem:cusp-vector-stabilizer-image(2); then $tk\in\widetilde\Orth^+(T_\Co)$ still sends $u$ to $v$. Thus the finite endpoint datum gives an integral incident flag and a transporter in the subgroup. A line @{term:def:group-orbit/orbit} contains a line of a plane of $\mathcal P$ exactly when its class lies in $C(\mathcal P)$, and $C(\mathcal P)$ is $H$-invariant by construction; every $H$-orbit inside it is the @{term:def:group-orbit/orbit} of an element of $J_0\sm\generators{0}$, and two elements of $J_0\sm\generators{0}$ lie in one $H$-orbit of $C(\mathcal P)$ exactly when they are $H$-equivalent. So the $H$-orbits of $C(\mathcal P)$ correspond to the classes of that relation on $J_0\sm\generators{0}$, and the edge count is their sum over the plane @{term:def:group-orbit/orbits}.
 
@@ -241,7 +241,7 @@ edges. Each summand is the number of classes of the relation on $J_0\sm\generato
 :::
 
 ::: {.corollary #cor:coble-flag-counts-per-group title="Three flag counts: the stable group, the full orthogonal group, and the arithmetic group $R_{\gent}$"}
-1. For $\Gamma = \widetilde\Orth^+(T_\Co)$ one has $H = H_0 = 1$, so the edges and the flag @{term:def:group-orbit/orbits} both number $3\cdot 23\,715\cdot 8 = 569\,160$: this is the $24$ per $J$ of @prop:coble-arithmetic-flag-incidence read over the $23\,715$ subgroups of @prop:coble-planecusp-finite(3), and for the stable @{term:def:group/group} it is both the flag count and the edge count.
+1. For $\Gamma = \widetilde\Orth^+(T_\Co)$ one has $H = H_0 = 1$, so the edges and the flag @{term:def:group-orbit/orbits} both number $3\cdot 23\,715\cdot 8 = 569\,160$: this is the $24$ per $J$ of @prop:coble-arithmetic-flag-incidence read over the $23\,715$ subgroups of @prop:coble-planecusp-finite(3), and for the @{term:conv:stable-subgroup/stable} @{term:def:group/group} it is both the flag count and the edge count.
 2. For $\Gamma = \Orth(B)$ there is one plane @{term:def:group-orbit/orbit} (@thm:plane-transitivity-tco) and one line @{term:def:group-orbit/orbit} (@thm:unpolarized-cusps), so the endpoint relation is a single edge; and $\rho\qty{\Stab_{\Orth(B)}(P)}= H_0$ acts on $J_0\sm\generators{0}$ through a @{term:def:group/group} containing $GL(J_0)\cong S_3$ (@thm:coble-plane-stabilizer-image(2)), so it is transitive there and there is one flag @{term:def:group-orbit/orbit} as well.
 3. For $\Gamma=R_{\gent}$ there are four line @{term:def:group-orbit/orbits}, seven plane @{term:def:group-orbit/orbits}, thirteen flag @{term:def:group-orbit/orbits} and thirteen edges by @thm:coble-integral-marked-flag-incidence. The actual degree-two monodromy group $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ has the same integral @{term:def:group-orbit/orbit} sets and endpoint relation by @thm:o2-positive-parabolic-families and @thm:gamma-co-is-the-stack-monodromy.
 :::
@@ -285,7 +285,7 @@ of sizes $1$, $2$, $135$, $270$ and $120$; the four nonzero @{term:def:group-orb
 
 ::: {.remark #rmk:coble-cong-point-cusps-over-sterk title="Where the four $0$-cusps of $R_{\gent}$ lie"}
 
-In @prop:coble-cong-point-stabilizer(3): the four lie one over each of Sterk's cusps $2,3,4,5$ and none over cusp $1$ (@thm:four-r-orbits, @thm:orbit-per-cusp, @thm:cusp-fibres-four), and the same @{term:def:group/group} has $7$ @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes by @thm:coble-plane-orbit-counts, none over the four $1$-cusp types containing $1$ and distributed over the five others as @thm:one-cusp-multiplicities gives: one over $\{2,4,5\}$, one over $\{4,5\}$, two over $\{3,5\}$, one over $\{3,4\}$ and two over $\{5,5\}$; the incidence is $0_k\rightsquigarrow T$ exactly when $k\in T$, with degrees $1,3,3,6$ and $13$ edges (@thm:cusp-diagram-tco).
+In @prop:coble-cong-point-stabilizer(3): the four lie one over each of Sterk's cusps $2,3,4,5$ and none over cusp $1$ (@thm:four-r-orbits, @thm:orbit-per-cusp, @thm:cusp-fibres-four), and the same @{term:def:group/group} has $7$ @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes by @thm:coble-plane-orbit-counts, none over the four $1$-cusp types containing $1$ and distributed over the five others as @thm:one-cusp-multiplicities gives: one over $\{2,4,5\}$, one over $\{4,5\}$, two over $\{3,5\}$, one over $\{3,4\}$ and two over $\{5,5\}$; the incidence is $0_k\rightsquigarrow T$ exactly when $k\in T$, with [degrees]{.other-sense} $1,3,3,6$ and $13$ edges (@thm:cusp-diagram-tco).
 :::
 
 ::: {.theorem #thm:coble-plane-orbit-counts title="Primitive isotropic plane orbits"}
@@ -295,7 +295,7 @@ Let $B = \latI_{2,9}$, $T_\Co = B(2)$, $K = \ker\rho_{T_\Co}$, and in the notati
 2. $189\,720$ @{term:def:group-orbit/orbits} under $K$ and under each of $K\intersect SO$, $K\intersect O^+$ and $K\intersect SO^+$;
 3. seven @{term:def:group-orbit/orbits} under $R_{\gent}\intersect\Orth^+(T_\Co)$; the actual degree-two @{term:def:group/group} is this positive subgroup by @thm:gamma-co-is-the-stack-monodromy;
 
-The universal @{term:def:group/group} $\Gamma_\Co=\Orth^+(T_\Co)$ has one plane @{term:def:group-orbit/orbit} (@thm:gamma-co-is-the-stack-monodromy). For the invariant-marked base, $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ by @thm:gamma-co-is-stable(1), so $189\,720$ is a lower bound for its plane-orbit count.
+The universal @{term:def:group/group} $\Gamma_\Co=\Orth^+(T_\Co)$ has one plane @{term:def:group-orbit/orbit} (@thm:gamma-co-is-the-stack-monodromy). For the invariant-marked @{term:def:base-scheme/base}, $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ by @thm:gamma-co-is-stable(1), so $189\,720$ is a lower bound for its plane-orbit count.
 :::
 
 ::: {.proof}
@@ -305,7 +305,7 @@ Items 1 and 2 follow from @cor:coble-eight-standard-line-counts, and item 3 foll
 ::: {.remark #rmk:coble-plane-incidence-rows title="Integral representatives and incidence multiplicities"}
 Put $K=\ker\rho$, $K^+=K\cap\Orth^+(T_\Co)$, $Q=\Orth(q)$ and $R_{\gent}=\rho^{-1}(P)$. The @{term:def:group/groups} $K$ and $K^+$ have the same line, plane and flag @{term:def:group-orbit/orbit} sets. The universal unpolarized and degree-two monodromy groups are $\Orth^+(T_\Co)$ and $R_{\gent}\cap\Orth^+(T_\Co)$; their @{term:def:hsd-arithmetic-subgroup/arithmetic} incidence relations agree with those of $\Orth(T_\Co)$ and $R_{\gent}$ by @thm:o2-positive-parabolic-families.
 
-For $F=\Stab_Q(J)$ and $S=\rho(\Stab_{\Orth(B)}(P))$, the number of stable plane @{term:def:group-orbit/orbits} is
+For $F=\Stab_Q(J)$ and $S=\rho(\Stab_{\Orth(B)}(P))$, the number of @{term:conv:stable-subgroup/stable} plane @{term:def:group-orbit/orbits} is
 $$
 \frac{\abs Q}{\abs S}
 =\frac{46\,998\,591\,897\,600}{247\,726\,080}
@@ -313,7 +313,7 @@ $$
 =\frac{\abs Q}{\abs F}\frac{\abs F}{\abs S}
 =23\,715\cdot8.
 $$
-The eight elements of $F/S$ @{term:def:index} the integral lifts over each finite plane. The representative data in `computations/reports/coble_proper_plane_stabilizer_image.json` contain all $23\,715$ finite planes, their integral transport words, and the eight integral plane bases over the standard finite plane. The line coefficients $(1,0),(0,1),(1,1)$ in each of the $189\,720$ plane bases give all $569\,160$ integral incidence flags.
+The eight elements of $F/S$ @{term:def:index} the integral lifts over each finite plane. The representative data in `computations/reports/coble_proper_plane_stabilizer_image.json` contain all $23\,715$ finite planes, their integral transport words, and the eight integral plane @{term:def:based-module/bases} over the standard finite plane. The line coefficients $(1,0),(0,1),(1,1)$ in each of the $189\,720$ plane @{term:def:based-module/bases} give all $569\,160$ integral incidence flags.
 
 For each such flag, the archive [coble-integral-flags-v1](https://github.com/dzackgarza/research/releases/tag/coble-integral-flags-v1) gives an integral $11\times11$ transporter in $K$, a spinor-reversing flag @{term:def:group-orbit/stabilizer}, a spinor-positive transporter and its parabolic correction word. These matrices establish the same @{term:def:group-orbit/orbit} and endpoint relation for $K^+$; the parameterized construction is @prop:coble-explicit-kernel-flag-transport.
 
@@ -323,9 +323,9 @@ $$
 $$
 Their thirteen pairs of line and plane @{term:def:group-orbit/orbit} endpoints are distinct. The complete @{term:def:group-orbit/orbit} calculation is recorded in `computations/reports/coble_integral_flag_quotient-run.txt`.
 
-The eight seed stars are obtained from integral negative quotient bases. For each of the seven nontrivial seed @{term:def:reflection-in-a-vector/reflections}, reflecting the seven norm-$-1$ quotient vectors gives seven six-fold sum classes equal to the corresponding finite star. The identity seed uses the unreflected @{term:def:based-module}. Transport by the integral root words gives the stars over every finite plane; the calculation is in `computations/reports/coble_plane_integral_star_section.py`.
+The eight seed stars are obtained from integral negative quotient @{term:def:based-module/bases}. For each of the seven nontrivial seed @{term:def:reflection-in-a-vector/reflections}, reflecting the seven norm-$-1$ quotient vectors gives seven six-fold sum classes equal to the corresponding finite star. The identity seed uses the unreflected @{term:def:based-module}. Transport by the integral root words gives the stars over every finite plane; the calculation is in `computations/reports/coble_plane_integral_star_section.py`.
 
-The line and plane representatives indexed in `computations/reports/coble_gco_public_incidence_source-run.log` have the following incidence multiplicities. Each weight is the number of stable integral flags in that $R_{\gent}$-orbit.
+The line and plane representatives indexed in `computations/reports/coble_gco_public_incidence_source-run.log` have the following incidence multiplicities. Each weight is the number of @{term:conv:stable-subgroup/stable} integral flags in that $R_{\gent}$-orbit.
 
 | Edge | Integral flags | Edge | Integral flags |
 | --- | ---: | --- | ---: |
@@ -347,16 +347,16 @@ $$
 \abs F=1\,981\,808\,640,\qquad
 \abs S=247\,726\,080.
 $$
-Thus $[F:S]=8$ and $[Q:S]=189\,720$. On the ten-dimensional characteristic-perpendicular space, the $F$-orbit of the $28$ nonsingular representatives of the standard star $\mathcal S_0$ consists of the eight integral stars. Every generator of $S$ fixes $\mathcal S_0$, and @{term:def:group-orbit/orbit}–@{term:def:group-orbit/stabilizer} gives $S=\Stab_F(\mathcal S_0)$. In the ordered finite generating family stored in `computations/reports/coble_proper_plane_stabilizer_image.json`, the coset representatives sending $\mathcal S_0$ to the eight stars are the words
+Thus $[F:S]=8$ and $[Q:S]=189\,720$. On the ten-dimensional characteristic-perpendicular space, the $F$-orbit of the $28$ [nonsingular]{.other-sense} representatives of the standard star $\mathcal S_0$ consists of the eight integral stars. Every generator of $S$ fixes $\mathcal S_0$, and @{term:def:group-orbit/orbit}–@{term:def:group-orbit/stabilizer} gives $S=\Stab_F(\mathcal S_0)$. In the ordered finite generating family stored in `computations/reports/coble_proper_plane_stabilizer_image.json`, the coset representatives sending $\mathcal S_0$ to the eight stars are the words
 $$
 (),\ (9,6),\ (9),\ (9,12,4,5),\ (9,12,4),\ (9,7),\ (9,12),\ (0),
 $$
-with zero-based indices. The same file retains the ordered permutations, all finite-plane transport words, the ten integral @{term:def:reflection-in-a-vector/reflection} roots and standard Gram matrix, and the four line representatives, seven plane bases and thirteen edges for $R_{\gent}$. Each edge has its own integral line-in-plane witness, which can differ from the standalone @{term:def:group-orbit/orbit} representatives.
+with zero-based indices. The same file retains the ordered permutations, all finite-plane transport words, the ten integral @{term:def:reflection-in-a-vector/reflection} roots and standard Gram matrix, and the four line representatives, seven plane @{term:def:based-module/bases} and thirteen edges for $R_{\gent}$. Each edge has its own integral line-in-plane witness, which can differ from the standalone @{term:def:group-orbit/orbit} representatives.
 
 The full archive contains $569\,160$ transporter records in $32$ compressed files. Their download locations and digests are listed in `computations/reports/coble_integral_flag_permanent_release.json` and `computations/reports/coble_integral_flag_certificate_manifest.json`. A @{term:def:kernel-cokernel} transporter carries its indexed @{term:def:saturation/primitive} line representative to the flag vector, @{term:def:form-categories/preserves} the integral Gram form and acts trivially on $A_{T_\Co}$; for $K^+$ it also @{term:def:group-orbit/preserves} the chosen component of the positive two-plane [domain]{.other-sense}. These are the conditions verified by `computations/reports/coble_kernel_public_incidence_audit.py`.
 
 :::
 
 ::: {.remark #rmk:coble-plane-incidence-row-provenance title="Sources for the integral representative data"}
-The plane @{term:def:group-orbit/stabilizer} matrices are in `computations/reports/coble_complete_plane_parabolic_generators.json`; the finite cosets, integral plane bases and @{term:def:reflection-in-a-vector/reflection} words are in `computations/reports/coble_proper_plane_stabilizer_image.json`. The full integral flag archive is indexed by `computations/reports/coble_integral_flag_certificate_manifest.json`. The weighted incidence relation is given in `computations/reports/coble_integral_public_edge_multiplicities-run.txt`.
+The plane @{term:def:group-orbit/stabilizer} matrices are in `computations/reports/coble_complete_plane_parabolic_generators.json`; the finite cosets, integral plane @{term:def:based-module/bases} and @{term:def:reflection-in-a-vector/reflection} words are in `computations/reports/coble_proper_plane_stabilizer_image.json`. The full integral flag archive is indexed by `computations/reports/coble_integral_flag_certificate_manifest.json`. The weighted incidence relation is given in `computations/reports/coble_integral_public_edge_multiplicities-run.txt`.
 :::

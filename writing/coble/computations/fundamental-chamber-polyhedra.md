@@ -50,19 +50,19 @@ Then $\vol(C\intersect\HH^n_L) < \infty$ if and only if
 
 3. the lineality space of $C$ is trivial.
 
-Under these conditions $C \iscontainedin \overline{C_L^+}$ and the closure of $C\intersect\HH^n_L$ in the projective model is the convex hull of the points determined by the extremal rays, which is criterion (1) of @thm:coxeter-polytope-volume.
+Under these conditions $C \iscontainedin \overline{C_L^+}$ and the closure of $C\intersect\HH^n_L$ in the @{term:def:projective-variety/projective} model is the convex hull of the points determined by the extremal rays, which is criterion (1) of @thm:coxeter-polytope-volume.
 The rays with $v^2 > 0$ are the [ordinary]{.other-sense} vertices and the rays with $v^2 = 0$ the ideal vertices of @prop:polytope-vertex-subdiagram, so by @thm:coxeter-polytope-volume(2) the polytope is compact exactly when no extremal ray is @{term:def:orthogonal-complement/isotropic}.
 :::
 
 ::: {.proof}
 
 *The three conditions are necessary.*
-If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the closed positive cone $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral @{term:def:closed-cone/cone} meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
-Condition (2) is what makes $C$ lie on one side of the hyperplane perpendicular to a timelike vector, without which the identification of $C\cap\HH^n_L$ with a polyhedron in the projective model fails.
+If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the @{term:def:closed-subset/closed} positive cone $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral @{term:def:closed-cone/cone} meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
+Condition (2) is what makes $C$ lie on one side of the hyperplane perpendicular to a timelike vector, without which the identification of $C\cap\HH^n_L$ with a polyhedron in the @{term:def:projective-variety/projective} model fails.
 Condition (3) is needed because a nontrivial lineality space means $C$ contains a line, and a line in $\overline{C_L^+}$ is null, again giving infinite volume.
 
 *They are sufficient.*
-Under (1)--(3) the @{term:def:closed-cone/cone} $C$ has finitely many extremal rays, all in $\overline{C_L^+}$ and all in one half, so its projectivization $C\cap\HH^n_L$ is the convex hull in the projective model of the finitely many points $[v]$ determined by the extremal rays (@thm:coxeter-polytope-volume(1)).
+Under (1)--(3) the @{term:def:closed-cone/cone} $C$ has finitely many extremal rays, all in $\overline{C_L^+}$ and all in one half, so its projectivization $C\cap\HH^n_L$ is the convex hull in the @{term:def:projective-variety/projective} model of the finitely many points $[v]$ determined by the extremal rays (@thm:coxeter-polytope-volume(1)).
 A convex hull of finitely many points has finite volume, so the volume is finite.
 
 *The vertex classification.*
@@ -87,7 +87,7 @@ From the presentation of @cons:chamber-cone one reads off:
 ::: {#ex:chamber-of-phi-18-2-0 .example title="The chamber of the $22$ roots of $\Phi_{(18,2,0)}$"}
 
 Let $C$ be the @{term:def:closed-cone/cone} cut out by the $22$ roots of $\Phi_{(18,2,0)}$ in $U(2)\oplus E_8^{\oplus 2}$ ([root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams)), or by their restriction to the rank-$10$ @{term:not:invariant-coinvariant-sublattices} of the block-exchange @{term:def:endomorphism-monoid/involution}.
-In both cases $C$ is full-dimensional, closed and non-compact.
+In both cases $C$ is full-dimensional, @{term:def:closed-subset/closed} and non-compact.
 :::
 
 ## An exact invariant for a pair of walls

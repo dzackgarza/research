@@ -1,6 +1,6 @@
 # Effective bounds for integral embeddings {#sec-effective-integral-embedding-bounds}
 
-Let $A\in\operatorname{Sym}_m(\bZ)$ and $G\in\operatorname{Sym}_n(\bZ)$ be @{term:def:polarization/nondegenerate} Gram matrices in *selected* bases. An embedding has column matrix $X$ with $X^TGX=A$. Write $\|C\|_\infty=\max_{ij}|C_{ij}|$. A bound containing one representative in every target-isometry @{term:def:group-orbit/orbit} suffices for the unconstrained existence problem. A bound containing every embedding also permits arbitrary decidable conditions on its coordinates.
+Let $A\in\operatorname{Sym}_m(\bZ)$ and $G\in\operatorname{Sym}_n(\bZ)$ be @{term:def:polarization/nondegenerate} Gram matrices in *selected* @{term:def:based-module/bases}. An embedding has column matrix $X$ with $X^TGX=A$. Write $\|C\|_\infty=\max_{ij}|C_{ij}|$. A bound containing one representative in every target-isometry @{term:def:group-orbit/orbit} suffices for the unconstrained existence problem. A bound containing every embedding also permits arbitrary decidable conditions on its coordinates.
 
 ## Definite targets {#sec-definite-embedding-bound}
 
@@ -60,7 +60,7 @@ $$B(n,D)=\max\{F(n,D),I(n,D)\}\quad(n\ge3),\qquad K(n)=B(n,1).$$
 
 ::: {.proposition #prop:integral-representative-bound title="Bounded equivalent Gram matrix"}
 
-If $G$ is nonsingular integral of @{term:def:rank-of-free-module/rank} $n\ge1$ and $D=|\det G|$, some $P\in\mathrm{GL}_n(\bZ)$ satisfies $\|P^TGP\|_\infty\le B(n,D)$.
+If $G$ is [nonsingular]{.other-sense} integral of @{term:def:rank-of-free-module/rank} $n\ge1$ and $D=|\det G|$, some $P\in\mathrm{GL}_n(\bZ)$ satisfies $\|P^TGP\|_\infty\le B(n,D)$.
 :::
 
 ::: {.proof}
@@ -69,7 +69,7 @@ For a @{term:def:definiteness/definite} form, negate if necessary and choose an 
 $$\prod_i\|b_i\|^2\le2^{n(n-1)/2}D.$$
 Every squared length is a positive integer, hence at least one; each is at most the product. Cauchy–Schwarz bounds every Gram entry by $F(n,D)$.
 
-For an @{term:def:definiteness/indefinite} form of @{term:def:rank-of-free-module/rank} at least three, Li–Margulis [@LM16b, §2.3, Lemma 13 and Appendix] give an explicit compact subset of unimodular Euclidean @{term:def:lattice/lattice} space with @{term:def:definite-minimum-shell} at least $E_n^{-1}$ meeting the relevant closed @{term:def:lattice-isometries/orthogonal} @{term:def:group-orbit/orbit}. Minkowski's second theorem gives independent vectors of lengths less than $L_n$ [@Hen02, Theorem 1.3]. To see the bound, if the successive minima are $\lambda_i$, the unit-ball volume estimate gives $\prod\lambda_i\le n^{n/2}$, while every $\lambda_i\ge E_n^{-1}$.
+For an @{term:def:definiteness/indefinite} form of @{term:def:rank-of-free-module/rank} at least three, Li–Margulis [@LM16b, §2.3, Lemma 13 and Appendix] give an explicit compact subset of unimodular Euclidean @{term:def:lattice/lattice} space with @{term:def:definite-minimum-shell} at least $E_n^{-1}$ meeting the relevant @{term:def:closed-subset/closed} @{term:def:lattice-isometries/orthogonal} @{term:def:group-orbit/orbit}. Minkowski's second theorem gives independent vectors of lengths less than $L_n$ [@Hen02, Theorem 1.3]. To see the bound, if the successive minima are $\lambda_i$, the unit-ball volume estimate gives $\prod\lambda_i\le n^{n/2}$, while every $\lambda_i\ge E_n^{-1}$.
 
 The independent vectors generate a sublattice of @{term:def:index} $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new @{term:def:index} is $|c_j|d\le d/2$, and the largest length grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a @{term:def:based-module}. Since $n\le2^n$, their lengths are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that @{term:def:group-orbit/orbit} point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
 
@@ -98,7 +98,7 @@ Hermite normal form completes $\tau$ to $\gamma_0$ with determinant of absolute 
 $$\gamma_0^TG\gamma_0=
 \begin{pmatrix}A&c^T\\c&C_0\end{pmatrix},\qquad
 E=C_0-cA^{-1}c^T,\qquad \lambda=\det A.$$
-The matrix $\lambda E$ is integral and nonsingular, with
+The matrix $\lambda E$ is integral and [nonsingular]{.other-sense}, with
 $$|\det(\lambda E)|=a^{k-1}d^2D\le a^{k+1}D.$$
 Apply @prop:integral-representative-bound to $\lambda E$. The resulting $T\in\mathrm{GL}_k(\bZ)$ has $\|T^TET\|_\infty\le K(k)a^kD$. Choose $r\in\bZ^{k\times m}$ so that every entry of $s=r+T^TcA^{-1}$ has absolute value at most $1/2$. Then
 $$\gamma=\gamma_0\begin{pmatrix}I_m&r^T\\0&T\end{pmatrix},\qquad
@@ -120,7 +120,7 @@ $$\Xi_\infty(a_t)=\frac2\pi\int_0^{\pi/2}
 Split it at $e^{-t}$. On the first interval $\cos\theta\ge1/2$; on the second, $\sin\theta\ge2\theta/\pi$. Integration gives
 $$\Xi_\infty(a_t)\le(t+3)e^{-t/2}\le9e^{-t/3},$$
 and Appendix F permits $\mathcal D=5\sqrt{\mathcal D_1}=15$.
-For the volume, use the Siegel set with $a_i/a_{i+1}\le2/\sqrt3$ and $|u_{ij}|\le1/2$ [@Cal23, Proposition 6.6]. In the tangent bases $E_{ij}-E_{ji}$, $E_{ii}-E_{nn}$ and $E_{ij}$ for the compact, diagonal and unipotent factors, the combined change of Lie @{term:def:based-module} has determinant of absolute value one. The Iwasawa density is $\prod_{i<j}a_i/a_j$. Set $b_i=a_i/a_{i+1}$. The diagonal Jacobian is $1/n$, and its integral is
+For the volume, use the Siegel set with $a_i/a_{i+1}\le2/\sqrt3$ and $|u_{ij}|\le1/2$ [@Cal23, Proposition 6.6]. In the tangent @{term:def:based-module/bases} $E_{ij}-E_{ji}$, $E_{ii}-E_{nn}$ and $E_{ij}$ for the compact, diagonal and unipotent factors, the combined change of Lie @{term:def:based-module} has determinant of absolute value one. The Iwasawa density is $\prod_{i<j}a_i/a_j$. Set $b_i=a_i/a_{i+1}$. The diagonal Jacobian is $1/n$, and its integral is
 $$\frac1n\prod_{i=1}^{n-1}\frac{(2/\sqrt3)^{i(n-i)}}{i(n-i)}\le2^{n^3}.$$
 The unipotent box has volume one. Successive Riemannian submersions $SO(j)\to S^{j-1}$ give the orthogonal-group volume in the tangent normalization:
 $$2\prod_{j=2}^n\operatorname{vol}S^{j-1}\le2^{n(n+1)+1}.$$

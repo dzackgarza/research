@@ -38,4 +38,4 @@ Their naturality and coherence are part of the comparison.
 
 For a functor $F\colon C\to D$, an @{term:def:isomorphism-of-objects/isomorphism} or equivalence $X\to Y$ induces one $F(X)\to F(Y)$.
 An equivalence between $F(X)$ and $F(Y)$ is a comparison in $D$.
-Genus, stable equivalence, and isospectrality use different functors and therefore define different relations.
+Genus, [stable]{.other-sense} equivalence, and isospectrality use different functors and therefore define different relations.

@@ -9,7 +9,7 @@ where $\rho\in\Orth(\lkt)$ is $+\id$ on $S_\Co = \generators{2}\oplus\generators
 :::
 
 ::: {.example #ex:marked-classical-coble-cover title="The classical marked Coble cover"}
-For the classical Coble cover of [@DK13, §3], that is for the double cover $X\to S$ of the blowup $S$ of $\PP^2$ at the ten nodes of an irreducible plane sextic branched along the proper transform of the sextic, the invariant lattice $H^2(X,\bZ)^\iota$ is $S_\Co$, spanned by the classes $e_0 = f^*H$ and $e_i = f^*E_i$ of the pullbacks of a line and of the $i$-th exceptional curve, and its orthogonal complement is $T_\Co$, with $\iota$ acting by $+\id$ on $S_\Co$ and by $-\id$ on $T_\Co$ (@prop:coble-cover-marking).
+For the classical Coble cover of [@DK13, §3], that is for the double cover $X\to S$ of the blowup $S$ of $\PP^2$ at the ten nodes of an @{term:def:irreducible-closed-subset/irreducible} plane sextic branched along the proper transform of the sextic, the invariant lattice $H^2(X,\bZ)^\iota$ is $S_\Co$, spanned by the classes $e_0 = f^*H$ and $e_i = f^*E_i$ of the @{term:def:pullback-of-divisor/pullbacks} of a line and of the $i$-th exceptional curve, and its orthogonal complement is $T_\Co$, with $\iota$ acting by $+\id$ on $S_\Co$ and by $-\id$ on $T_\Co$ (@prop:coble-cover-marking).
    The eleven classes are those of pairwise @{term:def:orthogonal-complement/orthogonal} divisors of squares $2,-2,\dots,-2$ [@DK13, §3], hence of type $(1,1)$; a holomorphic $2$-form is @{term:def:orthogonal-complement/orthogonal} to $H^{1,1}(X)$, so $H^{2,0}(X)\subseteq T_\Co\tensor_\bZ\bC$.
 :::
 
@@ -55,8 +55,8 @@ In particular $\varphi'\neq\varphi$.
 Let $f\colon X\to X$ be biholomorphic with $f\circ\iota\circ f^{-1} = \iota$ and $\varphi\circ f^* = \varphi'$.
 Then $\varphi\circ f^* = g\circ\varphi$, so $f^* = \varphi^{-1}\circ g\circ\varphi = G$, an @{term:def:endomorphism-monoid/involution} of $H^2(X,\bZ)$ acting as the @{term:def:reflection-in-a-vector/reflection} in the class $[E_0]$ on $\varphi^{-1}(S_\Co)$ and as the identity on $\varphi^{-1}(T_\Co)$.
 The class $[E_0]$ is that of the curve $E_0 = f^{-1}(\tilde L)$, where $\tilde L$ is the proper transform of a line meeting $C$ in six points away from its nodes [@DK13, §3]: the double cover restricted to $\tilde L\cong\PP^1$ is branched at the six points of $\tilde L\intersect\tilde C$, since $\tilde C\cdot H = 6$, so $E_0$ is a smooth connected curve of genus $2$, of square $2$.
-Let $A$ be an ample class on $X$.
-An ample class pairs positively with every curve of a smooth projective surface [@Huy16, Ch. 8, §1, Theorem 1.2], hence with every nonzero effective divisor, which is a sum of curves; applied to the ample class $f^*(A)$ this gives $f^*(A)\cdot[E_0]>0$.
+Let $A$ be an @{term:def:ample-line-bundle/ample-class} on $X$.
+An @{term:def:ample-line-bundle/ample-class} pairs positively with every curve of a smooth projective surface [@Huy16, Ch. 8, §1, Theorem 1.2], hence with every nonzero effective divisor, which is a sum of curves; applied to the @{term:def:ample-line-bundle/ample-class} $f^*(A)$ this gives $f^*(A)\cdot[E_0]>0$.
 On the other hand $f^*(A)\cdot[E_0] = A\cdot f_*([E_0]) = A\cdot G^{-1}([E_0]) = -A\cdot[E_0]<0$, since $G([E_0]) = -[E_0]$ and $G^{-1} = G$.
 This is a contradiction, so no such $f$ exists.
 

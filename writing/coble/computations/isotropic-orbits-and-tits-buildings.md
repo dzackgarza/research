@@ -200,19 +200,19 @@ Each plane contains a @{term:def:saturation/primitive} line and is therefore inc
 ::: {.theorem #thm:sh23-enriques-moduli-groups title="The arithmetic groups of polarized Enriques moduli"}
 
 Let $\ten = U\oplus U(2)\oplus E_8(2)$, of @{term:def:signature} $(2,10)$.
-For a polarization (@def:numerical-polarization) $h$ of an @{term:def:enriques-surface}, let $\Gamma_h^+\leq\Orth^+(\ten)$ be the @{term:def:arithmetic-group} with $\mathcal M_{\En,h} = \Gamma_h^+\backslash\mathcal D_{\ten}$ [@SH23, §2, (5)].
+For a @{term:def:numerical-polarization/polarization} $h$ of an @{term:def:enriques-surface}, let $\Gamma_h^+\leq\Orth^+(\ten)$ be the @{term:def:arithmetic-group} with $\mathcal M_{\En,h} = \Gamma_h^+\backslash\mathcal D_{\ten}$ [@SH23, §2, (5)].
 
 1. The @{term:def:group/groups} $\Gamma_h^+$ fall into exactly $87$ conjugacy classes [@SH23, Thm. 3.5].
 
-2. Every moduli space $\mathcal M_{\En,h}$ is dominated by a moduli space of polarized @{term:def:enriques-surface/enriques-surfaces} (@def:numerical-polarization) of degree $1240$ [@SH23, §3.4].
+2. Every moduli space $\mathcal M_{\En,h}$ is dominated by a moduli space of polarized @{term:def:enriques-surface/enriques-surfaces} (@def:numerical-polarization) of @{term:def:numerical-polarization/degree} $1240$ [@SH23, §3.4].
 
 3. The $0$- and $1$-dimensional cusps of $\mathcal M_{\En,h}$ are the $\Gamma_h^+$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and planes of $\ten$, and $\Gamma_h^+\backslash\mathcal B(\ten)$ is computed for every $h$ [@SH23, §3.6, Tables 1 and 2].
 :::
 
 ::: {.proof}
-Reduction on the discriminant group identifies the possible @{term:def:group/groups} with the inverse images of the finite @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} of polarizations [@SH23, equation (5)].
+Reduction on the discriminant group identifies the possible @{term:def:group/groups} with the inverse images of the finite @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} of @{term:def:numerical-polarization/polarizations} (see [@SH23, equation (5)]).
 The @{term:def:group-orbit/orbit} and conjugacy calculation of [@SH23, Theorems 3.3 and 3.5] gives the $87$ classes.
-By [@SH23, Theorem 3.1] a vector of square $1240$ realizes the stable @{term:def:group/group}.
+By [@SH23, Theorem 3.1] a vector of square $1240$ realizes the @{term:conv:stable-subgroup/stable} @{term:def:group/group}.
 This @{term:def:group/group} lies in every $\Gamma_h^+$, so the map on @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients gives the asserted domination.
 Finally the rational boundary components are indexed by @{term:def:isotropic-subspace/isotropic} lines and planes.
 Intersecting with $\ten$ gives their @{term:def:saturation/primitive} representatives.
@@ -221,7 +221,7 @@ The resulting quotient calculations for the @{term:def:group/groups} just classi
 
 ::: {.corollary #cor:sh23-full-preimage-positive-comparison title="Full discriminant preimages compute the polarized Enriques cusp orbits"}
 
-For each polarization (@def:numerical-polarization) $h$ in the families of @thm:sh23-enriques-moduli-groups, let $M_h\leq\Orth(A_{\ten},q_{\ten})$ denote the finite discriminant @{term:def:codomain-of-a-map/image} defining the associated full @{term:def:hsd-arithmetic-subgroup/arithmetic} preimage $\Gamma_h=\rho^{-1}(M_h)$, and put $\Gamma_h^+=\Gamma_h\intersect\Orth^+(\ten)$. Then the natural maps
+For each @{term:def:numerical-polarization/polarization} $h$ in the families of @thm:sh23-enriques-moduli-groups, let $M_h\leq\Orth(A_{\ten},q_{\ten})$ denote the finite discriminant @{term:def:codomain-of-a-map/image} defining the associated full @{term:def:hsd-arithmetic-subgroup/arithmetic} preimage $\Gamma_h=\rho^{-1}(M_h)$, and put $\Gamma_h^+=\Gamma_h\intersect\Orth^+(\ten)$. Then the natural maps
 $$
 \Gamma_h^+\backslash\mathcal I_k(\ten)\longrightarrow\Gamma_h\backslash\mathcal I_k(\ten),\qquad k=1,2,
 $$
@@ -235,6 +235,6 @@ are bijections, where $\mathcal I_k$ denotes @{term:def:saturation/primitive} @{
 
 ::: {.proof}
 
-Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite @{term:def:codomain-of-a-map/images}; its second gives the two @{term:def:group-orbit/orbit} bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The argument uses the spinor-negative elements of $\ker\rho$ in every object @{term:def:group-orbit/stabilizer}. An arbitrary proper subgroup of $\rho^{-1}(M_h)$ with the same finite @{term:def:codomain-of-a-map/image} need not contain these elements. The finite @{term:def:codomain-of-a-map/image} $M_h$ is determined by the polarization family in [@SH23, §2, (5)].
+Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite @{term:def:codomain-of-a-map/images}; its second gives the two @{term:def:group-orbit/orbit} bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The argument uses the spinor-negative elements of $\ker\rho$ in every object @{term:def:group-orbit/stabilizer}. An arbitrary proper subgroup of $\rho^{-1}(M_h)$ with the same finite @{term:def:codomain-of-a-map/image} need not contain these elements. The finite @{term:def:codomain-of-a-map/image} $M_h$ is determined by the @{term:def:numerical-polarization/polarization} family in [@SH23, §2, (5)].
 
 :::

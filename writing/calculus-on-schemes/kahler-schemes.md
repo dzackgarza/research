@@ -1,6 +1,6 @@
 # Kähler schemes {#sec-calculus-kahler-schemes}
 
-The scheme $X$ and its complexification are as in @conv:calculus-complex-setting. For an $\mathcal O_X$-module $E$ with connection $\nabla$, the induced connections $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(E)$ and on $(E\otimes_{\mathcal O_X}E)^\vee$ are as in @cons:calculus-induced-connections:
+The @{term:def:scheme-as-lrs/scheme} $X$ and its complexification are as in @conv:calculus-complex-setting. For an $\mathcal O_X$-module $E$ with connection $\nabla$, the induced connections $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(E)$ and on $(E\otimes_{\mathcal O_X}E)^\vee$ are as in @cons:calculus-induced-connections:
 
 \begin{align*}
 (\tilde\nabla_vF)(s)&=\nabla_v(F(s))-F(\nabla_v(s)),\\
@@ -35,7 +35,7 @@ and $g_1\colon E\to E^\vee$ is injective (@prop:calculus-metric-perfect).
 ## Kähler schemes {#sec-calculus-kahler-definition}
 
 ::: {.definition #def:calculus-kahler title="Kähler schemes" defines="almost Kähler scheme; kahler-scheme|Kähler scheme"}
-An almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian) is an @{term:def:calculus-kahler} if the associated Kähler form $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is closed, i.e. $d\omega=0$, and thus $\omega$ is a symplectic form on $X$ (@def:calculus-symplectic, @rmk:calculus-symplectic-classical).
+An almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian) is an @{term:def:calculus-kahler} if the associated Kähler form $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is @{term:def:closed-subset/closed}, i.e. $d\omega=0$, and thus $\omega$ is a symplectic form on $X$ (@def:calculus-symplectic, @rmk:calculus-symplectic-classical).
 
 An almost Hermitian scheme is a @{term:def:calculus-kahler/kahler-scheme} if any of the following equivalent conditions hold:
 
@@ -94,7 +94,7 @@ d\omega(u,v,w)-d\omega(u,J(v),J(w))=2A(u,v,w)+A(v,w,u)+A(w,u,v)-A(J(v),J(w),u)-A
 $$
 The sum of the last two displays is $2A(u,v,w)$, which is the stated identity.
 
-If (2) holds, then $A=0$, so $d\omega=0$ and $N_J=0$; then $J$ is integrable (@lem:calculus-nijenhuis), which is (1). If (1) holds, then $d\omega=0$ and $N_J=0$, so $2A=0$ by the identity. Since $2$ is invertible in $\mathcal O_X$ and $g_1$ is injective, $\tilde\nabla_uJ=0$, which is (2). $\square$
+If (2) holds, then $A=0$, so $d\omega=0$ and $N_J=0$; then $J$ is integrable (@lem:calculus-nijenhuis), which is (1). If (1) holds, then $d\omega=0$ and $N_J=0$, so $2A=0$ by the identity. Since $2$ is [invertible]{.other-sense} in $\mathcal O_X$ and $g_1$ is injective, $\tilde\nabla_uJ=0$, which is (2). $\square$
 :::
 
 ::: {.remark #rmk:calculus-kahler-scope title="The setting of the equivalence"}

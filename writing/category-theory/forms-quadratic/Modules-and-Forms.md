@@ -31,14 +31,14 @@ $$
 For $M\in A\text{-}\mathbf{Mod}$ and $N\in B\text{-}\mathbf{Mod}$, a $B$-linear map $g\colon B\tensor_A M\to N$ gives the $A$-linear map $m\mapsto g(1\tensor m)$ into $\Res_\varphi N$. Conversely an $A$-linear map $h\colon M\to\Res_\varphi N$ gives $b\tensor m\mapsto bh(m)$ by the balanced tensor-product property. The constructions are inverse and natural in $M,N$.
 :::
 
-::: {.definition #def:module-base-change title="Base change of a bilinear map" defines="base change of a bilinear map; b-b|$b_B$; base-change|base change"}
+::: {.definition #def:module-base-change title="Base change of a bilinear map" defines="base change of a bilinear map; b-b|$b_B$; base-change|base change; initial-base-change|Base change"}
 Let $\varphi\colon A\to B$ be a homomorphism of commutative rings and $b\colon M\tensor_A M\to W$ an $A$-linear map. The @{term:def:module-base-change/base-change} $b_B$ is the composite
 $$
 (B\tensor_A M)\tensor_B(B\tensor_A M)
 \xrightarrow{\ \sim\ }B\tensor_A(M\tensor_A M)
 \xrightarrow{B\tensor_A b}B\tensor_A W.
 $$
-The first map is the canonical tensor comparison for @{term:def:extension-of-scalars}.
+The first map is the [canonical]{.other-sense} tensor comparison for @{term:def:extension-of-scalars}.
 :::
 
 On pure tensors the comparison sends $(c\tensor_A x)\tensor_B(d\tensor_A y)$ to $cd\tensor_A(x\tensor_A y)$. Thus $b_B(c\tensor_A x,d\tensor_A y)=cd\tensor_A b(x,y)$. For $W=A$, the @{term:def:isomorphism-of-objects/isomorphism} $B\tensor_AA\cong B$ gives $cd\,\varphi(b(x,y))$.
@@ -53,7 +53,7 @@ An $R$-module $M$ is @{term:def:module-subcategories} if there is a surjective h
 An $R$-module $M$ is @{term:def:free-module/free} if $M\cong R^{(I)}$ for a set $I$.
 :::
 
-::: {.definition #def:projective-module title="Projective modules" defines="projective module; projective|projective; projective-modules|projective modules"}
+::: {.definition #def:projective-module title="Projective modules" defines="projective module; projective|projective; projective-modules|projective modules; projectives"}
 An $R$-module $M$ is @{term:def:projective-module/projective} if it is a direct summand of a @{term:def:free-module}.
 :::
 

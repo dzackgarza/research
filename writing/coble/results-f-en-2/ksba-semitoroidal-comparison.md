@@ -27,7 +27,7 @@ The ramification divisor of a nonsymplectic @{term:def:endomorphism-monoid/invol
 For $\fttz$ the semifan of this compactification is the ramification semifan $\semifan{F}_{\ram}$ [@AE22, Thm. 9.10].
 
 Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ in $\ksbacpt{\fttz}$.
-The stable K3 family and its Enriques involution are defined over the normalized stack $\mathfrak E$ with coarse space $B^\nu$ in @prop:enriques-involution-extends. The same proposition gives the coarse classifying @{term:def:cells/morphism} $\normalize{B}\to\ksbacpt{\fentwo}$.
+The @{term:def:ksba-compactification/stable} K3 family and its Enriques involution are defined over the normalized stack $\mathfrak E$ with coarse space $B^\nu$ in @prop:enriques-involution-extends. The same proposition gives the coarse classifying @{term:def:cells/morphism} $\normalize{B}\to\ksbacpt{\fentwo}$.
 The normalization $\normalize{B}$ is the semitoroidal compactification induced by $\semifan{F}_{\ram}$ (@prop:normalized-nl-closure-semitoroidal), with the collection $\semitorfan$ of @prop:enriques-semifan-coarsening [@AEGS25, Def. 5.3, Lem. 5.5].
 
 By @prop:enriques-semifan-coarsening(1,2), finiteness of the classifying @{term:def:cells/morphism} follows once the maximal cones (@def:maximal-cone-of-fan) of the coarsening $\semifan{G}_k$ are the maximal cones of $\semifan{F}_k$.
@@ -65,9 +65,9 @@ This identifies the coarse spaces independently of the separate comparison of fa
 :::
 
 ::: {.corollary #cor:descent_semitoroidal_data_En2 title="Projectivity of the normalized Noether--Lefschetz closure"}
-The normalization $B^\nu$ of the reduced Noether--Lefschetz closure $B$ is projective.
+The normalization $B^\nu$ of the reduced Noether--Lefschetz closure $B$ is @{term:def:projective-variety/projective}.
 :::
 
 ::: {.proof}
-The coarse KSBA space is projective [@AEGS25, §2.4], and $B$ is closed in it, hence projective. Normalization of a variety over $\CC$ is finite, and the normalization of a projective variety is projective (Stacks Project, Lemma 33.27.2, Tag 0GK4 [@stacks-0GK4]). This is the first assertion of [prop:normalization-pullback-family](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#prop:normalization-pullback-family).
+The coarse KSBA space is @{term:def:projective-variety/projective} (see [@AEGS25, §2.4]), and $B$ is @{term:def:closed-subset/closed} in it, hence @{term:def:projective-variety/projective}. Normalization of a variety over $\CC$ is finite, and the normalization of a projective variety is @{term:def:projective-variety/projective} (Stacks Project, Lemma 33.27.2, Tag 0GK4 [@stacks-0GK4]). This is the first assertion of [prop:normalization-pullback-family](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#prop:normalization-pullback-family).
 :::

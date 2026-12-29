@@ -87,8 +87,8 @@ $$
 \Hom_V(a\tensor b,\,c)\;\cong\;\Hom_V(a,\,[b,c]),
 $$
 natural in $a$ and $c$.
-The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:def:operation-axioms/commutative} ring $R$, $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is closed with $[B,A]=\Hom_R(B,A)$, and $\mathbf{Set}$ and $\mathbf{Cat}$ are closed for their cartesian structures [@Mac98, §VII.7].
-The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The canonical @{term:def:cells/morphism} $a\to[[a,e],e]$ need not be an @{term:def:isomorphism-of-objects/isomorphism}.
+The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:def:operation-axioms/commutative} ring $R$, $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is @{term:def:closed-subset/closed} with $[B,A]=\Hom_R(B,A)$, and $\mathbf{Set}$ and $\mathbf{Cat}$ are @{term:def:closed-subset/closed} for their cartesian structures [@Mac98, §VII.7].
+The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The [canonical]{.other-sense} @{term:def:cells/morphism} $a\to[[a,e],e]$ need not be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation; dual"}
@@ -221,7 +221,7 @@ The @{term:def:k0-monoidal} of $S$ is $K_0(S)=\pi_0K(S)$ (@def:monoidal-k-space)
 :::
 
 ::: {.proposition #prop:k0-group-completion title="The group-completion property of monoidal K-theory"}
-The canonical map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exhibits $K_0(S)$ as the universal abelian @{term:def:group/group} completion of the commutative monoid $\pi_0(C)$ [@Wei13, Ch. IV, Lemma 4.3.1].
+The [canonical]{.other-sense} map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exhibits $K_0(S)$ as the universal abelian @{term:def:group/group} completion of the commutative monoid $\pi_0(C)$ [@Wei13, Ch. IV, Lemma 4.3.1].
 :::
 
 ::: {.proof}
