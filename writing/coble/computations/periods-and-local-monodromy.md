@@ -209,7 +209,7 @@ The [Sage RiemannSurface implementation](https://doc.sagemath.org/html/en/refere
 
 ## Periods from Lefschetz pencils
 
-::: {.construction #cons:lefschetz-periods title="Periods from a Lefschetz pencil" defines="vanishing cycle; delta-i|$\delta_i$; thimble; delta-i-2|$\Delta_i$; thimbles"}
+::: {.construction #cons:lefschetz-periods title="Periods from a Lefschetz pencil" defines="vanishing cycle; delta-i|$\delta_i$; thimble; delta-i-2|$\Delta_i$; thimbles; vanishing cycles"}
 
 For a smooth [projective]{.other-sense} hypersurface $X$, an iterated Lefschetz pencil $X\dashrightarrow\PP^1$ has critical values the roots of the discriminant of the pencil.
 At each critical value there is a @{term:cons:lefschetz-periods} $\delta_i\in H_{n-1}(X_b)$ in the @{term:def:homology/homology} of a nearby @{term:def:fiber-cofiber}, and a @{term:cons:lefschetz-periods/thimble} $\Delta_i\in H_n(Y,Y_b)$ with $\partial\Delta_i = \delta_i$.

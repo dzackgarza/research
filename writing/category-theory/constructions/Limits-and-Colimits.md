@@ -55,9 +55,9 @@ Fix the diagram shape $J$. Two constructions of the homotopy @{term:def:limit/co
 In an [ordinary]{.other-sense} category, choose a universal cocone $\eta_D\colon D\to\Delta C_D$ for each $D$. A natural transformation $u\colon D\to E$ gives the cocone $\eta_Eu$. Universality gives a unique arrow $C_u\colon C_D\to C_E$ with $\Delta(C_u)\eta_D=\eta_Eu$. The identity and composition laws follow by applying the same uniqueness to $\eta_D$ and to $\eta_Fvu$. Two choices of universal cocones consequently give a unique natural @{term:def:isomorphism-of-objects/isomorphism} compatible with their @{term:def:cone/legs}.
 
 In an $\infty$-category admitting $J$-shaped @{term:def:limit/colimits}, the corresponding structure is the @{term:def:adjunction}
-$
+$$
 \adj{\operatorname{Fun}(J,\mcc)}{\mcc}{\operatorname{colim}_J}{\Delta}.
-$
+$$
 Its mapping-space @{term:def:equivalence-of-objects} is natural in both the diagram and the @{term:def:globular-boundary/target} (see [@Lur18c, Definition 7.1.1.18, Tag 05Q9]). The @{term:def:subcategory} of universal cocones is @{term:def:initial-terminal/contractible}: its objects are @{term:def:initial-terminal/initial-objects} of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a [strict]{.other-sense} functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the @{term:def:adjunction/left-adjoint}?
 :::
 

@@ -558,28 +558,28 @@ These are @{term:def:intersection-number-divisor-curve/intersection-numbers} on 
 The @{term:def:pullback-of-divisor/pullback} identities on the double cover follow from $K_X=\psi^*K_S+E$ and $\psi^*C=2E$. By hypothesis, $A$ is the @{term:def:pullback-of-divisor/pullback} of the rescaled @{term:def:ksba-compactification/stable} @{term:def:ample-line-bundle/ample-class} $L_1$ after the $c_1$ contraction, so it is @{term:def:orthogonal-complement/orthogonal} to every chain curve, while $E_i^2=-2$. Crepancy gives $K_{\widetilde V}\cdot E_i=0$, and $K_{\widetilde V}+\widetilde D\sim0$ on the @{term:def:anticanonical-pair} gives $\widetilde D\cdot E_i=0$. The disjointness hypothesis excludes chain curves from the support of $\widetilde D$; vanishing @{term:def:intersection-number-divisor-curve/intersection-numbers} alone would permit cancellations between its components.
 
 Let $Q$ be the negative @{term:def:cartan-matrix} of the $A_{15}$ chain, put $M=-Q$, and let $e_8$ denote its eighth coordinate vector. Thus $M$ is @{term:def:definiteness/positive-definite}. Write $f=(F_i)$ and $r=-Qe_8$. The intersections of $P=A-E-F$ with the chain form the vector
-$
+$$
 p=r-Qf=r+Mf.
-$
+$$
 Effectivity of the exceptional correction, nefness of the @{term:def:pullback-of-divisor/pullback}, and its vanishing on the support of that correction give
-$
+$$
 f\ge0,\qquad p\ge0,\qquad f^Tp=0.
-$
+$$
 Every chain curve that is not contracted has strictly positive @{term:def:degree-line-bundle-curve/degree}, because $L_0$ is @{term:def:ample-line-bundle}.
 
 The coefficients displayed in the statement satisfy these conditions: taking $F_0=F_{16}=0$, the consecutive second-difference equations give $p_i=0$ for $i\ne8$ and $p_8=1/4$. They are the unique solution. Indeed, if $g\ge0$ and $q=r+Mg\ge0$ are another solution with $g^Tq=0$, then
-$
+$$
 (f-g)^TM(f-g)
  =(f-g)^T(p-q)
  =-f^Tq-g^Tp\le0.
-$
+$$
 Positive definiteness forces $f=g$. Since $p$ vanishes exactly on the two outer chains and is positive at the middle curve, ampleness identifies exactly those outer chains as the exceptional set of $\pi_0$.
 
 The divisor $E+F$ has @{term:def:degree-line-bundle-curve/degree} zero on both contracted chains and pushes forward to the middle curve $\bar E$, so it is its rational @{term:def:pullback-of-divisor/pullback}. Directly,
-$
+$$
 E\cdot F=\frac74,\qquad F^2=-\frac74,\qquad
 (E+F)^2=-2+2\frac74-\frac74=-\frac14.
-$
+$$
 Orthogonality of $A$ gives all the remaining displayed intersection identities. Contracting $\bar E$ then contracts the entire $A_{15}$ chain and recovers the prescribed $c_1$ contraction. Because the chain is disjoint from the conductor, both contractions are @{term:def:isomorphism-of-objects/isomorphisms} near the conductor and preserve its marked gluing. The calculation in `computations/reports/coble_650-cusp2-two-a7.py` gives the same solution.
 
 :::
@@ -615,9 +615,9 @@ j(\lambda)=256\frac{(\lambda^2-\lambda+1)^3}{\lambda^2(\lambda-1)^2}.$$
 The [exact]{.other-sense} symbolic checks are in `computations/reports/coble_650-four-point-transfer.py`.
 
 Under a single global $H$, identify the two copies of the [elliptic]{.other-sense} double curve with $E$ and put $H_i=H|_{V_i}$. The two restrictions agree on $E$, so
-$
+$$
 H_1\cdot E=\deg(H|_E)=H_2\cdot E.
-$
+$$
 For a $\QQ$-Cartier divisor this identity is computed after taking a common Cartier multiple and dividing its @{term:def:degree-line-bundle-curve/degree} by that multiple. At positive @{term:def:degree-line-bundle-curve/degree} the preceding argument applies on both ends, matching their marked normalized gluing. At zero @{term:def:degree-line-bundle-curve/degree} both original conductors collapse; the resulting @{term:def:pullback-square/pushout} is part of @qst:coble-resolved-contracted-ksba-comparison.
 :::
 
@@ -1145,15 +1145,15 @@ Choose an ambient toroidal fan $\mathcal G$ refining $\mathcal F$ by [@AE23, Thm
 For application to these @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients, take a normal neat principal congruence subgroup of the ambient @{term:def:group/group}, preserving the component and with determinant one. Take it sufficiently deep that its subdomain @{term:def:group-orbit/stabilizer} acts trivially on the @{term:def:definiteness/negative-definite} @{term:def:orthogonal-complement/orthogonal-complement} of $V$: the integral isometry @{term:def:group/group} of the complementary @{term:def:lattice/lattice} is finite. The @{term:def:codomain-of-a-map/source} @{term:def:group/group} on this level is the induced @{term:def:congruence-group/congruence-group} for the inclusion $\mathrm{SO}(V)\hookrightarrow\mathrm{SO}(V')$ acting identically on the @{term:def:orthogonal-complement/orthogonal-complement}. This inclusion respects the type IV Shimura data. The rational cusp-space maps are precisely the above inclusions and their rank-two analogues. The rational @{term:def:closed-cone/cones} are unchanged on passing to the neat level. Every element of $H$ lifts to the original ambient @{term:def:group-orbit/stabilizer}, so the intersection fan is $H$-invariant. The maps descend after composition with the maps to the original @{term:def:codomain-of-a-map/targets}: invariance under the finite level quotient holds on the dense [domain]{.other-sense} and hence everywhere by separatedness. The descended maps are proper with finite @{term:def:base-scheme/fibres}, hence finite.
 
 The toroidal map $X^{\mathcal G_X}\to\overline Y^{\mathcal F}$ factors through $Z$, by dominance onto the reduced closure and normality of the [source]{.other-sense}. The [minimal]{.other-sense} map $X^{\mathrm{BB}}\to Y^{\mathrm{BB}}$ is finite and generically @{term:def:injective-map/injective}, so $X^{\mathrm{BB}}$ is the normalization of its reduced @{term:def:codomain-of-a-map/image}. Thus the map from $Z$ to that @{term:def:codomain-of-a-map/image} factors through $X^{\mathrm{BB}}$. Over the open @{term:def:hsd-period-domain/period} locus the same normalization identifies the interior with $X$, and boundary maps to [minimal]{.other-sense} boundary by Lan, Proposition 3.4(1) and the compatibility of the [minimal]{.other-sense} and toroidal maps. We have the sandwich
-$
+$$
 X^{\mathcal G_X}\longrightarrow Z\longrightarrow X^{\mathrm{BB}}
-$
+$$
 extending the identity on $X$. Theorem 5.14 of [@AE23] applies, proving that $Z$ is semitoroidal.
 
 To determine its @{term:def:semitoroidal-compactification/semifan}, use the contracted-curve construction in the proof of that theorem. Let $\tau$ be the codimension-one face between adjacent full-dimensional @{term:def:closed-cone/cones} of $\mathcal G_X$. Its relative interior meets the @{term:not:reflection-groups-sign-convention/positive-cone} because $n\ge3$. Denote the real @{term:def:codomain-of-a-map/source} and ambient cusp spaces by $B\subset B'$, and let $\kappa$ be the ambient @{term:def:semitoroidal-compactification/semifan} @{term:def:closed-cone/cone} whose relative interior contains the relative interior of $\tau$. This is well defined by the induced fan and the ambient refinement. On the dense one-dimensional @{term:def:split-torus/torus} of the boundary curve of $\tau$, the cocharacter map to the ambient semitoroidal stratum is
-$
+$$
 B/\operatorname{span}\tau\ \longrightarrow\ B'/\operatorname{span}\kappa.
-$
+$$
 This is the composite of the @{term:def:split-torus/torus} map of Lan, Proposition 3.4(2)--(3), and the @{term:def:split-torus/torus} quotient in [@AE23, Thm. 5.13]. Finite @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients and the finite normalization map do not change whether the curve is contracted. The displayed map is zero exactly when $B\subset\operatorname{span}\kappa$. At a relative interior point of $\tau$ the @{term:def:closed-cone/cone} $\kappa$ contains a neighborhood in its span; thus this zero condition holds exactly when the two adjacent @{term:def:codomain-of-a-map/source} @{term:def:closed-cone/cones} lie in the same full-dimensional intersection $\kappa\cap B$. The converse follows by taking a neighborhood across their common face. The chambers in each such intersection are connected by these adjacencies: join interior points by a @{term:def:path-connectedness} in the convex intersection inside the @{term:not:reflection-groups-sign-convention/positive-cone}, avoiding codimension-two faces. Local finiteness gives finitely many crossings. Hence the [maximal]{.other-sense} merged @{term:def:closed-cone/cones} in the proof of Theorem 5.14 are exactly the full-dimensional intersections. The same theorem supplies the faces, admissibility and rank-two compatibility.
 
 :::
@@ -1220,9 +1220,9 @@ A $\Gamma'$-admissible @{term:def:semitoroidal-compactification/semifan} $\mcf'$
 ::: {.theorem #thm:coble-symmetrized-compactification title="Semitoroidal descent using all conjugate polarizations"}
 
 Use one connected component $D$ of the Coble @{term:def:hsd-period-domain/period-domain} and let $\Gamma$ be the component-preserving subgroup of $\Orth(T_\Co)$. Write $X_G=D/G$ for a finite-index subgroup $G$ of $\Gamma$. Take either normalized polarized compactification $Y_H$ from @cor:coble-polarized-semitoroidal-closures, at $H=\Gamma_P$ or $R_{\gent}$ intersected with $\Gamma$, with @{term:def:semitoroidal-compactification/semifan} $\mathcal F_H$. Then there is a normal @{term:def:projective-variety/projective} @{term:def:semitoroidal-compactification} of $X_G$ whose @{term:def:maximal-cone-of-fan/maximal-cones} are the full-dimensional intersections of @{term:def:closed-cone/cones} of the finite collection of translated @{term:def:semitoroidal-compactification/semifans}
-$
+$$
 \{g\mathcal F_H:g\in G/(G\cap H)\}.
-$
+$$
 The faces and rank-two compatibility data are those of this common refinement. This applies in particular to $D/\Gamma_\Co$ with $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, the universal monodromy of the unpolarized cover stack $\mathcal K^{\mathrm{an}}$ (@def:gamma-co-groups(1)), which is the full unpolarized @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient on one component.
 
 :::
@@ -1230,18 +1230,18 @@ The faces and rank-two compatibility data are those of this common refinement. T
 ::: {.proof}
 
 Put $N=\bigcap_{g\in G}g(G\cap H)g^{-1}$, the finite-index normal [core]{.other-sense}. For each left coset $g(G\cap H)$ define $p_g:X_N\to X_H$ by $[x]\mapsto[g^{-1}x]_H$. The map is independent of the coset representative, and normality of $N$ makes it well defined. Let $Z_N$ be the normalization of the reduced graph closure
-$
+$$
 X_N\longrightarrow X_N^{\mathrm{BB}}\times\prod_{g(G\cap H)}Y_H,\qquad
 [x]\longmapsto\qty{[x],(p_g([x]))_g}.
-$
+$$
 Over the open $X_N$ the graph is @{term:def:closed-subset/closed} because the factors are separated, and is isomorphic to the normal variety $X_N$. Hence $Z_N$ contains $X_N$ as an open dense subset and maps to $X_N^{\mathrm{BB}}$. It is @{term:def:projective-variety/projective} since the product is @{term:def:projective-variety/projective} and normalization is finite.
 
 Choose a toroidal fan refining $\mathcal F_H$ [@AE23, Thm. 5.14]. Take the common intersection refinement $\mathcal T$ of its finitely many $G$-translates on the common level $N$. This rational polyhedral fan has full support, is locally finite and $G$-invariant. For admissibility, one may first choose a common admissible refinement of the finite collection at a neat finite-index level, using the standard common refinement of toroidal fans (Lan, [@Lan22], Proposition 4.10 in the same-domain case). Every @{term:def:closed-cone/cone} of the intersection fan contains a @{term:def:closed-cone/cone} of that finer fan of the same dimension with relative interior in its own relative interior. Finiteness of the finer fan's @{term:def:group-orbit/orbits} therefore gives finiteness of the intersection fan's @{term:def:group-orbit/orbits}. For a noncongruence finite-index $G$ the same argument can be made in the congruence ambient @{term:def:group/group}: include all translates by $\Gamma$ of a toroidal refinement for $H$, then use its $\Gamma$-invariant common refinement on every subgroup of finite @{term:def:index}. The level changes do not change the rational @{term:def:closed-cone/cones}.
 
 The @{term:def:toroidal-compactification} $X_N^{\mathcal T}$ maps to all factors $Y_H$ by the toroidal refinement, translation, the finite-level quotient with unchanged fan (Lan, Proposition 3.4(5) in the same-domain case, or the @{term:def:hsd-arithmetic-subgroup/arithmetic} toroidal charts), and semitoroidal contraction [@AE23, Thm. 5.13]. These maps together with the [minimal]{.other-sense} map dominate the graph closure and factor through $Z_N$ by normality. The @{term:def:group/group} $G/N$ acts on the product by its action on the [minimal]{.other-sense} factor and permutation of the other factors, since $p_g(kx)=p_{k^{-1}g}(x)$. The closure and its normalization are invariant. The quotient $Z_G=Z_N/(G/N)$ is normal and @{term:def:projective-variety/projective}, with open $X_G$; projectivity follows by tensoring the translates of an @{term:def:ample-line-bundle/ample-line-bundle} and descending a sufficiently divisible power. All maps are equivariant by separatedness, since they are equivariant on $X_N$. The finite-level toroidal quotient with the same $G$-invariant fan is $X_G^{\mathcal T}$, by the local @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient construction. Thus
-$
+$$
 X_G^{\mathcal T}\longrightarrow Z_G\longrightarrow X_G^{\mathrm{BB}}
-$
+$$
 extends the identity, and [@AE23, Thm. 5.14] proves that $Z_G$ is semitoroidal.
 
 To determine the @{term:def:closed-cone/cones}, use the proof of Theorem 5.14 on $X_N^{\mathcal T}\to Z_N$. A Type III boundary curve from a codimension-one face is contracted if and only if every graph coordinate is constant on it, since the [minimal]{.other-sense} coordinate is constant and normalization is finite. In a given coordinate $g$ this is exactly the condition that the adjacent chambers lie in the same @{term:def:closed-cone/cone} of $g\mathcal F_H$: it is the one-dimensional @{term:def:split-torus/torus} calculation of @thm:coble-semitoroidal-normalized-closure with equal @{term:def:codomain-of-a-map/source} and @{term:def:codomain-of-a-map/target} cusp spaces. The simultaneous condition merges exactly the chambers in the full-dimensional intersections in the statement. Each such intersection is convex, so the same path-through-adjacent-chambers argument proves that it is a single merged @{term:def:closed-cone/cone}. Finite quotient by $G/N$ does not change contraction of curves and identifies precisely the $G$-orbits of boundary strata. Theorem 5.14 supplies the compatible rank-two data. This proves the claimed refinement.

@@ -159,9 +159,9 @@ $$
 \longrightarrow0.
 $$
 Restriction is onto because $N_X$ is a direct summand, and its @{term:def:kernel-cokernel} is $N_X^\perp=N_X$. Tensor with the @{term:def:projective-module} $Z$ and use the @{term:def:pairing-adjoints/perfect-pairing} $Z\simeq Z^*$ to identify the resulting map with
-$
+$$
 X\otimes Z\longrightarrow(N_X\otimes Z)^*.
-$
+$$
 Its @{term:def:kernel-cokernel} is $N_X\otimes Z$, which is a direct summand. This proves the tensor-product assertion on the full bilinear @{term:def:codomain-of-a-map/domain}; its @{term:def:form-axioms/symmetric} case is [@MH73, Lem. I.7.2].
 :::
 
@@ -402,9 +402,9 @@ $$
 G=\begin{pmatrix}0&A\\A^{T}&B\end{pmatrix},
 $$
 $B$ is @{term:def:form-axioms/symmetric}, and the cross-pairings give the transpose blocks $A,A^T$. Swapping the two block rows gives
-$
+$$
 \det G=(-1)^n\det(A)^2.
-$
+$$
 Perfectness makes $\det G$ a unit, so $\det(A)^2$, hence $\det(A)$, is a unit. Thus $A$ is @{term:def:equivalence-of-categories/invertible} over $R$; injectivity alone would not justify that conclusion.
 Put $\psi\definedas-\tfrac12A^{-T}B$ and $P\definedas\begin{pmatrix}I&\psi\\0&I\end{pmatrix}$; then $A^{T}\psi=-\tfrac12B=\psi^{T}A$, so
 $$
