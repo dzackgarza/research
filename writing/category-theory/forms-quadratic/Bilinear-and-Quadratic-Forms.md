@@ -215,7 +215,7 @@ The quadratic form category has the analogous @{term:def:orthogonal-sum}.
 
 ## Orthogonality {#sec-orthogonality}
 
-::: {.definition #def:orthogonal-complement title="Left and right orthogonal complements" defines="left orthogonal complement; right orthogonal complement; lambda-iota-l|$\lambda_{\iota}^{\mathrm L}$; lambda-iota-r|$\lambda_{\iota}^{\mathrm R}$; perp-b-t|${}^{\perp_b}T$; t-perp-b|$T^{\perp_b}$; isotropic"}
+::: {.definition #def:orthogonal-complement title="Left and right orthogonal complements" defines="left orthogonal complement; right orthogonal complement; lambda-iota-l|$\lambda_{\iota}^{\mathrm L}$; lambda-iota-r|$\lambda_{\iota}^{\mathrm R}$; perp-b-t|${}^{\perp_b}T$; t-perp-b|$T^{\perp_b}$; isotropic; orthogonal; orthogonal complement"}
 
 Let $(M,W,b)$ be a bilinear module and let $\iota\colon T\injects M$ be a monomorphism of $R$-modules.
 Define
@@ -240,7 +240,7 @@ M
 =
 b(\iota(t),x).
 $$
-Define the @{term:def:orthogonal-complement} \({}^{\perp_b}T\), the @{term:def:orthogonal-complement/right-orthogonal-complement} \(T^{\perp_b}\), and the corresponding coradicals by the @{term:def:exact-complex/exact} sequences in $R\text{-}\mathbf{Mod}$
+Define the @{term:def:orthogonal-complement} ${}^{\perp_b}T$, the @{term:def:orthogonal-complement/right-orthogonal-complement} $T^{\perp_b}$, and the corresponding coradicals by the @{term:def:exact-complex/exact} sequences in $R\text{-}\mathbf{Mod}$
 $$
 0
 \too
@@ -295,6 +295,8 @@ $$
 \qquad
 \kappa_{\iota}^{\mathrm R}\circ\ell_{\iota}^{\mathrm R}=\iota.
 $$
+
+For a symmetric form the two complements coincide. We call their common submodule the @{term:def:orthogonal-complement/orthogonal-complement} of $T$. Thus $x$ is @{term:def:orthogonal-complement/orthogonal} to $T$ if $b(x,t)=0$ for every $t\in T$.
 :::
 
 ::: {.proposition #prop:orthogonal-galois-connection title="The orthogonal complement is an antitone Galois connection"}

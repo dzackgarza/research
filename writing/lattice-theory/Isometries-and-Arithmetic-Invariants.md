@@ -2,6 +2,7 @@
 
 ## Isometries and automorphism groups {#sec-isometry-groups}
 
+::: {.definition #def:lattice-isometries title="Isometries and the orthogonal group" defines="orthogonal group; orthogonal groups"}
 Let $\mathbf{Lat}_R^{\simeq}$ be the core of the category of $R$-lattices.
 Its morphisms are isometries.
 For lattices $L$ and $M$,
@@ -11,9 +12,12 @@ $$
 \qquad
 O(L)=\Aut(L).
 $$
+For a symmetric lattice $L$, $O(L)$ is its @{term:def:lattice-isometries}.
+:::
+
 When nonempty, $\operatorname{Iso}(L,M)$ is an $(O(M),O(L))$-bitorsor: $O(M)$ acts on the left by postcomposition and $O(L)$ acts on the right by precomposition.
 
-::: {.definition #def:discriminant-rep title="Bilinear and quadratic discriminant representations" defines="$\bar\varphi$; bilinear discriminant representation; rho-l|$\rho_L$; widetilde-orth-l|$\widetilde\Orth(L)$; i-l|$I_L$; quadratic discriminant representation; rho-l-q|$\rho_{L,q}$; j-q|$j_q$; i-l-q|$I_{L,q}$; discriminant-representation|discriminant representation"}
+::: {.definition #def:discriminant-rep title="Bilinear and quadratic discriminant representations" defines="$\bar\varphi$; bilinear discriminant representation; rho-l|$\rho_L$; widetilde-orth-l|$\widetilde\Orth(L)$; i-l|$I_L$; quadratic discriminant representation; rho-l-q|$\rho_{L,q}$; j-q|$j_q$; i-l-q|$I_{L,q}$; discriminant-representation|discriminant representation; discriminant kernel"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and $\varphi\in\Orth(L)$.
 Scalar extension gives $\varphi_\QQ\in\Orth(L_\QQ)$.
@@ -24,7 +28,7 @@ $$
 \bar{\varphi}([x])=[\varphi_\QQ(x)].
 $$
 The @{term:def:discriminant-rep/bilinear-discriminant-representation} is $\rho_L\colon\Orth(L)\too\Orth(A_L)$, $\varphi\longmapsto\bar{\varphi}$.
-Define $\widetilde\Orth(L)$ by the pullback
+Define the @{term:def:discriminant-rep/discriminant-kernel} $\widetilde\Orth(L)$ by the pullback
 
 \begin{tikzcd}
 \widetilde\Orth(L) \arrow[r] \arrow[d] & \Orth(L) \arrow[d,"\rho_L"] \\

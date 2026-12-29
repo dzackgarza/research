@@ -140,37 +140,37 @@ For the actual Coble types V, MI and MII of [@Kon21, Table 2, Props. 4.8, 4.19, 
 ::: {.proof}
 **The classified rational extensions.**
 
-By definition, \(K_H=\{x\in\frac12K:[2x]\in H\}\), and \(K_H/K\cong H\). Consequently, by changing an integral basis of the free abelian groups, \(|\det K_H|=|\det K|/|H|^2\), with the unscaled rational pairing. The classified examples give:
+By definition, $K_H=\{x\in\frac12K:[2x]\in H\}$, and $K_H/K\cong H$. Consequently, by changing an integral basis of the free abelian groups, $\abs{\det K_H}=\abs{\det K}/\cardinality{H}^2$, with the unscaled rational pairing. The classified examples give:
 
-| Type | \(K\) | \(|H|\) | \(|\det K_H|\) |
+| Type | $K$ | $\cardinality{H}$ | $\abs{\det K_H}$ |
 |---|---|---:|---:|
-| V | \(E_7\oplus A_2\oplus A_1^2\) | 4 | \(24/16=3/2\) |
-| MI | \(A_5^2\oplus A_1^2\) | 8 | \(144/64=9/4\) |
-| MII | \(D_8\oplus A_2^2\) | 4 | \(36/16=9/4\) |
+| V | $E_7\oplus A_2\oplus A_1^2$ | 4 | $24/16=3/2$ |
+| MI | $A_5^2\oplus A_1^2$ | 8 | $144/64=9/4$ |
+| MII | $D_8\oplus A_2^2$ | 4 | $36/16=9/4$ |
 
-An integral Gram matrix has integer determinant. Thus none of these three \(K_H\) is an integral lattice with its unscaled pairing. The \(A_m\) tridiagonal Cartan determinant is \(m+1\) by the recurrence \(d_m=2d_{m-1}-d_{m-2}\) with \(d_0=1,d_1=2\); \(D_8\) has index two in the standard Euclidean integer lattice, hence determinant 4; the \(E_7\) diagram with arms of lengths 1, 2, 3 has determinant \(2\cdot3\cdot4(2-\frac12-\frac23-\frac34)=2\) by taking the Schur complement of its central vertex. Changing signs does not affect absolute determinants.
+An integral Gram matrix has integer determinant. Thus none of these three $K_H$ is an integral lattice with its unscaled pairing. The $A_m$ tridiagonal Cartan determinant is $m+1$ by the recurrence $d_m=2d_{m-1}-d_{m-2}$ with $d_0=1,d_1=2$; $D_8$ has index two in the standard Euclidean integer lattice, hence determinant 4; the $E_7$ diagram with arms of lengths 1, 2, 3 has determinant $2\cdot3\cdot4(2-\frac12-\frac23-\frac34)=2$ by taking the Schur complement of its central vertex. Changing signs does not affect absolute determinants.
 
 **The MII pairing.**
 
-Write the root lattice \(D_8=\{z\in\mathbb Z^8:\sum z_i\equiv0\bmod 2\}\) with negative Euclidean form. The gluing condition in the definition shows that \(\gamma:K/2K\to\mathrm{CM}(S)/2\mathrm{CM}(S)\) preserves the quadratic functions \(q([x])=x^2/2\bmod2\): for a representative \(k\in K\), take \(c\in\mathrm{CM}(S)\) representing \(\gamma([k])\) and the corresponding vectors \(\delta^-\in K(2)\), \(\delta^+=\pi^*c\). The sum of the defining half-sum relations gives \((\delta^-+\delta^+)/2\in\operatorname{Pic}(X)\). Its norm is \((k^2+c^2)/2\), which is even. Thus the two quadratic values agree modulo 2. Polarizing implies \(H=\ker\gamma\) lies in the radical of the bilinear form \((x,y)\bmod2\) on \(K/2K\).
+Write the root lattice $D_8=\{z\in\mathbb Z^8:\sum z_i\equiv0\bmod 2\}$ with negative Euclidean form. The gluing condition in the definition shows that $\gamma:K/2K\to\mathrm{CM}(S)/2\mathrm{CM}(S)$ preserves the quadratic functions $q([x])=x^2/2\bmod2$: for a representative $k\in K$, take $c\in\mathrm{CM}(S)$ representing $\gamma([k])$ and the corresponding vectors $\delta^-\in K(2)$, $\delta^+=\pi^*c$. The sum of the defining half-sum relations gives $(\delta^-+\delta^+)/2\in\operatorname{Pic}(X)$. Its norm is $(k^2+c^2)/2$, which is even. Thus the two quadratic values agree modulo 2. Polarizing implies $H=\ker\gamma$ lies in the radical of the bilinear form $(x,y)\bmod2$ on $K/2K$.
 
-For MII, \(K=D_8\oplus A_2^2\). The \(A_2\) summands are nondegenerate modulo 2. Directly, \(D_8^\vee=\mathbb Z^8\cup((\frac12,\ldots,\frac12)+\mathbb Z^8)\): pair with \(e_i-e_j,e_i+e_j\) to obtain this description. Hence \(2D_8^\vee\subset D_8\), and the radical of the bilinear form on \(D_8/2D_8\) is \(2D_8^\vee/2D_8\), of order 4. Since the actual \(H\) has order 4 by Proposition 4.22, it is precisely that radical (zero on the \(A_2\) factors). In particular
+For MII, $K=D_8\oplus A_2^2$. The $A_2$ summands are nondegenerate modulo 2. Directly, $D_8^\vee=\mathbb Z^8\cup((\frac12,\ldots,\frac12)+\mathbb Z^8)$: pair with $e_i-e_j,e_i+e_j$ to obtain this description. Hence $2D_8^\vee\subset D_8$, and the radical of the bilinear form on $D_8/2D_8$ is $2D_8^\vee/2D_8$, of order 4. Since the actual $H$ has order 4 by Proposition 4.22, it is precisely that radical (zero on the $A_2$ factors). In particular
 $$
 K_H=D_8^\vee\oplus A_2^{\oplus2}
 $$
-as a rational lattice with the unscaled pairing. The vectors \(e_1\) and \(\frac12(e_1+\cdots+e_8)\) lie in \(K_H\), and their pairing is \(-1/2\).
+as a rational lattice with the unscaled pairing. The vectors $e_1$ and $\frac12(e_1+\cdots+e_8)$ lie in $K_H$, and their pairing is $-1/2$.
 
 **The boundary vectors.**
 
-Let \(b_i=\widetilde B_i\in\operatorname{Pic}(X)\), so \(b_i^2=-2\), \((b_i,b_j)=0\) for \(i\ne j\). The isometric embedding of \(K_H(2)\) into \(L^-\) in @def:coble-r-invariant uses the scaled pairing. The vector \((b_i+b_j)/2\) in the rational Picard space has square \(-1\), so it cannot lie in the even K3 Picard lattice. As an element of the rational space with pairing divided by two, it would have square \(-1/2\), not \(-1\). Each individual \(b_i\) corresponds to a norm-\(-1\) vector in the unscaled \(K_H\) [@Kon21, p. 13].
+Let $b_i=\widetilde B_i\in\operatorname{Pic}(X)$, so $b_i^2=-2$, $(b_i,b_j)=0$ for $i\ne j$. The isometric embedding of $K_H(2)$ into $L^-$ in @def:coble-r-invariant uses the scaled pairing. The vector $(b_i+b_j)/2$ in the rational Picard space has square $-1$, so it cannot lie in the even K3 Picard lattice. As an element of the rational space with pairing divided by two, it would have square $-1/2$, not $-1$. Each individual $b_i$ corresponds to a norm-$-1$ vector in the unscaled $K_H$ [@Kon21, p. 13].
 
-In the unimodular rational-surface Picard lattice \(\operatorname{Pic}(S)\), the only relation among \([B_i]\) modulo 2 is the all-ones relation. To see this, suppose \(\sum \epsilon_iB_i=2D\) in the Picard group, \(\epsilon_i\in\{0,1\}\). Pullback gives \(\sum\epsilon_i b_i=\pi^*D\) in \(\operatorname{Pic}(X)\) (cancel 2, since K3 Picard groups are torsion-free). For an actual divisor representative \(D\), the difference of the two invariant divisors is \(\operatorname{div}(u)\). Therefore \(\sigma(u)/u=\pm1\). If \(+1\), \(u\) is a rational function from \(S\) and its valuations at the ramification curves are all even. If \(-1\), \(u=t h\) for \(h\in k(S)^\times\) and a square-root generator \(t\) of the canonical cover. Its square has odd valuation along every branch component, so \(v_{b_i}(t)\) is odd for every \(i\); multiplying by \(h\) changes these valuations by even numbers. The pullback divisor \(\pi^*D\) has even coefficients at all \(b_i\). Thus the \(\epsilon_i\) are all equal, proving the assertion. The all-ones relation holds since \(\sum B_i=-2K_S\).
+In the unimodular rational-surface Picard lattice $\operatorname{Pic}(S)$, the only relation among $[B_i]$ modulo 2 is the all-ones relation. To see this, suppose $\sum \epsilon_iB_i=2D$ in the Picard group, $\epsilon_i\in\{0,1\}$. Pullback gives $\sum\epsilon_i b_i=\pi^*D$ in $\operatorname{Pic}(X)$ (cancel 2, since K3 Picard groups are torsion-free). For an actual divisor representative $D$, the difference of the two invariant divisors is $\operatorname{div}(u)$. Therefore $\sigma(u)/u=\pm1$. If $+1$, $u$ is a rational function from $S$ and its valuations at the ramification curves are all even. If $-1$, $u=t h$ for $h\in k(S)^\times$ and a square-root generator $t$ of the canonical cover. Its square has odd valuation along every branch component, so $v_{b_i}(t)$ is odd for every $i$; multiplying by $h$ changes these valuations by even numbers. The pullback divisor $\pi^*D$ has even coefficients at all $b_i$. Thus the $\epsilon_i$ are all equal, proving the assertion. The all-ones relation holds since $\sum B_i=-2K_S$.
 
-By unimodularity and linear duality over \(\mathbb F_2\), choose \(D\in\operatorname{Pic}(S)\) with \((D,B_k)\) odd exactly at \(k=i,j\). Put
+By unimodularity and linear duality over $\mathbb F_2$, choose $D\in\operatorname{Pic}(S)$ with $(D,B_k)$ odd exactly at $k=i,j$. Put
 $$
 d^+=2\pi^*D+\sum_k(D,B_k)b_k.
 $$
-This is in \(L^+=\pi^*\mathrm{CM}(S)\), since it is the pullback of \(2D+\frac12\sum_k(D,B_k)B_k\) and pairs to zero with each \(b_k\). Let \(r_\pm=b_i\pm b_j\). Both have square \(-4\), lie in \(L^-\), and \((d^++r_\pm)/2\in\operatorname{Pic}(X)\) by the chosen parities. Consequently both \(r_\pm\) belong to \(h^-\), and their mod-two classes have the same \(\gamma\)-image. Their sum and difference \(2b_i,2b_j\) represent elements of \(H\) in \(K(2)/2K(2)\), so \(b_i,b_j\in K_H(2)\). Each has square \(-2\) in that scaled lattice and square \(-1\) with the unscaled form. This proves the actual assertion for all \(n\ge2\), without assuming existence of a \((-1)\)-curve joining the chosen pair.
+This is in $L^+=\pi^*\mathrm{CM}(S)$, since it is the pullback of $2D+\frac12\sum_k(D,B_k)B_k$ and pairs to zero with each $b_k$. Let $r_\pm=b_i\pm b_j$. Both have square $-4$, lie in $L^-$, and $(d^++r_\pm)/2\in\operatorname{Pic}(X)$ by the chosen parities. Consequently both $r_\pm$ belong to $h^-$, and their mod-two classes have the same $\gamma$-image. Their sum and difference $2b_i,2b_j$ represent elements of $H$ in $K(2)/2K(2)$, so $b_i,b_j\in K_H(2)$. Each has square $-2$ in that scaled lattice and square $-1$ with the unscaled form. This proves the actual assertion for all $n\ge2$, without assuming existence of a $(-1)$-curve joining the chosen pair.
 
 
 :::

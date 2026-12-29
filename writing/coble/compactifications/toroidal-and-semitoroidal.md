@@ -171,7 +171,7 @@ The normalization and refinement are [@AET23, Thm. 1.2]. The morphism from the C
 
 ## KSBA compactifications
 
-::: {.definition #def:ksba-compactification defines="KSBA-stable pair; KSBA compactification; o-f-r|$\oF^R$; ksba-stable-pairs|KSBA-stable pairs; semi-log-canonical-slc|semi log canonical (slc); ksba-compactifications|KSBA compactifications; KSBA-stable" title="Stable pairs and their KSBA compactification"}
+::: {.definition #def:ksba-compactification defines="KSBA-stable pair; KSBA compactification; o-f-r|$\oF^R$; ksba-stable-pairs|KSBA-stable pairs; semi-log-canonical-slc|semi log canonical (slc); ksba-compactifications|KSBA compactifications; KSBA-stable; stable pair; stable pairs; stable" title="Stable pairs and their KSBA compactification"}
 
 A pair $(X, D = \Sum b_j D_j)$ is @{term:def:ksba-compactification/ksba-stable}, as in [@KS88; @Ale96] if:
 

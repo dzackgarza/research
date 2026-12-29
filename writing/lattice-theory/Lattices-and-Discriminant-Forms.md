@@ -92,7 +92,7 @@ $$
 The root lattices are objects of $\mathbf{Def}_{\bZ}^{-}$.
 :::
 
-::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral"}
+::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral; discriminant group"}
 
 Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and let $I\injects K$ be a nonzero fractional ideal.
 The coefficient @{term:def:exact-complex/exact} sequence is
@@ -160,6 +160,7 @@ L^\#\definedas L^{\# R},
 \qquad
 A_L^\sharp\definedas A_L^{\# R}.
 $$
+For $R=\ZZ$ the quotient $A_L^\sharp=L^\#/L$ is the @{term:def:metric-dual/discriminant-group} of $L$.
 :::
 
 ::: {.proposition #prop:metric-mixed-biduality title="Left and right metric duals and their perfect linking pairing"}

@@ -74,8 +74,8 @@ the Néron–Severi group is the algebraic Hodge index theorem.
 
 ## Orthogonal period domains {#sec-hsd-period-domains}
 
-:::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; omega-l|$\Omega_L$; omega-l-plus|$\Omega_L^+$; omega-l-2|$\Omega_L^-$"}
-Let $L$ be a nondegenerate (@def:polarization) integral lattice of signature (@def:signature) $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly and set
+:::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; omega-l|$\Omega_L$; omega-l-plus|$\Omega_L^+$; omega-l-2|$\Omega_L^-$; period domain; period domains"}
+Let $L$ be a nondegenerate (@def:polarization) integral lattice of signature (@def:signature) $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly. The @{term:def:hsd-period-domain} of $L$ is
 
 \begin{align*}
 \Omega_L&=\{[z]\in\mathbb P(L_{\mathbb C}):(z,z)=0,\ (z,\bar z)>0\}

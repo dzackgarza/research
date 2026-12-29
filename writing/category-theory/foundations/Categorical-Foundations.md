@@ -30,11 +30,12 @@ A class $S$ of morphisms of $\mathcal C$ is @{term:def:closed-under-composition/
 It is the instance, for the partial operation of composition, of the condition on a subset $H$ of a set with a binary operation $*$ that $a*b\in H$ for all $a,b\in H$ [@DF04, §1.1].
 :::
 
-::: {.definition #def:group-orbit title="Group actions, orbits and stabilizers" defines="group action; orbit of a group action; orbit; stabilizer; orbits|orbits; stabilizers|stabilizers; initial-orbits|Orbits"}
+::: {.definition #def:group-orbit title="Group actions, orbits and stabilizers" defines="group action; orbit of a group action; orbit; stabilizer; orbits|orbits; stabilizers|stabilizers; initial-orbits|Orbits; preserves"}
 
 A @{term:def:group-orbit} of a @{term:def:group/group} $G$ on a set $A$ is a map $G\times A\to A$, written $(g,a)\mapsto g\cdot a$, with $g_1\cdot(g_2\cdot a)=(g_1g_2)\cdot a$ and $1\cdot a=a$ for all $g_1,g_2\in G$ and $a\in A$ [@DF04, §1.7].
 The @{term:def:group-orbit/orbit} of $G$ containing $a$ is $\{g\cdot a\mid g\in G\}$; the orbits partition $A$ [@DF04, §1.7].
 The @{term:def:group-orbit/stabilizer} of $a$ in $G$ is the subgroup $\{g\in G\mid g\cdot a=a\}$ [@DF04, §1.7].
+The action on the power set sends $B\subseteq A$ to $gB=\{g\cdot b\mid b\in B\}$. We say that $g$ @{term:def:group-orbit/preserves} $B$ when $gB=B$, that is, when $g$ belongs to the stabilizer of $B$ for this action.
 :::
 
 ::: {.definition #def:free-group-action title="Free actions" defines="free action of a group; free action; free|free"}
@@ -141,9 +142,10 @@ $$
 $$
 :::
 
-::: {.definition #def:replete-subcategory title="Replete subcategories" defines="replete subcategory; replete"}
+::: {.definition #def:replete-subcategory title="Replete subcategories" defines="replete subcategory; replete; essential image"}
 A @{term:def:subcategory} is @{term:def:replete-subcategory/replete} if every object of $\mcc$ equivalent to an object of $\mcd$ also belongs to $\mcd$.
 The objects of $\mcc$ satisfying an isomorphism-invariant condition span a full subcategory that is replete [@The25, Tag 001D; @nlab:replete_subcategory].
+The @{term:def:replete-subcategory/essential-image} of a functor $F\colon\mcd\to\mcc$ is the full subcategory on the objects equivalent to some $F(d)$. It is replete by transitivity of equivalence.
 :::
 
 ::: {.definition #def:concrete-category title="Concrete categories" defines="concrete category; underlying set; underlying-sets|underlying sets"}
@@ -211,13 +213,14 @@ In a category with a @{term:def:preadditive/zero-object}, the @{term:def:kernel-
 The @{term:def:kernel-cokernel/cokernel} is the coequalizer of the same pair [@Mac98, §VIII.1].
 :::
 
-::: {.definition #def:abelian-category title="Abelian categories" defines="abelian category; abelian-categories|abelian categories"}
+::: {.definition #def:abelian-category title="Abelian categories" defines="abelian category; abelian-categories|abelian categories; image"}
 
 An @{term:def:abelian-category} is an @{term:def:preadditive/additive-category} in which every morphism has a @{term:def:kernel-cokernel} and a @{term:def:kernel-cokernel/cokernel} and, for every morphism $f$, the canonical map
 $$
 \operatorname{Coim}(f)\too\operatorname{Im}(f)
 $$
 is an isomorphism (@def:isomorphism-of-objects) [@The25, Tag 0109].
+Here the @{term:def:abelian-category/image} of $f$ is $\ker(\operatorname{coker} f)$, and its coimage is $\operatorname{coker}(\ker f)$.
 In an @{term:def:abelian-category}, a morphism is monic exactly when its kernel is zero and epic exactly when its cokernel is zero.
 
 An equivalent axiomatization asks for a @{term:def:preadditive/zero-object}, binary @{term:def:preadditive/biproducts}, kernels and cokernels of every morphism, and that every monomorphism be a kernel and every epimorphism a cokernel [@Mac98, §VIII.3].
@@ -263,10 +266,11 @@ Exactness is a property of a composable pair: $a\xrightarrow{f}b\xrightarrow{g}c
 
 ## Endomorphisms and automorphisms {#sec-endomorphisms}
 
-::: {.definition #def:endomorphism-monoid title="The endomorphism monoid and the automorphism group" defines="endomorphism monoid; automorphism group; automorphism-groups|automorphism groups"}
+::: {.definition #def:endomorphism-monoid title="The endomorphism monoid and the automorphism group" defines="endomorphism monoid; automorphism group; automorphism-groups|automorphism groups; involution; involutions"}
 
 For an object $X$ of a category $\mcc$, composition makes $\Hom_{\mcc}(X,X)$ a @{term:def:semigroup-monoid/monoid} with unit $\id_X$.
 Its @{term:def:group/group} of invertible elements is $\Aut_{\mcc}(X)$, the @{term:def:endomorphism-monoid/automorphism-group} of $X$, which is $\operatorname{Isom}_{\mcc}(X,X)$ in the notation of @sec-equivalence-spaces.
+An @{term:def:endomorphism-monoid/involution} of $X$ is an element $\iota\in\Aut_{\mcc}(X)$ with $\iota^2=\id_X$.
 When $\mcc$ is preadditive, $\Hom_{\mcc}(X,X)$ is a ring under composition and the group addition, and $\Aut_{\mcc}(X)$ is its group of units.
 :::
 

@@ -386,7 +386,7 @@ Over $\CC$, the reduced sextics with exactly ten ordinary nodes and no other sin
 :::
 
 ::: {.proof}
-Let \(\Sigma_{10}\subset\mathbb P^{27}\) be the locus of reduced plane sextics with exactly ten ordinary nodes and no other singularities. Write \(Z=\bigcup_{i=1}^l Z_i\) for the distinct irreducible components, \(d_i=\deg Z_i\), and \(\delta_i\) for their self-nodes. Every intersection between distinct components is transverse, no three components meet at a point, and no intersection is a self-node of a component (otherwise the total curve would not have an ordinary node). Bézout and the genus formula therefore give
+Let $\Sigma_{10}\subset\mathbb P^{27}$ be the locus of reduced plane sextics with exactly ten ordinary nodes and no other singularities. Write $Z=\bigcup_{i=1}^l Z_i$ for the distinct irreducible components, $d_i=\deg Z_i$, and $\delta_i$ for their self-nodes. Every intersection between distinct components is transverse, no three components meet at a point, and no intersection is a self-node of a component (otherwise the total curve would not have an ordinary node). Bézout and the genus formula therefore give
 
 $$
 \sum_i d_i=6,\qquad
@@ -394,26 +394,26 @@ $$
 0\le\delta_i\le(d_i-1)(d_i-2)/2.
 $$
 
-The only partitions of 6 with \(\sum_{i<j}d_id_j\le10\) are \(6,5+1,4+2,3+3,4+1+1\). Indeed a largest part at most 3 gives at least 11 crossings except for \(3+3\); the partitions with largest part 4 or greater are precisely those listed. The node equation determines the internal counts uniquely, up to exchanging the two cubics.
+The only partitions of 6 with $\sum_{i<j}d_id_j\le10$ are $6,5+1,4+2,3+3,4+1+1$. Indeed a largest part at most 3 gives at least 11 crossings except for $3+3$; the partitions with largest part 4 or greater are precisely those listed. The node equation determines the internal counts uniquely, up to exchanging the two cubics.
 
 | Component degrees | Self-node counts | Intersection nodes | Genera of normalized components |
 | --- | --- | ---: | --- |
-| \(6\) | \(10\) | 0 | \(0\) |
-| \(5+1\) | \(5,0\) | 5 | \(1,0\) |
-| \(4+2\) | \(2,0\) | 8 | \(1,0\) |
-| \(3+3\) | \(1,0\) | 9 | \(0,1\) |
-| \(4+1+1\) | \(1,0,0\) | 9 | \(2,0,0\) |
+| $6$ | $10$ | 0 | $0$ |
+| $5+1$ | $5,0$ | 5 | $1,0$ |
+| $4+2$ | $2,0$ | 8 | $1,0$ |
+| $3+3$ | $1,0$ | 9 | $0,1$ |
+| $4+1+1$ | $1,0,0$ | 9 | $2,0,0$ |
 
-Each row is realized and gives exactly one irreducible component, as follows. For every \(d_i,\delta_i\) in the table, the irreducible nodal Severi variety is nonempty, irreducible, and has dimension \(\binom{d_i+2}{2}-1-\delta_i\). For an independent modern reference with the full nonemptiness bound, see [@CHT23, Proposition 6.3, pp. 36–37, and Theorem 7.1, p. 40]. Their decorated irreducible loci are nonempty for \(0\le\delta_i\le p_a(d_i)\), and the general curve is nodal; the exactly-nodal locus is open in the decorated locus and its finite-fiber image is the stated Severi variety. Lines and smooth conics are simply the corresponding open linear systems.
+Each row is realized and gives exactly one irreducible component, as follows. For every $d_i,\delta_i$ in the table, the irreducible nodal Severi variety is nonempty, irreducible, and has dimension $\binom{d_i+2}{2}-1-\delta_i$. For an independent modern reference with the full nonemptiness bound, see [@CHT23, Proposition 6.3, pp. 36–37, and Theorem 7.1, p. 40]. Their decorated irreducible loci are nonempty for $0\le\delta_i\le p_a(d_i)$, and the general curve is nodal; the exactly-nodal locus is open in the decorated locus and its finite-fiber image is the stated Severi variety. Lines and smooth conics are simply the corresponding open linear systems.
 
-Take the product of these varieties and restrict to the nonempty open locus of transverse pairwise intersections, avoiding the finitely many self-nodes and all triple intersections. Such general position exists by general projective translates: the action on \(\mathbb P^2\) is transitive, so general translates meet transversely along smooth loci and avoid the specified finite sets; then the next component can avoid all previous intersection points. Multiplication of the component equations maps this product to the indicated row of \(\Sigma_{10}\). Its fibers are finite by unique factorization, including when degrees repeat. The image is constructible and irreducible, and its dimension is
+Take the product of these varieties and restrict to the nonempty open locus of transverse pairwise intersections, avoiding the finitely many self-nodes and all triple intersections. Such general position exists by general projective translates: the action on $\mathbb P^2$ is transitive, so general translates meet transversely along smooth loci and avoid the specified finite sets; then the next component can avoid all previous intersection points. Multiplication of the component equations maps this product to the indicated row of $\Sigma_{10}$. Its fibers are finite by unique factorization, including when degrees repeat. The image is constructible and irreducible, and its dimension is
 
 $$
 \sum_i\qty{\frac{d_i(d_i+3)}2-\delta_i}
 =\frac{6^2+3\cdot6}{2}-10=17.
 $$
 
-By YZZ, Introduction and §2.1, every component of \(\Sigma_{10}\) has dimension 17. The closure within \(\Sigma_{10}\) of each row is consequently a component. Different rows cannot be dense in the same irreducible component: disjoint dense constructible subsets of an irreducible Noetherian space would contain intersecting nonempty opens. The finite union of the five rows exhausts \(\Sigma_{10}\), so there are exactly five components. In fact equisingular deformation preserves the component degrees and internal genera, by simultaneous normalization of a nodal equisingular family.
+By YZZ, Introduction and §2.1, every component of $\Sigma_{10}$ has dimension 17. The closure within $\Sigma_{10}$ of each row is consequently a component. Different rows cannot be dense in the same irreducible component: disjoint dense constructible subsets of an irreducible Noetherian space would contain intersecting nonempty opens. The finite union of the five rows exhausts $\Sigma_{10}$, so there are exactly five components. In fact equisingular deformation preserves the component degrees and internal genera, by simultaneous normalization of a nodal equisingular family.
 
 Only the first row is the rational irreducible nodal Severi locus. The numerical equality in @cor:ten-nodal-sextic-dimension is valid for every row, but equality of the loci, primitive lattices, or period groups does not follow from that equality.
 
@@ -427,34 +427,34 @@ These are marked lattice stabilizers, not a new geometric monodromy assertion. O
 :::
 
 ::: {.proof}
-Let \(H\) be the pullback of the line class on the resolved double sextic, and \(r_j\), \(1\le j\le10\), the effective exceptional roots above the nodes. Put
+Let $H$ be the pullback of the line class on the resolved double sextic, and $r_j$, $1\le j\le10$, the effective exceptional roots above the nodes. Put
 
 $$
 B=\mathbb ZH\perp\bigoplus_{j=1}^{10}\mathbb Zr_j
  \simeq I_{1,10}(2),\qquad P=\operatorname{Sat}_{H^2(X,\mathbb Z)}B.
 $$
 
-Here \(H^2=2,\ r_j^2=-2\). In the nodal case the covering involution fixes \(B\) pointwise; by [@YZZ25, v2, Corollary 5.4, Lemmas 5.6--5.7 and Proposition 5.9], \(P/B\cong(\mathbb Z/2)^{l-1}\), generated by the classes of the ramification components. See also the original nodal result [@YZ23, Proposition 3.4]. This is a statement about the primitive hull, not an assumption that every surface has generic Picard rank.
+Here $H^2=2,\ r_j^2=-2$. In the nodal case the covering involution fixes $B$ pointwise; by [@YZZ25, v2, Corollary 5.4, Lemmas 5.6--5.7 and Proposition 5.9], $P/B\cong(\mathbb Z/2)^{l-1}$, generated by the classes of the ramification components. See also the original nodal result [@YZ23, Proposition 3.4]. This is a statement about the primitive hull, not an assumption that every surface has generic Picard rank.
 
-Here is the explicit embedded glue. Blow up the ten nodes of \(\mathbb P^2\); the branch components are their disjoint smooth proper transforms. For \(Z_i\), the pullback of its proper transform is twice its ramification component class. Its class in \(A_B=B^\vee/B\cong\mathbb F_2^{11}\), in the coordinates \(H/2,r_1/2,\ldots,r_{10}/2\), is
+Here is the explicit embedded glue. Blow up the ten nodes of $\mathbb P^2$; the branch components are their disjoint smooth proper transforms. For $Z_i$, the pullback of its proper transform is twice its ramification component class. Its class in $A_B=B^\vee/B\cong\mathbb F_2^{11}$, in the coordinates $H/2,r_1/2,\ldots,r_{10}/2$, is
 
 $$
 w_i=(d_i\bmod2,\ {\bf1}_{I_i}),
 $$
 
-where \(I_i\) consists of the intersection nodes of \(Z_i\) with the other components. The self-node multiplicity two drops out modulo \(B\); the intersection-node multiplicity one contributes its coordinate. Signs likewise do not matter modulo \(B\). Thus \(G=P/B=\langle w_i\rangle\), and their sum is zero. The finite quadratic form on \(A_B\) is \((a-\operatorname{wt}(x))/2\bmod2\mathbb Z\) for binary coordinates \((a,x)\). Directly, \(A_P=G^\perp/G\) (pairing with \(P\) is equivalent to annihilating \(G\) in \(A_B\)). Each row has at least one self-node, which is outside every glue-word support; its class \(r_j/2\) belongs to \(G^\perp\) and has square \(-1/2\bmod2\mathbb Z\). Hence the discriminant parity is 1 in every row, and the length is \(11-2(l-1)\). The orthogonal complement \(Q=P^\perp\) has the opposite finite quadratic form by unimodular primitive gluing.
+where $I_i$ consists of the intersection nodes of $Z_i$ with the other components. The self-node multiplicity two drops out modulo $B$; the intersection-node multiplicity one contributes its coordinate. Signs likewise do not matter modulo $B$. Thus $G=P/B=\langle w_i\rangle$, and their sum is zero. The finite quadratic form on $A_B$ is $(a-\operatorname{wt}(x))/2\bmod2\mathbb Z$ for binary coordinates $(a,x)$. Directly, $A_P=G^\perp/G$ (pairing with $P$ is equivalent to annihilating $G$ in $A_B$). Each row has at least one self-node, which is outside every glue-word support; its class $r_j/2$ belongs to $G^\perp$ and has square $-1/2\bmod2\mathbb Z$. Hence the discriminant parity is 1 in every row, and the length is $11-2(l-1)$. The orthogonal complement $Q=P^\perp$ has the opposite finite quadratic form by unimodular primitive gluing.
 
-More precisely, writing \(\Delta=\{r_1,\dots,r_{10}\}\), the finite group \(O(P,H,\Delta)\) of isometries fixing \(H\) and preserving \(\Delta\) as a set is exactly the stabilizer of \(G\) under the node permutations \(S_{10}\). An isometry in this group is determined on \(P_\mathbb Q=B_\mathbb Q\); conversely a permutation extends to \(P\) iff it preserves \(G\), because \(P\) is its full inverse image in \(B^\vee\).
+More precisely, writing $\Delta=\{r_1,\dots,r_{10}\}$, the finite group $O(P,H,\Delta)$ of isometries fixing $H$ and preserving $\Delta$ as a set is exactly the stabilizer of $G$ under the node permutations $S_{10}$. An isometry in this group is determined on $P_\mathbb Q=B_\mathbb Q$; conversely a permutation extends to $P$ iff it preserves $G$, because $P$ is its full inverse image in $B^\vee$.
 
-| Degrees | \([P:B]\) | \(|A_P|=|A_Q|\) | \(O(P,H,\Delta)\) |
+| Degrees | $[P:B]$ | $\cardinality{A_P}=\cardinality{A_Q}$ | $O(P,H,\Delta)$ |
 | --- | ---: | ---: | --- |
-| \(6\) | 1 | \(2^{11}\) | \(S_{10}\) |
-| \(5+1\) | 2 | \(2^9\) | \(S_5\times S_5\) |
-| \(4+2\) | 2 | \(2^9\) | \(S_8\times S_2\) |
-| \(3+3\) | 2 | \(2^9\) | \(S_9\) |
-| \(4+1+1\) | 4 | \(2^7\) | \((S_4\times S_4)\rtimes C_2\) |
+| $6$ | 1 | $2^{11}$ | $S_{10}$ |
+| $5+1$ | 2 | $2^9$ | $S_5\times S_5$ |
+| $4+2$ | 2 | $2^9$ | $S_8\times S_2$ |
+| $3+3$ | 2 | $2^9$ | $S_9$ |
+| $4+1+1$ | 4 | $2^7$ | $(S_4\times S_4)\rtimes C_2$ |
 
-In each two-component case there is a single nonzero glue word, with intersection support of size 5, 8, or 9. Its stabilizer is precisely the product of symmetric groups on the support and its complement. In the last case, the two line words have \(H\)-coordinate one, each with five node coordinates; their supports share the unique line–line node and otherwise are disjoint four-element sets (the two line–quartic intersections). Their sum is the even \(H\)-coordinate quartic word. An allowed permutation fixes or interchanges the two line words, so it fixes the line–line node and the sole quartic self-node, and independently permutes the two four-element sets with the option of exchanging them. This proves the final group. These are the marked arithmetic stabilizers on \(P\).
+In each two-component case there is a single nonzero glue word, with intersection support of size 5, 8, or 9. Its stabilizer is precisely the product of symmetric groups on the support and its complement. In the last case, the two line words have $H$-coordinate one, each with five node coordinates; their supports share the unique line–line node and otherwise are disjoint four-element sets (the two line–quartic intersections). Their sum is the even $H$-coordinate quartic word. An allowed permutation fixes or interchanges the two line words, so it fixes the line–line node and the sole quartic self-node, and independently permutes the two four-element sets with the option of exchanging them. This proves the final group. These are the marked arithmetic stabilizers on $P$.
 
 
 :::

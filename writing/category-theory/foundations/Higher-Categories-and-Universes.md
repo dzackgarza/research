@@ -374,13 +374,14 @@ $$
 $$
 :::
 
-::: {.definition #def:cells title="Higher cells" defines="$0$-cell; value-1-cell|$1$-cell; value-2-cell|$2$-cell; value-3-cell|$3$-cell; higher cell; higher-cells|higher cells"}
+::: {.definition #def:cells title="Higher cells" defines="$0$-cell; value-1-cell|$1$-cell; value-2-cell|$2$-cell; value-3-cell|$3$-cell; higher cell; higher-cells|higher cells; morphism; morphisms"}
 
 A $0$-cell of $C$ is a point $x\colon *\to C$.
 For $0$-cells $x,y$, a $1$-cell is a point
 $$
 f\colon *\too[x,y]_C.
 $$
+We also call $f$ a @{term:def:cells/morphism} from $x$ to $y$.
 For parallel $1$-cells $f,g$, a $2$-cell is a point
 $$
 \alpha\colon

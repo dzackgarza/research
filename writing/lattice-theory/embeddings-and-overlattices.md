@@ -4,7 +4,7 @@ Throughout, $S$, $T$, and $L$ denote symmetric nondegenerate integral lattices. 
 
 ## Primitive and saturated sublattices
 
-::: {.definition #def:saturation title="Saturation" defines="saturation; saturated; sat-l-iota|$\Sat_L(\iota)$; saturations|saturations"}
+::: {.definition #def:saturation title="Saturation" defines="saturation; saturated; sat-l-iota|$\Sat_L(\iota)$; saturations|saturations; primitive; primitive vector; primitive sublattice"}
 
 Let $\iota\colon S\injects L$ be a morphism of lattices, let
 $\iota_\QQ\colon S_\QQ\injects L_\QQ$ be its @{term:def:module-base-change/base-change} along $\ZZ\to\QQ$, and let
@@ -19,6 +19,10 @@ L \arrow[r,"j_L"'] & L_\QQ
 The maps $S\to S_\QQ$ and $\iota\colon S\to L$ induce a canonical morphism
 $S\to\Sat_L(\iota)$.
 The embedding $\iota$ is @{term:def:saturation/saturated} when this morphism is an @{term:def:isomorphism-of-objects/isomorphism}.
+
+For integral lattices this condition says that $L/\iota S$ is torsion-free.
+Indeed, a class in this quotient is torsion exactly when a nonzero integer multiple of a representative belongs to $\iota S$, or equivalently when the representative belongs to $L\cap\iota_\QQ S_\QQ$ in $L_\QQ$.
+We call $\iota S$ a @{term:def:saturation/primitive-sublattice} in this case. A @{term:def:saturation/primitive-vector} is a nonzero $v\in L$ for which $\ZZ v$ is @{term:def:saturation/primitive}. These definitions apply also when the restricted form vanishes.
 :::
 
 ::: {.proposition #prop:primitive-characterization title="Characterization of primitive embeddings"}

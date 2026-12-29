@@ -16,7 +16,7 @@ notes: |-
 
 ## Periods and the period map
 
-::: {.definition #def:period-map title="Period matrix and period map" defines="period matrix; pi-t|$\Pi(t)$; period map; p|$\mathcal P$; omega-i|$\omega_i$; p-x|$P_X$; omega|$\omega$; projective period map; period-maps|period maps"}
+::: {.definition #def:period-map title="Period matrix and period map" defines="period matrix; pi-t|$\Pi(t)$; period map; p|$\mathcal P$; omega-i|$\omega_i$; p-x|$P_X$; omega|$\omega$; projective period map; period-maps|period maps; period; period point"}
 
 Let $\pi\colon\mathcal X\to M$ be a smooth projective family of complex $m$-folds (or a smooth proper Kähler family) over a connected complex manifold $M$ or a connected complex quasi-projective base taken in the analytic topology. Fix a reference fibre $X=X_{t_0}$ and a basis $\Sigma_0,\ldots,\Sigma_{k-1}$ of $H_m(X,\ZZ)/\mathrm{tors}$. @{term:def:transport-and-monodromy/initial-parallel-transport} along a path from $t_0$ to $t$ gives cycles $\Sigma_i(t)$ on $X_t$. Integration identifies the de Rham class of a closed $m$-form $\Omega$ with the functional
 $$
@@ -38,7 +38,7 @@ $$
 \omega\colon\widetilde M\to\PP(H^m(X,\CC)),\qquad
 \tilde t\longmapsto P_{X_t,\tilde t}=[\omega_0(t):\cdots:\omega_{k-1}(t)].
 $$
-For a marked K3 surface with marking $\varphi\colon H^2(X_t,\ZZ)\isoto\lkt$, this point is the line $\varphi_{\CC}(H^{2,0}(X_t))\subset\lkt\otimes\CC$. Rescaling $\Omega_t$ fixes the point. A deck transformation acts on it by projective monodromy. Over $M$ the Hodge line defines a section of the projectivized cohomology bundle, and the marked period descends to the quotient by $\Gamma$. A global flat marking gives a map to the fixed projective space itself.
+For a marked K3 surface with marking $\varphi\colon H^2(X_t,\ZZ)\isoto\lkt$, the @{term:def:period-map/period-point} is the line $\varphi_{\CC}(H^{2,0}(X_t))\subset\lkt\otimes\CC$. Rescaling $\Omega_t$ fixes the point. A deck transformation acts on it by projective monodromy. Over $M$ the Hodge line defines a section of the projectivized cohomology bundle, and the marked period descends to the quotient by $\Gamma$. A global flat marking gives a map to the fixed projective space itself.
 :::
 
 ## From the family equation to monodromy

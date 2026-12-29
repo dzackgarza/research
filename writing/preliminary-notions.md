@@ -20,8 +20,19 @@ Let $X$ be a complex manifold and let $Z\subset X$ be a closed subset (@def:clos
 A @{term:def:closed-subscheme/closed-immersion} is a morphism $f\colon Y\to X$ of schemes (@def:scheme-as-lrs) such that $f$ induces a homeomorphism of $\operatorname{sp}(Y)$ onto a closed subset (@def:closed-subset) of $\operatorname{sp}(X)$, and the induced map $f^\#\colon\mathcal O_X\to f_*\mathcal O_Y$ of sheaves on $X$ is surjective. A @{term:def:closed-subscheme} of a scheme $X$ is an equivalence class (@def:equivalence-relation) of closed immersions, where $f\colon Y\to X$ and $f'\colon Y'\to X$ are equivalent if there is an isomorphism $i\colon Y'\to Y$ with $f'=f\circ i$ [@Har77, Chapter II, §3].
 :::
 
-::: {.definition #def:base-scheme title="Scheme over a base scheme" defines="base scheme; scheme-over-s|scheme over $S$; s-morphism|$S$-morphism"}
+::: {.definition #def:base-scheme title="Scheme over a base scheme" defines="base scheme; scheme-over-s|scheme over $S$; s-morphism|$S$-morphism; base; base change; fibre; fiber; geometric fibre; geometric fiber; fibre product; fiber product"}
 Let $S$ be a fixed scheme (@def:scheme-as-lrs). A @{term:def:base-scheme/scheme-over-s} is a scheme $X$ together with a morphism $X\to S$. If $X$ and $Y$ are schemes over $S$, a morphism of $X$ to $Y$ as schemes over $S$, also called an @{term:def:base-scheme/s-morphism}, is a morphism $f\colon X\to Y$ compatible with the given morphisms to $S$ [@Har77, Chapter II, §3]. The scheme $S$ is the @{term:def:base-scheme}, as in [@Har77, Chapter II, §3, base extension].
+
+For $S'\to S$, the @{term:def:base-scheme/base-change} of $X$ to $S'$ is the @{term:def:base-scheme/fibre-product} $X\times_S S'\to S'$ of @def:pullback-square.
+For $s\in S$ take $S'=\Spec\kappa(s)$ to obtain the @{term:def:base-scheme/fibre} $X_s$. Taking $S'$ to be the spectrum of an algebraically closed extension of $\kappa(s)$ gives a @{term:def:base-scheme/geometric-fibre} over $s$, as in [@Har77, Ch. II, §3].
+:::
+
+::: {.definition #def:flat-morphism title="Flatness over a base" defines="flat morphism; flat"}
+Let $f\colon X\to S$ be a morphism of schemes. A quasi-coherent sheaf $\mathcal F$ on $X$ is @{term:def:flat-morphism/flat} over $S$ if, for each $x\in X$, tensoring with $\mathcal F_x$ over $\mathcal O_{S,f(x)}$ preserves injections. The map $f$ is a @{term:def:flat-morphism} if $\mathcal O_X$ has this property [@stacks-01U3]. For a morphism of algebraic spaces, test flatness on étale charts of the source and target [@stacks-03MK].
+:::
+
+::: {.definition #def:finite-presentation-of-morphism title="Finite presentation over a base" defines="finite presentation; locally of finite presentation; finitely presented"}
+A morphism $f\colon X\to S$ of schemes is @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} if every $x\in X$ has an affine neighbourhood $\Spec A$ mapping into an affine open $\Spec R\subseteq S$ such that $A$ has finitely many generators and relations as an $R$-algebra. For algebraic spaces one tests this condition on étale charts. In either case $f$ is @{term:def:finite-presentation-of-morphism/finitely-presented}, or of @{term:def:finite-presentation-of-morphism}, if it also satisfies quasi-compactness and quasi-separatedness [@stacks-01TP; @stacks-03XP].
 :::
 
 ::: {.definition #def:regular-scheme title="Regular scheme" defines="regular scheme; regular"}
@@ -36,8 +47,15 @@ Let $k$ be an algebraically closed field (@def:algebraically-closed-field). A @{
 If $X$ is a quasi-projective variety (@def:projective-variety) and $Y\subset X$ is an irreducible locally closed subset (@def:locally-closed-subset), then $Y$ with the induced structure is a @{term:def:closed-subvariety/subvariety} of $X$ [@Har77, Chapter I, Ex. 3.10]. It is a @{term:def:closed-subvariety} if $Y$ is a closed subset (@def:closed-subset) of $X$. For a closed subset $Y$ of a scheme $X$, the smallest of the closed subscheme (@def:closed-subscheme) structures on $Y$ is the @{term:def:closed-subvariety/reduced-induced-closed-subscheme-structure}, as in [@Har77, Chapter II, Example 3.2.6].
 :::
 
-::: {.definition #def:finite-locally-free-module title="Locally free and finite locally free module" defines="finite locally free module; finite locally free; locally free module; locally free sheaf; locally free"}
+::: {.definition #def:finite-locally-free-module title="Locally free and finite locally free module" defines="finite locally free module; finite locally free; locally free module; locally free sheaf; locally free; invertible sheaf; invertible; rank"}
 Let $(X,\mathcal O_X)$ be a ringed space and let $\mathcal F$ be a sheaf of $\mathcal O_X$-modules. Then $\mathcal F$ is @{term:def:finite-locally-free-module/locally-free} if for every point $x\in X$ there exist a set $I$ and an open neighbourhood $x\in U\subset X$ such that $\mathcal F|_U$ is isomorphic to $\bigoplus_{i\in I}\mathcal O_X|_U$ as an $\mathcal O_X|_U$-module. It is @{term:def:finite-locally-free-module/finite-locally-free} if the index sets $I$ can be chosen finite [@The25, Definition 17.14.1, Tag 01C6].
+For a locally free $\mathcal O_X$-module on a scheme, the @{term:def:finite-locally-free-module/rank} at $x$ is the dimension of its fibre over $\kappa(x)$. This is the size of a local basis at $x$. A locally free module of rank one is an @{term:def:finite-locally-free-module/invertible-sheaf} or line bundle.
+:::
+
+::: {.definition #def:ample-line-bundle title="Ample and relatively ample line bundles" defines="ample; relatively ample; very ample; ample line bundle; ample class"}
+A line bundle $L$ on a scheme $X$ is @{term:def:ample-line-bundle} if $X$ is quasi-compact and admits a cover by affine opens $X_s$ on which a section $s$ of some $L^{\otimes n}$, $n>0$, does not vanish. Here $X_s$ is the entire nonvanishing locus of $s\in\Gamma(X,L^{\otimes n})$ [@stacks-01PS]. A Cartier divisor is ample when its associated line bundle is ample. Its numerical class is then an @{term:def:ample-line-bundle/ample-class}.
+
+For $f\colon X\to S$, call $L$ @{term:def:ample-line-bundle/relatively-ample} if $f$ is quasi-compact and $L$ is ample over every affine open of $S$. It is @{term:def:ample-line-bundle/very-ample} over $S$ if an immersion $i\colon X\to\mathbf P_S(\mathcal E)$ over $S$ for some quasi-coherent $\mathcal E$ gives $L\simeq i^*\mathcal O(1)$ [@stacks-01VH; @stacks-01VM]. For algebraic spaces, relative ampleness requires that $f$ be representable by schemes and that the line bundle be relatively ample after every base change by a scheme [@stacks-0D30].
 :::
 
 ::: {.definition #def:orbifold-quotient-structure title="Quotient orbifold structure" defines="orbifold quotient structure; quotient orbifold structure; quotient orbifold"}

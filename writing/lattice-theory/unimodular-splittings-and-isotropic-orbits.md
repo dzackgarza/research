@@ -19,7 +19,7 @@ r_{\mathrm L}=(\beta_S^\sharp)^{-1}\lambda_\iota^{\mathrm L},
 \qquad
 r_{\mathrm R}=({}^\sharp\beta_S)^{-1}\lambda_\iota^{\mathrm R}.
 $$
-Both are retractions of $\iota$. Their kernels are respectively \({}^{\perp_{\beta_L}}S\) and $S^{\perp_{\beta_L}}$, and each gives a direct-sum decomposition of the underlying module of $L$. In particular $\iota$ is primitive.
+Both are retractions of $\iota$. Their kernels are respectively ${}^{\perp_{\beta_L}}S$ and $S^{\perp_{\beta_L}}$, and each gives a direct-sum decomposition of the underlying module of $L$. In particular $\iota$ is primitive.
 
 The following conditions are equivalent:
 $$
