@@ -9,21 +9,21 @@ Alexeev and Nikulin divide these pairs by the geometry of $X^\iota$
 
 | Type | Fixed locus | Invariant-lattice condition |
 | --- | --- | --- |
-| Elliptic | One curve $C_g$ of genus $g\ge2$, with possible disjoint rational curves | $r+a\le18$, except $(10,8,0)$ |
-| Parabolic | One elliptic curve with possible disjoint rational curves, or two elliptic curves | $r+a=20$, except $(10,10,0)$, together with $(10,8,0)$ |
-| Hyperbolic | Disjoint rational curves, or the empty set | $r+a=22$, together with $(10,10,0)$ |
+| [Elliptic]{.other-sense} | One curve $C_g$ of genus $g\ge2$, with possible disjoint rational curves | $r+a\le18$, except $(10,8,0)$ |
+| @{term:def:elliptic-subdiagram/initial-parabolic} | One [elliptic]{.other-sense} curve with possible disjoint rational curves, or two [elliptic]{.other-sense} curves | $r+a=20$, except $(10,10,0)$, together with $(10,8,0)$ |
+| @{term:def:definiteness/initial-hyperbolic} | Disjoint rational curves, or the empty set | $r+a=22$, together with $(10,10,0)$ |
 
 The empty fixed locus occurs for the @{term:def:enriques-surface/enriques-involution} with
 invariant lattice $E_{10}(2)$, of type $(10,10,0)$.
-The genus-$g$ ramification construction below lies in the elliptic
+The genus-$g$ ramification construction below lies in the [elliptic]{.other-sense}
 case of this terminology. The table classifies the *smooth fixed
 locus*; the pumpkin descriptions below concern its Type III @{term:def:ksba-compactification/stable}
 limits.
 
 ## Equivariant periods and cusp parity
 
-Fix an @{term:def:endomorphism-monoid/involution} $\rho\in O(\lkt)$ with hyperbolic invariant lattice
-$S=\lkt^\rho$ and orthogonal complement $T=S^\perp$. A *$\rho$-marking*
+Fix an @{term:def:endomorphism-monoid/involution} $\rho\in O(\lkt)$ with @{term:def:definiteness/hyperbolic} invariant lattice
+$S=\lkt^\rho$ and @{term:def:orthogonal-complement/orthogonal-complement} $T=S^\perp$. A *$\rho$-marking*
 of $(X,\iota)$ is an isometry $\phi\colon H^2(X,\ZZ)\to\lkt$ such that
 $\phi\iota^*=\rho\phi$. The corresponding @{term:def:hsd-period-domain/period} space is
 $$
@@ -43,7 +43,7 @@ $\operatorname{div}_T(e)=1$ and *even* when
 $\operatorname{div}_T(e)=2$. In the @{term:def:two-elementary-isotropic-types/even} case the class
 $e/2\in T^*/T$ can be @{term:def:characteristic-of-field/characteristic} or noncharacteristic; this
 distinction gives the two @{term:def:two-elementary-isotropic-types/even} @{term:def:mirror-move/mirror-moves} of [@AE22, §5A]. The
-hyperbolic quotient $\bar T=e^\perp/\ZZ e$ determines the @{term:def:reflection-in-a-vector/reflection}
+@{term:def:definiteness/hyperbolic} quotient $\bar T=e^\perp/\ZZ e$ determines the @{term:def:reflection-in-a-vector/reflection}
 chamber used to construct the degeneration.
 
 ## Pumpkin and smashed-pumpkin surfaces
@@ -108,7 +108,7 @@ The ADE shapes with a contracted side are exactly the indicated
 double-prime or $+$ shapes in that table.
 
 In the @{term:def:maximally-degenerate-family/maximally-degenerate} @{term:def:two-elementary-isotropic-types/odd} model, the equatorial cycle has
-$2\bar k$ edges. Its components are $2\bar k$ copies of
+$2\bar k$ @{term:def:free-category/edges}. Its components are $2\bar k$ copies of
 $(\PP^2,\text{line}+\text{conic})$. Singly circled [odd]{.other-sense} vertices record
 the lines and doubly circled [even]{.other-sense} vertices the conics. The maximally
 degenerate smashed model, for $\bar k\ge2$, has $2\bar k-2$
@@ -117,8 +117,7 @@ components: $2\bar k-4$
 itself. For nongeneric monodromy $\lambda$, an equatorial vertex in
 $V_2(\lambda)$ smooths the corresponding side; an off-equator vertex
 connected to such an equatorial vertex changes the component type
-and increases the charge of its minimal resolution
-[@AE22, §9B, following Theorem 9.9].
+and increases the charge of its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} (see [@AE22, §9B, following Theorem 9.9]).
 
 The Enriques quotient components and their equations are described
 in @sec-abcde-surfaces.
@@ -146,7 +145,7 @@ A_1&\PP^2&\text{two coordinate lines}&\OO(2)
 $$
 [@AT17, §3A, Table 1]. On these quotient surfaces a side is long
 when its $L$-degree is [even]{.other-sense} and short when it is [odd]{.other-sense}. A superscript
-$-$ marks the position of a short side. Euclidean length in a chosen
+$-$ marks the position of a short side. @{term:def:euclidean-structure/euclidean} [length]{.other-sense} in a chosen
 drawing does not determine the label: $A_3$ has two long sides,
 whereas $A_2^-$ has a long left side and a short right side.
 

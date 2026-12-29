@@ -100,7 +100,7 @@ For two such sections, the function $u\mapsto\beta_L(\sigma(u),\tau(u))$ on $\pi
 It is therefore the @{term:def:pullback-square} of a unique locally constant function $O\to\ZZ$, and this defines $\beta$; evaluation at $\tilde s$ is an isometry by construction.
 :::
 
-When the stalks are @{term:def:form-axioms/symmetric}, $\Aut(\bL_s,\beta_s)$ is the orthogonal group $\Orth(\bL_s)$ of @sec-isometry-groups; when they are alternating and @{term:def:polarization/nondegenerate}, it is the symplectic @{term:def:group/group} $\Sp(\bL_s)$.
+When the stalks are @{term:def:form-axioms/symmetric}, $\Aut(\bL_s,\beta_s)$ is the @{term:def:lattice-isometries} $\Orth(\bL_s)$ of @sec-isometry-groups; when they are alternating and @{term:def:polarization/nondegenerate}, it is the symplectic @{term:def:group/group} $\Sp(\bL_s)$.
 
 ::: {.lemma #lem:sublocal-system-of-constant-sheaf title="A local system inside a constant sheaf is constant"}
 
@@ -356,8 +356,8 @@ is continuous.
 It is $G_\RR$-equivariant, because $g\in G_\RR$ maps $H^{p,q}_F$ complex-linearly onto $H^{p,q}_{gF}$.
 
 Let $g\in\Stab_{G_\RR}(D^+)$.
-The connected set $\Psi(D^+)$ lies in one orientation class, and $g$ maps $\Psi(D^+)$ to itself, so $g$ fixes that class, and $g\in\Theta_\RR(L_\RR,\epsilon Q)$.
-If $h^{m,m}=0$, then $W^{\mathrm{ev}}_F=\bigoplus_{j>0\text{ even}}R_j$ carries a complex orientation in the same way, and the same argument for $(L_\RR,-\epsilon Q)$ gives $g\in\Theta_\RR(L_\RR,-\epsilon Q)$; by @eq-identity-component-two-spinor-kernels, $g\in G_\RR^\circ$.
+The connected set $\Psi(D^+)$ lies in one @{term:def:orientation-classes/orientation} class, and $g$ maps $\Psi(D^+)$ to itself, so $g$ fixes that class, and $g\in\Theta_\RR(L_\RR,\epsilon Q)$.
+If $h^{m,m}=0$, then $W^{\mathrm{ev}}_F=\bigoplus_{j>0\text{ even}}R_j$ carries a complex @{term:def:orientation-classes/orientation} in the same way, and the same argument for $(L_\RR,-\epsilon Q)$ gives $g\in\Theta_\RR(L_\RR,-\epsilon Q)$; by @eq-identity-component-two-spinor-kernels, $g\in G_\RR^\circ$.
 This proves the inclusions $\iscontainedin$.
 
 For the reverse inclusions, fix $F\in D^+$.
@@ -555,7 +555,7 @@ The @{term:def:lattice/lattice} $S$ is identified with $\iota(S)$, and
 $$
 T\definedas S^{\perp\Lambda}.
 $$
-The metric duals $S^\#\iscontainedin S_\QQ$ and $T^\#\iscontainedin T_\QQ$ are those of @def:metric-dual, and $\rho_T\colon\Orth(T)\to\Orth(A_T)$ is the discriminant representation with @{term:def:kernel-cokernel} $\widetilde\Orth(T)$ (@def:discriminant-rep).
+The metric @{term:def:metric-dual/duals} $S^\#\iscontainedin S_\QQ$ and $T^\#\iscontainedin T_\QQ$ are those of @def:metric-dual, and $\rho_T\colon\Orth(T)\to\Orth(A_T)$ is the discriminant representation with @{term:def:kernel-cokernel} $\widetilde\Orth(T)$ (@def:discriminant-rep).
 
 ::: {.lemma #lem:components-in-a-primitive-splitting title="The components of an element of $\Lambda$ along $S$ and $T$"}
 
@@ -860,7 +860,7 @@ Let $f\colon\mcx\to B$ be a smooth projective morphism (@def:projective-morphism
 :::
 
 ::: {.proof}
-The Leray edge map takes a class on $\mcx$ to the flat section of $R^kf_*\QQ$ given by its @{term:def:fiber-over-point/fibre} restrictions.
+The Leray [edge]{.other-sense} map takes a class on $\mcx$ to the flat section of $R^kf_*\QQ$ given by its @{term:def:fiber-over-point/fibre} restrictions.
 For a smooth projective morphism this map is onto by degeneration of the Leray spectral sequence [@Voi07, Proposition 4.23].
 Evaluation at $s$ identifies its target with the monodromy invariants by @lem:flat-sections-invariants.
 The compactification step of [@Voi07, Theorem 4.24] identifies the @{term:def:codomain-of-a-map/image} on the @{term:def:fiber-over-point/fibre} with the @{term:def:codomain-of-a-map/image} from $\overline{\mcx}$.

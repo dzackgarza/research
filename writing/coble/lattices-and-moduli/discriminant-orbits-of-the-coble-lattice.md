@@ -29,14 +29,14 @@ The same scaling shows $\beta_{T_\Co}(v,v) = 2\beta_B(v,v)$ vanishes exactly whe
 
 ::: {.proposition #prop:tco-split-maximal title="$T_\Co$ is a twist with two hyperbolic summands"}
 
-The @{term:def:lattice/lattice} $B\cong\latI_{2,9}$ of @prop:tco-as-twist has no proper integral overlattice and has two hyperbolic summands:
+The @{term:def:lattice/lattice} $B\cong\latI_{2,9}$ of @prop:tco-as-twist has no proper integral overlattice and has two @{term:def:hyperbolic-plane/hyperbolic} summands:
 $$
 B \cong U\oplus U\oplus\latI_{0,7},
 \qquad\text{hence}\qquad
 T_\Co \cong U(2)^{\oplus 2}\oplus\latI_{0,7}(2) = U(2)^{\oplus 2}\oplus A_1^{\oplus 7}
 .
 $$
-In a decomposition $T_\Co = B(2)$ with $B = U\oplus U\oplus\latI_{0,7}$, an @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} vector $e$ of one hyperbolic summand and the plane $J$ spanned by @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors of both have
+In a decomposition $T_\Co = B(2)$ with $B = U\oplus U\oplus\latI_{0,7}$, an @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} vector $e$ of one @{term:def:hyperbolic-plane/hyperbolic} summand and the plane $J$ spanned by @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors of both have
 $$
 e^{\perp}/e \cong \latI_{1,8}(2) = (9,9,1)_1,
 \qquad
@@ -50,8 +50,8 @@ $$
 $B$ is unimodular. Any integral overlattice $B'$ in $B_\QQ$ satisfies $B\subseteq B'\subseteq B^\vee=B$, since every element of $B'$ pairs integrally with $B$; hence $B'=B$.
 The @{term:def:lattice/lattice} $U\oplus U\oplus\latI_{0,7}$ is unimodular of @{term:def:signature} $(2,9)$ and @{term:def:odd-lattice/odd}, because $\latI_{0,7}$ is, so it is isometric to $\latI_{2,9}\cong B$ by @thm:indefinite-unimodular-classification.
 Twisting this isometry by $2$ gives the decomposition of $T_\Co = B(2)$, with $\latI_{0,7}(2) = \generators{-2}^{\oplus 7} = A_1^{\oplus 7}$.
-For the quotients, take $e$ to be an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vector of the first hyperbolic summand of $B\cong U\oplus U\oplus\latI_{0,7}$; then $e^{\perp B} = \ZZ e\oplus U\oplus\latI_{0,7}$ and $e^{\perp}/e\cong U\oplus\latI_{0,7}\cong\latI_{1,8}$, which is @{term:def:odd-lattice/odd} unimodular of @{term:def:signature} $(1,8)$.
-Taking $J$ to be spanned by @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors of the two hyperbolic summands gives $J^{\perp B} = J\oplus\latI_{0,7}$ and $J^{\perp}/J\cong\latI_{0,7}$.
+For the quotients, take $e$ to be an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vector of the first @{term:def:hyperbolic-plane/hyperbolic} summand of $B\cong U\oplus U\oplus\latI_{0,7}$; then $e^{\perp B} = \ZZ e\oplus U\oplus\latI_{0,7}$ and $e^{\perp}/e\cong U\oplus\latI_{0,7}\cong\latI_{1,8}$, which is @{term:def:odd-lattice/odd} unimodular of @{term:def:signature} $(1,8)$.
+Taking $J$ to be spanned by @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors of the two @{term:def:hyperbolic-plane/hyperbolic} summands gives $J^{\perp B} = J\oplus\latI_{0,7}$ and $J^{\perp}/J\cong\latI_{0,7}$.
 Twisting by $2$ and reading off invariants gives $\latI_{1,8}(2) = (9,9,1)$ of @{term:def:signature} $(1,8)$ and $\latI_{0,7}(2) = \generators{-2}^{\oplus 7} = (7,7,1)$ of @{term:def:signature} $(0,7)$.
 :::
 
@@ -175,7 +175,7 @@ Write $T_\Co = \generators{2}\perp U(2)\perp E_8(2)$ and let
 $$
 P = \Orth(A_{U(2)},q)\times\Orth(A_{E_8(2)},q)
 $$
-be the block-preserving subgroup of the orthogonal complement of the @{term:def:characteristic-vector/characteristic} class, as in `computations/reports/coble_860-binary-models.py` (part E).
+be the block-preserving subgroup of the @{term:def:orthogonal-complement/orthogonal-complement} of the @{term:def:characteristic-vector/characteristic} class, as in `computations/reports/coble_860-binary-models.py` (part E).
 Every $P$-class $C$ of [odd]{.other-sense} order $n$ contains $\bar g\in C$ having a representative $\widehat g\in \Orth(T_\Co)$ such that $\widehat g^n = 1$ and $\rho_{T_\Co}(\widehat g) = \bar g$.
 For $G = \Orth(A^0,q)$, each of the twelve odd-order $G$-conjugacy classes meeting $P$ likewise contains an element of $P$ having a same-order integral lift.
 :::
@@ -256,7 +256,7 @@ Given $g_0\in\Orth(A^0)$, extend it by $\bar h\mapsto\bar h$; the extension @{te
 
 By @lem:even-unimodular-mod-two-form, $(A_{E_{10}(2)}, q_{E_{10}(2)})$ is the $10$-dimensional $\bF_2$-space $E_{10}/2E_{10}$ with the plus-type form $\bar q_{E_{10}}$, so its isometry @{term:def:group/group} is $\operatorname{GO}^+_{10}(2)$.
 For $n = 2m$ and $q$ a prime power, $\abs{\operatorname{GO}^+_{2m}(q)} = 2N$ with $N = q^{m(m-1)}(q^m-1)\prod_{i=1}^{m-1}(q^{2i}-1)$ [@CCN+85, Tables 2 and 6]; at $q = 2$, $m = 5$ this is the order below.
-Its order is $46\,998\,591\,897\,600$, by the same full @{term:def:group/group} construction in `computations/reports/coble_orthogonal_group_orders.g`: the $496$ @{term:def:orthogonal-complement/orthogonal} transvections $\tau_a$ with $q(a)=1$ generate the @{term:def:group/group}, each is checked to preserve $q$, and the orbit--stabilizer chain verifies the generation level by level on a [basis]{.other-sense} of $E_{10}/2E_{10}$; the transcript `computations/reports/coble_orthogonal_group_orders-run.txt` records the product of the @{term:def:group-orbit/orbit} lengths
+Its order is $46\,998\,591\,897\,600$, by the same full @{term:def:group/group} construction in `computations/reports/coble_orthogonal_group_orders.g`: the $496$ @{term:def:orthogonal-complement/orthogonal} transvections $\tau_a$ with $q(a)=1$ generate the @{term:def:group/group}, each is checked to preserve $q$, and the orbit--stabilizer chain verifies the generation level by level on a [basis]{.other-sense} of $E_{10}/2E_{10}$; the transcript `computations/reports/coble_orthogonal_group_orders-run.txt` records the product of the @{term:def:group-orbit/orbit} [lengths]{.other-sense}
 $$
 2^{21}\cdot 3^5\cdot 5^2\cdot 7\cdot 17\cdot 31 = 46\,998\,591\,897\,600
 ,
@@ -272,7 +272,7 @@ The @{term:def:group/group} $\Orth(A_{T_\Co}, q_{T_\Co})$ has exactly two @{term
 ::: {.proof}
 
 An @{term:def:descent-class/isotropic-class} lies in $A^0$, so by @prop:coble-discriminant-group the action is that of $\Orth(A_{E_{10}(2)}, q_{E_{10}(2)})$ on the singular vectors of the @{term:def:polarization/nondegenerate} quadratic form $\bar q_{E_{10}}$ on the $10$-dimensional $\bF_2$-space $E_{10}/2E_{10}$ (@lem:even-unimodular-mod-two-form).
-Witt's extension theorem for @{term:def:polarization/nondegenerate} quadratic forms over a field states that an isometry between subspaces extends to the whole space; applied to the lines spanned by two nonzero singular vectors it shows that the orthogonal group is transitive on nonzero singular vectors.
+Witt's extension theorem for @{term:def:polarization/nondegenerate} quadratic forms over a field states that an isometry between subspaces extends to the whole space; applied to the lines spanned by two nonzero singular vectors it shows that the @{term:def:lattice-isometries} is transitive on nonzero singular vectors.
 The zero class is fixed, and by @prop:coble-q-fibers there are $528 - 1 = 527$ nonzero singular vectors.
 :::
 
@@ -287,9 +287,9 @@ Let $T=T_\Co$ and $\rho=\rho_{T_\Co}\colon\Orth(T)\to\Orth(q_T)$, with the finit
 $$
 m_G(C)=\min\{\operatorname{ord}(u):u\in G,\ \operatorname{ord}(u)<\infty,\ \rho(u)\in C\},
 $$
-with the minimum of the empty set defined as infinity. In particular, determine when $m_G(C)=\operatorname{ord}(c)$ for $c\in C$, and give integral witnesses or impossibility proofs for the remaining cases. Conjugacy in $Q_G$ makes the minimum independent of the representative, since every conjugating element of $Q_G$ has a lift in $G$. For the degree-$2$ @{term:def:group/group}, distinguish conjugacy in the block subgroup from conjugacy in the full finite orthogonal group. Component preservation is an additional condition on even-order lifts.
+with the minimum of the empty set defined as infinity. In particular, determine when $m_G(C)=\operatorname{ord}(c)$ for $c\in C$, and give integral witnesses or impossibility proofs for the remaining cases. Conjugacy in $Q_G$ makes the minimum independent of the representative, since every conjugating element of $Q_G$ has a lift in $G$. For the degree-$2$ @{term:def:group/group}, distinguish conjugacy in the block subgroup from conjugacy in the full finite @{term:def:lattice-isometries}. Component preservation is an additional condition on even-order lifts.
 
-The odd-order block classes are covered by @prop:coble-odd-block-integral-lifts. The dimension-ten plus-type table in [the odd-order computation](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-binary-table.md) has 24 rows; [the integral gluing report](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-coble-nonblock-integral-lifts.md) records 17 exact-order constructions and seven exclusions, the latter by the following @{term:def:rank-of-free-module/rank} obstruction. If a prime $p$ divides the order $N$ of a finite-order rational linear automorphism, its $(N/p)$-th power has order $p$, so its minimal polynomial is divisible by the @{term:def:irreducible-closed-subset/irreducible} cyclotomic polynomial $\Phi_p$ of @{term:def:degree-of-polynomial/degree} $p-1$. Here $\rank T=11$, which rules out orders divisible by $17$ or $31$ and in particular the seven indicated rows, [even]{.other-sense} if a larger finite lifting order is allowed. The report supplies the explicit matrices and quadratic-refinement checks for the five non-block lifts; the mixed and [even]{.other-sense} orders remain unclassified.
+The odd-order block classes are covered by @prop:coble-odd-block-integral-lifts. The dimension-ten plus-type table in [the odd-order computation](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-binary-table.md) has 24 rows; [the integral gluing report](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-coble-nonblock-integral-lifts.md) records 17 exact-order constructions and seven exclusions, the latter by the following @{term:def:rank-of-free-module/rank} obstruction. If a prime $p$ divides the order $N$ of a finite-order rational linear automorphism, its $(N/p)$-th power has order $p$, so its [minimal]{.other-sense} polynomial is divisible by the @{term:def:irreducible-closed-subset/irreducible} cyclotomic polynomial $\Phi_p$ of @{term:def:degree-of-polynomial/degree} $p-1$. Here $\rank T=11$, which rules out orders divisible by $17$ or $31$ and in particular the seven indicated rows, [even]{.other-sense} if a larger finite lifting order is allowed. The report supplies the explicit matrices and quadratic-refinement checks for the five non-block lifts; the mixed and [even]{.other-sense} orders remain unclassified.
 
 Surjectivity of $\rho$ neither ensures a finite-order preimage nor ensures one of the same order.
 :::
@@ -327,7 +327,7 @@ By @thm:coble-isotropic-class-orbits, the nonzero @{term:def:descent-class/isotr
 
 ::: {.lemma #lem:stable-orthogonal-not-transitive title="The stable orthogonal group is not transitive on isotropic lines"}
 
-Let $B = U\oplus U\oplus\latI_{0,7}$ and $T_\Co = B(2)$ as in @prop:tco-split-maximal, and let $e, f$ be the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) vectors of the first hyperbolic summand of $B$, so that in $T_\Co$ they are @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) with $e\cdot f = 2$.
+Let $B = U\oplus U\oplus\latI_{0,7}$ and $T_\Co = B(2)$ as in @prop:tco-split-maximal, and let $e, f$ be the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) vectors of the first @{term:def:hyperbolic-plane/hyperbolic} summand of $B$, so that in $T_\Co$ they are @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} with $e\cdot f = 2$.
 Then no $g\in\widetilde\Orth^+(T_\Co)$ satisfies $g(\ZZ e) = \ZZ f$.
 So $\Orth^+(T_\Co)$ is transitive on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ (@thm:unpolarized-cusps), and it is transitive on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes by @thm:plane-transitivity-tco. The universal monodromy group of the unmarked cover stack $\mathcal K^{\mathrm{an}}$ (@def:gamma-co-groups(1)) is $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, so the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for that @{term:def:group/group} has one $0$-cusp and one $1$-cusp. The @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$ is different: $\ZZ e$ and $\ZZ f$ lie in distinct @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbits}, and all its line @{term:def:group-orbit/orbits} are indexed by the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2)), with one @{term:def:group-orbit/orbit} over each class (@thm:coble-integral-lifting-fibre(1), (2)). These @{term:conv:stable-subgroup/stable} counts belong to the moduli problem of @cor:coble-invariant-marking-monodromy, not to the unmarked stack.
 
@@ -336,7 +336,7 @@ Put $R=\bar\rho^{-1}(P)$. Then $R$ has four line @{term:def:group-orbit/orbits} 
 
 ::: {.proof}
 
-By definition of the @{term:conv:stable-subgroup/stable} orthogonal group, $g$ acts trivially on $A_{T_\Co}$; and the identification $A_{T_\Co}\cong B/2B$ of @prop:twisted-unimodular-discriminant is $\Orth(B)$-equivariant, $g$ sending the class of $\tfrac12 x$ to the class of $\tfrac12 g(x)$ for $x\in B$.
+By definition of the @{term:conv:stable-subgroup/stable} @{term:def:lattice-isometries}, $g$ acts trivially on $A_{T_\Co}$; and the identification $A_{T_\Co}\cong B/2B$ of @prop:twisted-unimodular-discriminant is $\Orth(B)$-equivariant, $g$ sending the class of $\tfrac12 x$ to the class of $\tfrac12 g(x)$ for $x\in B$.
 
 Suppose $g(\ZZ e) = \ZZ f$, so $g(e) = m f$ for some $m\in\ZZ$. Because $e$ is @{term:def:saturation/primitive} and $g$ is an isometry, $g(e)$ is @{term:def:saturation/primitive}, so $m = \pm1$.
 Now $\tfrac12 e\in T_\Co^*$, because $\beta_{T_\Co}\qty{\tfrac12 e, B} = \beta_{B}(e,B)\subseteq\ZZ$; hence $g(\tfrac12 e) = \pm\tfrac12 f$ is again in $T_\Co^*$, and applying $g$ to the class of $\tfrac12 e$ gives the class of $\pm\tfrac12 f$.
@@ -416,7 +416,7 @@ Write $\ten = U\oplus B_0(2)$ with $B_0(2) = U(2)\oplus E_8(2)$ [@AEGS25, Def. 2
 
 ::: {.proposition #prop:zero-cusp-lattices title="The $0$-cusp lattices of $\fen$ and of $\fco$"}
 
-Let $T$ be $T_\En = U\perp U(2)\perp E_8(2)$ or $T_\Co = B(2)$ with $B = U\perp U\perp \I_{0,7}$, and let $v$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vector: the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) vector of a hyperbolic summand in either case.
+Let $T$ be $T_\En = U\perp U(2)\perp E_8(2)$ or $T_\Co = B(2)$ with $B = U\perp U\perp \I_{0,7}$, and let $v$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vector: the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) vector of a @{term:def:hyperbolic-plane/hyperbolic} summand in either case.
 Then the cusp @{term:def:lattice/lattice} $v^{\perp T}/\generators{v}$ is
 
 1. for $T_\En$, $U(2)\oplus E_8(2)$: @{term:def:rank-of-free-module/rank} $10$, determinant $-2^{10}$, @{term:def:signature} $(1,9)$, @{term:def:even-lattice/even} $2$-elementary with invariants $(r,a,\delta) = (10,10,0)$;
@@ -425,7 +425,7 @@ Then the cusp @{term:def:lattice/lattice} $v^{\perp T}/\generators{v}$ is
 
 ::: {.proof}
 
-In both cases $v$ spans a hyperbolic summand and is @{term:def:orthogonal-complement/orthogonal} to the rest, so $v^{\perp T} = \generators{v}\perp (\text{the remaining summand})$ and the quotient by $\generators{v}$ drops the hyperbolic direction: for $T_\En = U\perp U(2)\perp E_8(2)$ this leaves $U(2)\oplus E_8(2)$, and for $T_\Co = U(2)\oplus U(2)\oplus\I_{0,7}(2)$ from the splitting of @prop:tco-split-maximal it leaves $U(2)\oplus\I_{0,7}(2) = U(2)\oplus\generators{-2}^{7}$, which is $\I_{1,8}(2)$ because $U\oplus\generators{-1}^{7}$ is the @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(1,8)$.
+In both cases $v$ spans a @{term:def:hyperbolic-plane/hyperbolic} summand and is @{term:def:orthogonal-complement/orthogonal} to the rest, so $v^{\perp T} = \generators{v}\perp (\text{the remaining summand})$ and the quotient by $\generators{v}$ drops the @{term:def:definiteness/hyperbolic} direction: for $T_\En = U\perp U(2)\perp E_8(2)$ this leaves $U(2)\oplus E_8(2)$, and for $T_\Co = U(2)\oplus U(2)\oplus\I_{0,7}(2)$ from the splitting of @prop:tco-split-maximal it leaves $U(2)\oplus\I_{0,7}(2) = U(2)\oplus\generators{-2}^{7}$, which is $\I_{1,8}(2)$ because $U\oplus\generators{-1}^{7}$ is the @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(1,8)$.
 
 Both @{term:def:lattice/lattices} are @{term:def:form-twist/twists} $M(2)$ of a @{term:def:unimodular/unimodular-lattice} $M$: $U(2)\oplus E_8(2) = (U\oplus E_8)(2)$ with $M = U\oplus E_8$ @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $10$, and $\I_{1,8}(2)$ with $M = \I_{1,8}$ @{term:def:odd-lattice/odd} of @{term:def:rank-of-free-module/rank} $9$.
 Twisting @{term:def:group-orbit/preserves} the @{term:def:signature}, so the @{term:def:signature/signatures} are $(1,9)$ and $(1,8)$, and $\det M(2) = 2^{\rank M}\det M$ gives $2^{10}\cdot(-1) = -2^{10}$ and $2^{9}\cdot 1 = 2^9$.
@@ -440,13 +440,13 @@ Then
 
 1. $\Orth(K(2)) = \Orth(K)$, and the @{term:def:reflection-in-a-vector/reflection} $s_r$ of @def:spinor-norm is unchanged when the form is scaled, so the Coxeter chamber (@cons:chamber-cone) of $K(2)$ is the chamber of $K$ with every root @{term:not:lattice-basic-invariants} doubled;
 
-2. the chamber of $K_\En = \eta_1^{\perp}/\eta_1$ has ten @{term:not:coxeter-polytope-faces/walls}, with @{term:def:coxeter-vinberg-diagram} $T_{2,3,7}$, all of whose edges have label $3$, one ideal vertex, and its ten @{term:not:coxeter-polytope-faces/walls} are the roots
+2. the chamber of $K_\En = \eta_1^{\perp}/\eta_1$ has ten @{term:not:coxeter-polytope-faces/walls}, with @{term:def:coxeter-vinberg-diagram} $T_{2,3,7}$, all of whose @{term:def:coxeter-diagram-edge/edges} have label $3$, one ideal vertex, and its ten @{term:not:coxeter-polytope-faces/walls} are the roots
 $$
 -\eps_3,\ \dots,\ -\eps_{10},\qquad \eps_1-\eps_2,\qquad \eps_2+2\eps_3+3\eps_4+4\eps_5+6\eps_6+5\eps_7+4\eps_8+3\eps_9+2\eps_{10}
 $$
 in the @{term:def:based-module} $\eps_1,\dots,\eps_{10}$ of @sec-sterk-root-counts-and-computed-chambers, the coefficients $(2,3,4,6,5,4,3,2)$ being the marks of the highest root of $E_8$;
 
-3. the chamber of $K_\Co$ has nine @{term:not:coxeter-polytope-faces/walls}: in the negative-square convention a chain of eight nodes of @{term:not:lattice-basic-invariants/norms} $(-2,\dots,-2,-1)$ with seven label-$3$ edges and one label-$4$ edge at the end, and a ninth node of @{term:not:lattice-basic-invariants} $-2$ joined to the third node of the chain by a label-$3$ edge --- the chain with a leaf at node $3$, which is the row $5\leq n\leq 9$ of [@Vin72, Table 5, article p. 31] at $n = 8$, and the Gram field is $\QQ[\sqrt2]$;
+3. the chamber of $K_\Co$ has nine @{term:not:coxeter-polytope-faces/walls}: in the negative-square convention a chain of eight nodes of @{term:not:lattice-basic-invariants/norms} $(-2,\dots,-2,-1)$ with seven label-$3$ @{term:def:coxeter-diagram-edge/edges} and one label-$4$ @{term:def:coxeter-diagram-edge/edge} at the end, and a ninth node of @{term:not:lattice-basic-invariants} $-2$ joined to the third node of the chain by a label-$3$ @{term:def:coxeter-diagram-edge/edge} --- the chain with a leaf at node $3$, which is the row $5\leq n\leq 9$ of [@Vin72, Table 5, article p. 31] at $n = 8$, and the Gram field is $\QQ[\sqrt2]$;
 
 4. the chamber of the second Enriques $0$-cusp @{term:def:lattice/lattice} $U\oplus E_8(2) = \eta_2^{\perp}/\eta_2$ has ten @{term:not:coxeter-polytope-faces/walls}: the list of item 2 with the coefficient of $\eps_2$ in the last root equal to $2$. Nine of them have @{term:not:lattice-basic-invariants} $-4$ and $\eps_1-\eps_2$ has @{term:not:lattice-basic-invariants} $-2$ and meets the last root with label $4$; the chamber has two ideal vertices and Gram field $\QQ[\sqrt2]$, and, like the chamber of item 2, it has the $f$-vector $(10,45,120,210,252,210,120,45,10,1)$ of a $9$-simplex and finite @{term:def:covolume}, so both Enriques $0$-cusp @{term:def:lattice/lattices} are @{term:def:reflective-lattice/reflective}.
 

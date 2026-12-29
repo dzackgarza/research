@@ -187,13 +187,13 @@ Let $F=\bZ^3$, $T=\bZ/2\bZ$, and $M=F\oplus T$, presented by the single relation
 
 The quotient $M/T$ is canonically identified with $F$ using the displayed projection. The choice of a section of the quotient is additional data: in general sections of $M\to M/T$ form a torsor under $\operatorname{Hom}_{\bZ}(M/T,T)$ when nonempty. In this example both $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,0)$ and $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,\bar x_1)$ are sections, since both are linear and compose with the quotient to the identity. Their @{term:def:codomain-of-a-map/images} differ.
 
-Writing $k=\bZ/2\bZ$, the tensor products and dual with respect to the displayed splitting are
+Writing $k=\bZ/2\bZ$, the tensor products and @{term:def:dualizable-object/dual} with respect to the displayed splitting are
 $$
  M\otimes_{\bZ} k\simeq k^4,\qquad
  M\otimes_{\bZ}M\simeq\bZ^9\oplus k^7,\qquad
  \operatorname{Hom}_{\bZ}(M,\bZ)\simeq\bZ^3.
 $$
-For the first identity, tensor the displayed direct sum with $k$ and use $k\otimes_{\bZ}k\simeq k$ by multiplication, whose inverse sends $\bar a$ to $\bar a\otimes1$. For the second, distribute tensor over both direct sums: the four terms have @{term:def:rank-of-free-module/ranks} or $k$-dimensions $9,3,3,1$. For the last, a map from $T$ to $\bZ$ vanishes since the @{term:def:codomain-of-a-map/image} of every element is annihilated by $2$. Evaluation of the three dual coordinate maps on the four generators consequently has matrix $[I_3\mid0]$.
+For the first identity, tensor the displayed direct sum with $k$ and use $k\otimes_{\bZ}k\simeq k$ by multiplication, whose inverse sends $\bar a$ to $\bar a\otimes1$. For the second, distribute tensor over both direct sums: the four terms have @{term:def:rank-of-free-module/ranks} or $k$-dimensions $9,3,3,1$. For the last, a map from $T$ to $\bZ$ vanishes since the @{term:def:codomain-of-a-map/image} of every element is annihilated by $2$. Evaluation of the three @{term:def:dualizable-object/dual} coordinate maps on the four generators consequently has matrix $[I_3\mid0]$.
 :::
 
 ::: {.example #ex:integral-morphism-two-choices title="Two distinct integral maps and their subquotients"}

@@ -15,7 +15,7 @@ b_q^\sharp\colon M\longrightarrow M^\vee.
 $$
 The polar form is *perfect* if $b_q^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. For a @{term:def:free-module} of finite @{term:def:rank-of-free-module/rank}, perfectness is equivalent to the polar Gram determinant being a unit. Over an integral [domain]{.other-sense}, injectivity of $b_q^\sharp$ is equivalent to nondegeneracy over the fraction field.
 
-Hahn–O'Meara call the quadratic module *nonsingular* when its associated bilinear form is @{term:def:epsilon-symmetric-form/nonsingular}; their bilinear definition requires an @{term:def:isomorphism-of-objects/isomorphism} to the dual. This is the hypothesis in their ring-valued spinor-norm construction, together with freeness of finite @{term:def:rank-of-free-module/rank} (see [@HO89, §5.1A, Proposition 5.1.5, §5.1D, and §7.2C, pp. 418–419]).
+Hahn–O'Meara call the quadratic module *nonsingular* when its associated bilinear form is @{term:def:epsilon-symmetric-form/nonsingular}; their bilinear definition requires an @{term:def:isomorphism-of-objects/isomorphism} to the @{term:def:metric-dual/dual}. This is the hypothesis in their ring-valued spinor-norm construction, together with freeness of finite @{term:def:rank-of-free-module/rank} (see [@HO89, §5.1A, Proposition 5.1.5, §5.1D, and §7.2C, pp. 418–419]).
 
 The Clifford algebra is
 $$
@@ -284,7 +284,7 @@ For the @{term:def:reflection-in-a-vector/reflection} normalization and componen
 Assume @{term:def:signature} $(2,n)$.
 
 1. **Negative reflection vector.** If $q(v)<0$, then $v^\perp$ contains a positive two-plane. The @{term:def:reflection-in-a-vector/reflection} fixes that plane pointwise and hence fixes its oriented point in $\Omega_L$. It @{term:def:group-orbit/preserves} both components, so its component character is $+1=\operatorname{sgn}(-q(v))$.
-2. **Positive reflection vector.** If $q(v)>0$, choose a positive vector $w\in v^\perp$. On the positive plane $\langle v,w\rangle$, the @{term:def:reflection-in-a-vector/reflection} reverses @{term:def:free-module-orientation/orientation}. The two orientations lie in opposite components, so its component character is $-1=\operatorname{sgn}(-q(v))$.
+2. **Positive reflection vector.** If $q(v)>0$, choose a positive vector $w\in v^\perp$. On the positive plane $\langle v,w\rangle$, the @{term:def:reflection-in-a-vector/reflection} reverses @{term:def:free-module-orientation/orientation}. The two @{term:def:orientation-classes/orientations} lie in opposite components, so its component character is $-1=\operatorname{sgn}(-q(v))$.
 3. Real @{term:def:lattice-isometries/orthogonal} transformations are products of anisotropic @{term:def:reflection-in-a-vector/reflections} by Cartan–Dieudonné. Steps 1–2 identify the characters on generators; restriction to $O(L)$ and @{term:def:module-base-change/base-change} identify the asserted maps and @{term:def:kernel-cokernel/kernels}.
 :::
 
@@ -391,7 +391,7 @@ Assume the Kneser conditions and choose a root $a\in L$.
 
 ::: {.example #ex:polarized-k3-spinor-kernel title="The polarized K3 period lattice"}
 
-For a @{term:def:saturation/primitive} @{term:def:numerical-polarization/polarization} of @{term:def:numerical-polarization/degree} $2d$, $d>0$, the orthogonal complement in $\Lambda_{\mathrm{K3}}$ is
+For a @{term:def:saturation/primitive} @{term:def:numerical-polarization/polarization} of @{term:def:numerical-polarization/degree} $2d$, $d>0$, the @{term:def:orthogonal-complement/orthogonal-complement} in $\Lambda_{\mathrm{K3}}$ is
 $$
 L_{2d}=2U\oplus2E_8(-1)\oplus\langle-2d\rangle
 $$

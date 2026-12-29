@@ -35,7 +35,7 @@ For a line bundle $L$ this gives $\chi(L)=2+L^2/2$.
 
 The exponential sequence identifies
 $\operatorname{Pic}^0(X)=H^1(X,\OO_X)/\operatorname{im}H^1(X,\ZZ)$.
-For a @{term:def:smooth-projective-surface} this is a complex torus of dimension
+For a @{term:def:smooth-projective-surface} this is a complex [torus]{.other-sense} of dimension
 $q(X)$; the @{term:def:codomain-of-a-map/image} of integral cohomology is a full @{term:def:lattice/lattice} (see [@Bea96, Chapter I]).
 
 ## Canonical and ramification divisors
@@ -73,5 +73,5 @@ The exact sequence of differentials is
 $$
 f^*\Omega^1_{X/k}\longrightarrow\Omega^1_{Y/k}\longrightarrow\Omega^1_{Y/X}\longrightarrow0.
 $$
-The first map is a nonzero map of line bundles because $f$ is separable, hence injective. At a point $p$, the local ring is a discrete valuation ring; in local generators the map is multiplication by a nonzero element with order equal to the length of its @{term:def:kernel-cokernel/cokernel}. Thus its vanishing divisor is precisely $R$, so $\Omega^1_{Y/k}\simeq f^*\Omega^1_{X/k}\otimes\mathcal O_Y(R)$. Taking divisor classes proves the formula. This argument includes wild ramification, since it uses the length of relative differentials rather than $e_p-1$.
+The first map is a nonzero map of line bundles because $f$ is separable, hence injective. At a point $p$, the local ring is a discrete valuation ring; in local generators the map is multiplication by a nonzero element with order equal to the [length]{.other-sense} of its @{term:def:kernel-cokernel/cokernel}. Thus its vanishing divisor is precisely $R$, so $\Omega^1_{Y/k}\simeq f^*\Omega^1_{X/k}\otimes\mathcal O_Y(R)$. Taking divisor classes proves the formula. This argument includes wild ramification, since it uses the [length]{.other-sense} of relative differentials rather than $e_p-1$.
 :::

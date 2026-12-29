@@ -7,19 +7,19 @@
 Let $d\geq 1$, let $\lkttd\cong\langle -2d\rangle\oplus U^2\oplus E_8^2$ be the @{term:def:lattice/lattice} of @{term:def:signature} $(2,19)$ of @def:degree-2d-k3-period-data, let $D$ be a connected component of the type IV @{term:def:hsd-period-domain/domain} $\Omega_{\lkttd}$, and let $\Gamma\leq\Orth(\lkttd)$ be an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} that @{term:def:group-orbit/preserves} $D$.
 Then the boundary of the Baily--Borel compactification $\bbcpt{D/\Gamma}$ is the disjoint union of
 
-1. one point $p_v$, a $0$-cusp (Type III boundary component (@rmk:hsd-boundary-components)), for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines $\ZZ v\iscontainedin\lkttd$, and
+1. one point $p_v$, a $0$-cusp (Type III @{term:def:hsd-boundary-component} (@rmk:hsd-boundary-components)), for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines $\ZZ v\iscontainedin\lkttd$, and
 
-2. one curve $C_E$, a $1$-cusp (Type II boundary component), for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} planes $E\iscontainedin\lkttd$
+2. one curve $C_E$, a $1$-cusp (Type II @{term:def:hsd-boundary-component}), for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} planes $E\iscontainedin\lkttd$
 
 [@Sca87, §2.1, (2.1.7)–(2.1.8)].
 :::
 
 ::: {.proof}
-The rational boundary components in the type IV realization are indexed by nonzero rational totally isotropic subspaces [@Sca87, §2.1, equations (2.1.7)–(2.1.8)].
+The @{term:def:hsd-boundary-component/rational-boundary-components} in the type IV realization are indexed by nonzero rational totally isotropic subspaces [@Sca87, §2.1, equations (2.1.7)–(2.1.8)].
 Their dimensions as vector spaces can only be one and two, since the real positive index is two.
 Intersection with $\lkttd$ gives the unique @{term:def:saturation/primitive} @{term:def:lattice/lattice} on each such subspace, equivariantly for $\Gamma$.
 A line gives its single @{term:def:projective-morphism-of-schemes/projective} point.
-For a plane, the positive orientation selects a half-plane of nonreal lines in its complexification, whose @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient is a curve.
+For a plane, the positive @{term:def:orientation-classes/orientation} selects a half-plane of nonreal lines in its complexification, whose @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient is a curve.
 Passing to $\Gamma$-orbits now gives the disjoint strata of @thm:baily-borel-compactification.
 :::
 
@@ -82,7 +82,7 @@ v^2 = w^2
 [v^*] = [w^*]\in A_L
 .
 $$
-Equivalently, the $\discriminantkernel{L}$-orbit of a primitive vector is determined by its length together with the pair $\qty{\divisibility_L(v),\ v/\divisibility_L(v)\bmod L}$ in the discriminant group (@def:discriminant).
+Equivalently, the $\discriminantkernel{L}$-orbit of a primitive vector is determined by its [length]{.other-sense} together with the pair $\qty{\divisibility_L(v),\ v/\divisibility_L(v)\bmod L}$ in the discriminant group (@def:discriminant).
 :::
 
 ::: {.proof}
@@ -138,21 +138,21 @@ Let $d\geq 1$ and let $\mathcal G(d)$ be the genus of $\langle -2d\rangle\oplus 
 2. There are exactly $24$ @{term:def:even-lattice/even} unimodular @{term:def:definiteness/negative-definite} @{term:def:lattice/lattices} of @{term:def:rank-of-free-module/rank} $24$ up to isometry, and each is determined up to isometry by its sublattice spanned by the vectors of @{term:not:lattice-basic-invariants} $-2$ [@Sca87, Thm. 3.5.1].
 
 3. Let $v\in E_8$ be @{term:def:saturation/primitive} with $v^2 = -2d$ and let $N\definedas v^{\perp E_8}$.
-   Every @{term:def:lattice/lattice} in $\mathcal G(d)$ is isometric to the orthogonal complement $N^{\perp M}$ of some @{term:def:primitive-embedding/primitive-embedding} $N\injects M$ into a @{term:def:lattice/lattice} $M$ of (2) [@Sca87, Prop. 6.1.2].
+   Every @{term:def:lattice/lattice} in $\mathcal G(d)$ is isometric to the @{term:def:orthogonal-complement/orthogonal-complement} $N^{\perp M}$ of some @{term:def:primitive-embedding/primitive-embedding} $N\injects M$ into a @{term:def:lattice/lattice} $M$ of (2) [@Sca87, Prop. 6.1.2].
 :::
 
 ::: {.proof}
-Primitivity in the dual says that the pairing map $\lkttd\to E^*$ is onto.
+Primitivity in the @{term:def:dualizable-object/dual} says that the pairing map $\lkttd\to E^*$ is onto.
 Choose dual vectors and subtract integral combinations of a @{term:def:based-module} of $E$ to kill their Gram matrix, using evenness on the diagonal.
-This splits off $U^2$ with residual @{term:def:lattice/lattice} $E^\perp/E$.
+This @{term:def:lattice-split/splits} off $U^2$ with residual @{term:def:lattice/lattice} $E^\perp/E$.
 The genus and the converse realization are [@Sca87, equation (5.0.1)].
 The rank-twenty-four assertion is the Niemeier classification in [@Sca87, Theorem 3.5.1], including the rootless case.
 
 Since $v$ is @{term:def:saturation/primitive} in a unimodular $E_8$, its complement $N$ has discriminant form opposite to that of $\langle-2d\rangle$.
 Every $A\in\mathcal G(d)$ has the discriminant form of $\langle-2d\rangle$.
 Glue $A\perp N$ along the graph of an anti-isometry of their discriminant forms.
-The graph is @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic} and meets neither factor nontrivially, so the resulting @{term:def:lattice/lattice} is @{term:def:even-lattice/even} unimodular and the two summands are @{term:def:saturation/primitive} mutual orthogonal complements.
-It is negative definite of @{term:def:rank-of-free-module/rank} $17+7=24$, as required [@Sca87, Proposition 6.1.2].
+The graph is @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic} and meets neither factor nontrivially, so the resulting @{term:def:lattice/lattice} is @{term:def:even-lattice/even} unimodular and the two summands are @{term:def:saturation/primitive} mutual @{term:def:orthogonal-complement/orthogonal-complements}.
+It is @{term:def:definiteness/negative-definite} of @{term:def:rank-of-free-module/rank} $17+7=24$, as required [@Sca87, Proposition 6.1.2].
 :::
 
 ## Example: the cusp diagram of $F_2$
@@ -200,7 +200,7 @@ $$
 The inclusion uses $(I\otimes\QQ)\cap L=I$. For an @{term:def:isotropic-subspace/isotropic} line $\ZZ v$, @prop:coble-divisibility-discriminant gives the generator $[v/\divisibility_L(v)]$ up to sign. For each @{term:def:rank-of-free-module/rank}, which @{term:def:group-orbit/orbits} of @{term:def:discriminant/isotropic-subgroups} of $A_L$ under the @{term:def:codomain-of-a-map/image} of $\Gamma$ lift, and how many $\Gamma$-orbits lie over each? For a plane $I$, which complement classes $I^\perp/I$ and integral @{term:cons:embedding-gluing-data} distinguish its lifts? For a flag $\ell\subset I$, which @{term:def:group-orbit/orbits} of lines under $\operatorname{Stab}_\Gamma(I)$ induce the prescribed inclusion $H_\ell\subseteq H_I$?
 :::
 
-For $L_k=\langle -2k\rangle\oplus U^2\oplus E_8^2$, let $E\subset L_k$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane of @{term:def:lattice-divisibility/divisibility} $e$ and suppose $\gcd(e,2k/e^2)=1$. Scattone identifies the @{term:def:codomain-of-a-map/image} of its @{term:def:group-orbit/stabilizer} in $\SL_2(\ZZ)$ for the @{term:conv:stable-subgroup/stable} orthogonal group with $\Gamma^1(e)$, so the open one-cusp $C_E$ is $Y_1(e)=\mathbb H/\Gamma^1(e)$ [@Sca87, Prop. 5.5.3]. The compact modular curve $X_1(e)$ has the following invariants in the cases recorded there:
+For $L_k=\langle -2k\rangle\oplus U^2\oplus E_8^2$, let $E\subset L_k$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane of @{term:def:lattice-divisibility/divisibility} $e$ and suppose $\gcd(e,2k/e^2)=1$. Scattone identifies the @{term:def:codomain-of-a-map/image} of its @{term:def:group-orbit/stabilizer} in $\SL_2(\ZZ)$ for the @{term:conv:stable-subgroup/stable} @{term:def:lattice-isometries} with $\Gamma^1(e)$, so the open one-cusp $C_E$ is $Y_1(e)=\mathbb H/\Gamma^1(e)$ [@Sca87, Prop. 5.5.3]. The compact modular curve $X_1(e)$ has the following invariants in the cases recorded there:
 
 | $e$ | $1$ | $3$ | $5$ | $7$ | $9$ | $11$ | $13$ | $15$ | prime $q>3$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -234,7 +234,7 @@ For $e=1$ the complements $M_E$ run once over $\mathcal G(k)$ of @prop:scattone-
 Here $q=3$ and $\widetilde k=1$. For $e=3$ the only possible value is $t=1$, so the complements run once over $\mathcal G(1)$ [@Sca87, Rem. 5.4.3]. Since $9$ is the square of an [odd]{.other-sense} prime, every summand in @prop:scattone-prime-boundary-count is one [@Sca87, Cor. 5.6.10]. Thus there are $|\mathcal G(9)|$ curves isomorphic to $Y_1(1)$ and $|\mathcal G(1)|=4$ curves isomorphic to $Y_1(3)$, using @ex:scattone-f2-diagram for the last equality.
 :::
 
-Scattone's oriented incidence graph has one vertex for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines or planes. For a line $\ell$ and a plane $E$, an edge $[\ell]\to[E]$ means that a representative of $[\ell]$ lies in a representative of $[E]$. Its multiplicity is
+Scattone's oriented incidence graph has one vertex for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines or planes. For a line $\ell$ and a plane $E$, an @{term:def:signature-two-tits-building/edge} $[\ell]\to[E]$ means that a representative of $[\ell]$ lies in a representative of $[E]$. Its multiplicity is
 $$
 \mu([\ell],[E])
 =\#\qty{N_\Gamma(E)\backslash
@@ -279,7 +279,7 @@ $O_r(L_4)$ and $\widehat O_r(L_4)$; $O'(L_4)$ @{term:def:group-orbit/preserves} 
 In the 1985 dissertation microfilm attached to the Sca87 record, §6.3, printed p. 101 (PDF p. 116), Figure 6.3.1 gives the $24$-vertex diagram for $W_{-2}(L_4)$, and the text asserts its infinite @{term:def:index}. The following Figure 6.3.2 adds six vertices $v_1,\ldots,v_4,w_1,w_2$. Scattone asserts that the resulting chamber for $W_{\mathrm{int}}(L_4)$ has finite volume and
 $O'(L_4)=W_{\mathrm{int}}(L_4)\rtimes D_4$.
 
-By contrast, [@AEGS25, Remark 3.15, p. 598] calls the quartic cusp @{term:def:lattice/lattice} nonreflective, without explicitly naming the @{term:def:group/group} in that sentence. Definition 3.6 of that paper uses @{term:def:reflection-in-a-vector/reflection} subgroups of actual cusp-stabilizer @{term:def:codomain-of-a-map/images}. Consequently the comparison must first determine whether the remark concerns the full integral orthogonal group, a @{term:def:discriminant-rep/discriminant-kernel}, or the effective action of the chosen @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group-orbit/stabilizer}. Those choices need not have the same @{term:def:reflection-in-a-vector/reflections}. The source figure also omits the six vectors' integral coordinates, @{term:not:lattice-basic-invariants/norms}, divisibilities and some numerical Gram weights. Neither an asserted contradiction between the sources nor an asserted reconciliation follows from their @{term:def:lattice/lattice} name alone.
+By contrast, [@AEGS25, Remark 3.15, p. 598] calls the quartic cusp @{term:def:lattice/lattice} nonreflective, without explicitly naming the @{term:def:group/group} in that sentence. Definition 3.6 of that paper uses @{term:def:reflection-in-a-vector/reflection} subgroups of actual cusp-stabilizer @{term:def:codomain-of-a-map/images}. Consequently the comparison must first determine whether the remark concerns the full integral @{term:def:lattice-isometries}, a @{term:def:discriminant-rep/discriminant-kernel}, or the effective action of the chosen @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group-orbit/stabilizer}. Those choices need not have the same @{term:def:reflection-in-a-vector/reflections}. The source figure also omits the six vectors' integral coordinates, @{term:not:lattice-basic-invariants/norms}, divisibilities and some numerical Gram weights. Neither an asserted contradiction between the sources nor an asserted reconciliation follows from their @{term:def:lattice/lattice} name alone.
 
 The degree-four @{term:def:lattice/lattice} is also distinct from both the degree-two $(19,1,1)$ cusp @{term:def:lattice/lattice} and the hyperelliptic $(18,2,0)$ cusp @{term:def:lattice/lattice}; see the @{term:def:coxeter-subdiagram/rank} and discriminant comparison following @prop:eighteen-two-zero-vinberg-diagram. That distinction resolves their proposed identification, while the following question retains the source conflict.
 

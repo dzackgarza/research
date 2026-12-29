@@ -48,14 +48,14 @@ telescoping product of these elements.
 The analytic modular curve is $Y(\Gamma)=\Gamma\backslash\mathfrak H$.
 Adding the $\Gamma$-orbits in $\mathbb P^1(\mathbb Q)$ gives its compactification
 $X(\Gamma)$. Write $Y_0(N),Y_1(N),Y(N)$, and similarly $X_0(N),X_1(N),X(N)$.
-Their moduli descriptions use elliptic curves with, respectively, a cyclic
+Their moduli descriptions use [elliptic]{.other-sense} curves with, respectively, a cyclic
 subgroup of order $N$, a point of exact order $N$, or a full level-$N$ @{term:def:based-module}
 (with the Weil-pairing convention fixing a connected component). Coarse curves
 retain the quotient points; the moduli stack also retains their automorphisms
 [@DS05, §§1.5 and 2.1–2.4].
 
 Let $\mu=[\operatorname{PSL}_2(\mathbb Z):\bar\Gamma]$, let $e_2,e_3$ count
-elliptic points of orders two and three, and let $c$ count cusps. Then
+[elliptic]{.other-sense} points of orders two and three, and let $c$ count cusps. Then
 
 $$
 g(X(\Gamma))=1+\frac{\mu}{12}-\frac{e_2}{4}
@@ -142,7 +142,7 @@ meromorphic statement.
 
 ## Point counts, modularity and isogenies
 
-For an elliptic curve $E/\mathbb Q$ and a prime of good reduction,
+For an [elliptic]{.other-sense} curve $E/\mathbb Q$ and a prime of good reduction,
 
 $$
 a_p(E)=p+1-\#E(\mathbb F_p),\qquad
@@ -150,7 +150,7 @@ L_p(E,s)=(1-a_p(E)p^{-s}+p^{1-2s})^{-1}.
 $$
 
 The coefficient is the trace of Frobenius, not the point count itself.
-At split multiplicative, nonsplit multiplicative, and additive reduction,
+At [split]{.other-sense} multiplicative, nonsplit multiplicative, and additive reduction,
 the local factors are $(1-p^{-s})^{-1}$, $(1+p^{-s})^{-1}$, and $1$,
 respectively. More generally point counts over all finite extensions enter
 the zeta function
@@ -165,23 +165,23 @@ they are not, without a specified cohomological factor, coefficients of one
 modular form [@Sil09, Thm. V.2.2; @DS05, §§8.1 and 8.8].
 
 The modularity theorem of Wiles, Taylor–Wiles, and
-Breuil–Conrad–Diamond–Taylor associates to an elliptic curve of conductor $N$
+Breuil–Conrad–Diamond–Taylor associates to an [elliptic]{.other-sense} curve of conductor $N$
 a normalized newform $f\in S_2(\Gamma_0(N))$ with
 $L(E,s)=L(f,s)$. Equivalently, $E$ has a nonconstant modular parametrization
 $X_0(N)\to E$ over $\mathbb Q$; it is an isogeny factor of $J_0(N)$.
 The Eichler–Shimura construction associates an abelian variety $A_f$ to a
 weight-two newform, with dimension governed by its coefficient field. For
-the rational-coefficient form attached to $E$, this gives an elliptic curve
+the rational-coefficient form attached to $E$, this gives an [elliptic]{.other-sense} curve
 in its isogeny class [@DS05, §§6.6 and 8.8].
 
-An *isogeny* of elliptic curves is a surjective @{term:def:group/group} @{term:def:cells/morphism} with finite
+An *isogeny* of [elliptic]{.other-sense} curves is a surjective @{term:def:group/group} @{term:def:cells/morphism} with finite
 @{term:def:kernel-cokernel}. A finite subgroup determines a quotient $E\to E/K$; for a separable
 @{term:def:kernel-cokernel}, Vélu's formulas give explicit equations for this quotient. An isogeny
-$\phi:E\to E'$ of @{term:def:degree-of-finite-morphism/degree} $d$ has a dual $\widehat\phi:E'\to E$ with
+$\phi:E\to E'$ of @{term:def:degree-of-finite-morphism/degree} $d$ has a @{term:def:dualizable-object/dual} $\widehat\phi:E'\to E$ with
 $\widehat\phi\phi=[d]$ and $\phi\widehat\phi=[d]$. Curves isogenous over
 $\mathbb Q$ have equal $a_p$ at their good primes [@Sil09, Prop. III.4.12, Thm. III.6.1 and Ex. V.5.4].
 
-For the complex torus $E(\mathbb C)=\mathbb C/\Lambda$, with
+For the complex [torus]{.other-sense} $E(\mathbb C)=\mathbb C/\Lambda$, with
 $\Lambda=\mathbb Z+\mathbb Z\tau$, multiplication by $n$ gives
 
 $$

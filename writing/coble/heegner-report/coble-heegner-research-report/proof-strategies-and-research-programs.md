@@ -42,7 +42,7 @@ The restriction of the AEGS @{term:def:ksba-compactification/stable-pair} to the
 
 Research: [research#665](https://github.com/dzackgarza/research/issues/665), [research#666](https://github.com/dzackgarza/research/issues/666).
 
-On the common dense locus of contracted degree-two pairs $(Z,\eps\bar W)$, the pair recovers its minimal resolution $S$, exceptional curve $C$, strict transform $W$, and numerical class $h$ from $2h=W-K_S$; this is @cor:coble-degree-two-ksba-normalization. The canonical-cover root gerbe must be retained when comparing groupoids, rather than declaring a unique cover object over an arbitrary @{term:def:base-scheme/base}.
+On the common dense locus of contracted degree-two pairs $(Z,\eps\bar W)$, the pair recovers its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} $S$, exceptional curve $C$, strict transform $W$, and numerical class $h$ from $2h=W-K_S$; this is @cor:coble-degree-two-ksba-normalization. The canonical-cover root gerbe must be retained when comparing groupoids, rather than declaring a unique cover object over an arbitrary @{term:def:base-scheme/base}.
 
 On the one-node $(4,4)$ locus, @thm:direct-projective-essential-image identifies the @{term:def:codomain-of-a-map/image} on complex geometric points, and @prop:second-involution-fibre recovers the auxiliary @{term:def:endomorphism-monoid/involution} and contraction from the polarized cover, with its full automorphism group. The presented family and its @{term:def:isomorphism-of-objects/isomorphism} sheaves are given by @thm:presented-universal-family and @thm:presented-tuple-automorphism-sheaf; @thm:unmarked-essential-image-and-two-fibres gives the intrinsic descent comparison under its marking-cover hypotheses. Prove the relative comparison with the independently specified functors of @prob:cover-singular-equivalence, including the contracted pair and its divisor. The reflected three-label comparison supplies the geometric auxiliary @{term:def:endomorphism-monoid/involution} on its stated [domain]{.other-sense}. The unreflected cohomological representative of @cor:no-del-pezzo-involution-coble-cover is a different choice.
 :::
@@ -57,7 +57,7 @@ $$
 $$
 Here the first @{term:def:group-orbit/stabilizer} fixes the root line and every sublattice of the flag setwise. Requiring the vector $\alpha$ itself to be fixed removes the order-two @{term:def:kernel-cokernel} and gives an @{term:def:isomorphism-of-objects/isomorphism}. The restriction maps commute with inclusions and forgetful maps of flags and with the induced actions on their @{term:def:lattice-isometries/orthogonal} quotients. The map of cusp @{term:def:group-orbit/orbits} is consequently equivariant for these actual integral @{term:def:group-orbit/stabilizers}.
 
-The Enriques @{term:def:group/group} in the middle is the @{term:def:group-orbit/stabilizer} of the pair $(\bZ\alpha,F)$, not the entire parabolic @{term:def:group-orbit/stabilizer} of $F$. Its @{term:def:kernel-cokernel} here is the root @{term:def:reflection-in-a-vector/reflection}; the additional unipotent @{term:def:kernel-cokernel/kernels} arising on passage to a cusp quotient are those of @lem:cusp-image-is-finite.
+The Enriques @{term:def:group/group} in the middle is the @{term:def:group-orbit/stabilizer} of the pair $(\bZ\alpha,F)$, not the entire @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:group-orbit/stabilizer} of $F$. Its @{term:def:kernel-cokernel} here is the root @{term:def:reflection-in-a-vector/reflection}; the additional unipotent @{term:def:kernel-cokernel/kernels} arising on passage to a cusp quotient are those of @lem:cusp-image-is-finite.
 :::
 
 ::: {.proof}
@@ -73,7 +73,7 @@ For the specified Coble Heegner subdomain and its actual @{term:def:group-orbit/
 :::
 
 ::: {.proof}
-At a neat level the torus map and induced @{term:def:closed-cone/cones} are those of the cited proposition. For an affine source torus chart, the normalization of a monoid algebra replaces its @{term:def:codomain-of-a-map/image} monoid by its saturation in the @{term:def:group/group} of source characters; the latter is the toric chart of the intersected @{term:def:closed-cone/cone}. The source @{term:def:group/group} is the actual induced cusp @{term:def:lattice/lattice}, including any finite @{term:def:lattice/lattice} @{term:def:index}. The finite level quotient descends this chart with the @{term:def:hsd-arithmetic-subgroup/arithmetic} action, as in the proof of @thm:coble-semitoroidal-normalized-closure.
+At a neat level the @{term:def:split-torus/torus} map and induced @{term:def:closed-cone/cones} are those of the cited proposition. For an affine source @{term:def:split-torus/torus} chart, the normalization of a monoid algebra replaces its @{term:def:codomain-of-a-map/image} monoid by its saturation in the @{term:def:group/group} of source characters; the latter is the toric chart of the intersected @{term:def:closed-cone/cone}. The source @{term:def:group/group} is the actual induced cusp @{term:def:lattice/lattice}, including any finite @{term:def:lattice/lattice} @{term:def:index}. The finite level quotient descends this chart with the @{term:def:hsd-arithmetic-subgroup/arithmetic} action, as in the proof of @thm:coble-semitoroidal-normalized-closure.
 :::
 
 ::: {.corollary #cor:A7 title="A7. Arithmetic semitoroidal compatibility"}
@@ -164,7 +164,7 @@ The comparison with the intrinsic degree-two Coble functor identifies its @{term
 ::: {.proof}
 **The ample class and its exact root obstruction.** On an actual one-node member, the quotient by $I_{\mathrm{dP}}$ is $Y=\operatorname{Bl}_p(\PP^1\times\PP^1)$ and $A=\pi^*(-K_Y)$, hence $A$ is @{term:def:ample-line-bundle} (@prop:one-node-period-image). In particular no root of $L$ perpendicular to $A$ is algebraic on such a member. Conversely the @{term:def:period-map/period} theorem for a primitively polarized K3 surface identifies the marked $A$-ample locus with the complement of the hyperplanes of all $d\in L$ satisfying $d^2=-2$ and $(d,A)=0$. See [@Huy16, Chapter 6, Theorem 3.4 and Remark 3.7]. The argument is surjectivity of the K3 @{term:def:period-map/period-map}, followed by root @{term:def:reflection-in-a-vector/reflections} to place $A$ in the @{term:def:ample-line-bundle} chamber; a perpendicular root is precisely the obstruction. Restrict this locus to $D$, where every vector of $S$ is of type $(1,1)$.
 
-**The lattice calculation.** In $L_0$ put $k=3e_0-\sum_{i=1}^8e_i$, so $k^2=1$. The rank-nine summand spanned by $e_0,\ldots,e_8$ splits integrally as $\ZZ k\perp E_8$: $k$ is @{term:def:characteristic-of-field/characteristic} of @{term:not:lattice-basic-invariants} one, so its perpendicular is @{term:def:even-lattice/even} negative definite unimodular of @{term:def:rank-of-free-module/rank} eight. Equivalently, its standard roots $e_i-e_{i+1}$ and $e_0-e_1-e_2-e_3$ give the $E_8$ Gram matrix of determinant one. Thus
+**The lattice calculation.** In $L_0$ put $k=3e_0-\sum_{i=1}^8e_i$, so $k^2=1$. The rank-nine summand spanned by $e_0,\ldots,e_8$ @{term:def:lattice-split/splits} integrally as $\ZZ k\perp E_8$: $k$ is @{term:def:characteristic-of-field/characteristic} of @{term:not:lattice-basic-invariants} one, so its perpendicular is @{term:def:even-lattice/even} @{term:def:definiteness/negative-definite} unimodular of @{term:def:rank-of-free-module/rank} eight. Equivalently, its standard roots $e_i-e_{i+1}$ and $e_0-e_1-e_2-e_3$ give the $E_8$ Gram matrix of determinant one. Thus
 $$
 L_0=E_8\perp\langle k,e_9,e_{10}\rangle,
 \qquad A=3k-e_9-e_{10}.
@@ -178,16 +178,16 @@ $$
 K=E_8\perp Q,
 \qquad Q=\qty{\begin{smallmatrix}-2&1\\1&-4\end{smallmatrix}}.
 $$
-The only roots of $Q$ are $\pm u$, because a vector $mu+nw$ has square $-2(m^2-mn+2n^2)$ and $m^2-mn+2n^2=1$ forces $n=0$, $m=\pm1$. The $E_8$ factor has $240$ roots: in its Euclidean model they are the $112$ vectors with two entries $\pm1$ and the $128$ vectors with all entries $\pm\frac12$ and [even]{.other-sense} sign parity. Since both factors are negative definite, $K$ has $242$ roots in total.
+The only roots of $Q$ are $\pm u$, because a vector $mu+nw$ has square $-2(m^2-mn+2n^2)$ and $m^2-mn+2n^2=1$ forces $n=0$, $m=\pm1$. The $E_8$ factor has $240$ roots: in its @{term:def:euclidean-structure/euclidean} model they are the $112$ vectors with two entries $\pm1$ and the $128$ vectors with all entries $\pm\frac12$ and [even]{.other-sense} sign parity. Since both factors are @{term:def:definiteness/negative-definite}, $K$ has $242$ roots in total.
 
-Now decompose an obstructing K3 root $d=s+t$ in $S^\vee\oplus T^\vee$. Since $S=L_0(2)$, write $s=a/2$ with $a\in L_0$. Orthogonality to $A$ gives $a\in K$. The case $t=0$ cannot occur: then $d\in S\cap A^\perp=K(2)$, whose @{term:not:lattice-basic-invariants/norms} are divisible by four. For nonzero $t$, its hyperplane meets $D$ only if $t^2<0$, since a positive two-plane has negative definite perpendicular in $T_\RR$; in particular a nonzero @{term:def:isotropic-subspace/isotropic} $t$ contributes no such hyperplane. As $d^2=-2$, this gives $s^2>-2$. The @{term:def:even-lattice/even} negative definite @{term:def:lattice/lattice} $K$ therefore allows exactly two cases:
+Now decompose an obstructing K3 root $d=s+t$ in $S^\vee\oplus T^\vee$. Since $S=L_0(2)$, write $s=a/2$ with $a\in L_0$. Orthogonality to $A$ gives $a\in K$. The case $t=0$ cannot occur: then $d\in S\cap A^\perp=K(2)$, whose @{term:not:lattice-basic-invariants/norms} are divisible by four. For nonzero $t$, its hyperplane meets $D$ only if $t^2<0$, since a positive two-plane has @{term:def:definiteness/negative-definite} perpendicular in $T_\RR$; in particular a nonzero @{term:def:isotropic-subspace/isotropic} $t$ contributes no such hyperplane. As $d^2=-2$, this gives $s^2>-2$. The @{term:def:even-lattice/even} @{term:def:definiteness/negative-definite} @{term:def:lattice/lattice} $K$ therefore allows exactly two cases:
 
 - $a=0$, so $s=0$ and $t\in T$ with $t^2=-2$;
 - $a^2_{L_0}=-2$, so $s^2=-1$, $t^2=-1$ and $[t]=\gamma([a/2])$.
 
 In the second case $v=2t\in T$ has square $-4$; it is @{term:def:saturation/primitive} because a nontrivial multiple would contradict the evenness of $T$. Conversely, each displayed $t$ or $v/2$ together with its indicated $s$ belongs to $L$ by the gluing condition, and is a root perpendicular to $A$. Thus these are exactly the restrictions of the polarized K3 root obstruction.
 
-Opposite roots of $K$ give the same class $[a/2]\in A_S$, and no others do. Indeed if $a-b=2x\in2L_0$ for roots $a,b\in K$, then $x\in K$. The @{term:def:lattice/lattice} $K$ is @{term:def:even-lattice/even}, so $(a-b)^2=4x^2$ is divisible by eight. For two roots in a negative definite @{term:def:lattice/lattice} it lies between $-8$ and $0$, with endpoints exactly $b=-a$ and $b=a$. This proves $|\mathcal B|=242/2=121$; anti-isometry gives $q_T=1$ on these classes.
+Opposite roots of $K$ give the same class $[a/2]\in A_S$, and no others do. Indeed if $a-b=2x\in2L_0$ for roots $a,b\in K$, then $x\in K$. The @{term:def:lattice/lattice} $K$ is @{term:def:even-lattice/even}, so $(a-b)^2=4x^2$ is divisible by eight. For two roots in a @{term:def:definiteness/negative-definite} @{term:def:lattice/lattice} it lies between $-8$ and $0$, with endpoints exactly $b=-a$ and $b=a$. This proves $|\mathcal B|=242/2=121$; anti-isometry gives $q_T=1$ on these classes.
 
 For comparison, write $T=I_{2,9}(2)$. A discriminant class is a parity vector with $p$ positive and $q$ negative [odd]{.other-sense} coordinates, and its quadratic value is $(p-q)/2\bmod2$. There are
 $$
@@ -245,7 +245,7 @@ The unrestricted @{term:def:group/group} $Z$ also contains component-reversing e
 :::
 
 ::: {.proof}
-The discriminant groups of $S_\Co$ and $T_\Co$ are both $2$-torsion. Thus $\id_{S_\Co}\oplus(-\id_{T_\Co})$ acts trivially on their discriminant groups and @{term:def:group-orbit/preserves} the gluing subgroup defining $\lkt$ (@thm:nikulin-gluing). It commutes with both labels, fixes $H,\alpha$, and fixes the chamber because $\Pic(\widehat X_b)=S_{\Co,b}$. On a positive two-plane, $-\id$ has determinant $1$ and @{term:def:group-orbit/preserves} orientation, so this element lies in $Z^+$. The @{term:def:codomain-of-a-map/image} equality is @prop:direct-eq-heegner.
+The discriminant groups of $S_\Co$ and $T_\Co$ are both $2$-torsion. Thus $\id_{S_\Co}\oplus(-\id_{T_\Co})$ acts trivially on their discriminant groups and @{term:def:group-orbit/preserves} the gluing subgroup defining $\lkt$ (@thm:nikulin-gluing). It commutes with both labels, fixes $H,\alpha$, and fixes the chamber because $\Pic(\widehat X_b)=S_{\Co,b}$. On a positive two-plane, $-\id$ has determinant $1$ and @{term:def:group-orbit/preserves} @{term:def:orientation-classes/orientation}, so this element lies in $Z^+$. The @{term:def:codomain-of-a-map/image} equality is @prop:direct-eq-heegner.
 
 For the last assertion, choose a vector $\zeta\in T_\Co$ of square $2$ as in @prop:kernel-exceeds-short-roots. Its @{term:def:reflection-in-a-vector/reflection}
 $$
@@ -298,7 +298,7 @@ For the particular effective labelled plane-presentation family $B$ with its spe
 
 The Picard--Lefschetz @{term:def:reflection-in-a-vector/reflections} of the @{term:not:coxeter-polytope-faces/walls} actually met by a chosen family belong to its monodromy. The nodal-pair transformations of square $-4$ can act nontrivially on the discriminant group, whereas $\iota$ acts trivially. Any expression for $\iota$ using them must therefore have trivial total discriminant action. The lattice-word problem is answered by @thm:coble-block-sign-in-w and @cor:coble-rel-section; to use such a word for the presentation family, realize every factor in that family's specified integral representation.
 
-The deck @{term:def:endomorphism-monoid/involution} has no square root in the ambient orthogonal group. If $u^2=\iota$ in $\Orth(\lkt)$, then $u$ commutes with $\iota$ and @{term:def:group-orbit/preserves} its anti-invariant @{term:def:lattice/lattice} $T_\Co$. Since $\rank T_\Co=11$,
+The deck @{term:def:endomorphism-monoid/involution} has no square root in the ambient @{term:def:lattice-isometries}. If $u^2=\iota$ in $\Orth(\lkt)$, then $u$ commutes with $\iota$ and @{term:def:group-orbit/preserves} its anti-invariant @{term:def:lattice/lattice} $T_\Co$. Since $\rank T_\Co=11$,
 $$
 \det(u|_{T_\Co})^2=\det(-\id_{T_\Co})=-1,
 $$
@@ -376,7 +376,7 @@ So $\iota\in W(T_\Co)$ if and only if $\epsilon\in W(T_\Co)$.
 ::: {.proof}
 
 $T_\Co = B(2)$ means $\beta_{T_\Co} = 2b_B$, so a $B$-basis vector of square $-1$ has $T_\Co$-square $-2$, and the displayed @{term:def:orthogonal-sum/orthogonal} decomposition is a $\ZZ$-basis of pairwise @{term:def:orthogonal-complement/orthogonal} vectors. The @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ in $c_j$ is $x\mapsto x + \beta(x,c_j)c_j = x + 2b_B(x,c_j)c_j$, integral because $\beta(c_j,T_\Co)\subseteq 2\ZZ$, so $s_{c_j}\in W(T_\Co)$ by @prop:gamma-co-reflective-set, part 1.
-Their product is $-1$ on $\langle c_1,\dots,c_9\rangle$ and $+1$ on its orthogonal complement, and composing with $\epsilon$ gives $-\id_{T_\Co}$ on both pieces.
+Their product is $-1$ on $\langle c_1,\dots,c_9\rangle$ and $+1$ on its @{term:def:orthogonal-complement/orthogonal-complement}, and composing with $\epsilon$ gives $-\id_{T_\Co}$ on both pieces.
 Multiplication by an element of $W(T_\Co)$ is a bijection of $\Orth(T_\Co)$, so $\iota\in W(T_\Co)$ exactly when $\epsilon\in W(T_\Co)$.
 :::
 
@@ -428,7 +428,7 @@ Complete the geometric interpretation for the specified functor: determine the r
 
 Research: [research#768](https://github.com/dzackgarza/research/issues/768).
 
-At each zero-cusp, distinguish the full integral parabolic, its @{term:def:codomain-of-a-map/image} $G_v^+$ on $K_v$, its subgroup $W_v$ generated by all integral hyperplane @{term:def:reflection-in-a-vector/reflections} in that @{term:def:codomain-of-a-map/image}, and its chamber @{term:def:group-orbit/stabilizer}. The @{term:def:hsd-arithmetic-subgroup/arithmetic} determination, complete @{term:not:coxeter-polytope-faces/walls} and finite chamber symmetries are @thm:coble-four-arithmetic-cusp-groups and @prop:coble-recorded-facets-are-arithmetic-chambers. The root-orbit inference is @prop:coble-cusp-root-orbits, not the set of individual @{term:not:coxeter-polytope-faces} @{term:def:group-orbit/orbits} under the chamber @{term:def:group-orbit/stabilizer}.
+At each zero-cusp, distinguish the full integral @{term:def:hsd-parabolic-subgroup/parabolic}, its @{term:def:codomain-of-a-map/image} $G_v^+$ on $K_v$, its subgroup $W_v$ generated by all integral hyperplane @{term:def:reflection-in-a-vector/reflections} in that @{term:def:codomain-of-a-map/image}, and its chamber @{term:def:group-orbit/stabilizer}. The @{term:def:hsd-arithmetic-subgroup/arithmetic} determination, complete @{term:not:coxeter-polytope-faces/walls} and finite chamber symmetries are @thm:coble-four-arithmetic-cusp-groups and @prop:coble-recorded-facets-are-arithmetic-chambers. The root-orbit inference is @prop:coble-cusp-root-orbits, not the set of individual @{term:not:coxeter-polytope-faces} @{term:def:group-orbit/orbits} under the chamber @{term:def:group-orbit/stabilizer}.
 
 The remaining direct comparison identifies these @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:not:coxeter-polytope-faces/walls} with the actual marked curves and @{term:def:ksba-compactification/stable} contractions, and proves which @{term:not:coxeter-polytope-faces/walls} preserve or change the @{term:def:ksba-compactification/stable-pair} (@prob:B52 and @prob:B53). The normalized restricted Enriques semifan is a proved [arithmetic]{.other-sense} input; equality with an intrinsic Coble stable-pair decomposition requires the realization and reconstruction theorems.
 :::
@@ -444,7 +444,7 @@ Lift every cusp-lattice @{term:def:endomorphism-monoid/involution} or descriptio
 
 Research: [research#768](https://github.com/dzackgarza/research/issues/768).
 
-Enumerate all [maximal]{.other-sense} parabolic and relevant elliptic subdiagrams modulo the @{term:def:hsd-arithmetic-subgroup/arithmetic} chamber automorphism group and verify agreement with the independently computed isotropic-plane @{term:def:group-orbit/orbits}.
+Enumerate all [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} and relevant elliptic subdiagrams modulo the @{term:def:hsd-arithmetic-subgroup/arithmetic} chamber automorphism group and verify agreement with the independently computed isotropic-plane @{term:def:group-orbit/orbits}.
 :::
 
 ### Integral-affine and dlt models {#sec-strategy-B-section4}
@@ -553,7 +553,7 @@ Classify the admissible @{term:def:endomorphism-monoid/involutions} of the two r
 
 Research: [research#784](https://github.com/dzackgarza/research/issues/784).
 
-For the admissible direct Coble @{term:def:endomorphism-monoid/involutions} of @prob:C1, classify the root @{term:def:group-orbit/orbits} and determine the @{term:def:saturation/primitive} integral representatives of the nonzero restricted normals. Establish the forward root/@{term:def:reflection-in-a-vector/reflection} membership and the full converse for the roots whose @{term:def:reflection-in-a-vector/reflections} belong to the specified target @{term:def:group/group} $W_v$; compare separately with all roots of $K_v$. Retain the full general transfer theorem of @qst:fixed-lattice-chamber-comparison, including its @{term:def:lattice/lattice}, integrality, @{term:def:lattice-divisibility/divisibility}, group-membership and chamber hypotheses. Arbitrary root-set symmetries need not preserve a simple system, and an @{term:def:group-orbit/orbit} sum need not be @{term:def:saturation/primitive} or a root.
+For the admissible direct Coble @{term:def:endomorphism-monoid/involutions} of @prob:C1, classify the root @{term:def:group-orbit/orbits} and determine the @{term:def:saturation/primitive} integral representatives of the nonzero restricted normals. Establish the forward root/@{term:def:reflection-in-a-vector/reflection} membership and the full converse for the roots whose @{term:def:reflection-in-a-vector/reflections} belong to the specified target @{term:def:group/group} $W_v$; compare separately with all roots of $K_v$. Retain the full general transfer theorem of @qst:fixed-lattice-chamber-comparison, including its @{term:def:lattice/lattice}, integrality, @{term:def:lattice-divisibility/divisibility}, group-membership and chamber hypotheses. Arbitrary root-set symmetries need not preserve a @{term:def:weyl-chamber/simple-system}, and an @{term:def:group-orbit/orbit} sum need not be @{term:def:saturation/primitive} or a root.
 :::
 
 ::: {.problem #prob:C3 title="C3. Chamber-intersection theorem"}
@@ -581,7 +581,7 @@ Prove that the direct folded chamber agrees with the @{term:def:orthogonal-compl
 
 ### Integral orbit and chamber calculations {#sec-strategy-D-legitimate}
 
-The integral orbit-fibre theorem @thm:o2-orbit-fibres reduces cusp enumeration to finite discriminant-form @{term:def:group-orbit/orbits} once the parabolic @{term:def:codomain-of-a-map/images} are fixed. The resulting cusp @{term:def:lattice/lattices} and @{term:def:reflection/reflection-groups} are the inputs to Vinberg's algorithm. For a complete Coxeter chamber, @prop:maximal-parabolic-complexity gives finite procedures for elliptic and [maximal]{.other-sense} parabolic enumeration.
+The integral orbit-fibre theorem @thm:o2-orbit-fibres reduces cusp enumeration to finite discriminant-form @{term:def:group-orbit/orbits} once the @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:codomain-of-a-map/images} are fixed. The resulting cusp @{term:def:lattice/lattices} and @{term:def:reflection/reflection-groups} are the inputs to Vinberg's algorithm. For a complete Coxeter chamber, @prop:maximal-parabolic-complexity gives finite procedures for [elliptic]{.other-sense} and [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} enumeration.
 
 ### Geometric realization {#sec-strategy-D-invalid}
 

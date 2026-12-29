@@ -57,7 +57,7 @@ The rays with $v^2 > 0$ are the [ordinary]{.other-sense} vertices and the rays w
 ::: {.proof}
 
 *The three conditions are necessary.*
-If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the @{term:def:closed-subset/closed} positive cone $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral @{term:def:closed-cone/cone} meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
+If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral @{term:def:closed-cone/cone} meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
 Condition (2) is what makes $C$ lie on one side of the hyperplane perpendicular to a timelike vector, without which the identification of $C\cap\HH^n_L$ with a polyhedron in the @{term:def:projective-variety/projective} model fails.
 Condition (3) is needed because a nontrivial lineality space means $C$ contains a line, and a line in $\overline{C_L^+}$ is null, again giving infinite volume.
 
@@ -80,7 +80,7 @@ From the presentation of @cons:chamber-cone one reads off:
 
 - a @{term:cons:chamber-integral-data} of each ray, obtained by clearing denominators by their least common multiple and dividing by the greatest common divisor of the resulting entries;
 
-- the @{term:cons:chamber-integral-data/hilbert-basis} of the @{term:def:semigroup-monoid/monoid} $C\intersect L$, that is, its unique minimal generating set as a monoid, together with generators for its integral points.
+- the @{term:cons:chamber-integral-data/hilbert-basis} of the @{term:def:semigroup-monoid/monoid} $C\intersect L$, that is, its unique [minimal]{.other-sense} generating set as a monoid, together with generators for its integral points.
 
 :::
 
@@ -100,14 +100,14 @@ g_{vw} \definedas \frac{\beta_L(v,w)}{\sqrt{v^2w^2}},
 \qquad
 t(v,w) \definedas \frac{4\,\beta_L(v,w)^2}{v^2w^2}=4g_{vw}^2.
 $$
-For inward normals to @{term:not:coxeter-polytope-faces/walls} of a hyperbolic Coxeter polytope (@def:coxeter-vinberg-diagram), this is the square of the normalized Gram entry multiplied by $4$.
+For inward normals to @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} Coxeter polytope (@def:coxeter-vinberg-diagram), this is the square of the normalized Gram entry multiplied by $4$.
 :::
 
 ::: {.proposition #prop:bond-invariant-rational title="Integral bond values and pairwise reflection orders"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots (@def:k-root).
 Then $t=t(v,w)\in\ZZ_{\geq0}$ and the order $m=\operatorname{ord}(s_vs_w)$ is determined by $t$ as follows.
-For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a hyperbolic Coxeter polytope, the last column gives the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors}.
+For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} Coxeter polytope, the last column gives the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors}.
 
 | $t$ | $m$ | Relative position |
 |:---:|:---:|:---|
@@ -141,11 +141,11 @@ s_vs_w=\begin{pmatrix}t-1&a\\-b&-1\end{pmatrix}.
 $$
 The product has determinant $1$ and trace $t-2$.
 
-If $t<4$, the Gram determinant of the span is $v^2w^2(1-t/4)>0$, so the span is negative definite. Both @{term:def:reflection-in-a-vector/reflections} fix its orthogonal complement pointwise. For $t=0$, one has $a=b=0$ and the product on the span is $-I$, of order $2$. For $t=1,2,3$, the [characteristic]{.other-sense} polynomials of the product are respectively $X^2+X+1$, $X^2+1$, and $X^2-X+1$. Each has distinct roots of unity of exact orders $3,4,6$, respectively, giving these orders on the span and hence on $L$.
+If $t<4$, the Gram determinant of the span is $v^2w^2(1-t/4)>0$, so the span is @{term:def:definiteness/negative-definite}. Both @{term:def:reflection-in-a-vector/reflections} fix its @{term:def:orthogonal-complement/orthogonal-complement} pointwise. For $t=0$, one has $a=b=0$ and the product on the span is $-I$, of order $2$. For $t=1,2,3$, the [characteristic]{.other-sense} polynomials of the product are respectively $X^2+X+1$, $X^2+1$, and $X^2-X+1$. Each has distinct roots of unity of exact orders $3,4,6$, respectively, giving these orders on the span and hence on $L$.
 
 If $t=4$, the product on the span is a nonidentity unipotent matrix: its [characteristic]{.other-sense} polynomial is $(X-1)^2$ and $a,b\neq0$. Its order is infinite in @{term:def:characteristic-of-field/characteristic} zero. If $t>4$, the trace exceeds $2$ and the two real eigenvalues are reciprocal, one strictly greater than $1$, so the order is again infinite.
 
-For the hyperbolic @{term:not:coxeter-polytope-faces} pair the relative position follows from $g_{vw}\geq0$, $t=4g_{vw}^2$, and @def:coxeter-vinberg-diagram.
+For the @{term:def:definiteness/hyperbolic} @{term:not:coxeter-polytope-faces} pair the relative position follows from $g_{vw}\geq0$, $t=4g_{vw}^2$, and @def:coxeter-vinberg-diagram.
 :::
 
 If two negative roots are proportional, their @{term:def:reflection-in-a-vector/reflections} coincide and their product has order $1$, although $t=4$. The independence hypothesis in @prop:bond-invariant-rational excludes this case.
@@ -162,12 +162,12 @@ The possible numerical families for their bond invariant are
 | $(-4,-4)$ | $p=2k$, $k\in\ZZ$ | $k^2$ |
 
 Consequently the only finite orders of $s_vs_w$ are $2,3,4$. Order $3$ requires roots of equal square; order $4$ requires roots of different squares.
-In the hyperbolic case a mixed-length pair of distinct @{term:not:hyperbolic-polytope-setting/mirrors} cannot be asymptotically parallel. A nonorthogonal mixed-length @{term:not:coxeter-polytope-faces} pair meets at angle $\pi/4$ when $|k|=1$, and is ultraparallel when $|k|\geq2$.
+In the @{term:def:definiteness/hyperbolic} case a mixed-length pair of distinct @{term:not:hyperbolic-polytope-setting/mirrors} cannot be asymptotically parallel. A nonorthogonal mixed-length @{term:not:coxeter-polytope-faces} pair meets at angle $\pi/4$ when $|k|=1$, and is ultraparallel when $|k|\geq2$.
 :::
 
 ::: {.proof}
 
-By @thm:2elementary-roots-characterization, a negative root has square $-2$ or $-4$, with @{term:def:lattice-divisibility/divisibility} $2$ in the latter case. Thus whenever one of the roots is long, $p$ is [even]{.other-sense}. Substitution into @def:bond-invariant gives the three families. In particular $t=1$ occurs only in the equal-square families, $t=2$ only in the mixed-square family, and $t=3$ in none of them. For mixed lengths, $t=4$ would require $k^2=2$. The order and geometric assertions follow from @prop:bond-invariant-rational.
+By @thm:2elementary-roots-characterization, a negative root has square $-2$ or $-4$, with @{term:def:lattice-divisibility/divisibility} $2$ in the latter case. Thus whenever one of the roots is long, $p$ is [even]{.other-sense}. Substitution into @def:bond-invariant gives the three families. In particular $t=1$ occurs only in the equal-square families, $t=2$ only in the mixed-square family, and $t=3$ in none of them. For mixed [lengths]{.other-sense}, $t=4$ would require $k^2=2$. The order and geometric assertions follow from @prop:bond-invariant-rational.
 :::
 
 These are necessary pairwise conditions on the Gram matrices of the folded and cusp @{term:not:coxeter-polytope-faces} systems; they do not assert the existence of roots with a specified pairing in a given @{term:def:lattice/lattice}, nor that such roots bound a chamber of a specified @{term:def:reflection/reflection-group}.
@@ -181,7 +181,7 @@ g_{vw}=\frac{1}{\sqrt2},
 \qquad
 t(v,w)=2.
 $$
-The inward halfspaces of the two intersecting @{term:not:hyperbolic-polytope-setting/mirrors} bound a wedge of angle $\pi/4$. An [odd]{.other-sense} pairing with the long root is impossible, by @prop:two-elementary-bond-values.
+The inward halfspaces of the two intersecting @{term:not:hyperbolic-polytope-setting/mirrors} bound a wedge of angle $\pi/4$. An [odd]{.other-sense} pairing with the @{term:def:2elementary-long-root} is impossible, by @prop:two-elementary-bond-values.
 :::
 
 ::: {.example #ex:ultraparallel-integral-bond title="Infinite reflection order with bond value greater than four"}

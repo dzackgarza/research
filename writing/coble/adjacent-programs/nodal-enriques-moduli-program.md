@@ -47,7 +47,7 @@ Let $\mch_{-4,\mathrm{ev}}$ be the union of hyperplanes in the Enriques period d
 $$
 F_{\Nod}=\qty{\mch_{-4,\mathrm{ev}}\setminus\mch_{-2}}/\Orth(\ten),
 $$
-with the two-component period-domain convention. It is @{term:def:irreducible-closed-subset/irreducible} and quasiprojective of dimension nine [@CDL25, Theorem 5.6.2; @GH15, §3]. For a very general nodal Enriques surface, the Picard @{term:def:lattice/lattice} of its K3 cover and its orthogonal complement are
+with the two-component period-domain convention. It is @{term:def:irreducible-closed-subset/irreducible} and quasiprojective of dimension nine [@CDL25, Theorem 5.6.2; @GH15, §3]. For a very general nodal Enriques surface, the Picard @{term:def:lattice/lattice} of its K3 cover and its @{term:def:orthogonal-complement/orthogonal-complement} are
 $$
 S_{\Nod} = \generators{-4}\oplus U \oplus E_8(2),
 \qquad
@@ -59,7 +59,7 @@ where the primitive embedding is the Cayley-lattice embedding of [@CDL25, Defini
 ::: {.proof}
 The difference of the two disjoint lifts of a nodal curve has square $-4$.
 Its pairing with an anti-invariant vector is twice the pairing with either chosen lift, up to sign.
-It is @{term:def:saturation/primitive} by evenness, so its @{term:def:lattice-divisibility/divisibility} is two since the discriminant group has exponent two.
+It is @{term:def:saturation/primitive} by evenness, so its @{term:def:lattice-divisibility/divisibility} is two since the discriminant group has @{term:def:exponent-of-abelian-group/exponent} two.
 Conversely [@Nam85, Proposition 6.2] gives a nodal Enriques surface on these @{term:not:hyperbolic-polytope-setting/mirrors} away from the root arrangement.
 The single @{term:def:group-orbit/orbit} in [@Nam85, Theorem 2.15] and the @{term:def:period-map/period} theorem [@CDL25, Theorem 5.6.2] give irreducibility and quasi-projectivity.
 Each @{term:not:hyperbolic-polytope-setting/mirror} cuts the ten-dimensional [domain]{.other-sense} by one dimension.
@@ -146,10 +146,10 @@ so $T_{\Nod}$ is not $2$-elementary (@def:p-elementary).
 
 ::: {.proof}
 
-The dual lattice of an @{term:def:orthogonal-sum/orthogonal} direct sum is the direct sum of the dual lattices (@def:metric-dual), so $A^\sharp_{T_{\Nod}} = A^\sharp_{\generators4}\oplus A^\sharp_U\oplus A^\sharp_{E_8(2)}$.
-For $\generators{4} = \ZZ h$ with $h^2 = 4$, the dual lattice is $\ZZ\,h/4$, so $A^\sharp_{\generators4} = \ZZ/4\ZZ$.
+The @{term:def:metric-dual/dual-lattice} of an @{term:def:orthogonal-sum/orthogonal} direct sum is the direct sum of the @{term:def:metric-dual/dual-lattices}, so $A^\sharp_{T_{\Nod}} = A^\sharp_{\generators4}\oplus A^\sharp_U\oplus A^\sharp_{E_8(2)}$.
+For $\generators{4} = \ZZ h$ with $h^2 = 4$, the @{term:def:metric-dual/dual-lattice} is $\ZZ\,h/4$, so $A^\sharp_{\generators4} = \ZZ/4\ZZ$.
 The @{term:def:lattice/lattice} $U$ is unimodular, so $A^\sharp_U = 0$.
-The @{term:def:lattice/lattice} $E_8$ is unimodular, so the dual lattice of $E_8(2)$ is $\tfrac12 E_8$ and $A^\sharp_{E_8(2)} = \tfrac12E_8/E_8\cong(\ZZ/2\ZZ)^8$.
+The @{term:def:lattice/lattice} $E_8$ is unimodular, so the @{term:def:metric-dual/dual-lattice} of $E_8(2)$ is $\tfrac12 E_8$ and $A^\sharp_{E_8(2)} = \tfrac12E_8/E_8\cong(\ZZ/2\ZZ)^8$.
 The class of $h/4$ has order $4$, so $A^\sharp_{T_{\Nod}}$ is not isomorphic to $(\ZZ/2\ZZ)^a$ for any $a$.
 :::
 
@@ -160,7 +160,7 @@ $$
 N=\langle4\rangle\perp U\perp E_8(2),\qquad
 N'=\langle2\rangle\perp U(2)\perp E_8.
 $$
-After the rational identification and positive rescaling in [@DK13, Theorem 6.2], their full orthogonal groups have the same action on the period domain. Consequently their full @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients, and the @{term:def:group-orbit/orbits} of rational @{term:def:isotropic-subspace/isotropic} lines, planes and incidence flags, are identified. Here $A_N\cong\ZZ/4\oplus(\ZZ/2)^8$, whereas $A_{N'}\cong(\ZZ/2)^3$; the @{term:def:lattice/lattices} are not integrally isometric.
+After the rational identification and positive rescaling in [@DK13, Theorem 6.2], their full @{term:def:lattice-isometries/orthogonal-groups} have the same action on the period domain. Consequently their full @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients, and the @{term:def:group-orbit/orbits} of rational @{term:def:isotropic-subspace/isotropic} lines, planes and incidence flags, are identified. Here $A_N\cong\ZZ/4\oplus(\ZZ/2)^8$, whereas $A_{N'}\cong(\ZZ/2)^3$; the @{term:def:lattice/lattices} are not integrally isometric.
 :::
 
 ::: {.proof}
@@ -184,7 +184,7 @@ This supplies an [arithmetic]{.other-sense} method for the full-group @{term:def
 2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano @{term:def:numerical-polarization/polarization} $H$ whose @{term:def:cells/morphism} $\varphi_H\colon X\to\PP^5$ maps $X$ onto a @{term:def:polarization/nondegenerate} surface (@def:nondegenerate-projective-variety) of [degree]{.other-sense} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
 
 3. Let $S$ be the @{term:def:nodal-enriques-surface} of a quartic symmetroid $D\subset\PP^3$, let $X$ be the @{term:def:nodal-enriques-surface/nodal} quartic double solid ramified in $D$, and let $X^+$ be a small resolution of $X$.
-   Let $\mathcal A_S\subset D^b(S)$ be the @{term:def:orthogonal-complement/orthogonal} subcategory of the completely @{term:def:orthogonal-complement/orthogonal} exceptional collection $\theset{\mathcal O_S(-F_i^+)}_{i=1}^{10}$, where $F_i^+$ is the half-fibre of the $i$-th elliptic pencil on $S$ corresponding to $X^+$ as in [@IK15, Remark 4.4].
+   Let $\mathcal A_S\subset D^b(S)$ be the @{term:def:orthogonal-complement/orthogonal} subcategory of the completely @{term:def:orthogonal-complement/orthogonal} exceptional collection $\theset{\mathcal O_S(-F_i^+)}_{i=1}^{10}$, where $F_i^+$ is the half-fibre of the $i$-th [elliptic]{.other-sense} pencil on $S$ corresponding to $X^+$ as in [@IK15, Remark 4.4].
    There is a semiorthogonal decomposition $D^b(X^+) = \generators{\mathcal A_{X^+},\ \mathcal O_{X^+}(-h),\ \mathcal O_{X^+}}$, with $\mathcal O_{X^+}(h)=p^*\mathcal O_{\PP^3}(1)$ for the natural @{term:def:cells/morphism} $p:X^+\to\PP^3$ and $\mathcal A_{X^+} = \generators{\mathcal O_{X^+}(-h),\mathcal O_{X^+}}^\perp$, and $\mathcal A_{X^+}\cong\mathcal A_S$ [@IK15, §1, Prop. 3.8 and Thm. 4.3].
 
 4. Over $\CC$ the coarse moduli space of @{term:def:nodal-enriques-surface/nodal-enriques-surfaces} is rational [@DK13, Thm. 6.4].

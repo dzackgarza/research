@@ -2,7 +2,7 @@
 
 ## The invariant linear system {#sec-invariant-system}
 
-The vector space $H^0\qty{Y,\mathcal O_Y(4,4)}^\tau$ has @{term:def:based-module} the monomials whose two affine exponents have [even]{.other-sense} sum.
+The vector space $H^0\qty{Y,\mathcal O_Y(4,4)}^\tau$ has @{term:def:based-module} the monomials whose two affine [exponents]{.other-sense} have [even]{.other-sense} sum.
 It has dimension $13$, so its projectivization is $\bP^{12}$.
 
 Fix a $\tau$-fixed point $p\in Y$.
@@ -96,7 +96,7 @@ The invariant $(4,4)$ family obtained by varying $a_{00}$ gives an explicit equi
 ::: {.proof}
 
 By @prop:local-quarter the singular quotient is $\bA^2/\mu_4$ of type $\frac14(1,1)$ at the @{term:def:codomain-of-a-map/image} of the node, and the smoothing is the family obtained by restoring the constant term killed there.
-The @{term:def:polarization/nondegenerate} quadratic part gives a smoothing of the node when $a_{00}\ne0$ is sufficiently small. Smoothness away from $p$ and avoidance of the other three fixed points are open conditions, so after shrinking the parameter neighbourhood the branch curve is smooth and avoids all four fixed points for every nonzero parameter. The K3 cover $X$ is then smooth and $\iota_{\Co}$ acts freely. For the étale quotient $\pi:X\to S$, the identity $\pi^*K_S=K_X\sim0$ and the @{term:not:lattice-basic-invariants} give $2K_S\sim0$. Trace splits $H^1(S,\OO_S)$ into $H^1(X,\OO_X)=0$, so $q(S)=0$. Moreover $H^0(S,K_S)=H^0(X,K_X)^{\iota_\Co}=0$, since the @{term:def:endomorphism-monoid/involution} is nonsymplectic. Thus $K_S\not\sim0$, and $S$ is Enriques.
+The @{term:def:polarization/nondegenerate} quadratic part gives a smoothing of the node when $a_{00}\ne0$ is sufficiently small. Smoothness away from $p$ and avoidance of the other three fixed points are open conditions, so after shrinking the parameter neighbourhood the branch curve is smooth and avoids all four fixed points for every nonzero parameter. The K3 cover $X$ is then smooth and $\iota_{\Co}$ acts freely. For the étale quotient $\pi:X\to S$, the identity $\pi^*K_S=K_X\sim0$ and the @{term:not:lattice-basic-invariants} give $2K_S\sim0$. Trace [splits]{.other-sense} $H^1(S,\OO_S)$ into $H^1(X,\OO_X)=0$, so $q(S)=0$. Moreover $H^0(S,K_S)=H^0(X,K_X)^{\iota_\Co}=0$, since the @{term:def:endomorphism-monoid/involution} is nonsymplectic. Thus $K_S\not\sim0$, and $S$ is Enriques.
 The double-cover algebra is locally free of @{term:def:finite-locally-free-module/rank} two over the fixed smooth quotient surface, hence @{term:def:flat-morphism/flat} over the parameter disc. The @{term:def:endomorphism-monoid/involution} acts over that disc. Its invariant algebra is a direct summand by the Reynolds operator $\frac12(1+\iota_{\Co})$, so the quotient family is @{term:def:flat-morphism/flat} as well. Its central @{term:def:base-scheme/fibre} is the singular quotient of @prop:local-quarter and its nonzero @{term:def:base-scheme/fibres} are the Enriques quotients just identified.
 :::
 
@@ -223,11 +223,11 @@ $$
 S_\Co=U(2)\perp E_8(2)\perp\ZZ\alpha,\qquad
 H=e+f,\quad (e,f)=2,\quad\alpha^2=-2,
 $$
-and the $+1$-eigenspace of the actual reflected $I_{\mathrm{dP}}$ is $\QQ e+\QQ f+\QQ\alpha$. Let $g\in\Orth(L_{K3})$ commute with $I_\Co$ and fix $H,\alpha$. It @{term:def:group-orbit/preserves} $S_\Co$ and $\alpha^\perp\cap S_\Co=U(2)\perp E_8(2)$. An isotropic vector $v=xe+yf+r$ of this latter @{term:def:lattice/lattice} satisfying $(v,H)=2$ obeys
+and the $+1$-eigenspace of the actual reflected $I_{\mathrm{dP}}$ is $\QQ e+\QQ f+\QQ\alpha$. Let $g\in\Orth(L_{K3})$ commute with $I_\Co$ and fix $H,\alpha$. It @{term:def:group-orbit/preserves} $S_\Co$ and $\alpha^\perp\cap S_\Co=U(2)\perp E_8(2)$. An @{term:def:isotropic-subspace/isotropic-vector} $v=xe+yf+r$ of this latter @{term:def:lattice/lattice} satisfying $(v,H)=2$ obeys
 $$
 x+y=1,\qquad 4xy+r^2=0.
 $$
-Here $xy=x(1-x)\le0$ for $x\in\ZZ$, and $r^2\le0$ with equality only at $r=0$. Hence $r=0$ and $\{x,y\}=\{0,1\}$. The vectors $e,f$ are consequently determined as an unordered pair by $H$ in $\alpha^\perp\cap S_\Co$. Thus $g$ @{term:def:group-orbit/preserves} the $+1$-eigenspace of $I_{\mathrm{dP}}$ and its orthogonal complement, and commutes with that @{term:def:endomorphism-monoid/involution}.
+Here $xy=x(1-x)\le0$ for $x\in\ZZ$, and $r^2\le0$ with equality only at $r=0$. Hence $r=0$ and $\{x,y\}=\{0,1\}$. The vectors $e,f$ are consequently determined as an unordered pair by $H$ in $\alpha^\perp\cap S_\Co$. Thus $g$ @{term:def:group-orbit/preserves} the $+1$-eigenspace of $I_{\mathrm{dP}}$ and its @{term:def:orthogonal-complement/orthogonal-complement}, and commutes with that @{term:def:endomorphism-monoid/involution}.
 
 The action of $\sigma\in\Aut(Y)$ on $H^2(X,\ZZ)$ has precisely these properties: it @{term:def:group-orbit/preserves} the cover @{term:def:endomorphism-monoid/involution}, $h$, and the intrinsic ramification class $\alpha$. Therefore $\sigma_Xj\sigma_X^{-1}$ and $j$ have the same cohomological action. K3 automorphisms act faithfully on $H^2$ [@Huy16, Chapter 15, Proposition 2.1], so $\sigma_Xj\sigma_X^{-1}=j$. Part (1) supplies the compatible automorphism of the contraction. The @{term:def:group-orbit/stabilizer} of $(j,c)$ is therefore all of $\Aut(Y)$, which proves (3) and (4).
 :::
@@ -391,7 +391,7 @@ $$
 $$
 \Aut(Y)=\Aut(b)=\mathrm{Stab}_{\widetilde G}(f),\qquad \abs{T(Y)}=1.
 $$
-4. Comparing the entire target $\mathfrak F_{\mathrm{all}}$ with the presented locus now has a definite answer: the map is not an atlas of that target because presentation fails on complex points by @thm:presentation-fails-on-complex-points. Its restriction to the presented one-node locus is the clopen component identified by @thm:larger-fppf-comparison. The uniqueness in (3) is only for the labelled one-node enhancement and does not exhaust the enrichments of @def:resolved-coble-cover-tuple. Further excluded @{term:def:period-map/periods} and off-locus enhancement theory remain the problems of @prob:B21 and @rmk:direct-coverage-scope.
+4. Comparing the entire target $\mathfrak F_{\mathrm{all}}$ with the presented locus now has a [definite]{.other-sense} answer: the map is not an atlas of that target because presentation fails on complex points by @thm:presentation-fails-on-complex-points. Its restriction to the presented one-node locus is the clopen component identified by @thm:larger-fppf-comparison. The uniqueness in (3) is only for the labelled one-node enhancement and does not exhaust the enrichments of @def:resolved-coble-cover-tuple. Further excluded @{term:def:period-map/periods} and off-locus enhancement theory remain the problems of @prob:B21 and @rmk:direct-coverage-scope.
 :::
 
 ::: {.proof}
@@ -475,9 +475,9 @@ Let $a\in\mathrm{Pic}_{S/B}(B)$ with $q^*a=0$. Passing to an fppf cover $T\to B$
 
 The associated $\OO_{S_T}$-algebra $A=\OO_{S_T}\oplus\varepsilon$, with the multiplication $\varepsilon\otimes\varepsilon\to\OO_{S_T}$ given by that @{term:def:isomorphism-of-objects/isomorphism}, is finite étale of @{term:def:degree-of-finite-morphism/degree} two over $S_T$; its Stein factorisation over $T$ is $\Spec p_{T*}A$, a finite étale $\OO_T$-algebra of @{term:def:degree-of-finite-morphism/degree} two, because $p_{T*}\OO_{S_T}=\OO_T$ for the smooth proper family with geometrically connected @{term:def:base-scheme/fibres}.
 
-On every @{term:def:base-scheme/geometric-fibre} $S_b$ the @{term:def:group/group} $\mathrm{Pic}(S_b)$ is torsion-free --- $S_b$ is a smooth rational surface, so $H^1(S_b,\OO)=H^2(S_b,\OO)=0$ and the exponential sequence identifies $\mathrm{Pic}(S_b)$ with the [free]{.other-sense} @{term:def:group/group} $H^2(S_b,\ZZ)$ --- hence $\varepsilon_b\cong\OO$ and $A_b\cong k_b\times k_b$, so the Stein algebra is split at every geometric point of $T$.
+On every @{term:def:base-scheme/geometric-fibre} $S_b$ the @{term:def:group/group} $\mathrm{Pic}(S_b)$ is torsion-free --- $S_b$ is a smooth rational surface, so $H^1(S_b,\OO)=H^2(S_b,\OO)=0$ and the exponential sequence identifies $\mathrm{Pic}(S_b)$ with the [free]{.other-sense} @{term:def:group/group} $H^2(S_b,\ZZ)$ --- hence $\varepsilon_b\cong\OO$ and $A_b\cong k_b\times k_b$, so the Stein algebra is [split]{.other-sense} at every geometric point of $T$.
 
-A finite étale algebra of @{term:def:degree-of-finite-morphism/degree} two that is split at every geometric point becomes split, hence acquires its idempotent, after an étale cover $T'\to T$; over $T'$ therefore $A\cong\OO\oplus\OO$ and $\varepsilon\cong\OO$, so $M\cong p_T^*N$ and $a_{T'}=0$.
+A finite étale algebra of @{term:def:degree-of-finite-morphism/degree} two that is [split]{.other-sense} at every geometric point becomes [split]{.other-sense}, hence acquires its idempotent, after an étale cover $T'\to T$; over $T'$ therefore $A\cong\OO\oplus\OO$ and $\varepsilon\cong\OO$, so $M\cong p_T^*N$ and $a_{T'}=0$.
 
 A section of the fppf sheaf $\mathrm{Pic}_{S/B}$ that vanishes after an fppf @{term:def:base-scheme/base-change} is zero, so $a=0$. The @{term:not:lattice-basic-invariants} identity alone gives only $\ker q^*\subseteq\mathrm{Pic}_{S/B}[2]$, and it is the fibrewise torsion-freeness together with the Stein and splitting construction above that removes the two-torsion.
 
@@ -496,7 +496,7 @@ Work over $\CC$, on $W=\PP^1_x\times\PP^1_y$, with $L=\OO_W(2,2)$ and the invari
 $$
 f=x^2+y^2+x^4+y^4+x^4y^4\in H^0(W,L^2).
 $$
-Let $X^\sharp\to W$ be the double cover with equation $z^2=f$, let $c:X\to X^\sharp$ be the minimal resolution, let $\iota$ be the Coble deck @{term:def:endomorphism-monoid/involution} $(x,y,z)\mapsto(-x,-y,-z)$, and let $Y=(q:X\to S,\iota,h_S)$ be the underlying polarized cover of the presented member. Retain the second @{term:def:endomorphism-monoid/involution} only as data, replacing it by
+Let $X^\sharp\to W$ be the double cover with equation $z^2=f$, let $c:X\to X^\sharp$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}, let $\iota$ be the Coble deck @{term:def:endomorphism-monoid/involution} $(x,y,z)\mapsto(-x,-y,-z)$, and let $Y=(q:X\to S,\iota,h_S)$ be the underlying polarized cover of the presented member. Retain the second @{term:def:endomorphism-monoid/involution} only as data, replacing it by
 $$k(x,y,z)=(-x,y,z).$$
 Then:
 
@@ -620,7 +620,7 @@ f(x,y)={}&29x^4y^4+23x^4y^2+19x^4
 \end{aligned}
 $$
 
-Each monomial of $f$ has exponents at most $4$ in each variable and [even]{.other-sense} total @{term:def:degree-line-bundle-curve/degree}, so $f$ is a $\tau$-invariant section of $\mathcal O_Y(4,4)$.
+Each monomial of $f$ has [exponents]{.other-sense} at most $4$ in each variable and [even]{.other-sense} total @{term:def:degree-line-bundle-curve/degree}, so $f$ is a $\tau$-invariant section of $\mathcal O_Y(4,4)$.
 The constant term of $f$ is $0$, and its quadratic part $x^2+xy+2y^2$ has discriminant $1-8=-7\ne0$.
 So by @lem:node-condition the curve $B=(f=0)$ has an ordinary node at the $\tau$-fixed point $p=(0,0)$.
 

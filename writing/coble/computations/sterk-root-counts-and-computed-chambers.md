@@ -26,7 +26,7 @@ $$
 \eta_4 = e'+2f'+\alpha,\quad
 \eta_5 = 2e+2f+\alpha,
 $$
-with $\omega = 2w_8$ and $\alpha = 2w_1$ in the dual @{term:def:based-module} ([Coble lattice isotropic candidates](#sec-coble-lattice-isotropic-candidates)) [@Ste91, Prop. 4.2.3, printed p. 16].
+with $\omega = 2w_8$ and $\alpha = 2w_1$ in the @{term:def:dualizable-object/dual} @{term:def:based-module} ([Coble lattice isotropic candidates](#sec-coble-lattice-isotropic-candidates)) [@Ste91, Prop. 4.2.3, printed p. 16].
 Each quotient $\eta_j^{\perp}/\eta_j$ is a hyperbolic lattice of @{term:def:rank-of-free-module/rank} $10$, so it determines a copy of $\HH^9$ (@def:hyperbolic-model), and
 $$
 \eta_1^{\perp}/\eta_1 \cong U(2)\oplus E_8(2) = E_{10}(2),
@@ -84,7 +84,7 @@ Fix $v_0\in C_L^+$ and use the affine chart $A\definedas\theset{v\in L_\RR \mid 
 
 *Each facet (@def:facet-maximal-face) lies in a wall.* Let $F$ be a facet of $\overline P$, with affine hull the hyperplane $\operatorname{aff}F$. The set $\operatorname{aff}F\intersect\partial B$ is a sphere of dimension at most $n-2$ or empty, so it has empty interior in $\operatorname{aff}F$, and the relative interior of $F$ contains a point $x\in B$. Near $x$ the sets $\overline P$ and $Q$ agree, because $\overline P\intersect B = P = B\intersect Q$; so $x$ lies in the boundary of $Q$ and $\ell_i(x) = 0$ for some $i$. The same holds at every point of the dense open subset $F^\circ\setminus\partial B$ of the relative interior $F^\circ$ of $F$, so the @{term:def:closed-subset/closed-subsets} $F\intersect\theset{\ell_i = 0}$, $1\leq i\leq k$, cover $F$. One of them has nonempty interior in $F$, and then $\operatorname{aff}F = \theset{\ell_i = 0}$. Distinct facets have distinct affine hulls, so $F\mapsto\alpha_i$ is an injection from the set of facets of $\overline P$ to the set of @{term:not:coxeter-polytope-faces/walls} of $P$.
 
-*An $n$-polytope has at least $n+1$ facets.* By [@Zie95, Thm. 2.15(7)], $\overline P = \theset{x \mid u_j(x)\leq c_j,\ 1\leq j\leq m}$, one inequality for each of its $m$ facets, with $u_j$ linear. Suppose $m\leq n$. If $u_1,\dots,u_m$ span a subspace of dimension less than $n$, choose $d\neq0$ with $u_j(d) = 0$ for all $j$; otherwise $m = n$, the $u_j$ form a @{term:def:based-module} of the dual space, and there is $d$ with $u_j(d) = -1$ for all $j$. In both cases $x+td\in\overline P$ for every $x\in\overline P$ and $t\geq0$, which contradicts boundedness. So $m\geq n+1$.
+*An $n$-polytope has at least $n+1$ facets.* By [@Zie95, Thm. 2.15(7)], $\overline P = \theset{x \mid u_j(x)\leq c_j,\ 1\leq j\leq m}$, one inequality for each of its $m$ facets, with $u_j$ linear. Suppose $m\leq n$. If $u_1,\dots,u_m$ span a subspace of dimension less than $n$, choose $d\neq0$ with $u_j(d) = 0$ for all $j$; otherwise $m = n$, the $u_j$ form a @{term:def:based-module} of the @{term:def:dualizable-object/dual} space, and there is $d$ with $u_j(d) = -1$ for all $j$. In both cases $x+td\in\overline P$ for every $x\in\overline P$ and $t\geq0$, which contradicts boundedness. So $m\geq n+1$.
 
 Hence $k\geq m\geq n+1$, and $k\geq10$ when $n = 9$.
 :::
@@ -120,7 +120,7 @@ Vinberg's algorithm on $\eta_1^{\perp}/\eta_1 \cong E_{10}(2)$, of type $(10,10,
 
 ::: {.lemma #lem:computed-chamber-roots-gram title="The ten roots and their Gram matrix"}
 
-Let $E_8$ be negative-definite, let $N_1 = U(2)\oplus E_8(2)$ and $N_2 = U\oplus E_8(2)$, and for $c = 1,2$ let $\eps_1,\eps_2$ be the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of the hyperbolic (@def:definiteness) summand of $N_c$, so that $\eps_1\cdot\eps_2 = 2$ in $N_1$ and $\eps_1\cdot\eps_2 = 1$ in $N_2$.
+Let $E_8$ be negative-definite, let $N_1 = U(2)\oplus E_8(2)$ and $N_2 = U\oplus E_8(2)$, and for $c = 1,2$ let $\eps_1,\eps_2$ be the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of the @{term:def:hyperbolic-plane/hyperbolic} summand of $N_c$, so that $\eps_1\cdot\eps_2 = 2$ in $N_1$ and $\eps_1\cdot\eps_2 = 1$ in $N_2$.
 Let $\eps_{2+i} = \alpha_i$ for the simple roots $\alpha_1,\dots,\alpha_8$ of $E_8(2)$ in Bourbaki numbering, and set
 $$
 r_c = c\,\eps_2 + 2\eps_3 + 3\eps_4 + 4\eps_5 + 6\eps_6 + 5\eps_7 + 4\eps_8 + 3\eps_9 + 2\eps_{10}.
@@ -136,8 +136,8 @@ r_c
 $$
 of $N_c$.
 
-1. In $N_1$ all ten have square $-4$ and @{term:def:lattice-divisibility/divisibility} $2$, so they are @{term:def:2elementary-long-root/long-roots}. They form a $\ZZ$-basis of $N_1$, and their @{term:def:coxeter-vinberg-diagram} is $T_{2,3,7}$ with every edge of label $3$.
-2. In $N_2$ the vector $\eps_1-\eps_2$ has square $-2$ and is a short root, and the other nine have square $-4$ and @{term:def:lattice-divisibility/divisibility} $2$ and are long roots. They span a sublattice of @{term:def:index} $2$ in $N_2$. Their @{term:def:coxeter-vinberg-diagram} has the same @{term:def:free-category/underlying-graph} as in (1), with label $4$ on the edge joining $\eps_1-\eps_2$ and $r_2$ and label $3$ on every other edge.
+1. In $N_1$ all ten have square $-4$ and @{term:def:lattice-divisibility/divisibility} $2$, so they are @{term:def:2elementary-long-root/long-roots}. They form a $\ZZ$-basis of $N_1$, and their @{term:def:coxeter-vinberg-diagram} is $T_{2,3,7}$ with every @{term:def:coxeter-diagram-edge/edge} of label $3$.
+2. In $N_2$ the vector $\eps_1-\eps_2$ has square $-2$ and is a @{term:def:2elementary-roots}, and the other nine have square $-4$ and @{term:def:lattice-divisibility/divisibility} $2$ and are @{term:def:2elementary-long-root/long-roots}. They span a sublattice of @{term:def:index} $2$ in $N_2$. Their @{term:def:coxeter-vinberg-diagram} has the same @{term:def:free-category/underlying-graph} as in (1), with label $4$ on the @{term:def:coxeter-diagram-edge/edge} joining $\eps_1-\eps_2$ and $r_2$ and label $3$ on every other @{term:def:coxeter-diagram-edge/edge}.
 3. In both cases distinct vectors of the list have products in $\{0,2\}$.
 :::
 
@@ -211,7 +211,7 @@ To find the initial point, let $r_i$ be the extreme rays of $P_j$ and maximize $
 
 The @{term:def:index} is the covolume ratio $\vol(P_j)/\vol(C_j)$ of @def:covolume, and the count of chambers determines this ratio. In [odd]{.other-sense} dimension the Euler [characteristic]{.other-sense} vanishes, so it cannot determine the covolume.
 
-An ideal vertex of $P_j$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} ray of $P_j$ and the @{term:not:coxeter-polytope-faces/walls} of $P_j$ through it form a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of @{term:def:coxeter-subdiagram/rank} $n-1$ (@cor:ideal-vertices-are-parabolic); an ideal ray of a constituent chamber either is such a vertex of $P_j$, and then the column counts the chambers having it, or lies in the relative interior of a proper face of $P_j$. That face is the intersection of $P_j$ with the orthogonal complement of the @{term:not:coxeter-polytope-faces/walls} of $P_j$ through the ray, so its dimension is $9$ minus the *rank* of those @{term:not:coxeter-polytope-faces/walls} and not minus their number (@prop:polytope-vertex-subdiagram); the displayed dimensions use these @{term:def:coxeter-subdiagram/ranks}.
+An ideal vertex of $P_j$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} ray of $P_j$ and the @{term:not:coxeter-polytope-faces/walls} of $P_j$ through it form a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of @{term:def:coxeter-subdiagram/rank} $n-1$ (@cor:ideal-vertices-are-parabolic); an ideal ray of a constituent chamber either is such a vertex of $P_j$, and then the column counts the chambers having it, or lies in the relative interior of a proper face of $P_j$. That face is the intersection of $P_j$ with the @{term:def:orthogonal-complement/orthogonal-complement} of the @{term:not:coxeter-polytope-faces/walls} of $P_j$ through the ray, so its dimension is $9$ minus the *rank* of those @{term:not:coxeter-polytope-faces/walls} and not minus their number (@prop:polytope-vertex-subdiagram); the displayed dimensions use these @{term:def:coxeter-subdiagram/ranks}.
 :::
 
 ::: {.example #ex:gram-fields-of-sterk-diagrams title="Gram fields of the folded Sterk diagrams"}

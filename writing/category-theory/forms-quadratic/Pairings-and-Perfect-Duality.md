@@ -110,7 +110,7 @@ and the corresponding @{term:def:isomorphism-of-objects/isomorphisms} with $B$. 
 ## Distributional kernels and pairings {#sec-distributional-kernel-pairings}
 
 ::: {.definition #def:distribution-dual title="The space of distributions" defines="distribution; d-prime-u|$\mathcal D'(U)$"}
-For an open set $U\subseteq\RR^d$, let $\mathcal D(U)=C_c^\infty(U,\RR)$ with its usual test-function topology. A @{term:def:distribution-dual} on $U$ is a continuous linear functional on $\mathcal D(U)$. Write $\mathcal D'(U)$ for this dual. Evaluation is the pairing $\mathcal D'(U)\times\mathcal D(U)\to\RR$, $(u,f)\mapsto u(f)$ [@Fol99, §9.1].
+For an open set $U\subseteq\RR^d$, let $\mathcal D(U)=C_c^\infty(U,\RR)$ with its usual test-function topology. A @{term:def:distribution-dual} on $U$ is a continuous linear functional on $\mathcal D(U)$. Write $\mathcal D'(U)$ for this @{term:def:dualizable-object/dual}. Evaluation is the pairing $\mathcal D'(U)\times\mathcal D(U)\to\RR$, $(u,f)\mapsto u(f)$ [@Fol99, §9.1].
 :::
 
 ::: {.construction #cons:kernel-pairing title="The pairing associated to a distributional kernel" defines="pairing associated to a distributional kernel"}
@@ -120,7 +120,7 @@ b_K(f,g)=K(f\otimes g),\qquad
 (f\otimes g)(x,y)=\mu_\RR(f(x),g(y)),\qquad
 (T_K g)(f)=b_K(f,g).
 $$
-The map $T_K\colon\mathcal D(U)\to\mathcal D'(U)$ is the right adjoint of the pairing (@def:pairing-adjoints), with values in the continuous dual (@def:distribution-dual). For fixed $g$, the map $f\mapsto f\otimes g$ is continuous: on test functions supported in a fixed compact set, each derivative of $f\otimes g$ is a product of derivatives of $f$ and $g$. Thus $T_Kg$ lies in $\mathcal D'(U)$. The first argument tests the output, and the second is the input (compare [@Kna17, Ch. VIII, §7]).
+The map $T_K\colon\mathcal D(U)\to\mathcal D'(U)$ is the right adjoint of the pairing (@def:pairing-adjoints), with values in the continuous @{term:def:dualizable-object/dual} (@def:distribution-dual). For fixed $g$, the map $f\mapsto f\otimes g$ is continuous: on test functions supported in a fixed compact set, each derivative of $f\otimes g$ is a product of derivatives of $f$ and $g$. Thus $T_Kg$ lies in $\mathcal D'(U)$. The first argument tests the output, and the second is the input (compare [@Kna17, Ch. VIII, §7]).
 :::
 
 ::: {.example #ex:scalar-kernel-multiplication title="Scalar multiplication inside an integral kernel"}

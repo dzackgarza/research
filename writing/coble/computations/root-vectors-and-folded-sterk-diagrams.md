@@ -17,7 +17,7 @@ notes: |-
 
 ::: {#not:coordinates-on-l-20-2-0 .notation title="Coordinates on $L_{20,2,0}$" defines="$L_{20,2,0}$; e-f|$e,f$; e-prime-f-prime|$e',f'$; alpha-i|$\alpha_i$; tilde-alpha-i|$\tilde\alpha_i$; w-i|$w_i$; tilde-w-i|$\tilde w_i$"}
 
-Work in $L_{20,2,0} = U \oplus U(2) \oplus E_8 \oplus E_8$, with @{term:not:coordinates-on-l-20-2-0/e-f} the $U$ @{term:def:based-module}, $e',f'$ the $U(2)$ @{term:def:based-module}, $\alpha_i$ and $\tilde\alpha_i$ the simple roots of the two $E_8$ summands, and $w_i, \tilde w_i$ the @{term:def:root-system-base/bases} of the dual lattices $E_8^\# = E_8$ dual to them.
+Work in $L_{20,2,0} = U \oplus U(2) \oplus E_8 \oplus E_8$, with @{term:not:coordinates-on-l-20-2-0/e-f} the $U$ @{term:def:based-module}, $e',f'$ the $U(2)$ @{term:def:based-module}, $\alpha_i$ and $\tilde\alpha_i$ the simple roots of the two $E_8$ summands, and $w_i, \tilde w_i$ the @{term:def:root-system-base/bases} of the @{term:def:metric-dual/dual-lattices} $E_8^\# = E_8$ [dual]{.other-sense} to them.
 :::
 
 ## The $(18,2,0)_1$ diagram: 22 roots
@@ -151,7 +151,7 @@ The sixteen simple roots visible in the list generate both $E_8$ factors. Modulo
 The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The source roots also generate that @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation @{term:def:kernel-cokernel/kernels} therefore equal the @{term:def:kernel-cokernel} of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published @{term:not:coxeter-polytope-faces} roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
 :::
 
-| @{term:def:period-map/initial-period} problem | Hyperbolic cusp @{term:def:lattice/lattice} | @{term:def:rank-of-free-module/initial-rank} and discriminant group |
+| @{term:def:period-map/initial-period} problem | @{term:def:definiteness/initial-hyperbolic} cusp @{term:def:lattice/lattice} | @{term:def:rank-of-free-module/initial-rank} and discriminant group |
 | --- | --- | --- |
 | The divisibility-one cusp of $F_{(2,2,0)}$ | $U(2)\oplus E_8^2$ | $18$, $(\mathbb Z/2)^2$ |
 | Degree-two polarized K3 surfaces, AET | $U\oplus E_8^2\oplus\langle-2\rangle$ | $19$, $\mathbb Z/2$ |
@@ -159,7 +159,7 @@ The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §
 
 The first chamber has the $22$ @{term:not:coxeter-polytope-faces/walls} above. The degree-two AET chamber has $24$ @{term:not:coxeter-polytope-faces/walls} (see [@AET23, arXiv:1903.09742v3, §4A, Figure 1, p. 22]). Scattone Figure 6.3.1 instead concerns the quartic @{term:def:lattice/lattice} and its square-$-2$ @{term:def:reflection/reflection-group}. Thus the latter two diagrams are not alternative Gram diagrams for $(18,2,0)$: @{term:def:coxeter-subdiagram/rank} and discriminant already distinguish the @{term:def:lattice/lattices}. Scattone then asserts a finite-volume six-root completion for all integral @{term:def:reflection-in-a-vector/reflections}, whereas [@AEGS25, Remark 3.15, p. 598] calls that quartic @{term:def:lattice/lattice} nonreflective. The actual @{term:def:group/group} meant by the latter remark and the six-root completion must be reconciled at @qst:scattone-quartic-reflection-comparison. The @{term:conv:stable-subgroup/stable} and full @{term:def:reflection-in-a-vector/reflection} subgroups are different by @lem:quartic-stable-reflections; their effective [projective]{.other-sense} cusp actions must also be specified.
 
-The source graphs themselves also differ. The AET figure has an outer $18$-cycle, six internal vertices and a dotted triangle on vertices $21,22,23$ whose root pairings are $6$ (§4A). Scattone Figure 6.3.1 has an outer $16$-cycle, eight internal vertices and no dotted edges. Their equal total of $24$ vertices does not identify the decorated diagrams.
+The source graphs themselves also differ. The AET figure has an outer $18$-cycle, six internal vertices and a dotted triangle on vertices $21,22,23$ whose root pairings are $6$ (§4A). Scattone Figure 6.3.1 has an outer $16$-cycle, eight internal vertices and no dotted @{term:def:coxeter-diagram-edge/edges}. Their equal total of $24$ vertices does not identify the decorated diagrams.
 
 ::: {.proposition #prop:aegs-toroidal-cusps title="Toroidal cusps of the stable-pair compactification"}
 
@@ -170,7 +170,7 @@ It is toroidal over the $0$-cusps $2$ and $4$, over the $1$-cusps adjacent to th
 ::: {.proof}
 By [@AEGS25, Theorem 5.9] the normalized compactification uses the five restricted semifans.
 The irrelevant @{term:def:reflection-in-a-vector/reflection} subgroup produces a fan exactly for $k=2,4$ by [@AEGS25, Lemma 5.6].
-At a one-dimensional cusp the criterion is that no connected component of the @{term:def:parabolic-subdiagram/maximal} parabolic diagram consist entirely of irrelevant vertices.
+At a one-dimensional cusp the criterion is that no connected component of the @{term:def:parabolic-subdiagram/maximal} @{term:def:elliptic-subdiagram/parabolic} diagram consist entirely of irrelevant vertices.
 The check in [@AEGS25, Lemma 5.7 and Figure 10] gives the incident cusps of $2$ and $4$ together with $35$.
 All remaining cusps fail the corresponding fan criterion.
 :::

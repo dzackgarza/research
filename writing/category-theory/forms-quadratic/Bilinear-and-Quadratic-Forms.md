@@ -184,7 +184,7 @@ If $b$ is @{term:def:form-axioms/symmetric}, $b^\sharp={}^\sharp b$, so the two 
 If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, ${}^\sharp b=-b^\sharp$; multiplication by $-1$ on $\Hom_R(M,W)$ induces the unique @{term:def:isomorphism-of-objects/isomorphisms} between the corresponding @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels}.
 :::
 
-::: {.definition #def:orthogonal-sum title="Orthogonal sum" defines="orthogonal sum; orthogonal-sums|orthogonal sums; orthogonal; initial-orthogonal|Orthogonal"}
+::: {.definition #def:orthogonal-sum title="Orthogonal sum" defines="orthogonal sum; orthogonal-sums|orthogonal sums; orthogonal; initial-orthogonal|Orthogonal; initial-orthogonal-sum|Orthogonal sum"}
 
 Let $\iota_M\colon M\to M\oplus N$ and $\iota_N\colon N\to M\oplus N$ be the @{term:def:preadditive/biproduct} injections.
 The @{term:def:orthogonal-sum} $(M,b_M)\perp(N,b_N)$ is the unique bilinear module $(M\oplus N,b_{M\perp N})$ satisfying
@@ -215,7 +215,7 @@ The quadratic form category has the analogous @{term:def:orthogonal-sum}.
 
 ## Orthogonality {#sec-orthogonality}
 
-::: {.definition #def:orthogonal-complement title="Left and right orthogonal complements" defines="left orthogonal complement; right orthogonal complement; lambda-iota-l|$\lambda_{\iota}^{\mathrm L}$; lambda-iota-r|$\lambda_{\iota}^{\mathrm R}$; perp-b-t|${}^{\perp_b}T$; t-perp-b|$T^{\perp_b}$; isotropic; orthogonal; orthogonal complement; totally isotropic; initial-orthogonal|Orthogonal"}
+::: {.definition #def:orthogonal-complement title="Left and right orthogonal complements" defines="left orthogonal complement; right orthogonal complement; lambda-iota-l|$\lambda_{\iota}^{\mathrm L}$; lambda-iota-r|$\lambda_{\iota}^{\mathrm R}$; perp-b-t|${}^{\perp_b}T$; t-perp-b|$T^{\perp_b}$; isotropic; orthogonal; orthogonal complement; totally isotropic; initial-orthogonal|Orthogonal; orthogonal complements"}
 
 Let $(M,W,b)$ be a bilinear module and let $\iota\colon T\injects M$ be a monomorphism of $R$-modules.
 Define
@@ -411,7 +411,7 @@ is an @{term:def:isomorphism-of-objects/isomorphism}.
 ::: {.proof}
 
 When $W=R$, $M\cong T\perp T^{\perp_b}$ [@MH73, I §3.1].
-For arbitrary $W$ and each $m\in M$, the functional $t\mapsto b(m,\iota(t))$ equals $b(\iota(t_0),\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp_b}$ by symmetry. The @{term:def:kernel-cokernel} of the sum map is zero because $T\cap T^{\perp_b}$ is the @{term:def:kernel-cokernel} of the @{term:def:polarization/perfect} form $b_T$. Here $T^{\perp_b}$ is the orthogonal complement of @def:orthogonal-complement with its restricted form.
+For arbitrary $W$ and each $m\in M$, the functional $t\mapsto b(m,\iota(t))$ equals $b(\iota(t_0),\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp_b}$ by symmetry. The @{term:def:kernel-cokernel} of the sum map is zero because $T\cap T^{\perp_b}$ is the @{term:def:kernel-cokernel} of the @{term:def:polarization/perfect} form $b_T$. Here $T^{\perp_b}$ is the @{term:def:orthogonal-complement/orthogonal-complement} of @def:orthogonal-complement with its restricted form.
 :::
 
 ## Gram matrices and the determinant {#sec-gram-determinant}
@@ -655,11 +655,11 @@ $$
 That identity gives a vector of nonzero square and hence, by @thm:orthogonal-decomposition, an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}.
 Given an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}, $V=V^{+}\perp V^{-}$ with the two summands @{term:def:definiteness/definite}, and $\dim V^{+}$ is [maximal]{.other-sense} among @{term:def:definiteness/positive-definite} subspaces because such a subspace meets (@def:replete-full-meet) $V^{-}$ only at $0$.
 
-For degenerate $b$, let $N$ be a complement of $\radic(V)$.
+For @{term:def:definiteness} $b$, let $N$ be a complement of $\radic(V)$.
 Every pairing with $\radic(V)$ vanishes, so $V\cong\radic(V)\perp N$; the restriction $b|_N$ is @{term:def:polarization/perfect}, because an element of $N$ pairing to zero with $N$ pairs to zero with all of $V$; and the @{term:def:polarization/perfect} case applied to $N$ gives $V\cong V^{+}\perp V^{-}\perp\radic(V)$ and $p+q+r=\dim V$.
 :::
 
-::: {.definition #def:definiteness title="Definiteness" defines="degenerate; positive definite; negative definite; definite; indefinite; hyperbolic form; Lorentzian signature; parabolic form; hyperbolic|hyperbolic; parabolic|parabolic; lorentzian|Lorentzian"}
+::: {.definition #def:definiteness title="Definiteness" defines="degenerate; positive definite; negative definite; definite; indefinite; hyperbolic form; Lorentzian signature; parabolic form; hyperbolic|hyperbolic; parabolic|parabolic; lorentzian|Lorentzian; initial-positive-definite|Positive definite; initial-indefinite|Indefinite; degenerates; initial-hyperbolic|Hyperbolic; initial-definite|Definite"}
 
 Let $b$ be a @{term:def:form-axioms/symmetric} bilinear form of @{term:def:signature} $(p,q,r)$ and set $n=p+q+r$.
 Then $b$ is
@@ -678,7 +678,7 @@ Then $b$ is
 :::
 
 ::: {#conv:negative-definite-root-lattices .convention defines="negative definite root lattice; negative definite root lattices" title="Sign of the root lattices"}
-We use @{term:conv:negative-definite-root-lattices/negative-definite-root-lattices} (@def:definiteness) here, so the forms on $A_n$, $D_n$ and $E_n$ are negative definite and the hyperbolic (@def:definiteness) @{term:def:signature} is $(1,n-1,0)$.
+We use @{term:conv:negative-definite-root-lattices/negative-definite-root-lattices} (@def:definiteness) here, so the forms on $A_n$, $D_n$ and $E_n$ are @{term:def:definiteness/negative-definite} and the @{term:def:definiteness/hyperbolic} @{term:def:signature} is $(1,n-1,0)$.
 :::
 
 ## Isotropy and Witt decomposition {#sec-witt}
@@ -695,7 +695,7 @@ For units $u,u'\in R^\times$, $\langle u\rangle\cong\langle u'\rangle$ if and on
 An @{term:def:isomorphism-of-objects/isomorphism} of the underlying rank-one @{term:def:free-module/free-modules} sends the @{term:def:based-module} of the second to $\alpha e$ in the first for a unit $\alpha$. It @{term:def:form-categories/preserves} the form precisely when $u'=b(\alpha e,\alpha e)=\alpha^2u$.
 :::
 
-::: {.definition #def:hyperbolic-plane title="The hyperbolic plane" defines="hyperbolic plane; u|$U$; hyperbolic-planes|hyperbolic planes"}
+::: {.definition #def:hyperbolic-plane title="The hyperbolic plane" defines="hyperbolic plane; u|$U$; hyperbolic-planes|hyperbolic planes; hyperbolic"}
 The @{term:def:hyperbolic-plane} $U$ over $R$ is the @{term:def:free-module} on $e,f$ with bilinear form
 $$
 b(e,e)=b(f,f)=0,\qquad b(e,f)=b(f,e)=1.
@@ -708,7 +708,7 @@ Its Gram matrix $\qty{\begin{smallmatrix}0&1\\1&0\end{smallmatrix}}$ has determi
 A @{term:def:polarization/perfect} @{term:def:form-axioms} $b$ on $M$ is @{term:def:split-form/split} if $M$ has a direct summand $N$ with $N=N^{\perp_b}$ [@MH73, I §6.1].
 :::
 
-Over a ring whose @{term:def:finitely-generated-projective-module} modules are @{term:def:free-module/free} and in which $2$ is a unit, a split form is an @{term:def:orthogonal-sum} of @{term:def:hyperbolic-plane/hyperbolic-planes} by @thm:metabolic-is-hyperbolic. This applies to a field of @{term:def:characteristic-of-field/characteristic} other than $2$.
+Over a ring whose @{term:def:finitely-generated-projective-module} modules are @{term:def:free-module/free} and in which $2$ is a unit, a @{term:def:split-form} is an @{term:def:orthogonal-sum} of @{term:def:hyperbolic-plane/hyperbolic-planes} by @thm:metabolic-is-hyperbolic. This applies to a field of @{term:def:characteristic-of-field/characteristic} other than $2$.
 
 ::: {.definition #def:witt-index title="Witt index" defines="Witt index; i-v|$i(V)$"}
 
@@ -717,7 +717,7 @@ It satisfies
 $$
 0\leq i(V)\leq\tfrac12\dim V,
 $$
-with $i(V)=0$ exactly when the form is anisotropic and $i(V)=\tfrac12\dim V$ exactly when the form is split (@def:split-form) [@MH73, III §1.2].
+with $i(V)=0$ exactly when the form is anisotropic and $i(V)=\tfrac12\dim V$ exactly when the form is @{term:def:split-form/split} (see [@MH73, III §1.2]).
 :::
 
 ::: {.theorem #thm:witt-decomposition title="Witt decomposition"}
@@ -726,7 +726,7 @@ Every @{term:def:polarization/perfect} symmetric form (@def:form-axioms) on a fi
 $$
 V\cong S\perp A
 $$
-with $S$ split (@def:split-form) and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to @{term:def:isomorphism-of-objects/isomorphism} by the Witt class (@def:witt-class) of $V$ [@MH73, III §1.7].
+with $S$ @{term:def:split-form/split} and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to @{term:def:isomorphism-of-objects/isomorphism} by the Witt class (@def:witt-class) of $V$ [@MH73, III §1.7].
 Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 :::
 
@@ -734,7 +734,7 @@ Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 
 This is [@MH73, III §1.1 and §1.7].
 
-Existence does not need $2$ to be a unit: if $v$ is @{term:def:orthogonal-complement/isotropic} and $b(v,w)=\lambda\neq0$, then $P=\langle v,w\rangle$ has Gram matrix with determinant $-\lambda^2$, nonzero in the field, so $P$ splits off by @thm:orthogonal-decomposition, and the line $\langle v\rangle$ is a @{term:def:lagrangian/lagrangian} of $P$ because $b(v,\alpha v+\beta w)=\beta\lambda$ vanishes exactly on $\langle v\rangle$ — whatever $b(w,w)$ is.
+Existence does not need $2$ to be a unit: if $v$ is @{term:def:orthogonal-complement/isotropic} and $b(v,w)=\lambda\neq0$, then $P=\langle v,w\rangle$ has Gram matrix with determinant $-\lambda^2$, nonzero in the field, so $P$ @{term:def:lattice-split/splits} off by @thm:orthogonal-decomposition, and the line $\langle v\rangle$ is a @{term:def:lagrangian/lagrangian} of $P$ because $b(v,\alpha v+\beta w)=\beta\lambda$ vanishes exactly on $\langle v\rangle$ — whatever $b(w,w)$ is.
 So the induction produces $S\perp A$ with $A$ anisotropic over any field.
 
 Since $A$ is anisotropic, $i(S\perp A)+i(S)\leq\dim S=2i(S)$ [@MH73, III Lem. 1.3 and the paragraph following its proof].
@@ -746,7 +746,7 @@ For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard @{term:def:orthogona
 ::: {.example #ex:witt-index-over-Q title="Witt index and signature"}
 
 Over a real @{term:def:closed-subset/closed} field every positive element is a square, so by @thm:sylvester a @{term:def:polarization/perfect} @{term:def:form-axioms} of @{term:def:signature} $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
-Each summand $\langle1\rangle\perp\langle-1\rangle$ is split [@MH73, I §6.1], so the @{term:def:witt-index} is $\min(p,q)$.
+Each summand $\langle1\rangle\perp\langle-1\rangle$ is @{term:def:split-form/split} (see [@MH73, I §6.1]), so the @{term:def:witt-index} is $\min(p,q)$.
 
 Over $\bQ$ the @{term:def:witt-index} can be strictly smaller.
 The form $x^{2}+y^{2}-3z^{2}$ has @{term:def:signature} $(2,1,0)$, so $\min(p,q)=1$, and it is anisotropic over $\bQ$, so its @{term:def:witt-index} is $0$.

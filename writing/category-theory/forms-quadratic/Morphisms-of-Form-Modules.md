@@ -74,7 +74,7 @@ For an object $(M,b_M)$, the set $\Hom_{\mathcal B_{R,W}}\qty{(M,b_M),(0,0)}$ ha
 
 ::: {.proof}
 
-Let $j\colon 0\to M$ and $k\colon M\to0$ be the unique $R$-linear maps; there is exactly one of each, since the zero module is initial and terminal (@def:initial-terminal) in $R\text{-}\mathbf{Mod}$.
+Let $j\colon 0\to M$ and $k\colon M\to0$ be the unique $R$-linear maps; there is exactly one of each, since the zero module is initial and @{term:def:initial-terminal/terminal} in $R\text{-}\mathbf{Mod}$.
 The zero module carries exactly one bilinear form, so $j^{*}b_M$ is that form and $j$ is a @{term:def:cells/morphism} $(0,0)\to(M,b_M)$; being the only linear map $0\to M$, it is the only such @{term:def:cells/morphism}.
 For the other direction, $k^{*}0=0$ by definition, and $0=b_M$ exactly when $b_M=0$.
 So there is exactly one @{term:def:cells/morphism} out of $(0,0)$ into any object, and the pair is initial.
@@ -140,7 +140,7 @@ $$
 $$
 and this set is [stable]{.other-sense} under $p\mapsto-p$, since $c(-p,-p)=c(p,p)$.
 
-If $(P,c)$ were terminal (@def:initial-terminal), this hom-set would be a singleton, and in particular nonempty; taking $p$ in it, $-p$ is in it too, so $p=-p$ and $2p=0$.
+If $(P,c)$ were @{term:def:initial-terminal/terminal}, this hom-set would be a singleton, and in particular nonempty; taking $p$ in it, $-p$ is in it too, so $p=-p$ and $2p=0$.
 Then
 $$
 0=c(2p,2p)=4\,c(p,p)=4\cdot1_R
@@ -159,7 +159,7 @@ For $R$ a Dedekind [domain]{.other-sense} with $4\cdot1_R\neq0$ the same conclus
 ::: {.proof}
 
 An @{term:def:preadditive/additive-category} is an $\mathbf{Ab}$-category with a zero object and finite products [@Wei94, §A.4].
-A zero object is an object that is both initial and terminal (@def:initial-terminal), so a category with no terminal object (@def:initial-terminal) has no zero object and is not additive.
+A zero object is an object that is both initial and @{term:def:initial-terminal/terminal}, so a category with no terminal object (@def:initial-terminal) has no zero object and is not additive.
 By @thm:form-no-terminal this applies to $\mathcal B_{R,R}$, and to $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, under the hypothesis $4\cdot1_R\neq0$.
 An @{term:def:abelian-category} is additive by @def:abelian-category, so neither category is abelian.
 :::

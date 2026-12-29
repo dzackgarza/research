@@ -67,12 +67,12 @@ A @{term:def:coble-surface} $S$ is @{term:def:minimal-coble-surface/minimal} if,
 
 ::: {.proposition #prop:coble-one-boundary-minimal title="One boundary component implies minimal"}
 
-A @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n = 1$ is minimal (@def:minimal-coble-surface) in the sense of @def:minimal-coble-surface [@DK25, proof of Prop. 9.1.4].
+A @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n = 1$ is @{term:def:minimal-coble-surface/minimal} in the sense of @def:minimal-coble-surface [@DK25, proof of Prop. 9.1.4].
 
 :::
 
 ::: {.proof}
-The unique boundary component $C$ satisfies $C^2=-4$ by @lem:coble-boundary-self-intersection. Since $C\sim-2K_S$, this implies $K_S^2=-1$. Let $f\colon S\to S'$ contract any $(-1)$-curve. Then $S'$ is a smooth @{term:def:projective-variety/projective} rational surface and the canonical divisor formula gives $K_{S'}^2=K_S^2+1=0$ (@prop:canonical-class-of-blowup). Riemann–Roch gives $\chi(\OO_{S'}(-K_{S'}))=\chi(\OO_{S'})+K_{S'}^2=1$. Serre duality gives $h^2(-K_{S'})=h^0(2K_{S'})=0$ because $S'$ is rational. Consequently $h^0(-K_{S'})=1+h^1(-K_{S'})\geq1$, so $S'$ is not a @{term:def:coble-surface}.
+The unique @{term:def:coble-boundary-component/boundary-component} $C$ satisfies $C^2=-4$ by @lem:coble-boundary-self-intersection. Since $C\sim-2K_S$, this implies $K_S^2=-1$. Let $f\colon S\to S'$ contract any $(-1)$-curve. Then $S'$ is a smooth @{term:def:projective-variety/projective} rational surface and the canonical divisor formula gives $K_{S'}^2=K_S^2+1=0$ (@prop:canonical-class-of-blowup). Riemann–Roch gives $\chi(\OO_{S'}(-K_{S'}))=\chi(\OO_{S'})+K_{S'}^2=1$. Serre duality gives $h^2(-K_{S'})=h^0(2K_{S'})=0$ because $S'$ is rational. Consequently $h^0(-K_{S'})=1+h^1(-K_{S'})\geq1$, so $S'$ is not a @{term:def:coble-surface}.
 :::
 
 

@@ -6,7 +6,7 @@ A @{term:def:flower-pot-degeneration} $(V, D)$ is an algebraic surface $V$ with 
 
 - A @{term:def:flower-pot-degeneration/flower} is a marked surface $(\PP^2, C)$ with $C\subset\PP^2$ a conic.
 - A @{term:def:stalk/stalk} is a marked surface $(\FF_4, \sigma_0 + \sigma_\infty)$, where $\sigma_0$ and $\sigma_\infty$ are the $0$- and $\infty$-sections of the Hirzebruch surface $\FF_4$, of self-intersection $4$ and $-4$.
-- A @{term:def:flower-pot-degeneration/stalk-assembly} of length (@def:anticanonical-pair) $k$ is a flower joined to $k - 1$ stalks.
+- A @{term:def:flower-pot-degeneration/stalk-assembly} of @{term:def:anticanonical-pair/length} $k$ is a flower joined to $k - 1$ stalks.
 - A @{term:def:flower-pot-degeneration/pot} is a rational surface $V$ marked by $D = \Sum C_\alpha$, with each $C_\alpha$ rational and $C_\alpha\cdot C_\beta = -4\delta_{\alpha\beta}$.
 - A @{term:def:flower-pot-degeneration/flower-pot-degeneration} is a @{term:def:kulikov-model/semistable} degeneration $X\to\Delta$ such that $X_0$ consists of a pot meeting stalk assemblies along its double curves.
 

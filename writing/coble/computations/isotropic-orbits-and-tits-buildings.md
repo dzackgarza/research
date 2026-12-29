@@ -29,10 +29,10 @@ A @{term:def:isotropic-subspace/totally-isotropic-subspace} $W$ meets $N$ only i
 Hence $\dim W\leq\dim(T\tensor\RR)-\dim N = 2$.
 :::
 
-::: {.definition #def:signature-two-tits-building title="The Tits building of a lattice of signature $(2,n)$" defines="Tits building"}
+::: {.definition #def:signature-two-tits-building title="The Tits building of a lattice of signature $(2,n)$" defines="Tits building; edge; edges; initial-edge|Edge"}
 
 Let $T$ be a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$.
-The @{term:def:signature-two-tits-building} of $T$ is the bipartite graph whose vertices are the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} planes of $T$, with an edge from a line $I$ to a plane $J$ when $I\subset J$.
+The @{term:def:signature-two-tits-building} of $T$ is the bipartite graph whose vertices are the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} planes of $T$, with an @{term:def:signature-two-tits-building/edge} from a line $I$ to a plane $J$ when $I\subset J$.
 A subgroup $\Gamma\leq\Orth(T)$ acts on it by graph automorphisms.
 By @lem:signature-two-isotropic-dimension these are all the nonzero @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} sublattices of $T$.
 :::
@@ -55,7 +55,7 @@ Then
 
 (1) $\phi$ @{term:def:form-categories/preserves} the form, so $v_2^2=\phi(v_1)^2=v_1^2$.
 
-(2) $\phi$ induces an @{term:def:isomorphism-of-objects/isomorphism} of the dual lattices, so $\beta_{L}(\phi v_1,\phi x)=\beta_L(v_1,x)$ shows that the @{term:def:lattice-divisibility/divisibility-ideals} of @def:lattice-divisibility agree, hence $\divisibility_L(v_1)=\divisibility_L(v_2)$ as positive generators of the same ideal.
+(2) $\phi$ induces an @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:metric-dual/dual-lattices}, so $\beta_{L}(\phi v_1,\phi x)=\beta_L(v_1,x)$ shows that the @{term:def:lattice-divisibility/divisibility-ideals} of @def:lattice-divisibility agree, hence $\divisibility_L(v_1)=\divisibility_L(v_2)$ as positive generators of the same ideal.
 For the classes: $\phi$ carries $v_1/\divisibility_L(v_1)$ to $v_2/\divisibility_L(v_2)$ because it is linear and [preserves]{.other-sense} the @{term:def:lattice-divisibility/divisibility}, and it passes to the quotient $A_L=L^\#/L$ because it maps $L$ to $L$; so the induced automorphism of $A_L$ sends $[v_1^*]$ to $[v_2^*]$ by @def:lattice-discriminant-class.
 
 (3) $\phi(v_1)=v_2$ gives $\phi(v_1^{\perp L})=v_2^{\perp L}$: if $x\perp v_1$ then $\beta(\phi x,v_2)=\beta(x,v_1)=0$, and conversely by applying $\phi^{-1}$.
@@ -91,19 +91,19 @@ On the other hand $\det(\ZZ v\oplus v^{\perp L}) = q(v)\cdot\det(v^{\perp L})$ a
 Let $L$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}, let $\Gamma\leq\Orth(L)$, and let $v_1, v_2\in L\tensor\QQ$ with $v_1$ non-isotropic.
 Whether $g(v_1) = v_2$ for some $g\in\Gamma$ is decidable in each of the following cases:
 
-1. $v_1^{\perp}$ is definite (@def:definiteness) and membership in $\Gamma$ is decidable [@Daw22, Alg. 2.1];
+1. $v_1^{\perp}$ is @{term:def:definiteness/definite} and membership in $\Gamma$ is decidable [@Daw22, Alg. 2.1];
 
 2. $v_1^{\perp}$ is @{term:def:definiteness/indefinite}, $\Gamma$ is the preimage in $\Orth(L)$ of a subgroup $\mathcal A\leq\Orth(q_L)$, and $\Orth(L)\too\Orth(q_L)$ is surjective [@Daw22, Alg. 2.2, Alg. 2.3].
 :::
 
 ::: {.proof}
 Clear the common denominator, compare @{term:not:lattice-basic-invariants/norms} and contents, and pass to @{term:def:saturation/primitive} generators with the signs determined by the given vectors.
-An isometry taking the first vector to the second must identify their orthogonal complements.
+An isometry taking the first vector to the second must identify their @{term:def:orthogonal-complement/orthogonal-complements}.
 Conversely the isometry of the two rational lines together with such a complement isometry determines the only possible rational extension.
-If the complements are definite, there are only finitely many integral isometries between them.
+If the complements are @{term:def:definiteness/definite}, there are only finitely many integral isometries between them.
 Enumerate them and test integrality of the extension and membership in $\Gamma$, as in [@Daw22, Algorithm 2.1].
 
-In the second case $\Gamma$ is explicitly [arithmetic]{.other-sense} in the rational orthogonal group.
+In the second case $\Gamma$ is explicitly [arithmetic]{.other-sense} in the rational @{term:def:lattice-isometries}.
 Indeed the Gram matrix gives the rational defining equations, the @{term:def:index} in the integral @{term:def:group/group} is bounded by $\abs{\Orth(q_L)}$, and integral membership is decided by the action on the finite @{term:def:group/group} $L^\sharp/L$.
 Apply the Grunewald–Segal @{term:def:group-orbit/orbit} algorithm in the natural rational representation [Theorem 7.29](https://arxiv.org/pdf/1311.3937#page=70).
 This proves decidability independently of the choice of complement lifts in the discriminant calculation of [@Daw22, Algorithms 2.2 and 2.3].
@@ -111,8 +111,8 @@ This proves decidability independently of the choice of complement lifts in the 
 
 ::: {.corollary #cor:dawes-orbit-decision-two-elementary title="The surjectivity hypothesis for $2$-elementary lattices"}
 
-Let $L$ be an @{term:def:even-bilinear-form/even} indefinite (@def:definiteness) @{term:def:polarization/nondegenerate} $2$-elementary @{term:def:lattice/lattice}.
-Then $\Orth(L)\too\Orth(q_L)$ is surjective, so case 2 of @prop:dawes-orbit-decision applies to every non-isotropic $v_1\in L\tensor\QQ$ with $v_1^\perp$ indefinite.
+Let $L$ be an @{term:def:even-bilinear-form/even} @{term:def:definiteness/indefinite} @{term:def:polarization/nondegenerate} $2$-elementary @{term:def:lattice/lattice}.
+Then $\Orth(L)\too\Orth(q_L)$ is surjective, so case 2 of @prop:dawes-orbit-decision applies to every non-isotropic $v_1\in L\tensor\QQ$ with $v_1^\perp$ @{term:def:definiteness/indefinite}.
 In particular it applies to $L = T_\Co$.
 :::
 
@@ -191,7 +191,7 @@ Compute the @{term:def:group-orbit/stabilizer} @{term:def:group-orbit/orbits} on
 Projecting each resulting flag representative to its two vertices computes the incidence maps.
 For the graph of incident endpoint pairs take their @{term:def:codomain-of-a-map/image}, as in [@Daw22, Algorithm 3.1].
 
-For a maximal lattice split by two hyperbolic planes, [@Daw22, Algorithm 3.2] gives one line @{term:def:group-orbit/orbit} and enumerates the plane @{term:def:group-orbit/orbits} by the definite genus of the residual @{term:def:rank-of-free-module/rank} $n-2$ @{term:def:lattice/lattice}.
+For a maximal lattice @{term:def:lattice-split/split-2} by two hyperbolic planes, [@Daw22, Algorithm 3.2] gives one line @{term:def:group-orbit/orbit} and enumerates the plane @{term:def:group-orbit/orbits} by the @{term:def:definiteness/definite} genus of the residual @{term:def:rank-of-free-module/rank} $n-2$ @{term:def:lattice/lattice}.
 Each plane contains a @{term:def:saturation/primitive} line and is therefore incident to the unique line @{term:def:group-orbit/orbit}.
 :::
 
@@ -214,7 +214,7 @@ Reduction on the discriminant group identifies the possible @{term:def:group/gro
 The @{term:def:group-orbit/orbit} and conjugacy calculation of [@SH23, Theorems 3.3 and 3.5] gives the $87$ classes.
 By [@SH23, Theorem 3.1] a vector of square $1240$ realizes the @{term:conv:stable-subgroup/stable} @{term:def:group/group}.
 This @{term:def:group/group} lies in every $\Gamma_h^+$, so the map on @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients gives the asserted domination.
-Finally the rational boundary components are indexed by @{term:def:isotropic-subspace/isotropic} lines and planes.
+Finally the @{term:def:hsd-boundary-component/rational-boundary-components} are indexed by @{term:def:isotropic-subspace/isotropic} lines and planes.
 Intersecting with $\ten$ gives their @{term:def:saturation/primitive} representatives.
 The resulting quotient calculations for the @{term:def:group/groups} just classified are [@SH23, §3.6, Tables 1 and 2].
 :::

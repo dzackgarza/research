@@ -3,7 +3,7 @@
 ::: {.definition #def:invariant_coinvariant_lattices title="Invariants and coinvariants of integral group actions" defines="$\epsilon_G$; augmentation-ideal-j-g|augmentation ideal $J_G$; invariant lattice; l-g|$L^G$; geometric coinvariant lattice; l-g-2|$L_G$; translation submodule; i-g-l|$I_G L$; module coinvariants; l-g-mod|$L_G^{\mathrm{mod}}$; invariant-lattices|invariant lattices"}
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and let $\rho\colon G\too\Orth(L)$ be an action of a finite @{term:def:group/group}. The homomorphism $\rho$ makes $L$ a left module over the integral @{term:def:group/group} ring $\bZ[G]$, with augmentation $\epsilon_G\colon\bZ[G]\too\bZ$ and augmentation ideal $J_G\definedas\ker(\epsilon_G)$.
 
-The @{term:def:invariant_coinvariant_lattices/invariant-lattice} is the sublattice $L^G\isoto\Hom_{\bZ[G]}(\bZ,L)\injects L$, where the inclusion is evaluation $\varphi\mapsto\varphi(1)$ and $\bZ$ carries the trivial action. Its @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice} is $L_G\definedas(L^G)^{\perp_L}$, the orthogonal complement of @def:orthogonal-complement.
+The @{term:def:invariant_coinvariant_lattices/invariant-lattice} is the sublattice $L^G\isoto\Hom_{\bZ[G]}(\bZ,L)\injects L$, where the inclusion is evaluation $\varphi\mapsto\varphi(1)$ and $\bZ$ carries the trivial action. Its @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice} is $L_G\definedas(L^G)^{\perp_L}$, the @{term:def:orthogonal-complement/orthogonal-complement} of @def:orthogonal-complement.
 
 The @{term:def:invariant_coinvariant_lattices/translation-submodule} is $I_G L\definedas J_G L\injects L$, the @{term:def:codomain-of-a-map/image} of the group-ring multiplication $J_G\tensor_{\bZ[G]}L\too L$. The @{term:def:invariant_coinvariant_lattices/module-coinvariants} are $L_G^{\mathrm{mod}}\definedas\bZ\tensor_{\bZ[G]}L$, with their defining @{term:def:kernel-cokernel/cokernel} sequence in $\bZ\text{-}\mathbf{Mod}$
 $$
@@ -43,14 +43,14 @@ For $y\in L^G$, invariance of the pairing gives $\beta_L(N_Gx,y)=n\beta_L(x,y)$.
 $$
 n\id_L-N_G=\sum_{g\in G}(\id_L-\rho(g)).
 $$
-Thus $nL_G\subseteq I_G L\subseteq L_G$, proving the @{term:def:saturation} identity and primitivity of $L_G$. The invariant lattice is @{term:def:saturation/primitive} because it is the common @{term:def:kernel-cokernel} of the maps $\rho(g)-\id_L$. Its orthogonal complement $L_G$ is @{term:def:polarization/nondegenerate} because $L^G_\bQ$ is @{term:def:polarization/nondegenerate} in $L_\bQ$.
+Thus $nL_G\subseteq I_G L\subseteq L_G$, proving the @{term:def:saturation} identity and primitivity of $L_G$. The invariant lattice is @{term:def:saturation/primitive} because it is the common @{term:def:kernel-cokernel} of the maps $\rho(g)-\id_L$. Its @{term:def:orthogonal-complement/orthogonal-complement} $L_G$ is @{term:def:polarization/nondegenerate} because $L^G_\bQ$ is @{term:def:polarization/nondegenerate} in $L_\bQ$.
 
 Passing the @{term:not:lattice-basic-invariants} through $L/I_G L$ gives $\ker\bar\nu_G=L_G/I_G L=\coker(\kappa_G)$ and $\coker\bar\nu_G=\coker(\nu_G)$. The displayed identity also yields $nL\subseteq L^G+L_G$, so $C_G$ is finite and $n$-torsion. Finally $\nu_G(s)=ns$ for $s\in L^G$, establishing the same annihilator for $\coker(\nu_G)$; that for $\coker(\kappa_G)$ follows from $nL_G\subseteq I_G L$.
 :::
 
 ::: {.example #ex:coinvariant-sign-action title="The augmentation image, the quotient, and the orthogonal lattice"}
 
-Let the @{term:def:group/group} $G=\{1,\sigma\}$ act on the rank-one @{term:def:lattice/lattice} $L=\langle1\rangle$ by $\sigma x=-x$. The map $\sigma-1$ has @{term:def:codomain-of-a-map/image} $I_GL=2L$. The @{term:def:invariant_coinvariant_lattices/module-coinvariants} are the quotient $L_G^{\mathrm{mod}}=L/2L\cong\ZZ/2$. Here $L^G=0$, so its orthogonal complement in $L$ is the whole @{term:def:lattice/lattice} $L_G=L$. The @{term:not:lattice-basic-invariants} $1+\sigma$ vanishes. In @thm:invariants-coinvariants-integral the map $\kappa_G$ is the inclusion $2L\hookrightarrow L$, and its @{term:def:kernel-cokernel/cokernel} maps isomorphically to $L_G^{\mathrm{mod}}$. Saturating the augmentation @{term:def:codomain-of-a-map/image} recovers the @{term:def:orthogonal-complement/orthogonal} coinvariant @{term:def:lattice/lattice}, while quotienting $L$ by that @{term:def:codomain-of-a-map/image} retains the @{term:def:index}.
+Let the @{term:def:group/group} $G=\{1,\sigma\}$ act on the rank-one @{term:def:lattice/lattice} $L=\langle1\rangle$ by $\sigma x=-x$. The map $\sigma-1$ has @{term:def:codomain-of-a-map/image} $I_GL=2L$. The @{term:def:invariant_coinvariant_lattices/module-coinvariants} are the quotient $L_G^{\mathrm{mod}}=L/2L\cong\ZZ/2$. Here $L^G=0$, so its @{term:def:orthogonal-complement/orthogonal-complement} in $L$ is the whole @{term:def:lattice/lattice} $L_G=L$. The @{term:not:lattice-basic-invariants} $1+\sigma$ vanishes. In @thm:invariants-coinvariants-integral the map $\kappa_G$ is the inclusion $2L\hookrightarrow L$, and its @{term:def:kernel-cokernel/cokernel} maps isomorphically to $L_G^{\mathrm{mod}}$. Saturating the augmentation @{term:def:codomain-of-a-map/image} recovers the @{term:def:orthogonal-complement/orthogonal} coinvariant @{term:def:lattice/lattice}, while quotienting $L$ by that @{term:def:codomain-of-a-map/image} retains the @{term:def:index}.
 :::
 
 ::: {.proposition #prop:group-augmentation-exact title="Derived augmentation sequences"}
@@ -97,7 +97,7 @@ The first two modules are the @{term:def:kernel-cokernel} and @{term:def:kernel-
 ## Integral isotypic sublattices {#sec-integral-isotypic-sublattices}
 
 ::: {.definition #def:isotypic-sublattices title="Integral isotypic sublattices" defines="$\operatorname{Ann}_L(\mathfrak a)$; p-g|$\mathcal P_G$; integral isotypic sublattice; l-p|$L_{\mathfrak p}$"}
-For a two-sided ideal $\mathfrak a$ of the @{term:def:group/group} ring $\bZ[G]$, let $\operatorname{Ann}_L(\mathfrak a)\injects L$ be its annihilator. Let $\mathcal P_G$ be the finite set of minimal two-sided prime ideals of $\bZ[G]$. The @{term:def:isotypic-sublattices/integral-isotypic-sublattice} indexed by $\mathfrak p\in\mathcal P_G$ is $L_{\mathfrak p}\definedas\operatorname{Ann}_L(\mathfrak p)$.
+For a two-sided ideal $\mathfrak a$ of the @{term:def:group/group} ring $\bZ[G]$, let $\operatorname{Ann}_L(\mathfrak a)\injects L$ be its annihilator. Let $\mathcal P_G$ be the finite set of [minimal]{.other-sense} two-sided prime ideals of $\bZ[G]$. The @{term:def:isotypic-sublattices/integral-isotypic-sublattice} indexed by $\mathfrak p\in\mathcal P_G$ is $L_{\mathfrak p}\definedas\operatorname{Ann}_L(\mathfrak p)$.
 
 The quotient-ring @{term:def:cells/morphisms} assemble into the module @{term:def:exact-complex/exact} sequence
 $$
@@ -113,7 +113,7 @@ $$
 \operatorname{Ann}_{\bZ}(\coker\Delta_G)
 \subseteq\operatorname{Ann}_{\bZ}\qty{\coker(U_{\mathrm{mod}}(j_\rho))}.
 $$
-The augmentation ideal $J_G$ is a minimal two-sided prime and
+The augmentation ideal $J_G$ is a [minimal]{.other-sense} two-sided prime and
 $$
 L_{J_G}=L^G,\qquad
 L_G=\Sat_L\qty{\sum_{\substack{\mathfrak p\in\mathcal P_G\\\mathfrak p\ne J_G}}L_{\mathfrak p}}.
@@ -124,7 +124,7 @@ Thus invariant lattices are trivial integral isotypic components, and geometric 
 ::: {.proof}
 The integral @{term:def:group/group} ring is an order in the semisimple rational algebra $\bQ[G]$, so $\Delta_G$ is @{term:def:injective-map/injective} with finite @{term:def:kernel-cokernel/cokernel}. Let $d>0$ annihilate this @{term:def:kernel-cokernel/cokernel}. For each $\mathfrak p$, choose $a_{\mathfrak p}\in\bZ[G]$ mapping to $d$ in its factor and zero in all others. Since $\Delta_G$ is injective, $\sum_{\mathfrak p}a_{\mathfrak p}=d$ and $\mathfrak p\,a_{\mathfrak p}=0$. Consequently $a_{\mathfrak p}L\subseteq L_{\mathfrak p}$ and $dL\subseteq\sum L_{\mathfrak p}$, proving finite @{term:def:index} and the annihilator containment. Each $L_{\mathfrak p}$ is @{term:def:saturation/saturated} as an intersection of @{term:def:kernel-cokernel/kernels} on the torsion-free module (@def:free-module) $L$.
 
-Every simple rational $G$-module admits a $G$-invariant positive-definite rational @{term:def:form-axioms} and hence is self-dual. Thus the group-ring @{term:def:endomorphism-monoid/involution} $g\mapsto g^{-1}$ fixes each minimal prime, making $a_{\mathfrak p}$ self-adjoint. For $x\in L_{\mathfrak p}$ and $y\in L_{\mathfrak q}$ with $\mathfrak p\ne\mathfrak q$, $a_{\mathfrak p}x=dx$ while $a_{\mathfrak p}y=0$, so $d\beta_L(x,y)=\beta_L(x,a_{\mathfrak p}y)=0$. This gives orthogonality; nondegeneracy follows because the components span $L_\bQ$.
+Every simple rational $G$-module admits a $G$-invariant positive-definite rational @{term:def:form-axioms} and hence is self-dual. Thus the group-ring @{term:def:endomorphism-monoid/involution} $g\mapsto g^{-1}$ fixes each [minimal]{.other-sense} prime, making $a_{\mathfrak p}$ self-adjoint. For $x\in L_{\mathfrak p}$ and $y\in L_{\mathfrak q}$ with $\mathfrak p\ne\mathfrak q$, $a_{\mathfrak p}x=dx$ while $a_{\mathfrak p}y=0$, so $d\beta_L(x,y)=\beta_L(x,a_{\mathfrak p}y)=0$. This gives orthogonality; nondegeneracy follows because the components span $L_\bQ$.
 
 The quotient $\bZ[G]/J_G=\bZ$ identifies $L_{J_G}=L^G$. The other components lie in $L_G$. For $x\in L_G$, self-adjointness makes $a_{J_G}x\in L^G$ @{term:def:orthogonal-complement/orthogonal} to $L^G$, hence zero by @thm:invariants-coinvariants-integral. Thus $dx=\sum_{\mathfrak p\ne J_G}a_{\mathfrak p}x$, proving the asserted saturation equality.
 :::
@@ -198,7 +198,7 @@ is the trivial homomorphism.
 :::
 
 ::: {.proof}
-The fixed and @{term:def:orthogonal-complement/orthogonal} coinvariant @{term:def:lattice/lattices} are @{term:def:saturation/primitive}, @{term:def:polarization/nondegenerate}, mutually @{term:def:orthogonal-complement/orthogonal}, and have finite-index sum by @thm:invariants-coinvariants-integral. The unimodular gluing correspondence identifies their discriminant modules anti-isometrically and with the gluing @{term:def:kernel-cokernel/cokernel} $C_G$. The integral @{term:not:lattice-basic-invariants} identity gives $nC_G=0$, hence the annihilator and length assertions.
+The fixed and @{term:def:orthogonal-complement/orthogonal} coinvariant @{term:def:lattice/lattices} are @{term:def:saturation/primitive}, @{term:def:polarization/nondegenerate}, mutually @{term:def:orthogonal-complement/orthogonal}, and have finite-index sum by @thm:invariants-coinvariants-integral. The unimodular gluing correspondence identifies their discriminant modules anti-isometrically and with the gluing @{term:def:kernel-cokernel/cokernel} $C_G$. The integral @{term:not:lattice-basic-invariants} identity gives $nC_G=0$, hence the annihilator and [length]{.other-sense} assertions.
 
 The gluing graph is invariant under $G$ because $G$ @{term:def:group-orbit/preserves} $L$. Its first projection identifies it with $A_{S,q}$, on which $G$ acts trivially because it fixes $S$ pointwise. Its other projection identifies it with $A_{T,q}$, so equivariance of the graph forces the action on that module to be trivial as well.
 :::

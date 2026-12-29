@@ -196,7 +196,7 @@ When $M=N$, $B_M=B_N=B$, and $f\in\operatorname{End}_{R\text{-}\mathbf{Mod}}(M)$
 
 ::: {.proof}
 
-Let $x\in M$ and $y\in N$ have coordinate columns $u,v$, and let $B$ be the matrix of $f^*$. By @def:polarization, $b_M^\sharp(x)=b_M(x,-)$, so its matrix in the dual @{term:def:based-module} is $G_M^{\mathsf T}$. The square in @def:adjoint-morphism is therefore
+Let $x\in M$ and $y\in N$ have coordinate columns $u,v$, and let $B$ be the matrix of $f^*$. By @def:polarization, $b_M^\sharp(x)=b_M(x,-)$, so its matrix in the @{term:def:metric-dual/dual} @{term:def:based-module} is $G_M^{\mathsf T}$. The square in @def:adjoint-morphism is therefore
 $$
 G_M^{\mathsf T}B=A^{\mathsf T}G_N^{\mathsf T}.
 $$
@@ -371,37 +371,37 @@ $$
 (1+Z)^*A(1+Z)-H=Z^*AZ
 =\sigma(t)tDA^{-1}D\in I^{2N-b-2a}\operatorname{Mat}_n(B).
 $$
-Iterating at error depths $N_{j+1}=2N_j-b-2a$ gives depths tending to infinity; the inverse bound remains $b$ because all matrices $P$ remain integral @{term:def:equivalence-of-categories/invertible}. Completeness gives the required limit, still @{term:def:equivalence-of-categories/invertible} modulo $I$. Conversely an exact transporter reduces to a solution at depth $N$. The split case uses the same calculation componentwise.
+Iterating at error depths $N_{j+1}=2N_j-b-2a$ gives depths tending to infinity; the inverse bound remains $b$ because all matrices $P$ remain integral @{term:def:equivalence-of-categories/invertible}. Completeness gives the required limit, still @{term:def:equivalence-of-categories/invertible} modulo $I$. Conversely an exact transporter reduces to a solution at depth $N$. The [split]{.other-sense} case uses the same calculation componentwise.
 :::
 
-The choice $t=1/2$ always exists. At an unramified field place the residue trace is surjective, so the trace of an integral element can be a unit; dividing by that trace gives $a=0$. The same bound holds at a nondyadic place, and at a split place use $t=(1,0)$. Thus for a unimodular Gram matrix at these places every @{term:def:equivalence-of-categories/invertible} Gram solution lifts at its original positive depth.
+The choice $t=1/2$ always exists. At an unramified field place the residue trace is surjective, so the trace of an integral element can be a unit; dividing by that trace gives $a=0$. The same bound holds at a nondyadic place, and at a [split]{.other-sense} place use $t=(1,0)$. Thus for a unimodular Gram matrix at these places every @{term:def:equivalence-of-categories/invertible} Gram solution lifts at its original positive depth.
 
 ::: {.example #ex:hermitian-dyadic-gram-image title="A unimodular dyadic Gram image need not lift"}
 Over $B=\mathbb Z_2[\pi]$ with $\pi^2=-2$ and $\sigma(\pi)=-\pi$, take $H=\bqty{\begin{smallmatrix}4&1\\1&4\end{smallmatrix}}$. This Gram matrix is unimodular at $2$ and defines a positive-definite form over $\mathbb Q(\sqrt{-2})$. Its residue matrix is alternating, so the residue Gram @{term:def:group/group} over $\mathbb F_2$ has order six. However, for $x=a+b\pi$ and $y=c+d\pi$, the divided @{term:not:lattice-basic-invariants} is
 $$
 \frac{h((x,y),(x,y))}{2}=2(x\sigma(x)+y\sigma(y))+ac+2bd.
 $$
-Consequently an integral isometry must preserve $ac$ on $\mathbb F_2^2$. It can only fix or exchange the two nonzero isotropic vectors, and both permutations lift as integral isometries. The true @{term:def:codomain-of-a-map/image} therefore has order two, not six. In particular the upper triangular shear with off-diagonal entry $1$ does not lift. Its anisotropic residue column has @{term:not:lattice-basic-invariants} $2$ modulo $4$, whereas each column must have @{term:not:lattice-basic-invariants} $4$. The raw Gram congruence modulo $I^4=(4)$ already detects this obstruction.
+Consequently an integral isometry must preserve $ac$ on $\mathbb F_2^2$. It can only fix or exchange the two nonzero @{term:def:isotropic-subspace/isotropic-vectors}, and both permutations lift as integral isometries. The true @{term:def:codomain-of-a-map/image} therefore has order two, not six. In particular the upper triangular shear with off-diagonal entry $1$ does not lift. Its anisotropic residue column has @{term:not:lattice-basic-invariants} $2$ modulo $4$, whereas each column must have @{term:not:lattice-basic-invariants} $4$. The raw Gram congruence modulo $I^4=(4)$ already detects this obstruction.
 :::
 
 ### Direct lifting from ordinary residue matrices in Jordan bases
 
-By Ronald Jacobowitz, *Hermitian forms over local fields* (1962), Proposition 4.3, as cited in Markus Kirschmer, [*Determinant groups of hermitian lattices over local fields*, Definition 2.1 and Proposition 3.2](https://arxiv.org/pdf/1904.04518v1#page=3), the local @{term:def:lattice/lattice} admits an @{term:def:orthogonal-sum/orthogonal} decomposition into modular summands. @{term:def:group/initial-group} the summands by their scale $I^i$. A Gram block $H_i$ of an $I^i$-modular summand has entries in $I^i$, with inverse entries in $I^{-i}$. In particular these are [ordinary]{.other-sense} @{term:def:lattice/lattice} @{term:def:based-module/bases}, including in the ramified dyadic case. Equality of Jordan scale multiplicities for two isometric @{term:def:lattice/lattices} is necessary: the elementary divisors of their Gram maps agree under @{term:def:equivalence-of-categories/invertible} left and right transformations (in the split case use either factor). The following criterion decides liftability of a specified residue matrix; the determinant-group classification in Kirschmer's Theorem 3.7 alone does not decide it. Brandhorst–Veniani, [§4, Definitions 4.1–4.2, equations (11)–(13), and Algorithms 2–3 with their proofs](https://arxiv.org/pdf/2303.11981v2#page=13), already use the corresponding scale-weighted matrix and Gram-error conditions for quadratic forms, with the transposed matrix convention. The argument below treats the Hermitian case using conjugate transpose, the relative trace ideal in place of diagonal halving, and inverse-transporter reconstruction from [ordinary]{.other-sense} residue data. The quadratic algorithms do not themselves establish this Hermitian criterion.
+By Ronald Jacobowitz, *Hermitian forms over local fields* (1962), Proposition 4.3, as cited in Markus Kirschmer, [*Determinant groups of hermitian lattices over local fields*, Definition 2.1 and Proposition 3.2](https://arxiv.org/pdf/1904.04518v1#page=3), the local @{term:def:lattice/lattice} admits an @{term:def:orthogonal-sum/orthogonal} decomposition into modular summands. @{term:def:group/initial-group} the summands by their scale $I^i$. A Gram block $H_i$ of an $I^i$-modular summand has entries in $I^i$, with inverse entries in $I^{-i}$. In particular these are [ordinary]{.other-sense} @{term:def:lattice/lattice} @{term:def:based-module/bases}, including in the ramified dyadic case. Equality of Jordan scale multiplicities for two isometric @{term:def:lattice/lattices} is necessary: the elementary divisors of their Gram maps agree under @{term:def:equivalence-of-categories/invertible} left and right transformations (in the [split]{.other-sense} case use either factor). The following criterion decides liftability of a specified residue matrix; the determinant-group classification in Kirschmer's Theorem 3.7 alone does not decide it. Brandhorst–Veniani, [§4, Definitions 4.1–4.2, equations (11)–(13), and Algorithms 2–3 with their proofs](https://arxiv.org/pdf/2303.11981v2#page=13), already use the corresponding scale-weighted matrix and Gram-error conditions for quadratic forms, with the transposed matrix convention. The argument below treats the Hermitian case using conjugate transpose, the relative trace ideal in place of diagonal halving, and inverse-transporter reconstruction from [ordinary]{.other-sense} residue data. The quadratic algorithms do not themselves establish this Hermitian criterion.
 
 The following trace-ideal identity is a direct consequence of the standard inverse-different definition, recalled in [Kirschmer, §2, p. 2](https://arxiv.org/pdf/1904.04518v1#page=2).
 
 ::: {.lemma #lem:hermitian-trace-ideal title="Relative different and trace of a fractional ideal"}
-In the field case write $e=e(E/K)$ and $\mathfrak D_{E/K}=I^d$. Put $c=\max(0,d-e+1)$. In the split case put $e=1$, $d=c=0$. For every integer $m$ the trace ideal $T_m=\operatorname{Tr}_{E/K}(I^m)$ satisfies
+In the field case write $e=e(E/K)$ and $\mathfrak D_{E/K}=I^d$. Put $c=\max(0,d-e+1)$. In the [split]{.other-sense} case put $e=1$, $d=c=0$. For every integer $m$ the trace ideal $T_m=\operatorname{Tr}_{E/K}(I^m)$ satisfies
 $$
 T_m=\mathfrak p^{\lfloor(m+d)/e\rfloor},
 \qquad
 K\cap I^{m+c}\subseteq T_m.
 $$
-Here $K$ is embedded diagonally in the split case.
+Here $K$ is embedded diagonally in the [split]{.other-sense} case.
 :::
 
 ::: {.proof}
-In the field case $\operatorname{Tr}(I^m)\subseteq\mathfrak p^a$ holds precisely when $\operatorname{Tr}(\mathfrak p^{-a}I^m)\subseteq R$. Since $\mathfrak p^{-a}I^m$ is a $B$-ideal this is equivalent to its containment in the inverse different $I^{-d}=\{x:\operatorname{Tr}(xB)\subseteq R\}$. Thus $m-ea\geq-d$, which proves the trace-ideal formula. Also $K\cap I^{m+c}=\mathfrak p^{\lceil(m+c)/e\rceil}$ and $\lceil(m+d-e+1)/e\rceil=\lfloor(m+d)/e\rfloor$. Increasing $c$ only decreases the ideal on the left. In the split case trace is addition of the two coordinates and the formula follows directly.
+In the field case $\operatorname{Tr}(I^m)\subseteq\mathfrak p^a$ holds precisely when $\operatorname{Tr}(\mathfrak p^{-a}I^m)\subseteq R$. Since $\mathfrak p^{-a}I^m$ is a $B$-ideal this is equivalent to its containment in the inverse different $I^{-d}=\{x:\operatorname{Tr}(xB)\subseteq R\}$. Thus $m-ea\geq-d$, which proves the trace-ideal formula. Also $K\cap I^{m+c}=\mathfrak p^{\lceil(m+c)/e\rceil}$ and $\lceil(m+d-e+1)/e\rceil=\lfloor(m+d)/e\rfloor$. Increasing $c$ only decreases the ideal on the left. In the [split]{.other-sense} case trace is addition of the two coordinates and the formula follows directly.
 :::
 
 ::: {.theorem #thm:hermitian-direct-residue-lifting title="Direct Hermitian residue lifting above the relative different threshold"}
@@ -425,7 +425,7 @@ There is no search over extensions of $U$ to higher residue depth. The threshold
 ::: {.proof}
 Define the order $\mathcal A$ of block matrices $Z$ with $Z_{ij}$ in $I^{\max(0,j-i)}$. It is [closed]{.other-sense} under multiplication since $\max(0,j-i)\leq\max(0,h-i)+\max(0,j-h)$. It is [stable]{.other-sense} under each @{term:def:endomorphism-monoid/involution} $Z\mapsto H^{-1}Z^*H$ and $Z\mapsto G^{-1}Z^*G$: on block $(i,j)$ the latter operations change the lower bound to $-i+\max(0,i-j)+j=\max(0,j-i)$. Every integral @{term:def:equivalence-of-categories/invertible} element of $\mathcal A$ has inverse in $\mathcal A$ by Cayley–Hamilton and the unit determinant.
 
-For any $l\geq0$, let $\mathcal M_l=H I^l\mathcal A=G I^l\mathcal A$. These equalities follow from the modular block bounds: $\mathcal M_l$ consists precisely of matrices with block $(i,j)$ in $I^{l+\max(i,j)}$. In particular it is [stable]{.other-sense} under star. Multiplication on the right by $I^s\mathcal A$ or on the left by $(I^s\mathcal A)^*$ takes $\mathcal M_l$ into $\mathcal M_{l+s}$. The ideal $I^l\mathcal A$ is defined entrywise, so no choice of generator of $I$ enters these assertions.
+For any $l\geq0$, let $\mathcal M_l=H I^l\mathcal A=G I^l\mathcal A$. These equalities follow from the modular block bounds: $\mathcal M_l$ consists precisely of matrices with block $(i,j)$ in $I^{l+\max(i,j)}$. In particular it is [stable]{.other-sense} under [star]{.other-sense}. Multiplication on the right by $I^s\mathcal A$ or on the left by $(I^s\mathcal A)^*$ takes $\mathcal M_l$ into $\mathcal M_{l+s}$. The ideal $I^l\mathcal A$ is defined entrywise, so no choice of generator of $I$ enters these assertions.
 
 An exact transporter $P$ satisfies $P=G^{-1}(P^{-1})^*H$. Since $P^{-1}$ is integral, $P\in\mathcal A$ and the formula determines its upper blocks modulo $I^{k+j-i}$ from its [ordinary]{.other-sense} residue inverse. Thus reconstruction does not reject and $X-P\in I^k\mathcal A$. Conversely the reconstruction, whenever it does not reject, produces an element $X\in\mathcal A\cap\operatorname{GL}_n(B)$, since its upper blocks have the required @{term:def:lattice-divisibility/divisibility} and $X\bmod I=U\bmod I$ is @{term:def:equivalence-of-categories/invertible}.
 
@@ -448,7 +448,7 @@ This is Hermitian and belongs to $\mathcal M_{2k}$. Its individual diagonal entr
 ::: {.corollary #cor:hermitian-arbitrary-depth-image title="Finite local images and discriminant actions"}
 To compute the full @{term:def:codomain-of-a-map/image} of the integral transporter at any depth $k\geq1$, use @thm:hermitian-direct-residue-lifting at depth $\max(k,c+1)$ and project the accepted [ordinary]{.other-sense} residues modulo $I^k$. In particular nonemptiness decides integral local isometry after comparison of the Jordan types. This computes a matrix @{term:def:codomain-of-a-map/image}, not merely the determinant @{term:def:group/group}. The construction remains valid for a transporter between different @{term:def:lattice/lattices}; matching scale multiplicities alone does not assert that such a transporter exists.
 
-For $G=H$, choose $b$ with $I^b H^{-1}$ integral. Then $L^\#\subseteq I^{-b}L$, where $L^\#$ is the Hermitian dual lattice. At depth $k\geq\max(1,b)$, two exact automorphisms with the same [ordinary]{.other-sense} residue differ on $L^\#$ by a map into $L$, hence act identically on $L^\#/L$. The accepted residues therefore determine the full local @{term:def:codomain-of-a-map/image} on this quotient. For finite congruence markings on a global Hermitian @{term:def:lattice/lattice} one must still impose the simultaneous global determinant obstruction; local @{term:def:codomain-of-a-map/images} alone need not be the global @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:codomain-of-a-map/image}.
+For $G=H$, choose $b$ with $I^b H^{-1}$ integral. Then $L^\#\subseteq I^{-b}L$, where $L^\#$ is the Hermitian @{term:def:metric-dual/dual-lattice}. At depth $k\geq\max(1,b)$, two exact automorphisms with the same [ordinary]{.other-sense} residue differ on $L^\#$ by a map into $L$, hence act identically on $L^\#/L$. The accepted residues therefore determine the full local @{term:def:codomain-of-a-map/image} on this quotient. For finite congruence markings on a global Hermitian @{term:def:lattice/lattice} one must still impose the simultaneous global determinant obstruction; local @{term:def:codomain-of-a-map/images} alone need not be the global @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:codomain-of-a-map/image}.
 :::
 
 ::: {.proof}
@@ -478,7 +478,7 @@ $$
 [P_k:P_{k+1}]
 =Q^{n(n+1)/2}q^{-\sum_i n_i\delta_i(k)}.
 $$
-For split or unramified $E/K$ this is $q^{n^2}$ at every positive depth. For ramified $E/K$ it gives $[P_k:P_{k+2}]=q^{n^2}$ for $k>c$.
+For [split]{.other-sense} or unramified $E/K$ this is $q^{n^2}$ at every positive depth. For ramified $E/K$ it gives $[P_k:P_{k+2}]=q^{n^2}$ for $k>c$.
 :::
 
 ::: {.proof}

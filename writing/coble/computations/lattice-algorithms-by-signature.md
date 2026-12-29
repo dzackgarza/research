@@ -31,7 +31,7 @@ notes: |-
 
 For (1), write $v = \sum_i x_ib_i$ in the @{term:def:based-module}.
 Then $\varepsilon v^2 = x^{\mathsf T}(\varepsilon G)x \geq \lambda\, x^{\mathsf T}x$, so $\varepsilon v^2\leq c$ forces $\lvert x_i\rvert\leq\sqrt{c/\lambda}$ for each $i$.
-Each $x_i$ is an integer in an interval of length $2\sqrt{c/\lambda}$, which holds at most $2\sqrt{c/\lambda}+1$ integers.
+Each $x_i$ is an integer in an interval of [length]{.other-sense} $2\sqrt{c/\lambda}$, which holds at most $2\sqrt{c/\lambda}+1$ integers.
 The vectors of square $c$ lie in the set with $\varepsilon v^2 \leq \lvert c\rvert$.
 
 For (2), $v^2 = \beta_U(v,v) = 2x_1x_2$, which vanishes exactly when $x_1 = 0$ or $x_2 = 0$.
@@ -70,7 +70,7 @@ An isometry permutes them and @{term:def:form-categories/preserves} $\beta_U(e,f
 So $(g(e),g(f))$ is one of $(e,f)$, $(f,e)$, $(-e,-f)$, $(-f,-e)$, and each of these four assignments is an isometry.
 :::
 
-| Question | Definite $L$ | Indefinite $L$ |
+| Question | @{term:def:definiteness/initial-definite} $L$ | @{term:def:definiteness/initial-indefinite} $L$ |
 | --- | --- | --- |
 | Vectors of square $c$ | finite list | @{term:def:group-orbit/orbit} representatives and @{term:def:group/group} generators |
 | Theta series | convergent for $\lvert q\rvert<1$ | coefficient of $q^0$ infinite for $U$ |

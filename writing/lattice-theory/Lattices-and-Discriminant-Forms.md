@@ -92,7 +92,7 @@ $$
 The root @{term:def:lattice/lattices} are objects of $\mathbf{Def}_{\bZ}^{-}$.
 :::
 
-::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral; discriminant group"}
+::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; l-sharp-i|$L^{\\# I}$; eta-l-i|$\eta_{L,I}$; i-integral-lattice|$I$-integral lattice; a-l-sharp-i|$A_L^{\\# I}$; l-sharp|$L^{\\#}$; iota-l|$\iota_L$; a-l-sharp|$A_L^{\\sharp}$; i--integral-structure|$I$-integral structure; i-integral|$I$-integral; discriminant group; dual lattices; duals; dual; dual lattice; initial-duals|Duals"}
 
 Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and let $I\injects K$ be a nonzero fractional ideal.
 The coefficient @{term:def:exact-complex/exact} sequence is
@@ -169,7 +169,7 @@ $$
 D_\ell(P)=\{x:b(x,P)\subset R\},\qquad
 D_r(P)=\{y:b(P,y)\subset R\}.
 $$
-The metric dual of @def:metric-dual is $D_\ell$. One has
+The metric @{term:def:metric-dual/dual} of @def:metric-dual is $D_\ell$. One has
 $$
 D_rD_\ell(P)=P=D_\ell D_r(P).
 $$
@@ -178,11 +178,11 @@ $$
 (D_\ell(L)/L)\times(D_r(L)/L)\longrightarrow K/R,\qquad
 (\bar x,\bar y)\longmapsto b(x,y)+R.
 $$
-For @{term:def:form-axioms/symmetric} $b$, the two duals agree, so $(L^\#)^\#=L$ and this is the usual discriminant self-pairing.
+For @{term:def:form-axioms/symmetric} $b$, the two @{term:def:metric-dual/duals} agree, so $(L^\#)^\#=L$ and this is the usual discriminant self-pairing.
 :::
 
 ::: {.proof}
-The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite length, and torsion duality [preserves]{.other-sense} its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
+The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite @{term:def:module-of-finite-length/length}, and torsion duality [preserves]{.other-sense} its local @{term:def:module-of-finite-length/lengths} by @prop:torsion-duality-exact. The two injections into the opposite @{term:def:metric-dual/dual} therefore force equal [lengths]{.other-sense} and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
 ::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
@@ -306,7 +306,7 @@ Their bilinearizations are $\operatorname{polar}(A_{L,q})$ in the sense of @def:
 Write $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ for their full subgroupoid in the groupoid of quadratic modules fibred over their value modules.
 :::
 
-Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the full subcategory of @{term:def:form-axioms/symmetric} integral @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}. The two constructions are functors on its core: an integral isometry transports the metric dual, the two denominator ideals and the descended forms, and this transport respects composition.
+Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the full subcategory of @{term:def:form-axioms/symmetric} integral @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}. The two constructions are functors on its core: an integral isometry transports the metric @{term:def:metric-dual/dual}, the two denominator ideals and the descended forms, and this transport respects composition.
 $$
 \begin{aligned}
 \qty{\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}}^{\simeq}
@@ -363,7 +363,7 @@ A_{A_3}^\sharp\isoto\bigoplus_i\bZ/d_i\bZ.
 $$
 The greatest common divisor of the entries of $G$ is $d_1=1$, and the greatest common divisor of its $2\times2$ minors is $d_1d_2=1$.
 Since $d_1d_2d_3=\abs{\det G}=4$, one obtains $A_{A_3}^\sharp\isoto\bZ/4\bZ$.
-Hence $A_{A_3}^\sharp$ has exponent $4$, whereas a $2$-elementary $\bZ$-module has exponent at most $2$.
+Hence $A_{A_3}^\sharp$ has @{term:def:exponent-of-abelian-group/exponent} $4$, whereas a $2$-elementary $\bZ$-module has @{term:def:exponent-of-abelian-group/exponent} at most $2$.
 :::
 
 
@@ -444,7 +444,7 @@ M^{\mathrm{nd}}
 $$
 is @{term:def:exact-complex/exact}.
 Thus the underlying $R$-module of $M^{\mathrm{nd}}$ is @{term:def:module-subcategories} and torsion-free, hence @{term:def:projective-module/projective} over the Dedekind [domain]{.other-sense} $R$.
-The underlying @{term:def:exact-complex/short-exact-sequence} of $R$-modules therefore splits; choose
+The underlying @{term:def:exact-complex/short-exact-sequence} of $R$-modules therefore @{term:def:split-short-exact-sequence/splits}; choose
 $$
 s_M\colon M^{\mathrm{nd}}\too M,
 \qquad
@@ -457,7 +457,7 @@ b\circ(\rho_M\tensor_Rs_M)=0
 =
 b\circ(s_M\tensor_R\rho_M).
 $$
-Hence the split module @{term:def:isomorphism-of-objects/isomorphism}
+Hence the [split]{.other-sense} module @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \radic(M)\oplus M^{\mathrm{nd}}
 \xrightarrow{\ \rho_M\oplus s_M\ }

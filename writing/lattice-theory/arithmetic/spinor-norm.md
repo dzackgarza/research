@@ -61,7 +61,7 @@ $$
 $$
 Each character gives the short exact sequence from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in @{term:def:characteristic-of-field/characteristic} zero and at an [odd]{.other-sense} prime $p$ exactly when $p\nmid\det B$.
 
-Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad [odd]{.other-sense} prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the [ordinary]{.other-sense} field spinor @{term:def:spinor-norm/norm} of the degenerate reduction. @{term:def:characteristic-of-field/initial-characteristic} two requires a separate construction.
+Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad [odd]{.other-sense} prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the [ordinary]{.other-sense} field spinor @{term:def:spinor-norm/norm} of the @{term:def:definiteness} reduction. @{term:def:characteristic-of-field/initial-characteristic} two requires a separate construction.
 :::
 
 ::: {.proposition #prop:odd-prime-graded-spinor-character title="Intrinsic odd-prime determinant and spinor characters"}
@@ -84,7 +84,7 @@ $$
 
 ::: {.proof}
 @{term:def:orthogonal-complement/initial-orthogonal} elimination gives a Jordan decomposition
-$L=\perp_jU_j(p^j)$ with $U_j$ unimodular: choose a vector of minimum @{term:not:lattice-basic-invariants} valuation; if the minimum pairing valuation occurs off the diagonal, a sum of the two vectors realizes it because $2$ is a unit. Split off its rank-one summand and iterate. In this decomposition,
+$L=\perp_jU_j(p^j)$ with $U_j$ unimodular: choose a vector of minimum @{term:not:lattice-basic-invariants} valuation; if the minimum pairing valuation occurs off the diagonal, a sum of the two vectors realizes it because $2$ is a unit. @{term:def:lattice-split/split} off its rank-one summand and iterate. In this decomposition,
 $$
 L(i)=\bigoplus_jp^{\max(i-j,0)}U_j,\qquad
 F_i=\bigoplus_{j\ge i}U_j/pU_j,\qquad
@@ -185,8 +185,8 @@ Write $\Gr^+(V)$ for the set of $p$-dimensional subspaces of $V$ on which $\beta
 $$
 \widetilde\Gr^+(V)\too\Gr^+(V)
 $$
-for the restriction to $\Gr^+(V)$ of the two-sheeted covering of that Grassmannian by the Grassmannian of oriented $p$-planes; its @{term:def:injective-map/fibre} over $W$ is the set of the two orientations of $W$ modulo $\bR_{>0}$ (@def:free-module-orientation).
-The zero space has $\det(0)=\bR$ and hence the two orientation classes of $\pm1$, so the covering is defined for $p=0$ too.
+for the restriction to $\Gr^+(V)$ of the two-sheeted covering of that Grassmannian by the Grassmannian of oriented $p$-planes; its @{term:def:injective-map/fibre} over $W$ is the set of the two @{term:def:orientation-classes/orientations} of $W$ modulo $\bR_{>0}$ (@def:free-module-orientation).
+The zero space has $\det(0)=\bR$ and hence the two @{term:def:orientation-classes/orientation} classes of $\pm1$, so the covering is defined for $p=0$ too.
 The @{term:def:group/group} $\Orth(V)$ acts continuously on both spaces, by $g\cdot(W,o)=(gW,g_*o)$.
 When the form must be named, these spaces are written $\Gr^+(V,\beta)$ and $\widetilde\Gr^+(V,\beta)$.
 
@@ -221,7 +221,7 @@ It equals $+1$ on the diagonal and changes sign when $o'$ is replaced by $-o'$.
 Hence $c=+1$ exactly on the two components of the product that meet the diagonal.
 :::
 
-::: {.definition #def:orientation-classes title="Orientation classes of maximal positive-definite subspaces" defines="positive orientation class; negative orientation class; positive-orientation-classes|positive orientation classes; negative-orientation-classes|negative orientation classes; preserves the positive orientation classes"}
+::: {.definition #def:orientation-classes title="Orientation classes of maximal positive-definite subspaces" defines="positive orientation class; negative orientation class; positive-orientation-classes|positive orientation classes; negative-orientation-classes|negative orientation classes; preserves the positive orientation classes; orientation; initial-orientation|Orientation; orientations"}
 
 The two components of $\widetilde\Gr^+(V)$ are the @{term:def:orientation-classes/positive-orientation-classes} of $V$.
 An isometry $g\in\Orth(V)$ @{term:def:orientation-classes/preserves-the-positive-orientation-classes} when it maps each of them to itself.
@@ -240,12 +240,12 @@ $$
 
 ::: {.proof}
 
-An isometry $g$ maps a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} $W$ with @{term:def:free-module-orientation/orientation} $o$ to the @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} $gW$ with orientation $g_*o$.
+An isometry $g$ maps a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} $W$ with @{term:def:free-module-orientation/orientation} $o$ to the @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} $gW$ with @{term:def:orientation-classes/orientation} $g_*o$.
 This is an action of $\Orth(V)$ on $\widetilde\Gr^+(V)$ by homeomorphisms, so $\Orth(V)$ acts on the two-element set of components.
 
-For (1), let $o$ be an orientation of $W$.
+For (1), let $o$ be an @{term:def:orientation-classes/orientation} of $W$.
 By @lem:positive-grassmannian (3), the points $(gW,g_*o)$ and $(W,o)$ lie in the same component exactly when $\pi_W|_{gW}$ carries $g_*o$ to $o$, that is, when the automorphism $\pi_W\circ g|_W$ of $W$ @{term:def:group-orbit/preserves} $o$.
-An automorphism of a real vector space @{term:def:group-orbit/preserves} an orientation exactly when its determinant is positive.
+An automorphism of a real vector space @{term:def:group-orbit/preserves} an @{term:def:orientation-classes/orientation} exactly when its determinant is positive.
 
 For (2), the subgroup is the @{term:def:kernel-cokernel} of the action on the two-element set of components, so its @{term:def:index} is at most $2$.
 For fixed $W$, the determinant in (1) is a continuous function of $g$, so the subgroup is open and @{term:def:closed-subset/closed} in $\Orth(V)$; it contains $\id$, and hence it contains the connected component $\Orth(V)^\circ$.

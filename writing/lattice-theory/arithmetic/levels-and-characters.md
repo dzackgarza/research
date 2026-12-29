@@ -16,7 +16,7 @@ N\,\beta_{L_\bQ}(x,x)\in2\bZ
 $$
 Equivalently, after choosing an ordered @{term:def:based-module} with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral and its diagonal entries lie in $2\bZ$.
 For @{term:def:even-lattice/even} $L$, this is the level used in the theory of theta series [@Han13; @SSP99].
-Its @{term:def:lattice-level/bilinear-denominator} is the exponent of the finite @{term:def:group/group} $L^\#/L$,
+Its @{term:def:lattice-level/bilinear-denominator} is the @{term:def:exponent-of-abelian-group/exponent} of the finite @{term:def:group/group} $L^\#/L$,
 $$
 N_b(L)\definedas\exp(L^\#/L),
 $$
@@ -33,7 +33,7 @@ The @{term:def:lattice/lattice} is @{term:def:modular-lattice-global/n--modular}
 $$
 \phi\colon L^\#(N)\isoto L.
 $$
-Equivalently, the rational quadratic space $L_\bQ$ admits a similarity of multiplier $N$ carrying the dual lattice onto $L$ [@Que95].
+Equivalently, the rational quadratic space $L_\bQ$ admits a similarity of multiplier $N$ carrying the @{term:def:metric-dual/dual-lattice} onto $L$ [@Que95].
 For $N=1$ this is unimodularity.
 :::
 
@@ -83,13 +83,13 @@ exactly when
 $$
 L_{\bF_p}\isoto H^{\perp m}
 $$
-is split (@def:split-form) [@CS10, Ch. 15].
+is @{term:def:split-form/split} (see [@CS10, Ch. 15]).
 :::
 
 ::: {.proof}
 
 The space $H^{\perp m}$ has discriminant $(-1)^m$, and @{term:def:polarization/nondegenerate} quadratic spaces over $\bF_p$ are classified by dimension and discriminant [@Ser73, Ch. IV §1.7, Prop. 5].
-So $L_{\bF_p}$ is split exactly when $\Delta_L$ is a square modulo $p$.
+So $L_{\bF_p}$ is @{term:def:split-short-exact-sequence/split} exactly when $\Delta_L$ is a square modulo $p$.
 The quotient $\Delta_L/d_L$ is a rational square and $p\nmid d_L$, so this holds exactly when $\qty{\frac{d_L}{p}}=1$, that is, when $\chi_L(p)=1$.
 :::
 
@@ -118,12 +118,12 @@ the same holomorphic modular form.
 
 ::: {.proof}
 Set $Q(x)=\beta(x,x)/2$.
-Evenness makes $Q$ integer-valued, and @def:lattice-level gives exactly the least $N$ for which $NQ$ is integral on the dual lattice.
-The positive definite ellipsoids $Q(x)\leq n$ are compact, hence contain finitely many @{term:def:lattice/lattice} points.
+Evenness makes $Q$ integer-valued, and @def:lattice-level gives exactly the least $N$ for which $NQ$ is integral on the @{term:def:metric-dual/dual-lattice}.
+The @{term:def:definiteness/positive-definite} ellipsoids $Q(x)\leq n$ are compact, hence contain finitely many @{term:def:lattice/lattice} points.
 Gaussian decay gives locally uniform convergence on the upper half-plane.
 Apply Hanke's [Corollary 2.3.2](https://swc-math.github.io/aws/2009/09HankeNotes.pdf#page=29) to $Q$.
 The [even]{.other-sense} @{term:def:rank-of-free-module/rank} $2m$ gives weight $m$ and trivial multiplier.
 The character of the signed determinant $(-1)^m\det(\beta)$ is induced by the fundamental discriminant $d_L$, giving $\chi_L$ on the units modulo $N$.
-For an indefinite form the negative @{term:def:closed-cone/cone} contains a rational vector and hence a nonzero @{term:def:lattice/lattice} vector $v$.
+For an @{term:def:definiteness/indefinite} form the negative @{term:def:closed-cone/cone} contains a rational vector and hence a nonzero @{term:def:lattice/lattice} vector $v$.
 Along the multiples of $v$ the summands grow in absolute value, so the series fails to converge.
 :::

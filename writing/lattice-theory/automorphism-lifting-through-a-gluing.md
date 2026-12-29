@@ -108,13 +108,13 @@ $\varphi_N=\id_N$ exactly when $\rho_M(\varphi_M)$ lies in $\Stab_{\Orth(A_M)}(h
 This is precisely the universal property of the displayed @{term:def:pullback-square}.
 The identity @{term:def:cells/morphism} of $A_M$ gives the induced monomorphism
 $\widetilde\Orth(M)\mathbin{\times}_{\Orth(M)}\Gamma\injects\Stab_\Gamma(h)$.
-The discriminant module $A_M^\sharp$ has finite length (@def:module-of-finite-length) over $\bZ$, hence finite cardinality; therefore $\Orth(A_M)$ is finite and $\Stab_\Gamma(h)\injects\Gamma$ has finite @{term:def:index}.
+The discriminant module $A_M^\sharp$ has finite @{term:def:module-of-finite-length/length} over $\bZ$, hence finite cardinality; therefore $\Orth(A_M)$ is finite and $\Stab_\Gamma(h)\injects\Gamma$ has finite @{term:def:index}.
 :::
 
 
 ::: {.corollary #cor:gluing-congruence-level title="A congruence level for isometries fixing a nonisotropic vector"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice}, $v\in L$ with $v^2\ne0$, and $K=v^{\perp L}$. Let $d$ be the exponent of $L/(\ZZ v\oplus K)$, with $d=1$ when the quotient is trivial. Every $F\in\Orth(K)$ acting identically on $K/dK$ extends uniquely to an isometry of $L$ fixing $v$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice}, $v\in L$ with $v^2\ne0$, and $K=v^{\perp L}$. Let $d$ be the @{term:def:exponent-of-abelian-group/exponent} of $L/(\ZZ v\oplus K)$, with $d=1$ when the quotient is trivial. Every $F\in\Orth(K)$ acting identically on $K/dK$ extends uniquely to an isometry of $L$ fixing $v$.
 :::
 
 ::: {.proof}

@@ -9,7 +9,7 @@ Choose a standard @{term:def:based-module} $e,f$ of the first copy of $U$, and d
 Then $\alpha^2=-2$, $\eta^2=2$, and $(\alpha,\eta)=0$.
 
 ::: {.proposition #prop:coble-transcendental title="Coble anti-invariant lattice"}
-The orthogonal complement of $\alpha$ in $T_{\mathrm{En}}$ is
+The @{term:def:orthogonal-complement/orthogonal-complement} of $\alpha$ in $T_{\mathrm{En}}$ is
 
 $$
 T_{\Co}
@@ -37,10 +37,10 @@ T_{\Co}=\alpha^{\perp}_{T_{\mathrm{En}}}=\bZ\eta\oplus E(2)\cong\langle2\rangle\
 $$
 
 *Rank and signature.*
-$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the twist (@def:form-twist), and $E_8(2)$ is negative definite (@def:definiteness) of @{term:def:rank-of-free-module/rank} $8$; by @def:signature @{term:def:signature/signatures} add over an orthogonal sum of @{term:def:polarization/nondegenerate} summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the @{term:def:rank-of-free-module/rank} is $1+2+8=11$.
+$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the twist (@def:form-twist), and $E_8(2)$ is @{term:def:definiteness/negative-definite} of @{term:def:rank-of-free-module/rank} $8$; by @def:signature @{term:def:signature/signatures} add over an @{term:def:orthogonal-sum} of @{term:def:polarization/nondegenerate} summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the @{term:def:rank-of-free-module/rank} is $1+2+8=11$.
 
 *Discriminant group.*
-Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its discriminant is a $2$-group; by @prop:discriminant-orthogonal-sum the discriminant of an orthogonal sum is the orthogonal sum of the discriminants, and here
+Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its discriminant is a $2$-group; by @prop:discriminant-orthogonal-sum the discriminant of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the discriminants, and here
 $$
 \abs{A_{\langle2\rangle}}=2,\qquad \abs{A_{U(2)}}=4=2^2,\qquad \abs{A_{E_8(2)}}=2^8,
 $$
@@ -111,13 +111,13 @@ so $y = I_\Co y$ forces $2y_T = -(y_T\cdot\alpha)\alpha$. Writing $y_T = q\alpha
 $$L_{K3}^{I_\Co = 1} = S_\En\oplus\bZ\alpha,$$
 and the $(-1)$-eigenspace is $T_\Co$ by the same computation with the sign reversed.
 
-*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are @{term:def:orthogonal-complement/orthogonal}, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of @{term:def:signature} $(1,\ 1+8+1) = (1,10)$ (summing to the @{term:def:rank-of-free-module/rank} $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of @{term:def:rank-of-free-module/ranks} $11+11 = 22$, and $S_\Co\oplus T_\Co$ has @{term:def:index} $2^{11}$ there.
+*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are @{term:def:orthogonal-complement/orthogonal}, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of @{term:def:signature} $(1,\ 1+8+1) = (1,10)$ (summing to the @{term:def:rank-of-free-module/rank} $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually @{term:def:orthogonal-complement/orthogonal-complements} in $\lkt$ of @{term:def:rank-of-free-module/ranks} $11+11 = 22$, and $S_\Co\oplus T_\Co$ has @{term:def:index} $2^{11}$ there.
 
 :::
 
 ::: {.example #ex:roots-of-t-en-outside-u title="roots of $T_\En$ outside $U$"}
 Let $e,f$ be the isotropic basis of the summand $U$ of $T_\En = U\oplus U(2)\oplus E_8(2)$, with $e\cdot f = 1$, so that $\alpha = e-f$.
-Since $E_8$ is negative definite, the vectors of square $-4$ in $E_8(2)$ are the $240$ roots of $E_8$.
+Since $E_8$ is @{term:def:definiteness/negative-definite}, the vectors of square $-4$ in $E_8(2)$ are the $240$ roots of $E_8$.
 For each such $v$ the vector $\beta = (e+f)+v$ has $\beta^2 = 2-4 = -2$, and $\beta\notin U$.
 So $T_\En$ has vectors of square $-2$ outside $U$, and @cons:coble-involution depends on the choice of $\alpha$.
 :::
@@ -132,7 +132,7 @@ By @thm:coble-root-orbit-uniqueness-published, there is $g\in\gent$ carrying $\b
 
 ## The local geometric meaning of the root {#sec-root-geometry}
 
-Let $\wX\too X^\sharp$ be the minimal resolution of the $A_1$-point, and let $E\subset\wX$ be the exceptional $(-2)$-curve.
+Let $\wX\too X^\sharp$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of the $A_1$-point, and let $E\subset\wX$ be the exceptional $(-2)$-curve.
 In the explicit local model, the lift of $\iota_{\Co}$ fixes $E$ pointwise, while the lift of $\iota_{\mathrm{dP}}$ acts nontrivially on $E$ with two fixed points.
 The cohomology class $[E]$ is the geometric realization of $\alpha$ after a choice of marking.
 
@@ -194,11 +194,11 @@ Hence $S_{\mathrm{dP},b}\subseteq S_{\Co,b}$.
 *The isometry class.*
 $T(\widehat X_b) = \Pic(\widehat X_b)^\perp$ lies in $S_{\Co,b}^\perp$, on which $I_{\Co,b}$ acts by $-1$, and $\Pic(\widehat X_b)^{I_{\Co,b}} = S_{\Co,b}$ because $S_{\Co,b}\subseteq\Pic(\widehat X_b)$.
 So @prop:nikulin-fixed-locus applies to $\widehat\iota_{\Co,b}$ with $M = S_{\Co,b}$: this @{term:def:lattice/lattice} is $2$-elementary, and $r = 11$.
-Its @{term:def:signature} is $(1,10)$, because it contains $H_b$ with $H_b^2 = 4$ and lies in $\Pic(\widehat X_b)$, which is hyperbolic (@def:definiteness) by the Hodge [index]{.other-sense} theorem.
+Its @{term:def:signature} is $(1,10)$, because it contains $H_b$ with $H_b^2 = 4$ and lies in $\Pic(\widehat X_b)$, which is @{term:def:definiteness/hyperbolic} by the Hodge [index]{.other-sense} theorem.
 The fixed locus of $\widehat\iota_{\Co,b}$ is the single $(-2)$-curve $D_b$ (proof of part (5) of @prop:tuple-of-the-construction, with $k = 1$).
 Since $r = 11$, the invariants are neither $(10,10,0)$ nor $(10,8,0)$, so @prop:nikulin-fixed-locus writes the fixed locus as $C^{(g)}+\Sum_{i=1}^{k'}R_i$; a single smooth rational curve forces $g = 0$ and $k' = 0$, that is $22-r-a = 0$ and $r = a$, so $a = 11$.
 The coparity is $\delta = 1$, because $\delta = 0$ requires $p-q\equiv0\pmod4$ and here $p-q = -9$ (@thm:two-elementary-classification).
-The @{term:def:lattice/lattice} $\latI_{1,10}(2) = S_\Co$ is @{term:def:even-lattice/even} and $2$-elementary with the same @{term:def:signature} and invariants $(11,11,1)$ (@prop:coble-invariant-lattice), and both @{term:def:lattice/lattices} are indefinite (@def:definiteness), so @thm:two-elementary-classification gives $S_{\Co,b}\cong S_\Co$.
+The @{term:def:lattice/lattice} $\latI_{1,10}(2) = S_\Co$ is @{term:def:even-lattice/even} and $2$-elementary with the same @{term:def:signature} and invariants $(11,11,1)$ (@prop:coble-invariant-lattice), and both @{term:def:lattice/lattices} are @{term:def:definiteness/indefinite}, so @thm:two-elementary-classification gives $S_{\Co,b}\cong S_\Co$.
 :::
 
 ::: {.proposition #prop:one-node-period-image title="the period map of the one-node family"}
@@ -223,7 +223,7 @@ After passage to a neat subgroup of finite @{term:def:index} and the correspondi
 
 *The fibres.* Let $b,b'\in B$ with $\mathcal P(b) = \mathcal P(b')$.
 Then there is a Hodge isometry $g\colon H^2(\widehat X_b,\bZ)\to H^2(\widehat X_{b'},\bZ)$ that carries the labels of $b$ to the labels of $b'$.
-Each @{term:def:endomorphism-monoid/involution} acts by $+1$ on its invariant lattice and by $-1$ on the orthogonal complement, so $g$ intertwines the @{term:def:endomorphism-monoid/involutions} of $b$ and $b'$.
+Each @{term:def:endomorphism-monoid/involution} acts by $+1$ on its invariant lattice and by $-1$ on the @{term:def:orthogonal-complement/orthogonal-complement}, so $g$ intertwines the @{term:def:endomorphism-monoid/involutions} of $b$ and $b'$.
 Let $\sigma\colon\widehat Y=\Bl_{p_0}Y\to Y$ be the blow-up and $e$ its exceptional curve.
 By part (1) of @lem:face-at-H, $\alpha_b = \widehat\pi_b^*e$, and $H_b = \widehat\pi_b^*\sigma^*\OO_Y(1,1)$, so
 $$2H_b-\alpha_b = \widehat\pi_b^*\qty{\sigma^*\OO_Y(2,2)-e} = \widehat\pi_b^*(-K_{\widehat Y}).$$
@@ -278,7 +278,7 @@ So both are members of @prop:one-node-family and the tuples attached to them by 
 
 For $b_0$ the $y$-discriminant of $f_0$ is $x^2$ times a squarefree polynomial of @{term:def:degree-of-polynomial/degree} $22$ coprime to $x^2-1$, the $x$-discriminant is $y^2$ times a squarefree polynomial of @{term:def:degree-of-polynomial/degree} $22$, and the leading $x$-coefficient is the squarefree $5y^4-2y^2+3$.
 A ruling whose @{term:def:base-scheme/fibre} is not reduced gives a multiple root of the relevant discriminant, and a simple root of a discriminant which is otherwise squarefree means exactly one double point, that is a @{term:def:nodal-curve/nodal} @{term:def:base-scheme/fibre}; so every ruling of either fibration away from the node's has an @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} @{term:def:base-scheme/fibre}.
-The ruling through $p$ is $F_1=\set{x=0}$, and its strict transform (@def:strict-transform) $\widetilde F_1$ in $\Bl_pY$ satisfies $h_1=[\widetilde F_1]+[e]$; applying $\widehat\pi_b^*$ and using $\widehat\pi_b^*e=D_b$ (@lem:face-at-H, part 1) gives $L_1=\widehat\pi_b^*\widetilde F_1+D_b$, so that @{term:def:base-scheme/fibre} is $\widehat\pi_b^*F_1=(L_1-D_b)+D_b$, with $H_b$-degrees $2$ and $0$, and the @{term:def:base-scheme/fibres} at $x=\infty$ and at $y=\infty$ are smooth elliptic.
+The ruling through $p$ is $F_1=\set{x=0}$, and its strict transform (@def:strict-transform) $\widetilde F_1$ in $\Bl_pY$ satisfies $h_1=[\widetilde F_1]+[e]$; applying $\widehat\pi_b^*$ and using $\widehat\pi_b^*e=D_b$ (@lem:face-at-H, part 1) gives $L_1=\widehat\pi_b^*\widetilde F_1+D_b$, so that @{term:def:base-scheme/fibre} is $\widehat\pi_b^*F_1=(L_1-D_b)+D_b$, with $H_b$-degrees $2$ and $0$, and the @{term:def:base-scheme/fibres} at $x=\infty$ and at $y=\infty$ are smooth [elliptic]{.other-sense}.
 None of those @{term:def:base-scheme/fibres} contributes a component of $H_b$-degree $1$, so $\nu(b_0)=0$.
 
 For $b_\star$ the $y$-discriminant is $x^2(x-1)^2(x+1)^2$ times a squarefree polynomial of @{term:def:degree-of-polynomial/degree} $18$ that does not vanish at $x=0,1,-1$, the $x$-discriminant is $y^2$ times a squarefree polynomial of @{term:def:degree-of-polynomial/degree} $22$, the leading $x$-coefficient is the squarefree $8y^4+7y^2+6$, and $f_\star(1,y)=(y-1)^2(y-3)^2$ and $f_\star(-1,y)=(y+1)^2(y+3)^2$.
@@ -295,7 +295,7 @@ The chamber cut out by the root arrangement of the labelled sublattice $\generat
 :::
 
 ::: {.proposition #prop:del-pezzo-saturation-higher-k title="The del Pezzo invariant lattice for several fixed nodes"}
-Let a reduced $\tau$-invariant curve $B\subset Y=\PP^1\times\PP^1$ of bidegree $(4,4)$ have $k\ge2$ ordinary nodes at distinct $\tau$-fixed corners and be smooth elsewhere. Then $2\le k\le4$, $B$ is integral, and on the minimal resolution $X$ of its double cover the deck-invariant @{term:def:lattice/lattice} is exactly
+Let a reduced $\tau$-invariant curve $B\subset Y=\PP^1\times\PP^1$ of bidegree $(4,4)$ have $k\ge2$ ordinary nodes at distinct $\tau$-fixed corners and be smooth elsewhere. Then $2\le k\le4$, $B$ is integral, and on the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} $X$ of its double cover the deck-invariant @{term:def:lattice/lattice} is exactly
 $$
 S_{\mathrm{dP}}=\pi^*\Pic(Y)\perp\bigoplus_{i=1}^k\ZZ D_i
 \cong U(2)\perp A_1^{\oplus k},
@@ -306,7 +306,7 @@ where the $D_i$ are the exceptional $(-2)$-curves. In particular this displayed 
 ::: {.proof}
 There are four fixed corners, so $k\le4$. If $B$ were reducible, choose a nonempty proper union of components of bidegree $(a,b)$; its complementary union has bidegree $(4-a,4-b)$. Their total intersection is $4a+4b-2ab$. Every such intersection is one of the ordinary nodes, with multiplicity one and no triple branch. For integral $0\le a,b\le4$, excluding $(0,0),(4,4)$, the intersection is at least four, with equality only at $(1,0),(0,1),(3,4),(4,3)$. This follows by minimizing the linear expression in $a$ for each $b=0,1,2,3,4$. Reducibility would therefore force $k=4$ and a ruling component meeting the complement at four distinct fixed corners. A ruling contains at most two fixed corners, a contradiction. Thus $B$ is integral and its normalization has genus $(4-1)(4-1)-k=9-k$.
 
-Blow up the $k$ nodes of $Y$. The smooth branch strict transform is anti-bicanonical on the blown-up surface, so its double cover is the minimal K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its inverse image $D_i$ is a smooth rational double cover branched at those two points. The deck @{term:def:endomorphism-monoid/involution} @{term:def:group-orbit/preserves} $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
+Blow up the $k$ nodes of $Y$. The smooth branch strict transform is anti-bicanonical on the blown-up surface, so its double cover is the [minimal]{.other-sense} K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its inverse image $D_i$ is a smooth rational double cover branched at those two points. The deck @{term:def:endomorphism-monoid/involution} @{term:def:group-orbit/preserves} $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
 
 The two @{term:def:pullback-of-divisor/pullback} ruling classes have intersection matrix $U(2)$, each $D_i$ has square $-2$, and they are mutually @{term:def:orthogonal-complement/orthogonal} because the $D_i$ are contracted to distinct points of $Y$. All these classes are invariant. Their direct sum has full @{term:def:rank-of-free-module/rank} $k+2$ and determinant of absolute value $4\cdot2^k=2^{k+2}$. The square of its @{term:def:index} in $S_{\mathrm{dP}}$ is the ratio of the two determinants, namely one.
 :::

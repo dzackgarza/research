@@ -179,7 +179,7 @@ For a $1$-category $C$, the arrow category is also $[[1],C]$, and evaluation at 
 Let $S\colon\mcd\to\mcc$ and $c\in\mcc$.
 A @{term:def:cells/morphism} $u\colon c\to Sr$ is @{term:def:universal-arrow} when, for every $d\in\mcd$ and every $f\colon c\to Sd$, there is a unique $g\colon r\to d$ with $Sg\circ u=f$.
 Equivalently, $\langle r,u\rangle$ is an @{term:def:initial-terminal/initial-object} of the @{term:def:comma-category} $(c\downarrow S)$, so it is unique up to a unique @{term:def:isomorphism-of-objects/isomorphism} of $(c\downarrow S)$ and $r$ is unique up to @{term:def:isomorphism-of-objects/isomorphism} in $\mcd$ [@Mac98, §III.1].
-Dually, a @{term:def:cells/morphism} $v\colon Sr\to c$ is couniversal when $\langle r,v\rangle$ is terminal (@def:initial-terminal) in $(S\downarrow c)$.
+Dually, a @{term:def:cells/morphism} $v\colon Sr\to c$ is couniversal when $\langle r,v\rangle$ is @{term:def:initial-terminal/terminal} in $(S\downarrow c)$.
 :::
 
 [Free]{.other-sense} constructions are of this form: the insertion of a graph into the underlying graph of the free category on it is universal from the graph to the forgetful functor $U\colon\mathbf{Cat}\to\mathbf{Grph}$ (@def:free-category).
@@ -192,7 +192,7 @@ The @{term:def:element-functor/corepresenting-objects} listed in @def:element-fu
 A @{term:def:preadditive}, or $\mathbf{Ab}$-category, is a category $\mca$ in which each $\Hom_{\mca}(b,c)$ is an abelian @{term:def:group/group} and composition is bilinear.
 Its zero elements are the @{term:def:preadditive/zero-morphisms} $0\colon b\to c$, and a composite with a zero @{term:def:cells/morphism} is zero.
 
-In a @{term:def:preadditive} an object $z$ is initial exactly when it is terminal (@def:initial-terminal), exactly when $1_z=0$, and exactly when $\Hom_{\mca}(z,z)$ is the zero @{term:def:group/group}; such a $z$ is a @{term:def:preadditive/zero-object}, as in [@Mac98, §VIII.2, Proposition 1].
+In a @{term:def:preadditive} an object $z$ is initial exactly when it is @{term:def:initial-terminal/terminal}, exactly when $1_z=0$, and exactly when $\Hom_{\mca}(z,z)$ is the zero @{term:def:group/group}; such a $z$ is a @{term:def:preadditive/zero-object}, as in [@Mac98, §VIII.2, Proposition 1].
 
 A @{term:def:preadditive/biproduct-diagram} for $a,b\in\mca$ consists of an object $c$ and @{term:def:cells/morphisms}
 $$
@@ -313,7 +313,7 @@ $$
 are bijections for every $T\in C$; equivalently, $\theta^u\colon\Hom_C(-,X)\isoto F$ is a natural @{term:def:isomorphism-of-objects/isomorphism}.
 The element $u$ is the @{term:def:representable-presheaf/universal-element} of the representation.
 The presheaf $F$ is @{term:def:representable-presheaf/representable} if it admits a representation.
-The dual convention applies to corepresentable covariant functors.
+The [dual]{.other-sense} convention applies to corepresentable covariant functors.
 :::
 
 ::: {.theorem #thm:yoneda title="The Yoneda lemma"}

@@ -22,7 +22,7 @@ Substituting $\mcl = -K_Y$ gives $K_X = \pi^*(K_Y - K_Y) = \OO_X$.
 
 ::: {.proposition #prop:coble-canonical-cover title="The canonical cover of a terminal Coble surface"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
 Let $\mcl = \OO_S(-K_S)$, let $s\in H^0(\mcl^{\tensor_{\OO_S} 2})$ be a section with zero locus $C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
 Then $X$ is a smooth K3 surface [@DK25, Prop. 9.1.1].
 For a very general such $S$, $\Pic(X)$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $10+n$ whose discriminant @{term:def:group/group} has @{term:def:rank-of-free-module/rank} $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
@@ -42,7 +42,7 @@ Thus $X$ is a K3 surface.
 
 The fixed curves of the deck transformation are the $n$ ramification curves.
 In the notation of [@CDL25, equation (5.3.1) and §5.4 following Definition 5.4.3], take $g=0$ and $k=n-1$.
-The invariant lattice has @{term:def:rank-of-free-module/rank} $11-g+k=10+n$ and discriminant length $11-g-k=12-n$.
+The invariant lattice has @{term:def:rank-of-free-module/rank} $11-g+k=10+n$ and discriminant @{term:def:coble-discriminant-forms/length} $11-g-k=12-n$.
 For a very general @{term:def:period-map/period} this is the whole Picard @{term:def:lattice/lattice}, since each additional integral class imposes a proper @{term:def:hsd-period-domain/period} hyperplane in the corresponding lattice-polarized family [@CDL25, Table 5.1 and the discussion following Proposition 5.4.6].
 :::
 
@@ -119,7 +119,7 @@ In particular the invariant form descends through the quotient by $\inik$ and ex
 The resolution has irregularity zero since the singularities are rational and the quotient has no first cohomology of the structure sheaf.
 
 Finally $i+j$ must be [even]{.other-sense} for $x^iy^j$ with $0\leq i,j\leq4$, leaving $3^2+2^2=13$ coefficients.
-The nonvanishing corner coefficients make the @{term:def:group-orbit/stabilizer} in the two-dimensional torus finite, as both scaling factors must be fourth roots of unity.
+The nonvanishing corner coefficients make the @{term:def:group-orbit/stabilizer} in the two-dimensional @{term:def:split-torus/torus} finite, as both scaling factors must be fourth roots of unity.
 The finite symmetries of the square leave the dimension unchanged, so the quotient has dimension $12-2=10$.
 :::
 
@@ -170,12 +170,12 @@ On the open set where the quotient is @{term:def:free-module/free}, the @{term:d
 the Klein four-group cover; normalization extends it to the normal
 models. The @{term:def:endomorphism-monoid/involutions} and the third quotient $X/\iota_{\mathrm{Nik}}$
 are then recovered from the two covering transformations. If $X$ has
-ADE singularities, its minimal resolution gives the smooth K3 surface.
+ADE singularities, its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} gives the smooth K3 surface.
 
 ## The Horikawa parameter space {#sec-horikawa-parameters}
 
 If the branch divisor has ADE singularities, the double cover can be singular:
-its minimal resolution is a smooth K3 surface. The @{term:def:endomorphism-monoid/involutions} lift to that
+its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a smooth K3 surface. The @{term:def:endomorphism-monoid/involutions} lift to that
 resolution. The quotient by the Enriques involution is then a smooth Enriques
 surface, while the quotient of the unresolved cover is its ADE model
 [@AEGS25, Sec. 2.1].
@@ -214,7 +214,7 @@ quotient of $U$ by $G$ has dimension $10$.
 
 ::: {.proof}
 The @{term:def:endomorphism-monoid/involution} acts on the displayed monomial by $(-1)^{a+b}$, which gives
-the two sets of exponent pairs. A @{term:def:projective-action/projective} transformation of $\PP^1$
+the two sets of [exponent]{.other-sense} pairs. A @{term:def:projective-action/projective} transformation of $\PP^1$
 commuting with $x\mapsto-x$ @{term:def:group-orbit/preserves} its fixed set $\{0,\infty\}$,
 so it is $x\mapsto ax$ or $x\mapsto a/x$. Applying this to each factor,
 and adjoining their interchange, gives $G$. A general branch curve has

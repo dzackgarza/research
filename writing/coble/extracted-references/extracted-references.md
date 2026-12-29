@@ -4,7 +4,7 @@
 
 Valery Alexeev, Adrian Brunyate, Philip Engel. *Compactifications of moduli of elliptic K3 surfaces: Stable Pair and toroidal* (2022). [@ABE22] [Source](<file:///home/dzack/Zotero/storage/ZUT7F5F3/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20of%20elliptic%20K3%20surfaces%20-%20Stable%20pair%20and%20toroidal.pdf>).
 
-- Cuts the Coxeter chamber of elliptic K3 @{term:def:period-map/periods} into nine maximal cones for the rational-curve fan, three choices at each end. Interchanging the ends leaves six @{term:def:group-orbit/orbits}. §4C, “The rational curve fan.”
+- Cuts the Coxeter chamber of [elliptic]{.other-sense} K3 @{term:def:period-map/periods} into nine maximal cones for the rational-curve fan, three choices at each end. Interchanging the ends leaves six @{term:def:group-orbit/orbits}. §4C, “The rational curve fan.”
 - Lists the allowed end and interior symbols of the integral-affine sphere in §7A, table “All allowable combinatorial types.” For the resulting divisor model, §7B, table “Divisors on each anticanonical pair,” gives the actual curve on each component: an outer $Y_2$ carries $2f_1+2f_2$.
 
 ## AEGS25 {#sec-coble-extracted-aegs25}
@@ -12,7 +12,7 @@ Valery Alexeev, Adrian Brunyate, Philip Engel. *Compactifications of moduli of e
 Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of Enriques surfaces of degree 2* (2025). [@AEGS25] [Source](../papers/AEGS23.pdf).
 
 - Folds a del Pezzo cusp diagram by retaining folded vectors that are roots in the invariant lattice. A maximal-dimensional intersection of a chamber with the invariant subspace is a fundamental chamber of the Enriques cusp @{term:def:reflection/reflection-group}. Def. 3.7 and Lem. 3.8. Cor. 3.12 identifies the five folded diagrams as the complete list.
-- At the two zero-cusps of $F_{(2,2,0)}$, evaluates the length coordinates $\ell_i=\lambda\cdot\alpha_i$ on the roots drawn in Fig. 5. Def. 4.1. Prop. 4.5 describes the folding symmetry on the polarized integral-affine sphere.
+- At the two zero-cusps of $F_{(2,2,0)}$, evaluates the [length]{.other-sense} coordinates $\ell_i=\lambda\cdot\alpha_i$ on the roots drawn in Fig. 5. Def. 4.1. Prop. 4.5 describes the folding symmetry on the polarized integral-affine sphere.
 - Deletes subdiagrams having a connected component made entirely of irrelevant vertices. This gives six Type II and twenty-one Type III boundary divisors of the semitoroidal model. Lems. 5.2 and 5.8. Thm. 5.9 identifies that model with the normalization of stable-pair moduli.
 
 ## AET23 {#sec-coble-extracted-aet23}
@@ -20,21 +20,21 @@ Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of 
 Valery Alexeev, Philip Engel, Alan Thompson. *Stable Pair compactification of moduli of K3 surfaces of Degree 2* (2023). [@AET23] [Source](../papers/AET23/1903.09742v3.pdf).
 
 - For degree-two K3 surfaces polarized by their ramification divisor, constructs the semifan coarsened from the Coxeter fan whose compactification normalizes KSBA moduli. Thm. 1.2.
-- Builds the @{term:conv:stable-subgroup/stable} boundary surfaces from involution pairs specified by elliptic or [maximal]{.other-sense} parabolic Coxeter subdiagrams. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
+- Builds the @{term:conv:stable-subgroup/stable} boundary surfaces from involution pairs specified by [elliptic]{.other-sense} or [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} Coxeter subdiagrams. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
 
 ## AN06 {#sec-coble-extracted-an06}
 
 Valery Alexeev, Viačeslav Valentinovič Nikulin. *Del Pezzo and K3 surfaces* (2006). [@AN06] [Source](<file:///home/dzack/Zotero/storage/NSGWX3VG/Del%20Pezzo%20and%20K3%20Surfaces%20-%20Valery%20Alexeev.pdf>).
 
 - Passes from a log del Pezzo surface of @{term:def:index} at most two to its resolving DPN surface and associated K3 double cover. §§1.4–1.5, smooth divisor theorem and reduction to DPN surfaces.
-- Recovers fixed-locus data from the invariant lattice of the @{term:def:endomorphism-monoid/involution}. §2.3 relates $(r,a,\delta)$ to the genus and number of fixed curves. Chapter 3 and Table 1 record the @{term:def:reflection-in-a-vector/reflection} diagrams for the elliptic cases.
+- Recovers fixed-locus data from the invariant lattice of the @{term:def:endomorphism-monoid/involution}. §2.3 relates $(r,a,\delta)$ to the genus and number of fixed curves. Chapter 3 and Table 1 record the @{term:def:reflection-in-a-vector/reflection} diagrams for the @{term:def:elliptic-subdiagram/elliptic} cases.
 
 ## AS15 {#sec-coble-extracted-as15}
 
 Michela Artebani, Alessandra Sarti. *Symmetries of Order four on K3 surfaces* (2015). [@AS15] [Source](<file:///home/dzack/Zotero/storage/4GVKFINM/%5BArtebani%202015%5D%20Symmetries%20of%20order%20four%20on%20K3%20surfaces.pdf>).
 
 - For a purely nonsymplectic automorphism $\sigma$ of order four whose square fixes $\operatorname{Pic}(X)$ pointwise, obtains $n=2\alpha+4$ isolated fixed points, with $\alpha=\sum_{C\subset\mathrm{Fix}(\sigma)}(1-g(C))$ summed over curve components. Thm. 0.1 also lists the possible invariants when a fixed curve has positive genus.
-- Constructs a $\sigma$-invariant elliptic fibration when the invariant sublattice in $H^2(X,\mathbf Z)$ has @{term:def:rank-of-free-module/rank} greater than four. §2, Prop. 3.
+- Constructs a $\sigma$-invariant [elliptic]{.other-sense} fibration when the invariant sublattice in $H^2(X,\mathbf Z)$ has @{term:def:rank-of-free-module/rank} greater than four. §2, Prop. 3.
 
 ## BHO+12 {#sec-coble-extracted-bho-plus-12}
 
@@ -75,7 +75,7 @@ Arthur Coble. *Algebraic geometry and Theta functions* (1929). [@Cob29] [Source]
 
 Igor Dolgachev, Shigeyuki Kondō. *Enriques Surfaces II* (2025). [@DK25] [Source](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf>).
 
-- Constructs the [canonical]{.other-sense} double cover of a terminal Coble surface of K3 type and gives the plane-sextic and Halphen models. Props. 9.1.1, 9.1.3 and 9.1.4. Cor. 9.1.5 bounds the number of boundary components.
+- Constructs the [canonical]{.other-sense} double cover of a terminal Coble surface of K3 type and gives the plane-sextic and Halphen models. Props. 9.1.1, 9.1.3 and 9.1.4. Cor. 9.1.5 bounds the number of @{term:def:coble-boundary-component/boundary-components}.
 - For an unnodal Coble surface $V$, proves that $\operatorname{Aut}(V)$ acts faithfully on the Coble–Mukai @{term:def:lattice/lattice} and its @{term:def:codomain-of-a-map/image} contains $W(E_{10})(2)$. Thm. 9.6.1.
 
 ## DM20 {#sec-coble-extracted-dm20}
@@ -125,7 +125,7 @@ Eiji Horikawa. *On the Periods of Enriques surfaces, II* (1977). [@Hor77] [Sourc
 Peter Kiernan, Shoshichi Kobayashi. *Satake compactification and Extension of Holomorphic Mappings* (1972). [@KK72] [Source](<file:///home/dzack/Zotero/storage/RJTDSW4G/%5BKiernan%201972%5D%20Satake%20compactification%20and%20extension%20of%20holomorphic%20mappings.pdf>).
 
 - For an @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient $D/\Gamma$ of a bounded symmetric [domain]{.other-sense}, extends a holomorphic map into a hyperbolically embedded complex subspace $M\subset Y$ to the Satake compactification with target $Y$. §5, Thm. 1.
-- Establishes the distance estimate for nested cylindrical sets in a Siegel [domain]{.other-sense} used to control approach to a boundary component. §4, Lem. 4.5.
+- Establishes the distance estimate for nested cylindrical sets in a Siegel [domain]{.other-sense} used to control approach to a @{term:def:hsd-boundary-component}. §4, Lem. 4.5.
 
 ## Mor81 {#sec-coble-extracted-mor81}
 
@@ -139,7 +139,7 @@ David R. Morrison. *Semistable degenerations of Enriques’ and Hyperelliptic su
 V. V. Nikulin. *Integral symmetric Bilinear forms and some of Their applications* (1980). [@Nik80] [Source](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf>).
 
 - Classifies finite-index @{term:def:even-lattice/even} overlattices of $L$ by @{term:def:discriminant/isotropic-subgroups} of $A_L=L^\vee/L$. Props. 1.4.1–1.4.2 give the correspondence and its isometry criterion.
-- Classifies primitive embeddings into a specified even lattice using gluing data. Prop. 1.15.1. Thm. 1.14.2 gives local discriminant-form hypotheses for uniqueness in the indefinite genus and surjectivity of $O(L)\to O(q_L)$.
+- Classifies primitive embeddings into a specified even lattice using gluing data. Prop. 1.15.1. Thm. 1.14.2 gives local discriminant-form hypotheses for uniqueness in the @{term:def:definiteness/indefinite} genus and surjectivity of $O(L)\to O(q_L)$.
 
 ## Nue15 {#sec-coble-extracted-nue15}
 
@@ -159,7 +159,7 @@ Martin C Olsson. *Semistable degenerations and Period spaces for polarized K3 su
 
 I. I. Piatetski-Shapiro, I. R. Shafarevich. *Torelli’s theorem for algebraic surfaces of Type K3* (1971). [@PS71] [Source](<file:///home/dzack/Zotero/storage/CW6S8CWJ/local-write-api-1795123889400-PS71_MathUSSRIzv5_547-588.pdf>).
 
-- Proves global Torelli for algebraic K3 surfaces by first treating special Kummer surfaces with elliptic pencils (§§4–5), then passing to general @{term:def:period-map/periods} (§6).
+- Proves global Torelli for algebraic K3 surfaces by first treating special Kummer surfaces with [elliptic]{.other-sense} pencils (§§4–5), then passing to general @{term:def:period-map/periods} (§6).
 - Shows that an automorphism acting trivially on $H^2(X,\mathbf Z)$ is the identity. §2, Prop. 2. The corollary to Thm. 1 in that section gives the local @{term:def:period-map/period} @{term:def:isomorphism-of-objects/isomorphism} for the marked family.
 
 ## Sha81a {#sec-coble-extracted-sha81a}
@@ -173,5 +173,5 @@ Jayant Shah. *Projective degenerations of Enriques’ surfaces* (1981). [@Sha81a
 
 Hans Sterk. Compactifications of the @{term:def:hsd-period-domain/period} space of @{term:def:enriques-surface/enriques-surfaces}. I (1991). [@Ste91] [Source](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf>).
 
-- Classifies @{term:def:saturation/primitive} isotropic vectors for the arithmetic group of the degree-two Enriques @{term:def:hsd-period-domain/period} space. Prop. 4.2.3 gives representatives; Rem. 4.2.4 counts five zero-dimensional boundary components.
-- Classifies the one-dimensional boundary components by @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. Equations (4.3.16)–(4.3.17) describe the components, and diagram (4.4) gives their incidence with the zero-cusps. The later comparison with Coble cusps is @thm:coble-zero-cusp-sterk-two.
+- Classifies @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} for the arithmetic group of the degree-two Enriques @{term:def:hsd-period-domain/period} space. Prop. 4.2.3 gives representatives; Rem. 4.2.4 counts five zero-dimensional @{term:def:hsd-boundary-component/boundary-components}.
+- Classifies the one-dimensional @{term:def:hsd-boundary-component/boundary-components} by @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. Equations (4.3.16)–(4.3.17) describe the components, and diagram (4.4) gives their incidence with the zero-cusps. The later comparison with Coble cusps is @thm:coble-zero-cusp-sterk-two.

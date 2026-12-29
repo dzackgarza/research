@@ -4,7 +4,7 @@
 
 ::: {.lemma #lem:coble-heegner-vector title="An explicit $(-2)$ vector with Coble complement"}
 
-Write $\ten = U\oplus U(2)\oplus E_8(2)$ and let $U = \ZZ u\oplus\ZZ w$ be the unimodular hyperbolic (@def:definiteness) summand, so $u^2 = w^2 = 0$ and $u\cdot w = 1$.
+Write $\ten = U\oplus U(2)\oplus E_8(2)$ and let $U = \ZZ u\oplus\ZZ w$ be the unimodular @{term:def:hyperbolic-plane/hyperbolic} summand, so $u^2 = w^2 = 0$ and $u\cdot w = 1$.
 Set
 $$
 \delta \definedas u - w,
@@ -58,9 +58,9 @@ There is a single $\Orth(\ten)$-orbit of $(-2)$ vectors in $\ten$ [@Nam85, Thm. 
 
 Write $\mathcal A\definedas\im\qty{\gent\to\Orth(A_{\ten}, q_{\ten})}$, so that $\gent\iscontainedin\Orth_{\mathcal A}(\ten)\definedas \theset{\, g\in\Orth(\ten) \mid \bar g\in\mathcal A \,}$.
 By @prop:sterk-group-identification(2) the @{term:def:codomain-of-a-map/image} $\rho(\gent)$ is $M = \Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$ and $\gent = \rho^{-1}(M)$, so $\Orth_{\mathcal A}(\ten) = \rho^{-1}(\mathcal A) = \gent$: the preimage subgroup and the polarized @{term:def:group/group} coincide.
-[@Daw22, Alg. 2.2] decides $\Orth_{\mathcal A}(\ten)$-equivalence of non-isotropic vectors under three hypotheses: the vector is non-isotropic, its orthogonal complement is indefinite (@def:definiteness), and $\Orth(\ten)\to\Orth(q_{\ten})$ is surjective.
+[@Daw22, Alg. 2.2] decides $\Orth_{\mathcal A}(\ten)$-equivalence of non-isotropic vectors under three hypotheses: the vector is non-isotropic, its @{term:def:orthogonal-complement/orthogonal-complement} is @{term:def:definiteness/indefinite}, and $\Orth(\ten)\to\Orth(q_{\ten})$ is surjective.
 All three hold here.
-Indeed $\delta^2 = -2\neq 0$; the complement $\delta^{\perp\ten} = T_\Co$ has @{term:def:signature} $(2,9)$; and $\ten$ is an indefinite $2$-elementary @{term:def:lattice/lattice}, so $\Orth(\ten)\to\Orth(q_{\ten})$ is surjective by @thm:two-elementary-surjectivity.
+Indeed $\delta^2 = -2\neq 0$; the complement $\delta^{\perp\ten} = T_\Co$ has @{term:def:signature} $(2,9)$; and $\ten$ is an @{term:def:definiteness/indefinite} $2$-elementary @{term:def:lattice/lattice}, so $\Orth(\ten)\to\Orth(q_{\ten})$ is surjective by @thm:two-elementary-surjectivity.
 The test the algorithm applies is the discriminant-gluing condition of Nikulin's gluing theorem (@thm:nikulin-gluing) for the rank-one sublattice $\ZZ\delta$ and its complement: an isometry of $\delta^{\perp\ten}$ extends over the line $\ZZ\delta$ exactly when it @{term:def:group-orbit/preserves} the gluing class $\tfrac12\zeta\in A_{\delta^{\perp\ten}}$ of @lem:coble-heegner-vector.
 
 That condition is vacuous here.
@@ -70,7 +70,7 @@ $$
 = \Orth(A_{T_\Co}, q_{T_\Co})
 .
 $$
-The double coset set controlling the split of the full $\Orth(\ten)$-orbit by the preimage subgroup is therefore a singleton, and the @{term:def:group-orbit/orbit} does not split.
+The double coset set controlling the [split]{.other-sense} of the full $\Orth(\ten)$-orbit by the preimage subgroup is therefore a singleton, and the @{term:def:group-orbit/orbit} does not [split]{.other-sense}.
 :::
 
 ::: {.question #qst:coble_root_orbit_uniqueness title="Are the $(-2)$ vectors of $\ten$ with Coble complement one $\gent$-orbit?"}
@@ -78,7 +78,7 @@ The double coset set controlling the split of the full $\Orth(\ten)$-orbit by th
 A Coble root is a $(-2)$ vector $\alpha\in\ten$ with $\alpha^{\perp\ten}\cong T_\Co$, and $\delta$ is one, with $\delta^{\perp\ten} = T_\Co$ itself (@lem:coble-heegner-vector).
 The question is whether the Coble roots are one @{term:def:group-orbit/orbit} under $\gent$, the @{term:def:group/group} of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the discriminant representation (@def:discriminant-rep) and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7] define it as the @{term:def:codomain-of-a-map/image} of the isometries of the K3 @{term:def:lattice/lattice} that commute with the Enriques involution and fix the degree-$2$ @{term:def:numerical-polarization/polarization}.
 Sterk writes this @{term:def:group/group} $\Gamma$, and it is $\gent$ and not $\Orth(\ten)$ by @prop:sterk-group-identification(1); the full @{term:def:group/group} contains it with @{term:def:index} $2^7\cdot17\cdot31 = 67\,456$ (@prop:gamma-en-two-index).
-That difference is the whole content of the question, since a single $\Orth(\ten)$-orbit can split into several $\gent$-orbits, so the single $\Orth(\ten)$-orbit of $(-2)$ vectors [@Nam85, Thm. 2.13] is not an answer.
+That difference is the whole content of the question, since a single $\Orth(\ten)$-orbit can [split]{.other-sense} into several $\gent$-orbits, so the single $\Orth(\ten)$-orbit of $(-2)$ vectors [@Nam85, Thm. 2.13] is not an answer.
 
 A semitoroidal structure of $\fentwo$ restricts to the Heegner divisor of a Coble root. Transitivity identifies the restrictions for all Coble roots.
 
@@ -105,7 +105,7 @@ $$
 L_- = \theset{(m,-m,h) \st m\in M,\ h\in\mathbf H} \cong \mathbf H\oplus M(2) = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)
 $$
 for $M = \mathbf H\oplus E_8(-1)$, of @{term:def:signature} $(2,10)$ [@Ste91, 1.3, 1.4].
-That is $\ten = U\oplus U(2)\oplus E_8(2)$ summand by summand, with the same signs: $\mathbf H = U$, and $E_8(-2)$ is the negative-definite $E_8$ with its form doubled, which is $E_8(2)$ for the $E_8$ of @def:enriques-lattice, negative definite as that definition says and as [@AEGS25, §2.3] repeats, where the same @{term:def:lattice/lattice} is written $T_\En = (12,10,0)_2$.
+That is $\ten = U\oplus U(2)\oplus E_8(2)$ summand by summand, with the same signs: $\mathbf H = U$, and $E_8(-2)$ is the negative-definite $E_8$ with its form doubled, which is $E_8(2)$ for the $E_8$ of @def:enriques-lattice, @{term:def:definiteness/negative-definite} as that definition says and as [@AEGS25, §2.3] repeats, where the same @{term:def:lattice/lattice} is written $T_\En = (12,10,0)_2$.
 $R_-$ is the set of $(-2)$ vectors of $\ten$ and the class of vectors in @qst:coble_root_orbit_uniqueness is the same class on both sides.
 
 **(ii) Group.** Sterk's $\Gamma$ is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of
@@ -233,14 +233,14 @@ Twisting does not change the isometry @{term:def:group/group}, so $\Orth(\sen) =
 Computing in $C$, one has $h^2 = 2$ and $h^{\perp C} = \ZZ(u_0 - w_0)\oplus E_8$ with $(u_0-w_0)^2 = -2$, so $h^{\perp C}\cong\generators{-2}\oplus E_8$.
 An isometry fixing $h$ @{term:def:group-orbit/preserves} $h^{\perp C}$, giving the restriction homomorphism, which is injective (@def:injective-map) because $C_\QQ = \QQ h\oplus (h^{\perp C})_\QQ$.
 It is surjective: $A_{h^{\perp C}}\cong A_{\generators{-2}}\cong\ZZ/2\ZZ$ has trivial automorphism group (@def:endomorphism-monoid), so every isometry of $h^{\perp C}$ @{term:def:group-orbit/preserves} the gluing class of the index-two overlattice $C$ of $\ZZ h\oplus h^{\perp C}$ and extends over $C$ fixing $h$, by Nikulin's gluing theorem (@thm:nikulin-gluing).
-The @{term:def:lattice/lattice} $\generators{-2}\oplus E_8$ is negative definite (@def:definiteness) and generated by its $(-2)$ vectors, whose root system (@def:root-system-base) is $A_1\oplus E_8$; no isometry mixes summands of different @{term:def:rank-of-free-module/ranks}, so its isometry @{term:def:group/group} is $\Orth(\generators{-2})\times\Orth(E_8) = \theset{\pm1}\times W(E_8)$.
+The @{term:def:lattice/lattice} $\generators{-2}\oplus E_8$ is @{term:def:definiteness/negative-definite} and generated by its $(-2)$ vectors, whose root system (@def:root-system-base) is $A_1\oplus E_8$; no isometry mixes summands of different @{term:def:rank-of-free-module/ranks}, so its isometry @{term:def:group/group} is $\Orth(\generators{-2})\times\Orth(E_8) = \theset{\pm1}\times W(E_8)$.
 
 For the last claim, $\id_U\oplus(-\id_{E_8})$ fixes $h\in U$ and acts on $A_{\sen}\cong C/2C$ as in @prop:twisted-unimodular-discriminant, by the identity on $U/2U$ and by $x\mapsto -x\equiv x$ on $E_8/2E_8$.
 :::
 
 ::: {.lemma #lem:gco-orbit-transfer title="The $G_\Co$ action on the $S_\En$ summand"}
 
-By @prop:tco-as-twist $T_\Co = B(2) = \generators{2}\oplus U(2)\oplus E_8(2)$, so $T_\Co = \generators{\zeta}\perp S_\En$ with $\zeta^2 = 2$ and $S_\En = U(2)\oplus E_8(2)$, and discriminant forms add over orthogonal sums (@def:orthogonal-sum):
+By @prop:tco-as-twist $T_\Co = B(2) = \generators{2}\oplus U(2)\oplus E_8(2)$, so $T_\Co = \generators{\zeta}\perp S_\En$ with $\zeta^2 = 2$ and $S_\En = U(2)\oplus E_8(2)$, and discriminant forms add over @{term:def:orthogonal-sum/orthogonal-sums}:
 $$
 A_{T_\Co} = A_{\generators{2}}\perp A_{S_\En},
 \qquad
@@ -272,12 +272,12 @@ With the notation of @prop:polarization-stabilizer-enriques and @lem:coble-heegn
    $$
    has order $\abs{W(E_8)} = 696\,729\,600$, and is generated by the @{term:def:codomain-of-a-map/images} of the swap of the two isotropic basis (@def:isotropic-basis-hyperbolic-plane) vectors $u_0, w_0$ of the $U$ summand of $C$, which fixes $h$, and of the @{term:def:reflection-in-a-vector/reflections} in the simple roots of the $E_8$ summand;
 
-2. the corresponding @{term:def:group/group} $G_\Co\leq\Orth(A_{T_\Co}, q_{T_\Co})$, obtained by transporting $G$ along $\gamma$ and restricting to the Coble Heegner complement $\delta^{\perp\ten} = T_\Co$, has order $\abs{W(E_8)}$ and acts on the $528$ @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ with @{term:def:group-orbit/orbit} lengths
+2. the corresponding @{term:def:group/group} $G_\Co\leq\Orth(A_{T_\Co}, q_{T_\Co})$, obtained by transporting $G$ along $\gamma$ and restricting to the Coble Heegner complement $\delta^{\perp\ten} = T_\Co$, has order $\abs{W(E_8)}$ and acts on the $528$ @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ with @{term:def:group-orbit/orbit} [lengths]{.other-sense}
    $$
    [\,1,\ 2,\ 120,\ 135,\ 270\,]
    ;$$
 
-3. let $c\in A_{T_\Co}$ be the class of the transported @{term:def:numerical-polarization/polarization}, the @{term:def:codomain-of-a-map/image} of the class $[h/2]\in A_{\sen}$ under $\gamma$; the finite @{term:def:group-orbit/stabilizer} $H\definedas\Stab_{\Orth(q_{T_\Co})}(c)$ has order $94\,755\,225\,600$, contains $G_\Co$ with @{term:def:index} $136$, and acts on the same $528$ @{term:def:descent-class/isotropic-classes} with @{term:def:group-orbit/orbit} lengths $[\,1,\ 255,\ 272\,]$.
+3. let $c\in A_{T_\Co}$ be the class of the transported @{term:def:numerical-polarization/polarization}, the @{term:def:codomain-of-a-map/image} of the class $[h/2]\in A_{\sen}$ under $\gamma$; the finite @{term:def:group-orbit/stabilizer} $H\definedas\Stab_{\Orth(q_{T_\Co})}(c)$ has order $94\,755\,225\,600$, contains $G_\Co$ with @{term:def:index} $136$, and acts on the same $528$ @{term:def:descent-class/isotropic-classes} with @{term:def:group-orbit/orbit} [lengths]{.other-sense} $[\,1,\ 255,\ 272\,]$.
 :::
 
 ::: {.proof}
@@ -299,7 +299,7 @@ Witt's extension theorem, applied as in the proof of @thm:coble-isotropic-class-
 The @{term:def:group-orbit/orbits} of the product $P$ on $A_{U(2)}\perp A_{E_8(2)}$ are the products of these @{term:def:group-orbit/orbits}, and a class $(a,y)$ is @{term:def:isotropic-subspace/isotropic} exactly when $q_{U(2)}(a) = q_{E_8(2)}(y)$.
 The @{term:def:isotropic-subspace/isotropic} @{term:def:group-orbit/orbits} are therefore
 
-| $a$ | $y$ | @{term:def:group-orbit/orbit} length |
+| $a$ | $y$ | @{term:def:group-orbit/orbit} [length]{.other-sense} |
 | --- | --- | --- |
 | $0$ | $0$ | $1$ |
 | $[u_0/2]$ or $[w_0/2]$ | $0$ | $2$ |
@@ -307,7 +307,7 @@ The @{term:def:isotropic-subspace/isotropic} @{term:def:group-orbit/orbits} are 
 | $0$ | nonzero singular | $135$ |
 | $[u_0/2]$ or $[w_0/2]$ | nonzero singular | $2\cdot 135 = 270$ |
 
-and their lengths sum to $528$, the number of @{term:def:descent-class/isotropic-classes} in @prop:coble-q-fibers.
+and their [lengths]{.other-sense} sum to $528$, the number of @{term:def:descent-class/isotropic-classes} in @prop:coble-q-fibers.
 
 (3) $G$ fixes $[h/2]$, since it is the @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of $h$, so $G_\Co\leq H$.
 The class $c$ has $q_{T_\Co}(c) = -q_{\sen}([h/2]) = -1 = 1$ in $\ZZ/2\ZZ$.
@@ -322,13 +322,13 @@ For the @{term:def:group-orbit/orbits}, work in $A_{\sen}$ with $c = [h/2]$.
 A nonzero @{term:def:descent-class/isotropic-class} $x$ is not $[h/2]$, because $q([h/2]) = 1$, so $x$ and $[h/2]$ span a plane, whose quadratic form is fixed by $q(x) = 0$, $q([h/2]) = 1$ and the value $b(x, [h/2])\in\theset{0,\tfrac12}$.
 By Witt's extension theorem, two nonzero @{term:def:descent-class/isotropic-classes} with the same value of $b(x,[h/2])$ are exchanged by an isometry fixing $[h/2]$, so the nonzero @{term:def:descent-class/isotropic-classes} form at most two $H$-orbits, indexed by that value.
 For $x = (a,y)$ one has $b(x,[h/2]) = b(a,[h/2])$, which is $0$ for $a\in\theset{0,[h/2]}$ and $\tfrac12$ for $a\in\theset{[u_0/2],[w_0/2]}$, because distinct nonzero classes of $A_{U(2)}$ pair to $\tfrac12$.
-By the table in (2), the first value occurs on $135 + 120 = 255$ classes and the second on $2 + 270 = 272$ classes, so the $H$-orbits have lengths $1$, $255$ and $272$.
+By the table in (2), the first value occurs on $135 + 120 = 255$ classes and the second on $2 + 270 = 272$ classes, so the $H$-orbits have [lengths]{.other-sense} $1$, $255$ and $272$.
 :::
 
 ::: {.corollary #cor:coble-heegner-orbit-refinement title="Refinement of the two orbit decompositions"}
 
-In the notation of @thm:coble-heegner-finite-orbits, the $H$-orbit of length $255$ is the union of the $G_\Co$-orbits of lengths $135$ and $120$, and the $H$-orbit of length $272$ is the union of those of lengths $2$ and $270$.
-For an @{term:def:descent-class/isotropic-class} $x$ whose $G_\Co$-orbit has length $n$ and whose $H$-orbit has length $m$,
+In the notation of @thm:coble-heegner-finite-orbits, the $H$-orbit of [length]{.other-sense} $255$ is the union of the $G_\Co$-orbits of [lengths]{.other-sense} $135$ and $120$, and the $H$-orbit of [length]{.other-sense} $272$ is the union of those of [lengths]{.other-sense} $2$ and $270$.
+For an @{term:def:descent-class/isotropic-class} $x$ whose $G_\Co$-orbit has [length]{.other-sense} $n$ and whose $H$-orbit has [length]{.other-sense} $m$,
 $$
 [\Stab_H(x):\Stab_{G_\Co}(x)] = \frac{136\,n}{m},
 $$

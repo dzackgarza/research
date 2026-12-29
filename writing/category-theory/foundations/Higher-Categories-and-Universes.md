@@ -100,7 +100,7 @@ G^{\sharp}:=\operatorname{Dec}_{\mcu}(G)\colon C\too B.
 $$
 Let $\mathcal M$ be a @{term:def:replete-subcategory/replete} class of $1$-cells in $\mcu$ that is [stable]{.other-sense} under @{term:def:module-base-change/base-change}.
 An @{term:def:family-classifier/mathcal-m--family-over-b} is a family $G\colon c\to b$ that belongs to $\mathcal M$.
-The family data include allowed @{term:def:cells/morphisms} and higher cells between its members, closed under composition and @{term:def:pullback-square/base-change}. Write $\mathcal M(b)$ for this higher category over $b$; its inclusion into $\mcu_{/b}$ need not be full. For cocartesian families the @{term:def:cells/morphisms} are strong: in the $(\infty,1)$ case they are functors over the [base]{.other-sense} preserving cocartesian edges; in the finite higher-dimensional model they satisfy the recursive conditions of @thm:strong-cocartesian-classifier. Write $\mathcal M_{\mathrm{lax}}(b)$ for the full subcategory of the slice on the same objects.
+The family data include allowed @{term:def:cells/morphisms} and higher cells between its members, closed under composition and @{term:def:pullback-square/base-change}. Write $\mathcal M(b)$ for this higher category over $b$; its inclusion into $\mcu_{/b}$ need not be full. For cocartesian families the @{term:def:cells/morphisms} are strong: in the $(\infty,1)$ case they are functors over the [base]{.other-sense} preserving cocartesian [edges]{.other-sense}; in the finite higher-dimensional model they satisfy the recursive conditions of @thm:strong-cocartesian-classifier. Write $\mathcal M_{\mathrm{lax}}(b)$ for the full subcategory of the slice on the same objects.
 
 A @{term:def:family-classifier/classifier-for-mathcal-m} is a $1$-cell
 $$
@@ -157,7 +157,7 @@ Evaluate the natural equivalence of functors of the [base]{.other-sense} in [@Nu
 On objects this sends a fibration to its @{term:def:fiber-over-point/fibres} with transport along arrows of $B$.
 Since the equivalence is natural in $B$, @{term:def:pullback-square} of a fibration corresponds to precomposition.
 Restricting the sizes of the @{term:def:fiber-over-point/fibres} gives the version in [@Nui23, Theorem 6.25].
-For $d=1$ and a [base]{.other-sense} with @{term:def:equivalence-of-categories/invertible} higher cells above dimension one, strong maps preserve cocartesian edges, giving the asserted specialization.
+For $d=1$ and a [base]{.other-sense} with @{term:def:equivalence-of-categories/invertible} higher cells above dimension one, strong maps preserve cocartesian [edges]{.other-sense}, giving the asserted specialization.
 :::
 
 ::: {.question #qst:unbounded-higher-family-classifier title="Construct the compatible unbounded classifier"}
@@ -631,27 +631,27 @@ The core and groupoid completion of a functor category can have different compon
 :::
 
 ::: {.proof}
-For $D=[1]$, the natural transformation $\mathrm{id}_D\to c_1$ connects the identity to the terminal constant functor. The latter is not fully faithful, since it sends $\operatorname{Hom}_D(1,0)=\varnothing$ to a singleton. Completion makes this transformation a path, whereas the core does not: the two functors are not naturally isomorphic. Moreover $\operatorname{Fun}(*,D)^\simeq$ has two points, while $\Pi_\infty D$ is contractible. For every [ordinary]{.other-sense} $A$, $c_1$ is terminal in $\operatorname{Fun}(A,D)$, so all its groupoid completions are contractible; those completions would falsely pass the terminal-object test for $D$.
+For $D=[1]$, the natural transformation $\mathrm{id}_D\to c_1$ connects the identity to the @{term:def:initial-terminal/terminal} constant functor. The latter is not fully faithful, since it sends $\operatorname{Hom}_D(1,0)=\varnothing$ to a singleton. Completion makes this transformation a path, whereas the core does not: the two functors are not naturally isomorphic. Moreover $\operatorname{Fun}(*,D)^\simeq$ has two points, while $\Pi_\infty D$ is contractible. For every [ordinary]{.other-sense} $A$, $c_1$ is @{term:def:initial-terminal/terminal} in $\operatorname{Fun}(A,D)$, so all its groupoid completions are contractible; those completions would falsely pass the terminal-object test for $D$.
 :::
 
 ::: {.question #qst:higher-arrow-and-truncation-model title="Compare the arrow presentation and truncation tower in the chosen higher model"}
 Which arrow object and which transformations over identity endpoints recover every specified local hom-object? How do the answers differ for strict, pseudonatural and lax squares? Do the truncation adjunctions of @def:infinity-category-universe exist compatibly with the finite-dimensional core construction, and how do they relate local cell dimension to mapping-space truncation? The unbounded model is the one sought in @qst:unbounded-higher-family-classifier. [Research #843](https://github.com/dzackgarza/research/issues/843).
 :::
 
-::: {.definition #def:initial-terminal title="Initial, terminal, and contractible objects" defines="terminal object; initial object; contractible higher category; terminal-objects|terminal objects; initial-objects|initial objects; contractible|contractible"}
+::: {.definition #def:initial-terminal title="Initial, terminal, and contractible objects" defines="terminal object; initial object; contractible higher category; terminal-objects|terminal objects; initial-objects|initial objects; contractible|contractible; terminal"}
 
-The following mapping-space tests concern the underlying $(\infty,1)$ category formed from the specified hom-cores. An enriched terminal object additionally requires each whole local hom-object to be terminal in the enriching category; a contractible core alone does not assert this stronger property.
+The following mapping-space tests concern the underlying $(\infty,1)$ category formed from the specified hom-cores. An enriched terminal object additionally requires each whole local hom-object to be @{term:def:initial-terminal/terminal} in the enriching category; a contractible core alone does not assert this stronger property.
 
-An object $t\colon*\to C$ is terminal in the underlying $(\infty,1)$ category if $\operatorname{Map}_C(x,t)$ is contractible for every $x\colon*\to C$.
+An object $t\colon*\to C$ is @{term:def:initial-terminal/terminal} in the underlying $(\infty,1)$ category if $\operatorname{Map}_C(x,t)$ is contractible for every $x\colon*\to C$.
 An object $i\colon*\to C$ is initial if $\operatorname{Map}_C(i,x)$ is contractible for every $x\colon*\to C$.
 A @{term:def:higher-category} is @{term:def:initial-terminal/contractible} when it is equivalent to $*$.
 :::
 
 ::: {.question #qst:detecting-contractibility title="Which notion of contractibility can be detected from points?"}
 
-Must one test $\operatorname{Map}_{\mathcal C}(Y,X)$ for every $Y$ to recognize a @{term:def:initial-terminal} $X$? If $\mathcal C$ has a @{term:def:initial-terminal} $1$, global points test just $Y=1$. This suffices when $\operatorname{Map}_{\mathcal C}(1,-)$ [reflects]{.other-sense} equivalences of maps $X\to1$. Indeed, a contractible space of points then makes the @{term:def:codomain-of-a-map/image} of $X\to1$ an equivalence, and @{term:def:preserve-reflect-create/reflection} makes $X$ terminal. More generally, a family of test objects suffices if their mapping-space functors jointly detect these equivalences.
+Must one test $\operatorname{Map}_{\mathcal C}(Y,X)$ for every $Y$ to recognize a @{term:def:initial-terminal} $X$? If $\mathcal C$ has a @{term:def:initial-terminal} $1$, global points test just $Y=1$. This suffices when $\operatorname{Map}_{\mathcal C}(1,-)$ [reflects]{.other-sense} equivalences of maps $X\to1$. Indeed, a contractible space of points then makes the @{term:def:codomain-of-a-map/image} of $X\to1$ an equivalence, and @{term:def:preserve-reflect-create/reflection} makes $X$ @{term:def:initial-terminal/terminal}. More generally, a family of test objects suffices if their mapping-space functors jointly detect these equivalences.
 
-For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the terminal category. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has terminal core, since only $0$ is @{term:def:equivalence-of-categories/invertible}. Its endomorphism set prevents the category itself from being terminal up to equivalence. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows.
+For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the terminal category. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has @{term:def:initial-terminal/terminal} core, since only $0$ is @{term:def:equivalence-of-categories/invertible}. Its endomorphism set prevents the category itself from being @{term:def:initial-terminal/terminal} up to equivalence. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows.
 :::
 
 ::: {.definition #def:truncated title="Truncated objects and morphisms" defines="$n$-truncated object; c-y|$C_{/Y}$; n-truncated-morphism|$n$-truncated morphism; n-truncated-type|$n$-truncated type; tau-leq-n-c|$\tau_{\leq n}^C$; n--truncated|$n$-truncated"}

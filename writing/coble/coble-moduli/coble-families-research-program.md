@@ -18,14 +18,14 @@ notes: |-
 
 ::: {.definition #def:coble-boundary-family title="Families with $n$ Coble boundary components" defines="Coble family with $n$ boundary components; mc-m-co-n-bdry|$\mcM_{\Co,n}^{\mathrm{bdry}}$"}
 
-Over a complex scheme $B$, a @term:def:coble-boundary-family is a smooth proper family of algebraic spaces $S\to B$ whose @{term:def:base-scheme/geometric-fibres} are terminal Coble surfaces of K3 type (@def:terminal-coble-k3-type) with exactly $n$ boundary components (@def:coble-boundary-component). These families, with cartesian @{term:def:isomorphism-of-objects/isomorphisms}, define $\mcM_{\Co,n}^{\mathrm{bdry}}$ on the fppf site. An ordering of the boundary components, a double cover, and a @{term:def:numerical-polarization/polarization} are separate extra data.
+Over a complex scheme $B$, a @term:def:coble-boundary-family is a smooth proper family of algebraic spaces $S\to B$ whose @{term:def:base-scheme/geometric-fibres} are terminal Coble surfaces of K3 type (@def:terminal-coble-k3-type) with exactly $n$ @{term:def:coble-boundary-component/boundary-components}. These families, with cartesian @{term:def:isomorphism-of-objects/isomorphisms}, define $\mcM_{\Co,n}^{\mathrm{bdry}}$ on the fppf site. An ordering of the @{term:def:coble-boundary-component/boundary-components}, a double cover, and a @{term:def:numerical-polarization/polarization} are separate extra data.
 :::
 
-Here $n$ in the source programme's notation $F_{\Co,n}$ counts boundary components; the subscript $2$ in the degree-two polarized space $F_{\Co,2}$ elsewhere in the book counts the @{term:def:numerical-polarization/degree} of a @{term:def:numerical-polarization/polarization}. We use $\mcM_{\Co,n}^{\mathrm{bdry}}$ for the surface-family problem and display the @{term:def:group/group} in each @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient.
+Here $n$ in the source programme's notation $F_{\Co,n}$ counts @{term:def:coble-boundary-component/boundary-components}; the subscript $2$ in the degree-two polarized space $F_{\Co,2}$ elsewhere in the book counts the @{term:def:numerical-polarization/degree} of a @{term:def:numerical-polarization/polarization}. We use $\mcM_{\Co,n}^{\mathrm{bdry}}$ for the surface-family problem and display the @{term:def:group/group} in each @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient.
 
 ::: {#cons:coble-set-lattices .construction title="The lattices from a Coble set" defines="$M$; n|$N$"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n$ boundary components, and let $X$ be its @{term:not:coble-ten-point-blowup/k3-double-cover}, branched along $C = C_1 + \cdots + C_n$.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $n$ @{term:def:coble-boundary-component/boundary-components}, and let $X$ be its @{term:not:coble-ten-point-blowup/k3-double-cover}, branched along $C = C_1 + \cdots + C_n$.
 For a general such $S$, $\Pic(X)$ is the $2$-elementary @{term:def:lattice/lattice} @{term:cons:coble-set-lattices} of @tbl-coble-lattices with invariants $(r,a,\delta) = (10+n,\, 12-n,\, \delta)$.
 The period-domain construction of @sec-moduli-construction applies to $N = M^{\perp\lkt}$. Its comparison with $\mcM_{\Co,n}^{\mathrm{bdry}}$ is @qst:coble-n-moduli-comparison; the @{term:def:lattice/lattice} table alone does not specify the denominator @{term:def:group/group} or a moduli functor.
 :::
@@ -61,13 +61,13 @@ The irreducibility and openness refer to each row separately.
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675), [research#870](https://github.com/dzackgarza/research/issues/870).
 
-**Established intrinsic period comparison.** Dai--Yoshikawa [@DY22, Definition 2.6, equation (2.2), and Theorem 2.10] identify the @{term:def:isomorphism-of-objects/isomorphism} classes of good index-two log Enriques surfaces with $n$ singular points (and fixed parity at $n=8$) with the @{term:def:hsd-arithmetic-subgroup/arithmetic} open @{term:def:hsd-period-domain/period} locus. By @thm:coble-log-enriques-resolution(3), contracting exactly the entire boundary of a terminal Coble surface of K3 type gives such a surface, and minimal resolution recovers it. Their proof uses the resolved [canonical]{.other-sense} K3 cover and the inverse construction by quotient and contraction, citing Zhang [@Zha98, Lemmas 1.4 and 2.1] and Yoshikawa [@Yos04, Theorem 1.8]. In the notation of @prop:coble-n-twist-form, their half-form @{term:def:lattice/lattice} is $B_n$ and their norm-minus-one arrangement is the norm-minus-two arrangement in $N_n=B_n(2)$. Thus the set of unlabelled, unpolarized complex @{term:def:isomorphism-of-objects/isomorphism} classes is identified with
+**Established intrinsic period comparison.** Dai--Yoshikawa [@DY22, Definition 2.6, equation (2.2), and Theorem 2.10] identify the @{term:def:isomorphism-of-objects/isomorphism} classes of good index-two log Enriques surfaces with $n$ singular points (and fixed parity at $n=8$) with the @{term:def:hsd-arithmetic-subgroup/arithmetic} open @{term:def:hsd-period-domain/period} locus. By @thm:coble-log-enriques-resolution(3), contracting exactly the entire boundary of a terminal Coble surface of K3 type gives such a surface, and @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} recovers it. Their proof uses the resolved [canonical]{.other-sense} K3 cover and the inverse construction by quotient and contraction, citing Zhang [@Zha98, Lemmas 1.4 and 2.1] and Yoshikawa [@Yos04, Theorem 1.8]. In the notation of @prop:coble-n-twist-form, their half-form @{term:def:lattice/lattice} is $B_n$ and their norm-minus-one arrangement is the norm-minus-two arrangement in $N_n=B_n(2)$. Thus the set of unlabelled, unpolarized complex @{term:def:isomorphism-of-objects/isomorphism} classes is identified with
 $$
 \Orth^+(N_n)\backslash\qty{\bD^+(N_n)\setminus\bigcup_{\substack{v\in N_n\\v^2=-2}}v^\perp},
 $$
 where $\bD^+(N_n)$ is one connected component and $\Orth^+(N_n)$ @{term:def:group-orbit/preserves} it. This includes both eight-boundary rows. The theorem also gives holomorphic @{term:def:period-map/period-maps} for holomorphic families of the contracted surfaces. For the smooth K3 pair moduli, Alexeev--Engel--Han, [*Compact moduli of K3 surfaces with a nonsymplectic automorphism*, arXiv:2110.13834v2, Theorem 2.9 and Remark 2.11](https://arxiv.org/pdf/2110.13834v2#page=6), distinguish the bijective @{term:def:period-map/period-map} from the coarse space of the separated quotient. Neither identification by itself determines integral monodromy, a family-level equivalence for the Coble surface functor, or the embedding-dependent and polarized @{term:def:group/groups}. The remaining comparisons below are not a request to reprove the published pointwise @{term:def:period-map/period} theorem.
 
-For every $n$, compare $\mcM_{\Co,n}^{\mathrm{bdry}}$ with the moduli problems retaining the K3 cover and @{term:def:endomorphism-monoid/involution}, an ordering of the boundary components, an invariant-lattice marking, or a chosen @{term:def:numerical-polarization/polarization}. Construct the forgetful @{term:def:cells/morphisms} on families and determine their inertia and @{term:def:base-scheme/geometric-fibres}. In particular, establish formation of the relative anti-bicanonical divisor and its double cover under @{term:def:base-scheme/base-change}, and identify the descent obstruction for lifting a surface family to a cover family.
+For every $n$, compare $\mcM_{\Co,n}^{\mathrm{bdry}}$ with the moduli problems retaining the K3 cover and @{term:def:endomorphism-monoid/involution}, an ordering of the @{term:def:coble-boundary-component/boundary-components}, an invariant-lattice marking, or a chosen @{term:def:numerical-polarization/polarization}. Construct the forgetful @{term:def:cells/morphisms} on families and determine their inertia and @{term:def:base-scheme/geometric-fibres}. In particular, establish formation of the relative anti-bicanonical divisor and its double cover under @{term:def:base-scheme/base-change}, and identify the descent obstruction for lifting a surface family to a cover family.
 
 For each resulting connected component, determine the open @{term:def:hsd-period-domain/period} locus, the universal integral or @{term:def:projective-action/projective-monodromy} representation on the object on which it is defined, and its relation to the arithmetic group of @prop:coble-families-in-enriques-moduli. State separately any stack equivalence, rigidification, coarse-space identification, or normalization. At $n=8$, retain both coparities $(18,4,0)$ and $(18,4,1)$ and determine their geometric components. These comparisons are prerequisites for assigning cusp counts or a compactification to the surface-family problem.
 :::
@@ -87,7 +87,7 @@ With $t_+ = 1$ the two conditions become $a \leq r$ and $r + a \equiv 0 \pmod 2$
 $$
 a \leq r, \qquad r + a \leq 22 .
 $$
-The region these bound in the $(r, a)$-plane is the triangle; its edge $r + a = 22$ is the $g = 0$ row, and every row of @tbl-coble-lattices satisfies $r + a = 22$ by @cor:coble-lattices-genus-zero.
+The region these bound in the $(r, a)$-plane is the triangle; its @{term:def:facet-maximal-face/edge} $r + a = 22$ is the $g = 0$ row, and every row of @tbl-coble-lattices satisfies $r + a = 22$ by @cor:coble-lattices-genus-zero.
 :::
 
 ::: {.theorem #thm:coble-row-is-g-zero title="The $g = 0$ row, and the rows of the Coble table"}
@@ -122,7 +122,7 @@ Each triple is a row of @tbl-coble-lattices by @prop:coble-table-invariants.
 Write $n \definedas 12 - a$. The ten triples with $\delta = 1$ are the @{term:def:lattice/lattices} $(10+n,\, 12-n,\, 1)$ for $n = 1, \dots, 10$, and the eleventh is $(18,4,0)$, which has $n = 8$.
 Hence @tbl-coble-lattices has one row for each $n$ from $1$ to $10$ and two rows at $n = 8$, the family $(10+n,\, 12-n,\, \delta)$ is a family of ten values of $n$ and eleven @{term:def:lattice/lattices}, and the "ten @{term:def:lattice/lattices}" of the programme's organizing observation counts $n$ and not @{term:def:lattice/lattices}.
 @sec-coble-two-rows-at-eight gives the @{term:def:lattice/lattice} and geometric reasons for the two rows at $n = 8$.
-The triple $(14,8,0)$ lies on the edge and is a @{term:def:lattice/lattice}, but it is not one of the eleven: by (2) of the proof the complement $N$ of $(14,8,0)$ would be an @{term:def:even-lattice} of @{term:def:signature} $(2,6)$ with $(\delta; t_+, t_-, a) = (0; 2, 6, 8)$, and the condition attached to $a = t_+ + t_-$, which holds there with equality, requires $2 - 6 = -4 \equiv 0 \pmod 8$, which fails.
+The triple $(14,8,0)$ lies on the @{term:def:facet-maximal-face/edge} and is a @{term:def:lattice/lattice}, but it is not one of the eleven: by (2) of the proof the complement $N$ of $(14,8,0)$ would be an @{term:def:even-lattice} of @{term:def:signature} $(2,6)$ with $(\delta; t_+, t_-, a) = (0; 2, 6, 8)$, and the condition attached to $a = t_+ + t_-$, which holds there with equality, requires $2 - 6 = -4 \equiv 0 \pmod 8$, which fails.
 :::
 
 ::: {.proof}
@@ -142,7 +142,7 @@ The two entries of [@CDL25, Table 5.1, p. 553] that @prop:coble-table-cdl-correc
 
 ::: {.proposition #prop:coble-n-twist-form title="The period lattice of every Coble family is a twist of a unimodular lattice"}
 
-For each row of @tbl-coble-lattices let $M_n$ be the @{term:def:lattice/lattice} $M$ and $N_n = M_n^{\perp\lkt}$ its orthogonal complement (@prop:coble-table-invariants).
+For each row of @tbl-coble-lattices let $M_n$ be the @{term:def:lattice/lattice} $M$ and $N_n = M_n^{\perp\lkt}$ its @{term:def:orthogonal-complement/orthogonal-complement} (@prop:coble-table-invariants).
 Then $N_n = B_n(2)$ with $B_n$ unimodular of @{term:def:signature} $(2,\, 10-n)$: $B_n = \latI_{2,10-n}$ in the ten rows with $\delta = 1$ and $B_n = U^{\oplus 2}$ in the row $(18,4,0)$.
 Consequently:
 
@@ -156,7 +156,7 @@ Consequently:
 The complement column of @tbl-coble-lattices is @prop:coble-table-invariants, namely $N_n = \latI_{2,10-n}(2)$ in the ten rows with $\delta = 1$, and $N_n = U(2)^{\oplus 2} = (U^{\oplus 2})(2)$ in the row $(18,4,0)$, whose @{term:def:negative-index/negative-index} is $10 - 8 = 2$.
 The @{term:def:lattice/lattice} $\latI_{2,10-n}$ is @{term:def:odd-lattice/odd} unimodular of @{term:def:signature} $(2, 10-n)$ and $U^{\oplus 2}$ is @{term:def:even-bilinear-form/even} unimodular of @{term:def:signature} $(2,2)$, so in each row $N_n = B_n(2)$ with $B_n$ unimodular of that @{term:def:signature}.
 
-(1) For a unimodular $B$ the dual of $T = B(2)$ is $\tfrac12 B$: the form of $T$ is $2b_B$, its inverse form is $\tfrac12 b_B^{-1}$, and in a @{term:def:based-module} of $B$ the matrix of $b_B^{-1}$ is unimodular; so
+(1) For a unimodular $B$ the @{term:def:dualizable-object/dual} of $T = B(2)$ is $\tfrac12 B$: the form of $T$ is $2b_B$, its inverse form is $\tfrac12 b_B^{-1}$, and in a @{term:def:based-module} of $B$ the matrix of $b_B^{-1}$ is unimodular; so
 $$
 A_T = (\tfrac12 B)/B \cong B/2B .
 $$
@@ -169,14 +169,14 @@ An isometry of $T$ is an isometry of $B$, because the two forms differ by the sc
 ::: {.theorem #thm:coble-n-boundaries-verdict title="Arithmetic input and the low-dimensional endpoints"}
 
 1. Every row has the discriminant description and period-domain dimension of @prop:coble-n-twist-form.
-2. For $n=9$, $N_9=\latI_{2,1}(2)$ contains @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and no @{term:def:isotropic-subspace/totally-isotropic} plane. Its @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients therefore have only zero-dimensional Baily--Borel boundary components.
+2. For $n=9$, $N_9=\latI_{2,1}(2)$ contains @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and no @{term:def:isotropic-subspace/totally-isotropic} plane. Its @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients therefore have only zero-dimensional Baily--Borel @{term:def:hsd-boundary-component/boundary-components}.
 3. For $n=10$, $N_{10}=\latI_{2,0}(2)$ is @{term:def:definiteness/positive-definite}. A chosen component of its period domain is a point and has no Baily--Borel boundary.
 4. For the invariant lattices $M=(17,5,1),(18,4,1),(19,3,1)$, $W_r(M)$ has infinite @{term:def:index} in $\Orth(M)$. Its fundamental chamber and @{term:def:reflection-in-a-vector/reflection} semifan still exist; this semifan is not a fan.
 :::
 
 ::: {.proof}
 
-(1) is @prop:coble-n-twist-form. For (2), the vector $(1,0,1)$ is @{term:def:saturation/primitive} and @{term:def:isotropic-subspace/isotropic} in the diagonal form $\operatorname{diag}(2,2,-2)$; the negative index bounds the dimension of a totally isotropic subspace by one. The boundary interpretation is the isotropic-subspace description of Baily--Borel boundary components. For (3), a positive definite @{term:def:lattice/lattice} has no nonzero isotropic vector; its two oriented positive-plane components are points. For (4), use @thm:nonreflective-r-plus-a-22 and the fundamental-chamber and reflection-semifan definitions [@AE22, §3A and Definition 3.5]. Infinite covolume excludes the fan property, not the chamber.
+(1) is @prop:coble-n-twist-form. For (2), the vector $(1,0,1)$ is @{term:def:saturation/primitive} and @{term:def:isotropic-subspace/isotropic} in the diagonal form $\operatorname{diag}(2,2,-2)$; the negative index bounds the dimension of a totally isotropic subspace by one. The boundary interpretation is the isotropic-subspace description of Baily--Borel @{term:def:hsd-boundary-component/boundary-components}. For (3), a @{term:def:definiteness/positive-definite} @{term:def:lattice/lattice} has no nonzero @{term:def:isotropic-subspace/isotropic-vector}; its two oriented positive-plane components are points. For (4), use @thm:nonreflective-r-plus-a-22 and the fundamental-chamber and reflection-semifan definitions [@AE22, §3A and Definition 3.5]. Infinite covolume excludes the fan property, not the chamber.
 :::
 
 ::: {.question #qst:coble-n-boundary-classification title="Complete cusp orbits and incidence for all Coble rows"}

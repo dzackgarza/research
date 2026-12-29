@@ -1,14 +1,14 @@
 # Hyperbolic reflection groups and Vinberg's algorithm {#sec-reflection-groups-and-vinberg}
 
-::: {#not:reflection-groups-sign-convention .notation title="Sign convention" defines="hyperbolic lattice; positive cone; c-l|$C_L$; hyperbolic lattices; positive cones; hyperbolic"}
+::: {#not:reflection-groups-sign-convention .notation title="Sign convention" defines="hyperbolic lattice; positive cone; c-l|$C_L$; hyperbolic lattices; positive cones; hyperbolic; initial-hyperbolic|Hyperbolic"}
 
-Roots are negative-definite directions, a short root (@def:2elementary-roots) having @{term:not:lattice-basic-invariants} $v^2 = -2$ and a long root (@def:2elementary-roots) @{term:not:lattice-basic-invariants} $v^2 = -4$.
+Roots are negative-definite directions, a @{term:def:2elementary-roots} having @{term:not:lattice-basic-invariants} $v^2 = -2$ and a @{term:def:2elementary-long-root} (@def:2elementary-roots) @{term:not:lattice-basic-invariants} $v^2 = -4$.
 An @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} $L$ of @{term:def:signature} $(1, n)$ is called @{term:not:reflection-groups-sign-convention/hyperbolic} (@def:definiteness); its @{term:not:reflection-groups-sign-convention/positive-cone}
 $$
 C_L \definedas \theset{ v\in L_\RR \mid v^2 > 0 }
 $$
 has two connected components, and the hyperplane $v^{\perp}$ @{term:def:orthogonal-complement/orthogonal} to a root $v$ is the @{term:def:orthogonal-complement/orthogonal} hyperplane of a negative-norm vector.
-Fixing one component $C_L^+$ identifies $L_\RR$ with a model of hyperbolic $n$-space.
+Fixing one component $C_L^+$ identifies $L_\RR$ with a model of @{term:def:hyperbolic-model/hyperbolic} $n$-space.
 :::
 
 ## Reflections and the Weyl group
@@ -63,15 +63,15 @@ For an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} 
 :::
 
 ::: {.proposition #prop:root-integrality title="Integrality of the two root types"}
-Let $L$ be an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} and $v\in L$ a primitive vector with $v^2\in\{-2,-4\}$. Then $s_v$ is integral if and only if $v$ is a short or long root. The corresponding formulas are $s_v(x)=x+\beta_L(v,x)v$ and $s_v(x)=x+\tfrac12\beta_L(v,x)v$, respectively.
+Let $L$ be an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} and $v\in L$ a primitive vector with $v^2\in\{-2,-4\}$. Then $s_v$ is integral if and only if $v$ is a short or @{term:def:2elementary-long-root}. The corresponding formulas are $s_v(x)=x+\beta_L(v,x)v$ and $s_v(x)=x+\tfrac12\beta_L(v,x)v$, respectively.
 :::
 
 ::: {.proof}
-The formulas are those of @def:reflection-in-a-vector. By @prop:primitive-root-integrality, at @{term:not:lattice-basic-invariants} $-2$ integrality is automatic, and at @{term:not:lattice-basic-invariants} $-4$ it is equivalent to [even]{.other-sense} @{term:def:lattice-divisibility/divisibility}. If $d=\divisibility_L(v)$, then $v/d$ belongs to $L^\vee$ and its class in $A_L$ has order exactly $d$: primitivity implies $mv/d\in L$ only when $d\mid m$. Since the discriminant group has exponent at most two, $d$ divides two. Thus [even]{.other-sense} @{term:def:lattice-divisibility/divisibility} is equivalent to $d=2$.
+The formulas are those of @def:reflection-in-a-vector. By @prop:primitive-root-integrality, at @{term:not:lattice-basic-invariants} $-2$ integrality is automatic, and at @{term:not:lattice-basic-invariants} $-4$ it is equivalent to [even]{.other-sense} @{term:def:lattice-divisibility/divisibility}. If $d=\divisibility_L(v)$, then $v/d$ belongs to $L^\vee$ and its class in $A_L$ has order exactly $d$: primitivity implies $mv/d\in L$ only when $d\mid m$. Since the discriminant group has @{term:def:exponent-of-abelian-group/exponent} at most two, $d$ divides two. Thus [even]{.other-sense} @{term:def:lattice-divisibility/divisibility} is equivalent to $d=2$.
 :::
 
 ::: {.theorem #thm:2elementary-roots-characterization title="The two root types exhaust the primitive negative roots"}
-For an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $L$ and @{term:def:saturation/primitive} $v\in L$ of negative square, $s_v$ is integral if and only if $v$ is a @{term:def:2elementary-roots} or a long root (@def:2elementary-long-root) [@Ale22, §2].
+For an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $L$ and @{term:def:saturation/primitive} $v\in L$ of negative square, $s_v$ is integral if and only if $v$ is a @{term:def:2elementary-roots} or a @{term:def:2elementary-long-root} (see [@Ale22, §2]).
 :::
 
 ::: {.proof}
@@ -87,8 +87,8 @@ $$
 R^\vee \definedas \generators{\, \alpha_i^\vee = 2\alpha_i/(\alpha_i,\alpha_i) \,}_\ZZ
 .
 $$
-The @{term:def:coroot-weight/weight-lattice} is the dual lattice $P(R) \definedas \dualof{(R^\vee)}$, and the @{term:def:coroot-weight/fundamental-weights} are the dual-basis elements $\omega_i$ determined by $(\omega_i, \alpha_j^\vee) = \delta_{ij}$, the pairing being against the coroots.
-When all roots have the same length (@def:root-lattice), in particular for the simply-laced systems, $R^\vee = R$ and $P(R) = \dualof{R}$.
+The @{term:def:coroot-weight/weight-lattice} is the @{term:def:metric-dual/dual-lattice} $P(R) \definedas \dualof{(R^\vee)}$, and the @{term:def:coroot-weight/fundamental-weights} are the dual-basis elements $\omega_i$ determined by $(\omega_i, \alpha_j^\vee) = \delta_{ij}$, the pairing being against the coroots.
+When all roots have the same [length]{.other-sense} (@def:root-lattice), in particular for the simply-laced systems, $R^\vee = R$ and $P(R) = \dualof{R}$.
 :::
 
 ::: {.example #ex:e8-fundamental-weights title="Coroots and fundamental weights of $E_8$"}
@@ -106,10 +106,10 @@ since then $(\omega_i, \alpha_k^\vee) = \Sum_{j} (G^{-1})_{ij}\,G_{jk} = \delta_
 
 ## Hyperbolic lattices and their polytopes
 
-::: {.definition #def:hyperbolic-model defines="unit hyperboloid model; bb-n-l|$\BB^n_L$; h-v|$H_v$; v-cdot-w|$v\cdot w$; projective-klein-model|projective (Klein) model; hh-n-l|$\HH^n_L$; projective" title="The hyperboloid model"}
+::: {.definition #def:hyperbolic-model defines="unit hyperboloid model; bb-n-l|$\BB^n_L$; h-v|$H_v$; v-cdot-w|$v\cdot w$; projective-klein-model|projective (Klein) model; hh-n-l|$\HH^n_L$; projective; hyperbolic; initial-hyperbolic|Hyperbolic" title="The hyperboloid model"}
 
-Let $L$ be a hyperbolic lattice and $C_L^+$ one connected component of its positive cone $C_L$ (@not:reflection-groups-sign-convention).
-The intersection pairing induces a hyperbolic (@def:definiteness) metric on $L_\RR$, and the associated hyperbolic $n$-space $\HH^n_L$ admits two standard models:
+Let $L$ be a hyperbolic lattice and $C_L^+$ one connected component of its @{term:not:reflection-groups-sign-convention/positive-cone} $C_L$ (@not:reflection-groups-sign-convention).
+The intersection pairing induces a @{term:def:definiteness/hyperbolic} metric on $L_\RR$, and the associated @{term:def:hyperbolic-model/hyperbolic} $n$-space $\HH^n_L$ admits two standard models:
 
 - the @{term:def:hyperbolic-model}
   $$
@@ -122,16 +122,16 @@ The intersection pairing induces a hyperbolic (@def:definiteness) metric on $L_\
   \BB^n_L \definedas \PP(C_L) \subset \PP(L_\RR)
   ,
   $$
-  the @{term:def:codomain-of-a-map/image} of the positive cone in @{term:def:projective-morphism-of-schemes}.
+  the @{term:def:codomain-of-a-map/image} of the @{term:not:reflection-groups-sign-convention/positive-cone} in @{term:def:projective-morphism-of-schemes}.
 
 In the @{term:def:projective-morphism-of-schemes/projective} model the boundary $\partial\HH^n_L$ is the @{term:def:codomain-of-a-map/image} $\PP(\theset{v\in L_\RR \mid v^2 = 0})$ of the @{term:def:isotropic-subspace/isotropic} @{term:def:closed-cone/cone}, and geodesics [@Car92, Chapter 3, Definition 2.1] are straight line segments.
 
-The hyperbolic distance between points is recovered from the form: for $v, w\in C_L^+$,
+The @{term:def:hyperbolic-model/hyperbolic} distance between points is recovered from the form: for $v, w\in C_L^+$,
 $$
 \cosh d\!\qty{[v],[w]} = \frac{\beta_L(v,w)}{\sqrt{v^2\,w^2}}
 ,
 $$
-the right-hand side being at least $1$ by the reverse Cauchy--Schwarz inequality on the positive cone, with equality exactly when $[v] = [w]$.
+the right-hand side being at least $1$ by the reverse Cauchy--Schwarz inequality on the @{term:not:reflection-groups-sign-convention/positive-cone}, with equality exactly when $[v] = [w]$.
 On the unit hyperboloid, where $v^2 = w^2 = 1$, this reads $\cosh d(v,w) = \beta_L(v,w)$.
 
 To a vector $v$ with $v^2 < 0$ we associate the hyperplane $H_v \definedas v^{\perp}\intersect \HH^n_L$.
@@ -182,7 +182,7 @@ $$
 $$
 :::
 
-::: {.definition #def:weyl-chamber defines="Weyl chamber; simple system of a hyperbolic reflection group; c-l-circ|$C_L^{\circ}$; weyl-chambers|Weyl chambers; simple system" title="Weyl chambers"}
+::: {.definition #def:weyl-chamber defines="Weyl chamber; simple system of a hyperbolic reflection group; c-l-circ|$C_L^{\circ}$; weyl-chambers|Weyl chambers; simple system; simple systems" title="Weyl chambers"}
 
 The @{term:def:weyl-chamber/weyl-chambers} of $L$ are the connected components of
 $$
@@ -197,7 +197,7 @@ A @{term:def:weyl-chamber/simple-system} is a set of roots whose @{term:not:hype
 
 ::: {.definition #def:coxeter-vinberg-diagram defines="Coxeter--Vinberg diagram; g-ij|$g_{ij}$; coxeter--vinberg-diagrams|Coxeter--Vinberg diagrams; multiple-or-labeled-lines|multiple (or labeled) lines; thick-bold|thick / bold; dotted; white; black" title="Coxeter–Vinberg diagrams"}
 
-The @{term:def:coxeter-vinberg-diagram} of a hyperbolic (@def:definiteness) @{term:def:coxeter-polytope} is a graph whose vertices correspond to the simple roots $r_i$ (equivalently, to the hyperplanes $H_i = r_i^{\perp}$ bounding the fundamental chamber (@def:weyl-chamber)), and whose edges encode the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors} $H_i, H_j$ through the normalized pairing
+The @{term:def:coxeter-vinberg-diagram} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} is a graph whose vertices correspond to the simple roots $r_i$ (equivalently, to the hyperplanes $H_i = r_i^{\perp}$ bounding the fundamental chamber (@def:weyl-chamber)), and whose @{term:def:coxeter-diagram-edge/edges} encode the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors} $H_i, H_j$ through the normalized pairing
 $$
 g_{ij} \definedas \frac{r_i\cdot r_j}{\sqrt{r_i^2\, r_j^2}},
 \qquad
@@ -214,7 +214,7 @@ g_{ij}=
 $$
 where $d(H_i,H_j)>0$ in the last case is their distance. In both disjoint cases $m_{ij}=\infty$; the weighted Coxeter--Vinberg diagram retains the distance data absent from the [ordinary]{.other-sense} Coxeter matrix (@prop:bond-invariant-rational for integral roots).
 
-Edges between distinct vertices are drawn according to the following conventions:
+@{term:def:coxeter-diagram-edge/initial-edges} between distinct vertices are drawn according to the following conventions:
 
 - omitted if $m_{ij}=2$ (@{term:def:orthogonal-complement/orthogonal} @{term:not:hyperbolic-polytope-setting/mirrors});
 
@@ -224,12 +224,12 @@ Edges between distinct vertices are drawn according to the following conventions
 
 - @{term:def:coxeter-vinberg-diagram/dotted}, with weight $g_{ij}=\cosh d(H_i,H_j)>1$, for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors}.
 
-For $2$-elementary @{term:def:lattice/lattices}, vertices are drawn @{term:def:coxeter-vinberg-diagram/white} for short roots ($v^2 = -2$, @def:2elementary-roots) and @{term:def:coxeter-vinberg-diagram/black} for long roots ($v^2 = -4$).
+For $2$-elementary @{term:def:lattice/lattices}, vertices are drawn @{term:def:coxeter-vinberg-diagram/white} for @{term:def:2elementary-roots/short-roots} ($v^2 = -2$, @def:2elementary-roots) and @{term:def:coxeter-vinberg-diagram/black} for @{term:def:2elementary-long-root/long-roots} ($v^2 = -4$).
 :::
 
 ## Elliptic and parabolic subdiagrams
 
-::: {.definition #def:elliptic-subdiagram defines="elliptic subdiagram; parabolic subdiagram; hyperbolic subdiagram; parabolic-subdiagrams|parabolic subdiagrams; elliptic-subdiagrams|elliptic subdiagrams; elliptic|elliptic; parabolic; hyperbolic" title="Elliptic subdiagrams"}
+::: {.definition #def:elliptic-subdiagram defines="elliptic subdiagram; parabolic subdiagram; hyperbolic subdiagram; parabolic-subdiagrams|parabolic subdiagrams; elliptic-subdiagrams|elliptic subdiagrams; elliptic|elliptic; parabolic; hyperbolic; parabolics; initial-parabolic|Parabolic" title="Elliptic subdiagrams"}
 
 Let $G$ be a @{term:def:coxeter-vinberg-diagram} with vertices the simple roots $v_i$.
 A @{term:def:coxeter-subdiagram} $D\iscontainedin G$ is:
@@ -243,7 +243,7 @@ A @{term:def:coxeter-subdiagram} $D\iscontainedin G$ is:
 
 ::: {#rmk:subdiagram-opposite-normalization .remark title="The opposite normalization for subdiagrams"}
 
-For roots of @{term:not:lattice-basic-invariants} $+2$, the three conditions of @def:elliptic-subdiagram read positive definite, positive semidefinite with a one-dimensional @{term:def:kernel-cokernel} on each connected component, and @{term:def:signature} $(k-1,1)$.
+For roots of @{term:not:lattice-basic-invariants} $+2$, the three conditions of @def:elliptic-subdiagram read @{term:def:definiteness/positive-definite}, positive semidefinite with a one-dimensional @{term:def:kernel-cokernel} on each connected component, and @{term:def:signature} $(k-1,1)$.
 :::
 
 ::: {.definition #def:parabolic-subdiagram defines="maximal parabolic subdiagram; maximal-parabolic-subdiagrams|maximal parabolic subdiagrams; initial-maximal-parabolic-subdiagram|Maximal parabolic subdiagram; maximal|maximal" title="Parabolic subdiagrams"}
@@ -285,12 +285,12 @@ The algorithm is [@Vin75, §1.4]; its form for a hyperbolic lattice, and the equ
 ::: {.definition #def:lanner-subgraph title="Lannér subgraph" defines="Lannér subgraph; quasi-lann-r-subgraph|quasi-Lannér subgraph"}
 
 Let $D$ be a @{term:def:elliptic-subdiagram/hyperbolic-subdiagram} of a @{term:def:coxeter-vinberg-diagram}.
-Then $D$ is a @{term:def:lanner-subgraph} if all of its proper @{term:def:coxeter-subdiagram/subdiagrams} are elliptic, and a @{term:def:lanner-subgraph/quasi-lann-r-subgraph} if each of its proper subdiagrams is elliptic or connected parabolic (@def:definiteness).
+Then $D$ is a @{term:def:lanner-subgraph} if all of its proper @{term:def:coxeter-subdiagram/subdiagrams} are @{term:def:elliptic-subdiagram/elliptic}, and a @{term:def:lanner-subgraph/quasi-lann-r-subgraph} if each of its proper subdiagrams is @{term:def:elliptic-subdiagram/elliptic} or connected @{term:def:definiteness/parabolic}.
 :::
 
 ::: {.proposition #prop:lanner-simplices title="Lannér subgraphs and hyperbolic Coxeter simplices"}
 
-Let $D$ be a @{term:def:coxeter-subdiagram} without dotted edges on $d+1$ vertices.
+Let $D$ be a @{term:def:coxeter-subdiagram} without dotted @{term:def:coxeter-diagram-edge/edges} on $d+1$ vertices.
 
 1. If $D$ is a @{term:def:lanner-subgraph}, respectively a @{term:def:lanner-subgraph/quasi-lann-r-subgraph}, then there is a compact, respectively finite-volume, Coxeter simplex in $\HH^d$ with @{term:def:coxeter-diagram} $D$.
 
@@ -300,15 +300,15 @@ Let $D$ be a @{term:def:coxeter-subdiagram} without dotted edges on $d+1$ vertic
 ::: {.proof}
 
 This is [@LM22, §3.4], stated there for the cosine matrix $C_W$ with diagonal entries $2$, which is $-G$ for the @{term:def:coxeter-gram-form} $G$ of @def:coxeter-gram-form.
-There a @{term:def:coxeter-group} is Lannér, respectively quasi-Lannér, if $\det C_W < 0$ and every proper subset of $S$ generates a spherical, respectively spherical or [irreducible]{.other-sense} affine, @{term:def:coxeter-group}; these are the elliptic and connected @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of @def:coxeter-system-type.
+There a @{term:def:coxeter-group} is Lannér, respectively quasi-Lannér, if $\det C_W < 0$ and every proper subset of $S$ generates a spherical, respectively spherical or [irreducible]{.other-sense} affine, @{term:def:coxeter-group}; these are the @{term:def:elliptic-subdiagram/elliptic} and connected @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of @def:coxeter-system-type.
 These conditions agree with those of @def:lanner-subgraph.
-A Lannér or quasi-Lannér @{term:def:coxeter-group} of @{term:def:coxeter-group/rank} $d+1$ has $C_W$ of @{term:def:signature} $(d,1)$ [@LM22, §3.4], so $D$ is hyperbolic (@def:definiteness).
+A Lannér or quasi-Lannér @{term:def:coxeter-group} of @{term:def:coxeter-group/rank} $d+1$ has $C_W$ of @{term:def:signature} $(d,1)$ [@LM22, §3.4], so $D$ is @{term:def:definiteness/hyperbolic}.
 Conversely, if $G$ has @{term:def:signature} $(1,d)$, then $C_W$ has exactly one negative eigenvalue and $\det C_W < 0$.
 :::
 
 ::: {.theorem #thm:vinberg-completeness-criterion title="A sufficient criterion for completeness"}
 
-Let $\Gamma$ be a @{term:def:coxeter-vinberg-diagram} without dotted edges, obtained from a run of @thm:vinberg-algorithm.
+Let $\Gamma$ be a @{term:def:coxeter-vinberg-diagram} without dotted @{term:def:coxeter-diagram-edge/edges}, obtained from a run of @thm:vinberg-algorithm.
 If $\Gamma$ contains no @{term:def:lanner-subgraph}, and every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is contained in a maximal parabolic subdiagram (@def:parabolic-subdiagram) of [maximal]{.other-sense} @{term:def:coxeter-subdiagram/rank}, then $\Gamma$ is complete: the accepted roots bound a finite-volume polytope and the algorithm may be stopped.
 :::
 

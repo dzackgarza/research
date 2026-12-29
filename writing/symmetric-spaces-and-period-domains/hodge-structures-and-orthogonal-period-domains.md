@@ -33,13 +33,13 @@ $\operatorname{NS}(X)=H^2(X,\ZZ)\cap H^{1,1}(X)$, and its
 transcendental lattice is
 $T(X)=\operatorname{NS}(X)^\perp\subset H^2(X,\ZZ)$.
 It is an integral Hodge substructure; after tensoring with $\QQ$,
-the @{term:def:polarized-integral-vhs/polarization} splits $H^2(X,\QQ)$ into its algebraic and
+the @{term:def:polarized-integral-vhs/polarization} [splits]{.other-sense} $H^2(X,\QQ)$ into its algebraic and
 transcendental parts. Integral @{term:def:orthogonal-complement/orthogonal} direct-sum splitting need
 not hold because the two primitive sublattices can be glued through
 their discriminant groups [@Huy16, §§1.2–1.3].
 For a nonprojective compact complex K3 surface, the same @{term:def:orthogonal-complement/orthogonal}
 definition of $T(X)$ is available, but $\operatorname{NS}(X)$ need not
-have hyperbolic @{term:def:signature}. Consequently its orthogonal complement
+have @{term:def:definiteness/hyperbolic} @{term:def:signature}. Consequently its @{term:def:orthogonal-complement/orthogonal-complement}
 need not be a polarizable, @{term:def:irreducible-closed-subset/irreducible} Hodge structure
 [@Huy16, Ch. 3, §2].
 
@@ -67,9 +67,7 @@ $$
 The summands respect the Hodge decomposition. On a compact Kähler
 surface the real cup-product form has @{term:def:signature}
 $(2h^{2,0}+1,h^{1,1}-1)$ and its restriction to real $(1,1)$ classes
-has @{term:def:signature} $(1,h^{1,1}-1)$. In particular, the orthogonal
-complement of a Kähler class in $H^{1,1}(X,\mathbb R)$ is negative
-definite [@Voi07; @Huy05, Ch. 3]. The corresponding statement for
+has @{term:def:signature} $(1,h^{1,1}-1)$. In particular, the @{term:def:orthogonal-complement/orthogonal-complement} of a Kähler class in $H^{1,1}(X,\mathbb R)$ is @{term:def:definiteness/negative-definite} (see [@Voi07; @Huy05, Ch. 3]). The corresponding statement for
 the Néron–Severi @{term:def:group/group} is the algebraic Hodge [index]{.other-sense} theorem.
 
 ## Orthogonal period domains {#sec-hsd-period-domains}
@@ -92,7 +90,7 @@ Write $z=x+iy$. The @{term:def:period-map/period} conditions say
 x^2&=y^2>0,&(x,y)&=0.
 \end{align*}
 
-Thus $(x,y)$ is an oriented @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} of a positive plane. Multiplication by $a+ib\ne0$ changes this @{term:def:based-module} by a matrix of determinant $a^2+b^2>0$. Conversely, an oriented positive plane admits an oriented @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} of equal length, unique up to rotation and positive rescaling. We obtain
+Thus $(x,y)$ is an oriented @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} of a positive plane. Multiplication by $a+ib\ne0$ changes this @{term:def:based-module} by a matrix of determinant $a^2+b^2>0$. Conversely, an oriented positive plane admits an oriented @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} of equal [length]{.other-sense}, unique up to rotation and positive rescaling. We obtain
 
 \begin{align*}
 \Omega_L&\xrightarrow{\sim}\operatorname{Gr}^{+,\mathrm{or}}_2(L_{\mathbb R}),&
@@ -100,12 +98,12 @@ Thus $(x,y)$ is an oriented @{term:def:orthogonal-complement/orthogonal} @{term:
 \Omega_L^+&\cong\operatorname{SO}^0(2,n)/(\operatorname{SO}(2)\times\operatorname{SO}(n)).
 \end{align*}
 
-Complex conjugation reverses the orientation and exchanges the components. The connected @{term:def:group-orbit/stabilizer} contains $\operatorname{SO}(2)\cong\operatorname U(1)$, which supplies the invariant complex structure.
+Complex conjugation reverses the @{term:def:orientation-classes/orientation} and exchanges the components. The connected @{term:def:group-orbit/stabilizer} contains $\operatorname{SO}(2)\cong\operatorname U(1)$, which supplies the invariant complex structure.
 :::
 
 :::{.remark #rmk:hsd-spinor-conventions title="Components and the real spinor norm"}
 Use the real spinor @{term:def:spinor-norm/norm} $\theta(r_v)=\operatorname{sign}(v^2)$ for the @{term:def:reflection-in-a-vector/reflection}
-$r_v(x)=x-2(x,v)v/(v,v)$. For @{term:def:signature} $(p,q)$, let $\varepsilon_+(g)$ be the character describing whether $g$ @{term:def:group-orbit/preserves} the orientation component of [maximal]{.other-sense} positive planes. Then
+$r_v(x)=x-2(x,v)v/(v,v)$. For @{term:def:signature} $(p,q)$, let $\varepsilon_+(g)$ be the character describing whether $g$ @{term:def:group-orbit/preserves} the @{term:def:orientation-classes/orientation} component of [maximal]{.other-sense} positive planes. Then
 
 \begin{align*}
 \varepsilon_+(g)&=\det(g)\theta(g).
@@ -173,7 +171,7 @@ The @{term:def:lattice-isometries/orthogonal} @{term:def:period-map/period} @{te
 | Polarized manifolds of K3$^{[m]}$ type, $m\geq2$ | $(2,20)$ |
 | Polarized O'Grady tenfolds | $(2,21)$ |
 
-For lattice-polarized K3 surfaces the @{term:def:period-map/period} @{term:def:lattice/lattice} is the orthogonal complement of the prescribed @{term:def:polarized-integral-vhs/polarization} @{term:def:lattice/lattice} in $\Lambda_{\mathrm{K3}}$. For the @{term:def:irreducible-closed-subset/irreducible} symplectic examples, it is the orthogonal complement of a positive @{term:def:polarized-integral-vhs/polarization} class in the Beauville @{term:def:lattice/lattice}. Removing a positive direction explains the @{term:def:signature/signatures} in the table. These [domains]{.other-sense} supply @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients; the actual moduli @{term:def:codomain-of-a-map/image} and arithmetic group still depend on the marking and @{term:def:polarized-integral-vhs/polarization} data. In particular, the abelian and Kummer moduli problems need not have the same @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient [@GHS13, §3.2].
+For lattice-polarized K3 surfaces the @{term:def:period-map/period} @{term:def:lattice/lattice} is the @{term:def:orthogonal-complement/orthogonal-complement} of the prescribed @{term:def:polarized-integral-vhs/polarization} @{term:def:lattice/lattice} in $\Lambda_{\mathrm{K3}}$. For the @{term:def:irreducible-closed-subset/irreducible} symplectic examples, it is the @{term:def:orthogonal-complement/orthogonal-complement} of a positive @{term:def:polarized-integral-vhs/polarization} class in the Beauville @{term:def:lattice/lattice}. Removing a positive direction explains the @{term:def:signature/signatures} in the table. These [domains]{.other-sense} supply @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients; the actual moduli @{term:def:codomain-of-a-map/image} and arithmetic group still depend on the marking and @{term:def:polarized-integral-vhs/polarization} data. In particular, the abelian and Kummer moduli problems need not have the same @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient [@GHS13, §3.2].
 
 The marked complex K3 period domain has complex dimension $20$.
 Fixing a @{term:def:saturation/primitive} positive class $h$ of square $2d$ imposes the

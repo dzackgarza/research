@@ -5,7 +5,7 @@
 For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $e$, a Type III monodromy invariant is a vector $\lambda\in\oT_e\tensor_\ZZ\bR$ in the closure of a positive chamber.
 If $\{r_i\}$ is a simple-root system, the root coordinates are $\ell_i=(\lambda,r_i)\ge0$ [@AEGS25, Definition 4.1].
 
-They become edge lengths, internal blowup parameters, and nodal-surgery sizes in a moment or Symington polygon.
+They become @{term:def:facet-maximal-face/edge} [lengths]{.other-sense}, internal blowup parameters, and nodal-surgery sizes in a moment or Symington polygon.
 A zero coordinate places the monodromy on a @{term:not:coxeter-polytope-faces}.
 If the @{term:not:coxeter-polytope-faces} corresponds to a visible curve, the zero can collapse a path joining two focus-focus singularities.
 
@@ -14,20 +14,20 @@ If the @{term:not:coxeter-polytope-faces} corresponds to a visible curve, the ze
 
 ::: {.definition #def:coble-integral-affine-tuple title="Marked integral-affine data for the Coble root" defines="$B(\lambda)$; r-ia|$R_{\IA}$; e-ia|$E_{\IA}$; iota-co-ia|$\iota_{\Co,IA}$; iota-d-p-ia|$\iota_{\mathrm{dP,IA}}$; full lift"}
 
-Fix the K3 @{term:def:lattice/lattice} $\lkt$, a @{term:def:saturation/primitive} isotropic vector $e\in\lkt$, a root $\alpha\in e^\perp$ and $\lambda\in(e^\perp/\ZZ e)_\RR$. Write $\bar\alpha$ for the @{term:def:codomain-of-a-map/image} of $\alpha$. A generic Type III tuple
+Fix the K3 @{term:def:lattice/lattice} $\lkt$, a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $e\in\lkt$, a root $\alpha\in e^\perp$ and $\lambda\in(e^\perp/\ZZ e)_\RR$. Write $\bar\alpha$ for the @{term:def:codomain-of-a-map/image} of $\alpha$. A generic Type III tuple
 $$
 (B(\lambda),R_{\IA},E_{\IA},\iota_{\Co,IA},\iota_{\mathrm{dP,IA}})
 $$
 has the following data.
 
-The sphere $B(\lambda)$ has the singularity data of @def:singular_ias, $24$ distinct $I_1$ points, and a chosen triangulation by affine triangles with rational-slope edges. The divisor $R_{\IA}$ is the full datum of @def:integral-affine-divisor, compatible with this triangulation, including the component line bundles at its vertices. The two $\iota_{\bullet,IA}$ are commuting integral-affine @{term:def:endomorphism-monoid/involutions} preserving the singularity data, triangulation and $R_{\IA}$.
+The sphere $B(\lambda)$ has the singularity data of @def:singular_ias, $24$ distinct $I_1$ points, and a chosen triangulation by affine triangles with rational-slope @{term:def:facet-maximal-face/edges}. The divisor $R_{\IA}$ is the full datum of @def:integral-affine-divisor, compatible with this triangulation, including the component line bundles at its vertices. The two $\iota_{\bullet,IA}$ are commuting integral-affine @{term:def:endomorphism-monoid/involutions} preserving the singularity data, triangulation and $R_{\IA}$.
 
 The data representing the root are
 $$
 E_{\IA}=(\mu:S\to B,\ \gamma,\ \chi),\qquad
 \chi:H_2(S,\ZZ)\xrightarrow{\sim}\lkt,\qquad \chi(f)=e,
 $$
-where $\mu$ is a Lagrangian torus fibration of a symplectic K3 surface $(S,\omega)$, $f$ is its @{term:def:base-scheme/fibre} class, and $\chi$ is an isometry. Here $\gamma=\sum_a(\gamma_a,v_a)$ is a local-system-valued one-cycle of [@AET23, Construction 2.39]: the $\gamma_a$ are oriented paths, the $v_a$ are parallel integral tangent vectors along them, their signed sum is zero at a [regular]{.other-sense} endpoint, and at an $I_1$ endpoint their sum belongs to the monodromy-invariant direction. The affine @{term:def:endomorphism-monoid/involutions} preserve this cycle, with their derivatives acting on its vector coefficients. The marking induces
+where $\mu$ is a Lagrangian [torus]{.other-sense} fibration of a symplectic K3 surface $(S,\omega)$, $f$ is its @{term:def:base-scheme/fibre} class, and $\chi$ is an isometry. Here $\gamma=\sum_a(\gamma_a,v_a)$ is a local-system-valued one-cycle of [@AET23, Construction 2.39]: the $\gamma_a$ are oriented paths, the $v_a$ are parallel integral tangent vectors along them, their signed sum is zero at a [regular]{.other-sense} endpoint, and at an $I_1$ endpoint their sum belongs to the monodromy-invariant direction. The affine @{term:def:endomorphism-monoid/involutions} preserve this cycle, with their derivatives acting on its vector coefficients. The marking induces
 $$
 \bar\chi:f^\perp/\ZZ f\xrightarrow{\sim}e^\perp/\ZZ e,
 \qquad
@@ -43,7 +43,7 @@ $$
 $$
 An @{term:def:isomorphism-of-objects/isomorphism} of generic tuples is an integral-affine @{term:def:isomorphism-of-objects/isomorphism} $a:B\to B'$ preserving the triangulation, singularity and divisor data, conjugating the two @{term:def:endomorphism-monoid/involutions} and carrying $\gamma$ to $\gamma'$, together with a fibre-preserving symplectomorphism $F:S\to S'$ over $a$ such that $\chi'F_*=\chi$. For full lifts it also carries the specified closing chains to those of the target. @{term:def:isomorphism-of-objects/initial-isomorphisms} of the divisor data include the component-pair and line-bundle @{term:def:isomorphism-of-objects/isomorphisms}.
 
-For a non-generic Type III sphere $B_0$, the datum includes a specified family $B_t$ for $0<t\leq1$ of generic tuples converging to $B_0$, and a specified family of @{term:def:nodal-curve/nodal} slides $B_t\to B'_t$ for which $B'_t$ remains generic at $t=0$. It includes the corresponding torus fibrations, the parallel transport of the cycle and markings through the slides, and the limiting divisor and affine-involution data on $B_0$. Full lifts include transport of their homology classes. @{term:def:isomorphism-of-objects/initial-isomorphisms} are germs of @{term:def:isomorphism-of-objects/isomorphisms} of these families preserving the slide and transport data.
+For a non-generic Type III sphere $B_0$, the datum includes a specified family $B_t$ for $0<t\leq1$ of generic tuples converging to $B_0$, and a specified family of @{term:def:nodal-curve/nodal} slides $B_t\to B'_t$ for which $B'_t$ remains generic at $t=0$. It includes the corresponding [torus]{.other-sense} fibrations, the parallel transport of the cycle and markings through the slides, and the limiting divisor and affine-involution data on $B_0$. Full lifts include transport of their homology classes. @{term:def:isomorphism-of-objects/initial-isomorphisms} are germs of @{term:def:isomorphism-of-objects/isomorphisms} of these families preserving the slide and transport data.
 
 For Type II, the limiting @{term:def:base-scheme/base} is a subdivided integral-affine interval $B_0=[0,m]$. The datum retains a specified collapsing family of Type III spheres with their root cycles, markings, divisor data and affine @{term:def:endomorphism-monoid/involutions} for $t>0$, as well as the limiting weighted interval and its two commuting actions. @{term:def:isomorphism-of-objects/initial-isomorphisms} must extend over the interval and preserve the specified collapse and transport. The interval alone is not an $E_{\IA}$ datum.
 :::
@@ -60,7 +60,7 @@ N(x)=(x,e)\lambda-(x,\lambda)e.
 $$
 The marked root satisfies $N\alpha=0$. Since $e,\lambda$ are linearly independent, this implies $(\alpha,e)=(\alpha,\lambda)=0$; the monodromy formula is [@AE23, Theorem 3.13].
 
-If $\alpha$ is represented by a visible path in the chosen integral-affine model, the second equation says that the path has zero affine length.
+If $\alpha$ is represented by a visible path in the chosen integral-affine model, the second equation says that the path has zero affine [length]{.other-sense}.
 The corresponding pair of parallel $I_1$ singularities coalesces to an $I_2$ singularity.
 This is the same local operation used by AEGS for crossed nodes, but in the Coble problem it records the persistent $A_1$ singularity of the K3 cover.
 
@@ -71,24 +71,24 @@ $$
 \qquad
 \lambda^2=0,
 $$
-whose root coordinates are $\ell$. The point is a Type II ray of the cusp-$2$ Coxeter fan. The subdiagram $G=\{i:\ell_i=0\}$ is the [maximal]{.other-sense} parabolic $17$-node diagram $\widetilde D_{16}$, and $\Gamma(X_0)$ is a segment. In particular, this point has Type II component type $\widetilde D_{16}$, whereas ${}^{\prime}A'_{15}$ and its folded label ${}_2'B'_8$ are Type III types.
+whose root coordinates are $\ell$. The point is a Type II ray of the cusp-$2$ Coxeter fan. The subdiagram $G=\{i:\ell_i=0\}$ is the [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} $17$-node diagram $\widetilde D_{16}$, and $\Gamma(X_0)$ is a segment. In particular, this point has Type II component type $\widetilde D_{16}$, whereas ${}^{\prime}A'_{15}$ and its folded label ${}_2'B'_8$ are Type III types.
 :::
 
 ::: {.proof}
 - **<1>1.** The Gram matrix of [@AEGS25, Figure 5] for the cusp @{term:def:lattice/lattice} $(18,0,0)_1$ is the chain $\alpha_2-\cdots-\alpha_{18}$ with $\alpha_1$ attached to $\alpha_4$ and $\alpha_{19}$ attached to $\alpha_{16}$, all roots of square $-2$. With it, $\lambda\cdot\alpha_i=\ell_i$ for every $i=1,\ldots,19$, and $\lambda^2=0$; the computation is `computations/reports/coble_cusp2-wall-null.py`, and its run is recorded beside it.
 - **<1>2.** [@AEGS25, Definition 5.1] names the "Type II rays $R_{\ge0}v$ generated by vectors with $v^2=0$ on the boundary of $C_\QQ$" and states that "[t]hese are in bijection with the maximal parabolic subdiagrams of $G$"; [@AEGS25, §4.2] states that "for Type II degenerations $\Gamma(X_0)$ is a segment". So the zero-square invariant of <1>1 is a Type II ray, and $\Gamma(X_0)$ is a segment.
-- **<1>3.** $G$ is the $17$-node diagram $\{\alpha_1,\alpha_3,\ldots,\alpha_{17},\alpha_{19}\}$: the chain $\alpha_3-\cdots-\alpha_{17}$ with the two leaves $\alpha_1$ at $\alpha_4$ and $\alpha_{19}$ at $\alpha_{16}$. Its Gram matrix has @{term:def:rank-of-free-module/rank} $16$ and the positive null vector $\lambda$; it is the affine two-forked $\widetilde D_{16}$ diagram of [@AEGS25, §6.4]. It is [maximal]{.other-sense} parabolic: adjoining $\alpha_2$ or $\alpha_{18}$ gives an $18$-node diagram of @{term:def:coxeter-subdiagram/rank} $18$, and an $18$-node parabolic diagram would have @{term:def:coxeter-subdiagram/rank} $17$. So $\Gamma(X_0)$ is a segment.
+- **<1>3.** $G$ is the $17$-node diagram $\{\alpha_1,\alpha_3,\ldots,\alpha_{17},\alpha_{19}\}$: the chain $\alpha_3-\cdots-\alpha_{17}$ with the two leaves $\alpha_1$ at $\alpha_4$ and $\alpha_{19}$ at $\alpha_{16}$. Its Gram matrix has @{term:def:rank-of-free-module/rank} $16$ and the positive null vector $\lambda$; it is the affine two-forked $\widetilde D_{16}$ diagram of [@AEGS25, §6.4]. It is [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic}: adjoining $\alpha_2$ or $\alpha_{18}$ gives an $18$-node diagram of @{term:def:coxeter-subdiagram/rank} $18$, and an $18$-node @{term:def:elliptic-subdiagram/parabolic} diagram would have @{term:def:coxeter-subdiagram/rank} $17$. So $\Gamma(X_0)$ is a segment.
 - **<1>4.** Q.E.D.
 :::
 
 ::: {.proposition #prop:cusp2-typeii-normalization title="The normalized Type II boundary at the null point"}
-At the null point $\ell_{10}=0$, the normalized K3 @{term:def:ksba-compactification/stable} component is the retained $\widetilde D_{16}$ component, namely the $1$-cusp $245$ of AEGS Figure 9. Because $245$ is a single rectangle, [@AEGS25, Proposition 4.8] @{term:def:group-orbit/preserves} every component of the Type II half-divisor central @{term:def:base-scheme/fibre}. On every elliptic double curve the @{term:def:endomorphism-monoid/involution} has exactly four fixed points, and there are no other fixed points on that @{term:def:base-scheme/fibre}.
+At the null point $\ell_{10}=0$, the normalized K3 @{term:def:ksba-compactification/stable} component is the retained $\widetilde D_{16}$ component, namely the $1$-cusp $245$ of AEGS Figure 9. Because $245$ is a single rectangle, [@AEGS25, Proposition 4.8] @{term:def:group-orbit/preserves} every component of the Type II half-divisor central @{term:def:base-scheme/fibre}. On every [elliptic]{.other-sense} double curve the @{term:def:endomorphism-monoid/involution} has exactly four fixed points, and there are no other fixed points on that @{term:def:base-scheme/fibre}.
 
 Suppose that a [regular]{.other-sense} half-divisor model in the scope of Proposition 4.8 realizes the @{term:def:saturation/primitive} length-one invariant of @prop:cusp2-245-typeii-model, so that $X_0=V_1\cup_E V_2$. Write $\sigma_i=\iota_{\mathrm{En}}|_{V_i}$, $W_i=V_i/\langle\sigma_i\rangle$, and $D_i=E/\langle\sigma_i|_E\rangle$. Then:
 1. the nonnormal quotient $Z_0=X_0/\iota_{\mathrm{En}}$ has normalization $W_1\sqcup W_2$, with the two boundary curves $D_1,D_2$ identified to its reduced conductor $D\cong\mathbb P^1$;
 2. each $W_i$ has four $A_1$ singularities on $D_i$, at the @{term:def:codomain-of-a-map/images} of the four fixed points on $E$, and $D_i$ is a smooth Weil divisor which is not Cartier at those points;
 3. $K_{W_i}+D_i$ has local Cartier @{term:def:index-of-log-del-pezzo-surface/index} exactly $2$ at each of those points, and the dualizing sheaf of $Z_0$ has local Cartier @{term:def:index-of-log-del-pezzo-surface/index} exactly $2$ at each @{term:def:codomain-of-a-map/image} of a fixed point;
-4. the four distinguished branch points on $D$ recover the @{term:def:isomorphism-of-objects/isomorphism} class of $E$, hence $j(E)$, before any subsequent @{term:def:ksba-compactification/stable} contraction. There is no quotient by a nonzero $2$-torsion translation, no isogeny and no elliptic self-gluing here.
+4. the four distinguished branch points on $D$ recover the @{term:def:isomorphism-of-objects/isomorphism} class of $E$, hence $j(E)$, before any subsequent @{term:def:ksba-compactification/stable} contraction. There is no quotient by a nonzero $2$-torsion translation, no isogeny and no [elliptic]{.other-sense} self-gluing here.
 
 Separately, the retained @{term:def:ksba-compactification/stable} Enriques component has index-two type ${}_2\widetilde B_8$ in the classification of [@AEGS25, §7.4 and Lemma 6.5(3)]. With $n=4$, that lemma gives
 $$
@@ -96,14 +96,14 @@ $$
 $$
 In the notation of [@AEGS25, §6.5], under which $\alpha:2={}_2\beta\subset\gamma$ records the type $\alpha$ of $X\to Y$, the type ${}_2\beta$ of the index-two cover $Z\to W$ and the type $\gamma$ of the index-one cover $Z'\to W$, the third entry $\widetilde D_{10}''$ is the type of $Z'$ and is not a del Pezzo quotient or a direct Coble quotient: the del Pezzo quotient of $X$ is the different surface $Y=X/\iota_{\mathrm{dP}}$.
 
-On the corresponding normalized index-two-cover pair $(Z,D_Z)$, [@AEGS25, Proposition 6.1(6)] gives the exact order-two assertion $2(K_Z+D_Z)\sim0$ and $K_Z+D_Z\not\sim0$. This is a statement about the retained normalized pair, distinct from the local indices on $W_i$ above. Moreover, the proof of [@AEGS25, Theorem 5.9] recovers the Enriques Baily--Borel modulus from the @{term:def:ksba-compactification/stable-pair} itself: for an elliptic double curve it is the curve's $j$-invariant, and for a $\mathbb P^1$ double curve with four distinguished $A_1$ points on a component containing it, it is the $j$-invariant of the double cover of $\mathbb P^1$ branched at those four points. The single-rectangle action selects the second alternative here. Thus the Enriques modulus is the $j$-invariant of the double cover branched at the four distinguished points; their cross-ratio depends on the degeneration.
+On the corresponding normalized index-two-cover pair $(Z,D_Z)$, [@AEGS25, Proposition 6.1(6)] gives the exact order-two assertion $2(K_Z+D_Z)\sim0$ and $K_Z+D_Z\not\sim0$. This is a statement about the retained normalized pair, distinct from the local indices on $W_i$ above. Moreover, the proof of [@AEGS25, Theorem 5.9] recovers the Enriques Baily--Borel modulus from the @{term:def:ksba-compactification/stable-pair} itself: for an [elliptic]{.other-sense} double curve it is the curve's $j$-invariant, and for a $\mathbb P^1$ double curve with four distinguished $A_1$ points on a component containing it, it is the $j$-invariant of the double cover of $\mathbb P^1$ branched at those four points. The single-rectangle action selects the second alternative here. Thus the Enriques modulus is the $j$-invariant of the double cover branched at the four distinguished points; their cross-ratio depends on the degeneration.
 
 The retained component, its gluing and branch-point coordinates, and the direct Coble action for a chosen realization are the subject of @prob:cusp2-245-stable-conductor-comparison.
 :::
 
 ::: {.proof}
 - **<1>1.** The zero diagram is $\widetilde D_{16}$, with its positive null monodromy vector. Figure 9 identifies this maximal-parabolic diagram as $1$-cusp $245$. Discarding the irrelevant connected components gives the normalized K3 stable-component type $\widetilde D_{16}$ [@AEGS25, Figure 9 and §7.2].
-- **<1>2.** Figure 4 draws $245$ with one rectangular border; the double rectangles in that figure are $12,13,14,15$. Figure 3 and the paragraph following it associate the single rectangle with $(8,6,0)_0$, whose Type II segment is fixed, and distinguish it from the segment-flipping case $(8,8,0)_0$. Proposition 4.8 then gives component preservation, four fixed points on every elliptic double curve, and no other fixed points on $X_0$. [@AEGS25, Figures 3--4 and Proposition 4.8.]
+- **<1>2.** Figure 4 draws $245$ with one rectangular border; the double rectangles in that figure are $12,13,14,15$. Figure 3 and the paragraph following it associate the single rectangle with $(8,6,0)_0$, whose Type II segment is fixed, and distinguish it from the segment-flipping case $(8,8,0)_0$. Proposition 4.8 then gives component preservation, four fixed points on every [elliptic]{.other-sense} double curve, and no other fixed points on $X_0$. [@AEGS25, Figures 3--4 and Proposition 4.8.]
 - **<1>3.** Apply <1>2 to the assumed length-one half-divisor model. Each $V_i$ is preserved, not exchanged. The quotient map $E\to D_i$ has @{term:def:degree-line-bundle-curve/degree} two, with exactly four simple branch points, and Riemann--Hurwitz reads
   $$
   0=2g(E)-2=2(2g(D_i)-2)+4,
@@ -119,17 +119,17 @@ The retained component, its gluing and branch-point coordinates, and the direct 
   $$
   y^2=x(x-1)(x-\lambda)
   $$
-  is the double cover of $D$ branched at precisely those four points. Hence the four marked conductor points recover the precontraction elliptic curve $E$ up to @{term:def:isomorphism-of-objects/isomorphism}.
+  is the double cover of $D$ branched at precisely those four points. Hence the four marked conductor points recover the precontraction [elliptic]{.other-sense} curve $E$ up to @{term:def:isomorphism-of-objects/isomorphism}.
 - **<1>6.** [@AEGS25, §7.4] says that the folded Type II surfaces are described in §6.5 for cusp $5$ and in §6.6 for cusps $2,3,4$. Therefore the relevant Type II surface at cusp $245$ is in the scope of [@AEGS25, Lemma 6.5 and Proposition 6.1]. Lemma 6.5(3) at $n=4$ supplies the displayed formula. Proposition 6.1(6) places ${}_2\widetilde B_8$ on the index-two cover and Proposition 6.1(4) places $\widetilde D_{10}''$ on the index-one cover $Z'$. Corollary 4.9 permits taking the @{term:def:ksba-compactification/stable} model of the anticanonical component before quotienting, so this is a stable-component classification rather than an assertion about the @{term:def:index} of either precontraction pair $(W_i,D_i)$. None of these statements supplies a direct Coble @{term:def:endomorphism-monoid/involution} or its fixed curve.
 - **<1>7.** For the retained normalized pair of Proposition 6.1, its clause (6) gives $2(K_Z+D_Z)\sim0$ but $K_Z+D_Z\not\sim0$, i.e. order two. This is neither an index-one claim nor a transfer of the local @{term:def:index-of-log-del-pezzo-surface/index} from an arbitrary $W_i$.
-  The proof of Theorem 5.9 states exactly two Type II recovery possibilities: an elliptic double curve, or a $\mathbb P^1$ double curve with four distinguished $A_1$ points on a component containing it. In the second case, it identifies the corresponding $j$-invariant with that of the double cover of $\mathbb P^1$ branched over these four points. Because <1>2 places 245 in the component-preserving single-rectangle case, the retained @{term:def:ksba-compactification/stable-pair} belongs to this four-point alternative. That proves recovery of the Enriques Baily--Borel modulus from the @{term:def:ksba-compactification/stable-pair}, not from a hypothetical isogeny. No numerical fourth coordinate is assigned from the diagram alone.
+  The proof of Theorem 5.9 states exactly two Type II recovery possibilities: an [elliptic]{.other-sense} double curve, or a $\mathbb P^1$ double curve with four distinguished $A_1$ points on a component containing it. In the second case, it identifies the corresponding $j$-invariant with that of the double cover of $\mathbb P^1$ branched over these four points. Because <1>2 places 245 in the component-preserving single-rectangle case, the retained @{term:def:ksba-compactification/stable-pair} belongs to this four-point alternative. That proves recovery of the Enriques Baily--Borel modulus from the @{term:def:ksba-compactification/stable-pair}, not from a hypothetical isogeny. No numerical fourth coordinate is assigned from the diagram alone.
 - **<1>8.** Q.E.D.
 :::
 
 ::: {.proposition #prop:cusp2-245-typeii-model title="The end components and primitive monodromy of the Type II fibre at 245"}
 Let $X\to(C,0)$ be a Kulikov model of the cusp-$2$ Type II degeneration at $\ell=(0,1,0^7,0,0^7,1,0)$, so that $X$ is smooth, $K_X\sim0$ and $X_0$ has reduced normal crossings. Then:
 
-1. $X_0=V_1\cup_E V_2$ has exactly one elliptic double curve and two end components. On each end $K_{V_i}=-E$ by [@AE23, Proposition 3.3(1)], and the two normal @{term:def:degree-line-bundle-curve/degrees} satisfy
+1. $X_0=V_1\cup_E V_2$ has exactly one [elliptic]{.other-sense} double curve and two end components. On each end $K_{V_i}=-E$ by [@AE23, Proposition 3.3(1)], and the two normal @{term:def:degree-line-bundle-curve/degrees} satisfy
    $$
    E^2|_{V_1}+E^2|_{V_2}=0.
    $$
@@ -151,7 +151,7 @@ The $17$-node $\widetilde D_{16}$ of [@AEGS25, Figure 9] remains the maximal par
 The [regular]{.other-sense} Coble action and its compatible dlt contraction are sought in @prob:cusp2-equivariant-contraction. The dlt model of [@AEGS25, Remark 4.11] concerns the birational Enriques involution, whereas @cons:coble-involution specifies an isometry of the K3 @{term:def:lattice/lattice} and @thm:cusp2-no-regular-coble-involution gives an obstruction on a smooth model carrying three specified curve classes.
 
 ::: {.remark #rmk:cusp2-245-three-objects title="Three objects at 245"}
-(i) The *Kulikov half-divisor central fibre* $X_0=V_1\cup_E V_2$ of @prop:cusp2-245-typeii-model, under the regular-model hypothesis: one elliptic double curve and two preserved end components.
+(i) The *Kulikov half-divisor central fibre* $X_0=V_1\cup_E V_2$ of @prop:cusp2-245-typeii-model, under the regular-model hypothesis: one [elliptic]{.other-sense} double curve and two preserved end components.
 (ii) Its *nonnormal Enriques quotient* $Z_0=X_0/\iota_{\mathrm{En}}$, with normalization $W_1\sqcup W_2$, rational conductor $D$, four $A_1$ points on each normalized end, and the local indices proved in @prop:cusp2-typeii-normalization. [@AEGS25, Proposition 4.8] states for the total family that $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and @{term:def:nef-cone/nef} over $C$ and that $\mathcal R_{\mathcal Z}$ contains no log @{term:def:mmp-singularities/canonical} centre.
 (iii) The *retained stable output* of [@AEGS25, Corollary 4.9], namely the central @{term:def:base-scheme/fibre} of $\operatorname{Proj}_C\bigoplus_{n\ge0}H^0(\mathcal Z,n\mathcal R_{\mathcal Z})$, whose normalized Enriques stable-component type is supplied by @prop:cusp2-typeii-normalization from §7.4 and Lemma 6.5(3), not by identifying it with an end of (ii).
 :::
@@ -193,11 +193,11 @@ Then:
 ::::
 
 ::: {.proposition #prop:cusp2-245-null-curves-on-positive-ends title="Null curves on a positive smooth rational end"}
-Let $V$ be a smooth @{term:def:projective-variety/projective} rational surface with $K_V=-E$ for an integral elliptic curve $E$, and let $H$ be a big, @{term:def:nef-cone/nef} divisor class on $V$. Every integral curve $C\subset V$ with $C\ne E$ and $H\cdot C=0$ is smooth rational and has exactly one of
+Let $V$ be a smooth @{term:def:projective-variety/projective} rational surface with $K_V=-E$ for an integral [elliptic]{.other-sense} curve $E$, and let $H$ be a big, @{term:def:nef-cone/nef} divisor class on $V$. Every integral curve $C\subset V$ with $C\ne E$ and $H\cdot C=0$ is smooth rational and has exactly one of
 $$
 (C^2,E\cdot C)=(-1,1)\qquad\text{or}\qquad(-2,0).
 $$
-Their full intersection matrix is negative definite. If $\sigma\in\operatorname{Aut}(V)$ @{term:def:group-orbit/preserves} $H$ and $E$, it @{term:def:group-orbit/preserves} this null-curve set and its intersections.
+Their full intersection matrix is @{term:def:definiteness/negative-definite}. If $\sigma\in\operatorname{Aut}(V)$ @{term:def:group-orbit/preserves} $H$ and $E$, it @{term:def:group-orbit/preserves} this null-curve set and its intersections.
 :::
 
 ::: {.proof}
@@ -206,7 +206,7 @@ Their full intersection matrix is negative definite. If $\sigma\in\operatorname{
   C^2-E\cdot C=2p_a(C)-2.
   $$
   The left side is at most $-1$, while the right side is at least $-2$. Hence the two displayed solutions are the only integer possibilities, and in either case $p_a(C)=0$. An integral curve of [arithmetic]{.other-sense} genus zero is a smooth rational curve.
-- **<1>2.** Every numerical linear combination of the null classes lies in $H^\perp$, on which the intersection form is negative definite by Hodge [index]{.other-sense}. The curve classes are linearly independent: otherwise split a nonzero real numerical relation into effective real divisors $A$ and $B$ with disjoint supports and $A\equiv B$. Both sides are nonzero, since an @{term:def:ample-line-bundle} divisor has positive @{term:def:degree-line-bundle-curve/degree} on every nonzero effective real divisor. Thus $A^2<0$, because $A$ is nonzero numerically and $H\cdot A=0$, but $A^2=A\cdot B\ge0$ because the supports are disjoint, a contradiction. The intersection matrix is therefore negative definite. The invariance under $\sigma$ follows from $\sigma(H)=H$ and $\sigma(E)=E$, together with functoriality of intersections under automorphisms.
+- **<1>2.** Every numerical linear combination of the null classes lies in $H^\perp$, on which the intersection form is @{term:def:definiteness/negative-definite} by Hodge [index]{.other-sense}. The curve classes are linearly independent: otherwise [split]{.other-sense} a nonzero real numerical relation into effective real divisors $A$ and $B$ with disjoint supports and $A\equiv B$. Both sides are nonzero, since an @{term:def:ample-line-bundle} divisor has positive @{term:def:degree-line-bundle-curve/degree} on every nonzero effective real divisor. Thus $A^2<0$, because $A$ is nonzero numerically and $H\cdot A=0$, but $A^2=A\cdot B\ge0$ because the supports are disjoint, a contradiction. The intersection matrix is therefore @{term:def:definiteness/negative-definite}. The invariance under $\sigma$ follows from $\sigma(H)=H$ and $\sigma(E)=E$, together with functoriality of intersections under automorphisms.
 - **<1>3.** Q.E.D.
 :::
 
@@ -217,7 +217,7 @@ Research: [research#669](https://github.com/dzackgarza/research/issues/669).
 For a chosen realization of the Type II degeneration, identify the normalized map from the nonnormal central quotient $Z_0$ of @prop:cusp2-typeii-normalization to the central @{term:def:ksba-compactification/stable} @{term:def:injective-map/fibre} of @prop:cusp2-245-central-section-ring. State which curves and conductor strata are contracted, how the resulting normalized component is identified with the index-two ${}_2\widetilde B_8$ surface of [@AEGS25, §7.4 and Lemma 6.5(3)], and give the retained total double boundary, the gluing parameters and the four branch-point coordinates explicitly.
 The retained normalized component has index-two type ${}_2\widetilde B_8$ and its four-point double cover recovers the Enriques Baily--Borel modulus by @prop:cusp2-typeii-normalization; $\widetilde D_{10}''$ is the type of the index-one cover $Z'$. Determine the marked four-point set for the chosen realization.
 
-Construct the marked family with its component @{term:def:period-map/periods} and gluing, effective @{term:def:numerical-polarization/polarization} classes and positive restrictions, complete effective null configurations and boundary intersections. Determine $E^2$ and $H\cdot E$ on each smooth preserved end, including whether the elliptic conductor $E$ itself is null. Compute the normalized contraction and its conductor pushout. If Coble compatibility is used, construct a [regular]{.other-sense} $\iota_{\mathrm{Co}}$ with the prescribed @{term:def:lattice/lattice} action, effective fixed curve and preserved ramification, commuting with the other required @{term:def:endomorphism-monoid/involution}. On a smooth model carrying the curves $C_9,C_{10},C_{11}$ of @thm:cusp2-no-regular-coble-involution, the @{term:def:reflection-in-a-vector/reflection} $w_{\alpha_{10}}$ negates the effective class of $C_{10}$; the contracted or dlt model must resolve that effectivity obstruction. The direct Coble fixed curve, conductor and @{term:def:ksba-compactification/stable-pair} are to be constructed as in @prob:cusp2-equivariant-contraction, @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj and @prob:component-classification.
+Construct the marked family with its component @{term:def:period-map/periods} and gluing, effective @{term:def:numerical-polarization/polarization} classes and positive restrictions, complete effective null configurations and boundary intersections. Determine $E^2$ and $H\cdot E$ on each smooth preserved end, including whether the [elliptic]{.other-sense} conductor $E$ itself is null. Compute the normalized contraction and its conductor pushout. If Coble compatibility is used, construct a [regular]{.other-sense} $\iota_{\mathrm{Co}}$ with the prescribed @{term:def:lattice/lattice} action, effective fixed curve and preserved ramification, commuting with the other required @{term:def:endomorphism-monoid/involution}. On a smooth model carrying the curves $C_9,C_{10},C_{11}$ of @thm:cusp2-no-regular-coble-involution, the @{term:def:reflection-in-a-vector/reflection} $w_{\alpha_{10}}$ negates the effective class of $C_{10}$; the contracted or dlt model must resolve that effectivity obstruction. The direct Coble fixed curve, conductor and @{term:def:ksba-compactification/stable-pair} are to be constructed as in @prob:cusp2-equivariant-contraction, @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj and @prob:component-classification.
 
 ::::
 
@@ -231,7 +231,7 @@ be its actual @{term:def:ksba-compactification/stable} contraction from a [regul
 Write @{term:def:coble-root-specialization-objects/root-closure} and $\mathcal E^{\mathrm{st}}$ for the scheme-theoretic closures of $E_\eta$ in these two total spaces.
 
 1. $F^{\mathrm{ad}}=\mathcal E^{\mathrm{ad}}\times_A k$ and $F=\mathcal E^{\mathrm{st}}\times_A k$ are the [ordinary]{.other-sense} @{term:def:scheme-as-lrs/scheme} @{term:def:base-scheme/fibres}.
-2. $Z=[F]_1$ is the one-dimensional fundamental cycle, with multiplicities given by lengths at the generic points of its curve components. It forgets all zero-dimensional embedded structure.
+2. $Z=[F]_1$ is the one-dimensional fundamental cycle, with multiplicities given by [lengths]{.other-sense} at the generic points of its curve components. It forgets all zero-dimensional embedded structure.
 3. Let $T_0\subset\mathcal O_F$ be its largest subsheaf supported in dimension zero, and define the pure curve $F^{\mathrm{pur}}$ by $\mathcal O_{F^{\mathrm{pur}}}=\mathcal O_F/T_0$. This is a specified @{term:def:scheme-as-lrs/scheme} structure, not a construction from the cycle $Z$ alone.
 4. The central relative-Mumford marking has its own divisorial @{term:def:pullback-of-divisor/pullback} and associated cycle. Its generic Cartier data agree with the closure's data; this does not identify its chosen @{term:def:scheme-as-lrs/scheme} extension with the [ordinary]{.other-sense} @{term:def:base-scheme/fibre} $F$.
 5. The scheme-theoretic [image]{.other-sense} of $F^{\mathrm{ad}}\to X^{\mathrm{st}}_0$ is a further object. Formation of a scheme-theoretic [image]{.other-sense} is not being assumed to commute with passage to the central @{term:def:base-scheme/fibre}.
@@ -275,7 +275,7 @@ $$
 $$
 gives the displayed Euler [characteristic]{.other-sense} and genus formulas. Removing $T_0$ changes neither generic multiplicities nor the one-dimensional cycle. The quotient has no zero-dimensional associated point, so it is Cohen--Macaulay as a pure one-dimensional @{term:def:scheme-as-lrs/scheme}.
 
-The map $\mathcal E^{\mathrm{ad}}\to\mathcal E^{\mathrm{st}}$ is proper and birational. Apply the pushforward identity for the principal divisor of $t$; its field [norm]{.other-sense} is $t$ because the @{term:def:degree-line-bundle-curve/degree} is one. This gives the equality of central cycles, with their generic lengths [@stacks-02RT, Lemma 42.18.1]. It does not identify central structure sheaves. Relative nefness makes every component @{term:def:degree-line-bundle-curve/degree} nonnegative, and the positive sum forces a component of positive @{term:def:degree-line-bundle-curve/degree}, which a semiample contraction does not contract. Finally the total fixed @{term:def:scheme-as-lrs/scheme} is @{term:def:closed-subset/closed}, so the scheme-theoretic closure of its generic root lies in it; @{term:def:base-scheme/base-change} gives the stated fixed-scheme inclusion.
+The map $\mathcal E^{\mathrm{ad}}\to\mathcal E^{\mathrm{st}}$ is proper and birational. Apply the pushforward identity for the principal divisor of $t$; its field [norm]{.other-sense} is $t$ because the @{term:def:degree-line-bundle-curve/degree} is one. This gives the equality of central cycles, with their generic [lengths]{.other-sense} [@stacks-02RT, Lemma 42.18.1]. It does not identify central structure sheaves. Relative nefness makes every component @{term:def:degree-line-bundle-curve/degree} nonnegative, and the positive sum forces a component of positive @{term:def:degree-line-bundle-curve/degree}, which a semiample contraction does not contract. Finally the total fixed @{term:def:scheme-as-lrs/scheme} is @{term:def:closed-subset/closed}, so the scheme-theoretic closure of its generic root lies in it; @{term:def:base-scheme/base-change} gives the stated fixed-scheme inclusion.
 :::
 
 ::: {.question #qst:coble-stable-root-purity-and-genus title="Purity and scheme comparison for the retained marked root"}
@@ -301,7 +301,7 @@ I&=(tyz-xw,\ F,\ tx(x+z)-yw,\ t^2z(x+z)-w^2),\\
 I_0&=(F,xw,yw,w^2).
 \end{aligned}
 $$
-The total closure is integral and therefore @{term:def:flat-morphism/flat} over the DVR. The pure central curve is the @{term:def:nodal-curve/nodal} plane cubic $D=(w=F=0)$. The @{term:def:kernel-cokernel} of $\mathcal O_{\mathcal E_0}\to\mathcal O_D$ is generated by $w$ and has length one at $p=[0:0:1:0]$: in the chart $z=1$, its annihilator is $(x,y,w)$. Thus
+The total closure is integral and therefore @{term:def:flat-morphism/flat} over the DVR. The pure central curve is the @{term:def:nodal-curve/nodal} plane cubic $D=(w=F=0)$. The @{term:def:kernel-cokernel} of $\mathcal O_{\mathcal E_0}\to\mathcal O_D$ is generated by $w$ and has [length]{.other-sense} one at $p=[0:0:1:0]$: in the chart $z=1$, its annihilator is $(x,y,w)$. Thus
 $$
 p_a(D)=1,\qquad \operatorname{length}(T_0)=1,\qquad
 \chi(\mathcal O_{\mathcal E_0})=1.
@@ -354,9 +354,9 @@ The quotient commutes with @{term:def:base-scheme/base-change} by exactness of i
 
 At a fixed point, the @{term:def:endomorphism-monoid/involution} on the smooth threefold has eigenvalues $(1,1,-1)$. Suppose that it exchanges two central branches along a preserved double curve $D$. The two normal directions to $D$ have eigenvalues $1,-1$, so the tangent eigenvalue along $D$ is $1$. A finite-order automorphism of a smooth curve fixing a point with derivative $1$ is locally the identity, by averaging a local parameter. It therefore fixes all of the @{term:def:irreducible-closed-subset/irreducible} curve $D$. This gives $D\subset\mathcal E\subset\mathcal P$, contrary to the exclusion of central strata. This argument also applies at a triple point.
 
-In Type I, (A) is immediate. In Type II, the dual interval has vertices $0,\ldots,n$. Failure of (A) forces its reversal $i\mapsto n-i$ with $n$ [odd]{.other-sense}. There is no preserved component and only the middle double curve is preserved. Every central fixed point must lie on that curve, whose two branches are exchanged, contradicting the preceding paragraph and $\mathcal E_0\ne\varnothing$.
+In Type I, (A) is immediate. In Type II, the @{term:def:dualizable-object/dual} interval has vertices $0,\ldots,n$. Failure of (A) forces its reversal $i\mapsto n-i$ with $n$ [odd]{.other-sense}. There is no preserved component and only the middle double curve is preserved. Every central fixed point must lie on that curve, whose two branches are exchanged, contradicting the preceding paragraph and $\mathcal E_0\ne\varnothing$.
 
-In Type III, let $\Gamma$ be the dual cell complex, including a separate edge for every @{term:def:irreducible-closed-subset/irreducible} double curve. Its underlying space is $S^2$, and its components and double curves are rational [@AET23, §2A, following Definition 2.2]. The equivariant SNC resolution
+In Type III, let $\Gamma$ be the [dual]{.other-sense} cell complex, including a separate @{term:def:dual-complex/edge} for every @{term:def:irreducible-closed-subset/irreducible} double curve. Its underlying space is $S^2$, and its components and double curves are rational [@AET23, §2A, following Definition 2.2]. The equivariant SNC resolution
 $$
 0\longrightarrow\mathcal O_{X_0}
 \longrightarrow\bigoplus_i\mathcal O_{X_i}
@@ -366,9 +366,9 @@ $$
 $$
 and vanishing of the higher cohomology of these rational strata identify
 $$H^2(X_0,\mathcal O_{X_0})\cong H^2(|\Gamma|,\CC)$$
-equivariantly. Adjunction identifies $\omega_{X_0}$ with $\omega_{\mathcal X/A}|_{X_0}$, whose generator is negated by $\iota$. Equivariant Serre duality therefore gives eigenvalue $-1$ on $H^2(|\Gamma|,\CC)$, so the dual action reverses orientation. A central fixed point determines a preserved cell, hence a fixed barycenter. By the classification of periodic homeomorphisms of the sphere, this @{term:def:endomorphism-monoid/involution} is conjugate to @{term:def:reflection-in-a-vector/reflection}; its fixed circle separates two exchanged open disks [@CK94, arXiv:math/0303256v1, Theorem 4.1, pp. 6--7].
+equivariantly. Adjunction identifies $\omega_{X_0}$ with $\omega_{\mathcal X/A}|_{X_0}$, whose generator is negated by $\iota$. Equivariant Serre duality therefore gives eigenvalue $-1$ on $H^2(|\Gamma|,\CC)$, so the @{term:def:dualizable-object/dual} action reverses [orientation]{.other-sense}. A central fixed point determines a preserved cell, hence a fixed barycenter. By the classification of periodic homeomorphisms of the sphere, this @{term:def:endomorphism-monoid/involution} is conjugate to @{term:def:reflection-in-a-vector/reflection}; its fixed circle separates two exchanged open disks [@CK94, arXiv:math/0303256v1, Theorem 4.1, pp. 6--7].
 
-If an edge joins distinct vertices $v,\iota(v)$, its endpoints lie in opposite disks, so its interior meets the fixed circle. It and its @{term:def:codomain-of-a-map/image} share an interior point and are therefore the same edge. The corresponding rational double curve is preserved and has a fixed point, since a @{term:def:projective-action/projective} linear @{term:def:endomorphism-monoid/involution} of $\PP^1$ has an eigenline. Its two incident components are exchanged, contradicting the fixed-point argument. This proves (A) without requiring pairwise component intersections to be connected.
+If an @{term:def:facet-maximal-face/edge} joins distinct vertices $v,\iota(v)$, its endpoints lie in opposite disks, so its interior meets the fixed circle. It and its @{term:def:codomain-of-a-map/image} share an interior point and are therefore the same @{term:def:dual-complex/edge}. The corresponding rational double curve is preserved and has a fixed point, since a @{term:def:projective-action/projective} linear @{term:def:endomorphism-monoid/involution} of $\PP^1$ has an eigenline. Its two incident components are exchanged, contradicting the fixed-point argument. This proves (A) without requiring pairwise component intersections to be connected.
 
 Choose $\epsilon$ small enough that $(\mathcal X,X_0+\epsilon\mathcal P)$ is dlt and $\epsilon\operatorname{mult}_H\mathcal P<1$ for each horizontal prime $H$. Such a choice exists: on a log resolution of the SNC pair, $\mathcal P$ has multiplicity zero along every discrepancy-$-1$ stratum, and all remaining discrepancy inequalities persist for sufficiently small $\epsilon$. The @{term:not:lattice-basic-invariants} identity $q^*(q_*\mathcal P/2)=\mathcal P$ and Hurwitz formula give the displayed log @{term:def:pullback-of-divisor/pullback}; log canonicity descends by [@KM98, Proposition 5.20].
 
@@ -382,7 +382,7 @@ and central equation $t=y$ or $t=yz$. A fixed triple point would require three p
 ::: {.example #ex:free-quotient-nonnormal-component title="A free quotient with a nonnormal central component"}
 In [@AEGS25, Example 4.16 and Proposition 4.8], a Type II Kulikov @{term:def:base-scheme/fibre} has two exchanged components
 $$X_0=\widetilde V_1\cup_E\widetilde V_2.$$
-The action on the elliptic double curve is translation by a nonzero two-torsion point. The quotient $V_0$ is @{term:def:irreducible-closed-subset/irreducible} and nonnormal: its normalization is $\widetilde V_1$, and its conductor is obtained by identifying points of $E$ under that translation. The [regular]{.other-sense} @{term:def:endomorphism-monoid/involution} is @{term:def:free-group-action/free}, so $\mathcal E=\varnothing$. The half-divisor model supplies an invariant @{term:def:flat-morphism/flat} big and @{term:def:nef-cone/nef} Cartier divisor avoiding the central strata [@AEGS25, Theorem 4.6 and Definition 4.7]. The coefficient-one boundary $V_0$ is nonnormal, so $(\mathcal V,V_0+\epsilon\mathcal W)$ is not dlt [@dFKX17, Definition 8(1)].
+The action on the [elliptic]{.other-sense} double curve is translation by a nonzero two-torsion point. The quotient $V_0$ is @{term:def:irreducible-closed-subset/irreducible} and nonnormal: its normalization is $\widetilde V_1$, and its conductor is obtained by identifying points of $E$ under that translation. The [regular]{.other-sense} @{term:def:endomorphism-monoid/involution} is @{term:def:free-group-action/free}, so $\mathcal E=\varnothing$. The half-divisor model supplies an invariant @{term:def:flat-morphism/flat} big and @{term:def:nef-cone/nef} Cartier divisor avoiding the central strata [@AEGS25, Theorem 4.6 and Definition 4.7]. The coefficient-one boundary $V_0$ is nonnormal, so $(\mathcal V,V_0+\epsilon\mathcal W)$ is not dlt [@dFKX17, Definition 8(1)].
 :::
 
 
@@ -436,7 +436,7 @@ In [@AEGS25, Theorem 4.6] the [regular]{.other-sense} @{term:def:endomorphism-mo
 :::
 
 ::: {.warning #warn:cusp2-wall-typeII title="Type II and Type III points on the root wall"}
-The identity $\lambda^2=0$ in @prop:cusp2-root-wall-stable-type puts that specialization on a Type II ray [@AEGS25, Definition 5.1]. It therefore has neither the Type III diagram ${}^{\prime}A'_{15}$ nor its folded Enriques @{term:def:ksba-compactification/stable} label ${}_2'B'_8$. Although the folded root $\alpha_2+\alpha_{18}$ is relevant [@AEGS25, Definition 5.4], relevance does not imply that the unfolded zero diagram is elliptic. The @{term:not:coxeter-polytope-faces} $\ell_{10}=0$ does carry Type III points, and exactly two $J$-stable zero sets consist solely of a $15$-node path: $\ell_1=\ell_2=\ell_{18}=\ell_{19}=1$ with $\ell_3=\cdots=\ell_{17}=0$ gives $\lambda^2=6$ and the equatorial chain $\alpha_3,\ldots,\alpha_{17}$, while $\ell_2=\ell_3=\ell_{17}=\ell_{18}=1$ gives $\lambda^2=8$ and the chain $\alpha_1,\alpha_4,\ldots,\alpha_{16},\alpha_{19}$, whose two off-equator vertices are the ends and which is the primed configuration ${}^{\prime}A'_{15}$; on that chain the Coble root $\alpha_{10}$ is the middle vertex. Larger zero sets also carry the primed $15$-node path: at $\ell_3=\ell_{17}=1$ the invariant has $\lambda^2=4$ and $G=\{\alpha_2\}\sqcup\{\alpha_{18}\}\sqcup\{\alpha_1,\alpha_4,\ldots,\alpha_{16},\alpha_{19}\}$, the disjoint union $2A_1\sqcup{}^{\prime}A'_{15}$, so the count above is of the pure $15$-node zero sets, not of every stratum carrying that subdiagram. The primed point, not the null point, is where the direct Coble normalization of @prob:component-classification can be posed.
+The identity $\lambda^2=0$ in @prop:cusp2-root-wall-stable-type puts that specialization on a Type II ray [@AEGS25, Definition 5.1]. It therefore has neither the Type III diagram ${}^{\prime}A'_{15}$ nor its folded Enriques @{term:def:ksba-compactification/stable} label ${}_2'B'_8$. Although the folded root $\alpha_2+\alpha_{18}$ is relevant [@AEGS25, Definition 5.4], relevance does not imply that the unfolded zero diagram is @{term:def:elliptic-subdiagram/elliptic}. The @{term:not:coxeter-polytope-faces} $\ell_{10}=0$ does carry Type III points, and exactly two $J$-stable zero sets consist solely of a $15$-node path: $\ell_1=\ell_2=\ell_{18}=\ell_{19}=1$ with $\ell_3=\cdots=\ell_{17}=0$ gives $\lambda^2=6$ and the equatorial chain $\alpha_3,\ldots,\alpha_{17}$, while $\ell_2=\ell_3=\ell_{17}=\ell_{18}=1$ gives $\lambda^2=8$ and the chain $\alpha_1,\alpha_4,\ldots,\alpha_{16},\alpha_{19}$, whose two off-equator vertices are the ends and which is the primed configuration ${}^{\prime}A'_{15}$; on that chain the Coble root $\alpha_{10}$ is the middle vertex. Larger zero sets also carry the primed $15$-node path: at $\ell_3=\ell_{17}=1$ the invariant has $\lambda^2=4$ and $G=\{\alpha_2\}\sqcup\{\alpha_{18}\}\sqcup\{\alpha_1,\alpha_4,\ldots,\alpha_{16},\alpha_{19}\}$, the disjoint union $2A_1\sqcup{}^{\prime}A'_{15}$, so the count above is of the pure $15$-node zero sets, not of every stratum carrying that subdiagram. The primed point, not the null point, is where the direct Coble normalization of @prob:component-classification can be posed.
 :::
 
 At the primed Type III point $\ell_2=\ell_3=\ell_{17}=\ell_{18}=1$, identifying the direct Coble quotient requires the fixed $(-2)$-curve in the ${}^{\prime}A'_{15}$ configuration, the induced @{term:def:endomorphism-monoid/involution}, and the double-curve identifications defining the conductor.
@@ -449,7 +449,7 @@ Let $\ell_2=\ell_3=\ell_{17}=\ell_{18}=1$ and all other $\ell_i=0$, so that $G=\
 
 ::: {.proof}
 - **<1>1.** $G$ is the path above and $\alpha_{10}$ is its eighth vertex; its only neighbours in $G$ are $\alpha_9$ and $\alpha_{11}$, with $(\alpha_{10},\alpha_9)=(\alpha_{10},\alpha_{11})=1$ and $(\alpha_{10},\alpha_i)=0$ for the remaining $i\in G$; $J$ fixes $\alpha_{10}$ and swaps the two halves. [Computation `computations/reports/coble_cusp2-primed-marking.py`.]
-- **<1>2.** Perturb $\ell_{10}=\varepsilon>0$ with the other coordinates fixed. The cusp root satisfies $\alpha_{10}^2=-2$ [@AEGS25, Figure 5] and $\ell_{10}=\lambda\cdot\alpha_{10}$ [@AEGS25, Definition 4.1]. Under the @{term:not:hyperbolic-polytope-setting/mirror} identification $\varphi_*[\omega]=\lambda$ [@AET23, Theorem 2.43], this gives $[\omega]\cdot\alpha_{10}=\ell_{10}=\varepsilon$, so the symplectic area tends to $0$ as $\varepsilon\to0$. The visible-surface construction of [@AET23, Construction 2.39] starts from a generic $IAS^2$, and [@AET23, Example 2.41] computes the square $-2$ from two @{term:def:nodal-curve/nodal} @{term:def:base-scheme/fibres}. At Example 4.15 the two ends of the $\alpha_{10}$ edge are instead the charge-$10$ $D_8$ components, of type $I(2,2,6)$ [@AET23, Table 2]. Their total monodromy is a product of unit shears along three rays. For $u=(1,0)$, $v=(0,1)$ and $w=(-1,-1)$, the unit shears
+- **<1>2.** Perturb $\ell_{10}=\varepsilon>0$ with the other coordinates fixed. The cusp root satisfies $\alpha_{10}^2=-2$ [@AEGS25, Figure 5] and $\ell_{10}=\lambda\cdot\alpha_{10}$ [@AEGS25, Definition 4.1]. Under the @{term:not:hyperbolic-polytope-setting/mirror} identification $\varphi_*[\omega]=\lambda$ [@AET23, Theorem 2.43], this gives $[\omega]\cdot\alpha_{10}=\ell_{10}=\varepsilon$, so the symplectic area tends to $0$ as $\varepsilon\to0$. The visible-surface construction of [@AET23, Construction 2.39] starts from a generic $IAS^2$, and [@AET23, Example 2.41] computes the square $-2$ from two @{term:def:nodal-curve/nodal} @{term:def:base-scheme/fibres}. At Example 4.15 the two ends of the $\alpha_{10}$ @{term:def:facet-maximal-face/edge} are instead the charge-$10$ $D_8$ components, of type $I(2,2,6)$ [@AET23, Table 2]. Their total monodromy is a product of unit shears along three rays. For $u=(1,0)$, $v=(0,1)$ and $w=(-1,-1)$, the unit shears
   $$
   M_u=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
   M_v=\begin{pmatrix}1&0\\-1&1\end{pmatrix},\qquad
@@ -460,7 +460,7 @@ Let $\ell_2=\ell_3=\ell_{17}=\ell_{18}=1$ and all other $\ell_i=0$, so that $G=\
   M=M_u^2M_v^2M_w^6=\begin{pmatrix}3&-4\\4&-5\end{pmatrix},
   \qquad \det(M-\mathrm{id})=4\ne0.
   $$
-  Thus the local monodromy has no nonzero invariant vector, and no nonzero constant field along the edge satisfies the boundary condition of Construction 2.39.
+  Thus the local monodromy has no nonzero invariant vector, and no nonzero constant field along the @{term:def:facet-maximal-face/edge} satisfies the boundary condition of Construction 2.39.
 - **<1>3.** By the assumed curve comparison, $\alpha_{10}$ maps to the middle curve $C_{10}$.
 - **<1>4.** Two distinct @{term:def:irreducible-closed-subset/irreducible} curves cannot share a $(-2)$-class: their intersection would equal $-2$. The classes of the configuration's curves are the root @{term:def:based-module} of the $A_{15}$ @{term:def:lattice/lattice}, so the curve of class $\alpha_{10}$ is the vertex $\alpha_{10}$ of the path.
 - **<1>5.** That curve is interior to the component and meets only $C_9$ and $C_{11}$: the chain curves are the exceptional curves of the resolution of the component's [canonical]{.other-sense} model, and adjunction with $K_V=-D$ gives $-2=E_i^2+K_V\cdot E_i=E_i^2-D\cdot E_i$, that is $E_i\cdot D=2+E_i^2=0$, for each of them, so the chain is disjoint from the anticanonical cycle $D$; and $(E_i,E_j)$ is the $A_{15}$ Cartan pairing, so $C_{10}$ meets exactly its two neighbours, once each.
@@ -475,11 +475,11 @@ In Example 4.15 the two ends of the $\alpha_{10}$ path are the two charge-$10$ c
 $$
 Q=12+(-1-3)+(-3-3)=2.
 $$
-Its two copies contribute $4$, and the two isomorphic copies of $V_3$ share $24-4=20$, so each has charge $10$. The $(1+1)$ shape ${}^{\prime}A'_n$ has charge $n+3$, which is $18$ for $n=15$ [@AE22, Table "Types of $ADE$ surfaces"]. If a collapsed vertex of charge $Q$ splits into two ends exchanged by $J$, their charges satisfy
+Its two copies contribute $4$, and the two isomorphic copies of $V_3$ share $24-4=20$, so each has charge $10$. The $(1+1)$ shape ${}^{\prime}A'_n$ has charge $n+3$, which is $18$ for $n=15$ [@AE22, Table "Types of $ADE$ surfaces"]. If a collapsed vertex of charge $Q$ [splits]{.other-sense} into two ends exchanged by $J$, their charges satisfy
 $$
 q_1=q_2,\qquad q_1+q_2=Q,\qquad q_1=q_2=Q/2.
 $$
-In particular a charge-$18$ vertex would split as $9+9$ under this hypothesis.
+In particular a charge-$18$ vertex would @{term:def:lattice-split/split-2} as $9+9$ under this hypothesis.
 
 ::: {.problem #prob:cusp2-primed-marking-dictionary title="Specialization, visible cycles and effective component curves"}
 
@@ -620,12 +620,12 @@ The fixed curve of the resolved Coble @{term:def:endomorphism-monoid/involution}
 
 ::: {.proposition #prop:aegs-nonsimple-mirror-bottom-edge title="The non-simple mirror cusp $(18,0,0)_1$"}
 The $0$-cusp $(18,0,0)_1$ of $\mcf_{(2,2,0)}$ corresponds to a non-simple @{term:not:hyperbolic-polytope-setting/mirror} of $\mcf_{(2,2,0)}$.
-At this cusp the integral-affine @{term:def:numerical-polarization/polarization} $R_{\IA}\subset B(\ell)$ has no support on the bottom edge of the Symington polytope (@def:symington_polytope) $P(\ell)$, and the ramification divisor $R_0$ is empty on the corresponding components of the central @{term:def:base-scheme/fiber} $X_0$ [@AEGS25, §4.2].
+At this cusp the integral-affine @{term:def:numerical-polarization/polarization} $R_{\IA}\subset B(\ell)$ has no support on the bottom @{term:def:facet-maximal-face/edge} of the Symington polytope (@def:symington_polytope) $P(\ell)$, and the ramification divisor $R_0$ is empty on the corresponding components of the central @{term:def:base-scheme/fiber} $X_0$ [@AEGS25, §4.2].
 :::
 
 ::: {.proof}
 For $(18,0,0)_1$ use the $U\oplus E_8^{\oplus2}$ @{term:not:hyperbolic-polytope-setting/mirror} and the toric model on the right of [@AEGS25, Figure 17].
-The non-simple [mirror]{.other-sense} construction in [@AEGS25, §4.2] places no @{term:def:numerical-polarization/polarization} segment on the bottom edge.
+The non-simple [mirror]{.other-sense} construction in [@AEGS25, §4.2] places no @{term:def:numerical-polarization/polarization} segment on the bottom @{term:def:facet-maximal-face/edge}.
 The ramification support on a component is given by the @{term:def:numerical-polarization/polarization} pieces over its cell.
-Thus the cells along that edge give no ramification component, as asserted.
+Thus the cells along that @{term:def:facet-maximal-face/edge} give no ramification component, as asserted.
 :::

@@ -22,13 +22,13 @@ $$x_i^2\le\langle P^{-1}e_i,P^{-1}e_i\rangle_P\langle x,x\rangle_P
 Take square roots and use the integrality of $x_i$.
 :::
 
-This dual-norm estimate sharpens the bounded-region argument for definite forms in [@Cas78, Chapter 9, §1].
+This dual-norm estimate sharpens the bounded-region argument for @{term:def:definiteness/definite} forms in [@Cas78, Chapter 9, §1].
 
 For $m>0$ put $B=\max_j b_G(A_{jj})$. Every column of every embedding lies in $[-B,B]^n$, so the finite matrix box contains every embedding. Exact rational inversion and integer square root evaluate this bound. In the sheared form
 $$G=\begin{pmatrix}1&N\\N&N^2+1\end{pmatrix},\quad N>0,$$
 the vector $(-N,1)$ has square one and $b_G(1)=N$: a small bound after changing @{term:def:based-module} does not bound coordinates in the selected @{term:def:based-module}. For the zero source, the empty column family is the only candidate.
 
-The same inequality proves finiteness of a definite @{term:not:lattice-basic-invariants/norm-shell}. The nonzero minimum of a @{term:def:definiteness/positive-definite} integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows exact minimization. For a negative definite form, negating the corresponding positive minimum gives the nonzero square closest to zero.
+The same inequality proves finiteness of a @{term:def:definiteness/definite} @{term:not:lattice-basic-invariants/norm-shell}. The nonzero minimum of a @{term:def:definiteness/positive-definite} integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows exact minimization. For a @{term:def:definiteness/negative-definite} form, negating the corresponding positive minimum gives the nonzero square closest to zero.
 
 For $G=\qty{\begin{smallmatrix}2&1\\1&2\end{smallmatrix}}$, the square-two shell is $\{\pm e_1,\pm e_2,\pm(e_1-e_2)\}$. Thus $\operatorname{Emb}_{\bZ}(\langle2\rangle,L)$ has six elements. Requiring a positive first target coordinate keeps $e_1$ and $e_1-e_2$, exactly two. This condition depends on the selected @{term:def:based-module}, so the example uses a box containing every embedding. For
 $$G=2^{34}\begin{pmatrix}2&-1\\-1&2\end{pmatrix},\qquad a=2^{35},$$
@@ -67,13 +67,13 @@ If $G$ is [nonsingular]{.other-sense} integral of @{term:def:rank-of-free-module
 
 For a @{term:def:definiteness/definite} form, negate if necessary and choose an LLL-reduced @{term:def:based-module} with parameter $3/4$. The reduced-basis inequalities [@LLL82, §1, conditions (1.4)–(1.5) and Proposition 1.6] give
 $$\prod_i\|b_i\|^2\le2^{n(n-1)/2}D.$$
-Every squared length is a positive integer, hence at least one; each is at most the product. Cauchy–Schwarz bounds every Gram entry by $F(n,D)$.
+Every squared [length]{.other-sense} is a positive integer, hence at least one; each is at most the product. Cauchy–Schwarz bounds every Gram entry by $F(n,D)$.
 
-For an @{term:def:definiteness/indefinite} form of @{term:def:rank-of-free-module/rank} at least three, Li–Margulis [@LM16b, §2.3, Lemma 13 and Appendix] give an explicit compact subset of unimodular Euclidean @{term:def:lattice/lattice} space with @{term:def:definite-minimum-shell} at least $E_n^{-1}$ meeting the relevant @{term:def:closed-subset/closed} @{term:def:lattice-isometries/orthogonal} @{term:def:group-orbit/orbit}. Minkowski's second theorem gives independent vectors of lengths less than $L_n$ [@Hen02, Theorem 1.3]. To see the bound, if the successive minima are $\lambda_i$, the unit-ball volume estimate gives $\prod\lambda_i\le n^{n/2}$, while every $\lambda_i\ge E_n^{-1}$.
+For an @{term:def:definiteness/indefinite} form of @{term:def:rank-of-free-module/rank} at least three, Li–Margulis [@LM16b, §2.3, Lemma 13 and Appendix] give an explicit compact subset of unimodular @{term:def:euclidean-structure/euclidean} @{term:def:lattice/lattice} space with @{term:def:definite-minimum-shell} at least $E_n^{-1}$ meeting the relevant @{term:def:closed-subset/closed} @{term:def:lattice-isometries/orthogonal} @{term:def:group-orbit/orbit}. Minkowski's second theorem gives independent vectors of [lengths]{.other-sense} less than $L_n$ [@Hen02, Theorem 1.3]. To see the bound, if the successive minima are $\lambda_i$, the unit-ball volume estimate gives $\prod\lambda_i\le n^{n/2}$, while every $\lambda_i\ge E_n^{-1}$.
 
-The independent vectors generate a sublattice of @{term:def:index} $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new @{term:def:index} is $|c_j|d\le d/2$, and the largest length grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a @{term:def:based-module}. Since $n\le2^n$, their lengths are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that @{term:def:group-orbit/orbit} point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
+The independent vectors generate a sublattice of @{term:def:index} $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new @{term:def:index} is $|c_j|d\le d/2$, and the largest [length]{.other-sense} grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a @{term:def:based-module}. Since $n\le2^n$, their [lengths]{.other-sense} are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that @{term:def:group-orbit/orbit} point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
 
-For an indefinite binary @{term:def:orthogonal-complement/isotropic} form, complete a @{term:def:primitive-embedding/primitive} zero to a @{term:def:based-module} and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a @{term:def:saturation/primitive} $v$ minimizing $|q(v)|=|a|>0$, complete it to a @{term:def:based-module} and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. @{term:def:rank-of-free-module/initial-rank} one has coefficient of absolute value $D$.
+For an @{term:def:definiteness/indefinite} binary @{term:def:orthogonal-complement/isotropic} form, complete a @{term:def:primitive-embedding/primitive} zero to a @{term:def:based-module} and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a @{term:def:saturation/primitive} $v$ minimizing $|q(v)|=|a|>0$, complete it to a @{term:def:based-module} and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. @{term:def:rank-of-free-module/initial-rank} one has coefficient of absolute value $D$.
 :::
 
 The bound of @prop:integral-representative-bound controls the equivalent Gram matrix, rather than the change-of-basis matrix.
@@ -117,7 +117,7 @@ $$\mathcal D_1\le9,\qquad \mathcal D\le15,\qquad
 For the first, his Appendix A integral becomes
 $$\Xi_\infty(a_t)=\frac2\pi\int_0^{\pi/2}
 (e^t\sin^2\theta+e^{-t}\cos^2\theta)^{-1/2}\,d\theta.$$
-Split it at $e^{-t}$. On the first interval $\cos\theta\ge1/2$; on the second, $\sin\theta\ge2\theta/\pi$. Integration gives
+[Split]{.other-sense} it at $e^{-t}$. On the first interval $\cos\theta\ge1/2$; on the second, $\sin\theta\ge2\theta/\pi$. Integration gives
 $$\Xi_\infty(a_t)\le(t+3)e^{-t/2}\le9e^{-t/3},$$
 and Appendix F permits $\mathcal D=5\sqrt{\mathcal D_1}=15$.
 For the volume, use the Siegel set with $a_i/a_{i+1}\le2/\sqrt3$ and $|u_{ij}|\le1/2$ [@Cal23, Proposition 6.6]. In the tangent @{term:def:based-module/bases} $E_{ij}-E_{ji}$, $E_{ii}-E_{nn}$ and $E_{ij}$ for the compact, diagonal and unipotent factors, the combined change of Lie @{term:def:based-module} has determinant of absolute value one. The Iwasawa density is $\prod_{i<j}a_i/a_j$. Set $b_i=a_i/a_{i+1}$. The diagonal Jacobian is $1/n$, and its integral is
@@ -151,7 +151,7 @@ $$U^TGU=J,\qquad \|U\|_\infty\le F_n(h,k).$$
 
 ::: {.proof}
 
-For @{term:def:definiteness/indefinite} forms substitute (3) into Calderón's Appendix F constants and Theorem 5.1 with $S=\{\infty\}$ [@Cal23, Theorem 5.1 and Appendix F]. The factor $2^{2n^6}$ in (4) retains the closed-orbit volume factor without absorbing it into another constant. Replacing positive fractional exponents by their ceilings enlarges every bound, and polynomial coefficient height is at most twice matrix height. For @{term:def:definiteness/definite} forms, negate both forms if needed. Each isometry column has square at most $k$; the inverse-Gram estimate bounds its coordinate square by $k(n-1)!h^{n-1}$, which is below $F_n(h,k)^2$.
+For @{term:def:definiteness/indefinite} forms substitute (3) into Calderón's Appendix F constants and Theorem 5.1 with $S=\{\infty\}$ [@Cal23, Theorem 5.1 and Appendix F]. The factor $2^{2n^6}$ in (4) retains the closed-orbit volume factor without absorbing it into another constant. Replacing positive fractional @{term:def:exponent-of-abelian-group/exponents} by their ceilings enlarges every bound, and polynomial coefficient height is at most twice matrix height. For @{term:def:definiteness/definite} forms, negate both forms if needed. Each isometry column has square at most $k$; the inverse-Gram estimate bounds its coordinate square by $k(n-1)!h^{n-1}$, which is below $F_n(h,k)^2$.
 :::
 
 ::: {.proposition #prop:integral-embedding-orbit-bound title="Bound in every embedding orbit"}
@@ -170,7 +170,7 @@ $$J=\beta^TH\beta=V^TGV,\qquad \|J\|_\infty\le n^2C.$$
 Choose $U$ from @prop:calderon-equivalence-bound with $U^TGU=J$. If $E$ selects the first $m$ columns, $X'=U\beta^{-1}E$ is integral, has Gram matrix $A$, and obeys (5). Moreover $g=UV^{-1}\in O(G,\bZ)$ and $gX=X'$.
 :::
 
-The bound (5) gives a finite box, whose size need not be polynomial in the input bit length. For $A=H^{\oplus r}$ it gives a complete integral hyperbolic-summand decision when combined with @prop:hyperbolic-summand-splits.
+The bound (5) gives a finite box, whose size need not be polynomial in the input bit [length]{.other-sense}. For $A=H^{\oplus r}$ it gives a complete integral hyperbolic-summand decision when combined with @prop:hyperbolic-summand-splits.
 
 ## Binary indefinite targets {#sec-binary-indefinite-embedding-bounds}
 

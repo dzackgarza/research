@@ -30,7 +30,7 @@ bound its size or make its production efficient.
 
 ## Transferring the result to a lattice
 
-Let $S\subseteq L$ be a finite configuration preserved by $\operatorname{O}(L)$, and let $G$ be a graph on $S$ whose edge relation is preserved by that action. The action induces a homomorphism
+Let $S\subseteq L$ be a finite configuration preserved by $\operatorname{O}(L)$, and let $G$ be a graph on $S$ whose @{term:def:free-category/edge} relation is preserved by that action. The action induces a homomorphism
 $\rho:\operatorname{O}(L)\to\operatorname{Aut}(G)$.
 
 For $J\leq\operatorname{O}(L)$, the following conditions imply $J=\operatorname{O}(L)$:
@@ -46,4 +46,4 @@ If $\rho$ has a @{term:def:kernel-cokernel}, @{term:def:codomain-of-a-map/image}
 $\operatorname{O}(L)$ is infinite, it cannot inject into the finite @{term:def:group/group}
 $\operatorname{Aut}(G)$. In that case a finite configuration can describe a
 finite @{term:def:codomain-of-a-map/image} or a restricted subgroup, not faithfully represent the entire
-infinite orthogonal group.
+infinite @{term:def:lattice-isometries}.

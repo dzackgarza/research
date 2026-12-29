@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | Trace @{term:def:lattice/lattices} | Zhang, 21 October 2026, v1 | Integral isometry classification for cyclic number fields, including wild ramification | [Trace lattices](#sec-integral-trace-lattices) |
 | Kneser neighbors | Müller–Scheithauer, 19 October 2026, v1 | An exact eigenvalue identity from singular-weight @{term:def:hsd-orthogonal-modular-form/orthogonal} modular forms | [Neighbor operators](#sec-kneser-neighbors) |
-| Indefinite binary forms | Diao, 20 October 2026, v1 | An upper bound for the sum of proper class numbers | [Class numbers](#sec-indefinite-binary-class-numbers) |
+| @{term:def:definiteness/initial-indefinite} binary forms | Diao, 20 October 2026, v1 | An upper bound for the sum of proper class numbers | [Class numbers](#sec-indefinite-binary-class-numbers) |
 | Finite automorphism groups | Drecun, 20 October 2026, v1 | A polynomial infeasibility criterion for completeness of graph automorphism generators | [Finite automorphism groups](#sec-automorphism-certificates) |
 
 ## Distinct computational questions
@@ -16,8 +16,8 @@ Constructing one is a separate computational task. A classification by complete
 invariants can solve the first task without supplying the second.
 
 An @{term:def:group-orbit/orbit} problem requires a specified @{term:def:group/group} and its action. @{term:def:saturation/initial-primitive} @{term:def:isotropic-subspace/isotropic}
-sublattices, isotropic vectors, and @{term:def:isotropic-subspace/isotropic} planes give different sets on which
-an orthogonal group acts. A result about the boundary values of modular forms
+sublattices, @{term:def:isotropic-subspace/isotropic-vectors}, and @{term:def:isotropic-subspace/isotropic} planes give different sets on which
+an @{term:def:lattice-isometries} acts. A result about the boundary values of modular forms
 does not by itself enumerate these @{term:def:group-orbit/orbits}. Enumeration also needs a termination
 argument, representatives, and a criterion for equivalence under the specified
 @{term:def:group/group}.

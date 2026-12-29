@@ -130,7 +130,7 @@ is unique up to the action of $\Orth(\lkt)$ [@AEGS25, Lem. 2.4].
 
 ::: {.proof}
 
-Taking orthogonal complements turns this into the chain $U(2)\hookrightarrow U(2)\oplus E_8(2)\hookrightarrow\lkt$. Nikulin's primitive embedding theorem gives uniqueness of the second inclusion [@Nik80, Thm. 1.14.4]. After scaling by $2$, uniqueness of the first reduces to the embedding $U\hookrightarrow U\oplus E_8$: its perpendicular is $E_8$, which determines the embedding up to isometry. Every isometry of $\tdp$ extends to one of $\lkt$ by the gluing and surjectivity results of [@Nik80, Cor. 1.5.2 and Thm. 3.6.3]. Thus an isometry taking one embedded copy of $\ten$ to another extends over the full chain [@AEGS25, proof of Lem. 2.4].
+Taking @{term:def:orthogonal-complement/orthogonal-complements} turns this into the chain $U(2)\hookrightarrow U(2)\oplus E_8(2)\hookrightarrow\lkt$. Nikulin's primitive embedding theorem gives uniqueness of the second inclusion [@Nik80, Thm. 1.14.4]. After scaling by $2$, uniqueness of the first reduces to the embedding $U\hookrightarrow U\oplus E_8$: its perpendicular is $E_8$, which determines the embedding up to isometry. Every isometry of $\tdp$ extends to one of $\lkt$ by the gluing and surjectivity results of [@Nik80, Cor. 1.5.2 and Thm. 3.6.3]. Thus an isometry taking one embedded copy of $\ten$ to another extends over the full chain [@AEGS25, proof of Lem. 2.4].
 :::
 
 ::: {.construction #cons:fen2-cusp-involutions title="The five cusp folding involutions" defines="cusp folding involution; overline-t-en|$\overline{T}_{\mathrm{En}}$; overline-t-d-p|$\overline{T}_{\mathrm{dP}}$; j|$J$"}
@@ -206,7 +206,7 @@ d={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19),\\
 h={}&(1,5)(2,4)(6,16)(7,15)(8,14)(9,13)(10,12)(17,18)(19,20)(21,22).
 \end{aligned}
 $$
-The generators preserve the @{term:not:lattice-basic-invariants} marks and all $25$ weighted edges of the diagram. The cusp foldings use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lemmas 3.9--3.10].
+The generators preserve the @{term:not:lattice-basic-invariants} marks and all $25$ weighted @{term:def:coxeter-diagram-edge/edges} of the diagram. The cusp foldings use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lemmas 3.9--3.10].
 :::
 
 ### Root coordinates behind the cusp diagrams
@@ -264,7 +264,7 @@ The remaining roots are $v_{21}$, $v_{22}$, and $v_{18}+v_{20}$.
 For cusp $2$, the corresponding folded
 roots are $w_1+w_{17},\ldots,w_8+w_{10}$, then $w_9$ and
 $w_{18}+w_{19}$. For cusps $3$--$5$, the fold sums are
-computed in `computations/reports/sterk_figure5_adjacency.py`, and the published parabolic
+computed in `computations/reports/sterk_figure5_adjacency.py`, and the published @{term:def:elliptic-subdiagram/parabolic}
 incidences are those of @sec-cusp-diagrams-by-moduli-space.
 
 ::: {#rmk:nagoya-completeness-calculation .remark title="Enumeration of cusp involutions"}

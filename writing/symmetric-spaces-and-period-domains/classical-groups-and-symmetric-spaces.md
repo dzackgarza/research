@@ -70,7 +70,7 @@ An involutive holomorphic isometry fixing $x$ with $x$ isolated in its fixed loc
 :::
 
 :::{.remark #rmk:hsd-types title="Euclidean, compact, and noncompact types"}
-A Hermitian symmetric manifold of *Euclidean type* is $\mathbb C^m/\Lambda$ with its @{term:def:calculus-flat/flat} metric, for a discrete additive subgroup $\Lambda\subset\mathbb C^m$. A non-Euclidean one is *irreducible* if it has no nontrivial product decomposition. Every Hermitian symmetric manifold has a unique product decomposition into a Euclidean factor, a product of compact [irreducible]{.other-sense} factors, and a product of noncompact [irreducible]{.other-sense} factors [@Viv14, Definition 2.7 and Theorem 2.9]. The last factors are *Hermitian symmetric domains*. Their Borel embeddings are open embeddings into the corresponding compact duals [@Viv14, §2.4].
+A Hermitian symmetric manifold of *Euclidean type* is $\mathbb C^m/\Lambda$ with its @{term:def:calculus-flat/flat} metric, for a discrete additive subgroup $\Lambda\subset\mathbb C^m$. A non-Euclidean one is *irreducible* if it has no nontrivial product decomposition. Every Hermitian symmetric manifold has a unique product decomposition into a @{term:def:euclidean-structure/euclidean} factor, a product of compact [irreducible]{.other-sense} factors, and a product of noncompact [irreducible]{.other-sense} factors [@Viv14, Definition 2.7 and Theorem 2.9]. The last factors are *Hermitian symmetric domains*. Their Borel embeddings are open embeddings into the corresponding compact [duals]{.other-sense} [@Viv14, §2.4].
 
 A *bounded symmetric domain* is a connected bounded open set $D\subset\mathbb C^N$ with an involutive biholomorphism fixing each chosen point in isolation. Its Bergman metric makes it a Hermitian symmetric manifold of noncompact type; conversely, the Harish-Chandra embedding realizes each manifold of noncompact type as such a [domain]{.other-sense} [@Viv14, Theorems 2.25 and 2.27].
 :::
@@ -114,7 +114,7 @@ On $\mathbb R^{p,q}$ use the form with matrix $I_{p,q}$. Define the @{term:def:h
 &=\{V\subset\mathbb R^{p,q}:\dim V=k,\ (\ ,\ )|_V>0\}.
 \end{align*}
 
-Adding an orientation (@def:free-module-orientation) gives $\operatorname{Gr}_k^{+,\mathrm{or}}$. For $0\leq k\leq p$, extension of orthonormal bases gives
+Adding an @{term:def:free-module-orientation/orientation} gives $\operatorname{Gr}_k^{+,\mathrm{or}}$. For $0\leq k\leq p$, extension of orthonormal bases gives
 
 \begin{align*}
 \operatorname{Gr}_k^+(\mathbb R^{p,q})
@@ -141,7 +141,7 @@ Every [maximal]{.other-sense} positive subspace of $\mathbb R^p\oplus\mathbb R^q
 &\cong\{A\in\operatorname{Mat}_{q\times p}(\mathbb R):I_p-A^{\mathsf t}A>0\}.
 \end{align*}
 
-An orientation on the graph is specified by an orientation of its projection onto $\mathbb R^p$. For $p=2$, transposing $A$ gives the model $\{B\in\operatorname{Mat}_{2\times q}(\mathbb R):I_2-BB^{\mathsf t}>0\}$ for either component.
+An @{term:def:orientation-classes/orientation} on the graph is specified by an @{term:def:orientation-classes/orientation} of its projection onto $\mathbb R^p$. For $p=2$, transposing $A$ gives the model $\{B\in\operatorname{Mat}_{2\times q}(\mathbb R):I_2-BB^{\mathsf t}>0\}$ for either component.
 :::
 
 ### Isotropic Grassmannians and complex structures
@@ -178,7 +178,7 @@ For the complexification of a positive real quadratic space,
 &\cong\frac{\operatorname O(N)}{\operatorname U(k)\times\operatorname O(N-2k)}.
 \end{align*}
 
-Indeed, a complex @{term:def:isotropic-subspace/isotropic} $k$-plane determines an @{term:def:orthogonal-complement/orthogonal} complex structure on its underlying real $2k$-plane, and conversely its $i$-eigenspace recovers the @{term:def:isotropic-subspace/isotropic} plane. For $N=2n$, this gives $\operatorname O(2n)/\operatorname U(n)$, with two components $\operatorname{SO}(2n)/\operatorname U(n)$. Changing the complex quadratic form to the split matrix $D_n$ gives an isomorphic variety.
+Indeed, a complex @{term:def:isotropic-subspace/isotropic} $k$-plane determines an @{term:def:orthogonal-complement/orthogonal} complex structure on its underlying real $2k$-plane, and conversely its $i$-eigenspace recovers the @{term:def:isotropic-subspace/isotropic} plane. For $N=2n$, this gives $\operatorname O(2n)/\operatorname U(n)$, with two components $\operatorname{SO}(2n)/\operatorname U(n)$. Changing the complex quadratic form to the [split]{.other-sense} matrix $D_n$ gives an isomorphic variety.
 :::
 
 :::{.remark #rmk:hsd-structures-versus-subspaces title="Spaces of compatible structures"}
@@ -192,7 +192,7 @@ Each quotient follows by taking an orthonormal basis adapted to the structure an
 :::
 
 :::{.example #ex:hsd-split-isotropics title="Split Hermitian and skew-Hermitian forms"}
-For $k=\mathbb R,\mathbb C,\mathbb H$, put $U_k(n)=\operatorname O(n),\operatorname U(n),\operatorname{Sp}(n)$ respectively. The @{term:def:isotropic-subspace/maximal} isotropic subspaces for the split Hermitian form with matrix $D_n$ on $k^{2n}$ form
+For $k=\mathbb R,\mathbb C,\mathbb H$, put $U_k(n)=\operatorname O(n),\operatorname U(n),\operatorname{Sp}(n)$ respectively. The @{term:def:isotropic-subspace/maximal} isotropic subspaces for the [split]{.other-sense} Hermitian form with matrix $D_n$ on $k^{2n}$ form
 
 \begin{align*}
 \frac{U_k(n)\times U_k(n)}{\Delta U_k(n)}\cong U_k(n).
@@ -219,7 +219,7 @@ Surjectivity follows from the positive square root; the displayed compact @{term
 :::{.example #ex:hsd-classical-pairs title="Classical symmetric pairs"}
 The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
 
-| Type | Noncompact space | Compact dual |
+| Type | Noncompact space | Compact [dual]{.other-sense} |
 | --- | --- | --- |
 | AI | $\operatorname{SL}(n,\mathbb R)/\operatorname{SO}(n)$ | $\operatorname{SU}(n)/\operatorname{SO}(n)$ |
 | AII | $\operatorname{SU}^*(2n)/\operatorname{Sp}(n)$ | $\operatorname{SU}(2n)/\operatorname{Sp}(n)$ |
@@ -229,7 +229,7 @@ The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
 | CI | $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$ | $\operatorname{Sp}(n)/\operatorname U(n)$ |
 | CII | $\operatorname{Sp}(p,q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ | $\operatorname{Sp}(p+q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ |
 
-The Hermitian families are AIII, DIII, CI, and BDI when one signature [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with [maximal]{.other-sense} compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with [maximal]{.other-sense} compact locally $E_6\times\operatorname U(1)$. Their compact duals use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
+The Hermitian families are AIII, DIII, CI, and BDI when one signature [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with [maximal]{.other-sense} compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with [maximal]{.other-sense} compact locally $E_6\times\operatorname U(1)$. Their compact [duals]{.other-sense} use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
 :::
 
 ## Hyperbolic models {#sec-hsd-hyperbolic}
@@ -242,7 +242,7 @@ h(x,y)&=\sum_{j=1}^n\overline{x_j}y_j-\overline{x_{n+1}}y_{n+1},&
 \mathbb H_k^n&=\{\ell\in\mathbb P(k^{n+1}):h|_\ell<0\}.
 \end{align*}
 
-The positive orthogonal complement identifies negative lines with [maximal]{.other-sense} positive $n$-planes. Their homogeneous descriptions are
+The positive @{term:def:orthogonal-complement/orthogonal-complement} identifies negative lines with [maximal]{.other-sense} positive $n$-planes. Their homogeneous descriptions are
 
 \begin{align*}
 \mathbb H_{\mathbb R}^n&\cong\operatorname{SO}^0(n,1)/\operatorname{SO}(n),\\
@@ -254,7 +254,7 @@ The real model also identifies with either component of $\operatorname{Gr}^{+,\m
 :::
 
 :::{.remark #rmk:hsd-hyperboloid title="The hyperboloid"}
-Start instead with $\mathbb R^{1,n}$ and $q(x)=x_0^2-\sum_{j=1}^nx_j^2$. The locus $q(x)=1$ is $H^+\sqcup H^-$, where $H^+$ is the sheet $x_0>0$. At $x\in H^+$, $T_xH^+=x^\perp$ is negative definite, so the hyperbolic metric is $-q|_{T_xH^+}$. Sending $x$ to its positive line identifies $H^+$ with $\mathbb H_{\mathbb R}^n$ after reversing the sign of the form.
+Start instead with $\mathbb R^{1,n}$ and $q(x)=x_0^2-\sum_{j=1}^nx_j^2$. The locus $q(x)=1$ is $H^+\sqcup H^-$, where $H^+$ is the sheet $x_0>0$. At $x\in H^+$, $T_xH^+=x^\perp$ is @{term:def:definiteness/negative-definite}, so the @{term:def:hyperbolic-model/hyperbolic} metric is $-q|_{T_xH^+}$. Sending $x$ to its positive line identifies $H^+$ with $\mathbb H_{\mathbb R}^n$ after reversing the sign of the form.
 
 The full isometry @{term:def:group/group} is the sheet-preserving subgroup $\operatorname O^{\mathrm{sheet}}(1,n)$, isomorphic to $\operatorname{PO}(1,n)$: in each pair $\{g,-g\}$ exactly one @{term:def:group-orbit/preserves} $H^+$. Thus the hyperboloid has dimension $n$.
 
@@ -300,5 +300,5 @@ On $\mathfrak H_1=\{x+iy:y>0\}$, the metric $y^{-2}(dx^2+dy^2)$ has curvature $-
 \begin{pmatrix}a&b\\\bar b&\bar a\end{pmatrix}\cdot z&=\frac{az+b}{\bar bz+\bar a}.
 \end{align*}
 
-The complex @{term:def:projective-morphism-of-schemes/projective} line, with a Fubini–Study metric scaled to make $\mathbb P^1(\mathbb C)\cong S^2$ the unit round sphere, is the compact counterpart. Its holomorphic isometry $[z_0:z_1]\mapsto[z_0:-z_1]$ fixes $[1:0]$ in isolation; $\operatorname{PSU}(2)\cong\operatorname{SO}(3)$ moves this symmetry to every point. Finally, $\mathbb C^m/\Lambda$ is of Euclidean type: translations are transitive and $[z]\mapsto[2a-z]$ is the symmetry at $[a]$ [@Viv14, Example 2.6].
+The complex @{term:def:projective-morphism-of-schemes/projective} line, with a Fubini–Study metric scaled to make $\mathbb P^1(\mathbb C)\cong S^2$ the unit round sphere, is the compact counterpart. Its holomorphic isometry $[z_0:z_1]\mapsto[z_0:-z_1]$ fixes $[1:0]$ in isolation; $\operatorname{PSU}(2)\cong\operatorname{SO}(3)$ moves this symmetry to every point. Finally, $\mathbb C^m/\Lambda$ is of @{term:def:euclidean-coxeter-system/initial-euclidean} type: translations are transitive and $[z]\mapsto[2a-z]$ is the symmetry at $[a]$ [@Viv14, Example 2.6].
 :::

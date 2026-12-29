@@ -54,7 +54,7 @@ Let $L$ be an @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} 
 Set $r\definedas\rank_\bZ L$ and $a\definedas\dim_{\bF_2}(A_L^\sharp)$.
 Write $\delta(L)$ for the @{term:def:lattice-coparity}.
 
-The integral isometry class of $L$ is determined by its @{term:def:signature} $(p,q)$, generator length (@def:p-elementary) $a$, and @{term:def:lattice-coparity} $\delta(L)$. Conversely, for integers $p,q\ge1$, $a\ge0$, and $\delta\in\{0,1\}$, an indefinite @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with these invariants exists exactly when
+The integral isometry class of $L$ is determined by its @{term:def:signature} $(p,q)$, generator length (@def:p-elementary) $a$, and @{term:def:lattice-coparity} $\delta(L)$. Conversely, for integers $p,q\ge1$, $a\ge0$, and $\delta\in\{0,1\}$, an @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with these invariants exists exactly when
 $$
 \begin{aligned}
 &a\le p+q,\qquad p+q+a\equiv0\pmod2,\\
@@ -110,7 +110,7 @@ $$
 :::
 
 ::: {.proof}
-Nikulin's indefinite classification @thm:two-elementary-classification makes the genus of $L$ a single integral isometry class, so $g(L)=1$. By @thm:two-elementary-surjectivity, the @{term:def:discriminant-rep/discriminant-representation} is onto. Exactness of the full Miranda–Morrison sequence of @thm:miranda-morrison then gives $\operatorname{MM}(L)=0$.
+Nikulin's @{term:def:definiteness/indefinite} classification @thm:two-elementary-classification makes the genus of $L$ a single integral isometry class, so $g(L)=1$. By @thm:two-elementary-surjectivity, the @{term:def:discriminant-rep/discriminant-representation} is onto. Exactness of the full Miranda–Morrison sequence of @thm:miranda-morrison then gives $\operatorname{MM}(L)=0$.
 :::
 
 
@@ -131,7 +131,7 @@ Conversely, a @{term:def:primitive-embedding/primitive} @{term:def:isotropic-sub
 Two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} $v_1,v_2$ of the same type lie in one $\Orth(S)$-orbit if and only if $\qty{v_1^{\perp_S}}^{\mathrm{nd}}\cong\qty{v_2^{\perp_S}}^{\mathrm{nd}}$.
 If $n_+\geq2$ and $n_-\geq2$, the vectors of each type form a single $\Orth(S)$-orbit.
 
-In every case $\qty{v^{\perp_S}}^{\mathrm{nd}}$ is @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $r-2$ and @{term:def:signature} $(n_+-1,n_--1)$, in particular @{term:def:definiteness/negative-definite} when $S$ is hyperbolic (@def:definiteness).
+In every case $\qty{v^{\perp_S}}^{\mathrm{nd}}$ is @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $r-2$ and @{term:def:signature} $(n_+-1,n_--1)$, in particular @{term:def:definiteness/negative-definite} when $S$ is @{term:def:definiteness/hyperbolic}.
 :::
 
 ::: {.proof}
@@ -140,5 +140,5 @@ The splittings and the existence statement are [@AE22, Prop. 5.5].
 If $g\in\Orth(S)$ maps $v_1$ to $v_2$, then $g$ maps $v_1^{\perp_S}$ onto $v_2^{\perp_S}$ and $\generators{v_1}_{\bZ}$ onto $\generators{v_2}_{\bZ}$, so it induces an isometry of the nondegenerate reductions.
 Conversely, write $S=H_i\perp K_i$ with $v_i\in H_i$ and $K_i\cong\qty{v_i^{\perp_S}}^{\mathrm{nd}}$, where $H_1\cong H_2$ is $U$, $U(2)$ or $\latI_{1,1}(2)$ according to the common type.
 The @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of each of these three rank-$2$ @{term:def:lattice/lattices} form one @{term:def:group-orbit/orbit} under its @{term:def:lattice-isometries/orthogonal} @{term:def:group/group}, so an isometry $H_1\to H_2$ mapping $v_1$ to $v_2$ and an isometry $K_1\to K_2$ combine to an element of $\Orth(S)$ mapping $v_1$ to $v_2$ [@AE22, proof of Prop. 5.5].
-If $n_+\geq2$ and $n_-\geq2$, the two reductions are indefinite @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattices} with the same @{term:def:signature} and invariants, so they are isometric by @thm:two-elementary-classification.
+If $n_+\geq2$ and $n_-\geq2$, the two reductions are @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattices} with the same @{term:def:signature} and invariants, so they are isometric by @thm:two-elementary-classification.
 :::

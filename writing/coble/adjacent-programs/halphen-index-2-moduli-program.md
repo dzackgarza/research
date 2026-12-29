@@ -18,7 +18,7 @@ notes: |-
 ::: {#def:halphen-surface-index .definition title="Index, Halphen pencil, Halphen surface" defines="rational elliptic surface; rational genus-one surface; Halphen index; rational-elliptic-surfaces|rational elliptic surfaces; halphen-pencil-of-index-m|Halphen pencil of index $m$; halphen-surface-of-index-m|Halphen surface of index $m$; index"}
 
 A @{term:def:halphen-surface-index/rational-genus-one-surface} is a smooth @{term:def:projective-variety/projective} rational surface $Y$ with a @{term:def:relatively-minimal-fibration} $\pi: Y\to\PP^1$ whose generic [fiber]{.other-sense} is a smooth geometrically integral curve of genus one. The term @{term:def:halphen-surface-index} is also used here without requiring a section; a section makes the fibration Jacobian.
-Its @{term:def:halphen-surface-index/index} is the minimal $m$ with $\pi$ given by $|-mK_Y|$.
+Its @{term:def:halphen-surface-index/index} is the [minimal]{.other-sense} $m$ with $\pi$ given by $|-mK_Y|$.
 A @{term:def:halphen-surface-index/halphen-pencil-of-index-m} is the plane pencil associated with such a fibration by a blowdown to $\PP^2$: its members have @{term:def:degree-of-plane-pencil/degree} $3m$ and nine, possibly infinitely near, @{term:def:base-point-linear-system/base-points} of multiplicity $m$ [@MZ21, §1]. Its resolved rational genus-one surface is a @{term:def:halphen-surface-index/halphen-surface-of-index-m}. The minimality of $m$ is part of the @{term:def:halphen-surface-index/index} condition.
 :::
 
@@ -48,7 +48,7 @@ Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) a
    Marked @{term:def:halphen-surface-index/rational-elliptic-surfaces} of @{term:def:halphen-surface-index/index} at least $2$ depend on $9$ parameters; the additional parameter is the choice of the multiple @{term:def:base-scheme/fiber} (@def:multiple-fibre) [@MZ21, §1].
 
 2. A rational Weierstrass fibration $X\to\PP^1$ is defined by a pair of forms $(A,B)$, up to the action of $k^*\times\SL(V_1)$.
-   The point of the GIT quotient of [@Mir81, §4] represented by $(A,B)$ is [stable]{.other-sense} if and only if $X$ has a smooth generic @{term:def:base-scheme/fibre} and the associated elliptic surface has only reduced @{term:def:base-scheme/fibres} (see [@Mir81, Thm. 6.2]).
+   The point of the GIT quotient of [@Mir81, §4] represented by $(A,B)$ is [stable]{.other-sense} if and only if $X$ has a smooth generic @{term:def:base-scheme/fibre} and the associated [elliptic]{.other-sense} surface has only reduced @{term:def:base-scheme/fibres} (see [@Mir81, Thm. 6.2]).
    The [stable]{.other-sense} locus $W_1$ is a coarse moduli space for [stable]{.other-sense} rational Weierstrass fibrations, and the GIT quotient of [@Mir81, §4] is a compactification $\overline W_1$ of it [@Mir81, Thm. 7.2 and §7].
 
 3. Miranda--Zanardini construct a moduli space for the contracted marked pairs $(\bar Y,\theta)$ of @{term:def:halphen-surface-index/index} $2$ in @def:halphen-marked-res as a noncomplete toric variety of dimension $9$, the quotient of an affine toric variety by an action of $\mathbb G_m$. Their Theorem 2.3 gives a correspondence of geometric @{term:def:isomorphism-of-objects/isomorphism} classes with the specified $(4,3)$ branch curves, not a relative stack equivalence or a simultaneous resolution [@MZ21, Thm. 2.3].
@@ -77,7 +77,7 @@ The stability criteria for this action are [@Zan23, Theorems 1.4–1.6].
 
 ::: {.definition #def:halphen-double-cover-family title="A chosen double cover and its simultaneous resolution" defines="Halphen double-cover family; k-h-2-k|$\mathcal K_{H,2,k}$"}
 
-A @term:def:halphen-double-cover-family over an object $(Y\to P\to B,t)$ of $\mathcal H_{2,k}^{\mathrm{fib}}$, with $F=\pi^{-1}(t(B))$, retains a line bundle $A$, an @{term:def:isomorphism-of-objects/isomorphism} $\varphi:A^{\otimes2}\simeq\mathcal O_Y(F)$, and a simultaneous minimal resolution $X\to X_0$, where
+A @term:def:halphen-double-cover-family over an object $(Y\to P\to B,t)$ of $\mathcal H_{2,k}^{\mathrm{fib}}$, with $F=\pi^{-1}(t(B))$, retains a line bundle $A$, an @{term:def:isomorphism-of-objects/isomorphism} $\varphi:A^{\otimes2}\simeq\mathcal O_Y(F)$, and a simultaneous @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} $X\to X_0$, where
 $$
 X_0=\operatorname{Spec}_Y\qty{\mathcal O_Y\oplus A^{-1}}
 $$
@@ -88,7 +88,7 @@ has multiplication determined by the section cutting out $F$ and $\varphi$. Requ
 
 Let $X$ be a complex K3 surface with a nonsymplectic @{term:def:endomorphism-monoid/involution} $\iota$ whose invariant lattice is the entire $2$-elementary Picard @{term:def:lattice/lattice} $S$, and let $Y \definedas X/\iota$.
 
-1. If $S = \HalphenInvariants$, then $Y$ is a Halphen surface of @{term:def:halphen-surface-index/index} two (@def:halphen-surface-index), and the fixed locus $X^\iota$ is a smooth elliptic @{term:def:base-scheme/fibre}. The quotient map is branched along the corresponding simple @{term:def:base-scheme/fibre} of $Y$ and is unramified over its unique multiple fibre [@AE22, Thm. 4.1(3)].
+1. If $S = \HalphenInvariants$, then $Y$ is a Halphen surface of @{term:def:halphen-surface-index/index} two (@def:halphen-surface-index), and the fixed locus $X^\iota$ is a smooth [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. The quotient map is branched along the corresponding simple @{term:def:base-scheme/fibre} of $Y$ and is unramified over its unique multiple fibre [@AE22, Thm. 4.1(3)].
 
 2. If $S = (10+k,\, 12-k,\, \delta)$ with $1\leq k\leq 9$, then $X$ has the genus-one fibration with an $I_{2k}$ @{term:def:base-scheme/fibre} described in [@AE22, §4C]; contracting the $(-1)$-curves in the special @{term:def:base-scheme/fibre} of $Y$ gives a rational index-two Halphen surface with an $I_k$ @{term:def:base-scheme/fibre}. The phrase "@{term:def:halphen-surface-index/index} $2$ Halphen K3 surface" in that source refers to this K3 fibration.
 :::
@@ -98,7 +98,7 @@ For $(10,10,1)$ the nonsymplectic fixed-locus formula gives one genus-one curve 
 In the Halphen case of [@AE22, Theorem 4.1(3)] this is the ramification @{term:def:base-scheme/fibre}.
 Its @{term:def:codomain-of-a-map/image} is simple, so the distinct double @{term:def:base-scheme/fibre} is unramified.
 
-For the other triples the @{term:def:lattice/lattice} construction in [@AE22, §4C] replaces the hyperbolic summand of the Jacobian model by $U(2)$.
+For the other triples the @{term:def:lattice/lattice} construction in [@AE22, §4C] replaces the @{term:def:hyperbolic-plane/hyperbolic} summand of the Jacobian model by $U(2)$.
 The @{term:def:isotropic-subspace/isotropic} direction gives the genus-one pencil without section.
 On its $I_{2k}$ @{term:def:base-scheme/fibre} the fixed rational curves alternate with the other components.
 The latter descend to the exceptional curves in the quotient, and their contraction leaves the $k$-cycle of the $I_k$ @{term:def:base-scheme/fibre}, with the @{term:def:nodal-curve/nodal} convention for $k=1$.
@@ -126,7 +126,7 @@ $$
 \longrightarrow\mathcal H_{2,k}
 \longrightarrow\mathcal H_2
 $$
-and the quotient-and-contraction correspondence with terminal Coble families. Compare these family constructions with the branched covers of [@Kim20, §3.1] and the quotients and contractions of [@AE22, §4C]. Determine the extra choices, inertia, and @{term:def:base-scheme/geometric-fibres} of each map, including multiple eligible @{term:def:base-scheme/fibres}, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction and existence of simultaneous resolutions over a given @{term:def:base-scheme/base}, and their behavior under @{term:def:base-scheme/base-change}. Determine the locus on which the @{term:def:period-map/period} has each proposed @{term:def:lattice/lattice} type. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices and compare the two loci.
+and the quotient-and-contraction correspondence with @{term:def:terminal-coble-surface/terminal} Coble families. Compare these family constructions with the branched covers of [@Kim20, §3.1] and the quotients and contractions of [@AE22, §4C]. Determine the extra choices, inertia, and @{term:def:base-scheme/geometric-fibres} of each map, including multiple eligible @{term:def:base-scheme/fibres}, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction and existence of simultaneous resolutions over a given @{term:def:base-scheme/base}, and their behavior under @{term:def:base-scheme/base-change}. Determine the locus on which the @{term:def:period-map/period} has each proposed @{term:def:lattice/lattice} type. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices and compare the two loci.
 
 For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open period domain, universal monodromy, arithmetic group, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the @{term:def:codomain-of-a-map/image} and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the smooth bisection-marked pairs $(Y,\theta)$ with the contracted marked moduli space of @prop:known-halphen-moduli(3), by relative contraction and simultaneous resolution, and with the plane-pencil GIT space of item (4). Their retained data differ from those of $\mathcal H_{2,k}$.
 :::
@@ -255,7 +255,7 @@ and commuting with the deck @{term:def:endomorphism-monoid/involution}.
 ::: {.proof}
 Over the quadratic function-field extension, $a$ remains
 nontorsion, and the translation by its @{term:def:base-scheme/base-change} extends to
-the relatively minimal @{term:def:regular-scheme/regular} model. Uniqueness of the minimal
+the relatively minimal @{term:def:regular-scheme/regular} model. Uniqueness of the [minimal]{.other-sense}
 @{term:def:regular-scheme/regular} model for a smooth curve of genus one gives this
 extension [@Liu10, Theorem 9.3.21 and Corollary 9.3.24]. On the generic @{term:def:base-scheme/fiber} the translation
 commutes with the deck action because it is defined over $K$;

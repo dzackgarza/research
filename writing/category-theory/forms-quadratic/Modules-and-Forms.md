@@ -81,7 +81,7 @@ The @{term:def:group/group} $\Aut_R(R^{(I)})$ acts on $\operatorname{Bas}_I(M)$ 
 So $\operatorname{Bas}_I(M)$ is either empty or a torsor under $\Aut_R(R^{(I)})$, and it is nonempty exactly when $M\cong R^{(I)}$.
 
 Let $R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$ be the category whose objects are @{term:def:based-module/based-modules} $(M,e)$ with [index]{.other-sense} set $I$ and whose @{term:def:cells/morphisms} $(M,e)\to(N,f)$ are the $R$-linear maps $u\colon M\to N$ satisfying $ue=f$.
-Since $e$ and $f$ are @{term:def:isomorphism-of-objects/isomorphisms}, such a $u$ both exists and is forced to be $fe^{-1}$, so every hom-set is a singleton and the category is equivalent to the terminal (@def:initial-terminal) category.
+Since $e$ and $f$ are @{term:def:isomorphism-of-objects/isomorphisms}, such a $u$ both exists and is forced to be $fe^{-1}$, so every hom-set is a singleton and the category is equivalent to the @{term:def:initial-terminal/terminal} category.
 The forgetful functor
 $$
 U_{\mathrm{bas}}\colon R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I\too R\text{-}\mathbf{Mod}
@@ -114,5 +114,5 @@ $$
 $$
 Fix a subgroup of units $U\le R^\times$.
 An @{term:def:free-module-orientation/orientation-modulo-u} is an @{term:def:group-orbit/orbit} of such @{term:def:isomorphism-of-objects/isomorphisms} under the action of $U$ by scalar multiplication.
-Two ordered @{term:def:based-module/bases} $(e_1,\dots,e_n)$ and $(f_1,\dots,f_n)$ of $M$ determine the same orientation modulo $U$ if and only if the change-of-basis matrix $A\in\GL_n(R)$, defined by $f_j=\Sum_{i=1}^n A_{ij}e_i$, satisfies $\det(A)\in U$.
+Two ordered @{term:def:based-module/bases} $(e_1,\dots,e_n)$ and $(f_1,\dots,f_n)$ of $M$ determine the same @{term:def:free-module-orientation/orientation} modulo $U$ if and only if the change-of-basis matrix $A\in\GL_n(R)$, defined by $f_j=\Sum_{i=1}^n A_{ij}e_i$, satisfies $\det(A)\in U$.
 :::

@@ -132,12 +132,11 @@ Theorem 5.9 of [@AEGS25] identifies the Enriques
 semitoroidal compactification with the normalization of its KSBA
 compactification.
 
-For nonuniqueness, fix a one-dimensional Baily--Borel boundary
-component. Its elliptic parameter has uncountably many $j$-values:
+For nonuniqueness, fix a one-dimensional Baily--Borel @{term:def:hsd-boundary-component}. Its [elliptic]{.other-sense} parameter has uncountably many $j$-values:
 the component is a modular curve, and its map to the $j$-line is
 nonconstant [@Ste91, §4.3.16--4.3.17]. The Enriques compactification
-maps onto this boundary component, and its @{term:def:ksba-compactification/stable-pairs} recover the
-elliptic $j$-invariant [@AEGS25, proof of Theorem 5.9]. Consequently
+maps onto this @{term:def:hsd-boundary-component}, and its @{term:def:ksba-compactification/stable-pairs} recover the
+[elliptic]{.other-sense} $j$-invariant [@AEGS25, proof of Theorem 5.9]. Consequently
 there are @{term:def:ksba-compactification/stable} limits with uncountably many distinct recovered
 $j$-values. These are limits of one-parameter degenerations, by the
 construction of the stable-pair closure [@AEGS25, §5.3].

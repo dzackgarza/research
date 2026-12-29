@@ -40,6 +40,10 @@ The theorem produces a semistable modification with trivial total canonical divi
 
 **Correction (2026-12-13).** The Enriques case ($m=2$) of Kulikov's original Theorem I is false, as the translator's note on p. 958 of [@Kul77] explicitly records, citing Persson's flower-pot counterexamples (1977, §3.3 and Appendix 2). The erroneous Enriques conclusion cannot be used to infer the existence of a semistable modification with trivial bicanonical bundle. Alexeev–Engel–Garza–Schaffler [@AEGS25, Proposition 4.8 and Remarks 4.11–4.12] instead treat dlt quotient models. See the [source and provenance correction](https://github.com/dzackgarza/research/issues/950#issuecomment-7673769562) for the distinction and the outstanding Enriques question.
 
+::: {.definition #def:dual-complex title="Dual complex of a simple normal crossings divisor" defines="dual complex; dual complexes; edge; edges"}
+Let $D=\bigcup_i D_i$ be a simple normal crossings divisor. Its @{term:def:dual-complex} has a vertex for each @{term:def:irreducible-closed-subset/irreducible} component $D_i$. For each connected component of an intersection of $p+1$ distinct components, attach a $p$-simplex on the corresponding vertices. The face obtained by omitting $D_i$ belongs to the component of the intersection of the remaining divisors containing the given stratum. In particular, each connected component of $D_i\cap D_j$ for $i\ne j$ gives one @{term:def:dual-complex/edge}. For the central @{term:def:base-scheme/fibre} of a Type III Kulikov model the vertices, @{term:def:dual-complex/edges} and triangles correspond respectively to components, double curves and triple points [@AE22, §6, between Definitions 6.1 and 6.2].
+:::
+
 ::: {.definition #def:kulikov-types title="Type I, II, III Kulikov degenerations" defines="log monodromy; type-lati|Type $\latI$; type-latii|Type $\latII$; type-mathrm-iii|Type $\mathrm{III}$"}
 
 Let $T$ be the unipotent Picard--Lefschetz monodromy of a @{term:def:kulikov-model} and let $N = \log T$ be the associated @{term:def:kulikov-types} operator, a nilpotent endomorphism.
@@ -47,8 +51,8 @@ Depending on the @{term:def:nilpotency-index} of $N$, @{term:def:kulikov-model/k
 
 - @{term:def:kulikov-types/type-lati} ($N = 0$): $\mcx_0$ is a smooth K3 surface.
 
-- @{term:def:kulikov-types/type-latii} ($N^2 = 0$, $N \neq 0$): $\mcx_0 = V_1 + \cdots + V_n$ is a chain of surfaces glued along elliptic curves $V_i\cap V_{i+1}$.
-  The ends $V_1$ and $V_n$ are rational surfaces and $V_2, \dots, V_{n-1}$ are elliptic ruled surfaces.
+- @{term:def:kulikov-types/type-latii} ($N^2 = 0$, $N \neq 0$): $\mcx_0 = V_1 + \cdots + V_n$ is a chain of surfaces glued along [elliptic]{.other-sense} curves $V_i\cap V_{i+1}$.
+  The ends $V_1$ and $V_n$ are rational surfaces and $V_2, \dots, V_{n-1}$ are [elliptic]{.other-sense} ruled surfaces.
   The dual complex is an interval.
 
 - @{term:def:kulikov-types/type-mathrm-iii} ($N^3 = 0$, $N^2 \neq 0$): $\mcx_0$ is a union of rational surfaces glued along rational curves, forming an anticanonical cycle on each component.
@@ -70,7 +74,7 @@ For $t=0$ the @{term:def:base-scheme/fiber} is the union of the four coordinate 
 
 For a proper variety $X$ and an effective $\QQ$-divisor $D$, a *log Calabi–Yau pair* has log @{term:def:mmp-singularities/canonical} singularities and $K_X+D\sim_{\QQ}0$ [@KX16, Introduction]. If a $K$-trivial degeneration has a dlt pair $(\mcx,\mcx_0)$, adjunction gives $K_{V_i}+D_i\sim_{\QQ}0$ on the normalization of each central-fiber component $V_i$, where $D_i$ is its conductor. Thus the @{term:def:anticanonical-pair/anticanonical-pairs} below are the surface components of a log Calabi–Yau degeneration. The definition of a @{term:def:kulikov-model} above is the smooth-total-space, normal-crossings case.
 
-The dimension of the dual complex distinguishes the three Kulikov types: it is $0$ in Type I, $1$ in Type II, and $2$ in Type III. In particular, only Type III has the maximal-dimensional dual complex $S^2$. For a simply connected strict Calabi–Yau general @{term:def:base-scheme/fiber} of dimension $n$, Kollár and Xu call a dlt Calabi–Yau degeneration *maximal* when its dual complex has dimension $n$; they prove that this dual complex is a simply connected rational homology sphere and is homeomorphic to $S^n$ for $n\leq3$, as well as for $n=4$ with simple normal crossings central @{term:def:base-scheme/fiber} (see [@KX16, §4, Question 7 and Proposition 8]). Their question asks whether the sphere conclusion holds in general. The proposed mirror-symmetry relation is that this dual complex supplies the @{term:def:base-scheme/base} of a limiting torus fibration, whose dual torus fibration produces a @{term:not:hyperbolic-polytope-setting/mirror}; the integral affine structures and their discrete Legendre transform make that relation more precise [@GS03]. This relation is a mirror-symmetry proposal, rather than an identification supplied by the Kulikov classification.
+The dimension of the dual complex distinguishes the three Kulikov types: it is $0$ in Type I, $1$ in Type II, and $2$ in Type III. In particular, only Type III has the maximal-dimensional dual complex $S^2$. For a simply connected strict Calabi–Yau general @{term:def:base-scheme/fiber} of dimension $n$, Kollár and Xu call a dlt Calabi–Yau degeneration *maximal* when its dual complex has dimension $n$; they prove that this dual complex is a simply connected rational homology sphere and is homeomorphic to $S^n$ for $n\leq3$, as well as for $n=4$ with simple normal crossings central @{term:def:base-scheme/fiber} (see [@KX16, §4, Question 7 and Proposition 8]). Their question asks whether the sphere conclusion holds in general. The proposed mirror-symmetry relation is that this dual complex supplies the @{term:def:base-scheme/base} of a limiting [torus]{.other-sense} fibration, whose [dual]{.other-sense} [torus]{.other-sense} fibration produces a @{term:not:hyperbolic-polytope-setting/mirror}; the integral affine structures and their discrete Legendre transform make that relation more precise [@GS03]. This relation is a mirror-symmetry proposal, rather than an identification supplied by the Kulikov classification.
 
 ::: {.question #qst:monodromy-recovery-dual-complex title="What does integral local monodromy recover about a Kulikov dual complex?"}
 
@@ -86,7 +90,7 @@ Which further data can be recovered from the integral conjugacy class of $T$ for
 
 ::: {.proposition #prop:kulikov-ias-gluing title="Integral affine gluing from a Type III central fiber"}
 
-Let $\mcx_0=\Union_iV_i$ be a $d$-semistable Type III Kulikov surface, and let $D_i=\Sum_jD_{ij}$ be the cycle of double curves on $V_i$. The dual complex is assembled from the @{term:def:ias-pseudofan/pseudofans} of the @{term:def:anticanonical-pair/anticanonical-pairs} $(V_i,D_i)$. Each face is a unit @{term:def:lattice/lattice} triangle. For consecutive @{term:def:saturation/primitive} edge vectors $e_{i,j-1},e_{ij},e_{i,j+1}$ in the star of the vertex corresponding to $V_i$ in the dual simplicial complex, the integral affine gluing rule is
+Let $\mcx_0=\Union_iV_i$ be a $d$-semistable Type III Kulikov surface, and let $D_i=\Sum_jD_{ij}$ be the cycle of double curves on $V_i$. The dual complex is assembled from the @{term:def:ias-pseudofan/pseudofans} of the @{term:def:anticanonical-pair/anticanonical-pairs} $(V_i,D_i)$. Each face is a unit @{term:def:lattice/lattice} triangle. For consecutive @{term:def:saturation/primitive} @{term:def:dual-complex/edge} vectors $e_{i,j-1},e_{ij},e_{i,j+1}$ in the [star]{.other-sense} of the vertex corresponding to $V_i$ in the [dual]{.other-sense} simplicial complex, the integral affine gluing rule is
 $$
 e_{i,j-1}+e_{i,j+1}=-D_{ij}^{2}e_{ij}.
 $$
@@ -98,13 +102,13 @@ The structure extends across the vertex exactly when $Q(V_i,D_i)=0$, equivalentl
 The displayed relation fixes the transition between adjacent unit triangles. In the simple normal crossings @{term:def:kulikov-model}, each $D_{ij}$ is a smooth rational curve. The relations from its two sides agree precisely when the triple point formula $D_{ij}^2+D_{ji}^2=-2$ holds [@AE22, §6.2, citing Engel, Prop. 2.2]. At a vertex, the pseudofan is a toric fan precisely when the @{term:def:anticanonical-pair} has @{term:def:charge} zero by @prop:charge-under-blowup. Thus positive charge is the obstruction to extending the affine chart over that vertex [@AE22, §6.2].
 :::
 
-For a general anticanonical pseudofan with an @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} rational boundary component $D_j$, the local coefficient is $-D_j^2+2$ rather than $-D_j^2$ [@AE22, §6.2]. The proposition applies to the smooth double curves of a simple normal crossings Kulikov central @{term:def:base-scheme/fiber}. The more general double-curve relation is $D_{ij}^2+D_{ji}^2=-2+2g$ for [arithmetic]{.other-sense} genus $g$ [@AE23, Prop. 3.3].
+For a general anticanonical pseudofan with an @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} @{term:def:hsd-boundary-component/rational-boundary-component} $D_j$, the local coefficient is $-D_j^2+2$ rather than $-D_j^2$ [@AE22, §6.2]. The proposition applies to the smooth double curves of a simple normal crossings Kulikov central @{term:def:base-scheme/fiber}. The more general double-curve relation is $D_{ij}^2+D_{ji}^2=-2+2g$ for [arithmetic]{.other-sense} genus $g$ [@AE23, Prop. 3.3].
 
-The triangulation specifies which component pairs meet along double curves and which triples meet at triple points. It does not select the gluing @{term:def:isomorphism-of-objects/isomorphisms} or a smoothing: for a fixed triangulated sphere, the $d$-semistable central @{term:def:base-scheme/fibers} form a torus described in [@AE22, §6.2].
+The triangulation specifies which component pairs meet along double curves and which triples meet at triple points. It does not select the gluing @{term:def:isomorphism-of-objects/isomorphisms} or a smoothing: for a fixed triangulated sphere, the $d$-semistable central @{term:def:base-scheme/fibers} form a [torus]{.other-sense} described in [@AE22, §6.2].
 
-The *intersection complex* draws a polygonal tile for each component $V_i$ and labels its sides by the double curves $D_{ij}$. Its dual cellulation places a vertex at each $V_i$, an edge at each $D_{ij}$, and a triangle at each triple point. The latter is the dual complex $\Gamma(X_0)$ used above. Its vertex stars are the pseudofans of the @{term:def:anticanonical-pair/anticanonical-pairs}, so dualizing the tile picture explains the gluing rule [@AE22, §6.2].
+The *intersection complex* draws a polygonal tile for each component $V_i$ and labels its sides by the double curves $D_{ij}$. Its [dual]{.other-sense} cellulation places a vertex at each $V_i$, an @{term:def:dual-complex/edge} at each $D_{ij}$, and a triangle at each triple point. The latter is the dual complex $\Gamma(X_0)$ used above. Its vertex [stars]{.other-sense} are the pseudofans of the @{term:def:anticanonical-pair/anticanonical-pairs}, so dualizing the tile picture explains the gluing rule [@AE22, §6.2].
 
-At a positive-charge vertex the pseudofan needs a monodromy direction in addition to the visible edges. Two adjacent vertices give components that meet along the curve represented by their common edge. A triangle records a triple point [@AE22, §6.2].
+At a positive-charge vertex the pseudofan needs a monodromy direction in addition to the visible @{term:def:dual-complex/edges}. Two adjacent vertices give components that meet along the curve represented by their common @{term:def:dual-complex/edge}. A triangle records a triple point [@AE22, §6.2].
 
 ![The monodromy direction at a singular vertex of a pseudofan.](/rendered/IASmonodromy.jpg){#fig-kulikov-monodromy-direction}
 
@@ -185,13 +189,13 @@ The limiting mixed Hodge structure of a degeneration is the subject of the nilpo
 
 For a one-parameter degeneration of polarized K3 surfaces over a punctured disk, the unipotent monodromy operator $T \in \Orth(T_{2d})$ and its nilpotent logarithm $N = \log T$ induce a [canonical]{.other-sense} monodromy weight filtration $W^{\bullet}$.
 
-The boundary components of $\bbcpt{\ftd}$ are classified by the @{term:def:nilpotency-index} of $N$:
+The @{term:def:hsd-boundary-component/boundary-components} of $\bbcpt{\ftd}$ are classified by the @{term:def:nilpotency-index} of $N$:
 
 - Type $\latII$ degenerations (1-cusps): $N \neq 0$, $N^2 = 0$.
   The weight filtration is 3-step ($W_0 \subset W_1 \subset W_2 \subset W_3$), and $\Gr_2^W = I^\perp / I = \overline{T}_I$ has a pure polarized Hodge structure of weight 2.
 
 - Type $\mathrm{III}$ degenerations (0-cusps): $N^2 \neq 0$, $N^3 = 0$.
-  The weight filtration is of [maximal]{.other-sense} length.
+  The weight filtration is of [maximal]{.other-sense} [length]{.other-sense}.
   These correspond to normal crossing varieties whose dual complex is a triangulation of $S^2$.
 :::
 
@@ -199,8 +203,8 @@ The boundary components of $\bbcpt{\ftd}$ are classified by the @{term:def:nilpo
 
 The limiting mixed Hodge structure is constructed by the nilpotent @{term:def:group-orbit/orbit} theorem [@Sch73, Thm. 4.9], and the @{term:def:nilpotency-index} of $N$ determines the type of the degeneration by Kulikov's classification [@Kul77, Thm. II].
 
-For a degeneration of type II the monodromy is unipotent with $N\neq0$, $N^2=0$, so the weight filtration has the three steps $0\subset W_1\subset W_2\subset W_3$ with $\Gr^W_i=0$ otherwise; the @{term:def:primitive-embedding/primitive} part of $H^2$ contributing to $\Gr^W_2$ is annihilated by $N$ and by its transpose, hence is the orthogonal complement of the @{term:def:isotropic-subspace} $I$ of the special @{term:def:base-scheme/fibre}, quotiented by $I$ itself, which is $\overline{T}_I$ of the boundary @{term:def:lattice/lattice}.
+For a degeneration of type II the monodromy is unipotent with $N\neq0$, $N^2=0$, so the weight filtration has the three steps $0\subset W_1\subset W_2\subset W_3$ with $\Gr^W_i=0$ otherwise; the @{term:def:primitive-embedding/primitive} part of $H^2$ contributing to $\Gr^W_2$ is annihilated by $N$ and by its transpose, hence is the @{term:def:orthogonal-complement/orthogonal-complement} of the @{term:def:isotropic-subspace} $I$ of the special @{term:def:base-scheme/fibre}, quotiented by $I$ itself, which is $\overline{T}_I$ of the boundary @{term:def:lattice/lattice}.
 So the pure Hodge structure of weight $2$ on $\Gr^W_2$ is the one on $\overline{T}_I$, and by @def:signature its @{term:def:signature} is $(2-k,n-k)$ for $\rank I=k$.
-For type III the @{term:def:nilpotency-index/index} is $3$ and the weight filtration has the [maximal]{.other-sense} length (@prop:weight-filtration-by-type).
+For type III the @{term:def:nilpotency-index/index} is $3$ and the weight filtration has the [maximal]{.other-sense} [length]{.other-sense} (@prop:weight-filtration-by-type).
 The dual complex of the central @{term:def:base-scheme/fibre} is a triangulation of $S^2$ [@Kul77, Thm. II].
 :::

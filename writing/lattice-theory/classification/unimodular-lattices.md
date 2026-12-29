@@ -25,7 +25,7 @@ For each @{term:def:signature} $(p,q)$ with $p,q>0$, there is exactly one @{term
 :::
 
 ::: {.proof}
-The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral @{term:def:lattice/lattices} of the indicated @{term:def:signature} and parity. Their uniqueness is the indefinite unimodular classification of [@Ser73, Ch. V, Thm. 6]. In the @{term:def:even-lattice/even} case unimodularity gives $A_{L,q}=0$ by @def:discriminant, hence $\operatorname{Br}(A_{L,q})=0$ by @def:brown-invariant; applying @thm:milgram gives the asserted congruence. The displayed models realize every permitted @{term:def:signature}.
+The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral @{term:def:lattice/lattices} of the indicated @{term:def:signature} and parity. Their uniqueness is the @{term:def:definiteness/indefinite} unimodular classification of [@Ser73, Ch. V, Thm. 6]. In the @{term:def:even-lattice/even} case unimodularity gives $A_{L,q}=0$ by @def:discriminant, hence $\operatorname{Br}(A_{L,q})=0$ by @def:brown-invariant; applying @thm:milgram gives the asserted congruence. The displayed models realize every permitted @{term:def:signature}.
 :::
 
 ## Definite unimodular lattices {#sec-definite-unimodular-classification}
@@ -40,7 +40,7 @@ Twisting by $(-1)$ identifies the positive- and negative-definite isometry class
 :::
 
 ::: {.proof}
-The class-set formulation is that of @def:genus: all positive-definite @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $n$ lie in the genus of $\latI_{n,0}$, and all positive-definite @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $8k$ lie in the genus of $E_8(-1)^{\perp k}$ [@CS10, Ch. 15, Thms. 9–10]. The @{term:def:lattice-divisibility/divisibility} $8\mid n$ follows from @thm:milgram; the classes in the table are the classical definite enumeration [@CS10, Table 2.2]. The [even]{.other-sense} rank-$24$ classification is due to Niemeier; its $24$ classes are characterized by their @{term:def:root-system-base/root-systems}&#32;[@CS10, Ch. 16, Thm. 4].
+The class-set formulation is that of @def:genus: all positive-definite @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $n$ lie in the genus of $\latI_{n,0}$, and all positive-definite @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $8k$ lie in the genus of $E_8(-1)^{\perp k}$ [@CS10, Ch. 15, Thms. 9–10]. The @{term:def:lattice-divisibility/divisibility} $8\mid n$ follows from @thm:milgram; the classes in the table are the classical @{term:def:definiteness/definite} enumeration [@CS10, Table 2.2]. The [even]{.other-sense} rank-$24$ classification is due to Niemeier; its $24$ classes are characterized by their @{term:def:root-system-base/root-systems}&#32;[@CS10, Ch. 16, Thm. 4].
 :::
 
 ## Niemeier root systems {#sec-niemeier-root-systems}

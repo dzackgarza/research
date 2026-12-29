@@ -29,7 +29,7 @@ By the formula of @prop:tuple-of-the-construction, $\rank S_\rho = \tfrac12(8+20
 
 ::: {.proposition #prop:del-pezzo-type-on-the-resolution title="The invariant type of the lifted del Pezzo involution on the resolution"}
 
-Let $\widehat X\to X^\sharp$ be the minimal resolution (@def:minimal-resolution-of-surface-singularity) of the node at $p$, $D$ the exceptional $(-2)$-curve, and $\widehat\iota_{\mathrm{dP}}$, $\widehat\iota_\Co$ the lifts. Then:
+Let $\widehat X\to X^\sharp$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of the node at $p$, $D$ the exceptional $(-2)$-curve, and $\widehat\iota_{\mathrm{dP}}$, $\widehat\iota_\Co$ the lifts. Then:
 1. $\widehat\iota_\Co$ acts trivially on the exceptional $\PP^2$ and hence fixes $D$ pointwise;
 2. $\widehat\iota_{\mathrm{dP}}$ acts on that $\PP^2$ by $[X:Y:Z]\mapsto[X:Y:-Z]$, so it @{term:def:group-orbit/preserves} the conic $D = \set{Z^2 = X^2+Y^2}$ and fixes on it exactly the two points $[1:\pm i:0]$, which are also where the proper transform (@def:strict-transform) of the branch curve meets $D$;
 3. consequently $\mathrm{Fix}(\widehat\iota_{\mathrm{dP}})$ is the normalization of the branch curve: for $f$ with exactly $k$ nodes and otherwise smooth, the branch curve has [arithmetic]{.other-sense} genus $9$ and geometric genus $9-k$, so $\chi(\mathrm{Fix}) = 2-2(9-k) = 2k-16$, and Lefschetz gives $\rank S_{\mathrm{dP}} = \tfrac12(22+(2k-16)-2) = 2+k$;
@@ -101,7 +101,7 @@ A @{term:def:projective-morphism-of-schemes/projective} line with finitely many 
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
-In the invariant $(4,4)$ system, fix the subset of the four corners through which an @{term:def:irreducible-closed-subset/irreducible} branch curve passes. The Newton polygon records the convex hull of the support of its equation. The coefficients determine which corner values vanish and the quadratic term at each incident corner. A @{term:def:polarization/nondegenerate} quadratic term gives an ordinary node at that corner. Requiring the rest of the curve to be smooth gives the one-node locus of @prop:one-node-family when only one corner is incident. When it degenerates, which singularities of the *curve* occur there, and which can occur away from the fixed points? What restrictions do the local jets, the @{term:def:endomorphism-monoid/involution} and the genus formula $g(\widetilde C)+\sum_p\delta_p=9$ impose on their joint occurrence? Can their embedded resolution graphs be determined on the resulting strata?
+In the invariant $(4,4)$ system, fix the subset of the four corners through which an @{term:def:irreducible-closed-subset/irreducible} branch curve passes. The Newton polygon records the convex hull of the support of its equation. The coefficients determine which corner values vanish and the quadratic term at each incident corner. A @{term:def:polarization/nondegenerate} quadratic term gives an ordinary node at that corner. Requiring the rest of the curve to be smooth gives the one-node locus of @prop:one-node-family when only one corner is incident. When it @{term:def:definiteness/degenerates}, which singularities of the *curve* occur there, and which can occur away from the fixed points? What restrictions do the local jets, the @{term:def:endomorphism-monoid/involution} and the genus formula $g(\widetilde C)+\sum_p\delta_p=9$ impose on their joint occurrence? Can their embedded resolution graphs be determined on the resulting strata?
 :::
 
 ::: {.question #qst:quadric-sextic-exceptional-curves title="How do the quadric and sextic constructions produce the same Coble surface when several fixed nodes occur?"}
@@ -109,7 +109,7 @@ In the invariant $(4,4)$ system, fix the subset of the four corners through whic
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
-Start with an invariant $(4,4)$ curve with ordinary nodes at a nonempty set of fixed corners and smooth elsewhere. Resolve its double cover and take the quotient by the lift fixing the exceptional curves (@prop:tuple-of-the-construction). Which plane models does the resulting smooth Coble surface admit? For each such model, trace the curves on the resolution through the blowdown to $\PP^2$ and through contraction of the boundary components to singularities of type $\tfrac14(1,1)$. In particular, when several fixed nodes occur, what becomes of each of their exceptional curves? The local quotient calculation identifies the singularity over an individual node. Identifying the same surface on the plane side also requires its blowdown data (@prop:coble-plane-model-comparison). Compare the sextic branch pairs of @rmk:sextic-moduli-maps.
+Start with an invariant $(4,4)$ curve with ordinary nodes at a nonempty set of fixed corners and smooth elsewhere. Resolve its double cover and take the quotient by the lift fixing the exceptional curves (@prop:tuple-of-the-construction). Which plane models does the resulting smooth Coble surface admit? For each such model, trace the curves on the resolution through the blowdown to $\PP^2$ and through contraction of the @{term:def:coble-boundary-component/boundary-components} to singularities of type $\tfrac14(1,1)$. In particular, when several fixed nodes occur, what becomes of each of their exceptional curves? The local quotient calculation identifies the singularity over an individual node. Identifying the same surface on the plane side also requires its blowdown data (@prop:coble-plane-model-comparison). Compare the sextic branch pairs of @rmk:sextic-moduli-maps.
 :::
 
 ## The lattice labels and the chamber
@@ -151,7 +151,7 @@ and $H_b\cdot\gamma>0$ for every curve class $\gamma$ outside the ray $\RR_{\ge0
 
 (1) $\pi^{-1}(p)$ is the single node $\hat p$ of $X^\sharp_b$, the cover being ramified there, so the @{term:def:pullback-square} of the [maximal]{.other-sense} ideal of $p$ is [invertible]{.other-sense} on $\widehat X_b$ and $\pi_b$ factors through $\widehat X_b\to\widehat Y = \Bl_pY$, the double cover branched along the proper transform (@def:strict-transform) $\widetilde B$. The preimage of $e$ is therefore $D_b$, and $D_b\to e$ is the double cover branched at $e\cap\widetilde B$, of @{term:def:degree-line-bundle-curve/degree} $e\cdot\widetilde B = -2e^2 = 2$; being branched, $\pi_b^*e = D_b$, that is $\alpha_b = \pi_b^*e$, and $(\pi_b^*e)^2 = 2e^2 = -2$.
 (2) $H_b\cdot C = \OO(1,1)\cdot\pi_b(C)$ with $\OO(1,1)$ @{term:def:ample-line-bundle}, so it vanishes exactly when $\pi_b(C)$ is a point, that is when $C$ is contracted by $\pi_b$. Since $\pi_b$ factors through the finite map $X^\sharp_b\to Y$, which contracts no curve, $C$ is contracted by the resolution $\widehat X_b\to X^\sharp_b$, whose only exceptional curve is $D_b$; so $[C]\in\QQ_{\ge0}\alpha_b$. Passing to the closure of the @{term:def:closed-cone/cone} spanned by curve classes gives the same ray.
-(3) For a @{term:def:closed-subset/closed} convex @{term:def:closed-cone/cone} $K$ and $y\in K^\vee$, the set $F = \set{z\in K^\vee : \langle z,x\rangle = 0 \ \text{for all } x\in K \text{ with } \langle y,x\rangle = 0}$ is the smallest face of $K^\vee$ containing $y$, and $y$ lies in its relative interior. Taking $K = \overline{\mathrm{NE}}(\widehat X_b)$, whose dual @{term:def:closed-cone/cone} is the nef cone, and using (2), the defining set is $\RR_{\ge0}\alpha_b$ and $F = F_b$ as displayed. For the last clause: $H_b$ is @{term:def:nef-cone/nef}, so $H_b\cdot\gamma\ge0$ for every curve class, and it vanishes only on the ray by (2).
+(3) For a @{term:def:closed-subset/closed} convex @{term:def:closed-cone/cone} $K$ and $y\in K^\vee$, the set $F = \set{z\in K^\vee : \langle z,x\rangle = 0 \ \text{for all } x\in K \text{ with } \langle y,x\rangle = 0}$ is the smallest face of $K^\vee$ containing $y$, and $y$ lies in its relative interior. Taking $K = \overline{\mathrm{NE}}(\widehat X_b)$, whose @{term:def:metric-dual/dual} @{term:def:closed-cone/cone} is the nef cone, and using (2), the defining set is $\RR_{\ge0}\alpha_b$ and $F = F_b$ as displayed. For the last clause: $H_b$ is @{term:def:nef-cone/nef}, so $H_b\cdot\gamma\ge0$ for every curve class, and it vanishes only on the ray by (2).
 (4) Let $\delta\in\Delta_b$ have $H_b\cdot\delta = 0$. Writing $\delta = \sum a_iC_i$ over @{term:def:irreducible-closed-subset/irreducible} curves with $a_i>0$ gives $0 = \sum a_i(C_i\cdot H_b)$ with every term non-negative, so each $C_i$ is @{term:def:orthogonal-complement/orthogonal} to $H_b$ and hence, by (2), equal to $D_b$; then $\delta = m\alpha_b$ and $-2 = -2m^2$ forces $m = 1$. So $\delta = \alpha_b$.
 $H_b$ is @{term:def:nef-cone/nef}, so it lies in the closure of $\Amp(\widehat X_b)$, and every @{term:def:ample-line-bundle/ample-class} is positive on $\alpha_b$, the class of an effective curve. So the chamber $\mathfrak c_b$, which contains $\Amp(\widehat X_b)$, has $H_b$ in its closure and lies on the side $x\cdot\alpha_b>0$.
 :::
@@ -196,14 +196,14 @@ The set displayed in (2) is convex, contains an @{term:def:ample-line-bundle/amp
 This proves (2).
 
 *The action.*
-The @{term:not:coxeter-polytope-faces/walls} are the hyperplanes $\delta^\perp$ for $\delta$ of square $-2$, a set that every isometry of $S_{\Co,b}$ permutes, so $\psi$ carries components of the complement to components; and it @{term:def:group-orbit/preserves} $\mathcal C_b$, the component of the positive cone containing $H_b$, because $\psi H_b = H_b$.
+The @{term:not:coxeter-polytope-faces/walls} are the hyperplanes $\delta^\perp$ for $\delta$ of square $-2$, a set that every isometry of $S_{\Co,b}$ permutes, so $\psi$ carries components of the complement to components; and it @{term:def:group-orbit/preserves} $\mathcal C_b$, the component of the @{term:not:reflection-groups-sign-convention/positive-cone} containing $H_b$, because $\psi H_b = H_b$.
 For $\delta$ in the first piece of (1) one has $(\psi\delta)^2 = -2$ and $H_b\cdot\psi\delta = \psi^{-1}H_b\cdot\delta = H_b\cdot\delta>0$, so $\psi\delta$ lies in that piece; and $\psi\alpha_b = \alpha_b$.
 Hence $\psi(\Delta_b)\subseteq\Delta_b$, and applying the same to $\psi^{-1}$ turns this into equality.
 Then, by (2),
 $$\psi(\mcc_b) = \set{x\in\mathcal C_b : (\psi^{-1}x)\cdot\delta>0 \ \text{for all}\ \delta\in\Delta_b} = \set{x\in\mathcal C_b : x\cdot\psi\delta>0 \ \text{for all}\ \delta\in\Delta_b} = \mcc_b.$$
 This proves (3).
 
-For the last assertion: an isometry of $\lkt$ commuting with $I_\Co$ @{term:def:group-orbit/preserves} the $(+1)$-eigenspace of $I_\Co$, which is $S_{\Co,b}$, and hence also its orthogonal complement $T_\Co$; fixing $H$ and $\alpha$ it induces $\psi\in\Orth(S_{\Co,b})$ with $\psi H_b = H_b$ and $\psi\alpha_b = \alpha_b$, so (3) applies, and the two centralizers agree because the second condition is then redundant.
+For the last assertion: an isometry of $\lkt$ commuting with $I_\Co$ @{term:def:group-orbit/preserves} the $(+1)$-eigenspace of $I_\Co$, which is $S_{\Co,b}$, and hence also its @{term:def:orthogonal-complement/orthogonal-complement} $T_\Co$; fixing $H$ and $\alpha$ it induces $\psi\in\Orth(S_{\Co,b})$ with $\psi H_b = H_b$ and $\psi\alpha_b = \alpha_b$, so (3) applies, and the two centralizers agree because the second condition is then redundant.
 :::
 
 ::: {.remark #rmk:chamber-pinned-scope title="Picard lattices and effective chambers"}
@@ -452,7 +452,7 @@ For the occurrence: the value of a $\tau$-invariant section at the $\tau$-fixed 
 
 In the notation of @prop:no-rank-one-automorphism let $\rank(S\cap S') = 2$.
 Then $S\cap S' = S'$, so $S'\subseteq S$; taking @{term:def:descent-class/isotropic-classes} $a_1,a_2$ of $S'\cong U(2)$ with $a_1\cdot a_2 = 2$, one has $H = \pm(a_1+a_2)$, and $\alpha = p(a_1-a_2)+\beta$ with $\beta\perp S'$ and $p\in\bQ$ satisfies:
-1. $\beta\in S\otimes\bQ\cap H^{\perp}$, which is negative definite (@def:definiteness), so $\beta^2\le0$; and $\beta^2 = -2+4p^2$, so $p^2\le\tfrac12$; since $\alpha\cdot a_1 = -2p\in\bZ$, this leaves $\alpha\cdot a_1\in\set{-1,0,1}$.
+1. $\beta\in S\otimes\bQ\cap H^{\perp}$, which is @{term:def:definiteness/negative-definite}, so $\beta^2\le0$; and $\beta^2 = -2+4p^2$, so $p^2\le\tfrac12$; since $\alpha\cdot a_1 = -2p\in\bZ$, this leaves $\alpha\cdot a_1\in\set{-1,0,1}$.
 2. $\iota'(\alpha) = -\alpha$ exactly when $\alpha\cdot a_1 = 0$, and in that case no automorphism of $\widetilde X$ induces $\iota'$.
 3. In the marking of @prop:coble-cover-marking, $S' = \langle f^*F_1,f^*F_2\rangle$ and $\alpha\cdot f^*F_1 = \alpha\cdot f^*F_2 = 0$, so no automorphism of $X$ induces the rank-two slot.
 :::
@@ -470,14 +470,14 @@ Since $\iota'$ is $\id$ on $S'$ and $-\id$ on $S'^{\perp}$, $\iota'(\alpha) = p(
 
 Let $t$, $b$ and $J$ be as in @prop:rank-one-slot. Let $X$ be a K3 surface with a marking $H^2(X,\ZZ)\iso\lkt$ under which $S_\Co\subseteq\Pic(X)$, and let $\omega$ span $H^{2,0}(X)$.
 Then $2t\in T_\Co$ and $(2t)^2 = -4$, and $J$ is a Hodge isometry (@not:k3-automorphism-data) of $H^2(X,\ZZ)$ if and only if $\omega\cdot 2t = 0$, that is, if and only if $2t\in\Pic(X)$.
-The orthogonal complement $(2t)^{\perp T_\Co}$ has @{term:def:rank-of-free-module/rank} $10$ and @{term:def:signature} $(2,8)$.
+The @{term:def:orthogonal-complement/orthogonal-complement} $(2t)^{\perp T_\Co}$ has @{term:def:rank-of-free-module/rank} $10$ and @{term:def:signature} $(2,8)$.
 :::
 
 ::: {.proof}
 
 By @prop:rank-one-slot, part 2, and its proof, $t\in T_\Co^{\#} = \tfrac12T_\Co$ and $t^2 = -1$; so $2t\in T_\Co$ and $(2t)^2 = -4$.
 $J$ is a Hodge isometry exactly when $J\omega\in\CC\omega$. Since $J$ is an @{term:def:endomorphism-monoid/involution}, the scalar is $\pm1$.
-The scalar $+1$ is impossible: then $\omega$ and $\bar\omega$ lie in the $(+1)$-eigenspace $\langle H,b\rangle\otimes\CC$, so the positive definite (@def:definiteness) real $2$-plane spanned by $\operatorname{Re}\omega$ and $\operatorname{Im}\omega$ lies in $\langle H,b\rangle\otimes\RR$, which has @{term:def:signature} $(1,1)$.
+The scalar $+1$ is impossible: then $\omega$ and $\bar\omega$ lie in the $(+1)$-eigenspace $\langle H,b\rangle\otimes\CC$, so the @{term:def:definiteness/positive-definite} real $2$-plane spanned by $\operatorname{Re}\omega$ and $\operatorname{Im}\omega$ lies in $\langle H,b\rangle\otimes\RR$, which has @{term:def:signature} $(1,1)$.
 The scalar $-1$ holds exactly when $\omega\perp\langle H,b\rangle$. Since $H\in S_\Co\subseteq\Pic(X)$, $\omega\cdot H = 0$, and so $\omega\cdot b = \omega\cdot(\tfrac12H+t) = \omega\cdot t$. Hence $J$ is a Hodge isometry exactly when $\omega\cdot 2t = 0$, and by the Lefschetz theorem on $(1,1)$-classes an integral class @{term:def:orthogonal-complement/orthogonal} to $\omega$ lies in $\Pic(X)$.
-$T_\Co$ has @{term:def:signature} $(2,9)$ and $2t$ has negative square, so its orthogonal complement in $T_\Co$ is @{term:def:polarization/nondegenerate} of @{term:def:rank-of-free-module/rank} $10$ and @{term:def:signature} $(2,8)$.
+$T_\Co$ has @{term:def:signature} $(2,9)$ and $2t$ has negative square, so its @{term:def:orthogonal-complement/orthogonal-complement} in $T_\Co$ is @{term:def:polarization/nondegenerate} of @{term:def:rank-of-free-module/rank} $10$ and @{term:def:signature} $(2,8)$.
 :::

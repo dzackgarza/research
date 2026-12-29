@@ -16,7 +16,7 @@ Its Gram matrix in the @{term:def:based-module} $\{\alpha_s\}$ is $G$ with $G_{s
 The source [@Hum90, §5.3] uses $B(\alpha_s,\alpha_t)=-\cos(\pi/m(s,t))$, so $B(\alpha_s,\alpha_s)=1$ and $b=-2B$.
 Every definiteness statement quoted from that source is therefore read here with the sign reversed, in the convention of @def:definiteness.
 
-The data are those of a @{term:def:coxeter-form/coxeter-graph}: a finite undirected graph on $S$ whose edges are labelled by integers at least $3$ or by $\infty$, with $m(s,t)=2$ for distinct vertices joined by no edge and $m(s,s)=1$ [@Hum90, §2.3].
+The data are those of a @{term:def:coxeter-form/coxeter-graph}: a finite undirected graph on $S$ whose @{term:def:coxeter-diagram-edge/edges} are labelled by integers at least $3$ or by $\infty$, with $m(s,t)=2$ for distinct vertices joined by no @{term:def:coxeter-diagram-edge/edge} and $m(s,s)=1$ [@Hum90, §2.3].
 
 For each $s$ the @{term:def:reflection-in-a-vector/reflection}
 $$
@@ -45,10 +45,10 @@ So $A_{ij}=-b(\alpha_i,\alpha_j)=-G_{ij}$, which is the displayed identity, and 
 Let $(W,S)$ be @{term:def:irreducible-closed-subset/irreducible}, so that its @{term:def:coxeter-diagram/coxeter-graph} is connected, and write $n=|S|$.
 
 $W$ is finite if and only if $b$ is @{term:def:definiteness/negative-definite}, and in that case $W$ is a finite @{term:def:reflection-group} (see [@Hum90, §6.4]).
-Such a system is spherical (elliptic), in the sense of @def:coxeter-system-type.
+Such a system is spherical (@{term:def:coxeter-system-type/elliptic}), in the sense of @def:coxeter-system-type.
 
-If $b$ is negative semidefinite and degenerate, its @{term:def:two-witnesses} has @{term:def:rank-of-free-module/rank} exactly $1$ [@Hum90, §2.6], so the @{term:def:signature} is $(0,n-1,1)$ and $b$ is parabolic in the sense of @def:definiteness.
-Such a system is euclidean (parabolic), in the sense of @def:euclidean-coxeter-system.
+If $b$ is negative semidefinite and @{term:def:definiteness}, its @{term:def:two-witnesses} has @{term:def:rank-of-free-module/rank} exactly $1$ [@Hum90, §2.6], so the @{term:def:signature} is $(0,n-1,1)$ and $b$ is [parabolic]{.other-sense} in the sense of @def:definiteness.
+Such a system is @{term:def:euclidean-structure/euclidean-2} (@{term:def:elliptic-subdiagram/parabolic}), in the sense of @def:euclidean-coxeter-system.
 
 Otherwise $b$ takes both signs.
 For $n=3$ the remaining possibility is @{term:def:signature} $(1,2,0)$ [@Hum90, §6.7].
@@ -56,12 +56,12 @@ For $n=3$ the remaining possibility is @{term:def:signature} $(1,2,0)$ [@Hum90, 
 
 ::: {.proof}
 
-The finiteness criterion is [@Hum90, §6.4], with the sign reversed since $b=-2B$. For the semidefinite assertion, write $G=-2I+A$, with $A$ @{term:def:form-axioms/symmetric}, entrywise nonnegative and zero on the diagonal. The connected Coxeter graph makes $A$ @{term:def:irreducible-closed-subset/irreducible}. If $G$ is negative semidefinite and degenerate, the largest eigenvalue of $A$ is $2$; its eigenspace is one-dimensional by the Perron--Frobenius theorem, so $G$ has @{term:def:signature} $(0,n-1,1)$. If $G$ is not negative semidefinite, it has a positive eigenvalue and a negative eigenvalue, the latter since each diagonal entry is negative. For $n=3$, whenever some $m(s,t)$ is finite, the corresponding principal two-by-two matrix is @{term:def:definiteness/negative-definite}, so $G$ has at least two negative eigenvalues. Together with its positive eigenvalue this gives @{term:def:signature} $(1,2,0)$. If every off-diagonal exponent is infinite, $G=2J-4I$ with $J$ the all-ones matrix, and its eigenvalues are $2,-4,-4$.
+The finiteness criterion is [@Hum90, §6.4], with the sign reversed since $b=-2B$. For the semidefinite assertion, write $G=-2I+A$, with $A$ @{term:def:form-axioms/symmetric}, entrywise nonnegative and zero on the diagonal. The connected @{term:def:coxeter-form/coxeter-graph} makes $A$ @{term:def:irreducible-closed-subset/irreducible}. If $G$ is negative semidefinite and @{term:def:definiteness}, the largest eigenvalue of $A$ is $2$; its eigenspace is one-dimensional by the Perron--Frobenius theorem, so $G$ has @{term:def:signature} $(0,n-1,1)$. If $G$ is not negative semidefinite, it has a positive eigenvalue and a negative eigenvalue, the latter since each diagonal entry is negative. For $n=3$, whenever some $m(s,t)$ is finite, the corresponding principal two-by-two matrix is @{term:def:definiteness/negative-definite}, so $G$ has at least two negative eigenvalues. Together with its positive eigenvalue this gives @{term:def:signature} $(1,2,0)$. If every off-diagonal @{term:def:exponent-of-abelian-group/exponent} is infinite, $G=2J-4I$ with $J$ the all-ones matrix, and its eigenvalues are $2,-4,-4$.
 :::
 
 ::: {.theorem #thm:parabolic-radical title="The radical of a parabolic system"}
 
-Let $(W,S)$ be @{term:def:irreducible-closed-subset/irreducible} and parabolic (@def:euclidean-coxeter-system) and let $n=|S|$.
+Let $(W,S)$ be @{term:def:irreducible-closed-subset/irreducible} and @{term:def:euclidean-coxeter-system/parabolic} and let $n=|S|$.
 Then $\radic(V)$ is spanned by a vector
 $$
 \delta=\sum_{s\in S}c_s\alpha_s
@@ -79,14 +79,14 @@ Since $b$ is negative semidefinite with @{term:def:two-witnesses} of @{term:def:
 Every simple @{term:def:reflection-in-a-vector/reflection} $\sigma_s$ fixes every $x\in\radic(V)$ because $b(x,\alpha_s)=0$ in the @{term:def:reflection-in-a-vector/reflection} formula of @def:coxeter-form. Since the simple @{term:def:reflection-in-a-vector/reflections} generate the action of $W$, the entire @{term:def:two-witnesses} is fixed pointwise.
 :::
 
-::: {.definition #def:hyperbolic-coxeter title="Hyperbolic Coxeter systems" defines="$C$; Lorentzian; hyperbolic Coxeter system; compact hyperbolic; hyperbolic-coxeter-systems|hyperbolic Coxeter systems"}
+::: {.definition #def:hyperbolic-coxeter title="Hyperbolic Coxeter systems" defines="$C$; Lorentzian; hyperbolic Coxeter system; compact hyperbolic; hyperbolic-coxeter-systems|hyperbolic Coxeter systems; hyperbolic"}
 
 Let $(W,S)$ be @{term:def:irreducible-closed-subset/irreducible} with $b$ @{term:def:polarization/nondegenerate}, and set
 $$
 C=\{\lambda\in V\mid b(\lambda,\alpha_s)<0\ \text{for all}\ s\in S\}.
 $$
 
-- The @{term:def:signature} condition. The form $b$ is hyperbolic, equivalently of Lorentzian signature, when its @{term:def:signature} is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a @{term:def:lattice/lattice} is called hyperbolic.
+- The @{term:def:signature} condition. The form $b$ is @{term:def:hyperbolic-coxeter/hyperbolic}, equivalently of Lorentzian signature, when its @{term:def:signature} is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a @{term:def:lattice/lattice} is called @{term:def:hyperbolic-coxeter/hyperbolic}.
   The term @{term:def:hyperbolic-coxeter/lorentzian} for a form with exactly one positive square is the usage of [@CS10, Ch. 27].
 
 - The condition of [@Hum90, §6.8]. The system $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} when $b$ has @{term:def:signature} $(1,n-1,0)$ and, in addition, $b(\lambda,\lambda)>0$ for every $\lambda\in C$.
@@ -103,14 +103,14 @@ The condition on $C$ is a further restriction, and the two classes differ: @{ter
 Assume that $(W,S)$ is @{term:def:irreducible-closed-subset/irreducible} and $b$ is @{term:def:polarization/nondegenerate}. Give the homogeneous space $O(V,b)/W$ the measure induced by the Haar measure of the @{term:def:real-lie-group} $O(V,b)$.
 That measure is finite exactly when $b$ is @{term:def:definiteness/negative-definite}, in which case $W$ is finite, or when $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} in the sense of @def:hyperbolic-coxeter, the condition on the @{term:def:closed-cone/cone} $C$ included [@Hum90, §6.8].
 
-When $b$ has @{term:def:signature} $(1,n-1,0)$, one component of $\{\lambda\in V\mid b(\lambda,\lambda)=2\}$ is a model of hyperbolic space of dimension $n-1$ [@Hum90, §6.8].
+When $b$ has @{term:def:signature} $(1,n-1,0)$, one component of $\{\lambda\in V\mid b(\lambda,\lambda)=2\}$ is a model of @{term:def:hyperbolic-coxeter/hyperbolic} space of dimension $n-1$ [@Hum90, §6.8].
 :::
 
 ::: {.proof}
 
-The finiteness criterion is [@Hum90, §6.8]: the @{term:def:covolume} is finite exactly for the finite and the hyperbolic systems, with the @{term:def:closed-cone/cone} condition of @def:hyperbolic-coxeter included, and not for the merely Lorentzian ones.
+The finiteness criterion is [@Hum90, §6.8]: the @{term:def:covolume} is finite exactly for the finite and the @{term:def:hyperbolic-coxeter/hyperbolic} systems, with the @{term:def:closed-cone/cone} condition of @def:hyperbolic-coxeter included, and not for the merely @{term:def:hyperbolic-coxeter/lorentzian} ones.
 
-Choose coordinates in which $b(x,x)=x_0^2-x_1^2-\cdots-x_{n-1}^2$. A component $H$ of $\{x:b(x,x)=1\}$ is the hyperboloid model of @def:hyperbolic-model. At $x\in H$, differentiating the defining equation gives $T_xH=x^\perp$, on which $b$ is negative definite; its Riemannian metric is $-b|_{T_xH}$. The map $x\mapsto\sqrt2x$ carries $H$ to a component of $\{b(x,x)=2\}$. It is an isometry when the latter has tangent metric $-\tfrac12b$. Both components have dimension $n-1$.
+Choose coordinates in which $b(x,x)=x_0^2-x_1^2-\cdots-x_{n-1}^2$. A component $H$ of $\{x:b(x,x)=1\}$ is the hyperboloid model of @def:hyperbolic-model. At $x\in H$, differentiating the defining equation gives $T_xH=x^\perp$, on which $b$ is @{term:def:definiteness/negative-definite}; its Riemannian metric is $-b|_{T_xH}$. The map $x\mapsto\sqrt2x$ carries $H$ to a component of $\{b(x,x)=2\}$. It is an isometry when the latter has tangent metric $-\tfrac12b$. Both components have dimension $n-1$.
 :::
 
 ## Coxeter systems in a lattice {#sec-coxeter-in-lattice}

@@ -28,7 +28,7 @@ Thus $E_{10}(2)$ is $2$-elementary of type $(r,a,\delta)=\EnriquesInvariants$.
 
 ::: {.proof}
 
-The invariants of the @{term:def:form-twist} E_10(2) follow from the scaled-discriminant sequence of @prop:scaled-discriminant-ses applied to the unimodular rank-10 @{term:def:lattice/lattice} E_10: its discriminant @{term:def:group/group} is 0, so the discriminant of the @{term:def:form-twist} is E_10/2E_10, of order 2^10 and exponent 2.
+The invariants of the @{term:def:form-twist} E_10(2) follow from the scaled-discriminant sequence of @prop:scaled-discriminant-ses applied to the unimodular rank-10 @{term:def:lattice/lattice} E_10: its discriminant @{term:def:group/group} is 0, so the discriminant of the @{term:def:form-twist} is E_10/2E_10, of order 2^10 and @{term:def:exponent-of-abelian-group/exponent} 2.
 :::
 
 ## Degree $2d$ K3 lattices
@@ -50,7 +50,7 @@ Let
 $$
 \lkt=U^3\oplus E_8^2=\latII_{3,19}
 $$
-and let $h=e+df$ be a @{term:def:primitive-embedding/primitive} vector in one hyperbolic (@def:definiteness) summand $U=\generators{e,f}$, so $h^2=2d$.
+and let $h=e+df$ be a @{term:def:primitive-embedding/primitive} vector in one @{term:def:hyperbolic-plane/hyperbolic} summand $U=\generators{e,f}$, so $h^2=2d$.
 Then
 $$
 h^{\perp\lkt}\cong \generators{-2d}\oplus U^2\oplus E_8^2=L_{\Kthree,2d}.
@@ -59,7 +59,7 @@ $$
 
 ::: {.proof}
 The vector $e-df$ spans $h^{\perp U}$ and has square $-2d$.
-Taking the orthogonal complement in the remaining two copies of $U$ and two copies of $E_8$ gives the displayed decomposition.
+Taking the @{term:def:orthogonal-complement/orthogonal-complement} in the remaining two copies of $U$ and two copies of $E_8$ gives the displayed decomposition.
 :::
 
 ## K3-embeddable $2$-elementary building blocks

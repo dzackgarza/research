@@ -4,8 +4,8 @@ Let $S$ be a @{term:def:terminal-coble-surface} of K3 type with $\abs{-2K_S} = \
 By @prop:coble-k3-cover, $S$ is the blowup of $\PP^2$ at a set $\Sigma$ of $\abs{\Sigma} = 9+n$ points, possibly infinitely near, and $K_S^2 = -n$.
 For a very general such $S$, $\Pic(X)$ is a $2$-elementary @{term:def:lattice/lattice} $M$ of @{term:def:rank-of-free-module/rank} $r = 10+n$ with $a(M) = 12-n$, and the ramification divisor of $f$ is as in @prop:nikulin-fixed-locus with $g = 0$ and $k = n-1$.
 @tbl-coble-lattices lists these @{term:def:lattice/lattices} $M$.
-The triples $(r,a,\delta)$ are those of [@CDL25, Table 5.1, p. 553]. The notation $\mathrm{II}_{p,q}$ denotes the @{term:def:even-lattice/even} indefinite @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(p,q)$, with $\mathrm{II}_{1,1}=U$ (@thm:indefinite-unimodular-classification). The corrections at $n=2$ and $n=10$ are proved in @prop:coble-table-cdl-corrections.
-@prop:coble-table-invariants gives the orthogonal complements $N$ of the @{term:def:lattice/lattices} $M$ in $\lkt$.
+The triples $(r,a,\delta)$ are those of [@CDL25, Table 5.1, p. 553]. The notation $\mathrm{II}_{p,q}$ denotes the @{term:def:even-lattice/even} @{term:def:definiteness/indefinite} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(p,q)$, with $\mathrm{II}_{1,1}=U$ (@thm:indefinite-unimodular-classification). The corrections at $n=2$ and $n=10$ are proved in @prop:coble-table-cdl-corrections.
+@prop:coble-table-invariants gives the @{term:def:orthogonal-complement/orthogonal-complements} $N$ of the @{term:def:lattice/lattices} $M$ in $\lkt$.
 
 | $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $M = (r, a, \delta)$ | 2-elementary @{term:def:lattice/lattice} $M$ | $N=M^{\perp}$ |
 |---:|---:|---:|:---:|:---|:---|
@@ -41,7 +41,7 @@ Every @{term:def:lattice-discriminant-class/discriminant-class} has a representa
 
 ::: {.proposition #prop:coble-table-invariants title="Invariants of the Coble lattices"}
 
-Each row of the table satisfies $\rank M = 10+n$, $a(M)=12-n$, and $K_S^2=-n$, where $a=\dim_{\bF_2}(A_M/2A_M)$ is the @{term:def:coble-discriminant-forms} of @def:p-elementary; and the orthogonal complement $N=M^{\perp\lkt}$ has @{term:def:rank-of-free-module/rank} $22-(10+n)=12-n$ and is as listed.
+Each row of the table satisfies $\rank M = 10+n$, $a(M)=12-n$, and $K_S^2=-n$, where $a=\dim_{\bF_2}(A_M/2A_M)$ is the @{term:def:coble-discriminant-forms} of @def:p-elementary; and the @{term:def:orthogonal-complement/orthogonal-complement} $N=M^{\perp\lkt}$ has @{term:def:rank-of-free-module/rank} $22-(10+n)=12-n$ and is as listed.
 
 :::
 
@@ -67,7 +67,7 @@ The unimodular summands contribute zero to $a$. For a @{term:def:unimodular/unim
 Each displayed $M$ is @{term:def:even-lattice/even} of @{term:def:signature} $(1,9+n)$. In every row with a $\generators{-2}$ summand, half its generator has discriminant value $-1/2$, so $\delta=1$. In the remaining row, $\mathrm{II}_{1,1}(2)$ has integral discriminant values since $\mathrm{II}_{1,1}$ is @{term:def:even-lattice/even}. For $D_8$ the discriminant group is generated in the @{term:def:definiteness/negative-definite} coordinate model by the classes of $(1,0,\ldots,0)$ and $(1/2,\ldots,1/2)$, of squares $-1$ and $-2$ and mutual pairing $-1/2$. Thus all its discriminant values are integral as well, and $\delta=0$. By @thm:two-elementary-classification these invariants identify each displayed $M$ with the @{term:def:lattice/lattice} of its row.
 
 For the complement, $M$ is @{term:def:primitive-embedding/primitive} in $\lkt$, which has @{term:def:rank-of-free-module/rank} $22$ and @{term:def:signature} $(3,19)$. The restricted form on $M_{\bR}$ is @{term:def:polarization/nondegenerate}, hence @{term:def:polarization/perfect}, so @thm:orthogonal-decomposition gives $(\lkt)_{\bR}\cong M_{\bR}\perp N_{\bR}$. Thus $N$ has @{term:def:rank-of-free-module/rank} $22-(10+n) = 12-n$ and @{term:def:signature} $(2,\,19-(9+n)) = (2,10-n)$.
-By @cor:primitive-complement-signature, $N$ has the opposite discriminant form to $M$, hence the same $a$ and $\delta$. By @lem:coble-halving-the-form, $N=L(2)$ for a @{term:def:unimodular/unimodular-lattice} $L$ that is @{term:def:even-lattice/even} exactly when $\delta=0$. For $n<10$ its @{term:def:signature} is indefinite, so @thm:indefinite-unimodular-classification gives the displayed complement in each row. For $n=10$ the complement is $\generators{2}^{\perp2}$ by [@CDL25, Table 5.1, p. 553].
+By @cor:primitive-complement-signature, $N$ has the opposite discriminant form to $M$, hence the same $a$ and $\delta$. By @lem:coble-halving-the-form, $N=L(2)$ for a @{term:def:unimodular/unimodular-lattice} $L$ that is @{term:def:even-lattice/even} exactly when $\delta=0$. For $n<10$ its @{term:def:signature} is @{term:def:definiteness/indefinite}, so @thm:indefinite-unimodular-classification gives the displayed complement in each row. For $n=10$ the complement is $\generators{2}^{\perp2}$ by [@CDL25, Table 5.1, p. 553].
 Finally $K_S^2=-n$: since $-2K_S=C=C_1+\cdots+C_n$ with $C_i^2=-4$ and $C_i\cdot C_j=0$, $K_S^2=\tfrac14C^2=-\tfrac14\cdot4n=-n$, which is the entry in the $K_{\mathrm V}^2$ column, and $K_S^2=9-\abs{\Sigma}$ together with $K_S^2=-n$ fixes $\abs{\Sigma}=9+n$.
 :::
 
@@ -108,7 +108,7 @@ In [@CDL25, Table 5.1, p. 553] the number $n$ of components of $C$ is written $k
 
 ## Fibre roots and the integral invariant lattice {#sec-coble-fibre-root-realizations}
 
-All surfaces in this section are complex, and all ADE @{term:def:lattice/lattices} are negative definite. Put $M=H^2(X,\ZZ)^\iota$ for the [canonical]{.other-sense} covering @{term:def:endomorphism-monoid/involution}. The presentations
+All surfaces in this section are complex, and all ADE @{term:def:lattice/lattices} are @{term:def:definiteness/negative-definite}. Put $M=H^2(X,\ZZ)^\iota$ for the [canonical]{.other-sense} covering @{term:def:endomorphism-monoid/involution}. The presentations
 $$
 \begin{array}{c|l}
 n&M\\\hline
@@ -118,7 +118,7 @@ n&M\\\hline
 10&U\perp E_8\perp D_{10}
 \end{array}
 $$
-are alternative presentations of the corresponding rows of @tbl-coble-lattices. Indeed they have @{term:def:signature} $(1,9+n)$, discriminant length $12-n$, and parity $1$, so @thm:two-elementary-classification identifies them. For a specified @{term:def:base-scheme/fibre}, the sublattice generated by its components depends on their integral embedding in $M$.
+are alternative presentations of the corresponding rows of @tbl-coble-lattices. Indeed they have @{term:def:signature} $(1,9+n)$, discriminant @{term:def:coble-discriminant-forms/length} $12-n$, and parity $1$, so @thm:two-elementary-classification identifies them. For a specified @{term:def:base-scheme/fibre}, the sublattice generated by its components depends on their integral embedding in $M$.
 
 ::: {.proposition #prop:coble-three-conic-fibre-lattices title="Three branch conics: two integral $D_4$ factors"}
 Let $C_1,C_2,C_3$ be general smooth plane conics with transverse pairwise intersections and no triple points. The pencil generated by $C_1,C_2$ induces a genus-one pencil on the [canonical]{.other-sense} K3 cover of the associated Coble surface. It has reducible @{term:def:base-scheme/fibres} $2I_0^*+3I_2$, a rational bisection, and no section on a very general member. Its two $D_4$ @{term:def:base-scheme/fibre} @{term:def:lattice/lattices} are @{term:def:orthogonal-sum/orthogonal} direct factors of $M$.
@@ -164,11 +164,11 @@ For $n=7$, the horizontal sections are $K_2,K_3,K_4,L_{24}$. The @{term:def:base
 
 Choose one branch section as zero. The four sections are the four two-torsion points on the generic double cover of a line, because its covering @{term:def:endomorphism-monoid/involution} fixes them and becomes inversion. The trivial @{term:def:lattice/lattices} have respectively absolute determinants $64,128,512$ and @{term:def:rank-of-free-module/ranks} $20,19,17$; $M$ has determinants $4,8,32$. Thus each @{term:def:index} is four. The sections have four distinct classes modulo the trivial @{term:def:lattice/lattice}: restricting a divisor to the generic @{term:def:base-scheme/fibre} and subtracting its @{term:def:degree-line-bundle-curve/degree} times the zero section sends these classes to the four distinct Jacobian points and kills that @{term:def:lattice/lattice}. Hence they generate the entire index-four extension.
 
-For the last assertion, the four sections meet the four multiplicity-one arms of the $I_2^*$. After omitting the identity arm, the other three are the terminal nodes of $D_6$. The section meeting the vector-weight terminal node projects to $\pm e_1$ in $D_6\otimes\QQ$, where $D_6=\{x\in\ZZ^6:\sum x_i\equiv0\pmod2\}$. Its pairings with the simple roots determine this projection, and $e_1\notin D_6$. An @{term:def:orthogonal-sum/orthogonal} direct factor would make every such projection integral in $D_6$. This proves the obstruction for this particular embedded @{term:def:base-scheme/fibre} @{term:def:lattice/lattice}.
+For the last assertion, the four sections meet the four multiplicity-one arms of the $I_2^*$. After omitting the identity arm, the other three are the [terminal]{.other-sense} nodes of $D_6$. The section meeting the vector-weight [terminal]{.other-sense} node projects to $\pm e_1$ in $D_6\otimes\QQ$, where $D_6=\{x\in\ZZ^6:\sum x_i\equiv0\pmod2\}$. Its pairings with the simple roots determine this projection, and $e_1\notin D_6$. An @{term:def:orthogonal-sum/orthogonal} direct factor would make every such projection integral in $D_6$. This proves the obstruction for this particular embedded @{term:def:base-scheme/fibre} @{term:def:lattice/lattice}.
 :::
 
 ::: {.proposition #prop:coble-explicit-nine-ten-pencils title="Explicit pencils realizing the $D_8$ and $D_{10}$ factors"}
-On the preceding $n=9,10$ models there is a different elliptic pencil with section whose integral frame is respectively $E_8\perp D_8\perp A_1$ and $E_8\perp D_{10}$. Its reducible @{term:def:base-scheme/fibres} are respectively $II^*+I_4^*+I_2$ for general $K$, and $II^*+I_6^*$ for $n=10$.
+On the preceding $n=9,10$ models there is a different [elliptic]{.other-sense} pencil with section whose integral frame is respectively $E_8\perp D_8\perp A_1$ and $E_8\perp D_{10}$. Its reducible @{term:def:base-scheme/fibres} are respectively $II^*+I_4^*+I_2$ for general $K$, and $II^*+I_6^*$ for $n=10$.
 :::
 
 ::: {.proof}
@@ -179,7 +179,7 @@ F={}&6R_{E_1}+3Q_{E_1,B}+4Q_{E_1,L_{13}}+2R_{L_{13}}\\
 &+5Q_{E_1,L_{14}}+4R_{L_{14}}+3Q_{E_4,L_{14}}+2R_{E_4}+Q_{E_4,L_{24}}.
 \end{split}
 $$
-This is the affine $E_8$ graph with arm lengths $1,2,5$ and multiplicities $6;3;4,2;5,4,3,2,1$. Twice each multiplicity equals the sum at its neighbours, so $F$ pairs to zero with its components and $F^2=0$. Every other @{term:def:irreducible-closed-subset/irreducible} curve has nonnegative intersection with this effective divisor, hence $F$ is @{term:def:nef-cone/nef}. The curve $O=R_{L_{24}}$ meets only its last arm, giving $O\cdot F=1$. Thus $F$ is @{term:def:saturation/primitive} and its complete linear system is an elliptic pencil with section $O$ [@Huy16, Ch. 2, Prop. 3.10]. The displayed divisor is a $II^*$ @{term:def:base-scheme/fibre}, and $F,O+F$ span $U$.
+This is the affine $E_8$ graph with arm [lengths]{.other-sense} $1,2,5$ and multiplicities $6;3;4,2;5,4,3,2,1$. Twice each multiplicity equals the sum at its neighbours, so $F$ pairs to zero with its components and $F^2=0$. Every other @{term:def:irreducible-closed-subset/irreducible} curve has nonnegative intersection with this effective divisor, hence $F$ is @{term:def:nef-cone/nef}. The curve $O=R_{L_{24}}$ meets only its last arm, giving $O\cdot F=1$. Thus $F$ is @{term:def:saturation/primitive} and its complete linear system is an [elliptic]{.other-sense} pencil with section $O$ [@Huy16, Ch. 2, Prop. 3.10]. The displayed divisor is a $II^*$ @{term:def:base-scheme/fibre}, and $F,O+F$ span $U$.
 
 For $n=10$ the following chain of eight vertices, with two additional short arms at its first vertex, is a vertical $D_{10}$:
 $$
@@ -219,7 +219,7 @@ For the $n=7$ del Pezzo branch model, identify the class $w(u)$ and its componen
 
 ## The two rows at $n=8$ {#sec-coble-two-rows-at-eight}
 
-Let $f\colon X\to V$ be the [canonical]{.other-sense} K3 cover of a complex @{term:def:terminal-coble-surface} with $n$ boundary components. Write $M=\Pic(X)_0$ for the @{term:def:lattice/lattice} generated by $f^*\Pic(V)$ and the ramification curves, as in @prop:coble-k3-cover. For a very general member of each component, $M=\Pic(X)$ by @cor:coble-k3-cover-lattice-chain.
+Let $f\colon X\to V$ be the [canonical]{.other-sense} K3 cover of a complex @{term:def:terminal-coble-surface} with $n$ @{term:def:coble-boundary-component/boundary-components}. Write $M=\Pic(X)_0$ for the @{term:def:lattice/lattice} generated by $f^*\Pic(V)$ and the ramification curves, as in @prop:coble-k3-cover. For a very general member of each component, $M=\Pic(X)$ by @cor:coble-k3-cover-lattice-chain.
 
 ::: {.proposition #prop:coble-complement-is-scaled-unimodular title="Parity of the unimodular lattice underlying the complement"}
 
@@ -229,7 +229,7 @@ For each row of @tbl-coble-lattices the complement $N=M^\perp$ is $L(2)$ with $L
 
 ::: {.proof}
 
-By @prop:coble-table-invariants and @cor:primitive-complement-signature, $a(N)=12-n=\rank N$ and $q_N\cong-q_M$. Apply @lem:coble-halving-the-form. For $1\le n<10$, $L$ is indefinite. If $L$ is @{term:def:even-lattice/even}, @thm:indefinite-unimodular-classification gives $n-8\equiv0\bmod 8$, hence $n=8$. In @{term:def:signature} $(2,2)$ the same theorem gives the two stated isometry classes, and the table realizes both. Both complements split as @{term:def:orthogonal-sum/orthogonal-sums}. For $n=10$, the table gives $N=\generators{2}^{\perp2}$, so $L=\generators{1}^{\perp2}$ is @{term:def:odd-lattice/odd}.
+By @prop:coble-table-invariants and @cor:primitive-complement-signature, $a(N)=12-n=\rank N$ and $q_N\cong-q_M$. Apply @lem:coble-halving-the-form. For $1\le n<10$, $L$ is @{term:def:definiteness/indefinite}. If $L$ is @{term:def:even-lattice/even}, @thm:indefinite-unimodular-classification gives $n-8\equiv0\bmod 8$, hence $n=8$. In @{term:def:signature} $(2,2)$ the same theorem gives the two stated isometry classes, and the table realizes both. Both complements @{term:def:lattice-split/split-2} as @{term:def:orthogonal-sum/orthogonal-sums}. For $n=10$, the table gives $N=\generators{2}^{\perp2}$, so $L=\generators{1}^{\perp2}$ is @{term:def:odd-lattice/odd}.
 
 :::
 
@@ -247,7 +247,7 @@ In each case $V$ is the blowup of the double and triple points of this divisor. 
 
 ::: {.proof}
 
-Dolgachev and Kondō construct a general member for $5\le n\le10$ on the degree-five @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface}, the blowup of $\PP^2$ at four points $p_i$ in general position [@DK25, §9.1]. In the geometric @{term:def:based-module} $e_0,\ldots,e_4$, one takes a conic from each of the four pencils $\abs{e_0-e_i}$ and from $\abs{2e_0-\sum_{i=1}^4 e_i}$. For $n=8$ three conics split. The two resulting configurations up to quadratic Cremona transformation are those of [@DK25, Fig. 9.1]. The pencils of lines through $p_3$ and $p_4$ give the two coordinates on $Q$ and carry these configurations to (a) and (b), respectively [@DK25, §9.1, immediately after Fig. 9.1].
+Dolgachev and Kondō construct a general member for $5\le n\le10$ on the degree-five @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface}, the blowup of $\PP^2$ at four points $p_i$ in general position [@DK25, §9.1]. In the geometric @{term:def:based-module} $e_0,\ldots,e_4$, one takes a conic from each of the four pencils $\abs{e_0-e_i}$ and from $\abs{2e_0-\sum_{i=1}^4 e_i}$. For $n=8$ three conics [split]{.other-sense}. The two resulting configurations up to quadratic Cremona transformation are those of [@DK25, Fig. 9.1]. The pencils of lines through $p_3$ and $p_4$ give the two coordinates on $Q$ and carry these configurations to (a) and (b), respectively [@DK25, §9.1, immediately after Fig. 9.1].
 
 The branch divisor on $Q$ has class $(4,4)=-2K_Q$. On blowing up a point of multiplicity $m$, the new anti-bicanonical divisor is the strict transform plus $(m-2)$ times the exceptional curve. At a double point this separates the branches. At the triple point it adds the exceptional curve, which meets the three strict transforms at distinct double points. Blowing up these three points separates all eight components.
 
@@ -255,7 +255,7 @@ The branch divisor on $Q$ has class $(4,4)=-2K_Q$. On blowing up a point of mult
 
 ::: {.lemma #lem:coble-ruling-fibres title="Singular fibres of the two rulings"}
 
-In either model of @lem:coble-eight-quadric-models, each ruling induces an elliptic fibration on $X$ with four sections given by ramification points. Its singular @{term:def:base-scheme/fibres} are
+In either model of @lem:coble-eight-quadric-models, each ruling induces an [elliptic]{.other-sense} fibration on $X$ with four sections given by ramification points. Its singular @{term:def:base-scheme/fibres} are
 $$
 \begin{array}{c|l}
 \text{branch model}&\text{Kodaira fibres}\\ \hline
@@ -288,7 +288,7 @@ For every configuration (a), let $E$ and $F$ be the double covers of the two rul
 
 Keum and Kondō identify the quotient by the sign change on one factor and its contraction to the quadric in [@KK01, §5, Case I]. The branch construction gives this quotient for arbitrary $E$ and $F$ as follows. Each double cover has genus one by Riemann–Hurwitz, and its deck map is negation for the chosen origin. The quotient of $E\times F$ by independent sign changes is $Q$. The intermediate quotient by simultaneous negation is the double cover of $Q$ branched along the eight lines. Its sixteen nodes lie under the pairs of two-torsion points [@KK01, §2].
 
-Blow up the sixteen crossings on $Q$. Locally the double cover $z^2=uv$ then has normalization $w^2=s$ in the chart $v=us$, where $w=z/u$. It is smooth and branches along the strict transforms. This resolves the nodes and gives $\operatorname{Km}(E\times F)$ over $V$. Its branch divisor is the Coble boundary. Since $\Pic(V)$ is torsion [free]{.other-sense}, $\OO_V(-K_V)$ is the unique square root of the boundary bundle. The cover is therefore the [canonical]{.other-sense} one of @prop:coble-k3-cover. The remaining sign change induces its deck map. Starting with two elliptic curves and their quotients by negation gives the same eight lines and blowups.
+Blow up the sixteen crossings on $Q$. Locally the double cover $z^2=uv$ then has normalization $w^2=s$ in the chart $v=us$, where $w=z/u$. It is smooth and branches along the strict transforms. This resolves the nodes and gives $\operatorname{Km}(E\times F)$ over $V$. Its branch divisor is the Coble boundary. Since $\Pic(V)$ is torsion [free]{.other-sense}, $\OO_V(-K_V)$ is the unique square root of the boundary bundle. The cover is therefore the [canonical]{.other-sense} one of @prop:coble-k3-cover. The remaining sign change induces its deck map. Starting with two [elliptic]{.other-sense} curves and their quotients by negation gives the same eight lines and blowups.
 
 :::
 
@@ -321,7 +321,7 @@ The eight-line configuration gives a general member of the component $(18,4,0)$,
 
 ::: {.proof}
 
-Dolgachev and Kondō distinguish the two components by their discriminant forms [@DK25, §9.1, after Fig. 9.1]. In (b) the blowups exhibit a @{term:def:lattice-discriminant-class/discriminant-class} with half-integral square. Choose a vertical and a horizontal branch line away from the triple point. These two lines and the conic meet pairwise in three distinct double points. Let $D$ be the sum of the exceptional curves over those points on $V$. Then $D^2=-3$, and $D$ meets each of the three chosen boundary curves twice and every other boundary curve zero times. Thus $f^*D/2$ pairs integrally with both $f^*\Pic(V)$ and the ramification curves: for a boundary component $C_i$ the latter pairing is $D\cdot C_i/2$. These classes generate $M$. Consequently $f^*D/2\in M^\#$ has square $-3/2$, proving $\delta(M)=1$.
+Dolgachev and Kondō distinguish the two components by their discriminant forms [@DK25, §9.1, after Fig. 9.1]. In (b) the blowups exhibit a @{term:def:lattice-discriminant-class/discriminant-class} with half-integral square. Choose a vertical and a horizontal branch line away from the triple point. These two lines and the conic meet pairwise in three distinct double points. Let $D$ be the sum of the exceptional curves over those points on $V$. Then $D^2=-3$, and $D$ meets each of the three chosen boundary curves twice and every other boundary curve zero times. Thus $f^*D/2$ pairs integrally with both $f^*\Pic(V)$ and the ramification curves: for a @{term:def:coble-boundary-component/boundary-component} $C_i$ the latter pairing is $D\cdot C_i/2$. These classes generate $M$. Consequently $f^*D/2\in M^\#$ has square $-3/2$, proving $\delta(M)=1$.
 
 In (a) the four points in either ruling can vary independently, so one may choose non-isogenous factors. Then @lem:coble-product-picard gives $\delta(M)=0$. This value holds for every grid: in the ruling and exceptional @{term:def:based-module} of $\Pic(V)$ the boundary classes are the ruling classes minus the four exceptional classes on each line. Thus the @{term:def:lattice/lattice} generated by the @{term:def:pullback-square/pullbacks} and the half-pullbacks of these boundary classes has the same @{term:def:coxeter-gram-form} for every choice of the two quadruples. By @lem:coble-eight-quadric-models the two constructions give general members, and [@DK25, §9.1] gives exactly two @{term:def:irreducible-closed-subset/irreducible} components. The computed values of $\delta(M)$ distinguish them.
 

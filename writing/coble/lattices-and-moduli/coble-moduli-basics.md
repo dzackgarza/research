@@ -2,7 +2,7 @@
 
 ::: {.proposition #prop:coble-from-nodal-enriques-cover title="The resolved quotient of the specified nodal Enriques cover"}
 
-Work over $\CC$. Suppose a degeneration of the K3 cover of an Enriques surface has a normal central K3 surface with exactly one $A_1$ point, and its @{term:def:endomorphism-monoid/involution} is [regular]{.other-sense}, nonsymplectic and @{term:def:free-group-action/free} away from that point. Require the local quotient action of @prop:coble-quarter-singularity; thus the quotient $Z$ has exactly one $\frac14(1,1)$ point and is otherwise smooth. If $\mu:S\to Z$ is its minimal resolution and $C$ its exceptional curve, then $S$ is a smooth rational surface with
+Work over $\CC$. Suppose a degeneration of the K3 cover of an Enriques surface has a normal central K3 surface with exactly one $A_1$ point, and its @{term:def:endomorphism-monoid/involution} is [regular]{.other-sense}, nonsymplectic and @{term:def:free-group-action/free} away from that point. Require the local quotient action of @prop:coble-quarter-singularity; thus the quotient $Z$ has exactly one $\frac14(1,1)$ point and is otherwise smooth. If $\mu:S\to Z$ is its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} and $C$ its exceptional curve, then $S$ is a smooth rational surface with
 $$
 C\simeq\PP^1,\quad C^2=-4,\quad
 \mathcal O_S(C)\simeq\omega_S^{-2},\quad
@@ -27,11 +27,11 @@ X=\operatorname{Spec}_S(\mathcal O_S\oplus\omega_S),
 $$
 with multiplication $\omega_S^{\otimes2}\to\mathcal O_S$ given by $C$, is a smooth K3 surface branched along the full divisor $C$. The relative double-cover algebra, including its square root and descent @{term:def:isomorphism-of-objects/isomorphisms}, is part of the family datum.
 
-For the specified @{term:def:nodal-enriques-surface/nodal} Enriques specialization in @prop:coble-from-nodal-enriques-cover, this $X$ is the minimal resolution of the central @{term:def:nodal-k3-surface/nodal} K3 cover. An Enriques involution [regular]{.other-sense} on the @{term:def:nodal-curve/nodal} model need not extend regularly to every simultaneous resolution or Kulikov model [@AEGS25, Remark 4.11].
+For the specified @{term:def:nodal-enriques-surface/nodal} Enriques specialization in @prop:coble-from-nodal-enriques-cover, this $X$ is the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of the central @{term:def:nodal-k3-surface/nodal} K3 cover. An Enriques involution [regular]{.other-sense} on the @{term:def:nodal-curve/nodal} model need not extend regularly to every simultaneous resolution or Kulikov model [@AEGS25, Remark 4.11].
 :::
 
 ::: {.proof}
-The double cover is smooth because its branch divisor is smooth. The double-cover @{term:def:canonical-bundle/canonical} formula gives $K_X=\pi^*(K_S-K_S)=0$. Its direct [image]{.other-sense} is $\pi_*\mathcal O_X=\mathcal O_S\oplus\omega_S$, so $H^1(X,\mathcal O_X)=0$ by rationality of $S$ and Serre duality. The branched cover is connected; hence it is K3. Over the complement of $C$ it agrees with the [canonical]{.other-sense} cover of the quotient $Z$ above, and the local resolution of the $A_1\to\frac14(1,1)$ cover identifies its smooth extension with the minimal resolution of the nodal K3 surface (@prop:coble-quarter-singularity).
+The double cover is smooth because its branch divisor is smooth. The double-cover @{term:def:canonical-bundle/canonical} formula gives $K_X=\pi^*(K_S-K_S)=0$. Its direct [image]{.other-sense} is $\pi_*\mathcal O_X=\mathcal O_S\oplus\omega_S$, so $H^1(X,\mathcal O_X)=0$ by rationality of $S$ and Serre duality. The branched cover is connected; hence it is K3. Over the complement of $C$ it agrees with the [canonical]{.other-sense} cover of the quotient $Z$ above, and the local resolution of the $A_1\to\frac14(1,1)$ cover identifies its smooth extension with the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of the nodal K3 surface (@prop:coble-quarter-singularity).
 :::
 
 ::: {.question #qst:coble-degenerations-flower-pot title="Flower-pot models, nodal Enriques specializations, and degenerations of Coble pairs"}

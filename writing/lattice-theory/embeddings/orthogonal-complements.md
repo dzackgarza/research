@@ -3,7 +3,7 @@
 All @{term:def:lattice/lattices} in this section have @{term:def:form-axioms/symmetric} pairing.
 
 For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement @{term:def:kernel-cokernel}.
-When $v$ is @{term:def:isotropic-subspace/isotropic}, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
+When $v$ is @{term:def:isotropic-subspace/isotropic}, $v^{\perp_L}$ is [degenerate]{.other-sense} with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
 
 ::: {.proposition #prop:primitive-isotropic-complement title="Primitive isotropic complements"}
 
@@ -118,7 +118,7 @@ $$
 :::
 
 ::: {.proof}
-The metric dual is additive under finite @{term:def:orthogonal-sum/orthogonal-sums},
+The metric @{term:def:metric-dual/dual} is additive under finite @{term:def:orthogonal-sum/orthogonal-sums},
 $$
 L^\#
 \isoto
@@ -161,7 +161,7 @@ Q\definedas M/P .
 $$
 Because $V$ is @{term:def:isotropic-subspace/totally-isotropic} one has $V\subseteq W$, and because both are $\bQ$-subspaces of $L_{\bQ}$ the sublattices $P=L\cap V$ and $M=L\cap W$ are @{term:def:saturation/saturated} in $L$.
 Primitivity of $P$ is exactly the statement $L\cap V=P$, so $P\subseteq M$ and $Q$ is a @{term:def:lattice/lattice}.
-Write $N\definedas L^{\#}$ for the metric dual of @def:metric-dual and set
+Write $N\definedas L^{\#}$ for the metric @{term:def:metric-dual/dual} of @def:metric-dual and set
 $$
 N_V\definedas N\cap V,
 \qquad
@@ -169,7 +169,7 @@ D(P)\definedas\im\qty(N_V\too A_L),
 \qquad
 H\definedas\theset{x\in N\st\beta_{L_{\bQ}}(x,N_V)\subseteq\bZ}.
 $$
-Since $N$ is the metric dual of @def:metric-dual one has $\beta_{L_{\bQ}}(L,N)\subseteq\bZ$, and $N_V\subseteq N$, so $L\subseteq H$;
+Since $N$ is the metric @{term:def:metric-dual/dual} of @def:metric-dual one has $\beta_{L_{\bQ}}(L,N)\subseteq\bZ$, and $N_V\subseteq N$, so $L\subseteq H$;
 and $x\in N$ represents a class of $D(P)^{\perp}$ exactly when $\beta_{L_{\bQ}}(x,N_V)\subseteq\bZ$.
 Hence
 $$

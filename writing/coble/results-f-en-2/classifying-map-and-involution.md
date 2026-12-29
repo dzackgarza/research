@@ -37,7 +37,7 @@ of @prop:enriques-involution-extends, from the normalization $\normalize{B}$ of 
 
 ::: {.proof}
 
-The normalization of the @{term:def:ksba-compactification/ksba-compactification} dominates its Baily–Borel compactification: at a Type II boundary point, the elliptic modulus can be recovered from the slc Enriques pair. Either its double curve is elliptic, or it is a rational curve with four distinguished $A_1$ points. In the latter case, the double cover of $\PP^1$ branched at those points has the required $j$-invariant [@AEGS25, proof of Thm. 5.9; @AET23, Thm. 3.17].
+The normalization of the @{term:def:ksba-compactification/ksba-compactification} dominates its Baily–Borel compactification: at a Type II boundary point, the [elliptic]{.other-sense} modulus can be recovered from the slc Enriques pair. Either its double curve is [elliptic]{.other-sense}, or it is a rational curve with four distinguished $A_1$ points. In the latter case, the double cover of $\PP^1$ branched at those points has the required $j$-invariant [@AEGS25, proof of Thm. 5.9; @AET23, Thm. 3.17].
 
 The normalized KSBA space therefore lies between the @{term:def:semitoroidal-compactification} determined by the folded semifans $\semifan{F}_k$ and Baily–Borel. The semitoroidal comparison theorem makes its semifans coarsenings $\semifan{G}_k$ of the $\semifan{F}_k$ [@AE23, Thm. 7.18]. If a maximal cone (@def:maximal-cone-of-fan) were lost in a @{term:def:refinement-coarsening-of-fan/strict-coarsening}, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a one-dimensional family of K3 pairs with fewer than the [maximal]{.other-sense} number of double curves while their Enriques quotients had the [maximal]{.other-sense} number. The explicit quotient models have the [maximal]{.other-sense} number of double curves exactly when their K3 covers do [@AEGS25, Prop. 4.8, Cor. 4.9]. Thus the @{term:def:maximal-cone-of-fan/maximal-cones} remain distinct, and the classifying @{term:def:cells/morphism} is finite by the semitoroidal @{term:def:closed-cone/cone} comparison [@AEGS25, proof of Thm. 5.9].
 :::
@@ -56,7 +56,7 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the @{term:def:generalized
 :::
 
 ::: {.proof}
-For a Type II limit one recovers the elliptic modulus from the double curve, either directly or from the double cover of the rational double curve branched at its four distinguished points.
+For a Type II limit one recovers the [elliptic]{.other-sense} modulus from the double curve, either directly or from the double cover of the rational double curve branched at its four distinguished points.
 This gives the map to Baily--Borel by the criterion used in [@AEGS25, proof of Theorem 5.9].
 The intermediate compactification theorem [@AE23, Theorem 7.18] then gives semifans coarsening the original ones.
 If the maximal cones coincide, all their faces coincide and there is no contraction between the two normalized spaces.

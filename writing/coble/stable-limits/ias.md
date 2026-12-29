@@ -14,7 +14,7 @@ by the pseudofan $\mathcal F(V,D)$ of an anticanonical pair
 representative after corner blow-ups and a sequence of successively
 contractible $(-1)$-curves outside its boundary whose contraction gives
 a toric pair. Record, with multiplicity, the rays corresponding to the
-boundary components meeting those exceptional curves. An @{term:def:isomorphism-of-objects/isomorphism}
+@{term:def:anticanonical-pair/boundary-components} meeting those exceptional curves. An @{term:def:isomorphism-of-objects/isomorphism}
 of two such singularities is an affine @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:closed-cone/cone} germs
 for which the transported and target multisets of rays determine the
 same deformation type of anticanonical pair after corner blow-ups
@@ -37,18 +37,18 @@ charge is $24$, independently of the number of singular points
 Let $B$ be an integral-affine sphere with the singularity data above.
 An @{term:def:integral-affine-divisor} $R_{\IA}$ consists of:
 
-1. A finite graph in $B$ with rational-slope line segments as edges
-   $v_{ij}$ and an integer weight $n_{ij}$ on each edge.
+1. A finite graph in $B$ with rational-slope line segments as @{term:def:facet-maximal-face/edges}
+   $v_{ij}$ and an integer weight $n_{ij}$ on each @{term:def:facet-maximal-face/edge}.
 2. At each vertex $v_i$, an anticanonical pair $(V_i,D_i)$ whose
    pseudofan models the local singularity and contains all incident
-   edge rays, and a line bundle $L_i\in\operatorname{Pic}(V_i)$.
-   If $D_{ij}$ corresponds to the edge $v_{ij}$, then
+   @{term:def:facet-maximal-face/edge} rays, and a line bundle $L_i\in\operatorname{Pic}(V_i)$.
+   If $D_{ij}$ corresponds to the @{term:def:facet-maximal-face/edge} $v_{ij}$, then
    $\deg(L_i|_{D_{ij}})=n_{ij}$; the @{term:def:degree-line-bundle-curve/degree} is zero on every other
    component of $D_i$.
 
 This is the divisor datum of [@ABE22, Definition 5.17]. Compatibility
-with a chosen triangulation means that each graph edge is a union of
-edges of that triangulation [@ABE22, Definition 5.21].
+with a chosen triangulation means that each graph @{term:def:facet-maximal-face/edge} is a union of
+@{term:def:facet-maximal-face/edges} of that triangulation [@ABE22, Definition 5.21].
 :::
 
 ::: {.definition #def:polarizing-integral-affine-divisor title="Polarizing integral-affine divisor" defines="polarizing integral-affine divisor; polarizing"}
@@ -70,7 +70,7 @@ at general singularities the definition retains the $L_i$
 
 Let $B$ be a generic @{term:def:singular-integral-affine-surface/integral-affine-sphere} triangulated into @{term:def:lattice/lattice}
 triangles of normalized volume $1$, and let
-$\mu\colon(S,\omega)\to B$ be its Lagrangian torus fibration. The
+$\mu\colon(S,\omega)\to B$ be its Lagrangian [torus]{.other-sense} fibration. The
 class $f=[\mu^{-1}(p)]$ for a [regular]{.other-sense} point $p\in B$ is the @{term:def:base-scheme/fiber} class.
 It is also represented by a @{term:def:nodal-curve/nodal} $I_1$ @{term:def:base-scheme/fiber}, whose class is the
 specialization of the nearby smooth @{term:def:base-scheme/fibers}. For a Type III Kulikov
@@ -93,7 +93,7 @@ triangulation. It varies with the degeneration and @{term:def:numerical-polariza
 fixed total singularity charge $24$ is a different quantity.
 
 For an @term:def:integral-affine-divisor on this generic $B$, the
-weighted edges lift to Lagrangian cylinders in the torus fibration.
+weighted @{term:def:facet-maximal-face/edges} lift to Lagrangian cylinders in the [torus]{.other-sense} fibration.
 The local closing construction gives a Lagrangian visible surface
 $\Sigma_{R_{\mathrm{IA}}}$. The choice of closing chains changes its
 homology class only by a multiple of $f$, so it defines a class in
@@ -104,7 +104,7 @@ $\delta^\perp/\bZ\delta$ [@AET23, Definitions 2.40--2.42 and Theorem 2.43].
 
 Near a Type III cusp, [@AET23, Proposition 3.2] says that the @{term:def:period-map/period-map}, after quotient by the cusp's unipotent @{term:def:group/group}, is asymptotic to a
 translate of the cocharacter $t\mapsto t^\lambda$ in the boundary
-torus $(I^\perp/I)\otimes\CC^*$. In torus coordinates this means a
+[torus]{.other-sense} $(I^\perp/I)\otimes\CC^*$. In [torus]{.other-sense} coordinates this means a
 leading term $c\,t^\lambda$ with a holomorphic correction tending to
 the identity as $t\to0$. This is the nilpotent @{term:def:group-orbit/orbit} approximation;
 the translate $c$ records limiting @{term:def:period-map/period} data, and the cocharacter
@@ -131,7 +131,7 @@ $(\overline V,\overline L)$.
 
 Choose nonintersecting surgery triangles, with the charts and shears
 of the [internal-blowup surgery](#sec-integral-affine-surgeries), on
-the edges corresponding to the internal blow-ups of $g$. Their sizes
+the @{term:def:facet-maximal-face/edges} corresponding to the internal blow-ups of $g$. Their sizes
 are the exceptional coefficients $a_{jk}$.
 Remove each triangle and identify its remaining two sides by the unit
 integral shear. The resulting integral-affine disc, with its surgery
@@ -202,7 +202,7 @@ A combinatorial @{term:def:kulikov-model} whose dual complex is $B_3(\ell)$ at S
 \pic {object=ias/sterk3-ias};
 \end{tikzpicture}
 
-The integral affine structure $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13], drawn in the plane: five integral affine singularities are marked with their charges, solid segments are the edges of the triangulation of the shaded region, and dashed segments are the @{term:def:lattice/lattice} lines outside it.
+The integral affine structure $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13], drawn in the plane: five integral affine singularities are marked with their charges, solid segments are the @{term:def:facet-maximal-face/edges} of the triangulation of the shaded region, and dashed segments are the @{term:def:lattice/lattice} lines outside it.
 :::
 
 ::: {#fig-ias2-disc-slice .figure}
@@ -270,8 +270,8 @@ The diagonal assignment for $(18,2,0)_1$ has twelve labels.
 The horizontal assignment for $(18,2,0)_1$ has eleven @{term:def:group-orbit/orbits}: nine on the
 outer cycle and two in the interior. Requiring the half-polygon's vector
 sum to lie on the symmetry axis imposes one linear condition, giving a
-ten-dimensional space of formal length assignments. The drawing
-records alternating edge weights.
+ten-dimensional space of formal [length]{.other-sense} assignments. The drawing
+records alternating @{term:def:facet-maximal-face/edge} weights.
 :::
 
 ::: {#fig-ias-v3-st-5 .figure}
@@ -293,9 +293,9 @@ into @{term:def:singular-integral-affine-surface/integral-affine-spheres} with a
 For cusp $2$, which choices of the additional vector $w$ from the
 Heegner move close the polygon and satisfy the @{term:def:lattice/lattice} conditions?
 For cusp $3$, what are the closure equations and the dimension of the
-resulting family? For cusp $4$, are the alternating edge weights
+resulting family? For cusp $4$, are the alternating @{term:def:facet-maximal-face/edge} weights
 compatible with polygon closure and the Enriques involution, and
-which of the ten-dimensional formal length assignments admit
+which of the ten-dimensional formal [length]{.other-sense} assignments admit
 geometric realizations?
 
 For cusp $5$, which marked vertices survive in the positive eigenspace
@@ -345,7 +345,7 @@ $$
 x-\frac{(x,g)}m f-\frac{(x,f)}m g
 \in\langle f,g\rangle^\perp.
 $$
-Thus $\langle f,g\rangle$ splits (@def:hyperbolic-plane) off integrally. In this decomposition,
+Thus $\langle f,g\rangle$ @{term:def:lattice-split/splits} (@def:hyperbolic-plane) off integrally. In this decomposition,
 $f^\perp_N=\ZZ f\oplus\check M$. Subtracting @{term:def:signature/signatures} from
 $\operatorname{sig}(\lkt)=(3,19)$ gives the stated @{term:def:signature} and @{term:def:rank-of-free-module/rank} (see [@Dol96, Lemma 5.4 and §6]).
 :::
@@ -355,7 +355,7 @@ moduli space is the moduli of $\check M$-polarized K3 surfaces
 [@Dol96, §6]. The summand is the scaled @{term:def:hyperbolic-plane} $U(m)$.
 
 For K3 surfaces with a nonsymplectic @{term:def:endomorphism-monoid/involution}, the equivariant
-Lagrangian torus fibrations of [@AE22, Theorem 7.4] use a [mirror]{.other-sense} invariant
+Lagrangian [torus]{.other-sense} fibrations of [@AE22, Theorem 7.4] use a [mirror]{.other-sense} invariant
 lattice
 $$
 \widehat S=(r,a,\delta)
@@ -374,7 +374,7 @@ The half-twist has an algebraic counterpart. Let $Y$ be an index-two
 Halphen surface with multiple @{term:def:base-scheme/fiber} $2D$, and put
 $a=\OO_D(D)\in\Pic^0(D)[2]$. This is nontrivial. Glue two copies of
 $Y$ along $D$ by translation by $a$. Exchanging the two components then
-acts on their common elliptic curve by the fixed-point-free translation
+acts on their common [elliptic]{.other-sense} curve by the fixed-point-free translation
 $t_a$. The normal bundles satisfy
 $$
 \OO_D(D)\otimes t_a^*\OO_D(D)\cong\OO_D,
@@ -389,7 +389,7 @@ $$
 $$
 The invariant Picard @{term:def:lattice/lattice} of a generic smoothing is therefore
 $E_8(2)\oplus U(2)$, and the @{term:def:free-group-action/free} @{term:def:endomorphism-monoid/involution} extends to that smoothing.
-On the integral affine [base]{.other-sense}, an [even]{.other-sense} equatorial @{term:def:lattice/lattice} length permits
+On the integral affine [base]{.other-sense}, an [even]{.other-sense} equatorial @{term:def:lattice/lattice} [length]{.other-sense} permits
 the half-twist to preserve the marking; replacing $L$ by $2L$ achieves
 this condition [@AE22, §8E].
 
@@ -398,7 +398,7 @@ this condition [@AE22, §8E].
 Research: [research#885](https://github.com/dzackgarza/research/issues/885).
 
 How does the lattice-polarized K3 [mirror]{.other-sense} construction above compare with
-SYZ dual torus fibrations, homological [mirror]{.other-sense} symmetry, Batyrev's toric
+SYZ [dual]{.other-sense} [torus]{.other-sense} fibrations, homological [mirror]{.other-sense} symmetry, Batyrev's toric
 hypersurface construction, and Landau–Ginzburg [mirrors]{.other-sense}? In explicit toric
 examples, beginning with $\PP^2$, what is the @{term:not:hyperbolic-polytope-setting/mirror} space and what
 superpotential or categorical equivalence forms part of the answer?
@@ -410,7 +410,7 @@ superpotential or categorical equivalence forms part of the answer?
 
 Research: [research#655](https://github.com/dzackgarza/research/issues/655).
 
-Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal monodromy group; replacing that @{term:def:group/group} by an @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate requires the comparison in @prob:group-identification. For a @{term:def:saturation/primitive} isotropic vector $e\in T$, put
+Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal monodromy group; replacing that @{term:def:group/group} by an @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate requires the comparison in @prob:group-identification. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $e\in T$, put
 $$
 L_e=e^\perp/\ZZ e,\qquad
 G_e=\operatorname{im}\qty{\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)}.

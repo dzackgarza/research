@@ -48,8 +48,8 @@ After removal of every @{term:def:coxeter-subdiagram} with a connected component
 
 ::: {.proof}
 Work in a fundamental chamber for $W(G^k)$ and then take diagram automorphism @{term:def:group-orbit/orbits}.
-A ray on the @{term:def:isotropic-subspace/isotropic} boundary is cut out by a @{term:def:parabolic-subdiagram/maximal} parabolic diagram.
-For a positive ray the incident @{term:not:coxeter-polytope-faces/walls} span a negative definite root system of corank one in the ambient @{term:def:lattice/lattice}.
+A ray on the @{term:def:isotropic-subspace/isotropic} boundary is cut out by a @{term:def:parabolic-subdiagram/maximal} @{term:def:elliptic-subdiagram/parabolic} diagram.
+For a positive ray the incident @{term:not:coxeter-polytope-faces/walls} span a @{term:def:definiteness/negative-definite} root system of corank one in the ambient @{term:def:lattice/lattice}.
 These are the two parts of the enumeration of [@AEGS25, Lemma 5.2].
 On replacing the fan by the generalized Coxeter semifan, crossing irrelevant @{term:not:coxeter-polytope-faces/walls} removes the rays whose diagram contains a whole connected component of irrelevant vertices.
 Applying [@AEGS25, Lemma 5.8] to these same @{term:def:group-orbit/orbit} lists removes respectively
@@ -72,9 +72,9 @@ The polytope has nine ideal vertices (@ex:coxiter-sterk-cusp-invariants), and by
 
 | @{term:def:lattice/initial-lattice} $(r,a,\delta)$ | Diagram | Field | Dim | Vertices at $\infty$ | $f$-vector | $\chi$ |
 | --- | --- | --- | --- | --- | --- | --- |
-| $(9,9,1)_1$ | nine nodes, arms of lengths $1,2,5$ at a branch node, label 4 on the last edge of the long arm | $\QQ[\sqrt2]$ | 8 | 1 | $(9,36,84,126,126,84,36,9,1)$ | $17/1393459200$ |
-| $(10,8,0)_1$ | ten nodes, arms of lengths $1,2,6$ at a branch node, label 4 on the last edge of the long arm | $\QQ[\sqrt2]$ | 9 | 2 | $(10,45,120,210,252,210,120,45,10,1)$ | $0$ |
-| $(10,10,0)_1$ | $T_{2,3,7}$: ten nodes, arms of lengths $1,2,6$ at a branch node, all edges label 3 | $\QQ$ | 9 | 1 | $(10,45,120,210,252,210,120,45,10,1)$ | $0$ |
+| $(9,9,1)_1$ | nine nodes, arms of [lengths]{.other-sense} $1,2,5$ at a branch node, label 4 on the last @{term:def:coxeter-diagram-edge/edge} of the long arm | $\QQ[\sqrt2]$ | 8 | 1 | $(9,36,84,126,126,84,36,9,1)$ | $17/1393459200$ |
+| $(10,8,0)_1$ | ten nodes, arms of [lengths]{.other-sense} $1,2,6$ at a branch node, label 4 on the last @{term:def:coxeter-diagram-edge/edge} of the long arm | $\QQ[\sqrt2]$ | 9 | 2 | $(10,45,120,210,252,210,120,45,10,1)$ | $0$ |
+| $(10,10,0)_1$ | $T_{2,3,7}$: ten nodes, arms of [lengths]{.other-sense} $1,2,6$ at a branch node, all @{term:def:coxeter-diagram-edge/edges} label 3 | $\QQ$ | 9 | 1 | $(10,45,120,210,252,210,120,45,10,1)$ | $0$ |
 :::
 
 ::: {.proposition #prop:zero-cusp-lattice-types title="The $0$-cusp lattices by type"}

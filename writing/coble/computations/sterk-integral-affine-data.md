@@ -13,7 +13,7 @@ notes: |-
 
 ## Edge-length vectors and polygon symmetry
 
-For each cusp, $\ell$ is the ordered vector of integral-affine edge lengths of the boundary polygon $P$, obtained by solving $\Sum_i \ell_i v_i = 0$ over the ordered @{term:def:saturation/primitive} boundary directions $v_i \in \ZZ^2$.
+For each cusp, $\ell$ is the ordered vector of integral-affine @{term:def:facet-maximal-face/edge} [lengths]{.other-sense} of the boundary polygon $P$, obtained by solving $\Sum_i \ell_i v_i = 0$ over the ordered @{term:def:saturation/primitive} boundary directions $v_i \in \ZZ^2$.
 
 | Cusp | $\ell$ | $\Aut(P)$ | Generator |
 | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Determine these maps and their integral saturation for all five cases, and prove
 
 1. Fix the ordered @{term:def:primitive-embedding/primitive} boundary directions $v_i \in \ZZ^2$.
 
-2. For the edge lengths @{term:cons:polygon-from-boundary-directions} solve $\Sum \ell_i v_i = 0$ by `A.right_kernel()`, then rescale for evenness and @{term:def:lattice-divisibility/divisibility}.
+2. For the @{term:def:facet-maximal-face/edge} [lengths]{.other-sense} @{term:cons:polygon-from-boundary-directions} solve $\Sum \ell_i v_i = 0$ by `A.right_kernel()`, then rescale for evenness and @{term:def:lattice-divisibility/divisibility}.
 
 3. Walk the polygon by $p_{i+1} = p_i + \ell_i v_i$.
 

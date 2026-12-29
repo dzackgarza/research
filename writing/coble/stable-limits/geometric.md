@@ -62,7 +62,7 @@ By @lem:coble-boundary-rational the adjunction formula reads $-2=C_i^2+K_S\cdot 
 
 ::: {.proposition #prop:terminal-coble-basic-rational title="Numerical invariants and plane models of terminal Coble surfaces"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n$ boundary components.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $n$ @{term:def:coble-boundary-component/boundary-components}.
 Then
 $$
 K_S^2 = -n, \qquad e(S) = 12 + n, \qquad \rho(S) = b_2(S) = 10 + n, \qquad n \le 10
@@ -85,7 +85,7 @@ Each blowup lowers the @{term:def:canonical-bundle/canonical} square by one, so 
 
 ::: {.proposition #prop:coble-sextic-model title="Coble surfaces with one boundary component"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$.
 Then $\pi(C)$ is an @{term:def:irreducible-closed-subset/irreducible} rational plane sextic $B$, and $S$ is the blowup of $\PP^2$ at the $10$ double points of $B$ [@Dol17, Sec. 5.1].
 The double points of $B$ are ordinary nodes or cusps, possibly infinitely near [@DK25, Ex. 9.1.7].
 :::
@@ -100,7 +100,7 @@ The node and cusp description with infinitely near centres is that of [@DK25, Ex
 
 ::: {.proposition #prop:coble-enriques-degeneration title="Coble surfaces as degenerations of Enriques quotients"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\neq2$, with anti-bicanonical divisor $C$.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\neq2$, with anti-bicanonical divisor $C$.
 The double cover $X_0\to S$ branched along $C$ is separable and $X_0$ is a smooth K3 surface, with covering @{term:def:endomorphism-monoid/involution} $\tau_0$ [@DK25, Proposition 9.1.1 and the $p\neq2$ case of its proof; @KK21, Introduction].
 After contracting the fixed curves, the resulting @{term:def:nodal-curve/nodal} pair is a degeneration of a pair $(X, \tau)$ of a K3 surface $X$ and a fixed-point-free @{term:def:endomorphism-monoid/involution} $\tau$ [@Dol17, §5.1]. The original pair is the equivariant resolution of the special @{term:def:base-scheme/fibre}.
 :::
@@ -134,7 +134,7 @@ Resolving the central @{term:def:base-scheme/fibre} equivariantly recovers $(X_0
 
 ::: {.proposition #prop:coble-bielliptic-map title="The bielliptic maps of a Coble surface with one boundary component"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and assume that the $10$ double points $p_1, \dots, p_{10}$ of $B = \pi(C)$ are nodes, none infinitely near.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and assume that the $10$ double points $p_1, \dots, p_{10}$ of $B = \pi(C)$ are nodes, none infinitely near.
 Let $e_0$ be the class of the preimage of a line and let $e_1, \dots, e_{10}$ be the classes of the exceptional curves of $\pi$.
 Then $K_S^{\perp}\iscontainedin\Num(S)$ is isometric to $E_{10}$.
 For $i = 1, \dots, 10$, let
@@ -154,7 +154,7 @@ The deck transformation of $\phi_{ij}$ is a biregular automorphism of $S$ [@Dol1
 
 ::: {.proof}
 The vector $K_S=-3e_0+\sum e_i$ is @{term:def:characteristic-of-field/characteristic} of square $-1$ in the @{term:def:odd-lattice/odd} unimodular plane blowup @{term:def:lattice/lattice}.
-Its orthogonal complement is therefore @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$, hence isometric to $E_{10}$.
+Its @{term:def:orthogonal-complement/orthogonal-complement} is therefore @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$, hence isometric to $E_{10}$.
 The displayed classes are $f_i=-K_S+e_i$.
 They satisfy $f_i^2=f_i\cdot K_S=0$ and $f_i\cdot f_j=1$ for $i\neq j$.
 The nine-point cubic exists by the dimension count and cannot pass through the remaining node since $\abs{-K_S}$ is empty.
@@ -186,7 +186,7 @@ This proves the assertion for sufficiently small positive $\eps$.
 ::: {.definition #def:ade-surfaces title="ADE surfaces" defines="ADE surface; ade-surfaces|ADE surfaces"}
 
 The @{term:def:ade-surfaces/ade-surfaces} are the @{term:def:irreducible-closed-subset/irreducible} components of the KSBA @{term:def:ksba-compactification/stable} degenerations of K3 surfaces with a nonsymplectic @{term:def:endomorphism-monoid/involution}.
-A Type III component is labelled by a Dynkin diagram $A_n$, $D_n$ or $E_n$, and a Type II component by an affine diagram $\wA_n$, $\wD_n$ or $\wE_n$, matching the elliptic and @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of the @{term:def:coxeter-vinberg-diagram} (@def:elliptic-subdiagram). Each @{term:def:ade-surfaces} $(X, D + \eps R)$ comes with a double cover $\pi\colon X\to Y$ onto a del Pezzo @{term:def:ade-surfaces} $\qty{Y,\ C + \tfrac{1+\eps}{2}B}$ of [index]{.other-sense} $2$ [@AEGS25 §6].
+A Type III component is labelled by a Dynkin diagram $A_n$, $D_n$ or $E_n$, and a Type II component by an affine diagram $\wA_n$, $\wD_n$ or $\wE_n$, matching the [elliptic]{.other-sense} and @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of the @{term:def:coxeter-vinberg-diagram} (@def:elliptic-subdiagram). Each @{term:def:ade-surfaces} $(X, D + \eps R)$ comes with a double cover $\pi\colon X\to Y$ onto a del Pezzo @{term:def:ade-surfaces} $\qty{Y,\ C + \tfrac{1+\eps}{2}B}$ of [index]{.other-sense} $2$ [@AEGS25 §6].
 :::
 
 ::: {.definition #def:bcde-surfaces title="BCDE surfaces and the folding labels" defines="BCDE surface; folding label; type B component; type C component; bcde-surfaces|BCDE surfaces; type-b-components|Type B components; type-c-components|type C components"}

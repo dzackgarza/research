@@ -98,7 +98,7 @@ $$
 \{(h,k)\;:\;fh=gk\},
 $$
 natural in $W$ [@Rie16, Definition 3.1.15].
-The dual construction, the @{term:def:limit/colimit} of $X\from Z\to Y$, is the @{term:def:pullback-square/pushout} $X\amalg_ZY$, displayed by the cocartesian square
+The [dual]{.other-sense} construction, the @{term:def:limit/colimit} of $X\from Z\to Y$, is the @{term:def:pullback-square/pushout} $X\amalg_ZY$, displayed by the cocartesian square
 
 \begin{tikzcd}
 Z \arrow[r,"g"] \arrow[d,"f"'] &
@@ -130,14 +130,14 @@ Equivalently $F\colon P\to Q^{\opop}$ is left adjoint to $G\colon Q^{\opop}\to P
 :::
 
 The shapes for products, @{term:def:pullback-square/pullbacks}, pushouts, and towers are posets.
-The parallel pair is not a preorder, since it has two distinct @{term:def:cells/morphisms} between the same pair of objects; it is the free category on a graph with two parallel edges.
+The parallel pair is not a preorder, since it has two distinct @{term:def:cells/morphisms} between the same pair of objects; it is the free category on a graph with two parallel @{term:def:free-category/edges}.
 
-::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths"}
+::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths; edge; undirected graph; loop; edges"}
 
-A @{term:def:free-category} $G$ consists of a set $O$ of vertices, a set $A$ of edges, and functions $\del_0,\del_1\colon A\to O$ assigning to each edge its source and target; a @{term:def:cells/morphism} of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
+A @{term:def:free-category} $G$ consists of a set $O$ of vertices, a set $A$ of @{term:def:free-category/edges}, and functions $\del_0,\del_1\colon A\to O$ assigning to each @{term:def:free-category/edge} its source and target; a @{term:def:cells/morphism} of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
 Every category $\mcc$ has an @{term:def:free-category/underlying-graph} $U\mcc$ with the same objects and @{term:def:cells/morphisms}, and this defines $U\colon\mathbf{Cat}\to\mathbf{Grph}$.
 
-A directed @{term:def:free-category/path} is a finite sequence of edges in which the target of each edge is the source of the next. At each vertex we also allow the empty sequence.
+A directed @{term:def:free-category/path} is a finite sequence of @{term:def:free-category/edges} in which the target of each @{term:def:free-category/edge} is the source of the next. At each vertex we also allow the empty sequence.
 
 The @{term:def:free-category/free-category} $F(G)$ on a graph $G$ has the vertices of $G$ as objects and finite directed @{term:def:free-category/paths} in $G$ as @{term:def:cells/morphisms}, with composition given by concatenation and the empty path at a vertex as its identity.
 The insertion $\eta\colon G\to UF(G)$ is universal: every @{term:def:cells/morphism} of graphs $G\to U\mcc$ extends along $\eta$ to a unique functor $F(G)\to\mcc$, so that
@@ -146,6 +146,8 @@ $$
 \qquad F\dashv U
 $$
 [@Mac98, §II.7].
+
+For an @{term:def:free-category/undirected-graph} the incidence map assigns to each @{term:def:free-category/edge} an unordered pair of vertices, with repetition allowed. Different @{term:def:free-category/edges} may have the same endpoints. A @{term:def:free-category/loop} has both endpoints equal. Forgetting the direction sends an @{term:def:free-category/edge} $a$ to the pair $\{\del_0 a,\del_1 a\}$ with multiplicities. In an undirected path one may traverse an @{term:def:free-category/edge} in either direction.
 :::
 
 ::: {.definition #def:presented-category title="Presented categories" defines="presented category"}
@@ -155,7 +157,7 @@ The category presented by $(G,R)$ is the quotient of $F(G)$ by the congruence ge
 A functor out of the @{term:def:presented-category} is a graph @{term:def:cells/morphism} $G\to U\mcc$ whose extension identifies the two sides of each pair in $R$.
 :::
 
-In $\mathbf{Cat}$ the walking arrow $[1]$ is the @{term:def:free-category/free-category} on the graph with two vertices and one edge, and the ordinal category $[n]$ of @def:walking-arrow is the @{term:def:free-category/free-category} on the linear graph with $n$ edges; the walking @{term:def:isomorphism-of-objects/isomorphism} is presented by two edges $f,g$ in opposite directions with the relations $gf=\id$ and $fg=\id$.
+In $\mathbf{Cat}$ the walking arrow $[1]$ is the @{term:def:free-category/free-category} on the graph with two vertices and one @{term:def:free-category/edge}, and the ordinal category $[n]$ of @def:walking-arrow is the @{term:def:free-category/free-category} on the linear graph with $n$ @{term:def:free-category/edges}; the walking @{term:def:isomorphism-of-objects/isomorphism} is presented by two @{term:def:free-category/edges} $f,g$ in opposite directions with the relations $gf=\id$ and $fg=\id$.
 Each of these represents a functor on $\mathbf{Cat}$: $[0]$ represents the object functor, $[1]$ the @{term:def:cells/morphism} functor, and $[n]$ the functor sending a small category to its set of paths of $n$ composable @{term:def:cells/morphisms} (see [@Rie16, Example 2.1.5]).
 A commutative square is presented by the four-edge square graph with the relation identifying its two paths; the @{term:def:free-category/free-category} on that graph, without the relation, has two distinct @{term:def:cells/morphisms} between the opposite corners.
 
@@ -198,7 +200,7 @@ Let $F\colon\mcc\to\mcd$ and fix a class of diagrams in $\mcc$.
 $F$ @{term:def:preserve-reflect-create/preserves} those limits when the [image]{.other-sense} of a @{term:def:limit/limit-cone} over $K$ is a @{term:def:limit/limit-cone} over $FK$.
 $F$ @{term:def:preserve-reflect-create/reflects} them when a @{term:def:cone/cone} over $K$ whose [image]{.other-sense} is a @{term:def:limit/limit-cone} over $FK$ is already a @{term:def:limit/limit-cone}.
 $F$ @{term:def:preserve-reflect-create/creates} them when, whenever $FK$ has a limit in $\mcd$, some @{term:def:limit/limit-cone} over $FK$ lifts to a @{term:def:limit/limit-cone} over $K$, and $F$ @{term:def:preserve-reflect-create/reflects} those limits.
-The dual conditions define preservation, @{term:def:preserve-reflect-create/reflection}, and creation of colimits (@def:limit) [@Rie16, Definition 3.3.1].
+The [dual]{.other-sense} conditions define preservation, @{term:def:preserve-reflect-create/reflection}, and creation of colimits (@def:limit) [@Rie16, Definition 3.3.1].
 
 If $F$ @{term:def:preserve-reflect-create/creates} limits of a class of diagrams and $\mcd$ has those limits, then $\mcc$ has them and $F$ @{term:def:preserve-reflect-create/preserves} them [@Rie16, Proposition 3.3.3].
 :::

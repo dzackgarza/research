@@ -5,7 +5,7 @@
 The local deformation space of a smooth K3 surface is smooth of dimension
 $20$; this local assertion does not provide a separated coarse moduli
 space of all unpolarized @{term:def:projective-variety/projective} K3 surfaces. For a @{term:def:saturation/primitive}
-hyperbolic @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} $M\hookrightarrow\lkt$ of @{term:def:rank-of-free-module/rank} $r$,
+@{term:def:definiteness/hyperbolic} @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} $M\hookrightarrow\lkt$ of @{term:def:rank-of-free-module/rank} $r$,
 fix the positive chamber and quasi-polarization data of
 [@AE23, Definition 2.6]. The marked quasi-polarized moduli space
 $\mathcal M_M$ is a possibly non-Hausdorff complex manifold of dimension
@@ -321,7 +321,7 @@ $$
 $$
 is a positive three-plane.
 Orient it by the positive vector $h$ followed by an oriented @{term:def:based-module} of $P$.
-Because $g(h)=h$, preservation by $g$ of the @{term:def:free-module-orientation/orientation} of $\RR h\oplus P$ is equivalent to preservation by $g\vert_{\lkttd}$ of the orientation of $P$.
+Because $g(h)=h$, preservation by $g$ of the @{term:def:free-module-orientation/orientation} of $\RR h\oplus P$ is equivalent to preservation by $g\vert_{\lkttd}$ of the @{term:def:orientation-classes/orientation} of $P$.
 Hence
 $$
 g\vert_{\lkttd}\in\Orth^+(\lkttd),

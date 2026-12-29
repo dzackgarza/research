@@ -39,7 +39,7 @@ $2\operatorname{Re}(zw)$. In real coordinates this has matrix
 $\operatorname{diag}(2,-2)$. Each real place contributes a positive square.
 Consequently the trace pairing has @{term:def:signature} $(r_1+r_2,r_2)$.
 
-Thus the trace @{term:def:lattice/lattice} is indefinite when $r_2>0$. The sign of its determinant
+Thus the trace @{term:def:lattice/lattice} is @{term:def:definiteness/indefinite} when $r_2>0$. The sign of its determinant
 only records the parity of the negative index; the full @{term:def:signature} records the
 negative index itself.
 

@@ -52,7 +52,7 @@ The @{term:def:lattice-discriminant-class} of $v$ is
 $$
 v^*\definedas\tfrac{1}{\divisibility_L(v)}\,v\in L^\#,
 $$
-which lies in the metric dual by @def:lattice-divisibility: every value $\beta_{L}(v^*,x)=\beta_L(v,x)/\divisibility_L(v)$ is an integer.
+which lies in the metric @{term:def:metric-dual/dual} by @def:lattice-divisibility: every value $\beta_{L}(v^*,x)=\beta_L(v,x)/\divisibility_L(v)$ is an integer.
 The @{term:def:lattice-discriminant-class/discriminant-class} of $v$ is its @{term:def:codomain-of-a-map/image}
 $$
 [v^*]\definedas\pi_L(v^*)\in A_L^\sharp
@@ -123,8 +123,8 @@ Let $W$ be an @{term:def:irreducible-closed-subset/irreducible} essential finite
 A @{term:def:coxeter-exponent} is a product $s_1\cdots s_n$ in some order; all @{term:def:coxeter-exponent/coxeter-elements} are conjugate, and their common order is the @{term:def:coxeter-exponent/coxeter-number} $h$.
 Set $\zeta_h=\exp(2\pi i/h)$. The eigenvalues of a @{term:def:coxeter-exponent} are $\zeta_h^{m_1},\ldots,\zeta_h^{m_n}$ with $1\le m_1\le\cdots\le m_n<h$.
 The integers $m_i$ are the @{term:def:coxeter-exponent/exponents} of $W$ [@Hum90, §3.16, p. 75, as corrected in the second-printing errata; @Bou08, Ch. V, §6, no. 2, Def. 2].
-For another @{term:def:primitive-root-of-unity/primitive} root $\eta=\zeta_h^a$ with $\gcd(a,h)=1$, the eigenvalue labels $r_i\in\{1,\ldots,h-1\}$ satisfying $\eta^{r_i}=\zeta_h^{m_i}$ obey $ar_i\equiv m_i\pmod h$; they need not be the exponents. Convert the labels to the displayed normalization before using them as Coxeter exponents or invariant @{term:def:degree-of-polynomial/degrees}.
-For $I_2(5)$, the product of the two simple @{term:def:reflection-in-a-vector/reflections} in lines meeting at angle $\pi/5$ is a rotation through $\pm 2\pi/5$, with eigenvalues $\zeta_5,\zeta_5^{-1}$. Its exponents are $(1,4)$, whereas the increasing labels relative to $\zeta_5^2$ are $(2,3)$.
+For another @{term:def:primitive-root-of-unity/primitive} root $\eta=\zeta_h^a$ with $\gcd(a,h)=1$, the eigenvalue labels $r_i\in\{1,\ldots,h-1\}$ satisfying $\eta^{r_i}=\zeta_h^{m_i}$ obey $ar_i\equiv m_i\pmod h$; they need not be the @{term:def:exponent-of-abelian-group/exponents}. Convert the labels to the displayed normalization before using them as Coxeter exponents or invariant @{term:def:degree-of-polynomial/degrees}.
+For $I_2(5)$, the product of the two simple @{term:def:reflection-in-a-vector/reflections} in lines meeting at angle $\pi/5$ is a rotation through $\pm 2\pi/5$, with eigenvalues $\zeta_5,\zeta_5^{-1}$. Its @{term:def:exponent-of-abelian-group/exponents} are $(1,4)$, whereas the increasing labels relative to $\zeta_5^2$ are $(2,3)$.
 :::
 
 ::: {.definition #def:even-odd-part-reflection-group title="Even and odd parts of a reflection group" defines="even part of a reflection group; odd part of a reflection group; even part; odd part"}

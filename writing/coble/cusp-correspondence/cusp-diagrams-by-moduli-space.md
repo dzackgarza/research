@@ -30,34 +30,34 @@ The @{term:def:mirror-move/mirror-moves} for $\sen = \EnriquesInvariants_1$.
 @{term:def:coxeter-diagram/coxeter-diagrams} $G_{\EnriquesInvariants_1} = G_{E_{10}(2)}$ and $G_{(10, 8, 0)_1} = G_{U \oplus E_8(2)}$.
 :::
 
-For the upper diagram, number the ten vertices along its nine-vertex chain and its branch as in the archived $E_{10}$ drawing. Its @{term:def:cartan-matrix} is $A=2I_{10}-\operatorname{Adj}(T_{2,3,7})$, with edges
+For the upper diagram, number the ten vertices along its nine-vertex chain and its branch as in the archived $E_{10}$ drawing. Its @{term:def:cartan-matrix} is $A=2I_{10}-\operatorname{Adj}(T_{2,3,7})$, with @{term:def:signature-two-tits-building/edges}
 $$
 (1,2),(2,3),(3,4),(4,5),(5,6),(6,7),(7,8),(8,9),(7,10).
 $$
-Thus the Gram matrix of the norm-$-2$ roots of $E_{10}\cong\mathrm{II}_{1,9}$ in this simple system is $-A$, and the norm-$-4$ roots in $E_{10}(2)$ have Gram matrix $-2A$. These are the conventions of [@AE22, Fig. 3].
+Thus the Gram matrix of the norm-$-2$ roots of $E_{10}\cong\mathrm{II}_{1,9}$ in this @{term:def:weyl-chamber/simple-system} is $-A$, and the norm-$-4$ roots in $E_{10}(2)$ have Gram matrix $-2A$. These are the conventions of [@AE22, Fig. 3].
 
 The @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} for $\EnriquesInvariants$ and $(10, 8, 0)$ are shown in @fig-enriques-maximal-parabolics-10-10-0 and @fig-enriques-maximal-parabolics-10-8-0 respectively.
 
 ::: {#fig-enriques-maximal-parabolics-10-10-0 .figure}
 \input{tikz/fig_Maximal_Parabolic_E8_2_En_10_10_0.tex}
 
-The unique [maximal]{.other-sense} parabolic $\wE_8(2)$ in $\EnriquesInvariants_1$, corresponding to the one-cusp $(8, 8, 0)_0$ in $\fen$.
+The unique [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} $\wE_8(2)$ in $\EnriquesInvariants_1$, corresponding to the one-cusp $(8, 8, 0)_0$ in $\fen$.
 :::
 
 ::: {#fig-enriques-maximal-parabolics-10-8-0 .figure}
 \input{tikz/fig_Maximal_Parabolics_E8_B8_En_10_8_0.tex}
 
-The two [maximal]{.other-sense} parabolics $\wE_8(2)$, $\wB_8(2)$ in $(10, 8, 0)_1$ corresponding to the 1-cusps $(8, 8, 0)_0$ and $(8, 6, 0)_0$ respectively.
+The two [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolics} $\wE_8(2)$, $\wB_8(2)$ in $(10, 8, 0)_1$ corresponding to the 1-cusps $(8, 8, 0)_0$ and $(8, 6, 0)_0$ respectively.
 :::
 
 ::: {.example #ex:enriques-10-8-0-parabolic-types title="The types of the maximal parabolics of $G_{(10,8,0)_1}$ and $G_{(9,9,1)_1}$"}
 
-In @fig-enriques-coxeter-diagrams the diagram $G_{(10,8,0)_1}$ has nine roots of square $-4$, numbered $1,\ldots,9$ as the diagram $E_9$ in Bourbaki's numbering, and one root $10$ of square $-2$, joined to root $9$ by an edge of weight $4$.
-The diagram $G_{(9,9,1)_1}$ of @fig-coble-coxeter-diagrams has eight roots of square $-4$, numbered as $E_8$, and one root $9$ of square $-2$, joined to root $8$ by an edge of weight $4$.
-For roots $h_i$, $h_j$ joined by an edge of weight $m$, $\abs{h_i\cdot h_j} = \sqrt{h_i^2h_j^2}\cos(\pi/m)$, so $h_i\cdot h_j = 2$ for each edge of both diagrams.
+In @fig-enriques-coxeter-diagrams the diagram $G_{(10,8,0)_1}$ has nine roots of square $-4$, numbered $1,\ldots,9$ as the diagram $E_9$ in Bourbaki's numbering, and one root $10$ of square $-2$, joined to root $9$ by an @{term:def:signature-two-tits-building/edge} of weight $4$.
+The diagram $G_{(9,9,1)_1}$ of @fig-coble-coxeter-diagrams has eight roots of square $-4$, numbered as $E_8$, and one root $9$ of square $-2$, joined to root $8$ by an @{term:def:signature-two-tits-building/edge} of weight $4$.
+For roots $h_i$, $h_j$ joined by an @{term:def:signature-two-tits-building/edge} of weight $m$, $\abs{h_i\cdot h_j} = \sqrt{h_i^2h_j^2}\cos(\pi/m)$, so $h_i\cdot h_j = 2$ for each @{term:def:signature-two-tits-building/edge} of both diagrams.
 
-1. On the vertex set $\theset{1,\ldots,9}$ of $G_{(10,8,0)_1}$, minus the Gram matrix of the roots is $2$ times the @{term:def:cartan-matrix} of $\wE_8$, so this parabolic is $\wE_8(2)$.
-2. On the vertex set $\theset{2,\ldots,10}$ of $G_{(10,8,0)_1}$, minus the Gram matrix of the roots is $2$ times the Gram matrix of the simple roots $-(e_1+e_2), e_1-e_2, \ldots, e_7-e_8, e_8$ of $\wB_8$, whose short roots have square $1$ as in @def:root-system-Bn-Cn. So this parabolic is $\wB_8(2)$.
+1. On the vertex set $\theset{1,\ldots,9}$ of $G_{(10,8,0)_1}$, minus the Gram matrix of the roots is $2$ times the @{term:def:cartan-matrix} of $\wE_8$, so this @{term:def:elliptic-subdiagram/parabolic} is $\wE_8(2)$.
+2. On the vertex set $\theset{2,\ldots,10}$ of $G_{(10,8,0)_1}$, minus the Gram matrix of the roots is $2$ times the Gram matrix of the simple roots $-(e_1+e_2), e_1-e_2, \ldots, e_7-e_8, e_8$ of $\wB_8$, whose @{term:def:2elementary-roots/short-roots} have square $1$ as in @def:root-system-Bn-Cn. So this @{term:def:elliptic-subdiagram/parabolic} is $\wB_8(2)$.
 3. On the vertex set $\theset{2,\ldots,9}$ of $G_{(9,9,1)_1}$, the same comparison with $\wB_7$ gives $\wB_7(2)$.
 
 Each of these matrices is positive semidefinite of @{term:def:rank-of-free-module/rank} $8$, $8$ and $7$ respectively.
@@ -93,7 +93,7 @@ The unique @{term:def:parabolic-subdiagram} $\wB_7(2)$ of $(9, 9, 1)_1$, corresp
 
 ::: {.example #ex:coble-cusp-9-9-1-parabolic title="The 1-cusps adjacent to the 0-cusp of $F^{\mathrm{un}}_\Co$"}
 
-By @thm:coble-cusp-chamber, exactly one of the nine one-node deletions of the @{term:def:coxeter-diagram} $G_{(9, 9, 1)_1}$ is parabolic, and it has type $\tilde B_7(2)$ (@fig-coble-cusp-9-9-1-parabolics).
+By @thm:coble-cusp-chamber, exactly one of the nine one-node deletions of the @{term:def:coxeter-diagram} $G_{(9, 9, 1)_1}$ is @{term:def:elliptic-subdiagram/parabolic}, and it has type $\tilde B_7(2)$ (@fig-coble-cusp-9-9-1-parabolics).
 So, for the @{term:def:group/group} $\Orth^+(T_\Co)$, the $0$-cusp represented by $v_0$ is incident to exactly one $1$-cusp, and its boundary @{term:def:lattice/lattice} is $(7,7,1)_0$.
 For the @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$, the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$ form $527$ @{term:def:group-orbit/orbits}, one for each nonzero @{term:def:descent-class/isotropic-class} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2), one @{term:def:group-orbit/orbit} per class by @thm:coble-integral-lifting-fibre(1), (2)).
 At cusp $2$ of $\fentwo$, the facet of the unique white node $r_{10}$ has the nine-wall diagram $G_{(9,9,1)_1}$ with the induced bond $8-9$ double (@prop:facet-angles-aegs), and all nine white candidates of [@AEGS25, Fig. 7; @AEGS25, Fig. 8], have perpendicular @{term:def:lattice/lattice} $T_\Co$ (@prop:cusp-white-root-complements).
@@ -110,11 +110,11 @@ At cusp $2$ of $\fentwo$, the facet of the unique white node $r_{10}$ has the ni
 Sterk's cusp diagram for $\fentwo$.
 :::
 
-The one-cusps incident to a zero-cusp of $\fentwo$ are represented by @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the Vinberg diagram of $U\oplus E_8^2$ or $U(2)\oplus E_8^2$ that are invariant under the corresponding one of the five folding @{term:def:endomorphism-monoid/involutions}. At cusps $3$ and $5$, the diagram must also contain the roots in which the @{term:def:endomorphism-monoid/involution} includes @{term:def:reflection-in-a-vector/reflections}: $\alpha_{20}$ for cusp $3$, and $\alpha_1,\alpha_3,\ldots,\alpha_{15}$ for cusp $5$. Indeed, a one-cusp is an @{term:def:isotropic-subspace/isotropic} plane in the fixed @{term:def:lattice/lattice}, and an invariant [maximal]{.other-sense} parabolic records its @{term:def:isotropic-subspace/isotropic} line in the boundary @{term:def:lattice/lattice} (see [@AEGS25, §3D]).
+The one-cusps incident to a zero-cusp of $\fentwo$ are represented by @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the Vinberg diagram of $U\oplus E_8^2$ or $U(2)\oplus E_8^2$ that are invariant under the corresponding one of the five folding @{term:def:endomorphism-monoid/involutions}. At cusps $3$ and $5$, the diagram must also contain the roots in which the @{term:def:endomorphism-monoid/involution} includes @{term:def:reflection-in-a-vector/reflections}: $\alpha_{20}$ for cusp $3$, and $\alpha_1,\alpha_3,\ldots,\alpha_{15}$ for cusp $5$. Indeed, a one-cusp is an @{term:def:isotropic-subspace/isotropic} plane in the fixed @{term:def:lattice/lattice}, and an invariant [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} records its @{term:def:isotropic-subspace/isotropic} line in the boundary @{term:def:lattice/lattice} (see [@AEGS25, §3D]).
 
-The blue subdiagram in each published panel is the invariant [maximal]{.other-sense} parabolic; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques parabolic type. Crosses mark @{term:def:reflection-in-a-vector/reflection} roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no @{term:def:form-axioms/symmetric} [maximal]{.other-sense} parabolic under these @{term:def:endomorphism-monoid/involutions}, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
+The blue subdiagram in each published panel is the invariant [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic}; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques @{term:def:elliptic-subdiagram/parabolic} type. Crosses mark @{term:def:reflection-in-a-vector/reflection} roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no @{term:def:form-axioms/symmetric} [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} under these @{term:def:endomorphism-monoid/involutions}, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
 
-The invariant [maximal]{.other-sense} parabolics and their folded types appear in [@AEGS25, Figure 7, p. 594] for cusp $2$ and Figure 8, p. 595 for cusps $1,3,4,5$. Their folded diagrams are computed from the root data in @prop:facet-angles-aegs.
+The invariant [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolics} and their folded types appear in [@AEGS25, Figure 7, p. 594] for cusp $2$ and Figure 8, p. 595 for cusps $1,3,4,5$. Their folded diagrams are computed from the root data in @prop:facet-angles-aegs.
 
 ::: {#fig-k3-cusp-18-2-0-vinberg .figure}
 \begin{tikzpicture}
@@ -124,7 +124,7 @@ The invariant [maximal]{.other-sense} parabolics and their folded types appear i
 The $22$-node Vinberg diagram of $(18,2,0)_1$, with indices $1$ through $22$ used for its diagram automorphisms.
 :::
 
-In the source's root indexing $\alpha_0,\ldots,\alpha_{21}$, the $\widetilde E_7^2\widetilde C_2$ [maximal]{.other-sense} parabolic supplies a relation between its two expressions for the same @{term:def:isotropic-subspace/isotropic-vector}:
+In the source's root indexing $\alpha_0,\ldots,\alpha_{21}$, the $\widetilde E_7^2\widetilde C_2$ [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} supplies a relation between its two expressions for the same @{term:def:isotropic-subspace/isotropic-vector}:
 $$
 \alpha_{16}+\alpha_{20}+\alpha_{18}
 =\alpha_1+2\alpha_2+3\alpha_3+4\alpha_4
@@ -156,7 +156,7 @@ $$
 =3\alpha_{19}+2\alpha_{18}+4\alpha_{17}+6\alpha_{16}
 +5\alpha_{15}+4\alpha_{14}+3\alpha_{13}+2\alpha_{12}+\alpha_{11}.
 $$
-This equality is the @{term:def:lattice/lattice} relation behind the $2\widetilde E_8$ parabolic and its folded $\widetilde E_8$ type [@AEGS25, §3D].
+This equality is the @{term:def:lattice/lattice} relation behind the $2\widetilde E_8$ @{term:def:elliptic-subdiagram/parabolic} and its folded $\widetilde E_8$ type [@AEGS25, §3D].
 
 ::: {.example #ex:sterk-isotropic-divisibilities title="Divisibilities of the Sterk isotropic vectors"}
 

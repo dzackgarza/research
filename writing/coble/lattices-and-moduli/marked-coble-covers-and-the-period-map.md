@@ -9,7 +9,7 @@ where $\rho\in\Orth(\lkt)$ is $+\id$ on $S_\Co = \generators{2}\oplus\generators
 :::
 
 ::: {.example #ex:marked-classical-coble-cover title="The classical marked Coble cover"}
-For the classical Coble cover of [@DK13, §3], that is for the double cover $X\to S$ of the blowup $S$ of $\PP^2$ at the ten nodes of an @{term:def:irreducible-closed-subset/irreducible} plane sextic branched along the proper transform of the sextic, the invariant lattice $H^2(X,\bZ)^\iota$ is $S_\Co$, spanned by the classes $e_0 = f^*H$ and $e_i = f^*E_i$ of the @{term:def:pullback-of-divisor/pullbacks} of a line and of the $i$-th exceptional curve, and its orthogonal complement is $T_\Co$, with $\iota$ acting by $+\id$ on $S_\Co$ and by $-\id$ on $T_\Co$ (@prop:coble-cover-marking).
+For the classical Coble cover of [@DK13, §3], that is for the double cover $X\to S$ of the blowup $S$ of $\PP^2$ at the ten nodes of an @{term:def:irreducible-closed-subset/irreducible} plane sextic branched along the proper transform of the sextic, the invariant lattice $H^2(X,\bZ)^\iota$ is $S_\Co$, spanned by the classes $e_0 = f^*H$ and $e_i = f^*E_i$ of the @{term:def:pullback-of-divisor/pullbacks} of a line and of the $i$-th exceptional curve, and its @{term:def:orthogonal-complement/orthogonal-complement} is $T_\Co$, with $\iota$ acting by $+\id$ on $S_\Co$ and by $-\id$ on $T_\Co$ (@prop:coble-cover-marking).
    The eleven classes are those of pairwise @{term:def:orthogonal-complement/orthogonal} divisors of squares $2,-2,\dots,-2$ [@DK13, §3], hence of type $(1,1)$; a holomorphic $2$-form is @{term:def:orthogonal-complement/orthogonal} to $H^{1,1}(X)$, so $H^{2,0}(X)\subseteq T_\Co\tensor_\bZ\bC$.
 :::
 
@@ -66,7 +66,7 @@ This is a contradiction, so no such $f$ exists.
 
 1. The two marked covers differ by the @{term:def:reflection-in-a-vector/reflection} in $c = \varphi([E_0])$, because $c$ lies in $S_\Co$ and the @{term:def:reflection-in-a-vector/reflection} acts trivially on $T_\Co$.
    The failure is the standard one for marked $K3$ surfaces, whose @{term:def:period-map/period-map} is generically and not globally injective [@Huy16, Ch. 7, §2, Prop. 2.2; Ch. 7, §5, Cor. 5.1]; what a Coble cover adds is the eleven classes, and the counterexample moves the class of $E_0$, the only one of the eleven of positive square.
-2. The @{term:def:reflection-in-a-vector/reflection} $s_c$ reverses the sign of the pairing with $c$, so it exchanges the two components of the positive cone of $\Pic(X)\tensor\RR$ and cannot preserve the chamber of $X$.
+2. The @{term:def:reflection-in-a-vector/reflection} $s_c$ reverses the sign of the pairing with $c$, so it exchanges the two components of the @{term:not:reflection-groups-sign-convention/positive-cone} of $\Pic(X)\tensor\RR$ and cannot preserve the chamber of $X$.
    The two marked covers therefore have different chambers. Equal @{term:def:marked-coble-cover-period/periods} and equal full Kähler chambers imply a unique marked @{term:def:marked-coble-cover-isomorphism/isomorphism} (@lem:pseudo-ample-injectivity-from-the-chamber); equality of invariant chambers alone does not suffice (@thm:coble-chamber-stack-presentations(3)).
 
 :::

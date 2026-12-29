@@ -22,7 +22,7 @@ Both have bilinear discriminant pairing $\bar\beta(e_1,e_2)=\tfrac12+\bZ$ and $\
 
 ::: {.example #ex:A1-coparity title="The coparity of $A_1$"}
 In the negative-definite convention let $A_1=\ZZ\alpha$ with
-$\alpha^2=-2$. Its dual is $A_1^\#=\tfrac12\ZZ\alpha$, so the
+$\alpha^2=-2$. Its @{term:def:metric-dual/dual} is $A_1^\#=\tfrac12\ZZ\alpha$, so the
 nonzero @{term:def:lattice-discriminant-class/discriminant-class} is $[\alpha/2]$ and
 $$
 q_{A_1}([\alpha/2])=(\alpha/2)^2=-\tfrac12+2\ZZ.
@@ -117,7 +117,7 @@ A_{L,q}\isoto
 p^{\perp m_p}\perp q^{\perp m_q}\perp
 u^{\perp m_u}\perp v^{\perp m_v}.
 $$
-Its discriminant length (@def:coble-discriminant-forms) $a$, @{term:def:lattice-coparity} $\delta$ and scalar @{term:def:signature} satisfy
+Its discriminant @{term:def:coble-discriminant-forms/length} $a$, @{term:def:lattice-coparity} $\delta$ and scalar @{term:def:signature} satisfy
 $$
 \begin{aligned}
 a&=m_p+m_q+2m_u+2m_v,\\
@@ -131,5 +131,5 @@ The last congruence is the Brown-invariant obstruction of @thm:milgram; these ar
 :::
 
 ::: {.proof}
-The rank-one discriminant forms contribute length $1$ and half-integral quadratic values; the rank-two forms contribute length $2$ and integral values. The @{term:def:brown-invariant/normalized-gauss-sums}, evaluated in the proof of @thm:2elementary-decomposition, give @{term:def:brown-invariant/brown-invariants} $1,-1,0,4$ for $p,q,u,v$, respectively. Additivity under @{term:def:orthogonal-sum/orthogonal-sums} and @thm:milgram give the displayed congruence.
+The rank-one discriminant forms contribute @{term:def:coble-discriminant-forms/length} $1$ and half-integral quadratic values; the rank-two forms contribute @{term:def:coble-discriminant-forms/length} $2$ and integral values. The @{term:def:brown-invariant/normalized-gauss-sums}, evaluated in the proof of @thm:2elementary-decomposition, give @{term:def:brown-invariant/brown-invariants} $1,-1,0,4$ for $p,q,u,v$, respectively. Additivity under @{term:def:orthogonal-sum/orthogonal-sums} and @thm:milgram give the displayed congruence.
 :::

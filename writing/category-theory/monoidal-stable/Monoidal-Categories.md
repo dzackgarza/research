@@ -54,7 +54,7 @@ $$
 Their inverses are the corresponding product maps; for example
 $\lambda_a^{-1}=\langle !_a,1_a\rangle$ and
 $\varrho_a^{-1}=\langle1_a,!_a\rangle$.
-Naturality and the pentagon identity follow because the two composites have the same projection to every factor. The two sides of the triangle project to $a$ and $c$ in the same way, and $\lambda_e=\varrho_e$ because $e$ is terminal. This is the *cartesian* monoidal structure.
+Naturality and the pentagon identity follow because the two composites have the same projection to every factor. The two sides of the triangle project to $a$ and $c$ in the same way, and $\lambda_e=\varrho_e$ because $e$ is @{term:def:initial-terminal/terminal}. This is the *cartesian* monoidal structure.
 
 Applying the construction to $B^{\opop}$ gives the *cocartesian* monoidal structure when $B$ has finite coproducts [@Mac98, §VII.1].
 For a commutative ring $R$, tensor product and direct sum give the monoidal structures $(R\text{-}\mathbf{Mod},\tensor_R,R)$ and $(R\text{-}\mathbf{Mod},\oplus,0)$. If $R\neq0$, these have nonisomorphic unit objects and hence are different structures.
@@ -91,7 +91,7 @@ The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:
 The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The [canonical]{.other-sense} @{term:def:cells/morphism} $a\to[[a,e],e]$ need not be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation; dual"}
+::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation; dual; duals"}
 
 Let $\langle V,\tensor,e\rangle$ be a @{term:def:braided-symmetric/symmetric-monoidal-category}, with $\alpha,\lambda,\varrho$ suppressed from the notation by @thm:coherence.
 An object $a\in V$ is @{term:def:dualizable-object} when there exist an object $a^\vee$, the @{term:def:dualizable-object/dual} of $a$, and @{term:def:cells/morphisms}
@@ -112,7 +112,7 @@ $$
 ::: {.proposition #prop:projective-dualizable title="Finitely generated projective modules are dualizable"}
 
 Let $R$ be a @{term:def:operation-axioms/commutative} ring, let $A$ be a @{term:def:finitely-generated-projective-module} $R$-module, and put $A^\vee\definedas\Hom_R(A,R)$.
-Then $A$ is @{term:def:dualizable-object} in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ with dual $A^\vee$ and @{term:def:dualizable-object/evaluation} $\operatorname{ev}_A(f\tensor a)=f(a)$.
+Then $A$ is @{term:def:dualizable-object} in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ with @{term:def:dualizable-object/dual} $A^\vee$ and @{term:def:dualizable-object/evaluation} $\operatorname{ev}_A(f\tensor a)=f(a)$.
 The biduality @{term:def:cells/morphism}
 $$
 \varepsilon_A\colon A\too A^{\vee\vee},
@@ -124,7 +124,7 @@ is an @{term:def:isomorphism-of-objects/isomorphism} by [@Lam99, (2.9) and (2.11
 
 ::: {.proof}
 
-By the dual @{term:def:based-module} lemma for a finitely generated projective module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
+By the @{term:def:dualizable-object/dual} @{term:def:based-module} lemma for a finitely generated projective module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
 $$
 a=\sum_{i=1}^n a_i\,f_i(a)
 \qquad\text{for all }a\in A.
@@ -225,7 +225,7 @@ The [canonical]{.other-sense} map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exh
 :::
 
 ::: {.proof}
-The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is isomorphic to $(x\tensor y,x\tensor y)$, to which $(e,e)$ has a stabilization @{term:def:cells/morphism}. Thus $K_0(S)$ is an abelian @{term:def:group/group}, and the indicated map is a @{term:def:semigroup-monoid/monoid-homomorphism}. For any @{term:def:semigroup-monoid/monoid-homomorphism} $\varphi\colon\pi_0(C)\to A$ to an abelian @{term:def:group/group}, set $\widetilde\varphi([(x,y)])=\varphi([x])-\varphi([y])$. A @{term:def:cells/morphism} represented by $t$ identifies $[x']=[t]+[x]$ and $[y']=[t]+[y]$, so this difference is invariant along each edge of the nerve. It therefore descends to components and is additive. It extends $\varphi$, and uniqueness follows since every component $[(x,y)]$ is the difference of $[(x,e)]$ and $[(y,e)]$.
+The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is isomorphic to $(x\tensor y,x\tensor y)$, to which $(e,e)$ has a stabilization @{term:def:cells/morphism}. Thus $K_0(S)$ is an abelian @{term:def:group/group}, and the indicated map is a @{term:def:semigroup-monoid/monoid-homomorphism}. For any @{term:def:semigroup-monoid/monoid-homomorphism} $\varphi\colon\pi_0(C)\to A$ to an abelian @{term:def:group/group}, set $\widetilde\varphi([(x,y)])=\varphi([x])-\varphi([y])$. A @{term:def:cells/morphism} represented by $t$ identifies $[x']=[t]+[x]$ and $[y']=[t]+[y]$, so this difference is invariant along each [edge]{.other-sense} of the nerve. It therefore descends to components and is additive. It extends $\varphi$, and uniqueness follows since every component $[(x,y)]$ is the difference of $[(x,e)]$ and $[(y,e)]$.
 :::
 
 ::: {.corollary #cor:k0-multiplicative title="Multiplication on monoidal K-theory in degree zero"}

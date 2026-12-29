@@ -2,7 +2,7 @@
 
 ## The projective Klein-four diagram {#sec-aegs-projective}
 
-Let $Y=\bP^1\cross\bP^1$ and $\tau(x,y)=(-x,-y)$ on the dense torus.
+Let $Y=\bP^1\cross\bP^1$ and $\tau(x,y)=(-x,-y)$ on the dense @{term:def:split-torus/torus}.
 Let $B\in|-2K_Y|=|\mathcal O_Y(4,4)|$ be $\tau$-invariant, with at worst ADE singularities, and assume that $B$ avoids the four fixed points of $\tau$.
 The double cover $\pi:X\too Y$ branched along $B$ is a K3 surface with at worst ADE singularities.
 Writing $X$ as $z^2+f(x,y)=0$, one has three commuting @{term:def:endomorphism-monoid/involutions}
@@ -95,7 +95,7 @@ The @{term:def:two-elementary-isotropic-types/odd} @{term:not:hyperbolic-polytop
 For the @{term:def:closed-cone/cone} presentation the branch avoids the vertex by [@CV15, §7.1].
 Consequently the exceptional section lifts étale to two copies of $\PP^1$.
 The @{term:def:endomorphism-monoid/involution} interchanges these copies, so $r=C_1-C_2$ is anti-invariant and $r^2=-4$.
-For $t$ anti-invariant, $(r,t)=2(C_1,t)$, and primitivity and exponent two give @{term:def:lattice-divisibility/divisibility} two.
+For $t$ anti-invariant, $(r,t)=2(C_1,t)$, and primitivity and @{term:def:exponent-of-abelian-group/exponent} two give @{term:def:lattice-divisibility/divisibility} two.
 The @{term:def:pullback-of-divisor/pullback} of the hyperplane on the @{term:def:closed-cone/cone} is the sum of the exceptional section and twice the ruling on the resolution, giving $H=C_1+C_2+2F$ upstairs.
 Thus $H\cdot C_i=-2+2=0$ and $(H+r)/2=C_1+F$ is integral.
 This last equality is exactly the gluing of the two discriminant classes and gives the polarization-null component.

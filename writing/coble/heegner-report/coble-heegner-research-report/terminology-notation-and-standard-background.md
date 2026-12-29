@@ -4,9 +4,9 @@
 
 The ground field is $\bC$.
 In this chapter, @{term:def:lattice/lattices} are @{term:def:free-module/free} abelian @{term:def:group/groups} of finite @{term:def:rank-of-free-module/rank} equipped with a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} bilinear form.
-The K3 @{term:def:lattice/lattice} is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is negative definite.
+The K3 @{term:def:lattice/lattice} is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is @{term:def:definiteness/negative-definite}.
 If $M$ is a @{term:def:lattice/lattice}, then $M(n)$ denotes the same abelian @{term:def:group/group} with its bilinear form multiplied by $n$.
-For a hyperbolic lattice $M$, $O^+(M)$ @{term:def:group-orbit/preserves} a chosen component of its positive cone. For @{term:def:signature} $(2,n)$, it @{term:def:group-orbit/preserves} a chosen component of the space of oriented positive two-planes, equivalently the type-IV @{term:def:hsd-period-domain/domain} $\bD(M)$ below.
+For a hyperbolic lattice $M$, $O^+(M)$ @{term:def:group-orbit/preserves} a chosen component of its @{term:not:reflection-groups-sign-convention/positive-cone}. For @{term:def:signature} $(2,n)$, it @{term:def:group-orbit/preserves} a chosen component of the space of oriented positive two-planes, equivalently the type-IV @{term:def:hsd-period-domain/domain} $\bD(M)$ below.
 
 For an even lattice $M$, its discriminant group and discriminant quadratic form are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
 
@@ -36,7 +36,7 @@ A normal surface is $R_1$ and $S_2$.
 In particular, the $\frac{1}{4}(1,1)$-singularity is normal.
 Nonnormal surfaces can occur at the KSBA boundary through conductor self-gluings.
 
-The terms index-one cover, reflexive power, deminormal, semi-log-canonical, and divisorially log terminal are used in the standard MMP sense [@KM98; @Kol23a; @Stacks].
+The terms index-one cover, reflexive power, deminormal, semi-log-canonical, and divisorially log @{term:def:mmp-singularities/terminal} are used in the standard MMP sense [@KM98; @Kol23a; @Stacks].
 In particular, an slc pair is tested by requiring the normalized pair with conductor to be log @{term:def:mmp-singularities/canonical}, not klt.
 
 ## K3, Enriques, and Coble terminology {#sec-surface-classes}
@@ -50,7 +50,7 @@ The quotient has one singularity of type $\frac{1}{4}(1,1)$.
 :::
 
 ::: {.definition #def:resolved-coble title="resolved Coble surface" defines="resolved Coble surface; w-v|$\wV$"}
-The @{term:def:resolved-coble} (@def:coble-surface) $\wV$ is the minimal resolution (@def:minimal-resolution-of-surface-singularity) of $V^\sharp$.
+The @{term:def:resolved-coble} (@def:coble-surface) $\wV$ is the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of $V^\sharp$.
 It is a smooth rational surface satisfying
 
 $$
@@ -89,11 +89,11 @@ If $\Gamma\subset O^+(T)$ is @{term:def:hsd-arithmetic-subgroup/arithmetic}, the
 For a negative vector $r\in T$, the @{term:def:codomain-of-a-map/image} of $\bD(T)\intersect r^\perp$ is a Heegner divisor or arrangement divisor.
 See [@BB66; @Loo02] for the compactification theory and [@Nik80; @Nam85] for the relevant Enriques lattice geometry.
 
-A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a $0$-cusp. A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane determines a one-dimensional boundary component, called a $1$-cusp. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbit}, not merely the rational isotropic subspace, is part of the cusp datum.
+A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line in $T$ determines a zero-dimensional Baily--Borel @{term:def:hsd-boundary-component}, called a $0$-cusp. A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane determines a one-dimensional @{term:def:hsd-boundary-component}, called a $1$-cusp. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbit}, not merely the rational isotropic subspace, is part of the cusp datum.
 
 ## Reflection theory {#sec-reflection-terminology}
 
-Let $M$ be hyperbolic.
+Let $M$ be @{term:def:definiteness/hyperbolic}.
 For a negative vector $r\in M$, the @{term:def:reflection-in-a-vector/reflection} is
 
 $$
@@ -102,7 +102,7 @@ $$
 
 The vector $r$ is a root if $w_r\in O(M)$. For @{term:def:saturation/primitive} $r$, this is equivalent to $2\divisibility(r)\in r^2\bZ$: primitivity makes $\bQ r\cap M=\bZ r$, so the displayed @{term:def:reflection-in-a-vector/reflection} is integral exactly when $2(x,r)/r^2$ is an integer for every $x\in M$.
 
-A Coxeter chamber is a fundamental chamber for a @{term:def:reflection/reflection-group} acting on the positive cone.
+A Coxeter chamber is a fundamental chamber for a @{term:def:reflection/reflection-group} acting on the @{term:not:reflection-groups-sign-convention/positive-cone}.
 Its codimension-one @{term:not:coxeter-polytope-faces/walls} are perpendicular to simple roots.
 A maximal parabolic subdiagram determines an @{term:def:isotropic-subspace/isotropic} ray and hence a Type II direction.
 An elliptic subdiagram determines a Type III @{term:def:closed-cone/cone}.
@@ -124,6 +124,6 @@ Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ si
 A KSBA @{term:def:ksba-compactification/stable-pair} $(X,B)$ is a @{term:def:projective-variety/projective} deminormal pair such that $(X,B)$ is slc and $K_X+B$ is @{term:def:ample-line-bundle} and $\bQ$-Cartier [@Kol23a].
 For small-coefficient polarized Calabi--Yau pairs, boundedness and independence of sufficiently small $\epsilon$ are used in the form of [@KX20; @Bir23].
 
-A toroidal compactification is defined by compatible rational polyhedral fans at the rational boundary components.
+A toroidal compactification is defined by compatible rational polyhedral fans at the @{term:def:hsd-boundary-component/rational-boundary-components}.
 A semitoroidal compactification is defined by compatible semifans; @{term:def:closed-cone/cones} may have infinitely many rational generators [@Loo02; @AE23].
 A generalized Coxeter semifan is obtained from a Coxeter fan by removing the @{term:not:coxeter-polytope-faces/walls} generated entirely by roots that do not occur in the stable-pair combinatorics [@AET23; @AEGS25].

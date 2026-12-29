@@ -33,7 +33,7 @@ the arithmetic group of the numerically polarized @{term:def:hsd-period-domain/p
 @{term:def:codomain-of-a-map/image} on $\ten$ of the isometries of $\lkt$ that commute with the
 @{term:def:enriques-surface/enriques-involution} and fix the @{term:def:pullback-of-divisor/pullback} of $h$. Write this @{term:def:codomain-of-a-map/image} as $\Gamma_h^+$
 after restriction to the chosen component of the period domain. By
-discriminant gluing it contains the @{term:conv:stable-subgroup/stable} orthogonal group
+discriminant gluing it contains the @{term:conv:stable-subgroup/stable} @{term:def:lattice-isometries}
 $\widetilde\Orth^+(\ten)$ and lies in $\Orth^+(\ten)$, so there are
 finite maps
 $$
@@ -43,7 +43,7 @@ $$
 $$
 For @{term:def:numerical-polarization/degree} two, this middle @{term:def:group/group} is $\gent^{+}$, described explicitly in
 @prop:gamma-en-two-gluing. The possible middle @{term:def:group/groups} are controlled
-by subgroups of the finite orthogonal group of the discriminant form;
+by subgroups of the finite @{term:def:lattice-isometries} of the discriminant form;
 their inclusions form a finite partially ordered set. Gritsenko and
 Hulek prove that, as $h$ varies, there are only finitely many
 @{term:def:isomorphism-of-objects/isomorphism} classes of the numerically polarized Enriques moduli spaces
@@ -89,7 +89,7 @@ the complete linear system has the following forms
 | --- | --- |
 | @{term:def:ample-line-bundle/initial-very-ample} | $X\hookrightarrow\PP^3$ is a quartic surface. |
 | Hyperelliptic | $|H|$ is base-point-free and maps two-to-one onto a smooth quadric or a quadric @{term:def:closed-cone/cone}. |
-| Unigonal | $H\sim3E+\Gamma$, with $|E|$ an elliptic pencil and $\Gamma$ a section; after removing the fixed component $\Gamma$, the @{term:def:codomain-of-a-map/image} is a twisted cubic. |
+| Unigonal | $H\sim3E+\Gamma$, with $|E|$ an [elliptic]{.other-sense} pencil and $\Gamma$ a section; after removing the fixed component $\Gamma$, the @{term:def:codomain-of-a-map/image} is a twisted cubic. |
 
 In the last row $E^2=0$, $E\cdot\Gamma=1$, and $\Gamma^2=-2$, so
 $(3E+\Gamma)^2=4$. For a double cover
@@ -164,7 +164,7 @@ $$
 ::: {.proof}
 
 The expression for $K_S$ is the blowup formula, and $D\cdot K_S = -3a + \Sum_i b_i$, which vanishes if and only if $\Sum_i b_i = 3a$.
-Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it splits (@def:lattice-split) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of @{term:def:signature} $(1, 9)$.
+Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it [splits]{.other-sense} (@def:lattice-split) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of @{term:def:signature} $(1, 9)$.
 That complement is @{term:def:even-lattice/even}: for $D = aH - \Sum_i b_iE_i$ with $\Sum_i b_i = 3a$,
 $$
 D^2 = a^2 - \Sum_i b_i^2 \equiv a^2 - \Sum_i b_i = a^2 - 3a \equiv a(a-1) \equiv 0

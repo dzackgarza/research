@@ -7,7 +7,7 @@ Throughout this section $M$ is a @{term:def:polarization/nondegenerate} @{term:d
 
 ::: {.lemma #lem:definite-orthogonal-enumeration title="Exact enumeration in the definite case"}
 
-If $M$ is definite of @{term:def:rank-of-free-module/rank} $r$, then $\Orth(M)$ is finite and its elements can be enumerated exactly. More precisely, replace $B$ by $-B$ if necessary so that $B$ is @{term:def:definiteness/positive-definite}. The @{term:def:codomain-of-a-map/image} of the $j$-th @{term:def:based-module} vector under an isometry satisfies
+If $M$ is @{term:def:definiteness/definite} of @{term:def:rank-of-free-module/rank} $r$, then $\Orth(M)$ is finite and its elements can be enumerated exactly. More precisely, replace $B$ by $-B$ if necessary so that $B$ is @{term:def:definiteness/positive-definite}. The @{term:def:codomain-of-a-map/image} of the $j$-th @{term:def:based-module} vector under an isometry satisfies
 $$
 |x_i|\le \floor{\sqrt{B_{jj}(B^{-1})_{ii}}} .
 $$
@@ -21,7 +21,7 @@ The displayed bounds are @prop:definite-coordinate-bound. There are finitely man
 
 ::: {.lemma #lem:indefinite-binary-orthogonal-generators title="An explicit binary indefinite generating family"}
 
-Suppose that $M$ is indefinite of @{term:def:rank-of-free-module/rank} $2$, and write
+Suppose that $M$ is @{term:def:definiteness/indefinite} of @{term:def:rank-of-free-module/rank} $2$, and write
 $$
 B=\begin{pmatrix}2a&b\\b&2c\end{pmatrix},\qquad
 q(x,y)=ax^2+bxy+cy^2 .
@@ -34,7 +34,7 @@ Put $k=\gcd(a,b,c)$, $q_0=q/k=a_0x^2+b_0xy+c_0y^2$, and $D=b_0^2-4a_0c_0>0$. The
    (g^*y,g^*\ell)=(\varepsilon\ell,\varepsilon y).
    $$
    Retain the integral solutions and transport them back. These at most four matrices are all of $\Orth(q_0)$.
-2. **Non-square discriminant.** Compute the fundamental solution $(t,u)$, with $t>0$ and with $u>0$ minimal, of the Pell equation $t^2-Du^2=4$ by binary-form reduction, and put
+2. **Non-square discriminant.** Compute the fundamental solution $(t,u)$, with $t>0$ and with $u>0$ [minimal]{.other-sense}, of the Pell equation $t^2-Du^2=4$ by binary-form reduction, and put
    $$
    A(t,u)=\begin{pmatrix}
    (t-b_0u)/2&-c_0u\\
@@ -70,12 +70,12 @@ is finite and generates $\Orth(M)$.
 
 ::: {.proof}
 
-Since $B$ is integral, @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is exact. Neither isotropy nor an integral split @{term:def:hyperbolic-plane} is a hypothesis of their theorem.
+Since $B$ is integral, @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is exact. Neither isotropy nor an integral @{term:def:lattice-split/split-2} @{term:def:hyperbolic-plane} is a hypothesis of their theorem.
 :::
 
 ::: {.theorem #thm:even-orthogonal-group-generators title="A computable finite generating family for every even orthogonal group"}
 
-Define $S(M)$ as follows: the empty set for @{term:def:rank-of-free-module/rank} zero; $S_{\mathrm{def}}(M)$ from @lem:definite-orthogonal-enumeration if $M$ is definite; $S_{\mathrm{bin}}(M)$ from @lem:indefinite-binary-orthogonal-generators if $M$ is indefinite of @{term:def:rank-of-free-module/rank} $2$; and $S_{\mathrm{LM}}(M)$ from @lem:li-margulis-generating-box if $M$ is indefinite of @{term:def:rank-of-free-module/rank} at least $3$. Then $S(M)$ is finite, computable from the Gram matrix of $M$, and
+Define $S(M)$ as follows: the empty set for @{term:def:rank-of-free-module/rank} zero; $S_{\mathrm{def}}(M)$ from @lem:definite-orthogonal-enumeration if $M$ is @{term:def:definiteness/definite}; $S_{\mathrm{bin}}(M)$ from @lem:indefinite-binary-orthogonal-generators if $M$ is @{term:def:definiteness/indefinite} of @{term:def:rank-of-free-module/rank} $2$; and $S_{\mathrm{LM}}(M)$ from @lem:li-margulis-generating-box if $M$ is @{term:def:definiteness/indefinite} of @{term:def:rank-of-free-module/rank} at least $3$. Then $S(M)$ is finite, computable from the Gram matrix of $M$, and
 $$
 \Orth(M)=\langle S(M)\rangle .
 $$
@@ -83,12 +83,12 @@ $$
 
 ::: {.proof}
 
-A @{term:def:polarization/nondegenerate} form of positive @{term:def:rank-of-free-module/rank} is definite or indefinite. @{term:def:rank-of-free-module/initial-rank} one is definite, so the four items exhaust every possibility. The three preceding lemmas prove each one.
+A @{term:def:polarization/nondegenerate} form of positive @{term:def:rank-of-free-module/rank} is @{term:def:definiteness/definite} or @{term:def:definiteness/indefinite}. @{term:def:rank-of-free-module/initial-rank} one is @{term:def:definiteness/definite}, so the four items exhaust every possibility. The three preceding lemmas prove each one.
 :::
 
 ::: {.lemma #lem:finite-image-schreier-transversal title="A computable Schreier transversal in a finite quotient"}
 
-Let $G$ be generated by a finite set $S$, let $\varrho:G\to F$ be a homomorphism to a finite @{term:def:group/group}, and let $H=\varrho^{-1}(D)$ for a subgroup $D\le F$. Put $X=S\cup S^{-1}$, $F_0=\im\varrho$ and $D_0=D\cap F_0$. Enumerate $F_0$ from $\varrho(X)$ and breadth-first traverse the right-coset graph $D_0\backslash F_0$, with an edge $C\mapsto C\varrho(x)$ for $x\in X$. Store a word $t_C$ in $X$ lifting a representative of each reached coset, with $t_{D_0}=1$. Then $T=\{t_C:C\in D_0\backslash F_0\}$ is a right transversal for $H$ in $G$, and
+Let $G$ be generated by a finite set $S$, let $\varrho:G\to F$ be a homomorphism to a finite @{term:def:group/group}, and let $H=\varrho^{-1}(D)$ for a subgroup $D\le F$. Put $X=S\cup S^{-1}$, $F_0=\im\varrho$ and $D_0=D\cap F_0$. Enumerate $F_0$ from $\varrho(X)$ and breadth-first traverse the right-coset graph $D_0\backslash F_0$, with an @{term:def:free-category/edge} $C\mapsto C\varrho(x)$ for $x\in X$. Store a word $t_C$ in $X$ lifting a representative of each reached coset, with $t_{D_0}=1$. Then $T=\{t_C:C\in D_0\backslash F_0\}$ is a right transversal for $H$ in $G$, and
 $$
 H=\bracket{ t_Cx\,t_{C\varrho(x)}^{-1}\ \middle|\ C\in D_0\backslash F_0,\ x\in X} .
 $$
@@ -138,7 +138,7 @@ Moreover $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$.
 ::: {.proof}
 
 The functional $\beta_L(v,-)\colon L\to\ZZ$ has @{term:def:codomain-of-a-map/image} $d\ZZ$, so its @{term:def:kernel-cokernel} $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L/M_v\cong d\ZZ$; in particular $M_v$ is @{term:def:saturation/primitive} in $L$.
-The @{term:def:two-witnesses} of the restriction of $\beta_L$ to $M_v$ is $(M_{v,\QQ})^{\perp}\cap M_v$, and the orthogonal complement of $M_{v,\QQ}$ in $L_\QQ$ is $\QQ v$ because $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L$ is @{term:def:polarization/nondegenerate}; so the @{term:def:two-witnesses} is $\QQ v\cap L=\ZZ v$, by primitivity of $v$.
+The @{term:def:two-witnesses} of the restriction of $\beta_L$ to $M_v$ is $(M_{v,\QQ})^{\perp}\cap M_v$, and the @{term:def:orthogonal-complement/orthogonal-complement} of $M_{v,\QQ}$ in $L_\QQ$ is $\QQ v$ because $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L$ is @{term:def:polarization/nondegenerate}; so the @{term:def:two-witnesses} is $\QQ v\cap L=\ZZ v$, by primitivity of $v$.
 Again by primitivity, $\QQ v\cap M_v=\ZZ v$, so $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$ and $K_v$ is torsion-free of @{term:def:rank-of-free-module/rank} $n-2$.
 The @{term:def:numerical-polarization/polarization} of $K_v$ is the restriction of $\beta_L$ to $M_v$ modulo its @{term:def:two-witnesses}, hence integral and @{term:def:polarization/nondegenerate}, and its values are [even]{.other-sense} because $L$ is @{term:def:even-lattice/even} and $v^2=0$.
 
@@ -185,7 +185,7 @@ Multiplicativity $t(e,a)t(e,b)=t(e,a+b)$ is [@GHS08, §3.1, eq. (5)].
 
 Conversely let $g$ fix $e$ and act as the identity on $e^{\perp V}/\QQ e$.
 Then $g(x)-x\in\QQ e$ for $x\in e^{\perp V}$, and $c(x)$ defined by $g(x)=x+c(x)e$ is a $\QQ$-linear functional on $e^{\perp V}$ with $c(e)=0$.
-The restriction of the form to $e^{\perp V}$ has @{term:def:two-witnesses} exactly $\QQ e$ and $V$ is @{term:def:polarization/nondegenerate}, so the induced pairing identifies $e^{\perp V}/\QQ e$ with its dual; hence there is a unique $a\in e^{\perp V}/\QQ e$ with $c(x)=-(a,x)$ for all $x\in e^{\perp V}$.
+The restriction of the form to $e^{\perp V}$ has @{term:def:two-witnesses} exactly $\QQ e$ and $V$ is @{term:def:polarization/nondegenerate}, so the induced pairing identifies $e^{\perp V}/\QQ e$ with its @{term:def:metric-dual/dual}; hence there is a unique $a\in e^{\perp V}/\QQ e$ with $c(x)=-(a,x)$ for all $x\in e^{\perp V}$.
 Then $g$ and $t(e,a)$ agree on $e$ and on $e^{\perp V}$, and an isometry of $V$ is determined by its restriction to $e^{\perp V}$ together with the @{term:def:codomain-of-a-map/image} of $e$, as in the first step of the proof of [@GHS08, §3.1, Lem. 3.1].
 
 :::
@@ -342,7 +342,7 @@ $$
 \Phi_s(p)\definedas\kappa_s(p)+\tfrac12p^2\in\ZZ\qquad(p\in K_v),
 $$
 an integer because $p^2$ is [even]{.other-sense} on the @{term:def:even-lattice} $K_v$.
-Replacing $s$ by the section $s+\lambda v$ of @not:primitive-vector-stabilizer-data replaces $\kappa_s$ by $\kappa_s+d\lambda$, hence $\kappa_s^*$ by $\kappa_s^*+d\hat\lambda$ for the dual $\hat\lambda\in K_v^\#$ of $\lambda$.
+Replacing $s$ by the section $s+\lambda v$ of @not:primitive-vector-stabilizer-data replaces $\kappa_s$ by $\kappa_s+d\lambda$, hence $\kappa_s^*$ by $\kappa_s^*+d\hat\lambda$ for the @{term:def:metric-dual/dual} $\hat\lambda\in K_v^\#$ of $\lambda$.
 :::
 
 ::: {.lemma #lem:isotropic-image-well-defined title="The criterion depends on the class modulo $d$, not on the lift or on the section"}
@@ -384,7 +384,7 @@ Writing $\eta_\psi(z)\definedas(f,s(z))-(f,s(\psi z))=\kappa_s(z)-\kappa_s(\psi 
 $$
 \psi^{-1}p=\hat\eta_\psi-d\hat\lambda\qquad\text{in }K_{v,\QQ},
 $$
-where $\hat\eta_\psi$ and $\hat\lambda$ are the elements of $K_v^\#$ dual to $\eta_\psi$ and $\lambda$.
+where $\hat\eta_\psi$ and $\hat\lambda$ are the elements of $K_v^\#$ @{term:def:metric-dual/dual} to $\eta_\psi$ and $\lambda$.
 Now $\eta_\psi(z)=\kappa_s(z)-(\psi^{-1}\kappa_s^*,z)$, so $\hat\eta_\psi=\kappa_s^*-\psi^{-1}\kappa_s^*$ and
 $$
 \psi\hat\eta_\psi=\psi\kappa_s^*-\kappa_s^*=\bar\nu_{\psi,s} .
@@ -562,7 +562,7 @@ Let $v\in L$ be @{term:def:saturation/primitive} with $v^2\ne0$, put $M_v\define
 $$
 H_v\definedas L/(\ZZ v\oplus M_v)
 $$
-be the gluing subobject of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the @{term:def:kernel-cokernel/cokernel} of the inclusion $\ZZ v\perp M_v\injects L$; it has finite length.
+be the gluing subobject of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the @{term:def:kernel-cokernel/cokernel} of the inclusion $\ZZ v\perp M_v\injects L$; it has finite @{term:def:module-of-finite-length/length}.
 Since $v^2\ne0$, @{term:not:anisotropic-vector-stabilizer-data} is @{term:def:polarization/nondegenerate} of @{term:def:rank-of-free-module/rank} $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
 Put
 $$
@@ -589,7 +589,7 @@ is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\O
 
 *Injectivity.* An isometry fixing $v$ and $M_v$ pointwise fixes the spanning set $\QQ v\perp M_{v,\QQ}=L_\QQ$ pointwise.
 
-*Image.* Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:primitive-embedding/primitive} subobjects of $L$ that are orthogonal complements, and the gluing subobject is $H_v$ by @def:gluing-datum-of-a-pair.
+*Image.* Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:primitive-embedding/primitive} subobjects of $L$ that are @{term:def:orthogonal-complement/orthogonal-complements}, and the gluing subobject is $H_v$ by @def:gluing-datum-of-a-pair.
 That theorem states that $\id_{\ZZ v}\perp\psi$ extends to an isometry of $L$ if and only if the induced discriminant automorphism $\id_{A_{\ZZ v}}\oplus\bar\psi$ @{term:def:group-orbit/preserves} the subobject $H_v$, which is the defining condition of $G_{v,\mathrm{glue}}$; the extension is then unique, and it is $\id_{\QQ v}\perp\psi$.
 This is Nikulin's criterion [@Nik80, Cor. 1.5.2] in the form used by @thm:automorphism-lifting-criterion.
 

@@ -17,7 +17,7 @@ Conventions:
 ::: {#fig-appendix-1 .figure}
 \input{tikz/fig_Coxeter_Diagram_L_Co_1.tex}
 
-@{term:def:coxeter-diagram/coxeter-diagrams} for $T_\Co$ and $\ten$ parabolics.
+@{term:def:coxeter-diagram/coxeter-diagrams} for $T_\Co$ and $\ten$ @{term:def:elliptic-subdiagram/parabolics}.
 :::
 
 * * *

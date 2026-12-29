@@ -14,20 +14,20 @@ This cardinality is the @{term:def:rank-of-free-module/rank} of the free module 
 For the zero ring, $R^{(I)}=0$ for every set $I$, so the cardinality of a chosen @{term:def:based-module} is not an invariant of the underlying module.
 :::
 
-::: {.definition #def:module-of-finite-length title="Module of finite length" defines="module of finite length; length of a module; of-finite-length|of finite length; length|length"}
+::: {.definition #def:module-of-finite-length title="Module of finite length" defines="module of finite length; length of a module; of-finite-length|of finite length; length|length; lengths"}
 
 A module $M$ over a ring is @{term:def:module-of-finite-length/of-finite-length} if $M=0$ or $M$ admits a finite filtration $M=M_1\supset M_2\supset\cdots\supset M_r=0$ in which each quotient $M_i/M_{i+1}$ is simple, meaning nonzero with no submodules other than $0$ and itself.
 By the Jordan–Hölder theorem the number of simple factors in such a filtration is uniquely determined by $M$; it is the @{term:def:module-of-finite-length/length} of $M$ [@Lan05, Ch. III, §8].
 :::
 
-::: {.definition #def:exponent-of-abelian-group title="Exponent of a finite abelian group" defines="exponent of a finite abelian group; exponent of a group; exponent|exponent"}
+::: {.definition #def:exponent-of-abelian-group title="Exponent of a finite abelian group" defines="exponent of a finite abelian group; exponent of a group; exponent|exponent; exponents"}
 
 Let $A$ be an abelian @{term:def:group/group}, written additively.
-A positive integer $m$ is an exponent of $A$ if $mx=0$ for every $x\in A$ [@Lan05, Ch. I, §4].
+A positive integer $m$ is an @{term:def:exponent-of-abelian-group/exponent} of $A$ if $mx=0$ for every $x\in A$ [@Lan05, Ch. I, §4].
 For a finite abelian @{term:def:group/group} $A$, the @{term:def:exponent-of-abelian-group/exponent} of $A$ is the least positive integer $n$ with $na=0$ for every $a\in A$.
 :::
 
-::: {.definition #def:split-short-exact-sequence title="Split short exact sequence" defines="split short exact sequence; split exact sequence; split|split"}
+::: {.definition #def:split-short-exact-sequence title="Split short exact sequence" defines="split short exact sequence; split exact sequence; split|split; splits"}
 
 Let $0\to A\xrightarrow{f}B\xrightarrow{g}C\to0$ be a @{term:def:exact-complex/short-exact-sequence} of modules (@def:modules-over-ring).
 The sequence is @{term:def:split-short-exact-sequence/split} if there is a homomorphism $\varphi\colon C\to B$ with $g\circ\varphi=\mathrm{id}_C$.
@@ -50,8 +50,8 @@ A field $k$ is @{term:def:algebraically-closed-field/algebraically-closed} if ev
 
 ::: {.definition #def:degree-of-polynomial title="Degree of a polynomial" defines="degree of a polynomial; degree|degree; degrees"}
 
-For a nonzero polynomial $f=\sum_{i=0}^{n}a_iX^i$ with $a_n\ne0$, the @{term:def:degree-of-polynomial/degree} of $f$ is $n$, the largest exponent occurring in $f$ [@Lan05, Ch. II, §3].
-In several variables the total @{term:def:degree-of-polynomial/degree} is the largest sum of exponents of a monomial with nonzero coefficient. For a homogeneous polynomial each such sum gives the same @{term:def:degree-of-polynomial/degree}.
+For a nonzero polynomial $f=\sum_{i=0}^{n}a_iX^i$ with $a_n\ne0$, the @{term:def:degree-of-polynomial/degree} of $f$ is $n$, the largest [exponent]{.other-sense} occurring in $f$ [@Lan05, Ch. II, §3].
+In several variables the total @{term:def:degree-of-polynomial/degree} is the largest sum of [exponents]{.other-sense} of a monomial with nonzero coefficient. For a homogeneous polynomial each such sum gives the same @{term:def:degree-of-polynomial/degree}.
 :::
 
 ::: {.definition #def:degree-of-field-extension title="Degree of a field extension" defines="degree of a field extension; e-f|$[E:F]$; degree|degree"}
@@ -89,8 +89,8 @@ For an endomorphism $N$ of a module, this is the least $t$ with $N^t=0$ in the r
 
 ::: {.definition #def:minimal-prime-ideal title="Minimal prime ideal" defines="minimal prime ideal; minimal-prime-ideals|minimal prime ideals"}
 
-A prime ideal of a @{term:def:operation-axioms/commutative} ring $A$ is a @{term:def:minimal-prime-ideal} if it is a minimal element, for inclusion, of the set of prime ideals of $A$.
-If $A\ne0$, this set has minimal elements [@AM18, Ch. 1, Ex. 8].
+A prime ideal of a @{term:def:operation-axioms/commutative} ring $A$ is a @{term:def:minimal-prime-ideal} if it is a [minimal]{.other-sense} element, for inclusion, of the set of prime ideals of $A$.
+If $A\ne0$, this set has [minimal]{.other-sense} elements [@AM18, Ch. 1, Ex. 8].
 :::
 
 ::: {.definition #def:integrally-closed-ring title="Integrally closed domain" defines="integrally closed ring; integrally closed domain; integrally-closed|integrally closed"}
@@ -99,10 +99,10 @@ An element of the field of fractions $K$ of an integral [domain]{.other-sense} $
 The [domain]{.other-sense} $A$ is @{term:def:integrally-closed-ring/integrally-closed} if every element of $K$ integral over $A$ lies in $A$ [@AM18, Ch. 5].
 :::
 
-::: {.definition #def:coble-discriminant-forms title="Discriminant generator length" defines="generator length; minimal number of generators of a finite abelian group; ell-a|$\ell(A)$; discriminant generator length; ell-l|$\ell(L)$; generator-lengths|generator lengths"}
+::: {.definition #def:coble-discriminant-forms title="Discriminant generator length" defines="generator length; minimal number of generators of a finite abelian group; ell-a|$\ell(A)$; discriminant generator length; ell-l|$\ell(L)$; generator-lengths|generator lengths; length"}
 
-For a finite $\bZ$-module $A$, its @{term:def:coble-discriminant-forms} $\ell(A)$ is the minimal cardinality of a set of module generators of $A$ [@Nik80, §1.9].
-The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a @{term:def:lattice/lattice} $L$ is $\ell(L)\definedas\ell(A_L)$. It is not the composition length of $A_L$ (@def:module-of-finite-length): for example, $\bZ/4\bZ$ has @{term:def:coble-discriminant-forms} $1$ and composition length $2$.
+For a finite $\bZ$-module $A$, its @{term:def:coble-discriminant-forms} $\ell(A)$ is the [minimal]{.other-sense} cardinality of a set of module generators of $A$ [@Nik80, §1.9].
+The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a @{term:def:lattice/lattice} $L$ is $\ell(L)\definedas\ell(A_L)$. It is not the composition @{term:def:module-of-finite-length/length} of $A_L$ (@def:module-of-finite-length): for example, $\bZ/4\bZ$ has @{term:def:coble-discriminant-forms} $1$ and composition @{term:def:module-of-finite-length/length} $2$.
 :::
 
 ::: {.proposition #prop:discriminant-nondegenerate title="Nondegeneracy and polarization of discriminant forms"}
@@ -176,13 +176,13 @@ $$
 \too
 \mathbb A_{K,f}^{\times}/(\mathbb A_{K,f}^{\times})^2.
 $$
-For spinor genera the adelic spinor kernel is the @{term:def:kernel-cokernel} on the special orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor @{term:def:kernel-cokernel}:
+For spinor genera the adelic spinor kernel is the @{term:def:kernel-cokernel} on the special @{term:def:lattice-isometries}, i.e. the intersection of the determinant-one subgroup with the full normalized spinor @{term:def:kernel-cokernel}:
 $$
 \Theta_{\mathbb A_f}(V)
 \definedas
 \ker\qty{\spinornorm_{\mathbb A_f}\vert_{\SO(V_{\mathbb A_f})}}.
 $$
-Equivalently this is the @{term:def:kernel-cokernel} of the [ordinary]{.other-sense} spinor @{term:def:spinor-norm/norm} on the special orthogonal group: a determinant-one local isometry is a product of an [even]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections} by Cartan--Dieudonné, so the factors $-1/2$ in the normalized @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the @{term:def:kernel-cokernel/kernels} of two homomorphisms. The full normalized @{term:def:kernel-cokernel} of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
+Equivalently this is the @{term:def:kernel-cokernel} of the [ordinary]{.other-sense} spinor @{term:def:spinor-norm/norm} on the special @{term:def:lattice-isometries}: a determinant-one local isometry is a product of an [even]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections} by Cartan--Dieudonné, so the factors $-1/2$ in the normalized @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the @{term:def:kernel-cokernel/kernels} of two homomorphisms. The full normalized @{term:def:kernel-cokernel} of @def:spinor-norm need not lie in the special @{term:def:lattice-isometries}. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
 For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, Algebraic Number Theory (II), Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
 Under this identification regard $M$ and $L$ as full @{term:def:lattice/lattices} in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
@@ -195,7 +195,7 @@ $$
 \Theta_{\mathbb A_f}(V)\,
 \Orth(\widehat L).
 $$
-Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its @{term:def:group-orbit/orbits} on @{term:def:lattice/lattices} in the genus give an @{term:def:equivalence-relation} containing integral isometry. Thus the [ordinary]{.other-sense} spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the [ordinary]{.other-sense} (rather than proper) class problem the two outer factors remain full orthogonal groups, [even]{.other-sense} though the middle factor consists of determinant-one isometries at every finite place.
+Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its @{term:def:group-orbit/orbits} on @{term:def:lattice/lattices} in the genus give an @{term:def:equivalence-relation} containing integral isometry. Thus the [ordinary]{.other-sense} spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the [ordinary]{.other-sense} (rather than proper) class problem the two outer factors remain full @{term:def:lattice-isometries/orthogonal-groups}, [even]{.other-sense} though the middle factor consists of determinant-one isometries at every finite place.
 :::
 
 ::: {.proposition #prop:spinor-genus-representative-independent title="The spinor genus does not depend on the adelic representative"}
@@ -255,7 +255,7 @@ For $R=\bZ$, every @{term:def:spinor-genus-partition/spinor-genus} of an @{term:
 
 ::: {.proof}
 
-Apply Eichler's theorem for @{term:def:polarization/nondegenerate} indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its [ordinary]{.other-sense} @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns [ordinary]{.other-sense} integral isometry classes. The normalization of the @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} does not change their restriction to determinant-one isometries, as proved in that definition.
+Apply Eichler's theorem for @{term:def:polarization/nondegenerate} [indefinite]{.other-sense} integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its [ordinary]{.other-sense} @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns [ordinary]{.other-sense} integral isometry classes. The normalization of the @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} does not change their restriction to determinant-one isometries, as proved in that definition.
 :::
 ## Mass
 
@@ -306,7 +306,7 @@ This is Milgram's theorem [@MH73, Ch. II §5, Rem. 2], proved in Appendix 4 of t
 
 ::: {.corollary #cor:primitive-complement-signature title="Signature congruence for primitive complements"}
 
-Let $\iota\colon S\injects\Lambda$ be a primitive embedding into an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice}, and let $\kappa\colon T\injects\Lambda$ represent its orthogonal complement.
+Let $\iota\colon S\injects\Lambda$ be a primitive embedding into an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice}, and let $\kappa\colon T\injects\Lambda$ represent its @{term:def:orthogonal-complement/orthogonal-complement}.
 The gluing construction of @cons:embedding-gluing-data gives an isometry $A_{S,q}\isoto A_{T,q}(-1)$.
 Hence
 $$

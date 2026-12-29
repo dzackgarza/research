@@ -35,7 +35,7 @@ C_2\times C_4,\quad C_2\times C_6
 $$
 [@Huy16, Thm. 15.3.13; @GS08].
 The quotient by a finite symplectic @{term:def:group/group} can have ADE singularities;
-its minimal resolution is a K3 surface. The singular quotient
+its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a K3 surface. The singular quotient
 itself need not be smooth [@Muk88, Prop. 8.10].
 
 ## Gluing and the automorphism group
@@ -45,7 +45,7 @@ itself need not be smooth [@Muk88, Prop. 8.10].
 Let $X$ be a $K3$ surface (@def:k3-surface).
 Put $L\definedas H^2(X;\ZZ)$ with its cup-product pairing; it is @{term:def:even-lattice/even} and unimodular by @prop:k3-lattice.
 Let $S\definedas\NS(X)$ be the @{term:not:k3-automorphism-data/neron-severi-lattice}, of @{term:def:rank-of-free-module/rank} $\rho=\rho(X)$, and let $T\definedas S^{\perp L}$ be the @{term:not:k3-automorphism-data/transcendental-lattice}.
-Let $C_X\iscontainedin H^{1,1}(X)\intersect H^2(X;\RR)$ be the positive cone and $\Amp(X)\iscontainedin S\tensor\RR$ the @{term:def:ample-cone} of [@PS24, §19.1] (@def:ample-cone).
+Let $C_X\iscontainedin H^{1,1}(X)\intersect H^2(X;\RR)$ be the @{term:not:reflection-groups-sign-convention/positive-cone} and $\Amp(X)\iscontainedin S\tensor\RR$ the @{term:def:ample-cone} of [@PS24, §19.1] (@def:ample-cone).
 Put $\mathcal C_S\definedas C_X\intersect(S\tensor\RR)$.
 
 An isometry $g$ of $L$ or of $T$ is a @{term:not:k3-automorphism-data/hodge-isometry} if $g_\CC(H^{2,0}(X))=H^{2,0}(X)$.
@@ -85,8 +85,8 @@ In @not:k3-automorphism-data:
 
 (1) $S$ is the @{term:def:group/group} of classes of type $(1,1)$ [@PS24, Proposition B.2.5].
 If $nx\in S$ with $x\in L$ and $n\neq0$, then $x$ has type $(1,1)$, so $x\in S$; hence $S$ is @{term:def:saturation/primitive}.
-An orthogonal complement is @{term:def:saturation/primitive}.
-Since $X$ is @{term:def:projective-variety/projective}, $S$ and $T$ are orthogonal complements of each other in $L$ [@PS24, Lemma B.2.7].
+An @{term:def:orthogonal-complement/orthogonal-complement} is @{term:def:saturation/primitive}.
+Since $X$ is @{term:def:projective-variety/projective}, $S$ and $T$ are @{term:def:orthogonal-complement/orthogonal-complements} of each other in $L$ [@PS24, Lemma B.2.7].
 
 (2) $S$ is @{term:def:even-lattice/even} because $L$ is @{term:def:even-lattice/even}.
 It is @{term:def:polarization/nondegenerate} (see [@PS24, Lemma B.2.7]), so $S\perp S^{\perp L}=S\perp T$ has finite @{term:def:index} in $L$.
@@ -100,7 +100,7 @@ Then $\sigma^2=0$ and $\sigma\cdot\bar\sigma>0$ [@MS24, §2.2], so the pairing i
 By type, $H^{1,1}(X)$ is @{term:def:orthogonal-complement/orthogonal} to that sum, and the dimensions are $2$ and $20$ [@PS24, Proposition 19.1.1].
 Hence $H^{1,1}(X)=(H^{2,0}(X)\oplus H^{0,2}(X))^\perp$.
 An isometry $g$ of $L$ @{term:def:commutative-diagram/commutes} with complex conjugation on $L\tensor\CC$.
-So if $g_\CC$ @{term:def:group-orbit/preserves} $H^{2,0}(X)$, it @{term:def:group-orbit/preserves} $H^{0,2}(X)=\overline{H^{2,0}(X)}$ and the orthogonal complement $H^{1,1}(X)$.
+So if $g_\CC$ @{term:def:group-orbit/preserves} $H^{2,0}(X)$, it @{term:def:group-orbit/preserves} $H^{0,2}(X)=\overline{H^{2,0}(X)}$ and the @{term:def:orthogonal-complement/orthogonal-complement} $H^{1,1}(X)$.
 :::
 
 ::: {.lemma #lem:k3-positive-cone-component title="The positive cone of the Néron–Severi lattice"}
@@ -117,7 +117,7 @@ The set $P$ has exactly the two components $P_0$ and $-P_0$.
 For $\rho=1$ this holds because $S\tensor\RR$ is a line.
 For $\rho\geq2$, $S$ has @{term:def:signature} $(1,\rho-1)$ by @prop:k3-ns-transcendental, so $P$ has two components by @prop:spinor-plus-cone-components, each preserved by $\Orth^+(S)$; and $-\id_S\notin\Orth^+(S)$ by @lem:minus-identity-spinor-norm because the @{term:def:maximal-positive-definite-subspace/positive-index} of $S$ is $1$, so $-\id_S$ exchanges them.
 
-The positive cone $C_X$ is a connected component of the open set of classes of positive square in $H^{1,1}(X)\intersect H^2(X;\RR)$ [@PS24, §19.1].
+The @{term:not:reflection-groups-sign-convention/positive-cone} $C_X$ is a connected component of the open set of classes of positive square in $H^{1,1}(X)\intersect H^2(X;\RR)$ [@PS24, §19.1].
 So $\mathcal C_S=C_X\intersect P$ is open and @{term:def:closed-subset/closed} in $P$, and it is a union of components of $P$.
 It contains $\Amp(X)$ [@PS24, §19.1], so $P_0\iscontainedin\mathcal C_S$.
 
@@ -145,7 +145,7 @@ Equivalently, the following square of @{term:def:group/groups} is a @{term:def:p
 P_S \arrow[r,"a"'] & Q
 \end{tikzcd}
 
-For an elliptic $K3$ surface of Picard @{term:def:rank-of-free-module/rank} $2$ this is [@MS24, equation (3.15)].
+For an [elliptic]{.other-sense} $K3$ surface of Picard @{term:def:rank-of-free-module/rank} $2$ this is [@MS24, equation (3.15)].
 :::
 
 ::: {.proof}
@@ -341,12 +341,12 @@ The pairs with $t\in G_X$ form $P_S\times_Q G_X$, which is $\Aut(X)$ by @thm:k3-
 
 ::: {.proposition #prop:k3-aut-elliptic-rank-two title="Elliptic K3 surfaces of Picard rank two"}
 
-In @not:k3-automorphism-data, suppose $X$ is elliptic and $\rho=2$.
+In @not:k3-automorphism-data, suppose $X$ is [elliptic]{.other-sense} and $\rho=2$.
 Then $a\colon P_S\to Q$ is @{term:def:injective-map/injective}, so $A_1=1$ and $f\mapsto f_*|_T$ embeds $\Aut(X)$ in $G_X$ with @{term:def:codomain-of-a-map/image} $b|_{G_X}^{-1}(a(P_S))$ [@MS24, Proposition 3.10 and its proof].
 :::
 
 ::: {.proof}
-The two boundary rays of the positive cone of $S$ are rational because one of them is generated by a @{term:def:base-scheme/fibre} and $S$ has @{term:def:rank-of-free-module/rank} two.
+The two boundary rays of the @{term:not:reflection-groups-sign-convention/positive-cone} of $S$ are rational because one of them is generated by a @{term:def:base-scheme/fibre} and $S$ has @{term:def:rank-of-free-module/rank} two.
 An isometry preserving the ample cone either fixes both @{term:def:saturation/primitive} generators and is the identity, or interchanges them.
 In the second case both rays are @{term:def:nef-cone/nef}.
 The calculation in [@MS24, Lemma 3.2 and proof of Proposition 3.10, equation (3.8)] shows that the two generators divided by their common @{term:def:lattice-divisibility/divisibility} give distinct discriminant classes in this case.

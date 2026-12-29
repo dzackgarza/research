@@ -46,7 +46,7 @@ Let $E$ be an $\mathcal O_{X_{\mathbb C}}$-module. A pairing
 $$
 h\in\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline E,\mathcal O_{X_{\mathbb C}})
 $$
-is @{term:def:calculus-hermitian-metric/hermitian} if it is positive definite and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the [pullback]{.other-sense} of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is @{term:def:calculus-hermitian-metric/positive-definite} if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the Hermitian form $p^*h$ on the $\mathbb C$-module $p^*E$ is positive definite.
+is @{term:def:calculus-hermitian-metric/hermitian} if it is @{term:def:calculus-hermitian-metric/positive-definite} and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the [pullback]{.other-sense} of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is @{term:def:calculus-hermitian-metric/positive-definite} if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the Hermitian form $p^*h$ on the $\mathbb C$-module $p^*E$ is @{term:def:calculus-hermitian-metric/positive-definite}.
 
 We call $h$ a @{term:def:calculus-hermitian-metric/hermitian-metric-on-e}, and call the tuple $(E,h)$ a @{term:def:calculus-hermitian-metric/hermitian-o-x-c-module}.
 :::
@@ -54,7 +54,7 @@ We call $h$ a @{term:def:calculus-hermitian-metric/hermitian-metric-on-e}, and c
 ::: {.remark #rmk:calculus-hermitian-three title="Three ways to specify a Hermitian metric"}
 There are three equivalent ways to specify a Hermitian metric on an almost complex scheme $(X,J)$:
 
-- A positive definite Hermitian structure, satisfying
+- A @{term:def:calculus-hermitian-metric/positive-definite} Hermitian structure, satisfying
     - $h(u,v)=\overline{h(v,u)}$,
     - $h(J(u),v)=i\,h(u,v)$,
     - $h(v,v)>0$ for $v\neq0$.
@@ -116,7 +116,7 @@ with $\tau_E$ as in @def:calculus-conjugate, which on @{term:def:finite-locally-
 $$
 h(s,\overline t)=\overline{h(t,\overline s)}\qquad\forall s\in E,\ \overline t\in\overline E.
 $$
-Similarly, the positive definite condition enforces $h(s,\overline s)>0$ for all nonzero $s$ in a @{term:def:finite-locally-free-module/fiber} of $E_J$. Thus $h$ induces a Hermitian form on each @{term:def:finite-locally-free-module/fiber}
+Similarly, the @{term:def:calculus-hermitian-metric/positive-definite} condition enforces $h(s,\overline s)>0$ for all nonzero $s$ in a @{term:def:finite-locally-free-module/fiber} of $E_J$. Thus $h$ induces a Hermitian form on each @{term:def:finite-locally-free-module/fiber}
 $$
 h_x\colon E(x)\otimes_{\kappa(x)}\overline{E(x)}\to\kappa(x)
 $$
@@ -189,7 +189,7 @@ and the map to the underlying $2$-form is the inclusion of the $2$-forms $\omega
 
 Condition (2) holds if and only if $\omega$ is a symplectic form on the $\mathcal O_X$-module $\mathcal T_X$ (@prop:calculus-metric-perfect). For a smooth @{term:def:scheme-as-lrs/scheme} this is the symplectic form of [@PTVV11, Introduction], and for a smooth manifold it is the symplectic form of [@Huy05, Exercise 3.1.13].
 
-Let $k$ be a noetherian ring of residual @{term:def:characteristic-of-field/characteristic} zero, let $F$ be a derived Artin stack that is @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of @{term:def:closed-subset/closed} $2$-forms of @{term:def:graded-object/degree} $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of @{term:def:graded-object/degree} $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy @{term:def:finite-locally-free-module/fiber} of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a @{term:def:closed-subset/closed} $2$-form is a $2$-form together with a key, and "@{term:def:closed-subset/closed}" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a @{term:def:closed-subset/closed} $2$-form of @{term:def:graded-object/degree} $n$ whose underlying $2$-form induces an @{term:def:isomorphism-of-objects/isomorphism} $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth @{term:def:scheme-as-lrs/scheme} $X$ over $k$,
+Let $k$ be a noetherian ring of residual @{term:def:characteristic-of-field/characteristic} zero, let $F$ be a derived Artin stack that is @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of @{term:def:closed-subset/closed} $2$-forms of @{term:def:graded-object/degree} $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of @{term:def:graded-object/degree} $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy @{term:def:finite-locally-free-module/fiber} of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a @{term:def:closed-subset/closed} $2$-form is a $2$-form together with a key, and "@{term:def:closed-subset/closed}" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a @{term:def:closed-subset/closed} $2$-form of @{term:def:graded-object/degree} $n$ whose underlying $2$-form induces an @{term:def:isomorphism-of-objects/isomorphism} $T_F\to L_F[n]$ from the @{term:def:dualizable-object/dual} of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth @{term:def:scheme-as-lrs/scheme} $X$ over $k$,
 $$
 \mathcal A^{2,cl}(X,n)\simeq|R\Gamma(X,\Omega^{\geq2}_{X/k})[n]|,
 $$
@@ -209,11 +209,11 @@ which are related by
 $$
 g=\operatorname{Re}(h)=\tfrac12(h+\overline h),\qquad\omega=-\operatorname{Im}(h)=\tfrac i2(h-\overline h),
 $$
-and all of $g,\omega,h$ are compatible with $J$. If $g$ is positive definite (@def:calculus-real-positivity), this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification [@Huy05, Lemmas 1.2.15 and 1.2.17].
+and all of $g,\omega,h$ are compatible with $J$. If $g$ is @{term:def:calculus-hermitian-metric/positive-definite} (@def:calculus-real-positivity), this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification [@Huy05, Lemmas 1.2.15 and 1.2.17].
 
 Conversely, given an almost Hermitian scheme $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible @{term:def:calculus-real-positivity/nondegenerate} $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a Riemannian scheme $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a symplectic form $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a symplectic scheme (@def:calculus-symplectic) if and only if $d\omega=0$ (@rmk:calculus-symplectic-classical), that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
 
-Finally, any almost complex scheme $(X,J)$ with a positive definite @{term:def:calculus-real-positivity/symmetric} Riemannian metric $g$ admits a metric $\tilde g$ which is compatible with $J$ by averaging:
+Finally, any almost complex scheme $(X,J)$ with a @{term:def:calculus-hermitian-metric/positive-definite} @{term:def:calculus-real-positivity/symmetric} Riemannian metric $g$ admits a metric $\tilde g$ which is compatible with $J$ by averaging:
 $$
 \tilde g(u,v):=\tfrac12(g(u,v)+g(J(u),J(v))).
 $$

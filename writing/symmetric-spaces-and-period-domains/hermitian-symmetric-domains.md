@@ -1,16 +1,16 @@
 # Hermitian symmetric domains {#sec-hsd-domains}
 
 :::{.remark #rmk:hsd-type-dictionary title="Cartan's domains and compact duals"}
-The classical bounded [domains]{.other-sense}, their transitive @{term:def:group/groups}, and compact duals are [@Viv14, §§3.1–3.4]:
+The classical bounded [domains]{.other-sense}, their transitive @{term:def:group/groups}, and compact [duals]{.other-sense} are [@Viv14, §§3.1–3.4]:
 
-| [Domain]{.other-sense} | Bounded realization | Noncompact quotient | Compact dual | Root type |
+| [Domain]{.other-sense} | Bounded realization | Noncompact quotient | Compact [dual]{.other-sense} | Root type |
 | --- | --- | --- | --- | --- |
 | $I_{p,q}$ | $Z\in\operatorname{Mat}_{p\times q}(\mathbb C),\ I_q-Z^*Z>0$ | $\operatorname{SU}(p,q)/S(\operatorname U(p)\times\operatorname U(q))$ | $\operatorname{Gr}_q(\mathbb C^{p+q})$ | $A_{p+q-1}$ |
 | $II_n$ | $Z^{\mathsf t}=-Z,\ I_n-Z^*Z>0$ | $\operatorname{SO}^*(2n)/\operatorname U(n)$ | One component of $\operatorname{OGr}_n(\mathbb C^{2n},D_n)$ | $D_n$ |
 | $III_n$ | $Z^{\mathsf t}=Z,\ I_n-Z^*Z>0$ | $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$ | $\operatorname{LGr}(\mathbb C^{2n},J_n)$ | $C_n$ |
 | $IV_n$ | $z\in\mathbb C^n,\ 2z^*z<1+|z^{\mathsf t}z|^2,\ z^*z<1$ | $\operatorname{SO}^0(2,n)/(\operatorname{SO}(2)\times\operatorname{SO}(n))$ | $Q^n\subset\mathbb P^{n+1}_{\mathbb C}$ | $D_{n/2+1}$ for [even]{.other-sense} $n$; $B_{(n+1)/2}$ for [odd]{.other-sense} $n$ |
 
-Here $Q^n=\{[z]:\sum_{j=0}^{n+1}z_j^2=0\}$. The correspondence $[x+iy]\mapsto\langle x,y\rangle$ with its ordered orientation gives $Q^n\cong\operatorname{Gr}^{\mathrm{or}}_2(\mathbb R^{n+2})$. Its compact @{term:def:group/group} is $\operatorname{SO}(n+2)$: indeed $g^{\mathsf t}g=g^*g=1$ implies $g=\bar g$.
+Here $Q^n=\{[z]:\sum_{j=0}^{n+1}z_j^2=0\}$. The correspondence $[x+iy]\mapsto\langle x,y\rangle$ with its ordered @{term:def:orientation-classes/orientation} gives $Q^n\cong\operatorname{Gr}^{\mathrm{or}}_2(\mathbb R^{n+2})$. Its compact @{term:def:group/group} is $\operatorname{SO}(n+2)$: indeed $g^{\mathsf t}g=g^*g=1$ implies $g=\bar g$.
 
 The Helgason labels are respectively AIII, DIII, CI, and BDI with a signature [index]{.other-sense} two. The exceptional [domains]{.other-sense} $V$ and $VI$ have labels EIII and EVII. Their explicit models use complexified octonionic constructions [@Viv14, §§3.5–3.6]. Low-rank coincidences are listed in [@Viv14, Table 7]; in particular $IV_2$ is a product of discs rather than an irreducible [domain]{.other-sense}.
 
@@ -27,9 +27,9 @@ T_D&\cong\mathcal H om(S,Q)=S^\vee\otimes Q,\\
 K_D&\cong(\det S)^{p+q}\otimes(\det V)^{-p}.
 \end{align*}
 
-Indeed, a first-order graph is a map $F\to V/F$, and $\det Q\otimes\det S\cong\det V$. Graph coordinates for positive $p$-planes are $q\times p$ matrices; transposition gives the $p\times q$ realization in the table. The line $\det S$ is the tautological automorphic line for this realization. After fixing a volume form on $V$, the canonical bundle is its $(p+q)$th power; for the ball $I_{1,q}$ the exponent is $q+1$, not the dimension $q$. The bounded graph realization and Grassmannian compact dual are those of [@Viv14, §3.1].
+Indeed, a first-order graph is a map $F\to V/F$, and $\det Q\otimes\det S\cong\det V$. Graph coordinates for positive $p$-planes are $q\times p$ matrices; transposition gives the $p\times q$ realization in the table. The line $\det S$ is the tautological automorphic line for this realization. After fixing a volume form on $V$, the canonical bundle is its $(p+q)$th power; for the ball $I_{1,q}$ the [exponent]{.other-sense} is $q+1$, not the dimension $q$. The bounded graph realization and Grassmannian compact [dual]{.other-sense} are those of [@Viv14, §3.1].
 
-The split real orthogonal group $\operatorname O(g,g)$ does not give type $II_g$ by selecting positive [maximal]{.other-sense} complex @{term:def:isotropic-subspace/isotropics}: if $z=x+iy$ is complex @{term:def:isotropic-subspace/isotropic} and $\beta(z,\bar z)>0$, then $x,y$ span a positive real two-plane, and a positive complex $g$-plane would require a positive real $2g$-plane in @{term:def:signature} $(g,g)$. Type $II_g$ has real form $\operatorname{SO}^*(2g)$, as in the table [@Viv14, §3.2].
+The [split]{.other-sense} real @{term:def:lattice-isometries} $\operatorname O(g,g)$ does not give type $II_g$ by selecting positive [maximal]{.other-sense} complex @{term:def:isotropic-subspace/isotropics}: if $z=x+iy$ is complex @{term:def:isotropic-subspace/isotropic} and $\beta(z,\bar z)>0$, then $x,y$ span a positive real two-plane, and a positive complex $g$-plane would require a positive real $2g$-plane in @{term:def:signature} $(g,g)$. Type $II_g$ has real form $\operatorname{SO}^*(2g)$, as in the table [@Viv14, §3.2].
 :::
 
 :::{.definition #def:hsd-tube-type title="Tube domains" defines="tube domain; tube type; of tube type"}
@@ -92,7 +92,7 @@ The integral alternating form $\omega$, with $\omega(Ju,Jv)=\omega(u,v)$ and $\o
 :::
 
 :::{.remark #rmk:hsd-polarization-types title="Period matrices for general polarization type"}
-For an @{term:def:ample-line-bundle/ample-line-bundle} $L$ on a complex torus $X=\mathbb C^n/\Lambda$, use Hermitian forms linear in the first argument, as in @rmk:hsd-siegel-complex-structures, and set $E_L=-\operatorname{Im}H_L$. Then $E_L(u,Ju)>0$. It has a @{term:def:based-module} $\lambda_1,\ldots,\lambda_n,\mu_1,\ldots,\mu_n$ in which its matrix is
+For an @{term:def:ample-line-bundle/ample-line-bundle} $L$ on a complex [torus]{.other-sense} $X=\mathbb C^n/\Lambda$, use Hermitian forms linear in the first argument, as in @rmk:hsd-siegel-complex-structures, and set $E_L=-\operatorname{Im}H_L$. Then $E_L(u,Ju)>0$. It has a @{term:def:based-module} $\lambda_1,\ldots,\lambda_n,\mu_1,\ldots,\mu_n$ in which its matrix is
 
 \begin{align*}
 J_D&=\begin{pmatrix}0&D\\-D&0\end{pmatrix},&
@@ -111,7 +111,7 @@ Conversely $Z\in\mathfrak H_n$ gives $X_Z=\mathbb C^n/(D,Z)\mathbb Z^{2n}$ and t
 For a @{term:def:polarized-integral-vhs/polarization} of type $(d_1,\ldots,d_n)$, the abelian variety has trivial canonical bundle. Kodaira vanishing and Riemann--Roch therefore give $h^0(X,L)=\chi(X,L)=c_1(L)^n/n!=d_1\cdots d_n$. Thus $L$ is principal exactly when $h^0(X,L)=1$; on an abelian surface, $L^2=2h^0(X,L)$ [@BL04, §3.6].
 
 :::{.remark #rmk:hsd-hodge-line title="The Hodge line and the tangent bundle"}
-Use the cohomological realization $W=H^1(X,\mathbb R)$ of a marked polarized torus, with its alternating polarization form $Q$. A point of $\mathfrak H_n$ is a weight-one Hodge decomposition
+Use the cohomological realization $W=H^1(X,\mathbb R)$ of a marked polarized [torus]{.other-sense}, with its alternating polarization form $Q$. A point of $\mathfrak H_n$ is a weight-one Hodge decomposition
 
 \begin{align*}
 W_{\mathbb C}&=F\oplus\bar F,&F&=H^{1,0}(X),&Q_{\mathbb C}(F,F)&=0,&iQ_{\mathbb C}(v,\bar v)&>0\quad(v\in F\setminus0).
@@ -137,23 +137,23 @@ u_o:U(1)&\longrightarrow H(\mathbb R),&u_o(z)(o)&=o,&(du_o(z))_o&=z\,\operatorna
 
 The @{term:def:group-orbit/stabilizer} $K_o$ is the centralizer of $u_o(U(1))$ in $H(\mathbb R)^+$, and $D\cong H(\mathbb R)^+/K_o$. The pair $(H,u_o)$ describes the pointed [domain]{.other-sense}. Conjugating $u_o$ by $H(\mathbb R)^+$ moves the @{term:def:base-point-linear-system/base-point} (see [@Mil05, Theorem 1.9]).
 
-To pass from this real pair to a Shimura datum, one requires a reductive @{term:def:group/group} over $\mathbb Q$ and a conjugacy class of homomorphisms from the Deligne torus $\mathbb S=\operatorname{Res}_{\mathbb C/\mathbb R}\mathbb G_m$ satisfying the Shimura axioms. The circle $U(1)$ is a real subgroup of $\mathbb S(\mathbb R)=\mathbb C^\times$. In Milne's normalization the restriction of the Shimura homomorphism acts on $T_oD$ by $z^2$, whereas $u_o(z)$ above acts by $z$. The rational @{term:def:group/group} and the remaining axioms are additional [arithmetic]{.other-sense} data [@Mil05, §§1.5–1.7 and 5].
+To pass from this real pair to a Shimura datum, one requires a reductive @{term:def:group/group} over $\mathbb Q$ and a conjugacy class of homomorphisms from the Deligne [torus]{.other-sense} $\mathbb S=\operatorname{Res}_{\mathbb C/\mathbb R}\mathbb G_m$ satisfying the Shimura axioms. The circle $U(1)$ is a real subgroup of $\mathbb S(\mathbb R)=\mathbb C^\times$. In Milne's normalization the restriction of the Shimura homomorphism acts on $T_oD$ by $z^2$, whereas $u_o(z)$ above acts by $z$. The rational @{term:def:group/group} and the remaining axioms are additional [arithmetic]{.other-sense} data [@Mil05, §§1.5–1.7 and 5].
 
 ## Symmetric cones and tube domains {#sec-hsd-jordan-tubes}
 
-A finite-dimensional real *Jordan algebra* is a commutative algebra $(J,\circ)$ satisfying $x^2\circ(x\circ y)=x\circ(x^2\circ y)$. It is *Euclidean* if its trace pairing $\operatorname{tr}(L_{x\circ y})$, where $L_x(y)=x\circ y$, is positive definite. For a unital Euclidean Jordan algebra, the @{term:def:closed-cone/cone}
+A finite-dimensional real *Jordan algebra* is a commutative algebra $(J,\circ)$ satisfying $x^2\circ(x\circ y)=x\circ(x^2\circ y)$. It is *Euclidean* if its trace pairing $\operatorname{tr}(L_{x\circ y})$, where $L_x(y)=x\circ y$, is @{term:def:definiteness/positive-definite}. For a unital [Euclidean]{.other-sense} Jordan algebra, the @{term:def:closed-cone/cone}
 
 \begin{align*}
 C_J&=\{x^2:x\in J\text{ invertible}\}\subset J,
 \end{align*}
 
-which is the component of the [invertible]{.other-sense} elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a @{term:def:base-point-linear-system/base-point} determines a Euclidean Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the [irreducible]{.other-sense} Hermitian symmetric [domains]{.other-sense} of tube type [@Viv14, §4.3 and Corollary 4.45].
+which is the component of the [invertible]{.other-sense} elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a @{term:def:base-point-linear-system/base-point} determines a @{term:def:euclidean-structure/euclidean} Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the [irreducible]{.other-sense} Hermitian symmetric [domains]{.other-sense} of tube type [@Viv14, §4.3 and Corollary 4.45].
 
-| Euclidean Jordan algebra $J$ | @{term:def:closed-cone/initial-cone} $C_J$ | Tube-domain family |
+| [Euclidean]{.other-sense} Jordan algebra $J$ | @{term:def:closed-cone/initial-cone} $C_J$ | Tube-domain family |
 | --- | --- | --- |
-| $\operatorname{Sym}_n(\mathbb R)$ | Positive definite real @{term:def:form-axioms/symmetric} matrices | $III_n$, the Siegel upper half-space |
-| $\operatorname{Herm}_n(\mathbb C)$ | Positive definite complex Hermitian matrices | $I_{n,n}$ |
-| $\operatorname{Herm}_n(\mathbb H)$ | Positive definite quaternionic Hermitian matrices | $II_{2n}$ |
+| $\operatorname{Sym}_n(\mathbb R)$ | @{term:def:definiteness/initial-positive-definite} real @{term:def:form-axioms/symmetric} matrices | $III_n$, the Siegel upper half-space |
+| $\operatorname{Herm}_n(\mathbb C)$ | @{term:def:definiteness/initial-positive-definite} complex Hermitian matrices | $I_{n,n}$ |
+| $\operatorname{Herm}_n(\mathbb H)$ | @{term:def:definiteness/initial-positive-definite} quaternionic Hermitian matrices | $II_{2n}$ |
 | $\mathbb R\oplus\mathbb R^{n-1}$, the spin factor | A component of the Lorentz @{term:def:closed-cone/cone} | $IV_n$ |
 | $\operatorname{Herm}_3(\mathbb O)$, the Albert algebra | Positive elements in the Albert algebra | $VI$, the $E_7$ @{term:def:codomain-of-a-map/domain} |
 
@@ -161,9 +161,9 @@ In the Siegel case this recovers $\operatorname{Sym}_n(\mathbb R)+i\operatorname
 
 ## Marked Dynkin diagrams {#sec-hsd-marked-diagrams}
 
-A simple root is *cominuscule* if it occurs with coefficient one in the expansion of the highest positive root. Its [maximal]{.other-sense} parabolic has abelian unipotent [radical]{.other-sense}. Marking this root on a Dynkin diagram determines the compact dual as a cominuscule homogeneous variety. Its noncompact dual is the corresponding Hermitian symmetric [domain]{.other-sense} [@Viv14, Definition 2.33, Remark 2.34, and Table 5]. The marked roots are:
+A simple root is *cominuscule* if it occurs with coefficient one in the expansion of the highest positive root. Its [maximal]{.other-sense} @{term:def:hsd-parabolic-subgroup/parabolic} has abelian unipotent [radical]{.other-sense}. Marking this root on a Dynkin diagram determines the compact [dual]{.other-sense} as a cominuscule homogeneous variety. Its noncompact [dual]{.other-sense} is the corresponding Hermitian symmetric [domain]{.other-sense} [@Viv14, Definition 2.33, Remark 2.34, and Table 5]. The marked roots are:
 
-| [Domain]{.other-sense} | Complex root diagram | Marked simple root | Compact dual |
+| [Domain]{.other-sense} | Complex root diagram | Marked simple root | Compact [dual]{.other-sense} |
 | --- | --- | --- | --- |
 | $I_{p,q}$ | $A_{p+q-1}$ | $\alpha_p$ (or $\alpha_q$ after reversing the chain) | $\operatorname{Gr}_p(\mathbb C^{p+q})$ |
 | $II_n$, $n\geq4$ | $D_n$ | Either fork endpoint, $\alpha_{n-1}$ or $\alpha_n$ | One component of the [maximal]{.other-sense} @{term:def:lattice-isometries/orthogonal} Grassmannian |
@@ -173,9 +173,9 @@ A simple root is *cominuscule* if it occurs with coefficient one in the expansio
 | $V$ | $E_6$ | Either of the two exchanged outer nodes, $\alpha_1$ or $\alpha_6$ | The $E_6$ cominuscule variety |
 | $VI$ | $E_7$ | Its unique cominuscule node, $\alpha_7$ | The $E_7$ cominuscule variety |
 
-Here the indices use Bourbaki's standard numbering. The diagrams and their marked-node incidence can be read from the following edge lists, with $m\geq2$ for $B_m,C_m$ and $m\geq4$ for $D_m$. A dash joins adjacent nodes; the double bonds have their arrows directed toward the short root.
+Here the indices use Bourbaki's standard numbering. The diagrams and their marked-node incidence can be read from the following @{term:def:free-category/edge} lists, with $m\geq2$ for $B_m,C_m$ and $m\geq4$ for $D_m$. A dash joins adjacent nodes; the double bonds have their arrows directed toward the @{term:def:2elementary-roots}.
 
-| Diagram | Numbered edges | Cominuscule nodes |
+| Diagram | Numbered @{term:def:coxeter-diagram-edge/edges} | Cominuscule nodes |
 | --- | --- | --- |
 | $A_m$ | $1-2-\cdots-m$ | Every node $1,\ldots,m$ |
 | $B_m$ | $1-2-\cdots-(m-1)\Rightarrow m$ | $1$ |
@@ -184,7 +184,7 @@ Here the indices use Bourbaki's standard numbering. The diagrams and their marke
 | $E_6$ | $1-3-4-5-6$ with $2-4$ | $1,6$ |
 | $E_7$ | $1-3-4-5-6-7$ with $2-4$ | $7$ |
 
-The two choices in types $A$ and $E_6$ are exchanged by diagram automorphisms; the two spinor marks in $D_n$ likewise give isomorphic compact duals. The low-rank cases are read through
+The two choices in types $A$ and $E_6$ are exchanged by diagram automorphisms; the two spinor marks in $D_n$ likewise give isomorphic compact [duals]{.other-sense}. The low-rank cases are read through
 
 \begin{align*}
 I_{1,1}&\cong II_2\cong III_1\cong IV_1,&

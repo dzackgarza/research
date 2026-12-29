@@ -1,6 +1,6 @@
 # Halphen surfaces {#sec-halphen-surfaces}
 
-Here an elliptic fibration means a genus-one fibration; a section is not
+Here an [elliptic]{.other-sense} fibration means a genus-one fibration; a section is not
 part of the data. A fibration with a section is called Jacobian.
 
 ::: {.proposition #prop:halphen-surface-fibres title="Fibres of Halphen surfaces"}
@@ -27,7 +27,7 @@ Only the @{term:def:base-scheme/fibre} $nF_1'$ in that pencil contains $F_1'$, s
 ## Genus-one pencils on Enriques surfaces
 
 ::: {.proposition #prop:enriques-elliptic-half-fibres title="The two half-fibres of an Enriques pencil"}
-Let $Z$ be a complex @{term:def:enriques-surface} and let $|E|$ be an elliptic pencil:
+Let $Z$ be a complex @{term:def:enriques-surface} and let $|E|$ be an [elliptic]{.other-sense} pencil:
 a one-dimensional @{term:def:complete-linear-system} whose general member is a smooth
 curve of genus one. The pencil is basepoint-free and defines a genus-one
 fibration $Z\to\PP^1$. It has exactly two @{term:def:multiple-fibre/multiple-fibres}, both of
@@ -53,7 +53,7 @@ The only such torsion class is $K_Z$ by @prop:enriques-cohomology.
 
 ## Singular fibres and local monodromy {#sec-kodaira-fibres-monodromy}
 
-For a relatively minimal complex elliptic surface with section, choose a
+For a relatively minimal complex [elliptic]{.other-sense} surface with section, choose a
 @{term:def:based-module} of the first homology of a nearby smooth @{term:def:base-scheme/fibre}. The local monodromy
 around a singular @{term:def:base-scheme/fibre} is then an $\mathrm{SL}_2(\bZ)$ conjugacy class.
 Representatives and the corresponding affine Dynkin types of reducible
@@ -62,7 +62,7 @@ Table (VI.2.1)].
 
 | @{term:def:base-scheme/initial-fibre} | Monodromy representative | Reducible-fibre diagram |
 | --- | --- | --- |
-| $I_0$ | $\qty{\begin{smallmatrix}1&0\\0&1\end{smallmatrix}}$ | smooth elliptic curve |
+| $I_0$ | $\qty{\begin{smallmatrix}1&0\\0&1\end{smallmatrix}}$ | smooth [elliptic]{.other-sense} curve |
 | $I_n$, $n\geq1$ | $\qty{\begin{smallmatrix}1&n\\0&1\end{smallmatrix}}$ | $\widetilde A_{n-1}$ for $n\geq2$ |
 | $II$ | $\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$ | cuspidal @{term:def:irreducible-closed-subset/irreducible} curve |
 | $III$ | $\qty{\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}}$ | $\widetilde A_1$ |
@@ -83,13 +83,13 @@ Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a
 :::
 
 ::: {.example #ex:genus-one-monodromy-powers title="The Kodaira matrices as powers of modular generators"}
-Use the homology @{term:def:based-module} and loop orientation of the Kodaira table above. Put
+Use the homology @{term:def:based-module} and loop [orientation]{.other-sense} of the Kodaira table above. Put
 $$
 S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
 T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
 R=ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix}.
 $$
-Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first homology of the elliptic @{term:def:base-scheme/fibre}. For comparison, in a Kulikov degeneration of K3 surfaces the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
+Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first homology of the [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. For comparison, in a Kulikov degeneration of K3 surfaces the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
 
 | Nilpotency index of $N$ | Representative of $M$ | Kodaira @{term:def:base-scheme/fibre}, in the same order |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nil
 
 ::: {.proposition #prop:terminal-coble-halphen-blowup title="Terminal Coble surfaces as blowups of Halphen surfaces"}
 
-Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type).
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type).
 Then $V$ is isomorphic to one of the following:
 
 1. the blowup of a Halphen surface of @{term:def:index} $1$ at singular points of two simple reduced @{term:def:base-scheme/fibres};
@@ -122,20 +122,20 @@ At a tangency of two smooth branches the first blowup makes them transverse and 
 At an [ordinary]{.other-sense} triple point the exceptional divisor occurs once in the transformed anti-bicanonical member.
 It meets the three separated branches at distinct points, requiring three further blowups.
 This explains the counts two and four.
-The fibre-component root @{term:def:lattice/lattices} lie in the rank-eight negative definite quotient of the @{term:def:base-scheme/fibre} perpendicular by the @{term:def:base-scheme/fibre} direction.
+The fibre-component root @{term:def:lattice/lattices} lie in the rank-eight @{term:def:definiteness/negative-definite} quotient of the @{term:def:base-scheme/fibre} perpendicular by the @{term:def:base-scheme/fibre} direction.
 The bounds on their total @{term:def:rank-of-free-module/rank} and the allowed @{term:def:base-scheme/fibre} types are those in [@DK25, proof of Corollary 9.1.5].
 :::
 
 ::: {.proposition #prop:coble-sextic-halphen-pencil title="The Halphen pencil of a Coble sextic"}
 
-Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the @{term:def:irreducible-closed-subset/irreducible} plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the @{term:def:irreducible-closed-subset/irreducible} plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
 Choose $9$ of the $10$ double points of $W$, taking each infinitely near centre after its predecessors.
 Then a plane cubic $V(F_3)$ passes through them, and the pencil $V(\lambda F_6 + \mu F_3^2)$ is a Halphen pencil of @{term:def:index} $2$.
-The minimal resolution (@def:minimal-resolution-of-surface-singularity) of its @{term:def:base-point-linear-system/base-points} is a Halphen surface of @{term:def:halphen-surface-index/index} $2$, and $V$ is the blowup of a singular point of an @{term:def:irreducible-closed-subset/irreducible} simple @{term:def:base-scheme/fibre} of this pencil.
+The @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of its @{term:def:base-point-linear-system/base-points} is a Halphen surface of @{term:def:halphen-surface-index/index} $2$, and $V$ is the blowup of a singular point of an @{term:def:irreducible-closed-subset/irreducible} simple @{term:def:base-scheme/fibre} of this pencil.
 
 Let $F$ be a reduced reducible simple @{term:def:base-scheme/fibre} of the pencil with ordinary nodes.
 The blowup of a singular point of $F$ is a non-terminal @{term:def:coble-surface} of K3 type with $K^2=-1$, whose anti-bicanonical curve is the @{term:def:strict-transform/proper-transform} of $F$.
-The blowup of the singular points of this curve is a @{term:def:terminal-coble-surface} of K3 type whose number $n$ of boundary components is the number of components of $F$ [@DK25, Ex. 9.1.7].
+The blowup of the singular points of this curve is a @{term:def:terminal-coble-surface} of K3 type whose number $n$ of @{term:def:coble-boundary-component/boundary-components} is the number of components of $F$ [@DK25, Ex. 9.1.7].
 :::
 
 ::: {.proof}
@@ -151,19 +151,19 @@ At a double point of a reduced reducible @{term:def:base-scheme/fibre} the total
 The unique anticanonical divisor on the Halphen surface is supported on the multiple fibre by @prop:halphen-surface-fibres, so the blowup has no anticanonical member.
 The anti-bicanonical member still has crossings.
 Blowing these up separates the components without introducing new branch components, by @prop:coble-k3-type-snc.
-Thus the number of final boundary components is the original number of components of $F$.
+Thus the number of final @{term:def:coble-boundary-component/boundary-components} is the original number of components of $F$.
 :::
 
 ::: {.proposition #prop:terminal-coble-deformations title="Deformations of terminal Coble surfaces"}
 
 Let $k$ be the [base]{.other-sense} field, of @{term:def:characteristic-of-field/characteristic} $p\neq2$.
-Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} Coble surface of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
 Then
 $$
 h^i(\Theta_{V/k}) = \begin{cases} 10 + 2n & i = 1, \\ 0 & \text{otherwise} \end{cases}
 $$
 [@DK25, Prop. 9.1.8].
-The number of moduli of @{term:def:coble-surface/coble-surfaces} with $n$ boundary components is
+The number of moduli of @{term:def:coble-surface/coble-surfaces} with $n$ @{term:def:coble-boundary-component/boundary-components} is
 $$
 h^1(\Theta_{V/k}(-\log C)) = 10 - n
 .
@@ -239,6 +239,6 @@ The linear system $\abs{-K_X}$ is empty, because $\abs{-K_Y}$ consists of the un
 
 ::: {.conjecture #conj:coble-halphen-moduli-correspondence title="Coble and Halphen moduli"}
 
-The constructions of @lem:coble_halphen_blowdown and @prop:terminal-coble-halphen-blowup give a correspondence between the moduli spaces of @{term:def:coble-surface/coble-surfaces} with $n$ boundary components and the moduli spaces of @{term:def:index} $2$ Halphen pencils on the $g=0$ line of Nikulin's diagram of $2$-elementary @{term:def:lattice/lattices}, whose vertices are the triples $(r, a, \delta)$.
+The constructions of @lem:coble_halphen_blowdown and @prop:terminal-coble-halphen-blowup give a correspondence between the moduli spaces of @{term:def:coble-surface/coble-surfaces} with $n$ @{term:def:coble-boundary-component/boundary-components} and the moduli spaces of @{term:def:index} $2$ Halphen pencils on the $g=0$ line of Nikulin's diagram of $2$-elementary @{term:def:lattice/lattices}, whose vertices are the triples $(r, a, \delta)$.
 Under this correspondence the cusp diagrams of the two moduli spaces coincide.
 :::

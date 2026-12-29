@@ -2,7 +2,7 @@
 
 ## Anticanonical pairs and their charge
 
-::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair; anticanonical-pairs|anticanonical pairs; length; labeled" title="Anticanonical pairs"}
+::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair; anticanonical-pairs|anticanonical pairs; length; labeled; boundary component; boundary components" title="Anticanonical pairs"}
 
 An @{term:def:anticanonical-pair} $(V, D)$ consists of a smooth rational surface $V$ and a divisor $D\in\abs{-K_V}$ that is a reduced cycle of rational curves $D = \sum_{i=1}^r D_i$, with $i$ taken mod $r$, together with an @{term:def:free-module-orientation/orientation} of $D$.
 For $r\geq 2$, each $D_i$ is a smooth rational curve, and $D_i$ meets $D_{i\pm1}$ transversally.
@@ -41,7 +41,7 @@ Moreover, $Q(V, D)\geq0$, and $Q(V, D) = 0$ if and only if $(V, D)$ is toric [@F
 ::: {.proof}
 If $\pi$ is the blowup with exceptional curve $E$, the new boundary is $\pi^*D-E$ in both cases.
 At a corner it contains $E$ in addition to the strict transform, and at a smooth point it is just the strict transform.
-Its square is $D^2-1$, while its length increases by one at a corner and stays fixed otherwise.
+Its square is $D^2-1$, while its @{term:def:anticanonical-pair/length} increases by one at a corner and stays fixed otherwise.
 Substitution in @def:charge gives the two changes.
 The nonnegativity and characterization of equality for a rational anticanonical cycle are [@Fri15, Lemma 2.7].
 :::
