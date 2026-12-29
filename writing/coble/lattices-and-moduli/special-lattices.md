@@ -12,6 +12,14 @@ $$
 $$
 the @{term:def:enriques-lattice} of @def:enriques-lattice, which is even (@def:even-bilinear-form) and unimodular of rank $10$ and @{term:def:signature} $(1,9)$.
 The first Chern class gives an isometry $\Num(Z)\cong H^2(Z;\ZZ)/\mathrm{Tors}$ [@CDL25, Prop. 1.5.1 and its proof].
-A **marking** of $Z$ is an @{term:def:isomorphism-of-objects/isomorphism} $\Num(Z)\to E_{10}$ [@CDL25, Def. 5.3.5].
+A marking of $Z$ is an isometry $\Num(Z)\to E_{10}$ [@CDL25, Def. 5.3.5].
+:::
 
+::: {.proof}
+By @prop:enriques-cohomology the Chern class identifies $\Pic(Z)$ with integral second cohomology, so $\Pic^0(Z)=0$.
+The nonzero class of $K_Z$ has order two and thus generates the entire torsion subgroup.
+Torsion pairs trivially, and on the free quotient the pairing is unimodular.
+Since every integral class comes from a divisor, this says precisely that the radical for numerical equivalence is the torsion subgroup.
+The same proposition identifies the induced pairing with $U\oplus E_8$.
+Choosing such an isometry is the marking of [@CDL25, Definition 5.3.5].
 :::

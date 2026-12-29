@@ -24,6 +24,17 @@ Let $\Lambda$ be the $(-1)$-eigenlattice of the covering involution on the secon
    Then $2K_{\tilde X}\not\equiv 0$ for every @{term:def:kulikov-model/semistable} birational model $\tilde X$ of $X$ [@Mor81, Cor. 7.2].
 :::
 
+::: {.proof}
+In the normalized double cover after the possible quadratic base change, Morrison constructs a limiting root for each flower [@Mor81, Lemma 7.1].
+The two rulings of the lifted flower are exchanged, so their difference gives the anti-invariant sign.
+The limiting class has square $-2$ and is algebraic on the limiting K3 surface.
+Consequently the extended period lies on the corresponding hyperplane.
+
+In the weakly projective case a semistable model with numerically trivial twice-canonical divisor would have smooth Enriques central fibre, by the zero-monodromy argument of [@Mor81, Corollary 7.2].
+Its period would extend with value in the smooth Enriques locus.
+This contradicts the first assertion, since that locus omits the root mirrors by @prop:enriques-period-domain.
+:::
+
 ::: {.proposition #prop:morrison-dlt-correspondence title="Morrison's degenerations and dlt models"}
 
 The cases (i a), (i b), (ii a), (ii b), (iii a) and (iii b) of the classification of @{term:def:kulikov-model/semistable} degenerations of @{term:def:enriques-surface/enriques-surfaces}&#32;[@Mor81, Cor. 6.2] correspond, respectively, to:
@@ -36,6 +47,14 @@ The cases (i a), (i b), (ii a), (ii b), (iii a) and (iii b) of the classificatio
 - Type $\mathrm{III}$ degenerations with $\Gamma(Z_0) = \Dc^2$ (cusps $2$ to $5$).
 
 Case (i b) is the flower pot.
-The flowers and @{term:def:stalk/stalk} assemblies (@def:flower-pot-degeneration) are the semistable resolutions of the $S_2$-quotients of the $ADE$ singularities in the total space of the smoothing.
+The flowers and stalk assemblies (@def:flower-pot-degeneration) are the semistable resolutions of the $S_2$-quotients of the $ADE$ singularities in the total space of the smoothing.
 The pots are the components of the @{term:def:dlt-model/dlt-models} along which the flower and @{term:def:flower-pot-degeneration/stalk-assembly} are attached [@AEGS25, Rem. 4.12].
+:::
+
+::: {.proof}
+In [@AEGS25, Remark 4.12] the semistable resolution contracts the flowers and stalk assemblies to the indicated quotient singularities, leaving the pots as the attaching components.
+For a point as dual complex, the presence of the contracted flower separates the singular case (i b) from (i a).
+For an interval the two alternatives are distinguished by whether the endpoints are exchanged or fixed.
+For the sphere, @prop:enriques-quotient-dual-complex gives the projective plane for the free antipodal action and the disc for the hemispherical action.
+These are respectively the first and the remaining four Type III cusps, giving the listed correspondence with [@Mor81, Corollary 6.2].
 :::

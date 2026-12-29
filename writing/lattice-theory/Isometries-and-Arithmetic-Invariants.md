@@ -447,6 +447,19 @@ To compute the full image of the integral transporter at any depth $k\geq1$, use
 For $G=H$, choose $b$ with $I^b H^{-1}$ integral. Then $L^\#\subseteq I^{-b}L$, where $L^\#$ is the Hermitian dual lattice. At depth $k\geq\max(1,b)$, two exact automorphisms with the same ordinary residue differ on $L^\#$ by a map into $L$, hence act identically on $L^\#/L$. The accepted residues therefore determine the full local image on this quotient. For finite congruence markings on a global Hermitian lattice one must still impose the simultaneous global determinant obstruction; local images alone need not be the global arithmetic image.
 :::
 
+::: {.proof}
+Write $d=\max(k,c+1)$.
+For each exact transporter its reduction at $d$ passes the criterion of @thm:hermitian-direct-residue-lifting.
+Conversely that theorem lifts every accepted residue at $d$ to an exact transporter.
+Reduction from $d$ to $k$ therefore gives both inclusions in the claimed image, even when $k\leq c$.
+This argument uses both forms and never identifies their lattices in advance.
+
+In the automorphism case $L^\#=H^{-1}L$ in integral coordinates, so $I^bL^\#\subseteq L$.
+For congruent lifts $u,v$ the map $u-v$ takes $L$ into $I^kL$, hence takes $L^\#$ into $I^{k-b}L\subseteq L$.
+Consequently the discriminant action factors through precisely the computed residue image at any such depth.
+The projection argument treats a single completion and supplies no simultaneous global determinant.
+:::
+
 ### Congruence subgroups and exact layer orders
 
 ::: {.theorem #thm:hermitian-congruence-layer-orders title="Orders of the successive Hermitian congruence quotients"}

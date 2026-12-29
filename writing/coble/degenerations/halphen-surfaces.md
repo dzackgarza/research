@@ -5,7 +5,7 @@ part of the data. A fibration with a section is called Jacobian.
 
 ::: {.proposition #prop:halphen-surface-fibres title="Fibres of Halphen surfaces"}
 
-A relatively minimal @{term:def:halphen-surface-index} $V$ is a **Halphen surface of index (@def:index) $n$** if the class of its fibre is $-nK_V$.
+A relatively minimal @{term:def:halphen-surface-index} $V$ is a **Halphen surface of index $n$** if the class of its fibre is $-nK_V$.
 Every relatively minimal rational elliptic surface is a Halphen surface of some index $n$.
 
 1. A Halphen surface of index $1$ is a Jacobian @{term:def:halphen-surface-index}: its fibration has no @{term:def:multiple-fibre/multiple-fibres}, equivalently it has a section.
@@ -13,6 +13,15 @@ Every relatively minimal rational elliptic surface is a Halphen surface of some 
 2. A Halphen surface of index $n\geq2$ has a unique @{term:def:multiple-fibre} $nF_1'$, of multiplicity $n$, and $\abs{-iK_V} = \theset{iF_1'}$ for $1\leq i\leq n-1$
 
 [@DZ99, §2.4].
+:::
+
+::: {.proof}
+The canonical bundle formula for a relatively minimal rational genus-one fibration gives the Halphen description and the multiple-fibre alternatives of [@DZ99, §2.4].
+If $n=1$, a $(-1)$-curve meets $-K_V$ once by adjunction, hence is a section.
+A section precludes a multiple fibre since the intersection number with a multiple fibre is divisible by its multiplicity.
+For $n>1$ the unique multiple fibre is $nF_1'$ with $F_1'\sim-K_V$.
+For $0<i<n$ multiplication by the section of $(n-i)F_1'$ embeds the sections of $-iK_V$ into the pencil of $-nK_V$.
+Only the fibre $nF_1'$ in that pencil contains $F_1'$, so $\abs{-iK_V}$ has just the stated member.
 :::
 
 ## Genus-one pencils on Enriques surfaces
@@ -30,6 +39,16 @@ $$
 F_2\sim F_1+K_Z
 $$
 after interchanging the half-fibres if necessary [@CD89].
+:::
+
+::: {.proof}
+Adjunction and numerical triviality of $K_Z$ give $E^2=0$.
+Distinct smooth integral members have no common component, so their zero intersection number rules out base points.
+The general member is connected, hence the pencil gives a genus-one fibration.
+Over $\CC$ the surface is classical and [@CDL25, Proposition 2.2.8 and Corollary 2.2.9] give exactly two double fibres.
+Since $2F_1\sim2F_2$, the difference is torsion.
+The half-fibres are distinct and each has a zero-dimensional linear system, so the difference is nonzero.
+The only such torsion class is $K_Z$ by @prop:enriques-cohomology.
 :::
 
 ## Singular fibres and local monodromy {#sec-kodaira-fibres-monodromy}
@@ -96,16 +115,43 @@ If the fibre is of type $\tilde A_1^*$ or $\tilde A_2^*$, the blowup is done twi
 In case 2 the fibre is of type $\tilde A_k$ with $k\leq8$, and in case 1 the two fibres are of types $\tilde A_k$ and $\tilde A_m$, or their degenerations $\tilde A_k^*$ and $\tilde A_m^*$, with $k + m\leq8$ [@DK25, proof of Cor. 9.1.5].
 :::
 
+::: {.proof}
+The plane contraction and the genus-one pencil of [@DK25, Proposition 9.1.4] give precisely the two alternatives.
+In index one each fibre represents $-K$ and two fibres are needed, whereas in index two a single simple fibre represents $-2K$.
+At a tangency of two smooth branches the first blowup makes them transverse and a second separates them.
+At an ordinary triple point the exceptional divisor occurs once in the transformed anti-bicanonical member.
+It meets the three separated branches at distinct points, requiring three further blowups.
+This explains the counts two and four.
+The fibre-component root lattices lie in the rank-eight negative definite quotient of the fibre perpendicular by the fibre direction.
+The bounds on their total rank and the allowed fibre types are those in [@DK25, proof of Corollary 9.1.5].
+:::
+
 ::: {.proposition #prop:coble-sextic-halphen-pencil title="The Halphen pencil of a Coble sextic"}
 
 Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the irreducible plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
-Choose $9$ of the $10$ double points of $W$.
+Choose $9$ of the $10$ double points of $W$, taking each infinitely near centre after its predecessors.
 Then a plane cubic $V(F_3)$ passes through them, and the pencil $V(\lambda F_6 + \mu F_3^2)$ is a Halphen pencil of @{term:def:index} $2$.
 The minimal resolution (@def:minimal-resolution-of-surface-singularity) of its base points (@def:base-point-linear-system) is a Halphen surface of index $2$, and $V$ is the blowup of a singular point of an irreducible simple fibre of this pencil.
 
-Let $F$ be a reducible simple fibre of the pencil.
-The blowup of a singular point of $F$ is a non-terminal @{term:def:coble-surface} of K3 type with $n = 1$, whose anti-bicanonical curve is the @{term:def:strict-transform/proper-transform} of $F$.
+Let $F$ be a reduced reducible simple fibre of the pencil with ordinary nodes.
+The blowup of a singular point of $F$ is a non-terminal @{term:def:coble-surface} of K3 type with $K^2=-1$, whose anti-bicanonical curve is the @{term:def:strict-transform/proper-transform} of $F$.
 The blowup of the singular points of this curve is a @{term:def:terminal-coble-surface} of K3 type whose number $n$ of boundary components is the number of components of $F$ [@DK25, Ex. 9.1.7].
+:::
+
+::: {.proof}
+On the blowup of the nine chosen centres the strict transform of the sextic has class $-2K$ and square zero.
+Nine linear conditions on the ten cubic coefficients leave a nonzero cubic.
+Its double and the irreducible sextic have no common component and zero intersection after resolving the nine base points.
+They therefore generate a pencil without residual base points.
+There cannot be two independent cubics through the nine centres, since a linear combination could then pass through the tenth as well, contrary to the empty anticanonical system on $V$.
+This proves minimality of the index two pencil of [@DK25, Example 9.1.7].
+The omitted centre lies on the irreducible simple fibre and blowing it up recovers $V$.
+
+At a double point of a reduced reducible fibre the total transform less twice the exceptional divisor is its strict transform.
+The unique anticanonical divisor on the Halphen surface is supported on the multiple fibre by @prop:halphen-surface-fibres, so the blowup has no anticanonical member.
+The anti-bicanonical member still has crossings.
+Blowing these up separates the components without introducing new branch components, by @prop:coble-k3-type-snc.
+Thus the number of final boundary components is the original number of components of $F$.
 :::
 
 ::: {.proposition #prop:terminal-coble-deformations title="Deformations of terminal Coble surfaces"}
@@ -119,10 +165,25 @@ $$
 [@DK25, Prop. 9.1.8].
 The number of moduli of @{term:def:coble-surface/coble-surfaces} with $n$ boundary components is
 $$
-h^1(\Theta_{V/k}(-C)) = 10 - n
+h^1(\Theta_{V/k}(-\log C)) = 10 - n
 .
 $$
 For $n = 1$ it is $9$, the number of moduli of general Halphen surfaces of @{term:def:index} $2$ [@DK25, Rem. 9.1.9].
+:::
+
+::: {.proof}
+The vanishings in degrees zero and two are [@DK25, Proposition 9.1.8].
+Riemann--Roch gives $\chi(\Theta_{V/k})=2K_V^2-10\chi(\OO_V)=-2n-10$, giving the remaining dimension.
+For deformations preserving the branch divisor use the logarithmic tangent sequence
+$$
+0\longrightarrow\Theta_{V/k}(-\log C)\longrightarrow\Theta_{V/k}
+\longrightarrow\bigoplus_{i=1}^n\OO_{C_i}(C_i)\longrightarrow0.
+$$
+The first term is the invariant direct image of the tangent sheaf of the smooth K3 cover, as seen from the equation $z^2=x$.
+Its second cohomology vanishes by the vanishing on the K3 cover and the splitting into eigensheaves in characteristic different from two.
+Each normal bundle is $\OO_{\PP^1}(-4)$ with $h^0=0$ and $h^1=3$.
+The long exact sequence therefore subtracts $3n$ from $10+2n$, leaving $10-n$ as in [@DK25, Remark 9.1.9].
+For one component this is nine.
 :::
 
 ::: {.lemma #lem:coble_halphen_blowdown title="Cobles to Halphens"}

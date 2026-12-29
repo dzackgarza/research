@@ -14,6 +14,15 @@ Then the boundary of the Baily--Borel compactification $\bbcpt{D/\Gamma}$ is the
 [@Sca87, §2.1, (2.1.7)–(2.1.8)].
 :::
 
+::: {.proof}
+The rational boundary components in the type IV realization are indexed by nonzero rational totally isotropic subspaces [@Sca87, §2.1, equations (2.1.7)–(2.1.8)].
+Their dimensions as vector spaces can only be one and two, since the real positive index is two.
+Intersection with $\lkttd$ gives the unique primitive lattice on each such subspace, equivariantly for $\Gamma$.
+A line gives its single projective point.
+For a plane, the positive orientation selects a half-plane of nonreal lines in its complexification, whose arithmetic quotient is a curve.
+Passing to $\Gamma$-orbits now gives the disjoint strata of @thm:baily-borel-compactification.
+:::
+
 ## Divisibility and the discriminant group
 
 ::: {.proposition #prop:coble-divisibility-discriminant title="Divisibility and discriminant classes"}
@@ -130,6 +139,20 @@ Let $d\geq 1$ and let $\mathcal G(d)$ be the genus of $\langle -2d\rangle\oplus 
 
 3. Let $v\in E_8$ be primitive with $v^2 = -2d$ and let $N\definedas v^{\perp E_8}$.
    Every lattice in $\mathcal G(d)$ is isometric to the orthogonal complement $N^{\perp M}$ of some @{term:def:primitive-embedding/primitive-embedding} $N\injects M$ into a lattice $M$ of (2) [@Sca87, Prop. 6.1.2].
+:::
+
+::: {.proof}
+Primitivity in the dual says that the pairing map $\lkttd\to E^*$ is onto.
+Choose dual vectors and subtract integral combinations of a basis of $E$ to kill their Gram matrix, using evenness on the diagonal.
+This splits off $U^2$ with residual lattice $E^\perp/E$.
+The genus and the converse realization are [@Sca87, equation (5.0.1)].
+The rank-twenty-four assertion is the Niemeier classification in [@Sca87, Theorem 3.5.1], including the rootless case.
+
+Since $v$ is primitive in a unimodular $E_8$, its complement $N$ has discriminant form opposite to that of $\langle-2d\rangle$.
+Every $A\in\mathcal G(d)$ has the discriminant form of $\langle-2d\rangle$.
+Glue $A\perp N$ along the graph of an anti-isometry of their discriminant forms.
+The graph is maximal isotropic and meets neither factor nontrivially, so the resulting lattice is even unimodular and the two summands are primitive mutual orthogonal complements.
+It is negative definite of rank $17+7=24$, as required [@Sca87, Proposition 6.1.2].
 :::
 
 ## Example: the cusp diagram of $F_2$

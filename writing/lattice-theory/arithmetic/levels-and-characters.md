@@ -110,8 +110,20 @@ r_L(n)=\#\theset{x\in L\st\beta(x,x)=2n},
 $$
 It is a holomorphic modular form of weight $m$ on $\Gamma_0(N)$
 with discriminant character $\chi_L$ of
-@def:lattice-discriminant-character [@Han13, §3].
+@def:lattice-discriminant-character [@Han13, section on theta series].
 The positive-definiteness assumption makes each coefficient finite.
 For an @{term:def:definiteness/indefinite} lattice, this unregularized series does not define
 the same holomorphic modular form.
+:::
+
+::: {.proof}
+Set $Q(x)=\beta(x,x)/2$.
+Evenness makes $Q$ integer-valued, and @def:lattice-level gives exactly the least $N$ for which $NQ$ is integral on the dual lattice.
+The positive definite ellipsoids $Q(x)\leq n$ are compact, hence contain finitely many lattice points.
+Gaussian decay gives locally uniform convergence on the upper half-plane.
+Apply Hanke's [Corollary 2.3.2](https://swc-math.github.io/aws/2009/09HankeNotes.pdf#page=29) to $Q$.
+The even rank $2m$ gives weight $m$ and trivial multiplier.
+The character of the signed determinant $(-1)^m\det(\beta)$ is induced by the fundamental discriminant $d_L$, giving $\chi_L$ on the units modulo $N$.
+For an indefinite form the negative cone contains a rational vector and hence a nonzero lattice vector $v$.
+Along the multiples of $v$ the summands grow in absolute value, so the series fails to converge.
 :::

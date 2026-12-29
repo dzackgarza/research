@@ -677,19 +677,19 @@ Let $\sigma$ be its deck transformation, and let $C \in \abs{-2K_S}$ be the anti
 3. $\bar W$ meets $C$ in two points.
 4. $W \definedas \phi_h(\bar W)$ has $p_a(W) = 5$ and a double point at $q$, and it is the complete intersection (@def:complete-intersection-variety) of a net of quadrics.
 
-So a @{term:def:coble-surface} is obtained as a degeneration of an @{term:def:enriques-surface} when the branch curve $W$ of $\phi_h$ passes through a singular point of $\mathsf{D}$ [@DK13, §8].
+So a @{term:def:coble-surface} is obtained as a degeneration of an @{term:def:enriques-surface} when the branch curve $W$ of $\phi_h$ passes through a singular point of $\mathsf{D}$ [@DK13, §8, first paragraph].
 :::
 
 ::: {.proof}
 The pair of isotropic classes with $F_1\cdot F_2=1$ gives the hyperbolic plane used in [@CD12, §3.4, proof of Theorem 3.5].
 The resulting map contracts $C$ and is generically of degree two onto the four-nodal quartic.
-In the branch description of [@DK13, §8], the contracted point $q$ is one of the four nodes.
+In the branch description of Dolgachev and Kondō cited above, the contracted point $q$ is one of the four nodes.
 Over the other three the involution has isolated fixed points.
 Over $q$ the two branches meet the exceptional curve in distinct points, so the fixed curve on $S$ is the normalization of $W$.
 The quartic is the intersection of two quadrics, and its branch section is cut by a third.
 Adjunction for this $(2,2,2)$ complete intersection gives $\omega_W=\OO_W(1)$ of degree eight, hence $p_a(W)=5$.
 Normalization at its one node lowers the genus to four.
-Moving the third quadric off $q$ gives the Enriques branch model of [@DK13, §8].
+Moving the third quadric off $q$ gives the Enriques branch model, since the branch now avoids the four singular points.
 :::
 
 ::: {.proposition #prop:cuspidal-quintics-enriques title="Cuspidal quintics and Enriques surfaces"}

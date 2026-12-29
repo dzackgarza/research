@@ -88,10 +88,28 @@ So the stabilizer is trivial, and the orbit (@def:group-orbit) map $\PGL_3\to(\P
 
 Let $Y = \PP^1\times\PP^1$ with the involution $\tau(x,y) = (-x,-y)$, and let $B\in\abs{-2K_Y}$ be a $\tau$-invariant divisor with at worst ADE singularities that does not pass through the four points with $x, y\in\theset{0,\infty}$ fixed by $\tau$.
 
-1. The double cover $\pi\colon X\to Y$ branched in $B$ is a K3 surface with a del Pezzo involution $\idp$ such that $Y = X/\idp$. The involution $\tau$ lifts to a basepoint-free involution $\ien$ of $X$ that commutes (@def:commutative-diagram) with $\idp$, and $Z = X/\ien$ is an Enriques surface (@def:enriques-surface) [@AEGS25, §2.1].
-2. Certain mildly singular $\tau$-invariant equations $f(x,y)$ of bidegree $(4,4)$ that vanish at a torus-fixed point correspond to Coble surfaces (@def:coble-surface), which are $\ZZ/2$ quotients of nodal K3 surfaces (@def:nodal-k3-surface) [@AEGS25, §2.1; @Hor77].
-3. There is a unique $(-2)$-vector $\alpha\in\ten$ modulo $\Orth(\ten)$. The divisor $\Delta = \alpha^\perp\iscontainedin\bD(\ten)/\Orth(\ten)$ parametrizes quotients of nodal K3 surfaces by an involution that fixes a node. These are rational Coble surfaces with a $\tfrac14(1,1)$ singularity [@AEGS25, §2.3].
+1. The double cover $\pi\colon X\to Y$ branched in $B$ is a K3 model with at worst rational double points and a del Pezzo involution $\idp$ such that $Y = X/\idp$. The involution $\tau$ lifts to a fixed-point-free involution $\ien$ of $X$ that commutes with $\idp$, and the minimal resolution of $Z = X/\ien$ is an Enriques surface (@def:enriques-surface) [@AEGS25, §2.1].
+2. Certain mildly singular $\tau$-invariant equations $f(x,y)$ of bidegree $(4,4)$ that vanish at a torus-fixed point give singular Coble models as $\ZZ/2$ quotients of nodal K3 surfaces (@def:nodal-k3-surface) [@AEGS25, §2.1; @Hor77].
+3. There is a unique $(-2)$-vector $\alpha\in\ten$ modulo $\Orth(\ten)$. The image $\Delta$ of the mirror $\alpha^\perp$ in $\bD(\ten)/\Orth(\ten)$ generically parametrizes quotients of nodal K3 surfaces by an involution that fixes a node. These are rational Coble models with a $\tfrac14(1,1)$ singularity [@AEGS25, §2.3].
+:::
 
+::: {.proof}
+The branch has class $-2K_Y$ and avoids the fixed points.
+The argument of @prop:k3-cover-p1xp1-involutions gives the two commuting sign changes and excludes fixed points of $\ien$.
+At an ADE point of the branch the double cover has a rational double point.
+Its crepant resolution still has trivial canonical bundle and irregularity zero.
+The branch singularities occur in pairs interchanged by $\tau$, so the lifted action is free on the resolution too.
+Its smooth quotient is Enriques.
+
+Now let the branch have an ordinary node at one fixed point and be smooth elsewhere, avoiding the remaining three corners as in [@AEGS25, §2.1].
+In local coordinates its double cover is an $A_1$ singularity, with $\ien$ negating the two base coordinates and the covering coordinate.
+On the quadratic cone $ab=c^2$ this is induced via $(a,b,c)=(u^2,v^2,uv)$ by $(u,v)\mapsto(iu,iv)$.
+The quotient therefore has type $\tfrac14(1,1)$.
+Resolving the node upstairs gives an involution fixing the exceptional conic pointwise.
+Its quotient is smooth, with branch curve of square $-4$.
+The double-cover formula gives the anti-bicanonical class, and the quotient is the Coble model of [@AEGS25, §2.3].
+The vanishing cycle has square $-2$.
+Transitivity from @prop:enriques-period-domain identifies the images of its mirrors, giving a single divisor.
 :::
 
 ## Period domains
@@ -199,7 +217,25 @@ The group (@def:group) $\Orth(\ten)$ is the group $\Gamma^K_\En$ of the opening 
    The quotient $\bD(T_\Nod)/\Orth(T_\Nod)$ is a quasi-projective variety of dimension $9$, and $\mcm^{\mathrm{nod}}_\En$ is birationally isomorphic to it [@DK13, §3, Prop. 3.1].
    The odd orbit has divisibility one and complement $U(2)\oplus\generators{4}\oplus E_8(2)$; it does not describe the unigonal degree-two quadric-cone presentation. The latter lies over the even orbit, on the polarization-null arrangement of Gritsenko--Hulek, §3, eqs. (9)--(11) and Remark 3.3, as explained in @prop:coble-and-unigonal-heegner-divisors. This corrects the orbit identification in [@AEGS25, §2.3, after Def. 2.7]; the exact cone-family monodromy and stable-limit comparison remain separate questions.
 3. The quotient $\mch_{-2}/\Orth(\ten)$ is birationally isomorphic to the moduli space $\mcm_\Co$ of Coble surfaces (@def:coble-surface) (@prop:coble-moduli-heegner-divisor).
+:::
 
+::: {.proof}
+The period description and exclusion of the root mirrors are @prop:enriques-period-domain.
+The dimension is $12-2$ by @prop:type-iv-dimension, and Baily--Borel gives normality and quasi-projectivity.
+The two orbits and the nodal criterion are [@Nam85, Theorem 2.15 and Proposition 6.2].
+For the even orbit take $e-f$ in the $U(2)$ summand, with $e\cdot f=2$.
+The perpendicular generator $e+f$ has square four and the original $U$ remains.
+For the odd orbit take $u-2v$ in $U$ with $u\cdot v=1$.
+Its perpendicular generator $u+2v$ has square four and $U(2)$ remains.
+This verifies the two complements and gives dimension $11-2$ for the even mirror quotient.
+The birational identification is [@DK13, Proposition 3.1].
+
+For the cone model, the two disjoint lifts $C_1,C_2$ of the exceptional section are exchanged.
+Their difference has square $-4$ and pairs with every anti-invariant class $t$ by $2(C_1,t)$.
+It is primitive by evenness, and the discriminant group has exponent two, so the divisibility is exactly two.
+The contracted curves are perpendicular to the polarization.
+This places that model on the indicated even arrangement.
+The remaining divisor is identified in @prop:coble-moduli-heegner-divisor.
 :::
 
 ::: {#fig-period-domain-hyperplanes .figure}
@@ -225,7 +261,22 @@ $$
 T_\Co \definedas S_\Co^{\perp \lkt} = (11, 11, 1)_2 \cong \generators{2} \oplus E_{10}(2)
 .
 $$
+:::
 
+::: {.proof}
+The proper transform of the sextic is a smooth rational member of $\abs{-2K_S}$.
+There is no cubic through the ten nodes by Bézout, and the negative square of the strict transform makes it the unique anti-bicanonical member.
+Thus @prop:coble-canonical-cover gives the K3 surface.
+Pullback doubles the diagonal intersection matrix of the line and the ten exceptional classes, so the discriminant group and signature follow immediately.
+Before scaling, the characteristic vector $K_S$ has square $-1$ and splits off with even unimodular complement $E_{10}$.
+
+The invariant integral lattice of this involution is primitive.
+It is algebraic since the holomorphic two-form is anti-invariant.
+Its one fixed rational curve gives $r=a=11$ by @prop:nikulin-fixed-locus.
+It contains $S_\Co$ of the same rank and discriminant order, so equality holds.
+Its perpendicular thus has opposite discriminant form by [@Nik80, Corollary 1.6.2].
+The signature is $(2,9)$ and the parity invariant is one.
+The indefinite $2$-elementary classification [@Nik80, Theorem 3.6.2] identifies it with $\generators{2}\oplus E_{10}(2)$, which has exactly these invariants.
 :::
 
 ::: {.notation #not:coble-classical-moduli-space title="The intrinsic classical Coble period space" defines="$M_\Co$; mcm-co|$\mcm_\Co$; d-cl-un|$D_{\mathrm{cl}}^{\mathrm{un}}$"}
@@ -266,14 +317,31 @@ The quotient $D_{T_\Co}^+/\Orth^+(T_\Co)$ is a normal quasi-projective variety (
 
 The lattice $T_\Co\cong\generators{2}\oplus E_{10}(2)$ is isometric to the orthogonal complement of a $(-2)$-vector in $\ten = U\oplus E_{10}(2)$.
 The quotient of the $(-2)$-Heegner divisor $\mch_{-2}$ in $\bD(\ten)$ by $\Orth(\ten)$ is birationally isomorphic to $\mcm_\Co$ [@DK13, §3].
+:::
 
+::: {.proof}
+Write $u,v$ for isotropic generators of $U$ with $u\cdot v=1$.
+Then $\alpha=u-v$ has square $-2$ and its perpendicular is $\ZZ(u+v)\perp E_{10}(2)$.
+This is $T_\Co$ by @prop:coble-period-domain.
+By @prop:enriques-period-domain the mirrors form one orbit.
+The lattice $\ten$ is obtained from $\ZZ\alpha\perp T_\Co$ by adjoining $(\alpha+u+v)/2$.
+In $T_\Co$ with the form divided by two, $u+v$ is a characteristic vector and its residue modulo two is unique by unimodularity.
+Every isometry of $T_\Co$ therefore preserves the gluing and extends fixing $\alpha$.
+Away from intersections of distinct mirrors the quotient thus agrees with the corresponding open part of the orthogonal quotient of $T_\Co$.
+By [@DK13, Proposition 3.2] the classical moduli space is open in this latter quotient, giving the birational identification.
 :::
 
 ::: {.theorem #thm:coble-moduli-rational title="Rationality of the Coble moduli space"}
 
 Let $\mcm'_{5,\cusp}$ be the moduli space of plane quintics $C$ with a cusp $p$ such that the tangent line $L$ of $C$ at $p$ is tangent to $C$ at a nonsingular point $q$ of $C$.
 Then $\mcm_\Co$ is birationally isomorphic to $\mcm'_{5,\cusp}$ [@DK13, §4, Thm. 6.3], and $\mcm_\Co$ is a rational variety [@DK13, Thm. 6.4].
+:::
 
+::: {.proof}
+Adjoining the tangent at the cusp gives the branch sextic of the double-plane construction.
+The additional tangency at a smooth point is exactly Case 1 of [@DK13, §4 before Theorem 4.1].
+The period comparison for that case in [@DK13, Theorem 6.3] identifies its moduli space birationally with $\mcm_\Co$.
+Since [@DK13, Theorem 4.1] gives a rational nine-dimensional variety for Case 1, the same holds for $\mcm_\Co$.
 :::
 
 ## The sextic moduli construction
@@ -393,7 +461,7 @@ In each two-component case there is a single nonzero glue word, with intersectio
 
 ::: {.proposition #prop:sextic-cover-involution-on-root-lattice title="The covering involution on the root lattice"}
 
-In the setting of @not:sextic-singular-type, let $\iota$ be the covering involution of $X$, let $p\colon X\to S = X/\iota$ be the quotient map, and let $f\colon S\to\PP^2$ be the minimal blowup such that the strict transform (@def:strict-transform) of $Z$ is smooth.
+In the setting of @not:sextic-singular-type, let $\iota$ be the covering involution of $X$, let $p\colon X\to S = X/\iota$ be the quotient map, and let $f\colon S\to\PP^2$ be the sequence of blowups in the canonical resolution of the branch curve, so the reduced branch divisor of $p$ is smooth.
 Then $H^2(S,\ZZ)\cong\generators{f^*h}\oplus\Lambda_S$, where $h$ is the class of a line and $\Lambda_S$ is the lattice that arises from the blowup $f$ [@YZZ25, §5.2].
 Let $L^\iota$ be the sublattice of $L$ fixed by $\iota$.
 
@@ -401,7 +469,18 @@ Let $L^\iota$ be the sublattice of $L$ fixed by $\iota$.
 2. The map $p^*\colon H^2(S,\ZZ)(2)\to H^2(X,\ZZ)$ is an injective (@def:injective-map) morphism of lattices that maps $f^*h$ to $H$, and it induces a finite-index extension $\Lambda_S(2)\injects L^\iota$ [@YZZ25, §5.3].
 3. $L^\iota/\Lambda_S(2)\cong(\ZZ/2)^m$, where $m$ is the number of exceptional curves of $S$ that lie in the branch locus of $p$ [@YZZ25, §5.3].
 4. If $Z$ has only singularities of types $A_1$, $D_{2n}$ with $n\geq 2$, $E_7$ and $E_8$, then $L^\iota = L$. If $Z$ has only singularities of type $A_1$, then $\Lambda_S(2)\cong L$ as lattices [@YZZ25, §5.3].
+:::
 
+::: {.proof}
+The blowup decomposition for cohomology adds the classes of the total exceptional transforms orthogonally to $f^*h$.
+For the degree-two map $p$, push-pull gives $p_*p^*=2$ and the projection formula doubles the intersection form.
+Thus $p^*$ is an isometric embedding after scaling, with $p^*f^*h=H$.
+Its image has finite index in the invariant lattice by [@YZZ25, Lemma 5.1].
+On the exceptional root system the diagram involution is the opposition involution by [@YZZ25, Proposition 5.2], giving $-w_0(L)$.
+Removing the line summand leaves the extension in [@YZZ25, Lemma 5.3], with one independent order-two generator for each exceptional branch component.
+In the listed types the longest element acts by $-1$, so all of $L$ is fixed.
+For nodes a single blowup separates the branches and the exceptional curve has even multiplicity in the total transform.
+Thus $m=0$ and the extension is an equality [@YZZ25, Corollary 5.4].
 :::
 
 ::: {.theorem #thm:occult-period-map-sextics title="The occult period map and its image"}
@@ -459,7 +538,15 @@ W(L) = \theset{\pm 1}^{10},
 \Gamma_W = N_{\Gamma_1}\qty{\theset{\pm1}^{10}}
 .
 $$
+:::
 
+::: {.proof}
+The reflection group fixes $Q$ pointwise, and its roots span the exceptional subspace.
+Preserving this fixed space is equivalent inside $\Gamma_1$ to normalizing $W$ by [@YZZ25, Lemma 4.3].
+The restriction to the fixed space is precisely the arithmetic action on the period domain [@YZZ25, Lemma 4.5].
+For ten nodes the simple roots are pairwise orthogonal.
+The reflection in each changes just its own sign and fixes $H$ and $Q$, so the ten commuting reflections generate all independent sign changes.
+Substituting this group gives the stated normalizer.
 :::
 
 ::: {.lemma #lem:ten-a1-permutation-forces-strictness title="A permutation of the ten classes puts $\Gamma_{10A_1}$ outside the discriminant kernel"}
@@ -503,5 +590,12 @@ For the specified resultant-square-root family over $B$, the equality of integra
 
 The root lattices $R$ that arise from a singular type of plane sextic with simple singularities have been classified [@Ura88; @Yan96].
 The maximal rank of such an $R$ is $19$, and the number of such $R$ of rank $19$, $18$, $17$, $16$ is $519$, $987$, $975$, $782$ respectively [@YZZ25, §1; @Yan96, Thm. 2.1].
+:::
 
+::: {.proof}
+On the resolved double plane the exceptional lattice is negative definite and perpendicular to the positive pullback of a line.
+A projective K3 surface has Picard rank at most twenty, so the rank is at most nineteen.
+Apply the realizability criterion for ADE graphs in [@Yan96, Theorem 2.1].
+The enumeration recalled in the introduction of Yang, Zhang and Zhang counts the resulting root lattices, independently of the number of equisingular components with that lattice.
+Its four highest ranks give the stated numbers, and the nonempty rank-nineteen list attains the bound.
 :::

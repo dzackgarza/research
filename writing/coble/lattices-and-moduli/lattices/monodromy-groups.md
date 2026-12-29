@@ -225,6 +225,16 @@ $P\Gamma_T=\Gamma_T/\{\pm\id\}$, and [@YZZ25, §6.1] states that $P\Gamma_T\back
 3. The universal unmarked stack has $\Gamma_\Co=\Orth^+(T_\Co)$ and the actual degree-two stack has $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The stable quotient is associated instead to the invariant-marked stack (@cor:coble-invariant-marking-monodromy).
 :::
 
+::: {.proof}
+By @thm:gamma-co-is-stable the projective labelled image is the whole projectivization of the stable group.
+The kernel of projectivization consists of the two signs, giving the index bound.
+The loop of @prop:sign-is-a-loop-of-the-labelled-base supplies the missing possibility $-\id$ in the nonzero-equation family, and the deck transformation supplies it in the cover presentation.
+For the unlabelled family apply the same argument to the projective image of @thm:gamma-co-sextic-group.
+The discriminant action on the ten distinct exceptional classes is faithful on the permutations, with labelled kernel by @lem:gamma-co-labelled-index.
+Its image has order $10!$, giving the relative index independently of scalar signs.
+Finally @thm:gamma-co-is-the-stack-monodromy computes the two universal images, and @cor:coble-invariant-marking-monodromy imposes the invariant marking.
+:::
+
 ::: {.remark #rmk:gamma-co-stable-quotient-counts title="Which quotient the stable counts describe"}
 The stable arithmetic quotient has $527$ line orbits and $189\,720$ plane orbits by the integral lifting results @thm:coble-zero-cusp-count(2) and @thm:plane-fibre(3). These describe the arithmetic quotient of the invariant-marked stack image; the unmarked universal image is the full positive group. Since the deck sign is trivial on isotropic sublattices, either integral lift of the full projective image on the effective labelled base gives the same arithmetic subspace-orbit counts.
 :::

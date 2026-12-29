@@ -820,6 +820,14 @@ Let $e$ be a flat global section of $\bL\tensor\CC$.
 2. If $e(b)$ has type $(p,q)$ at one point $b\in B$, then it has type $(p,q)$ at every point [@Sch73, Corollary (7.23)].
 :::
 
+::: {.proof}
+Apply [@Sch73, Theorem (7.22)] to the given polarized variation on $B$.
+The required embedding of $B$ as a Zariski-open subset of a compact analytic space is the hypothesis of this section.
+Thus the projections of $e$ to all the Hodge summands are flat.
+If $e(b)$ has type $(p,q)$, the projections of the other types vanish at $b$.
+A flat section on a connected base is determined by its value at one point, so they vanish everywhere.
+:::
+
 ::: {.corollary #cor:invariants-sub-hodge-structure title="The invariants are a constant sub-Hodge structure"}
 
 1. For every $\tilde t\in\widetilde B$, the subspace $L_\QQ^\rho\iscontainedin L_\QQ$ is a sub-Hodge structure (@def:polarized-integral-vhs) of $\widetilde\Phi(\tilde t)$, and the induced Hodge structure on $L_\QQ^\rho$ is independent of $\tilde t$.
@@ -851,9 +859,26 @@ Let $f\colon\mcx\to B$ be a smooth projective morphism (@def:projective-morphism
 2. The space $H^k(X_s,\QQ)^\rho$ is a sub-Hodge structure (@def:polarized-integral-vhs) of $H^k(X_s,\QQ)$ [@Voi07, Proposition 3.14, Corollary 4.25].
 :::
 
+::: {.proof}
+The Leray edge map takes a class on $\mcx$ to the flat section of $R^kf_*\QQ$ given by its fibre restrictions.
+For a smooth projective morphism this map is onto by degeneration of the Leray spectral sequence [@Voi07, Proposition 4.23].
+Evaluation at $s$ identifies its target with the monodromy invariants by @lem:flat-sections-invariants.
+The compactification step of [@Voi07, Theorem 4.24] identifies the image on the fibre with the image from $\overline{\mcx}$.
+The inclusion $X_s\to\overline{\mcx}$ is a morphism of smooth projective varieties.
+Its pullback respects the Hodge decompositions, so its rational image is a sub-Hodge structure.
+:::
+
 ::: {.theorem #thm:monodromy-semisimple title="Deligne's semisimplicity theorem"}
 
 The representation (@def:transport-and-monodromy) $\rho$ of $\pi_1(B,s)$ on $L_\CC$ is completely reducible [@Sch73, Theorem (7.25)].
+:::
+
+::: {.proof}
+The given integral variation complexifies to a polarizable complex local system on $B$.
+The compact analytic ambient space for $B$ ensures the base hypothesis of Deligne's theorem in [@Sch73, Theorem (7.25)].
+It gives a direct sum decomposition into irreducible local systems.
+Taking the fibre at $s$ takes each summand to an irreducible representation, since invariant subspaces extend by transport to sub-local systems.
+This is the required complete reducibility.
 :::
 
 ::: {.example #ex:unipotent-monodromy-not-global title="No unipotent global monodromy group"}
@@ -872,7 +897,16 @@ The *Mumford--Tate group* $\MT(V)$ is the smallest algebraic subgroup of $\GL(V)
 
 ::: {.proposition #prop:mumford-tate-sub-hodge-structures title="The Mumford--Tate group and sub-Hodge structures"}
 
-A subspace of a tensor space $\bigoplus_iV^{\tensor n_i}\tensor(V^*)^{\tensor m_i}$ is a sub-Hodge structure (@def:polarized-integral-vhs) exactly when $\MT(V)$ preserves it [@Huy16, Ch. 3, §3.4].
+A rational subspace of a tensor space $\bigoplus_iV^{\tensor n_i}\tensor(V^*)^{\tensor m_i}$ is a sub-Hodge structure (@def:polarized-integral-vhs) exactly when $\MT(V)$ preserves it [@Huy16, Ch. 3, §3.4].
+:::
+
+::: {.proof}
+Let $W$ be the rational subspace in question.
+The real action of $h$ complexifies on each tensor space with joint character spaces the $(p,q)$ summands.
+Thus $W$ is a sub-Hodge structure precisely when $h(\CC^\times)$ preserves $W_\RR$.
+The stabilizer of $W$ in $\GL(V)$ for this tensor action is a closed algebraic subgroup defined over $\QQ$.
+If it contains the image of $h$ on real points, it contains $\MT(V)$ by minimality.
+The converse follows from $h(\CC^\times)\subseteq\MT(V)(\RR)$.
 :::
 
 For a family of polarized K3 surfaces $f\colon\mcx\to S$ over a smooth connected complex algebraic variety $S$, with @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(S,t)\to\Orth\qty{H^2(X_t,\QQ)}$, the *algebraic monodromy group* is the Zariski closure of $\rho\qty{\pi_1(S,t)}$ in $\Orth\qty{H^2(X_t,\QQ)}$ [@Huy16, Ch. 6, §4.3].
@@ -881,6 +915,16 @@ For a family of polarized K3 surfaces $f\colon\mcx\to S$ over a smooth connected
 
 Let $f\colon\mcx\to S$ be a family of polarized K3 surfaces over a smooth connected complex algebraic variety.
 There is a countable union $S'\subsetneq S$ of proper closed subvarieties such that for $t\in S\sm S'$ the @{term:def:group/group} $\MT\qty{H^2(X_t,\QQ)}$ is constant and contains a subgroup of finite @{term:def:index} of the @{term:def:algebraic-monodromy-group} (@def:k3-moduli-functors); it contains the identity component of the algebraic monodromy group [@Huy16, Ch. 6, Theorem 4.9].
+:::
+
+::: {.proof}
+The smooth polarized family gives the variation $R^2 f_*\QQ$ to which [@Huy16, Chapter 6, Theorem 4.9] applies.
+The exceptional sets in its proof are the proper Hodge loci for the tensor powers.
+There are countably many of them, and their complement is nonempty since $S$ is a connected smooth complex variety.
+On that complement the Hodge tensors are constant under local flat identification, hence so is their Mumford--Tate group.
+The theorem places a finite-index subgroup of the algebraic monodromy group in this group.
+Taking the Zariski closure of that subgroup still gives a subgroup of the Mumford--Tate group.
+Its finitely many cosets are closed and open in the algebraic monodromy group, so the coset of the identity contains the entire identity component.
 :::
 
 ::: {.corollary #cor:finite-index-monodromy-hodge-tensors title="Monodromy at a very general fibre of a family of polarized K3 surfaces"}

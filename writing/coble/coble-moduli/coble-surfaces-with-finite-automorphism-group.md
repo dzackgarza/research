@@ -56,12 +56,21 @@ An object of the complex Coble stack $\mcM_\Co$ of @def:coble-moduli-functor has
 
 ::: {.proposition #prop:kondo-coble-mukai-is-e10 title="When the Coble--Mukai lattice is the Enriques lattice"}
 
-Let $S$ be a @{term:def:strong-coble-surface} with $n$ boundary components.
+Over an algebraically closed field of characteristic different from two, let $S$ be a @{term:def:strong-coble-surface} with $n$ boundary components.
 
 1. If $n=1$ or $n=2$, then $\CM(S)\iso E_{10}$ [@Kon21, Proposition 3.1(1)].
 2. If $k=\CC$, then $\CM(S)\iso E_{10}$ for every $n$ [@Kon21, Proposition 3.1(2)].
 
 For $n=1$ the lattice $\CM(S)$ is $K_S^{\perp}$ inside $\Pic(S)$ [@Kon21, Proposition 3.1, proof], and it is the home of the classes of the $(-2)$-curves, which are disjoint from the boundary.
+:::
+
+::: {.proof}
+For one boundary component $B$ we have $B/2=-K_S$ in $\Pic(S)_{\QQ}$.
+Adjoining this half-class does not enlarge $\Pic(S)$, so the orthogonality condition in @def:coble-mukai-lattice gives $K_S^\perp$.
+Here $K_S^2=-1$ and $K_S$ is characteristic, so its complement is even unimodular of signature $(1,9)$.
+For any $(-2)$-curve $D$, adjunction gives $K_S\cdot D=0$, hence $B\cdot D=0$ and $D$ is disjoint from $B$.
+For two components use [@Kon21, Proposition 3.1(1)], which allows both half-classes in the construction.
+Over $\CC$ the comparison for arbitrary $n$ is [@Kon21, Proposition 3.1(2)].
 :::
 
 ::: {.definition #def:effective-irreducible-root title="Effective roots and irreducible effective roots" defines="effective irreducible root; effective-irreducible-roots|effective irreducible roots"}
@@ -305,6 +314,14 @@ Since $W(\Gamma)\subseteq W(S)$, $W(S)$ has finite index in $\Orth(\CM(S))$ as w
 Let $S$ be a strong Coble surface over an algebraically closed field of characteristic $p\neq2$, with finite @{term:def:endomorphism-monoid/automorphism-group}.
 Then $S$ is isomorphic to exactly one of the nine surfaces of the table below. Each row is realized by such a surface: existence and finiteness follow from @lem:kondo-exhibited-graph-finiteness; classification and uniqueness are [@Kon21, Theorem 1.1].
 Here $n$ is the number of boundary components, $k$ is the number of @{term:def:effective-irreducible-root/effective-irreducible-roots}, the two middle columns count the roots by kind, and the last-but-one column is the $R$-invariant of @def:coble-r-invariant.
+:::
+
+::: {.proof}
+The boundary conditions of @def:strong-coble-surface are exactly those in Kondō's classification.
+For each example in the table, @lem:kondo-exhibited-graph-finiteness proves finiteness and shows that the displayed graph accounts for all effective irreducible roots.
+Conversely [@Kon21, Theorem 1.1 and Table 2] classify every surface with finite automorphism group under the given characteristic hypothesis, including uniqueness for each type.
+Where a type has two rows, the number of boundary components separates the models.
+Restricting to the rows with the given characteristic therefore gives existence and uniqueness as asserted.
 :::
 
 | type | $p$ | $n$ | $k$ | $(-2)$-roots | $(-1)$-roots | $\Aut(S)$ | $R$-invariant | source |

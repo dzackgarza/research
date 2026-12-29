@@ -265,7 +265,20 @@ E. Shustin, [*Enumeration of non-nodal real plane rational curves*, Math. Z. 307
 
 1. Let $S_{6,0}\iscontainedin\PP^{27}$ be the Severi variety of rational plane sextics. It is irreducible of dimension $17$ and degree $26312976$. Its general member has exactly $10$ nodes, and the set of these $10$ nodes determines the curve [@BHO+12, §4, proof of Thm. 2].
 2. There is a rational cuspidal plane sextic over $\CC$ whose only singular point is a cusp with multiplicity sequence $[5]$ [@GK20, Thm. 1.1, Thm. 3.1]. It does not have ten $A_1$ singularities.
+:::
 
+::: {.proof}
+A parametrization uses a triple of binary sextics, up to a common scalar and reparametrization of $\PP^1$.
+The open locus of basepoint-free birational parametrizations is irreducible, with general fibres over the image curves the three-dimensional orbits of $\PGL_2$.
+Thus the dimension is $3\cdot7-1-3=17$.
+The degree and generic nodality are the Severi calculation in [@BHO+12, Theorem 2 and its proof].
+The genus formula gives $(6-1)(6-2)/2=10$ nodes.
+Two distinct such sextics with those nodes in common would have intersection number at least $4\cdot10>36$, contrary to Bézout.
+
+For the second assertion take $y^5z=x^6$, parametrized by $[s:t]\mapsto[s^5t:s^6:t^6]$.
+The partial derivatives vanish simultaneously only at $[0:0:1]$.
+There the branch has parametrization $(s^5,s^6)$, of multiplicity five.
+After one blowup it has parametrization $(s^5,s)$ and is smooth, giving the sequence $[5]$.
 :::
 
 ::: {.remark #rmk:sextic-moduli-maps title="Plane sextics and their paired normalizations"}
@@ -433,7 +446,16 @@ $$
 ,
 $$
 and its points are stable for the action of $\SL_3$ on $\qty{\PP H^0(\PP^2, \OO_{\PP^2}(6)), \OO(1)}$ [@YZZ25, §2.1].
+:::
 
+::: {.proof}
+The stratum for a fixed root lattice may have several components.
+By @not:sextic-singular-type, $T$ selects one of them.
+The equisingular smoothness and expected-codimension theorem recalled in [@YZZ25, §2.1] applies because all singularities are simple.
+Each local codimension is the Milnor number, which for an ADE singularity is the rank of its root lattice.
+Subtract their sum from the dimension of the projective space of ternary sextics.
+The locus is locally closed there, hence quasi-projective.
+The stability assertion is Shah's criterion for simple sextics as applied in [@YZZ25, §2.1].
 :::
 
 ::: {.corollary #cor:ten-nodal-sextic-dimension title="Dimension of the space of ten-nodal sextics"}

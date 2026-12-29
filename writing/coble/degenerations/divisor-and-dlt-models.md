@@ -69,6 +69,14 @@ In Type $\mathrm{III}$, $\Gamma(\mcz_0) = \RP^2$ at cusp $1$ and $\Gamma(\mcz_0)
 In Type $\latII$, $\Gamma(\mcz_0)$ is a segment [@AEGS25, Prop. 4.8].
 :::
 
+::: {.proof}
+The cusp and involution classification in [@AEGS25, §3.2] gives the two sphere actions in Type III and the two actions on the interval in Type II.
+The antipodal action identifies opposite points and hence gives the projective plane.
+A reflection exchanging the hemispheres leaves a closed hemisphere as fundamental domain, with the equator fixed, giving a disc.
+For an interval both the identity and reflection have an interval as quotient.
+For the indicated half-divisor models [@AEGS25, Proposition 4.8] identifies these quotients with the dual complexes downstairs and assigns the antipodal case to cusp $1$ and the hemisphere case to cusps $2$ through $5$.
+:::
+
 ## Divisor models
 
 ::: {.definition #def:coble-divisor-model title="Divisor model" defines="divisor model; divisor-models|divisor models"}
@@ -162,13 +170,22 @@ component and gluing data [@AEGS25, §4 and Corollary 4.9].
 
 ::: {.proposition #prop:half-divisor-stable-limit title="Stable limits from half-divisor models"}
 
-Let $(\mcz,\mcr_\mcz)\to(C,0)$ be a half-divisor model (@def:dlt-model) for $\fentwo$ for the divisor models of [@AEGS25, Prop. 4.5].
+Let $\pi\colon(\mcz,\mcr_\mcz)\to(C,0)$ be a half-divisor model (@def:dlt-model) for $\fentwo$ for the divisor models of [@AEGS25, Prop. 4.5].
 Then the @{term:def:fiber-cofiber/fibers} of $\mcz$ have slc singularities, $K_\mcz + \eps\mcr_\mcz$ is relatively big and nef over $C$, and $\mcr_\mcz$ contains no log canonical centers [@AEGS25, Prop. 4.8].
 The KSBA stable limit of the degeneration $(\mcz^*, \eps\mcr_\mcz^*)\to C^*$ is
 $$
-\Proj_C \bigoplus_{n\geq0} H^0(\mcz, n\mcr_\mcz)
+\Proj_C \bigoplus_{n\geq0} \pi_*\OO_{\mcz}(n\mcr_\mcz)
 $$
 [@AEGS25, Cor. 4.9].
 This stable limit is a point of $\ksbacpt{\fentwo}$, whose points are the pairs $(Z, \eps R_Z)$ and their KSBA stable limits [@AEGS25, Sec. 5.3].
 These are pairs $(Z, \eps R_Z)$ with slc singularities and $K_Z\equiv 0$, in which $R_Z$ is an ample $\QQ$-Cartier divisor [@AEGS25, Sec. 1].
+:::
+
+::: {.proof}
+The divisor models of [@AEGS25, Proposition 4.5] satisfy precisely the hypotheses of [@AEGS25, Proposition 4.8].
+The latter gives the slc fibres, the relative bigness and nefness and the avoidance of log canonical centres.
+Their relative log canonical contraction is therefore the relative Proj in [@AEGS25, Corollary 4.9].
+Replacing the section algebra by a positive Veronese to clear denominators leaves its Proj unchanged.
+The resulting divisor is ample on the contracted fibre, and the pair is the stable extension of the given punctured family.
+It thus belongs to the closure defining $\ksbacpt{\fentwo}$.
 :::

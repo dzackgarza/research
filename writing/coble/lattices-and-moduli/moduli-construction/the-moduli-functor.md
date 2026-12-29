@@ -82,9 +82,29 @@ The groupoid formulation of @def:coble-moduli-functor-z follows [@Huy16, Chapter
 :::
 
 ::: {.proposition #prop:coble-stack-smooth-connected title="Smoothness, connectedness and inertia"}
-1. For the intrinsic algebraic stackification the relative smoothness and dimension nine over $\ZZ[1/2]$ are @thm:coble-stackification-smooth-finite-type. The obstruction sheaf is the logarithmic tangent sheaf of the branch pair, identified with the invariant pushforward of the K3 tangent sheaf. For the analytic functor its local charts are the actual marked K3 involution charts of @thm:coble-atlas.
+1. For the intrinsic algebraic stackification the relative smoothness and dimension nine over $\ZZ[1/2]$ are @thm:coble-stackification-smooth-finite-type. Obstructions lie in the second cohomology of the logarithmic tangent sheaf of the branch pair, which is the invariant pushforward of the K3 tangent sheaf. For the analytic functor its local charts are the actual marked K3 involution charts of @thm:coble-atlas.
 2. Over $\CC$ the classical locus is open dense and connected and the full actual cover-retaining stack is connected. This is the path construction in @thm:gamma-co-is-the-stack-monodromy and the exact period image of @lem:d2-degree-two-base.
 3. The full moduli stack has infinite inertia on the unnodal locus. In particular the locus of extra automorphisms cannot be described only by fixed loci of noncentral isometries of $T$: an automorphism acting identically on $T$ is already invisible there. The exact generic degree-two example is @thm:coble-chamber-stack-presentations(2). Total transforms have the standard diagonal Gram matrix also for infinitely near centres, but the total transforms need not be irreducible or disjoint curves.
+:::
+
+::: {.proof}
+For the branch pair $(S,C)$, the invariant vector fields on the double cover descend to the vector fields preserving the ideal of $C$.
+In coordinates $x=z^2,y$ the invariant generators $z\partial_z,\partial_y$ descend to $2x\partial_x,\partial_y$.
+Since two is invertible, this is the logarithmic tangent sheaf.
+The obstruction group is its second cohomology.
+The vanishing and dimension calculation of @thm:coble-stackification-smooth-finite-type give smoothness of relative dimension nine.
+The marked charts in the analytic category are supplied by @thm:coble-atlas.
+
+The classical locus is connected by @lem:d2-incidence-connected(3).
+Its openness and density in the cover stack are proved in @thm:coble-classical-substack-is-open-dense-and-proper.
+The closure of a connected subspace is connected.
+
+On an unnodal surface [@CD12, Theorem 3.5 and Remark 3.6] give an infinite subgroup in the action of its automorphisms on the Picard lattice.
+Every automorphism preserves the unique branch member and lifts to the canonical cover over $\CC$, with two choices differing by the deck involution.
+Thus the inertia is infinite as well.
+The kernel in @thm:coble-chamber-stack-presentations(2) acts trivially on the period data, proving the limitation on fixed loci.
+Finally each point blowup adds an orthogonal summand of square $-1$ in the total-transform basis.
+A later blowup on an earlier exceptional curve makes its total transform reducible.
 :::
 
 ::: {.lemma #lem:involution-stack title="Effective descent and the inverse quotient construction in odd characteristic"}
@@ -439,7 +459,7 @@ and an object with $\Pic(X)^-=0$ is classical in each of its plane presentations
 3. *Dense.* Every object $S_0$ is the fibre over $0$ of a holomorphic family of objects of $\mcM_\Co$ over a neighbourhood $U$ of $0$ in $\CC^9$ whose period map is an open embedding $U\to\Omega_{T_\Co}$ (@def:type-iv-period-domain). In $U$ the fibres in $\mcH$ form a locally finite union of proper closed analytic hypersurfaces, and the fibres with $\Pic(X)^-=0$ are dense. So the classical fibres form an open dense subset of $U$.
 4. *Proper.* The object $S_{Z_8}$ of @ex:coble-sextics-with-an-a15-point is not classical, and neither is $S_{Z_{64}}$.
 
-Consequently $\mcM^{\mathrm{cl}}_\Co$ is an open dense substack of $\mcM_\Co$ and $\mcM^{\mathrm{cl}}_\Co\neq\mcM_\Co$. Every object of $\mcM_\Co$ is a limit of classical objects, so $\mcM_\Co$ has no connected or irreducible component other than the closure of $\mcM^{\mathrm{cl}}_\Co$, and $\mcM_\Co$ is connected because $\mcM^{\mathrm{cl}}_\Co$ is (@prop:coble-stack-smooth-connected(2)).
+Consequently $\mcM^{\mathrm{cl}}_\Co$ is an open dense substack of $\mcM_\Co$ and $\mcM^{\mathrm{cl}}_\Co\neq\mcM_\Co$. Every object of $\mcM_\Co$ is a limit of classical objects, so $\mcM_\Co$ has no connected or irreducible component other than the closure of $\mcM^{\mathrm{cl}}_\Co$, and $\mcM_\Co$ is connected because $\mcM^{\mathrm{cl}}_\Co$ is connected by @lem:d2-incidence-connected(3).
 :::
 
 ::: {.proof}

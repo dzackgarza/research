@@ -38,6 +38,14 @@ Let $(V, D)$ be an @{term:def:anticanonical-pair} whose divisor $D$ is a cycle o
 Moreover, $Q(V, D)\geq0$, and $Q(V, D) = 0$ if and only if $(V, D)$ is toric [@Fri15, Lem. 2.7].
 :::
 
+::: {.proof}
+If $\pi$ is the blowup with exceptional curve $E$, the new boundary is $\pi^*D-E$ in both cases.
+At a corner it contains $E$ in addition to the strict transform, and at a smooth point it is just the strict transform.
+Its square is $D^2-1$, while its length increases by one at a corner and stays fixed otherwise.
+Substitution in @def:charge gives the two changes.
+The nonnegativity and characterization of equality for a rational anticanonical cycle are [@Fri15, Lemma 2.7].
+:::
+
 ::: {.definition #def:toric-model-anticanonical title="Toric models of anticanonical pairs" defines="toric model; toric-models|toric models"}
 
 A @{term:def:toric-model-anticanonical} of an @{term:def:anticanonical-pair} $(V,D)$ is a diagram of pairs
@@ -93,6 +101,15 @@ $$
 \Sum_{i=1}^n Q(\tilde V_i, \tilde D_i) = 24
 $$
 [@FM83, Prop. 3.7].
+:::
+
+::: {.proof}
+Noether's formula on the rational surface $\tilde V_i$ gives $e(\tilde V_i)=12-\tilde D_i^2$.
+A cycle of $r$ rational curves has Euler characteristic $2r-r=r$, also for an irreducible nodal rational curve.
+Thus $Q(\tilde V_i,\tilde D_i)=e(\tilde V_i\setminus\tilde D_i)$.
+In a reduced normal crossing degeneration the nearby fibre over a stratum where $j$ branches meet has local homotopy fibre $(S^1)^{j-1}$.
+Only the open component strata have nonzero Euler contribution.
+The sum therefore equals the Euler characteristic of the nearby K3 surface, namely $24$ [@FM83, Proposition 3.7].
 :::
 
 ## Singularities in the minimal model program

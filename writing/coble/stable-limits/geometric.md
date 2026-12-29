@@ -13,6 +13,21 @@ A @{term:def:coble-surface} $S$ is @{term:def:terminal-coble-k3-type} when $\abs
 If $S$ is @{term:def:terminal-coble-k3-type}, then $\abs{-2K_S}$ consists of a single divisor $C$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
 :::
 
+::: {.proof}
+Choose a smooth member $C$ by @def:terminal-coble-k3-type.
+Adjunction gives the sequence
+$$
+0\longrightarrow\omega_S\longrightarrow\OO_S(-K_S)
+\longrightarrow\omega_C\longrightarrow0.
+$$
+The middle sheaf has no sections and $H^1(S,\omega_S)=0$ by rationality and duality, so $H^0(C,\omega_C)=0$.
+Each connected component $C_i$ is therefore a smooth curve of genus zero.
+Disjointness and $C\sim-2K_S$ give $K_S\cdot C_i=-C_i^2/2$.
+Adjunction on $C_i$ now gives $C_i^2=-4$.
+Every member of the same system has negative intersection with each $C_i$, hence contains all of $C$.
+The residual effective divisor is linearly trivial and must vanish.
+:::
+
 ::: {.definition #def:coble-boundary-component title="Boundary component of a Coble surface" defines="Coble boundary component; boundary component of a Coble surface; boundary-components|boundary components; boundary-component|boundary component"}
 For $S$ terminal of K3 type (@def:terminal-coble-k3-type), a *boundary component* is an irreducible component of the unique divisor $C$ of @lem:coble-boundary-unique.
 :::
@@ -29,8 +44,20 @@ The divisor of @lem:coble-boundary-unique is smooth by @def:terminal-coble-k3-ty
 Each @{term:def:coble-boundary-component/boundary-component} of a Coble surface terminal of K3 type is a smooth rational curve [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
 :::
 
+::: {.proof}
+In the adjunction sequence of @lem:coble-boundary-unique the space $H^0(C,\omega_C)$ vanishes.
+By @lem:coble-boundary-disjoint each smooth component is open and closed in $C$.
+Its regular differentials therefore vanish too.
+Over the algebraically closed ground field this smooth projective curve of genus zero is rational.
+:::
+
 ::: {.lemma #lem:coble-boundary-self-intersection title="Self-intersection of a boundary curve"}
 Each @{term:def:coble-boundary-component/boundary-component} $C_i$ of a Coble surface terminal of K3 type has self-intersection $C_i^2=-4$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
+:::
+
+::: {.proof}
+By @lem:coble-boundary-disjoint and $C\sim-2K_S$ we have $C_i^2=C_i\cdot C=-2K_S\cdot C_i$.
+By @lem:coble-boundary-rational the adjunction formula reads $-2=C_i^2+K_S\cdot C_i=C_i^2/2$.
 :::
 
 ::: {.proposition #prop:terminal-coble-basic-rational title="Numerical invariants and plane models of terminal Coble surfaces"}
@@ -46,6 +73,16 @@ The image $\pi(C)$ is a plane sextic with only double points, possibly infinitel
 The morphism $\pi$ is the blowup of $N = 9 + n$ double points of $\pi(C)$, some possibly infinitely near [@Dol17, Sec. 5.1].
 :::
 
+::: {.proof}
+Squaring $C\sim-2K_S$ and using @lem:coble-boundary-disjoint and @lem:coble-boundary-self-intersection gives $4K_S^2=-4n$.
+Since $S$ is rational, Noether's formula gives $e(S)=12-K_S^2$ and the divisor classes span second cohomology, of rank $e(S)-2$.
+The bound on $n$ is [@DK25, Corollary 9.1.5].
+By [@DK25, Proposition 9.1.3] there is a plane contraction with the asserted double-point centres.
+Pushing forward the anti-bicanonical class gives degree six.
+Each noncontracted component is rational by @lem:coble-boundary-rational and birationality.
+Each blowup lowers the canonical square by one, so $9-N=-n$.
+:::
+
 ::: {.proposition #prop:coble-sextic-model title="Coble surfaces with one boundary component"}
 
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$.
@@ -53,11 +90,46 @@ Then $\pi(C)$ is an irreducible rational plane sextic $B$, and $S$ is the blowup
 The double points of $B$ are ordinary nodes or cusps, possibly infinitely near [@DK25, Ex. 9.1.7].
 :::
 
+::: {.proof}
+Apply @prop:terminal-coble-basic-rational with $n=1$.
+The boundary is irreducible, so its positive-degree image is an irreducible rational sextic.
+There are $9+1$ successive double centres.
+The genus defect is $(6-1)(6-2)/2=10$ and each multiplicity-two centre accounts for one.
+The node and cusp description with infinitely near centres is that of [@DK25, Example 9.1.7].
+:::
+
 ::: {.proposition #prop:coble-enriques-degeneration title="Coble surfaces as degenerations of Enriques quotients"}
 
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over an @{term:def:algebraically-closed-field} of characteristic $p\neq2$, with anti-bicanonical divisor $C$.
 The double cover $X_0\to S$ branched along $C$ is separable and $X_0$ is a smooth K3 surface, with covering involution $\tau_0$ [@DK25, Proposition 9.1.1 and the $p\neq2$ case of its proof; @KK21, Introduction].
-The pair $(X_0, \tau_0)$ is a degeneration of a pair $(X, \tau)$ of a K3 surface $X$ and a fixed-point-free involution $\tau$ [@Dol17, Sec. 5.1].
+After contracting the fixed curves, the resulting nodal pair is a degeneration of a pair $(X, \tau)$ of a K3 surface $X$ and a fixed-point-free involution $\tau$ [@Dol17, §5.1]. The original pair is the equivariant resolution of the special fibre.
+:::
+
+::: {.proof}
+Since two is invertible, the cover is separable and smooth along its smooth branch.
+The double-cover formulas give $\omega_{X_0}=\OO_{X_0}$ and the direct image $\OO_S\oplus\omega_S$ of its structure sheaf.
+Rationality gives $H^1(X_0,\OO_{X_0})=0$, proving the K3 assertion [@DK25, Proposition 9.1.1].
+
+For the degeneration contract the disjoint ramification curves $R_i$ of square $-2$ to obtain a nodal surface $Y$.
+Locally the involution on $xy=z^2$ negates all three coordinates.
+It preserves the smoothing $xy=z^2+t$ and has no fixed point there for $t\neq0$.
+We explain why the nodes can be smoothed together.
+Write $c:X_0\to Y$ and $R=\sum R_i$.
+Then $c_*\Theta_{X_0}(-\log R)=\Theta_Y$, since derivations at a node preserve its maximal ideal and lift to its blowup.
+The higher direct images vanish by formal functions [@stacks-020C].
+Indeed the restriction to each $R_i$ is an extension of $T_{R_i}$ by $\OO_{R_i}$, and the successive twists on the thickenings are by $\OO_{\PP^1}(2a)$ with $a\geq0$.
+All have vanishing first cohomology.
+Serre duality now identifies $H^2(Y,\Theta_Y)^*$ with $H^0(X_0,\Omega^1_{X_0}(\log R))$.
+There are no regular one-forms on a K3 surface, and the residue connecting map is injective since the classes of $R_i$ restrict with matrix $-2I$ on the curves.
+Thus the obstruction group vanishes.
+
+The local-to-global Ext sequence for these hypersurface singularities consequently maps first-order deformations onto all the local smoothing parameters and has vanishing second Ext group [@stacks-08UZ].
+Taking invariants is exact and all the local parameters are invariant.
+The equivariant smoothing is projective: an invariant ample bundle, obtained by tensoring one with its translate, extends since $H^2(Y,\OO_Y)^{\tau_0}=0$ by the negative action on the two-form.
+Formal existence for the polarized deformation gives an algebraic family over a complete trait.
+The general fibre is smooth with irregularity zero and trivial canonical bundle by semicontinuity and invariance of $\chi(\OO)$, since a nonzero canonical section has degree zero against the relative ample bundle.
+The local equations and properness exclude fixed points on that fibre.
+Resolving the central fibre equivariantly recovers $(X_0,\tau_0)$, which is the resolved limit in [@Dol17, §5.1].
 :::
 
 ::: {.proposition #prop:coble-bielliptic-map title="The bielliptic maps of a Coble surface with one boundary component"}
@@ -80,12 +152,33 @@ The map $\phi_{ij}$ is not finite: it contracts $C$ to one of the four double po
 The deck transformation of $\phi_{ij}$ is a biregular automorphism of $S$ [@Dol17, Sec. 5.1].
 :::
 
+::: {.proof}
+The vector $K_S=-3e_0+\sum e_i$ is characteristic of square $-1$ in the odd unimodular plane blowup lattice.
+Its orthogonal complement is therefore even unimodular of signature $(1,9)$, hence isometric to $E_{10}$.
+The displayed classes are $f_i=-K_S+e_i$.
+They satisfy $f_i^2=f_i\cdot K_S=0$ and $f_i\cdot f_j=1$ for $i\neq j$.
+The nine-point cubic exists by the dimension count and cannot pass through the remaining node since $\abs{-K_S}$ is empty.
+These are exactly the classes defining Dolgachev's bielliptic map [@Dol17, §5.1].
+The construction there gives the four-nodal quartic and the regular deck transformation.
+The polarization has square eight, twice the degree of the image, and pairs trivially with $C\sim-2K_S$.
+Thus $C$ is contracted, to the node in the branch construction.
+:::
+
 ::: {.proposition #prop:polarized-enriques-double-cover title="The double cover defined by a degree-$2$ numerical polarization"}
 
 Let $Z$ be an @{term:def:enriques-surface} with $ADE$ singularities, and let $[\mcl_Z]\in\Pic(Z)/\ZZ_2$ be an ample @{term:def:numerical-polarization} of degree $2$.
 Let $\mathcal{M} = \mcl_Z^{\tensor_{\OO_Z} 2}$, a $2$-divisible polarization (@def:polarization-functors) of degree $8$.
 Then $\abs{\mathcal{M}}$ is basepoint-free and defines a double cover $\rho\colon Z\to W$ onto a quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} $W$ with singularities of type $4A_1$ or $A_3 + 2A_1$.
 The ramification divisor $R_Z\in\abs{\mathcal{M}}$ of $\rho$ is ample, and the pair $(Z, \eps R_Z)$ is log canonical for $0 < \eps \ll 1$ [@AEGS25, Sec. 1].
+:::
+
+::: {.proof}
+Replacing $\mcl_Z$ by its canonical twist leaves $\mathcal M$ unchanged, and its square as a numerical class is $4\cdot2=8$.
+The general and special models of [@AEGS25, §§2.1 and 2.2] realize the complete system as the map to the quartic quotient, with the two singularity configurations indicated.
+Its pullback of a hyperplane is ample, so it contracts no curves and its degree is $8/4=2$.
+The branch construction identifies the ramification with a member of the doubled system, hence with an ample divisor.
+Since the ADE surface is klt and this divisor is Cartier, a log resolution gives a positive log canonical threshold.
+This proves the assertion for sufficiently small positive $\eps$.
 :::
 
 ## The components of a stable degeneration

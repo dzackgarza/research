@@ -171,6 +171,20 @@ read on the image; and $e$ is onto $E(\Gamma)$ because an edge is by definition 
 3. For $\Gamma=R_{\gent}$ condition ($\ast$) holds: the map from integral flag orbits to endpoint pairs is a bijection with thirteen edges. This follows from the complete integral flag stabilizer and the exhaustive marked-space calculation in @thm:coble-integral-marked-flag-incidence, which gives the endpoint map. The same holds for $R_{\gent}\cap O^+$ by the spinor-negative flag witness.
 :::
 
+::: {.proof}
+For $K$ the global orbit of a discriminant class is a singleton, so the identity witnesses condition $(\ast)$ of @thm:coble-integral-incidence.
+Each decorated plane supplies three choices of nonzero class.
+Conversely each nonzero isotropic class belongs to $135$ planes, with eight decorations apiece.
+This gives valencies $3$ and $135\cdot8=1080$.
+By @thm:coble-integral-marked-flag-incidence(2) the determinant and spinor restrictions retain all these endpoint pairs.
+For the four full groups the source and target are both singletons by @thm:coble-integral-flag-lifting(4).
+
+For $R_{\gent}$ the four neighbourhoods in @thm:coble-integral-marked-flag-incidence(3) have respective sizes $1,3,6,3$.
+They give thirteen distinct pairs, exhausting the thirteen flag orbits by surjectivity.
+The same theorem preserves the pairs and flag orbits under the spinor restriction.
+The equivalence of injectivity with $(\ast)$ gives the claimed condition.
+:::
+
 ::: {.theorem #thm:coble-integral-marked-flag-incidence title="Complete integral flag stabilizers and the marked incidence relation"}
 Retain the unscaled model $B=U_1\perp U_2\perp\generators{-1}^7$, $T_\Co=B(2)$, the fixed marking $W$ and $R_\Gamma=\rho^{-1}(P)$ of @def:o2-groups, and the standard flag $\ell_0=\bZ e_1\subset P_0=\bZ e_1+\bZ e_2$. Write $S_\ell,S_p,S_f$ for its full integral line, plane and flag stabilizers, and $H_i=\rho(S_i)$ for $i=\ell,p,f$.
 
