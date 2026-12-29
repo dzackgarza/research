@@ -148,7 +148,16 @@ For each finite $d$ in Nuiten's Segal-space model, the $(d+1)$-category of $d$-c
 $$
 \operatorname{Fun}_{d+1}(B,\mathrm{Cat}_d).
 $$
-The fibrations and strong maps are those of [@Nui23, Definition 5.10(b),(d), arXiv v2, p. 46]; the equivalence and its naturality are Theorem 6.20, and the size-restricted version is Theorem 6.25. In the usual $(\infty,1)$ specialization this is $\operatorname{Fun}(B,\mathrm{Cat}_\infty)\simeq\operatorname{Cocart}(B)$ with cocartesian-edge-preserving maps.
+In the usual $(\infty,1)$ specialization this is $\operatorname{Fun}(B,\mathrm{Cat}_\infty)\simeq\operatorname{Cocart}(B)$ with cocartesian-edge-preserving maps.
+:::
+
+::: {.proof}
+By [@Nui23, Definition 5.10(b),(d)], the strong maps are precisely the maps used in forming Nuiten's functor $\operatorname{Cocart}_d$.
+Evaluate the natural equivalence of functors of the base in [@Nui23, Theorem 6.20] at $B$.
+On objects this sends a fibration to its fibres with transport along arrows of $B$.
+Since the equivalence is natural in $B$, pullback of a fibration corresponds to precomposition.
+Restricting the sizes of the fibres gives the version in [@Nui23, Theorem 6.25].
+For $d=1$ and a base with invertible higher cells above dimension one, strong maps preserve cocartesian edges, giving the asserted specialization.
 :::
 
 ::: {.question #qst:unbounded-higher-family-classifier title="Construct the compatible unbounded classifier"}

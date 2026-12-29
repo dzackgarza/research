@@ -37,8 +37,34 @@ If $E$ is a component of $C$, then $E$ is a @{term:def:coble-boundary-component/
 
 Let $S$ be the blowup of $\PP^2$ at the ten nodes of an irreducible rational plane sextic whose singular points are ordinary nodes, and let $M_S \definedas K_S^{\perp\, \Pic(S)}$.
 The @{term:def:cremona-equivalence-of-sextics/cremona-equivalence-class} (@def:equivalence-relation) of such a sextic is the union of finitely many projective @{term:def:equivalence-relation/equivalence-classes}.
-Then $\Aut(S)$ is isomorphic to a subgroup of finite @{term:def:index} in $\Orth(M_S)$.
+The action of $\Aut(S)$ on $M_S$ is faithful. Its image has finite @{term:def:index} in $\Orth(M_S)$ if and only if $S$ is unnodal.
 For a general such sextic, this subgroup is isomorphic to the congruence subgroup of level $2$ of $\Orth(M_S)/\theset{\pm1}$, and $\Orth(M_S)/\theset{\pm1}$ is isomorphic to the @{term:def:weyl-group} $W(E_{10})$ [@DZ99, Introduction].
+:::
+
+::: {.proof}
+The strict transform $C$ of the sextic has class $-2K_S$ and square $-4$.
+A cubic through the ten nodes would meet the sextic with total multiplicity at least $20>18$.
+Hence $\abs{-K_S}$ is empty.
+Two Cremona equivalent models give birational double planes with the same branch valuation of odd multiplicity along the sextic.
+Indeed a plane Cremona transformation between sextics has base multiplicities $m_i$ satisfying $\sum m_i=3(d-1)$ for degree $d$.
+The degree formula gives $\sum m_i\operatorname{mult}_{p_i}C_{\mathrm{plane}}=6(d-1)$, so every proper or infinitely near centre has multiplicity two on the current strict transform.
+Only the ten ordinary nodes can occur.
+Resolving these centres on both sides and blowing up the remaining nodes identifies the two smooth pairs.
+Equivalently, the covering K3 surfaces are birational, hence isomorphic, with their deck involutions identified.
+
+Each plane contraction determines a face of the effective nef cone of $(S,C/2)$, and the face determines the contracted curves and hence the plane model up to projective equivalence.
+The pair is klt and $K_S+C/2\sim_{\QQ}0$.
+Totaro's [Theorem 4.1](https://www.math.ucla.edu/~totaro/papers/public_html/cone.pdf#page=8) gives finitely many orbits of those faces, proving the first assertion.
+
+Since $K_S^2=-1$, the Picard lattice splits as $\ZZ K_S\perp M_S$.
+An automorphism acting trivially on $M_S$ fixes the exceptional classes and the line class, so it descends to a projectivity fixing the ten nodes.
+These contain a projective frame, since no line contains more than three of them by Bézout.
+The action is therefore faithful.
+The characteristic vector $K_S$ has even unimodular complement of signature $(1,9)$.
+Thus $M_S\cong E_{10}$, and the reflections of @def:cremona-special generate the component-preserving subgroup by [@Dol07, equation (5.12)].
+Since $-\id$ exchanges the components, this subgroup maps isomorphically to $\Orth(M_S)/\theset{\pm1}$.
+By @thm:cremona-special-classification the image has finite index exactly in the unnodal case.
+There it contains the level-two kernel by [@CD12, Theorem 3.5], with equality for a general member as in [@CD12, Remark 3.11].
 :::
 
 ::: {.proposition #prop:coble-negative-curves-finite title="Negative-curve orbits on complex Coble surfaces of K3 type"}
@@ -466,13 +492,23 @@ A @{term:def:coble-surface} is of *elliptic type* if it is of Halphen type or of
 ::: {.theorem #thm:coble-elliptic-type-classification title="Coble surfaces of elliptic type"}
 
 A Coble surface (@def:coble-surface) of elliptic type (@def:coble-elliptic-rational-type) admits a birational morphism onto a surface $Y$ such that $\abs{-K_Y}$ has exactly one member and a general member of the mobile part of $\abs{-2K_Y}$ is a smooth elliptic curve.
-It is obtained in one of two ways:
+After a birational contraction to a model of elliptic type with respect to a $(-1)$-curve, the two constructions are the following.
 
 - **Halphen type**: as a blowup of singular points, and their infinitely near points, of a non-multiple fibre of a relatively minimal (@def:relatively-minimal-fibration) @{term:def:halphen-surface-index} with one @{term:def:multiple-fibre}, of multiplicity $2$;
 
-- **Jacobian type**: as a blowdown of some disjoint sections, and possibly of components of one fibre, of a non-minimal @{term:def:halphen-surface-index} with a section.
+- **Jacobian type**: as a blowdown of some disjoint sections, and possibly of components of one fibre, of a blown-up rational elliptic fibration with a section.
 
 A @{term:def:coble-surface} of @{term:def:coble-elliptic-rational-type/elliptic-type} admits a birational morphism onto $\PP^2$ [@DZ99, Thm. 4.3].
+:::
+
+::: {.proof}
+By [@DZ99, Definitions 2.6 and 2.9], one may first contract to a model $X$ of the indicated type with respect to an exceptional curve $E$.
+Contracting $E$ gives $Y$ with $\abs{-2K_X+2E}$ pulled back from $\abs{-2K_Y}$.
+The uniqueness of the anticanonical member and genus-one mobile part are the elliptic case of [@DZ99, §2.1].
+The general moving member is smooth by the elliptic pencil construction and, in the case of positive moving square, the construction of [@DZ99, Theorem 2.8].
+For the index-two pencil, [@DZ99, Theorem 2.5 and Definition 2.6] give the blowup on a non-multiple singular fibre.
+For the Jacobian fibration, [@DZ99, Theorem 2.8 and Remark 2.9] describe the blowups on the fibres and the contractions of the disjoint sections and fibre components.
+Finally [@DZ99, Theorem 4.3] gives a plane contraction, which can be composed with the initial morphism.
 :::
 
 ::: {.theorem #thm:dz-k3-type-criterion title="K3 type criterion"}
@@ -486,6 +522,17 @@ Let $X$ be a @{term:def:coble-surface} with $M^2 = 0$, for $M$ as in @def:coble-
 [@DZ99, Thm. 6.5]
 :::
 
+::: {.proof}
+In the index-two case the relevant fibre represents $-2K_{Y_m}$.
+After blowing up its singular point the anti-bicanonical member is the total transform less twice the exceptional divisor.
+A component of multiplicity greater than one persists on its strict transform.
+For a reduced Kodaira fibre the blowup at a singular point subtracts two from multiplicity two or three and leaves a reduced divisor.
+The reduced singular fibres are precisely $I_n$ for $n\geq1$, $\II$, $\III$ and $\IV$.
+In the Jacobian case the two fibres together represent the anti-bicanonical class.
+The same test applies separately over their disjoint supports, including the successive centres specified in [@DZ99, Theorem 6.5].
+That criterion gives necessity and sufficiency for the prescribed models.
+:::
+
 ::: {.lemma #lem:dz-k3-type-double-cover title="K3 type and the double cover"}
 
 For a @{term:def:coble-surface} $X$ the following are equivalent:
@@ -495,6 +542,20 @@ For a @{term:def:coble-surface} $X$ the following are equivalent:
 2. there is a double cover $\tilde X \to X$ with $\tilde X$ a K3 surface with at most @{term:def:ordinary-double-point/ordinary-double-points}.
 
 [@DZ99, Lem. 6.2]
+:::
+
+::: {.proof}
+Let $B$ be a reduced member.
+By [@DZ99, Lemma 1.4] its only singularities are transverse double points.
+Take the square root $\OO_X(-K_X)$ of $\OO_X(B)$ and form the corresponding cover.
+The local equation over a crossing is $z^2=xy$, giving an ordinary double point.
+The canonical sheaf is trivial and $H^1(\OO_{\tilde X})=H^1(\OO_X)\oplus H^1(\omega_X)=0$.
+Resolution preserves these properties because the singularities are rational double points.
+
+Conversely a normal double cover of the smooth surface is flat, since the source is Cohen--Macaulay.
+Its trace splitting has the form $\OO_X\oplus L^{-1}$, and normality makes the branch member of $\abs{2L}$ reduced.
+Triviality of the canonical sheaf makes the pullback of $K_X+L$ trivial.
+Taking the norm gives $2(K_X+L)\sim0$, so the branch member lies in $\abs{-2K_X}$, as in [@DZ99, Lemma 6.2].
 :::
 
 ## Rational log Enriques surfaces of index 2
@@ -607,7 +668,7 @@ The scalar $\mu_4$ chart has invariants $\CC[u^4,u^3v,u^2v^2,uv^3,v^4]$, the con
 
 ::: {.proposition #prop:coble-degree-two-branch-geometry title="The branch geometry of a degree 2 polarization"}
 
-Let $S$ be a @{term:def:coble-surface} with no $(-2)$-curves, and let $h = [F_1 + F_2] \in \Pic(S)$ be a degree-two numerical quasi-polarization (@def:coble-polarization-classes).
+Let $S$ be a smooth one-boundary @{term:def:coble-surface} with no $(-2)$-curves, and let $h = [F_1 + F_2] \in \Pic(S)$ be a degree-two numerical quasi-polarization (@def:coble-polarization-classes) given by two isotropic classes with $F_1\cdot F_2=1$.
 Then $\abs{2h}$ defines a morphism $\phi_h\colon S \to \PP^4$ whose image $\mathsf{D}$ is a $4$-nodal quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface}.
 Let $\sigma$ be its deck transformation, and let $C \in \abs{-2K_S}$ be the anti-bicanonical curve.
 
@@ -619,11 +680,30 @@ Let $\sigma$ be its deck transformation, and let $C \in \abs{-2K_S}$ be the anti
 So a @{term:def:coble-surface} is obtained as a degeneration of an @{term:def:enriques-surface} when the branch curve $W$ of $\phi_h$ passes through a singular point of $\mathsf{D}$ [@DK13, §8].
 :::
 
+::: {.proof}
+The pair of isotropic classes with $F_1\cdot F_2=1$ gives the hyperbolic plane used in [@CD12, §3.4, proof of Theorem 3.5].
+The resulting map contracts $C$ and is generically of degree two onto the four-nodal quartic.
+In the branch description of [@DK13, §8], the contracted point $q$ is one of the four nodes.
+Over the other three the involution has isolated fixed points.
+Over $q$ the two branches meet the exceptional curve in distinct points, so the fixed curve on $S$ is the normalization of $W$.
+The quartic is the intersection of two quadrics, and its branch section is cut by a third.
+Adjunction for this $(2,2,2)$ complete intersection gives $\omega_W=\OO_W(1)$ of degree eight, hence $p_a(W)=5$.
+Normalization at its one node lowers the genus to four.
+Moving the third quadric off $q$ gives the Enriques branch model of [@DK13, §8].
+:::
+
 ::: {.proposition #prop:cuspidal-quintics-enriques title="Cuspidal quintics and Enriques surfaces"}
 
-Let $\mcm_{\cusp}$ be the moduli space of cuspidal plane quintics, the GIT quotient of the projective space (@def:projective-morphism-of-schemes) of cuspidal plane quintics by $\PGL_3$.
+Let $\mcm_{\cusp}$ be the moduli space of cuspidal plane quintics, the quotient of the cuspidal locus in the parameter space of plane quintics by $\PGL_3$.
 Then $\mcm_{\cusp}$ is a rational variety, birationally isomorphic to the moduli space $\mcm_{\En}$ of Enriques surfaces (@def:enriques-surface) [@DK13, §4].
 The locus $\mcm'_{5,\cusp}$ of @thm:coble-moduli-rational is a rational variety of dimension $9$ [@DK13, Thm. 4.1].
+:::
+
+::: {.proof}
+For a general cuspidal quintic adjoin its cuspidal tangent to the branch curve.
+The resulting sextic defines the double-plane K3 model in Kondō's birational correspondence, recalled in [@DK13, §4 before Theorem 4.1].
+That correspondence identifies the rational quintic moduli space birationally with $\mcm_{\En}$.
+Requiring a second tangency at a smooth point is Case 1 of the same section, so [@DK13, Theorem 4.1] gives rationality and dimension nine for the indicated locus.
 :::
 
 Related: [The research program for $F_{\Co,n}$, $2 \leq n \leq 10$](#sec-coble-families-research-program), [Moduli of index 2 Halphen and rational elliptic surfaces](#sec-halphen-index-2-moduli-program), [The Coble cusp correspondence and the morphism chain](#sec-cusp-correspondence-morphism-chain).

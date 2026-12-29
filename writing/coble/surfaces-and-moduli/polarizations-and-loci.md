@@ -109,6 +109,16 @@ Then the K3 surface $X$ has two commuting involutions: the fixed-point-free **En
 The surface $X$ and both involutions are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
 :::
 
+::: {.proof}
+The two line bundles representing the numerical class differ by $K_Z$, so they determine the same doubled linear system.
+Its image $W$ and the double cover $Z\to W$ are intrinsic.
+The nonzero torsion class of $\operatorname{Cl}(W)$ determines a second double cover $Y\to W$.
+By [@AEGS25, Remark 2.2], in both the general and special models the covering diagram is recovered from these two maps.
+On the common unramified locus their two deck transformations act independently on the two factors of the fibre product.
+They therefore commute, and their actions extend to the K3 cover by that diagram.
+The quotient maps to $Z$ and $Y$ distinguish $\ien$ and $\idp$, respectively, without a choice of representative of the polarization.
+:::
+
 ::: {.definition #def:nl-locus-enriques title="Noether–Lefschetz locus \\mathrm{NL}_{S_{\\mathrm{En}}}" defines="Noether–Lefschetz locus; nl-s-en|$\mathrm{NL}_{S_{\mathrm{En}}}$; sen|$\sen$; noether-lefschetz-closure-2|Noether–Lefschetz closure; b|$B$; noether-lefschetz-closure|Noether–Lefschetz closure"}
 
 The moduli space $\fentwo$ of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces} maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization. The image lies in the @{term:def:nl-locus-enriques} $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the @{term:def:primitive-embedding/primitive-embedding} of the *invariant* (algebraic) lattice of $\ien$,

@@ -25,7 +25,25 @@ Substituting $\mcl = -K_Y$ gives $K_X = \pi^*(K_Y - K_Y) = \OO_X$.
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
 Let $\mcl = \OO_S(-K_S)$, let $s\in H^0(\mcl^{\tensor_{\OO_S} 2})$ be a section with zero locus $C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
 Then $X$ is a smooth K3 surface [@DK25, Prop. 9.1.1].
-For a general such $S$, $\Pic(X)$ is a $2$-elementary lattice of rank $10+n$ whose discriminant @{term:def:group/group} has rank $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
+For a very general such $S$, $\Pic(X)$ is a $2$-elementary lattice of rank $10+n$ whose discriminant @{term:def:group/group} has rank $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
+:::
+
+::: {.proof}
+Locally the cover has equation $z^2=s$.
+Along the branch locus $s$ is a local parameter, and off it the cover is étale.
+The simple zeros also preclude a square in the function field.
+The double cover formulas give
+$$
+\omega_X=f^*(\omega_S\tensor\mcl)=\OO_X,\qquad
+f_*\OO_X=\OO_S\oplus\omega_S.
+$$
+Since $S$ is rational, both summands have vanishing first cohomology by Serre duality.
+Thus $X$ is a K3 surface.
+
+The fixed curves of the deck transformation are the $n$ ramification curves.
+In the notation of [@CDL25, equation (5.3.1) and §5.4 following Definition 5.4.3], take $g=0$ and $k=n-1$.
+The invariant lattice has rank $11-g+k=10+n$ and discriminant length $11-g-k=12-n$.
+For a very general period this is the whole Picard lattice, since each additional integral class imposes a proper period hyperplane in the corresponding lattice-polarized family [@CDL25, Table 5.1 and the discussion following Proposition 5.4.6].
 :::
 
 ## Geometric involutions on the double cover
@@ -81,6 +99,28 @@ Then the following hold [@AEGS25, Sec. 2.1].
 4. Let $\omega$ be a nonvanishing $2$-form on $X$. Then $\idp^*\omega = \ien^*\omega = -\omega$ and $\inik^*\omega = \omega$. So $\idp$ and $\ien$ are nonsymplectic, and $\inik$ is symplectic.
 
 5. The $\tau$-invariant polynomials $f$ of bidegree $(4,4)$ are the linear combinations of $13$ monomials. They define a point of an open subset $U\subset\PP^{12}$, and the quotient $U/(D_4 \semidirect (\CC^\times)^2)$ has dimension $10$.
+:::
+
+::: {.proof}
+The smooth branch divisor gives a smooth connected cover.
+As $\OO_Y(2,2)=\omega_Y^{-1}$, adjunction gives $\omega_X=\OO_X$ and $\pi_*\OO_X=\OO_Y\oplus\omega_Y$ gives $h^1(\OO_X)=0$.
+Changing the sign of $z$ is the deck transformation.
+Invariance of $f$ gives the lift fixing $z$, and composition with the deck transformation gives the only other lift.
+These sign changes commute and their product is the third involution.
+
+A fixed point of either lift lies over a fixed point of $\tau$.
+The linearization of $\OO_Y(2,2)$ acts trivially over each of the four corners, where $f$ is nonzero.
+The lift changing the sign of $z$ interchanges the two points over each corner and has Enriques quotient.
+The other fixes all eight points, with tangent action $-1$ in both directions.
+Its quotient has eight ordinary double points.
+On the affine chart the form $dx\wedge dy/z$ extends across the branch by the residue formula.
+The three sign changes act on it as asserted.
+In particular the invariant form descends through the quotient by $\inik$ and extends without zeros on its crepant resolution.
+The resolution has irregularity zero since the singularities are rational and the quotient has no first cohomology of the structure sheaf.
+
+Finally $i+j$ must be even for $x^iy^j$ with $0\leq i,j\leq4$, leaving $3^2+2^2=13$ coefficients.
+The nonvanishing corner coefficients make the stabilizer in the two-dimensional torus finite, as both scaling factors must be fourth roots of unity.
+The finite symmetries of the square leave the dimension unchanged, so the quotient has dimension $12-2=10$.
 :::
 
 ## Recovering the quotient diagram {#sec-intrinsic-enriques-quotients}
@@ -288,6 +328,18 @@ Their isometry classes and their invariants $(r,a,\delta)_n$, where $n = n_+$ is
 | $\ten$ | $U \oplus U(2) \oplus E_8(2)$ | $12$ | $(2,10)$ | $(12,10,0)_2$ | $\ZZ_2^{10}$ |
 | $L_{\Nik}^{+}$ | $U^3 \oplus E_8(2)$ | $14$ | $(3,11)$ | $(14,8,0)_3$ | $\ZZ_2^8$ |
 | $L_{\Nik}^{-}$ | $E_8(2)$ | $8$ | $(0,8)$ | $(8,8,0)_0$ | $\ZZ_2^8$ |
+:::
+
+::: {.proof}
+Use the integral decomposition and the three formulas in @def:lattice-involutions-k3.
+For an exchange of two copies of $M$, the two eigensublattices are $(x,x)$ and $(x,-x)$, each with form $2M$.
+A negative exchange reverses their roles.
+Thus $\Idp$ fixes a diagonal $U(2)$ and negates the antidiagonal, the first $U$ and both $E_8$ summands.
+For $\Ien$ the two $E_8$ summands instead contribute one $E_8(2)$ to each sign.
+For $\Inik$ all three hyperbolic planes are fixed and the negative exchange of the two $E_8$ summands again contributes one $E_8(2)$ to each sign.
+These descriptions give the ranks and signatures.
+For each even unimodular $M$, the discriminant group of $M(2)$ is $M/2M$, with squares $x^2/2$ integral.
+Hence $\delta=0$ and $a$ is the sum of the ranks of the doubled summands in each row.
 :::
 
 ## Two constraints on involutions of a K3

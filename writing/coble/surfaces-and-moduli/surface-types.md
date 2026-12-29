@@ -235,13 +235,22 @@ whereas a K3 surface meets the strong one.
 ::: {.proposition #prop:k3-lattice title="The K3 lattice"}
 
 Let $X$ be a $K3$ surface.
-With its cup-product pairing, $H^2(X;\ZZ)$ is isometric to the **$K3$ lattice**
+With its cup-product pairing, $H^2(X;\ZZ)$ is isometric to the $K3$ lattice
 $$
 \lkt = U^3 \oplus E_8^{2} = \latII_{3, 19}
 ,
 $$
 the orthogonal direct sum of three @{term:def:hyperbolic-plane/hyperbolic-planes} and two copies of the negative-definite $E_8$ lattice of @def:lattice-En.
 It is even, unimodular, of @{term:def:signature} $(3, 19)$ [@Huy16, Prop. 1.3.5].
+:::
+
+::: {.proof}
+Simple connectivity and the universal coefficient theorem give torsion-free $H^2(X;\ZZ)$, and Poincaré duality makes its pairing unimodular.
+The second Stiefel--Whitney class vanishes because $K_X$ is trivial, so Wu's formula makes the pairing even.
+Noether's formula gives $c_2(X)=12\chi(\OO_X)=24$, hence $b_2=22$.
+The real and imaginary parts of a holomorphic two-form and a Kähler class span the positive directions by the Hodge index theorem.
+Thus there are three positive and nineteen negative directions.
+The classification of indefinite even unimodular lattices gives the displayed decomposition, as in [@Huy16, Proposition 1.3.5].
 :::
 
 ::: {#not:k3-lattice-e8-sign .notation title="Sign of $E_8$ in the K3 lattice" defines="$E_8(-1)$"}
@@ -362,12 +371,23 @@ the degree alone does not choose the model
 ::: {.proposition #prop:k3-elliptic-isotropic title="Isotropic classes and genus-one fibrations"}
 A projective K3 surface $X$ admits a genus-one fibration
 $X\to\PP^1$ if and only if $\NS(X)$ contains a nonzero class $v$
-with $v^2=0$. In the forward direction the fibre gives such a class.
-Conversely, Riemann--Roch makes one of $v,-v$ effective. Reflections
-in effective $(-2)$-classes move an effective primitive (@def:primitive-embedding) isotropic class (@def:descent-class)
-to the @{term:def:nef-cone}; its @{term:def:complete-linear-system} is a basepoint-free
-genus-one pencil [@Huy16, Prop. 11.1.3 and Rem. 8.2.13].
+with $v^2=0$.
 With a section, the genus-one fibration is Jacobian.
+:::
+
+::: {.proof}
+Distinct fibres are disjoint and linearly equivalent, and an ample divisor meets a fibre positively.
+Thus the fibre class is nonzero and has square zero.
+
+Conversely, take the generator $D$ of the saturation of $\ZZ v$ with positive degree against an ample class $H$.
+Riemann--Roch and Serre duality give $h^0(D)+h^0(-D)\geq 2$, and $-D$ has negative degree, so $D$ is effective.
+If $D\cdot C<0$ for an irreducible curve $C$, it is a component of $D$ with negative square, hence $C^2=-2$ by adjunction.
+Reflection replaces $D$ by $D+(D\cdot C)C$.
+It preserves the chosen component of the positive cone and its closure, since it fixes the positive vector $H+(H\cdot C)C/2$.
+The new class therefore still has positive $H$-degree, and that integer has strictly decreased.
+It remains primitive of square zero, so the same Riemann--Roch argument applies.
+After finitely many steps the class is nef.
+Its complete linear system is a basepoint-free pencil of curves of genus one by [@Huy16, Proposition 11.1.3 and Remark 8.2.13].
 :::
 
 ### Linear systems, curves, and positivity
@@ -512,6 +532,17 @@ $$
 The intersection form on the torsion-free quotient of $H^2(Z;\ZZ)$ is isometric to the @{term:def:enriques-lattice} $E_{10}=U\oplus E_8\iso\latII_{1,9}$, of @{term:def:signature} $(1,9)$, of @def:enriques-lattice [@BHPV04, Lemma VIII.15.1(iii)].
 :::
 
+::: {.proof}
+The vanishing of $H^1(Z,\OO_Z)$ and $H^2(Z,\OO_Z)$ gives the indicated zeros by Hodge symmetry and makes $c_1$ bijective by the exponential sequence.
+Connectedness and duality give the two outer Hodge numbers.
+As $K_Z$ is torsion, Noether's formula gives $e(Z)=12$, whence $b_2=h^{1,1}=10$.
+The universal cover has degree two and is simply connected by @prop:enriques-universal-cover.
+Thus $H_1(Z;\ZZ)=\ZZ/2\ZZ$, giving the torsion summand by universal coefficients.
+On the free quotient, Poincaré duality gives unimodularity and the Hodge index theorem gives signature $(1,9)$.
+Riemann--Roch makes every divisor square even since $K_Z$ is numerically trivial.
+The classification of indefinite even unimodular lattices gives $U\oplus E_8$, in agreement with [@BHPV04, Lemma VIII.15.1(iii)].
+:::
+
 ::: {.remark #rmk:enriques-even-lattice-not-spin title="An even free intersection lattice does not make an Enriques surface spin"}
 The free lattice $H^2(Z,\ZZ)/\mathrm{tors}\cong U\oplus E_8$ is
 even, but $Z$ is not spin. For a complex surface,
@@ -549,6 +580,16 @@ be the @{term:def:hsd-period-domain} of $\ten$, with its two connected component
 Let $\Gamma^K_{\En} = \Orth(\ten)$, and let $\widetilde\Delta\subset\Omega_{\ten}$ be the union of the hyperplane sections $\alpha^\perp$ over the vectors $\alpha\in\ten$ with $\alpha^2 = -2$; these vectors form one $\Gamma^K_{\En}$-orbit.
 Then the points of $(\Omega_{\ten}\setminus\widetilde\Delta)/\Gamma^K_{\En}$ are in bijection with the isomorphism (@def:isomorphism-of-objects) classes of Enriques surfaces (@def:enriques-surface) [@AEGS25, Defs. 2.5–2.7].
 The group $\Gamma^K_{\En}$ contains an isometry that exchanges the two components of $\Omega_{\ten}$, so this quotient is also $(\bD(\ten)\setminus\widetilde\Delta)/\Gamma^K_{\En}$ in the notation of @def:type-iv-period-domain (@lem:period-quotient-full-domain).
+:::
+
+::: {.proof}
+The Enriques period theorem for a numerical marking removes precisely the mirrors of the vectors of square $-2$ in the orthogonal complement of $E_{10}(2)$, which is $\ten$.
+Forgetting the marking takes the quotient by the remaining action on the discriminant group, giving the full orthogonal quotient [@CDL25, Theorem 5.3.9 and §5.3 following Corollary 5.3.10].
+Transitivity on the vectors of square $-2$ is [@Nam85, Theorem 2.13].
+In the summand $U$ choose isotropic generators $e,f$ with $e\cdot f=1$.
+Reflection in $e+f$ is integral and reverses the orientation of a positive two-plane containing $e+f$.
+It exchanges the components and preserves the mirror arrangement.
+Every orbit therefore meets the chosen component, and two points in that component are equivalent precisely under $\Orth^+(\ten)$.
 :::
 
 ## $ADE$ and $BC$ surfaces
@@ -632,6 +673,16 @@ $$
 [@AEGS25, Sec. 2.1].
 :::
 
+::: {.proof}
+The coordinate involution acts as $-1$ in both tangent directions at each of the four fixed points and acts freely elsewhere.
+Each quotient singularity is therefore of type $A_1$.
+For the quotient map $p$, there is no divisorial ramification, so $p^*K_W=K_Y$.
+The anticanonical divisor is Cartier and ample by the local description and finite pullback, and $2K_W^2=K_Y^2=8$.
+On the dense torus the quotient retains exactly the characters $x^iy^j$ with $(-1)^{i+j}=1$.
+Thus the quotient changes the character lattice to $M_W$ and keeps the same fan over $\RR$.
+The sections of $-2K_Y$ have bidegree $(4,4)$, and the invariant ones are exactly the lattice points of $Q_{4,4}$ in $M_W$, giving the indicated polarizations.
+:::
+
 ## Moduli of elliptic $K3$ surfaces
 
 ::: {.definition #def:moduli-elliptic-k3 title="The moduli space $F_{\mathrm{ell}}$" defines="$F_{\mathrm{ell}}$; s|$s$; f|$f$"}
@@ -674,6 +725,24 @@ The ramification and rational-curve divisors give the following compactification
 Here $\Gamma = O^+(\latII_{1,17})$.
 The Baily--Borel boundary of $F_{\mathrm{ell}}$ consists of a unique $0$-cusp and two $1$-cusps [@ABE22, Sec. 2C].
 For the two $1$-cusps, with @{term:def:primitive-embedding/primitive} isotropic planes $J\subset\latII_{2,18}$, the lattices $J^\perp/J$ are $E_8^{2}$ and $D_{16}^{+} = \latII_{0,16}$ [@ABE22, Sec. 7I, proof of Thm. 7.58].
+:::
+
+::: {.proof}
+On the smooth Weierstrass model $s^2=-2$, $s\cdot f=1$ and $f^2=0$.
+Thus $H=s+2f$ has square two and contracts $s$ under $\abs{2H}$.
+In Weierstrass coordinates the equation of the nonzero two-torsion is $y=0$, of class $3s+6f$.
+The pencil of fibres contributes the three sections of $2f$, and the fixed section accounts for the system $\abs H$ as in [@May72, Proposition 8].
+The quartic cone and the contraction are given by [@Laz16, §4.3, equation (4.8)].
+At its vertex the scalar invariants of degree divisible by four form the base ring, and the covering ring consists of even series.
+Modulo the maximal ideal of the base, only $1,u^2,uv,v^2$ survive and every product of two quadratics vanishes.
+This proves the fibre and flatness assertions.
+
+The two choices of divisors now agree with those of [@ABE22, §2B].
+Apply [@ABE22, Theorem 1.1] to the image of the trisection and [@ABE22, Theorem 1.2] to the section with the weighted singular fibres.
+Their respective fans join four chambers and subdivide one into nine.
+The cusp description is [@ABE22, §2C].
+For a primitive isotropic plane, splitting off two hyperbolic planes leaves a negative definite even unimodular lattice of rank $16$.
+The two isometry classes and their occurrence are given in [@ABE22, proof of Theorem 7.58].
 :::
 
 ### The unigonal quotient and its vertex

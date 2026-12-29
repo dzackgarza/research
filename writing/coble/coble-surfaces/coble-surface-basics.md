@@ -5,7 +5,18 @@
 Let $S$ be a @{term:def:coble-surface} of K3 type, so that $\abs{-2K_S} = \theset{C}$ with $C$ a reduced divisor.
 Then $C$ is a reduced union of smooth rational curves and is a simple normal crossing divisor.
 Blowing up the singular points of $C$ gives a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type in the sense of @def:terminal-coble-k3-type [@DK25, §9.1].
+:::
 
+::: {.proof}
+By [@DZ99, Lemma 1.4] every component of the reduced member is a smooth rational curve and all its singularities are transverse double points.
+At each such point the blowup $\pi$ with exceptional curve $E$ gives
+$$
+C'=\pi^*C-2E\sim -2(\pi^*K_S+E)=-2K_{S'}.
+$$
+It separates the two branches.
+A member of $\abs{-K_{S'}}$ would push down to a member of $\abs{-K_S}$, and any anti-bicanonical member must push down to $C$ with the exceptional coefficient determined by its class.
+After all the blowups the unique member is smooth.
+A further blowup yielding a Coble surface would require multiplicity at least two in this member, which is impossible [@DK25, §9.1].
 :::
 
 ::: {.lemma #lem:coble-boundary-pairing title="Pairwise intersection numbers of the boundary curves"}
@@ -85,6 +96,14 @@ The independence of $W_S$ from the geometric basis is the assertion of [@CD12, �
 Let $\mathcal{P}\iscontainedin\PP^2_\CC$ be a Cremona special (@def:cremona-special) point set.
 Then $\mathcal{P}$ is unnodal (@def:unnodal-coble-point-set), and either $n = 9$ and $\mathcal{P}$ is a Halphen set, or $n = 10$ and $\mathcal{P}$ is a Coble set: the set of the ten points blown up to give a @{term:def:coble-surface} $S$ with $K_S^2 = -1$ and $\abs{-2K_S}$ consisting of one irreducible curve.
 Conversely, every unnodal Halphen set and every unnodal Coble set is Cremona special.
-@{term:def:unnodal-coble-point-set/unnodal-point-sets} form a Zariski open subset of the variety of point sets that define Halphen and @{term:def:coble-surface/coble-surfaces}&#32;[@CD12, §1.4, Main Theorem; @CD12, §3].
+@{term:def:unnodal-coble-point-set/unnodal-point-sets} form a Zariski open subset among Halphen sets of each fixed index and among the point sets defining @{term:def:coble-surface/coble-surfaces}.
+:::
 
+::: {.proof}
+The Main Theorem of [@CD12, §1.4] gives unnodality and the alternatives of a Halphen set, a Coble set, or a Harbourne set in positive characteristic.
+Over $\CC$ only the first two occur.
+It also proves the converse for each unnodal set.
+In the second case blowing up ten points gives $K_S^2=9-10=-1$, and the anti-bicanonical description is the Coble-set condition of [@CD12, §3.1].
+For each fixed Halphen index the excluded configurations form a closed set by [@CD12, Proposition 2.5 and Remark 2.9].
+The corresponding assertion for Coble sets is [@CD12, Theorem 3.2 and Remark 3.3].
 :::

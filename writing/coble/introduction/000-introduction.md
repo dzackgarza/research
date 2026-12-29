@@ -7,7 +7,15 @@ Let $X^*$ be the union of the rational boundary components of $X$ with the Satak
 Then $V^*$ is the disjoint union of finitely many quotients $V_i = F_i/\Gamma(F_i)$ of rational boundary components $F_i$, with $F_0 = X$.
 The space $V^*$ is an irreducible normal analytic space, in which each $V_i$ is a @{term:def:locally-closed-subset/locally-closed} analytic subspace [@BB66, 10.1, Thm. 10.4].
 There are finitely many automorphic forms of one weight whose map $V^*\to\PP^N$ is an isomorphism (@def:isomorphism-of-objects) onto a normally projective subvariety (@def:closed-subvariety) of $\PP^N$ [@BB66, Thm. 10.11].
+:::
 
+::: {.proof}
+Apply [@BB66, §10.1] to $X$ and $\Gamma$, including $X$ itself among the rational boundary components.
+There are finitely many $\Gamma$-orbits of components.
+Two points of the same representative $F_i$ become identified precisely under its stabilizer, whose effective action on $F_i$ is $\Gamma(F_i)$.
+This gives the stated disjoint union.
+The extension sheaf of [@BB66, §10.2] gives this Satake space its normal irreducible analytic structure and the indicated locally closed strata by [@BB66, Theorem 10.4].
+The common-weight forms of [@BB66, Theorem 10.11] then identify this analytic space with their normally projective image.
 :::
 
 ::: {#fig-baily-borel-schematic .figure}
