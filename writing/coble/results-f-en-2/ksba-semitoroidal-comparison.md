@@ -16,7 +16,7 @@ Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ i
 4. The published coarse classifying @{term:def:cells/morphism} from $\normalize{B}$ identifies it with the normalization of the Enriques KSBA closure, namely $\semifancpt{\fentwo}{\semitorfan}$ for $\semitorfan=\{\semifan{F}_k\}_{k=1}^5$ [@AEGS25, proof of Thm. 5.9]. The actual tautological families are on the corresponding stacks; the [comparison]{.other-sense} question and inertia are discussed in [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:normalized-nl-closure-semitoroidal"}
 Use the finite generically @{term:def:injective-map} of [@AEGS25, Lemma 2.8].
 After normalization its interior is the Enriques modular variety.
 Restriction of the K3 compactification to this @{term:def:period-map/period} subdomain gives the @{term:def:closed-cone/cones} cut out on the invariant subspaces [@AEGS25, proof of Theorem 5.9].
@@ -32,7 +32,7 @@ This identifies the coarse spaces independently of the separate [comparison]{.ot
 The normalization $B^\nu$ of the reduced @{term:def:nl-locus-enriques/noether-lefschetz-closure} $B$ is @{term:def:projective-variety/projective}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:descent_semitoroidal_data_En2"}
 The coarse KSBA space is @{term:def:projective-variety/projective} (see [@AEGS25, §2.4]), and $B$ is @{term:def:closed-subset/closed} in it, hence @{term:def:projective-variety/projective}. Normalization of a variety over $\CC$ is finite, and the normalization of a @{term:def:projective-variety} is @{term:def:projective-variety/projective} (Stacks Project, Lemma 33.27.2, Tag 0GK4 [@stacks-0GK4]). This is the first assertion of [prop:normalization-pullback-family](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#prop:normalization-pullback-family).
 :::
 
@@ -55,7 +55,7 @@ $$
 of @{term:def:semitoroidal-compactification/semifans}, one for each $0$-cusp of the Baily--Borel compactification $\bbcpt{\fentwo}$, and the right-hand side is the @{term:def:ksba-compactification/ksba-compactification} (see [@AEGS25, Thm. 1.1]).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:ksba_semitoroidal_En2"}
 
 The proof is [@AEGS25, proof of Thm. 5.9].
 For a @{term:def:recognizable-divisor} $R$, the normalization of the @{term:def:ksba-compactification/ksba-compactification} of K3 pairs $(X, \eps R)$ is semitoroidal (@thm:recognizable-semitoroidal).

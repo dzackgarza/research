@@ -46,7 +46,7 @@ a^2\in 2\ZZ .
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:eichler-integrality-criterion"}
 
 By @def:eichler-siegel, for $x\in L$,
 $$
@@ -82,7 +82,7 @@ where $v_i^*\definedas \frac{v_i}{\divisibility_L(v_i)}+L\in A_L$.
 This is Eichler's criterion in the form of [@GHS08, Prop. 3.3(i)], which is stated there for an integral @{term:def:even-lattice}; the evenness is not removable (@ex:eichler-criterion-fails-odd).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:eichler-criterion"}
 Applying [@GHS08, Prop. 3.3(i)] through the inverse isometry $\phi^{-1}\colon L\isoto U\perp U_1\perp L_0$ produces
 $$
 \tau\in E_U(U_1\perp L_0)
@@ -138,7 +138,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:eichler-U-U"}
 
 For @{term:def:definiteness/hyperbolic} (@def:hyperbolic-plane) @{term:def:based-module/bases} $e_1,f_1,e_2,f_2$ of $U\perp U$, define
 $$

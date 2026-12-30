@@ -217,7 +217,7 @@ $$
    Every @{term:def:group/group} @{term:def:cells/morphism} $\rho\colon\pi_1(B,s)\to\Aut(L,\beta_L)$ is the @{term:def:transport-and-monodromy/monodromy-representation} of a @{term:def:local-system-of-lattices} $(\bL,\beta)$ on $B$, under an isometry $(\bL_s,\beta_s)\iso(L,\beta_L)$ determined by $\tilde s$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:local-system-of-lattices-monodromy"}
 
 For (1), let $x,y\in\Gamma\qty{[0,1],\gamma^{-1}\bL}$.
 The @{term:def:pullback-square} $\gamma^{-1}\beta$ is a @{term:def:cells/morphism} of sheaves $\gamma^{-1}\bL\tensor\gamma^{-1}\bL\to\underline{\ZZ}_{[0,1]}$, so $(\gamma^{-1}\beta)(x\tensor y)$ is a section of $\underline{\ZZ}_{[0,1]}$: a locally constant function $[0,1]\to\ZZ$ whose value at $u$ is $\beta_{\gamma(u)}(x_u,y_u)$.
@@ -245,7 +245,7 @@ Let $M$ be a $\ZZ$-lattice, and let $(\bL,\beta)$ be a @{term:def:local-system-o
 Then the @{term:def:transport-and-monodromy/monodromy-representation} of $\bL$ is trivial, and $\bL$ is isomorphic to the constant sheaf $\underline{(\bL_s)}_B$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:sublocal-system-of-constant-sheaf"}
 
 For a @{term:def:based-loop} $\gamma$ at $s$, the sheaf $\gamma^{-1}\bL$ is a subsheaf of $\underline M_{[0,1]}$, whose sections over $[0,1]$ are the constant functions.
 Hence $\gamma^*=\id_{\bL_s}$.
@@ -302,7 +302,7 @@ is a subspace of [maximal]{.other-sense} dimension among those on which $-\epsil
 3. For $j>0$, the map $R_j\to H^{m+j,m-j}$ sending $x$ to its component in $H^{m+j,m-j}$ is an @{term:def:isomorphism-of-objects/isomorphism} of real vector spaces.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:hodge-real-pieces"}
 
 Complex conjugation exchanges $H^{p,q}$ and $H^{q,p}$, so the components $x^{p,q}$ of a real vector $x$ satisfy $\overline{x^{p,q}}=x^{q,p}$.
 This gives the decomposition in (1) and the @{term:def:isomorphism-of-objects/isomorphism} in (3), whose inverse is $v\mapsto v+\bar v$.

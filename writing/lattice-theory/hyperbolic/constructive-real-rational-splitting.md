@@ -7,7 +7,7 @@
 A real @{term:def:form-axioms/symmetric} bilinear space of @{term:def:signature} $(p,q)$ has @{term:def:definiteness/hyperbolic} @{term:def:index} (@def:witt-index) $\min(p,q)$. Its remaining @{term:def:polarization/nondegenerate} summand is @{term:def:definiteness/definite}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:real-hyperbolic-index"}
 
 Congruence diagonalization yields @{term:def:orthogonal-complement/orthogonal} vectors of nonzero square. Scale them to positive unit vectors $a_i$ and negative unit vectors $b_j$. For each opposite-sign pair put
 $$e_i=(a_i+b_i)/\sqrt2,\qquad f_i=(a_i-b_i)/\sqrt2.$$
@@ -29,7 +29,7 @@ Completeness gives a limit $x$ satisfying $|x-a(n)|\le2^{-n}$. Conversely an app
 Let $G$ be a @{term:def:form-axioms/symmetric} real matrix with effective convergent rational enclosures for its entries, and suppose $\det G\ne0$. Then its @{term:def:signature} is computable without deciding equality of arbitrary real scalars.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:certified-real-signature"}
 
 Choose @{term:def:form-axioms/symmetric} rational midpoint matrices $A_n$ with entrywise error at most $2^{-n}$, and let $r$ be the size. Then $\|G-A_n\|_\infty\le e_n=r2^{-n}$. At a stage where $A_n$ is [invertible]{.other-sense}, compute $K_n=\|A_n^{-1}\|_\infty$ exactly and stop when $K_ne_n<1$. For $0\le t\le1$,
 $$A_n+t(G-A_n)=A_n\qty{I+tA_n^{-1}(G-A_n)}$$
@@ -47,7 +47,7 @@ has determinant $2^{-512}$; its small positive eigenvalue calls for refinement, 
 Under the hypotheses of @prop:certified-real-signature, one can construct an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} with nonzero squares, together with its inverse coordinate map, without a general real zero test.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:certified-real-diagonalization"}
 
 For a @{term:def:based-module} $u_1,\ldots,u_s$ of the remaining [nonsingular]{.other-sense} space, inspect the finite family $u_i$ and $u_i+u_j$. At least one has nonzero square: otherwise @{term:def:polarization-functors/polarization} (@def:polarization-functors) makes every Gram entry zero. Refine the enclosures of all their squares until one excludes zero. Let that vector be $v$, put $d=q(v)\ne0$ and $s_j=b(v,u_j)$, and replace each remaining vector by
 $$w_j=d u_j-s_jv.$$
@@ -74,7 +74,7 @@ $$U_{\bQ}^{\perp w}\perp A\xrightarrow{\sim}L,$$
 where $A$ is anisotropic and $w=h_{\bQ}(L)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:rational-hyperbolic-splitting"}
 
 Work on the @{term:def:polarization/nondegenerate} quotient if necessary. Decide whether the current complement has a nonzero @{term:def:orthogonal-complement/isotropic} vector $e$. If so, solve $b(e,v)=1$ and put $f=v-q(v)e/2$. Then $q(f)=0$ and $b(e,f)=1$. [Split]{.other-sense} the pair by @prop:hyperbolic-summand-splits and repeat on its @{term:def:polarization/nondegenerate} complement. Each step removes two dimensions. The final complement is anisotropic by the [exact]{.other-sense} stopping decision, and Witt decomposition makes the number of @{term:def:hyperbolic-plane/hyperbolic-planes} [maximal]{.other-sense} Knebusch, “Specialization of Quadratic and @{term:def:form-axioms/initial-symmetric} Bilinear Forms”, [§2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). Compose the retained @{term:def:based-module} maps to express the isometry in the original space.
 :::
@@ -86,7 +86,7 @@ Hasse–Minkowski supplies a finite isotropy decision over $\bQ$ [Conrad, *The L
 Let $\ell$ be prime, $c=v_\ell(\det A)+v_\ell(2)$ and $N=2c+1$. The form $x^TAx$ is @{term:def:orthogonal-complement/isotropic} over $\bQ_\ell$ if and only if it has a zero modulo $\ell^N$ with at least one coordinate nonzero modulo $\ell$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:rational-local-isotropy-test"}
 
 A nonzero $\ell$-adic zero scales to a @{term:def:saturation/primitive} integral one. Conversely let $x$ be a @{term:def:saturation/primitive} residue solution. Some coordinate of $Ax$ has valuation at most $v_\ell(\det A)$: otherwise $\operatorname{adj}(A)Ax=(\det A)x$ contradicts primitivity. The corresponding derivative $2(Ax)_j$ has valuation $s\le c$. Since the value of the one-variable polynomial obtained by varying $x_j$ has valuation at least $N>2s$, the strong Hensel criterion gives a root congruent to $x_j$ modulo $\ell$. The vector stays @{term:def:saturation/primitive} [Conrad, *Hensel's Lemma*, §4](https://kconrad.math.uconn.edu/blurbs/gradnumthy/hensel.pdf).
 :::

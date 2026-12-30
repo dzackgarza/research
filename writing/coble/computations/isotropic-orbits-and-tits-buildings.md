@@ -22,7 +22,7 @@ Let $T$ be a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} 
 Every totally @{term:def:orthogonal-complement/isotropic} subspace of $T\tensor\RR$ has dimension at most $2$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:signature-two-isotropic-dimension"}
 
 Write $T\tensor\RR = P\perp N$ with $P$ @{term:def:definiteness/positive-definite} of dimension $2$ and $N$ @{term:def:definiteness/negative-definite} of dimension $n$.
 A @{term:def:isotropic-subspace/totally-isotropic-subspace} $W$ meets $N$ only in $0$, because every nonzero vector of $N$ has negative square.
@@ -51,7 +51,7 @@ Then
 3. $\phi$ restricts to an isometry $v_1^{\perp L}\to v_2^{\perp L}$, so the two complements are isometric and in particular have equal discriminants.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orbit-necessary-conditions"}
 
 (1) $\phi$ @{term:def:form-categories/preserves} the form, so $v_2^2=\phi(v_1)^2=v_1^2$.
 
@@ -74,7 +74,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:complement-determinant"}
 
 The map $\varphi\colon L\to\ZZ$, $x\mapsto\beta(x,v)$, has @{term:def:codomain-of-a-map/image} $\divisibility_L(v)\ZZ$ and @{term:def:kernel-cokernel} $v^{\perp L}$, and it carries $\ZZ v$ onto $q(v)\ZZ$; so
 $$
@@ -96,7 +96,7 @@ Whether $g(v_1) = v_2$ for some $g\in\Gamma$ is decidable in each of the followi
 2. $v_1^{\perp}$ is @{term:def:definiteness/indefinite}, $\Gamma$ is the preimage in $\Orth(L)$ of a subgroup $\mathcal A\leq\Orth(q_L)$, and $\Orth(L)\too\Orth(q_L)$ is surjective [@Daw22, Alg. 2.2, Alg. 2.3].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:dawes-orbit-decision"}
 Clear the common denominator, compare @{term:not:lattice-basic-invariants/norms} and contents, and pass to @{term:def:saturation/primitive} generators with the signs determined by the given vectors.
 An isometry taking the first vector to the second must identify their @{term:def:orthogonal-complement/orthogonal-complements}.
 Conversely the isometry of the two rational lines together with such a complement isometry determines the only possible rational extension.
@@ -116,7 +116,7 @@ Then $\Orth(L)\too\Orth(q_L)$ is surjective, so case 2 of @prop:dawes-orbit-deci
 In particular it applies to $L = T_\Co$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:dawes-orbit-decision-two-elementary"}
 
 The surjectivity is @thm:two-elementary-surjectivity.
 :::
@@ -144,7 +144,7 @@ Let $L$, $v_1$ and $v_2$ be as in Example 2.2 of @ex:dawes-u-a3, and let $\wh{\O
 Then $g(v_1) = v_2$ for some $g\in\wh{\Orth}^+(L)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:dawes-example-22"}
 
 *The complements.*
 Both vectors are @{term:def:saturation/primitive}, with $v^2 = 20$ and $\divisibility_L(v) = 4$, so by @lem:complement-determinant both complements $N_i = v_i^{\perp L}$ have determinant $4\cdot 20/4^{2} = 5$.
@@ -181,7 +181,7 @@ Let $T$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerat
 2. If $T$ is @{term:def:maximal-lattice/maximal} and $T\iso U\oplus U\oplus T_0$ for a @{term:def:lattice/lattice} $T_0$, and $n\geq2$, then $\Orth^+(T)\backslash\mathcal B(T)$ is computable [@Daw22, Alg. 3.2].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:dawes-building-descent"}
 For a representative $x$ of a vertex or a flag, the $G_1$-orbits inside $G_2x$ are
 $$
 G_1\backslash G_2/\Stab_{G_2}(x).

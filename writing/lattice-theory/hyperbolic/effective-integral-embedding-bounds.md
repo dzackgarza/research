@@ -14,7 +14,7 @@ $$
 For @{term:def:rank-of-free-module/rank} zero put $b_G(a)=0$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:definite-coordinate-bound"}
 
 In the positive inner product $\langle u,v\rangle_P=u^TPv$, one has $x_i=\langle P^{-1}e_i,x\rangle_P$. Cauchy–Schwarz gives
 $$x_i^2\le\langle P^{-1}e_i,P^{-1}e_i\rangle_P\langle x,x\rangle_P
@@ -63,7 +63,7 @@ $$B(n,D)=\max\{F(n,D),I(n,D)\}\quad(n\ge3),\qquad K(n)=B(n,1).$$
 If $G$ is [nonsingular]{.other-sense} integral of @{term:def:rank-of-free-module/rank} $n\ge1$ and $D=|\det G|$, some $P\in\mathrm{GL}_n(\bZ)$ satisfies $\|P^TGP\|_\infty\le B(n,D)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:integral-representative-bound"}
 
 For a @{term:def:definiteness/definite} form, negate if necessary and choose an LLL-reduced @{term:def:based-module} with parameter $3/4$. The reduced-basis inequalities [@LLL82, §1, conditions (1.4)–(1.5) and Proposition 1.6] give
 $$\prod_i\|b_i\|^2\le2^{n(n-1)/2}D.$$
@@ -92,7 +92,7 @@ $$
 It is unimodular exactly when $\tau(\bZ^m)$ is @{term:def:saturation/primitive}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:integral-completion-bound"}
 
 Hermite normal form [completes]{.other-sense} $\tau$ to $\gamma_0$ with determinant of absolute value $d$. Cauchy–Binet shows $d\mid\det A$, so $d\le a$. Write
 $$\gamma_0^TG\gamma_0=
@@ -149,7 +149,7 @@ If $G,J$ are integrally isometric @{term:def:polarization/nondegenerate} integra
 $$U^TGU=J,\qquad \|U\|_\infty\le F_n(h,k).$$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calderon-equivalence-bound"}
 
 For @{term:def:definiteness/indefinite} forms substitute (3) into Calderón's Appendix F constants and Theorem 5.1 with $S=\{\infty\}$ [@Cal23, Theorem 5.1 and Appendix F]. The factor $2^{2n^6}$ in (4) retains the closed-orbit volume factor without absorbing it into another constant. Replacing positive fractional @{term:def:exponent-of-abelian-group/exponents} by their ceilings enlarges every bound, and polynomial coefficient height is at most twice matrix height. For @{term:def:definiteness/definite} forms, negate both forms if needed. Each isometry column has square at most $k$; the inverse-Gram estimate bounds its coordinate square by $k(n-1)!h^{n-1}$, which is below $F_n(h,k)^2$.
 :::
@@ -163,7 +163,7 @@ $$
 The @{term:def:codomain-of-a-map/image} of $X$ need not be @{term:def:saturation/primitive}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:integral-embedding-orbit-bound"}
 
 [Complete]{.other-sense} $X$ to $\gamma$ as in @prop:integral-completion-bound; for $m=n$ take $\gamma=X$. Put $H=\gamma^TG\gamma$, $d=|\det\gamma|\le a$, and $P=\gamma^{-1}\bZ^n$. The @{term:def:lattice/lattice} $dP$ has a column Hermite @{term:def:based-module} $B$ with entries at most $d$; $\beta=B/d$ is a @{term:def:based-module} of $P$ with $\|\beta\|_\infty\le1$ and $\beta^{-1}$ integral with entries bounded by $d(n-1)!$. Since $V=\gamma\beta$ is unimodular,
 $$J=\beta^TH\beta=V^TGV,\qquad \|J\|_\infty\le n^2C.$$
@@ -179,7 +179,7 @@ The bound (5) gives a finite box, whose size need not be polynomial in the input
 Let $G=\qty{\begin{smallmatrix}a&b\\b&c\end{smallmatrix}}$ be integral, @{term:def:definiteness/indefinite} and @{term:def:polarization/nondegenerate}, with $b^2-ac=s^2$ for an integer $s>0$. Let $A$ be a @{term:def:polarization/nondegenerate} integral @{term:def:codomain-of-a-map/source} of @{term:def:rank-of-free-module/rank} one or two and $H_A=\max_{ij}|A_{ij}|$. Every integral $X$ with $X^TGX=A$ has entries bounded by $H_A$ when $a=c=0$, and by $2H_A\max(|a|,|b|,s)$ when $a\ne0$. If $a=0\ne c$, interchange @{term:def:codomain-of-a-map/target} coordinates first.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:split-binary-all-embedding-bound"}
 
 For a column $(x_i,y_i)$ and $a\ne0$ put $u_i=ax_i+(b+s)y_i$, $v_i=ax_i+(b-s)y_i$. Then
 $$u_iv_i=aA_{ii},\qquad u_iv_j+v_iu_j=2aA_{ij}.$$
@@ -199,7 +199,7 @@ Let $G$ be @{term:def:definiteness/indefinite} binary with nonsquare discriminan
 $$B=V\quad(m=1),\qquad B=(|A_{12}|+2h|\det A|)V\quad(m=2).$$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nonsplit-binary-orbit-bound"}
 
 Move the first column of an embedding to a transversal vector $v$. In @{term:def:rank-of-free-module/rank} two write $\beta=A_{12}$, $\gamma=A_{22}$, $p=Gv$, $z=(-p_2,p_1)^T$. Then $v^TGz=0$, $z^TGz=(\det G)\alpha$, and the second column is $w=(\beta/\alpha)v+tz$. Its square imposes
 $$t^2=\det A/((\det G)\alpha^2).$$
@@ -217,7 +217,7 @@ In $\langle1,-2\rangle$, the vectors $(1,0)$, $(0,1)$ and $(2,0)$ have squares $
 Let $P$ be a decidable predicate on $\operatorname{Emb}_{\bZ}(T,L)$ such that $P(g\circ j)=P(j)$ for all $g\in O(L,\bZ)$. In each @{term:def:polarization/nondegenerate} regime above, the $P$-locus is empty if and only if its intersection with the corresponding finite @{term:def:group-orbit/orbit} box is empty.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:invariant-embedding-filter"}
 
 An embedding satisfying $P$ moves into the box by a @{term:def:codomain-of-a-map/target} isometry. Invariance @{term:def:group-orbit/preserves} $P$. The reverse implication is immediate. All entries in the box are integers, and the Gram equation and $P$ can be tested finitely.
 :::

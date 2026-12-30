@@ -52,7 +52,7 @@ In the notation of @not:paths-of-a-groupoid-quotient and @def:g-path:
    so in (2) one point $\rho$ from each @{term:def:path-connectedness} component of $R$ suffices.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:g-paths-exhaust-the-fundamental-groupoid"}
 
 The rules for @{term:def:path-connectedness/paths}. Let $(\gamma,\epsilon_0,\epsilon_1)$ be a @{term:def:path-connectedness} from $y$ to $y'$.
 
@@ -95,7 +95,7 @@ is @{term:def:exact-pair/exact}.
 2. By the Galois correspondence between coverings and $\pi_1$-sets [@Noo05, Theorem 18.19 and Corollary 18.20], the subgroup $K_\bL$ corresponds to a pointed connected covering $p\colon(\widetilde X,\tilde x)\to(X,x)$ of topological stacks in the sense of [@Noo05, Definition 18.10], with $p_*\pi_1(\widetilde X,\tilde x)=K_\bL$; its @{term:def:group/group} of deck transformations is $\operatorname{Mon}(\bL)$, and $X$ is the quotient of $\widetilde X$ by that @{term:def:group/group}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:monodromy-exact-sequence"}
 1. is the first @{term:def:isomorphism-of-objects/isomorphism} theorem for $\rho$.
 2. Coverings of $X$ correspond to $\pi_1(X,x)$-sets by [@Noo05, Theorem 18.19], whose hypotheses are the local ones imposed; the transitive set $\pi_1(X,x)/K_\bL$, on which $\pi_1(X,x)$ acts through $\rho$, corresponds to a connected covering, and [@Noo05, Corollary 18.20] identifies the subgroup as $p_*\pi_1(\widetilde X,\tilde x)$ and supplies the universal cover. The deck transformations of a covering corresponding to a subgroup $K$ are the automorphisms of the $\pi_1$-set $\pi_1/K$, that is $N(K)/K$ by right translations; here $K=K_\bL$ is a @{term:def:kernel-cokernel} and hence normal, so the deck @{term:def:group/group} is $\pi_1(X,x)/K_\bL=\operatorname{Mon}(\bL)$ and the covering is Galois with that @{term:def:group/group}, so $X$ is its quotient.
 :::
@@ -113,7 +113,7 @@ is @{term:def:exact-pair/exact};
 2. $\bT$ is a local system on $U$ with @{term:def:stalk/fibre} $T$, and its @{term:def:transport-and-monodromy/monodromy-group} is $\varphi(\Gamma)$; if $\varphi$ is @{term:def:injective-map/injective} --- as for a subgroup $\Gamma\subseteq\Aut(T)$ in its defining action --- it is $\Gamma$ itself and the @{term:def:kernel-cokernel} of the @{term:def:transport-and-monodromy/monodromy-representation} is $\pi_1(\widetilde U,\tilde x)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:orbifold-monodromy-of-a-quotient"}
 
 This is the free-quotient case of @sec-local-systems-of-a-free-quotient, where the quotient is a space and the descent is [ordinary]{.other-sense} covering-space theory.
 
@@ -135,7 +135,7 @@ $$\Gamma\times\widetilde U\longrightarrow\widetilde U\times_U\widetilde U,\qquad
 is a homeomorphism, carrying $(g,u)\mapsto gu$ to the first projection and $(g,u)\mapsto u$ to the second.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:action-groupoid-fibre-product"}
 
 *The $2$-fibre product over the presheaf of groupoids.* Let $\lfloor\widetilde U/\Gamma\rfloor$ be the category fibred in groupoids of the groupoid $[\Gamma\times\widetilde U\rightrightarrows\widetilde U]$ (Noohi, §3.2): over $W$ its objects are the continuous maps $W\to\widetilde U$, and its @{term:def:cells/morphisms} $x\to y$ are the pairs $(g,x)$ with $g\colon W\to\Gamma$ locally constant and $y=g\cdot x$. The $2$-fibre product $\widetilde U\times_{\lfloor\widetilde U/\Gamma\rfloor}\widetilde U$ therefore has, over $W$, the objects $(g,x)$ with $g\colon W\to\Gamma$ locally constant and $x\colon W\to\widetilde U$, the two projections being $g\cdot x$ and $x$.
 
@@ -154,7 +154,7 @@ so that $R=U\times_XU\rightrightarrows U$. Then:
 2. Suppose in addition that $G$ is discrete and acts properly discontinuously with finite @{term:def:group-orbit/stabilizers}, and that $U$ is connected, locally @{term:not:paths-of-a-groupoid-quotient/unhyphenated} and locally simply connected. For $\tilde x\in U$, the monodromy of a descended system is the action of $\pi_1([U/G],[\tilde x])$ on the @{term:def:fiber-over-point/fibre} of its covering, constructed immediately after [@Noo05, Definition 18.13]. On an orbifold @{term:not:paths-of-a-groupoid-quotient/loop} [represented]{.other-sense} by $(g,\widetilde\gamma)$, where $\widetilde\gamma$ runs from $\tilde x$ to $g\tilde x$, it is the transport computed on the @{term:def:pullback-of-local-system/pullback} to the interval, namely $\varphi(g)^{-1}\circ\widetilde\gamma^*$ when the equivariant structure is written $\varphi$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:quotient-local-system-descent"}
 *Atlas descent.* If $E\to X$ is a covering of stacks, representability in [@Noo05, Definition 18.10], makes $p^{-1}E$ an [ordinary]{.other-sense} covering space of $U$. Its two @{term:def:pullback-of-divisor/pullbacks} to $R$ are identified by the [canonical]{.other-sense} $2$-morphism in the @{term:def:fiber-over-point/fibre} square; on triple @{term:def:base-scheme/fibre-products} the three identifications satisfy the cocycle identity by functoriality of $2$-composition. This is exactly an $R$-action on $p^{-1}E$. Conversely, an $R$-equivariant covering space $E\to U$ has a quotient stack $[E/R]$ over $[U/R]$, and [@Noo05, Proposition 3.4] identifies $[U/R]$ with $X$. The projection $[E/R]\to X$ is @{term:def:representable-morphism/representable} by [@Noo05, Lemma 6.3] and a covering by [@Noo05, Definition 4.5 and Example 4.6(1)], since both properties are checked after @{term:def:pullback-of-divisor/pullback} to the atlas $U$, where the projection is the original covering $E\to U$. Its @{term:def:pullback-of-divisor/pullback} to $U$ is canonically $E$. @{term:def:cells/initial-morphisms} descend by the same quotient universal property, and equivariant @{term:def:cells/morphisms} are precisely @{term:def:cells/morphisms} compatible with the descent data, so the two functors are quasi-inverse. The construction uses every $2$-morphism @{term:def:functor-comparison/comparison} and its cocycle, not only [strict]{.other-sense} maps of spaces. The covering-space case of the $G$-space and $G$-sheaf formalism of [@Moe02, §§5.1, 5.3 and 5.6, and 6.1] gives the same statement in its smooth setting. The quotient construction above, however, is used directly and needs no smoothness hypothesis. The @{term:def:lattice/lattice} assertion is naturality applied to the form.
 
 *[Base]{.other-sense} naturality.* For a map $f\colon Y\to X$, putting $R_f=Y\times_XR$ gives the @{term:def:pullback-square} groupoid with objects $Y\times_XU$. Iterating $2$-fibre products canonically identifies $f^*[E/R]$ with $[f^{-1}E/R_f]$, where $f^{-1}E$ is pulled back along the projection $Y\times_XU\to U$. A map compatible with the descent data on $Y$ is exactly a map compatible with the descent data on $X$ after @{term:def:pullback-of-divisor/pullback} along $f$. These [canonical]{.other-sense} identifications respect composition in $f$: their triple-product cocycles are the original cocycles on $R$ pulled back to $R_f$.
@@ -192,7 +192,7 @@ is @{term:def:exact-pair/exact}. In particular, if $\varphi$ is @{term:def:injec
 3. By @thm:quotient-local-system-descent, the equivariant system $\underline T_{\widetilde U}$ descends to a local system $\bT$ on $[\widetilde U/\Gamma]$, and the @{term:def:transport-and-monodromy/monodromy-representation} of $\bT$ on $\pi_1^{\mathrm{orb}}(U,\tilde x)$ is the per-loop @{term:def:permutation-representation/representation} $\rho$ of clause 2: its @{term:def:codomain-of-a-map/image} is $\varphi(\Gamma)$, its @{term:def:kernel-cokernel} is $\{\lambda\st\psi(\lambda)\in\ker\varphi\}$, and the second @{term:def:exact-pair} of clause 2 is the @{term:def:exact-pair} of $\rho$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:orbifold-monodromy-of-a-nonfree-quotient"}
 
 The covering and the [representation]{.other-sense} of @{term:not:paths-of-a-groupoid-quotient/loops} by pairs. The chart $p\colon\widetilde U\to U$ presents $U$ as the quotient stack $[\widetilde U/\Gamma]$ [@Noo05, Definition 3.3], is @{term:def:representable-morphism/representable} (see [@Noo05, Lemma 6.3]), and is a $\Gamma$-torsor, $\widetilde U\times_U\widetilde U\cong\Gamma\times\widetilde U$ (@lem:action-groupoid-fibre-product): its deck transformations are the elements of $\Gamma$. Since $\Gamma$ is discrete and acts properly discontinuously with finite @{term:def:group-orbit/stabilizers}, $p$ is a covering map of topological stacks [@Noo05, Definition 4.5, Example 4.6(1), and Definition 18.10], so $U$ is a topological stack [@Noo05, Definition 13.8 and Example 13.1(6)] and is connected, being the @{term:def:codomain-of-a-map/image} of $\widetilde U$; $\widetilde U$, being a manifold, is locally @{term:not:paths-of-a-groupoid-quotient/unhyphenated} and semilocally $1$-connected, so $U$ is too [@Noo05, Definition 18.2]; $\Gamma$ acts transitively on each @{term:def:fiber-over-point/fibre} $\Gamma\tilde x$, so the covering is @{term:def:regular-scheme/regular}, its subgroup $p_*\pi_1(\widetilde U,\tilde x)$ is normal, and the deck transformations of a covering with normal subgroup $H$ are the automorphisms of the $\pi_1$-set $\pi_1^{\mathrm{orb}}(U,\tilde x)/H$, that is $\pi_1^{\mathrm{orb}}(U,\tilde x)/H$ [@Noo05, Theorem 18.19 and Corollary 18.20]; so the deck @{term:def:group/group} $\Gamma$ is $\pi_1^{\mathrm{orb}}(U,\tilde x)/p_*\pi_1(\widetilde U,\tilde x)$. This is the @{term:def:exact-pair} of clause 1, and it gives the [representation]{.other-sense} of a @{term:not:paths-of-a-groupoid-quotient/loop} by a pair: a @{term:not:paths-of-a-groupoid-quotient/loop} $\lambda$ at $x$ is [represented]{.other-sense} by its @{term:def:codomain-of-a-map/image} $g\in\Gamma$ and the lift $\widetilde\gamma$ of $\lambda$, cut open at the @{term:def:based-loop/base-point}, to a @{term:not:paths-of-a-groupoid-quotient/path} from $\tilde x$ [@Noo05, Definition 18.13 and Lemma 18.12], whose end point is $g\tilde x$; a homotopy of @{term:not:paths-of-a-groupoid-quotient/loops} lifts to a homotopy of these @{term:not:paths-of-a-groupoid-quotient/paths} with $g$ constant, so the pair depends only on the class of the @{term:not:paths-of-a-groupoid-quotient/loop}.
 
@@ -226,7 +226,7 @@ In the setting of @lem:orbifold-monodromy-of-a-nonfree-quotient, let $\underline
 4. For a @{term:not:paths-of-a-groupoid-quotient/loop} $\lambda$ of $U$ at $x$ with pair $(g,\widetilde\gamma)$ (@lem:orbifold-monodromy-of-a-nonfree-quotient(1)), the @{term:def:pullback-square} $\lambda^*\bT$ is the associated covering $(P\times T)/\Gamma$ of @lem:orbifold-monodromy-of-a-nonfree-quotient(2), and its transport around $S^1$ is $\varphi(g)^{-1}$; hence the monodromy of the @{term:def:pullback-of-local-system/pullback} of $\bT$ along $\lambda$, that is the transport of the local system $\lambda^*\bT$ on $S^1$, equals the per-loop transport of that clause, and the @{term:def:codomain-of-a-map/image} of $\pi_1^{\mathrm{orb}}(U)$ is the @{term:def:codomain-of-a-map/image} of the @{term:def:permutation-representation/representation} $\rho=\varphi\circ\psi^{-1}$ of @lem:orbifold-monodromy-of-a-nonfree-quotient(2).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:descended-local-system-pullbacks"}
 
 The @{term:def:pullback-of-local-system/pullback} is a local system. The chart $p\colon\widetilde U\to U$ is a $\Gamma$-torsor (@lem:action-groupoid-fibre-product) and a covering of topological stacks [@Noo05, Definition 4.5, Example 4.6(1), and Definition 18.10], so $f^{-1}\widetilde U\to W$ is a $\Gamma$-torsor over $W$ and a covering with @{term:def:fiber-over-point/fibre} $\Gamma$. The quotient $(f^{-1}\widetilde U\times T)/\Gamma\to W$ is then a covering with @{term:def:fiber-over-point/fibre} $T$, the action being @{term:def:free-group-action/free} on the first factor. A section of it over $O$ is the same thing as a $\Gamma$-equivariant map $f^{-1}\widetilde U|_O\to T$: a section sends $q\in f^{-1}\widetilde U$ to the class of $(q,t(q))$, and two points $q$ and $gq$ give the same class exactly when $t(gq)=\varphi(g)t(q)$. Over an open $V\subseteq W$ on which the torsor is trivial, $f^{-1}\widetilde U|_V\cong V\times\Gamma$, and such a map is determined by its restriction to $V\times\theset{e}$; so $f^*\bT|_V\cong V\times T$, and $f^*\bT$ is locally constant with @{term:def:fiber-over-point/fibre} $T$. When $\varphi$ @{term:def:form-categories/preserves} the form $\beta$ of $T$, the trivializations preserve $\beta$, which is the @{term:def:lattice/lattice} case.
 

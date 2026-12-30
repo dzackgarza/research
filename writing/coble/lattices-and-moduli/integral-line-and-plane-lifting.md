@@ -79,7 +79,7 @@ Let $v\in T_\Co$ be @{term:def:saturation/primitive} and @{term:def:isotropic-su
 3. If $v,v'\in T_\Co$ are @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} with $[v'/2]=[v/2]$, then $kv=v'$ for some $k\in\widetilde O^+$. In particular two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines have the same class if and only if some element of $\widetilde O^+$ carries one to the other, and the @{term:def:injective-map/fibres} of $\ell\mapsto[\ell/2]$ are single $\widetilde O^+$-orbits.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-line-classmap"}
 
 (1) A @{term:def:saturation/primitive-vector} of $T_\Co$ has @{term:def:lattice-divisibility/divisibility} $2$ (@lem:divisibilityAlwaysTwoTco), so $v/2\notin B$ and $[v/2]\neq0$; $q([v/2])=v^2/4=0$; the other @{term:def:saturation/primitive-vector} of $\ell$ is $-v$ and $[-v/2]=[v/2]$ because $-v-v=-2v\in2B$; and $\rho(g)[v/2]=[gv/2]$ is the definition of $\rho$. All of this is @lem:isotropic-classes-lift(1).
 
@@ -97,7 +97,7 @@ Let $v$ be @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotro
 In particular the @{term:def:group-orbit/stabilizer} of a line has the same discriminant @{term:def:codomain-of-a-map/image} as the @{term:def:group-orbit/stabilizer} of either of its two vectors, and for $\Gamma=O$ that @{term:def:codomain-of-a-map/image} is all of $\Stab_{\Orth(q)}(c)$, of order $\abs{\Orth(q)}/527=89\,181\,388\,800$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-line-stabilizer-image"}
 
 (1) The class of $gv$ is $\rho(g)c$ by @lem:o2-line-classmap(1), so an element of $\Stab_\Gamma(v)$ has its @{term:def:codomain-of-a-map/image} in the @{term:def:group-orbit/stabilizer} of $c$: the inclusion $\subseteq$. Conversely let $h\in\rho(\Gamma)\intersect\Stab_{\Orth(q)}(c)$ and $\gamma\in\Gamma$ with $\rho(\gamma)=h$. Then $[\gamma v/2]=\rho(\gamma)c=c=[v/2]$, so by @lem:o2-line-classmap(3) there is $k\in\widetilde O^+$ with $k\gamma v=v$. Now $k\gamma\in\Gamma$ because $\widetilde O^+\iscontainedin\Gamma$, it fixes $v$, and $\rho(k\gamma)=\rho(\gamma)=h$.
 
@@ -119,7 +119,7 @@ the double-coset decomposition of the finite @{term:def:group/group} $\Orth(q)$ 
 5. The positive @{term:def:arithmetic-group/arithmetic-groups} $O^+$ and $R_\Gamma\cap O^+$ have one and four line @{term:def:group-orbit/orbits}, respectively. A subgroup of $\widetilde O^+$ with the same @{term:def:projective-action/projective} @{term:def:codomain-of-a-map/image} has $527$ line @{term:def:group-orbit/orbits}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-lines"}
 
 (1) The map of @lem:o2-line-classmap is $\Gamma$-equivariant and onto $\mathcal C$; it is constant on $\Gamma$-orbits, so it induces a surjection $\mathcal L_\Gamma\to\rho(\Gamma)\backslash\mathcal C$, and it is @{term:def:injective-map/injective} on @{term:def:group-orbit/orbits} because the @{term:def:injective-map/fibre} over each class is a single $\widetilde O^+$-orbit (@lem:o2-line-classmap(3)) and $\widetilde O^+\iscontainedin\Gamma$.
 
@@ -160,7 +160,7 @@ be the set of decorated planes. Let $\Gamma$ be a subgroup with $\widetilde\Orth
 4. (Universal monodromy.) The @{term:def:group/groups} of the stacks are $\Gamma_\Co=\Orth^+(T_\Co)$ and $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. The corresponding plane @{term:def:group-orbit/orbit} sets are exactly those of $O$ and $R_{\gent}$, respectively, so their @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients have one and seven plane @{term:def:group-orbit/orbits}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-integral-plane-lifting"}
 
 *(1) Equivariance and attainment.* The subgroup half of the first display is @prop:coble-planecusp-finite(1) and the @{term:def:plane-star} half is @lem:plane-stars(2), which is the formula $s(gP)=\rho(g)s(P)$. For attainment let $(J,s)\in\mathcal D$: by @prop:coble-planecusp-finite(2) there is $P'\in\mathcal P$ with $J(P')=J$, and by @lem:plane-stars(1) the @{term:def:group/group} $F\definedas\Stab_{\Orth(q)}(J)$ is transitive on the eight @{term:def:plane-star/stars} of $J$, so $s=h\,s(P')$ for some $h\in F$; by the surjectivity of $\rho$ onto the @{term:def:lattice-isometries} of the full discriminant form (@thm:two-elementary-surjectivity) $h=\rho(g)$ for some $g\in\Orth(T_\Co)$, and then $(J(gP'),s(gP'))=\rho(g)\qty{J(P'),s(P')}=(J,s)$. An equivariant map carries $\Gamma$-orbits into $H$-orbits, which is the induced map of the statement.
 
@@ -181,7 +181,7 @@ $$\rho\qty{\Stab_\Gamma(P)}=H\intersect S_{(J,s)},$$
 that is, the discriminant @{term:def:codomain-of-a-map/image} of the $\Gamma$-stabilizer of $P$ is exactly the @{term:def:group-orbit/stabilizer} in $H$ of the decorated plane of $P$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-plane-stabilizer-descends"}
 An element of $\Stab_\Gamma(P)$ fixes $(J,s)$ by the equivariance of @thm:coble-integral-plane-lifting(1) and has its @{term:def:codomain-of-a-map/image} in $H$, so $\rho\qty{\Stab_\Gamma(P)}\subseteq H\intersect S_{(J,s)}$. Conversely let $h\in H\intersect S_{(J,s)}$ and choose $\gamma\in\Gamma$ with $\rho(\gamma)=h$. The plane $\gamma P$ has decorated pair $\rho(\gamma)(J,s)=(J,s)=(J(P),s(P))$, so by the @{term:def:injective-map/fibre} statement of @thm:coble-integral-plane-lifting(2) there is $k\in\widetilde\Orth^+(T_\Co)$ with $k\gamma P=P$. Then $k\gamma\in\Gamma$ because $\widetilde\Orth^+(T_\Co)\iscontainedin\Gamma$, it lies in $\Stab_\Gamma(P)$, and $\rho(k\gamma)=\rho(\gamma)=h$.
 :::
 
@@ -198,7 +198,7 @@ Let $\Gamma$ be a subgroup with $\widetilde O^+\iscontainedin\Gamma\iscontainedi
 5. In particular $O^+$ and $R_\Gamma\cap O^+$ have respectively one and seven plane @{term:def:group-orbit/orbits}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-planes"}
 
 (1) Equivariance, attainment and the @{term:def:injective-map/fibre} statement are @thm:coble-integral-plane-lifting(1) and (2), whose hypothesis is exactly $\widetilde O^+\iscontainedin\Gamma\iscontainedin\Orth(T_\Co)$ and whose proof uses the @{term:def:hsd-parabolic-subgroup/parabolic} decomposition of the plane @{term:def:group-orbit/stabilizer}, the surjectivity of $\rho$ onto $\Orth(q)$ ([@Nik80, Theorem 3.6.3], whose hypotheses are that $T_\Co$ is @{term:def:even-lattice/even}, @{term:def:definiteness/indefinite} and $2$-elementary, all verified in @prop:coble-discriminant-group), and the spinor-negative witness $\tau=-\id_{U_1}\oplus\id_{U_2\perp D}$.
 
@@ -228,7 +228,7 @@ $$
 For a character $\chi\colon G\too Q$ onto a finite @{term:def:group/group} $Q$, the analogous finite family is supplied by the same Schreier construction with a right transversal of $\ker\chi$ in $G$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-even-part"}
 
 Write $\bar x=1$ if $\chi(x)=1$ and $\bar x=t$ if $\chi(x)=-1$. Every element $s$ of the displayed set is $r f\,\overline{rf}^{\,-1}$ with $r\in\{1,t\}$ and $f\in F$, hence lies in $\ker\chi$. Conversely, write $g=f_1\cdots f_n\in\ker\chi$ with $f_i\in F\cup F^{-1}$, put $r_0=1$ and $r_i=\overline{r_{i-1}f_i}$. Since $r_n=1$,
 $$g=\prod_{i=1}^n\qty{r_{i-1}f_i r_i^{-1}},$$
@@ -247,7 +247,7 @@ In the standard model $B=U_1\perp U_2\perp D$ with $U_1=\generators{e_1,f_1}$, $
 In particular the discriminant @{term:def:codomain-of-a-map/image} is generated by the @{term:def:codomain-of-a-map/images} of these thirty elements and equals $\rho\qty{\Stab_{\Orth(B)}(P_0)}$ of order $30\,240\cdot2^{13}=247\,726\,080$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-plane-family"}
 
 $\Stab_{\Orth(B)}(P_0)=L\ltimes U$ with $L\cong GL_2(\bZ)\times\Orth(D)$ and $U$ the @{term:def:kernel-cokernel} of the action on $P_0$ and on $P_0^{\perp B}/P_0$ (@thm:coble-plane-stabilizer-image(1)). The elements of (1)--(5) lie in $\Stab_{\Orth(B)}(P_0)$: those of (1)--(3) in $L$, those of (4)--(5) in $U$ by @thm:coble-plane-stabilizer-image(2), where the transvection formula is displayed and its integrality is the condition $k\in D^{\mathrm{ev}}$ (@prop:eichler-integrality-criterion, applied in the @{term:def:odd-lattice} $B$).
 
@@ -278,7 +278,7 @@ Let $D[\pm1]\cong(\bZ/2)^7$ be the sign changes of $D$. Then
 Here $U_{\mathrm{ev}}=U\intersect\widetilde O$. The @{term:def:group/group} identities use the standard generations $\Gamma_{GL}(2)=\generators{-I_2,X,Y,J}$ and $\Gamma_{SL}(2)=\generators{-I_2,X,Y}$, proved below.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-plane-family-kernel"}
 
 First generate the two level-two matrix @{term:def:group/groups}. Write the @{term:def:saturation/primitive} first column of $g\in\Gamma_{SL}(2)$ as $(a,c)^T$, where $a$ is [odd]{.other-sense} and $c$ [even]{.other-sense}. Left multiplication by powers of $X$ and $Y$ adds an [even]{.other-sense} multiple of one entry to the other. If $c\ne0$, choose an [even]{.other-sense} multiple of the entry of smaller absolute value to subtract from the larger, so that the remainder has absolute value at most the smaller absolute value (round the quotient to a nearest [even]{.other-sense} integer). Equality is impossible because the two entries retain opposite parity. Thus $\max(|a|,|c|)$ strictly decreases. The [odd]{.other-sense} entry never vanishes; primitiveness gives the terminating column $(\pm1,0)^T$. Multiply by $-I_2$ if necessary. The remaining determinant-one matrix with first column $(1,0)^T$ and congruent to $I_2$ modulo two is a power of the upper shear $X$. Reversing the operations proves the $SL_2$ generation. Multiplication by $J$ makes determinant $+1$ in the other $GL_2$ coset, proving the $GL_2$ generation.
 
@@ -298,7 +298,7 @@ Let $v$ be @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotro
 So a [complete]{.other-sense} integral family for the @{term:def:group-orbit/stabilizer} of a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line exists if and only if $\Orth(\latI_{1,8})$ admits one.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-line-reduction"}
 
 (1) The quotient map $\pi\colon\Stab_{\Orth(B)}(v)\too\Orth(K)$ is onto, so $\pi(\generators{F})=\generators{\pi(F)}=\Orth(K)$.
 
@@ -314,7 +314,7 @@ t_K(e_2,2d_1)(x)=x-(x,2d_1)e_2+(x,e_2)\,2d_1+2(x,e_2)e_2 .$$
 2. $K$ is unimodular, and for $\varphi\in\Orth(K)$ the @{term:def:codomain-of-a-map/image} $\rho(\id_{U_1}\perp\varphi)$ depends on $\varphi$ only modulo $2$, so the restriction of $\rho$ to $\Orth(K)$ factors through the finite @{term:def:group/group} $\GL(K/2K)$; its @{term:def:kernel-cokernel} is therefore infinite, containing $s$ of (1). Consequently the equality $\rho(\generators{F})=\rho(\Stab_{\Orth(B)}(v))$, for a finite $F\subset\Stab_{\Orth(B)}(v)$, is a necessary and not a sufficient condition for $\generators{F}=\Stab_{\Orth(B)}(v)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-line-kernel-infinite"}
 
 (1) $2d_1\in K_{\mathrm{ev}}$ because $(2d_1)^2=-4$, so $t_K(e_2,2d_1)$ is an integral isometry of $K$; it is the identity modulo $2K$ because its displacements are multiples of $2$; and $2K\subseteq2B$, so $s\in\ker\rho_{T_\Co}$. It fixes $e_1$, so $s\in\Stab_{\Orth(B)}(v)$. By the additive composition law of the transvections [@GHS08, §3.1, equation (5)], $s^m=\id_{U_1}\perp t_K(e_2,2md_1)$ for every integer $m$. In particular $s^m(f_2)=f_2+2md_1+2m^2e_2$, which differs from $f_2$ for every $m\neq0$. Thus $s$ has infinite order.
 
@@ -343,7 +343,7 @@ In the HR @{term:def:lattice/lattice} $\bZ^{8,1}$, with @{term:def:based-module}
 3. The @{term:def:projective-action/projective} classes in the $n=8$ construction of [@ERT10, §2, pp. 6--7] lift to integral time-oriented @{term:def:lattice-isometries/orthogonal-groups} without losing elements: a scalar real matrix $\lambda I$ is @{term:def:orthogonal-complement/orthogonal} only for $\lambda=\pm1$, and the time-oriented @{term:def:projective-action/projective} class has a unique integral representative.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-ert-hr-transport"}
 (1) Use the explicit coordinates $x=t e_2+s f_2+\sum_{j=1}^7 u_j d_j$ and $U=\sum_j u_j$. The map to the HR coordinates $(x_0,\ldots,x_8)$ is
 $$
 x_0=-4t-s-U,\qquad x_1=3t+s+U,\qquad x_{j+1}=t+u_j\quad(1\leq j\leq7).
@@ -365,7 +365,7 @@ $$\Stab_{\Orth(B)}(L)=\Stab_{\Orth(B)}(v)\times\generators{-\id_B},$$
 and adjoining $-\id_B$ therefore gives a [complete]{.other-sense} integral family.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-line-family"}
 
 (1) [@HR14, Theorem 2.1] states that $\Orth^+(\bZ^{8,1})$, the forward Lorentz @{term:def:group/group} preserving a component of the negative light @{term:def:closed-cone/cone}, is generated by @{term:def:reflection-in-a-vector/reflections} in its roots of @{term:not:lattice-basic-invariants/norms} $1$ and $2$, and displays the simple roots $\alpha_0,\dots,\alpha_8$ with $\alpha_8=\varepsilon_8$. A fundamental chamber's simple @{term:def:reflection-in-a-vector/reflections} generate the @{term:def:coxeter-group}, so the nine corresponding @{term:def:reflection-in-a-vector/reflections} generate the @{term:def:group/group}. Transport them by @lem:o2-ert-hr-transport: $\alpha_0,\dots,\alpha_7$ give $\beta_0,\dots,\beta_7$, and $\alpha_8$ gives $z$. These are integral @{term:def:reflection-in-a-vector/reflections} in vectors of @{term:def:saturation/primitive} squares $-2,-2$ and $-1$ on $K$. The superscript $+$ here is time @{term:def:orientation-classes/orientation}, not the normalized real spinor @{term:def:kernel-cokernel} of @conv:spinor-positive-subgroup.
 
@@ -384,7 +384,7 @@ the @{term:def:group-orbit/orbit} of $W$, a finite subset of $\Omega$. For $V\in
 3. $K$ is generated by the finite set $\theset{t_Vft_{V'}^{-1} : V\in\mathcal W,\ f\in F}$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-explicit-transversal"}
 
 (1) *Well defined.* For $k\in K$ one has $\rho(ks)^{-1}W=\rho(s)^{-1}\rho(k)^{-1}W=\rho(s)^{-1}W$, because $\rho(k)\in P$ stabilizes $W$. @{term:def:injective-map/initial-injective}. If $\rho(s)^{-1}W=\rho(s')^{-1}W$, then $\rho(s's^{-1})W=\rho(s')\rho(s)^{-1}W=\rho(s'){\rho(s')}^{-1}W=W$, so $\rho(s's^{-1})\in P$ and $s's^{-1}\in K$, that is $Ks=Ks'$. *Surjective.* Given $V=\rho(s)^{-1}W\in\mathcal W$, the element $t_V$ has the same property, so $Ks$ maps onto $V$ and every $V$ is attained.
 
@@ -426,7 +426,7 @@ $$W=\generators{[e_1/2],[f_1/2]}\leq A_{B(2)}=B/2B.$$
 Consequently the subgroup $\rho^{-1}(\Stab_{\Orth(q)}(W))$ in the integral Schreier construction is the coordinate realization, through the explicit marked isometry $m$, of the *original* @{term:def:hsd-arithmetic-subgroup/arithmetic} $R_\Gamma$, rather than a subgroup inferred from the @{term:def:group-orbit/orbit} counts of an unspecified block.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-marked-integral-isometry"}
 In $U_2\perp D$ the bilinear form is determined by $(e_2,f_2)=1$, $e_2^2=f_2^2=0$, $d_i^2=-1$ and all other @{term:def:based-module} pairings zero. Direct expansion gives
 $$
 a^2=8-7=1,\qquad (a,\beta_i)=0,\qquad \beta_i^2=-2\quad(0\le i\le7).
@@ -450,7 +450,7 @@ $$\Stab_{\widetilde O}(v)=\qty{\id_P\perp\Gamma_K(2)}\ltimes\theset{E(v,2k) : k\
 \Stab_{\widetilde O}(L)=\Stab_{\widetilde O}(v)\times\generators{-\id_B}.$$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-level-two-membership"}
 
 (1) Recall $E(v,k)(x)=x-(x,k)v+(x,v)k-\tfrac12(k,k)(x,v)v$ and $E(v,k)(w)=w-\tfrac12(k,k)v+k$ (@lem:cusp-vector-stabilizer-image' proof). Modulo $2B$ the displacement of $w$ has $K$-component $k$, so $E(v,k)\equiv\id\pmod{2B}$ forces $k\in2K$; and $k\in2K$ forces $(x,k)\in2\bZ$ for all $x\in B$ ($K$ being unimodular, so $k=2k'$ gives $(x,k)=2(x,k')$), $\tfrac12(k,k)=2(k',k')\in2\bZ$, and $k\in2B$, so every displacement lies in $2B$. Since $\widetilde O=\theset{g\equiv\id\bmod2B}$ this is the stated membership law. The @{term:def:rank-of-free-module/rank} is $\rank K=9$, and additivity in the second argument is [@GHS08, §3.1, equation (5)], checked exactly together with the two boundary cases $k=d_1+d_2\notin2K$ and $k=2d_1\in2K$ in `computations/reports/coble_833-stable-line-level2.py`, part 1 and 3. The second case is also the warning that the parameter is a @{term:def:based-module} of $K$, not of $K_{\mathrm{ev}}$: $2d_1\notin2K_{\mathrm{ev}}$, because $d_1\notin K_{\mathrm{ev}}$, while $E(v,2d_1)\in\widetilde O$.
 
@@ -474,7 +474,7 @@ so $\mathcal S\cup\theset{m,-\id_K}$ is a [complete]{.other-sense} integral @{te
 3. the $35$-element family of @rmk:o2-stable-line-level-four does not generate $\Gamma_K(2)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-stable-level-two-generation"}
 
 (1) In the HR model, the proof of [@HR14, Theorem 2.2, p. 9] identifies $Q_0=v_8^{\perp}\intersect\bZ^{8,1}$ with the $E_8$ root @{term:def:lattice/lattice}. For each $E_8$ root $\eta$, the vector $\eta+v_8$ has @{term:not:lattice-basic-invariants} $1$ and is integral. There are $240$ such roots $\eta$; the long-simple-root @{term:def:weyl-group} $\Sigma^8=W(E_8)$ is transitive on them, and $\varepsilon_8=(\varepsilon_8-v_8)+v_8$ is one of these vectors. Hence these $240$ vectors are exactly the $\Sigma^8$-conjugates of the short simple root $\varepsilon_8$ and give the norm-one side @{term:def:reflection-in-a-vector/reflections} of the polytope $P$ in the $n=8$ construction of [@HR14, Theorem 2.2]. Transporting by @lem:o2-ert-hr-transport turns them into $\mathcal S$. By [@HR14, Theorem 2.2, p. 9], the norm-one @{term:def:reflection-in-a-vector/reflection} subgroup $\Gamma_1$ has @{term:def:index} $2$ in the time-oriented principal congruence subgroup at $n=8$. This is an application at @{term:def:rank-of-free-module/rank} $9$ and time @{term:def:orientation-classes/orientation}, not a Witt-index or spinor-kernel statement.
 
@@ -500,7 +500,7 @@ Let $L$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isot
 5. ([Complete]{.other-sense} integral families.) A [complete]{.other-sense} family for $\Stab_{\widetilde O}(v)$ consists of $\id_P\perp\mathcal S$, $\id_P\perp m$, $\id_P\perp(-\id_K)$ and the nine transvections $E(v,2k_i)$ from (2); adjoining $-\id_B$ gives $\Stab_{\widetilde O}(L)$. The three character @{term:def:group-orbit/stabilizers} have [complete]{.other-sense} families obtained from this line family by @lem:o2-even-part, after adjoining the [odd]{.other-sense} witness needed in each case to the displayed generating set: use $t:=r=\id_P\perp r_{d_1}$ for determinant, $t:=rh$ for spinor, and the transversal $\{1,r,h,rh\}$ for the joint quotient.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-stable-line"}
 
 (1), (2) are @lem:o2-level-two-membership(3) and (1).
 
@@ -537,7 +537,7 @@ $$\Stab_{R_\Gamma}(\bZ e_1)=\Stab_{R_\Gamma}(e_1)\times\generators{-\id_B}.$$
 4. These are families of @{term:def:group-orbit/stabilizers} in the full @{term:def:arithmetic-group} $R_\Gamma=\rho^{-1}(P)$. For the positive subgroup, taking the @{term:def:kernel-cokernel} of the real spinor character in each @{term:def:group-orbit/stabilizer} gives the required subgroup; its generators are constructed by the two-coset Schreier procedure of @lem:o2-even-part.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-congruence-family"}
 
 Statements (1)--(2) follow from @lem:o2-explicit-transversal. The integral families $F$ are finite, @{term:def:form-axioms/symmetric} and generate the standard @{term:def:group-orbit/stabilizers} by @thm:o2-line-family and @thm:o2-plane-family. Breadth-first search along $V\mapsto\rho(f)^{-1}V$ gives $256$ and $768$ marked spaces, respectively. Storing the integral word $t_V$ at its first visit gives the Schreier elements $t_Vft_{\rho(f)^{-1}V}^{-1}$. Each @{term:def:form-categories/preserves} the [Gram form]{.other-sense}, fixes the specified line or plane and reduces to a @{term:def:group-orbit/stabilizer} of $W$. The telescoping identity in @lem:o2-explicit-transversal(3) proves generation. The table counts all entries, identities, and distinct nonidentity matrices; matrix equality determines the repetitions. Clause (1)'s direct product is @lem:o2-level-two-membership(3), and $\rho(-\id_B)=\id$ gives $-\id_B\in\rho^{-1}(P)$.
 
@@ -568,7 +568,7 @@ $$\Gamma_0\cdot x=\Gamma\cdot x,\qquad
 In particular, $SO$ has the same line and plane @{term:def:group-orbit/orbits} and @{term:def:group-orbit/stabilizer} discriminant @{term:def:codomain-of-a-map/images} as $O$, and $SO^+$ has those of $O^+$; similarly $\widetilde O\intersect SO$ has those of $\widetilde O$, and $\widetilde O^+\intersect SO$ has those of $\widetilde O^+$. This argument does not apply to @{term:def:group-orbit/orbits} of signed @{term:def:saturation/primitive-vectors}, because $-\id_B$ does not fix a nonzero vector.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-determinant-correction"}
 The class $A=B/2B$ has @{term:def:exponent-of-abelian-group/exponent} $2$, so $\rho(-\id_B)=1$. The @{term:def:maximal-positive-definite-subspace/positive-index} of $B$ is $2$, hence @lem:minus-identity-spinor-norm gives $\spinornorm_\bR(-\id_B)=+1$, while $\det(-\id_B)=(-1)^{11}=-1$. Thus $-\id_B\in\widetilde O^+\subseteq\Gamma$. Every $g\in\Gamma$ has a unique expression as $g_0$ or $g_0(-\id_B)$ with $g_0\in\Gamma_0$, according as $\det g=+1$ or $-1$, proving the direct product. Since $-\id_B$ @{term:def:group-orbit/preserves} every linear sublattice, it @{term:def:group-orbit/preserves} every line and plane; the first two displayed equations follow. The third follows from the second and $\rho(-\id_B)=1$. Apply the three equations with $\Gamma=O,O^+,\widetilde O,\widetilde O^+$ to obtain the four special cases.
 :::
 
@@ -587,7 +587,7 @@ In the line and plane cases the [complete]{.other-sense} input families are thos
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-positive-parabolic-families"}
 
 For lines in $B=U_1\perp U_2\perp\langle-1\rangle^7$ choose the standard line $\ZZ e_1$; $-\id_{U_2}\oplus\id_{U_1\perp\langle-1\rangle^7}$ fixes it, acts trivially on $B/2B$ and is spinor-negative because it reverses the one positive direction of $U_2$. It also @{term:def:group-orbit/preserves} the standard plane $P_0=\ZZ e_1+\ZZ e_2$ and the flag $\ZZ e_1\subset P_0$. Full integral transitivity on lines and planes is proved in @lem:I29-plus-line-transitivity and @thm:plane-transitivity-tco. For flags, after transporting the plane to $P_0$, an integral unimodular change of its @{term:def:based-module} moves the @{term:def:saturation/primitive} generator of the line to $e_1$; the Levi extension $A\oplus A^{-t}\oplus\id$ is integral in the unscaled @{term:def:lattice-split/split-2} @{term:def:lattice/lattice}. Thus every flag is transported from the standard flag. Conjugation of the indicated sign witness by the actual integral transporter remains in the normal subgroup $K$, has the same real spinor character, and stabilizes the transported object. In particular it belongs to $R$ as well as $K$ and $O$.
 
@@ -666,7 +666,7 @@ For the @{term:conv:stable-subgroup/stable} rows, $527=\abs Q/\abs{\Stab_Q([\ell
 6. The [exact]{.other-sense} @{term:def:group-orbit/orbit} and @{term:def:group-orbit/stabilizer} [comparison]{.other-sense} for the actual positive @{term:def:group/groups} $O^+$ and $R_\Gamma\cap O^+$ and the effective labelled presentation is @thm:o2-positive-parabolic-families.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:o2-orbit-fibres"}
 
 (1) The @{term:def:injective-map/fibres} and the @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images}. Both datum maps are $\rho$-equivariant and onto by the statements cited in the clause: for lines @lem:o2-line-classmap(1), (2); for planes @thm:coble-integral-plane-lifting(1), whose attainment step uses @prop:coble-planecusp-finite(2) for the subgroup $J$ and the transitivity of $\Stab_Q(J)$ on the eight @{term:def:plane-star/stars} (@lem:plane-stars(1)) together with the surjectivity of $\rho$ onto $Q$ (@thm:two-elementary-surjectivity, [@Nik80, Theorem 3.6.3], its hypotheses verified in @prop:coble-discriminant-group). An equivariant map carries $\Gamma$-orbits into $H$-orbits, so $D$ induces a surjection of @{term:def:group-orbit/orbit} sets. It is @{term:def:injective-map/injective} because each @{term:def:injective-map/fibre} is a single $\widetilde O^+$-orbit and $\widetilde O^+\subseteq\Gamma$. For the @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image}, inclusion $\subseteq$ is equivariance. Conversely, if $h=\rho(\gamma)\in H\intersect\Stab_Q(D_0)$, then $D(\gamma x)=D_0$, so some $k\in\widetilde O^+$ has $k\gamma x=x$; then $k\gamma\in\Stab_\Gamma(x)$ and $\rho(k\gamma)=h$. This is @lem:o2-line-stabilizer-image(1) for lines and @lem:coble-plane-stabilizer-descends for planes. The equality $S_x=\Stab_Q(D(x))$ is the special case $\Gamma=O$.
 
@@ -704,7 +704,7 @@ $\rho(T)k=k$ holds because every isometry of $q$ fixes $k$ by (1).
 4. (Dependence of the transversal on the block.) The left transversal of @lem:o2-explicit-transversal does depend on $W$, hence so does the family of @thm:o2-congruence-family: for $W_1$ and the class $[e_1/2]$ the @{term:def:group-orbit/orbit} $\mathcal W$ has $256$ elements, for $W_2$ it has $17\,280$. The @{term:def:group-orbit/orbit} count of $P$ on $\mathcal C$ is four for both blocks (@prop:coble-cong-point-stabilizer(2) for the one and (3) of this lemma for the other), while the class $[e_1/2]$ lies in a $P_{W_1}$-orbit of size $2$ and in a $P_{W_2}$-orbit of size $135$, the two indices being $\abs{\Stab_Q([e_1/2])}/\abs{P\cap\Stab_Q([e_1/2])}=89\,181\,388\,800/348\,364\,800=256$ for $W_1$ and $89\,181\,388\,800/(696\,729\,600/135)=17\,280$ for $W_2$. The family, unlike the @{term:def:group-orbit/orbit} count, is a statement about a subgroup of $O$ and not about its conjugacy class, and it is stated per marking: @thm:o2-congruence-family(3) transports a [complete]{.other-sense} integral family to each representative while keeping that marking fixed, and @rmk:o2-which-summand records the two marks of the model.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:o2-marking-immaterial"}
 
 *(1)* Since $k$ is fixed by every isometry of $q$ (@lem:coble-discriminant-blocks(3)), an isometry stabilizing $W$ @{term:def:group-orbit/preserves} $W^{\perp}=\generators{k}\perp V_W$ and hence $V_W$; conversely an element of $\Orth(q|_W)\times\Orth(q|_{V_W})$, extended by $k\mapsto k$, stabilizes $W$. So $P_W=\Orth(q|_W)\times\Orth(q|_{V_W})$. On $W$ the form has $q(x)=q(y)=0$ and $q(x+y)=q(x)+q(y)+2b(x,y)=1$, so $x+y$ is the only class of $W\sm\generators{0}$ of value $1$ and every isometry of $W$ fixes it and permutes $\{x,y\}$: $\abs{\Orth(q|_W)}=2$. On $V_W$ the form is $q_{E_8(2)}$, of plus type, with $136$ classes of value $0$ and $120$ of value $1$ in the $\bZ/2$ normalisation of @lem:coble-discriminant-blocks(2), so $\Orth(q|_{V_W})\iso\operatorname{GO}^+_8(2)$ of order $348\,364\,800$ (@lem:weyl-E8-mod-two). The product is $2\cdot348\,364\,800=696\,729\,600$, which is the order @prop:coble-cong-point-stabilizer(1) gives $P$: the two computations agree, one from the splitting of the form and one from the identification $P=\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$.
 
@@ -756,7 +756,7 @@ $$H_f=\Stab_{H_p}([e_1/2])=H_\ell\cap H_p.$$
 There are exactly thirteen flag @{term:def:group-orbit/orbits}, each yielding one distinct listed @{term:def:signature-two-tits-building/edge}. These statements hold unchanged after intersecting $R_\Gamma$ with $O^+$, $SO$, or $SO^+$. For the four full @{term:def:group/groups} there is one @{term:def:signature-two-tits-building/edge}. By the independent monodromy identification @thm:gamma-co-is-the-stack-monodromy, these incidence relations give the @{term:def:hsd-arithmetic-subgroup/arithmetic} boundaries of the actual unpolarized and degree-two stack @{term:def:hsd-period-domain/period} quotients, respectively.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-integral-marked-flag-incidence"}
 
 (1) The full plane @{term:def:group-orbit/stabilizer} acts on the @{term:def:saturation/primitive} plane through $GL_2(\bZ)$ and has the [split]{.other-sense} @{term:def:hsd-parabolic-subgroup/parabolic} description of @thm:coble-plane-stabilizer-image(1). The @{term:def:group-orbit/stabilizer} of $\bZ e_1$ in this Levi factor consists exactly of triangular matrices $\qty{\begin{smallmatrix}\epsilon&n\\0&\delta\end{smallmatrix}}$ with $\epsilon,\delta\in\{\pm1\}$ and $n\in\bZ$. These are generated by the two diagonal signs and the upper unit shear, since after multiplication by the diagonal signs the remaining upper triangular matrix is a power of that shear. All other plane generators fix $P_0$ pointwise, so replacing the swap with the two signs gives the entire flag @{term:def:group-orbit/stabilizer}. Full integral plane transitivity (@thm:plane-transitivity-tco), followed by $GL_2(\bZ)$-transitivity on its @{term:def:saturation/primitive} lines (completion of a @{term:def:saturation/primitive} column by Bézout), proves full integral flag transitivity.
 
@@ -777,7 +777,7 @@ Their sum is $67\,456$, and the disjoint components exhaust the marked-space set
 3. For $\Gamma=R_{\gent}$ there are four line @{term:def:group-orbit/orbits}, seven plane @{term:def:group-orbit/orbits}, thirteen flag @{term:def:group-orbit/orbits} and thirteen @{term:def:signature-two-tits-building/edges} by @thm:coble-integral-marked-flag-incidence. The actual degree-two @{term:def:transport-and-monodromy/monodromy-group} $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ has the same integral @{term:def:group-orbit/orbit} sets and endpoint relation by @thm:o2-positive-parabolic-families and @thm:gamma-co-is-the-stack-monodromy.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-flag-counts-per-group"}
 (1) $\widetilde\Orth^+(T_\Co)\subseteq\ker\rho$ gives $H = 1$, hence $H_0 = 1$, so both sums are $\sum_{\mathcal P}3$ over the $189\,720$ plane @{term:def:group-orbit/orbits} of @thm:coble-plane-stabilizer-image(5)(c). (2) A @{term:def:group/group} acting on $J_0$ through a @{term:def:group/group} containing $GL(J_0)$ is transitive on $J_0\sm\generators{0}$, so the flag sum has the single term $1$; and $\Orth(q)$ is transitive on the $527$ nonzero @{term:def:descent-class/isotropic-classes} (@lem:coble-discriminant-blocks(2)), so $C(\mathcal P)$ is a single $H$-orbit and the @{term:def:signature-two-tits-building/edge} sum has the single term $1$. (3) The marked-space @{term:def:group-orbit/orbit} search under the [complete]{.other-sense} integral flag @{term:def:group-orbit/stabilizer} of @thm:coble-integral-marked-flag-incidence partitions all $67\,456$ marked spaces into thirteen @{term:def:group-orbit/orbits}; their endpoints are constant on each @{term:def:group-orbit/orbit} and distinct between the thirteen @{term:def:group-orbit/orbits}. The integral double-coset reduction and the common integral transporter give the actual flag and endpoint bijections. Thus ($\ast$) holds for $R_{\gent}$ independently of the public counts, and the sign correction proves the statement for its positive subgroup.
 :::
 
@@ -793,7 +793,7 @@ the set of decorated planes with one nonzero class of their subgroup adjoined. F
 4. (The @{term:def:hsd-arithmetic-subgroup/arithmetic} rows.) One flag @{term:def:group-orbit/orbit} for each of $O$, $SO$, $O^+$, $SO^+$; $569\,160=3\cdot 189\,720$ for each of $K$, $K\intersect SO$, $K\intersect O^+$, $K\intersect SO^+$; thirteen for $R_{\gent}$. For the actual @{term:def:transport-and-monodromy/monodromy-groups} $\Gamma_\Co=O^+$ and $\Gamma_{\Co,2}=R_{\gent}\cap O^+$ the flag counts are one and thirteen by @thm:o2-positive-parabolic-families and @thm:gamma-co-is-the-stack-monodromy.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-integral-flag-lifting"}
 
 *(1) Equivariance and attainment.* Two @{term:def:saturation/primitive-vectors} of a line of $T_\Co$ are $\pm v_L$, and $[-v_L/2]=[v_L/2]$ because $-v_L-v_L=-2v_L\in 2B$; so the class is a function of the line. The equivariance is @lem:isotropic-classes-lift(1). For attainment let $(J,s,c)\in\mathcal T$: by @thm:coble-integral-plane-lifting(1) there is $P\in\mathcal P$ with $(J(P),s(P))=(J,s)$, and by @prop:coble-planecusp-finite(1) the three nonzero elements of $J(P)$ are the classes of the @{term:def:saturation/primitive-vectors} of $P$, so $c=[v_L/2]$ for a @{term:def:saturation/primitive} $v_L\in P$ and $L=\ZZ v_L$ is a @{term:def:saturation/primitive} line of $P$.
 
@@ -817,7 +817,7 @@ is well defined and onto, and it is @{term:def:injective-map/injective} — henc
 ($\ast$) for every decorated plane $(J,s)\in\mathcal D$ and every pair $c,c'\in J\sm\generators{0}$ that lies in one $H$-orbit there is $k\in H\intersect S_{(J,s)}$ with $kc=c'$; by @lem:coble-plane-stabilizer-descends this says that the partition of $J\sm\generators{0}$ into @{term:def:group-orbit/orbits} of the decorated-plane @{term:def:group-orbit/stabilizer} equals the restriction of the global $H$-orbit partition to those three classes. It does not require every permutation of the classes to lift.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-integral-incidence"}
 By @thm:coble-integral-flag-lifting the triples of $\mathcal T$ classify the $\Gamma$-orbits of flags, by @thm:coble-integral-plane-lifting the decorated pairs classify the plane @{term:def:group-orbit/orbits}, and by @thm:coble-integral-line-lifting the nonzero classes classify the line @{term:def:group-orbit/orbits}. Under these three bijections $e$ becomes the map
 $$\bar e\colon H\backslash\mathcal T\longrightarrow H\backslash\mathcal D\times H\backslash\mathcal C,\qquad H\cdot(J,s,c)\longmapsto\qty{H\cdot(J,s),\ H\cdot c},$$
 read on the @{term:def:codomain-of-a-map/image}; and $e$ is onto $E(\Gamma)$ because an @{term:def:signature-two-tits-building/edge} is by definition a pair of @{term:def:group-orbit/orbits} realized by a flag.
@@ -834,7 +834,7 @@ If ($\ast$) fails at $(J,s)$, then $\bar e$ is not @{term:def:injective-map/inje
 3. For $\Gamma=R_{\gent}$ condition ($\ast$) holds: the map from integral flag @{term:def:group-orbit/orbits} to endpoint pairs is a bijection with thirteen @{term:def:signature-two-tits-building/edges}. This follows from the [complete]{.other-sense} integral flag @{term:def:group-orbit/stabilizer} and the exhaustive marked-space calculation in @thm:coble-integral-marked-flag-incidence, which gives the endpoint map. The same holds for $R_{\gent}\cap O^+$ by the spinor-negative flag witness.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-integral-incidence-rows"}
 For $K$ the global @{term:def:group-orbit/orbit} of a @{term:def:lattice-discriminant-class/discriminant-class} is a singleton, so the identity witnesses condition $(\ast)$ of @thm:coble-integral-incidence.
 Each decorated plane supplies three choices of nonzero class.
 Conversely each nonzero @{term:def:descent-class/isotropic-class} belongs to $135$ planes, with eight decorations apiece.
@@ -853,7 +853,7 @@ The [equivalence]{.other-sense} of injectivity with $(\ast)$ gives the claimed c
 There is a subgroup $\Gamma$ with $\widetilde\Orth^+(T_\Co)\iscontainedin\Gamma\iscontainedin\Orth(T_\Co)$ for which the forgetful map $e$ of @thm:coble-integral-incidence is not @{term:def:injective-map/injective}: over the standard order-$4$ subgroup $J_0$ it carries eight flag @{term:def:group-orbit/orbits} onto four @{term:def:signature-two-tits-building/edges}. So the bijectivity of $e$ does not follow from the containment $\widetilde\Orth^+(T_\Co)\iscontainedin\Gamma$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-incidence-not-automatic"}
 By @thm:coble-plane-stabilizer-image(4) the Levi factor of $F=\Stab_{\Orth(q)}(J_0)$ is $S_3\times\Orth^+(6,2)$, the first factor acting on $J_0$ through $GL(J_0)\cong S_3$ and the second on $V_6$, hence on the eight @{term:def:plane-star/stars}, through $\Orth^+(6,2)\cong S_8$ (@lem:plane-stars). Let $h\in F$ be the product of an element of order $3$ of the first factor and an element of order $3$ of the second whose cycle type on the eight @{term:def:plane-star/stars} is $(3)(3)(1)(1)$; such an element of $S_8$ exists and the @{term:def:isomorphism-of-objects/isomorphism} of @lem:plane-stars carries it to an isometry of $V_6$. Put $\Gamma\definedas\rho^{-1}\qty{\generators{h}}$: it contains $K=\ker\rho$, hence $\widetilde\Orth^+(T_\Co)$, and it lies in $\Orth(T_\Co)$.
 
 Over $J_0$: the eight @{term:def:plane-star/stars} fall into four $\generators{h}$-orbits, two of size one and two of size three, so there are four $\Gamma$-orbits of planes over $J_0$; the three nonzero classes of $J_0$ are permuted cyclically, so they form one $\Gamma$-orbit of lines. The $24$ triples over $J_0$ fall into eight $\generators{h}$-orbits: for each of the two fixed @{term:def:plane-star/stars} the three classes give one @{term:def:group-orbit/orbit}, and for each of the two three-cycles of @{term:def:plane-star/stars} the nine triples give three @{term:def:group-orbit/orbits}. Each of the four plane @{term:def:group-orbit/orbits} is joined to the one line @{term:def:group-orbit/orbit}, because a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane contains @{term:def:saturation/primitive} lines of all three classes of its $J$ (@prop:coble-planecusp-finite(1)). So the eight flag @{term:def:group-orbit/orbits} over $J_0$ map onto four @{term:def:signature-two-tits-building/edges} and $e$ is not @{term:def:injective-map/injective}. Condition ($\ast$) fails at $(J_0,s)$ for each @{term:def:plane-star} $s$ moved by $h$: the three classes of $J_0$ lie in one $H$-orbit, while $H\intersect S_{(J_0,s)}=1$ for such a @{term:def:plane-star}, which is what @thm:coble-integral-incidence predicts.
@@ -881,7 +881,7 @@ The line counts also hold for @{term:def:saturation/primitive} @{term:def:isotro
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-eight-standard-line-counts"}
 
 Fix a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $v\in B$. By @lem:odd-unimodular-isotropic-splitting(1), there is an integral @{term:def:orthogonal-sum/orthogonal} decomposition $B=U\perp M$ with $v\in U$ and $M\cong\latI_{1,8}$. Choose a vector $d$ of square $-1$ in the standard [diagonal]{.other-sense} @{term:def:based-module} of $M$. Its integral @{term:def:reflection-in-a-vector/reflection} $r_d$ fixes $U$ pointwise, so fixes $v$, and satisfies $r_d(x)=x+2(x,d)_B d\equiv x\pmod{2B}$ for every $x\in B$. Thus $r_d\in K\intersect\Stab_O(v)$, with $\det(r_d)=-1$ and normalized real spinor @{term:def:spinor-norm/norm} $+1$ (the @{term:def:reflection-in-a-vector/reflection} is in a negative vector; see @def:spinor-norm).
 
@@ -907,7 +907,7 @@ Let $B = \latI_{2,9}$, $T_\Co = B(2)$, $K = \ker\rho_{T_\Co}$, and in the notati
 The universal @{term:def:group/group} $\Gamma_\Co=\Orth^+(T_\Co)$ has one plane @{term:def:group-orbit/orbit} (@thm:gamma-co-is-the-stack-monodromy). For the invariant-marked @{term:def:base-scheme/base}, $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ by @thm:gamma-co-is-stable(1), so $189\,720$ is a lower bound for its plane-orbit count.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-plane-orbit-counts"}
 Items 1 and 2 follow from @cor:coble-eight-standard-line-counts, and item 3 follows from @cor:coble-heegner-integral-plane-descent and @thm:o2-positive-parabolic-families. The character-adjustment argument of @cor:coble-eight-standard-line-counts identifies the plane @{term:def:group-orbit/orbits} of $K\cap SO$ and $K\cap SO^+$ with those of $K$. The statements about $\Gamma_\Co$ and $\Gamma_\Co(B)$ then follow from their displayed equality and containment.
 :::
 

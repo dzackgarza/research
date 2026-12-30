@@ -10,7 +10,7 @@ Let $S=\Bl_{p_1,\dots,p_{10}}\PP^2$ be a classical @{term:def:coble-surface}, $f
 4. No automorphism $g$ of $X$ with $g\circ\iota'=\iota'\circ g$ has $H^2(X)^g=f^*(K_S^{\perp})$: the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S_\En$ is not the @{term:def:invariant_coinvariant_lattices/invariant-lattice} of an effective @{term:def:endomorphism-monoid/involution} of $X$ commuting with $\iota'$, so the two degree-$2$ structures are compared through $f^*$ and not through a second @{term:def:endomorphism-monoid/involution} of the same K3.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-degree-two-polarization"}
 
 (1) For a divisor class $x$ on $S$, $f^*(x)\cdot f^*(y)=2\,x\cdot y$ by the projection formula and $\deg f=2$. The @{term:def:codomain-of-a-map/image} is $S_\Co\cong M$ by [@DK13, §3, double cover and classes $e_i$ preceding Proposition 3.2], where the classes $e_0,\dots,e_{10}$ of $f^*H,f^*E_1,\dots,f^*E_{10}$ generate it. By the projection formula and the integral identification $f^*\Pic(S)=S_\Co$, the @{term:def:codomain-of-a-map/image} $f^*(K_S^{\perp})$ equals $(f^*K_S)^\perp\cap S_\Co$ integrally. The hyperplane class $H$ is not perpendicular to $K_S$ (their pairing is $-3$), so replacing $f^*K_S$ here by $e_0=f^*H$ would be incorrect. Its isometry class is that of $K_S^{\perp}(2)\cong E_{10}(2)=U(2)\oplus E_8(2)$ (@prop:canonical-perp-is-e10).
 (2) is the computation of (1) applied to $F_1,F_2$: $F_i^2=0$ gives $(f^*F_i)^2=0$, and $F_1\cdot F_2=1$ gives $f^*F_1\cdot f^*F_2=2$; $h_\Co^2=(F_1+F_2)^2=2$ gives $\tilde h^2=4$.
@@ -31,7 +31,7 @@ In the degree-two decomposition $h=2F+R$ with $F^2=0$ and $R$ a $(-2)$-curve we 
 4. The @{term:conv:degenerate-degree-two/degenerate} locus of the @{term:def:base-scheme/base} of @def:coble-family-unpolarized is not empty: at a point whose sextic has three collinear nodes, the @{term:def:strict-transform/proper-transform} of the line through them is a $(-2)$-curve with class $R=H-E_1-E_2-E_3\in K_S^{\perp}$ (@lem:d2-s10-not-free).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2b-polarization-is-a-class"}
 
 (1) Apply the classification of @{term:def:nef-cone/nef-classes} of square two on an @{term:def:enriques-surface} (see [@CD89, Corollary 4.5.1]).
 
@@ -90,7 +90,7 @@ The condition $h_b\cdot K_{S_b}=0$ agrees with the degree-two construction for @
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-relative-picard-cohomology"}
 
 For (1), rationality gives $H^1(S_b,\OO_{S_b})=H^2(S_b,\OO_{S_b})=0$; proper cohomology and @{term:def:base-scheme/base-change} therefore give $R^1f_*\OO_S=R^2f_*\OO_S=0$. The relative exponential sequence
 $\underline{\ZZ}\to\OO_S\to\OO_S^\times$
@@ -118,7 +118,7 @@ $$
 functorially. For $a=h$ in $\mathcal C_2$ the branch rigidification is a trivialization. For an [ordinary]{.other-sense} @{term:def:ample-line-bundle/ample-class} the representative is @{term:def:ample-line-bundle/relatively-ample}. The unrigidified line-bundle refinements are the corresponding relative-class stacks times $B\mathbb G_m$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-branch-normalized-picard"}
 The intrinsic branch is a smooth proper genus-zero curve over $B$ and $C_b\sim-2K_{S_b}$. Therefore $\deg(i_b^*a_b)=-2K_{S_b}a_b=-2k_b$, equal to the @{term:def:degree-line-bundle-curve/degree} of $\omega_{C_b}^{k_b}$. Local constancy follows from Euler [characteristic]{.other-sense} on a proper @{term:def:flat-morphism/flat} curve, using local line representatives.
 
 Choose an fppf-local representative $L$ of $a$ and put
@@ -147,7 +147,7 @@ Then:
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-degree-two-base"}
 
 The finite @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization is @thm:normalization, applied to the @{term:def:primitive-embedding} $T=\delta^{\perp T_{\En}}$, using the actual restricted @{term:def:group-orbit/stabilizer} of @prop:gamma-co-images(3). A component-reversing isometry in the @{term:def:discriminant-rep/discriminant-kernel} identifies the two-component quotient with $D^+/H$ by @thm:coble-monodromy-versus-enriques(2). The [domain]{.other-sense} is @{term:def:irreducible-closed-subset/irreducible}, so its quotient and finite @{term:def:codomain-of-a-map/image} are @{term:def:irreducible-closed-subset/irreducible}. The @{term:def:group/group} assertion is @thm:gamma-co-is-the-stack-monodromy.
 
@@ -177,7 +177,7 @@ Suppose a smooth polarized Coble cover had @{term:def:period-map/period} mapping
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-is-the-boundary-divisor"}
 (1) is @lem:enriques-partial-compactification-stack and the open-and-closed fixed-locus argument in @prop:coble-enriques-maps-and-the-vhs(4). (2) is the stated @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:period-map/period} description and normalization theorem, with the [exact]{.other-sense} smooth @{term:def:codomain-of-a-map/image} and the obstruction to a geometric family on the whole divisor given in @lem:d2-degree-two-base. For (3), the double-cover equation yields the @{term:def:pullback-of-divisor/pullback} identity and the canonical-line construction identifies the ramification class. Its square is $2K_S^2=-2$. The pairing with the @{term:def:pullback-of-divisor/pullback} of $K_S$ is $-2K_S^2=2$, so it cannot be perpendicular to the entire @{term:def:invariant_coinvariant_lattices/invariant-lattice}. This is why the @{term:def:hsd-arithmetic-subgroup/arithmetic} root embedding alone does not furnish a family of smooth @{term:def:enriques-surface/enriques-involutions} degenerating to this @{term:def:endomorphism-monoid/involution}.
 :::
 
@@ -187,7 +187,7 @@ With the marking and the actual @{term:def:group/groups} of @lem:d2-degree-two-b
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-degree-two-torelli"}
 The precise surjectivity assertions onto the two stated loci are @lem:d2-degree-two-base(2). Normalize both marked pairs using the ramification and @{term:def:numerical-polarization} labels $\alpha,h_M$, as in @thm:gamma-co-is-the-stack-monodromy. This normalization is integral by the @{term:def:lattice-split} by the @{term:def:canonical-bundle/canonical-class}, the norm-two @{term:def:group-orbit/orbit} theorem in $E_{10}$, and unimodular gluing. If their @{term:def:period-map/periods} coincide modulo $H$, an isometry in $H$ lifts to an ambient isometry preserving $M,\alpha,h_M$ by the two-label computation of that theorem. Thus there is a @{term:not:k3-automorphism-data/hodge-isometry} $\varphi:H^2(X,\ZZ)\to H^2(X',\ZZ)$ intertwining the covering @{term:def:endomorphism-monoid/involutions} and carrying the first pulled-back @{term:def:nef-cone/nef-class} to the second, denoted $h'$. The two relevant Kähler chambers lie in the same positive component because the positive-square vector $h'$ belongs to the closure of both (of the transported first chamber and the second chamber).
 
 There is a unique Weyl element $w$ in the @{term:def:group/group} generated by the algebraic square-minus-two @{term:def:reflection-in-a-vector/reflections} of $X'$ carrying the transported chamber to the Kähler chamber of $X'$; see the chamber theorem and [source]{.other-sense} locators in @thm:coble-torelli-for-pairs. Both chambers are invariant under the second @{term:def:endomorphism-monoid/involution}, so conjugation by that @{term:def:endomorphism-monoid/involution} fixes $w$ by uniqueness. The closures of the chambers are @{term:def:fundamental-domain/fundamental-domains} for the Weyl action on the @{term:not:reflection-groups-sign-convention/positive-cone}, hence two vectors of the @{term:def:closed-subset/closed} Kähler chamber in the same Weyl @{term:def:group-orbit/orbit} are equal. Both $h'$ and $w h'$ are in this @{term:def:closed-subset/closed} chamber, the latter because $h'$ is also in the transported first chamber's closure. Thus $wh'=h'$. Strong Torelli applied to $w\varphi$ gives an actual @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:k3-surface/k3-surfaces}, respecting the @{term:def:endomorphism-monoid/involutions} and the @{term:def:numerical-polarization} (faithfulness of cohomology for the @{term:def:endomorphism-monoid/involutions}), hence an @{term:def:isomorphism-of-objects/isomorphism} of their quotient Coble pairs respecting their @{term:def:nef-cone/nef-classes}. Conversely an @{term:def:isomorphism-of-objects/isomorphism} of polarized covers @{term:def:group-orbit/preserves} the two labels and the oriented @{term:def:period-map/periods}, so the two marked @{term:def:period-map/periods} differ by an element of $H$ by the same integral @{term:def:group-orbit/stabilizer} calculation. This proves injectivity on all actual objects, including special Picard @{term:def:lattice/lattices}, not just a @{term:def:picard-general-coble} open.
@@ -203,7 +203,7 @@ For a connected @{term:def:base-scheme/base} $Y$ and a D2b object of @def:coble-
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2b-forgets-to-d2a"}
 The cover and @{term:def:endomorphism-monoid/involution} have not changed in (1), and their anti-invariant local system is constructed functorially from relative cohomology. The definition of a stack classifying these families gives the actual forgetful map, proving (2); the oriented Hodge two-plane proves the component assertion. The plane-presentation stack $\bar B$ carries additional data (@prop:coble-plane-model-comparison). The two equalities and the construction by actual stack @{term:not:paths-of-a-groupoid-quotient/paths} are @thm:gamma-co-is-the-stack-monodromy. Equivariance of the @{term:def:period-map/period-maps} gives (4).
 :::
 
@@ -219,7 +219,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2b-sign-is-in-gamma-co-2"}
 
 The covering @{term:def:endomorphism-monoid/involution} is an automorphism of every object. For an object $(\mcs\xrightarrow fY,\mcx\xrightarrow\pi\mcs,\iota,h)$ of $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$, the pair $(\id_\mcs,\iota)$ is an automorphism: $\pi\iota=\pi$, it @{term:def:commutative-diagram/commutes} with $\iota$, and it @{term:def:group-orbit/preserves} $h\in\operatorname{Pic}_{\mcs/Y}(Y)$ and $\tilde h=\pi^*h$. It is nonidentity, since the double cover has a nonempty ramification curve mapping isomorphically to its branch curve and its deck @{term:def:endomorphism-monoid/involution} is nontrivial. The deck automorphism acts identically on the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M$, so it also remains an automorphism when only $M$ is marked (@rmk:coble-labelled-versus-unlabelled(2)). It does not preserve a full cohomology marking, because its anti-invariant action is $-\id$, by @lem:d2-local-system(2)–(3). Thus the full-marking space of clause (1) therefore has no such inertia. The effective plane-presentation space and the cover-retaining $\mu_2$-gerbe above it are the distinct objects of @lem:d2a-moduli-stack.
 
@@ -233,7 +233,7 @@ The automorphism is a @{term:def:based-loop}, and the @{term:def:based-loop} act
 Let $\widehat V$ consist of a labelled ten-nodal sextic with a nonzero defining polynomial. On it take the double cover with the multiplication section given by that polynomial and the @{term:def:numerical-polarization} $\tilde h_{ij}$ of @lem:d2b-family-over-the-labelled-base(3). Then the monodromy of its $T_\Co$ local system is the full @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} and in particular contains $-\id$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2b-degree-two-family-carries-the-sign"}
 The scalar-coordinate @{term:def:based-loop} of @prop:sign-is-a-loop-of-the-labelled-base acts as the deck sign. Forgetting the @{term:def:numerical-polarization} leaves the local system unchanged by @lem:d2b-forgets-to-d2a(1). The full @{term:def:codomain-of-a-map/image} on $\widehat V$ is proved in that proposition. The actual D2b stack contains this family and retains its covering @{term:def:endomorphism-monoid/involution}; its sign is also proved independently in @lem:d2b-sign-is-in-gamma-co-2.
 :::
 
@@ -250,7 +250,7 @@ Put $H=R_{\gent}\cap\Orth^+(T_\Co)$. For the actual D2b stack of @def:coble-fami
 3. $D^+/H$ is the @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization of $\Delta_2$, by @thm:normalization and @prop:gamma-co-images(3). The [exact]{.other-sense} actual classical @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} in the @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization is $D_{\mathrm{cl}}/H$ by @lem:d2-degree-two-base(2), with the wider smooth @{term:def:codomain-of-a-map/image} $(D^+\setminus Z_T)/H$. The point of $\Delta_2$ in @lem:d2-degree-two-base(4) has no smooth preimage on any branch.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:d2b-base-covers-delta"}
 The @{term:def:group/group} equality is @thm:gamma-co-is-the-stack-monodromy, and the [exact]{.other-sense} @{term:def:codomain-of-a-map/image} and the counterexample are @lem:d2-degree-two-base(2), (4). A positive-square @{term:def:reflection-in-a-vector/reflection} in the @{term:def:discriminant-rep/discriminant-kernel} exchanges the two components and belongs to $R_{\gent}$ by @thm:coble-monodromy-versus-enriques(2), so the two-component @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient by $R_{\gent}$ is the single-component quotient by $H$. Equality of the subgroups proves (1)--(2). In particular $-\id_T\in\Gamma_{\Co,2}$, also independently proved by @lem:d2b-sign-is-in-gamma-co-2. For a finite-index $G\subseteq H$, the generic @{term:def:degree-of-finite-morphism/degree} of the @{term:def:hsd-arithmetic-subgroup/arithmetic} map $D^+/G\to D^+/H$ is $[H:G\{\pm\id\}]$, since the generic @{term:def:group-orbit/stabilizer} in $H$ is $\{\pm\id\}$. Thus it is $[H:G]$ when $-\id\in G$, and half that @{term:def:index} otherwise. For the actual @{term:def:group/group} $G=H$ the first case gives @{term:def:degree-of-finite-morphism/degree} one.
 :::
 
@@ -264,7 +264,7 @@ $$
 The @{term:def:group/group} $\Gamma_{\Co,2}$ contains the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group}, and its discriminant @{term:def:codomain-of-a-map/image} is $P$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:d2b-index-exact"}
 The actual equality with $R_{\gent}\cap\Orth^+(T_\Co)$ is @thm:gamma-co-is-the-stack-monodromy. By @prop:gamma-co-images(3), the full @{term:def:group/group} is the preimage of $P$, of order $696\,729\,600$. The positive-square @{term:def:reflection-in-a-vector/reflection} in the @{term:def:discriminant-rep/discriminant-kernel} supplies the other component coset (@thm:coble-monodromy-versus-enriques(2)), so restriction to the component-preserving subgroup leaves the discriminant @{term:def:codomain-of-a-map/image} unchanged. The indices follow by the @{term:def:group/group} @{term:def:isomorphism-of-objects/isomorphism} theorem.
 :::
 

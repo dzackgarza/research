@@ -53,7 +53,7 @@ Let $N\subset M$ be a @{term:def:saturation/saturated} sublattice of cocharacter
 The normalization of the closure of $T_N$ in $X_\torfan$ is the toric variety associated with the induced fan $\torfan|_{N_\bR} =\{\sigma\intersect N_\bR:\sigma\in\torfan\}$, with the induced @{term:def:lattice/lattices} @{term:def:saturation/saturated}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:subtorus-normalization"}
 
 Let $M^\vee$ and $N^\vee$ be the character @{term:def:toric-lattice/lattices}. @{term:def:saturation/initial-saturation} makes the restriction $\rho:M^\vee\to N^\vee$ surjective. On the affine chart
 $$

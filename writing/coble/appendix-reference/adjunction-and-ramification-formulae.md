@@ -51,7 +51,7 @@ $$
 If $X$ is a @{term:def:smooth-projective-surface/nonsingular-projective-surface} and $V$ is a point, then $K_Y = f^*K_X + E$ and $K_Y^2 = K_X^2 - 1$ [@Har77, V.3.3].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:canonical-class-of-blowup"}
 
 Work locally in smooth coordinates $x_1,\ldots,x_n$ with $V$ defined by $x_1=\cdots=x_r=0$. On the blowup chart $x_i=x_1t_i$ for $2\le i\le r$, the @{term:def:pullback-of-divisor/pullback} of $dx_1\wedge\cdots\wedge dx_n$ is $x_1^{r-1}\,dx_1\wedge dt_2\wedge\cdots\wedge dt_r\wedge dx_{r+1}\wedge\cdots\wedge dx_n$. The charts with the other distinguished coordinates give the same order $r-1$ along $E$; off $E$ the blowup is an @{term:def:isomorphism-of-objects/isomorphism}. Thus the relative @{term:def:canonical-bundle/canonical-divisor} is $(r-1)E$. For a surface blown up at a point, $E\simeq\mathbf P^1$, its normal bundle is $\mathcal O_{\mathbf P^1}(-1)$ from the blowup charts, and the restriction of any pulled-back line bundle to $E$ is trivial. Consequently $E^2=-1$ and $f^*K_X\cdot E=0$, giving $(f^*K_X+E)^2=K_X^2-1$.
 :::
@@ -67,7 +67,7 @@ $$
 Then $K_Y \sim f^* K_X + R$ [@Har77, IV.2.3 and the definition before it].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:ramification-formula-curves"}
 
 The @{term:def:exact-pair} of differentials is
 $$

@@ -130,7 +130,7 @@ i_W(L\perp(-T))\ge\dim T.
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:field-embedding-witt-test"}
 
 If $T$ embeds, [split]{.other-sense} (@def:lattice-split) its @{term:def:polarization/nondegenerate} @{term:def:codomain-of-a-map/image} to write $L\cong T\perp M$. Then $T\perp(-T)$ is @{term:def:definiteness/hyperbolic} of @{term:def:rank-of-free-module/rank} $2\dim T$, giving the inequality. Conversely Witt decomposition with at least $\dim T$ planes yields $L\perp(-T)\cong M\perp T\perp(-T)$. Witt cancellation of $-T$ gives $L\cong M\perp T$ [@OM00, §42E, 42:16].
 :::
@@ -151,7 +151,7 @@ $$
 The family of such $T'$ is finite.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:integral-embedding-saturation"}
 
 For $j:T\to L$, put $P=j_{\bQ}(T_{\bQ})\cap L$. If a nonzero multiple of $x\in L$ lies in the rational @{term:def:codomain-of-a-map/image}, then $x$ lies there, so $P$ is @{term:def:saturation/primitive}. Pull $P$ back through $j_{\bQ}$ to $T'$. Its form is integral because $P\subseteq L$, and $b(T',T)\subseteq\bZ$ gives $T'\subseteq T^\vee$. Conversely compose an @{term:def:overlattice} inclusion with a @{term:def:primitive-embedding/primitive-embedding} of $T'$. Since $T^\vee/T$ is finite, its subgroups give a finite list. Each candidate $T'$ is integral exactly when its generators pair integrally with one another. For @{term:def:form-axioms/symmetric-forms} this is the vanishing of the discriminant bilinear pairing on $T'/T$; evenness is a stronger condition.
 :::
@@ -194,7 +194,7 @@ This is a reduction from the halting problem. For the closely related question o
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:arbitrary-embedding-filter-undecidable"}
 
 Choose a @{term:def:based-module} $e,f,a$ of $L=U\perp\langle2\rangle$ with $b(e,f)=1$ and $q(a)=2$. For every $n\ge0$ define
 $$j_n(e)=e,\qquad j_n(f)=f+na-n^2e.$$

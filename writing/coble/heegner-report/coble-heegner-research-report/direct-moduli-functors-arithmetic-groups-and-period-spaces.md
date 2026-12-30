@@ -38,7 +38,7 @@ is a $\mu_2$-gerbe. Consequently $[U/G]$ is the deck rigidification of the prese
 5. In coordinates with the node at $(0,0)$, write $f=\sum a_{ij}x^iy^j$. On the nonempty open subset where $a_{20}a_{11}a_{02}a_{40}a_{04}\ne0$ and $a_{40}a_{02}^2/(a_{04}a_{20}^2)\notin\{1,-1\}$, the @{term:def:projective-action/projective} @{term:def:group-orbit/stabilizer} in $G$ is $\langle\tau\rangle$. The inertia @{term:def:group/groups} of $[U/G]$ and $[V^\circ/\widetilde G]$ there are respectively $\mu_2$ and $(\ZZ/2)^2$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:direct-presented-quotient"}
 The cover algebra has [even]{.other-sense} summand $\OO_{Y_T}$ and [odd]{.other-sense} summand $L_T^{-1}$. An @{term:def:isomorphism-of-objects/isomorphism} over $g$ restricts to $g^*$ on the [even]{.other-sense} summand. The @{term:def:canonical-bundle/canonical} linearization identifies the two [odd]{.other-sense} lines, so its [odd]{.other-sense} component differs from that lift by a unit on $Y\times T$. Since the projection $Y\times T\to T$ has structure-sheaf direct [image]{.other-sense} $\OO_T$ universally, that unit belongs to $\Gamma(T,\OO_T^\times)$. Compatibility with multiplication gives precisely the relation in (2), in the action convention of (1). The action groupoid and its stackification give (3). The @{term:def:kernel-cokernel} of the isogeny acts trivially on $V^\circ$, while $V^\circ\to U$ is the scalar $\GG_m$-torsor; this proves (4), with the root-gerbe description of @prop:coble-cover-root-gerbe.
 
 For (5), an element of $C_{\operatorname{PGL}_2}([-1])$ has the form $z\mapsto sz$ or $z\mapsto s/z$. A @{term:def:group-orbit/stabilizer} of $[f]$ fixes its unique node. Hence, after placing the node at $(0,0)$, neither component can be an inversion. Without exchanging the factors, [comparison]{.other-sense} of the coefficients at $(2,0),(1,1),(0,2),(4,0),(0,4)$ gives
@@ -62,7 +62,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:ten-a1-negative-four-mirrors"}
 
 A square-$(-4)$ @{term:not:hyperbolic-polytope-setting/mirror} of $\mathcal H_{10A_1}$ is cut by a projected root $\gamma$ of square $-4$ (@lem:d2-arrangement-classes), and $\gamma^2=-8+2\sum_in_i^2$ with $\lambda=\sum_in_i\ell_i$. So $\sum_in_i^2=2$, which forces $n_i\in\{\pm1\}$ at exactly two distinct indices and $n_k=0$ elsewhere.
 
@@ -92,7 +92,7 @@ $$
 4. For the one-node invariant $(4,4)$ enhancements defining $T(Y)$, the cover @{term:def:endomorphism-monoid/involution} and the labels $h,\alpha$ determine the auxiliary @{term:def:endomorphism-monoid/involution} cohomologically.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:second-involution-fibre"}
 For (1), choose a line bundle $\mathfrak a$ representing the @{term:def:ample-line-bundle/ample-class} on $X^\sharp$ with $L=c^*\mathfrak a$ representing $h$. The contraction is proper and birational onto a normal surface with one @{term:def:ordinary-double-point}, so $c_*\OO_X=\OO_{X^\sharp}$. The projection formula gives
 $$
 H^0(X,L^m)=H^0(X^\sharp,\mathfrak a^m),\qquad
@@ -130,7 +130,7 @@ Let $F$ forget the auxiliary @{term:def:endomorphism-monoid/involution} and cont
 4. The @{term:def:codomain-of-a-map/image} in $\mathcal C_2^{\mathrm{an}}$ consists exactly of the complex polarized @{term:def:coble-surface/coble-surfaces} whose K3 cover has @{term:def:period-map/period} in $O$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:direct-projective-essential-image"}
 Theorem @thm:B24 identifies the marked @{term:def:period-map/periods} of one-node tuples with $O$, and @lem:b25-O-connected gives its $H$-invariance. Forgetting $j,c$ changes neither the K3 @{term:def:period-map/period} nor its anti-invariant @{term:def:lattice/lattice}. Conversely, for an object $Y$ of @{term:def:period-map/period} $x\in O$, choose a one-node tuple $b$ of that @{term:def:period-map/period} by @thm:B24. The @{term:def:period-map/period} bijection of @thm:coble-degree-two-torelli, applied on the wider smooth polarized locus of @lem:d2-degree-two-base(2), identifies $Y$ with $F(b)$. An arrow of tuples is determined by its underlying cover @{term:def:isomorphism-of-objects/isomorphism}, which proves faithfulness.
 
 If two tuples have @{term:def:period-map/periods} $x$ and $hx$, choose an ambient four-label isometry restricting to $h^{-1}$ on $T_\Co$. Re-mark the second tuple by this isometry. Its marked @{term:def:period-map/period} becomes $x$, and its labels remain $(I_\Co,I_{\mathrm{dP}},H,\alpha)$. The marked-period injectivity in @thm:B25 and @lem:chamber-from-marked-period gives the tuple @{term:def:isomorphism-of-objects/isomorphism}; its @{term:def:ample-line-bundle/ample-class} is $A=2H-\alpha$.
@@ -155,7 +155,7 @@ At a @{term:def:period-map/period} in $W_v$, $r$ is algebraic. One of $r,-r$ is 
 5. A @{term:def:projective-variety/projective} construction covering these omitted objects must supply the auxiliary @{term:def:endomorphism-monoid/involution}, its quotient and branch divisor, the @{term:def:numerical-polarization/polarization} and the contraction, together with their family and Isom [comparisons]{.other-sense}. The multiple-corner invariant $(4,4)$ models in @qst:fixed-incidence-branch-singularities and @qst:quadric-sextic-exceptional-curves are candidates for this problem (research#675); coverage of $W_v\cap A_{\mathrm{sext}}$ and its @{term:def:base-scheme/fibres} remain part of research#665.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:direct-classical-coverage-fails"}
 The geometric @{term:def:replete-subcategory/essential-image} and the @{term:def:period-map/period} bijection of @thm:coble-degree-two-torelli give (1). Both $O$ and $D_{\mathrm{cl}}$ are dense open in $D^+$, the latter containing $A_{\mathrm{sext}}$, so their intersection is nonempty and dense.
 
 For (2), $O$ excludes every @{term:not:hyperbolic-polytope-setting/mirror} with half-class in $\mathcal B$. A @{term:not:hyperbolic-polytope-setting/mirror} $W_v$ contained in the locally finite arrangement $\mathcal H_{10A_1}$ would coincide with one of its @{term:not:hyperbolic-polytope-setting/mirrors}: a locally finite union of proper hyperplane sections cannot cover an open subset of $W_v$. Equality would put $[v/2]$ in $\mathcal C_{10A_1}$, contrary to its choice. The arrangement therefore cuts a locally finite union of proper @{term:def:closed-analytic-subset/analytic-subsets} in $W_v$, whose complement $W_v\cap A_{\mathrm{sext}}$ is open dense. The cardinality bound is @lem:ten-a1-negative-four-mirrors.
@@ -209,7 +209,7 @@ as algebras, and the pulled-back $c_T$ is the Stein contraction. The covers, con
 6. The construction is $\widetilde G$-equivariant. An element $(g,t)$ carries the equation $f$ to $t^2(g\cdot f)$, acts on the cover algebra through the [canonical]{.other-sense} lift and the scalar $t$, and permutes the four pieces according to $g(p_i)$. A single piece carries the action of its point @{term:def:group-orbit/stabilizer}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:presented-universal-family"}
 Each @{term:def:base-scheme/fibre} section $f_s$ is nonzero on the integral surface $Y$. Its zero @{term:def:scheme-as-lrs/scheme} is therefore Cartier, and the fibrewise Cartier criterion on the @{term:def:flat-morphism/flat} family $W\to V^\circ$ gives (1). The node condition makes its quadratic term in the two coordinates normal to $\Sigma$ @{term:def:polarization/nondegenerate}. Thus its order along $\Sigma$ is exactly two. On $V_i^\circ$, the blow-up is $(\Bl_{p_i}Y)\times V_i^\circ$; it separates the two branches of the node. The @{term:def:strict-transform} is smooth over the @{term:def:base-scheme/base} and has genus $(4-1)(4-1)-1=8$.
 
 The section $\sigma^*f^{\mathrm{univ}}$ divided by the square of the exceptional equation defines the double cover with root line $L'=\sigma^*L(-\mathcal E)$. In particular its [odd]{.other-sense} eigensheaf is explicitly
@@ -271,7 +271,7 @@ for every $T'\to T$. In particular $\underline{\mathrm{Aut}}_{\mathcal P}(f)=\ma
 8. The [comparison]{.other-sense} with all tuple @{term:def:isomorphism-of-objects/isomorphisms} on presented objects is @thm:presented-tuple-automorphism-sheaf, and it remains full on that locus. The general tuple @{term:def:codomain-of-a-map/target} is $\mathfrak F_{\mathrm{all}}$ of @thm:all-isomorphism-target. Essential surjectivity of the presented map to that @{term:def:codomain-of-a-map/target} is false on complex points by @thm:presentation-fails-on-complex-points. On the actual one-node locus @thm:larger-fppf-comparison identifies its @{term:def:codomain-of-a-map/image} with the [canonical]{.other-sense} clopen component, but this does not make it an atlas of the full @{term:def:codomain-of-a-map/target}. The excluded @{term:def:period-map/periods} and off-locus enhancement theory remain with @prob:B21 and @rmk:direct-coverage-scope.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:presented-family-representability"}
 The quotient groupoid is $(V^\circ,\widetilde G\times V^\circ)$ with @{term:def:globular-boundary} the projection and @{term:def:globular-boundary/target} the action. Its arrow sheaves are those of (2). The @{term:def:group/group} $\widetilde G$ is smooth over $\bC$, so the @{term:def:codomain-of-a-map/source} and @{term:def:codomain-of-a-map/target} are smooth: the @{term:def:codomain-of-a-map/target} is the projection composed with $(g,x)\mapsto(g,gx)$. The quotient-stack theorem [@stacks-06FI] gives (1) and (4), and equivariant descent gives the total families. The definition of $\mathfrak F_{\mathrm{cov}}$ uses this same action groupoid, so $\Phi$ is the asserted @{term:def:equivalence-of-objects} and (5) follows by @{term:def:base-scheme/base-change}.
 
 For (3), suppose a stabilizing pair $(g,t)$ acts trivially on a presented tuple over $T$. Its singular cover $\mathcal X_T\to Y\times T$ is @{term:def:finite-locally-free-module/finite-locally-free} of @{term:def:finite-locally-free-module/rank} two and hence faithfully @{term:def:flat-morphism/flat}. Compatibility with this map forces $g=1$. On its [odd]{.other-sense} [invertible]{.other-sense} summand the action is multiplication by $t^{-1}$, so $t=1$. This argument is [stable]{.other-sense} under every @{term:def:base-scheme/base-change}. In the @{term:def:base-scheme/fibre} over a specified object of $\mathfrak F_{\mathrm{cov}}$, automorphisms are the @{term:def:kernel-cokernel} just computed. In the self-fibre-product, an automorphism is a pair $(u_1,u_2)$ with $\Phi(u_1)=\Phi(u_2)$, hence $u_1=u_2$; this proves (6).
@@ -308,7 +308,7 @@ $$
 by @thm:presented-universal-family(4). These are the nefness and numerical conditions of @def:coble-family-degree-two.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:presented-quotient-family"}
 *1.* The action of $\iota$ on the tangent space at a point of $E$ fixes the tangent space of the smooth curve $E$ pointwise and acts on the normal line by an eigenvalue $\lambda$ with $\lambda^2=1$ and $\lambda\ne1$, so $\lambda=-1$; it acts trivially on the @{term:def:base-scheme/base} because it is a $B$-automorphism. Choosing $u$ a local equation of $E$ with $\iota^*u=-u$ and $y$ a coordinate along $E$ gives the displayed form, and then $\OO_S=\OO_B[u^2,y]$ locally, so $q$ is @{term:def:finite-locally-free-module/finite-locally-free} of the stated @{term:def:finite-locally-free-module/rank}. Off $E$ the @{term:def:endomorphism-monoid/involution} is @{term:def:free-group-action/free}, and the quotient by this @{term:def:free-group-action/free-action} of the constant @{term:def:group/group} of order two is étale.
 
 *2.* The equality $\OO_S=(q_*\OO_X)^\iota$ exhibits $\OO_S$ as a direct summand of $q_*\OO_X$ by averaging. On an affine open of $S$ above an affine open of $B$ the @{term:def:codomain-of-a-map/inverse-image} is affine and @{term:def:flat-morphism/flat} over $B$, hence so is the summand. Smoothness is the local model of (1) along $E$, and off $E$ follows from $X\to B$ smooth and $X\to S$ étale surjective. Properness: for every $B'\to B$ the map $X_{B'}\to S_{B'}$ is finite surjective, so for a @{term:def:closed-subset/closed} $Z\subset S_{B'}$ the @{term:def:codomain-of-a-map/image} of $Z$ in $B'$ equals that of its preimage in $X_{B'}$ and is @{term:def:closed-subset/closed}; the diagonal of $S$ over $B$ is @{term:def:closed-subset/closed} since its preimage under $q\times q$ is the union of the diagonal and the graph of $\iota$ on the separated family $X$, and $q\times q$ is finite surjective. @{term:def:finite-presentation-of-morphism/initial-finite-presentation} is finite type over a locally Noetherian @{term:def:base-scheme/base}.
@@ -329,7 +329,7 @@ Keep $X\to B$, $\iota$, $E=\Fix(\iota)$, $q:X\to S=X/\langle\iota\rangle$ of @pr
 4. The @{term:not:double-cover-norm/norm} obstruction. The identity $q^*\Nm(\mathcal L)=\mathcal L^{\otimes2}$ puts $2[h]$ in the @{term:def:codomain-of-a-map/image} of $q^*$ and leaves a $2$-torsion ambiguity. Part (2) resolves this ambiguity by descending the line bundle itself.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:relative-class-descends"}
 *1.* The equivariant map $g=\sigma\pi$ lifts the $\tau$-action to $g^*\OO_Y(1,1)$ using the two factors of $Y$. The sign on the fixed curve is locally constant since $2$ is a unit. On each connected piece it is constant because the conic bundle has connected @{term:def:base-scheme/fibres}. If necessary, multiply the linearization by the nontrivial character of $\langle\iota\rangle$. This changes only the action.
 
 *2.* For such a linearized line bundle $L$ put $D=(q_*L)^\iota$. The averaging projection makes $D$ a direct summand compatible with arbitrary @{term:def:base-scheme/base-change}. Away from the branch curve the two points above a geometric point are exchanged, so invariant sections on that pair form one line and generate $L$ there. At a branch point the local algebra of the geometric @{term:def:base-scheme/fibre} is $k[u]/(u^2)$ with $u\mapsto-u$. Average a generator of the line over this algebra. Its residue is unchanged by the sign condition, so it is still a generator. The invariant elements are now exactly the scalar multiples of this generator. Thus $D$ is @{term:def:finite-locally-free-module/locally-free} of @{term:def:finite-locally-free-module/rank} one and the natural map $q^*D\to L$ is an @{term:def:isomorphism-of-objects/isomorphism}, as can be checked on geometric @{term:def:base-scheme/fibres}.
@@ -354,7 +354,7 @@ Keep $f:X\to B$, $\iota$, $E=\Fix(\iota)$ and $q:X\to S=X/\langle\iota\rangle$ o
 6. The resulting map $S\to\PP_B(V)$ for $V=(f_*\mathcal N)^\iota$ is a @{term:def:closed-subscheme/closed-immersion}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:quotient-family-projectivity"}
 *1.* Relative ampleness is @thm:presented-universal-family(4). For the linearization: $\iota$ acts on the blow-up because it @{term:def:group-orbit/preserves} $\Sigma$ and $\mathcal E$, and on $-K_{\widetilde Y}$ because it acts on the @{term:def:canonical-bundle} through the @{term:def:canonical-bundle/canonical} linearization of a @{term:def:canonical-bundle} under an automorphism.
 
 *2.* At a fixed point the linear automorphism of the @{term:def:base-scheme/fibre} squares to the identity, so its eigenvalue is $\pm1$ and its $2n$-th power is $+1$.
@@ -393,7 +393,7 @@ on every @{term:def:base-scheme/geometric-fibre}.
 6. The class $h_S$ of @prop:relative-class-descends has square two, zero intersection with the relative @{term:def:canonical-bundle/canonical-class}, and K3 @{term:def:pullback-square} of square four.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:af-cohomology"}
 *1.* On this parameter space @thm:presented-universal-family(2) gives $L'=\sigma^*L(-\mathcal E)$ with $L=\omega_Y^{-1}$. The blow-up formula therefore gives $\omega_{\widetilde W/B}\otimes L'\simeq\OO_{\widetilde W}$. The double-cover formula gives $\omega_{X/B}\simeq\OO_X$. Applying the ramification formula to $q$ yields $q^*\omega_{S/B}=\OO_X(-E)$, hence
 $$
 q^*\omega_{S/B}^{-2}\simeq\OO_X(2E)\simeq q^*\OO_S(C).
@@ -416,7 +416,7 @@ To see injectivity of $q^*$, trivialize $q^*D$ for a line bundle $D$ on $S$. In 
 The Coble quotient of @thm:presented-universal-family over each $V_i^\circ$ is a @{term:def:projective-variety/projective} Coble family, its cover is @{term:def:finite-locally-free-module/finite-locally-free} of @{term:def:degree-of-finite-morphism/degree} two, and it carries a relative class $h_S$ with $q_\Co^*h_S=h$, $h_S^2=2$ and $h_S\cdot K_S=0$. These assertions remain true after arbitrary @{term:def:base-scheme/base-change}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:presented-universal-quotient"}
 Apply @prop:presented-quotient-family to the resolved cover. Projectivity follows from @prop:quotient-family-projectivity and the relative Coble conditions from @prop:af-cohomology. The linearization and descent in @prop:relative-class-descends give $h_S$ and its stated pairings. Taking invariants @{term:def:relative-evaluation/commutes} with arbitrary @{term:def:base-scheme/base-change} by averaging, and the branch divisor and its cohomological conditions are compatible with that operation by @prop:af-cohomology(4)--(5).
 :::
 
@@ -471,7 +471,7 @@ using the representative of @thm:coble-branch-normalized-picard; its descended $
 The right projection $\mathfrak{Res}_2\to\mathcal V_2$ is an @{term:def:equivalence-of-objects} on groupoids over @{term:def:algebraically-closed-field/algebraically-closed} complex fields. Over general @{term:def:base-scheme/bases} its @{term:def:replete-subcategory/essential-image} is the polarized families admitting the specified simultaneous @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}, and its @{term:def:base-scheme/fibres} retain that resolution data.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-relative-degree-two-contraction"}
 
 **1. Relative section ring and descent of the degree-one line.** Use the branch-normalized representative of @thm:coble-branch-normalized-picard; the following construction and verification may be made fppf locally on the locally Noetherian complex @{term:def:base-scheme/base} $B$, with a smooth @{term:not:coble-ten-point-blowup/k3-double-cover} $p:X\to S$. Write $f:S\to B$. The @{term:def:base-scheme/geometric-fibres} of $S$ are rational, and $p_b^*L_b$ is @{term:def:nef-cone/nef} and big on the smooth K3. Kawamata–Viehweg vanishing for $m p_b^*L_b$, $m>0$, and the trace summand $\mathcal O_{S_b}\subset (p_b)_*\mathcal O_{X_b}$ give $H^i(S_b,L_b^m)=0$ for $i>0$; rationality gives the same for $m=0$. Thus $f_*L^m$ is @{term:def:finite-locally-free-module/locally-free} and @{term:def:relative-evaluation/commutes} with arbitrary @{term:def:base-scheme/base-change}, including nonreduced @{term:def:base-scheme/bases}, by @{term:def:polarization/perfect} cohomology and @{term:def:base-scheme/base-change} ([@stacks-0D4E, Lemma 36.32.4], together with the derived @{term:def:base-scheme/fibre} test for the vanishing of the positive cohomology). Riemann–Roch gives its @{term:def:rank-of-free-module/rank} $1+m^2$.
 
@@ -544,7 +544,7 @@ $$
 4. Comparing the entire @{term:def:codomain-of-a-map/target} $\mathfrak F_{\mathrm{all}}$ with the presented locus now has a [definite]{.other-sense} answer: the map is not an atlas of that @{term:def:codomain-of-a-map/target} because presentation fails on complex points by @thm:presentation-fails-on-complex-points. Its restriction to the presented one-node locus is the clopen component identified by @thm:larger-fppf-comparison. The uniqueness in (3) is only for the labelled one-node enhancement and does not exhaust the enrichments of @def:resolved-coble-cover-tuple. Further excluded @{term:def:period-map/periods} and off-locus enhancement theory remain the problems of @prob:B21 and @rmk:direct-coverage-scope.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:presented-tuple-automorphism-sheaf"}
 Let an @{term:def:isomorphism-of-objects/isomorphism} have components $\sigma_X$ on the resolution, $\sigma^\sharp$ on the singular cover and $\sigma_S$ on the Coble quotient. Since $\sigma^\sharp$ intertwines $j$, it descends to an automorphism $g$ of $Y\times T$. Intertwining $\iota$ gives $g\tau=\tau g$, so $g\in G(T)$. The [even]{.other-sense} and [odd]{.other-sense} summands of the singular cover algebra are intrinsic to $j$. The eigensheaf calculation in @lem:direct-presented-quotient(2) therefore supplies a unique $t\in\Gamma(T,\OO_T^\times)$ with $f'=t^2(g\cdot f)$, and $\sigma^\sharp$ is the corresponding covering arrow.
 
 The lifted [canonical]{.other-sense} arrow and $\sigma_X$ agree off $E_T$, where the contraction is an @{term:def:isomorphism-of-objects/isomorphism}. The divisor $E_T$ is effective Cartier, being the finite @{term:def:flat-morphism/flat} @{term:def:pullback-of-divisor/pullback} of $\mathcal E_T$. Its complement is schematically dense, also over nonreduced $T$; the @{term:def:globular-boundary/target} is separated. Thus the two resolved arrows agree. Their quotient arrows agree after the @{term:def:finite-locally-free-module/finite-locally-free} surjection $q_\Co$ and hence agree on $S_f$. Conversely every $(g,t)$ induces such an @{term:def:isomorphism-of-objects/isomorphism} by @thm:presented-universal-family(6). The construction is compatible with all @{term:def:base-scheme/base-changes}, proving (1).
@@ -570,7 +570,7 @@ There is a @{term:def:ample-line-bundle/relatively-ample} line $\mathfrak a$ on 
 6. On the complex one-node invariant $(4,4)$ locus, the map forgetting $j,c$ @{term:def:group-orbit/preserves} the full @{term:def:endomorphism-monoid/automorphism-groups} and has a unique enhancement over each object of @{term:def:period-map/period} in $O$ (@prop:second-involution-fibre). This uniqueness is confined to the labelled one-node enhancements that enter $T(Y)$; it is not an assertion about every enrichment admitted by @def:resolved-coble-cover-tuple. @thm:presentation-fails-on-complex-points exhibits an additional enhancement satisfying the broader definition but not the presented type.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:all-isomorphism-target"}
 For (1), the tuple conditions give $h=c^*A$ for a @{term:def:ample-line-bundle/relatively-ample} class on the @{term:def:flat-morphism/flat} @{term:def:projective-variety/projective} @{term:def:codomain-of-a-map/target}, and the @{term:def:base-scheme/geometric-fibres} of $c$ are resolutions of a single $A_1$ point. On these @{term:def:base-scheme/fibres} $Rc_*\OO=\OO$: the exceptional curve is the $(-2)$-curve of a rational double point. The proper derived base-change and derived Nakayama argument in step 4 of the proof of @thm:coble-relative-degree-two-contraction applies to these @{term:def:flat-morphism/flat} families and gives $Rc_*\OO=\OO$ universally. Fppf locally on $B$, represent $A$ by an @{term:def:ample-line-bundle} line and absorb a @{term:def:base-scheme/base} [twist]{.other-sense} so that its @{term:def:pullback-of-divisor/pullback} is the [canonical]{.other-sense} $L=q^*L_{h_S}$. The projection formula makes $c_*L$ that line locally, hence an @{term:def:finite-locally-free-module/invertible-sheaf} $\mathfrak a$ globally; its @{term:def:relative-evaluation/evaluation} pulls back to $L$. Its relative ampleness is fppf local. Therefore
 $$
 f_*L^m=(X^\sharp\to B)_*\mathfrak a^m
@@ -621,7 +621,7 @@ $$K_{Z_k}^2=0.$$
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:presentation-fails-on-complex-points"}
 *1. The node and its boundary charts.* With $f_x=2x(1+2x^2+2x^2y^4)$ and $f_y=2y(1+2y^2+2x^4y^2)$, $(0,0)$ is a common zero of $f,f_x,f_y$, and $f_{xx}(0,0)=f_{yy}(0,0)=2$, $f_{xy}(0,0)=0$: the local equation starts $x^2+y^2$ with nonzero quadratic Hessian, hence is an @{term:def:nodal-curve} of $B$, and $z^2=f$ is an [ordinary]{.other-sense} $A_1$ double point there. If $x=0\neq y$, then $f_y=0$ forces $y^2=-1/2$ while $f(0,y)=y^2+y^4=-1/4\ne0$; the argument for $y=0\neq x$ is identical. If $xy\ne0$, put $a=x^2,b=y^2$ to get
 $$a(1+b^2)=b(1+a^2)=-{1\over2},\qquad (a-b)(1-ab)=0.$$
 When $ab=1$, necessarily $a+b=-1/2$, and then
@@ -655,7 +655,7 @@ Let $Y=(q:X\to S,\iota,h_S)$ be a complex object of $\mathcal K_2^{\mathrm{an}}$
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:literal-tuple-underlying-presentation"}
 Write $E=\Fix(\iota)$, $h=q^*h_S$, and choose a line $H$ representing $h$. The allowed contraction gives $h=c^*A$ with $A$ @{term:def:ample-line-bundle}, so $H$ is @{term:def:nef-cone/nef} and big, $H\cdot E=0$, and every @{term:def:irreducible-closed-subset/irreducible} curve $D$ with $H\cdot D=0$ is contained in $E$. Throughout this proof $D^2$ is [even]{.other-sense}, by @{term:not:divisor-adjunction/adjunction} on the @{term:def:k3-surface/k3-surface}. No condition on $j$ is used below; only this permitted contraction and the Coble cover are needed.
 
 **1. Cohomology and base-point freeness.** Big-and-nef vanishing and Riemann--Roch on a @{term:def:k3-surface/k3-surface} (see [@Huy16, Chapter 2, Proposition 3.1 and Remark 3.3]) give, for $n>0$,
@@ -728,7 +728,7 @@ setoid, whereas the @{term:def:endomorphism-monoid/automorphism-group} of an enh
 its retained @{term:def:endomorphism-monoid/involution} in the underlying @{term:def:endomorphism-monoid/automorphism-group}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:larger-fppf-comparison"}
 *1. [Canonical]{.other-sense} algebraic presentation.*
 
 1.1 The @{term:def:complete-linear-system} gives a smooth relative quadric.
@@ -1065,7 +1065,7 @@ $$
 5. The intrinsic @{term:def:codomain-of-a-map/target} and the meaning of $T(Y)$. The accepted marked transfer and the unmarked @{term:def:replete-subcategory/essential-image} are not used to infer (4): they are statements about the enriched and unmarked @{term:def:codomain-of-a-map/targets} and about marking covers, not about arbitrary enhancement. The wider relative and @{term:def:hsd-arithmetic-subgroup/arithmetic} [comparisons]{.other-sense} remain those of @prob:B21 and @rmk:direct-coverage-scope, especially the excluded @{term:not:coxeter-polytope-faces/walls}, while the atlas of the presented subcategory is a different problem from an atlas of the whole @{term:def:codomain-of-a-map/target}. Moreover $T(Y)$ in @prop:second-involution-fibre is the set of presented one-node enhancements, not the set of all enrichments of $Y$ satisfying @def:resolved-coble-cover-tuple; the last set genuinely contains additional objects, for example the counterexample of (4).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:atlas-inputs-for-the-presented-locus"}
 *1.* Let $B$ be locally Noetherian over $\CC$, let $p:S\to B$ be the @{term:def:coble-surface} family and $q:X\to S$ the @{term:def:finite-locally-free-module/finite-locally-free} degree-two cover with deck @{term:def:endomorphism-monoid/involution} $\iota$, whose @{term:def:base-scheme/geometric-fibres} $S_b$ are smooth rational surfaces and geometrically connected. Then $q^*:\mathrm{Pic}_{S/B}\to\mathrm{Pic}_{X/B}$ is @{term:def:injective-map/injective}.
 
 Let $a\in\mathrm{Pic}_{S/B}(B)$ with $q^*a=0$. Passing to an fppf cover $T\to B$ we may suppose that $a_T$ is [represented]{.other-sense} by a line bundle $M$ on $S_T$, with @{term:def:base-scheme/base} projection $p_T:S_T\to T$ and cover $q_T:X_T\to S_T$, and that $q_T^*M\cong q_T^*p_T^*N$ for a line bundle $N$ on $T$, this being what $q^*a_T=0$ means in the relative Picard @{term:def:group/group} of $X_T/T$. Put $\varepsilon=M\otimes p_T^*N^{-1}$, a line bundle on $S_T$; then $q_T^*\varepsilon\cong\OO_{X_T}$, so applying the @{term:not:lattice-basic-invariants} of the @{term:def:finite-locally-free-module/finite-locally-free} degree-two cover $q_T:X_T\to S_T$ gives $\varepsilon^{\otimes2}\cong\mathrm{Nm}_{q_T}(q_T^*\varepsilon)\cong\OO_{S_T}$.
@@ -1125,7 +1125,7 @@ and let $\mathcal P_{\mathrm{dir}}\subset D^+$ be the @{term:def:period-map/peri
 4. There is a nonempty Zariski-open subset $U$ of the relevant @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} component such that every intrinsic smooth polarized object with @{term:def:period-map/period} in $U$ is isomorphic to the underlying object of a one-node $(4,4)$ tuple. This is a pointwise assertion about @{term:def:isomorphism-of-objects/isomorphism} classes.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:one-node-44-wider-coverage-fails"}
 - **<1>1.** Construct an integral mixed root. Use the standard marked gluing of @prop:coble-enriques-ambient-isometry and @prop:coble-block-compatibility. In the $U(2)$ summand of $S_\Co$, let $e,f$ be @{term:def:isotropic-subspace/isotropic} with $e\cdot f=2$, and let $e',f'$ be such a @{term:def:based-module} in the $U(2)$ summand of $T_\Co$. Put
   $$
   H=e+f,\qquad s=e-f,\qquad t=e'-f',\qquad A=2H-\alpha.
@@ -1174,7 +1174,7 @@ be the map of @def:resolved-coble-cover-tuple forgetting the second @{term:def:e
 4. The further forgetful maps to $\mathcal C_2$ and $\mathcal V_2$, the [comparison]{.other-sense} with all double covers of $Y\times S$ carrying a $\tau$-lift, and the excluded-wall questions remain @prob:cover-singular-equivalence, @prob:B21 and @rmk:direct-coverage-scope.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriched-forgetful-two-fibres"}
 *1.* By @prop:second-involution-fibre, the presented labelled enhancements are nonempty and connected on the @{term:def:period-map/period} open $O$, with the stated @{term:def:group-orbit/stabilizer} and @{term:def:index} within that set. But that proposition does not classify other enhancements of the broader tuple definition, and the accepted explicit $k$-enrichment in @thm:presentation-fails-on-complex-points has a nonisomorphic quotient, so it forms a distinct [complete]{.other-sense} object of $F^{-1}(Y)$. Hence the component assertion, the band and the @{term:def:index} are restricted precisely as in the statement.
 
 *2.* For $b$ in the presented component, the [comparison]{.other-sense} on @{term:def:isomorphism-of-objects/isomorphism} sheaves at $Y$ is the inclusion $\Aut_{\mathfrak R_2}(b)\to\Aut_{\mathcal K_2}(Y)$ with @{term:def:codomain-of-a-map/image} the stabiliser of $(j,c)$ in $\Aut(Y)$, by @prop:second-involution-fibre(3). That @{term:def:codomain-of-a-map/image} is all of $\Aut(Y)$ exactly when $\Aut(Y)$ fixes $(j,c)$, which is what the singleton criterion means. No conclusion about the @{term:def:endomorphism-monoid/automorphism-groups} or indices of other @{term:def:base-scheme/fibre} components follows.
@@ -1194,7 +1194,7 @@ Keep $F:\mathfrak R_2\to\mathcal K_2$ of @prop:enriched-forgetful-two-fibres, an
 5. For every family with @{term:def:base-scheme/geometric-fibres} in the actual presentation locus, @thm:larger-fppf-comparison constructs fppf-local presentations and a [canonical]{.other-sense} global presenting enhancement. Its finite-unramified enhancement @{term:def:scheme-as-lrs/scheme} supplies the local objects and effective descent without a flatness assumption. Consequently the general-base @{term:def:replete-subcategory/essential-image} is exactly this locus, and all induced 2-fibres are determined. Flatness of the full enhancement @{term:def:scheme-as-lrs/scheme} is false in general; only the [canonical]{.other-sense} component is clopen and isomorphic to the @{term:def:base-scheme/base}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriched-essential-image-sections"}
 *1.* An object of $\mathfrak R_2$ over $Y$ is an object of $\mathfrak R_2(B)$ whose underlying object of $\mathcal K_2(B)$ is $Y$; unwinding @def:resolved-coble-cover-tuple that is exactly a section of $\mathcal J_Y$, and conversely. This is the definition of the @{term:def:replete-subcategory/essential-image}.
 
 *2.* Restriction of a section along $\Spec\bC\to B$ gives an object of the @{term:def:fiber-over-point/fibre} category at that geometric point, so a section forces every @{term:def:fiber-over-point/fibre} category to be nonempty; by @prop:enriched-forgetful-two-fibres(1), @thm:direct-projective-essential-image(1) for the forward inclusion, and @lem:literal-tuple-underlying-presentation for the converse, that happens exactly when the @{term:def:period-map/period} of the @{term:def:base-scheme/fibre} lies in $O$.
@@ -1217,7 +1217,7 @@ This is an @{term:def:index} of a subgroup of the underlying @{term:def:endomorp
 4. The larger general-base [comparison]{.other-sense} is @thm:larger-fppf-comparison. The excluded-wall and further forgetful [comparisons]{.other-sense} of @rmk:direct-coverage-scope remain open.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriched-two-fibres-over-a-base"}
 *1.* In the presented component, injectivity holds because an automorphism of a tuple is determined by its automorphism of $Y$. On each geometric point its @{term:def:codomain-of-a-map/image} is $\im(\Aut(\xi_b)\to\Aut(Y_b))$ by @prop:second-involution-fibre(3), the @{term:def:group-orbit/stabilizer} of $(j,c)$ in $\Aut(Y)$. The orbit-stabiliser computation at that point gives
 $$[\Aut(Y_b):\im(\Aut(\xi_b)\to\Aut(Y_b))]=\abs{T(Y_b)},\qquad \cardinality{\im(\Aut(\xi_b)\to\Aut(Y_b))}={|\Aut(Y_b)|\over\abs{T(Y_b)}}.$$
 Here $[\Aut(Y_b):\im]$ is the @{term:def:index} of a subgroup, not a cardinality ratio in the enhancement set. Nonpresented enhancements are excluded no less here: there is no claim that their @{term:def:group-orbit/stabilizers} satisfy these displays. For the explicit obstruction, $\sigma(x,y,z)=(y,x,z)$ @{term:def:group-orbit/preserves} the @{term:def:form-axioms/symmetric} underlying quadratic cover, while $\sigma k\sigma^{-1}(x,y,z)=(x,-y,z)\ne k=(-x,y,z)$, although $|T(Y)|=1$ by @prop:second-involution-fibre(3). So this $\sigma$ does not lift to the $k$-tuple, and a full-lifting or full-index consequence does not follow.
@@ -1252,7 +1252,7 @@ Let $B$ be a @{term:def:scheme-as-lrs/scheme} of finite type over $\CC$, let $Y=
 6. The [comparison]{.other-sense} @{term:def:isomorphism-of-objects/isomorphisms} and descent. Over $B'\times_BB'$ the two @{term:def:pullback-square/pullbacks} of the analytic tuple are fully marked tuples with the same marked @{term:def:period-map/period}, hence are isomorphic, and by faithfulness of automorphisms on cohomology the @{term:def:isomorphism-of-objects/isomorphism} is unique. The [comparison]{.other-sense} $\mathrm{Isom}$ functor between the two @{term:def:pullback-square} tuples, with $(j,c)$-compatibility part of the data, is an algebraic space @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} and separated over $B'\times_BB'$ by [@stacks-0DPL], [@stacks-0DPM] and [@stacks-0DPP], and on the chart it is a @{term:def:scheme-as-lrs/scheme} by the same [@FGI14, Nitsure, Chapter 5, *Construction of Hilbert and Quot Schemes*, Theorem 5.23], so the argument of (3) applies to it verbatim and makes the unique [comparison]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} algebraic; it is unramified because the tangent space at an @{term:def:isomorphism-of-objects/isomorphism} $g:X_1\to X_2$ is $H^0(X_1,g^*T_{X_2})=H^0(X_1,T_{X_1})=0$. The analytic [comparison]{.other-sense} @{term:def:isomorphism-of-objects/isomorphisms} satisfy the cocycle over the triple product $W$, and once $\varphi$ has descended, the two algebraic composites are sections of the relative $\mathrm{Isom}$ space over $W$ whose analytifications are that analytic cocycle, so they agree at every $\CC$-point of $W$; the rigidity lemma of (3), applied on the @{term:def:scheme-as-lrs/scheme} $W$, then gives the algebraic cocycle, including on @{term:def:nilpotency-index/nilpotent} thickenings. Then finite étale descent gives the tuple over $Y$, and $Y$ lies in the enriched @{term:def:replete-subcategory/essential-image} of @prop:enriched-essential-image-sections.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:marked-tuple-algebraizes"}
 Items (1) and (2) are consequences of @thm:all-isomorphism-target(1), (4) and the [canonical]{.other-sense} algebraic construction in @thm:larger-fppf-comparison(1). The branch-normalized representative is supplied by @thm:coble-branch-normalized-picard. The section-ring formula, its @{term:def:base-scheme/base-change}, the unique compatible contraction and both equivariances are exactly the intrinsic formulas proved there; they do not depend on the marking. The unramifiedness assertion is the tangent computation $H^0(X_b,T_{X_b})=0$ for a @{term:def:k3-surface/k3-surface}, with contraction of the nonvanishing @{term:def:calculus-symplectic/symplectic-form} identifying $T_{X_b}$ with $\Omega^1_{X_b}$.
 
 For (3)--(6), restrict the [canonical]{.other-sense} algebraic presenting enhancement of @thm:larger-fppf-comparison to $B'$. The analytic tuple supplied by @thm:B24 and @thm:B25 and this algebraic tuple have isomorphic underlying polarized covers. The [canonical]{.other-sense} complete-linear-system, blowup, section-ring and trace-deck constructions identify the retained @{term:def:endomorphism-monoid/involution} and contraction, so their [comparison]{.other-sense} is algebraic and its analytification is the [comparison]{.other-sense} supplied by the marked theorems.
@@ -1272,7 +1272,7 @@ Let $B$ be a @{term:def:scheme-as-lrs/scheme} of finite type over $\CC$, let $Y=
 5. The descent data retain $j,c,h_S$, both equivariances and the fixed divisor. The [complete]{.other-sense} enhancement classification, @{term:def:group-orbit/stabilizers} and larger fppf [comparison]{.other-sense} are @thm:larger-fppf-comparison. The excluded-wall models and off-locus enhancement theory remain separate questions.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:unmarked-essential-image-and-two-fibres"}
 *1.* By @prop:marked-tuple-algebraizes, the finite étale marking cover and marked @{term:def:period-map/periods} in $O$ give an algebraic tuple over $B'$ satisfying the four clauses, with [comparison]{.other-sense} @{term:def:isomorphism-of-objects/isomorphisms} satisfying the cocycle. It descends to an object of $\mathfrak R_2(B)$ whose @{term:def:codomain-of-a-map/image} under $F$ is $Y$.
 
 *2.* Restriction of an object of $\mathfrak R_2(B)$ to $B'$ gives an object of $F^{-1}(Y_{B'})$ with a descent datum whose underlying @{term:def:isomorphism-of-objects/isomorphism} is that of $Y$, so there is a functor to the stated groupoid. In the other direction an object of the groupoid has, by effectivity of fppf descent for the stack $\mathfrak R_2$, a descended object of $\mathfrak R_2(B)$, and its @{term:def:codomain-of-a-map/image} under $F$ is the descent of $Y_{B'}$ with the [canonical]{.other-sense} datum, that is $Y$; the two functors are inverse because descent is. Arrows correspond because an arrow of the groupoid covers the identity of $Y_{B'}$ on the underlying objects, hence descends to an arrow over $\mathrm{id}_Y$, and conversely. @{term:def:base-scheme/initial-base-change} is the commutativity of @{term:def:pullback-square} with the @{term:def:base-scheme/fibre-product} $B'\times_BB'$ and with equalizers.
@@ -1343,7 +1343,7 @@ O^+(T_{\Co})
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:full-stabilizer"}
 
 The @{term:def:exact-pair} is the one relating the two @{term:def:lattice-isometries/orthogonal-groups} through the index-$2$ @{term:def:overlattice}: $T_{\En}$ contains $\bZ\alpha\oplus T_{\Co}$ as an @{term:def:overlattice} of @{term:def:index} $2$, with $T_{\Co}=\alpha^{\perp}_{T_{\En}}$, so restriction of an isometry of $T_{\En}$ preserving $\bZ\alpha$ gives one of $T_{\Co}$.
 

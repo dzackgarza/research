@@ -27,7 +27,7 @@ The category is @{term:def:monoidal-category/strict} when $\tensor$ is @{term:de
 In a @{term:def:monoidal-category}, every diagram built from instances of $\alpha$, $\lambda$, $\varrho$, identities, and $\tensor$ @{term:def:commutative-diagram/commutes}; equivalently, every @{term:def:monoidal-category} is monoidally equivalent to a @{term:def:monoidal-category/strict} one [@Mac98, §VII.2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coherence"}
 
 This is [@Mac98, §VII.2].
 :::
@@ -184,7 +184,7 @@ The @{term:def:k0-monoidal} of $S$ is $K_0(S)=\pi_0K(S)$ (@def:monoidal-k-space)
 The [canonical]{.other-sense} map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exhibits $K_0(S)$ as the universal abelian @{term:def:group/group} completion of the @{term:def:operation-axioms/commutative} @{term:def:semigroup-monoid/monoid} $\pi_0(C)$ [@Wei13, Ch. IV, Lemma 4.3.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k0-group-completion"}
 The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is isomorphic to $(x\tensor y,x\tensor y)$, to which $(e,e)$ has a [stabilization]{.other-sense} @{term:def:cells/morphism}. Thus $K_0(S)$ is an abelian @{term:def:group/group}, and the indicated map is a @{term:def:semigroup-monoid/monoid-homomorphism}. For any @{term:def:semigroup-monoid/monoid-homomorphism} $\varphi\colon\pi_0(C)\to A$ to an abelian @{term:def:group/group}, set $\widetilde\varphi([(x,y)])=\varphi([x])-\varphi([y])$. A @{term:def:cells/morphism} [represented]{.other-sense} by $t$ identifies $[x']=[t]+[x]$ and $[y']=[t]+[y]$, so this difference is invariant along each [edge]{.other-sense} of the nerve. It therefore descends to components and is additive. It extends $\varphi$, and uniqueness follows since every component $[(x,y)]$ is the difference of $[(x,e)]$ and $[(y,e)]$.
 :::
 
@@ -192,7 +192,7 @@ The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is iso
 If a second @{term:def:braided-symmetric/symmetric} monoidal product on $S$ distributes over the first and induces a unital @{term:def:operation-axioms/commutative} semiring structure on $\pi_0(C)$, then $K_0(S)$ is a @{term:def:operation-axioms/commutative} ring under the induced multiplication.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:k0-multiplicative"}
 Distributivity makes the second product additive in each variable. By @prop:k0-group-completion it extends uniquely in each variable to a bilinear map on $K_0(S)$. Associativity, commutativity, and the unit identity hold on the generating [images]{.other-sense} of objects and hence on the whole @{term:def:group/group} by additivity.
 :::
 

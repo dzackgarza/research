@@ -11,7 +11,7 @@ We use @not:coble-polarizing-setting and the automorphism calculation of @prop:c
 Let $G\iscontainedin\Orth(\Lambda)$ be a subgroup of finite @{term:def:index}, and let $v\in\Lambda\tensor\QQ$ have a finite $G$-orbit. Then $v=0$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:finite-index-no-finite-orbit"}
 
 The @{term:def:group-orbit/stabilizer} of $v$ in $G$ has finite @{term:def:index} in $\Orth(\Lambda)$, so it is enough to treat a vector $v$ that $G$ fixes.
 Let $e\in\Lambda$ be @{term:def:orthogonal-complement/isotropic} and $a\in\Lambda$ with $a\cdot e=0$. The @{term:def:eichler-siegel} $E_{e,a}$ of @def:eichler-siegel maps $\Lambda$ to itself, because $\Lambda$ is @{term:def:even-bilinear-form/even} and hence $a^2$ is [even]{.other-sense} for $a\in\Lambda$ (@prop:eichler-integrality-criterion), and a substitution in its formula gives $E_{e,a}E_{e,b} = E_{e,a+b}$ for $a,b$ @{term:def:orthogonal-complement/orthogonal} to $e$.
@@ -37,7 +37,7 @@ Let $S$ be @{term:def:picard-general-coble}.
 In particular $(\Pic(S)\tensor\QQ)^{\Aut(S)} = \QQ K_S$ and $(\Pic(X)\tensor\QQ)^{\Aut(X)} = \QQ\bar C$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-invariant-classes"}
 
 Write $L = aK_S+L'$ with $L'\in\Lambda\tensor\QQ$.
 By @prop:coble-automorphisms(3), $\Aut(S)$ fixes $K_S$ and acts on $\Lambda$ through $\Gamma_2$, so the $\Gamma_2$-orbit of $L'$ is finite.
@@ -54,7 +54,7 @@ Let $S$ be @{term:def:picard-general-coble}.
 3. A line bundle on $X$ whose class is $\Aut(X)$-invariant is $\OO_X(a\bar C)$. It is not big, and it is @{term:def:nef-cone/nef} only for $a=0$. An effective divisor on $X$ that $\Aut(X)$ @{term:def:group-orbit/preserves} is $m\bar C$ with $m\ge0$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-no-canonical-polarization"}
 
 (1) The class is $aK_S$ by @thm:coble-invariant-classes, and $K_S$ is @{term:def:saturation/primitive} in $\Pic(S)$.
 For $a>0$, $h^0(aK_S)=0$ on the rational surface $S$.
@@ -88,7 +88,7 @@ Then the @{term:def:period-map/period-map} $p\colon B\to\bD(T_\Co)/\Orth(T_\Co)$
 If $p$ is a dominant generically finite algebraic map of integral varieties, its @{term:def:degree-of-finite-morphism/degree} is divisible by $527$. More generally the same conclusion holds when $p$ restricts to a finite surjective map over a nonempty Zariski open of the @{term:def:hsd-period-domain/period} quotient. In particular no such map is birational.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-polarized-family"}
 
 Let $M$ be the line bundle. The class $\lambda\definedas c_1(M)+\sigma_B^*c_1(M)$ is a section of $R^2g_*\ZZ$ that is $\sigma_B$-invariant, and $\lambda_b^2>0$, because $\lambda_b$ is a sum of two big and @{term:def:nef-cone/nef-classes}.
 Fix $b\in B$, put $S_b\definedas H^2(X_b,\ZZ)^{\sigma_b}\cong S_\Co$ and $T_b\definedas S_b^{\perp}\cong T_\Co$, and let $\mu$ be the @{term:def:transport-and-monodromy/monodromy-representation} of $\pi_1(B,b)$ on $H^2(X_b,\ZZ)$.
@@ -129,7 +129,7 @@ which is divisible by $527$.
 3. On a @{term:def:picard-general-coble} surface $S$ whose K3 cover has a marking $\phi$ with $\phi(f^*\Pic(S))=S_\Co$, the @{term:def:nef-cone/nef-classes} $\ell$ with $(S,\ell)$ of type $\lambda$ form $[\Orth(T_\Co):\Gamma_\lambda]$ @{term:def:group-orbit/orbits} of $\Aut(S)$, each of them infinite.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-polarized-moduli"}
 
 (1) By @cor:lifting-unimodular, $s\perp t$ extends to $\lkt$ exactly when $a(s)=b(t)$, which is the first formula; it gives $\ker\rho=\ker b\iscontainedin\Gamma_\lambda$.
 The @{term:def:group-orbit/stabilizer} is finite, and the order of its @{term:def:codomain-of-a-map/image} is prime to $17\cdot31$, by the argument of the proof of @thm:coble-polarized-family.
@@ -153,7 +153,7 @@ Let $V\subset V'$ be a rational @{term:def:polarization/nondegenerate} quadratic
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-semitoroidal-normalized-closure"}
 
 Choose an ambient toroidal fan $\mathcal G$ refining $\mathcal F$ by [@AE23, Thm. 5.14]. For each @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $I$ in $V$ the inclusion of cusp spaces is $I^{\perp V}/I\hookrightarrow I^{\perp V'}/I$. Intersect the ambient fan with these subspaces to obtain $\mathcal G_X$. The finite toroidal and [minimal]{.other-sense} maps with these induced @{term:def:closed-cone/cones} exist under the level-inclusion hypothesis [@Lan22, Case (1), Proposition 3.4(1)--(5)]. In particular the intersection construction gives precisely the induced @{term:def:closed-cone/cones} needed for finiteness [@Lan22, Proposition 3.4(4)--(5)].
 
@@ -185,7 +185,7 @@ $$
 3. $\bD(T_\Co)/\Gamma_P$ has exactly five $0$-cusps. In the @{term:def:based-module} $[\tfrac12e_0],[\tfrac12f^*E_1],\dots,[\tfrac12f^*E_{10}]$ of $A_{S_\Co}$ they are the $S_{10}$-orbits of the nonzero @{term:def:descent-class/isotropic-classes} $\sum_ka_k[\,\cdot\,]$, $a_k\in\theset{0,1}$, namely those with $a_0=0$ and $4$ or $8$ further coordinates equal to $1$, and those with $a_0=1$ and $1$, $5$ or $9$ further coordinates equal to $1$; the @{term:def:group-orbit/orbits} have $210$, $45$, $10$, $252$ and $10$ elements.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-plane-model-space"}
 
 The map in (2) is algebraic and extends finitely to Baily--Borel by the neat-level construction in @thm:coble-semitoroidal-normalized-closure.
 
@@ -215,7 +215,7 @@ Take the embedding $S_\Co\iscontainedin\lkt$ and the vector $\delta$ of @def:gam
 3. On a @{term:def:picard-general-coble} surface the degree-$2$ @{term:def:numerical-polarization/numerical-polarizations-2} form $67\,456$ @{term:def:group-orbit/orbits} of $\Aut(S)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-degree-two-space"}
 
 (1) is @lem:coble-k3-negative-curves(3), with the remark that an @{term:def:irreducible-closed-subset/irreducible} curve $G\iscontainedin S$ with $h\cdot G=0$ has $f^*h\cdot f^*G=0$.
 
@@ -238,7 +238,7 @@ For the actual degree-two forgetful @{term:def:cells/morphism} of @def:coble-fam
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-finite-stack-cover-obstruction"}
 
 An object of the $2$-fibre is a pair $(y,\theta:a(y)\simeq x)$; an @{term:def:isomorphism-of-objects/isomorphism} from $(y,\theta)$ to $(y',\theta')$ is an @{term:def:isomorphism-of-objects/isomorphism} $b:y\simeq y'$ such that $\theta' a(b)=\theta$. The @{term:def:group/group} $A=\Aut_{\mcM}(x)$ acts on its @{term:def:isomorphism-of-objects/isomorphism} classes by postcomposition of $\theta$. For any chosen $(y,\theta)$ the @{term:def:group-orbit/stabilizer} of its class is exactly the @{term:def:codomain-of-a-map/image} of $\Aut_{\mcP}(y)$ in $A$ under $b\mapsto\theta a(b)\theta^{-1}$: indeed, fixing the class is precisely the existence of such an @{term:def:isomorphism-of-objects/isomorphism} (inverting it if necessary). The @{term:def:group-orbit/orbit}–@{term:def:group-orbit/stabilizer} bijection identifies the @{term:def:index} of this @{term:def:codomain-of-a-map/image} with the @{term:def:group-orbit/orbit}'s cardinality, so the @{term:def:index} is finite.
 
@@ -263,7 +263,7 @@ Let $X'$ be a @{term:def:k3-surface/k3-surface} and $j\colon S_\Co\to\NS(X')$ a 
 Then $j(e_0)$ is big and @{term:def:nef-cone/nef}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-hyperplane-class-nef"}
 
 Suppose a $(-2)$-curve $D$ has $D\cdot j(e_0)<0$, and let $v=c_0e_0+\sum_ic_if^*E_i$ be the @{term:def:orthogonal-complement/orthogonal} projection of $D$ to $j(S_\Co)\tensor\QQ$, written without $j$. Then $D\cdot e_0=2c_0$ and $D\cdot f^*E_i=-2c_i$, so $c_0\le-\tfrac12$.
 The @{term:def:orthogonal-complement/orthogonal-complement} of $j(S_\Co)$ in $\NS(X')$ is @{term:def:definiteness/negative-definite}, so $v^2\ge D^2=-2$, that is $\sum_ic_i^2\le c_0^2+1\le5c_0^2$.
@@ -279,7 +279,7 @@ Let $\oF_2^R$ be the @{term:def:ksba-compactification/ksba-compactification} of 
 2. The closure $\bar Z_P$ of the @{term:def:hsd-arithmetic-subgroup/arithmetic} locus $Z_P$ in $\oF_2^R$ is a @{term:def:closed-subset} of a @{term:def:projective-variety} whose points are @{term:def:ksba-compactification/ksba-stable-pairs}. The actual @{term:def:irreducible-closed-subset/irreducible} ten-nodal stable-pair locus is a dense open of this closure; it is the plane-model moduli locus, not all of $Z_P$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-plane-model-compactification"}
 
 (1) The @{term:def:linear-system-divisors/linear-system} $\abs{e_0}$ gives the double cover of $\PP^2$ branched along $B$, which factors through the contraction of the curves on which $e_0$ is zero. By @lem:coble-k3-negative-curves(1) such a curve is $\bar C$ or $f^*E$, and $e_0\cdot\bar C = H\cdot C = 6$, while $e_0\cdot f^*E = 2H\cdot E$ is zero exactly for the ten curves $E_i$ that $S\to\PP^2$ contracts. The covering @{term:def:endomorphism-monoid/involution} of the double plane lifts to $\sigma$, whose fixed curve is $\bar C$, so the ramification divisor is the @{term:def:codomain-of-a-map/image} of $\bar C$.
 From $C = 6H-2\sum_iE_i$ one gets $3e_0 = f^*(\tfrac12C+\sum_iE_i) = \bar C+\sum_if^*E_i$.
@@ -315,7 +315,7 @@ Let $\overline{\fentwo}$ be the @{term:def:ksba-compactification/ksba-compactifi
 3. The normalization of $W_\Delta$ is a normal compactification of $\bD(T_\Co)/R_{\gent}$, and it maps finitely onto $\bar\Delta$. This map is birational exactly when the map $\fentwo\to\overline{\fentwo}$ is generically @{term:def:injective-map/injective} on $\Delta_2$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-degree-two-compactification"}
 
 (1) is @thm:coble-pair-ksba.
 (2) The normalization map is finite, so the @{term:def:codomain-of-a-map/image} of the @{term:def:closed-subset/closed-set} $W_\Delta$ is @{term:def:closed-subset/closed}, and it is the closure of the @{term:def:codomain-of-a-map/image} of $\Delta_2$.
@@ -330,7 +330,7 @@ On the smooth surface the corresponding bielliptic map contracts $C$ to a node o
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-nodal-ksba-specialization"}
 
 **The parameter and its smoothing.** Use the non-unigonal diagram [@AEGS25, §2.1, pp. 584--585] with $Y=\PP^1\times\PP^1$, $\tau(x,y)=(-x,-y)$, and $D=Y/\tau$. The discriminant is the locus with a node fixed by the lifted @{term:def:enriques-surface/enriques-involution} (see [@AEGS25, Def. 2.7 and the discussion following it, p. 587]); the unigonal locus is a distinct Heegner divisor there. At the @{term:def:picard-general-coble} Coble @{term:def:period-map/period} the @{term:def:orthogonal-complement/orthogonal-complement} of $\tilde h$ in $S_\Co$ is $(\generators{-1}\perp\generators{-2}\perp E_8)(2)$, with just the two opposite roots $\pm\delta$ (@prop:coble-degree-two-space). Thus the degree-four K3 model has exactly the one contracted $(-2)$-curve, and in the non-unigonal model its double-cover branch divisor has precisely an @{term:def:nodal-curve} at one fixed point of $\tau$ and no other singularities. This is the degree-two Coble model of @prop:horikawa-model(2)--(3) [@AEGS25, §§2.1 and 2.3]. This locus is dense in the Coble divisor.
 
@@ -356,7 +356,7 @@ The finite @{term:def:cells/morphism} in @thm:coble-degree-two-compactification(
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-degree-two-ksba-normalization"}
 
 On the dense locus of @prop:coble-nodal-ksba-specialization, the pair $(Z,\eps\bar W)$ determines the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} $S$, the exceptional curve $C$, and the @{term:def:strict-transform} $W$. The equality $W\sim K_S+2h$ of @prop:coble-pair-class(1) recovers $h$ uniquely in the @{term:def:group/torsion-free} @{term:def:group/group} $\Pic(S)$ (the smooth @{term:def:coble-surface} is a rational surface). The polarized pair determines its @{term:def:period-map/period} by @prop:coble-polarized-moduli(2) and @prop:coble-degree-two-space(2). Hence the finite map is generically @{term:def:injective-map/injective}, and in @{term:def:characteristic-of-field/characteristic} zero a generically @{term:def:injective-map/injective} finite dominant @{term:def:cells/morphism} of integral varieties is birational. The @{term:def:codomain-of-a-map/source} is normal, which gives the claimed normalization by the universal property of normalization.
 
@@ -371,7 +371,7 @@ $$
 whereas $K_S+\frac12C+\eps W\sim_\QQ\eps W$. Their log @{term:def:mmp-singularities/canonical} volumes are respectively $8\eps^2$ for the contracted pair and $7\eps^2$ for the resolved pair.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-two-pair-log-volumes"}
 
 By @prop:coble-pair-class, $C^2=-4$, $W^2=7$ and $W\cdot C=2$. The relation $C\sim-2K_S$ gives $K_S\cdot C=2$. Both $\mu^*\bar W-W$ and $\mu^*K_Z-K_S$ are rational multiples of $C$. Intersection with $C$, using the projection formula, gives coefficient $1/2$ in each case. This proves the log-divisor formula. The log divisors are @{term:def:ample-line-bundle} on their respective @{term:def:ksba-compactification/stable} surfaces, and the square of a rational Cartier divisor is preserved by birational @{term:def:pullback-of-divisor/pullback}. The two volumes are therefore
 $$
@@ -396,7 +396,7 @@ $$K_{V_j}+\sum_{k\ne j}V_k|_{V_j}+H|_{V_j}+c_iC_M|_{V_j}+\eps W_M|_{V_j}
 with $E_i|_{V_j}\ge0$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-two-pair-arcwise-models"}
 Flatness and the reduced $S_2$ @{term:def:base-scheme/fibres} make the total spaces normal. Indeed, the total space satisfies $S_2$: over the special point flatness adds the uniformizer to a [regular]{.other-sense} sequence, while the generic surface is already normal. At a codimension-one point of $X_i$ over $0$, the total local ring is one-dimensional and the uniformizer generates its [maximal]{.other-sense} ideal because the quotient by it is the reduced local ring of the special @{term:def:base-scheme/fibre}. At a codimension-one point over the generic point, normality of the generic surface gives regularity. Serre's criterion applies. Consequently $(X_i,\Delta_i+F_i)$ is log @{term:def:mmp-singularities/canonical} by the stable-family condition, equivalently inversion of [adjunction]{.other-sense} over the trait.
 
 A common [regular]{.other-sense} log resolution exists with all the stated supports in simple normal crossings. Put $L_i=K_{X_i/T}+\Delta_i+F_i$. Write $E_i=D_i-p_i^*L_i$. At a prime divisor not exceptional for $p_i$, the two local rings at its generic point are the same discrete valuation ring, so the coefficient in $E_i$ vanishes. At a vertical exceptional prime it is @{term:def:discrepancy} plus one, hence nonnegative by log canonicity, [even]{.other-sense} if the full special @{term:def:base-scheme/fibre} pulls back with multiplicity greater than one. For $P\subseteq H$, restrict to the generic @{term:def:base-scheme/fibre}: the discrepancy-plus-one coefficient is again nonnegative for either endpoint. The remaining possibility is $P=C_M$. At $i=1$, @prop:coble-two-pair-log-volumes gives the [exact]{.other-sense} coefficient zero there; at $i=0$, $C_M$ is not exceptional. These cases cover every prime, so $E_i$ is effective and $p_i$-exceptional.
@@ -421,7 +421,7 @@ $$\phi_0:Y_a\longrightarrow Y_{\mathrm{res}},\qquad
 Their product lifts uniquely to a proper birational surjection $q:Y_a\to G^{\nu}$ with $\phi_i=\pi_i\circ q$, where $\pi_i:G^{\nu}\to Y_i$ are the two graph projections. Neither $\phi_i$ nor $q$ is asserted to be finite.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-weighted-model-over-graph"}
 The affine formula
 $$K_S+c_1C+\eps'W=\mu^*(K_Z+\eps\bar W)+(\eps'-\eps)W$$
 shows that the $a$-pair is @{term:def:ksba-compactification/stable}: the @{term:def:pullback-of-divisor/pullback} is big and @{term:def:nef-cone/nef} and the added divisor is @{term:def:ample-line-bundle}. After shrinking to transverse simple-normal-crossing boundaries, the boundary coefficients are less than one, so the pair is log @{term:def:mmp-singularities/terminal}. At $b_0$ the original resolved pair is @{term:def:ample-line-bundle}; at $b_1$ the identity of @prop:coble-two-pair-log-volumes makes it big and @{term:def:nef-cone/nef}, with [canonical]{.other-sense} model $(Z,\eps\bar W)$. The first divisor in this [canonical]{.other-sense} model is zero. This is compatible with the marked-family definition: coefficient $c_1$ stays positive while the zero divisor occupies the first label. Every prime divisor in a marked family must dominate the @{term:def:base-scheme/base}, so that label stays empty on the @{term:def:irreducible-closed-subset/irreducible} contracted closure.
@@ -446,7 +446,7 @@ Use the notation of @thm:coble-weighted-model-over-graph. For $e\in\{0,1\}$, the
 Nonfiniteness of $\pi_e$ is therefore equivalent to the existence of an integral @{term:def:projective-variety/projective} curve $L\subset Y_a$ for which $\phi_e(L)$ is a point but $\phi_{1-e}(L)$ is a curve. A curve contracted by both reductions is inconclusive, because it disappears in $q$. In particular, the @{term:def:base-scheme/fibres} of $\phi_0,\phi_1$ are not equivalent to the graph @{term:def:base-scheme/fibres} $\pi_0,\pi_1$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-normalized-graph-fibre-criterion"}
 Fix $e=0$; reversing the indices proves the other case. Surjectivity of $q$ gives $q(\phi_0^{-1}(y))=\pi_0^{-1}(y)$ for every $y\in Y_0$. Properness makes a quasi-finite $\pi_0$ finite, and normality of $Y_0$ then makes a finite birational map an @{term:def:isomorphism-of-objects/isomorphism}. If it is an @{term:def:isomorphism-of-objects/isomorphism}, $\psi=\pi_1\circ\pi_0^{-1}$ supplies the last property, which plainly makes $\phi_1$ constant on every @{term:def:base-scheme/fibre} of $\phi_0$.
 
 Conversely suppose $\phi_1$ is constant on every such @{term:def:base-scheme/fibre}. Zariski's main theorem makes the @{term:def:base-scheme/fibre} $F=\phi_0^{-1}(y)$ connected. It therefore maps to one point of $G$, and finiteness of $\nu$ makes $q(F)$ a point because $q(F)$ is also connected. If constancy fails on some @{term:def:base-scheme/fibre}, choose a curve $L$ there on which $\phi_1$ is nonconstant; then $q(L)$ is a curve over $y$. The map $q$ contracts every curve contracted by both $\phi_0$ and $\phi_1$.
@@ -469,7 +469,7 @@ P\cdot\widetilde E=\frac14,\qquad P^2=A^2-\frac14,\qquad A\cdot\widetilde E=0.$
 These are @{term:def:intersection-number-divisor-curve/intersection-numbers} on $\widetilde V$, equivalently the rational @{term:def:intersection-number-divisor-curve/intersection-numbers} on $V_0$ computed by @{term:def:pullback-of-divisor/pullback}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp2-two-a7-cover-model"}
 The @{term:def:pullback-of-divisor/pullback} identities on the double cover follow from $K_X=\psi^*K_S+E$ and $\psi^*C=2E$. By hypothesis, $A$ is the @{term:def:pullback-of-divisor/pullback} of the rescaled @{term:def:ksba-compactification/stable} @{term:def:ample-line-bundle/ample-class} $L_1$ after the $c_1$ contraction, so it is @{term:def:orthogonal-complement/orthogonal} to every chain curve, while $E_i^2=-2$. Crepancy gives $K_{\widetilde V}\cdot E_i=0$, and $K_{\widetilde V}+\widetilde D\sim0$ on the @{term:def:anticanonical-pair} gives $\widetilde D\cdot E_i=0$. The disjointness hypothesis excludes chain curves from the support of $\widetilde D$; vanishing @{term:def:intersection-number-divisor-curve/intersection-numbers} alone would permit cancellations between its components.
 
 Let $Q$ be the negative @{term:def:cartan-matrix} of the $A_{15}$ chain, put $M=-Q$, and let $e_8$ denote its eighth coordinate vector. Thus $M$ is @{term:def:definiteness/positive-definite}. Write $f=(F_i)$ and $r=-Qe_8$. The intersections of $P=A-E-F$ with the chain form the vector
@@ -509,7 +509,7 @@ Consequently any model with a [regular]{.other-sense} prescribed @{term:def:endo
 Fix the normalized polarized components of an slc @{term:def:ksba-compactification/stable} surface pair, including their @{term:def:ample-line-bundle} boundaries, differents, marked conductor curves and incidence graph. Assume that all identification gluings take place on reduced conductor curves with marked point data, not on arbitrary nonreduced gluing @{term:def:scheme-as-lrs/schemes}. Then there are only finitely many @{term:def:ksba-compactification/stable-pairs} obtainable from these data. There are also only finitely many prescribed boundary-preserving @{term:def:endomorphism-monoid/involutions} on each fixed normalized component. In particular, a positive-dimensional normalized-graph @{term:def:base-scheme/fibre} on this locus cannot come solely from continuous conductor self-gluing or from varying a prescribed @{term:def:endomorphism-monoid/involution}; it must come from varying normalized polarized components.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-reduced-curve-gluing-rigidity"}
 Start with one marked normal conductor curve $(\Gamma,D)$. Ampleness and @{term:not:divisor-adjunction/adjunction} give positive @{term:def:degree-line-bundle-curve/degree} of $K_\Gamma+D$, with coefficients at most one. If $\Gamma$ has genus at least two, its automorphisms are finite. If $\Gamma$ is [elliptic]{.other-sense}, positivity makes the marking support a nonempty finite set. After choosing an origin and a point of that support, a translation preserving the support is determined by the @{term:def:codomain-of-a-map/image} of the chosen point, so there are only finitely many such translations. The origin-preserving @{term:def:endomorphism-monoid/automorphism-group} of an [elliptic]{.other-sense} curve is finite, and the full marked @{term:def:endomorphism-monoid/automorphism-group} is therefore finite as well; nonzero @{term:def:torsion-module/torsion} translations are allowed by this argument. If $\Gamma\cong\PP^1$, positivity and coefficients at most one force at least three marked points, and an automorphism in the identity component fixes each of them. The marked @{term:def:endomorphism-monoid/automorphism-group} is therefore finite; the same holds on all components of a reducible marked conductor and on their finite incidence graph.
 
 Each gluing @{term:def:isomorphism-of-objects/isomorphism} between two marked components is a torsor under one of these finite @{term:def:group/groups}, so all individual gluing-isomorphism @{term:def:scheme-as-lrs/schemes} are finite. Taking the product over the finite graph, and then taking the conductor @{term:def:pullback-square/pushout}, leaves finitely many @{term:def:isomorphism-of-objects/isomorphism} classes of full @{term:def:ksba-compactification/stable-pairs}: the specified conductor identifications determine at most one such @{term:def:pullback-square/pushout}. Separately, a normalized polarized component has @{term:def:ample-line-bundle} log-canonical divisor and therefore finite @{term:def:endomorphism-monoid/automorphism-group}, so it admits only finitely many prescribed @{term:def:endomorphism-monoid/involutions}. For the cusp-41 self-gluing example (`computations/reports/coble_650-gluing-rigidity.py`), a Type II flip has precisely three fixed-point-free two-torsion translations.
@@ -519,7 +519,7 @@ Each gluing @{term:def:isomorphism-of-objects/isomorphism} between two marked co
 Let $V$ be a smooth anticanonical surface with an integral smooth [elliptic]{.other-sense} curve $E\in|-K_V|$, a big @{term:def:nef-cone/nef} $\QQ$-Cartier divisor $H$, and an @{term:def:endomorphism-monoid/involution} preserving both with finite fixed locus and four fixed points on $E$. Contract the $H$-null curves, and then form the Enriques quotient, or perform these operations in the opposite order. If $H\cdot E>0$, the contraction is an @{term:def:isomorphism-of-objects/isomorphism} around each of the four points: their $A_1$ singularities on the normalized @{term:def:ksba-compactification/stable} quotient, the rational conductor, its four branch points, and its [elliptic]{.other-sense} double-cover modulus survive unchanged. In a two-end single rectangle the two $H\!\mid_E$ @{term:def:degree-line-bundle-curve/degrees} have the same sign, so exactly one end cannot collapse while the other survives.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-typeii-stable-four-point-conductor"}
 For an integral $H$-null curve $\Gamma\ne E$, @{term:not:divisor-adjunction/adjunction} gives $\Gamma^2-E\cdot\Gamma=2p_a(\Gamma)-2$, while effectivity and Hodge [index]{.other-sense} leave only $(\Gamma^2,E\cdot\Gamma)=(-1,1)$ or $(-2,0)$. A $(-1,1)$ null curve through a fixed point is preserved by the @{term:def:endomorphism-monoid/involution}: otherwise, at that common point its intersection with its @{term:def:codomain-of-a-map/image} is $a\ge1$ and their Gram determinant $1-a^2$ is nonpositive, whereas a negative-definite two-curve Gram matrix has positive determinant. Contracting that $(-1)$-curve descends the @{term:def:endomorphism-monoid/involution}. At the smooth isolated fixed @{term:def:codomain-of-a-map/image} point its tangent action must then be $-\id$, whose exceptional lift fixes every point of the exceptional curve, contrary to the finite fixed locus. Thus none of the four points meets a null curve. When $E$ is not null, contraction restricts to an @{term:def:isomorphism-of-objects/isomorphism} around each of them, in either order of contraction and quotient, by the equivariant @{term:def:ksba-compactification/stable} construction.
 
 The rest is a direct quotient calculation. Riemann--Hurwitz for $E\to E/\sigma$ gives a @{term:def:projective-morphism-of-schemes/projective} line with four distinguished branch points. At each, local linearization gives the invariants $(x^2,xy,y^2)$ with $x^2y^2-(xy)^2=0$, an [ordinary]{.other-sense} $A_1$ germ, and conductor $(x^2,xy)$; blowing up no branch point is therefore hidden by the @{term:def:ksba-compactification/stable} contraction. Normalizing three branch points to $0,1,\infty$ and writing the fourth as $\lambda$ gives the double cover
@@ -543,7 +543,7 @@ $$
 Identify $U$ with its @{term:def:codomain-of-a-map/image} in $S$. There are only finitely many @{term:def:isomorphism-of-objects/isomorphism} classes over $S$ of finite covers $f:X\to S$ such that $X$ is @{term:def:demi-normal-slc/demi-normal}, the generic @{term:def:degree-of-finite-morphism/degree} over each component of $S$ is at most two, every component of $X$ dominates a component of $S$, and $f^{-1}(U)\to U$ is étale. The conclusion includes slc cover pairs with boundary prescribed by @{term:def:pullback-of-divisor/pullback} of the fixed marked divisor $W$. No flatness of $f$ along the excluded locus is assumed.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-finite-admissible-stable-covers"}
 On each connected component of $U$, an étale cover of @{term:def:degree-of-finite-morphism/degree} one is unique, and an étale double cover is a $\ZZ/2$-torsor, including the [split]{.other-sense} torsor. Such torsors are classified by
 $$
 H^1_{\mathrm{\acute et}}(U,\ZZ/2).
@@ -580,7 +580,7 @@ Use the common weighted model of @thm:coble-weighted-model-over-graph. Let $B$ b
 Thus any positive-dimensional @{term:def:base-scheme/fibre} of this @{term:def:orientation-classes/orientation} has a dense open subset in one fixed $(J,j)$ Type II stratum with fixed normalized component and conductor combinatorics.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-fixed-j-resolved-constant-family"}
 Consider one generic-$U$ trait through the common weighted model, taking a finite extension carrying the @{term:def:ksba-compactification/stable} families when necessary. Its punctured contracted singular arc lies in the singular one-node boundary of @thm:coble-equivariant-one-node-boundary, since its $A_1$ fixed node is a section. By @thm:coble-boundary-integral-vhs, the integral Coble local system and Hodge filtration are the anti-invariant subsystem of the resolved cover's local system and filtration. The simultaneous resolution extends that filtration on the exceptional-root @{term:def:orthogonal-complement/orthogonal-complement}. Thus these endpoint constructions have the same monodromy logarithm and limiting mixed Hodge structure on that subsystem.
 
 We also need its relation to the full K3 degeneration. Write $L=H^2(X_t,\ZZ)$, $S_\Co=L^{\iota_\Co}$ and $T_\Co=S_\Co^\perp$. The generic resolved cover has the invariant divisor $R_0=\psi^*W$ with $R_0^2=14$ by @prop:coble-two-pair-log-volumes. Monodromy fixes this class and @{term:def:group-orbit/preserves} $S_\Co$. Its action on $S_\Co$ therefore lies in the @{term:def:group-orbit/stabilizer} of a positive vector. The perpendicular @{term:def:lattice/lattice} $R_0^\perp\cap S_\Co$ is @{term:def:definiteness/negative-definite}, so its integral isometry @{term:def:group/group} is finite; restriction to that @{term:def:lattice/lattice} is @{term:def:injective-map/injective} on this @{term:def:group-orbit/stabilizer}, since $R_0$ and its perpendicular span $S_\Co\otimes\QQ$. After a finite @{term:def:base-scheme/base-change} the monodromy logarithm $N$ vanishes on $S_\Co$. Since $N$ is skew-adjoint, $\operatorname{im}N_\QQ\subset T_\Co\otimes\QQ$. In Type II the @{term:def:saturation/saturated} monodromy plane is therefore
@@ -601,7 +601,7 @@ For each $b\in B$, a local branch of a hyperplane section through a point above 
 For the explicit fixed-node pencil defined below, the resolved and contracted normalized central @{term:def:ksba-compactification/stable-pairs} are $F_{\mathrm{res}}$ and $F_{\mathrm{con}}$, with the component counts, singularities, conductors and log divisors given below. Both are single-component normal pairs with empty conductor. The two coefficient families of relative log @{term:def:mmp-singularities/canonical} section rings commute with arbitrary @{term:def:base-scheme/base-change}. The normalized graph @{term:def:base-scheme/fibre} over the point of $Y_{\mathrm{res}}$ determined by $F_{\mathrm{res}}$ is finite.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-extra-node-normalized-limits"}
 
 1. The fixed-node pencil
 
@@ -838,7 +838,7 @@ The coordinate calculations are in `computations/reports/coble_650-fixed-pencil-
 Use $F_{\rm con}=(Z_c,\varepsilon\bar W)$ from @thm:coble-extra-node-normalized-limits and its normalized coarse class $z\in Y_{\rm con}$. Then $\pi_1^{-1}(z)$ is finite. Every generic-$U$ contracted @{term:def:ksba-compactification/stable} trait whose @{term:def:closed-subset/closed} pair is $F_{\rm con}$ admits a simultaneous Wahl extraction whose resolved @{term:def:ksba-compactification/stable} @{term:def:closed-subset/closed} pair is $F_{\rm res}$ with its marking.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:extra-node-reverse-fibre"}
 Take any such contracted @{term:def:ksba-compactification/stable} family $f:\mathcal Z\to T$. Its generic and special surfaces are geometrically integral normal surfaces, so the total space is normal by flatness, $S_2$, and the usual uniformizer argument at the generic point of the special @{term:def:base-scheme/fibre}.
 
 **The underlying family is $\mathbb Q$-Gorenstein.** On the generic contracted @{term:def:coble-surface} @thm:coble-log-enriques-resolution gives $2K\sim0$: on its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} $2K_S+C\sim0$ and $\mu^*(2K_Z)=2K_S+C$. This relation descends to the fraction field $K$ of $T$. Indeed Cartierness descends from $\bar K$, and the line bundle $\mathcal O(2K_{\mathcal Z_\eta})$ becomes trivial over $\bar K$. Field-extension @{term:def:base-scheme/base-change} for $H^0$ makes its space of sections one-dimensional over $K$; a nonzero section becomes nowhere vanishing over $\bar K$, hence is already nowhere vanishing over $K$. Choose the resulting rational function witnessing $2K_{\mathcal Z_\eta}\sim0$ and regard it as a function on $\mathcal Z$. Its divisor differs from the integral Weil divisor $2K_{\mathcal Z/T}$ only vertically. Since $\mathcal Z_0$ is integral and reduced, there is one vertical prime, with integral coefficient, and it is principal over the trait. Hence $2K_{\mathcal Z/T}$ is principal and in particular Cartier. The @{term:def:base-scheme/fibres} are Cohen--Macaulay, so the relative dualizing module is @{term:def:flat-morphism/flat} and @{term:def:relative-evaluation/commutes} with @{term:def:base-scheme/base-change} (see [@stacks-0BV8; @stacks-0C0Z]). Its [invertible]{.other-sense} locus is open. Each @{term:def:base-scheme/fibre} has a unique non-Gorenstein point; the four special $A_1$ points are Gorenstein. The generic non-Gorenstein point is geometrically unique, so its residue field is $K$: any nontrivial finite extension in @{term:def:characteristic-of-field/characteristic} zero would give more than one geometric point. Properness therefore extends this $K$-point to a section $\sigma:T\to\mathcal Z$, whose @{term:def:closed-subset/closed} point belongs to the @{term:def:closed-subset/closed} non-Gorenstein locus and hence is the $\frac14(1,1)$ singularity.
@@ -906,7 +906,7 @@ The fixed-node pencil has the normal central quotient constructed in @thm:coble-
 Let $z$ be a @{term:def:closed-subset/closed} point of $Y_{\rm con}$ whose underlying @{term:def:ksba-compactification/stable-pair} $(Z_0,\varepsilon\bar W_0)$ has a geometrically integral normal surface, exactly one $1/4(1,1)$ singularity and only Du Val singularities elsewhere. Then $\pi_1^{-1}(z)$ is finite. Likewise, let $\mu_0:X_0\to Z_0$ be the [minimal]{.other-sense} extraction of the $\frac14(1,1)$ singularity alone, with exceptional curve $C$, put $W_0'=\mu_0^*\bar W_0-C/2$, and let $y$ be the corresponding normalized resolved endpoint. Then $\pi_0^{-1}(y)$ is finite. Moreover, all such matched endpoints lie in one common open subset of $G^\nu$ on which both projections are @{term:def:isomorphism-of-objects/isomorphisms} onto their open @{term:def:codomain-of-a-map/images} in the normal closures; each @{term:def:base-scheme/fibre} over these endpoints is one reduced point. Here $W_0'$ is the divisorial specialization, not necessarily the @{term:def:strict-transform} under increased branch contact.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-quarter-ade-normalized-fibres"}
 **Simultaneous extraction and integral class specialization.** For any generic-$U$ contracted @{term:def:ksba-compactification/stable} trait $\mathcal Z\to T$, the construction in @prop:extra-node-reverse-fibre gives a section blowup $\mu:\widehat{\mathcal S}\to\mathcal Z$ with no exceptional vertical surface. In more detail, $2K_{\mathcal Z/T}$ is principal by the relation $2K\sim0$ on the generic contracted @{term:def:coble-surface} and the single principal vertical @{term:def:base-scheme/fibre}; Hacking's equation [@Hac13, arXiv v1, (2.1) and the paragraph following Remark 2.1] forces the completed germ to be the product of the Wahl germ with the trait. Its section blowup yields the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of the $\frac14(1,1)$ singularity on each @{term:def:base-scheme/fibre}, with @{term:def:base-scheme/horizontal} exceptional $(-4)$-curve $\mathcal C$, and any further special Du Val points remain [ordinary]{.other-sense} Du Val points. $$K_{\widehat{\mathcal S}/T}=\mu^*K_{\mathcal Z/T}-\tfrac12\mathcal C,
 \qquad \mathcal W'=\mu^*\bar{\mathcal W}-\tfrac12\mathcal C.$$
 
@@ -973,7 +973,7 @@ Keep $U$, $Y_{\mathrm{con}}$ and $\varepsilon$ as in @thm:coble-two-pair-arcwise
 If a Type II or III endpoint has $Z_0$ geometrically integral and normal, then $Z_0$ is strictly log @{term:def:mmp-singularities/canonical} somewhere, and every strictly log @{term:def:mmp-singularities/canonical} germ lies off $\operatorname{Supp}\bar W_0$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-normal-klt-contracted-typei"}
 After a finite extension defining the prescribed generic cover, write $T=\operatorname{Spec}A$, with uniformizer $t$ and fraction field $K$. Normality of the two surface @{term:def:base-scheme/fibres} makes them Cohen--Macaulay; flatness then makes $\mathcal Z$ Cohen--Macaulay. At a @{term:def:base-scheme/horizontal} codimension-one point its local ring is @{term:def:regular-scheme/regular} by normality of the generic @{term:def:base-scheme/fibre}. The only vertical prime is the reduced integral @{term:def:base-scheme/fibre} $Z_0$; at its generic point the [maximal]{.other-sense} ideal is generated by $t$, since the quotient by $t$ is a field. Thus $\mathcal Z$ is normal by Serre's criterion. The generic relation $2K_{Z_\eta}\sim0$ follows from @thm:coble-log-enriques-resolution. A rational function witnessing it has
 $$
 2K_{\mathcal Z/T}-\operatorname{div}(f)=aZ_0
@@ -1033,7 +1033,7 @@ The normalization of $\bar Z_P$ in @thm:coble-plane-model-compactification is th
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-polarized-semitoroidal-closures"}
 
 For the plane model take $V=T_\Co\otimes\QQ\subset V'=e_0^\perp\otimes\QQ$. The ambient @{term:def:group/group} contains the @{term:def:discriminant-rep/discriminant-kernel} by unimodular gluing, and so is congruence. The @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image} and generically @{term:def:injective-map} are those of @prop:coble-plane-model-space. Algebraicity and the finite [minimal]{.other-sense} extension follow from the neat-level construction in @thm:coble-semitoroidal-normalized-closure. Apply that theorem to the ambient semitoroidal normalization of [@AET23, Thm. 1.2]. The resulting normalized closure maps finitely onto the closure of the @{term:def:ksba-compactification/stable-pairs}. On the general double-plane locus the pair determines the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} and the @{term:def:pullback-of-divisor/pullback} of the ramification divisor, of class $3e_0$; the Picard @{term:def:group/group} of a smooth K3 is @{term:def:torsion-free-module/torsion-free}, so the @{term:def:numerical-polarization/polarization} $e_0$ is recovered. The polarized @{term:def:period-map/period} therefore is recovered, by Torelli. The finite map is birational, so it is the normalization of the stable-pair closure.
 
@@ -1057,7 +1057,7 @@ The normalized closures in @cor:coble-polarized-semitoroidal-closures contain th
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-polarized-actual-period-loci"}
 
 The actual @{term:def:group/group} identifications are @thm:gamma-co-is-the-stack-monodromy. The two full @{term:def:arithmetic-group/arithmetic-groups} contain the @{term:def:discriminant-rep/discriminant-kernel} by @prop:coble-polarized-moduli(1). That @{term:def:kernel-cokernel} contains a component-reversing isometry, the @{term:def:reflection-in-a-vector/reflection} in the positive norm-two generator of $T_\Co=\langle2\rangle\oplus E_{10}(2)$: it is minus the identity on the first factor, acts trivially on its order-two @{term:def:metric-dual/discriminant-group} and on the second factor, and reverses the @{term:def:orientation-classes/orientation} of a positive two-plane containing the generator. Thus restricting both ambient and covering @{term:def:group/groups} to the @{term:def:group-orbit/stabilizer} of $D$ leaves their indices unchanged. Since both covering @{term:def:group/groups} contain the projectively trivial subgroup $\{\pm\id\}$, these indices are their generic covering @{term:def:degree-of-finite-morphism/degrees}. @{term:def:hsd-arithmetic-subgroup/initial-arithmetic} finiteness is the finite-index quotient construction; the indices were computed in @prop:coble-plane-model-space(1) and @prop:coble-degree-two-space(2).
 
@@ -1074,7 +1074,7 @@ The actual @{term:def:hsd-period-domain/period} spaces contain the @{term:def:pi
 Let $\Gamma'\iscontainedin\Orth(T_\Co)$ be a subgroup that contains $\ker\rho$. Then the covering $\bD(T_\Co)/\Gamma'\to F^{\mathrm{un}}_\Co$ extends to a finite @{term:def:cells/morphism} of the Baily--Borel compactifications.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-bb-finite"}
 
 Put $\Gamma=\Orth(T_\Co)$ and $N=\ker\rho$, a normal subgroup of finite @{term:def:index}, and for a @{term:def:group/group} $G$ between $N$ and $\Gamma$ let $A(G)$ be the graded ring of $G$-automorphic forms on $\bD(T_\Co)$.
 The Baily--Borel compactification of $\bD(T_\Co)/G$ is the @{term:def:projective-variety/projective} spectrum of $A(G)$, the forms of @{term:def:graded-object/degree} $k$ being the sections of the $k$-th power of an @{term:def:ample-line-bundle/ample-line-bundle} on it [@Loo02, Thm. 2.4], as in the proof of @cor:looijenga-empty-arrangement. So $A(G)$ is a @{term:def:module-subcategories} algebra.
@@ -1095,7 +1095,7 @@ The faces and rank-two compatibility data are those of this common refinement. T
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-symmetrized-compactification"}
 
 Put $N=\bigcap_{g\in G}g(G\cap H)g^{-1}$, the finite-index normal [core]{.other-sense}. For each left coset $g(G\cap H)$ define $p_g:X_N\to X_H$ by $[x]\mapsto[g^{-1}x]_H$. The map is independent of the coset representative, and normality of $N$ makes it well defined. Let $Z_N$ be the normalization of the reduced graph closure
 $$
@@ -1125,7 +1125,7 @@ Let $\mcf_A$ be the collection of the @{term:def:semitoroidal-compactification/s
 Then $\mcf_A$ is not $\Orth(T_\Co)$-invariant.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-degree-two-semifan-not-invariant"}
 
 The @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ form one @{term:def:group-orbit/orbit} of $\Orth(T_\Co)$ (@thm:unpolarized-cusps), so an element $g$ carries the cusp over $k=2$ to the cusp over $k=5$, and it induces an isometry of their boundary @{term:def:lattice/lattices}.
 If $\mcf_A$ were invariant, this isometry would carry $\mcf^2\intersect\delta^{\perp}$ to $\mcf^5\intersect\delta^{\perp}$.

@@ -5,7 +5,7 @@
 If $L$ is @{term:def:definiteness/definite}, then $L[k]$ is finite for every $k\in\bZ$, and $\Orth(L)$ is finite.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:definite-finiteness"}
 The scalar extension $L\injects L_\bR$ is discrete, and for fixed $k$ the shell $L[k]$ lies on a compact @{term:def:spheres} for the positive-definite form $\beta_L$ or $-\beta_L$; hence $L[k]$ is finite.
 
 Choose a $\bZ$-basis $e_1,\dots,e_r$ of $L$.

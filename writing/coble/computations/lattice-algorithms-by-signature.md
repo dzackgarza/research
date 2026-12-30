@@ -27,7 +27,7 @@ notes: |-
 2. In $U$ with $\beta_U(v,w) = x_1y_2+x_2y_1$ for $v = (x_1,x_2)$ and $w = (y_1,y_2)$, the vectors of square $0$ are $\theset{(x,0)}\union\theset{(0,y)}$, an infinite set.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:vectors-of-given-square"}
 
 For (1), write $v = \sum_i x_ib_i$ in the @{term:def:based-module}.
 Then $\varepsilon v^2 = x^{\mathsf T}(\varepsilon G)x \geq \lambda\, x^{\mathsf T}x$, so $\varepsilon v^2\leq c$ forces $\lvert x_i\rvert\leq\sqrt{c/\lambda}$ for each $i$.
@@ -44,7 +44,7 @@ The series $\Sum_{v\in L} q^{\varepsilon v^2}$ converges absolutely for $\lvert 
 For $L = U$ the coefficient of $q^0$ in $\Sum_{v\in U} q^{v^2}$ is infinite.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:theta-series-convergence"}
 
 Let $N(c)$ be the number of $v\in L$ with $\varepsilon v^2 = c$.
 By @prop:vectors-of-given-square(1), $N(c)\leq(2\sqrt{c/\lambda}+1)^n$, a bound polynomial in $c$.
@@ -59,7 +59,7 @@ The statement for $U$ is @prop:vectors-of-given-square(2).
 2. $\Orth(U)$ has order $4$: in the @{term:def:based-module} $e = (1,0)$, $f = (0,1)$ it consists of $\pm\mathrm{id}$ and $\pm\sigma$, where $\sigma$ exchanges $e$ and $f$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orthogonal-group-of-definite-lattice"}
 
 For (1), let $b_1,\dots,b_n$ be a @{term:def:based-module} of $L$ and let $c = \max_i \lvert b_i^2\rvert$.
 An isometry $g$ maps each $b_i$ to a vector of the same square, so $g(b_i)$ lies in the finite set of @prop:vectors-of-given-square(1).
@@ -90,7 +90,7 @@ Then $\operatorname{sig}(\RR^I, G[I,I]) = \operatorname{sig}(\QQ^I, R_I)$, and $
 Hence the type of $\Sigma_I$ in @def:coxeter-system-type, and the type of the @{term:def:coxeter-subdiagram} in @def:elliptic-subdiagram, are determined by the @{term:def:signature} over $\QQ$ of the integer matrix $R_I$, componentwise.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:subdiagram-type-integer-gram"}
 
 Let $D = \operatorname{diag}(\lvert r_i^2\rvert)_{i\in I}$, a diagonal matrix with positive entries.
 For $i\neq j$, $G[I,I]_{ij} = 2\cos(\pi/m_{ij}) = 2g_{ij}$ by @def:coxeter-gram-form and @def:coxeter-vinberg-diagram, so $r_i\cdot r_j = g_{ij}\sqrt{r_i^2r_j^2} = \tfrac12 G[I,I]_{ij}\sqrt{\lvert r_i^2\rvert\,\lvert r_j^2\rvert}$.

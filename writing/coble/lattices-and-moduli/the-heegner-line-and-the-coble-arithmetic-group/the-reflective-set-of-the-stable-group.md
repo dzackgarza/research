@@ -41,7 +41,7 @@ Then, for a @{term:def:saturation/primitive} $v$, $s_v$ is an isometry of $T_\Co
 Consequently the @{term:def:reflective-set} of $\widetilde\Orth^+(T_\Co)$ is exactly the set of @{term:def:saturation/primitive} @{term:def:2elementary-roots/short-roots}, which is every vector of square $-2$, and no @{term:def:2elementary-long-root} lies in it.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-reflective-set"}
 
 *Integrality.*
 A @{term:def:saturation/primitive} $v$ has $\divisibility_{T_\Co}(v) = 2$ (@lem:divisibilityAlwaysTwoTco), so $\beta(v,T_\Co) = 2\ZZ$; then $2\beta(x,v)/\beta(v,v)$ is an integer for every $x\in T_\Co$ exactly when $\beta(v,v)$ divides $4$, because $2\beta(x,v)$ runs over $4\ZZ$ while $\beta(v,v)$ need not divide it.
@@ -94,7 +94,7 @@ and consequently every vector of $T_\Co$ of square $-2$ has $a$ [odd]{.other-sen
 2. the @{term:def:reflection-in-a-vector/reflection} in an $E_8(2)$-vector of square $-4$, in particular the @{term:def:reflection-in-a-vector/reflection} used to write $-\id_{E_8(2)}$ as a product of eight of them, is not in $W(T_\Co)$ — it is not [even]{.other-sense} in $\ker\rho_{T_\Co}$ (@prop:gamma-co-reflective-set, part 3).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:minus-two-vectors-use-the-two-summand"}
 
 $u^2 = 2ab\cdot2\equiv0\pmod4$ for $u = ae' + bf'$ in $U(2)$ with $e'\cdot f' = 2$, and $w^2\in4\ZZ$ because the form on $E_8(2)$ is twice the @{term:def:even-bilinear-form/even} form on $E_8$; $a^2\equiv a\pmod 2$, so $v^2 = 2a^2 + u^2 + w^2\equiv2a\pmod4$. For $v^2 = -2\equiv2\pmod4$ this gives $2a\equiv2$, that is $a$ [odd]{.other-sense}.
 
@@ -120,7 +120,7 @@ Write $T_\Co=B(2)$ with $B=\langle1\rangle\perp E$ and $E=U\perp E_8(-1)$. For $
 2. The @{term:def:codomain-of-a-map/image} $h(W(T_\Co))$ is the span of the actual root shadows and has dimension $55$. The weaker test $v^2_{T_\Co}\equiv-2\pmod4$ admits $1024$ candidate residues; their shadow matrices span a larger space of dimension $56$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:root-shadow-residues"}
 
 For a root $v=(a,x)$, $v_B^2=-1$ gives $a$ [odd]{.other-sense} and
 $$-1\equiv1+2q(\bar x)\pmod4.$$
@@ -153,7 +153,7 @@ So $\iota\in W(T_\Co)$ if and only if $\epsilon\in W(T_\Co)$.
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:sign-reduces-to-positive-plane"}
 
 $T_\Co = B(2)$ means $\beta_{T_\Co} = 2b_B$, so a $B$-basis vector of square $-1$ has $T_\Co$-square $-2$, and the displayed @{term:def:orthogonal-sum/orthogonal} decomposition is a $\ZZ$-basis of pairwise @{term:def:orthogonal-complement/orthogonal} vectors. The @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ in $c_j$ is $x\mapsto x + \beta(x,c_j)c_j = x + 2b_B(x,c_j)c_j$, integral because $\beta(c_j,T_\Co)\subseteq 2\ZZ$, so $s_{c_j}\in W(T_\Co)$ by @prop:gamma-co-reflective-set, part 1.
 Their product is $-1$ on $\langle c_1,\dots,c_9\rangle$ and $+1$ on its @{term:def:orthogonal-complement/orthogonal-complement}, and composing with $\epsilon$ gives $-\id_{T_\Co}$ on both pieces.
@@ -169,7 +169,7 @@ Let $g\in T_\Co$ span the $\langle 2\rangle$ summand of $T_\Co = \langle 2\rangl
 3. hence $\ker\rho_{T_\Co}\neq W(T_\Co)$, and the @{term:def:reflection-in-a-vector/reflection} @{term:def:index} that remains is the one inside $\widetilde\Orth^+(T_\Co) = \ker\rho_{T_\Co}\intersect\Orth^+(T_\Co)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:kernel-exceeds-short-roots"}
 
 (1) $g^2 = 2$, and $x\cdot g\in 2\Z$ for every $x\in T_\Co$: the three summands of the decomposition are mutually @{term:def:orthogonal-complement/orthogonal} and each has all its pairings [even]{.other-sense}, so every pairing in $T_\Co$ is @{term:def:even-lattice/even}. Hence $s_g(x) = x-(x\cdot g)g$ is integral, and being a @{term:def:reflection-in-a-vector/reflection} it is an isometry with $s_g^2 = \id$. For $x\in T_\Co$ the difference $s_g(x)-x = -(x\cdot g)g$ lies in $2T_\Co$, so $s_g\equiv\id\bmod 2$ and $\rho_{T_\Co}(s_g) = \id$, under the convention that $\rho_{T_\Co}(h) = \id$ means $h\equiv\id\bmod 2$ (proof of @prop:gamma-co-reflective-set, part (3)).
 
@@ -196,7 +196,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-2adic-closure-short-roots"}
 
 Integral pivot words are recorded in `computations/reports/coble_766_rel_mod16_independent.py`. It uses the diagonal unimodular form and exactly 1641 @{term:def:reflection-in-a-vector/reflections} in @{term:not:lattice-basic-invariants} $-1$ vectors with coordinates in $\{-1,0,1\}$, up to sign. Each inserted pivot is the reduction of an integral word: it starts with these @{term:def:reflection-in-a-vector/reflections}, then uses squares, commutators and multiplication by inverses of already inserted pivots. The leading pivots at levels $2,4,8$ number $55,54,55$ respectively. In particular the 55 pivots at level $8$ certify the full third layer. The script sifts both signs to the identity modulo $16$. Its block sign is taken on the @{term:def:orthogonal-complement/orthogonal-complement} of the @{term:def:characteristic-of-field/characteristic} positive unit $c=(3,0,1,1,1,1,1,1,1,1,0)$ in the diagonal $I_{1,8}$ on coordinates $0,2,\dots,9$. That complement is @{term:def:even-lattice/even} @{term:def:definiteness/negative-definite} unimodular of @{term:def:rank-of-free-module/rank} eight, hence $E_8(-1)$; the remaining three coordinates (the line of $c$ and the other positive and negative @{term:def:based-module} vectors) give $\langle1\rangle\perp U$. This is therefore the required integral block sign up to conjugation. The full root @{term:def:group/group} is normal, so the resulting local membership and full third layer transport to the stipulated marking.
 
@@ -228,7 +228,7 @@ $$
 Consequently $\epsilon'=\delta_{E_8}(-\id_{T_\Co})$ and $\epsilon=-\id_{\langle u_1,u_2\rangle}\oplus\id_{\langle c_1,\dots,c_9\rangle}$ of @lem:sign-reduces-to-positive-plane lie in $W(T_\Co)$, and $W(T_\Co)$ has finite @{term:def:index} in $\Orth(B)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-block-sign-in-w"}
 
 Step 0. @{term:def:reflection-in-a-vector/initial-reflection} and spinor characters. For $v\in B$ with $v^2=-1$, $s_v(x)-x=2b_B(x,v)v\in2B$, so $W(T_\Co)\subseteq\Gamma(2)$, and $gs_vg^{-1}=s_{gv}$ makes $W(T_\Co)$ normal in $\Orth(B)$. The rational spinor @{term:def:spinor-norm/norm} $\Theta_\QQ$ below satisfies $\Theta_\QQ(s_v)=[b_B(v,v)]=[-1]=\det s_v$, so $\Theta_\QQ=\det$ on $W(T_\Co)$.
 
@@ -287,7 +287,7 @@ $$\delta_{E_8}\in W(T_\Co)\iff k\in W(T_\Co),$$
 and the remaining factor belongs to $W(T_\Co)$ by @thm:coble-block-sign-in-w.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:block-sign-reduces-to-gamma-four"}
 
 By @lem:root-shadow-residues the shadow is additive and the span has dimension $55$.
 Write $G_B=\operatorname{diag}(1,U,-C)$, where $C$ is the $E_8$ @{term:def:cartan-matrix} with @{term:def:coxeter-diagram-edge/edges}
@@ -340,7 +340,7 @@ Write $T_\Co=B(2)$ with $B=\langle1\rangle\perp E$ and $E=U\perp E_8(-1)$. For $
 The candidate test in `computations/reports/coble_663-rel-level2-shadow-run.txt` gives $1024$ classes and a $56$-dimensional span. The actual root span has dimension $55$, by part (2).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:level-two-shadow-consistent-with-both-answers"}
 
 Parts (1) and (2) follow from @lem:root-shadow-residues.
 
@@ -357,7 +357,7 @@ For every root shadow it is $1+q(x)=0$. For the projection $h(\sigma_U)$ onto th
 Let $H_0=\langle\tau\rangle\times W(E_8)\subseteq\Orth(T_\Co)$, with $\tau$ the transposition of the two @{term:def:isotropic-subspace/isotropic} generators of $U(2)$ and $W(E_8)$ acting on $E_8(2)$. Then $\rho_{T_\Co}(H_0)=P$ and $H_0\cap\ker\rho_{T_\Co}=\langle\delta_{E_8}\rangle\subseteq W(T_\Co)$. Consequently $H_0\subseteq\Gamma^{\mathrm{cong}}_{\Co,2}$, and a normalized set-theoretic section $\sigma\colon P\to H_0$, with $\sigma(1)=1$, of $\rho_{T_\Co}|_{H_0}$ satisfies $\sigma(p)w\sigma(p)^{-1}\in W(T_\Co)$ and $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in H_0\cap\ker\rho_{T_\Co}\subseteq W(T_\Co)$; that is, $(REL)$ in @qst:gamma-co-generators(3), holds.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-rel-section"}
 
 $H_0\subseteq\rho_{T_\Co}^{-1}(P)=\Gamma^{\mathrm{cong}}_{\Co,2}$ because $\rho_{T_\Co}(H_0)=P$: the mod-$2$ @{term:def:codomain-of-a-map/image} of $W(E_8)$ on $E_8/2E_8$ has order $\abs{\Orth(q_{E_8(2)})}=348\,364\,800=|W(E_8)|/2$ and @{term:def:kernel-cokernel} $\{\pm1\}$, and $\rho_{T_\Co}(\tau)\neq\id$, so $\abs{\rho_{T_\Co}(H_0)}=2\cdot348\,364\,800=\abs P$ (`computations/reports/coble_rel_block_diagonal_section-run.txt`). An element of $H_0$ in $\ker\rho_{T_\Co}$ lies in $\langle\tau\rangle\cap\ker\rho=\{\id\}$ or in $W(E_8)\cap\ker\rho=\{\pm1\}=\langle\delta_{E_8}\rangle$, so $H_0\cap\ker\rho_{T_\Co}=\langle\delta_{E_8}\rangle$, which lies in $W(T_\Co)$ by @thm:coble-block-sign-in-w. The section [even]{.other-sense} lies in the component-preserving subgroup: the transposition is @{term:def:reflection-in-a-vector/reflection} in the negative vector $e-f$, and the $E_8$ block acts trivially on the positive plane. The normalization clause is automatic because $W(T_\Co)$ is normal in $\Orth(T_\Co)$, and the cocycle defect lies in $H_0\cap\ker\rho_{T_\Co}$.
 

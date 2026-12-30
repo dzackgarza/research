@@ -13,7 +13,7 @@ The @{term:def:codomain-of-a-map/image} $\pi(C)$ is a plane sextic with only dou
 The @{term:def:cells/morphism} $\pi$ is the blowup of $N = 9 + n$ double points of $\pi(C)$, some possibly infinitely near [@Dol17, Sec. 5.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:terminal-coble-basic-rational"}
 Squaring $C\sim-2K_S$ and using @lem:coble-boundary-disjoint and @lem:coble-boundary-self-intersection gives $4K_S^2=-4n$.
 Since $S$ is rational, Noether's formula gives $e(S)=12-K_S^2$ and the divisor classes span second cohomology, of @{term:def:rank-of-free-module/rank} $e(S)-2$.
 The bound on $n$ is [@DK25, Corollary 9.1.5].
@@ -30,7 +30,7 @@ Then $\pi(C)$ is an @{term:def:irreducible-closed-subset/irreducible} rational p
 The double points of $B$ are @{term:def:nodal-curve/ordinary-nodes} or cusps, possibly infinitely near [@DK25, Ex. 9.1.7].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-sextic-model"}
 Apply @prop:terminal-coble-basic-rational with $n=1$.
 The boundary is @{term:def:irreducible-closed-subset/irreducible}, so its positive-degree @{term:def:codomain-of-a-map/image} is an @{term:def:irreducible-closed-subset/irreducible} rational sextic.
 There are $9+1$ successive double centres.
@@ -45,7 +45,7 @@ The double cover $X_0\to S$ branched along $C$ is separable and $X_0$ is a smoot
 After contracting the fixed curves, the resulting @{term:def:nodal-curve/nodal} pair is a degeneration of a pair $(X, \tau)$ of a @{term:def:k3-surface/k3-surface} $X$ and a fixed-point-free @{term:def:endomorphism-monoid/involution} $\tau$ [@Dol17, §5.1]. The original pair is the equivariant resolution of the special @{term:def:base-scheme/fibre}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-enriques-degeneration"}
 Since two is [invertible]{.other-sense}, the cover is separable and smooth along its smooth branch.
 The double-cover formulas give $\omega_{X_0}=\OO_{X_0}$ and the direct [image]{.other-sense} $\OO_S\oplus\omega_S$ of its structure sheaf.
 Rationality gives $H^1(X_0,\OO_{X_0})=0$, proving the K3 assertion [@DK25, Proposition 9.1.1].
@@ -92,7 +92,7 @@ The map $\phi_{ij}$ is not finite: it contracts $C$ to one of the four double po
 The deck transformation of $\phi_{ij}$ is a biregular automorphism of $S$ [@Dol17, Sec. 5.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-bielliptic-map"}
 The vector $K_S=-3e_0+\sum e_i$ is @{term:def:characteristic-vector/characteristic} of square $-1$ in the @{term:def:odd-lattice/odd} unimodular plane blowup @{term:def:lattice/lattice}.
 Its @{term:def:orthogonal-complement/orthogonal-complement} is therefore @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$, hence isometric to $E_{10}$.
 The displayed classes are $f_i=-K_S+e_i$.
@@ -112,7 +112,7 @@ Then $\abs{\mathcal{M}}$ is basepoint-free and defines a double cover $\rho\colo
 The ramification divisor $R_Z\in\abs{\mathcal{M}}$ of $\rho$ is @{term:def:ample-line-bundle}, and the pair $(Z, \eps R_Z)$ is log @{term:def:mmp-singularities/canonical} for $0 < \eps \ll 1$ [@AEGS25, Sec. 1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:polarized-enriques-double-cover"}
 Replacing $\mcl_Z$ by its [canonical]{.other-sense} [twist]{.other-sense} leaves $\mathcal M$ unchanged, and its square as a numerical class is $4\cdot2=8$.
 The general and special models of [@AEGS25, §§2.1 and 2.2] realize the [complete]{.other-sense} system as the map to the quartic quotient, with the two singularity configurations indicated.
 Its @{term:def:pullback-of-divisor/pullback} of a hyperplane is @{term:def:ample-line-bundle}, so it contracts no curves and the intersection formula gives $8=4\deg(\rho)$, hence $\deg(\rho)=2$.

@@ -24,7 +24,7 @@ So $\operatorname{GenFrame}_I(R)$ is a @{term:def:preorder-category}.
 For $R=\bZ$ and $I=\{1,2\}$, some pairs of its objects admit no @{term:def:cells/morphism} in either direction.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:generating-frame-homsets"}
 An $f$ with $fs=t$ is unique because $s$ is epic.
 One exists exactly when $t$ factors through $s$, and since $s$ induces $R^{(I)}/\ker s\xrightarrow{\ \sim\ }M$ that happens exactly when $\ker s\iscontainedin\ker t$.
 For emptiness take $R=\bZ$, $I=\{1,2\}$, $M=N=\bZ$, $s(a,b)=a$ and $t(a,b)=b$: both are surjective, $\ker s=0\oplus\bZ$ and $\ker t=\bZ\oplus0$, and neither contains the other, so both hom-sets between $(M,s)$ and $(N,t)$ are empty.
@@ -37,7 +37,7 @@ Moreover, $U_I$ is not full if $I\neq\varnothing$ and $R\neq0$; it is full if $I
 Hence a @{term:def:generating-frame/generating-frame} is a chosen object of a @{term:def:fiber-over-point/fibre} of $U_I$, and $M$ admits one exactly when that set is nonempty.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:generating-frame-is-structure"}
 A @{term:def:cells/morphism} of $\operatorname{GenFrame}_I(R)$ is an $R$-linear map subject to a condition, so $U_I$ is @{term:def:injective-map/injective} on @{term:def:cells/morphisms} and @{term:def:faithful-functor/faithful}.
 Suppose $I\neq\varnothing$ and $R\neq0$. Choose $i\in I$ and let $s=t\colon R^{(I)}\twoheadrightarrow R$ be projection onto the $i$th coordinate. The zero $R$-linear endomorphism of $R$ is not a @{term:def:cells/morphism} $(R,s)\to(R,t)$, since $0\circ s\neq t$; hence $U_I$ is not full.
 If $I=\varnothing$, any surjection $R^{(I)}=0\twoheadrightarrow M$ forces $M=0$. If $R=0$, every $R$-module is zero. In either case all @{term:def:cells/morphisms} between the available framed objects are the unique zero-module @{term:def:cells/morphisms}, so $U_I$ is full.
@@ -53,7 +53,7 @@ By @def:property-structure-stuff a @{term:def:faithful-functor} with discrete @{
 A @{term:def:generating-frame/generating-frame} requires $e$ to be surjective; a @{term:def:based-module} requires it to be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:basis-is-structure"}
 
 An object of the @{term:def:fiber-over-point/fibre} is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A @{term:def:cells/morphism} to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each @{term:def:based-module} $e$ is the @{term:def:codomain-of-a-map/image} of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the @{term:def:fiber-over-point/fibre} condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same @{term:def:codomain-of-a-map/image} exactly when there is a unique @{term:def:cells/morphism} between them, so this map is an @{term:def:equivalence-of-objects} with the discrete category on $\operatorname{Bas}_I(M)$.
 :::
@@ -87,7 +87,7 @@ G_{su}=P^{\mathsf T}G_sP.
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:generating-frame-matrix-lifts"}
 
 Projectivity of $R^{(I)}$ lifts $fs$ through the surjection $t$; in the finite case this is [@stacks-07JX]. Each $A(e_i)$ has finite support, giving the stated matrix. For two lifts, $t(A-A')=0$, so $A-A'$ factors uniquely through $\ker t$. If $t$ is @{term:def:equivalence-of-categories/invertible}, $A=t^{-1}fs$ is forced.
 
@@ -148,7 +148,7 @@ Let @{term:def:finite-presentation/finite-presentations} of $M$ and $N$ be given
 Every $R$-linear map $f\colon M\to N$ is the @{term:def:codomain-of-a-map/image} of a @{term:def:cells/morphism} of $\operatorname{FinPres}(R)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:presentation-lift"}
 Since $R^{n}$ is @{term:def:projective-module/projective} and $q_N$ is surjective, $fq_M\colon R^{n}\to N$ factors as $q_NA_0$ for some $A_0\colon R^{n}\to R^{n'}$.
 Then $q_NA_0d_M=fq_Md_M=0$, so $A_0d_M$ @{term:def:landing-factorization/lands-in} $\ker q_N=\im d_N$; since $R^{m}$ is @{term:def:projective-module/projective} and $R^{m'}\to\im d_N$ is surjective, $A_0d_M$ factors as $d_NA_1$ for some $A_1\colon R^{m}\to R^{m'}$.
 :::
@@ -205,7 +205,7 @@ The @{term:def:group-orbit/stabilizer} of $(M,s)$ is the subgroup of those $u$ w
 If $s$ and $s'$ are both @{term:def:isomorphism-of-objects/isomorphisms}, then $u=s^{-1}s'$ is the unique element with $su=s'$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:automorphisms-act-on-frames"}
 The assignment is a right action because composition is @{term:def:operation-axioms}, and $su$ is surjective when $s$ is.
 The equation $su=s$ holds if and only if $s\circ(u-\id)=0$, that is, if and only if the @{term:def:codomain-of-a-map/image} of $u-\id$ lies in $\ker s$.
 For $s,s'$ @{term:def:isomorphism-of-objects/isomorphisms}, $s^{-1}s'$ is an automorphism of $R^{(I)}$ with $s(s^{-1}s')=s'$.

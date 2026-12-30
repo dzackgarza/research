@@ -33,7 +33,7 @@ Then
 3. $\Gamma^{\mathrm{Hdg}}_\Co = \widetilde\Orth^+(T_\Co)$ if and only if every element of $\gent$ that @{term:def:group-orbit/preserves} the Heegner line acts trivially on the discriminant form of $T_\Co$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-in-heegner-group"}
 
 (1) Let $\varphi\in\widetilde\Orth^+(T_\Co)$.
 The isometry $g_T \definedas \varphi\oplus\id_{\ZZ\delta}$ of $\ZZ\delta\oplus T_\Co$ acts as the identity on $A_{\ZZ\delta}\oplus A_{T_\Co}$: on the second summand because $\varphi\in\ker\rho_{T_\Co}$, and on the first because $A_{\ZZ\delta}\cong\ZZ/2\ZZ$ has trivial @{term:def:endomorphism-monoid/automorphism-group}.
@@ -71,7 +71,7 @@ the part of the @{term:def:codomain-of-a-map/image} of that intersection that li
 Then $\widetilde\Orth^+(T_\Co)\iscontainedin\Gamma^\theta_\Co$, $\widetilde\Orth^+(T_\Co) = \ker\qty{\Gamma^\theta_\Co\too\Orth(A_{T_\Co},q_{T_\Co})}$, and $[\Gamma^\theta_\Co : \widetilde\Orth^+(T_\Co)] = \abs{\rho_{T_\Co}(\Gamma^\theta_\Co)}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-in-theta-centralizer"}
 
 By @prop:theta-co-exists an isometry of $\lkt$ @{term:def:commutative-diagram/commutes} with $\theta_\Co$ exactly when it @{term:def:group-orbit/preserves} both eigenspaces, and by @thm:automorphism-lifting-criterion a pair $(g_S, g_T)\in\Orth(S_\Co)\times\Orth(T_\Co)$ that @{term:def:group-orbit/preserves} both extends over the @{term:def:overlattice} $\lkt$ of $S_\Co\oplus T_\Co$ exactly when $\bar g_T\circ\gamma_\Co = \gamma_\Co\circ\bar g_S$.
 So $Z_{\Orth(\lkt)}(\theta_\Co)$ is the set of such pairs.
@@ -89,7 +89,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:gamma-co-is-tilde-o-plus"}
 
 The left side is $\Orth^+(T_\Co)\intersect\ker\rho_{T_\Co}$ by the definition of $\widetilde\Orth^+(T_\Co)$ above, and the right side is the same intersection by the definition of a @{term:def:pullback-square} along an inclusion: the @{term:def:pullback-square} of $\ker\rho_L$ along $\Orth^+(L)\injects\Orth(L)$ is the set of those $g\in\Orth^+(L)$ whose @{term:def:codomain-of-a-map/image} lies in $\ker\rho_L$.
 :::
@@ -104,7 +104,7 @@ Then:
 3. $\rho_{T_\Co}\qty{\Gamma^\theta_\Co}\neq1$ exactly when some $g\in Z_{\Orth(\lkt)}(\theta_\Co)\intersect\Stab_{\Orth(\lkt)}(\tilde h_\Co)$ has $\restrictionof{g}{T_\Co}$ acting nontrivially on $A_{T_\Co}$, whether or not $\restrictionof{g}{T_\Co}$ lies in $\Orth^+(T_\Co)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-two-definitions"}
 
 (1) is the second claim of each of the two propositions, which identifies $\widetilde\Orth^+(T_\Co)$ with the @{term:def:kernel-cokernel} of the respective finite @{term:def:codomain-of-a-map/image}, together with the first @{term:def:isomorphism-of-objects/isomorphism} theorem; a @{term:def:kernel-cokernel} is everything exactly when the @{term:def:codomain-of-a-map/image} is trivial.
 (2) an isometry of $T_\Co$ has a discriminant @{term:def:codomain-of-a-map/image}, so each @{term:def:codomain-of-a-map/image} is a subgroup of the finite @{term:def:group/group} acting on $A_{T_\Co}$, and the order of that @{term:def:group/group} is the one @prop:coble-discriminant-group computes.
@@ -120,7 +120,7 @@ Let $C = U\oplus E_8$ and $S_\En = C(2) = U(2)\oplus E_8(2)$ be the @{term:def:l
 Then the @{term:def:reflection-in-a-vector/reflection} $s_v$ is an isometry of $S_\En$ fixing $h$, and it acts nontrivially on $A_{S_\En}$; consequently the subgroup $\rho_{S_\En}\qty{\Stab_{\Orth(S_\En)}(h)}$ whose order bounds the @{term:def:index} in @prop:gamma-co-in-heegner-group is not trivial.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:polarization-stabilizer-discriminant-nontrivial"}
 
 In $S_\En$ one has $u_0^2 = w_0^2 = 0$ and $b(u_0,w_0) = 2$, so $v^2 = -4$ and $\divisibility_{S_\En}(v) = 2$; the @{term:def:reflection-in-a-vector/reflection} is therefore the integral isometry $s_v(x) = x + \tfrac12 b(x,v)v$ of @def:spinor-norm.
 It fixes $h$: $b(h,v) = b(u_0+w_0,\,u_0-w_0) = 0-2+2-0 = 0$, hence $s_v(h) = h$.
@@ -145,7 +145,7 @@ $$
 the two finite @{term:def:codomain-of-a-map/images} being identified through the gluing anti-isometry $\gamma$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-heegner-strict"}
 
 Let $s_v$ be the @{term:def:reflection-in-a-vector/reflection} of @lem:polarization-stabilizer-discriminant-nontrivial, so $v = u_0-w_0\in S_\En$, $s_v(h) = h$ and $\rho_{S_\En}(s_v)\neq\id$; put $c \definedas \gamma\,\rho_{S_\En}(s_v)\,\gamma^{-1}\in\Orth(q_{\ten})$, which is nontrivial.
 
@@ -202,7 +202,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:theta-co-gluing"}
 
 *One inclusion.*
 Let $\varphi\in\Gamma^\theta_\Co$, so $\varphi = \restrictionof{g}{T_\Co}$ for some $g\in Z_{\Orth(\lkt)}(\theta_\Co)\intersect\Stab_{\Orth(\lkt)}(\tilde h_\Co)$.
@@ -233,7 +233,7 @@ Then $v^2 = -4$, $v$ is @{term:def:saturation/primitive}, $b(\tilde h_\Co, v) = 
 Consequently $\rho_{S_\Co}\qty{\Stab_{\Orth(S_\Co)}(\tilde h_\Co)}\neq1$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-stabilizer-discriminant-nontrivial"}
 
 $v^2 = u^2 - 2\,u\cdot w + w^2 = 0-4+0 = -4$, and $b(\tilde h_\Co, v) = u^2 - u\cdot w + w\cdot u - w^2 = 0$, so $s_v(\tilde h_\Co) = \tilde h_\Co$ as soon as $s_v$ is an isometry.
 
@@ -259,7 +259,7 @@ Under $A_{S_\Co} = S_\Co/2S_\Co$ — the identification of @prop:twisted-unimodu
 $\widetilde\Orth^+(T_\Co)\subsetneq\Gamma^\theta_\Co$, with $[\Gamma^\theta_\Co:\widetilde\Orth^+(T_\Co)] = \abs{\rho_{S_\Co}(\Stab_{\Orth(S_\Co)}(\tilde h_\Co))}$, which @prop:theta-co-index evaluates as $\abs{W(E_8)} = 696\,729\,600$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:theta-co-strict"}
 
 Immediate from @prop:theta-co-gluing and @lem:coble-stabilizer-discriminant-nontrivial: the @{term:def:codomain-of-a-map/image} there is nontrivial, and it is a subgroup of $\Orth(A_{T_\Co},q_{T_\Co})$ of @prop:coble-discriminant-group.
 :::
@@ -269,7 +269,7 @@ Immediate from @prop:theta-co-gluing and @lem:coble-stabilizer-discriminant-nont
 $[\Gamma^\theta_\Co:\widetilde\Orth^+(T_\Co)] = \abs{W(E_8)} = 696\,729\,600$, the same number as the Heegner @{term:def:index} of @prop:gamma-co-heegner-strict.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:theta-co-index"}
 
 By @prop:theta-co-gluing the @{term:def:index} is $\abs{\rho_{S_\Co}(\Stab_{\Orth(S_\Co)}(\tilde h_\Co))}$. Write $C = \generators{K}\oplus U\oplus E_8$ with $K^2 = -1$ and $h = h_\Co = F_1+F_2$, as in @lem:coble-stabilizer-discriminant-nontrivial. Through $f^*\colon C(2)\iso S_\Co$ one has $\Orth(S_\Co) = \Orth(C)$, and the @{term:def:group-orbit/stabilizer} of $\tilde h_\Co = f^*h$ corresponds to the @{term:def:group-orbit/stabilizer} of $h$; below, $v = F_1-F_2\in C$.
 
@@ -315,7 +315,7 @@ G = \rho_{T_\Co}^{-1}\qty{\rho_{T_\Co}(G)}\intersect\Orth^+(T_\Co)
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:overgroups-of-gamma-co"}
 
 $\widetilde\Orth^+(T_\Co) = \Orth^+(T_\Co)\intersect\ker\rho_{T_\Co}$ (@sec-gamma-co-comparison), so the @{term:def:kernel-cokernel} of $\rho_{T_\Co}$ on $G$ is $\widetilde\Orth^+(T_\Co)$, which gives the @{term:def:index}.
 The left side is contained in the right side. Let $x$ be in the right side, and choose $y\in G$ with $\rho_{T_\Co}(y) = \rho_{T_\Co}(x)$. Then $y^{-1}x\in\Orth^+(T_\Co)\intersect\ker\rho_{T_\Co} = \widetilde\Orth^+(T_\Co)\leq G$, so $x\in G$.
@@ -335,7 +335,7 @@ Then
 4. $\rho_{T_\Co}\qty{\Gamma^\theta_\Co} = \gamma_\Co P_{S_\Co}\gamma_\Co^{-1} = \Stab_{\Orth(q_{T_\Co})}\qty{\gamma_\Co(A_{U(2)})}$, of order $\abs{W(E_8)}$, and $\Gamma^\theta_\Co = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ if and only if $\gamma_\Co$ is @{term:def:congruence-group/block-compatible}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-cong-eq-heegner"}
 
 (1) $q_{U(2)}$ takes the values $0,0,0,1$ on the four classes of $A_{U(2)}$: the three nonzero classes are $[e'/2]$, $[f'/2]$ and $[(e'+f')/2]$, with squares $0$, $0$ and $1$, and every pair of distinct nonzero classes has $b = \tfrac12$ in $\QQ/\ZZ$.
 An isometry must therefore fix the class of value $1$ and may or may not swap the other two, and both maps preserve $b$; so $\abs{\Orth(q_{U(2)})} = 2$.
@@ -385,7 +385,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:gamma-hdg-is-congruence"}
 
 Items (2), (3) and (4) of @prop:gamma-cong-eq-heegner each state the corresponding assertion as an [equivalence]{.other-sense} with block-compatibility of $\gamma$, respectively of $\gamma_\Co$; @prop:coble-block-compatibility supplies both hypotheses, so each conclusion holds.
 
@@ -419,7 +419,7 @@ it is the number of decompositions of $A^0 = [\overline{\zeta/2}]^{\perp}$ into 
 5. In the marking of @thm:theta-co-coordinates, $\delta = e_0-e_1$ and $\zeta = e_0+e_1$; the span $\generators{\delta,\zeta}$ has @{term:def:index} $2$ in $U_1$, and $\delta^{\perp\ten} = T_\Co$; $s_\zeta$ is the @{term:def:reflection-in-a-vector/reflection} in $e_0+e_1$, an integral isometry of $\lkt$ fixing $S_\Co$ pointwise, hence lying in $Z_{\Orth(\lkt)}(\theta_\Co)\intersect\Stab(\tilde h_\Co)$, and it acts trivially on $A_{T_\Co}$ and on $A_{T_\En}$, so it lies in $\ker\rho_{T_\En}\subseteq\gent$ and fixes the line $\ZZ\delta$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:gamma-co-2-comparison"}
 
 The @{term:def:congruence-group/congruence-group} and the vector @{term:def:group-orbit/stabilizer}. @prop:gamma-co-images(3) computes the @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of the *vector* $\delta$, whose elements are the $\varphi\oplus\id$ with $\varphi\oplus\id\in\gent$: it is $\bar\rho^{-1}(P)$, for the @{term:def:group-orbit/stabilizer} $P$ of the decomposition $[h/2]^{\perp} = A_{U(2)}\oplus A_{E_8(2)}$, which @lem:coble-discriminant-blocks(4) identifies with $\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$, the $P$ of @def:congruence-group. So $\rho_{T_\Co}^{-1}(P) = \Gamma^{\mathrm{cong}}_{\Co,2}$ is contained in $R_{\gent}$ as @def:gamma-co-en defines it, over the line.
 
@@ -451,7 +451,7 @@ In the marking of @thm:theta-co-coordinates:
 5. The @{term:def:numerical-polarization/polarization} meets exactly two of the nineteen roots: $H\cdot w = 0$ for the sixteen $E_8$-roots and $H\cdot w_8 = H\cdot w_{10} = 1$, and the same holds for the copy in $W'$; the Heegner vector $\delta = e_0-e_1$ is @{term:def:orthogonal-complement/orthogonal} to all nineteen roots of both copies.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:diagram-roots-coordinates"}
 
 Every value below is in `computations/reports/coble_a13-diagram-roots-run.txt`.
 
@@ -515,7 +515,7 @@ and their types are $T_\Co\cong\generators{2}\oplus U(2)\oplus E_8(2)$, $T_\En\c
 The corresponding plane equations are given in @thm:coble-explicit-sextic.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:chain-matrices"}
 
 Every value and every entry below is in `computations/reports/coble_a13-chain-matrices-run.txt`.
 
@@ -551,7 +551,7 @@ With the notation of @prop:polarization-stabilizer-enriques and @lem:coble-heegn
 3. let $c\in A_{T_\Co}$ be the class of the transported @{term:def:numerical-polarization/polarization}, the @{term:def:codomain-of-a-map/image} of the class $[h/2]\in A_{\sen}$ under $\gamma$; the finite @{term:def:group-orbit/stabilizer} $H\definedas\Stab_{\Orth(q_{T_\Co})}(c)$ has order $94\,755\,225\,600$, contains $G_\Co$ with @{term:def:index} $136$, and acts on the same $528$ @{term:def:descent-class/isotropic-classes} with @{term:def:group-orbit/orbit} [lengths]{.other-sense} $[\,1,\ 255,\ 272\,]$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-heegner-finite-orbits"}
 
 Let $A^0\subset A_{T_\Co}$ be the index-$2$ subgroup of @prop:coble-discriminant-group, identified with $A_{\ten}$ as in the proof of @prop:gamma-co-in-heegner-group.
 An @{term:def:descent-class/isotropic-class} has $q_{T_\Co} = 0\in\ZZ/2\ZZ$, so it lies in $A^0$, and restriction to $A^0$ is an @{term:def:isomorphism-of-objects/isomorphism} $\Orth(q_{T_\Co})\iso\Orth(q_{T_\Co}|_{A^0})$ by @prop:coble-discriminant-group.
@@ -606,7 +606,7 @@ $$
 which is $1$ for $n = 2$, $135$ for $n = 270$, $72$ for $n = 135$ and $64$ for $n = 120$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-heegner-orbit-refinement"}
 
 The first claim is the last step of the proof of @thm:coble-heegner-finite-orbits(3).
 For the indices, $\abs{\Stab_H(x)} = \abs{H}/m$ and $\abs{\Stab_{G_\Co}(x)} = \abs{G_\Co}/n$, and $\abs{H}/\abs{G_\Co} = 136$.
@@ -621,7 +621,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-en-two-index"}
 
 By @prop:sterk-group-identification, $\gent = \rho^{-1}(M)$ and $\rho$ is surjective, so $\rho$ induces a bijection $\Orth(\ten)/\gent\to\Orth(A_{\ten},q_{\ten})/M$.
 Because $U$ is unimodular, $A_{\ten} = A_{E_{10}(2)}$, so $\abs{\Orth(A_{\ten},q_{\ten})} = 2^{21}\cdot3^5\cdot5^2\cdot7\cdot17\cdot31$ by @prop:coble-discriminant-group.
@@ -641,7 +641,7 @@ The statement is [@Ste91, 2.10 and the sentence after it], proved at [@Ste91, 3.
 Sterk compares this with full-group transitivity [@Nam85, Theorem 2.13]. Part (1) also implies @thm:coble-heegner-line-unique.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-root-orbit-uniqueness-published"}
 
 Sterk's root set, @{term:def:group/group} and vectors agree with those in (1)--(2), as follows.
 

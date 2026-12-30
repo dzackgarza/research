@@ -53,7 +53,7 @@ $$
 is unique up to $O(L_{K3})$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:aegs-rigidity"}
 
 This is [@AEGS25, Lem. 2.4].
 :::
@@ -86,7 +86,7 @@ With the full @{term:def:group/group} $\Gamma^K_{\mathrm{En}}=O(T_{\mathrm{En}})
 Item 1 is [@AEGS25, §2.3]. Item 3 corrects the identification in §2.3 after Def. 2.7, using the authors' §2.2 @{term:def:projective-variety/projective} diagram and the cited antecedents; see the [[source]{.other-sense} [comparison]{.other-sense} and dated correction in research#910](https://github.com/dzackgarza/research/issues/910#issuecomment-7678429660). The [exact]{.other-sense} geometric monodromy and compactification [comparison]{.other-sense} are not consequences of this necessary @{term:def:group-orbit/orbit} identification.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-and-unigonal-heegner-divisors"}
 The @{term:def:reflection-in-a-vector/reflection} in a vector of square two in $U$ exchanges the two @{term:def:hsd-period-domain/period} components, so @lem:period-quotient-full-domain gives the quotient convention.
 The root @{term:def:group-orbit/orbit} is @prop:enriques-period-domain and the local quotient calculation is @prop:horikawa-model.
 The @{term:def:two-elementary-isotropic-types/even} and @{term:def:two-elementary-isotropic-types/odd} @{term:def:group-orbit/orbits} and their perpendicular @{term:def:lattice/lattices} are @prop:enriques-nodal-coble-heegner.

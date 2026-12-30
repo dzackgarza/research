@@ -15,7 +15,7 @@ The simple roots of $X_N$ fixed by $\mu$ are long simple roots of $\mathfrak{g}(
 So the @{term:def:group-orbit/orbit} sums of the simple roots of $X_N$ are the simple coroots $\Pi_\ell \cup r\Pi_s$ of $\mathfrak{g}(X_N)^{\mu}$ [@Kac90, Prop. 7.9(b), (e), (f)].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:classical-foldings"}
 
 This is [@Kac90, Prop. 7.9(b), (e), (f)].
 :::
@@ -119,7 +119,7 @@ In particular, a @{term:def:2elementary-long-root} $v\in\Phi^4(\tdp)$ with $I(v)
 Moreover, if $\beta_{[v]}^2<0$, then $\beta_{[v]}\in\Phi(\ten)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:root-folding-tdp"}
 
 By @def:lattice-involutions-k3 [@AEGS25, Def. 2.3], $\tdp = \lkt^{\Idp = -1}$ consists of the vectors $(u_1, w, -w, \alpha_1, \alpha_2)$ with $u_1, w\in U$ and $\alpha_1,\alpha_2\in E_8$.
 Write such a vector as $(u, \alpha_1, \alpha_2)$ with $u = (u_1, w, -w)$ in the sublattice $N\cong U\oplus U(2)$ formed by the first three coordinates, so that $\tdp = N\perp E_8\perp E_8$.

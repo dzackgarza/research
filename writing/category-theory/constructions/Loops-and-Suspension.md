@@ -196,7 +196,7 @@ By construction the $n$-cells of $[u,v]^{(k)}_C$ are the $(n+k)$-cells of $C$ th
 Passing from $C$ to a @{term:def:internal-hom} therefore lowers the dimension of every cell by one, and its @{term:def:adjunction/adjoint} direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:iterated-hom-cells"}
 
 Apply the @{term:def:adjunction} characterizing the @{term:def:closed-monoidal/internal-hom} (@def:internal-hom) twice and the universal property (@def:universal-arrow) of the coproduct.
 :::

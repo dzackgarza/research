@@ -64,7 +64,7 @@ Let $(Z, \eps R_Z)$, $0 < \eps \ll 1$, be the pair of a degree-$2$ numerically p
 Every KSBA @{term:def:ksba-compactification/stable} limit of such pairs is the quotient of a KSBA @{term:def:ksba-compactification/stable} limit of K3 pairs $(X, \eps R)$, $X \in \fttz$, by an @{term:def:enriques-surface/enriques-involution} (see [@AEGS25, §7.3]).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:fen2-limits-are-k3-quotients"}
 Choose a one-parameter degeneration realizing the limit.
 After finite @{term:def:base-scheme/base-change} take the covering family with the two labelled @{term:def:endomorphism-monoid/involutions}.
 The equivariant @{term:def:coble-divisor-model/divisor-models} of [@AEGS25, Proposition 4.5 and Theorem 4.6] supply the @{term:def:endomorphism-monoid/involution} on the limiting K3 model.
@@ -86,7 +86,7 @@ For $k = 1, \dots, 5$ let $G_k$ be the folded @{term:def:coxeter-vinberg-diagram
 4. The @{term:def:irreducible-closed-subset/irreducible} components of a Type II @{term:def:ksba-compactification/stable} limit are described by the relevant connected components of the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G_k$ [@AEGS25, §7.4].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:fen2-stable-limit-strata"}
 The restriction to the invariant subspace identifies the @{term:not:hyperbolic-polytope-setting/mirrors} in a @{term:def:folding-bc} @{term:def:group-orbit/orbit}.
 By [@AEGS25, Definition 5.4 and Lemma 5.5] the @{term:not:hyperbolic-polytope-setting/mirrors} crossed in joining the resulting chambers are precisely those from the irrelevant @{term:def:group-orbit/orbits}.
 This gives the first assertion.
@@ -269,7 +269,7 @@ and the inclusion has @{term:def:index} $2$.
 The @{term:def:group/group} $\Gamma_{\Co,2}$ is not this full @{term:def:group-orbit/stabilizer}: it is the @{term:def:transport-and-monodromy/monodromy-group} of the family of @def:coble-family-degree-two (@def:gamma-co-groups(5)), and @thm:gamma-co-is-the-stack-monodromy identifies it exactly with the positive part $R_{\gent}\cap\Orth^+(T_\Co)$. The full two-component @{term:def:group-orbit/stabilizer} is not the @{term:def:transport-and-monodromy/monodromy-group}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-2-line-stabilizer"}
 
 Write $\ten = U \oplus U(2) \oplus E_8(2)$ with $U = \ZZ u \oplus \ZZ w$ as in @lem:coble-heegner-vector, so $\delta = u - w$ and $T_\Co = \ZZ\zeta \oplus U(2) \oplus E_8(2)$ with $\zeta = u + w$.
 A vector $x = au + bw + y$ with $y \in U(2) \oplus E_8(2)$ is @{term:def:orthogonal-complement/orthogonal} to $T_\Co$ exactly when $x \cdot \zeta = a + b = 0$ and $y$ is @{term:def:orthogonal-complement/orthogonal} to $U(2) \oplus E_8(2)$.
@@ -296,7 +296,7 @@ The ramification divisor $R_Z \in \abs{M}$ of $\rho$ is @{term:def:ample-line-bu
 Hence $\fentwo$ has a compactification $\ksbacpt{\fentwo}$ in the KSBA moduli space of pairs $(Z, \eps R_Z)$ with semi log @{term:def:mmp-singularities/canonical} singularities, $K_Z \equiv 0$ and $R_Z$ an @{term:def:ample-line-bundle} $\QQ$-Cartier divisor [@AEGS25, Def. 2.10].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:fen2-ksba-pair"}
 The system and branch assertions are @prop:polarized-enriques-double-cover.
 Since $K_Z$ is numerically trivial, $K_Z+\eps R_Z$ is @{term:def:ample-line-bundle} for every positive rational $\eps$.
 The log @{term:def:mmp-singularities/canonical-pair} is therefore @{term:def:ksba-compactification/stable} for the stated small coefficients.
@@ -355,7 +355,7 @@ The direct @{term:def:projective-variety/projective} [comparison]{.other-sense} 
 The @{term:def:period-map/period-map} of the contracted degree-two pairs $(Z,\eps\bar W)$ extends from their normalized coarse KSBA closure $Y_{\mathrm{con}}$ of @qst:ksba_semitoroidal_comparison_residual to the Baily--Borel compactification of their fixed @{term:def:hsd-period-domain/period} quotient. This conclusion uses the contracted closure identified by @cor:coble-polarized-semitoroidal-closures. Extension from $Y_{\mathrm{res}}$ requires its [comparison]{.other-sense} in @qst:coble-resolved-contracted-ksba-comparison; no marked-root boundary Torelli assertion is needed for the contracted result.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:ksba-period-extension-normalized-closure"}
 
 @cor:coble-polarized-semitoroidal-closures identifies the normalized closure with the @{term:def:semitoroidal-compactification} for the restricted @{term:def:semitoroidal-compactification/semifans}. Compose this existing identification with the semitoroidal @{term:def:cells/morphism} to the Baily--Borel compactification in @cor:toroidal-to-baily-borel. On the interior, the composite is the original @{term:def:period-map/period-map}.
 :::
@@ -369,7 +369,7 @@ $$
 Thus this class has no lift in $T_\Co$ and cannot be an additional $T_\Co$-root.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:marking-line-no-coble-lift"}
 
 Use $(\eta_I,\delta)=0$ and $\delta^2=-2$. At the printed marked cusps, the node class is label $8$ at cusps $3$ and $4$, and label $11$ at cusp $5$ (@thm:coble-cusp-admissibility). Its nonzero pairing with $\delta$ distinguishes it from the additional roots in each case.
 :::
@@ -389,7 +389,7 @@ $$\mathfrak{f}(r_{12}) = \mathfrak{f}(r_{13}) = \mathfrak{f}(r_{14}) = \mathfrak
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:face-irrelevant-marking"}
 
 **(1).** Near a point in the relative interior of the original chamber @{term:def:facet-maximal-face/facet}, the only two chambers are $\mathfrak C_I$ and $s_r\mathfrak C_I$. If $r$ is irrelevant, both lie in the same generalized chamber $L=\mathfrak C_I^{\mathrm{gen}}$ and their union contains a neighbourhood of that point, so the point lies in $\operatorname{relint}L$. If $r$ is relevant, the half-space formula of @thm:semifan-recognizable-divisor places $L$ and $s_rL$ on opposite sides of $r^\perp$. Their common @{term:def:facet-maximal-face/facet} is $L\cap r^\perp$: @{term:def:reflection-in-a-vector/reflection} fixes every point of this intersection, so it equals $L\cap s_rL$. Its relative interior contains the relative interior of the old @{term:def:facet-maximal-face/facet}, but it may extend beyond it. All irrelevant simple roots therefore have the same maximal-cone value. The corresponding unordered pair of adjacent @{term:def:maximal-cone-of-fan/maximal-cones} is $(L,L)$.
 At cusps $3$ and $5$ the @{term:def:group/group} $W^{\mathrm{irr}}_I$ is infinite, so $\mathfrak{C}_I^{\mathrm{gen}}$ is not @{term:def:module-subcategories} and $\semifan{F}_I$ is not a fan [@AEGS25, Lemma 5.6, printed p. 611]; the @{term:def:maximal-cone-of-fan/maximal-cones} are still the unions of chambers and their $W$-images [@AEGS25, §5.2, printed p. 610], which is all that the argument uses.
@@ -427,7 +427,7 @@ For the transverse smoothing in @def:coble-marked-root:
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-marking-class-is-heegner"}
 
 The first assertion is @prop:coble-quarter-singularity(3), with the ramification multiplicity of the double cover written explicitly. After the quadratic @{term:def:base-scheme/base-change} of the transverse $A_1$ smoothing, simultaneous resolution identifies the @{term:def:coble-marked-root/vanishing-class} with the class of $E$ (@prop:coble-nodal-ksba-specialization). @{term:not:divisor-adjunction/initial-adjunction} on the resolved @{term:def:k3-surface/k3-surface} gives $E^2=-2$, and an integral class of square $-2$ is @{term:def:saturation/primitive}.
 
@@ -468,7 +468,7 @@ where $q$ assigns the @{term:def:isomorphism-of-objects/isomorphism} class of th
 3. Without this injectivity hypothesis, separation of @{term:def:ksba-compactification/stable} limits is equivalent to constancy of $\kappa$ on the @{term:def:base-scheme/fibres} of $q$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-root-separation-transport"}
 
 The first assertion is the contrapositive of the fibre-constancy hypothesis. For the second, compose the resulting inequality with the @{term:def:injective-map/injective} restriction of $n$. The third states exactly that $q(\xi_1)=q(\xi_2)$ implies $\kappa(\xi_1)=\kappa(\xi_2)$; its contrapositive is the desired separation.
 :::
@@ -539,7 +539,7 @@ $$
 represent isomorphic objects of the groupoid on the right. They do not give two distinct root-marked points of the fixed-branch quotient on the left.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-ambient-marking-comparison"}
 
 The disjoint union is the induced $\Gamma$-space $\Gamma\times^{G_\delta}D_\delta$: the map sends $[g,\omega]$ to the point $g\omega$ in the component labelled $\ZZ g\delta$. If $g_1\delta$ and $g_2\delta$ span the same line, then $g_2^{-1}g_1\in G_\delta$, which gives both injectivity and the stated [equivalence]{.other-sense} after quotienting by $\Gamma$. The formulas for perpendicular @{term:def:lattice/lattices} and @{term:def:group-orbit/stabilizers} follow by applying the isometry $g$.
 
@@ -636,7 +636,7 @@ so those unprojected expressions are not @{term:def:period-map/periods}. These a
 Fix $0<\eps\ll1$ and the contracted-pair closure $Y_{\mathrm{con}}$ of @qst:ksba_semitoroidal_comparison_residual. Let $I=\ZZ\eta_5$, and let $J=T_\Co\cap J_*$ be the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane associated with either rational plane $J_*$ of @ex:coble-cusp-five-type-ii-rays. There are two actual degenerations of degree-two contracted Coble pairs to Type II @{term:def:ksba-compactification/stable} limits above this boundary curve with different [elliptic]{.other-sense} $j$-invariants. Their @{term:def:ksba-compactification/stable-pairs} are nonisomorphic, while the transported node class in the fixed Heegner branch is $[\pm\delta]$ for both.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-type-ii-root-does-not-determine-pair"}
 
 The Baily--Borel @{term:def:hsd-boundary-component} associated with $J$ is an @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient of one half-plane in $\PP(J_\CC)\setminus\PP(J_\RR)$ (@prop:coble-boundary-modular-cover-degrees). Its map to the Enriques @{term:def:hsd-boundary-component} uses the same rational @{term:def:isotropic-subspace/isotropic} plane and the identity on the upper half-plane. The resulting [elliptic]{.other-sense} $j$-function is nonconstant. The @{term:def:cells/morphism} from $Y_{\mathrm{con}}$ to the Baily--Borel compactification is proper and surjective: it extends the interior @{term:def:period-map/period-map} by @prop:ksba-period-extension-normalized-closure, and its @{term:def:closed-subset/closed} [image]{.other-sense} contains the dense @{term:def:hsd-arithmetic-subgroup/arithmetic} interior. Choose points $p_1,p_2\in Y_{\mathrm{con}}$ over two points of the open $J$-boundary curve with different $j$-values.
 
@@ -659,7 +659,7 @@ For the marked cusp $[I]$ use the admissible $T_\Co$-roots of @thm:face-irreleva
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:no-moduli-loss"}
 The enumerated admissible roots are @prop:marking-line-no-coble-lift and @thm:face-irrelevant-marking(2). For the three at cusp $5$, @prop:coble-root-orbits-cusp-five proves the invariant and transporter [even]{.other-sense} modulo cusp translations, and @thm:gamma-co-is-the-stack-monodromy identifies the acting @{term:def:group/group}. The construction of the decorated @{term:def:group-orbit/orbit} set is precisely the @{term:def:equivalence-relation} just calculated. Forgetting the root maps both classes to the fixed isotropic-line @{term:def:group-orbit/orbit}, which is one Baily--Borel zero-cusp.
 :::
 

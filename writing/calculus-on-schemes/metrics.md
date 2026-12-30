@@ -41,7 +41,7 @@ Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} over $k$, or a @{term:conv:
 4. $g_x$ is @{term:def:calculus-real-positivity/nondegenerate} at every point $x\in X$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-metric-perfect"}
 The statements are local. Let $U\subseteq X$ be open with a frame $e_1,\ldots,e_r$ of $E|_U$, and let $G:=(g(e_i\otimes e_j))$. In the frame and its @{term:def:dualizable-object/dual} frame, the matrices of $g_1$ and $g_2$ are $G$ and its transpose, and the matrix of $g_x$ in the @{term:def:codomain-of-a-map/images} of the $e_i$ is the @{term:def:codomain-of-a-map/image} $G(x)$ of $G$ in $\kappa(x)$. Thus $g_x$ is @{term:def:calculus-real-positivity/nondegenerate} if and only if $\det G(x)\neq0$. Each of $g_1|_U$, $g_2|_U$ is an @{term:def:isomorphism-of-objects/isomorphism} if and only if $\det G$ is a unit of $\mathcal O_X(U)$. A section of $\mathcal O_X$ is a unit if and only if its @{term:def:codomain-of-a-map/image} in each residue field is not zero, because the @{term:def:stalk/stalks} are local rings. So (2), (3) and (4) are equivalent, and (4) gives (1).
 
 Assume (1), and let $Z\subseteq U$ be the @{term:def:closed-subset} where $\det G(x)=0$. On a manifold each point is @{term:def:closed-subset/closed}, so $Z=\emptyset$. Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} over $k$. It is locally of finite type over a field, so its underlying space is Jacobson [@stacks-02J6, Lemma 29.16.10]. Then $U$ is Jacobson, and a @{term:def:closed-subset/closed} point of $U$ is @{term:def:closed-subset/closed} in $X$ [@stacks-005X, Lemma 5.18.5]. If $Z\neq\emptyset$, then $Z$ contains a @{term:def:closed-subset/closed} point of $U$ [@stacks-005U, Definition 5.18.1]. At this @{term:def:closed-subset/closed} point of $X$ the form $g_x$ is @{term:def:definiteness}, which contradicts (1). Hence $Z=\emptyset$, which is (4). $\square$
@@ -102,7 +102,7 @@ This @{term:def:calculus-connection} is the Levi-Civita @{term:def:calculus-conn
 For a Riemannian manifold this is [@Huy05, Theorem 4.A.3; @Ram04, Ch. 7, Thm. 4.7].
 :::
 
-::: {.proof title="Koszul formula"}
+::: {.proof proves="thm:calculus-levi-civita" title="Koszul formula"}
 Let $K(u,v,w)$ denote the right-hand side. Expanding the @{term:def:calculus-bracket/brackets} (@lem:calculus-bracket-lie) and the derivatives, and using the symmetry of $g$, gives
 
 \begin{align*}

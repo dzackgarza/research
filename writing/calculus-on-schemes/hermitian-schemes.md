@@ -85,7 +85,7 @@ $$
 is a @{term:def:calculus-hermitian-metric/hermitian} metric on $E^{1,0}$ (@rmk:calculus-eigensheaves). Under $\eta\colon E_J\to E^{1,0}$ it is the @{term:def:calculus-hermitian-metric/hermitian} metric $s\otimes\overline t\mapsto\tfrac12(h(s,t)+i.h(s,J(t)))$ on $E_J$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-hermitian-complexification"}
 For $s,t\in E$, $s^{1,0}=\tfrac12(s-i.J(s))$ and $t^{0,1}=\tfrac12(t+i.J(t))$, so
 $$
 \pi^*h(s^{1,0},t^{0,1})=\tfrac14\qty{h(s,t)+h(J(s),J(t))+i.h(s,J(t))-i.h(J(s),t)}.

@@ -28,7 +28,7 @@ Let $\pi\colon X\to\Delta$ be a proper @{term:def:flat-morphism} from a complex 
 Here a modification of $\pi$ is a degeneration $\pi'\colon X'\to\Delta$ with a bimeromorphic map $X \dashrightarrow X'$ over $\Delta$ that is biholomorphic away from $X_0$ and $X_0'$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:kulikov-existence"}
 In the first case the smooth components, normal crossings and multiplicity-one conditions make this a good @{term:def:projective-variety/projective} degeneration in the terminology of [@Kul77, Theorem I].
 For @{term:def:k3-surface/k3-surfaces} the integer $m$ of that theorem is one, so its conclusion $mK_{X'}\sim0$ gives the assertion.
 
@@ -101,7 +101,7 @@ $$
 The structure extends across the vertex exactly when $Q(V_i,D_i)=0$, equivalently when $(V_i,D_i)$ is toric [@AE22, §6.2].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:kulikov-ias-gluing"}
 
 The displayed relation fixes the transition between adjacent unit triangles. In the simple normal crossings @{term:def:kulikov-model}, each $D_{ij}$ is a smooth rational curve. The relations from its two sides agree precisely when the triple point formula $D_{ij}^2+D_{ji}^2=-2$ holds [@AE22, §6.2, citing Engel, Prop. 2.2]. At a vertex, the @{term:def:ias-pseudofan} is a toric fan precisely when the @{term:def:anticanonical-pair} has @{term:def:charge} zero by @prop:charge-under-blowup. Thus positive @{term:def:charge} is the obstruction to extending the affine chart over that vertex [@AE22, §6.2].
 :::
@@ -140,7 +140,7 @@ an @{term:def:finite-locally-free-module/invertible-sheaf} on the double locus $
 A Type III normal crossings @{term:def:k3-surface/k3-surface} is smoothable to a @{term:def:k3-surface/k3-surface} if and only if it is $d$-semistable [@Fri83a, Thm. 5.10; @AET23, §2A].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:type-iii-d-semistable-smoothing"}
 
 This is Friedman's smoothing theorem as stated in [@AET23, §2A]. The condition on $T^1_{X_0}$ constrains the component deformations and the gluing @{term:def:isomorphism-of-objects/isomorphisms}, which are extra data beyond the triangulated @{term:def:dual-complex}.
 :::
@@ -155,7 +155,7 @@ $$
 Here $N=\log T$ is the @{term:def:kulikov-types} (see [@FS86, Lem. 1.1 and Prop. 7.1; @AET23, §2A]).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:type-iii-monodromy-triple-points"}
 
 This is the Picard–Lefschetz and triple-point formula of [@FS86, Lem. 1.1 and Prop. 7.1], as quoted in [@AET23, §2A].
 :::
@@ -177,7 +177,7 @@ It is the following filtration.
    The non-trivial graded pieces are $\Gr^W_0$, $\Gr^W_2$ and $\Gr^W_4$, of dimensions $1$, $20$ and $1$, and $\Gr^W_1 = \Gr^W_3 = 0$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:weight-filtration-by-type"}
 
 Each listed filtration satisfies the two conditions of [@Sch73, Lemma 6.4], so it is the unique one.
 
@@ -211,7 +211,7 @@ The @{term:def:hsd-boundary-component/boundary-components} of $\bbcpt{\ftd}$ are
   These correspond to normal crossing varieties whose @{term:def:dual-complex} is a triangulation of $S^2$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:lmhs"}
 
 The limiting mixed Hodge structure is constructed by the [nilpotent]{.other-sense} @{term:def:group-orbit/orbit} theorem [@Sch73, Thm. 4.9], and the @{term:def:nilpotency-index} of $N$ determines the type of the degeneration by Kulikov's classification [@Kul77, Thm. II].
 

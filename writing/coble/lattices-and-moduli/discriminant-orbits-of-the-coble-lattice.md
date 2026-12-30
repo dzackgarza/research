@@ -21,7 +21,7 @@ It has @{term:def:signature} $(2,9)$, @{term:def:rank-of-free-module/rank} $11$,
 Equivalently, $T_{\Co}\cong I_{2,9}(2)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-transcendental"}
 
 *The complement inside the first copy of $U$.*
 Write the first summand $U=\bZ e\oplus\bZ f$ with $e^2=f^2=0$ and $e\cdot f=1$, and put $\alpha=e-f$, $\eta=e+f$.
@@ -75,7 +75,7 @@ $$
 Consequently $\Orth(T_\Co) = \Orth(B)$ as subgroups of $\GL(B)$, and a vector of $T_\Co$ is @{term:def:orthogonal-complement/isotropic}, respectively @{term:def:saturation/primitive}, exactly when it is @{term:def:isotropic-subspace/isotropic}, respectively @{term:def:saturation/primitive}, as a vector of $B$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:tco-as-twist"}
 
 By @def:enriques-lattice, the @{term:def:lattice/lattice} $E_{10} = U\oplus E_8$ is @{term:def:even-bilinear-form/even} and unimodular of @{term:def:signature} $(1,9)$, so $B = \generators{1}\oplus E_{10}$ is unimodular of @{term:def:signature} $(2,9)$ and is @{term:def:odd-lattice/odd} because the @{term:def:based-module} vector of $\generators{1}$ has @{term:not:lattice-basic-invariants} $1$.
 By @thm:indefinite-unimodular-classification, an @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(2,9)$ is isometric to $\latI_{2,9}$.
@@ -90,7 +90,7 @@ The same scaling shows $\beta_{T_\Co}(v,v) = 2\beta_B(v,v)$ vanishes exactly whe
 Every $v\in T_\Co$ has $\divisibility_{T_\Co}(v)$ [even]{.other-sense}; and $\divisibility_{T_\Co}(v) = 2$ exactly when $\divisibility_L(v) = 1$ for $L=\generators{1}\oplus E_{10}$, that is when $v$ is @{term:def:saturation/primitive} in $L$, equivalently when its coordinates in a $\ZZ$-basis of $L$ have no common divisor.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:divisibilityAlwaysTwoTco"}
 
 Write $T_\Co=L(2)$ for $L\definedas\generators{1}\oplus E_{10}$, which is unimodular: this is the identity
 $$
@@ -126,7 +126,7 @@ J^{\perp}/J \cong \latI_{0,7}(2) \cong A_1^{\oplus 7} = (7,7,1)_0
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:tco-split-maximal"}
 
 $B$ is unimodular. Any integral @{term:def:overlattice} $B'$ in $B_\QQ$ satisfies $B\subseteq B'\subseteq B^\vee=B$, since every element of $B'$ pairs integrally with $B$; hence $B'=B$.
 The @{term:def:lattice/lattice} $U\oplus U\oplus\latI_{0,7}$ is unimodular of @{term:def:signature} $(2,9)$ and @{term:def:odd-lattice/odd}, because $\latI_{0,7}$ is, so it is isometric to $\latI_{2,9}\cong B$ by @thm:indefinite-unimodular-classification.
@@ -143,7 +143,7 @@ Twisting by $2$ and reading off invariants gives $\latI_{1,8}(2) = (9,9,1)$ of @
 $\Orth^+(T_\Co)$ acts transitively on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes of $T_\Co$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:plane-transitivity-tco"}
 
 By @prop:tco-as-twist $T_\Co=B(2)$ with $B=\latI_{2,9}$. Twisting by $2$ @{term:def:group-orbit/preserves} the module, isometries,
 orthogonality and isotropy, so $\Orth^+(T_\Co)=\Orth^+(B)$ as subgroups of $\GL(B)$, and the @{term:def:saturation/primitive}
@@ -170,7 +170,7 @@ $$
 Moreover $T_\Co\cong U(2)\perp U(2)\perp\latI_{0,7}(2)$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:tco-isotropic-splitting"}
 
 By @prop:tco-as-twist, $T_\Co=B(2)$ with $B=\latI_{2,9}$. Twisting by $2$ @{term:def:group-orbit/preserves} the underlying module,
 orthogonality and isotropy, so it suffices to prove the untwisted statements for $B$ and @{term:def:form-twist} the result.
@@ -200,7 +200,7 @@ $$
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:unpolarized-cusps"}
 By @prop:tco-as-twist, $T_\Co=I_{2,9}(2)$, so $O^+(T_\Co)=O^+(I_{2,9})$ and the two @{term:def:lattice/lattices} have the same
 @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and planes. Transitivity on lines is @lem:I29-plus-line-transitivity, and on
 planes it is @thm:plane-transitivity-tco. The quotients are given by @cor:tco-isotropic-splitting.
@@ -234,7 +234,7 @@ Hence:
 2. a @{term:def:group/group} automorphism of $A_{T_\Co}$ @{term:def:form-categories/preserves} $q_{T_\Co}$ if and only if, transported to $B/2B$, it maps each of the four @{term:def:fiber-cofiber/fibers} $\inverseof{Q}(0),\dots,\inverseof{Q}(3)$ to itself.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-discriminant-form"}
 
 $B$ is unimodular of @{term:def:rank-of-free-module/rank} $11$ and $T_\Co = B(2)$ (@prop:tco-as-twist), so @prop:twisted-unimodular-discriminant gives the @{term:def:isomorphism-of-objects/isomorphism} and the formula $q_{T_\Co}(\pi(x/2)) = \tfrac12\beta_B(x,x)+2\ZZ$, which is $\tfrac12 Q(x+2B)$.
 Multiplication by $\tfrac12$ is a bijection $\ZZ/4\ZZ\isoto\tfrac12\ZZ/2\ZZ$, so $q_{T_\Co}$ and $Q$ have the same @{term:def:injective-map/fibers}.
@@ -258,7 +258,7 @@ $$
 and $\bar q$ is of plus type if and only if it has $2^{2m-1}+2^{m-1}$ zeros.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:f2-quadratic-gauss-sum"}
 
 Write $b$ for the polar form, $b(x,y) = \bar q(x+y)-\bar q(x)-\bar q(y)$.
 Let $W\subseteq V$ be a totally singular subspace of [maximal]{.other-sense} dimension $k$, the @{term:def:witt-index}.
@@ -283,7 +283,7 @@ Then $\bar q_M$ is a quadratic form with @{term:def:polarization/nondegenerate} 
 In particular $\bar q_{U}$, $\bar q_{E_8}$ and $\bar q_{E_{10}}$ have $3$, $136$ and $528$ zeros.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:even-unimodular-mod-two-form"}
 
 By @prop:twisted-unimodular-discriminant, $x\mapsto\pi_{M(2)}(x/2)$ identifies $M/2M$ with $A_{M(2)}$, and $q_{M(2)}(\pi(x/2)) = \tfrac12\beta_M(x,x)+2\ZZ$, which lies in $\ZZ/2\ZZ$ because $M$ is @{term:def:even-lattice/even}; so $q_{M(2)}$ is $\bar q_M$ under the identification $\ZZ/2\ZZ = \bF_2$.
 Its polar form is $\beta_M\bmod 2$, which is @{term:def:polarization/nondegenerate} because the Gram matrix of $M$ has determinant $\pm1$.
@@ -302,7 +302,7 @@ Reduction modulo $2$ is a surjective homomorphism from $W(E_8)$ onto the isometr
 In particular $\abs{\operatorname{GO}^+_8(2)} = \tfrac12\abs{W(E_8)} = 348\,364\,800$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:weyl-E8-mod-two"}
 
 An isometry $w$ of $E_8$ satisfies $\beta(wx,wx) = \beta(x,x)$ and $w(2E_8) = 2E_8$, so its reduction $\bar w$ is an isometry of $\bar q_{E_8}$, and $w\mapsto\bar w$ is a homomorphism.
 The roots $e_1\pm e_2$, $e_3\pm e_4$, $e_5\pm e_6$, $e_7\pm e_8$ of @ex:E8-roots are pairwise @{term:def:orthogonal-complement/orthogonal} and span $E_8\tensor\QQ$, so the product of their @{term:def:reflection-in-a-vector/reflections} is $-\id_{E_8}$; it lies in $W(E_8)$ and reduces to the identity.
@@ -331,7 +331,7 @@ Every $P$-class $C$ of [odd]{.other-sense} order $n$ contains $\bar g\in C$ havi
 For $G = \Orth(A^0,q)$, each of the twelve odd-order $G$-conjugacy classes meeting $P$ likewise contains an element of $P$ having a same-order integral lift.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-odd-block-integral-lifts"}
 
 In the two-dimensional @{term:def:hyperbolic-plane} $A_{U(2)}$, let $u,v$ be the two nonzero classes of $q$-value zero; then $u+v$ has $q$-value one.
 A nonidentity isometry must exchange $u$ and $v$ and fix $u+v$, so it has order two.
@@ -363,7 +363,7 @@ $$
 In particular $A_{T_\Co}$ contains exactly $528$ @{term:def:descent-class/isotropic-classes}, of which $527$ are nonzero.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-q-fibers"}
 
 Write $B = \generators{v}\oplus E_{10}$ with $v^2 = 1$ and let $x = \varepsilon v + y$ represent a class of $B/2B$, with $\varepsilon\in\theset{0,1}$ and $y$ ranging over $E_{10}/2E_{10}$.
 Then $\beta_B(x,x) = \varepsilon + \beta_{E_{10}}(y,y)$, and $\beta_{E_{10}}(y,y)\equiv 2\bar q_{E_{10}}(y)\pmod 4$ with $\bar q_{E_{10}}$ as in @lem:even-unimodular-mod-two-form.
@@ -393,7 +393,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-discriminant-group"}
 
 Write $A_{T_\Co} = \generators{\bar h}\oplus A_{E_{10}(2)}$ with $\bar h$ the class of $\tfrac12 h$ for $h$ the @{term:def:based-module} vector of $\generators{2}$, so that $q_{T_\Co}(\bar h) = \tfrac12$ and $\bar h$ is @{term:def:orthogonal-complement/orthogonal} to $A_{E_{10}(2)}$ for the @{term:def:discbil}.
 Since $q_{E_{10}(2)}$ is $\ZZ/2\ZZ$-valued, $A^0 = A_{E_{10}(2)}$, and $A^0$ is intrinsically defined by $q_{T_\Co}$, hence preserved by every isometry.
@@ -420,7 +420,7 @@ and the order of the isometry @{term:def:group/group} of the $\ZZ/4\ZZ$-valued f
 The @{term:def:group/group} $\Orth(A_{T_\Co}, q_{T_\Co})$ has exactly two @{term:def:group-orbit/orbits} on the $528$ @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$: the zero class, and the set of all $527$ nonzero @{term:def:descent-class/isotropic-classes}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-isotropic-class-orbits"}
 
 An @{term:def:descent-class/isotropic-class} lies in $A^0$, so by @prop:coble-discriminant-group the action is that of $\Orth(A_{E_{10}(2)}, q_{E_{10}(2)})$ on the singular vectors of the @{term:def:polarization/nondegenerate} quadratic form $\bar q_{E_{10}}$ on the $10$-dimensional $\bF_2$-space $E_{10}/2E_{10}$ (@lem:even-unimodular-mod-two-form).
 Witt's extension theorem for @{term:def:polarization/nondegenerate} quadratic forms over a field states that an isometry between subspaces extends to the whole space; applied to the lines spanned by two nonzero singular vectors it shows that the @{term:def:lattice-isometries} is transitive on nonzero singular vectors.
@@ -469,7 +469,7 @@ is a nonzero @{term:def:descent-class/isotropic-class}.
 By @thm:coble-isotropic-class-orbits, all such classes lie in the single nonzero @{term:def:group-orbit/orbit}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-primitive-isotropic-classes"}
 
 By @lem:divisibilityAlwaysTwoTco, $\divisibility_{T_\Co}(v)=2$. By @def:coble-discriminant-forms and the @{term:def:lattice-divisibility/divisibility} conventions of the @{term:def:lattice/initial-lattice} Theory section, $v^*$ therefore has order $2$ in $A_{T_\Co}$, so $v^*\neq0$.
 Writing $v\in B$ and using $\beta_{T_\Co} = 2\beta_B$, isotropy of $v$ gives $\beta_B(v,v) = 0$, hence $q_{T_\Co}(v^*) = 0$ by @lem:coble-discriminant-form(1).
@@ -485,7 +485,7 @@ So $\Orth^+(T_\Co)$ is transitive on the @{term:def:saturation/primitive} @{term
 Put $R=\bar\rho^{-1}(P)$. Then $R$ has four line @{term:def:group-orbit/orbits} (@thm:four-r-orbits), one over each of Sterk's cusps $2,3,4,5$, so $\bD(T_\Co)/R$ has four $0$-cusps (@thm:cusp-fibres-four), and its $1$-cusps and incidence are @thm:cusp-diagram-tco. The actual degree-two @{term:def:transport-and-monodromy/monodromy-group} of @def:coble-family-degree-two is $\Gamma_{\Co,2}=R\intersect\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. @thm:o2-positive-parabolic-families proves that $R$ and $\Gamma_{\Co,2}$ have identical line, plane and flag @{term:def:group-orbit/orbit} sets and endpoint incidence, so the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for the actual $\Gamma_{\Co,2}$ has four $0$-cusps, seven $1$-cusps and the same incidence.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:stable-orthogonal-not-transitive"}
 
 By definition of the @{term:conv:stable-subgroup/stable} @{term:def:lattice-isometries}, $g$ acts trivially on $A_{T_\Co}$; and the identification $A_{T_\Co}\cong B/2B$ of @prop:twisted-unimodular-discriminant is $\Orth(B)$-equivariant, $g$ sending the class of $\tfrac12 x$ to the class of $\tfrac12 g(x)$ for $x\in B$.
 
@@ -508,7 +508,7 @@ $$
 the added term counting the $G$-orbits that are unions of exactly two $H$-orbits.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:character-kernel-orbits"}
 
 The @{term:def:codomain-of-a-map/target} of $\chi$ is abelian, so $\chi$ is constant on conjugacy classes, conjugates of $\Stab_G(x)$ have the same @{term:def:codomain-of-a-map/image}, and "$\Stab_G(x)\subseteq H$" is a property of the @{term:def:group-orbit/orbit}.
 
@@ -526,7 +526,7 @@ Let $B=\latI_{2,9}$, $T_\Co=B(2)$, let $K=\discriminantkernel{T_\Co}$ be the @{t
 2. $K$ and $\widetilde\Orth^+(T_\Co)$ have the same @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vectors of $T_\Co$, and the same @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:discriminant-kernel-orbits"}
 
 The @{term:def:group/groups} differ. $B$ is @{term:def:odd-lattice/odd}, so it has a unit vector $v$ with $v^2=1$, and the @{term:def:reflection-in-a-vector/reflection} $s_v(x) = x-2(x,v)v$ is integral and @{term:def:orthogonal-complement/orthogonal}. Modulo $2B$ it is the identity, so $s_v\in K$; and by the @{term:def:reflection-in-a-vector/reflection} computation of @prop:period-spinor-character, $\chi_{\mathrm{per}}(s_v) = \operatorname{sgn}(-q(v)) = -1$, because $q(v) = \tfrac12 > 0$ and $v$ is a positive vector. So $\chi_{\mathrm{per}}$ is nontrivial on $K$, which is therefore not contained in $\Orth^+$, and $[K:\widetilde\Orth^+(T_\Co)]=2$ since $\chi_{\mathrm{per}}$ takes values in $\{\pm1\}$.
 
@@ -545,7 +545,7 @@ For $x,y\in T_\Co$, the pairing $\beta_{T_\Co}(x,y)$ lies in $2\ZZ$. Hence $T_\C
 @thm:eichler-criterion does not apply to $T_\Co$: the @{term:def:lattice/lattice} is @{term:def:even-lattice/even}, so the evenness hypothesis of that criterion holds, and what fails is its splitting hypothesis.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:tco-no-hyperbolic-plane"}
 
 By @prop:tco-as-twist, $T_\Co=B(2)$, so $\beta_{T_\Co}=2\beta_B$ takes [even]{.other-sense} values. A sublattice isometric
 to $U$ contains two vectors with pairing $1$.
@@ -556,7 +556,7 @@ to $U$ contains two vectors with pairing $1$.
 There is no @{term:def:lattice-split} $\ten = U\perp U_1\perp L_0$ with $U_1$ isometric to $U$. Hence @thm:eichler-criterion does not apply to $\ten$ either.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:ten-no-second-plane"}
 
 Write $\ten = U\oplus B_0(2)$ with $B_0(2) = U(2)\oplus E_8(2)$ [@AEGS25, Def. 2.3]. A vector of $\ten$ @{term:def:orthogonal-complement/orthogonal} to both @{term:def:based-module} vectors of the $U$ summand has zero components there, so $U^{\perp\ten} = B_0(2)$. Every value of $\beta_\ten$ on $B_0(2)$ is @{term:def:even-lattice/even}, because that @{term:def:lattice/lattice} is doubled, and a sublattice isometric to $U$ needs two vectors with pairing $1$; so $B_0(2)$ contains no copy of $U$, and a second @{term:def:hyperbolic-plane} @{term:def:orthogonal-complement/orthogonal} to the first does not exist.
 
@@ -574,7 +574,7 @@ Then the cusp @{term:def:lattice/lattice} $v^{\perp T}/\generators{v}$ is
 2. for $T_\Co$, $U(2)\oplus\generators{-2}^{7} = \I_{1,8}(2)$: @{term:def:rank-of-free-module/rank} $9$, determinant $2^{9}$, @{term:def:signature} $(1,8)$, @{term:def:even-lattice/even} $2$-elementary with invariants $(r,a,\delta) = (9,9,1)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:zero-cusp-lattices"}
 
 In both cases $v$ spans a @{term:def:hyperbolic-plane/hyperbolic} summand and is @{term:def:orthogonal-complement/orthogonal} to the rest, so $v^{\perp T} = \generators{v}\perp (\text{the remaining summand})$ and the quotient by $\generators{v}$ drops the @{term:def:definiteness/hyperbolic} direction: for $T_\En = U\perp U(2)\perp E_8(2)$ this leaves $U(2)\oplus E_8(2)$, and for $T_\Co = U(2)\oplus U(2)\oplus\I_{0,7}(2)$ from the splitting of @prop:tco-split-maximal it leaves $U(2)\oplus\I_{0,7}(2) = U(2)\oplus\generators{-2}^{7}$, which is $\I_{1,8}(2)$ because $U\oplus\generators{-1}^{7}$ is the @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(1,8)$.
 
@@ -603,7 +603,7 @@ in the @{term:def:based-module} $\eps_1,\dots,\eps_{10}$ of @sec-sterk-root-coun
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:zero-cusp-chambers"}
 
 *The scaling lemma.* The form of $K(2)$ is $2b_K$, so an endomorphism $g$ satisfies $2b_K(gx,gy) = 2b_K(x,y)$ for all $x,y$ exactly when it is an isometry of $K$: $\Orth(K(2)) = \Orth(K)$ as subgroups of $\GL(K)$. The @{term:def:reflection-in-a-vector/reflection} $s_r(x) = x - 2\frac{b(x,r)}{b(r,r)}r$ is unchanged when the form is multiplied by a nonzero scalar, so the @{term:def:reflection-in-a-vector/reflection} in $r$ is the same map for $K$ and for $K(2)$, and the @{term:not:coxeter-polytope-faces} it defines has @{term:not:lattice-basic-invariants} $r^2$ in $K$ and $2r^2$ in $K(2)$. Hence the chambers correspond @{term:not:coxeter-polytope-faces} by @{term:not:coxeter-polytope-faces}, with the @{term:not:lattice-basic-invariants/norms} doubled.
 

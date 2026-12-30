@@ -42,7 +42,7 @@ Here the homomorphism is the action on $e^\perp/\ZZ e=K$, and the @{term:def:gro
 Apply this to $T_\En=U\perp U(2)\perp E_8(2)$. The two full-orthogonal-group isotropic-vector types have representatives in $U$ and $U(2)$ [@Ste91, Proposition 4.5], so every @{term:conv:stable-subgroup/stable} cusp has such a splitting after integral transport. Its @{term:conv:stable-subgroup/stable} @{term:def:codomain-of-a-map/image} contains every $(-2)$-root @{term:def:reflection-in-a-vector/reflection} of the corresponding $K$, but no @{term:def:reflection-in-a-vector/reflection} in a @{term:def:saturation/primitive} $(-4)$-root of @{term:def:lattice-divisibility/divisibility} two. For the degree-two @{term:def:group/group} $\gent$, the different @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:codomain-of-a-map/image} contains $W(\Gamma_{\En,2,\eta})$ by [@AEGS25, Definition 3.6 and Corollary 3.12]. Thus the full Sterk @{term:def:reflection/reflection-group} is not contained in the @{term:conv:stable-subgroup/stable} @{term:def:codomain-of-a-map/image}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:stable-parabolic-image"}
 
 For $g\in\Stab_{\Orth(L)}(e)$, write its induced quotient isometry as $h$. Since $g(e)=e$, for $x\in K_\QQ$ one has $g(x)=h(x)+a(x)e$ with no $f$-component. Every $x\in K^\vee$ belongs to $L^\vee=U(m)^\vee\perp K^\vee$. If $g$ is discriminant-trivial, then $g(x)-x\in L$; projecting onto $K_\QQ$ gives $h(x)-x\in K$. Thus $h$ is discriminant-trivial. This necessity applies to every lift, including lifts modified by integral unipotents.
 
@@ -70,7 +70,7 @@ be the decomposition of [@DK13, (3.6), printed p. 513], with $h^2 = 2$ and $e,f$
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-stabilizer-orthogonal-coble"}
 
 *Item 1.* In the @{term:def:based-module} $(h;e,f;\beta_1,\dots,\beta_8)$, with $\beta_i$ a @{term:def:based-module} of the $E_8(2)$ summand, the Gram matrix of $T_\Co$ is block diagonal with entries $h^2 = 2$, $(e,f) = 2$, and the $E_8(2)$ block; its determinant is the product $2\cdot(-4)\cdot2^8 = -2048$ of the determinants of the three blocks, and its @{term:def:signature} is $(2,9)$.
 The only nonzero entry of the column $(x,\eta)$ is $(f,\eta) = 2$, so
@@ -105,7 +105,7 @@ In the notation of @prop:cusp-stabilizer-orthogonal-coble let $\rho$ be the @{te
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-stabilizer-section"}
 
 *Item 1.* For an @{term:def:orthogonal-sum/orthogonal} direct sum $L = L_1\perp L_2$ of @{term:def:lattice/lattices} the @{term:def:metric-dual/dual-lattices} [split]{.other-sense}, $L^* = L_1^*\oplus L_2^*$, so $A_L = A_{L_1}\oplus A_{L_2}$; here the orders are $4\cdot512 = 2048 = \abs{\det T_\Co}$, and $A_{T_\Co}$ is $2$-elementary of order $2^{11}$.
 $\hat g$ is the identity on the $U(2)$ summand, so it acts trivially on $A_{U(2)}$, and its action on $A_{K_I}$ is $\rho_{K_I}(g)$.

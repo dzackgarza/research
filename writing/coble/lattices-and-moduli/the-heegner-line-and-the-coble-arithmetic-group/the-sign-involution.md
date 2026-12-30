@@ -22,7 +22,7 @@ whose $(+1)$ and $(-1)$ eigenlattices are $T_\Co$ and $S_\Co$.
 An isometry of $\lkt$ @{term:def:commutative-diagram/commutes} with $\theta_\Co$ if and only if it @{term:def:group-orbit/preserves} both eigenlattices.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:theta-co-exists"}
 
 Both $A_{S_\Co}$ and $A_{T_\Co}$ are $2$-elementary, so $-\id$ and $\id$ agree on each of them; the pair therefore acts as the identity on the graph of $\gamma_\Co$ and by Nikulin's gluing theorem (@thm:nikulin-gluing) extends over the @{term:def:overlattice} $\lkt$ of $S_\Co\oplus T_\Co$.
 The eigenlattice description is the definition of the extension.
@@ -38,7 +38,7 @@ Then $f^*L$ is @{term:def:nef-cone/nef} if and only if $L$ is @{term:def:nef-con
 If $S$ is a @{term:def:projective-variety/projective} surface and $D$ is a @{term:def:nef-cone/nef} divisor class with $D^2>0$, then $D$ is big.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nef-big-finite-cover"}
 
 For a curve $C'\subset X$ the projection formula gives $f^*L\cdot C' = L\cdot f_*C'$, and $f_*C'$ is a nonzero effective $1$-cycle because $f$ is finite, so $L$ @{term:def:nef-cone/nef} implies $f^*L$ @{term:def:nef-cone/nef}.
 Conversely, for a curve $C\subset S$ one has $\deg(f)\,(L\cdot C) = f^*L\cdot f^*C$, where $f^*C$ is a nonzero effective $1$-cycle and $f^*L$ is @{term:def:nef-cone/nef}, so $L\cdot C\ge 0$ and $L$ is @{term:def:nef-cone/nef}.
@@ -51,7 +51,7 @@ Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} @{term:def:coble-surfa
 Then $\abs{2h}$ has no @{term:def:base-point-linear-system/base-points}, and $h$ is @{term:def:nef-cone/nef} and big.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:unnodal-coble-polarization-nef"}
 
 By [@CD12, Lemma 3.7], $\abs{2h}$ has no @{term:def:base-point-linear-system/base-points}; the proof there uses only the @{term:def:intersection-number-divisor-curve/intersection-numbers} of $f_1, f_2, K_S$ and the equalities $\abs{f_i} = \set{F_i}$, and not the effectivity of $-2K_S$ [@CD12, Remark 3.8].
 A @{term:def:base-point-free-linear-system/base-point-free} class is @{term:def:nef-cone/nef}, so $2h$ and hence $h$ are @{term:def:nef-cone/nef}, and $h^2 = 2>0$ makes $h$ big by @prop:nef-big-finite-cover.
@@ -81,7 +81,7 @@ Let $\tau\in\Aut(S)$ be an @{term:def:endomorphism-monoid/involution} with $\tau
 3. let $p\in B$ be a fixed point of $\tau$ and let $\sigma\in\set{\pm1}$ be the sign by which $\tau$ acts on the normal line $N_{B/S,p}$. Then $\tilde\tau^2 = \id$ if $\sigma = +1$, and $\tilde\tau^2 = \iota$ if $\sigma = -1$; in particular, if a fixed curve of $\tau$ passes through $p$ transversally to $B$, then $\tilde\tau$ is an @{term:def:endomorphism-monoid/involution}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:involution-lifting-double-cover"}
 
 (1) The $\ZZ/2$-graded algebra $\mca = \OO_S\oplus\mcl^{-1}$ has $\Spec_S\mca = \widetilde X$. The action of $\tau$ on it is the identity in @{term:def:graded-object/degree} $0$ and $\mcl^{-1}\to\tau_*\mcl^{-1} = \tau_*(\tau^*\mcl)^{-1}\xrightarrow{\lambda^{-1}}\tau_*\mcl^{-1}$ in @{term:def:graded-object/degree} $1$; it is multiplicative because $\lambda(\tau^*s) = cs$ sends the structure section to a scalar multiple of itself. Any two such actions agree on $\OO_S$, so their quotient is an automorphism over $\OO_S$, that is an element of the deck @{term:def:group/group} $\set{\id,\iota}$ ($\widetilde X$ being connected as $B\neq\emptyset$).
 (2) $\tilde\tau^2$ satisfies $\pi\tilde\tau^2 = \pi$, so it is a deck transformation. Since $\iota$ is central in $\Aut(\widetilde X/S)$, $(\tilde\tau\iota)^2 = \tilde\tau\iota\tilde\tau\iota = \tilde\tau^2\iota^2 = \tilde\tau^2$.
@@ -94,7 +94,7 @@ In @cons:cd12-double-plane take $B = \mathfrak C$ and $\mcl = \OO_S(-K_S)$.
 Then $\tau$ lifts to $\widetilde X$, every lift $\tilde\tau$ is an @{term:def:endomorphism-monoid/involution} commuting with $I_\Co$, and the three isolated fixed points of $\tau$ do not lie on $\mathfrak C$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:lift-in-cd12-model"}
 
 The hypotheses of @prop:involution-lifting-double-cover hold: $\tau$ is an @{term:def:endomorphism-monoid/involution}, $\mathfrak C$ is smooth, $\tau(\mathfrak C) = \mathfrak C$ because $\mathfrak C = \phi'^{-1}(E_q)$ and $\tau$ acts fibrewise over $\mathsf D'$, and $\tau^*\mcl\cong\mcl$ because $K_S$ is $\tau$-invariant (@cons:cd12-double-plane(6)).
 The sections $s$ and $\tau^*s$ cut out the same divisor $\mathfrak C\in\abs{\mcl^{\otimes 2}}$, so they differ by a constant $c\in\CC^\times$.
@@ -121,7 +121,7 @@ In @cons:cd12-double-plane let $\tilde\tau$ be a lift of $\tau$ (@cor:lift-in-cd
 3. $I_\Co$ acts by $-1$ on $H^{2,0}(\widetilde X)$, so exactly one of $\tilde\tau$ and $\tilde\tau I_\Co$ is nonsymplectic.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cd12-lift-on-lattice"}
 
 (1) $I_\Co$ acts trivially on $\pi^*\Pic(S)$, and $\tilde\tau(\pi^*D) = \pi^*(\tau D)$ for every divisor class $D$ on $S$.
 So the two lifts act on $\pi^*\Pic(S)$ through $\tau^*$, which by @cons:cd12-double-plane(6) fixes $\mathsf H$ and $K_S$ and negates $E_8$.
@@ -151,7 +151,7 @@ and the two @{term:def:descent-class/isotropic-classes} $f^*F_1 = 3e_0-\Sum_{i\l
 Taking $+1$ on that $U(2)$, $-1$ on its @{term:def:orthogonal-complement/orthogonal-complement} $N\definedas\langle f^*F_1,f^*F_2\rangle^{\perp S_\Co}$ inside $S_\Co$, and $-\id$ on $T_\Co$ defines an integral isometry $\phi$ of $\lkt$: its $(+1)$-eigenspace is $\langle f^*F_1,f^*F_2\rangle\cong U(2)$, its $(-1)$-eigenspace is the @{term:def:definiteness/negative-definite} rank-$9$ @{term:def:lattice/lattice} $N$ together with $T_\Co$, it fixes $H$, and it reverses $\alpha$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-cover-marking"}
 
 $\tilde C\cdot E_i = (6H - 2\Sum_j E_j)\cdot E_i = 2$, so $f^{-1}(E_i)\to E_i\cong\PP^1$ is a double cover branched at two points, hence a connected smooth rational curve; $E_i$ lies outside the branch locus, so $f^*E_i = [f^{-1}(E_i)]$ and $(f^*E_i)^2 = \deg(f)\,E_i^2 = -2$.
 The span of the $e_i$ is $f^*\Pic(S)$, contained in $H^2(X,\ZZ)^{I_\Co}$; that @{term:def:group/group} has @{term:def:rank-of-free-module/rank} $b_2(S) = 11$ by $\pi^*\pi_* = \id+\iota^*$ over $\QQ$, and $f^*\Pic(S)$ has @{term:def:rank-of-free-module/rank} $11$ and determinant $2^{11}\det\Pic(S) = 2^{11}$, which is also $\det S_\Co$ — since $\det T_\Co = 2^{11}$ and $[\lkt:S_\Co\oplus T_\Co] = 2^{11}$ — so the containment is an equality, and the coordinates of $H$ and $\alpha$ are those of $f^*(F_1+F_2)$ and $f^*(3H-\Sum_iE_i)$.
@@ -171,7 +171,7 @@ In @prop:coble-cover-marking let $R\definedas f^{-1}(\tilde C)\subset X$ be the 
 Then $\alpha = [R]$; so $\alpha$ is effective and $-\alpha$ is the class of no effective divisor.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:alpha-is-ramification-class"}
 
 The @{term:def:strict-transform} $\tilde C$ is smooth and $f$ is ramified along $R$ with @{term:def:index} $2$, so $f^*[\tilde C] = 2[R]$.
 With $[\tilde C] = 6H-2\Sum_iE_i = -2K_S$ this gives $2[R] = f^*(-2K_S) = 2\alpha$, and $H^2(X,\ZZ)$ is @{term:def:torsion-free-module/torsion-free}, so $[R] = \alpha$.
@@ -184,7 +184,7 @@ In @prop:coble-cover-marking let $h_\Co = 6H-2\Sum_{i\le8}E_i-E_9-E_{10} = F_1+F
 Then $f^*h_\Co$ is @{term:def:nef-cone/nef} and big if and only if $h_\Co$ is @{term:def:nef-cone/nef}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-polarization-nef-big"}
 
 By @prop:nef-big-finite-cover, $f^*h_\Co$ is @{term:def:nef-cone/nef} if and only if $h_\Co$ is @{term:def:nef-cone/nef}, and a @{term:def:nef-cone/nef-class} with $(f^*h_\Co)^2 = 2h_\Co^2 = 4>0$ is big.
 :::
@@ -218,7 +218,7 @@ $$
 The vectors of square $-2$ in $H^{\perp S_\Co}$ are $\pm\alpha$, and $\Phi(\alpha) = -\delta$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-enriques-polarized-match"}
 
 *The complement.*
 $S_\En$ is @{term:def:orthogonal-complement/orthogonal} to $\ten\supset\delta^{\perp\ten}$ and $\delta\perp\delta^{\perp\ten}$, so $M\subseteq(\delta^{\perp\ten})^{\perp\lkt}$.
@@ -268,7 +268,7 @@ $$
 fixing the slot $U(2) = \Delta(U_2,U_3)$ pointwise and commuting with $I_{\mathrm{dP}}$, $I_\En$, $J_\Co$ and $J_{\mathrm{dP}}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-enriques-ambient-isometry"}
 
 The integral coordinates are given in `computations/reports/coble_a21-ambient-extension.py`.
 
@@ -300,7 +300,7 @@ Put $A \definedas S_\Co\cap\sdp$ and $B \definedas S_\Co\cap\sdp^{\perp\lkt}$. T
 $A$ is @{term:def:saturation/primitive} in $S_\Co$ and contains $H$, so $\rank_\ZZ A\in\{1,2\}$; @{term:def:rank-of-free-module/rank} $1$ forces $A = \ZZ H$, and @{term:def:rank-of-free-module/rank} $2$ occurs exactly when $\sdp\subseteq S_\Co$, in which case $[S_\Co:\sdp\oplus B]$ is a power of $2$ and equals $1$ for the candidate of @prop:coble-cover-marking.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:del-pezzo-placement"}
 
 In a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} $a,b$ of $U(2)$ write $H = pa+qb$; since $H^2 = 4$ forces $4pq = 4$, one has $(p,q) = (1,1)$ or $(-1,-1)$ and $H = \pm(a+b)$, and replacing $(a,b)$ by $(-a,-b)$ gives $H = a+b$.
 For an @{term:def:isotropic-subspace/isotropic} $a' = \lambda a+\mu b$ one has $(a')^2 = 4\lambda\mu = 0$ and $a'\cdot H = 2(\lambda+\mu)$, so $a'\cdot H = 2$ forces $\lambda\mu = 0$ and $\lambda+\mu = 1$, that is $(\lambda,\mu) = (1,0)$ or $(0,1)$: exactly two solutions, $a$ and $b$, with sum $H$.
@@ -316,7 +316,7 @@ Then $N' = \langle f^*F_1, f^*F_2\rangle$.
 Hence an @{term:def:endomorphism-monoid/involution} $\psi$ as in @prop:del-pezzo-placement with $\sdp\subseteq S_\Co$ is the isometry $\phi$ of @prop:coble-cover-marking.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:rank-two-slot-unique"}
 
 By @prop:del-pezzo-placement, $N'$ has a @{term:def:definiteness/hyperbolic} @{term:def:based-module} $a,b$ with $a+b = H$, so $a$ and $b$ are @{term:def:descent-class/isotropic-classes} of $S_\Co$ with $a\cdot H = b\cdot H = 2$.
 The map $a\mapsto y\definedas 2a-H$ is a bijection from the @{term:def:isotropic-subspace/isotropic} $a\in S_\Co$ with $a\cdot H = 2$ onto the $y\in H^{\perp S_\Co}$ with $y^2 = -4$ and $y\equiv H\pmod{2S_\Co}$.
@@ -341,7 +341,7 @@ Then:
 4. the @{term:def:endomorphism-monoid/involution} $J$ of $\lkt$ with $(+1)$-eigenspace $\langle H,b\rangle$ is integral, fixes $H$, @{term:def:commutative-diagram/commutes} with $I_\Co$, has @{term:def:invariant_coinvariant_lattices/invariant-lattice} $\langle H,b\rangle\cong U(2) = \sdp$ meeting $S_\Co$ in $\ZZ H$, is conjugate to $I_{\mathrm{dP}}$ of [@AEGS25, Def. 2.3] in $\Orth(\lkt)$, and is nonsymplectic for every action of it on a @{term:def:k3-surface/k3-surface} — so the product $I_\Co J$ is symplectic, both factors acting by $-1$ on the holomorphic $2$-form.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:rank-one-slot"}
 
 Write $\overline{x}$ for the class in $A_{L,q}$ of $x\in L^{\#}$; by @def:discriminant $q_L(\overline{x}) = x^2$ modulo $2\bZ$.
 (1) In the @{term:def:based-module} $e_0 = f^*H$, $e_i = f^*E_i$ of @prop:coble-invariant-lattice one has $H\cdot e_0 = 12$, $H\cdot e_i = 4$ for $1\le i\le 8$ and $H\cdot e_9 = H\cdot e_{10} = 2$, so those values generate $2\bZ$; and $H/2\notin S_\Co$ because $(H/2)^2 = 1$ is [odd]{.other-sense} while $S_\Co$ is @{term:def:even-lattice/even}. Hence $\varphi$ is integral, and it is $(-\id)\circ s_H$ with $s_H$ the @{term:def:reflection-in-a-vector/reflection} in $H$, an integral isometry because $2(x\cdot H)/H^2 = (x\cdot H)/2\in\bZ$ for $x\in S_\Co$; the scalar $-\id$ @{term:def:commutative-diagram/commutes} with $s_H$, so $\varphi^2 = s_H^2 = \id$. Moreover $\varphi(H) = -H+2H = H$, and $\varphi(x) = -x$ for $x\in H^{\perp S_\Co}$; conversely $\varphi(x) = x$ forces $2x = \tfrac12(x\cdot H)H$, that is $x\in\bQ H$, and then $x\in\ZZ H$ because $H$ is @{term:def:saturation/primitive} in $S_\Co$. Finally $H^2\det(H^{\perp S_\Co}) = 4\cdot 2^{11} = 4\det S_\Co$, so $\ZZ H+(H^{\perp S_\Co})$ has @{term:def:index} $2$ in $S_\Co$, and $2S_\Co$ lies in it by the argument with $x\pm\varphi x$ of @prop:del-pezzo-placement, so the @{term:def:index} is exactly $2$.
@@ -358,7 +358,7 @@ Let $H\in S\cap S'$ with $H^2 = 4$, suppose $\rank(S\cap S') = 1$, and let $\alp
 Then $\iota'(\alpha) = -\alpha$, and no automorphism of $\widetilde X$ induces $\iota'$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:no-rank-one-automorphism"}
 
 $S$ is @{term:def:even-bilinear-form/even} because $H^2(\widetilde X,\bZ)$ is, and it has @{term:def:signature} $(1,\cdot)$: $\iota$ is nonsymplectic, so it acts as $-\id$ on $H^{2,0}\oplus H^{0,2}$, and a Kähler class can be averaged over $\set{\id,\iota}$ to an invariant one.
 Hence $H$, of positive square, spans a @{term:def:maximal-positive-definite-subspace}, and $H^{\perp S}$ is @{term:def:definiteness/negative-definite}, the @{term:def:orthogonal-complement/orthogonal-complement} of a non-isotropic vector being @{term:def:polarization/nondegenerate}.
@@ -396,7 +396,7 @@ Then:
 5. if $A'$ is a second form of the shapes above with the same two summands $A_{U(2)}$, $A_{E_8(2)}$ — as $A_{S_\En}$ and $A_{T_\En}$ are — then there is an anti-isometry $A\too A'$ with $\gamma(A_{U(2)}) = A_{U(2)}$, and one without that property.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-discriminant-blocks"}
 
 Write $H = A_{U(2)}$ and $E = A_{E_8(2)} = E_8/2E_8$.
 On $A^0$ the form $q$ takes values in $\ZZ/2\ZZ$, so $(A^0,q)$ is a quadratic space over $\bF_2$; its bilinear form is @{term:def:polarization/nondegenerate} because $A^0$ is an @{term:def:orthogonal-sum/orthogonal} summand of a @{term:def:polarization/nondegenerate} discriminant form, so Witt's extension theorem applies to it and to $E$.
@@ -431,7 +431,7 @@ where $\zeta = e_0+e_1$ has $\zeta^2 = 2$:
 3. $\gamma_\Co$ carries the remaining square-$2$ direction $[\alpha/2]$ to $[\zeta/2]$, which is $[\overline{K_S/2}]\mapsto[\bar\zeta/2]$ of @lem:coble-discriminant-blocks(3) under $\alpha = -f^*K_S$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-block-compatibility"}
 
 The block @{term:def:codomain-of-a-map/images} are computed in `computations/reports/coble_a21-ambient-extension.py`, part 6.
 
@@ -503,7 +503,7 @@ $$
 The matrix is a representative and not an invariant of $\lkt$ alone: if $\theta'$ is any @{term:def:endomorphism-monoid/involution} of $\lkt$ whose $(+1)$- and $(-1)$-eigenspaces are isometric to $T_\Co$ and $S_\Co$, then $\theta'$ is $\Orth(\lkt)$-conjugate to $\theta_\Co$. Hence every marking of the Coble pair presents $\theta_\Co$ by a matrix conjugate to $\Theta$, and $\Theta$ exhibits the coordinates of $\theta_\Co$ up to that conjugacy.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:theta-co-coordinates"}
 
 **The matrix.** The block $P$ exchanges the two @{term:def:isotropic-subspace/isotropic} generators of the unimodular plane $U_1$: its Gram matrix $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ is $P$-invariant and $P^2 = \id$. The block on $U_2\oplus U_3$ sends $(u,u')$ to $(-u',-u)$, so it multiplies $\langle (u,u'),(v,v')\rangle = u\cdot v + u'\cdot v'$ by $(-1)(-1) = 1$, and its square is the identity; the same computation applies to $E_{8,1}\oplus E_{8,2}$, whose form is likewise the @{term:def:orthogonal-sum} of two isometric summands. Hence $\Theta^{\mathsf T}G\Theta = G$ and $\Theta^2 = \id$, and $\Theta$ is integral. Its trace is $0$ because every diagonal entry is $0$, and its determinant is $(-1)^{11}$: $\Theta$ moves the @{term:def:based-module} only through the eleven transpositions $(e_0\,e_1)$, $(e_2\,e_4)$, $(e_3\,e_5)$ and $(e_{6+k}\ e_{14+k})$, and the $2\times2$ block carrying each of them is $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ in the first case and $\begin{pmatrix}0&-1\\-1&0\end{pmatrix}$ in the other ten, of determinant $-1$ in every case.
 
@@ -563,7 +563,7 @@ $$
 whose class in $T_\Co^{\#} = \tfrac12T_\Co$ is $\gamma_\Co([H/2])$; with $b\definedas H/2+t = -e_2+2e_4+e_5-e_6+e_{14}$ one has $b\in\lkt$, $b^2 = 0$, $b\cdot H = 2$ and $b\perp H^{\perp S_\Co}$, the @{term:def:lattice/lattice} $\langle H,b\rangle$ has Gram matrix $\begin{pmatrix}4&2\\2&0\end{pmatrix}$ and is $U(2)$, and the @{term:def:endomorphism-monoid/involution} $J$ with $(+1)$-eigenspace $\langle H,b\rangle$ is integral, fixes $H$ and $b$, @{term:def:form-categories/preserves} the form and @{term:def:commutative-diagram/commutes} with $\theta_\Co$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:gamma-co-coordinates"}
 
 The gluing coordinates are also recorded in `computations/reports/coble_a13-gluing-anti-isometry-run.txt`, §§1--8.
 
@@ -587,7 +587,7 @@ The @{term:def:codomain-of-a-map/images}. The announced sums are integral vector
 In the marking of @prop:coble-cover-marking, the isometry $\phi$ is a @{term:not:k3-automorphism-data/hodge-isometry} of $H^2(X,\ZZ)$, and it is not the action of an automorphism of $X$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:no-del-pezzo-involution-coble-cover"}
 
 The @{term:not:k3-automorphism-data/transcendental-lattice} of $X$ lies in $\Pic(X)^{\perp}\subseteq S_\Co^{\perp} = T_\Co$, on which $\phi$ is $-\id$, so $\phi$ acts on $H^{2,0}(X)$ by $-1$ and @{term:def:group-orbit/preserves} the Hodge decomposition.
 By @prop:coble-cover-marking, $\phi(\alpha) = -\alpha$.

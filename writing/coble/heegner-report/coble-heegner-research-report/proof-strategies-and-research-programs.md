@@ -60,7 +60,7 @@ Here the first @{term:def:group-orbit/stabilizer} fixes the root line and every 
 The Enriques @{term:def:group/group} in the middle is the @{term:def:group-orbit/stabilizer} of the pair $(\bZ\alpha,F)$, not the entire @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:group-orbit/stabilizer} of $F$. Its @{term:def:kernel-cokernel} here is the root @{term:def:reflection-in-a-vector/reflection}; the additional unipotent @{term:def:kernel-cokernel/kernels} arising on passage to a cusp quotient are those of @lem:cusp-image-is-finite.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:A5"}
 The @{term:def:codomain-of-a-map/image} of $\Stab_{\Gamma_{\En,2}}(\bZ\alpha)$ on $T_\Co$ is $\Gamma_{\mathrm{lab}}$ by the restriction-image calculation and @thm:B25, with the component convention fixed. The @{term:def:kernel-cokernel} is $\langle s_\alpha\rangle$ by @lem:full-stabilizer. The @{term:def:reflection-in-a-vector/reflection} belongs to $\Gamma_{\En,2}$: for $\alpha^2=-2$, $s_\alpha(z)-z=(z,\alpha)\alpha$ is integral and acts trivially on the @{term:def:metric-dual/discriminant-group}, and a negative-root @{term:def:reflection-in-a-vector/reflection} @{term:def:group-orbit/preserves} the type-IV component.
 
 Every lift of an element fixing $F$ setwise fixes the same sublattices in $T_\En$, since its restriction to $T_\Co$ is that element. Thus restriction of the global surjection to the pair @{term:def:group-orbit/stabilizer} is still onto, with the same @{term:def:kernel-cokernel}. Multiplying a lift by $s_\alpha$ changes its action on $\alpha$ and changes nothing on $T_\Co$, giving the unique vector-fixing lift. Restriction is an actual @{term:def:lattice/lattice} homomorphism, so it @{term:def:commutative-diagram/commutes} with the flag inclusions and orthogonal-quotient maps. Finally, conjugating a pair $(\alpha,F)$ by an element of $\Gamma_{\En,2}$ transports these @{term:def:exact-pair/exact-sequences}. The single @{term:def:group-orbit/orbit} of the Coble roots (@thm:coble-root-orbit-uniqueness-published) gives the usual @{term:def:group-orbit/orbit} correspondence with pairs over the Enriques cusps.
@@ -72,7 +72,7 @@ Primitivity of an @{term:def:isotropic-subspace/isotropic} sublattice is preserv
 For the specified Coble Heegner subdomain and its actual @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image}, the normalization of the closure in an induced toroidal chart is the toroidal chart for the Coble unipotent-center @{term:def:lattice/lattice} and the intersected @{term:def:closed-cone/cones}, with its induced @{term:def:hsd-arithmetic-subgroup/arithmetic} action. The character @{term:def:semigroup-monoid/monoids} are @{term:def:monoid-saturation/saturated} in the actual @{term:def:codomain-of-a-map/source} character @{term:def:toric-lattice}. This is the local toroidal input of @thm:coble-semitoroidal-normalized-closure, whose proof checks the congruence levels, finite maps, @{term:def:group/group} descent and rank-two cusp data using [@Lan22, Proposition 3.4(1)--(5)].
 :::
 
-::: {.proof}
+::: {.proof proves="cor:A6"}
 At a neat level the @{term:def:split-torus/torus} map and induced @{term:def:closed-cone/cones} are those of the cited proposition. For an affine @{term:def:codomain-of-a-map/source} @{term:def:split-torus/torus} chart, the normalization of a @{term:def:semigroup-monoid/monoid} algebra replaces its @{term:def:codomain-of-a-map/image} @{term:def:semigroup-monoid/monoid} by its @{term:def:monoid-saturation} in the @{term:def:group/group} of @{term:def:codomain-of-a-map/source} characters; the latter is the toric chart of the intersected @{term:def:closed-cone/cone}. The @{term:def:codomain-of-a-map/source} @{term:def:group/group} is the actual induced cusp @{term:def:lattice/lattice}, including any finite @{term:def:lattice/lattice} @{term:def:index}. The finite level quotient descends this chart with the @{term:def:hsd-arithmetic-subgroup/arithmetic} action, as in the proof of @thm:coble-semitoroidal-normalized-closure.
 :::
 
@@ -80,7 +80,7 @@ At a neat level the @{term:def:split-torus/torus} map and induced @{term:def:clo
 For the normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} Coble Heegner closure, the local toroidal closures of @cor:A6 glue with the rank-two (Type II) boundary data and the AEGS semitoroidal contractions. Their resulting @{term:def:semitoroidal-compactification/semifan} has the full-dimensional intersections of the ambient @{term:def:semitoroidal-compactification/semifan} with the Coble cusp subspaces as its @{term:def:maximal-cone-of-fan/maximal-cones}. This is @thm:coble-semitoroidal-normalized-closure and its application @cor:coble-polarized-semitoroidal-closures, using [@AE23, Theorem 5.14] and [@AEGS25, Theorem 5.9]. The separate [comparison]{.other-sense} with the independently defined direct Coble @{term:def:ksba-compactification/stable} families remains @qst:ksba_semitoroidal_comparison_residual and research#650.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:A7"}
 Apply @thm:coble-semitoroidal-normalized-closure with the @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} checked in @cor:coble-polarized-semitoroidal-closures.
 By @cor:A6 the normalized toroidal charts have the induced action on the @{term:def:monoid-saturation/saturated} @{term:def:semigroup-monoid/monoids}.
 Restriction to a common face localizes those @{term:def:semigroup-monoid/monoids}, so the charts agree there.
@@ -161,7 +161,7 @@ For an actual Enriques K3 cover, the analogous deck @{term:def:endomorphism-mono
 On $\mathfrak R_2^{\mathrm{node}}$, the universal anti-invariant integral local system has a @{term:def:based-loop} with transport $-\id_T$, [represented]{.other-sense} by an actual family over $\CC^*$ whose underlying @{term:def:coble-surface} family is constant. This integral local system does not descend to the stack obtained by forgetting the cover's deck subgroup, or to the coarse moduli space. Its @{term:def:projective-action/projective} frame system does descend through deck rigidification. Descent of that @{term:def:projective-variety/projective} system to a coarse space requires the remaining inertia to act trivially.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:no-loop-carries-the-sign"}
 
 Fix a tuple $(X\to S,h_S,j,c)$ in $\mathfrak R_2^{\mathrm{node}}$. Pull it back to the double cover $\CC^*\to\CC^*$ given by $z\mapsto t=z^2$, and descend by the action
 $$
@@ -207,7 +207,7 @@ The elements $\epsilon$ and $\iota$ are words in the @{term:def:lattice/lattice}
 The Heegner @{term:def:group/group} equals $\Gamma^\theta_\Co=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$, and the @{term:def:congruence-group/congruence-group} is the union of this half with its $s_\zeta$-coset. The actual chamber-preserving $\Gamma^{\mathrm{dir}}_{\Co,2}$ equals the Heegner @{term:def:group/group} at a member with $\Pic=S_\Co$, but is strictly smaller at $b_\star$ (@thm:chamber-subscript-image). The universal cover-tuple monodromy of @thm:B25 is the four-label @{term:def:group/group} (the generic chamber @{term:def:group/group}).
 :::
 
-::: {.proof}
+::: {.proof proves="cor:four-groups-decided"}
 
 The @{term:def:congruence-group/block-compatible} identification and the equality of the four-label and generic chamber-preserving @{term:def:group/group} with the Heegner @{term:def:group/group} are @prop:direct-eq-heegner and @thm:reflected-pair-integral-gluing. The real spinor character is a homomorphism to $\{\pm1\}$; the @{term:def:reflection-in-a-vector/reflection} $s_\zeta$ lies in the @{term:def:congruence-group/congruence-group} and has negative real spinor character. Its @{term:def:kernel-cokernel} is the Heegner @{term:def:group/group}, so the @{term:def:congruence-group/congruence-group} is the disjoint union of that subgroup and its $s_\zeta$-coset. The [strict]{.other-sense} inclusion at $b_\star$ is @thm:chamber-subscript-image.
 :::
@@ -217,7 +217,7 @@ The @{term:def:congruence-group/block-compatible} identification and the equalit
 With the notation $G_1=\Gamma^{\mathrm{geom}}_{\Co,2}$, $G_2=\Gamma^{\mathrm{dir}}_{\Co,2}$, $G_3=\Gamma^{\mathrm{Hdg}}_{\Co,2}$, $G_4=\Gamma^{\mathrm{cong}}_{\Co,2}$, we have $G_2=G_3$ at a member with $\Pic=S_\Co$ and $G_2\subsetneq G_3$ at $b_\star$. The inclusion $G_3\subsetneq G_4$ holds, of @{term:def:index} two, independently of the chamber. In particular there is no identification $G_1=G_2=G_3$ uniform over all one-node members, [even]{.other-sense} though the @{term:def:transport-and-monodromy/monodromy-group} of a connected family is independent of the chosen basepoint up to @{term:def:transport-and-monodromy/parallel-transport}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:g3-g4-decided"}
 
 The first assertions are @thm:reflected-pair-integral-gluing and @thm:chamber-subscript-image. The index-two assertion follows from @cor:gamma-hdg-is-congruence and the positive-root @{term:def:reflection-in-a-vector/reflection} $s_\zeta\in G_4\setminus\Orth^+(T_\Co)$.
 :::

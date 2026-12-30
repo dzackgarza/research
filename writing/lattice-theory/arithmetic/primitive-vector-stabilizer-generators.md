@@ -14,7 +14,7 @@ $$
 Enumerating these integral boxes and retaining the matrices $g$ with $g^TBg=B$ therefore returns a finite generating set $S_{\mathrm{def}}(M)$ of $\Orth(M)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:definite-orthogonal-enumeration"}
 
 The displayed bounds are @prop:definite-coordinate-bound. There are finitely many candidate @{term:def:codomain-of-a-map/images} of the selected @{term:def:based-module}. Every isometry occurs among them, and the matrix equation selects exactly the isometries; it also implies $\det(g)^2=1$. Thus the returned set is $\Orth(M)$.
 :::
@@ -51,7 +51,7 @@ Put $k=\gcd(a,b,c)$, $q_0=q/k=a_0x^2+b_0xy+c_0y^2$, and $D=b_0^2-4a_0c_0>0$. The
 In both cases $S_{\mathrm{bin}}(M)$ generates $\Orth(M)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:indefinite-binary-orthogonal-generators"}
 
 Scaling by $k$ does not change the isometry @{term:def:group/group}. In the square-discriminant case, @{term:def:saturation/primitive} integral @{term:def:isotropic-subspace/isotropic-vectors} exist, and extending one to a @{term:def:based-module} gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are @{term:def:saturation/primitive} [irreducible]{.other-sense} linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the @{term:def:group/group}; in particular it is finite.
 
@@ -68,7 +68,7 @@ $$
 is finite and generates $\Orth(M)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:li-margulis-generating-box"}
 
 Since $B$ is integral, @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is [exact]{.other-sense}. Neither isotropy nor an integral @{term:def:lattice-split/split-2} @{term:def:hyperbolic-plane} is a hypothesis of their theorem.
 :::
@@ -81,7 +81,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:even-orthogonal-group-generators"}
 
 A @{term:def:polarization/nondegenerate} form of positive @{term:def:rank-of-free-module/rank} is @{term:def:definiteness/definite} or @{term:def:definiteness/indefinite}. @{term:def:rank-of-free-module/initial-rank} one is @{term:def:definiteness/definite}, so the four items exhaust every possibility. The three preceding lemmas prove each one.
 :::
@@ -94,7 +94,7 @@ H=\bracket{ t_Cx\,t_{C\varrho(x)}^{-1}\ \middle|\ C\in D_0\backslash F_0,\ x\in 
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:finite-image-schreier-transversal"}
 
 Because $S$ generates $G$, $\varrho(X)$ generates $F_0$, so the traversal reaches every right coset of $D_0$ in $F_0$. If $C=D_0f$, then $C\varrho(x)=D_0f\varrho(x)$ is independent of $f$, hence the graph is well defined. The displayed products lie in $H$ because the two endpoint cosets agree. They are the Schreier family associated with the inverse-closed generating alphabet $X$ and the transversal $T$; the [ordinary]{.other-sense} Schreier telescope proves generation.
 :::
@@ -135,7 +135,7 @@ With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is @{term:def:
 Moreover $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:isotropic-complement-structure"}
 
 The functional $\beta_L(v,-)\colon L\to\ZZ$ has @{term:def:codomain-of-a-map/image} $d\ZZ$, so its @{term:def:kernel-cokernel} $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L/M_v\cong d\ZZ$; in particular $M_v$ is @{term:def:saturation/primitive} in $L$.
 The @{term:def:two-witnesses} of the restriction of $\beta_L$ to $M_v$ is $(M_{v,\QQ})^{\perp}\cap M_v$, and the @{term:def:orthogonal-complement/orthogonal-complement} of $M_{v,\QQ}$ in $L_\QQ$ is $\QQ v$ because $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L$ is @{term:def:polarization/nondegenerate}; so the @{term:def:two-witnesses} is $\QQ v\cap L=\ZZ v$, by primitivity of $v$.
@@ -154,7 +154,7 @@ the normal factor $\Hom(K_v,\ZZ v)$ consisting of the maps $y\mapsto y+\lambda(y
 The subgroup fixing $v$ is $\Hom(K_v,\ZZ v)\rtimes\Orth(K_v)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orthogonal-group-of-the-complement"}
 
 This is @prop:orthogonal-group-degenerate applied to $M_v$, whose @{term:def:two-witnesses} is $\ZZ v$ and whose @{term:def:polarization/nondegenerate} quotient is $K_v$ by @lem:isotropic-complement-structure.
 The subgroup fixing $v$ is the preimage of $\{\id_{\ZZ v}\}\times\Orth(K_v)$ under the displayed @{term:def:isomorphism-of-objects/isomorphism}.
@@ -172,7 +172,7 @@ and $a\mapsto t(e,a)$ is an @{term:def:isomorphism-of-objects/isomorphism} of $K
 Its inverse sends $g$ to the unique class $a\in e^{\perp V}/\QQ e$ whose transvection agrees with $g$ on $e^{\perp V}$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:isotropic-kernel-rational"}
 
 Let $a\in K_{v,\QQ}$ and let $a'\in e^{\perp V}$ be a representative.
 By [@GHS08, §3.1, Lem. 3.1, eq. (4)] the transvection
@@ -218,7 +218,7 @@ $$ {#eq-isotropic-kernel-index}
 so $[P_v:K_v]$ divides $d^{n-2}$; in particular $P_v=K_v$ when $d=1$, and $P_v\ne K_v$ precisely when $dM_v+\ZZ v\subsetneq\tilde P_v$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:isotropic-stabilizer-kernel"}
 
 *The formula.* By [@GHS08, §3.1, eq. (4)], for a representative $\tilde a\in M_{v,\QQ}$ of $a$ and $x\in L$,
 $$
@@ -302,7 +302,7 @@ $$
 is a $\ZZ$-basis of $U_v=\ker\rho_v$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:isotropic-kernel-basis"}
 
 The vectors $\tfrac1dm_1,\dots,\tfrac1dm_{n-1}$ form a $\ZZ$-basis of $\tfrac1d\tilde P_v$, and the @{term:def:codomain-of-a-map/image} of $\tfrac1dm_1=\tfrac1dv$ in $K_{v,\QQ}$ is zero.
 So the classes of $\tfrac1dm_2,\dots,\tfrac1dm_{n-1}$ form a $\ZZ$-basis of $P_v$, by @eq-isotropic-kernel-lattice.
@@ -367,7 +367,7 @@ With the notation of @not:isotropic-image-section-data:
 4. $\bar\nu_{\psi,s}+dK_v^\#$ and $\Sigma_\psi$ are unchanged when $s$ is replaced by $s+\lambda v$ and when $\psi$ is replaced by $\psi\gamma$ with $\gamma\in\Gamma_v(d)=\ker(\Orth(K_v)\to\Orth(K_v/dK_v))$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:isotropic-image-well-defined"}
 
 *Item 1.* An $h$ fixing $v$ maps $s(z)$ to a vector of $M_v$ whose class is $\psi z$, hence to $s(\psi z)+\lambda(z)v$ for a unique $\lambda(z)\in\ZZ$, and $\lambda$ is additive because $h$ is; this gives @eq-isotropic-lift-family and shows that the family is exactly the set of lifts.
 It is an isometry: $h_\lambda(s(z)+\mu v)$ and $h_\lambda(s(z')+\mu'v)$ pair to
@@ -429,7 +429,7 @@ $$
 where $e_1$ is the first coordinate vector.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:isotropic-stabilizer-image"}
 
 *From an isometry to the criterion.* Let $g\in\Stab_{\Orth(L)}(v)$ induce $\psi$. Since $(v,gf)=(v,f)$, the difference $gf-f$ lies in $M_v$. The section therefore gives a unique expression $g(f)=f+s(p)+\mu v$ with $p\in K_v$ and $\mu\in\ZZ$.
 The restriction $h\definedas\restrictionof{g}{M_v}$ fixes $v$ and induces $\psi$, so $h=h_\lambda$ for some $\lambda$ by @lem:isotropic-image-well-defined(1).
@@ -472,7 +472,7 @@ $$
 and $\overline G_v=\Orth(K_v)$ when $d=1$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:isotropic-stabilizer-image-level"}
 
 Let $\psi\in\Gamma_v(d)$; then $\psi^{-1}y-y\in dK_v$ for all $y\in K_v$, so
 $$
@@ -496,7 +496,7 @@ where $f'=f-s(\kappa_s^*)$ and the splitting $\psi\mapsto\id_{\ZZ v\oplus\ZZ f'}
 If moreover $d=1$ then $L\cong U\perp K_v$ and $\Stab_{\Orth(L)}(v)\cong K_v\rtimes\Orth(K_v)$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:isotropic-stabilizer-split"}
 
 Put $k_0=\kappa_s^*\in K_v$. Then $f'\definedas f-s(k_0)$ satisfies $(f',s(z))=\kappa_s(z)-(k_0,z)=0$ for all $z\in K_v$, and $(v,f')=d$.
 With $(v,K_v)=(f',K_v)=0$ the module $L=\ZZ v\oplus\ZZ f'\oplus K_v$ is an @{term:def:orthogonal-sum/orthogonal} direct sum of $\langle v,f'\rangle$ and $K_v$, so the map fixing $v$ and $f'$ and acting as $\psi$ on $K_v$ is an isometry of $L$; it is a homomorphism splitting $\rho_v$.
@@ -524,7 +524,7 @@ $$
 $U_v$ has the explicit $\ZZ$-basis of @cor:isotropic-kernel-basis, and the second subgroup contains the first with @{term:def:index} $2$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:isotropic-stabilizer-generators"}
 
 Membership in $\overline G_v$ depends only on $r_d(\psi)$ by @lem:isotropic-image-well-defined(4), so $\overline G_v=r_d^{-1}(D_v)$; the set $D_v$ is computed by applying the finite test of @prop:isotropic-stabilizer-image to each element of the finite @{term:def:group/group} $F_v$, and it is a subgroup because $\overline G_v$ is one.
 The elements $\sigma_{t,x}$ generate $\overline G_v$ by @lem:finite-image-schreier-transversal, since $S$ generates $\Orth(K_v)$ and $T$ is its computed transversal.
@@ -545,7 +545,7 @@ $$
 Together with @thm:isotropic-stabilizer-generators, which passes from a generating set of $\Stab_{\Orth(L)}(v)$ to one of $\Stab_{\Orth(L)}(\ZZ v)$, this shows that the two @{term:def:group-orbit/stabilizers} generate each other.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:two-sided-transfer"}
 
 Every listed element fixes $v$: for $x\in X_0$ both $x$ and $u x u$ do, and for $x\in X_1$ one has $x(v)=-v$, so $(xu)(v)=x(-v)=v$ and $(ux)(v)=u(-v)=v$.
 Conversely let $g\in\Stab_{\Orth(L)}(v)$ and write $g=y_1\cdots y_k$ with $y_i\in X$; put $g_i\definedas y_1\cdots y_i$ and $\eta_i\definedas\varepsilon(g_i)\in\{\pm1\}$, so $\eta_0=1$ and $\eta_k=\varepsilon(g)=1$, and let $\bar g_i\in\{\id,u\}$ be $u$ if $\eta_i=-1$ and $\id$ otherwise.
@@ -585,7 +585,7 @@ $$
 is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\Orth(A_{M_v})$, hence has finite @{term:def:index} in $\Orth(M_v)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:anisotropic-stabilizer-image"}
 
 *Injectivity.* An isometry fixing $v$ and $M_v$ pointwise fixes the spanning set $\QQ v\perp M_{v,\QQ}=L_\QQ$ pointwise.
 
@@ -609,7 +609,7 @@ $$
 and the second subgroup contains the first with @{term:def:index} $2$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:anisotropic-stabilizer-generators"}
 
 The $\sigma_{t,x}$ generate $G_{v,\mathrm{glue}}=\rho_{M_v}^{-1}(D_v)$ by @lem:finite-image-schreier-transversal, and $\rho_v$ is a bijection onto $G_{v,\mathrm{glue}}$ by @thm:anisotropic-stabilizer-image, so their lifts generate $\Stab_{\Orth(L)}(v)$.
 The last sentence is the argument of @thm:isotropic-stabilizer-generators.

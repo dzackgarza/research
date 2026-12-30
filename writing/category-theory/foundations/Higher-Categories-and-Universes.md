@@ -154,7 +154,7 @@ $$
 In the usual $(\infty,1)$ specialization this is $\operatorname{Fun}(B,\mathrm{Cat}_\infty)\simeq\operatorname{Cocart}(B)$ with cocartesian-edge-preserving maps.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:strong-cocartesian-classifier"}
 By [@Nui23, Definition 5.10(b),(d)], the strong maps are precisely the maps used in forming Nuiten's functor $\operatorname{Cocart}_d$.
 Evaluate the natural @{term:conv:ambient-categories/equivalence} of functors of the [base]{.other-sense} in [@Nui23, Theorem 6.20] at $B$.
 On objects this sends a fibration to its @{term:conv:ambient-categories/fibres} with transport along arrows of $B$.

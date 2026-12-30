@@ -35,7 +35,7 @@ and with $\varphi'_\bC(H^{2,0}(X)) = \varphi_\bC(H^{2,0}(X))$ as points of $\bD(
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:marked-coble-period-not-injective"}
 
 *The isometry.*
 Let $(X,\iota,\varphi)$ be a @{term:def:marked-coble-cover} of the classical kind, @ex:marked-classical-coble-cover, and put $c\definedas\varphi([E_0])\in S_\Co$, a class of square $2$.
@@ -94,7 +94,7 @@ Moreover:
 So the set of @{term:def:period-map/periods} of @{term:def:marked-coble-cover/marked-coble-covers} is exactly $\Omega\sm Z_\Omega$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-period-surjectivity"}
 The @{term:def:endomorphism-monoid/involution} of the @{term:def:lattice/lattice}. The @{term:def:group/group} $\lkt/(M\oplus T_\Co)$ is a subgroup of $A_M\oplus A_{T_\Co}$, and both summands are $2$-elementary, so $\id_M\oplus(-\id_{T_\Co})$ acts on $A_M\oplus A_{T_\Co}$ as the identity and @{term:def:group-orbit/preserves} $\lkt$. This is the @{term:def:endomorphism-monoid/involution} of [@AN06, §2.3] and [@AE22, §2A].
 
 Step 1: a [marked surface]{.other-sense} with @{term:def:period-map/period} $\pi$ and a prescribed chamber. The point $\pi$ lies in the @{term:def:hsd-period-domain/period-domain} of $\lkt$, so by the surjectivity of the @{term:def:period-map/period-map} (see [@Huy16, Theorem 7.4.1]) there is a marked $\mathrm{K3}$ surface $(X,\varphi_0)$ with @{term:def:period-map/period} $\pi$. Put
@@ -133,7 +133,7 @@ Then:
 4. The @{term:def:period-map/periods} realized by Coble covers are exactly $\bD\sm Z$, an open connected subset. The D2a @{term:def:base-scheme/base} $B$ removes a strictly larger arrangement (@rmk:two-arrangements-two-bases).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:the-coble-locus-in-the-period-domain"}
 1. *Local finiteness.* Let $K\subset\bD$ be compact. A @{term:def:period-map/period} in $K$ is a positive $2$-plane, and the family of these is bounded; choose $\pi_0\in\bD$ and let $\beta$ be the @{term:def:definiteness/positive-definite} form $\beta(x)=-(x,x)_{\pi_0^{\perp}}+(x,x)_{\pi_0}$ on $T_\Co\otimes\RR$. On the compact $K$ the forms $\beta_\pi$ obtained by replacing $\pi_0$ by $\pi$ are uniformly equivalent to $\beta$: there is $c>0$ with $c^{-1}\beta\le\beta_\pi\le c\beta$ for all $\pi\in K$. If $\delta\perp\pi$ then $\delta\in\pi^{\perp}$, so $\beta_\pi(\delta)=-|\delta|^2$ and the uniform [equivalence]{.other-sense} gives $\beta(\delta)\le c\,\beta_\pi(\delta)=c\abs{\delta}^2$. Since $\Delta(T_\Co)$ is discrete in $T_\Co\otimes\RR$ and $\beta$ is @{term:def:definiteness/positive-definite}, the set of $\delta$ with $\beta(\delta)$ bounded is finite. So only finitely many hyperplanes meet $K$, and $Z$ is @{term:def:closed-subset/closed} and analytic.
 2. This is @thm:coble-period-surjectivity: for $\pi\notin Z$ a marking with @{term:def:period-map/period} $\pi$ exists for which $\sigma$ is induced by an @{term:def:endomorphism-monoid/involution}, its fixed locus is one smooth rational curve, and the quotient is a @{term:def:coble-surface} whose anti-bicanonical system is a single smooth curve, with $X$ as its double cover. The marking is one whose Kähler chamber meets $M\tensor\RR$ (@thm:coble-period-surjectivity(4)); a $(-2)$-class of $\pi^{\perp}$ need not lie in $M$, and the proof does not use that. Here *labelled* means that the surface carries the isometry $\restrictionof{\varphi^{-1}}{M}$ of $M$ onto its @{term:def:invariant_coinvariant_lattices/invariant-lattice}; the theorem does not show that the ten classes $e_1,\dots,e_{10}$ are the classes of exceptional curves of a plane model (@rmk:coble-period-surjectivity-sources).
 3. If $\pi\in H_\delta$ then $\delta\in(\pi^{\perp}\intersect T_\Co)$ is of type $(1,1)$, hence algebraic on $X_\pi$; $\sigma$ acts on it as $-1$. An automorphism of a $\mathrm{K3}$ surface @{term:def:group-orbit/preserves} the effective @{term:def:closed-cone/cone}, but $\delta$ and $-\delta$ cannot both be effective for $\delta^2=-2$, so a $\sigma$ realising the isometry would send an effective class to an anti-effective one, which no automorphism does. So $\sigma$ is not an automorphism and $X_\pi$ is not a Coble cover.
@@ -176,7 +176,7 @@ $$
 is finite.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:period-stabiliser-finite"}
 
 An isometry of $T$ acts on $T\tensor\RR$ preserving the form, and $\Orth(T)$ is a discrete subgroup of the Lie @{term:def:real-lie-group/group} $\Orth(T\tensor\RR)$: a neighbourhood of the identity in the latter contains no non-identity @{term:def:lattice/lattice} isometry, because such an isometry would move some @{term:def:lattice/lattice} vector by less than its [length]{.other-sense}. An element of the stabiliser @{term:def:group-orbit/preserves} $P$ and therefore its @{term:def:orthogonal-complement/orthogonal-complement} $P^{\perp T\tensor\RR}$, which is @{term:def:definiteness/negative-definite} of dimension $n$; so the stabiliser maps to the compact @{term:def:group/group} $\Orth(P)\times\Orth(P^{\perp})$, injectively, because an isometry fixing $P$ and $P^{\perp}$ pointwise is the identity. The matrices in this compact @{term:def:group/group} have bounded entries in an integral @{term:def:based-module}, so its integral subgroup is finite.
 :::
@@ -197,7 +197,7 @@ $$\qty(\gamma\circ\varphi)_\bC\qty(H^{2,0}(X))=\gamma_{\bC}\qty(\pi)=\gamma_{T,\
 because $\pi\subseteq T_\Co\tensor\bC$: $\iota$ is nonsymplectic, so $\iota^*\omega=-\omega$ for a holomorphic $2$-form, and $-\omega$ lies in the $(-1)$-eigenspace of $\iota^*$, which $\varphi_\bC$ carries to the $(-1)$-eigenspace of $\rho$ (@def:marked-coble-cover). So the @{term:def:marked-coble-cover-period/period} depends on the marking only through $\gamma_T$, and two markings of one surface $(X,\iota)$ have the same @{term:def:period-map/period} exactly when they differ by an element of $\Gamma_\rho$ whose $T_\Co$-component lies in $\Stab_{\Orth(T_\Co)}(\pi)$, a finite @{term:def:group/group} (@lem:period-stabiliser-finite).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:phi-marked-objects-and-automorphisms"}
 
 1. is the defining equation of @def:marked-coble-cover read for $\iota^*$, and the uniqueness the cited injection.
 2. is $\varphi\circ\iota^*\circ\varphi^{-1}=\rho$ rearranged, with $\rho\neq\id$ on $T_\Co$ by @prop:coble-period-domain(2).
@@ -218,7 +218,7 @@ be the @{term:def:period-map/period-map} of @def:marked-coble-cover-period. Then
 4. It is not an @{term:def:equivalence-of-objects}: a @{term:def:marked-coble-cover} is not determined up to @{term:def:marked-coble-cover-isomorphism/isomorphism} by its @{term:def:marked-coble-cover-period/period}, and the @{term:def:period-map/period-map} is not an @{term:def:equivalence-of-objects} onto the @{term:def:hsd-period-domain/period-domain} minus the arrangement. The counterexample is the pair of @prop:marked-coble-period-not-injective; in the notation of @lem:phi-marked-objects-and-automorphisms(4) its two markings differ by $s_{\varphi([E_0])}\perp\id_{T_\Co}\in\Gamma_\rho$, whose $T_\Co$-component is the identity, so the two lie in one $\Gamma_\rho$-orbit and have the same @{term:def:marked-coble-cover-period/period}, and no @{term:def:isomorphism-of-objects/isomorphism} exists.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:phi-marked-is-not-the-period-domain"}
 
 1. is @thm:coble-period-surjectivity with $\sigma=\rho$ (@def:marked-coble-cover), its clauses (1)--(3) being exactly the remaining conditions of @def:marked-coble-cover on the quotient, and $\varphi_\CC\qty(H^{2,0}(X))=\pi$ the definition of the @{term:def:marked-coble-cover-period/period}.
 2. is @lem:phi-marked-objects-and-automorphisms(3) on the @{term:def:codomain-of-a-map/source} and the discreteness of a set on the @{term:def:codomain-of-a-map/target}.
@@ -244,7 +244,7 @@ Let $(X,\iota)$ and $(X',\iota')$ be the $\mathrm{K3}$ double covers of two @{te
 2. Hence $\mcM_\Co\to F_S$ is bijective on @{term:def:isomorphism-of-objects/isomorphism} classes over $\CC$ on the @{term:def:codomain-of-a-map/image} of $\bD(T_\Co)\sm Z$, with no hypothesis on $\Pic$. That @{term:def:codomain-of-a-map/image} is all of $F_S$: the @{term:def:period-map/periods} realised by some Coble cover are exactly $\bD(T_\Co)\sm Z$ (@prop:the-coble-locus-in-the-period-domain(4)), and $F_S$ is the quotient of that set by $\Gamma_\rho$, the two components of $\Omega_{T_\Co}$ having one quotient by @lem:period-quotient-full-domain because the restriction of $\Gamma_\rho$ contains the @{term:def:reflection-in-a-vector/reflection} in the positive square-two vector of $T_\Co$ (see @prop:gamma-co-reflective-set(2)), extended by the identity on $M$ through the discriminant gluing. It exchanges the two @{term:def:hsd-period-domain/period} components; $-\id$ fixes each [projective]{.other-sense} @{term:def:period-map/period} and does not exchange them. Thus $F_S$ is the full separated @{term:def:period-map/period} @{term:def:codomain-of-a-map/image}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-torelli-for-pairs"}
 
 1. *The element $u$.* A @{term:def:coble-surface} is @{term:def:projective-variety/projective} (@def:coble-family-unpolarized), so $X$ and $X'$ are @{term:def:projective-variety/projective} $\mathrm{K3}$ surfaces. A class $\xi\in\Pic(X)$ of square $-2$ has $\varphi(\xi)\in\Pic(X')$ of square $-2$, so $\varphi$ carries the @{term:def:reflection-in-a-vector/reflection} hyperplanes of $\Pic(X)\tensor\RR$ onto those of $\Pic(X')\tensor\RR$, hence @{term:def:weyl-chamber/weyl-chambers} onto @{term:def:weyl-chamber/weyl-chambers}, a @{term:def:weyl-chamber} being "A connected component of the complement of the union of all @{term:def:reflection-in-a-vector/reflection} hyperplanes in $C_{V_{\mathbb R}}$" [@PS24, §17.2]. The @{term:def:ample-cone} is one: [@PS24, Proposition 19.1.3(2)] says "If $X$ is @{term:def:projective-variety/projective}, the closure of the @{term:def:ample-cone} is a @{term:def:fundamental-domain} for the action of the @{term:def:weyl-group} $\mathsf W^-(X)$ on the intersection of the @{term:not:reflection-groups-sign-convention/positive-cone} with $\mathsf{NS}(X)\otimes\mathbb R$", and [@PS24, Proposition 17.2.5(3)] says "$\mathsf W(L)$ acts simply transitively on root @{term:def:root-system-base/bases} and on @{term:def:weyl-chamber/weyl-chambers}". So there is a unique $u\in W(-2)(\Pic(X'))$ carrying the @{term:def:ample-cone} of $X$ onto that of $X'$; the uniqueness is the "simply", and [@PS24, proof of Corollary 19.2.3] states it in this form: "For a unique element $w\in\mathsf W^-(X)$, $\pm w\circ\gamma(\kappa)\in\mathsf C_X^{\mathrm{Kah}}$".
    The component of the @{term:not:reflection-groups-sign-convention/positive-cone}. That presupposes that $\varphi$ of the @{term:def:ample-cone} of $X$ and the @{term:def:ample-cone} of $X'$ lie in one component of the @{term:not:reflection-groups-sign-convention/positive-cone} of $\Pic(X')\tensor\RR$, and this is @{term:def:free-module/free}: $-\id\in\Gamma_\rho$, since $\rho(-\id)=(-\id)\rho$, and $-\id$ acts trivially on $\bD_S$, so $-\varphi$ is a @{term:not:k3-automorphism-data/hodge-isometry} commuting with the @{term:def:endomorphism-monoid/involutions} and representing the same @{term:def:period-map/period} — [@PS24, §19.2] records that "two markings $\varphi,\varphi'$ give the same @{term:def:period-map/period-point} in case the markings are opposite, i.e., $\varphi'=-\varphi$". Nor does a @{term:def:reflection-in-a-vector/reflection} reach the other component: [@PS24, §19.1] records that "The @{term:def:group/group} $\mathsf W^-(X)$ acts on $H^{1,1}_{\mathbb R}(X)$ and by (16.3) it @{term:def:group-orbit/preserves} the @{term:not:reflection-groups-sign-convention/positive-cone}". So, replacing $\varphi$ by $-\varphi$ if necessary, the two @{term:def:ample-cone/ample-cones} lie in one component and $u$ exists.
@@ -263,7 +263,7 @@ The distinction between the separated @{term:def:hsd-period-domain/period} quoti
 Let $\xi=(S\to T,\ \pi\colon X\to S,\ \iota)$ and $\eta=(S'\to T,\ \pi'\colon X'\to S',\ \iota')$ be objects of $\mcM_\Co$ over a complex space $T$ (@def:coble-moduli-functor). Then the sheaf $\operatorname{Isom}(\xi,\eta)$, whose value on an open $U\subseteq T$ is the set of @{term:def:isomorphism-of-objects/isomorphisms} $\xi|_U\iso\eta|_U$, is @{term:def:representable-morphism/representable} by a complex space over $T$. Locally on $T$ it is a countable disjoint union of @{term:def:locally-closed-subset/locally-closed} analytic agreement loci. This is an analytic representability statement, not representability of an algebraic-space diagonal.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-isom-sheaf-representable"}
 
 1. *Reduction to the covers.* An @{term:def:isomorphism-of-objects/isomorphism} $\xi\iso\eta$ over $T$ is a pair $(f,g)$ with $f\colon S\iso S'$ and $g\colon X\iso X'$ @{term:def:isomorphism-of-objects/isomorphisms} over $T$, $\pi'g=f\pi$ and $g\iota=\iota'g$; and $g$ determines $f$, as the map induced on the quotients. Thus $\operatorname{Isom}(\xi,\eta)$ is the sheaf $\operatorname{Isom}_\iota(X,X')$ of $\iota$-equivariant @{term:def:isomorphism-of-objects/isomorphisms}, and it suffices to represent that sheaf.
 
@@ -293,7 +293,7 @@ Let $N_\Co=M_\rho$ be the fine moduli space of @{term:def:marked-coble-cover/mar
 3. these are analytic presentation statements. The algebraicity and Deligne--Mumford property of the algebraic cover stack $\mathcal K$ are proved separately by @prop:coble-cover-stackification-algebraic and @prop:coble-cover-stackification-dm, with the [comparison]{.other-sense} of algebraic functors in @rmk:coble-moduli-functor-five-clauses(3)--(4). The analytic atlas in (2) is not a @{term:def:scheme-as-lrs/scheme} atlas for that algebraic statement.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-atlas"}
 
 1. This is @rmk:marked-coble-covers-after-huybrechts: [@AEH24, Definition 2.2 and Lemma 2.7] supplies the fine $\rho$-marked family, and the relative quotient construction there identifies it with the @{term:def:classifying-object/universal-family} of the whole Coble functor.
 

@@ -54,7 +54,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nikulin-local-lattice-properties"}
 The displayed Gram matrix of $U_0$ is the @{term:def:module-base-change/base-change} of the standard Gram matrix of $U$.
 Twisting by $2^k$ gives the displayed Gram matrix of $U_k$.
 The determinant formulas follow directly from the two defining matrices.

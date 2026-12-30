@@ -38,7 +38,7 @@ $$ {#eq-integral-coinvariant-gluing}
 The modules $\coker(\kappa_G)$, $\coker(\nu_G)$ and $C_G$ are finite and annihilated by $n$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:invariants-coinvariants-integral"}
 For $y\in L^G$, invariance of the pairing gives $\beta_L(N_Gx,y)=n\beta_L(x,y)$. This proves both nondegeneracy of the restriction to $L^G$ and $\ker\nu_G=(L^G)^{\perp_L}=L_G$. The @{term:not:lattice-basic-invariants} annihilates $I_G L$, while
 $$
 n\id_L-N_G=\sum_{g\in G}(\id_L-\rho(g)).
@@ -68,7 +68,7 @@ $$
 The @{term:def:codomain-of-a-map/image} of $\mu_G$ is $I_G L$. The outer derived modules are $H_1(G,L)$ and $H^1(G,L)$, respectively.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:group-augmentation-exact"}
 Apply $-\tensor_{\bZ[G]}L$ to the right-module augmentation sequence and $\Hom_{\bZ[G]}(-,L)$ to the left-module sequence. The middle ring module is @{term:def:free-module/free}, while $\bZ\tensor_{\bZ[G]}L=L_G^{\mathrm{mod}}$ and $\Hom_{\bZ[G]}(\bZ,L)=L^G$.
 :::
 
@@ -90,7 +90,7 @@ $$
 In particular the ideal $(n)$ is contained in the annihilators over $\bZ$ of all three modules $C_G$, $\widehat H^{-1}(G,L)$ and $\widehat H^0(G,L)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:integral-tate-gluing"}
 The first two modules are the @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} of the @{term:not:lattice-basic-invariants} on @{term:def:invariant_coinvariant_lattices/module-coinvariants}. The surjection $L\too\nu_G(L)/nL^G$ has @{term:def:kernel-cokernel} $L^G+L_G$: if $\nu_G(x)=ns$, then $x-s\in\ker\nu_G=L_G$, and the converse is immediate. This gives the @{term:def:isomorphism-of-objects/isomorphism} with $C_G$. The inclusions $nL^G\subseteq\nu_G(L)\subseteq L^G$ yield the remaining @{term:def:exact-pair} and annihilator containments.
 :::
 
@@ -121,7 +121,7 @@ $$
 Thus @{term:def:invariant_coinvariant_lattices/invariant-lattices} are trivial integral isotypic components, and geometric coinvariants are @{term:def:saturation/saturations} of the nontrivial components.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:integral-isotypic-decomposition"}
 The integral @{term:def:group/group} ring is an order in the semisimple rational algebra $\bQ[G]$, so $\Delta_G$ is @{term:def:injective-map/injective} with finite @{term:def:kernel-cokernel/cokernel}. Let $d>0$ annihilate this @{term:def:kernel-cokernel/cokernel}. For each $\mathfrak p$, choose $a_{\mathfrak p}\in\bZ[G]$ mapping to $d$ in its factor and zero in all others. Since $\Delta_G$ is @{term:def:injective-map/injective}, $\sum_{\mathfrak p}a_{\mathfrak p}=d$ and $\mathfrak p\,a_{\mathfrak p}=0$. Consequently $a_{\mathfrak p}L\subseteq L_{\mathfrak p}$ and $dL\subseteq\sum L_{\mathfrak p}$, proving finite @{term:def:index} and the annihilator containment. Each $L_{\mathfrak p}$ is @{term:def:saturation/saturated} as an intersection of @{term:def:kernel-cokernel/kernels} on the @{term:def:torsion-free-module} (@def:free-module) $L$.
 
 Every simple rational $G$-module admits a $G$-invariant positive-definite rational @{term:def:form-axioms} and hence is self-dual. Thus the group-ring @{term:def:endomorphism-monoid/involution} $g\mapsto g^{-1}$ fixes each [minimal]{.other-sense} prime, making $a_{\mathfrak p}$ self-adjoint. For $x\in L_{\mathfrak p}$ and $y\in L_{\mathfrak q}$ with $\mathfrak p\ne\mathfrak q$, $a_{\mathfrak p}x=dx$ while $a_{\mathfrak p}y=0$, so $d\beta_L(x,y)=\beta_L(x,a_{\mathfrak p}y)=0$. This gives orthogonality; nondegeneracy follows because the components span $L_\bQ$.
@@ -163,7 +163,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coinvariant-discriminant-annihilator"}
 Put $S=L^G$, $T=L_G$. By @thm:invariants-coinvariants-integral both sublattices are @{term:def:saturation/primitive}. Each module @{term:def:kernel-cokernel/cokernel} $L/M$, for $M=S,T$, is therefore @{term:def:free-module/free}, so restriction of integral functionals is epic. With the form-induced identifications this says that every $x\in M^\#$ is the projection $P_M(w)$ of some $w\in L^\#$, where $P_S=N_G/n$ and $P_T=\id-N_G/n$.
 
 The hypotheses give $nw\in L$ and $gw-w\in L$ for every $g\in G$. Thus
@@ -197,7 +197,7 @@ $$
 is the trivial homomorphism.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:unimodular-finite-group-gluing"}
 The fixed and @{term:def:orthogonal-complement/orthogonal} coinvariant @{term:def:lattice/lattices} are @{term:def:saturation/primitive}, @{term:def:polarization/nondegenerate}, mutually @{term:def:orthogonal-complement/orthogonal}, and have finite-index sum by @thm:invariants-coinvariants-integral. The unimodular gluing correspondence identifies their discriminant modules anti-isometrically and with the gluing @{term:def:kernel-cokernel/cokernel} $C_G$. The integral @{term:not:lattice-basic-invariants} identity gives $nC_G=0$, hence the annihilator and [length]{.other-sense} assertions.
 
 The gluing graph is invariant under $G$ because $G$ @{term:def:group-orbit/preserves} $L$. Its first projection identifies it with $A_{S,q}$, on which $G$ acts trivially because it fixes $S$ pointwise. Its other projection identifies it with $A_{T,q}$, so equivariance of the graph forces the action on that module to be trivial as well.
@@ -217,7 +217,7 @@ L_\QQ = (L^G)_\QQ \operatorname{\perp} (L_G)_\QQ
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:involution_eigenspaces"}
 
 Since $I^2 = \id$, the induced isometry of $L_\QQ$ is diagonalizable with all eigenvalues in $\theset{+1, -1}$, so $L_\QQ = V_+ \oplus V_-$ where $V_\pm$ denotes the $\pm 1$ eigenspace.
 The fixed space $V_+$ is by definition $(L^G)_\QQ$.
@@ -248,7 +248,7 @@ v_- \definedas v - I(v)\in L_G
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:involution_decomposition"}
 
 By @thm:invariants-coinvariants-integral, $L^G$ and $L_G$ are @{term:def:saturation/primitive}; by definition, $L_G = (L^G)^{\perp L}$, so they are @{term:def:orthogonal-complement/orthogonal}.
 For the decomposition, fix $v\in L$ and set $v_+ \definedas v + I(v)$ and $v_- \definedas v - I(v)$, both of which lie in $L$.
@@ -277,7 +277,7 @@ Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be $2$-elementary and let $I\in\widet
 Then the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $L^{\generators{I}}$ and @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice} $L_{\generators{I}}$ have $2$-elementary @{term:def:metric-dual/discriminant-groups}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coinvariant_involution_2elementary"}
 
 Write $\pi_\pm\colon L\tensor_\ZZ\QQ\to L^\pm\tensor_\ZZ\QQ$ for
 $$
@@ -336,7 +336,7 @@ $$
 The @{term:def:endomorphism-monoid/involution} restricts to the identity on the discriminant quadratic module $A_{T,q}$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:unimodular-involution-gluing"}
 
 The corollary specializes @thm:unimodular-finite-group-gluing to the case of a single @{term:def:endomorphism-monoid/involution}, where the @{term:def:group/group} ring is Z[t]/(t^2-1) and the two gluing classes are the two eigenspace @{term:def:lattice/lattices} of @prop:involution_eigenspaces.
 :::

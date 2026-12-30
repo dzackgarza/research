@@ -23,7 +23,7 @@ $$
 The sublattice $\ZZ\delta\oplus\delta^{\perp\ten}$ has @{term:def:index} $2$ in $\ten$, the missing generator being $u = \tfrac{1}{2}(\delta + \zeta)$, and the associated gluing class in $A_{\delta^{\perp\ten}}$ is $\tfrac{1}{2}\zeta$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-heegner-vector"}
 
 The three pairings are immediate from $u^2 = w^2 = 0$ and $u\cdot w = 1$.
 A vector $x\in \ten$ decomposes as $x = au + bw + y$ with $y\in U(2)\oplus E_8(2)$, and $x\cdot\delta = a\,\qty{u\cdot(u-w)} + b\,\qty{w\cdot(u-w)} = -a + b$, so $x\in\delta^{\perp\ten}$ if and only if $a = b$, that is $x\in\ZZ\zeta\oplus U(2)\oplus E_8(2)$.
@@ -39,7 +39,7 @@ Take $(u,w) = (\tilde e,\tilde f)$.
 The @{term:def:primitive-embedding} $\eta\colon T_\Co\injects\ten$ of @lem:primitive_embedding_eta has @{term:def:codomain-of-a-map/image} $\delta^{\perp\ten}$, and the gluing class of $\eta(T_\Co)\subset\ten$ is $\tfrac12\eta(h) = \tfrac12\zeta$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:eta-is-heegner-complement"}
 
 The map $\eta$ sends $h$ to $\tilde e+\tilde f = u+w = \zeta$ and is the identity on the summand $E_{10}(2) = U(2)\oplus E_8(2)$.
 So $\eta(T_\Co) = \ZZ\zeta\oplus U(2)\oplus E_8(2)$, which is $\delta^{\perp\ten}$ with gluing class $\tfrac12\zeta$ by @lem:coble-heegner-vector.
@@ -52,7 +52,7 @@ So $\eta(T_\Co) = \ZZ\zeta\oplus U(2)\oplus E_8(2)$, which is $\delta^{\perp\ten
 By @lem:coble-heegner-vector, the line $\ZZ\delta\subset\ten$ represents the unique $\gent$-orbit of lines spanned by a $(-2)$ vector of $\ten$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-heegner-line-unique"}
 
 There is a single $\Orth(\ten)$-orbit of $(-2)$ vectors in $\ten$ [@Nam85, Thm. 2.13], so it suffices to show that this @{term:def:group-orbit/orbit} does not [split]{.other-sense} under the subgroup $\gent\leq\Orth(\ten)$.
 
@@ -105,7 +105,7 @@ $$
 The @{term:def:group/group} $R_{\gent}$ is not contained in $\Orth^+(T_\Co)$, and $R_{\gent}^{+}$ is not the @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-root-line-restriction"}
 
 The @{term:def:reflection-in-a-vector/reflection} $s_\delta$ belongs to $\gent$: it acts trivially on the discriminant of $T_\En$, since $\delta$ lies in its unimodular $U$ summand. It restricts to the identity on $\delta^\perp$. If $g\delta=-\delta$, then $s_\delta g$ fixes $\delta$ and has the same restriction as $g$. This proves equality with the vector-stabilizer @{term:def:codomain-of-a-map/image} defining $R_{\gent}$.
 
@@ -143,7 +143,7 @@ where $h = e + f\in U(2) = \sdp\iscontainedin \sen$ is the degree-$2$ @{term:def
 Equivalently, the @{term:def:codomain-of-a-map/image} of $\gent$ in $\Orth(q_{\ten})$ is the $\gamma$-transport of the @{term:def:codomain-of-a-map/image} of $\Stab_{\Orth(\sen)}(h)$ in $\Orth(q_{\sen})$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-en-two-gluing"}
 
 By definition $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the isometries of $\lkt$ that commute with $\Ien$ and fix $h$ [@AEGS25 Def. 2.6].
 An isometry of $\lkt$ commuting with $\Ien$ is the same as a pair $(g_S, g_T)\in\Orth(\sen)\times\Orth(\ten)$ preserving the two eigenlattices, and by Nikulin's gluing theorem (@thm:nikulin-gluing) such a pair extends over the @{term:def:overlattice} $\lkt$ of $\sen\oplus \ten$ exactly when it @{term:def:group-orbit/preserves} the graph of $\gamma$, that is when $\bar g_T\circ\gamma = \gamma\circ\bar g_S$.
@@ -178,7 +178,7 @@ $$
 of order $2\abs{W(E_8)} = 1\,393\,459\,200$, and the element $\id_U\oplus(-\id_{E_8})$ lies in the @{term:def:kernel-cokernel} of the reduction $\Stab_{\Orth(\sen)}(h)\to\Orth(A_{\sen}, q_{\sen})$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:polarization-stabilizer-enriques"}
 
 Twisting does not change the isometry @{term:def:group/group}, so $\Orth(\sen) = \Orth(C)$ and $\Stab_{\Orth(\sen)}(h) = \Stab_{\Orth(C)}(h)$.
 Computing in $C$, one has $h^2 = 2$ and $h^{\perp C} = \ZZ(u_0 - w_0)\oplus E_8$ with $(u_0-w_0)^2 = -2$, so $h^{\perp C}\cong\generators{-2}\oplus E_8$.
@@ -203,7 +203,7 @@ Each of the nine @{term:def:group/group} generators of $G_\Co$ is the @{term:def
 Consequently the @{term:def:group-orbit/orbits} of $G_\Co$ on the @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ are its @{term:def:group-orbit/orbits} on the @{term:def:descent-class/isotropic-classes} of $A_{S_\En}$, with the same sizes.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:gco-orbit-transfer"}
 
 The splitting is the one displayed; $q_{\generators{2}}(\tfrac12\zeta) = \tfrac14\zeta^2 = \tfrac12$, and the values of $q_{S_\En}$ are integers.
 A class $(a, y)$ with $a\in\{0,1\}$ has $q_{T_\Co}(a,y) = \tfrac{a}{2} + q_{S_\En}(y)$, which vanishes in $\QQ/2\ZZ$ only if $a = 0$ and $q_{S_\En}(y) = 0$: for $a = 1$ it would require $q_{S_\En}(y) = -\tfrac12$, and no class of $A_{S_\En}$ has that value.

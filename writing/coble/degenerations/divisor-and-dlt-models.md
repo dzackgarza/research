@@ -90,7 +90,7 @@ In Type $\mathrm{III}$, $\Gamma(\mcz_0) = \RP^2$ at cusp $1$ and $\Gamma(\mcz_0)
 In Type $\latII$, $\Gamma(\mcz_0)$ is a segment [@AEGS25, Prop. 4.8].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-quotient-dual-complex"}
 The cusp and @{term:def:endomorphism-monoid/involution} classification in [@AEGS25, §3.2] gives the two @{term:def:path-connectedness/sphere} actions in Type III and the two actions on the interval in Type II.
 The antipodal action identifies opposite points and hence gives the @{term:def:projective-morphism-of-schemes/projective} plane.
 A @{term:def:reflection-in-a-vector/reflection} exchanging the hemispheres leaves a @{term:def:closed-subset/closed} hemisphere as @{term:def:fundamental-domain}, with the equator fixed, giving a disc.
@@ -121,7 +121,7 @@ these combinatorial data does not determine the @{term:def:isomorphism-of-object
 the @{term:def:ksba-compactification/stable} limit: nonuniqueness already occurs in Type II.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:ia-data-verdict"}
 
 The constancy and determination of @{term:def:ksba-compactification/stable} combinatorial type are the
 consequences of recognizability stated in [@AEGS25, §4.1], using
@@ -178,7 +178,7 @@ This @{term:def:ksba-compactification/stable} limit is a point of $\ksbacpt{\fen
 These are pairs $(Z, \eps R_Z)$ with slc singularities and $K_Z\equiv 0$, in which $R_Z$ is an @{term:def:ample-line-bundle} $\QQ$-Cartier divisor [@AEGS25, Sec. 1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:half-divisor-stable-limit"}
 The @{term:def:coble-divisor-model/divisor-models} of [@AEGS25, Proposition 4.5] satisfy precisely the hypotheses of [@AEGS25, Proposition 4.8].
 The latter gives the slc @{term:def:base-scheme/fibres}, the relative bigness and nefness and the avoidance of log @{term:def:mmp-singularities/canonical} centres.
 Their relative log @{term:def:mmp-singularities/canonical} contraction is therefore the relative Proj in [@AEGS25, Corollary 4.9].

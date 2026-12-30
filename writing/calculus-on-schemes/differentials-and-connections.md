@@ -53,7 +53,7 @@ $$
 When $X$ is a @{term:def:smooth-manifold/smooth-manifold}, the same map is an @{term:def:isomorphism-of-objects/isomorphism} for each @{term:def:finite-locally-free-module/finite-locally-free} $\mathcal O_X$-module $F$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-universal-differentials"}
 Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme}. Let $\Omega'$ be the module of differentials of $\mathcal O_X$ over $\pi^{-1}\mathcal O_k$, with its universal @{term:def:calculus-derivation} $d'$ [@stacks-08RL, Definition 17.28.10]. By its definition, $\varphi\mapsto\varphi\circ d'$ is a bijection from $\operatorname{Hom}_{\mathcal O_X}(\Omega',F)$ to the @{term:def:calculus-derivation/derivations} into $F$, for each $\mathcal O_X$-module $F$ [@stacks-08RL, Lemma 17.28.2]. The @{term:conv:calculus-setting} is $\operatorname{Hom}_{\mathcal O_X}(\Omega',\mathcal O_X)$, so the case $F=\mathcal O_X$ is the first statement of (1). The module $\Omega'$ is @{term:def:finite-locally-free-module/finite-locally-free} (see [@stacks-02G1, Lemma 29.35.12]). Hence $\mathcal T_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free}, and the @{term:def:dualizable-object/evaluation-map} $\Omega'\to\mathcal T_{X/k}^\vee=\Omega_{X/k}$ is an @{term:def:isomorphism-of-objects/isomorphism}. It sends $d'f$ to $v\mapsto v(d'f)$, and the @{term:def:calculus-derivation} that corresponds to $v$ is $v\circ d'$, so it sends $d'f$ to $df$. Thus $(\Omega_{X/k},d)\cong(\Omega',d')$, which gives (3) and the first statement of (2). Let $G\subseteq\Omega'$ be the submodule that the sections $d'g$ generate, and let $q\colon\Omega'\to\Omega'/G$ be the quotient map. Then $q\circ d'=0=0\circ d'$, so $q=0$ by uniqueness, and $G=\Omega'$.
 
 Let $X$ be a @{term:def:smooth-manifold/smooth-manifold}. The first statement of (1) is the definition in @conv:calculus-manifold-as-scheme. On a chart $U$ with coordinates $x_1,\ldots,x_n$, each @{term:def:calculus-derivation} of $\mathcal O_U$ is $\sum_i\varphi_i\,\partial/\partial x_i$ for unique functions $\varphi_i$ [@Ram04, Chapter 2, Proposition 1.3]. So $\mathcal T_{X/\mathbb R}|_U$ is @{term:def:free-group-action/free} on the $\partial/\partial x_i$, and $\Omega_{X/\mathbb R}|_U$ is @{term:def:free-module/free} on the @{term:def:dualizable-object/dual} @{term:def:based-module}. The map $d$ is additive and is zero on constants, and $d(fg)(v)=v(fg)=f\,v(g)+g\,v(f)$. Since $dx_i(\partial/\partial x_j)=\delta_{ij}$, the $dx_i$ are the @{term:def:dualizable-object/dual} @{term:def:based-module}, which gives (2). For (3), both sides commute with finite direct sums, so let $F=\mathcal O_X$. The map $v\mapsto\operatorname{ev}_v$ from $\mathcal T_{X/\mathbb R}$ to $\operatorname{Hom}_{\mathcal O_X}(\Omega_{X/\mathbb R},\mathcal O_X)$ is an @{term:def:isomorphism-of-objects/isomorphism}, because $\mathcal T_{X/\mathbb R}$ is @{term:def:finite-locally-free-module/finite-locally-free}. Its inverse is $\varphi\mapsto\varphi\circ d$, because $(\operatorname{ev}_v\circ d)(f)=df(v)=v(f)$. $\square$
@@ -209,7 +209,7 @@ $$
 where here we identify $v\in\mathcal T_{X/k}$ with $\partial_v\in\operatorname{Der}_{\pi^{-1}\mathcal O_k}(\mathcal O_X,\mathcal O_X)$. Conversely, a family of $\pi^{-1}\mathcal O_k$-linear operators $\nabla_v$ that satisfies these identities and @{term:def:commutative-diagram/commutes} with restriction determines a unique @{term:def:calculus-connection}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-covariant"}
 Contracting the Leibniz identity of @def:calculus-connection with $v$ gives the second identity, because $df(v)=\partial_v(f)$. Linearity of contraction gives the first.
 
 Conversely, $v\mapsto\nabla_v(s)$ is $\mathcal O_X$-linear by the first identity. The @{term:def:isomorphism-of-objects/isomorphism} $\Omega_{X/k}\otimes_{\mathcal O_X}E\cong\operatorname{Hom}_{\mathcal O_X}(\mathcal T_{X/k},E)$ of @def:calculus-valued-forms therefore recovers a unique section $\nabla(s)$. Contraction with all $v$ detects equality under this @{term:def:isomorphism-of-objects/isomorphism}, so the second identity gives the Leibniz rule for $\nabla$. $\square$
@@ -266,7 +266,7 @@ the @{term:def:calculus-exterior-connection/exterior-covariant-derivative-on-e-r
 The formula of @def:calculus-exterior-connection has the same value on $f\alpha\otimes\beta$ and on $\alpha\otimes f\beta$, for $f\in\mathcal O_X$. Hence it defines a $\pi^{-1}\mathcal O_k$-linear map on $\Omega^n_{X/k}\otimes_{\mathcal O_X}E$ [@Ram04, Ch. 5, Rem. 1.11].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:calculus-exterior-connection-defined"}
 Expand $d(f\alpha)=df\wedge\alpha+f\,d\alpha$ and $\nabla(f\beta)=df\otimes\beta+f\nabla(\beta)$. The two values differ by $df\wedge\alpha\otimes\beta-(-1)^n(\alpha\wedge df)\otimes\beta$, which is zero because $\alpha\wedge df=(-1)^n\,df\wedge\alpha$. $\square$
 :::
 
@@ -293,7 +293,7 @@ $$
 is an $\operatorname{End}_{\mathcal O_X}(E)$-valued $2$-form. When $E$ is @{term:def:finite-locally-free-module/finite-locally-free}, $\operatorname{End}_{\mathcal O_X}(E)\cong E\otimes_{\mathcal O_X}E^\vee$, and the second map is obtained from the first by tensoring on the right by $E^\vee$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-curvature-tensor"}
 For $\alpha\in\Omega_{X/k}$ and $t\in E$, the definition gives $\nabla^1(f.(\alpha\otimes t))=df\wedge(\alpha\otimes t)+f.\nabla^1(\alpha\otimes t)$. Hence
 
 \begin{align*}
@@ -340,7 +340,7 @@ d\alpha(v,w)=\partial_v(\alpha(w))-\partial_w(\alpha(v))-\alpha([v,w]).
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:calculus-bracket-lie"}
 Expanding $\partial_v\partial_w(fg)$ and $\partial_w\partial_v(fg)$ by the Leibniz rule, the terms $\partial_v(f)\partial_w(g)+\partial_w(f)\partial_v(g)$ occur in both, so $[v,w](fg)=f.[v,w](g)+g.[v,w](f)$. Bilinearity and alternation are clear, and the Jacobi identity holds for the commutator in the @{term:def:operation-axioms} algebra $\operatorname{End}_{\pi^{-1}\mathcal O_k}(\mathcal O_X)$. Since $\partial_{f.w}=f.\partial_w$, one has $[v,f.w](g)=\partial_v(f.\partial_w(g))-f.\partial_w\partial_v(g)=\partial_v(f)\partial_w(g)+f.[v,w](g)$; the second identity follows by alternation.
 
 Both sides of the last formula are additive in $\alpha$, and $\alpha$ is locally a sum of forms $f\,dg$ (@prop:calculus-universal-differentials). For $\alpha=f\,dg$, the left side is $(df\wedge dg)(v,w)=\partial_v(f)\partial_w(g)-\partial_w(f)\partial_v(g)$. The right side is $\partial_v(f.\partial_w(g))-\partial_w(f.\partial_v(g))-f.[v,w](g)$, which has the same value. $\square$
@@ -354,7 +354,7 @@ R_\nabla(v,w)(s)&=\nabla_v\nabla_w(s)-\nabla_w\nabla_v(s)-\nabla_{[v,w]}(s).
 \end{align*}
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-curvature-formula"}
 Write locally $\nabla(s)=\sum_i\alpha_i\otimes s_i$, so that $\nabla_v(s)=\sum_i\alpha_i(v)s_i$. Then $R_\nabla(s)=\sum_i(d\alpha_i\otimes s_i-\alpha_i\wedge\nabla(s_i))$, and its value on $(v,w)$ is
 
 \begin{align*}
@@ -379,6 +379,6 @@ where we regard $\nabla_v(w)$, $\nabla_w(v)$, $[v,w]$ (@def:calculus-bracket) as
 The @{term:def:calculus-torsion/torsion} is $\mathcal O_X$-linear in each argument and @{term:def:alternating-form/alternating}. Thus $T_\nabla\in\Omega^2_{X/k}(\mathcal T_{X/k})$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-torsion-tensor"}
 The identities $\nabla_w(f.v)=\partial_w(f).v+f.\nabla_w(v)$ and $[f.v,w]=f.[v,w]-\partial_w(f).v$ (@lem:calculus-bracket-lie) give $T_\nabla(f.v,w)=f.T_\nabla(v,w)$. Skew-symmetry gives linearity in the other variable, and $T_\nabla(v,v)=0$ gives the factorization through the exterior square. The identification with a section of $\Omega^2_{X/k}(\mathcal T_{X/k})$ is in @def:calculus-valued-forms. $\square$
 :::

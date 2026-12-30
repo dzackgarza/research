@@ -21,7 +21,7 @@ Let $S$ be an @{term:def:even-lattice/even} @{term:not:reflection-groups-sign-co
 Vinberg's algorithm (@thm:vinberg-algorithm) terminates on $S$ for the @{term:def:group/group} $W_r(S)$ if and only if $S$ is @{term:def:reflective-lattice/reflective}, and for the @{term:def:group/group} $W_2(S)$ if and only if $S$ is @{term:def:reflective-lattice/two-reflective}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:vinberg-terminates-reflective"}
 
 By @thm:vinberg-algorithm, the algorithm for a @{term:def:reflection-in-a-vector/reflection} subgroup $\Gamma\iscontainedin\Orth(S)$ terminates if and only if $\Gamma$ has finite @{term:def:covolume} in $\Orth(S)$, that is finite @{term:def:index}.
 For $\Gamma = W_r(S)$ and $\Gamma = W_2(S)$ these are the conditions of @def:reflective-lattice.
@@ -35,7 +35,7 @@ In particular there are only finitely many @{term:def:reflective-lattice/reflect
 This is stated in [@Ale22, §1], where the bound $r\leq 20$ or $r = 22$ is attributed to Esselmann.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:reflective-two-elementary-finite"}
 
 The @{term:def:metric-dual/discriminant-group} $(\ZZ/2)^a$ is a quotient of $\dualof{S}\cong\ZZ^r$, so $a\leq r$.
 The bound on $r$ is [@Ess96, Thm. 1]: no @{term:def:lattice/lattice} of @{term:def:signature} $(n,1)$ with $n\geq 22$ or $n = 20$ has a @{term:def:reflection-group} of finite @{term:def:index}, and here $r = n+1$.
@@ -53,7 +53,7 @@ The @{term:def:lattice/lattice} $S$ is @{term:def:coeven-coodd/coeven} if $S^{\d
 An @{term:def:orthogonal-sum/orthogonal} direct sum $S_1\oplus S_2$ of $2$-elementary @{term:def:lattice/lattices} is @{term:def:coeven-coodd/coeven} if and only if $S_1$ and $S_2$ are @{term:def:coeven-coodd/coeven}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coeven-direct-sum"}
 
 The metric @{term:def:metric-dual/dual} of an @{term:def:orthogonal-sum/orthogonal} direct sum is the @{term:def:orthogonal-sum/orthogonal} direct sum of the metric @{term:def:metric-dual/duals}, and scaling the form by $2$ @{term:def:commutative-diagram/commutes} with the sum, so $(S_1\oplus S_2)^{\dagger} = S_1^{\dagger}\oplus S_2^{\dagger}$.
 For $x = x_1 + x_2$ in an @{term:def:orthogonal-sum/orthogonal} direct sum, $x^2 = x_1^2 + x_2^2$, so the sum is [even]{.other-sense} if and only if both summands are @{term:def:even-bilinear-form/even}.
@@ -68,7 +68,7 @@ This is the @{term:def:coeven-coodd/coeven} duality used to compare the last cas
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coeven-duality"}
 
 Put $D=S^\#$ with its original pairing. The metric @{term:def:metric-dual/dual} of $D(2)$ is $\tfrac12 S$, so its @{term:def:metric-dual/discriminant-group} is
 $$
@@ -122,7 +122,7 @@ F_4 = D_4
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:two-elementary-hyperbolic-decomposition"}
 
 The listed invariants are those of the elementary summands [@Ale22, §2, list of root lattices on p. 5 preceding Figure 2]. It suffices to realize each admissible triple by such a sum, by @thm:two-elementary-classification. @{term:def:rank-of-free-module/initial-ranks} and discriminant @{term:def:coble-discriminant-forms/lengths} add, and @prop:coeven-direct-sum determines the last invariant. In @{term:def:rank-of-free-module/rank} one the positive generator has square two because the @{term:def:metric-dual/discriminant-group} is $2$-elementary. Assume $r\ge2$.
 
@@ -188,7 +188,7 @@ $$
 where $G$ is the graph in question.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coxeter-built-on-complete-graphs"}
 
 This is [@Ale22 Thm. 1.4].
 :::
@@ -199,7 +199,7 @@ For $n = 3, 4, 5, 6$, let $M$ be the @{term:def:lattice/lattice} of the row $n$ 
 Then $\Gamma_r(M)$ is @{term:def:built-on-top-of} $K_n^{(2)}$, and $\Orth^+(M) = S_n\ltimes W_r(M)$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-table-complete-graphs"}
 
 By @prop:coble-table-invariants and @tbl-coble-lattices, $M$ has invariants $(10+n, 12-n, 1)$.
 @thm:coxeter-built-on-complete-graphs then gives the diagram and $\Orth^+(M) = \Aut K_n\ltimes W_r(M)$, and $\Aut K_n = S_n$.
@@ -211,7 +211,7 @@ The @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattices} $(
 Every other @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} on the line $r + a = 22$ is @{term:def:reflective-lattice/reflective}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:nonreflective-r-plus-a-22"}
 
 This is [@Ale22 Thm. 1.1, printed p. 3].
 :::
@@ -221,7 +221,7 @@ This is [@Ale22 Thm. 1.1, printed p. 3].
 Every @{term:def:lattice/lattice} $M$ of @tbl-coble-lattices has $W_2(M)$ of infinite @{term:def:index} in $\Orth(M)$: no @{term:def:lattice/lattice} of the Coble table is @{term:def:reflective-lattice/two-reflective}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-table-not-two-reflective"}
 
 Let $M$ be a @{term:def:lattice/lattice} of @tbl-coble-lattices.
 By @prop:coble-table-invariants, $M$ is @{term:def:even-lattice/even}, @{term:def:definiteness/hyperbolic} and $2$-elementary, with $\rank M = 10+n \geqslant 11$ and $a(M) = 12-n$, so $\rank M + a(M) = 22$.
@@ -259,7 +259,7 @@ In @not:reflective-fundamental-polytope:
 2. Each $h\in\Sym(P_r)$ satisfies $h\alpha_s = \alpha_{\bar h(s)}$ for a permutation $\bar h$ of $I$, and $h\mapsto\bar h$ is an @{term:def:injective-map/injective} homomorphism $\Sym(P_r)\to\Aut\Gamma_r$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:reflective-semidirect"}
 
 (1) The @{term:def:group/group} $\Orth^+(S)$ is a discrete @{term:def:group/group} of motions of $\HH^{r-1}_S$ with a @{term:def:fundamental-domain} of finite volume [@Vin85, Introduction, no. 6].
 The set of @{term:def:reflection-in-a-vector/reflections} in roots of $S$ is [stable]{.other-sense} under conjugation by $\Orth^+(S)$, since $g s_\alpha g^{-1} = s_{g\alpha}$ and $g\alpha$ is a root.
@@ -278,7 +278,7 @@ In @not:reflective-fundamental-polytope, let $x\in K$ and $w\in W_r(S)$.
 If $wx\in K$, then $wx = x$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:reflective-cone-fundamental-domain"}
 
 The interior $K^\circ$ of $K$ is the @{term:def:closed-cone/cone} over the interior of $P_r$, it is connected, and $K$ is its closure.
 For $w\neq 1$ the polytopes $P_r$ and $wP_r$ have no common interior point [@Vin85, Introduction, no. 1].
@@ -323,7 +323,7 @@ In @not:reflective-fundamental-polytope, let $\mathcal I$ be the set of @{term:d
    Then all vertices of $\Gamma'$ are @{term:def:2elementary-roots/short-roots} or all are @{term:def:2elementary-long-root/long-roots}, and the @{term:def:codomain-of-a-map/images} in $v^{\perp}/v$ of the roots of $\Gamma'$ span a @{term:def:root-system-base/root-system} of type $A_n$, $D_n$, $E_n$ in the first case and of type $A_n(2)$, $D_n(2)$, $E_n(2)$ in the second [@Ale22, §2, paragraph on the simply laced types before Figure 2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:parabolic-isotropic-correspondence"}
 
 (1) Let $\eta_0\in\mathcal I$, and let $v_0\in K^\circ\intersect S$ be as in the proof of @lem:reflective-cone-fundamental-domain.
 For $w\in W_r(S)$ the number $(w\eta_0)\cdot v_0$ is a positive integer, since $w\eta_0$ is a nonzero vector of $\overline{C_S^+}$ and $v_0\in C_S^+$.
@@ -383,7 +383,7 @@ For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/
 : @{term:def:parabolic-subdiagram/initial-maximal-parabolic-subdiagram} counts {#tbl-maximal-parabolic-counts}
 :::
 
-::: {.proof}
+::: {.proof proves="thm:maximal-parabolic-counts"}
 
 Read each triple in the case list for the diagrams of [@Ale22, Figure 1, §3, cases from $(11,11,1)$ to $(16,14,1)$, pp. 7--14]. The first count is the size of the list before quotienting, the second the number of @{term:def:group-orbit/orbits} under the root-length-preserving diagram symmetries. For $(16,12,1)$ the correspondence with $(16,6,1)$ exchanges the two [lengths]{.other-sense} and respects the $S_6$ action [@Ale22, §3, case $(16,12,1)$, p. 14, and Figure 5]. Thus both counts agree for these two rows.
 :::
@@ -401,7 +401,7 @@ $$
 both of @{term:def:two-elementary-isotropic-types/even-ordinary} type, so the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vectors of $S_\Co$ in the closure of the @{term:not:reflection-groups-sign-convention/positive-cone} form two $\Orth^+(S_\Co)$-orbits.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-picard-parabolics"}
 
 The diagram has twelve vertices and trivial symmetry [@Ale22, Figure 3, case $(11,11,1)$, p. 7]. The two indicated types occur there and are both @{term:def:two-elementary-isotropic-types/even-ordinary}. They exhaust the list by @thm:maximal-parabolic-counts. Now apply @thm:parabolic-isotropic-correspondence(3).
 :::
@@ -413,7 +413,7 @@ $$K_1=E_8(2)\oplus A_1,\qquad K_2=A_1^{\oplus9}.$$
 Both have invariants $(9,9,1)$ and both @{term:def:isotropic-subspace/isotropic-vectors} have @{term:def:two-elementary-isotropic-types/even-ordinary} type, but the reductions are nonisometric.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-picard-cusp-quotients"}
 Each @{term:def:lattice/lattice} $U(2)\oplus K_i$ has @{term:def:signature} $(1,10)$ and invariants $(11,11,1)$, hence is isometric to $S_\Co$ by the @{term:def:definiteness/indefinite} $2$-elementary uniqueness theorem [@Nik80, Thm. 3.6.2]. The first @{term:def:based-module} vector of $U(2)$ is @{term:def:saturation/primitive} of @{term:def:lattice-divisibility/divisibility} two and has reduction $K_i$; its @{term:def:lattice-discriminant-class/discriminant-class} is noncharacteristic, so its type is @{term:def:two-elementary-isotropic-types/even-ordinary}. In $K_1$ there are exactly two vectors of square $-2$, the roots in its $A_1$ summand, while $K_2$ has 18. Indeed $E_8(2)$ has [minimal]{.other-sense} nonzero negative @{term:not:lattice-basic-invariants} $-4$, and @{term:not:lattice-basic-invariants/norms} add in these negative @{term:def:orthogonal-sum/orthogonal-sums}. Thus the two reductions and isotropic-vector @{term:def:group-orbit/orbits} are distinct. The preceding two-orbit theorem makes this list exhaustive. The trichotomy records their common type and discriminant invariants; its uniqueness clause for @{term:def:definiteness/indefinite} reductions does not identify these @{term:def:definiteness/definite} @{term:def:lattice/lattices}.
 :::
 
@@ -442,7 +442,7 @@ For $n = 1$ the table gives $(9,9,1)$, recovering the boundary @{term:def:lattic
 For $n = 10$ the complement $N = \latI_{2,0}(2)$ is @{term:def:definiteness/positive-definite} of @{term:def:rank-of-free-module/rank} $2$, the moduli space is zero-dimensional (@prop:type-iv-dimension), it is the unique point of [@AE22, §4C, printed p. 17], and there are no $0$-cusps.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-table-cusp-boundary-lattices"}
 
 By @def:mirror-move, equivalently [@AE22, Def. 5.6 and Thm. 5.8, printed p. 23], the $\Orth(N)$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $N$ correspond to the @{term:def:mirror-move/mirror-moves} from $M$, and a move is possible exactly when its @{term:def:mirror-move/target} exists as an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with the @{term:def:mirror-move/target}'s @{term:def:signature} and invariants (@thm:two-elementary-classification).
 The move replaces $N$ with $\overline{T}_\eta = \eta^{\perp N}/\eta$ for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $\eta \in N$ of the specified type, and the @{term:def:mirror-move/target} invariants are $(20 - \rank M,\, a(M) - 2\varepsilon,\, \delta')$ for the @{term:def:two-elementary-isotropic-types/even} moves and $(20 - \rank M,\, a(M),\, \delta)$ for the @{term:def:two-elementary-isotropic-types/odd} move.
@@ -493,7 +493,7 @@ The raw fixed rational-curve divisor does not satisfy the positive-genus hypothe
 For an @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary @{term:def:lattice/lattice} $S$ the quotient @{term:def:group/group} $W_r(S)/W_2(S)$ is isomorphic to the @{term:def:coxeter-group} $W(\Gamma_4)$ generated by the @{term:def:reflection-in-a-vector/reflections} in the @{term:def:2elementary-long-root/long-roots}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:reflection-group-quotient"}
 
 This is [@Ale22, proof of Lem. 4.1].
 :::
@@ -512,7 +512,7 @@ $\Sym(P_r)\ltimes W(\Gamma_4)$, where $\Gamma_4$ is the @{term:def:coxeter-subdi
 In particular $\Aut(X)$ is finite if and only if $S$ is @{term:def:reflective-lattice/two-reflective}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:k3-automorphism-sequence"}
 
 Project the @{term:def:pullback-square} of @thm:k3-aut-fibre-product onto $P_S$. A given $s$ lifts precisely when there is a $t\in G_X$ with $a(s)=b(t)$, and @cor:k3-aut-projection-kernels(2) identifies the @{term:def:kernel-cokernel}. The @{term:def:group/group} $G_X$ is finite by @prop:k3-ns-transcendental(5), and $a^{-1}(b(G_X))$ contains $\ker a$ of finite @{term:def:index} since $Q$ is finite.
 
@@ -529,7 +529,7 @@ None of the eleven is @{term:def:reflective-lattice/two-reflective}.
 For the K3 cover $X$ of a general @{term:def:coble-surface} in the corresponding family, $\Aut X$ is infinite in every row.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-table-reflectivity"}
 
 Every row of @tbl-coble-lattices has $r + a = (10+n) + (12-n) = 22$ by @prop:coble-table-invariants.
 The first two assertions are @thm:nonreflective-r-plus-a-22 together with @cor:vinberg-terminates-reflective, the third is @thm:coble-table-not-two-reflective, and the last combines @thm:coble-table-not-two-reflective with @thm:k3-automorphism-sequence.
@@ -554,7 +554,7 @@ For the following @{term:def:reflective-lattice/reflective} @{term:def:even-bili
 : Long-root @{term:def:coxeter-subdiagram/subdiagrams} $\Gamma_4$ {#tbl-long-root-subdiagrams}
 :::
 
-::: {.proof}
+::: {.proof proves="thm:long-root-subdiagrams"}
 
 Restricting the diagrams to their $(-4)$-vertices gives the displayed graphs with their ambient diagram symmetries [@Ale22, Table 1, p. 15].
 :::
@@ -570,7 +570,7 @@ $$
 where $\iota$ acts by $-\id$ on $T_X$ and fixes $S_X$ pointwise. The subgroup $W_0$ is proper and has finite @{term:def:index}. Both $W_0$ and $\Aut(X)$ are infinite.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-picard-automorphisms"}
 
 Reflectivity follows from @thm:nonreflective-r-plus-a-22. By @thm:long-root-subdiagrams, $\Aut\Gamma_r=1$ and $\Gamma_4=T_{2,3,7}$, so $\Sym(P_r)=1$ by @prop:reflective-semidirect(2). This gives the indicated identification of $P_{S_\Co}$. The connected diagram $T_{2,3,7}$ has a trivalent vertex and is none of the finite diagrams of this form in @thm:spherical-classification. Thus $W(T_{2,3,7})$ is infinite by @thm:coxeter-type-and-geometry(1), and $S_\Co$ is not @{term:def:reflective-lattice/two-reflective}.
 
@@ -588,7 +588,7 @@ Let $X$ be a complex @{term:def:projective-variety/projective} @{term:def:k3-sur
 2. For every nonzero @{term:def:orthogonal-complement/isotropic} $v\in S_X$, one of $\pm v$ is mapped to a @{term:def:nef-cone/nef-class} by a product of @{term:def:reflection-in-a-vector/reflections} in classes of $(-2)$-curves.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:elliptic-fibrations-isotropic"}
 
 (1) Let $F$ be the class of a @{term:def:base-scheme/fibre} of $\pi$.
 The @{term:def:base-scheme/fibres} are the members of the @{term:def:base-point-free-linear-system/base-point-free} pencil $\pi^*\abs{\OO_{\PP^1}(1)}$, so $F^2 = 0$ and $F\cdot C\geq 0$ for every curve $C$, that is, $F$ is @{term:def:nef-cone/nef}.

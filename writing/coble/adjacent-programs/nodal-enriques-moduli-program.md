@@ -51,7 +51,7 @@ $$
 where the @{term:def:primitive-embedding} is the Cayley-lattice embedding of [@CDL25, Definition 5.6.3 and the following paragraph].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nodal-enriques-period-locus"}
 The difference of the two disjoint lifts of a @{term:def:nodal-curve/nodal-curve} has square $-4$.
 Its pairing with an anti-invariant vector is twice the pairing with either chosen lift, up to sign.
 It is @{term:def:saturation/primitive} by evenness, so its @{term:def:lattice-divisibility/divisibility} is two since the @{term:def:metric-dual/discriminant-group} has @{term:def:exponent-of-abelian-group/exponent} two.
@@ -82,7 +82,7 @@ the identity on the $E_8(2)$ factor, is the composite $\tau\circ j_1\circ\sigma$
 Hence $j_2$ is also a @{term:def:primitive-embedding}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nodal-embedding-forms"}
 
 The map $j_1\circ\sigma$ sends $e\mapsto\tilde e$ and $f\mapsto 2\tilde f+\tilde e+h$.
 Then $\tau$ sends these to $\tilde f$ and $2\tilde e+\tilde f+h$, which is $j_2$.
@@ -139,7 +139,7 @@ $$
 so $T_{\Nod}$ is not $2$-elementary (@def:p-elementary).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nodal-transcendental-not-two-elementary"}
 
 The @{term:def:metric-dual/dual-lattice} of an @{term:def:orthogonal-sum/orthogonal} direct sum is the direct sum of the @{term:def:metric-dual/dual-lattices}, so $A^\sharp_{T_{\Nod}} = A^\sharp_{\generators4}\oplus A^\sharp_U\oplus A^\sharp_{E_8(2)}$.
 For $\generators{4} = \ZZ h$ with $h^2 = 4$, the @{term:def:metric-dual/dual-lattice} is $\ZZ\,h/4$, so $A^\sharp_{\generators4} = \ZZ/4\ZZ$.
@@ -158,7 +158,7 @@ $$
 After the rational identification and positive rescaling in [@DK13, Theorem 6.2], their full @{term:def:lattice-isometries/orthogonal-groups} have the same action on the @{term:def:hsd-period-domain/period-domain}. Consequently their full @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients, and the @{term:def:group-orbit/orbits} of rational @{term:def:isotropic-subspace/isotropic} lines, planes and incidence flags, are identified. Here $A_N\cong\ZZ/4\oplus(\ZZ/2)^8$, whereas $A_{N'}\cong(\ZZ/2)^3$; the @{term:def:lattice/lattices} are not integrally isometric.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nodal-two-elementary-arithmetic-model"}
 In the common rational space write
 $$
 K=N'(1/2)=\langle1\rangle\perp U\perp E_8(1/2).
@@ -185,7 +185,7 @@ This supplies an [arithmetic]{.other-sense} method for the full-group @{term:def
 4. Over $\CC$ the coarse moduli space of @{term:def:nodal-enriques-surface/nodal-enriques-surfaces} is rational [@DK13, Thm. 6.4].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nodal-enriques-known-results"}
 For the generic @{term:def:nodal-enriques-surface/nodal} case the @{term:def:characteristic-of-field/characteristic} exclusions are those of [@CD85, Theorems 1 and 3].
 The first @{term:def:group/group} identification uses the @{term:def:codomain-of-a-map/inverse-image} of the indicated congruence quotient, and the @{term:def:group-orbit/orbit} assertion is transitivity on the [nonsingular]{.other-sense} rational curves.
 For a classical @{term:def:nodal-k3-surface/nodal} surface [@MMV24, Theorem 1.1] gives a Reye congruence.

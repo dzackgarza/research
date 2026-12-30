@@ -92,7 +92,7 @@ Let $\mcf$ and $\mathfrak{G}$ be @{term:def:semitoroidal-compactification/semifa
 Then there is a @{term:def:cells/morphism} $\overline{F}^{\mathfrak{G}} \to \overline{F}^{\mcf}$ that maps strata to strata [@AE23, Thm. 5.13; @Loo02, Lem. 6.6].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:semifan-refinement-morphism"}
 
 This is [@AE23, Thm. 5.13], which cites [@Loo02, Lem. 6.6].
 :::
@@ -109,7 +109,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:toroidal-to-baily-borel"}
 
 Every fan is a @{term:def:semitoroidal-compactification/semifan}, and the @{term:def:semitoroidal-compactification/semifan} $\{C_I^+\}$ defines the Baily--Borel compactification [@AE23, Ex. 5.12].
 Every @{term:def:semitoroidal-compactification/semifan} @{term:def:refinement-coarsening-of-fan/refines} $\{C_I^+\}$, because its @{term:def:closed-cone/cones} lie in $C_I^+$.
@@ -128,7 +128,7 @@ $$
 of @{term:def:cells/morphisms} over $\bbcpt{\FG}$ [@AE23, Thm. 5.14].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:tower-semitoroidal"}
 
 This is [@AE23, Thm. 5.14].
 
@@ -165,7 +165,7 @@ For the published [elliptic]{.other-sense}/@{term:def:elliptic-subdiagram/parabo
 If the Coxeter @{term:def:closed-cone/cones} are rational polyhedral and $W_J$ is finite, the generalized Coxeter @{term:def:closed-cone/cones} are rational polyhedral. Consequently an admissible generalized system with these properties is a fan. For the ramification systems $\mathfrak F_{\mathrm{ram}}(T)$ studied in [@AE22], the [exact]{.other-sense} criterion is that $W_r$ have finite @{term:def:covolume} and $W_J$ be finite, equivalently that the irrelevant @{term:def:coxeter-subdiagram} be @{term:def:elliptic-subdiagram/elliptic} (see [@AE22, Remark 9.11, p. 57]).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:generalized-coxeter-semifan-is-fan"}
 
 Under the chamber hypotheses of @def:generalized-coxeter-semifan the half-space formula [@AET23, Proposition 4.17(1)--(3), pp. 26--27] gives
 $$
@@ -220,7 +220,7 @@ For the degenerations in the stable-pair compactification, stability of $(X,\eps
 Let $F_2$ be the moduli space of degree-two polarized @{term:def:k3-surface/k3-surfaces} $(X,L)$. The covering @{term:def:endomorphism-monoid/involution} of $X\to\PP^2$ has ramification divisor $R\in|3L|$. The normalization of the @{term:def:ksba-compactification/ksba-compactification} of pairs $(X,\eps R)$ is a @{term:def:semitoroidal-compactification} of $F_2$. Its @{term:def:semitoroidal-compactification/semifan} is a @{term:def:refinement-coarsening-of-fan/coarsening} of the Coxeter fan of the @{term:not:reflection-groups-sign-convention} $N=U\oplus E_8(-1)^2\oplus A_1(-1)$: equivalently, the Coxeter fan @{term:def:refinement-coarsening-of-fan/refines} the ramification @{term:def:semitoroidal-compactification/semifan} (see [@AET23, Thm. 1.2]).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:degree-two-k3-semifan"}
 
 The normalization and refinement are [@AET23, Thm. 1.2]. The @{term:def:cells/morphism} from the Coxeter @{term:def:toroidal-compactification} to this @{term:def:semitoroidal-compactification} follows from @prop:semifan-refinement-morphism.
 :::
@@ -244,7 +244,7 @@ The @{term:def:looijenga-compactification} $\overline{\Gamma\backslash D}^{\,\mc
 If $\mch$ is empty, then the @{term:def:looijenga-compactification} of @def:looijenga-compactification is the Baily--Borel compactification $\bbcpt{\FG}$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:looijenga-empty-arrangement"}
 
 The hypothesis of [@Loo02, Cor. 7.5] holds vacuously for the empty arrangement, and the arrangement complement is $D$.
 So the @{term:def:looijenga-compactification} is the proj of the algebra of $\Gamma$-automorphic forms on $D$ [@Loo02, Cor. 7.5].
@@ -273,7 +273,7 @@ $$
 [@AEGS25, Sec. 2.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:toric-surface-w"}
 The coordinate @{term:def:endomorphism-monoid/involution} acts as $-1$ in both tangent directions at each of the four fixed points and acts freely elsewhere.
 Each quotient singularity is therefore of type $A_1$.
 For the quotient map $p$, there is no divisorial ramification, so $p^*K_W=K_Y$.
@@ -301,7 +301,7 @@ $$
 of @{term:def:signature} $(2, 18)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:elliptic-period-lattice"}
 
 Write $\lkt = U_1\oplus U\oplus U\oplus E_8\oplus E_8$ as in @prop:k3-lattice.
 The summands are mutually @{term:def:orthogonal-complement/orthogonal} and $U_1$ is unimodular, so $U_1^{\perp\,\lkt} = U\oplus U\oplus E_8\oplus E_8$.
@@ -327,7 +327,7 @@ The Baily--Borel boundary of $F_{\mathrm{ell}}$ consists of a unique $0$-cusp an
 For the two $1$-cusps, with @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes $J\subset\latII_{2,18}$, the @{term:def:lattice/lattices} $J^\perp/J$ are $E_8^{2}$ and $D_{16}^{+} = \latII_{0,16}$ [@ABE22, Sec. 7I, proof of Thm. 7.58].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:abe-elliptic-compactifications"}
 On the smooth Weierstrass model $s^2=-2$, $s\cdot f=1$ and $f^2=0$.
 Thus $H=s+2f$ has square two and contracts $s$ under $\abs{2H}$.
 In Weierstrass coordinates the equation of the nonzero two-torsion is $y=0$, of class $3s+6f$.

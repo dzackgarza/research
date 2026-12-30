@@ -20,7 +20,7 @@ for its @{term:def:core/core}. The first retains noninvertible higher transforma
 Suppose $\operatorname{Way}(C,D)$ is a @{term:def:replete-subcategory/replete} subspace of $E(C,D)$, meaning a union of connected components, or equivalently a $(-1)$-truncated inclusion of spaces, and is invariant under all automorphisms of the endpoints. If it contains an @{term:def:equivalence-of-objects}, then it is all of $E(C,D)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:identification-aut-invariance"}
 Choose $e\in\operatorname{Way}(C,D)$ and an inverse. For any $f\in E(C,D)$, the composite $f e^{-1}$ is an automorphism of $D$ and $(f e^{-1})e\simeq f$. Invariance and repleteness therefore put $f$ in $\operatorname{Way}(C,D)$. Thus the subspace is full on every component and equals $E(C,D)$.
 :::
 
@@ -51,7 +51,7 @@ can be formed. Composition by itself does not define those maps from a single $C
 For a nontrivial discrete @{term:def:group/group} $G$, acting on itself by $(b,a)\cdot f=bfa^{-1}$, the quotient $G\mathbin{/\mkern-6mu/}(G\times G)$ is equivalent to $BG$, not to a point.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:equality-double-quotient-inertia"}
 The action is transitive. The @{term:def:group-orbit/stabilizer} of $1$ consists exactly of $(a,a)$ with $a\in G$. The full subgroupoid on $1$ is therefore the one-object groupoid with @{term:def:endomorphism-monoid/automorphism-group} $G$, and its inclusion into the action groupoid is @{term:def:faithful-functor/fully-faithful} and essentially surjective. Its nerve is $BG$, with fundamental @{term:def:group/group} $G$, so it is not @{term:def:initial-terminal/contractible}.
 
 For a discrete two-element category $C$, the @{term:def:equivalence-of-objects} functors form $G=S_2$. In the natural choice in which both endpoint maps identify this $BG$ with itself, the remaining homotopy @{term:def:fiber-over-point/fibre} is the @{term:def:fiber-over-point/fibre} of the diagonal $BG\to BG\times BG$, namely $\Omega BG\simeq G$, also noncontractible.
@@ -85,7 +85,7 @@ The predicate $P_W$ asserts existence of an @{term:def:equivalence-of-objects} o
 The proposition $P_W$ is reflexive, @{term:def:equivalence-relation/symmetric} and transitive.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:slice-equivalence-predicate"}
 The identity over $W$ gives reflexivity. Taking an inverse in the slice gives symmetry, and composition in the slice gives transitivity. These operations induce maps on propositional truncations by their universal property, because the @{term:def:codomain-of-a-map/targets} are propositions. They assert existence and do not remove or trivialize automorphism spaces. For example $E_*(C,C)=S_2$ for the discrete two-element category while $P_*(C,C)$ is true.
 :::
 

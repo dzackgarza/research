@@ -17,7 +17,7 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded @
    There is a classifying @{term:def:cells/morphism} $\normalize{B}\to\ksbacpt{\fentwo}$, and it is finite [@AEGS25, proof of Thm. 5.9].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:fen2_main"}
 By [@AEGS25, Definition 5.3 and Lemma 5.5] the restriction of the K3 ramification @{term:def:semitoroidal-compactification/semifan} is the collection of folded @{term:def:semitoroidal-compactification/semifans} in the statement.
 The normalized @{term:def:codomain-of-a-map/image} $B^\nu$ has this semitoroidal structure.
 The coarse classifying @{term:def:cells/morphism} in [@AEGS25, proof of Theorem 5.9] is an @{term:def:isomorphism-of-objects/isomorphism} on the common dense interior.
@@ -42,7 +42,7 @@ The $1$-cusp $35$ is the one whose closure contains the $0$-cusps $3$ and $5$, a
 There exists a @{term:def:closed-subscheme} $X \subset \fttz$ such that $\fentwo$ is canonically isomorphic to the normalization of $X$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:fen2_normalization"}
 
 This is established via an algebraic @{term:def:cells/morphism} of @{term:def:hsd-period-domain/period-domains}
 $$
@@ -128,7 +128,7 @@ $$
 is unique up to the action of $\Orth(\lkt)$ [@AEGS25, Lem. 2.4].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:enriques-embedding-chain"}
 
 Taking @{term:def:orthogonal-complement/orthogonal-complements} turns this into the chain $U(2)\hookrightarrow U(2)\oplus E_8(2)\hookrightarrow\lkt$. Nikulin's @{term:def:primitive-embedding} theorem gives uniqueness of the second inclusion [@Nik80, Thm. 1.14.4]. After scaling by $2$, uniqueness of the first reduces to the embedding $U\hookrightarrow U\oplus E_8$: its perpendicular is $E_8$, which determines the embedding up to isometry. Every isometry of $\tdp$ extends to one of $\lkt$ by the gluing and surjectivity results of [@Nik80, Cor. 1.5.2 and Thm. 3.6.3]. Thus an isometry taking one embedded copy of $\ten$ to another extends over the full chain [@AEGS25, proof of Lem. 2.4].
 :::
@@ -156,7 +156,7 @@ The five @{term:def:endomorphism-monoid/involutions} $J$ below are numbered by t
 For each of the five @{term:def:endomorphism-monoid/involutions} $J$ of $\overline T_{\mathrm{dP}}$ in @cons:fen2-cusp-involutions, $J$ lifts to an @{term:def:endomorphism-monoid/involution} $I$ of $\tdp$ whose fixed @{term:def:lattice/lattice} is $\ten$ [@AEGS25, Lem. 3.11].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:enriques-folding-lifts"}
 
 At cusp $2$, decompose $\tdp=U(2)\oplus\overline T_{\mathrm{dP}}$ and act trivially on the first factor. At cusp $1$, use $\tdp=U\oplus\overline T_{\mathrm{dP}}$ in the same way. At cusps $3$, $4$, and $5$, $\overline T_{\mathrm{dP}}=U(2)\oplus E_8^2$ has fixed @{term:def:lattice/lattice} $U\oplus E_8(2)$, and the trivial extension does not have the required fixed @{term:def:lattice/lattice}.
 
@@ -181,7 +181,7 @@ The folded diagram $G(\overline{T}_{\mathrm{dP}})^J$ of the @{term:def:coxeter-v
 3. These five folded diagrams are precisely the @{term:def:coxeter-vinberg-diagram/coxeter--vinberg-diagrams} of the @{term:def:reflection-group/reflection-groups} $W(\Gamma_{\mathrm{En},2,e})$, for the @{term:def:isotropic-subspace/isotropic-vectors} $e\in\ten$ up to $\Gamma_{\mathrm{En},2}$ [@AEGS25, Cor. 3.12].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:fen2-folded-coxeter"}
 
 The root-folding criterion @lem:root-folding-tdp identifies the folded @{term:not:coxeter-polytope-faces/walls} with root hyperplanes of $\overline T_{\mathrm{En}}$. Intersecting a chamber of the ambient @{term:def:reflection-group} with $\overline T_{\mathrm{En}}\otimes\RR$ gives the chamber in (1): the hyperplane of $\alpha$ restricts to that of $\alpha+J\alpha$ when $J\alpha\ne\alpha$, and a nonempty @{term:not:coxeter-polytope-faces} has negative folded @{term:not:lattice-basic-invariants}. At cusp $2$, the @{term:def:group-orbit/orbit} sums $\alpha_k+\alpha_{20-k}$, $1\le k\le8$, span $E_8(2)$, while $\alpha_{10}$ and the @{term:def:isotropic-subspace/isotropic-vector} of the diagram relation span an @{term:def:orthogonal-complement/orthogonal} $U$ [@AEGS25, proof of Lem. 3.9]. For cusp $1$, the folded diagram contains $\widetilde E_8(2)$: half its null root and the disjoint simple root span $U(2)$ @{term:def:orthogonal-complement/orthogonal} to $E_8(2)$. At cusp $3$, the $E_7A_1(2)$ subsystem has @{term:def:index} $2$ in $E_8(2)$, while half the null root of $\widetilde A_1(2)$ and its disjoint root span $U$. The diagrams at cusps $4$ and $5$ start from $\widetilde D_8(2)$ and $\widetilde A_7\widetilde A_1(2)$, respectively [@AEGS25, proofs of Lems. 3.9–3.10, printed pp. 594–595].
 

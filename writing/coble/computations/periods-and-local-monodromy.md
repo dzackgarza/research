@@ -86,7 +86,7 @@ Let $T$ act on the solution space of a [regular]{.other-sense} singular equation
 3. The Jordan type of $T$ and the @{term:def:nilpotency-index} of $N$, when defined, are invariant under change of @{term:def:based-module}. For a Kulikov degeneration the test in @def:kulikov-types applies to the action on the full $H^2$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:pf-unipotent-monodromy"}
 The eigenvalues are $e^{2\pi i\alpha_j}$ by @cons:pf-from-jacobian. They all equal one precisely for integral [exponents]{.other-sense}. Then $T-I$ is @{term:def:nilpotency-index/nilpotent}. The logarithm is a polynomial in $T-I$, so conjugating $T$ conjugates $N$ by the same change of @{term:def:based-module}.
 :::
 
@@ -120,7 +120,7 @@ The @{term:def:based-module} in which @ex:legendre-monodromy writes $T$ is not a
 The Jordan type of the monodromy in any @{term:def:based-module} of $H^1(X_t,\CC)$ is one Jordan block of size $2$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:legendre-monodromy-basis-not-integral"}
 
 The monodromy is induced by @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) along a @{term:def:based-loop} in the [base]{.other-sense}, which is a homeomorphism of the @{term:def:fiber-over-point/fiber}.
 It therefore @{term:def:group-orbit/preserves} $H_1(X_t,\ZZ)\cong\ZZ^2$ and $H^1(X_t,\ZZ)$, and its matrix in a $\ZZ$-basis of either lies in $\GL_2(\ZZ)$.

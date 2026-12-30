@@ -51,7 +51,7 @@ The four types $A,B,C,D$ of nonzero singular classes of @ex:gco-finite-orbits co
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:b2-sterk-labels"}
 
 In the @{term:def:saturation/primitive} eigensublattice gluing of the K3 @{term:def:lattice/lattice} of [@AEGS25, Def. 2.3], the discriminant anti-isometry identifies the diagonal and anti-diagonal blocks: the two half-vectors of a corresponding diagonal and anti-diagonal pair add to an integral vector. In particular it identifies the @{term:def:hyperbolic-plane/hyperbolic} blocks. By [@AEGS25, Defs. 2.5--2.6] the @{term:def:group/group} $\gent$ is the restriction of the integral centralizer fixing the invariant @{term:def:numerical-polarization/polarization} $h=e+f\in U(2)$.
 
@@ -69,7 +69,7 @@ For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-v
 If $v\in T_\Co$ is @{term:def:saturation/primitive} in $T_\Co$, it is @{term:def:saturation/primitive} in $\ten$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:primitivity-tco-in-ten"}
 Suppose $v = mw$ with $w\in\ten$ and $m>1$. Since $v\in T_\Co = \delta^{\perp\ten}$, $0 = v\cdot\delta = m\,(w\cdot\delta)$, hence $w\cdot\delta = 0$ and $w\in\delta^{\perp\ten} = T_\Co$. So $v$ is not @{term:def:saturation/primitive} in $T_\Co$.
 :::
 
@@ -96,7 +96,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:b2-zero-cusps"}
 $(1)$ A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of $T_\Co$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of $\ten$ (@lem:primitivity-tco-in-ten), and restriction sends $\Stab_{\gent}(\delta)$ onto $R$ (@prop:gamma-co-images(3)), so the $\gent$-orbit of $\ell$ depends only on the $R$-orbit of $\ell$.
 
 $(2)$ Let $\mathcal Y_k$ be the set of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines $\ell\subset T_\Co$ with $[\ell]_{\gent} = [e_k]_{\gent}$, so that the @{term:def:injective-map/fibre} is the set $R\backslash\mathcal Y_k$ of $R$-orbits; and let $\tilde Y_k = \{\gamma\in\gent : \gamma e_k\perp\delta\}$, so that $\gamma\mapsto\gamma e_k$ is a surjection $\tilde Y_k\to\mathcal Y_k$ whose @{term:def:injective-map/fibres} are the cosets of $\Stab_{\gent}(e_k)$. Define
@@ -120,7 +120,7 @@ $$
 Then $E\in\gent$, $E(e') = e'$, $E(\delta) = \delta+e'$ and $E^k(\delta) = \delta+k e'$ for every $k\in\ZZ$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:ze-translates-in-gent"}
 *Integrality.* On the @{term:def:based-module} $e,f,e',f',\alpha_1,\dots,\alpha_8$ of $\ten$ one has $E(e) = e$, $E(f) = f-e'$, $E(e') = e'$, $E(f') = f'+2e$ and $E(\alpha_i) = \alpha_i$, all integral. This is the case $\eta = e'$, $a = e$ of the Eichler transformation of [@GHS08, §3.1, Lemma 3.1 and the integrality assertion after (10)], as quoted in @lem:cusp-root-lift-independence; the computation is `computations/reports/coble_789-transvection-and-isometry.py`.
 
 *Isometry.* Expanding $(E x,E y)$ for $x,y\in\ten$ with $e^2 = (e')^2 = e\cdot e' = 0$ (the sum $U\oplus U(2)\oplus E_8(2)$ is @{term:def:orthogonal-complement/orthogonal}, so $e$ and $e'$ are perpendicular), the correction terms cancel in pairs: $(Ex,Ey)-(x,y) = (x,e)(y,e')-(y,e)(x,e')+(x,e')(e,y)-(x,e)(e',y)$, and this vanishes because $(e,y) = (y,e)$ and $(e',y) = (y,e')$.
@@ -138,7 +138,7 @@ $$
 lies in $\gent$, fixes $\Pi$ setwise, and acts on $\Pi^{\perp\ten}$ by $x\mapsto x-(x,z)u$. The set of values $(\alpha,z)$, $z\in u^{\perp\ten}$, is an ideal $d_u\ZZ$ with $d_u\mid 2$, so the $\Stab_{\gent}(\Pi)$-orbit of $\alpha$ contains $\alpha+2u$; symmetrically it contains $\alpha+2v$. Hence that @{term:def:group-orbit/orbit} contains $\alpha+2\Pi$ and $\Stab_{\gent}(\Pi)$ has at most four @{term:def:group-orbit/orbits} on the lifts $\alpha+\Pi$, so the @{term:def:injective-map/fibre} over any $1$-cusp is finite.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:one-cusp-fibre-finite"}
 *Integrality and membership in $\gent$.* The vector $E_{u,z}(x)-x = (x,u)z-(x,z)u-\tfrac{z^2}{2}(x,u)u$ lies in $\ten$ for $x\in\ten$ because all three coefficients are integers, and $E_{u,z}(y)-y\in\ten$ for $y\in\ten^\vee$ for the same reason with $(y,u),(y,z)\in\ZZ$; so $E_{u,z}$ acts trivially on $A_{\ten}$ and lies in $\ker\rho_{\ten}\subseteq\gent$. The transformation is the Eichler transvection of [@GHS08, §3.1, Lemma 3.1 and the integrality assertion after (10)], of which the $E$ of @lem:ze-translates-in-gent is the case $u = e'$, $z = e$; the computation is `computations/reports/coble_789-one-cusp-finiteness.py`.
 
 It @{term:def:group-orbit/preserves} $\Pi$. $E_{u,z}(u) = u+(u,u)z-(u,z)u-\tfrac{z^2}{2}(u,u)u = u$ because $u^2 = 0$ and $z\cdot u = 0$, and $E_{u,z}(v) = v-(v,z)u\in\Pi$.
@@ -156,7 +156,7 @@ In the plane version of @thm:b2-zero-cusps, the $1$-cusps of $D(T_\Co)/R$ are th
 For such a $\Pi$ the quotient $\Pi^{\perp\ten}/\Pi$ is @{term:def:definiteness/negative-definite}, so there are finitely many $(-2)$-classes in $\Pi^{\perp\ten}/\Pi$; that the @{term:def:injective-map/fibre} itself is finite is @lem:one-cusp-fibre-finite.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:b2-one-cusps"}
 Every step of the proof of @thm:b2-zero-cusps uses only that $\ell$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace} of $\ten$ and that a @{term:def:saturation/primitive} @{term:def:isotropic-subspace} of $T_\Co$ is one of $\ten$ (@lem:primitivity-tco-in-ten), so it applies verbatim to @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. The identification of the $1$-cusps of $F_{\En,2}$ with the $\gent$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes is [@AEGS25, Def. 2.9]; Sterk's nine $1$-cusps are [@Ste91, §4.3]. The quotient $\Pi^{\perp}/\Pi$ has @{term:def:signature} $(0,8)$, because $\Pi$ is a @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic} plane in a @{term:def:lattice/lattice} of @{term:def:signature} $(2,10)$, so a @{term:def:definiteness/negative-definite} integral @{term:def:lattice/lattice} has finitely many vectors of a given @{term:not:lattice-basic-invariants} --- finitely many $(-2)$-classes, but not yet finitely many @{term:def:group-orbit/orbits} on their lifts; the lifts are controlled by @lem:one-cusp-fibre-finite below.
 :::
 
@@ -164,7 +164,7 @@ Every step of the proof of @thm:b2-zero-cusps uses only that $\ell$ is a @{term:
 Let $[\Pi]$ be one of the four $1$-cusps of $F_{\En,2}$ whose closure contains Sterk's $0$-cusp $1$. Then $\Pi^{\perp\ten}/\Pi\cong E_8(2)$, every vector of which has square divisible by $4$; hence no $(-2)$-vector of $\ten$ is perpendicular to $\Pi$, and the @{term:def:injective-map/fibre} of the $1$-cusp map of @thm:b2-one-cusps over $[\Pi]$ is empty.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:one-cusp-over-cusp-one-empty"}
 The four plane @{term:def:group-orbit/orbits} incident to Sterk's cusp $e$ all have quotient $E_8(-2)$ in his positive-definite $E_8$ convention [@Ste91, §§4.3.5, 4.3.16], hence $E_8(2)$ in the present convention. Its Gram matrix is $-2C(E_8)$, with diagonal entries $-4$ and off-diagonal entries $0$ or $2$. For $x = \sum x_i\alpha_i$ one therefore has
 $$
 x^2 = -4\sum x_i^2+4\sum_{\substack{i<j\\ \alpha_i\cdot\alpha_j = 2}}x_ix_j\in4\ZZ.
@@ -178,7 +178,7 @@ The isometry $-\id_{T_\En}$ belongs to $\gent$, fixes every @{term:def:isotropic
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:minus-id-in-gent"}
 
 The @{term:def:group/group} $A_{T_\En}$ has @{term:def:exponent-of-abelian-group/exponent} two, so $-\id$ acts trivially on it, hence belongs to $\gent$ by [@AEGS25, Def. 2.6, printed p. 587] and [@Ste91, Prop. 2.7]. Reduction is equivariant, and every quotient root lifts to a root because the square descends. If two pairs are equivalent, choose a @{term:def:group-orbit/stabilizer} element taking one quotient class to the other or its negative, compose if necessary with $-\id$, then use transitivity of lifts. This proves injectivity under the stated hypothesis.
 
@@ -191,7 +191,7 @@ Let $\Pi\subset\ten$ be a @{term:def:saturation/primitive} @{term:def:isotropic-
 2. if $\mathrm{div}_{L_0}(r) = 1$ then $\Stab_{\gent}(\Pi)$ is transitive on the lifts of $r$, so the lift contributes exactly one point to the @{term:def:injective-map/fibre} of @thm:b2-one-cusps over $[\Pi]$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:divisibility-decides-one-cusp"}
 $1$. Since $\Pi\subset\Pi^{\perp}$ one has $\Pi^{\perp}\subset w^{\perp}$, so the set of values over $w^{\perp}$ contains the set over $\Pi^{\perp}$ and its gcd divides that one. The values over $\Pi^{\perp}$ depend only on the class, because $(\alpha,p) = 0$ for $p\in\Pi$ as $\alpha\perp\Pi$; their gcd is $\mathrm{div}_{L_0}(r)$.
 
 $2$. By $1$ and the hypothesis $d_w = 1$ for every $w\in\Pi$, so for each such $w$ there is $z\in w^{\perp}$ with $(\alpha,z) = 1$; the transvection $E_{w,z}$ of @lem:one-cusp-fibre-finite lies in $\gent$, @{term:def:group-orbit/preserves} $\Pi$ setwise and sends $\alpha$ to $\alpha-w$. Every vector of $\Pi$ is @{term:def:isotropic-subspace/isotropic}, so taking $w$ to run over a @{term:def:based-module} $u,v$ of $\Pi$ shows that $\alpha-u$ and $\alpha-v$ lie in the @{term:def:group-orbit/orbit}, hence $\alpha-p$ lies in the @{term:def:group-orbit/orbit} for every $p\in\Pi$. Any other lift of $r$ is $\alpha-p$ for some $p\in\Pi$. Hence one @{term:def:group-orbit/orbit}.
@@ -208,7 +208,7 @@ For each of the five plane types not containing $1$ [@AEGS25, Fig. 4, printed p.
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:five-one-cusps-nonempty"}
 
 The index-two extension of the @{term:def:orthogonal-complement/orthogonal} norm-minus-two @{term:def:based-module} has absolute determinant $2^8/2^2=64$. The half-integral coset has squared @{term:def:euclidean-structure/euclidean} [length]{.other-sense} at least $8/4=2$; in the integral coset the vectors of squared [length]{.other-sense} one are precisely the signed coordinate vectors. Every root class has a lift of the same square, since the quotient form is the form induced on $\Pi^\perp/\Pi$. The translation argument of @lem:divisibility-decides-one-cusp applies to each lift. Signs are identified by $-\id$ as in @lem:minus-id-in-gent. The [exact]{.other-sense} quotient calculations in computations/reports/coble_789-one-cusp-divisibility.py and computations/reports/coble_789-kpi-gluing.py give independent checks of these local @{term:def:lattice/lattice} statements.
 
@@ -222,7 +222,7 @@ $$
 Consequently the @{term:def:codomain-of-a-map/image} of $\Orth(K_\Pi)$ in the signed permutations of the eight lines is all of $\{\pm1\}^8\rtimes\mathfrak{S}_8$, so it permutes the eight pairs as the full [symmetric]{.other-sense} @{term:def:group/group} and is transitive on them.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:k-pi-orthogonal-lines"}
 The computation is `computations/reports/coble_789-kpi-gluing.py`, whose transcript is printed beside it. For each of the five planes it reuses the [exact]{.other-sense} quotient of @thm:five-one-cusps-nonempty (unimodular complement, [exact]{.other-sense} Gram matrix $G_0$ with $\det G_0 = 64$, exhaustive enumeration of the sixteen vectors of square $-2$ by rational $LDL^{\mathsf T}$ pruning), checks that the eight representatives are pairwise @{term:def:orthogonal-complement/orthogonal} and have determinant $2$, so that they span a sublattice $A$ of @{term:def:index} $2$ with $A\cong\generators{-2}^{\oplus8}$. A vector $w\in K_\Pi$ outside $A$ has half-integral coordinates in the @{term:def:based-module} $l_j$, by the @{term:def:index}; the run computes them and finds all eight half-integral in every one of the five cases, so the gluing class in $A^{*}/A\cong(\ZZ/2)^8$ is the all-ones vector, which is the displayed identity.
 
 For the last sentence: an isometry of $K_\Pi$ permutes its sixteen vectors of square $-2$, hence @{term:def:group-orbit/preserves} $A$ and induces a signed permutation $l_i\mapsto\varepsilon_i l_{\sigma(i)}$ of the eight lines. Every signed permutation @{term:def:group-orbit/preserves} the @{term:def:overlattice}: writing $v = \tfrac12(l_1+\cdots+l_8)$ for the gluing vector, one has
@@ -236,7 +236,7 @@ because $(\varepsilon_i-1)/2$ is $0$ or $-1$. So $g(v)\in K_\Pi$ for every sign 
 Let $\Pi$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane and $\alpha\in\Pi^{\perp\ten}$ a $(-2)$-vector. Then the @{term:def:reflection-in-a-vector/reflection} $s_\alpha$ permutes the sixteen vectors of square $-2$ of $K_\Pi$, and it fixes each of the eight antipodal pairs. Consequently no product of @{term:def:reflection-in-a-vector/reflections} in $(-2)$-vectors perpendicular to $\Pi$ moves a pair, and the @{term:def:group-orbit/orbits} of $\Stab_{\gent}(\Pi)$ on the eight pairs are the @{term:def:group-orbit/orbits} of its @{term:def:codomain-of-a-map/image} modulo the @{term:def:reflection-in-a-vector/reflection} subgroup.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:reflections-fix-the-pairs"}
 $s_\alpha$ fixes $\alpha^{\perp}$ pointwise and sends $\alpha$ to $-\alpha$; it @{term:def:group-orbit/preserves} $\Pi$ because $\alpha\perp\Pi$. On $K_\Pi$ it therefore fixes the class of $\alpha$ up to sign and fixes every class @{term:def:orthogonal-complement/orthogonal} to $\alpha$. By @lem:k-pi-orthogonal-lines the sixteen vectors of square $-2$ are eight antipodal pairs with pairwise @{term:def:orthogonal-complement/orthogonal} representatives $l_1,\dots,l_8$, so $s_\alpha$, for $\alpha$ in the line $\ZZ l_i$, fixes $l_j$ for $j\neq i$ and sends $l_i$ to $-l_i$: it fixes all eight pairs. A product of such @{term:def:reflection-in-a-vector/reflections} fixes all eight pairs as well.
 :::
 
@@ -263,7 +263,7 @@ By B2 and @thm:five-one-cusps-nonempty the @{term:def:injective-map/fibre} cardi
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:b2-plane-root-pair-orbits"}
 
 Reduction of the actual @{term:def:group-orbit/stabilizer}. By @thm:enriques-integral-plane-stabilizers(1), the discriminant @{term:def:codomain-of-a-map/image} of the integral Enriques plane @{term:def:group-orbit/stabilizer} is exactly $\Stab_M(J)$, since $\gent=\rho^{-1}(M)$ by @prop:b2-sterk-labels. By @thm:isotropic-reduction-discriminant and @cor:isotropic-reduction-stabilizer(2), its action on $A_{K_\Pi}$ is equivariantly identified with its action on $V=J^\perp/J$. Both $W$ and $E$ are @{term:def:polarization/nondegenerate} and [split]{.other-sense}, of dimensions two and eight; $V$ is [split]{.other-sense} of dimension six. By the model $K_\Pi=D_8^*(2)$,
 $$
@@ -303,7 +303,7 @@ In the order $ABC,ACC,ADD,CCD,AAA$, the @{term:def:group/groups} $L_J$ are $1,C_
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:b2-joint-plane-root-action"}
 
 The joint @{term:def:codomain-of-a-map/image} lies in the displayed product because $M$ @{term:def:group-orbit/preserves} the block types; its second projection is onto by @thm:b2-plane-root-pair-orbits. It suffices to realize $L_J\times1$.
 
@@ -329,7 +329,7 @@ At Sterk's cusp $2$ the @{term:def:group-orbit/stabilizer} is the whole @{term:d
 At Sterk's cusp $1$, with representative $\eta_1 = e$, one has $K_{\eta_1} = e^{\perp\ten}/\ZZ e\cong U(2)\oplus E_8(2)$, every vector of which has square divisible by $4$. In particular $K_{\eta_1}$ contains no $(-2)$-vector, and the @{term:def:injective-map/fibre} of $\Phi_0$ over Sterk's cusp $1$ is empty.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:fibre-cusp-one-empty"}
 $e^{\perp\ten} = \generators{e}\oplus U(2)\oplus E_8(2)$, so $K_{\eta_1}\cong U(2)\oplus E_8(2)$; this is [@Ste91, 4.3.4], whose statement is $e^{\perp}/\ZZ e\cong\mathbf H(2)\oplus E_8(-2)$. Both summands are twice an @{term:def:even-lattice}, so every square in $K_1$ lies in $4\ZZ$, and $-2\notin4\ZZ$.
 :::
 
@@ -337,7 +337,7 @@ $e^{\perp\ten} = \generators{e}\oplus U(2)\oplus E_8(2)$, so $K_{\eta_1}\cong U(
 Let $K_{\eta_2} = U\oplus E_8(2)$ be the boundary @{term:def:lattice/lattice} of Sterk's cusp $2$ (@prop:sterk-cusp-quotients). Then $\Orth(K_{\eta_2})$ acts transitively on $\{x\in K_{\eta_2} : x^2 = -2\}$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:ou-e8-transitive"}
 
 Apply @thm:stable-roots-of-doubled-unimodular-summand with $E=E_8$, of @{term:def:signature} $(0,8)$. Allcock's construction [arXiv:math/9905166, Lem. 1, manuscript p. 2] applies to this @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} just as it does to the @{term:def:enriques-lattice}.
 
@@ -349,7 +349,7 @@ For $K=U\perp E_8(2)$, the @{term:def:kernel-cokernel} of $\rho_K:\Orth(K)\to\Or
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:b2-line-root-kernel-transitivity"}
 
 This is the discriminant-kernel assertion of @thm:stable-roots-of-doubled-unimodular-summand for $E=E_8$. Its hypothesis on the @{term:def:negative-index/negative-index} is satisfied, so the root complement has @{term:def:signature} $(1,8)$ and Nikulin's @{term:def:definiteness/indefinite} surjectivity theorem applies.
 
@@ -361,7 +361,7 @@ The @{term:def:injective-map/fibre} of @thm:b2-zero-cusps is empty over Sterk's 
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:b2-all-line-fibres"}
 
 The first assertion is @prop:fibre-cusp-one-empty. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of @{term:def:lattice-divisibility/divisibility} two, Allcock's Corollary 4 (arXiv:math/9905166, manuscript pp. 2--3), through the saturated-subspace identification of @prop:ten-plane-classes, identifies its full Enriques orthogonal-group @{term:def:group-orbit/orbit} with $\ZZ e'$ (also [@Ste91, Prop. 4.5] and @lem:line-stabilizer-image). Work first at $\ZZ e'$ in the @{term:def:orthogonal-sum/orthogonal} decomposition $T_\En=U(2)\perp K$ with $K=U\perp E_8(2)$. Its perpendicular quotient is $K$, and extending any member of $\ker\rho_K$ by the identity on $U(2)$ yields a member of $\ker\rho_{T_\En}$ fixing $e'$. This is a subgroup of $\gent$, and acts transitively on the quotient roots by @lem:b2-line-root-kernel-transitivity.
 
@@ -388,7 +388,7 @@ $$
 satisfies $N^{\mathsf T}GN = G$, $\det N = -1$ and $N(e-f) = e+f+\alpha_1$. Hence $e-f$ and $e+f+\alpha_1$ lie in one $\Orth(K)$-orbit, as predicted by @thm:ou-e8-transitive.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:isometry-k-roots"}
 The products $N^{\mathsf T}GN$ and $N(e-f)$ are computed in @{term:def:exact-complex/exact} integer [arithmetic]{.other-sense} in `computations/reports/coble_789-transvection-and-isometry.py`, whose transcript `-run.txt` prints `N^T G_K N = G_K: True`, `det N = -1` and `N(e-f) = e+f+a_1: True`. The matrix gives an explicit transporter for this pair; the general transitivity proof is @thm:ou-e8-transitive.
 :::
 
@@ -396,7 +396,7 @@ The products $N^{\mathsf T}GN$ and $N(e-f)$ are computed in @{term:def:exact-com
 The @{term:def:injective-map/fibre} of $\Phi_0$ over Sterk's cusp $2$ is a single point, [represented]{.other-sense} by the pair $(\ZZ e',\,\delta)$: by the $(-2)$-vector $\delta = e-f$ of $\ten$, and by the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $\ZZ e'$ of $T_\Co$ that the pair carries. (The vector $\delta$ itself is not a vector of $T_\Co$: $\delta^2 = -2\neq0$.)
 :::
 
-::: {.proof}
+::: {.proof proves="cor:fibre-cusp-two"}
 By @thm:b2-zero-cusps(2) the @{term:def:injective-map/fibre} is the set of $\Stab_{\gent}(e')$-orbits of $(-2)$-vectors $\alpha\perp e'$. Let $\alpha$ be one, and let $\bar\alpha$ be its @{term:def:codomain-of-a-map/image} in $K_{\eta_2} = (e')^{\perp\ten}/\ZZ e'$. The @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(e')$ in $\Orth(K_{\eta_2})$ is all of $\Orth(K_{\eta_2})$ [@Ste91, 4.3.6], and $\Orth(K_{\eta_2})$ is transitive on the $(-2)$-vectors of $K_{\eta_2}$ (@thm:ou-e8-transitive), so some $g\in\Stab_{\gent}(e')$ has $g\bar\alpha = \bar\delta$, that is $g\alpha = \delta+k e'$ for some $k\in\ZZ$. By @lem:ze-translates-in-gent the transvection $E$ lies in $\Stab_{\gent}(e')$ and $E^{-k}(g\alpha) = \delta$. Hence every $(-2)$-vector perpendicular to $e'$ is $\Stab_{\gent}(e')$-equivalent to $\delta$, and the @{term:def:injective-map/fibre} is a single point.
 :::
 
@@ -415,7 +415,7 @@ $$
 Hence each of the three @{term:def:injective-map/fibres} is nonempty.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:fibres-three-four-five"}
 At cusp $3$ the representative is $e'+f'+y_3$ and the record's cusp-$3$ section prints the two @{term:def:coxeter-vinberg-diagram/white} roots as $\delta = [-1,1,0,\dots,0] = -(e-f)$ and $[1,1,0,-1,0,\dots,0,1] = e+f-f'+\alpha_8$, each certified to have square $-2$ and to be @{term:def:orthogonal-complement/orthogonal} to the representative. At cusp $4$ the representative is $2e'+f'+y_4$ and the record's cusp-$4$ section prints the @{term:def:coxeter-vinberg-diagram/white} roots as $[1,1,-1,0,1,0,\dots,0] = e+f-e'+\alpha_1$ and $[-1,1,0,\dots,0] = -(e-f)$. At cusp $5$ the representative is $2e+2f+y_4$ and the record prints the four @{term:def:coxeter-vinberg-diagram/white} roots $[1,1,2,3,-2,0,1,0,\dots,0]$, $[1,1,3,3,-2,1,2,2,1,0,0,0]$, $[-1,1,0,\dots,0]$ and $[1,1,3,4,-2,2,3,4,3,2,1,0]$, which are the displayed vectors. The identification of the @{term:def:coxeter-vinberg-diagram/white} nodes of AEGS's Figures 7--8 with the simple $(-2)$-roots of Sterk's diagrams is @prop:facet-angles-aegs.
 :::
 
@@ -423,7 +423,7 @@ At cusp $3$ the representative is $e'+f'+y_3$ and the record's cusp-$3$ section 
 The subgroup $R$ has exactly four @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$, of discriminant-class sizes $2$, $135$, $270$ and $120$. Hence $D(T_\Co)/R$ has exactly four $0$-cusps.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:four-r-orbits"}
 Every @{term:def:saturation/primitive-vector} of $T_\Co$ has @{term:def:lattice-divisibility/divisibility} $2$ (@lem:divisibilityAlwaysTwoTco), so $v\mapsto[v/2]$ maps the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ to the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$, and the map is a bijection from the $\ker\bar\rho$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} onto those classes [@thm:coble-zero-cusp-count(1)]. For a subgroup $\Gamma$ with $\ker\bar\rho\subseteq\Gamma\subseteq\Orth(T_\Co)$ the $\Gamma$-orbits on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} correspond to the $\bar\rho(\Gamma)$-orbits on the classes, because the @{term:def:injective-map/fibre} over a class is a single $\ker\bar\rho$-orbit [@thm:coble-zero-cusp-count, proof, paragraph "Intermediate groups"]. Here $R = \bar\rho^{-1}(P)$ [@prop:gamma-co-images(3)], so $\bar\rho(R) = P$, and $P = \Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$ has exactly four @{term:def:group-orbit/orbits} on the $527$ nonzero @{term:def:descent-class/isotropic-classes}, of sizes $2$, $135$, $270$ and $120$ [@prop:coble-cong-point-stabilizer(2)]. A count of $0$-cusps names its @{term:def:group/group} (see [@def:gamma-co-groups]), and this is the count for $R$.
 :::
 
@@ -438,7 +438,7 @@ $$
 Because $v\mapsto[v/2]$ is a bijection from the $R$-orbits on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$ onto the $P$-orbits on the $527$ nonzero @{term:def:descent-class/isotropic-classes} (see @thm:coble-zero-cusp-count(1), with $\bar\rho(R) = P$ by @prop:gamma-co-images(3)), the $R$-orbit lying over Sterk's cusp $k$ is the @{term:def:group-orbit/orbit} of $[\eta_k]$, and the four $R$-orbits of @thm:four-r-orbits are exactly the four cusps' @{term:def:group-orbit/orbits}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:orbit-per-cusp"}
 Write $T_\Co = \generators{h}\oplus U(2)\oplus E_8(2)$ [@DK13, (3.6)], so that $A_{T_\Co} = A_{\generators{2}}\oplus A_{U(2)}\oplus A_{E_8(2)}$. For $k = 2,3,4,5$ the vector $\eta_k$ lies in $T_\Co$, is @{term:def:saturation/primitive} and @{term:def:isotropic-subspace/isotropic}, and its half has the following components, with the $q$-value of each:
 $$
 \begin{array}{c|c|c|c|c}
@@ -456,7 +456,7 @@ the last line because $\eta_5/2 = h+y_4/2$ and $h\in T_\Co$. Each total $q$ is $
 The map $\Phi_0$ of @thm:b2-zero-cusps has empty @{term:def:injective-map/fibre} over Sterk's cusp $1$ (@prop:fibre-cusp-one-empty) and exactly one point over each of Sterk's cusps $2$, $3$, $4$, $5$. Hence the four $0$-cusps of $D(T_\Co)/R$ are in bijection with Sterk's cusps $2,3,4,5$, one over each.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:cusp-fibres-four"}
 
 Apply @thm:b2-all-line-fibres to @thm:b2-zero-cusps. This gives all four @{term:def:injective-map/fibres} directly. The separate discriminant-class identification of @thm:orbit-per-cusp labels their classes.
 
@@ -466,7 +466,7 @@ Apply @thm:b2-all-line-fibres to @thm:b2-zero-cusps. This gives all four @{term:
 For $k\in\{2,3,4,5\}$ let $0_k$ be the $0$-cusp of $D(T_\Co)/R$ over Sterk's $0$-cusp $k$ (@thm:cusp-fibres-four). Then $0_k$ lies in the closure of a $1$-cusp of $D(T_\Co)/R$ over Sterk's $1$-cusp of type $T$ [@AEGS25, Not. 3.1] exactly when $k\in T$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:cusp-incidence-rule"}
 *Necessity.* The Baily--Borel incidence is containment of @{term:def:hsd-boundary-component/boundary-components}: a $0$-cusp $[\ell]$ lies in the closure of a $1$-cusp $[\Pi]$ exactly when some representatives satisfy $\ell\subset\Pi$ [@AEGS25, Def. 2.9 and §3.1], and the type of $[\Pi]$ is by definition [@AEGS25, Not. 3.1] the set of labels of the $0$-cusps in its closure. If $[\ell]_R$ is incident to $[\Pi]_R$, the forgetful maps of @thm:b2-zero-cusps and @thm:b2-one-cusps carry the inclusion to $\ell\subset\Pi$ in $\ten$, so the label $k$ of $[\ell]_{\gent}$ lies in $T$. Since $0_k$ exists only for $k\neq1$, this excludes cusp $1$.
 
 *Sufficiency.* Let $\Pi'$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane of $T_\Co$ representing a $1$-cusp of $D(T_\Co)/R$ over $T$, and let $k\in T$ with $k\neq1$. By [@AEGS25, Not. 3.1] the label $k$ is the label of some @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $\ell\subset\Pi$ of $\ten$; conjugating by an element of $\gent$ gives $\ell\subset\Pi'$, and $\ell\subset T_\Co$ because $\Pi'\subset T_\Co$. So the $R$-orbit of $\ell$ is a $0$-cusp of $D(T_\Co)/R$ over $k$, hence is $0_k$ by @thm:cusp-fibres-four, and it is incident to $[\Pi']_R$ because $\ell\subset\Pi'$.
@@ -491,7 +491,7 @@ with $13$ incidence @{term:def:signature-two-tits-building/edges} in each case;
 5. the third case occurs, by @thm:b2-plane-root-pair-orbits; the independent computation of `computations/reports/coble_789-one-cusp-multiplicities.py` gives the same result: $m_{\{3,5\}} = 2$, $m_{\{3,4\}} = m_{\{4,5\}} = 1$. So the multiplicities are $(1,1,2,1,2)$ for the types $(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\})$, and the [degrees]{.other-sense} of the four $0$-cusps are $1,3,3,6$ for $0_2,0_3,0_4,0_5$, with $13$ incidence @{term:def:signature-two-tits-building/edges}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:one-cusp-multiplicities"}
 
 The vanishing in (1) is @lem:one-cusp-over-cusp-one-empty. The [exact]{.other-sense} five multiplicities in (5) follow from @thm:b2-plane-root-pair-orbits and @thm:b2-one-cusps. Their sum is seven, and by @lem:cusp-incidence-rule the sum weighted by the number of distinct labels is $3+2+4+2+2=13$, giving (2). The alternatives in (3)--(4) can also be recovered from (1)--(2): starting with one at each of the five types gives five planes and ten @{term:def:signature-two-tits-building/edges}; the two additional planes must contribute three @{term:def:signature-two-tits-building/edges}, necessarily one of the one-label type and one of the two-label types. Summing the multiplicities at each label then gives the displayed three cases. The root-pair theorem fixes the third case, and summing at the four labels gives $1,3,3,6$. The earlier independent calculation of computations/reports/coble_789-one-cusp-multiplicities.py agrees; neither its total plane count nor its total flag count is needed for this proof.
 
@@ -504,7 +504,7 @@ The vanishing in (1) is @lem:one-cusp-over-cusp-one-empty. The [exact]{.other-se
 4. The number of incidence @{term:def:signature-two-tits-building/edges} is $\sum_T m_T\,\#(T\cap\{2,3,4,5\}) = 13$, and the [degrees]{.other-sense} of $0_2$, $0_3$, $0_4$, $0_5$ are $1$, $3$, $3$, $6$ (@thm:one-cusp-multiplicities(5), where the multiplicities are proved by the actual Enriques plane-stabilizer action of @thm:b2-plane-root-pair-orbits).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:cusp-diagram-tco"}
 
 The zero-cusp @{term:def:injective-map/fibres} are @thm:b2-all-line-fibres. The one-cusp @{term:def:injective-map/fibres} are @lem:one-cusp-over-cusp-one-empty and @thm:b2-plane-root-pair-orbits, by the B2 correspondence. Incidence is @lem:cusp-incidence-rule. For every label $k$, its [degree]{.other-sense} is $\sum_{T\ni k}m_T$; the local multiplicities of @thm:one-cusp-multiplicities give $1,3,3,6$ and thirteen @{term:def:signature-two-tits-building/edges}.
 
@@ -601,7 +601,7 @@ $$
 Their effective irrelevant subsets contain, respectively, the affine triples $9,12,14$ and the affine pair $10,13$. Every other ideal ray in the four chambers is toroidal. The actual rank-two cusp of the normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} closure is obtained by taking the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbits} of these rays; the toroidal verdict is invariant on such @{term:def:group-orbit/orbits}. No assertion that these raw counts are counts for the geometric monodromy subgroup is made.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-pair-semifan"}
 *(0)* The four cusps are @thm:four-r-orbits, and the sharper form is @thm:orbit-per-cusp: $R$ has four @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$, and the @{term:def:group-orbit/orbit} of Sterk's representative $\eta_k$ lies over Sterk's cusp $k$ for $k = 2,3,4,5$, in the $P$-orbits of sizes $2$, $120$, $270$, $135$. So it is enough to exhibit four @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ in four different $R$-orbits, each lying over the Enriques cusp claimed for it, which the assignment $k\leftrightarrow\mathcal O$ above does. The printed representatives of @ex:sterk-isotropic-divisibilities are @{term:def:isotropic-subspace/isotropic} with @{term:def:lattice-divisibility/divisibility} $2$ in $T_\En$; every one of them is @{term:def:orthogonal-complement/orthogonal} to $\delta$ (the transcript prints $\eta_k\cdot\delta = 0$ for $k = 2,3,4,5$), hence lies in $T_\Co = \delta^{\perp T_\En}$; and the Enriques cusp $[\eta_k]$ is $k$ by construction. They are pairwise inequivalent under $R = \rho^{-1}(P)$ because the $P$-orbit of $\bar\eta = \tfrac12\eta \bmod T_\En$ is an invariant of the $R$-orbit: $R$ acts on $A_{T_\Co}$ through $P$ (@prop:gamma-co-images(3), @def:gamma-co-groups(4)), and $\bar\eta$ is carried with it. The @{term:def:group/group} $\Gamma_{\Co,2}$ equals $R\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, and is distinct from $R$. Every integral line @{term:def:group-orbit/stabilizer} in $R$ has a component-reversing element in the @{term:def:discriminant-rep/discriminant-kernel} by @thm:o2-positive-parabolic-families; multiplying an orientation-reversing transporter by that element leaves its @{term:def:codomain-of-a-map/image} of the line unchanged. Thus the @{term:def:group-orbit/orbits} of $R$ and $\Gamma_{\Co,2}$ on lines agree exactly, and none of these four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps [splits]{.other-sense}. The transcripts print the [canonical]{.other-sense} representatives of the four classes in $\{0,\tfrac12\}^{12}$; their $U$ coordinates vanish, and their $U(2)$ and $E_8(2)$ coordinates are
 $$
 2:\ (1,0) \text{ with } E_8(2)\text{ trivial}, \quad

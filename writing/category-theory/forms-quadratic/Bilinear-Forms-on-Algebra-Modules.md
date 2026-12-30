@@ -94,7 +94,7 @@ The following are equivalent:
 If these hold, then $\eps(x)=B(x,1_A)=B(1_A,x)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:associative-is-trace"}
 
 From (1) to (2): set $\eps(x)\definedas B(x,1_A)$, which is $R$-linear in $x$.
 Associativity of $B$ in the form $B(xy,z)=B(x,yz)$ applied with $z=1_A$ gives $B(x,y)=B(xy,1_A)=\eps(xy)$.
@@ -119,7 +119,7 @@ $$
 for all $i,j,l\in I$, where $G_{ij}=B(e_i,e_j)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:structure-constants"}
 
 By @thm:associative-is-trace, $B$ is @{term:def:operation-axioms} exactly when $B(x,y)=\eps(xy)$ for a linear form $\eps$, and then
 $$
@@ -156,7 +156,7 @@ There are distinct @{term:def:module-bilinear-form/module-bilinear-forms} on $U(
 For $R\ne0$, the values of $B$ on pairs drawn from a finite @{term:def:algebra-generating-set/algebra-generating-set} do not determine $B$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:generators-insufficient"}
 
 If $R=0$, there is only the zero bilinear form. Assume $R\ne0$. A @{term:def:module-subcategories} submodule of a @{term:def:free-module} is contained in the span of a finite subset $E_0\subseteq E$, since each of finitely many generators involves finitely many @{term:def:based-module} vectors; so it suffices to treat $M\subseteq\operatorname{Span}_R E_0$.
 Choose $e\in E\setminus E_0$.
@@ -192,7 +192,7 @@ An @{term:def:algebra-bilinear-form} $\phi\colon A\tensor_R A\to R$ is therefore
 The same formulae classify @{term:def:algebra-bilinear-form/algebra-bilinear-forms} when $A$ is an object of $R\text{-}\mathbf{Alg}$, not necessarily @{term:def:operation-axioms/commutative}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:characters-pair"}
 
 Write $\iota_L(a)\definedas a\tensor_R1_A$, $\iota_R(b)\definedas1_A\tensor_Rb$ and $\chi_L\definedas\phi\circ\iota_L$, $\chi_R\definedas\phi\circ\iota_R$; both are $R$-linear, and $\phi$ is an $R$-algebra homomorphism, so multiplicative and unital.
 
@@ -228,7 +228,7 @@ $$
 Here $A\times B$ is the product $R$-module with componentwise multiplication and unit $(1_A,1_B)$, and $A\tensor_RB$ has the multiplication $(a\tensor_Rb)(a'\tensor_Rb')=aa'\tensor_Rbb'$ of @def:algebra-bilinear-form.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calg-product-coproduct"}
 
 For the product, the two projections are homomorphisms of $R$-algebras.
 For homomorphisms $f\colon C\to A$ and $g\colon C\to B$, the map $c\mapsto(f(c),g(c))$ is $R$-linear, multiplicative and unital because each component is.
@@ -251,7 +251,7 @@ The algebra $A\tensor_RB$ is @{term:def:operation-axioms/commutative} because $A
 In the setting of @prop:characters-pair, if $\phi\circ\tau=\phi$ for the flip $\tau(a\tensor_R b)=b\tensor_R a$, then $\chi_L=\chi_R$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:symmetric-algebra-form-one-character"}
 
 For $a\in A$, $\chi_R(a)=\phi(1_A\tensor_Ra)=\phi\qty{\tau(a\tensor_R1_A)}=\phi(a\tensor_R1_A)=\chi_L(a)$, by the definitions of $\chi_L$ and $\chi_R$ in @prop:characters-pair.
 :::
@@ -270,7 +270,7 @@ If $A$ is @{term:def:free-module/free} on $E$, the Gram matrix of the @{term:def
 If $A$ is generated as a unital $R$-algebra by a finite set $S$, each of $\chi_L$ and $\chi_R$ is determined by its values on $S$, subject to the relations of $A$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:character-gram"}
 
 The first sentence is @prop:characters-pair evaluated on a pair of @{term:def:based-module} vectors: $G_{ij}=U(\phi)(e_i,e_j)=\phi(e_i\tensor_Re_j)=\chi_L(e_i)\chi_R(e_j)$.
 So the Gram matrix of $U(\phi)$ is the rank-one matrix $\chi_L\chi_R^{\mathsf T}$ over the @{term:def:based-module} $E$, and in particular it has @{term:def:rank-of-free-module/rank} at most one whatever the size of $E$.

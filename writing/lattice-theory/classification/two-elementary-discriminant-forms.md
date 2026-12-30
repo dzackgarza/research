@@ -57,7 +57,7 @@ $$
 An isometry class in $\mathsf Q_{2,W}$ is therefore determined by the @{term:def:rank-of-free-module/rank} of its underlying $\bF_2$-vector space, whether its quadratic values lie in $\bZ/2\bZ\injects W$, and its @{term:def:brown-invariant/brown-invariant} of @def:brown-invariant; see [@Nik80, §1.8]. In particular, the @{term:def:discriminant/quadratic-discriminant-form} of every @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} belongs to this @{term:def:semigroup-monoid/monoid}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:2elementary-decomposition"}
 For a finite quadratic form $q$ on a $2$-elementary @{term:def:group/group} $A$, put $Q=2q\colon A\to\bZ/4\bZ$. Its associated $\bF_2$-bilinear pairing $B$ satisfies
 $$
 Q(x+y)=Q(x)+Q(y)+2B(x,y).
@@ -103,7 +103,7 @@ $$
 In particular, $[q]$ has infinite order and $[p]-[q]$ has [exact]{.other-sense} order $4$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:twoelementary-monoidal-k0"}
 By @thm:2elementary-decomposition the @{term:def:semigroup-monoid/monoid} of isometry classes has the [complete]{.other-sense} presentation on $p,q,u,v$ with the six stated relations. @{term:def:group/initial-group} completion is @{term:def:adjunction/left-adjoint} to forgetting inverses, so its abelian-group presentation has exactly the same generators and relations (@prop:k0-group-completion).
 
 Writing these relations additively, $u+p=2p+q$ and $v+p=3q$ give $u=p+q$ and $v=3q-p$. The relation $v+q=3p$ then gives $4(p-q)=0$. Substitution into $u+q=p+2q$, $2u=2v$, and $4p=4q$ produces identities or the same relation; hence the @{term:def:group/group} is presented by independent generators $q$ and $t=p-q$ with the single relation $4t=0$. Its universal presentation is $\bZ\langle q\rangle\oplus(\bZ/4\bZ)\langle t\rangle$. No further relation can arise because the cited @{term:def:semigroup-monoid/monoid} presentation is an @{term:def:isomorphism-of-objects/isomorphism} rather than merely a list of known isometries.
@@ -130,6 +130,6 @@ The last congruence is the Brown-invariant obstruction of @thm:milgram; these ar
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:twoelementary-monoid-numerical-invariants"}
 The rank-one discriminant forms contribute @{term:def:coble-discriminant-forms/length} $1$ and half-integral quadratic values; the rank-two forms contribute @{term:def:coble-discriminant-forms/length} $2$ and integral values. The @{term:def:brown-invariant/normalized-gauss-sums}, evaluated in the proof of @thm:2elementary-decomposition, give @{term:def:brown-invariant/brown-invariants} $1,-1,0,4$ for $p,q,u,v$, respectively. Additivity under @{term:def:orthogonal-sum/orthogonal-sums} and @thm:milgram give the displayed congruence.
 :::

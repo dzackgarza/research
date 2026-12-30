@@ -10,7 +10,7 @@ The incidence locus and the quotient @{term:def:base-scheme/bases} are those of 
 In @not:d2-plane-sextic-base the projection $V\to U$ is a $\PGL_3\times S_{10}$-equivariant @{term:def:isomorphism-of-objects/isomorphism}. Consequently $B\cong B_{\mathrm{pts}}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-node-configuration-presentation"}
 
 Over the configuration space of ten distinct ordered plane points, evaluate the first jets of sextic forms:
 $$
@@ -37,7 +37,7 @@ Let $V$ and $B=V/\PGL_3$ be as in @not:d2-plane-sextic-base.
 3. Every point of $V$ has four nodes with no three collinear; for the four-element subsets $I$ of the labels the charts $S_I\to B$ of the proof make $B$ a complex analytic space and $V\to B$ a principal $\PGL_3$-bundle.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-plane-sextic-freeness"}
 
 (1) A projectivity of $\PP^2$ has at most three eigenvalues. With three distinct eigenvalues its fixed points are the three eigenvectors; with two, they are the projectivized eigenspace of the repeated eigenvalue, a point or a line, together with the eigenvector of the other eigenvalue; with one, it is $\lambda(\id+N)$ with $N$ @{term:def:nilpotency-index/nilpotent}, and the fixed points are the projectivized @{term:def:kernel-cokernel} of $N$, a point or a line. In every case the fixed locus lies in $L\cup\theset{P}$ for a line $L$ and a point $P$.
 
@@ -62,7 +62,7 @@ For hyperplane sections of a curve the corresponding full permutation action is 
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-incidence-connected"}
 
 1. The @{term:def:codomain-of-a-map/image} and the @{term:def:base-scheme/fibres}. The sextic $Z$ of a point of $V$ is @{term:def:irreducible-closed-subset/irreducible}, hence reduced, its singular points are ten @{term:def:ordinary-double-point/ordinary-double-points}, and its geometric genus is $0$ (@lem:rational_sextic_ten_nodes). Conversely, a reduced and @{term:def:irreducible-closed-subset/irreducible} sextic of geometric genus $0$ with only nodes has exactly ten nodes by the same lemma, and each ordering of them is a point of $V$ over it. Two points of $V$ over one sextic differ by a permutation of the labels, and a permutation that fixes a point of $V$ is the identity, the ten nodes being distinct.
 
@@ -98,7 +98,7 @@ $$
 which permutes the ten points by the cycle $(A\,B\,C)(A'\,B'\,C')(X\,Y\,Z)$ and fixes $[0:0:1]$. Hence the class in $B$ of the labelled sextic is fixed by that $3$-cycle of $S_{10}$, and $S_{10}$ does not act freely on $B$; in particular the map of coarse spaces $B\to V/(\SL_3\times S_{10})$ is not a covering.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-s10-not-free"}
 
 The ten points are the vertices $A=[1:0:1]$, $B=[0:1:1]$, $C=[-1:-1:1]$ and $A'=[1:0:2]$, $B'=[0:1:2]$, $C'=[-1:-1:2]$ of two triangles in perspective from the centre $[0:0:1]$, together with the intersections $X=BC\intersect B'C'$, $Y=CA\intersect C'A'$, $Z=AB\intersect A'B'$ of corresponding sides. The projectivity $R$ cycles $A,B,C$ and $A',B',C'$ and fixes the centre, so it permutes the ten points. The thirty conditions that the sextic have a double point at each of the ten points form a $30\times28$ matrix over $\QQ$; the computation `computations/reports/coble_787-s10-symmetric-sextic.py`, recorded in `computations/reports/coble_787-s10-symmetric-sextic-run.txt`, verifies in [exact]{.other-sense} rational [arithmetic]{.other-sense} that the ten points are distinct, that the matrix has @{term:def:rank-of-free-module/rank} $27$, that its one-dimensional @{term:def:kernel-cokernel} is spanned by $G$, that $G$ is [irreducible]{.other-sense} over $\QQ$, that each of the ten points is an @{term:def:ordinary-double-point} (the $2\times2$ Hessian of a dehomogenized equation is [nonsingular]{.other-sense} there), and that $G\circ R=G$. An @{term:def:irreducible-closed-subset/irreducible} plane sextic has [arithmetic]{.other-sense} genus $10$, and ten @{term:def:nodal-curve/ordinary-double-points} account for all of it, so $G$ has no further singular point and the ten points are its nodes. Since $G$ is invariant, $R$ carries the labelled sextic to the relabelling of its nodes by the cycle $(A\,B\,C)(A'\,B'\,C')(X\,Y\,Z)\neq e$, so that permutation fixes the class of the labelled sextic in $B$.
 :::
@@ -125,7 +125,7 @@ There is a specified algebraic square root $J$ of $J_0$, with an @{term:def:isom
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-unpolarised-family"}
 
 (1) The absence of a cubic through the ten nodes follows from Bézout: its intersection multiplicities with the @{term:def:irreducible-closed-subset/irreducible} sextic would sum to at least $20$, whereas the product of @{term:def:degree-of-plane-pencil/degrees} is $18$. A different sextic double at the ten nodes would similarly have intersection multiplicity at least $40>36$. Consequently $|-K_S|=\emptyset$ and $|-2K_S|=\{C\}$. The @{term:def:strict-transform} is smooth and rational, and $C^2=36-4\cdot10=-4$. The fibrewise double cover with half-line $-K_S$ is smooth. Its @{term:def:canonical-bundle} is trivial by the double-cover formula; its irregularity is zero since its structure sheaf pushes forward to $\mathcal O_S\oplus\omega_S$, and $S$ is rational. It is connected since it is branched, hence is a @{term:def:k3-surface/k3-surface}.
 
@@ -179,7 +179,7 @@ $$
 The three $G_{ij}$ are the @{term:def:strict-transform/strict-transforms} of the $L_{ij}$, smooth disjoint $(-1)$-curves. The @{term:def:strict-transform} of $q(Z)$ is $-2K_S$, and $q(Z)$ is an @{term:def:irreducible-closed-subset/irreducible} sextic with exactly ten @{term:def:nodal-curve/ordinary-double-points}. In particular, $q$ gives a second plane presentation of the same classical @{term:def:coble-surface}, and $3A-\tsum_{i<j}G_{ij}-\tsum_{k\ge4}G_k=-K_S$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:cremona-second-plane-model-general"}
 
 *The nonempty good locus.* Collinearity is the vanishing of a determinant, tangency at a @{term:def:base-scheme/base} node is failure of the join restriction to @{term:def:lattice-split/split-2} off exactly a double factor there, and failure of the residual intersection to be reduced is vanishing of its discriminant. These are @{term:def:closed-subset/closed} algebraic conditions on the integral parameter family of rational sextics, so their complement is open. The computation `computations/reports/coble_799-cremona-general-point.py`, recorded in `computations/reports/coble_799-cremona-general-point-run.txt`, exhibits an integral [regular]{.other-sense} birational parametrization whose @{term:def:codomain-of-a-map/image} after reduction modulo $101$ satisfies all their complements simultaneously. It computes a squarefree zero-dimensional Jacobian algebra of vector-space dimension $10$, hence ten geometric @{term:def:ordinary-double-point/ordinary-double-points}; the rational parametrization forces any further singularity to raise the total $\delta$-invariant above the arithmetic-genus deficit $10$, so there is none. At three actual nodes in the splitting field, it checks noncollinearity, excludes every other node on the three joins, and divides each join restriction twice by each endpoint before checking that its residual quadratic has nonzero discriminant. The special @{term:def:base-scheme/fibre} therefore lies in the open good locus. These good conditions are open in the integral parameter family. Pulling that open locus back along the exhibited integral parametrization gives an open subset of the integral @{term:def:base-scheme/base} containing the point of residue @{term:def:characteristic-of-field/characteristic} $101$, after inverting the denominators occurring in the record. Every nonempty open subset of an integral @{term:def:scheme-as-lrs/scheme} contains its generic point. The generic characteristic-zero member therefore satisfies the same good conditions, so the good locus is nonempty in @{term:def:characteristic-of-field/characteristic} zero. Thus $V^\circ$ is nonempty and open.
 
@@ -203,7 +203,7 @@ whose quadratic factor is [irreducible]{.other-sense} over $\QQ$ with roots $7\p
 3. Hence the @{term:def:codomain-of-a-map/image} of $\operatorname{Aut}(S)$ in $\Orth(\Pic(S))$ is infinite, and $\operatorname{Aut}(S)$ is infinite.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-automorphism-group-is-infinite"}
 
 0. The eight nodes are distinct points of $\PP^2$, so $Y_I$ is a blow-up of $\PP^2$ at eight points and $K_{Y_I}^2=9-8=1$. Let $\rho\colon S\to Y_I$ be the blow-up of $p_a$ and $p_b$, so that $K_S=\rho^*K_{Y_I}+E_a+E_b$. Let $D\subset Y_I$ be an @{term:def:irreducible-closed-subset/irreducible} curve with multiplicities $m_a,m_b\ge0$ at $p_a,p_b$, and $D'=\rho^*D-m_aE_a-m_bE_b$ its @{term:def:strict-transform}. Then $K_S\cdot D'=K_{Y_I}\cdot D+m_a+m_b$, that is
 $$-K_{Y_I}\cdot D=\tfrac12\,C\cdot D'+m_a+m_b,$$

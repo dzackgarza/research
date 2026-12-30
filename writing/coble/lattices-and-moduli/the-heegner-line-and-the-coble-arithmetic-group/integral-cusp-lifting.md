@@ -8,7 +8,7 @@ Let $T_\Co = B(2)$ with $B\cong\latI_{2,9}$ (@prop:tco-as-twist), so that $\Orth
 2. The classes $[v/2]$ of the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v\in T_\Co$ are exactly the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$, and these form one $\Orth(q)$-orbit.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:isotropic-classes-lift"}
 
 (1) $q([v/2]) = v^2/4 = 0$, and $[v/2]\neq0$ because a @{term:def:saturation/primitive-vector} of $B$ does not lie in $2B$. The equivariance is the definition of $\rho$.
 
@@ -27,7 +27,7 @@ Let $v\in T_\Co$ be @{term:def:saturation/primitive} @{term:def:isotropic-subspa
 2. $\Stab_{\Orth(B)}(v)\intersect\ker\rho$ contains an element outside $\Orth^+(B)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:cusp-vector-stabilizer-image"}
 
 By @lem:odd-unimodular-isotropic-splitting(1), $B = P\perp K$ with $v\in P\cong\latI_{1,1}$ and $K\cong\latI_{1,8}$, and $v^{\perp} = \ZZ v\perp K$, so $v^\perp/v\cong K$. Write $P=\ZZ v\oplus\ZZ w$ with $(v,w)=1$.
 
@@ -82,7 +82,7 @@ $$
 4. The representative data for the two stable-group rows are described in @rmk:coble-zero-cusp-reproduction.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-zero-cusp-count"}
 
 $B$ is @{term:def:odd-lattice/odd} unimodular, so $\Orth(B)$ is transitive on its @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} (@lem:I29-plus-line-transitivity).
 
@@ -113,7 +113,7 @@ Let $B=\latI_{2,9}$, $T_\Co=B(2)$, $q=q_{T_\Co}$, $\rho=\rho_{T_\Co}\colon\Orth(
 4. (Universal monodromy.) By @thm:gamma-co-is-the-stack-monodromy the unpolarized cover-retaining stack has $\Gamma_\Co=\Orth^+(T_\Co)$, and the degree-two stack has $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$. By @thm:o2-positive-parabolic-families, the line @{term:def:group-orbit/orbit} counts are respectively one and four; these are @{term:def:hsd-arithmetic-subgroup/arithmetic} boundary counts, not counts for the invariant-marked stack or identifications of the whole @{term:def:hsd-period-domain/period} quotients with smooth geometric loci.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-integral-line-lifting"}
 (1) Equivariance is @lem:isotropic-classes-lift(1), and the @{term:def:codomain-of-a-map/image} is $\mathcal C$ by @lem:isotropic-classes-lift(2). Since the class of a line does not depend on the choice of its @{term:def:saturation/primitive} generator, the map is well defined on $\Gamma$-orbits.
 (2) Let $\ell=\ZZ v$, $\ell'=\ZZ v'$ with $[\ell'/2]=\rho(g)[\ell/2]$ for some $g\in\Gamma$. Replacing $\ell'$ by $g^{-1}\ell'$ we may assume $[v'/2]=[v/2]$; then $v'=kv$ for some $k\in K$ by @thm:coble-zero-cusp-count(1). Choose $\varepsilon\in\Stab_K(v)$ with $\spinornorm_\bR(\varepsilon)=\spinornorm_\bR(k)$; this is possible because $\Stab_K(v)$ contains an element of spinor @{term:def:spinor-norm/norm} $-1$ (@lem:cusp-vector-stabilizer-image(2)) and the identity, so one of the two has the required @{term:not:lattice-basic-invariants}. Then $k^+\definedas k\varepsilon^{-1}$ lies in $K\intersect\Orth^+(B)=\widetilde\Orth^+(T_\Co)$ and $k^+v=k\varepsilon^{-1}v=kv=v'$, because $\varepsilon v=v$. So $\ell'$ lies in the $\widetilde\Orth^+(T_\Co)$-orbit of $\ell$, hence in its $\Gamma$-orbit as $\widetilde\Orth^+(T_\Co)\iscontainedin\Gamma$. Thus every fixed-class @{term:def:injective-map/fibre} is a single $\widetilde\Orth^+(T_\Co)$-orbit. Restoring the initial transport by $g$ shows that the @{term:def:codomain-of-a-map/inverse-image} of each $\rho(\Gamma)$-orbit is a single $\Gamma$-orbit, proving injectivity on @{term:def:group-orbit/orbit} sets; surjectivity is (1).
 (3) $\rho(\Orth(T_\Co))=\Orth(q)$ is @thm:two-elementary-surjectivity and transitivity on $\mathcal C$ is @lem:isotropic-classes-lift(2). The other two @{term:def:codomain-of-a-map/images} are trivial because $\widetilde\Orth(T_\Co)=K$ and $\widetilde\Orth^+(T_\Co)\iscontainedin K$, and the number of classes is @lem:isotropic-classes-lift(2). For $R_{\Gamma_{\mathrm{En},2}}$ the defining equation $\bar\rho=\rho$ gives $\rho(R_{\Gamma_{\mathrm{En},2}})=P$, and $K\iscontainedin R_{\Gamma_{\mathrm{En},2}}$, so (2) applies.
@@ -135,7 +135,7 @@ Let $B$, $T_\Co = B(2)$, $\rho$, $q$ and $A = A_{T_\Co}$ be as in this section, 
 4. For each such subgroup $J$, $\abs{\Stab_{\Orth(q)}(J)} = 1\,981\,808\,640 = 2^{21}\cdot 3^3\cdot 5\cdot 7$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-planecusp-finite"}
 
 (1) The pairing $B\to P^*$, $b\mapsto(p\mapsto(p,b))$, is onto because $B$ is unimodular and $P$ is @{term:def:saturation/primitive}. So $\operatorname{div}_B(p) = 1$ and $\operatorname{div}_{T_\Co}(p) = 2$. Primitivity gives $P\intersect 2B = 2P$, so $P/2P$ injects into $A = B/2B$ and $[p/2]\neq 0$. Thus $J(P)\cong P/2P$ has order $4$, and its nonzero elements are the classes of the @{term:def:saturation/primitive-vectors} of $P$. For $p\in P$, $q([p/2]) = (p,p)_B/2 = 0$, so $J(P)$ is @{term:def:isotropic-subspace/isotropic}. The equivariance is the definition of $\rho$.
 
@@ -165,7 +165,7 @@ In particular:
    c. for $\widetilde\Orth^+(T_\Co) = \Orth^+(B)\intersect\ker\rho$ there are $8$ @{term:def:group-orbit/orbits} over each of the $23715$ subgroups of @prop:coble-planecusp-finite, so $8\times 23715 = 189\,720$ @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes in all.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-plane-stabilizer-image"}
 
 (1) The @{term:def:group/group} $\Stab_{\Orth(B)}(P)$ acts on $P$ and on $P^{\perp B}/P\cong D$, and $U$ is the @{term:def:kernel-cokernel} of the resulting map $\Stab_{\Orth(B)}(P)\to GL(P)\times\Orth(D)$. In the Witt decomposition, $P$ and $D$ are @{term:def:orthogonal-complement/orthogonal}, $\generators{f_1,f_2}$ is @{term:def:orthogonal-complement/orthogonal} to $D$ and in @{term:def:definiteness/hyperbolic} duality with $P$, and $GL(P)$ acts on $\generators{f_1,f_2}\cong P^*$ by the contragredient action. So each $\gamma\oplus(\gamma^{-1})^{T}\oplus\delta$ is an isometry of $B$ that stabilizes $P$ and induces $(\gamma,\delta)$. These elements form a subgroup $L$ that maps isomorphically onto $GL_2(\ZZ)\times\Orth(D)$. So the map is onto, $L$ [splits]{.other-sense} it, and $\Stab_{\Orth(B)}(P) = L\ltimes U$.
 
@@ -207,7 +207,7 @@ $$ \Gamma(P)\definedas\theset{A\in SL(P): A\equiv I_2\pmod2}. $$
 So the $\widetilde\Orth^+(T_\Co)$-orbits of flags $(P',L)$ with $J(P') = J$ are the $3\times8 = 24$ @{term:def:group-orbit/orbits} of item 2, one for each pair of an @{term:def:group-orbit/orbit} $\mathcal P$ and a nonzero class $c\in J$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-arithmetic-flag-incidence"}
 (1) By @thm:coble-plane-stabilizer-image(1), $\Stab_{\Orth(B)}(P) = L\ltimes U$, and the Levi factor acts by $A$ on $P$, by $(A^{-1})^{T}$ on $P^*$ and by an arbitrary $\delta\in\Orth(D)$ on $D$. An element of $\ker\rho$ acts trivially on $J = P/2P$, so its @{term:def:codomain-of-a-map/image} $A$ satisfies $A\equiv I_2\pmod2$.
 The normalized real spinor @{term:def:spinor-norm/norm} of such an element is $\det A$. The unipotent @{term:def:group/group} $U$ has connected real points, so it is spinor-positive. $D$ is @{term:def:definiteness/negative-definite}, so $\Orth(D)$ is generated by @{term:def:reflection-in-a-vector/reflections} in negative vectors, which are spinor-positive. For $\det A = 1$, the element $A\oplus(A^{-1})^{T}$ lies in the @{term:def:codomain-of-a-map/image} of the connected @{term:def:group/group} $SL_2(\bR)$, so it is spinor-positive. For $\det A = -1$, write $A = A'\diag(-1,1)$ with $\det A' = 1$; the element $\diag(-1,1)\oplus\diag(-1,1)$ is $-\id_{U_1}\oplus\id_{U_2}$, of spinor @{term:def:spinor-norm/norm} $-1$ by @lem:minus-identity-spinor-norm.
 So the @{term:def:codomain-of-a-map/image} of $\Stab_{\widetilde\Orth^+(T_\Co)}(P)$ lies in $\Gamma(P)$. Conversely, for $A\in\Gamma(P)$ the element $A\oplus(A^{-1})^{T}\oplus\id_D$ is the identity modulo $2B$ and spinor-positive, so it lies in $\Stab_{\widetilde\Orth^+(T_\Co)}(P)$.

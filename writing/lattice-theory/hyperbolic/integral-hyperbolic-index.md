@@ -33,7 +33,7 @@ h_{\bZ}(L)\leq i_W(L_{\bQ})\leq\min(n_+,n_-).
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:hyperbolic-index-base-change"}
 
 Tensor an @{term:def:lattice-split} with $\bQ$ and then $\bR$. The rational span of one @{term:def:orthogonal-complement/isotropic} vector in each integral @{term:def:hyperbolic-plane} is @{term:def:isotropic-subspace/totally-isotropic}. A @{term:def:isotropic-subspace/totally-isotropic-subspace} of $L_{\bR}=V^+\perp V^-$ meets (@def:replete-full-meet) either @{term:def:definiteness/definite} summand trivially, so both projections from it are @{term:def:injective-map/injective}. Its dimension is at most $n_+$ and $n_-$. Nondegeneracy matters: a @{term:def:two-witnesses} is @{term:def:isotropic-subspace/totally-isotropic} but contributes no sign to the @{term:def:signature}.
 :::
@@ -49,7 +49,7 @@ $$\pi_{S^\perp}(x)=x-\sum_{i=1}^r\qty{b(x,f_i)e_i+b(x,e_i)f_i}. \tag{2}$$
 In particular an isometric integral embedding $U_{\bZ}^{\perp r}\to L$ has @{term:def:saturation/primitive} @{term:def:codomain-of-a-map/image}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:hyperbolic-summand-splits"}
 
 Pairing (2) with any $e_j$ or $f_j$ gives zero. The difference $x-\pi_{S^\perp}(x)$ lies in $S$, and pairing an element of $S\cap S^\perp$ with $f_j$ and $e_j$ kills every coefficient. Thus $L=S\oplus S^\perp$, with vanishing cross pairing. The integral formula makes this a direct sum of integral modules, so the quotient by $S$ is @{term:def:free-module/free}.
 :::
@@ -63,7 +63,7 @@ $$L\cong N\perp(L/N),\qquad h_R(L)=h_R(L/N).$$
 A splitting of $L/N$ lifts to a splitting of $L$ whose complement contains $N$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:hyperbolic-radical-reduction"}
 
 If $ax\in N$ for nonzero $a\in R$, then $ab(x,y)=0$ for every $y$, hence $x\in N$. The quotient is @{term:def:free-module/free} because $R$ is a field or $\bZ$; choose a linear section. The @{term:def:two-witnesses} is perpendicular to the section, proving the first decomposition. Its quotient form has zero @{term:def:two-witnesses}. A @{term:def:hyperbolic-plane/hyperbolic} summand of $L/N$ lifts along the section, and @prop:hyperbolic-summand-splits [splits]{.other-sense} (@def:hyperbolic-plane) it in $L$. Conversely, the @{term:def:codomain-of-a-map/image} of a @{term:def:hyperbolic-plane/hyperbolic} summand in $L/N$ remains @{term:def:hyperbolic-plane/hyperbolic}.
 :::

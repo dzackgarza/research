@@ -51,7 +51,7 @@ Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) a
    A Halphen pencil of @{term:def:halphen-surface-index/index} $2$ is a point of $\Gr(2, S^6V^*)$, and [@Zan23, Thms. 1.4--1.6] give the criteria for its stability and semistability under $\SL(V)$ by the types of the singular @{term:def:base-scheme/fibers} of its @{term:def:halphen-surface-index}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:known-halphen-moduli"}
 A pencil of plane cubics is a two-plane in the ten-dimensional space of cubics.
 This gives $2(10-2)=16$ dimensions before dividing by $\PGL_3$ of dimension eight.
 A general pencil has finite @{term:def:group-orbit/stabilizer}, since its nine @{term:def:base-point-linear-system/base-points} include a @{term:def:projective-action/projective} frame.
@@ -86,7 +86,7 @@ Let $X$ be a complex @{term:def:k3-surface/k3-surface} with a nonsymplectic @{te
 2. If $S = (10+k,\, 12-k,\, \delta)$ with $1\leq k\leq 9$, then $X$ has the genus-one fibration with an $I_{2k}$ @{term:def:base-scheme/fibre} described in [@AE22, §4C]; contracting the $(-1)$-curves in the special @{term:def:base-scheme/fibre} of $Y$ gives a rational index-two Halphen surface with an $I_k$ @{term:def:base-scheme/fibre}. The phrase "@{term:def:halphen-surface-index/index} $2$ Halphen @{term:def:k3-surface/k3-surface}" in that [source]{.other-sense} refers to this K3 fibration.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:halphen-k3-lattices"}
 For $(10,10,1)$ the nonsymplectic fixed-locus formula gives one genus-one curve and no rational curves.
 In the Halphen case of [@AE22, Theorem 4.1(3)] this is the ramification @{term:def:base-scheme/fibre}.
 Its @{term:def:codomain-of-a-map/image} is simple, so the distinct double @{term:def:base-scheme/fibre} is unramified.
@@ -173,7 +173,7 @@ $J=\operatorname{Pic}^0_{C/K}$. If $J(K)$ has positive @{term:def:rank-of-free-m
    @{term:def:representable-morphism/representable} marking cover of the unmarked moduli stack.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:halphen-translation-polarization-obstruction"}
 The Mordell--Weil @{term:def:group/group} $J(K)$ acts on its genus-one torsor $C$ by
 translations. Relative minimality extends each translation uniquely
 to an automorphism over the @{term:def:base-scheme/base} (see [@DM22, §1.1, p. 2]).
@@ -244,7 +244,7 @@ $X$ has finite @{term:def:group-orbit/orbit} under automorphisms preserving the 
 and commuting with the deck @{term:def:endomorphism-monoid/involution}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:halphen-double-base-change-polarization-obstruction"}
 Over the quadratic function-field extension, $a$ remains
 nontorsion, and the translation by its @{term:def:base-scheme/base-change} extends to
 the @{term:def:relatively-minimal-fibration/relatively-minimal} @{term:def:regular-scheme/regular} model. Uniqueness of the [minimal]{.other-sense}

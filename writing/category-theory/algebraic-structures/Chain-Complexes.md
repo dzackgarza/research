@@ -64,7 +64,7 @@ $$
 is @{term:def:exact-pair/exact} in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:chain-complexes-abelian"}
 
 This is [@Wei94, Thm. 1.2.3 and Ex. 1.2.4].
 @{term:def:kernel-cokernel/initial-kernels} and @{term:def:kernel-cokernel/cokernels} of a @{term:def:chain-complexes/chain-map} are taken in each @{term:def:graded-object/degree} with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the @{term:def:isomorphism-of-objects/isomorphism} of the abelian [base]{.other-sense} (@def:abelian-category) and hence, by the degreewise criterion for a @{term:def:chain-complexes/chain-map} to be an @{term:def:isomorphism-of-objects/isomorphism}, one of complexes.
@@ -91,7 +91,7 @@ $$
 is @{term:def:exact-pair/exact} (see [@Wei94, Thm. 1.3.1]).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:homology-les"}
 
 This is [@Wei94, Thm. 1.3.1], and the proof is the snake lemma applied to
 
@@ -164,7 +164,7 @@ and $f$ is a @{term:def:quasi-isomorphism} if and only if $\cone(f)$ is @{term:d
 Every @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence} is a @{term:def:quasi-isomorphism}. Conversely, a @{term:def:quasi-isomorphism} between bounded-below complexes of @{term:def:projective-module/projective-modules} is a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:projective-quasi-isomorphism-homotopy"}
 Homotopic maps induce the same map on @{term:def:homology/homology}, proving the first assertion. For the converse, the @{term:def:mapping-cone} of a @{term:def:quasi-isomorphism} is acyclic by @def:mapping-cone and remains bounded below and degreewise @{term:def:projective-module/projective}. Every such acyclic complex $E$ is @{term:def:chain-homotopy-equivalence/contractible}: starting at its lowest @{term:def:graded-object/degree}, [split]{.other-sense}
 $$0\to Z_n(E)\to E_n\to Z_{n-1}(E)\to0$$
 inductively. The first cycle module is @{term:def:projective-module/projective}; each succeeding one is a direct summand of a @{term:def:projective-module}. In the resulting coordinates $E_n=Z_n(E)\oplus Z_{n-1}(E)$ the differential is $(x,y)\mapsto(y,0)$, and $(x,y)\mapsto(0,x)$ is a contracting homotopy. For the sign convention of @def:mapping-cone, the negative of the upper-right block of a contracting homotopy of $\cone(f)$ is a @{term:def:chain-complexes/chain-map} $g:D\to C$; the two diagonal equations in $dh+hd=1$ say $gf\simeq1_C$ and $fg\simeq1_D$. Thus $f$ is a @{term:def:chain-homotopy-equivalence/chain-equivalence}.
@@ -201,7 +201,7 @@ Let $\epsilon\colon P\to M$ be a @{term:def:resolution/projective-resolution} an
 Every @{term:def:cells/morphism} $f'\colon M\to N$ lifts to a @{term:def:chain-complexes/chain-map} $f\colon P\to Q$ with $\eta f_0=f'\epsilon$, and any two such lifts are chain homotopic [@Wei94, Thm. 2.2.6].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:resolution-comparison"}
 
 This is [@Wei94, Thm. 2.2.6].
 The lift is built @{term:def:graded-object/degree} by @{term:def:graded-object/degree}: $f_0$ lifts $f'\epsilon$ along the epimorphism $\eta$ because $P_0$ is @{term:def:projective-module/projective}, and $f_n$ lifts $f_{n-1}d^P_n$ along $Q_n\twoheadrightarrow\operatorname{im}d^Q_n$ for the same reason, the composite landing in $\ker d^Q_{n-1}=\operatorname{im}d^Q_n$ by exactness of $Q$ and $d^Pd^P=0$.
@@ -217,7 +217,7 @@ Then each of the two @{term:def:cells/morphisms} extends to a @{term:def:chain-c
 In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m'}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:presentation-lifts-homotopic"}
 
 The extensions exist: by @def:resolution the modules $\ker d_M$ and $\ker d_N$ have @{term:def:resolution/projective-resolutions}, and splicing them onto the presentations gives $P$ and $Q$.
 The pair $(A_1,A_0)$ is a @{term:def:chain-complexes/chain-map} $P\to Q$ in @{term:def:graded-object/degrees} (@def:chain-complexes) $0$ and $1$ over $f$, because the two squares of @def:presentation-category commute.
@@ -269,7 +269,7 @@ In either the local or graded setting, if $M$ admits a degreewise finite @{term:
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:minimal-free-resolution-existence-splitting"}
 
 Write $K_0=M$. In the local case, choose lifts of a @{term:def:based-module} of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:kernel-cokernel} $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required @{term:def:exact-complex/exact} @{term:def:minimal-resolution/minimal} complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space @{term:def:based-module/bases} and give each [free]{.other-sense} generator the @{term:def:graded-object/degree} of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal @{term:def:graded-object/degree}; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous @{term:def:graded-object/degree} would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each @{term:def:kernel-cokernel} is finite.
 
@@ -287,7 +287,7 @@ Let $k$ be a field and $R=k[x_1,\dots,x_r]$.
 Every @{term:def:module-subcategories} graded $R$-module has a graded @{term:def:resolution/free-resolution} of [length]{.other-sense} at most $r$ by @{term:def:module-subcategories} @{term:def:free-module/free} modules [@Eis95, Thm. 1.13].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:hilbert-syzygy"}
 
 This is [@Eis95, Thm. 1.13].
 The proof uses exactness of the Koszul complex $K(x_1,\dots,x_r)$ on a [regular]{.other-sense} sequence, which makes it a @{term:def:resolution/free-resolution} of $k$ of [length]{.other-sense} $r$ [@Eis95, Cor. 17.5], and the coincidence of the @{term:def:minimal-resolution/minimal} resolution with the computation of Tor [@Eis95, Cor. 19.5].

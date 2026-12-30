@@ -11,7 +11,7 @@ Then:
 4. $\mathrm{Fix}(\iota_\Co)$ is contained in the singular points of $X^\sharp$: if $\iota_\Co(x,y,z) = (x,y,z)$ then $x = y = 0$ and $z = -z$, so $z = 0$ and $f(0,0) = 0$; and $f$ is $\tau$-invariant, so its terms of [odd]{.other-sense} order at the $\tau$-fixed point $p$ vanish and the vanishing order there is [even]{.other-sense} — the point is singular, of type $A_1$ when the quadratic part is @{term:def:polarization/nondegenerate}. There is no fixed point on the smooth locus.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:local-operators"}
 
 (1) is substitution. (2) is the residue form: on $X^\sharp$ away from $z = 0$ one has $\omega = \frac{dx\wedge dy}{2z}$, and $\iota_{\mathrm{dP}}^*(dx\wedge dy) = dx\wedge dy$ with $\iota_{\mathrm{dP}}^*(2z) = -2z$, while $\iota_\Co^*(dx\wedge dy) = (-dx)\wedge(-dy) = dx\wedge dy$ with $\iota_\Co^*(2z) = -2z$; the product fixes $z$ and acts by $(-dx)\wedge(-dy)$ on the $x,y$-form, so it scales $\omega$ by $+1$.
 (3) $z = -z$ gives $z = 0$, and then $f(x,y) = z^2 = 0$.
@@ -37,7 +37,7 @@ Let $\widehat X\to X^\sharp$ be the @{term:def:minimal-resolution-of-surface-sin
 So $S_{\mathrm{dP}}$ contains $U(2)\perp\langle-2\rangle^{\oplus k}$ with finite @{term:def:index}, and $S_{\mathrm{dP}}\not\cong U(2)$ whenever $k\neq0$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:del-pezzo-type-on-the-resolution"}
 
 (1) and (2) are the substitution $(-x,-y,-z)$ and $(x,y,-z)$ in homogeneous coordinates on the exceptional $\PP^2$, whose intersection with the resolved surface is the conic $\set{Z^2 = X^2+Y^2}$; the fixed points of $[X:Y:Z]\mapsto[X:Y:-Z]$ on it satisfy $Z = 0$, that is $X^2+Y^2 = 0$, and the two branches of the @{term:def:nodal-curve/nodal-curve} $\set{z = 0, f = 0}$ have exactly those tangent directions.
 (3) the @{term:def:strict-transform/proper-transform} of the branch curve under the resolution of its node is its normalization, of geometric genus $9-k$; the two fixed points on $D$ are its two points over the node, so they are part of it and contribute nothing further.
@@ -56,7 +56,7 @@ Let $\pi\colon X^\sharp = \set{z^2 = f(x,y)}\to Y = \PP^1\times\PP^1$ be the dou
 For $k\ge1$, the quotient by $I_\Co$ is not Enriques.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:tuple-of-the-construction"}
 
 (1) $(\pi^*\OO(1,1))^2 = \deg\pi\,(\OO(1,1))^2 = 2\cdot2 = 4$. Both @{term:def:endomorphism-monoid/involutions} satisfy $\pi\circ\iota = \iota'\circ\pi$, with $\iota' = \id_Y$ for $\iota_{\mathrm{dP}}$ and $\iota' = \tau$ for $\iota_\Co$; and $\tau$ acts by $[-1]$ on each factor, with $[-1]^*\OO(1) = \OO(1)$, so $\iota'^*\OO(1,1) = \OO(1,1)$ in both cases and $\widehat\iota^*H = \pi^*\iota'^*\OO(1,1) = H$, the resolution being equivariant.
 (2) $D_g$ is a $(-2)$-curve, fixed pointwise by $\widehat\iota_\Co$ and preserved by $\widehat\iota_{\mathrm{dP}}$ (@prop:del-pezzo-type-on-the-resolution, parts 1 and 2); and $H\cdot D_g = \OO(1,1)\cdot\pi_*D_g = 0$ because $\pi_*D_g = 0$, the curve lying in a @{term:def:base-scheme/fibre} of the resolution.
@@ -75,7 +75,7 @@ Let $B\subset\abs{\OO_Y(4,4)}^\tau$ be the set of $\tau$-invariant sections whos
 4. the exceptional divisor $\mathcal D$ of $\beta$ is a smooth conic bundle over $B$ with $\mathcal D_b^2 = -2$ and $\mathcal H_b\cdot\mathcal D_b = 0$, and $c_1(\mathcal H)$ and $[\mathcal D]$ are sections of $R^2\widehat\pi_*\ZZ$ @{term:def:flat-morphism/flat} for the Gauss–Manin @{term:def:calculus-connection}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:one-node-family"}
 
 @{term:def:relative-evaluation/initial-evaluation} at $p$ is a nonzero linear functional on invariant sections. Vanishing of its corner coefficient cuts out $H_p$. In local coordinates on which $\tau$ acts by $(x,y)\mapsto(-x,-y)$, an invariant section through $p$ has no linear term. A nonzero Hessian determinant makes its singularity an @{term:def:nodal-curve} (@lem:node-condition). On this open subset of $H_p$, the @{term:def:strict-transform/proper-transforms} on $\Bl_p Y$ form a family of divisors; smoothness away from the node is equivalent to smoothness of the transform, an open condition by properness. To take the double cover over $B$, fix a second $\tau$-fixed corner $q$ and a @{term:def:based-module} of $\OO_Y(4,4)|_q$. Its coefficient never vanishes on $B$, since incidence there would give a second singularity. Normalize it to one to obtain the equation $f_b$ in the family.
 (1) The algebra $\OO_{\mathcal Y}\oplus\mathcal L^{-1}$ is @{term:def:finite-locally-free-module/locally-free} of @{term:def:finite-locally-free-module/rank} two on $\mathcal Y$, so the cover is finite @{term:def:flat-morphism/flat} there. Since $\mathcal Y=Y\times B$ is @{term:def:flat-morphism/flat} and @{term:def:projective-morphism-of-schemes/projective} over $B$, the cover is @{term:def:flat-morphism/flat} and @{term:def:projective-morphism-of-schemes/projective} over $B$. Its branch divisor in each @{term:def:base-scheme/fibre} is $f_b=0$. The double-cover formula gives trivial dualizing sheaf on that @{term:def:base-scheme/fibre} since $K_Y+\mathcal L=0$ in $\Pic Y$. Also $H^1(\OO_Y\oplus K_Y)=0$. Along the @{term:def:nodal-curve/nodal} section the local equation has a @{term:def:polarization/nondegenerate} quadratic part $z^2-q_b(x,y)$. Blowing up the section resolves each @{term:def:ordinary-double-point}: the exceptional conic is smooth, so in the blow-up charts the @{term:def:strict-transform} is smooth over $B$ along the exceptional divisor, by the relative Jacobian criterion. The resolution of an @{term:def:ordinary-double-point} is crepant and the singularity is rational. Its smooth @{term:def:resolution/projective-resolution} therefore has trivial @{term:def:canonical-bundle} and vanishing $H^1(\OO)$, so it is a @{term:def:k3-surface/k3-surface}.
@@ -89,7 +89,7 @@ Let $B\subset\abs{\OO_Y(4,4)}^\tau$ be the set of $\tau$-invariant sections whos
 Let $H = \set{f(p) = 0}\subset\abs{\OO_Y(4,4)}^\tau$, of dimension $11$ since @{term:def:relative-evaluation/evaluation} at $p$ is a nonzero functional, and let $B\subset H$ be the members whose branch curve is smooth away from $p$ and has a @{term:def:polarization/nondegenerate} node at $p$, exactly the locus of @prop:one-node-family. Then $B$ is nonempty, and for any $f_0,f_1\in B$ the pencil through them meets the complement of $B$ in at most finitely many points, so $f_0$ and $f_1$ lie in one @{term:def:path-connectedness/path-connected} subfamily of $B$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:one-node-connected"}
 
 For distinct $f_0,f_1$, their @{term:def:projective-morphism-of-schemes/projective} line $\ell$ lies in $H$ because vanishing at $p$ is linear. The complement of $B$ in $H$ is @{term:def:closed-subset/closed} by @prop:one-node-family. Its intersection with $\ell$ is proper since $f_0\in B$, hence finite. When $f_0=f_1$ the constant @{term:def:path-connectedness} suffices.
 
@@ -120,7 +120,7 @@ In the situation of @prop:one-node-family let $\theta$ be a @{term:def:path-conn
 $$\gamma S_{\Co,b} = S_{\Co,b'},\qquad \gamma S_{\mathrm{dP},b} = S_{\mathrm{dP},b'},\qquad \gamma H_b = H_{b'},\qquad \gamma\alpha_b = \alpha_{b'}.$$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:one-node-transport"}
 
 @{term:def:transport-and-monodromy/initial-parallel-transport} is an isometry of the @{term:def:stalk/fibres} of $R^2\widehat\pi_*\ZZ$ and is compatible with @{term:def:transport-and-monodromy/flat-sections}, which $c_1(\mathcal H)$ and $[\mathcal D]$ are (@prop:one-node-family, part 4); that gives the first two. The @{term:def:endomorphism-monoid/involutions} act on the total space, so transport intertwines them; a $(+1)$-eigenspace is determined by its @{term:def:endomorphism-monoid/involution}, so the fixed @{term:def:lattice/lattices} go to fixed @{term:def:lattice/lattices}. Choosing markings and composing the transports gives $\gamma$.
 :::
@@ -131,7 +131,7 @@ Let $\mathfrak L$, $\mathfrak L'$ be tuples of the direct @{term:def:projective-
 $$\gamma S_{\Co} = S'_{\Co},\qquad \gamma S_{\mathrm{dP}} = S'_{\mathrm{dP}},\qquad \gamma H = H',\qquad \gamma\alpha = \alpha'.$$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:a21-labels"}
 
 By @prop:one-node-connected both parameter points lie in one connected $B$, so they are joined by a @{term:def:path-connectedness}; the family of @prop:one-node-family is smooth and proper over $B$ with $\mathcal H$ and $\mathcal D$ @{term:def:flat-morphism/flat}; @thm:one-node-transport applied to the @{term:def:path-connectedness} gives the conclusion.
 :::
@@ -147,7 +147,7 @@ and $H_b\cdot\gamma>0$ for every curve class $\gamma$ outside the ray $\RR_{\ge0
 4. no @{term:not:coxeter-polytope-faces} $\delta^\perp$ with $\delta\in\Delta_b\setminus\set{\alpha_b}$ passes through $H_b$, and the chamber $\mathfrak c_b$ has $H_b$ in its closure and lies on the side $x\cdot\alpha_b>0$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:face-at-H"}
 
 (1) $\pi^{-1}(p)$ is the single node $\hat p$ of $X^\sharp_b$, the cover being ramified there, so the @{term:def:pullback-square} of the [maximal]{.other-sense} ideal of $p$ is [invertible]{.other-sense} on $\widehat X_b$ and $\pi_b$ factors through $\widehat X_b\to\widehat Y = \Bl_pY$, the double cover branched along the @{term:def:strict-transform/proper-transform} $\widetilde B$. The preimage of $e$ is therefore $D_b$, and $D_b\to e$ is the double cover branched at $e\cap\widetilde B$, of @{term:def:degree-line-bundle-curve/degree} $e\cdot\widetilde B = -2e^2 = 2$; being branched, $\pi_b^*e = D_b$, that is $\alpha_b = \pi_b^*e$, and $(\pi_b^*e)^2 = 2e^2 = -2$.
 (2) $H_b\cdot C = \OO(1,1)\cdot\pi_b(C)$ with $\OO(1,1)$ @{term:def:ample-line-bundle}, so it vanishes exactly when $\pi_b(C)$ is a point, that is when $C$ is contracted by $\pi_b$. Since $\pi_b$ factors through the finite map $X^\sharp_b\to Y$, which contracts no curve, $C$ is contracted by the resolution $\widehat X_b\to X^\sharp_b$, whose only exceptional curve is $D_b$; so $[C]\in\QQ_{\ge0}\alpha_b$. Passing to the closure of the @{term:def:closed-cone/cone} spanned by curve classes gives the same ray.
@@ -161,7 +161,7 @@ $H_b$ is @{term:def:nef-cone/nef}, so it lies in the closure of $\Amp(\widehat X
 In the situation of @lem:face-at-H, suppose that there is a convex open neighbourhood $U$ of $H_b$ in the @{term:def:closed-cone/cone} $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ of @def:coble-kahler-chamber, that meets no @{term:not:coxeter-polytope-faces} $\delta^\perp$ with $\delta\in\Delta_b\setminus\set{\alpha_b}$. Then $\mathfrak c_b$ is the only component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ whose closure contains $H_b$ and which lies on the side $x\cdot\alpha_b>0$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:chamber-pinned"}
 
 On $U$ the only @{term:not:coxeter-polytope-faces} is $\alpha_b^\perp$, so $U\setminus\alpha_b^\perp$ is the disjoint union of the convex sets $U_+ = U\cap\set{x\cdot\alpha_b>0}$ and $U_- = U\cap\set{x\cdot\alpha_b<0}$. Each is connected and meets no @{term:not:coxeter-polytope-faces}, so each lies in a single component of the complement of the @{term:not:coxeter-polytope-faces/walls}.
 Let $\mathfrak c$ be a component whose closure contains $H_b$ and which lies on the side $x\cdot\alpha_b>0$. Then $\mathfrak c$ meets $U$, and $\mathfrak c\cap U\subseteq U_+$. So $\mathfrak c$ meets $U_+$, and it is the component that contains $U_+$.
@@ -180,7 +180,7 @@ and consequently every $g\in Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ 
 $$Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc} = Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}.$$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:chamber-pinned-by-labels"}
 
 *The classes of square $-2$.*
 Let $\delta\in S_{\Co,b}$ have $\delta^2 = -2$ and $H_b\cdot\delta>0$.
@@ -225,7 +225,7 @@ g\mathfrak c_b=\mathfrak c_b
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:chamber-condition-is-period-condition"}
 
 An @{term:def:effective-irreducible-root/effective-root} $\gamma$ has nonnegative $H_b$-degree. If the @{term:def:degree-line-bundle-curve/degree} is positive and $g\gamma$ is algebraic, Riemann--Roch on the @{term:def:k3-surface/k3-surface} makes one of $\pm g\gamma$ effective, and nefness of $H_b$ excludes the negative sign. Algebraicity is equivalent to $(\omega_b,g\gamma)=(g^{-1}\omega_b,\gamma)=0$. If the @{term:def:degree-line-bundle-curve/degree} is zero then $\gamma=\alpha_b$ by @lem:face-at-H, part 4, and the root label is fixed.
 
@@ -237,7 +237,7 @@ The chamber is nonempty and open in the real Picard space, so an isometry preser
 In the situation of @lem:chamber-condition-is-period-condition, the chamber @{term:def:group-orbit/stabilizer} in the four-label centralizer is exactly the @{term:def:group-orbit/stabilizer} of the member's Picard @{term:def:lattice/lattice}. The finite discriminant @{term:def:codomain-of-a-map/image} in $P$ and the full restriction @{term:def:codomain-of-a-map/image} in $\Orth^+(T_\Co)$ are different questions: @thm:chamber-subscript-image gives a missing restriction [even]{.other-sense} in the @{term:def:discriminant-rep/discriminant-kernel}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:chamber-preserved-by-picard-stabilizer"}
 This is the preceding [equivalence]{.other-sense}.
 :::
 
@@ -248,7 +248,7 @@ This is the preceding [equivalence]{.other-sense}.
 In the situation of @prop:one-node-family the @{term:def:transport-and-monodromy/monodromy-representation} of $R^2\widehat\pi_*\ZZ$ on $H^2(\widehat X_b,\ZZ)$ lands, after a marking, in the @{term:def:group-orbit/stabilizer} in $\Orth(\lkt)$ of the quadruple $(S_\Co,S_{\mathrm{dP}},H,\alpha)$, that is in the @{term:def:group/group} of isometries that commute with both @{term:def:endomorphism-monoid/involutions} and fix $H$ and $\alpha$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:construction-monodromy"}
 
 Monodromy is @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) along @{term:def:based-loop/loops} (@def:loops-suspension), which by @thm:one-node-transport @{term:def:group-orbit/preserves} each of the four pieces.
 :::
@@ -258,7 +258,7 @@ Monodromy is @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calcul
 Let $f,f'$ be $\tau$-invariant sections of $\OO_Y(4,4)$ whose branch curves have exactly $k$, respectively $k'$, @{term:def:nodal-curve/ordinary-nodes} at $\tau$-fixed points and are otherwise smooth with @{term:def:polarization/nondegenerate} quadratic part at those points, and let $\mathfrak L,\mathfrak L'$ be the tuples @prop:tuple-of-the-construction attaches to them. Then $\mathfrak L$ and $\mathfrak L'$ are conjugate in $\Orth(\lkt)$ only if $k = k'$. Both $k = 1$ and $k = 2$ occur.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:node-count-invariant"}
 
 A conjugation preserving the labels carries $I_{\mathrm{dP}}$ to $I'_{\mathrm{dP}}$, and conjugate @{term:def:endomorphism-monoid/involutions} have isometric @{term:def:invariant_coinvariant_lattices/invariant-lattices}, of @{term:def:rank-of-free-module/ranks} $k+2$ and $k'+2$ by @prop:tuple-of-the-construction; hence $k = k'$.
 
@@ -279,7 +279,7 @@ $$
 for the normalized family of @prop:one-node-family.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:monodromy-contains-root-reflections"}
 
 The two-node invariant sections exist by @prop:node-count-invariant. The corner monomial leaves the node at $p$ unchanged and smooths the node at $r$ with a nonzero first-order smoothing parameter. Smoothness elsewhere and nondegeneracy at $p$ persist after shrinking the disc.
 
@@ -313,7 +313,7 @@ and the index-$2$ @{term:def:overlattice} $U\perp\langle-2\rangle$ (determinant 
 2. If $B$ is smooth, then $S_{\mathrm{dP}} = \pi^*H^2(Y,\ZZ)\cong U(2)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:det-saturation-del-pezzo"}
 
 Write $L\definedas H^2(\widehat X_b,\ZZ)$ and $S\definedas S_{\mathrm{dP},b}$, and prove (1); the proof of (2) is the same with $\widehat Y$ replaced by $Y$ and $D_b$ omitted.
 
@@ -341,7 +341,7 @@ Then $S\cap S' = S'$, so $S'\subseteq S$; taking @{term:def:descent-class/isotro
 3. In the marking of @prop:coble-cover-marking, $S' = \langle f^*F_1,f^*F_2\rangle$ and $\alpha\cdot f^*F_1 = \alpha\cdot f^*F_2 = 0$, so no automorphism of $X$ induces the rank-two slot.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:rank-two-slot-boundary"}
 
 $\rank(S\cap S') = 2 = \rank S'$ and $S\cap S'$ is @{term:def:saturation/saturated} in $S'$, so the two coincide and $S' = \langle a_1,a_2\rangle$ with $a_i$ @{term:def:isotropic-subspace/isotropic} and $a_1\cdot a_2 = 2$. Writing $H = ma_1+na_2$ gives $H^2 = 4mn = 4$, so $(m,n) = \pm(1,1)$.
 Decompose $\alpha$ over $\bQ$ as $\alpha = (pa_1+qa_2)+\beta$ with $\beta\perp S'$; then $\alpha\cdot H = 2(p+q) = 0$, so $q = -p$ and the $S'$-component of $\alpha$ is $p(a_1-a_2)$, of square $-4p^2$; the cross terms with $\beta$ vanish, so $\beta^2 = \alpha^2+4p^2 = -2+4p^2$.
@@ -357,7 +357,7 @@ Then $2t\in T_\Co$ and $(2t)^2 = -4$, and $J$ is a @{term:not:k3-automorphism-da
 The @{term:def:orthogonal-complement/orthogonal-complement} $(2t)^{\perp T_\Co}$ has @{term:def:rank-of-free-module/rank} $10$ and @{term:def:signature} $(2,8)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:rank-one-slot-hodge-locus"}
 
 By @prop:rank-one-slot, part 2, and its proof, $t\in T_\Co^{\#} = \tfrac12T_\Co$ and $t^2 = -1$; so $2t\in T_\Co$ and $(2t)^2 = -4$.
 $J$ is a @{term:not:k3-automorphism-data/hodge-isometry} exactly when $J\omega\in\CC\omega$. Since $J$ is an @{term:def:endomorphism-monoid/involution}, the scalar is $\pm1$.

@@ -67,7 +67,7 @@ Let $Y = \PP^1\times\PP^1$ with the @{term:def:endomorphism-monoid/involution} $
 3. There is a unique $(-2)$-vector $\alpha\in\ten$ modulo $\Orth(\ten)$. The @{term:def:codomain-of-a-map/image} $\Delta$ of the @{term:not:hyperbolic-polytope-setting/mirror} $\alpha^\perp$ in $\bD(\ten)/\Orth(\ten)$ generically parametrizes quotients of @{term:def:nodal-k3-surface/nodal-k3-surfaces} by an @{term:def:endomorphism-monoid/involution} that fixes a node. These are rational Coble models with a $\tfrac14(1,1)$ singularity [@AEGS25, §2.3].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:horikawa-model"}
 The branch has class $-2K_Y$ and avoids the fixed points.
 The argument of @prop:k3-cover-p1xp1-involutions gives the two commuting sign changes and excludes fixed points of $\ien$.
 At an ADE point of the branch the double cover has a rational double point.
@@ -103,7 +103,7 @@ Let $T$ be a @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank}
 Then the type IV @{term:def:hsd-period-domain/domain} $\bD(T)$ has complex dimension $r - 2$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:type-iv-dimension"}
 
 The complexification $T_\CC$ has dimension $r$, so $\PP(T_\CC)$ has dimension $r-1$.
 The equation $v^2 = 0$ is a single @{term:def:polarization/nondegenerate} quadratic equation and cuts out a smooth quadric hypersurface of dimension $r-2$ inside $\PP(T_\CC)$.
@@ -121,7 +121,7 @@ $$
 For the Coble @{term:def:lattice/lattices} $\rank(S_\Co) = 11$, so $\dim_\CC \bD(T_\Co) = 9$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:m-polarized-k3-dimension"}
 
 The K3 @{term:def:lattice/lattice} has @{term:def:rank-of-free-module/rank} $22$ and @{term:def:signature} $(3,19)$. The embedding is @{term:def:primitive-embedding/primitive}, which gives a splitting over $\mathbb{Q}$ and not over $\mathbb{Z}$: $M$ and $T$ span $\lkt\otimes\QQ$ orthogonally, so their @{term:def:rank-of-free-module/ranks} and @{term:def:signature/signatures} add, while $M\oplus T$ has @{term:def:index} $|\det M| = |\det T|$ in $\lkt$ and the integral statement is the gluing $A_M\cong A_T$ rather than a direct sum. @{term:def:orthogonal-sum/initial-orthogonal} decomposition over $\mathbb{Z}$ needs the embedded form to be @{term:def:polarization/perfect} (@thm:orthogonal-decomposition), which $M = S_\Co$ is not: its determinant is $2^{11}$.
 @{term:def:rank-of-free-module/initial-ranks} add, so $\rank(T)=22-\rank(M)$.
@@ -158,7 +158,7 @@ T_\Co \definedas S_\Co^{\perp \lkt} = (11, 11, 1)_2 \cong \generators{2} \oplus 
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-period-domain"}
 The @{term:def:strict-transform/proper-transform} of the sextic is a smooth rational member of $\abs{-2K_S}$.
 There is no cubic through the ten nodes by Bézout, and the negative square of the @{term:def:strict-transform} makes it the unique anti-bicanonical member.
 Thus @prop:coble-canonical-cover gives the @{term:def:k3-surface/k3-surface}.
@@ -185,7 +185,7 @@ The @{term:def:lattice/lattice} $T_\Co\cong\generators{2}\oplus E_{10}(2)$ is is
 The quotient of the $(-2)$-Heegner divisor $\mch_{-2}$ in $\bD(\ten)$ by $\Orth(\ten)$ is birationally isomorphic to $\mcm_\Co$ [@DK13, §3].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-moduli-heegner-divisor"}
 Write $u,v$ for @{term:def:isotropic-subspace/isotropic} generators of $U$ with $u\cdot v=1$.
 Then $\alpha=u-v$ has square $-2$ and its perpendicular is $\ZZ(u+v)\perp E_{10}(2)$.
 This is $T_\Co$ by @prop:coble-period-domain.
@@ -212,7 +212,7 @@ The @{term:def:group/group} $\Orth(\ten)$ is the @{term:def:group/group} $\Gamma
 3. The quotient $\mch_{-2}/\Orth(\ten)$ is birationally isomorphic to the moduli space $\mcm_\Co$ of @{term:def:coble-surface/coble-surfaces} (@prop:coble-moduli-heegner-divisor).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-nodal-coble-heegner"}
 The @{term:def:period-map/period} description and exclusion of the root @{term:not:hyperbolic-polytope-setting/mirrors} are @prop:enriques-period-domain.
 The dimension is $12-2$ by @prop:type-iv-dimension, and Baily--Borel gives normality and quasi-projectivity.
 The two @{term:def:group-orbit/orbits} and the @{term:def:nodal-curve/nodal} criterion are [@Nam85, Theorem 2.15 and Proposition 6.2].
@@ -246,7 +246,7 @@ Let $\mcm'_{5,\cusp}$ be the moduli space of plane quintics $C$ with a cusp $p$ 
 Then $\mcm_\Co$ is birationally isomorphic to $\mcm'_{5,\cusp}$ [@DK13, §4, Thm. 6.3], and $\mcm_\Co$ is a rational variety [@DK13, Thm. 6.4].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-moduli-rational"}
 Adjoining the tangent at the cusp gives the branch sextic of the double-plane construction.
 The additional tangency at a smooth point is exactly Case 1 of [@DK13, §4 before Theorem 4.1].
 The @{term:def:period-map/period} [comparison]{.other-sense} for that case in [@DK13, Theorem 6.3] identifies its moduli space birationally with $\mcm_\Co$.
@@ -270,7 +270,7 @@ $$
 In particular $\dim D(Q) = 9$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-is-the-ten-nodal-sextic-type"}
 
 The quotient of the @{term:def:saturation/primitive} hull $P$ by $\generators H\oplus L$ is $(\ZZ/2)^{l'-1}$, where $l'$ is the number of @{term:def:irreducible-closed-subset/irreducible} components of $Z$ [@YZZ25 §5.3]; for an @{term:def:irreducible-closed-subset/irreducible} sextic $l' = 1$, so no @{term:def:saturation} occurs and $P = \generators H\oplus L$.
 With $H^2 = 2$ and $L = A_1^{\oplus 10} = \generators{-2}^{\oplus 10}$ this is $\generators 2\oplus\generators{-2}^{\oplus 10} = \latI_{1,10}(2)$, which is $S_\Co$ by @prop:coble-invariant-lattice.
@@ -281,7 +281,7 @@ Taking @{term:def:orthogonal-complement/orthogonal-complements} in $\lkt$ gives 
 Over $\CC$, the reduced sextics with exactly ten @{term:def:nodal-curve/ordinary-nodes} and no other singularities have exactly five @{term:not:sextic-singular-type/singular-types}. They are distinguished by component-degree partitions $6$, $5+1$, $4+2$, $3+3$, and $4+1+1$, with the internal node counts and genera below. Each component has dimension seventeen. Only the first is $T_{\mathrm{irr}}$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:five-ten-nodal-sextic-types"}
 Let $\Sigma_{10}\subset\mathbb P^{27}$ be the locus of reduced plane sextics with exactly ten @{term:def:nodal-curve/ordinary-nodes} and no other singularities. Write $Z=\bigcup_{i=1}^l Z_i$ for the distinct @{term:def:irreducible-closed-subset/irreducible} components, $d_i=\deg Z_i$, and $\delta_i$ for their self-nodes. Every intersection between distinct components is transverse, no three components meet at a point, and no intersection is a self-node of a component (otherwise the total curve would not have an @{term:def:nodal-curve}). Bézout and the genus formula therefore give
 
 $$
@@ -322,7 +322,7 @@ $$\mathfrak S_{10},\quad\mathfrak S_5\times\mathfrak S_5,\quad\mathfrak S_8\time
 These are marked @{term:def:lattice/lattice} @{term:def:group-orbit/stabilizers}, not a new geometric monodromy assertion. Only the first type has $P=S_\Co$ and $P^\perp=T_\Co$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:ten-nodal-sextic-marked-glue"}
 Let $H$ be the @{term:def:pullback-of-divisor/pullback} of the line class on the resolved double sextic, and $r_j$, $1\le j\le10$, the effective exceptional roots above the nodes. Put
 
 $$
@@ -369,7 +369,7 @@ Let $L^\iota$ be the sublattice of $L$ fixed by $\iota$.
 4. If $Z$ has only singularities of types $A_1$, $D_{2n}$ with $n\geq 2$, $E_7$ and $E_8$, then $L^\iota = L$. If $Z$ has only singularities of type $A_1$, then $\Lambda_S(2)\cong L$ as @{term:def:lattice/lattices} (see [@YZZ25, §5.3]).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sextic-cover-involution-on-root-lattice"}
 The blowup decomposition for cohomology adds the classes of the total exceptional transforms orthogonally to $f^*h$.
 For the degree-two map $p$, push-pull gives $p_*p^*=2$ and the projection formula doubles the intersection form.
 Thus $p^*$ is an isometric embedding after scaling, with $p^*f^*h=H$.
@@ -397,7 +397,7 @@ is an algebraic open embedding with @{term:def:codomain-of-a-map/image} $\Gamma_
 When the sextics of type $T$ have only nodes, $\per_T$ is moreover an @{term:def:isomorphism-of-objects/isomorphism} of orbifolds onto $P\Gamma_T\backslash(D(Q) - \mch_T)$ [@YZZ25 §1, §3.2, §3.3, §6.2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:occult-period-map-sextics"}
 
 This is [@YZZ25, Prop. 3.2, Thms. 3.3, 3.4 and 4.11, Prop. 6.6].
 :::
@@ -418,7 +418,7 @@ $$
 between the GIT compactification of $\mcm_T$ and the @{term:def:looijenga-compactification} of @def:looijenga-compactification applied to $\Gamma_T\backslash(D(Q) - \mch^{*}_T)$, compatibly with the corresponding statement of Shah and Looijenga for the whole space of sextics, $\overline{\mcm}\cong\overline{\Gamma_1\backslash D(\Lambda_1)}^{\,\mch_\infty}$ [@Sha80; @Loo02]; the two vertical maps of the resulting square are normalizations onto their @{term:def:codomain-of-a-map/images} (see [@YZZ25 §4.2]).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:git-equals-looijenga"}
 
 This is [@YZZ25, Thm. 4.1, Lem. 4.8 and Thm. 4.11].
 :::
@@ -438,7 +438,7 @@ W(L) = \theset{\pm 1}^{10},
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sextic-group-as-normalizer"}
 The @{term:def:reflection/reflection-group} fixes $Q$ pointwise, and its roots span the exceptional subspace.
 Preserving this fixed space is equivalent inside $\Gamma_1$ to normalizing $W$ by [@YZZ25, Lemma 4.3].
 The restriction to the fixed space is precisely the @{term:def:hsd-arithmetic-subgroup/arithmetic} action on the @{term:def:hsd-period-domain/period-domain} (see [@YZZ25, Lemma 4.5]).
@@ -455,7 +455,7 @@ so the gluing subgroup $H_0 = \Lambda_1/(P\oplus Q)\leq A_P\oplus A_Q$ has order
 If some $g\in\Gamma_W$ acts nontrivially on $A_P$ --- in particular if its signed permutation of the ten classes is not a diagonal change of signs, so that it carries $r_i$ to $\pm r_j$ with $i\neq j$ --- then $\Gamma_{10A_1}\not\subseteq\discriminantkernel{T_\Co}$, and the inclusion $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{10A_1}$ is [strict]{.other-sense}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:ten-a1-permutation-forces-strictness"}
 
 Let $g\in\Gamma_W$ be such an element, with $\psi\definedas\restrictionof{g}{P}$, $\varphi\definedas\restrictionof{g}{Q}$ and class actions $\bar\psi$, $\bar\varphi$; here $g(P) = P$ because $\Gamma_W$ normalizes $W(L)$, whose generators determine the classes $r_i$ up to sign (@prop:sextic-group-as-normalizer). The isometry $g$ @{term:def:group-orbit/preserves} $P\oplus Q$ and $\Lambda_1$, hence @{term:def:group-orbit/preserves} $H_0$, which projects isomorphically onto $A_P$: put $\gamma\definedas p_Qp_P^{-1}$, so that $H_0$ is the graph of $\gamma$ over $A_P$. For $x\in A_P$ the class $(x,\gamma x)$ lies in $H_0$, hence so does $(\bar\psi x,\bar\varphi\gamma x)$, and a graph meets the @{term:def:base-scheme/fibre} over $\bar\psi x$ in one point: $\bar\varphi\gamma x = \gamma\bar\psi x$. If $\bar\psi\neq\id$ then $\bar\varphi$ is not the identity on $\gamma(A_P)$, hence $\varphi\notin\discriminantkernel{Q} = \discriminantkernel{T_\Co}$. Since $\Gamma_{10A_1} = \Gamma_W|_Q$ (@prop:sextic-group-as-normalizer), it contains this $\varphi$; and $\widetilde\Orth^+(T_\Co)\subseteq\discriminantkernel{T_\Co}$ by its definition (@def:gamma-co-groups). Finally $\bar\psi[r_i/2] = [\pm r_j/2]\neq[r_i/2]$ for $i\neq j$, because $r_j\mp r_i$ has a coordinate equal to $1$ and so is not in $2P$.
 :::
@@ -490,7 +490,7 @@ The root @{term:def:lattice/lattices} $R$ that arise from a @{term:not:sextic-si
 The [maximal]{.other-sense} @{term:def:rank-of-free-module/rank} of such an $R$ is $19$, and the number of such $R$ of @{term:def:rank-of-free-module/rank} $19$, $18$, $17$, $16$ is $519$, $987$, $975$, $782$ respectively [@YZZ25, §1; @Yan96, Thm. 2.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sextic-root-lattice-counts"}
 On the resolved double plane the exceptional @{term:def:lattice/lattice} is @{term:def:definiteness/negative-definite} and perpendicular to the positive @{term:def:pullback-of-divisor/pullback} of a line.
 A @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface} has Picard @{term:def:rank-of-free-module/rank} at most twenty, so the @{term:def:rank-of-free-module/rank} is at most nineteen.
 Apply the realizability criterion for ADE graphs in [@Yan96, Theorem 2.1].

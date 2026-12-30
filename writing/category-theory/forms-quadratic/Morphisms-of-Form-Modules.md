@@ -18,7 +18,7 @@ If $b_M$ is @{term:def:polarization/nondegenerate} then $f$ is @{term:def:inject
 In particular every @{term:def:cells/morphism} of $\mathbf{Lat}_R^{\mathrm{nd}}$ is @{term:def:injective-map/injective}, hence a monomorphism.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:form-morphism-injective"}
 
 For $x\in\ker f$ and every $y\in M$,
 $$
@@ -43,7 +43,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sum-of-form-morphisms"}
 
 Expanding by bilinearity,
 $$
@@ -72,7 +72,7 @@ The pair $(0,0)$, with $0$ the zero $R$-module and its unique bilinear form, is 
 For an object $(M,b_M)$, the set $\Hom_{\mathcal B_{R,W}}\qty{(M,b_M),(0,0)}$ has one element if $b_M=0$ and is empty otherwise.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:form-initial-object"}
 
 Let $j\colon 0\to M$ and $k\colon M\to0$ be the unique $R$-linear maps; there is exactly one of each, since the zero module is initial and @{term:def:initial-terminal/terminal} in $R\text{-}\mathbf{Mod}$.
 The zero module carries exactly one bilinear form, so $j^{*}b_M$ is that form and $j$ is a @{term:def:cells/morphism} $(0,0)\to(M,b_M)$; being the only linear map $0\to M$, it is the only such @{term:def:cells/morphism}.
@@ -87,7 +87,7 @@ Then $F_M$ does not preserve the @{term:def:initial-terminal/initial-object}, so
 For $R$ a Dedekind [domain]{.other-sense} and $M$ an $R$-lattice the same holds for $F_M$ on $\mathbf{Lat}_R$; in particular the @{term:def:hyperbolic-stabilization/hyperbolic-stabilization} $S=F_{H(R)}$ has no @{term:def:adjunction/right-adjoint}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:summand-functor-no-right-adjoint"}
 
 By @prop:form-initial-object the pair $(0,0)$ is initial in $\mathcal B_{R,W}$, and it is an $R$-lattice, so it is initial in the @{term:def:subcategory} $\mathbf{Lat}_R$ as well: the unique @{term:def:cells/morphism} out of it is the same map.
 Now $0\perp M\cong M$, and $\Hom\qty{M,(0,0)}$ is empty by @prop:form-initial-object, since $b_M\neq0$; an @{term:def:initial-terminal/initial-object} admits a @{term:def:cells/morphism} to every object, so $M$ is not initial, and $F_M$ carries an @{term:def:initial-terminal/initial-object} to a non-initial one.
@@ -110,7 +110,7 @@ The zero @{term:def:lattice/lattice} lies in $\mathbf{Lat}_R$ and an @{term:def:
 Consequently a unimodular $M$ with $[M]\neq0$ has $b_M\neq0$, so $F_M$ is not an @{term:def:equivalence-of-objects} of $\mathbf{Lat}_R$ by @prop:summand-functor-no-right-adjoint, while a unimodular $M$ for which $F_M$ is an @{term:def:equivalence-of-objects} has $[M]=0$ and induces the identity on $W(R)$ by @thm:witt-shift-by-summand.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:invertible-summand"}
 
 The zero module is @{term:def:finitely-generated-projective-module}, so $(0,0)$ is an $R$-lattice and the unit of the monoidal structure lies in $\mathbf{Lat}_R$; the underlying module of $M\perp N$ is $M\oplus N$ by @def:orthogonal-sum, and a @{term:def:preadditive/biproduct} of @{term:def:finitely-generated-projective-module} modules is @{term:def:finitely-generated-projective-module}, so the @{term:def:orthogonal-sum} of @{term:def:lattice/lattices} is a @{term:def:lattice/lattice}.
 
@@ -128,7 +128,7 @@ Then $\mathcal B_{R,R}$ has no @{term:def:initial-terminal}.
 If $R$ is in addition a Dedekind [domain]{.other-sense}, then $\mathbf{Lat}_R$ has no @{term:def:initial-terminal}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:form-no-terminal"}
 
 Write $\langle1\rangle$ for the object $(R,b)$ with $b(x,y)=xy$; it lies in $\mathcal B_{R,R}$, and in $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, $R$ being a @{term:def:finitely-generated-projective-module} module over itself.
 
@@ -156,7 +156,7 @@ Then $\mathcal B_{R,R}$ has no @{term:def:preadditive/zero-object}, so it is not
 For $R$ a Dedekind [domain]{.other-sense} with $4\cdot1_R\neq0$ the same conclusions hold for $\mathbf{Lat}_R$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:form-not-additive"}
 
 An @{term:def:preadditive/additive-category} is an $\mathbf{Ab}$-category with a @{term:def:preadditive/zero-object} and finite products [@Wei94, §A.4, paragraph before Definition A.4.2].
 A @{term:def:preadditive/zero-object} is an object that is both initial and @{term:def:initial-terminal/terminal}, so a category with no @{term:def:initial-terminal} has no @{term:def:preadditive/zero-object} and is not additive.
@@ -179,7 +179,7 @@ Then $\mcc^{\heartsuit}$ is equivalent to the nerve of its @{term:def:model-cate
 Consequently, for $R$ with $4\cdot1_R\neq0$, no $t$-structure on a @{term:def:stable-infinity-category/stable} $\infty$-category has heart equivalent to the nerve of $\mathcal B_{R,R}$, or of $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, by @thm:form-not-additive.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:no-heart"}
 
 The first two clauses are the cited result [@Lur09, Def. 6.11 and Rmk. 6.12]: the heart of a $t$-structure is equivalent to the nerve of its @{term:def:model-category/homotopy-category}, and that @{term:def:model-category/homotopy-category} is abelian.
 Suppose $\mcc^{\heartsuit}\simeq\mathrm N(\mcb)$ with $\mcb$ one of $\mathcal{B}_{R,R}$ or $\mathbf{Lat}_R$; by the first clause $\mcc^{\heartsuit}\simeq\mathrm N(\operatorname{Ho}\mcc^{\heartsuit})$ as well, so $\mathrm N(\mcb)$ is equivalent to the nerve of an @{term:def:abelian-category}.

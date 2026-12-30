@@ -122,7 +122,7 @@ Then the @{term:def:k3-surface/k3-surface} $X$ has two commuting @{term:def:endo
 The surface $X$ and both @{term:def:endomorphism-monoid/involutions} are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-cover-two-involutions"}
 The two line bundles representing the numerical class differ by $K_Z$, so they determine the same doubled @{term:def:linear-system-divisors/linear-system}.
 Its @{term:def:codomain-of-a-map/image} $W$ and the double cover $Z\to W$ are intrinsic.
 The nonzero @{term:def:torsion-module/torsion} class of $\operatorname{Cl}(W)$ determines a second double cover $Y\to W$.
@@ -174,7 +174,7 @@ C = 6H - 2\Sum_{i=1}^{10} E_i = -2K_S
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:canonical-perp-is-e10"}
 
 The expression for $K_S$ is the blowup formula, and $D\cdot K_S = -3a + \Sum_i b_i$, which vanishes if and only if $\Sum_i b_i = 3a$.
 Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it [splits]{.other-sense} (@def:lattice-split) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of @{term:def:signature} $(1, 9)$.
@@ -229,7 +229,7 @@ $$
 The class $h_\Co$ is big and @{term:def:nef-cone/nef} and is not @{term:def:ample-line-bundle}. Relative semiampleness and Cartier descent are established in @thm:coble-relative-degree-two-contraction.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-polarization-degrees"}
 
 The blowdown has @{term:def:degree-of-finite-morphism/degree} one and the cover has @{term:def:degree-of-finite-morphism/degree} two, so the
 projection formula gives the four self-intersections.
@@ -273,7 +273,7 @@ So $h_\Co$ is nonnegative on each $E_i$, on $C$, and on every class $\delta$ wit
 $H\cdot K_S = -3$ and $h_\Co\cdot K_S = 0$. So $H\notin K_S^{\perp}$ and $H\neq h_\Co$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:hyperplane-class-not-coble-polarization"}
 By @prop:canonical-perp-is-e10, $K_S = -3H+\Sum_iE_i$, so $H\cdot K_S = -3$.
 By @def:coble-polarization-classes, $h_\Co\in K_S^{\perp}$.
 :::

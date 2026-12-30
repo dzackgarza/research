@@ -9,7 +9,7 @@ The space $V^*$ is an @{term:def:irreducible-closed-subset/irreducible} normal a
 There are finitely many automorphic forms of one weight whose map $V^*\to\PP^N$ is an @{term:def:isomorphism-of-objects/isomorphism} onto a normally @{term:def:projective-variety/projective} @{term:def:closed-subvariety/subvariety} of $\PP^N$ [@BB66, Thm. 10.11].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:baily-borel-compactification"}
 Apply [@BB66, §10.1] to $X$ and $\Gamma$, including $X$ itself among the @{term:def:hsd-boundary-component/rational-boundary-components}.
 There are finitely many $\Gamma$-orbits of components.
 Two points of the same representative $F_i$ become identified precisely under its @{term:def:group-orbit/stabilizer}, whose effective action on $F_i$ is $\Gamma(F_i)$.

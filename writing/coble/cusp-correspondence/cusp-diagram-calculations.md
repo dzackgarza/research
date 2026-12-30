@@ -108,7 +108,7 @@ Let $v_0$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/is
 with every bond of label $3$ except $8-9$, of label $4$. It is the chamber $\mathcal M^{(2,4)}$ of [@AN06, Table 1], entry $N = 10$, that is $(r,a,\delta) = (9,9,1)$ with $k = 0$, $g = 2$ and $l(H) = 0$; the [source]{.other-sense}'s convention is that a @{term:not:reflection-groups-sign-convention} of @{term:def:rank-of-free-module/rank} $r$ has @{term:def:signature} $(1, r-1)$, here $(1,8)$, with roots of square $-2$ and $-4$, which is this volume's convention. Its normalized Coxeter Gram matrix lies over $\QQ[\sqrt2]$ (the integral lattice-root Gram matrix is a separate matrix), it has $8$ finite vertices and one ideal vertex, and its $f$-vector is $(9,36,84,126,126,84,36,9,1)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-cusp-chamber"}
 The single cusp and its boundary @{term:def:lattice/lattice} follow from @thm:unpolarized-cusps.
 Apply [@AN06, Theorem 3.1 and Table 1, entry 10] to that @{term:def:lattice/lattice} with invariants $(9,9,1)$.
 The [source]{.other-sense}'s diagram and this @{term:not:coxeter-polytope-faces} list agree node by node, under
@@ -180,7 +180,7 @@ Type III faces. These give the $510$ $W$-orbits of Type III @{term:def:closed-co
 For a specified relevant/irrelevant partition, the generalized Coxeter construction has @{term:def:maximal-cone-of-fan/maximal-cones} $C_{\mathrm{gen}}=\bigcup_{h\in W_{\mathrm{irr}}}hC$ and their translates, with their actual faces. An original Coxeter face maps to the smallest generalized face containing its relative interior; other faces need not remain unchanged after a @{term:not:coxeter-polytope-faces} is removed (@def:generalized-coxeter-semifan). The relevance partition in [@AEGS25, §5.2, p. 610] is proved from the actual Enriques/K3 ramification divisor. For the direct Coble stable-pair problem, construct its relative divisor and families and compare them with these @{term:def:hsd-arithmetic-subgroup/arithmetic} restrictions as in @qst:coble-stable-pair and @qst:ksba_semitoroidal_comparison_residual. The geometric @{term:not:coxeter-polytope-faces}/@{term:def:semitoroidal-compactification/semifan} [comparison]{.other-sense} is research#768, using #669 and #740.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-coxeter-semifan"}
 (1) is [@AEGS25, Def. 5.1], read with @thm:coble-cusp-chamber. The criterion stated there for the @{term:def:semitoroidal-compactification/semifan} to be a fan is that the Coxeter polyhedron $P$ have finite volume, equivalently that $W$ have finite @{term:def:index} in $\Orth(\Lambda)$; the chamber here is a simplex of finite volume with one ideal vertex, its $f$-vector being $(9,36,84,126,126,84,36,9,1)$ and its transcript reporting one vertex at infinity.
 
 (2) Type II rays are @{term:def:isotropic-subspace/isotropic} rays on the rational boundary of the @{term:not:reflection-groups-sign-convention/positive-cone}. A vertex is ideal exactly when the diagram of the @{term:not:coxeter-polytope-faces/walls} through it is @{term:def:elliptic-subdiagram/parabolic}; a finite vertex has an @{term:def:elliptic-subdiagram/elliptic} diagram. The vectors $u_j$ in @thm:coble-cusp-chamber prove directly that exactly one of the nine one-node deletions is @{term:def:elliptic-subdiagram/parabolic}. The retained integral roots and the quotient by $\ZZ u_1$ identify its affine configuration as $\wt B_7(2)$ and its quotient @{term:def:lattice/lattice} as $A_1^{\oplus7}$. This agrees with the cited integral plane-quotient calculation. The @{term:def:weyl-chamber} theorem gives all other Type II rays as translates of this ray; uniqueness is a statement about the ray in the fundamental chamber and the resulting $W$-orbit.
@@ -209,7 +209,7 @@ and $(S,\Delta)$ is lc (hence slc): the two smooth curves form a simple normal c
 :::
 
 
-::: {.proof}
+::: {.proof proves="prop:coble-pair-boundary"}
 
 (1) Blow up the node $q=\varphi_h(\mathfrak c)$ of $D$. The map factors through a finite double cover of this partial resolution, and the @{term:def:codomain-of-a-map/inverse-image} of its exceptional $(-2)$-curve is $\mathfrak c$ [@CD12, Lemma 3.10 and proof of Theorem 3.5]. The branch curve is the smooth genus-four @{term:def:strict-transform} of a quadric section through $q$. The three remaining nodes each have a single isolated fixed point over them [@DK25, §9.6, discussion following Theorem 9.6.1]. The smooth branch lifts to $W$ and the isolated points have codimension two, so $W$ gives the ramification divisor of the finite map.
 
@@ -236,7 +236,7 @@ $$
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-pair-class"}
 
 (1) On $S\smallsetminus\mathfrak c$, Hurwitz in codimension one gives $K_S\sim\varphi_h^*K_D+W$ by @prop:coble-pair-boundary(1). The @{term:def:complete-intersection-variety} of two quadrics in $\PP^4$ has $\omega_D=\mathcal O_D(-1)$. Thus $W-K_S-2h$ is trivial away from $\mathfrak c$, so
 $$
@@ -269,7 +269,7 @@ Keep $S,h,\mathfrak c,W$ as in @prop:coble-pair-class. Then $\Pic(S) = E\perp\ZZ
 Consequently $W\cdot C>0$ for every @{term:def:irreducible-closed-subset/irreducible} curve of negative square.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-negative-curves"}
 (1) @{term:not:divisor-adjunction/initial-adjunction} on the smooth surface $S$ gives $2p_a(C)-2 = C^2 + K_S\cdot C = C^2 - m$, so $p_a(C) = 1 + \tfrac12(C^2-m)$, which is a non-negative integer; hence $C^2 \ge m-2$, and $C^2<0$ gives $m < 2$.
 
 (2) is the formula $W\cdot C = 2(h\cdot x) - m$ with $m\le-1$ and $h\cdot x = h\cdot C \ge 0$, the latter because $h$ is @{term:def:nef-cone/nef} and $C$ is effective.
@@ -283,7 +283,7 @@ Consequently $W\cdot C>0$ for every @{term:def:irreducible-closed-subset/irreduc
 Let $S,h,W,\mathfrak c$ be as in @prop:coble-pair-boundary. Then $W$ is @{term:def:ample-line-bundle}, and for $0<\eps\le\tfrac12$ the pair $\qty{S,\;\tfrac12\mathfrak c+\eps W}$ is a KSBA @{term:def:ksba-compactification/stable-pair}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-pair-ksba"}
 Ampleness by the Nakai--Moishezon criterion, in the two cases of the sign of $C^2$ for an @{term:def:irreducible-closed-subset/irreducible} curve $C$.
 
 $W^2 = 7>0$ by @prop:coble-pair-class(1).

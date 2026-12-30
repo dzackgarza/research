@@ -20,7 +20,7 @@ $$
 [@CDL25, (5.3.1)].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nikulin-fixed-locus"}
 If $H$ is @{term:def:ample-line-bundle}, then $H+\sigma^*H$ is an invariant @{term:def:ample-line-bundle/ample-class}.
 An invariant integral cohomology class pairs trivially with the entire @{term:not:k3-automorphism-data/transcendental-lattice} because $\sigma^*$ acts there by $-1$.
 Thus the @{term:def:invariant_coinvariant_lattices/invariant-lattice} in $H^2(X;\ZZ)$ is exactly $M$.
@@ -48,7 +48,7 @@ Let $\sigma$ be the covering @{term:def:endomorphism-monoid/involution} of $f$.
 6. For a very general such $S$, the ramification divisor of $f$ is as in @prop:nikulin-fixed-locus with $g = 0$ and $k = n-1$, and $\Pic(X)$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $10+n$ with $a(\Pic(X)) = 12-n$ [@CDL25, §5.4, p. 552].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-k3-cover"}
 The cover is the one in @prop:coble-canonical-cover.
 Its fixed @{term:def:scheme-as-lrs/scheme} is the reduced ramification divisor, with each $\bar C_i$ mapping isomorphically to $C_i$.
 Since $f^*C_i=2\bar C_i$ and @{term:def:pullback-of-divisor/pullback} doubles @{term:def:intersection-number-divisor-curve/intersection-numbers}, $\bar C_i^2=-2$.
@@ -83,7 +83,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:double-cover-is-k3"}
 
 The @{term:def:canonical-bundle} formula for a [cyclic]{.other-sense} double cover branched along $B\in\abs{\mcl^{\tensor_{\OO_S} 2}}$ gives
 $$
@@ -130,7 +130,7 @@ S_\Co \cong \generators{2}\oplus\generators{-2}^{10} = \latI_{1, 10}(2) = (11, 1
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-invariant-lattice"}
 
 If $f^*D = 0$ then $2D = f_* f^* D = 0$, and $\Pic(S)\cong\latI_{1, 10}$ is @{term:def:torsion-free-module/torsion-free}, so $D = 0$; thus $f^*$ is @{term:def:injective-map/injective}.
 As $f$ has @{term:def:degree-of-finite-morphism/degree} $2$, one has $f_* f^* = 2$, and the projection formula gives, for all $D, D'\in\Pic(S)$,
@@ -194,7 +194,7 @@ A choice of such a @{term:def:based-module} is a marking of $S$, and it defines 
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:blowup-geometric-basis"}
 
 For $N = 0$, $\Pic(\PP^2)\cong\bZ$ with generator the class $h$ of a line, $h^2 = 1$ [@Har77, V Ex. 1.4.2], and $K_{\PP^2} = -3h$ [@Har77, V Ex. 1.4.4].
 For $N\geq 1$, assume the assertion for $S_{N-1}$, with @{term:def:based-module} $e_0', \ldots, e_{N-1}'$.
@@ -221,7 +221,7 @@ For a general $S$ the second inclusion is an equality.
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-k3-cover-lattice-chain"}
 
 By @prop:blowup-geometric-basis (3), $f^*$ is @{term:def:injective-map/injective} with @{term:def:codomain-of-a-map/image} $f^*\Pic(S)\cong\latI_{1,N}(2)$.
 By @prop:coble-k3-cover (2), $\rank\Pic(S) = \rho(S) = 10+n$, so $\rank f^*\Pic(S) = 10+n$.

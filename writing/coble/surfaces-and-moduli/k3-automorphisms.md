@@ -18,7 +18,7 @@ These are bounds on finite subgroups; $\Aut(X)$ itself can be
 infinite.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-finite-automorphism-bounds"}
 Take the character on $H^0(X,\omega_X)$.
 Its @{term:def:kernel-cokernel} is the symplectic subgroup, to which [@Muk88, Theorem 0.6] applies, and [@Muk88, Example 0.4] supplies the equality case.
 For the whole @{term:def:permutation-representation/faithful} action apply [@Kon99, §0, Theorem (1)–(2), p. 1245].
@@ -82,7 +82,7 @@ In @not:k3-automorphism-data:
 5. The @{term:def:group/group} $G_X$ is finite. If $T$ has [odd]{.other-sense} @{term:def:rank-of-free-module/rank}, then $G_X=\{\pm\id\}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-ns-transcendental"}
 
 (1) $S$ is the @{term:def:group/group} of classes of type $(1,1)$ [@PS24, Proposition B.2.5].
 If $nx\in S$ with $x\in L$ and $n\neq0$, then $x$ has type $(1,1)$, so $x\in S$; hence $S$ is @{term:def:saturation/primitive}.
@@ -119,7 +119,7 @@ The @{term:def:group/group} $W(S)$ @{term:def:group-orbit/preserves} $\mathcal C
 If $\rho\geq2$, then $\Orth^+(S)$ is the @{term:def:group/group} $\Orth^+(S)$ of @prop:spinor-plus-cone-components.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:k3-positive-cone-component"}
 
 Put $P\definedas\theset{x\in S\tensor\RR\st x^2>0}$, and let $P_0$ be the component of $P$ that contains the connected set $\Amp(X)$ (@def:ample-cone).
 The set $P$ has exactly the two components $P_0$ and $-P_0$.
@@ -157,7 +157,7 @@ P_S \arrow[r,"a"'] & Q
 For an [elliptic]{.other-sense} $K3$ surface of Picard @{term:def:rank-of-free-module/rank} $2$ this is [@MS24, equation (3.15)].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:k3-aut-fibre-product"}
 
 By the Torelli theorem [@MS24, Theorem 2.3] with $Y=X$, every @{term:not:k3-automorphism-data/hodge-isometry} $g$ of $L$ with $g(\Amp(X))=\Amp(X)$ equals $f_*$ for a unique $f\in\Aut(X)$.
 Each $f_*$ is a @{term:not:k3-automorphism-data/hodge-isometry} that @{term:def:group-orbit/preserves} $\Amp(X)$, because $f$ maps @{term:def:ample-line-bundle} divisors to @{term:def:ample-line-bundle} divisors.
@@ -186,7 +186,7 @@ In @not:k3-automorphism-data, put $A_1\definedas\ker a=P_S\intersect\widetilde\O
 2. The restriction $\Aut(X)\to P_S$ has @{term:def:kernel-cokernel} isomorphic to $\ker\qty(G_X\to\Orth(A_T))$; $t$ in that @{term:def:kernel-cokernel} corresponds to the extension of $\id_S\perp t$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:k3-aut-projection-kernels"}
 
 In the @{term:def:pullback-square/fibre-product} of @thm:k3-aut-fibre-product, the pairs with second component $1$ are the pairs $(s,1)$ with $a(s)=b(1)=1$, that is, $s\in A_1$.
 The pairs with first component $1$ are the pairs $(1,t)$ with $b(t)=1$.
@@ -203,7 +203,7 @@ $$
 The @{term:def:group/group} $\widetilde\Orth^+(S)$ is $\Orth^{-,\#}(S)$ and $W(S)$ is $\mathsf W^-(S)$ in the notation of [@PS24, §19.1 and §20.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-symplectic-aut"}
 
 [@PS24, Theorem 20.1.1] identifies the @{term:def:group/group} of symplectic automorphisms with the @{term:def:group/group} of extensions of $s\perp\id_T$ for $s\in\Orth^{-,\#}(S)$ that preserve the @{term:def:ample-cone}, and identifies this @{term:def:group/group} with $\Orth^{-,\#}(S)/\mathsf W^-(S)$.
 An element of $P_S$ @{term:def:group-orbit/preserves} $\mathcal C_S\supseteq\Amp(X)$ (@lem:k3-positive-cone-component), so these $s$ are exactly the elements of $A_1$.
@@ -220,7 +220,7 @@ a(P_S)=\rho_{S,q}\qty(\Orth^+(S)).
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:k3-ample-discriminant-image"}
 
 Let $r\in S$ with $r^2=-2$ and let $x\in S^\#$.
 By @prop:integrality-root-reflections, extended linearly to $S\tensor\QQ$, $s_r(x)=x+(x\cdot r)r$, and $x\cdot r\in\ZZ$.
@@ -245,7 +245,7 @@ In @not:k3-automorphism-data, suppose $\rho\geq2$.
 Then the subgroup of $\Orth(S)$ that @{term:def:group-orbit/preserves} @{term:def:positive-sign-structure/positive-sign-structures} (see [@AD15, §3.7]) is $\Orth^+(S)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:k3-sign-structure"}
 
 A @{term:def:positive-sign-structure} on $S$ is an @{term:def:free-module-orientation/orientation} of a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry @{term:def:group-orbit/preserves} or reverses it [@AD15, §3.7].
 The same definition gives a homomorphism $\det_+\colon\Orth(S\tensor\RR)\to\theset{\pm1}$.
@@ -268,7 +268,7 @@ $$
 The @{term:def:group/group} $\operatorname{MM}^+(N)$ is $\mathrm E_+(N)$ in [@AD15, §3.7, equation (3.18)], and $\rho_{N,q}$ is the homomorphism $d$ of [@AD15, §3.2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:signed-miranda-morrison"}
 Apply the signed version of the Miranda–Morrison sequence in [@AD15, §3.7, equation (3.18)].
 Its hypotheses are exactly evenness, nondegeneracy, indefiniteness and @{term:def:rank-of-free-module/rank} at least three.
 The automorphisms of the finite quadratic form in that sequence are $\Orth(A_{N,q})$.
@@ -299,7 +299,7 @@ $$
 is @{term:def:exact-pair/exact}, with $A_1$ as in @cor:k3-aut-projection-kernels and $\operatorname{ob}_X$, $A_2$ as in @def:k3-mm-obstruction.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:k3-aut-four-term"}
 
 Exactness at $A_1$ and at $\Aut(X)$ is @cor:k3-aut-projection-kernels (1).
 By @thm:k3-aut-fibre-product, the @{term:def:codomain-of-a-map/image} of $\Aut(X)\to G_X$ is $\theset{t\in G_X\st b(t)\in a(P_S)}$.
@@ -321,7 +321,7 @@ $$
 and $A_2$ is the subgroup $e_S^+\qty(b(G_X))$ of $\ker\qty(\operatorname{MM}^+(S)\to g(S))$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:k3-signed-mm-cokernel"}
 
 By exactness of @thm:signed-miranda-morrison, $\rho_{S,q}(\Orth^+(S))=\ker e_S^+$ is a normal subgroup and $\im e_S^+=\ker(\operatorname{MM}^+(S)\to g(S))$.
 The first @{term:def:isomorphism-of-objects/isomorphism} theorem gives the @{term:def:isomorphism-of-objects/isomorphism}.
@@ -340,7 +340,7 @@ P_S\times_Q\Orth(T) \arrow[r] & \Orth(T)
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:k3-aut-full-orthogonal"}
 
 An isometry of $L$ that @{term:def:group-orbit/preserves} $S$ @{term:def:group-orbit/preserves} $T=S^{\perp L}$.
 By @cor:lifting-unimodular and the uniqueness clause of @thm:automorphism-lifting-criterion, $g\mapsto(g|_S,g|_T)$ is a bijection from such isometries to pairs $(s,t)\in\Orth(S)\times\Orth(T)$ with $\bar s_q=b(t)$, as in the proof of @thm:k3-aut-fibre-product.
@@ -354,7 +354,7 @@ In @not:k3-automorphism-data, suppose $X$ is [elliptic]{.other-sense} and $\rho=
 Then $a\colon P_S\to Q$ is @{term:def:injective-map/injective}, so $A_1=1$ and $f\mapsto f_*|_T$ embeds $\Aut(X)$ in $G_X$ with @{term:def:codomain-of-a-map/image} $b|_{G_X}^{-1}(a(P_S))$ [@MS24, Proposition 3.10 and its proof].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-aut-elliptic-rank-two"}
 The two boundary rays of the @{term:not:reflection-groups-sign-convention/positive-cone} of $S$ are rational because one of them is generated by a @{term:def:base-scheme/fibre} and $S$ has @{term:def:rank-of-free-module/rank} two.
 An isometry preserving the @{term:def:ample-cone} either fixes both @{term:def:saturation/primitive} generators and is the identity, or interchanges them.
 In the second case both rays are @{term:def:nef-cone/nef}.
@@ -395,7 +395,7 @@ In @cons:k3-aut-group-generators:
 3. The pairs returned in step 5 generate $P_S\times_Q G_X\cong\Aut(X)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-aut-pullback-group-generators"}
 
 (1) The action of $P_S$ on $H$ is transitive, and the @{term:def:group-orbit/stabilizer} of $1$ is $\ker a=N$; so $[P_S:N]=\abs{H}$.
 @lem:schreier-stabilizer, applied to this action with the point $1$ and the elements $r_h$, gives $N=\generators{Y_N}$.
@@ -429,7 +429,7 @@ $$
 If $K=1$, then $\Aut(X)\cong N$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-aut-cyclic-presentation"}
 
 $N=\ker a$ is normal in $P_S$, and $a(s^m)=b(t^m)=1$, so $s^m\in N$.
 The two identities hold in $P_S\times G_X$ because $t\,1\,t^{-1}=1$ and $t^m=1$.
@@ -457,7 +457,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-aut-marking"}
 
 Conjugation by $\varphi$ is an @{term:def:isomorphism-of-objects/isomorphism} $\Orth(L)\isoto\Orth(\lkt)$.
 It maps the Hodge isometries of $L$ that preserve $\Amp(X)$ onto the displayed @{term:def:group/group}.

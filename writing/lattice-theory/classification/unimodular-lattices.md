@@ -24,7 +24,7 @@ $$
 For each @{term:def:signature} $(p,q)$ with $p,q>0$, there is exactly one @{term:def:odd-lattice/odd} unimodular isometry class; there is exactly one @{term:def:even-lattice/even} unimodular isometry class if $\signature{L}\equiv0\pmod8$, and none otherwise [@Ser73, Ch. V, Thm. 6; @MH73, Ch. II, Thm. 5.3].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:indefinite-unimodular-classification"}
 The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral @{term:def:lattice/lattices} of the indicated @{term:def:signature} and parity. Their uniqueness is the @{term:def:definiteness/indefinite} unimodular classification of [@Ser73, Ch. V, Thm. 6]. In the @{term:def:even-lattice/even} case unimodularity gives $A_{L,q}=0$ by @def:discriminant, hence $\operatorname{Br}(A_{L,q})=0$ by @def:brown-invariant; applying @thm:milgram gives the asserted congruence. The displayed models realize every permitted @{term:def:signature}.
 :::
 
@@ -41,7 +41,7 @@ $$
 with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:witt-group-of-z"}
 
 The @{term:def:isomorphism-of-objects/isomorphism} is [@MH73, Cor. II.4.4].
 Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module/bases} is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
@@ -67,7 +67,7 @@ The rank-$8$ @term:def:even-lattice is $E_8(-1)$. In @{term:def:rank-of-free-mod
 Twisting by $(-1)$ identifies the positive- and negative-definite isometry classes, so the table gives the counts in either @{term:def:definiteness/definite} sign by the @{term:def:sign-twist-equivalence/sign-twist-equivalence} of @def:form-twist.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:definite-unimodular-class-numbers"}
 The class-set formulation is that of @def:genus: all positive-definite @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $n$ lie in the genus of $\latI_{n,0}$, and all positive-definite @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $8k$ lie in the genus of $E_8(-1)^{\perp k}$ [@CS10, Ch. 15, Thms. 9–10]. The @{term:def:lattice-divisibility/divisibility} $8\mid n$ follows from @thm:milgram; the classes in the table are the classical @{term:def:definiteness/definite} enumeration [@CS10, Table 2.2]. The [even]{.other-sense} rank-$24$ classification is due to Niemeier; its $24$ classes are characterized by their @{term:def:root-system-base/root-systems}&#32;[@CS10, Ch. 16, Thm. 4].
 :::
 

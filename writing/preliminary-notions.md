@@ -121,7 +121,7 @@ The following are equivalent:
 3. $p$ is an epimorphism.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:lrs-open-atlas"}
 
 If the @{term:def:codomain-of-a-map/images} cover, a @{term:def:cells/morphism} $U\to Y$ equalizing the projections of $U\times_X U$ is a family of @{term:def:cells/morphisms} $U_i\to Y$ agreeing on $U_i\times_X U_j$.
 The continuous maps and the homomorphisms of structure sheaves glue uniquely on the open cover.
@@ -178,7 +178,7 @@ is an étale @{term:def:equivalence-relation}. The [comparison]{.other-sense} $U
 Conversely, every étale @{term:def:equivalence-relation} $R\rightrightarrows U$ in @{term:def:scheme-as-lrs/schemes} over $S$ presents an algebraic space $U/R$ with surjective étale atlas $U\to U/R$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:etale-equivalence-relation-atlas"}
 
 Representability of the diagonal makes $R$ a @{term:def:scheme-as-lrs/scheme}, and since $X$ is a sheaf of sets the relation on $U(T)$ is equality of the @{term:def:codomain-of-a-map/images} in $X(T)$ for every test @{term:def:scheme-as-lrs/scheme} $T$.
 Both projections are étale by @{term:def:pullback-square/base-change}.
@@ -203,7 +203,7 @@ is an @{term:def:equivalence-of-objects}.
 Conversely, a groupoid $R\rightrightarrows U$ in algebraic spaces over $S$ with $U$ a @{term:def:scheme-as-lrs/scheme} and with both projections smooth (respectively étale) presents an algebraic stack (respectively Deligne–Mumford stack) with atlas $U\to[U/R]$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:stack-atlas-groupoid"}
 
 Representability of the diagonal gives the algebraic space $R$.
 For a @{term:def:scheme-as-lrs/scheme} $T$, an element of $R(T)$ consists of $a,b\colon T\to U$ and an @{term:def:isomorphism-of-objects/isomorphism} between their @{term:def:codomain-of-a-map/images} in $\mathcal X(T)$; composition, identities and inverses are those of the @{term:def:isomorphism-of-objects/isomorphisms}.
@@ -348,7 +348,7 @@ $$
 are @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:local-system-on-interval"}
 
 The @{term:def:pullback-of-local-system/inverse-image} local system is locally constant on $[0,1]$. Choose a finite chain of overlapping open intervals on each of which it is constant, refining so that consecutive intersections are connected and no nonconsecutive intervals intersect. A section on the first interval extends uniquely across each consecutive overlap because restriction of sections of a constant sheaf to a nonempty connected subinterval is an @{term:def:isomorphism-of-objects/isomorphism}. Starting at either endpoint gives mutually inverse identifications of the global sections with the endpoint @{term:def:stalk/stalk}. The same construction starting at any point identifies the local system with the constant sheaf of its global sections.
 :::
@@ -378,7 +378,7 @@ A @{term:def:transport-and-monodromy/flat-section} over $U$ is a section of $\bL
 3. The @{term:def:transport-and-monodromy/monodromy-representation} $\rho$ is a well-defined @{term:def:group/group} @{term:def:cells/morphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:transport-homotopy-invariant"}
 
 Statement (1) is cited.
 For (2), let $\epsilon$ be the @{term:def:path-connectedness} $\delta$ followed by $\gamma$.

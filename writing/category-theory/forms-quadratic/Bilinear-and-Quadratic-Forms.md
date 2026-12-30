@@ -89,7 +89,7 @@ Its @{term:def:kernel-cokernel/cokernel} is $(N/f(M),V/J,\bar c)$ with the quoti
 $(\ker f,\ker u,b|_{\ker f})$. These constructions do not make this category abelian: $\mathbf{BilMod}_{\mathbb Z}$ is not additive.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:bilmod-cokernels"}
 Bilinearity makes the form descend to $V/J$ in both arguments. If a form @{term:def:cells/morphism} $(g,v)$ kills $(f,u)$, then $g f=0$ and $v u=0$, and
 $v c(fm,n)=c'(gfm,gn)=0$, with the analogous equality in the other argument. Thus both components factor uniquely through the displayed quotients, and the factored maps still preserve the form. This is the @{term:def:kernel-cokernel/cokernel} universal property. The @{term:def:kernel-cokernel} follows because $u b(x,y)=c(fx,fy)=0$ on $\ker f$; every @{term:def:cells/morphism} killed by $(f,u)$ factors through both module @{term:def:kernel-cokernel/kernels}.
 
@@ -170,7 +170,7 @@ followed by @{term:def:polarization-functors/polarization} gives the bilineariza
 Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmetric}. If multiplication by $2$ on $W$ is @{term:def:injective-map/injective}, every @{term:def:skew-symmetric-form} is @{term:def:alternating-form/alternating}. If multiplication by $2$ on $W$ is surjective, every bilinear form is @{term:def:even-bilinear-form/even}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:form-symmetry-relations"}
 For an @{term:def:alternating-form}, $0=q_b(x+y)-q_b(x)-q_b(y)=b(x,y)+b(y,x)$ by bilinearity. If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, then $2b(x,x)=0$, hence $b(x,x)=0$ when multiplication by $2$ is @{term:def:injective-map/injective}. If $2W=W$, take $\widetilde q_b=q_b$; the diagonal of a bilinear form is quadratic since $q_b(rx)=r^2q_b(x)$ and its @{term:def:polarization-functors/polarization} is bilinear.
 :::
 
@@ -354,7 +354,7 @@ $$
 [@Mac98, §IV.5, Thm. 1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orthogonal-galois-connection"}
 
 Take $A=B=M$ in @def:general-pairing-orthogonals. Symmetry identifies its two functors.
 
@@ -415,7 +415,7 @@ The induced @{term:def:cells/morphism} is unique, with $\bar f([x])=[f(x)]$.
 These induced maps preserve identities and composition; in particular, every @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:form-axioms/symmetric} bilinear modules induces an @{term:def:isomorphism-of-objects/isomorphism} of their @{term:def:nondegenerate-reduction/nondegenerate-reductions}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:radical-quotient-descent"}
 
 Symmetry gives $b(\radic(B),M)=0=b(M,\radic(B))$. The @{term:def:kernel-cokernel/cokernel} formula of @prop:bilmod-cokernels therefore leaves the value module $W$ unchanged and gives the asserted quotient form. If $[x]$ lies in its @{term:def:polarization/radical}, then $b(x,y)=0$ for every $y\in M$, so $x\in\radic(B)$ and $[x]=0$.
 
@@ -446,7 +446,7 @@ $$
 is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:orthogonal-decomposition"}
 
 When $W=R$, $M\cong T\perp T^{\perp_b}$ [@MH73, I §3.1].
 For arbitrary $W$ and each $m\in M$, the functional $t\mapsto b(m,\iota(t))$ equals $b(\iota(t_0),\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp_b}$ by symmetry. The @{term:def:kernel-cokernel} of the sum map is zero because $T\cap T^{\perp_b}$ is the @{term:def:kernel-cokernel} of the @{term:def:polarization/perfect} form $b_T$. Here $T^{\perp_b}$ is the @{term:def:orthogonal-complement/orthogonal-complement} of @def:orthogonal-complement with its restricted form.
@@ -466,7 +466,7 @@ a finite sum by finite support of the coordinates.
 Every family $(G_{ij})_{i,j\in I}$ in $R$ arises uniquely in this way.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gram-matrix-free-module"}
 
 The first claim is bilinearity applied to two finite sums, and the second is that a bilinear form is determined by its values on pairs of @{term:def:based-module} vectors, with the displayed formula reconstructing it.
 This is the standard bijection between forms and matrices on a @{term:def:free-module} (see [@MH73, I §2.1]).
@@ -483,7 +483,7 @@ $$
 and two Gram matrices present isomorphic forms exactly when they are congruent in this sense [@MH73, I §2.3].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gram-congruence"}
 
 The change of coordinates in @prop:generating-frame-matrix-lifts specializes to finite @{term:def:based-module/bases}. If $e'_j=\Sum_iP_{ij}e_i$ then
 $$
@@ -541,7 +541,7 @@ Let $b$ be @{term:def:skew-symmetric-form/skew-symmetric} on a @{term:def:free-m
 Then $b$ is @{term:def:alternating-form/alternating} if and only if $b(e_i,e_i)=0$ for every $i$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:alternating-gram"}
 
 For $x=\Sum_ix_ie_i$, bilinearity gives
 $$
@@ -605,7 +605,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:tensor-gram"}
 
 The Gram matrix is the Kronecker product because $(b_M\tensor b_N)(e_i\tensor f_a,e_j\tensor f_b)=b_M(e_i,e_j)b_N(f_a,f_b)$ by @def:form-tensor, and the determinant identity follows from $\det(A\tensor B)=\det(A)^{n}\det(B)^{m}$ [@MH73, I §5.3], which is the multiplicativity of the determinant applied to the factorization $A\tensor B=(A\tensor I_n)(I_m\tensor B)$.
 :::
@@ -663,7 +663,7 @@ Let $M$ be a @{term:def:finitely-generated-projective-module} $R$-module and $b$
 Then every component of $\operatorname{sig}_R(M,b)$ has @{term:def:polarization/radical} dimension $0$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:perfect-form-real-specializations"}
 By @prop:pairing-duality-base-change, the @{term:def:pairing-adjoints/adjoint} after scalar extension along $\sigma$ is the scalar extension of $b^\sharp$. It remains an @{term:def:isomorphism-of-objects/isomorphism}, so its @{term:def:kernel-cokernel} is zero.
 :::
 
@@ -702,7 +702,7 @@ So the @{term:def:signature} of @def:signature is $(\dim V^{+},\dim V^{-},0)$ an
 For a @{term:def:definiteness} $b$ the same conclusions hold with $r=\dim\radic(V)$ nonzero, and $p+q+r=\dim V$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:sylvester"}
 
 This is [@MH73, III §2.5].
 An ordered field has @{term:def:characteristic-of-field/characteristic} $0$, hence $2$ is a unit and
@@ -742,7 +742,7 @@ For a unit $u\in R^\times$, write @{term:not:rank-one-form} for the @{term:def:f
 For units $u,u'\in R^\times$, $\langle u\rangle\cong\langle u'\rangle$ if and only if $u'=\alpha^2u$ for some $\alpha\in R^\times$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:rank-one-isometries"}
 An @{term:def:isomorphism-of-objects/isomorphism} of the underlying rank-one @{term:def:free-module/free-modules} sends the @{term:def:based-module} of the second to $\alpha e$ in the first for a unit $\alpha$. It @{term:def:form-categories/preserves} the form precisely when $u'=b(\alpha e,\alpha e)=\alpha^2u$.
 :::
 

@@ -58,7 +58,7 @@ $$
 with $r_0$ attached to $r_3$ by a single @{term:def:coxeter-diagram-edge/edge}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:unpolarized-coxeter"}
 Signed permutations of the $E_i$ reduce to the ordered region, and the Cremona @{term:def:reflection-in-a-vector/reflection} in $r_0$ reduces the final inequality.
 This is the standard Vinberg chamber for $I_{1,8}$, with the form scaled by $2$.
 
@@ -136,7 +136,7 @@ $$e^{\perp}/\bZ e\cong I_{1,8}(2).$$
 In particular the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ and the one $0$-cusp of $F^{\mathrm{un}}_{\Co}$ have one and the same cusp @{term:def:lattice/lattice}, and the Coxeter data by which they differ are the @{term:def:codomain-of-a-map/images} $\Gamma_e\le\Orth(I_{1,8}(2))$ of their @{term:def:group-orbit/stabilizers}, not the @{term:def:lattice/lattice}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:one-cusp-lattice"}
 By @prop:tco-as-twist, $T_\Co=I_{2,9}(2)$, and $O^+(T_\Co)$ is transitive on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ (@thm:unpolarized-cusps, whose proof is @lem:I29-plus-line-transitivity).
 So there is an isometry $g$ of $T_\Co$ with $g(e)=e_0$ for the representative $e_0$ of @thm:unpolarized-cusps; it carries $\bZ e$ onto $\bZ e_0$ and hence induces an isometry $e^{\perp}/\bZ e\to e_0^{\perp}/\bZ e_0$, which is $I_{1,8}(2)$ by that theorem.
 :::
@@ -162,7 +162,7 @@ The integral @{term:def:elliptic-subdiagram/parabolic} @{term:def:kernel-cokerne
 Choose a positive-cone sheet of $K_v\otimes\bR$ compatible with the [domain]{.other-sense} component and the oriented ray $\bR_{>0}v$. The @{term:def:codomain-of-a-map/image} of $\Stab_{\Gamma^{\mathrm{lab}}_{\Co,2}}(v)$ is $G_v^+=G_v\cap O^+(K_v)$. The unoriented line @{term:def:group-orbit/stabilizer} also contains the central sign, which acts trivially after projectivization.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:cusp-image-is-finite"}
 [Split]{.other-sense} $T_\Co=U(2)\perp K_v$ with $U(2)=\langle v,w\rangle$, $(v,w)=2$, as in @thm:one-cusp-lattice and @prop:cusp-stabilizer-orthogonal-coble. The @{term:def:kernel-cokernel} of $\Stab_{O(T_\Co)}(v)\to O(K_v)$ consists exactly of the isometries
 $$
 u_t(v)=v,\qquad u_t(z)=z-\frac{(z,t)}2v,\qquad
@@ -185,7 +185,7 @@ For $g\in O(K_v)$, the block lift $1_{U(2)}\perp g$ can therefore be corrected b
 Every $(-2)$-reflection of $K_v$ belongs to $G_v^+$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:root-reflections-in-the-labelled-cusp"}
 For $r^2=-2$, $s_r(z)=z+(z,r)r$. For $z\in K_v^*$ the coefficient $(z,r)$ is integral, so $s_r$ is trivial on $A_{K_v}$. The inverse-image formula of @lem:cusp-image-is-finite places it in $G_v$, and @{term:def:reflection-in-a-vector/reflection} in a negative vector @{term:def:group-orbit/preserves} the positive-cone sheet.
 :::
 
@@ -198,7 +198,7 @@ $$
 This single-class formula is special to this representative; it is not the formula for the other three cusps.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:cusp-image-is-the-stabilizer-of-a-class"}
 Here $x=[e/2]\in H$ is nonzero singular and $x^\perp/\langle x\rangle=\langle c\rangle\perp V$. Reduction of $P_x$ gives all of $O(V)$. Every isometry of $A_K$ fixes its @{term:def:two-elementary-isotropic-types/characteristic} class $c=[h/2]$ and restricts to an arbitrary isometry of $V=c^\perp$, so this is all of $O(A_K)$. Apply @lem:cusp-image-is-finite.
 :::
 
@@ -206,7 +206,7 @@ Here $x=[e/2]\in H$ is nonzero singular and $x^\perp/\langle x\rangle=\langle c\
 At the representative of @lem:cusp-image-is-the-stabilizer-of-a-class, $G_v^+=O^+(K)$ and its @{term:def:reflection-in-a-vector/reflection} subgroup is $W^{(2,4)}(K)$. Its chamber is the nine-wall chamber of @thm:unpolarized-coxeter. The other three degree-two cusps have the different @{term:def:group/groups} and chambers of @thm:coble-four-arithmetic-cusp-groups.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:labelled-chamber-is-the-unpolarized-chamber"}
 The equality of @{term:def:group/groups} is @lem:cusp-image-is-the-stabilizer-of-a-class. The full @{term:def:reflection-in-a-vector/reflection} chamber for the @{term:def:lattice/lattice} with invariants $(r,a,\delta)=(9,9,1)$ is [@AN06, §7.1, Table 1 and §9.4.5, case 10a], also recorded in @thm:unpolarized-coxeter.
 :::
 
@@ -232,7 +232,7 @@ $$
 The action of $S_v^+$ on inward @{term:def:facet-maximal-face/facet} normals is @{term:def:permutation-representation/faithful}. The full @{term:def:group/group}'s @{term:def:projective-action} factors through its quotient by the central sign.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-four-arithmetic-cusp-groups"}
 For cusp $2$, @{term:def:elliptic-subdiagram/parabolic} reduction retains $V$. At cusps $3$ and $4$, it fixes $[a]=[b]$. An element of $P_x$ acting trivially on $Q$ fixes $b^\perp\subset V$ pointwise, because its $H$ component is zero there, whereas a nonzero multiple of $x$ has nonzero $H$ component. Such an isometry is the identity, or the transvection in $b$ when $b$ is anisotropic. In case $3$ the @{term:def:kernel-cokernel} is the order-two pair of transvections in $a,b$; in case $4$ it is trivial. Comparing @{term:def:group-orbit/stabilizer} orders in the isometric plus spaces $V,Q$ gives the full @{term:def:group-orbit/stabilizers} stated. In case $5$, splitting a @{term:def:hyperbolic-plane} through $b$ realizes every isometry of $b^\perp/\langle b\rangle$, giving the displayed product. The first three indices count the appropriate vector @{term:def:group-orbit/orbits}. The last counts @{term:def:hyperbolic-plane/hyperbolic-planes}: $135$ nonzero singular vectors, $64$ singular partners pairing to $1$, and two ordered @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-bases} per plane give $135\cdot64/2=4320$.
 
 The @{term:def:lattice/lattice} result used next is [@AN06, §7.1 and the proof of Lemma 7.12, case $N=10$]:
@@ -255,7 +255,7 @@ The chamber construction and its @{term:not:coxeter-polytope-faces} vectors are 
 For the four embeddings and root lists used in @thm:coble-pair-semifan, the distinct projected @{term:not:coxeter-polytope-faces/walls} are the @{term:not:coxeter-polytope-faces/walls} of a fundamental chamber of the @{term:def:group/group} $W_v$ of @thm:coble-four-arithmetic-cusp-groups.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-recorded-facets-are-arithmetic-chambers"}
 Use $p=\alpha+(\alpha,\delta)\delta/2$ for each listed @{term:not:coxeter-polytope-faces} root $\alpha$ other than $\delta$. The integral vectors are those in \texttt{computations/reports/coble\_enriques-white-root-facets.py}; the [complete]{.other-sense} square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct @{term:def:saturation/primitive} normals, all integral in $K_v$, with squares $-2$ or $-4$.
 
 Number the input roots by the one-based \texttt{ROOTS} lists in that file. Let $i$ denote the $i$th simple-root class in $V$, and put $I=2+5+7$ in the binary space. In every row the $h$ coordinate of $p$ is [even]{.other-sense}.
@@ -294,7 +294,7 @@ For either [length]{.other-sense}, the @{term:def:group-orbit/orbits} of all roo
 The sizes count finite @{term:def:lattice-discriminant-class/discriminant-classes}, not @{term:def:lattice/lattice} vectors. For signed roots the same counts hold under the full @{term:def:group/group} $G_v$, which contains $-1_K$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-cusp-root-orbits"}
 The short-root chamber of $N$ is the union of the full chambers under $W(E_8)$; its $240$ inward @{term:not:coxeter-polytope-faces} normals are $h+\beta$, with $\beta$ a root of $E_8(-2)$ [@AN06, §9.4.5]. Distinct such @{term:not:coxeter-polytope-faces/walls} have nonnegative [even]{.other-sense} pairings, so their @{term:def:coxeter-diagram/coxeter-graph} has no [odd]{.other-sense} finite @{term:def:coxeter-diagram-edge/edge}. Each gives a different conjugacy class of simple @{term:def:reflection-in-a-vector/reflections} in $N$: odd-edge components classify such classes, since [odd]{.other-sense} dihedral relations give conjugacy while the Coxeter abelianization distinguishes the components. As $G_v^+=N\rtimes\widetilde D_x$ and $-1_{E_8}\in\widetilde D_x$, its @{term:def:group-orbit/orbits} correspond exactly to $D_x$-orbits on the $120$ opposite root pairs.
 
 Every long @{term:def:reflection-in-a-vector/reflection} is an $N$-conjugate of a finite $E_8$ root @{term:def:reflection-in-a-vector/reflection}. This follows from the full chamber and $O^+(K)=N\rtimes W(E_8)$. Distinct finite @{term:def:reflection-in-a-vector/reflections} have different projections to $W(E_8)$, which conjugation by $N$ cannot change. Their $G_v^+$-orbits therefore give the same finite $D_x$-orbits, including the long @{term:def:reflection-in-a-vector/reflections} excluded from $G_v$.

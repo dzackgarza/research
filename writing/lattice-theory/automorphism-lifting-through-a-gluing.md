@@ -59,7 +59,7 @@ A_{M\perp N} \arrow[r,"\bar\psi"'] & A_{M\perp N}
 The extension is then unique and restricts to $\varphi_M$ on $M$ and to $\varphi_N$ on $N$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:automorphism-lifting-criterion"}
 
 Write $\psi\in\Orth(M\perp N)$ as in the statement.
 After scalar extension, $\psi_\QQ\colon(M\oplus N)_\QQ\isoto(M\oplus N)_\QQ$ is an isometry and therefore acts on $(M\oplus N)^\#$.
@@ -101,7 +101,7 @@ $$
 and the second has finite @{term:def:index}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:liftable-automorphisms"}
 
 By @thm:automorphism-lifting-criterion, an element $\varphi_M\in\Gamma$ lifts with
 $\varphi_N=\id_N$ exactly when $\rho_M(\varphi_M)$ lies in $\Stab_{\Orth(A_M)}(h)$.
@@ -117,7 +117,7 @@ The discriminant module $A_M^\sharp$ has finite @{term:def:module-of-finite-leng
 Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice}, $v\in L$ with $v^2\ne0$, and $K=v^{\perp L}$. Let $d$ be the @{term:def:exponent-of-abelian-group/exponent} of $L/(\ZZ v\oplus K)$, with $d=1$ when the quotient is trivial. Every $F\in\Orth(K)$ acting identically on $K/dK$ extends uniquely to an isometry of $L$ fixing $v$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:gluing-congruence-level"}
 
 Choose a @{term:def:based-module} of $L$ and let $P$ have columns $v$ followed by a @{term:def:based-module} of $K$. The @{term:def:orthogonal-sum/orthogonal} decomposition $L_\QQ=\QQ v\perp K_\QQ$ makes $P$ @{term:def:equivalence-of-categories/invertible} over $\QQ$. The inclusion $dL\subseteq\ZZ v\oplus K$ is equivalent to integrality of $dP^{-1}$. The unique rational extension has matrix
 $$
@@ -164,7 +164,7 @@ $$
 The displayed coset sets are @{term:def:group/groups} only when the corresponding @{term:def:group-orbit/stabilizers} are normal.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gluing-lifting-obstruction-sequence"}
 By the @{term:def:pullback-square} in @cor:liftable-automorphisms, $\Stab_\Gamma(h)=\rho_M^{-1}(J_h)\cap\Gamma$. The restriction of $\rho_M$ therefore has @{term:def:codomain-of-a-map/image} $I_\Gamma\cap J_h$ and @{term:def:kernel-cokernel} $\Gamma\cap\ker\rho_M=\Gamma\cap\widetilde\Orth(M)$, proving exactness. The coset bijection and @{term:def:index} equality follow by the same @{term:def:pullback-square} and the first @{term:def:isomorphism-of-objects/isomorphism} theorem applied to the @{term:def:codomain-of-a-map/image} of $\Gamma$.
 :::
 
@@ -179,7 +179,7 @@ $\bar{\varphi}_N\circ\gamma=\gamma\circ\bar{\varphi}_M$.
 If $L,M,N$ are @{term:def:even-lattice/even}, $\gamma$ [refines]{.other-sense} to an isometry $\gamma_q\colon A_{M,q}\isoto A_{N,q}(-1)$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:lifting-unimodular"}
 
 Unimodularity of $L$ forces $H_M = A_M$ and $H_N = A_N$ in @cons:embedding-gluing-data, so $H$ is the graph $\theset{(x, \gamma x) \mid x\in A_M}$ of the isometry $\gamma\colon A_M\isoto A_N(-1)$.
 A pair @{term:def:group-orbit/preserves} that graph exactly when $\bar{\varphi}_N(\gamma x)=\gamma(\bar{\varphi}_M x)$ for every $x$, which is the displayed identity.

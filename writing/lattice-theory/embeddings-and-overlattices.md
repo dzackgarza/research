@@ -28,7 +28,7 @@ The following conditions are equivalent.
 A @{term:def:cells/morphism} satisfying these conditions is a @{term:def:primitive-embedding/primitive-embedding}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:primitive-characterization"}
 
 Tensor the @{term:def:kernel-cokernel/cokernel} sequence with $\QQ$.
 The universal property of @def:saturation gives
@@ -133,7 +133,7 @@ $$
 The natural $\Orth(S)$-actions on the two @{term:def:preorder-category/posets} are intertwined by this correspondence.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:nikulin-gluing"}
 
 For an @{term:def:overlattice} $\iota\colon S\injects L$, the @{term:def:cells/morphism} $\bar{\lambda}_\iota\colon H_\iota\injects A_S$ is @{term:def:isotropic-subspace/isotropic} precisely because the rational extension of the form on $S$ restricts to an @{term:def:even-lattice/even} integral form on $L$.
 If $S\xrightarrow{\iota_1}L_1\xrightarrow{f}L_2$ is a @{term:def:cells/morphism} of @{term:def:overlattice/overlattices}, functoriality of @{term:def:kernel-cokernel/cokernels} gives the unique @{term:def:cells/morphism}
@@ -232,7 +232,7 @@ $$
 and @thm:milgram gives $\signature{S}+\signature{T}\equiv0\pmod8$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:primitive-complement-signature"}
 
 The restricted form on $S_{\bR}$ is @{term:def:polarization/nondegenerate}, hence @{term:def:polarization/perfect}. Applying @thm:orthogonal-decomposition after @{term:def:extension-of-scalars} gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so @{term:def:signature/signatures} add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
 :::
@@ -248,7 +248,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sublattice-gluing-character-pairing"}
 
 @{term:def:pullback-square/initial-pullback} along $T\to H$ identifies $H^\dagger=\operatorname{Hom}(H,\QQ/\ZZ)$ with the characters of $T$ that vanish on $S$. [Evaluation]{.other-sense} recovers $S$ as their common @{term:def:kernel-cokernel} by finite biduality (@prop:torsion-duality-exact). Conversely a finite subgroup $D\subset\operatorname{Hom}(T,\QQ/\ZZ)$ is the full character subgroup of its common @{term:def:kernel-cokernel}: choose $n$ annihilating $D$ and apply finite biduality and exactness to $D\subset(T/nT)^\dagger$. This gives an inclusion-reversing correspondence and uses only the additive @{term:def:group/group} of $T$.
 
@@ -304,7 +304,7 @@ $$
 where $\ell_p(F)=v_p(|F|)$. Thus $\delta_p$ is additive on the integral models.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:lattice-squares-rationalization-index"}
 
 Rationalization respects the displayed square relation by @{term:def:orthogonal-sum/orthogonal} decomposition. A finite-index inclusion $P\subset L$ occurs in the rational distinguished square $(0,P,0,L)$, so $[P]=[L]$. Two @{term:def:even-lattice/plural} in one rational formed space have a common finite-index sublattice, their intersection. Every rational formed space admits an @{term:def:even-lattice}, by multiplying a rational @{term:def:based-module} by a sufficiently divisible [even]{.other-sense} integer. Choosing any such @{term:def:lattice/lattice} gives a well-defined additive inverse to rationalization.
 
@@ -345,7 +345,7 @@ Their @{term:def:metric-dual/discriminant-groups} are $(\ZZ/2)^4\oplus(\ZZ/4)^2$
 If two @{term:def:even-lattice/even} integral @{term:def:lattice/lattices} have equal ordered @{term:def:signature/signatures} and isomorphic @{term:def:discquad/discriminant-quadratic-forms}, then their @{term:def:orthogonal-sum/orthogonal-sums} with $U$ are integrally isometric.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:even-genus-hyperbolic-stability"}
 
 The hypotheses determine the genus [@Nik80, Cor. 1.9.4]. If the common @{term:def:rank-of-free-module/rank} is $r$, each primary @{term:def:metric-dual/discriminant-group} has at most $r$ generators, being a @{term:def:kernel-cokernel/cokernel} of an $r$-by-$r$ Gram matrix. Adding $U$ makes the @{term:def:lattice/lattices} @{term:def:definiteness/indefinite} of @{term:def:rank-of-free-module/rank} $r+2$ without changing their discriminant form. Nikulin's Theorem 1.14.2 applies: the odd-prime @{term:def:rank-of-free-module/rank} bounds hold and its exceptional rank-equals-length case at two does not occur. The genus is therefore a single isometry class. This also covers @{term:def:lattice/lattices} already known to be in the same genus.
 :::
@@ -363,7 +363,7 @@ K_0^{\square,\mathrm{prim}}
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:integral-lattice-squares-k0"}
 
 First work in the @{term:def:saturation/primitive} model. For a pair $X=(L,\phi)$ with $\phi:L\twoheadrightarrow\mathbf F_p$, set
 $f(X)=[\ker\phi]-[L]$, and write $X+Y$ for @{term:def:orthogonal-sum} with the sum of the characters. For three pairs $X,Y,Z$, the coordinate inclusions form a distinguished @{term:def:saturation/primitive} square with corners
@@ -448,7 +448,7 @@ The quotient depending only on Jordan @{term:def:rank-of-free-module/ranks} is
 $\ZZ[t]/(t-1)^2\cong\ZZ^2$, detected by @{term:def:rank-of-free-module/rank} and determinant valuation.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:odd-jordan-square-quotient"}
 
 Every local class is realized by global [even]{.other-sense} rank-one summands with unit coefficients representing the two residue square classes. Thus the asserted local @{term:def:group/group} completion is generated by actual global classes. The division by four is integral since $p^j\equiv1+j(p-1)\pmod4$. The first two coordinates are additive on integral squares. The third is the unit determinant square class. The last follows from the additive rational invariant
 $$
@@ -495,7 +495,7 @@ $$
 It is detected by @{term:def:rank-of-free-module/rank}, [exact]{.other-sense} determinant valuation, the unit determinant modulo eight, and the rational $2$-signature. The quotient depending only on Jordan @{term:def:rank-of-free-module/ranks} and types I/II is $\ZZ^2$, detected by @{term:def:rank-of-free-module/rank} and determinant valuation.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:dyadic-jordan-square-quotient"}
 
 Write $H=U$, $V_2=\qty{\begin{smallmatrix}2&1\\1&2\end{smallmatrix}}$ and
 $x_{j,u}=[\langle2^ju\rangle]$, $x_j=x_{j,1}$, for $j\ge1$ and $u=1,3,5,7$ modulo eight. Dyadic block decomposition and adjoining an [odd]{.other-sense} rank-one block to diagonalize a positive-scale @{term:def:even-lattice/even} unimodular block show that $[H],[V_2],x_{j,u}$ generate the local @{term:def:group/group} completion [@AGM20, Lemmas 3.1 and 4.1].
@@ -581,7 +581,7 @@ $$
 is @{term:def:exact-pair/exact}, with $N_n(L)$ a finite $p$-group. These are reductions of actual isometries, not all solutions of a @{term:def:definiteness} Gram equation modulo $p^n$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:canonical-jordan-graded-functor"}
 
 Changing a lift by an element of $pL\cap L(i)$ changes the scaled pairing by a multiple of $p$, since the other argument belongs to $L(i)$; a change in $L(i+1)$ does so by definition. This proves well-definedness. In any Jordan decomposition,
 $$
@@ -620,7 +620,7 @@ $$
 The localization inverts multiplication by $p$; it is not $p$-completion.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:jordan-finite-congruence-higher"}
 
 Apply the finite-kernel result of Brandhorst–Veniani in @prop:canonical-jordan-graded-functor to the group-completion [comparison]{.other-sense}. On each component, @prop:canonical-jordan-graded-functor gives
 $BN_n\to BG_n\to B\prod_iO(V_i)$. For a finite $p$-group, positive-degree @{term:def:homology/homology} over $\ZZ[1/p]$ vanishes: averaging by $|N_n|^{-1}\sum_{g\in N_n}g$ [splits]{.other-sense} the augmentation, making the trivial group-ring module @{term:def:projective-module/projective}. The group-extension @{term:def:homology/homology} spectral sequence therefore shows that $BJ_n$ is a $\ZZ[1/p]$-homology [equivalence]{.other-sense}. It is also a bijection on components.
@@ -653,7 +653,7 @@ sending $L$ to $(n_+(L),n_-(L),[q_L])$.
 This computes $\pi_0$ of the integral orthogonal-sum spectrum before imposing nonsplit square relations. Equality of the discriminant forms after @{term:def:group/group} completion suffices; equality of the actual discriminant forms is not necessary.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:integral-form-monoidal-k0"}
 
 Additivity and the @{term:def:signature} congruence make the map well-defined. For injectivity, suppose $L,M$ have equal ordered @{term:def:signature/signatures} and $[q_L]=[q_M]$ in $\mathcal Q_{\rm fin}^{\rm gp}$. By the definition of @{term:def:semigroup-monoid/monoid} @{term:def:group/group} completion, some finite form $q$ satisfies $q_L\perp q\cong q_M\perp q$. Realize $q$ by an @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} $N$: choose a sufficiently large nonnegative @{term:def:signature} with difference $\operatorname{Br}(q)$ modulo eight and apply Nikulin's existence Corollary 1.10.2. Then @lem:even-genus-hyperbolic-stability gives
 $L\perp N\perp U\cong M\perp N\perp U$, proving equality in the @{term:def:group/group} completion.
@@ -718,7 +718,7 @@ $$
 It gives a homotopy @{term:def:pullback-square} on classifying spaces. A common-rank family of local integral [nonsingular]{.other-sense} forms belongs to the $B$-corner precisely when it is unimodular at almost every finite place. For the descended @{term:def:lattice/lattice}, the actual discriminant module and its linking pairing are the direct sums of their local primary counterparts.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:adelic-form-groupoid-descent"}
 
 An object on the right consists of a rational formed space $V$, a formed finite @{term:def:projective-module/projective} $B$-module $P$, and an adelic isometry $\alpha:P_A\to V_A$. The module $P$ is @{term:def:free-module/free} of @{term:def:rank-of-free-module/rank} $\dim_KV$: present it by an idempotent in $M_m(B)$, choose @{term:def:based-module/bases} for its @{term:def:codomain-of-a-map/image} and complementary @{term:def:codomain-of-a-map/image} at each place, and take the product of those @{term:def:equivalence-of-categories/invertible} local matrices. The adelic identification forces the same @{term:def:codomain-of-a-map/image} @{term:def:rank-of-free-module/rank} everywhere.
 
@@ -762,7 +762,7 @@ For either the @{term:def:even-lattice/even} or unrestricted @{term:def:form-axi
 3. For $R=\ZZ$, that [comparison]{.other-sense} is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:adelic-form-spectral-pi0"}
 
 Integralization and @{term:def:based-loop/loops}. Every formed finite @{term:def:projective-module/projective} over $A$ has a formed $B$-lattice. Present the module by an idempotent in $M_m(A)$. Outside finitely many places the idempotent, pairing and inverse pairing are integral, giving unimodular local @{term:def:lattice/lattices}. At the other places choose full @{term:def:lattice/lattices} in the local formed spaces. Their product is finite @{term:def:projective-module/projective} over $B$: the bounded local @{term:def:rank-of-free-module/ranks} define a diagonal idempotent in $M_m(B)$. A single nonzero scalar in $R$ clears the finitely many pairing denominators; an additional factor of two enforces evenness. This proves surjectivity on components.
 
@@ -827,7 +827,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:hermitian-unweighted-lift"}
 An @{term:def:equivalence-of-categories/invertible} matrix over $B/I^N$ has an integral @{term:def:equivalence-of-categories/invertible} representative $P$. Put $A=P^*GP$, $D=H-A$ and $Z=tA^{-1}D$. Since $I^b A^{-1}$ is integral, $Z$ has entries in $I^{N-b-a}\subseteq I^k$. The replacement $P(1+Z)$ is @{term:def:equivalence-of-categories/invertible}, agrees with $P$ modulo $I^k$, and has error
 $$
 (1+Z)^*A(1+Z)-H=Z^*AZ
@@ -862,7 +862,7 @@ $$
 Here $K$ is embedded diagonally in the [split]{.other-sense} case.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:hermitian-trace-ideal"}
 In the field case $\operatorname{Tr}(I^m)\subseteq\mathfrak p^a$ holds precisely when $\operatorname{Tr}(\mathfrak p^{-a}I^m)\subseteq R$. Since $\mathfrak p^{-a}I^m$ is a $B$-ideal this is equivalent to its containment in the inverse different $I^{-d}=\{x:\operatorname{Tr}(xB)\subseteq R\}$. Thus $m-ea\geq-d$, which proves the trace-ideal formula. Also $K\cap I^{m+c}=\mathfrak p^{\lceil(m+c)/e\rceil}$ and $\lceil(m+d-e+1)/e\rceil=\lfloor(m+d)/e\rfloor$. Increasing $c$ only decreases the ideal on the left. In the [split]{.other-sense} case trace is addition of the two coordinates and the formula follows directly.
 :::
 
@@ -884,7 +884,7 @@ $$
 There is no search over extensions of $U$ to higher residue depth. The threshold on $k$ does not depend on the largest @{term:not:jordan-scales}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:hermitian-direct-residue-lifting"}
 Define the order $\mathcal A$ of block matrices $Z$ with $Z_{ij}$ in $I^{\max(0,j-i)}$. It is [closed]{.other-sense} under multiplication since $\max(0,j-i)\leq\max(0,h-i)+\max(0,j-h)$. It is [stable]{.other-sense} under each @{term:def:endomorphism-monoid/involution} $Z\mapsto H^{-1}Z^*H$ and $Z\mapsto G^{-1}Z^*G$: on block $(i,j)$ the latter operations change the lower bound to $-i+\max(0,i-j)+j=\max(0,j-i)$. Every integral @{term:def:equivalence-of-categories/invertible} element of $\mathcal A$ has inverse in $\mathcal A$ by Cayley–Hamilton and the unit determinant.
 
 For any $l\geq0$, let $\mathcal M_l=H I^l\mathcal A=G I^l\mathcal A$. These equalities follow from the modular block bounds: $\mathcal M_l$ consists precisely of matrices with block $(i,j)$ in $I^{l+\max(i,j)}$. In particular it is [stable]{.other-sense} under [star]{.other-sense}. Multiplication on the right by $I^s\mathcal A$ or on the left by $(I^s\mathcal A)^*$ takes $\mathcal M_l$ into $\mathcal M_{l+s}$. The ideal $I^l\mathcal A$ is defined entrywise, so no choice of generator of $I$ enters these assertions.
@@ -913,7 +913,7 @@ To compute the full @{term:def:codomain-of-a-map/image} of the integral transpor
 For $G=H$, choose $b$ with $I^b H^{-1}$ integral. Then $L^\#\subseteq I^{-b}L$, where $L^\#$ is the @{term:def:ring-with-involution/hermitian} @{term:def:metric-dual/dual-lattice}. At depth $k\geq\max(1,b)$, two [exact]{.other-sense} automorphisms with the same [ordinary]{.other-sense} residue differ on $L^\#$ by a map into $L$, hence act identically on $L^\#/L$. The accepted residues therefore determine the full local @{term:def:codomain-of-a-map/image} on this quotient. For finite congruence markings on a global @{term:def:ring-with-involution/hermitian} @{term:def:lattice/lattice} one must still impose the simultaneous global determinant obstruction; local @{term:def:codomain-of-a-map/images} alone need not be the @{term:def:codomain-of-a-map/image} of the global @{term:def:group/group} of isometries.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:hermitian-arbitrary-depth-image"}
 Write $d=\max(k,c+1)$.
 For each [exact]{.other-sense} transporter its reduction at $d$ passes the criterion of @thm:hermitian-direct-residue-lifting.
 Conversely that theorem lifts every accepted residue at $d$ to an [exact]{.other-sense} transporter.
@@ -943,7 +943,7 @@ $$
 For [split]{.other-sense} or unramified $E/K$ this is $q^{n^2}$ at every positive depth. For ramified $E/K$ it gives $[P_k:P_{k+2}]=q^{n^2}$ for $k>c$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:hermitian-congruence-layer-orders"}
 Use the order and modules $\mathcal A$, $\mathcal M_l$, $\mathcal W_l$ from the proof of @thm:hermitian-direct-residue-lifting. The inverse reconstruction identity for an [exact]{.other-sense} isometry implies
 $$
 P_k=U(H)\cap(1+I^k\mathcal A)
@@ -986,7 +986,7 @@ Let $S$ and $L$ be @{term:def:even-lattice/plural} with $L$ unimodular.
 Then $\Orth(L)\backslash\Emb(S,L)$ is finite.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:embedding-finiteness"}
 
 Fix $\iota\colon S\injects L$ and put $T\definedas S^{\perp L}$.
 Unimodularity of $L$ gives an isometry $A_{S,q}\isoto A_{T,q}(-1)$.
@@ -1005,7 +1005,7 @@ If $n\ne0$, there are also finitely many @{term:def:group-orbit/orbits} of all v
 If $L$ contains a nonzero @{term:def:isotropic-subspace/isotropic-vector}, the set of all vectors of square zero has infinitely many @{term:def:group-orbit/orbits}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:fixed-norm-orbit-finiteness"}
 
 Use the classical finiteness of integral isometry classes of @{term:def:polarization/nondegenerate} forms of fixed @{term:def:rank-of-free-module/rank} and determinant (for example, *Quantitative Reduction Theory and Unlikely Intersections*, IMRN 2022, [Lemma 2.4](https://academic.oup.com/imrn/article/2022/20/16138/6322312)). The determinant of a rank-zero @{term:def:lattice/lattice} is taken to be one.
 
@@ -1076,7 +1076,7 @@ $$
 If $L$ is unimodular, then $A_{L(m)}\isoto K_m(L)$ and $A_{L(m)}^\sharp\isoto L/mL\isoto(\bZ/m\bZ)^{\rank L}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:scaled-discriminant-ses"}
 
 The metric @{term:def:metric-dual/dual} of the @{term:def:form-twist} is
 $$

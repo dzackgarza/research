@@ -45,7 +45,7 @@ The measure of a measurable subset is evaluated using a specified measure, here 
 A representative $m\colon X\to Y$ of a @{term:def:subobject-relation} is a subterminal object of the slice $C_{/Y}$. Conversely each subterminal object in the slice represents a @{term:def:subobject-relation}. If the @{term:def:pullback-square} $X\times_YX$ exists, this condition is equivalent to the diagonal $X\to X\times_YX$ being an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:subobject-in-slice"}
 For each $t\colon T\to Y$, two maps from $t$ to $m$ are maps $u,v$ satisfying $mu=t=mv$. Thus there is at most one such map from each object of the slice exactly when $m$ is monic. For the @{term:def:pullback-square}, monicity of $m$ implies equality of its projections, which makes the diagonal and either projection inverse by the @{term:def:pullback-square} property. Conversely, if the diagonal is an @{term:def:isomorphism-of-objects/isomorphism} then the projections agree, so every pair $u,v$ with $mu=mv$ factors through equal projections and $u=v$.
 :::
 

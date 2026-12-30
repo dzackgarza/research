@@ -38,7 +38,7 @@ $$
 is @{term:def:exact-pair/exact}, and $T^\dagger$ has the same finite @{term:def:module-of-finite-length/length} as $T$ at each nonzero prime of $R$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:torsion-duality-exact"}
 The module $K/R$ is @{term:def:injective-map/injective}. Indeed, every nonzero ideal $I$ is @{term:def:projective-module/projective} (see [@stacks-0AUW]), so a map $I\to K/R$ lifts to a map $g\colon I\to K$. Choose $0\ne a\in I$; linearity gives $a g(x)=x g(a)$ for $x\in I$, so $g(x)=cx$ with $c=g(a)/a\in K$. Multiplication by $c$ extends $g$ to $R$, and composition with $K\to K/R$ extends the original map. Baer's criterion [@stacks-0AVF] gives injectivity, hence exactness of $\Hom_R(-,K/R)$.
 
 A finite-length @{term:def:torsion-module} is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The @{term:def:torsion-Pontryagin-dual/dual} of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same @{term:def:module-of-finite-length/length}. The @{term:def:torsion-Pontryagin-dual/evaluation} pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the @{term:def:cyclic-module} with its double @{term:def:torsion-Pontryagin-dual/dual}. Finite direct sums give $\eta_T$ and the asserted local @{term:def:module-of-finite-length/lengths}.
@@ -60,6 +60,6 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:torsion-perfectness"}
 For @{term:def:torsion-module/torsion} $T$, the modules $T$ and $T^\dagger$ have identical finite @{term:def:module-of-finite-length/lengths} at every prime by @prop:torsion-duality-exact. An @{term:def:injective-map/injective} @{term:def:cells/morphism} between them must have zero @{term:def:kernel-cokernel/cokernel}, and a surjective @{term:def:cells/morphism} must have zero @{term:def:kernel-cokernel}. Symmetry identifies the two @{term:def:pairing-adjoints/adjoints} of @def:pairing-adjoints, proving the [equivalence]{.other-sense} with nondegeneracy. The remaining case is $R=K$, when $b^\sharp\colon T\to0$ is @{term:def:injective-map/injective} exactly when $T=0$, equivalently when it is an @{term:def:isomorphism-of-objects/isomorphism}. Its @{term:def:kernel-cokernel/cokernel} is zero for every $T$, so @{term:def:kernel-cokernel/cokernel} vanishing alone is insufficient in this case.
 :::

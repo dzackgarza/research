@@ -57,7 +57,7 @@ $$
 for @{term:def:calculus-tangent/vector-fields} $u,v,w$, where a $3$-form is evaluated by $(\gamma\wedge\beta)(u,v,w)=\gamma(u,v)\beta(w)+\gamma(v,w)\beta(u)+\gamma(w,u)\beta(v)$ for $\gamma\in\Omega^2_X$ and $\beta\in\Omega_X$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:calculus-closed-form-torsion-free"}
 Both sides are additive in $\omega$, and $\omega$ is locally a sum of forms $\alpha\wedge\beta$ with $\alpha,\beta\in\Omega_X$. For a one-form $\alpha$, the formula of @lem:calculus-bracket-lie and $[u,v]=\nabla_u(v)-\nabla_v(u)$ give $d\alpha(u,v)=(\tilde\nabla_u\alpha)(v)-(\tilde\nabla_v\alpha)(u)$. The left side for $\alpha\wedge\beta$ is $(d\alpha\wedge\beta-\alpha\wedge d\beta)(u,v,w)$ (@def:calculus-de-rham), and $\tilde\nabla_u(\alpha\wedge\beta)=\tilde\nabla_u\alpha\wedge\beta+\alpha\wedge\tilde\nabla_u\beta$ (@cons:calculus-induced-connections). Expanding both sides gives the same twelve terms. $\square$
 :::
 
@@ -69,7 +69,7 @@ $$
 with $N_J$ as in @lem:calculus-nijenhuis. The four conditions of @def:calculus-kahler are equivalent.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:calculus-kahler-equivalences"}
 Set $A(u,v,w):=g((\tilde\nabla_uJ)(v),w)$. Since $\nabla$ is compatible with $g$ and $\omega(v,w)=g(J(v),w)$,
 $$
 (\tilde\nabla_u\omega)(v,w)=A(u,v,w).

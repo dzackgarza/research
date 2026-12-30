@@ -10,7 +10,7 @@ $$\phi:B^\nu\longrightarrow\ksbacpt{\fentwo}$$
 is the @{term:def:cells/morphism} constructed in [@AEGS25, proof of Thm. 5.9]. It agrees with the polarized Enriques identification on the interior. The tautological family on $\mathfrak E$ does not descend to $B^\nu$ by [prop:enriques-tautological-coarse-nondescent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#prop:enriques-tautological-coarse-nondescent).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-involution-extends"}
 The automorphism space over a separated Deligne--Mumford stable-pair stack has finite @{term:def:base-scheme/fibres} and proper diagonal data, so its inertia is finite.
 The commuting pair is retained in the product of two inertia stacks.
 Consequently normalization of the indicated component carries both automorphisms on the pulled-back family, and their identities persist by separatedness.
@@ -35,7 +35,7 @@ $$
 of @prop:enriques-involution-extends, from the normalization $\normalize{B}$ of the @{term:def:nl-locus-enriques/noether-lefschetz-closure}, is finite [@AEGS25, proof of Thm. 5.9].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:classifying-map-finite"}
 
 The normalization of the @{term:def:ksba-compactification/ksba-compactification} dominates its Baily–Borel compactification: at a Type II boundary point, the [elliptic]{.other-sense} modulus can be recovered from the slc Enriques pair. Either its double curve is [elliptic]{.other-sense}, or it is a rational curve with four distinguished $A_1$ points. In the latter case, the double cover of $\PP^1$ branched at those points has the required $j$-invariant [@AEGS25, proof of Thm. 5.9; @AET23, Thm. 3.17].
 
@@ -55,7 +55,7 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the @{term:def:generalized
 [@AEGS25, proof of Thm. 5.9].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-semifan-coarsening"}
 For a Type II limit one recovers the [elliptic]{.other-sense} modulus from the double curve, either directly or from the double cover of the rational double curve branched at its four distinguished points.
 This gives the map to Baily--Borel by the criterion used in [@AEGS25, proof of Theorem 5.9].
 The intermediate compactification theorem [@AE23, Theorem 7.18] then gives @{term:def:semitoroidal-compactification/semifans} @{term:def:refinement-coarsening-of-fan/coarsening} the original ones.
@@ -72,7 +72,7 @@ Let $f\colon X \to Y$ be a finite birational @{term:def:cells/morphism} of varie
 Then $f$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:zariski_main_theorem"}
 
 A finite @{term:def:cells/morphism} is affine, so locally $Y = \Spec A$ and $X = \Spec B$ with $B$ a finite $A$-module containing $A$; birationality identifies $\Frac B$ with $\Frac A = K$, giving $A\iscontainedin B\iscontainedin K$.
 Since $Y$ is normal, $A$ is @{term:def:integrally-closed-ring/integrally-closed} in $K$, and $B$ is integral over $A$, so $B = A$.
@@ -89,7 +89,7 @@ $$
 with $\nu\circ\psi=\phi$, and $\psi$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:classifying-map-isomorphism"}
 
 The relevant connected @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient is @{term:def:irreducible-closed-subset/irreducible} and normal. Its reduced closure and the reduced closure $B$ of its @{term:def:codomain-of-a-map/image} are @{term:def:irreducible-closed-subset/irreducible}. The @{term:def:cells/morphism} $\phi$ is finite by @thm:classifying-map-finite and agrees on the dense interior with the original degree-two moduli identification [@AEGS25, Lem. 2.8 and proof of Thm. 5.9]; hence it is birational. Since $B^\nu$ is normal, finite birationality identifies it with the normalization of its @{term:def:codomain-of-a-map/target}. Explicitly, on affine charts $A\subset D\subset\Frac A$, the algebra $D$ is finite over $A$ and @{term:def:integrally-closed-ring/integrally-closed}, so it equals the integral closure of $A$. This gives the unique @{term:def:isomorphism-of-objects/isomorphism} $\psi$ and its compatibility with $\phi$.
 :::

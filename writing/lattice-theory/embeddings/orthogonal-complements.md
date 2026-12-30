@@ -26,7 +26,7 @@ $$
 is @{term:def:exact-pair/exact} in $\mathbb Z$-modules and its quotient carries the induced integral bilinear form. In $\mathbf{BilMod}_{\mathbb Z}$ the corresponding @{term:def:kernel-cokernel}–@{term:def:kernel-cokernel/cokernel} sequence uses $(\mathbb Z v,0,0)$ as its first object and the identity on the value module $\mathbb Z$ for the quotient map; a zero-pairing @{term:def:lattice/lattice} with value module $\mathbb Z$ is a different object.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:primitive-isotropic-complement"}
 @{term:def:flat-morphism/initial-flat} @{term:def:module-base-change/base-change} along $\bZ\to\bQ$ sends the @{term:def:kernel-cokernel} defining $v^{\perp_L}$ to the @{term:def:kernel-cokernel} defining $v^{\perp_{L_\bQ}}$.
 Nondegeneracy of $L_\bQ$ and isotropy of $v$ give $\radic\qty{v^{\perp_{L_\bQ}}}=\bQ v$.
 Primitivity of $\iota_v$ gives the Cartesian square
@@ -47,7 +47,7 @@ The form descends because $\mathbb Z v$ pairs to zero in both arguments. With va
 Under the hypotheses of @prop:primitive-isotropic-complement, the underlying module sequence in that proposition is a @{term:def:split-short-exact-sequence/split-exact-sequence}, and $\qty{v^{\perp_L}}^{\mathrm{nd}}$ admits an embedding into $L$ in $\mathbf{Lat}_{\bZ}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:isotropic-complement-embedding"}
 By @prop:primitive-characterization choose $\epsilon\in\Hom_{\bZ\text{-}\mathbf{Mod}}(L,\bZ)$ with $\epsilon(v)=1$.
 Set $\epsilon_v\definedas\epsilon\circ\kappa_v$.
 Then $\epsilon_v(v)=1$. Define $r_v\colon U(v^{\perp_L})\too U(\generators{v}_{\bZ})$ by $r_v(x)=\epsilon_v(x)v$; then $r_v\circ U(\lambda_v)=\id$.
@@ -117,7 +117,7 @@ A_{L,q}
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:discriminant-orthogonal-sum"}
 The metric @{term:def:metric-dual/dual} is additive under finite @{term:def:orthogonal-sum/orthogonal-sums},
 $$
 L^\#
@@ -199,7 +199,7 @@ $$
 and the composite $V\too\Hom_{\bZ\text{-}\mathbf{Mod}}(L/M,\bQ)\too\Hom_{\bZ\text{-}\mathbf{Mod}}(L/M,\bQ/\bZ)$ is surjective with @{term:def:kernel-cokernel} $N_V$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:isotropic-reduction-pairing"}
 
 For $v\in V\subseteq W$ one has $\beta_{L_{\bQ}}(v,M)=0$, so $\theta(v)$ is defined on classes and $\theta$ is $\bQ$-linear.
 If $\theta(v)=0$ then $v$ pairs trivially with $L$, hence with $L_{\bQ}$, so $v=0$ by nondegeneracy of $L_{\bQ}$; thus $\theta$ is @{term:def:injective-map/injective}.
@@ -220,7 +220,7 @@ Then:
 4. the class of $\tilde y+u$ in $H/(L+N_V)$ depends only on $y$, not on the lift $\tilde y$ nor on the correction $u$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:isotropic-reduction-extension"}
 
 *Item 1.* For $m\in M$ the value $\beta_{Q_{\bQ}}(y,\bar m)$ is $\beta_{L_{\bQ}}(\tilde y,m)$, because $\tilde y$ represents $y\in W/V$ with $m\in M\subseteq W$, and on the restricted form of $W$ the subspace $V$ satisfies $\beta_{L_{\bQ}}(V,V)=0$ and $\beta_{L_{\bQ}}(W,V)=0$, so replacing $\tilde y$ by another lift in $W$ changes it by an element of $V$ and does not change the value; the hypothesis $y\in Q^{\#}$ therefore gives $\beta_{L_{\bQ}}(\tilde y,M)\subseteq\bZ$.
 
@@ -248,7 +248,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:isotropic-reduction-index"}
 
 By @prop:primitive-characterization the quotient $L/P$ is @{term:def:free-module/free}, and $M/P$ is @{term:def:saturation/saturated} in it because $M$ is @{term:def:saturation/saturated} in $L$; choose a $\bZ$-basis (@def:based-module) $v_1,\dots,v_r$ of $P$, a $\bZ$-basis $\bar u_1,\dots,\bar u_s$ of $M/P$ with lifts $u_1,\dots,u_s\in M$, and lifts $w_1,\dots,w_r\in L$ completing to a @{term:def:based-module} of $L/P$.
 Then $(v,u,w)$ is a $\bZ$-basis of $L$, the pair $(v,u)$ is a $\bZ$-basis of $M$, and $s=\rank Q=\rank L-2r$.
@@ -286,7 +286,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:isotropic-subgroup-quotient-order"}
 
 The prescription
 $$
@@ -356,7 +356,7 @@ $$
 and the action of $\Stab_{\Orth(L)}(P)$ on $A_Q$ is transported by $\varphi_P$ to its action on $D(P)^{\perp}/D(P)$ through $\rho_L$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:isotropic-reduction-discriminant"}
 
 *Well defined and additive.* @lem:isotropic-reduction-extension gives the existence of $u$, the independence of the class in $H/(L+N_V)$, and $\tilde y+u\in H$; and $D(P)^{\perp}/D(P)=H/(L+N_V)$ by @not:isotropic-reduction-setup.
 For additivity, let $y,y'$ have representatives $\hat y=\tilde y+u$ and $\hat y'=\tilde y'+u'$ as above and let $u''$ correct $\tilde y+\tilde y'$.
@@ -413,7 +413,7 @@ Then:
 3. the @{term:def:kernel-cokernel} of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:discriminant-rep/discriminant-kernel} of @def:discriminant-rep; so the map of item 2 is @{term:def:injective-map/injective} exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and it is not @{term:def:injective-map/injective} when $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:isotropic-reduction-stabilizer"}
 
 For item 1, naturality in @thm:isotropic-reduction-discriminant gives $\rho_L(g)D(P)=D(gP)=D(P)$ whenever $gP=P$.
 For item 2, the commuting square of @thm:isotropic-reduction-discriminant states $\bar g_D\circ\varphi_P=\varphi_{gP}\circ\bar g_Q$; when $g\in\Stab_{\Orth(L)}(P)$ one has $gP=P$ and $gQ=Q$, so it reads $\bar g_D\circ\varphi_P=\varphi_P\circ\bar g_Q$, that is the displayed formula, and composing with $\varphi_P$ identifies the two @{term:def:kernel-cokernel/kernels}.
@@ -431,7 +431,7 @@ A_{v^{\perp_L}/v}\isoto\generators{c}^{\perp}/\generators{c}.
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:isotropic-reduction-rank-one"}
 
 Here $r=1$ and $V=\bQ v$ in @not:isotropic-reduction-setup.
 An element $tv$ with $t\in\bQ$ lies in $N=L^{\#}$ exactly when $t\,\beta_L(v,x)\in\bZ$ for every $x\in L$.

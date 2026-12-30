@@ -23,7 +23,7 @@ Completion may also connect two functors that lie in distinct components of the 
 The @{term:def:core/core} and groupoid completion of a functor category can have different components, and completion can connect an @{term:def:equivalence-of-objects} to a non-equivalence.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:completion-is-not-mapping-core"}
 For $D=[1]$, the natural transformation $\mathrm{id}_D\to c_1$ connects the identity to the @{term:def:initial-terminal/terminal} @{term:def:diagram/constant-functor}. The latter is not @{term:def:faithful-functor/fully-faithful}, since it sends $\operatorname{Hom}_D(1,0)=\varnothing$ to a singleton. Completion makes this transformation a @{term:def:path-connectedness}, whereas the @{term:def:core/core} does not: the two functors are not naturally isomorphic. Moreover $\operatorname{Fun}(*,D)^\simeq$ has two points, while $\Pi_\infty D$ is @{term:def:initial-terminal/contractible}. For every [ordinary]{.other-sense} $A$, $c_1$ is @{term:def:initial-terminal/terminal} in $\operatorname{Fun}(A,D)$, so all its groupoid completions are @{term:def:initial-terminal/contractible}; those completions would falsely pass the terminal-object test for $D$.
 :::
 
@@ -194,7 +194,7 @@ For $x\in\mcc$, the homotopy @{term:def:fiber-over-point/fiber} $U^{-1}(x)$ is t
 [@BS07, §2, Fact 3]
 :::
 
-::: {.proof}
+::: {.proof proves="prop:forgetful-homotopy-fibers"}
 This is [@BS07, §2, Fact 3].
 :::
 
@@ -276,7 +276,7 @@ $$
 are @{term:def:faithful-functor/fully-faithful}: natural transformations between @{term:def:classifying-object/represented-functors} correspond to @{term:def:cells/morphisms} between the representing objects [@Rie16, Corollary 2.2.8].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:yoneda"}
 
 This is [@Rie16, Theorem 2.2.4; @Mac98, §III.2].
 :::
@@ -286,7 +286,7 @@ This is [@Rie16, Theorem 2.2.4; @Mac98, §III.2].
 Let $F\colon C^{\opop}\to\mathbf{Set}$ be a presheaf. For any two @{term:def:representable-presheaf/representations} $(X,u)$ and $(Y,v)$ of $F$, there is a unique @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon X\isoto Y$ satisfying $F(\varphi)(v)=u$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:representations-unique"}
 The natural @{term:def:isomorphism-of-objects/isomorphism} $(\theta^v)^{-1}\circ\theta^u\colon\Hom_C(-,X)\isoto\Hom_C(-,Y)$ corresponds by @thm:yoneda to a unique @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon X\isoto Y$.
 Evaluating at $\id_X$ gives $F(\varphi)(v)=u$.
 :::
@@ -349,7 +349,7 @@ For $B=*$ and $F^{\sharp}=h_C$, this recovers the points $x\colon *\to C$ of @de
 Already for $(\infty,1)$-categories, the functor taking a [base]{.other-sense} $B$ to the @{term:def:subcategory} of $\mathrm{Cat}_{\infty/B}$ on small cocartesian fibrations is not naturally of the form $\operatorname{Fun}(B,K)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:no-full-slice-cocartesian-classifier"}
 Let $B=D=[1]$. Over a point, the mapping space from $*\to *$ to $D\to *$ is the discrete two-point @{term:def:core/core} of $D$. Their @{term:def:pullback-square/pullbacks} over $B$ are $p=\mathrm{id}_B$ and $q:B\times D\to B$. In the full slice the mapping space from $p$ to $q$ is $\operatorname{Fun}(B,D)^\simeq$, the discrete three-point space consisting of the two @{term:def:diagram/constant-functors} and the identity. These functors have no nonidentity natural @{term:def:isomorphism-of-objects/isomorphisms}.
 
 If a natural @{term:def:representable-presheaf} by $K$ existed, @{term:def:pullback-square} along $B\to *$ would correspond to the constant-diagram functor $K\to\operatorname{Fun}(B,K)$. This functor is @{term:def:faithful-functor/fully-faithful}: a constant diagram on $[1]$ has its value as @{term:def:limit/colimit}, so the @{term:def:limit/colimit} @{term:def:adjunction} identifies the mapping spaces between constant diagrams with those in $K$. It cannot change the above two-point space into a three-point space. This contradiction proves the claim.

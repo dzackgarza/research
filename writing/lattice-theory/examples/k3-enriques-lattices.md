@@ -26,7 +26,7 @@ $$
 Thus $E_{10}(2)$ is $2$-elementary of type $(r,a,\delta)=\EnriquesInvariants$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:doubled-enriques-lattice"}
 
 The invariants of the @{term:def:form-twist} E_10(2) follow from the scaled-discriminant sequence of @prop:scaled-discriminant-ses applied to the unimodular rank-10 @{term:def:lattice/lattice} E_10: its @{term:def:metric-dual/discriminant-group} is 0, so the discriminant of the @{term:def:form-twist} is E_10/2E_10, of order 2^10 and @{term:def:exponent-of-abelian-group/exponent} 2.
 :::
@@ -57,7 +57,7 @@ h^{\perp\lkt}\cong \generators{-2d}\oplus U^2\oplus E_8^2=L_{\Kthree,2d}.
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:degree-2d-k3-complement"}
 The vector $e-df$ spans $h^{\perp U}$ and has square $-2d$.
 Taking the @{term:def:orthogonal-complement/orthogonal-complement} in the remaining two copies of $U$ and two copies of $E_8$ gives the displayed decomposition.
 :::

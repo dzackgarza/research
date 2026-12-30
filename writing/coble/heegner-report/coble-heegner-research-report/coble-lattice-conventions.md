@@ -43,7 +43,7 @@ S_{\Co}
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-eigenspaces"}
 
 *The eigenspaces over* $\bQ$. The @{term:def:endomorphism-monoid/involution} $I_{\mathrm{En}}$ acts as $+1$ on $S_{\mathrm{En}}$ and as $-1$ on $T_{\mathrm{En}}$, and $w_\alpha$ fixes $\alpha^\perp$ and sends $\alpha\mapsto-\alpha$, so over $\bQ$ the composite $I_\Co = w_\alpha I_{\mathrm{En}}$ acts as $+1$ on $S_{\mathrm{En}}\oplus\bZ\alpha$ and as $-1$ on $\alpha^{\perp T_{\mathrm{En}}} = T_\Co$.
 
@@ -70,7 +70,7 @@ So $T_\En$ has vectors of square $-2$ outside $U$, and @cons:coble-involution de
 For every $\beta\in T_\En$ with $\beta^2=-2$, the pair $(I_\En,w_\beta I_\En)$ is conjugate to $(I_\En,w_\alpha I_\En)$ by an integral isometry of $\lkt$ commuting with $I_\En$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-involution-conjugacy"}
 By @thm:coble-root-orbit-uniqueness-published, there is $g\in\gent$ carrying $\beta$ to $\alpha$. By the definition of $\gent$ as the restriction @{term:def:codomain-of-a-map/image} of the degree-two K3-lattice centralizer, verified in @prop:sterk-group-identification, lift $g$ to $\widetilde g\in\Orth(\lkt)$ commuting with $I_\En$. @{term:def:reflection-in-a-vector/initial-reflections} commute with transport by an isometry: $\widetilde g w_\beta\widetilde g^{-1}=w_{\widetilde g\beta}=w_\alpha$. Consequently $\widetilde g(w_\beta I_\En)\widetilde g^{-1}=w_\alpha I_\En$, while $\widetilde gI_\En\widetilde g^{-1}=I_\En$.
 :::
 
@@ -124,7 +124,7 @@ and in particular $\rank\Pic(\widehat X_b)\ge11$.
 Moreover $S_{\Co,b}$ is an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(1,10)$ with invariants $(r,a,\delta) = (11,11,1)$, so $S_{\Co,b}\cong\latI_{1,10}(2)\cong S_\Co$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:one-node-picard-rank"}
 The @{term:def:rank-of-free-module/ranks} are part (5) of @prop:tuple-of-the-construction with $k=1$.
 By part (4) of the same proposition $I_{\Co,b}$ is nonsymplectic, so it acts by $-1$ on $H^{2,0}(\widehat X_b)$ and on $H^{0,2}(\widehat X_b)$.
 An $I_{\Co,b}$-invariant integral class is therefore @{term:def:orthogonal-complement/orthogonal} to $H^{2,0}\oplus H^{0,2}$, hence of type $(1,1)$, hence in $\Pic(\widehat X_b)$ by the Lefschetz $(1,1)$ theorem.
@@ -158,7 +158,7 @@ Then:
 3. $\Pic(\widehat X_b) = S_{\Co,b}$ for a very general $b\in B$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:one-node-period-image"}
 *The map.* By part (4) of @prop:tuple-of-the-construction, $I_{\Co,b}$ is nonsymplectic, so $H^{2,0}(\widehat X_b)\subseteq T_{\Co,b}\otimes\bC$.
 By @cor:construction-monodromy the monodromy of the family @{term:def:group-orbit/preserves} the labels, so a marking that carries the labels of $\widehat X_b$ to $(S_\Co,S_{\mathrm{dP}},H,\alpha)$ is defined up to the @{term:def:group-orbit/stabilizer} of the labels, and the @{term:def:period-map/period} of $\widehat X_b$ is a point of $\bD(T_\Co)$ defined up to $\Gamma_{\mathrm{lab}}$.
 The family is smooth and proper over the smooth @{term:def:projective-variety/quasi-projective-variety} $B$, so $\mathcal P$ is holomorphic and lifts locally to $\bD(T_\Co)$.
@@ -197,7 +197,7 @@ With @lem:one-node-picard-rank this gives $\Pic(\widehat X_b) = S_{\Co,b}$.
 There are one-node members $b_0$ and $b_\star$ of the direct @{term:def:projective-variety/projective} construction whose tuples satisfy all five conditions of @sec-labeled-lattice-data, whose labels, degree-$4$ class and root are conjugate (@thm:a21-labels), and for which no isometry $\gamma\in\Orth(\lkt)$ with $\gamma H_{b_0}=H_{b_\star}$ and $\gamma\alpha_{b_0}=\alpha_{b_\star}$ that conjugates the two pairs of @{term:def:endomorphism-monoid/involutions} carries the chamber of the tuple at $b_0$ to the chamber of the tuple at $b_\star$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:chamber-clause-fails"}
 *The chamber.*
 By @def:coble-kahler-chamber, the chamber of a member is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ containing the @{term:def:ample-cone}, inside $\Pic(\widehat X_b)\tensor\RR$, where $\Delta_b$ is the set of effective classes of square $-2$.
 So $\mathfrak c_b$ is open in $\Pic(\widehat X_b)\tensor\RR$ and every @{term:def:facet-maximal-face/facet} of it lies in $\delta^\perp$ for some $\delta\in\Delta_b$, with normal $\pm\delta$: two @{term:def:saturation/primitive} classes defining the same hyperplane are proportional.
@@ -247,7 +247,7 @@ $$
 where the $D_i$ are the exceptional $(-2)$-curves. In particular this displayed @{term:def:lattice/lattice} is already @{term:def:saturation/saturated} in the full integral @{term:def:invariant_coinvariant_lattices/invariant-lattice}, for every member satisfying these hypotheses.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:del-pezzo-saturation-higher-k"}
 There are four fixed corners, so $k\le4$. If $B$ were reducible, choose a nonempty proper union of components of bidegree $(a,b)$; its complementary union has bidegree $(4-a,4-b)$. Their total intersection is $4a+4b-2ab$. Every such intersection is one of the @{term:def:nodal-curve/ordinary-nodes}, with multiplicity one and no triple branch. For integral $0\le a,b\le4$, excluding $(0,0),(4,4)$, the intersection is at least four, with equality only at $(1,0),(0,1),(3,4),(4,3)$. This follows by minimizing the linear expression in $a$ for each $b=0,1,2,3,4$. Reducibility would therefore force $k=4$ and a ruling component meeting the complement at four distinct fixed corners. A ruling contains at most two fixed corners, a contradiction. Thus $B$ is integral and its normalization has genus $(4-1)(4-1)-k=9-k$.
 
 Blow up the $k$ nodes of $Y$. The smooth branch @{term:def:strict-transform} is anti-bicanonical on the blown-up surface, so its double cover is the [minimal]{.other-sense} K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its @{term:def:codomain-of-a-map/inverse-image} $D_i$ is a smooth rational double cover branched at those two points. The deck @{term:def:endomorphism-monoid/involution} @{term:def:group-orbit/preserves} $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
@@ -260,7 +260,7 @@ Let $b$ be a one-node member.
 No isometry of $\lkt$ conjugates the set $\{I_\En,I_\Co\}$ of @cons:coble-involution to the set $\{I_{\Co,b},I_{\mathrm{dP},b}\}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:twist-pair-not-construction-pair"}
 For commuting @{term:def:endomorphism-monoid/involutions} $A,A'$ of $\lkt$ and signs $\epsilon,\epsilon'\in\{\pm1\}$, let $r_{\epsilon\epsilon'}(A,A')$ be the @{term:def:rank-of-free-module/rank} of the subspace of $\lkt\otimes\bQ$ on which $A$ acts by $\epsilon$ and $A'$ acts by $\epsilon'$.
 A conjugation @{term:def:group-orbit/preserves} these four @{term:def:rank-of-free-module/ranks}, and exchanging $A$ and $A'$ exchanges $r_{+-}$ and $r_{-+}$.
 So the multiset of the four @{term:def:rank-of-free-module/ranks} is an invariant of the set $\{A,A'\}$ under conjugation.
@@ -283,7 +283,7 @@ The multisets $\{10,1,0,11\}$ and $\{3,8,0,11\}$ differ.
 Let $b$ be any one-node member of @prop:tuple-of-the-construction. In the AEGS marking of $\lkt=U_1\perp U_2\perp U_3\perp E_{8,1}\perp E_{8,2}$, take $\alpha=a-b'$ and $\beta=a+b'$ for a standard @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} $(a,b')$ of $U_1$. Write $J_\Co=s_\alpha I_\En$ and $J_{\mathrm{dP}}=s_\alpha I_{\mathrm{dP}}$ with the two operators of [@AEGS25, Def. 2.3, p. 586]. There exists an integral marking of the actual resolved cover intertwining $(I_{\Co,b},I_{\mathrm{dP},b})$ with $(J_\Co,J_{\mathrm{dP}})$, carrying $H_b$ to $h$ and the @{term:def:effective-irreducible-root/effective-root} $\alpha_b$ to $\alpha$. The unreflected smooth pair cannot be conjugate to the actual pair. After restricting the four-label centralizer to the chosen @{term:def:hsd-period-domain/period} component, its restriction @{term:def:codomain-of-a-map/image} is exactly the Heegner @{term:def:codomain-of-a-map/image} in $\Orth^+(T_\Co)$. No memberwise chamber condition is imposed in this equality.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:reflected-pair-integral-gluing"}
 
 The AEGS formulas give $I_\En(v,u,u',e,e')=(-v,u',u,e',e)$ and $I_{\mathrm{dP}}(v,u,u',e,e')=(-v,u',u,-e,-e')$. Hence the common reflected model has
 $$
@@ -306,7 +306,7 @@ $$g\,(w_\alpha I_\En)\,g^{-1} = I_{\Co,b},\qquad g\,(w_\alpha I_{\mathrm{dP}})\,
 The two reflected @{term:def:endomorphism-monoid/involutions} commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. The unreflected pair has different invariant @{term:def:rank-of-free-module/ranks} by @prop:twist-pair-not-construction-pair, and the chamber [comparison]{.other-sense} fails by @thm:chamber-clause-fails.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:reflected-pair-conjugacy"}
 Let $m_b$ be the integral marking of @thm:reflected-pair-integral-gluing.
 It intertwines the actual pair with the reflected pair and carries $(H_b,\alpha_b)$ to $(H,\alpha)$, including the sign of the @{term:def:effective-irreducible-root/effective-root}.
 Set $g=m_b^{-1}$ in the chosen @{term:def:lattice/lattice} coordinates.
@@ -326,7 +326,7 @@ and $\alpha_b$ is the only class of $\Delta_b$ @{term:def:orthogonal-complement/
 So @thm:chamber-pinned-by-labels, part 1, holds at every member once $S_{\Co,b}$ is replaced by the member's own Picard @{term:def:lattice/lattice}, and the member's arrangement is a function of $H_b$ and $\Pic(\widehat X_b)$ alone.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:effective-roots-are-the-h-positive-ones"}
 
 Let $\gamma\in\Pic(\widehat X_b)$ have $\gamma^2 = -2$. If the effective sign of $\pm\gamma$ is $\gamma$ then $H_b\cdot\gamma\ge0$ because $H_b$ is @{term:def:nef-cone/nef} (@prop:tuple-of-the-construction, part 3) and $\gamma$ is a nonnegative combination of effective curves; and if $H_b\cdot\gamma = 0$ then $\gamma = \alpha_b$ by @lem:face-at-H, part 4.
 
@@ -344,7 +344,7 @@ This is the obstruction to ampleness on the $(-2)$-Heegner divisor [@DK13, §3, 
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:direct-period-misses-root-walls"}
 
 Let $\delta\in T\intersect\Pic(X)$ with $\delta^2=-2$.
 
@@ -398,7 +398,7 @@ Then $T_{\Co,b_\star}\intersect\Pic(\widehat X_{b_\star})$ contains a @{term:def
 Together with @thm:direct-period-misses-root-walls this says that the excluded locus of the direct @{term:def:period-map/period-map} is a proper, nonempty subarrangement of the negative Heegner arrangement of $T_\Co$: it contains every $(-2)$-divisor and does not contain this $(-4)$-divisor.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:direct-period-meets-minus-four"}
 The two [split]{.other-sense} @{term:def:base-scheme/fibres}.
 At $b_\star$ the restrictions of the branch curve to the two ruling @{term:def:base-scheme/fibres} are
 $$f_\star(1,y)=(y-3)^2(y-1)^2,\qquad f_\star(-1,y)=(y+1)^2(y+3)^2,$$
@@ -437,7 +437,7 @@ At the member $b_\star$ of @thm:direct-period-meets-minus-four, let $D_{1,\pm}$ 
 The difference $C_+-C_-$ of the two components over one @{term:def:base-scheme/fibre} is not in $T_\Co$: it is $2D_{1,+}-f$, and its @{term:def:codomain-of-a-map/image} $2D_{-1,+}-f$ is a different class.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:known-part-of-the-picard-lattice-at-the-test-member"}
 
 (1) @thm:direct-period-meets-minus-four and its proof give the components, their squares and $D_{1,+}\cdot D_{1,-}=2$. $\widehat\iota_{\Co,b_\star}$ covers $\tau$, which @{term:def:group-orbit/preserves} the ruling $h_1$, so $f$ is invariant; $s_0$ is invariant because $\widehat\iota_{\Co,b_\star}$ is an @{term:def:endomorphism-monoid/involution} exchanging $D_{1,+}$ and $D_{-1,+}$, and $S_{\Co,b}$ is the @{term:def:invariant_coinvariant_lattices/invariant-lattice}.
 
@@ -533,7 +533,7 @@ $$
 Every class in $\mathcal B$ has a vector $v$ occurring in the second union. This arrangement is nonempty and locally finite, and $O$ is connected and dense. The unmarked @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} is $O/\Gamma_{\mathrm{lab}}$, where $\Gamma_{\mathrm{lab}}$ is the restriction to $T$ of the isometries of $L$ preserving the four labels and $D$. A quotient presentation of the unmarked stack must retain the @{term:def:kernel-cokernel} of the ambient label action, rather than replacing that ambient @{term:def:group/group} by its @{term:def:codomain-of-a-map/image} on $T$ without checking inertia.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:B24"}
 The @{term:def:ample-line-bundle/ample-class} and its [exact]{.other-sense} root obstruction. On an actual one-node member, the quotient by $I_{\mathrm{dP}}$ is $Y=\operatorname{Bl}_p(\PP^1\times\PP^1)$ and $A=\pi^*(-K_Y)$, hence $A$ is @{term:def:ample-line-bundle} (@prop:one-node-period-image). In particular no root of $L$ perpendicular to $A$ is algebraic on such a member. Conversely the @{term:def:period-map/period} theorem for a primitively polarized @{term:def:k3-surface/k3-surface} identifies the marked $A$-ample locus with the complement of the hyperplanes of all $d\in L$ satisfying $d^2=-2$ and $(d,A)=0$. See [@Huy16, Chapter 6, Theorem 3.4 and Remark 3.7]. The argument is surjectivity of the K3 @{term:def:period-map/period-map}, followed by root @{term:def:reflection-in-a-vector/reflections} to place $A$ in the @{term:def:ample-line-bundle} chamber; a perpendicular root is precisely the obstruction. Restrict this locus to $D$, where every vector of $S$ is of type $(1,1)$.
 
 The @{term:def:lattice/lattice} calculation. In $L_0$ put $k=3e_0-\sum_{i=1}^8e_i$, so $k^2=1$. The rank-nine summand spanned by $e_0,\ldots,e_8$ @{term:def:lattice-split/splits} integrally as $\ZZ k\perp E_8$: $k$ is @{term:def:characteristic-vector/characteristic} of @{term:not:lattice-basic-invariants} one, so its perpendicular is @{term:def:even-lattice/even} @{term:def:definiteness/negative-definite} unimodular of @{term:def:rank-of-free-module/rank} eight. Equivalently, its standard roots $e_i-e_{i+1}$ and $e_0-e_1-e_2-e_3$ give the $E_8$ Gram matrix of determinant one. Thus
@@ -594,7 +594,7 @@ The marked-family argument for monodromy is given in @thm:B25. The [comparison]{
 In the situation of @prop:one-node-family, let $(X_b,\psi_b)$ and $(X_{b'},\psi_{b'})$ be marked tuples of the construction whose @{term:def:period-map/periods} agree as points of $\bD(T_\Co)$ after transport by the markings. Then the two marked tuples are isomorphic, and their chambers — the @{term:def:nef-cone/nef-cones} of the two surfaces, transported by the markings — coincide.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:chamber-from-marked-period"}
 
 The transition isometry $g = \psi_{b'}^{-1}\psi_b\colon H^2(X_b,\ZZ)\iso H^2(X_{b'},\ZZ)$ is a @{term:not:k3-automorphism-data/hodge-isometry}, the @{term:def:period-map/periods} agreeing. The class $A = 2H-\alpha\in\lkt$ is @{term:def:ample-line-bundle} on every member of the construction: $H$ is @{term:def:nef-cone/nef} and big and $\alpha$ is effective by @prop:tuple-of-the-construction, part 3, and in the model $2H_b-\alpha_b = \widehat\pi_b^*(-K_{\widehat Y})$ with $-K_{\widehat Y}$ @{term:def:ample-line-bundle} and $\widehat\pi_b$ finite, as in the proof of @prop:one-node-period-image. So $g$ carries the @{term:def:ample-line-bundle/ample-class} $\psi_b^{-1}A$ to the @{term:def:ample-line-bundle/ample-class} $\psi_{b'}^{-1}A$, and the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] makes $g$ the @{term:def:pullback-of-divisor/pullback} of an @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon X_{b'}\to X_b$, that is $g = \varphi^*$. Hence $\psi_{b'}^{-1}\psi_b = \varphi^*$ and $\psi_{b'} = \psi_b(\varphi^*)^{-1}$, so the two marked tuples agree and their chambers correspond.
 
@@ -609,7 +609,7 @@ Then $\psi^{-1}g\psi$ @{term:def:group-orbit/preserves} the chamber $\mathfrak c
 Thus the period-preserving four-label centralizer equals its chamber-preserving subgroup at every member, including those with larger Picard @{term:def:lattice/lattice}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:chamber-preserved-on-period"}
 
 Put $\gamma\definedas\psi^{-1}g\psi$, an isometry of $H^2(\widehat X_b,\ZZ)$; the hypothesis says it carries $\omega_b$ to a multiple of itself, so it is a @{term:not:k3-automorphism-data/hodge-isometry}.
 It fixes $H_b$ and $\alpha_b$ because $g$ fixes $H$ and $\alpha$, hence it fixes $A_b = 2H_b-\alpha_b$, and $A_b$ is @{term:def:ample-line-bundle} on every member of the construction (@lem:chamber-from-marked-period).
@@ -632,7 +632,7 @@ When the Picard @{term:def:lattice/lattice} is larger, its additional algebraic 
 In the notation of @lem:known-part-of-the-picard-lattice-at-the-test-member, if $\rho(\widehat X_{b_\star})=12$ then $\Pic(\widehat X_{b_\star})=M$ and $T_{\Co,b_\star}=v^{\perp T_\Co}$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:divisibility-of-the-difference-class"}
 With $\rho=12$ both inclusions of @lem:known-part-of-the-picard-lattice-at-the-test-member, part 4, are of finite @{term:def:index}, say $j=[\Pic:M]$ and $k=[v^{\perp T_\Co}:T_{\Co,b_\star}]$. $\Pic$ and $T_{\Co,b_\star}$ are mutual @{term:def:orthogonal-complement/orthogonal-complements} in the unimodular $\lkt$, so $\abs{\det\Pic}=\abs{\det T_{\Co,b_\star}}$, that is $2^{11}/j^2 = 2^{11}k^2$, and $j=k=1$.
 :::
 
@@ -659,7 +659,7 @@ $$
 In particular the full Heegner @{term:def:codomain-of-a-map/image} is larger than the chamber-preserving @{term:def:codomain-of-a-map/image} at $b_\star$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:chamber-subscript-image"}
 
 Write $N_b=\Pic(\widehat X_b)$ and $V_b=N_b\intersect T_\Co$. An isometry preserving the actual chamber @{term:def:group-orbit/preserves} $N_b\otimes\RR$, since the chamber is open and nonempty in this space. The Picard @{term:def:lattice/lattice} is @{term:def:saturation/primitive} in $\lkt$ by the integral $(1,1)$ criterion, so $N_b=(N_b\otimes\RR)\intersect\lkt$ and such an isometry @{term:def:group-orbit/preserves} $N_b$. Every four-label lift @{term:def:group-orbit/preserves} $S_\Co$ and $T_\Co$, and $N_b\otimes\QQ=S_\Co\otimes\QQ\perp V_b\otimes\QQ$ because $S_\Co\subset N_b$ and the @{term:def:endomorphism-monoid/involution} @{term:def:group-orbit/preserves} $N_b$. Consequently a four-label lift @{term:def:group-orbit/preserves} $N_b$ if and only if its restriction to $T_\Co$ @{term:def:group-orbit/preserves} $V_b$ (use primitivity of $N_b$ and of $V_b$ in $T_\Co$). Conversely, a four-label lift preserving $N_b$ @{term:def:group-orbit/preserves} the @{term:def:effective-irreducible-root/effective-roots}: for any root $\gamma$ with $H\cdot\gamma>0$, Riemann--Roch and nefness give effectivity; the only @{term:def:effective-irreducible-root/effective-root} @{term:def:orthogonal-complement/orthogonal} to $H$ is $\alpha$ by @lem:face-at-H, part 4. The lift fixes $H$ and $\alpha$, and hence @{term:def:group-orbit/preserves} the positive chamber containing the @{term:def:ample-cone}. This proves the displayed subgroup formula, using the four-label @{term:def:codomain-of-a-map/image} in @thm:reflected-pair-integral-gluing.
 
@@ -684,7 +684,7 @@ $$
 If $\Pic(\widehat X_b)=S_{\Co,b}$, then $\Gamma^{\mathrm{dir}}_{\Co,2}(b)=\Gamma_{\mathrm{lab}}$. At the split-fibre member of @thm:chamber-subscript-image the inclusion is [strict]{.other-sense}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:direct-eq-heegner"}
 
 *The $S$-side of the centralizer.*
 The decomposition of @prop:coble-enriques-ambient-isometry gives:
@@ -743,7 +743,7 @@ $$
 The unrestricted @{term:def:group/group} $Z$ also contains component-reversing elements.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:minus-id-in-labeled-centralizer"}
 The @{term:def:metric-dual/discriminant-groups} of $S_\Co$ and $T_\Co$ are both $2$-torsion. Thus $\id_{S_\Co}\oplus(-\id_{T_\Co})$ acts trivially on their @{term:def:metric-dual/discriminant-groups} and @{term:def:group-orbit/preserves} the gluing subgroup defining $\lkt$ (@thm:nikulin-gluing). It @{term:def:commutative-diagram/commutes} with both labels, fixes $H,\alpha$, and fixes the chamber because $\Pic(\widehat X_b)=S_{\Co,b}$. On a positive two-plane, $-\id$ has determinant $1$ and @{term:def:group-orbit/preserves} @{term:def:orientation-classes/orientation}, so this element lies in $Z^+$. The @{term:def:codomain-of-a-map/image} equality is @prop:direct-eq-heegner.
 
 For the last assertion, choose a vector $\zeta\in T_\Co$ of square $2$ as in @prop:kernel-exceeds-short-roots. Its @{term:def:reflection-in-a-vector/reflection}
@@ -762,7 +762,7 @@ For @{term:def:signature} $(2,9)$, $O^+(T_\Co)$ @{term:def:group-orbit/preserves
 The [exact]{.other-sense} open set $O$ of @thm:B24 is connected, dense in the chosen component of $\bD(T_\Co)$, and $\Gamma_{\mathrm{lab}}$-invariant.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:b25-O-connected"}
 Theorem @thm:B24 proves that the excluded hyperplanes are exactly the restrictions of K3 roots @{term:def:orthogonal-complement/orthogonal} to the invariant @{term:def:ample-line-bundle/ample-class} $A=2H-\alpha$, and proves their local finiteness and the connectedness of their complement. A component-preserving label isometry fixes $A$ and permutes those roots, so its restriction [preserves]{.other-sense} $O$.
 :::
 
@@ -775,7 +775,7 @@ $$
 Its deck element $I_\Co$ acts by $-\id_T$ on the universal anti-invariant integral local system. The @{term:def:transport-and-monodromy/monodromy-representation} therefore contains that sign.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:sign-is-isotropy"}
 
 The two @{term:def:endomorphism-monoid/involutions} are the commuting automorphisms of @prop:tuple-of-the-construction. They preserve the class, the exceptional curve, the prescribed contraction, and each other's labels. Their distinct cohomological actions make the four displayed automorphisms distinct. By the definition of the anti-invariant @{term:def:lattice/lattice}, $I_\Co$ restricts to $-\id_T$. A local system on the analytic stack assigns an automorphism of its @{term:def:base-scheme/fibre} to each isotropy arrow, so this action is in its fundamental-group monodromy.
 :::
@@ -792,7 +792,7 @@ $$
 At a member with $\Pic=S_\Co$, this @{term:def:group/group} also equals $\Gamma^{\mathrm{dir}}_{\Co,2}$; the memberwise equality fails at the special member of @thm:chamber-subscript-image. The integral local system belongs to the cover-tuple stack. Projectivizing it gives the @{term:def:codomain-of-a-map/image} $P\Gamma_{\mathrm{lab}}=\Gamma_{\mathrm{lab}}/\{\pm\id_T\}$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:B25"}
 
 Let $N_{\mathrm{lab}}$ be the fine analytic space of the tuples in $\mathfrak R_2^{\mathrm{node}}$ with a full integral K3 marking carrying their labels to the fixed ones. Full markings remove automorphisms because the action of K3 automorphisms on $H^2$ is @{term:def:permutation-representation/faithful}. The required local families with both @{term:def:endomorphism-monoid/involutions} are supplied by the finite-group version of the marked moduli theorem [@AEH24, arXiv:2110.13834v2, Theorem 5.5(1), manuscript pp. 16--17], together with marked local Torelli [@AE25, Theorems 3.9 and 3.11]. Here the @{term:def:group/group} is $\langle I_\Co,I_{\mathrm{dP}}\rangle\cong(\ZZ/2)^2$, and its Hodge character sends each indicated generator to $-1$. The simultaneous eigenspace is $T_\Co\otimes\CC$, since $T_\Co\subset T_{\mathrm{dP}}$ in the labelled construction. The class $A=2H-\alpha$ is invariant under both @{term:def:endomorphism-monoid/involutions} and @{term:def:ample-line-bundle} on every one-node member, so the actual chamber meets the @{term:def:invariant_coinvariant_lattices/invariant-lattice}. Restrict the resulting fine local families to the open locus where $A$ remains @{term:def:ample-line-bundle} and the one-node Horikawa model is defined. The prescribed relative contraction and quotient there are those of @prop:tuple-of-the-construction; the labels and the action are retained in the family.
 
@@ -814,7 +814,7 @@ The restriction $g|_{T_\Co}$ is the identity modulo $2T_\Co$, so it lies in $\ke
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:chamber-subscript-is-a-condition"}
 
 *The class $\delta$ exists.* The classes of square $-2$ of $T_\Co$ span $T_\Co\tensor\QQ$, so a nonzero vector of $T_\Co$ pairs nontrivially with one of them, and $v^2 = -4$ makes $v$ nonzero. For the span: write $B\cong\latI_{2,9}$ with $T_\Co = B(2)$ and $B = \langle u_1,u_2\rangle\perp\langle c_1,\dots,c_9\rangle$ (@prop:tco-as-twist); the vectors $c_j$ and $u_i + c_1 + c_2$ have square $-1$ in $B$, hence $-2$ in $T_\Co$, and a vector @{term:def:orthogonal-complement/orthogonal} to all of them is @{term:def:orthogonal-complement/orthogonal} to the $c_j$, hence lies in $\langle u_1,u_2\rangle\otimes\QQ$, and @{term:def:orthogonal-complement/orthogonal} to $u_1+c_1+c_2$ and to $u_2+c_1+c_2$, hence @{term:def:orthogonal-complement/orthogonal} to $u_1$ and $u_2$, hence zero.
 
@@ -836,7 +836,7 @@ again of square $-2$; and it is not a class of $\widehat X_b$: if $C_+ + m\delta
 In the situation of @prop:one-node-family, every Heegner divisor $\delta^\perp$ with $\delta\in T_\Co$ of square $-2$ lies in the complement of the @{term:def:period-map/period} @{term:def:codomain-of-a-map/image}. Thus every such @{term:not:hyperbolic-polytope-setting/mirror}, and hence every $\Gamma^{\mathrm{dir}}_{\Co,2}$-orbit of these @{term:not:hyperbolic-polytope-setting/mirrors}, is excluded.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:d1-minus-two-half"}
 
 That the @{term:def:codomain-of-a-map/image} meets no such @{term:not:coxeter-polytope-faces} is @thm:B24, part 1, whose statement is exactly that no @{term:def:period-map/period} of the construction lies on $\delta^\perp$ for $\delta$ of square $-2$.
 A @{term:not:coxeter-polytope-faces} disjoint from the @{term:def:codomain-of-a-map/image} is a subset of the complement, which is the discriminant; and since this holds for every class of square $-2$, for every @{term:def:group-orbit/orbit} of @{term:not:coxeter-polytope-faces/walls} at least one member — in fact every member — lies in the discriminant.
@@ -848,7 +848,7 @@ Let $L\definedas\set{c\in A_{T_\Co} : q_{T_\Co}(c) = 1}$, the level set of @rmk:
 Then $B\neq L$, and both $B$ and $L\setminus B$ are [stable]{.other-sense} under $\Gamma_{\mathrm{lab}}$ and every memberwise subgroup $\Gamma^{\mathrm{dir}}_{\Co,2}(b)$. They are unions of $P$-orbits (@def:group-orbit). For each class in $L\setminus B$, the @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} meets its @{term:not:coxeter-polytope-faces}. In particular, the excluded-wall classes do not meet every $P$-orbit in $L$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:d1-minus-four-half"}
 
 *The size.* $|L| = 496$ is the level count of @rmk:coble-discriminant-levels, reproduced from the Gram matrix of $T_\Co = \langle 2\rangle\perp U(2)\perp E_8(2)$ by the record `computations/reports/coble_663-d1-level-orbits.py` and its transcript.
 $|B| = 121$ is @thm:B24, part 2.
@@ -873,7 +873,7 @@ Let $v$ be the class of @thm:direct-period-meets-minus-four — a @{term:def:sat
 Thus $L\setminus B$ contains the whole $P$-orbit of $[v/2]$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:d1-concrete-witness"}
 
 (1) $v^2 = -4$ gives $q_{T_\Co}([v/2]) = v^2/4 = -1\equiv1\pmod 2$, so $[v/2]$ lies at the level $1$ (@prop:coble-transcendental for the normalization of $q$).
 

@@ -6,7 +6,7 @@ Let $C \subset \PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} se
 Then $C$ is a rational curve if and only if it has exactly ten $A_1$ singularities.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:rational_sextic_ten_nodes"}
 
 Let $\nu\colon\widetilde C\to C$ be the normalization. For an integral plane curve of @{term:def:degree-of-plane-pencil/degree} $d$, the plane genus formula gives $p_a(C)=(d-1)(d-2)/2$. The @{term:def:kernel-cokernel/cokernel} of $\OO_C\to\nu_*\OO_{\widetilde C}$ has [length]{.other-sense} $\delta_p$ at each singular point $p$. Taking Euler [characteristics]{.other-sense} gives
 $$
@@ -164,7 +164,7 @@ Let $E\subset\PP^2_\CC$ be a general smooth cubic with a flex as origin, and cho
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:generic-nine-nodes-twelve-completions"}
 
 Let $Y$ be the blowup at the nine points, and $D$ the @{term:def:strict-transform} of $E$. Then $D=-K_Y$, $D^2=0$, and its normal bundle $N=\OO_D(D)$ is the nontrivial order-two line bundle corresponding to $-\tau$. In particular the @{term:def:exact-pair} for $D$ gives $h^0(D)=1$, since $h^0(N)=0$. Riemann--Roch gives $\chi(\OO_Y(D))=1$, and Serre duality gives $h^2(D)=h^0(-2D)=0$ by negative plane @{term:def:degree-of-plane-pencil/degree}. Consequently $h^1(D)=0$. The restriction sequence
 $$
@@ -197,7 +197,7 @@ Let $Z=\{p_1,\ldots,p_{10}\}$ be ten distinct points of $\mathbb P^2_{\mathbb C}
 In (2) the sextic is unique, rational, and its singularities are precisely the ten specified points, each an @{term:def:nodal-curve} or [ordinary]{.other-sense} cusp. Condition (1) can equivalently require the nine prescribed singularities on its respective sextic to be @{term:def:nodal-curve/ordinary-nodes}. But requiring ten @{term:def:nodal-curve/ordinary-nodes} in (2) is false.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:sextic-all-nine-subsets"}
 **Proof of (1) implies (2).**
 
 Write $F_i$ for an equation of the integral sextic in (1).
@@ -264,7 +264,7 @@ E. Shustin, [*Enumeration of non-nodal real plane rational curves*, Math. Z. 307
 2. There is a rational cuspidal plane sextic over $\CC$ whose only singular point is a cusp with multiplicity sequence $[5]$ [@GK20, Thm. 1.1, Thm. 3.1]. It does not have ten $A_1$ singularities.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:rational-sextic-severi"}
 A parametrization uses a triple of binary sextics, up to a common scalar and reparametrization of $\PP^1$.
 The open locus of basepoint-free birational parametrizations is @{term:def:irreducible-closed-subset/irreducible}, with general @{term:def:base-scheme/fibres} over the @{term:def:codomain-of-a-map/image} curves the three-dimensional @{term:def:group-orbit/orbits} of $\PGL_2$.
 Thus the dimension is $3\cdot7-1-3=17$.
@@ -295,7 +295,7 @@ Over $\CC$, every @{term:def:isomorphism-of-objects/isomorphism} of abstract int
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sextic-plane-recovery"}
 
 For a plane sextic $C=V(F)$, @{term:not:divisor-adjunction/adjunction} for the Cartier divisor gives $\omega_C=\OO_C(3)$: this follows by applying the dualizing-sheaf Ext construction to $0\to\OO_{\PP^2}(-6)\to\OO_{\PP^2}\to\OO_C\to0$ with $\omega_{\PP^2}=\OO_{\PP^2}(-3)$. The argument applies also at nodes. Restriction identifies $H^0(\PP^2,\OO(3))$ with $H^0(C,\omega_C)$ since $H^0(\OO(-3))=H^1(\OO(-3))=0$. Thus the [complete]{.other-sense} [canonical]{.other-sense} embedding of $C$ in $\PP^9$ is its inclusion in the cubic Veronese surface $V=v_3(\PP^2)$.
 
@@ -325,7 +325,7 @@ Over $\CC$, the @{term:def:cells/morphism} in @prop:sextic-plane-recovery from t
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sextic-plane-locus-immersion"}
 
 Work on the open substack of $\overline{\mathcal M}_{10}$ where the @{term:def:base-scheme/geometric-fibres} are integral and the dualizing sheaf is @{term:def:ample-line-bundle/very-ample}. For the universal curve $\pi$, write $E=\pi_*\omega_\pi$ and $A_j=\operatorname{Sym}^j E$. Relative duality and cohomology and @{term:def:base-scheme/base-change} give vector bundles $E$ and $\pi_*\omega_\pi^j$ compatible with @{term:def:base-scheme/base-change}, of @{term:def:rank-of-free-module/ranks} $10$ and $9(2j-1)$ for $j\geq2$ (on a @{term:def:base-scheme/geometric-fibre}, $H^1(\omega^j)=H^0(\omega^{1-j})^\vee=0$ and Riemann--Roch applies). On the open locus where $A_2\to\pi_*\omega_\pi^2$ is surjective, let $I_2$ denote its rank-$28$ @{term:def:kernel-cokernel}. Take the scheme-theoretic rank-$175$ stratum of
 $$
@@ -361,7 +361,7 @@ Coble studied the sets of ten nodes of rational sextics in [@Cob19].
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-canonical-class"}
 
 The formula for $K_S$ is @prop:blowup-geometric-basis (2).
 By @prop:blowup-geometric-basis (1),
@@ -383,7 +383,7 @@ Then $C$ is a smooth rational curve and $C^2 = -4$.
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:antibicanonical-curve"}
 
 By [@Har77, V Ex. 1.3(a)], $2p_a(C) - 2 = C\cdot(C + K_S)$.
 With $C \sim -2K_S$ this gives
@@ -411,7 +411,7 @@ A sextic singular at all of $p_1, \ldots, p_{10}$ exists if and only if the resu
 There is a nonempty Zariski-open subset $\mathcal U\iscontainedin(\PP^2)^{10}$ such that for $(p_1, \ldots, p_{10})\in\mathcal U$ the thirty conditions have @{term:def:rank-of-free-module/rank} $28$, and no sextic is singular at all ten points.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sextic-node-conditions"}
 
 The monomials $x^iy^jz^k$ with $i+j+k=6$ number $\binom{6+2}{2} = 28$, giving the stated dimension.
 For a fixed $p$, singularity of $\theset{F = 0}$ at $p$ is the vanishing of the three partial derivatives $\del_x F(p)$, $\del_y F(p)$, $\del_z F(p)$; each is a linear condition on the coefficients of $F$, and $F(p) = 0$ follows from Euler's identity $\Sum_i x_i\,\del_i F = 6F$.
@@ -462,7 +462,7 @@ $$
 and its points are [stable]{.other-sense} for the action of $\SL_3$ on $\qty{\PP H^0(\PP^2, \OO_{\PP^2}(6)), \OO(1)}$ [@YZZ25, §2.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sextic-equisingular-dimension"}
 The stratum for a fixed root @{term:def:lattice/lattice} may have several components.
 By @not:sextic-singular-type, $T$ selects one of them.
 The equisingular smoothness and expected-codimension theorem recalled in [@YZZ25, §2.1] applies because all singularities are simple.
@@ -479,7 +479,7 @@ Only the component $T_{\mathrm{irr}}$ with integral sextic is the rational @{ter
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:ten-nodal-sextic-dimension"}
 
 Each $A_1$ has @{term:def:rank-of-free-module/rank} $1$, so $\Sum_i\rank(R_i) = 10$, and @prop:sextic-equisingular-dimension gives $27 - 10 = 17$.
 The second statement is @prop:rational-sextic-severi (1).
@@ -503,7 +503,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:hessian-rank-at-singular-point"}
 
 Euler's identity for a homogeneous polynomial of @{term:def:degree-of-polynomial/degree} $n$ reads $\Sum_i x_i\,\del_i F = n F$.
 Differentiating it by $\del_j$ gives the polynomial identity

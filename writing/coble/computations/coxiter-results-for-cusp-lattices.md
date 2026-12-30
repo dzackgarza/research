@@ -46,7 +46,7 @@ The numbers of Type II and Type III rays modulo $\Gamma_k$ are $4+4$, $2+8$, $3+
 After removal of every @{term:def:coxeter-subdiagram} with a connected component of @{term:def:generalized-coxeter-semifan/irrelevant-roots}, the numbers of Type II and Type III divisors at the cusps of the @{term:def:semitoroidal-compactification} are $2+0$, $2+7$, $2+7$, $4+7$, $3+0$ [@AEGS25, Lem. 5.8].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:aegs-coxeter-ray-counts"}
 Work in a fundamental chamber for $W(G^k)$ and then take diagram automorphism @{term:def:group-orbit/orbits}.
 A ray on the @{term:def:isotropic-subspace/isotropic} boundary is cut out by a @{term:def:parabolic-subdiagram/maximal} @{term:def:elliptic-subdiagram/parabolic} diagram.
 For a positive ray the incident @{term:not:coxeter-polytope-faces/walls} span a @{term:def:definiteness/negative-definite} @{term:def:root-system-base/root-system} of corank one in the ambient @{term:def:lattice/lattice}.
@@ -83,7 +83,7 @@ The @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-si
 The first is the Coble $0$-cusp @{term:def:lattice/lattice} and the other two are the two Enriques $0$-cusp @{term:def:lattice/lattices} (@thm:zero-cusp-chambers).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:zero-cusp-lattice-types"}
 
 By @thm:two-elementary-classification an @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} is determined by its @{term:def:signature}, $a$ and $\delta$, so it suffices to compute these invariants.
 The types of $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ are computed in @prop:sterk-cusp-quotients.

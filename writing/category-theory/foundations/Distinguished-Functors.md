@@ -21,7 +21,7 @@ $$
 A monadic functor $U\colon\mca\to\mcc$ @{term:def:preserve-reflect-create/creates} limits (@def:preserve-reflect-create) that exist in $\mcc$, and @{term:def:preserve-reflect-create/creates} @{term:def:limit/colimits} that exist in $\mcc$ and are preserved by the corresponding monad $T$ and $T^2$ [@Rie16, Theorem 5.6.5].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:monadic-creation"}
 Use the [comparison]{.other-sense} with the category of algebras for $T$. Let $(L,p_i)$ be a limit of the underlying diagram of algebras $(X_i,a_i)$. The maps $a_i\circ T(p_i)$ form a @{term:def:cone/cone} with vertex $TL$, so there is a unique $a\colon TL\to L$ with $p_i a=a_iT(p_i)$. Composing the unit and multiplication identities for $a$ with each $p_i$ reduces them to the corresponding identities for $a_i$; the limit property gives the identities for $a$. If a @{term:def:cone/cone} of algebras induces $h\colon Y\to L$, the equalities $p_i h a_Y=p_i aT(h)$ for every $i$ prove that $h$ is an algebra @{term:def:cells/morphism}. This proves @{term:def:preserve-reflect-create/creation-of-limits}.
 
 For a @{term:def:limit/colimit} $(Q,q_i)$ preserved by $T$ and $T^2$, the maps $q_i a_i$ form a cocone on the diagram $TX_i$. Hence there is a unique $a\colon TQ\to Q$ with $aT(q_i)=q_i a_i$. The unit identity follows after precomposing with every $q_i$, and the multiplication identity follows after precomposing with every $T^2(q_i)$. These families are jointly epimorphic by the respective @{term:def:limit/colimit} properties. The induced map from $Q$ to any algebra cocone is an algebra @{term:def:cells/morphism} by precomposition with the maps $T(q_i)$. This proves the @{term:def:limit/colimit} assertion.
@@ -31,7 +31,7 @@ For a @{term:def:limit/colimit} $(Q,q_i)$ preserved by $T$ and $T^2$, the maps $
 The forgetful functor from $R\text{-}\mathbf{Mod}$ to $\mathbf{Set}$ @{term:def:preserve-reflect-create/creates} limits. The @{term:def:kernel-cokernel} of an $R$-linear @{term:def:cells/morphism} $f$ is its set-theoretic zero @{term:def:injective-map/fibre} with the restricted module operations.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:module-limits-created"}
 The module forgetful functor is monadic by [@Rie16, Corollary 5.5.3]. Apply @thm:monadic-creation to the equalizer of $f$ and the zero @{term:def:cells/morphism} (@def:kernel-cokernel); the module operations on the zero @{term:def:injective-map/fibre} are restrictions because $f$ [preserves]{.other-sense} them. The same monadicity assertion applies to @{term:def:semigroup-monoid/monoids}, @{term:def:group/groups}, abelian @{term:def:group/groups}, rings and vector spaces over a fixed field [@Rie16, Corollary 5.5.3].
 :::
 
@@ -54,7 +54,7 @@ Let $F\colon C\to D$ be a functor and $i\colon D_P\hookrightarrow D$ a @{term:de
 For [ordinary]{.other-sense} categories, if $F(X)$ belongs to the @{term:def:property-structure-stuff/replete-full-subcategory} $D_P$ for every object $X$ of $C$, then $F=i\circ\bar F$ for a unique functor $\bar F\colon C\to D_P$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:landing-objectwise"}
 Set $\bar F(X)=F(X)$. Fullness gives a unique lift of each @{term:def:cells/morphism} $F(f)$ between these objects. Faithfulness of the inclusion implies the lifted @{term:def:cells/morphisms} preserve identities and composition, and proves uniqueness.
 :::
 

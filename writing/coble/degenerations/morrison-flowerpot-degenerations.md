@@ -24,7 +24,7 @@ Let $\Lambda$ be the $(-1)$-eigenlattice of the covering @{term:def:endomorphism
    Then $2K_{\tilde X}\not\equiv 0$ for every @{term:def:kulikov-model/semistable} birational model $\tilde X$ of $X$ [@Mor81, Cor. 7.2].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:flower-pot-periods"}
 In the normalized double cover after the possible quadratic @{term:def:base-scheme/base-change}, Morrison constructs a limiting root for each @{term:def:flower-pot-degeneration/flower} (see [@Mor81, Lemma 7.1]).
 The two rulings of the lifted @{term:def:flower-pot-degeneration/flower} are exchanged, so their difference gives the anti-invariant sign.
 The limiting class has square $-2$ and is algebraic on the limiting @{term:def:k3-surface/k3-surface}.
@@ -51,7 +51,7 @@ The @{term:def:flower-pot-degeneration/flowers} and @{term:def:stalk/stalk} asse
 The @{term:def:flower-pot-degeneration/pots} are the components of the @{term:def:dlt-model/dlt-models} along which the @{term:def:flower-pot-degeneration/flower} and @{term:def:flower-pot-degeneration/stalk-assembly} are attached [@AEGS25, Rem. 4.12].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:morrison-dlt-correspondence"}
 In [@AEGS25, Remark 4.12] the @{term:def:kulikov-model/semistable} resolution contracts the @{term:def:flower-pot-degeneration/flowers} and @{term:def:stalk/stalk} assemblies to the indicated quotient singularities, leaving the @{term:def:flower-pot-degeneration/pots} as the attaching components.
 For a point as @{term:def:dual-complex}, the presence of the contracted @{term:def:flower-pot-degeneration/flower} separates the singular case (i b) from (i a).
 For an interval the two alternatives are distinguished by whether the endpoints are exchanged or fixed.

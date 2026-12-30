@@ -19,7 +19,7 @@ where $L_K$ is the scalar extension of @def:module-base-change.
 Suppose that $\beta_L$ is @{term:def:form-axioms/symmetric}. The @{term:def:reflection-in-a-vector/reflection} $s_v$ is an @{term:def:endomorphism-monoid/involution} in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement @{term:def:kernel-cokernel} $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:reflection-rational-isometry"}
 Put $c(x)=2\beta_{L_K}(x,v)/\beta_L(v,v)$. Then $c(v)=2$ and $c(x)=0$ when $x\in v^{\perp L_K}$. Furthermore,
 $$
 c(s_v(x))=c(x)-c(x)c(v)=-c(x),
@@ -58,7 +58,7 @@ $$
 inside $R$, for the @{term:def:lattice-divisibility} $I_v$ of @def:lattice-divisibility.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:reflection-integrality"}
 The displayed vanishing is exactly the condition that $s_v\circ\iota_L$ admit a unique lift along the @{term:def:kernel-cokernel} $\iota_L$:
 
 \begin{tikzcd}

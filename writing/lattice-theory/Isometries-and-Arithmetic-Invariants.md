@@ -91,7 +91,7 @@ $$
 are monomorphisms in $\mathbf{Set}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:lattice-morphisms-monic"}
 For a @{term:def:cells/morphism} $f\colon L\to M$ in $\mathbf{Lat}_R^{\mathrm{nd}}$, applying $U\colon\mathbf{Lat}_R\too R\text{-}\mathbf{Mod}$ gives the @{term:def:kernel-cokernel} sequence
 $$
 0\too\ker(Uf)\too U L\xrightarrow{Uf}U M.
@@ -197,7 +197,7 @@ Then
 $$ \Stab_G(\alpha)=\generators{t_{s\beta}^{-1}\,s\,t_\beta\st s\in S,\ \beta\in G\alpha}. $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:schreier-stabilizer"}
 
 Each $t_{s\beta}^{-1}st_\beta$ carries $\alpha$ to $t_{s\beta}^{-1}(s\beta)=\alpha$, so the right-hand @{term:def:group/group} lies in $\Stab_G(\alpha)$.
 
@@ -248,7 +248,7 @@ If $b_M$ is @{term:def:polarization/perfect}, then $[f^*]_{B_M\leftarrow B_N}=(G
 When $M=N$, $B_M=B_N=B$, and $f\in\operatorname{End}_{R\text{-}\mathbf{Mod}}(M)$, one has $f\in O(M)$ exactly when $A\in\GL_n(R)$ and $A^{\mathsf T}G_MA=G_M$. If $b_M$ is @{term:def:polarization/perfect}, the matrix equation alone implies invertibility, with $A^{-1}=G_M^{-1}A^{\mathsf T}G_M$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:adjoint-matrix"}
 
 Let $x\in M$ and $y\in N$ have coordinate columns $u,v$, and let $B$ be the matrix of $f^*$. By @def:polarization, $b_M^\sharp(x)=b_M(x,-)$, so its matrix in the @{term:def:metric-dual/dual} @{term:def:based-module} is $G_M^{\mathsf T}$. The square in @def:adjoint-morphism is therefore
 $$
@@ -286,7 +286,7 @@ Then $G_L=A^{\mathsf T}G_MA$ and $\abs{\det A}=[M:f(L)]$.
 @{term:def:index/initial-index} $1$ holds exactly for the isometries.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:embedding-index"}
 
 $Q_f$ is @{term:def:module-subcategories} because $M$ is, and @{term:def:torsion-module/torsion} because $f$ is @{term:def:injective-map/injective} with $L,M$ of equal @{term:def:rank-of-free-module/rank}, so $\rank Q_f=0$ over the [domain]{.other-sense} $\bZ$.
 
@@ -316,7 +316,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:matrix-realizations"}
 
 Conjugation by the coordinate @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:group/groups}, and it carries $f$ to a matrix $A$; $f$ @{term:def:group-orbit/preserves} $b_L$ exactly when $A^{\mathsf T}G_LA=G_L$ by @prop:adjoint-matrix, and $f$ @{term:def:equivalence-of-categories/invertible} exactly when $A\in\GL_n(R)$.
 Changing the @{term:def:based-module} replaces $G_L$ by $P^{\mathsf T}G_LP$ for $P$ the change-of-basis matrix, by @prop:gram-congruence, so the subgroup is carried to a conjugate one.
@@ -348,7 +348,7 @@ $$
 The subgroup fixing $\radic(M)$ pointwise is the @{term:def:codomain-of-a-map/inverse-image} of $\{\id_{\radic(M)}\}\times\Orth(M^{\mathrm{nd}})$ under the projection to $\Aut_{R\text{-}\mathbf{Mod}}(\radic(M))\times\Orth(M^{\mathrm{nd}})$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orthogonal-group-degenerate"}
 
 $M^{\mathrm{nd}}$ is the @{term:def:kernel-cokernel/cokernel} of the @{term:def:two-witnesses} and $s_M$ a section of it, by @def:nondegenerate-reduction and @thm:radical-splits; that $\rho_M\perp s_M$ is an isometry is the vanishing of every pairing involving $\radic(M)$ in @def:polarization.
 

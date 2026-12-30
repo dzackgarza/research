@@ -32,7 +32,7 @@ $$
 If $E_J$ is @{term:def:finite-locally-free-module/finite-locally-free} of positive @{term:def:finite-locally-free-module/rank} on an open subset $U\subseteq X$, with $X$ as in @conv:calculus-complex-setting, then $J_X$ is @{term:def:calculus-integrable/integrable} on $U$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-holomorphic-module-integrable"}
 The extension of $\bar\partial_E$ satisfies $\bar\partial_E(f.\beta)=\bar\partial(f)\wedge\beta+f.\bar\partial_E(\beta)$ for $\beta\in\Omega^{0,1}_{X_{\mathbb C}}(E_J)$. Apply it to $\bar\partial_E(f.s)=\bar\partial(f)\otimes s+f.\bar\partial_E(s)$:
 $$
 \bar\partial_E^2(f.s)=(\bar\partial\bar\partial f)\otimes s-\bar\partial(f)\wedge\bar\partial_E(s)+\bar\partial(f)\wedge\bar\partial_E(s)+f.\bar\partial_E^2(s)=(\bar\partial\bar\partial f)\otimes s+f.\bar\partial_E^2(s).

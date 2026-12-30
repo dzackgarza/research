@@ -20,7 +20,7 @@ On a general one-node member it is @{term:def:nef-cone/nef} and big and its only
 After contracting the full $L$-null configuration, its descent is @{term:def:ample-line-bundle}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:quasipolarization"}
 
 The projection formula gives
 $$
@@ -57,7 +57,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:antibicanonical-system"}
 If $D\in|-2K_{\wV}|$, then $\psi^*D\in|2E|$.
 Since $E^2=-2$, every effective divisor linearly equivalent to $2E$ contains $E$; iterating gives $|2E|=\{2E\}$.
 Thus $D=C$.
@@ -96,7 +96,7 @@ p_a(R_{\wV})=4.
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:ramification-numerics"}
 Riemann--Hurwitz gives $\psi^*K_{\wV}\sim-E$, so
 $$
 \psi^*(2L+K_{\wV})\sim2H-E\sim\wR=\psi^*R_{\wV}.
@@ -119,7 +119,7 @@ $$
 The @{term:def:canonical-bundle/canonical-class} $K_{\wV}$ is not a @{term:def:torsion-module/torsion} class in $\Pic(\wV)$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:resolved-coble-canonical-not-torsion"}
 By @prop:ramification-numerics, $K_{\wV}\cdot R_{\wV}=-1$.
 A @{term:def:torsion-module/torsion} class is numerically trivial, so its @{term:def:intersection-number-divisor-curve/intersection-number} with every divisor is $0$.
 :::

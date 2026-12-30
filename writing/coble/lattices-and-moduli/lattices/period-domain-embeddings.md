@@ -44,7 +44,7 @@ which sends the @{term:def:based-module} vector $h$ of $\generators{2}$ to $\til
 Since $\coker \eta$ is torsionfree, $\eta$ is a @{term:def:primitive-embedding}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:primitive_embedding_eta"}
 
 The map is well defined and isometric: $h$ has square $2$ and $\tilde e+\tilde f$ has square $2$, since $\tilde e,\tilde f$ are the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of $U$ with $\tilde e\cdot\tilde f=1$; and $\eta$ is the identity on $E_{10}(2)$, which is an @{term:def:orthogonal-sum/orthogonal} summand of both sides.
 So $\eta$ is a @{term:def:cells/morphism} of @{term:def:lattice/lattices} of $\mathbf{Lat}_{\bZ}$, and it is @{term:def:injective-map/injective} because it is @{term:def:injective-map/injective} on each summand.
@@ -77,7 +77,7 @@ $$
 and thus an inclusion of @{term:def:hsd-period-domain/type-iv-period-domains} $\bD(T_\Co)\injects\bD(\tdp)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:sequence_of_embeddings"}
 
 The displayed map is isometric on each summand: on $\generators{2}$ as in @lem:primitive_embedding_eta, on $U(2)$ as the identity, and on $E_8(2)$ because $(y,y)^2 = 2y^2$ in $E_8\oplus E_8$.
 Its @{term:def:kernel-cokernel/cokernel} is $U/\bZ(\tilde e+\tilde f)\oplus(E_8\oplus E_8)/\theset{(y,y)}$.
@@ -111,7 +111,7 @@ In the standard @{term:def:based-module} of the marking of @thm:theta-co-coordin
 Let an isometric @{term:def:lattice/lattice} inclusion induce a @{term:def:calculus-holomorphic-map/holomorphic-map} of connected type IV @{term:def:hsd-period-domain/domains}. If the map is equivariant for the chosen @{term:def:arithmetic-group/arithmetic-groups}, the induced map of quotients extends uniquely to a @{term:def:cells/morphism} of their Baily--Borel compactifications.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:locally_closed_embedding_BB"}
 
 The map on quotients has a holomorphic lift, namely the given inclusion of [domains]{.other-sense}. Apply [@KK72, §5, Thm. 2] on the identity components of the transformation @{term:def:group/groups}. For a finite extension of the @{term:def:arithmetic-group/arithmetic-groups} preserving the chosen [domains]{.other-sense}, pass first to compatible normal subgroups in the identity components. Uniqueness on the dense interior makes the extension equivariant under the finite quotient, so it descends. The compactifications are @{term:def:projective-variety/projective}, hence the holomorphic extension is algebraic.
 :::
@@ -306,7 +306,7 @@ Identify $\ten = U\oplus U(2)\oplus E_8(2)$ with the @{term:def:lattice/lattice}
 3. $\gent$ is a proper subgroup of $\Stab_{\Orth(\ten)}\qty{[(e'+f')/2]}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sterk-group-identification"}
 
 (1) The @{term:def:group/group} $\Gamma$ of [@Ste91, Prop. 2.7] is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the @{term:def:polarization-vector}, and $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the same @{term:def:group/group} (see [@AEGS25 Def. 2.6]).
 The description by the two summands is [@Ste91, Prop. 2.7].

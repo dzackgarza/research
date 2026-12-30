@@ -37,7 +37,7 @@ $$
 These @{term:def:lattice/lattices} are @{term:def:even-lattice/even} and $2$-elementary (@def:p-elementary) of types $(10,10,0)$ and $(10,8,0)$ respectively.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sterk-cusp-quotients"}
 
 The @{term:def:group-orbit/orbit} statement and the two isometries are the cited results.
 For an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} $N$, the @{term:def:metric-dual/discriminant-group} of $N(2)$ is $\tfrac12 N(2)/N(2)\cong(\ZZ/2)^{\rank N}$, and its quadratic form takes the value $\tfrac12 y^2_N\in\ZZ$ on the class of $\tfrac12 y$, because $N$ is @{term:def:even-lattice/even}.
@@ -54,7 +54,7 @@ $12\times(-4)$; $9\times(-4)$ and $1\times(-2)$; $10\times(-4)$ and $2\times(-2)
 [@Ste91, §§4.3.5--4.3.9, Figs. 4, 6, 8, 10, 12].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sterk-reflection-subgroup-diagrams"}
 For $j=1,\ldots,5$ use respectively the @{term:not:coxeter-polytope-faces} roots in [@Ste91, §§4.3.5–4.3.9, Figures 4, 6, 8, 10 and 12].
 Each @{term:not:coxeter-polytope-faces} contributes one simple @{term:def:reflection-in-a-vector/reflection}, independently of any further symmetries of the chamber in $G_v$.
 Separating the listed roots by square, the numbers of square $-2$ are $0,1,2,2,4$ and the numbers of square $-4$ are $12,9,10,9,10$.
@@ -76,7 +76,7 @@ Adding within each diagram gives the five node counts.
 Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} of finite volume. Then $P$ has at least $n+1$ @{term:not:coxeter-polytope-faces/walls}. In particular a finite-volume @{term:def:coxeter-polytope} in $\HH^9_L$ has at least $10$ @{term:not:coxeter-polytope-faces/walls}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nine-roots-insufficient"}
 
 Fix $v_0\in C_L^+$ and use the affine chart $A\definedas\theset{v\in L_\RR \mid \beta_L(v,v_0) = 1}\cong\RR^n$ of $\PP(L_\RR)$. It meets every line of the @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} in one point, so the @{term:def:projective-variety/projective} model $\BB^n_L$ of @def:hyperbolic-model is an open ball $B\iscontainedin A$ with boundary @{term:def:spheres} $\partial B$, the @{term:def:codomain-of-a-map/image} of the @{term:def:isotropic-subspace/isotropic} @{term:def:closed-cone/cone}. Let $\alpha_1,\dots,\alpha_k$ be the roots of the @{term:not:coxeter-polytope-faces/walls} of $P$ and $\ell_i\definedas\beta_L(\cdot,\alpha_i)$, affine functions on $A$, signed so that $P = B\intersect Q$ with $Q\definedas\theset{x\in A \mid \ell_i(x)\geq0 \text{ for all } i}$.
 
@@ -98,7 +98,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:ten-walls-is-simplex"}
 
 By @thm:coxeter-polytope-volume(1) the closure $\overline P$ of the polytope in the @{term:def:projective-variety/projective} model is a compact convex $9$-dimensional polytope with $10$ @{term:def:facet-maximal-face/facets}.
 In an affine chart with an interior point of $\overline P$ as origin, the polar polytope of $\overline P$ is a $9$-dimensional polytope with one vertex for each @{term:def:facet-maximal-face/facet} of $\overline P$, so it has $10$ vertices.
@@ -141,7 +141,7 @@ of $N_c$.
 3. In both cases distinct vectors of the list have products in $\{0,2\}$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:computed-chamber-roots-gram"}
 
 Order the vectors as $-\eps_3,\dots,-\eps_{10},\ \eps_1-\eps_2,\ r_c$.
 In $N_1$ their Gram matrix is
@@ -200,7 +200,7 @@ The five rows correspond to [@Ste91, (4.3.5)--(4.3.9), pp. 19, 21, 22, 23 and 24
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:sterk-reflection-subgroup-index"}
 The @{term:not:coxeter-polytope-faces} sets of $P_j$ are the [complete]{.other-sense} sets in the cited figures. Their squares, Gram matrices and $f$-vectors are computed in `computations/reports/coble_sterk-reflection-subgroup-index.py` and its transcript `coble_sterk-reflection-subgroup-index-run.txt`; the $f$-vectors agree with @sec-coxiter-results-for-cusp-lattices. For @{term:not:coxeter-polytope-faces/walls} of squares $q,q'$ and pairing $b$, the @{term:def:bond-invariant} is $4b^2/(qq')$ (@def:bond-invariant). The finite labels at these cusps are $2$, $3$ and $4$, giving dihedral angles $\pi/2$, $\pi/3$ and $\pi/4$. For a pair of @{term:not:coxeter-polytope-faces/walls} with infinite @{term:def:reflection-in-a-vector/reflection} order, the Gram data distinguish the asymptotically @{term:def:coxeter-vinberg-diagram/parallel} case ($t=4$) from the ultraparallel case ($t>4$), by @prop:bond-invariant-rational. Thus $P_j$ is a @{term:def:coxeter-polytope} and a @{term:def:fundamental-domain/strict-fundamental-domain} for its wall-reflection @{term:def:group/group} $W_j$.
 
 
@@ -236,7 +236,7 @@ Let $v$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isot
 3. The lifts in $v^\perp$ of a root $r$ of $K$ are $r + kv$, $k\in\ZZ$, and every one of them induces $s_r$ on $K$. Whether a lift is certified to lie in $\gent$ by the discriminant test --- that $\rho$ of it preserve both summands of $A_{T_\En} = \frac12U(2)/U(2)\oplus\frac12E_8(2)/E_8(2)$, which is Sterk's Proposition 2.7 --- need not be independent of $k$: at cusps $2$, $3$, $4$ and $5$ the record finds printed roots whose verdict changes with the lift, and at each of those cusps an element $u = s_{\alpha+kv}s_\alpha^{-1}$ which fixes $v$, acts trivially on $K$ and moves classes of $A_{T_\En}$, so that the @{term:def:kernel-cokernel} of $\Stab_{\Orth(T_\En)}(v)\to\Orth(K)$ has nontrivial @{term:def:codomain-of-a-map/image} in $\Orth(A_{T_\En})$. This $u$ fails the discriminant test, so membership in the full @{term:def:kernel-cokernel} does not imply membership in $U_v$; the @{term:def:codomain-of-a-map/image} of $U_v$ remains to be determined. The discriminant verdict is therefore a property of a lift and not of the class.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:sterk-reflection-lift-criterion"}
 For (1) and (2), [@AEGS25, Definition 3.6] defines $W(\Gamma_{\En,2,v})$ as the @{term:def:group/group} generated by the @{term:def:reflection-in-a-vector/reflections} in the roots of $T_\En$ @{term:def:orthogonal-complement/orthogonal} to $v$, and Lemma 3.4 classifies those roots. That $G_v$ is $\Gamma_{\En,2,v}$ is Sterk's identification of his $\Gamma$ with the level-two subgroup [@Ste91, Prop. 2.7].
 
 For (3), with $v = \eta_j$, the transcript `coble_sterk-root-lifts-run.txt` prints for each cusp and each of Sterk's printed roots the set of $k$ at which $r+kv$ is a root of $T_\En$, the set at which it is a root of $T_\dP$, and the set at which the discriminant test passes. The verdict on a printed root changes with the lift at the roots numbered $1$ to $9$ of cusp $2$, the roots $1$ to $7$ and $11$ of cusp $3$, the roots $1$ to $7$, $9$ and $11$ of cusp $4$ and the roots $7$ and $9$ of cusp $5$; at cusp $3$ the roots $6$, $7$ and $11$, and at cusp $4$ the roots $2$, $7$ and $11$, pass exactly at the lifts of [odd]{.other-sense} $k$ and fail at $k = 0$. Every condition involved is a parity condition in $k$ --- the @{term:def:reflection-in-a-vector/reflection} in a vector of square $q<0$ is an integral isometry of a @{term:def:lattice/lattice} exactly when $(-q/2)$ divides all its pairings with that @{term:def:lattice/lattice} --- and the $E_8(2)$ coordinates shift by $k$ times those of $v$, so the set of admissible $k$ is empty, one parity class or all of $\ZZ$, and the swept range $[-6,6]$ decides it for every $k$. For the last clause the transcript verifies $uv = v$ and $ub - b\in\ZZ v$ for the ten @{term:def:based-module} vectors of $K$, then prints $\rho(u)$ on the ten classes of $A_{T_\En}$: at cusp $3$ the @{term:def:codomain-of-a-map/images} are $\{334,333,4,8,347,32,64,128,256,847\}$ against $\{1,2,4,8,16,32,64,128,256,512\}$ for the identity, which is nontrivial and does not preserve the two summands.
@@ -261,7 +261,7 @@ Let $\eta_1,\dots,\eta_5$ be the representatives Sterk uses in 4.3.5--4.3.9, put
 and these are the vertex counts of the polytopes his @{term:not:coxeter-polytope-faces/walls} bound, the totals being the $f_0$ of the CoxIter runs recorded for the same figures in @sec-coxiter-results-for-cusp-lattices.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:sterk-reflection-subgroups"}
 The @{term:def:group-orbit/orbits}, the representatives' classes and the @{term:def:group-orbit/stabilizer} orders are in `coble_sterk-reflection-subgroups-run.txt`, which prints them from the nine recorded elements generating $M$; the squares, the divisibilities in $T_\En$ and the two certification columns are in `coble_sterk-root-lifts-run.txt`, whose rows are Sterk's printed roots in the frame $\eta_j^\perp = \ZZ\eta_j\oplus K_j$. The weights, the finite and ideal vertex counts are in the first transcript: for a set of roots of $K_j$ the vertex rays of $\set{x : b(x,r)\le 0}$ are the extreme rays of the polar of the @{term:def:closed-cone/cone} the roots positively span, which the record obtains from the `Cone(...).dual()` call, and a ray is finite or ideal according as its square is negative or zero. The identification of the diagrams is the cited statement [@AEGS25, Cor. 3.12].
 :::
 

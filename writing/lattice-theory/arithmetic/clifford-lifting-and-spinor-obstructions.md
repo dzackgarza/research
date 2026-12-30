@@ -52,7 +52,7 @@ $$
 Thus $g$ lifts globally if and only if $\delta(g)$ is trivial. Membership in $I(S)$ is the preceding, separate condition that $g$ lifts locally. If $K$ is central in $G$, then $\delta$ is a homomorphism to the abelian @{term:def:group/group} $H^1_{\mathrm{fppf}}(S,K)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:clifford-lift-obstruction"}
 
 1. **Local trivialization.** Membership in the sheaf @{term:def:codomain-of-a-map/image} means that a cover admits lifts $u_i$ of $g$. On each member of this cover, $k\mapsto u_i k$ identifies $K$ with $P_g$: two lifts differ by a unique element of $\ker p$.
 2. **Exactness.** The @{term:def:injective-map/fiber} has a global section precisely when $g\in p(G(S))$. A torsor has a global section precisely when it is trivial. This proves exactness at $I(S)$; the preceding terms follow from $K=\ker p$.
@@ -202,7 +202,7 @@ is @{term:def:exact-complex/exact}. In particular, the two @{term:def:kernel-cok
 $\operatorname{im}(\theta_R)\cap\ker(c)=\{1\}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:spinor-kernel-base-change"}
 
 1. @{term:def:codomain-of-a-map/initial-image}. The identity $\theta_A(j(g))=c(\theta_R(g))$ says that $j(g)\in K_A(M_A)$ exactly when $\theta_R(g)\in\ker c$. Thus the indicated restriction of $\theta_R$ maps onto $\operatorname{im}(\theta_R)\cap\ker c$.
 2. @{term:def:kernel-cokernel/initial-kernel}. The @{term:def:kernel-cokernel} of that restriction is $\ker\theta_R=K_R(M)$.
@@ -279,7 +279,7 @@ $$
 For the @{term:def:reflection-in-a-vector/reflection} normalization and component interpretation, see [@Daw22, §§1.3–1.4].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:period-spinor-character"}
 
 Assume @{term:def:signature} $(2,n)$.
 
@@ -359,7 +359,7 @@ $$
 The generation statement is Kneser's theorem, as stated in [@GHS08, Theorem 1.1]; the equality with the @{term:conv:stable-subgroup/stable} real @{term:def:kernel-cokernel} is [@GHS08, Corollary 1.2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:kneser-spinor-comparison"}
 
 This is [@GHS08, Theorem 1.1; @GHS08, Corollary 1.2].
 :::
@@ -378,7 +378,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:kneser-full-spinor-kernel"}
 
 Assume the Kneser conditions and choose a root $a\in L$.
 

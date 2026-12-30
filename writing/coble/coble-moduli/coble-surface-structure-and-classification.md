@@ -22,7 +22,7 @@ $$
 and if $E^2 = -4$ then $E$ is an @{term:def:irreducible-closed-subset/irreducible} component of $C$ [@DK25, Lem. 9.1.2].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-negative-curve-norms"}
 
 @{term:not:divisor-adjunction/initial-adjunction} on the smooth rational curve $E$ gives $E^2 = -2 - E\cdot K_S$.
 Since $C\sim -2K_S$, this is $E^2 = -2 + \tfrac12\,E\cdot C$.
@@ -41,7 +41,7 @@ The action of $\Aut(S)$ on $M_S$ is @{term:def:permutation-representation/faithf
 For a general such sextic, this subgroup is isomorphic to the congruence subgroup of level $2$ of $\Orth(M_S)/\theset{\pm1}$, and $\Orth(M_S)/\theset{\pm1}$ is isomorphic to the @{term:def:weyl-group} $W(E_{10})$ [@DZ99, Introduction].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-aut-lattice"}
 The @{term:def:strict-transform} $C$ of the sextic has class $-2K_S$ and square $-4$.
 A cubic through the ten nodes would meet the sextic with total multiplicity at least $20>18$.
 Hence $\abs{-K_S}$ is empty.
@@ -72,7 +72,7 @@ There it contains the level-two @{term:def:kernel-cokernel} by [@CD12, Theorem 3
 Let $S$ be a smooth @{term:def:projective-variety/projective} complex @{term:def:coble-surface} and let $D\in|-2K_S|$ be reduced. There are finitely many $\Aut(S,D)$-orbits of @{term:def:irreducible-closed-subset/irreducible} curves of negative self-intersection, hence finitely many $\Aut(S)$-orbits. This includes nonterminal K3-type @{term:def:coble-surface/coble-surfaces} and the classical ten-nodal-sextic surfaces.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-negative-curves-finite"}
 By [@DZ99, Lemmas 1.4 and 6.2], $D$ has simple normal crossings and existence of a reduced such $D$ is the K3-type condition. Thus $(S,D/2)$ is a @{term:def:projective-variety/projective} klt @{term:def:index-of-calabi-yau-pair/calabi-yau-pair}. Totaro's [Theorem 4.1](https://www.math.ucla.edu/~totaro/papers/public_html/cone.pdf#page=8) gives finitely many $\Aut(S,D)$-orbits of faces of its effective @{term:def:nef-cone} corresponding to birational contractions.
 
 Every negative @{term:def:irreducible-closed-subset/irreducible} curve $C$ determines such a face and is recoverable from it. Indeed, choose an effective @{term:def:ample-line-bundle/very-ample} divisor $H$ and put
@@ -121,7 +121,7 @@ In this subsection $E_8(-1)$ denotes the @{term:def:definiteness/negative-defini
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-mukai-lattice"}
 
 Write $P=\Pic(S)$, $b_i=[C_i]$, $d_i=b_i/2$, $Q=P+\sum_i\ZZ d_i$, and $M=Q\cap\langle b_i\rangle_{\QQ}^{\perp}$. A [minimal]{.other-sense} rational surface has unimodular Picard intersection form, and blowing up a point adds an @{term:def:orthogonal-complement/orthogonal} $\langle-1\rangle$. Thus $P$ is unimodular and $\operatorname{rk}P+K_S^2=10$. Riemann--Roch gives $y^2\equiv(y,K_S)\pmod2$ for every $y\in P$, so $K_S$ is @{term:def:characteristic-vector/characteristic}. The boundary relation gives $K_S^2=-n$.
 
@@ -188,7 +188,7 @@ $$
 Set $T_0=t(B)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-boundary-code"}
 
 A vector $p\in P=P^*$ pairs integrally with every $d_i$ precisely when its $D_{\QQ}$-projection lies in $D$. Its other projection then lies in $Q\cap D_{\QQ}^\perp=M$, proving $Q^*=P\cap R$. The functional-extension argument in @prop:coble-mukai-lattice also proves that projection $J\to M$ is onto. Since $D\subset R\subset Q$, one has $Q=P+R$ and $[R:J]=[Q:P]=2^{n-1}$. Unimodularity of $P$ and $R$ gives the same @{term:def:index} $[P:J]$. The identities $2Q\subset P$ and $Q(2)$ integral give $2Q\subset Q^*=J$; indeed for generators $p,d_i$ of $Q$ all doubled pairings are integral. In particular $2R,2P\subset J$.
 
@@ -222,7 +222,7 @@ $$
 Allowing the two @{term:def:coble-boundary-component/boundary-components} to be exchanged gives the same @{term:def:codomain-of-a-map/image} in $O(M)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-labelled-picard-extension"}
 
 Changing $x$ by $2z$ changes the expression for $\Delta_g$ by $(gz-z,y)$, which is [even]{.other-sense} because $g^{-1}\bar y=\bar y$. Changing $y$ by $2z$ also leaves it unchanged. If $z=(gx-x)/2$, equality of squares gives $(x,z)=-z^2\in2\ZZ$, so the form is @{term:def:alternating-form/alternating}. Expanding $gh-1$ and using that $g^{-1}$ fixes $T_0$ proves additivity.
 
@@ -263,7 +263,7 @@ $$
 The @{term:def:kernel-cokernel} of $t$ is zero if $\delta(I)=1$, and equals $\mathbf F_2\mathbf1$ if $\delta(I)=0$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-invariant-boundary-code"}
 
 @{term:def:pullback-of-divisor/initial-pullback} multiplies intersections by two and takes $d_i$ to the integral ramification class, so $Q(2)\subset I$. The fixed locus is exactly $n$ disjoint rational curves. The @{term:def:endomorphism-monoid/involution} formula gives $\operatorname{rk}I=10+n$ and $|A_I|=2^{12-n}$; apply [@AST11, Theorem 3.1] with $g=0$ and $k=n-1$. On the other hand
 $$
@@ -288,7 +288,7 @@ $$
 In particular $H\cong O(A_I,q_I)$. Every element of $G$ lifts to a cone-preserving isometry of $I$ permuting its ramification classes. This last statement concerns $I$, not yet preservation of $P$ or of effective curves.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-finite-boundary-group"}
 
 For $x\in V$, choose $d_x\in F$ with
 $$
@@ -357,7 +357,7 @@ $$
 These @{term:def:group/groups} have orders $2^{45}$ and $2^{44}$ respectively.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-level-two-four"}
 
 Well-definedness, additivity and alternation are as in @prop:coble-labelled-picard-extension. Nondegeneracy modulo two identifies the @{term:def:kernel-cokernel} with $K_4$.
 
@@ -384,7 +384,7 @@ $$
 The same @{term:def:index} formula holds without the @{term:def:closed-cone/cone} condition.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-labelled-picard-index"}
 
 Restriction $\ker\kappa\to\operatorname{Alt}^2(T_0,\mathbf F_2)$ is onto. Indeed extend an @{term:def:alternating-form} to $V$; if its contraction is one, choose $0\ne u\in T_0^\perp$ and $v$ with $b_V(u,v)=1$. Adding $u\wedge v$ changes the contraction and vanishes on $T_0\times T_0$. @prop:enriques-level-two-four realizes the correction by an element of $K_2^\uparrow$. Thus $\Delta|_{K_2^\uparrow}$ is onto. Lift any $h\in H$ to $O^\uparrow(M)$ and multiply by a level-two element with the same defect; its corrected lift lies in $G_\partial^\uparrow$. The @{term:def:exact-pair} given by $\Delta$ now gives the @{term:def:index}. The same proof with $K_2$ gives the unrestricted @{term:def:index}.
 :::
@@ -414,7 +414,7 @@ $$
 of order $1152$ and @{term:def:index} $35$. The invariant K3 @{term:def:lattice/lattice} allows all $S_8$ by @thm:coble-finite-boundary-group.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-setwise-picard-extension"}
 
 Changes of the representatives in $P/J$ alter $r_w$ by elements of $J$, and $J$ pairs integrally with $P$. This proves independence; $2P\subset R$ makes the displayed expression integral. Expanding the pairings of $Av_w,Av_{w'}$ and $p_w,p_{w'}$ proves symmetry. The vector $k=K_S=-\sum d_i$ is @{term:def:characteristic-vector/characteristic} on both $P$ and $R$ and is fixed by $A$. Hence
 $$
@@ -450,7 +450,7 @@ $$
 On its @{term:def:unnodal-coble-point-set/unnodal} locus the natural integral @{term:def:permutation-representation/representation} on $M$ does not factor through the @{term:def:codomain-of-a-map/image} of the @{term:def:permutation-representation/representation} on $T$. The @{term:def:permutation-representation/representation} on $T$ does not factor through the @{term:def:codomain-of-a-map/image} on $M$ either. The mod-two factorization stated after @thm:coble-finite-boundary-group does hold.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-unpolarized-inertia-comparison"}
 
 Here $P=\ZZ K_S\perp M$ and $I=\ZZ r\perp M(2)$, where $r=-f^*K_S$ is the ramification class of square $-2$. Thus
 $$
@@ -501,7 +501,7 @@ After a birational contraction to a model of @{term:def:coble-elliptic-rational-
 A @{term:def:coble-surface} of @{term:def:coble-elliptic-rational-type/elliptic-type} admits a birational @{term:def:cells/morphism} onto $\PP^2$ [@DZ99, Thm. 4.3].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-elliptic-type-classification"}
 By [@DZ99, Definitions 2.6 and 2.9], one may first contract to a model $X$ of the indicated type with respect to an exceptional curve $E$.
 Contracting $E$ gives $Y$ with $\abs{-2K_X+2E}$ pulled back from $\abs{-2K_Y}$.
 The uniqueness of the anticanonical member and genus-one mobile part are the [elliptic]{.other-sense} case of [@DZ99, §2.1].
@@ -522,7 +522,7 @@ Let $X$ be a @{term:def:coble-surface} with $M^2 = 0$, for $M$ as in @def:coble-
 [@DZ99, Thm. 6.5]
 :::
 
-::: {.proof}
+::: {.proof proves="thm:dz-k3-type-criterion"}
 In the index-two case the relevant @{term:def:base-scheme/fibre} represents $-2K_{Y_m}$.
 After blowing up its singular point the anti-bicanonical member is the total transform less twice the exceptional divisor.
 A component of multiplicity greater than one persists on its @{term:def:strict-transform}.
@@ -544,7 +544,7 @@ For a @{term:def:coble-surface} $X$ the following are equivalent:
 [@DZ99, Lem. 6.2]
 :::
 
-::: {.proof}
+::: {.proof proves="lem:dz-k3-type-double-cover"}
 Let $B$ be a reduced member.
 By [@DZ99, Lemma 1.4] its only singularities are transverse double points.
 Take the square root $\OO_X(-K_X)$ of $\OO_X(B)$ and form the corresponding cover.
@@ -586,7 +586,7 @@ When these conditions hold, $D$ is the unique member of $\abs{-2K_X}$, and a @{t
 The first three assertions are the corrected form of [@DZ99, Prop. 6.4], retaining the global log Enriques input required by the proof of its (1) and the full-divisor contraction in the converse of its (3).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-log-enriques-resolution"}
 
 *The intersection matrix.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the @{term:def:nodal-curve/dual-graph} is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. @{term:not:divisor-adjunction/initial-adjunction} and $D\sim-2K_X$ give
 $$
@@ -680,7 +680,7 @@ Let $\sigma$ be its deck transformation, and let $C \in \abs{-2K_S}$ be the anti
 So a @{term:def:coble-surface} is obtained as a degeneration of an @{term:def:enriques-surface} when the branch curve $W$ of $\phi_h$ passes through a singular point of $\mathsf{D}$ [@DK13, §8, first paragraph].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-degree-two-branch-geometry"}
 The pair of @{term:def:isotropic-subspace/isotropic-classes} with $F_1\cdot F_2=1$ gives the @{term:def:hyperbolic-plane} used in [@CD12, §3.4, proof of Theorem 3.5].
 The resulting map contracts $C$ and is generically of @{term:def:degree-of-finite-morphism/degree} two onto the four-nodal quartic.
 In the branch description of Dolgachev and Kondō cited above, the contracted point $q$ is one of the four nodes.
@@ -699,7 +699,7 @@ Then $\mcm_{\cusp}$ is a rational variety, birationally isomorphic to the moduli
 The locus $\mcm'_{5,\cusp}$ of @thm:coble-moduli-rational is a rational variety of dimension $9$ [@DK13, Thm. 4.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cuspidal-quintics-enriques"}
 For a general cuspidal quintic adjoin its cuspidal tangent to the branch curve.
 The resulting sextic defines the double-plane K3 model in Kondō's birational correspondence, recalled in [@DK13, §4 before Theorem 4.1].
 That correspondence identifies the rational quintic moduli space birationally with $\mcm_{\En}$.

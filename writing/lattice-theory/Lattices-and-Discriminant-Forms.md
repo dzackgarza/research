@@ -160,7 +160,7 @@ $$
 is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-valued bilinear modules, where the @{term:def:two-witnesses} summand carries the zero $R$-valued form.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:radical-splits"}
 The @{term:def:pairing-adjoints/adjoint} (@def:polarization) factors uniquely through $q_M$:
 $$
 M\xrightarrow{q_M}M^{\mathrm{nd}}
@@ -295,7 +295,7 @@ $$
 For @{term:def:form-axioms/symmetric} $b$, the two @{term:def:metric-dual/duals} agree, so $(L^\#)^\#=L$ and this is the usual discriminant self-pairing.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:metric-mixed-biduality"}
 The @{term:def:pairing-adjoints} identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite @{term:def:free-module/free-modules} and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite @{term:def:module-of-finite-length/length}, and @{term:def:torsion-module/torsion} duality [preserves]{.other-sense} its local @{term:def:module-of-finite-length/lengths} by @prop:torsion-duality-exact. The two injections into the opposite @{term:def:metric-dual/dual} therefore force equal [lengths]{.other-sense} and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
@@ -466,7 +466,7 @@ $$
 This is a @{term:def:pairing-adjoints/perfect} @{term:def:form-axioms/symmetric} @{term:def:torsion-pairing/torsion-linking-pairing}. For $R=\bZ$, it is the composite of the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ of @def:discriminant with the [canonical]{.other-sense} value-module inclusion $W_b(L)\injects\bQ/\bZ$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:metric-discriminant-perfect-linking"}
 The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual @{term:def:pullback-square}. If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$ by @prop:metric-mixed-biduality, so the @{term:def:pairing-adjoints/adjoint} (@def:polarization) of $\overline\beta_L$ has zero @{term:def:kernel-cokernel}. By @prop:torsion-perfectness it is an @{term:def:isomorphism-of-objects/isomorphism}. The value-module [comparison]{.other-sense} for $R=\bZ$ is the universal property of the bilinear-module @{term:def:kernel-cokernel/cokernel} of @def:discriminant and the [canonical]{.other-sense} embedding of its value module in $\bQ/\bZ$.
 :::
 
@@ -587,7 +587,7 @@ $$ {#eq-dual-localization}
 again because $L$ is @{term:def:projective-module/projective}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:localization-les"}
 
 Apply the long @{term:def:exact-pair/exact} Tor sequence to $0\to R\to K\to K/R\to0$. Localization carries an @{term:def:injective-map} to an @{term:def:injective-map}, since a fraction maps to zero precisely when a denominator annihilates its numerator. Tensoring with $K$ is therefore @{term:def:exact-pair/exact}, so $\Tor_1^R(M,K)=0$. The resulting segment is @eq-module-localization. If $M=L$ is @{term:def:projective-module/projective}, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq-lattice-localization. Projectivity also makes $\Hom_R(L,-)$ @{term:def:exact-pair/exact}, which gives @eq-dual-localization.
 :::
@@ -629,7 +629,7 @@ $$
 When $b$ is @{term:def:form-axioms/symmetric}, $C_L=\operatorname{corad}_b(L)$ by @def:two-witnesses. For $R=\bZ$ and @{term:def:form-axioms/symmetric} $b$, this gives $U(A_L)=A_L^\sharp\isoto\operatorname{corad}_b(L)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:double-complex"}
 
 Both rows are @{term:def:exact-pair/exact} by @thm:localization-les. Nondegeneracy makes $b^\sharp$ @{term:def:injective-map/injective} and $b_K^\sharp$ an @{term:def:isomorphism-of-objects/isomorphism}. The snake lemma (@thm:diagram-lemmas) therefore identifies $\ker\bar b$ with $C_L$ and gives $\operatorname{coker}\bar b=0$, yielding the displayed @{term:def:exact-pair}. By the @{term:def:pullback-square} definition of $L^\#$ (@def:metric-dual), $b_K^\sharp$ restricts to an @{term:def:isomorphism-of-objects/isomorphism} $L^\#\to L^*$ carrying $L$ to $b^\sharp(L)$. It induces $A_L^\sharp=L^\#/L\cong L^*/b^\sharp(L)=C_L$. The inverse sends the class of $\varphi\in L^*$ to the class of $(b_K^\sharp)^{-1}(\varphi)$ modulo $L$.
 :::

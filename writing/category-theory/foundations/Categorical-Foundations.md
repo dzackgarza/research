@@ -106,7 +106,7 @@ For @{term:def:globular-boundary/parallel} functors $F,G\colon C\to D$, a @{term
 A natural transformation of [ordinary]{.other-sense} categories is @{term:def:equivalence-of-categories/invertible} if and only if every component is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:pointwise-natural-isomorphism"}
 If the transformation has an inverse, [evaluation]{.other-sense} at each object gives an inverse for the component. Conversely, if each $\eta_X$ is @{term:def:equivalence-of-categories/invertible}, the naturality equation $G(f)\eta_X=\eta_YF(f)$ implies $F(f)\eta_X^{-1}=\eta_Y^{-1}G(f)$. The componentwise inverses therefore define an inverse natural transformation.
 :::
 

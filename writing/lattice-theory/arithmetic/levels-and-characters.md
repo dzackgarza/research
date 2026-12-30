@@ -60,7 +60,7 @@ $$
 is @{term:def:split-form/split} (see [@CS10, Ch. 15]).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:discriminant-character-finite-field"}
 
 The space $H^{\perp m}$ has discriminant $(-1)^m$, and @{term:def:polarization/nondegenerate} quadratic spaces over $\bF_p$ are classified by dimension and discriminant [@Ser73, Ch. IV §1.7, Prop. 5].
 So $L_{\bF_p}$ is @{term:def:split-short-exact-sequence/split} exactly when $\Delta_L$ is a square modulo $p$.
@@ -89,7 +89,7 @@ For an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice}, this unr
 the same holomorphic modular form.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:positive-lattice-theta-modularity"}
 Set $Q(x)=\beta(x,x)/2$.
 Evenness makes $Q$ integer-valued, and @def:lattice-level gives exactly the least $N$ for which $NQ$ is integral on the @{term:def:metric-dual/dual-lattice}.
 The @{term:def:definiteness/positive-definite} ellipsoids $Q(x)\leq n$ are compact, hence contain finitely many @{term:def:lattice/lattice} points.

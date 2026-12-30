@@ -27,7 +27,7 @@ $$
 Thus $b_{q_L}=d_L\circ\bar{\beta}_L$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:discriminant-nondegenerate"}
 Nondegeneracy is discriminant-pairing duality for the @{term:def:polarization/nondegenerate} form on $L_\QQ$ [@Nik80, §1.1].
 For $x,y\in L^\#$,
 $$
@@ -56,7 +56,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:dual-properties"}
 The first two @{term:def:isomorphism-of-objects/isomorphisms} follow by applying the metric-dual @{term:def:pullback-square} of @def:metric-dual to the orthogonal-sum and @{term:def:form-twist} functors of @def:form-twist.
 The determinant of the twisted [adjoint]{.other-sense} (@def:polarization) is $m^{\rank L}$ times the determinant of the original @{term:def:pairing-adjoints/adjoint}, which gives the discriminant identity.
 :::
@@ -110,7 +110,7 @@ In @def:spinor-genus-partition, let $\alpha,\alpha'\in\Orth(V_{\mathbb A_f})$ bo
 Then $\alpha\in\Orth(V)\,\Theta_{\mathbb A_f}(V)\,\Orth(\widehat L)$ if and only if $\alpha'\in\Orth(V)\,\Theta_{\mathbb A_f}(V)\,\Orth(\widehat L)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:spinor-genus-representative-independent"}
 Put $u\definedas\alpha^{-1}\alpha'$.
 Then $u(\widehat L)=\alpha^{-1}(\widehat M)=\widehat L$, so $u\in\Orth(\widehat L)$, and $\alpha'=\alpha u$.
 Since $\Orth(\widehat L)$ is a @{term:def:group/group}, $\Orth(V)\,\Theta_{\mathbb A_f}(V)\,\Orth(\widehat L)\,u=\Orth(V)\,\Theta_{\mathbb A_f}(V)\,\Orth(\widehat L)$.
@@ -160,7 +160,7 @@ $$
 For $R=\bZ$, every @{term:def:spinor-genus-partition/spinor-genus} of an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least $3$ contains one integral isometry class [@CS10, Ch. 15, Thm. 14].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:eichler-spinor-class"}
 
 Apply Eichler's theorem for @{term:def:polarization/nondegenerate} [indefinite]{.other-sense} integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its [ordinary]{.other-sense} @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns [ordinary]{.other-sense} integral isometry classes. The normalization of the @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} does not change their restriction to determinant-one isometries, as proved in that definition.
 :::
@@ -208,7 +208,7 @@ $$
 [@MH73, Ch. II §5, Rem. 2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:milgram"}
 
 This is Milgram's theorem [@MH73, Ch. II §5, Rem. 2], proved in Appendix 4 of the same book.
 :::

@@ -31,7 +31,7 @@ $$\rho(\pi_1(X,x))=\theset{\tau_{gu}\tau_u^{-1}\st g\in G}.$$
    Then the @{term:def:transport-and-monodromy/monodromy-group} of $\bL$ is $\varphi(G)\cong G/\ker\varphi$, and it is $G$ itself, as a subgroup of $\Orth(\Lambda)$, exactly when $\ker\varphi=1$ — in particular for a subgroup $G\iscontainedin\Orth(\Lambda)$ and its defining action $g\cdot(u,\lambda)=(gu,g\lambda)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:monodromy-of-a-descended-local-system"}
 
 For (1), let $\gamma$ be a @{term:def:based-loop} at $x$ and let $s$ be its lift with $s(0)=u$ (Noohi, Definition 18.13 for existence, Lemma 18.12 for uniqueness), so that $\psi(\gamma)=g$ means $s(1)=gu$; freeness makes $g$ unique and Lemma 18.12 makes $\psi(\gamma)$ depend only on the class of $\gamma$.
 Let $\delta$ be another @{term:def:based-loop} at $x$, with lift $s'$ from $u$ ending at $h u$, $h=\psi(\delta)$; the lift of the composite $\gamma\delta$ from $u$ is $s'$ followed by the translate by $h$ of $s$, which ends at $h g u$. Hence $\psi(\gamma\delta)=hg=\psi(\delta)\psi(\gamma)$, and $\psi^{-1}$, the map $\gamma\mapsto\psi(\gamma)^{-1}$, is a homomorphism.
@@ -56,7 +56,7 @@ Let $G\iscontainedin\Orth(\Lambda)$ be a subgroup acting freely and properly dis
 Then $\rho(\pi_1(X,x))=G$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:monodromy-of-the-descended-local-system"}
 
 This is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the inclusion $G\iscontainedin\Orth(\Lambda)$, whose @{term:def:kernel-cokernel} is trivial.
 :::
@@ -101,7 +101,7 @@ When they hold, $\operatorname{Or}^+_{\bL}$ has exactly two global sections.
 The same statements hold for $\Orth^+(\bL_s(-1))$ and $\operatorname{Or}^-_{\bL}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orientation-sheaf-section"}
 
 Since $B$ is arcwise connected, a global section $(o_b)$ is determined by $o_s$, through $o_b=\gamma^*o_s$ for any @{term:def:path-connectedness} $\gamma$ from $s$ to $b$.
 A class $o_s\in\operatorname{Or}^+_s$ extends to a global section exactly when $\gamma^*o_s$ depends only on the endpoint of $\gamma$, that is, when every @{term:def:based-loop} $\gamma$ at $s$ has $\gamma^*o_s=o_s$.
@@ -137,7 +137,7 @@ and for $F\in D$ let $V_F\iscontainedin G_\RR$ be the @{term:def:group-orbit/sta
 3. Every $g\in V_F$ @{term:def:group-orbit/preserves} each subspace $H^{p,q}_F=F^p\cap\overline{F^q}$ of $L_\CC$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:period-domain-homogeneous"}
 
 Statements (1) and (2) are cited.
 For (3), $g_\CC$ @{term:def:commutative-diagram/commutes} with complex conjugation and $g_\CC F^p=F^p$ for all $p$, so $g_\CC\overline{F^q}=\overline{F^q}$.
@@ -157,7 +157,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:period-domain-component-stabilizer"}
 
 By @prop:spinor-norm-orientation-classes (1) for $(L_\RR,\pm\epsilon Q)$, the @{term:def:group/group} $\Theta_\RR(L_\RR,\pm\epsilon Q)$ is the subgroup of $G_\RR$ of isometries that preserve the @{term:def:orientation-classes/positive-orientation-classes} of $(L_\RR,\pm\epsilon Q)$.
 By @prop:spinor-norm-orientation-classes (2) and @lem:spinor-determinant-identity-component,
@@ -214,7 +214,7 @@ $$ {#eq-period-map-equivariance}
 4. The map $\widetilde\Phi$ is holomorphic [@Sch73, Theorem 3.27].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:lifted-period-map"}
 
 Statements (1), (3) and (4) are cited.
 For (2), the @{term:def:isomorphism-of-objects/isomorphism} of (1) is an isometry for $Q$, because $Q$ is a @{term:def:cells/morphism} of sheaves, so it carries a Hodge structure (@def:polarized-integral-vhs) polarized by $Q_{\pi(\tilde t)}$ to one polarized by $Q_s$.
@@ -239,7 +239,7 @@ The subgroup $\Stab_{G_\ZZ}(D^+)$ of $G_\ZZ$ is the following, with $\epsilon=(-
 For $k$ [odd]{.other-sense} the [domain]{.other-sense} $D$ is connected, so $D^+=D$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:vhs-monodromy-stabilizes-component"}
 
 The @{term:def:codomain-of-a-map/image} $\widetilde\Phi(\widetilde B)$ is connected and contains $F^\bullet_s$, so it lies in $D^+$.
 For $\gamma\in\pi_1(B,s)$, @eq-period-map-equivariance shows that $\rho(\gamma)$ maps a point of $D^+$ to a point of $D^+$.
@@ -263,7 +263,7 @@ $$
 is a subspace of $L_\RR$ of real dimension $2h^{2,0}$ on which $Q$ is @{term:def:definiteness/positive-definite}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:weight-two-positive-subspace"}
 
 Here $m=1$, so $\epsilon=(-1)^{m+1}=+1$, and $R_j=0$ for $j\ge2$, so $W^{\mathrm{odd}}_F=R_1$.
 By @lem:hodge-real-pieces (3) and its proof, $v\mapsto v+\bar v$ is an @{term:def:isomorphism-of-objects/isomorphism} of real vector spaces $H^{2,0}_F\to R_1$, and $H^{2,0}_F$ has real dimension $2h^{2,0}$.
@@ -304,7 +304,7 @@ $$
 2. $\qty{\bV^k_{\mathrm{prim}},Q}$ with the Hodge filtration of the @{term:def:fiber-over-point/fibres} is a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight $k$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:primitive-cohomology-vhs"}
 
 The local system $R^kf_*\underline\ZZ$ carries the cup product, and the @{term:def:transport-and-monodromy/monodromy-representation} is compatible with it [@Voi07, §3.1.2]; the class $\omega|_{X_b}$ is locally constant, so $L_\omega$ and $Q$ are compatible with the local identifications of the @{term:def:stalk/stalks} (see [@Voi07a, §10.1.3]).
 This proves (1).
@@ -331,7 +331,7 @@ Let $n=2m$, so that $Q$ is the intersection form on $\bV^n$, and let $\rho$ be t
 2. If $n=2$, then $\rho$ takes values in $\Orth^+\qty{H^2(X_s,\ZZ)/\text{torsion}}$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:middle-cohomology-monodromy"}
 
 Statement (1) is @cor:vhs-monodromy-stabilizes-component for the variation of @prop:primitive-cohomology-vhs.
 
@@ -385,7 +385,7 @@ The metric @{term:def:metric-dual/duals} $S^\#\iscontainedin S_\QQ$ and $T^\#\is
 3. If $\Lambda$ is unimodular (@def:unimodular), the map $\Lambda\to T^\#$, $x\mapsto x_T$, is surjective.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:components-in-a-primitive-splitting"}
 
 For (1), $S$ is @{term:def:polarization/nondegenerate}, so $\Lambda_\QQ=S_\QQ\perp S_\QQ^\perp$.
 Every element of $S_\QQ^\perp$ has a nonzero integer multiple in $\Lambda\cap S_\QQ^\perp=T$, so $S_\QQ^\perp=T_\QQ$; this gives the decomposition and $T=\Lambda\cap T_\QQ$.
@@ -421,7 +421,7 @@ $$
 is an @{term:def:injective-map/injective} @{term:def:group/group} @{term:def:cells/morphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:restriction-from-pointwise-stabilizer"}
 
 Let $g\in\Fix_{\Orth(\Lambda)}(S)$ and $t\in T$.
 For $x\in S$, $\beta(g(t),x)=\beta(g(t),g(x))=\beta(t,x)=0$, so $g(T)\iscontainedin T$; the same holds for $g^{-1}$, so $g(T)=T$ and $g|_T\in\Orth(T)$.
@@ -438,7 +438,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:pointwise-stabilizer-is-discriminant-kernel"}
 
 Let $g\in\Fix_{\Orth(\Lambda)}(S)$ and $y\in T^\#$.
 By @lem:components-in-a-primitive-splitting (3) there is $x\in\Lambda$ with $x_T=y$.
@@ -468,7 +468,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:pointwise-stabilizer-gluing-stabilizer"}
 
 The inclusions $T\injects\Lambda$ and $S\injects\Lambda$ are @{term:def:primitive-embedding/primitive} with $S=T^{\perp\Lambda}$ by @lem:components-in-a-primitive-splitting (1), so @def:gluing-datum-of-a-pair applies.
 By @cor:liftable-automorphisms, the elements of $\Stab_{\Orth(T)}(h)$ are exactly the isometries of $T$ that extend to an isometry of $\Lambda$ fixing $S$ pointwise, that is, the elements of the @{term:def:codomain-of-a-map/image} of $\operatorname{res}_T$; the same corollary gives the two inclusions.
@@ -494,7 +494,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:monodromy-fixing-sublattice"}
 
 For (1), let $x\in S$, let $e$ be a global section of $\bL$ with $e(s)=x$, and let $\gamma$ be a @{term:def:based-loop} at $s$.
 The @{term:def:pullback-square} of $e$ is a section of $\gamma^{-1}\bL$ over $[0,1]$ with value $x$ at both endpoints, so $\gamma^*x=x$ by @def:transport-and-monodromy.
@@ -517,7 +517,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:lattice-polarized-k3-monodromy"}
 
 The @{term:def:lattice/lattice} $\lkt$ is unimodular (@prop:k3-lattice).
 The @{term:def:group/group} $H^2(X_s,\ZZ)$ is @{term:def:torsion-free-module/torsion-free} (@prop:k3-lattice), so $\rho$ takes values in $\Orth^+\qty{H^2(X_s,\ZZ)}$ by @cor:middle-cohomology-monodromy (2).
@@ -552,7 +552,7 @@ Give $h^\perp$ the Hodge structure (@def:polarized-integral-vhs) with $(p,q)$-pa
 2. The isometry $-\id_{h^\perp}$ @{term:def:group-orbit/preserves} this Hodge structure, and it is the restriction of an element of $G_h$ exactly when $d=1$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-primitive-hodge-automorphisms"}
 
 An element $g\in G_h$ @{term:def:group-orbit/preserves} $h^\perp$ and each $H^{p,q}(X)$, so its restriction [preserves]{.other-sense} each $H^{p,q}(X)\cap h^\perp_\CC$.
 Since $h^2\neq0$, $H^2(X,\QQ)=\QQ h\perp h^\perp_\QQ$, so $g$ is determined by $g(h)=h$ and $g|_{h^\perp}$.
@@ -582,7 +582,7 @@ $$
 3. If $\rho(\gamma)$ has infinite order, then it is not an automorphism of $\widetilde\Phi(\tilde t)$ for any $\tilde t\in\widetilde B$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:monodromy-hodge-automorphism"}
 
 The @{term:def:group/group} $G_\ZZ\cap V_F$ is a discrete subgroup of the compact @{term:def:group/group} $V_F$, so it is finite.
 Statement (2) is @eq-period-map-equivariance, and (3) follows from (1) and (2).
@@ -620,7 +620,7 @@ for the space of invariants.
 2. $L_\CC^\rho=L_\QQ^\rho\tensor_\QQ\CC$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:flat-sections-invariants"}
 
 A @{term:def:flat-morphism/flat} global section $e$ of $\bL\tensor\CC$ is a global section of the local system $\bL\tensor_\ZZ\underline\CC_B$.
 For a @{term:def:path-connectedness} $\gamma$ from $s$ to $b$, the @{term:def:pullback-square} of $e$ is a section of $\gamma^{-1}\qty{\bL\tensor\underline\CC}$ over $[0,1]$, so $e(b)=\gamma^*e(s)$.
@@ -641,7 +641,7 @@ Let $e$ be a @{term:def:flat-morphism/flat} global section of $\bL\tensor\CC$.
 2. If $e(b)$ has type $(p,q)$ at one point $b\in B$, then it has type $(p,q)$ at every point [@Sch73, Corollary (7.23)].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:fixed-part"}
 Apply [@Sch73, Theorem (7.22)] to the given polarized variation on $B$.
 The required embedding of $B$ as a Zariski-open subset of a compact analytic space is the hypothesis of this section.
 Thus the projections of $e$ to all the Hodge summands are @{term:def:flat-morphism/flat}.
@@ -659,7 +659,7 @@ $$
 is a decomposition into $\pi_1(B,s)$-stable sub-Hodge structures of $\widetilde\Phi(\tilde t)$ for every $\tilde t$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:invariants-sub-hodge-structure"}
 
 Let $v\in L_\CC^\rho$ and let $e$ be the @{term:def:flat-morphism/flat} global section with $e(s)=v$.
 By @thm:fixed-part (1) each $e^{p,q}$ is @{term:def:flat-morphism/flat}, so its @{term:def:pullback-square} to $\widetilde B$ is a constant vector $v^{p,q}\in L_\CC^\rho$, and $v^{p,q}$ is the $(p,q)$-component of $v$ for the Hodge structure $\widetilde\Phi(\tilde t)$, for every $\tilde t$.
@@ -680,7 +680,7 @@ Let $f\colon\mcx\to B$ be a smooth @{term:def:projective-morphism-of-schemes/pro
 2. The space $H^k(X_s,\QQ)^\rho$ is a sub-Hodge structure (@def:polarized-integral-vhs) of $H^k(X_s,\QQ)$ [@Voi07, Proposition 3.14, Corollary 4.25].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:global-invariant-cycles"}
 The Leray [edge]{.other-sense} map takes a class on $\mcx$ to the @{term:def:transport-and-monodromy/flat-section} of $R^kf_*\QQ$ given by its @{term:def:fiber-over-point/fibre} restrictions.
 For a smooth @{term:def:projective-morphism-of-schemes/projective-morphism} this map is onto by degeneration of the Leray spectral sequence [@Voi07, Proposition 4.23].
 [Evaluation]{.other-sense} at $s$ identifies its @{term:def:codomain-of-a-map/target} with the monodromy invariants by @lem:flat-sections-invariants.
@@ -694,7 +694,7 @@ Its @{term:def:pullback-square} respects the Hodge decompositions, so its ration
 The @{term:def:permutation-representation/representation} (@def:transport-and-monodromy) $\rho$ of $\pi_1(B,s)$ on $L_\CC$ is completely reducible [@Sch73, Theorem (7.25)].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:monodromy-semisimple"}
 The given integral variation complexifies to a polarizable complex local system on $B$.
 The compact analytic ambient space for $B$ ensures the [base]{.other-sense} hypothesis of Deligne's theorem in [@Sch73, Theorem (7.25)].
 It gives a direct sum decomposition into @{term:def:irreducible-closed-subset/irreducible} local systems.
@@ -721,7 +721,7 @@ The Mumford--Tate @{term:def:group/group} $\MT(V)$ is the smallest algebraic sub
 A rational subspace of a tensor space $\bigoplus_iV^{\tensor n_i}\tensor(V^*)^{\tensor m_i}$ is a sub-Hodge structure (@def:polarized-integral-vhs) exactly when $\MT(V)$ @{term:def:group-orbit/preserves} it [@Huy16, Ch. 3, §3.4].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:mumford-tate-sub-hodge-structures"}
 Let $W$ be the rational subspace in question.
 The real action of $h$ complexifies on each tensor space with joint character spaces the $(p,q)$ summands.
 Thus $W$ is a sub-Hodge structure precisely when $h(\CC^\times)$ @{term:def:group-orbit/preserves} $W_\RR$.
@@ -741,7 +741,7 @@ Let $f\colon\mcx\to S$ be a family of polarized @{term:def:k3-surface/k3-surface
 There is a countable union $S'\subsetneq S$ of proper @{term:def:closed-subset/closed} subvarieties such that for $t\in S\sm S'$ the @{term:def:group/group} $\MT\qty{H^2(X_t,\QQ)}$ is constant and contains a subgroup of finite @{term:def:index} of the @{term:def:algebraic-monodromy-group} (@def:algebraic-monodromy-group); it contains the identity component of the @{term:def:algebraic-monodromy-group} (see [@Huy16, Ch. 6, Theorem 4.9]).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:mumford-tate-contains-monodromy"}
 The smooth polarized family gives the variation $R^2 f_*\QQ$ to which [@Huy16, Chapter 6, Theorem 4.9] applies.
 The exceptional sets in its proof are the proper Hodge loci for the tensor powers.
 There are countably many of them, and their complement is nonempty since $S$ is a connected smooth complex variety.
@@ -763,7 +763,7 @@ $$
 3. The set of $g\in\Gamma$ with $g_\CC H^{2,0}(X_t)=H^{2,0}(X_t)$ is a finite subgroup of $\Gamma$; it contains no element of infinite order.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:finite-index-monodromy-hodge-tensors"}
 
 Let $M$ be the @{term:def:algebraic-monodromy-group} (@def:algebraic-monodromy-group) and let $H\iscontainedin M\cap\MT(V)$ be an algebraic subgroup of finite @{term:def:index} in $M$, which exists by @thm:mumford-tate-contains-monodromy.
 The map $\Gamma/\qty{\Gamma\cap H(\QQ)}\to M(\overline\QQ)/H(\overline\QQ)$ is @{term:def:injective-map/injective} and its @{term:def:codomain-of-a-map/target} is finite, so $\Gamma\cap H(\QQ)$ has finite @{term:def:index} in $\Gamma$; it is contained in $\Gamma'$.

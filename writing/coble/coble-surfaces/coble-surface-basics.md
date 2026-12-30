@@ -7,7 +7,7 @@ Then $C$ is a reduced union of smooth rational curves and is a simple normal cro
 Blowing up the singular points of $C$ gives a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type in the sense of @def:terminal-coble-k3-type [@DK25, §9.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-k3-type-snc"}
 By [@DZ99, Lemma 1.4] every component of the reduced member is a smooth rational curve and all its singularities are transverse double points.
 At each such point the blowup $\pi$ with exceptional curve $E$ gives
 $$
@@ -23,7 +23,7 @@ A further blowup yielding a @{term:def:coble-surface} would require multiplicity
 Let $C_1,\ldots,C_n$ be the @{term:def:coble-boundary-component/boundary-components} of a @{term:def:coble-surface} $S$ @{term:def:terminal-coble-k3-type}. Then $C_i\cdot C_j=-4\delta_{ij}$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-boundary-pairing"}
 For $i=j$ this is @lem:coble-boundary-self-intersection. For $i\ne j$, the curves are smooth by @lem:coble-boundary-rational and disjoint by @lem:coble-boundary-disjoint, so @lem:intersection-disjoint-curves gives $C_i\cdot C_j=0$.
 :::
 
@@ -31,7 +31,7 @@ For $i=j$ this is @lem:coble-boundary-self-intersection. For $i\ne j$, the curve
 Let $C_i$ be a @{term:def:coble-boundary-component/boundary-component} on a @{term:def:coble-surface} $S$ @{term:def:terminal-coble-k3-type}. Then $K_S\cdot C_i=2$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-canonical-boundary-degree"}
 The smooth divisor $C$ of @lem:coble-boundary-unique is reduced, so it is the sum of its @{term:def:coble-boundary-component/boundary-components}, each with multiplicity one. Since $C\in\abs{-2K_S}$, the definition of the @{term:def:complete-linear-system} gives $C\sim-2K_S$.
 By @lem:intersection-additive-divisor and @lem:intersection-linear-equivalence,
 $$
@@ -53,7 +53,7 @@ $$
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-boundary-intersections"}
 
 The first formula is @lem:coble-boundary-pairing. The second is @lem:coble-canonical-boundary-degree.
 
@@ -71,7 +71,7 @@ A @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 ty
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-one-boundary-minimal"}
 The unique @{term:def:coble-boundary-component/boundary-component} $C$ satisfies $C^2=-4$ by @lem:coble-boundary-self-intersection. Since $C\sim-2K_S$, this implies $K_S^2=-1$. Let $f\colon S\to S'$ contract any $(-1)$-curve. Then $S'$ is a smooth @{term:def:projective-variety/projective} rational surface and the @{term:def:canonical-bundle/canonical-divisor} formula gives $K_{S'}^2=K_S^2+1=0$ (@prop:canonical-class-of-blowup). Riemann–Roch gives $\chi(\OO_{S'}(-K_{S'}))=\chi(\OO_{S'})+K_{S'}^2=1$. Serre duality gives $h^2(-K_{S'})=h^0(2K_{S'})=0$ because $S'$ is rational. Consequently $h^0(-K_{S'})=1+h^1(-K_{S'})\geq1$, so $S'$ is not a @{term:def:coble-surface}.
 :::
 
@@ -99,7 +99,7 @@ Conversely, every @{term:def:unnodal-coble-point-set/unnodal} Halphen set and ev
 @{term:def:unnodal-coble-point-set/unnodal-point-sets} form a Zariski open subset among Halphen sets of each fixed @{term:def:halphen-surface-index/index} and among the point sets defining @{term:def:coble-surface/coble-surfaces}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:cremona-special-classification"}
 The Main Theorem of [@CD12, §1.4] gives unnodality and the alternatives of a Halphen set, a Coble set, or a Harbourne set in positive @{term:def:characteristic-of-field/characteristic}.
 Over $\CC$ only the first two occur.
 It also proves the converse for each @{term:def:unnodal-coble-point-set/unnodal} set.

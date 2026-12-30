@@ -45,7 +45,7 @@ $$
 Then $i_a,j_b\in\Orth(U_\QQ)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orthogonal-group-U"}
 
 An isometry of $U$ permutes $U^{\mathrm{prim}}[0]=\theset{\pm e,\pm f}$ and is determined by its action on the ordered @{term:def:orthogonal-complement/isotropic} frame $(e,f)$.
 Preservation of $ef = 1$ forces the @{term:def:codomain-of-a-map/image} frame to be one of $(e, f), (-e, -f), (f, e), (-f, -e)$, giving the four listed matrices.
@@ -77,7 +77,7 @@ $$
 Its bilinear value module is $\tfrac12\ZZ/\ZZ$, and $A_{U(2),q}$ has value module $\ZZ/2\ZZ$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:U2-discriminant"}
 By @prop:dual-properties and unimodularity of $U$,
 $$
 U(2)^\#
@@ -131,7 +131,7 @@ $$
 Since $E_8$ is @{term:def:even-bilinear-form/even}, $A_{E_8(2),q}$ has value module $\ZZ/2\ZZ$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:E8-2-discriminant"}
 
 For any @{term:def:lattice/lattice} $L$ of @{term:def:rank-of-free-module/rank} $r$ and any positive integer $m$ one has $\disc{L(m)}=m^r\disc{L}$, since the Gram matrix of $L(m)$ is $m$ times that of $L$.
 Taking $L=E_8$, which is unimodular of @{term:def:rank-of-free-module/rank} $8$ with $\disc{E_8}=1$, gives $\disc{E_8(2)}=2^8$.
@@ -195,7 +195,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:twisted-unimodular-discriminant"}
 By @prop:dual-properties,
 $$
 (M(2))^\#

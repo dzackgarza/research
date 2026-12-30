@@ -170,7 +170,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-monodromy-positive"}
 
 For each $s\in S$, choose $0\neq\omega_s\in H^{2,0}(X_s)$ and a Kähler class
 $$
@@ -301,7 +301,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:polarized-k3-monodromy-positive"}
 
 Because $c_1(\mcl)$ is a @{term:def:transport-and-monodromy/flat-section} of $\bV_f$, every element
 $$

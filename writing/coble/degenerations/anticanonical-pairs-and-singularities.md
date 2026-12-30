@@ -38,7 +38,7 @@ Let $(V, D)$ be an @{term:def:anticanonical-pair} whose divisor $D$ is a cycle o
 Moreover, $Q(V, D)\geq0$, and $Q(V, D) = 0$ if and only if $(V, D)$ is toric [@Fri15, Lem. 2.7].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:charge-under-blowup"}
 If $\pi$ is the blowup with exceptional curve $E$, the new boundary is $\pi^*D-E$ in both cases.
 At a corner it contains $E$ in addition to the @{term:def:strict-transform}, and at a smooth point it is just the @{term:def:strict-transform}.
 Its square is $D^2-1$, while its @{term:def:anticanonical-pair/length} increases by one at a corner and stays fixed otherwise.
@@ -62,7 +62,7 @@ The diagram gives a birational map $V\dashrightarrow\bar V$ through their common
 Every @{term:def:anticanonical-pair} admits a @{term:def:toric-model-anticanonical} as in @def:toric-model-anticanonical [@AE22, §6.1].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:anticanonical-toric-model"}
 
 This is [@AE22, Lem. 6.3], which is [@GHK15, Prop. 1.3].
 :::
@@ -78,7 +78,7 @@ Nine interior blowups of the toric boundary of $\PP^1\times\PP^1$; the exception
 For any @{term:def:toric-model-anticanonical} of $(V,D)$, the number of interior blowups is $Q(V,D)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:charge-counts-interior-blowups"}
 
 The toric pair $(\bar V,\bar D)$ has @{term:def:charge} $0$ by @prop:charge-under-blowup. Each interior blowup raises @{term:def:charge} by $1$, and each corner blowup [preserves]{.other-sense} it. Thus the @{term:def:charge} of $(V',D')$ is the number of interior blowups and equals the @{term:def:charge} of $(V,D)$ [@AE22, §6.1].
 :::
@@ -103,7 +103,7 @@ $$
 [@FM83, Prop. 3.7].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:friedman-miranda-charge"}
 Noether's formula on the rational surface $\tilde V_i$ gives $e(\tilde V_i)=12-\tilde D_i^2$.
 A cycle of $r$ rational curves has Euler [characteristic]{.other-sense} $2r-r=r$, also for an @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} rational curve.
 Thus $Q(\tilde V_i,\tilde D_i)=e(\tilde V_i\setminus\tilde D_i)$.

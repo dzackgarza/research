@@ -47,7 +47,7 @@ This homomorphism is the @{term:def:geometric-representation/geometric-represent
 For a @{term:def:coxeter-matrix} $M$, the @{term:def:reflection-in-a-vector/reflections} $s_{\alpha_s}(x)=x+G(M)(x,\alpha_s)\alpha_s$ preserve $G(M)$, and $s\mapsto s_{\alpha_s}$ extends to an @{term:def:injective-map/injective} homomorphism from the @{term:def:coxeter-group} $W(M)$ of @def:coxeter-group to $\Orth(\RR^S, G(M))$ [@Bou08, Ch. V §4 no. 3, Prop. 3, and no. 4, Cor. 2 of Th. 1; @Hum90, §5.3, Proposition, and §5.4, Corollary].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coxeter-geometric-representation"}
 The cited @{term:def:geometric-representation/geometric-representation} theorem applies to the real vector space with @{term:def:based-module} indexed by $S$, without an assumption of integrality on its Gram matrix. The cited authors use the form $B_M(\alpha_s,\alpha_t)=-\cos(\pi/m_{st})$, so $G(M)=-2B_M$, and their @{term:def:reflection-in-a-vector/reflection} $\sigma_s(x)=x-2B_M(\alpha_s,x)\alpha_s$ is the @{term:def:reflection-in-a-vector/reflection} $s_{\alpha_s}(x)=x+\beta(x,\alpha_s)\alpha_s$.
 :::
 
@@ -88,7 +88,7 @@ Let $(W,S)$ be an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-s
 Then $(W,S)$ is @{term:def:coxeter-system-type/spherical} if and only if $(p,q,r) = (0,n,0)$, @{term:def:euclidean-coxeter-system/euclidean} if and only if $(p,q,r) = (0,n-1,1)$, and its form is @{term:def:definiteness/lorentzian} if and only if $(p,q,r) = (1,n-1,0)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coxeter-type-signature"}
 
 By @thm:sylvester, $p+q+r = n$.
 The form $G$ is @{term:def:definiteness/negative-definite} exactly when $q = n$.
@@ -112,7 +112,7 @@ Let $(W,S)$ be an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-s
    of @def:coxeter-polytope and [@Vin67, §1; @Vin85, Introduction, no. 1].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coxeter-type-and-geometry"}
 
 All three follow from [@Hum90, §§6.4, 6.5 and 6.8] and the cited results of Bourbaki, with $G=-2B$ for their invariant form $B$. Thus positive definiteness for $B$ corresponds to negative definiteness for $G$.
 
@@ -171,7 +171,7 @@ Let $\Sigma_I$ be a @{term:def:elliptic-subdiagram/parabolic-subdiagram} with co
 Then $W_I$ is the direct product of the @{term:def:coxeter-subdiagram/standard-parabolic-subgroups} $W_{I_1},\dots,W_{I_r}$, and each $(W_{I_j}, I_j)$ is an [irreducible]{.other-sense} @{term:def:euclidean-coxeter-system} (@def:coxeter-group).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:parabolic-subdiagram-product"}
 
 By @def:coxeter-subdiagram, $(W_I, I)$ is a @{term:def:coxeter-group/coxeter-system} with @{term:def:coxeter-diagram} $\Sigma_I$.
 For any @{term:def:coxeter-group/coxeter-system}, $W$ is the direct product of the @{term:def:coxeter-subdiagram/standard-parabolic-subgroups} of the connected components of its @{term:def:coxeter-diagram}, and each of these is an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} (see [@Hum90, §6.1, Proposition]).
@@ -189,7 +189,7 @@ $$
 and the same inequalities hold for $n_-$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:signature-under-restriction"}
 The integer $n_+(\beta)$ is the largest dimension of a subspace of $V$ on which $\beta$ is @{term:def:definiteness/positive-definite}.
 A subspace of $V'$ on which $\restrictionof{\beta}{V'}$ is @{term:def:definiteness/positive-definite} is such a subspace of $V$, which gives the upper bound.
 If $P\leq V$ is @{term:def:definiteness/positive-definite} of dimension $n_+(\beta)$, then $\beta$ is @{term:def:definiteness/positive-definite} on $P\intersect V'$, and $\dim(P\intersect V')\geq n_+(\beta) - c$, which gives the lower bound.
@@ -206,7 +206,7 @@ Let $\Sigma$ be a @{term:def:coxeter-diagram} on $S$ and $J\iscontainedin I\isco
 2. If the @{term:def:coxeter-gram-form} of $\Sigma$ has exactly one positive square --- in particular if $\Sigma$ is @{term:def:definiteness/hyperbolic} --- then the @{term:def:coxeter-gram-form} of every @{term:def:coxeter-subdiagram} of $\Sigma$ has at most one positive square, so every @{term:def:coxeter-subdiagram} is negative semidefinite or of @{term:def:signature} $(1,q)$ with a possibly nontrivial @{term:def:kernel-cokernel}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:subdiagram-inheritance"}
 For (1), the restriction of a @{term:def:definiteness/negative-definite} form to a subspace is @{term:def:definiteness/negative-definite}.
 For (2), apply the upper bound of @prop:signature-under-restriction with $n_+(G) = 1$.
 :::
@@ -239,7 +239,7 @@ In particular $g_{st}\leq 1$.
 For actual @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this [canonical]{.other-sense} value when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect or are asymptotically @{term:def:coxeter-vinberg-diagram/parallel}; for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors} the actual entry is $\cosh d>1$, where $d$ is their distance.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coxeter-normalized-pairing"}
 
 By @def:coxeter-gram-form, $\alpha_s^2 = \alpha_t^2 = -2$, so $\sqrt{\alpha_s^2\,\alpha_t^2} = 2$, and $\beta(\alpha_s,\alpha_t) = G(M)_{st}$ is $2\cos(\pi/m_{st})$ for $m_{st} < \infty$ and $2$ for $m_{st} = \infty$. The [comparison]{.other-sense} with actual @{term:not:coxeter-polytope-faces/walls} follows from @def:coxeter-vinberg-diagram.
 :::
@@ -270,7 +270,7 @@ $$
 and diagrams from distinct entries of this list are not isomorphic [@Bou08, Ch. VI §4 no. 1, Th. 1; @Hum90, §2.7, Theorem].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:spherical-classification"}
 
 By definition, $(W,S)$ is @{term:def:coxeter-system-type/spherical} exactly when $B=-\tfrac12G$ is @{term:def:definiteness/positive-definite}. The connected @{term:def:coxeter-diagram/coxeter-graphs} with $B$ @{term:def:definiteness/positive-definite} are those of [@Hum90, §2.4, Figure 1, and §2.7, Theorem]. In [@Bou08, Ch. VI §4 no. 1, Ths. 1 and 2] the same list is the list of connected @{term:def:coxeter-diagram/coxeter-graphs} with $W$ finite, and $W$ is finite exactly when $B$ is @{term:def:definiteness/positive-definite} (see [@Bou08, Ch. V §4 no. 8, Th. 2]).
 
@@ -300,7 +300,7 @@ each of @{term:def:coxeter-group/rank} $n+1$ [@Bou08, Ch. VI §4 no. 2, Th. 4; @
 The diagram $\tilde A_1$ has two vertices joined by a bond with $m_{12} = \infty$, and $\tilde A_n$ for $n\geq 2$ is the cycle on $n+1$ vertices with all bonds $m_{ij} = 3$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:euclidean-classification"}
 
 This is the classification of the connected @{term:def:coxeter-diagram/coxeter-graphs} with $B$ @{term:def:calculus-real-positivity} and @{term:def:definiteness} (see [@Bou08, Ch. VI §4 no. 2, Th. 4; @Hum90, §2.5, Figure 2, §2.7, Theorem, and §6.5]). The graph that Bourbaki calls $\tilde B_2$ is $\tilde C_2$ here. For a connected graph with $B$ @{term:def:definiteness/positive-semidefinite} and @{term:def:definiteness}, $\ker B$ has @{term:def:coxeter-group/rank} $1$ [@Hum90, §2.6, Proposition (a)], so these are the @{term:def:euclidean-coxeter-system/euclidean} diagrams.
 :::
@@ -317,7 +317,7 @@ $$
 unique up to scalar, and $\delta^2 = 0$ [@Bou08, Ch. V §4 no. 9, Lemma 2; @Hum90, §2.6, Proposition (a)].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:euclidean-radical"}
 
 That $\ker G[I,I]$ is one-dimensional and spanned by a vector of strictly positive coordinates is [@Bou08, Ch. V §4 no. 9, Lemma 2] and [@Hum90, §2.6, Proposition (a)]; the cited statement is for the @{term:def:calculus-real-positivity} form $B$, and $G = -2B$ has the same @{term:def:kernel-cokernel}.
 Uniqueness up to scalar is the one-dimensionality, and $\delta^2 = \beta(\delta,\delta) = 0$ because $\delta$ lies in the @{term:def:kernel-cokernel} of the form.
@@ -346,7 +346,7 @@ A @{term:def:coxeter-matrix} $M$ on $S$ is @{term:def:crystallographic-coxeter/c
 The @{term:def:root-system-base/root-systems} $B_n$ and $C_n$ of @def:root-system-Bn-Cn are distinct @{term:def:crystallographic-coxeter/crystallographic} @{term:def:root-system-base/root-systems} with the same @{term:def:weyl-group}, the @{term:def:coxeter-group} of type $B_n$ [@Hum90, §2.9].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:bn-cn-coxeter-system"}
 
 This is [@Hum90, §2.9].
 :::
@@ -358,7 +358,7 @@ If the @{term:def:coxeter-diagram} $\Sigma(M)$ contains no circuit, then $W(M)$ 
 In general, $W(M)$ @{term:def:group-orbit/preserves} a @{term:def:lattice/lattice} of full @{term:def:coxeter-group/rank} in $\RR^S$ if and only if $M$ is @{term:def:crystallographic-coxeter/crystallographic} and every circuit in $\Sigma(M)$ has an [even]{.other-sense} number of @{term:def:coxeter-diagram-edge/edges} labelled $4$ and an [even]{.other-sense} number of @{term:def:coxeter-diagram-edge/edges} labelled $6$ [@Hum90, §6.6, Proposition].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:crystallographic-lattice"}
 
 This is [@Hum90, §6.6, Proposition], stated there for the @{term:def:geometric-representation/geometric-representation} with form $B$; the @{term:def:reflection-in-a-vector/reflections} of @def:coxeter-gram-form are those of $B$, since $G = -2B$.
 :::
@@ -370,7 +370,7 @@ Here $m_{ij}=\operatorname{ord}(s_i s_j)$ is the order of the product of two sim
 The remaining @{term:def:coxeter-diagram/irreducible} finite @{term:def:reflection-group/reflection-groups} (@def:group) $H_3$, $H_4$ and $I_2(p)$ for $p\notin\theset{2,3,4,6}$ preserve no @{term:def:lattice/lattice} of full @{term:def:rank-of-free-module/rank} (@thm:crystallographic-lattice), and so are finite @{term:def:coxeter-group/coxeter-systems} that are the @{term:def:weyl-group} of no @{term:def:root-system-base/root-system} in a @{term:def:lattice/lattice}; their @{term:def:coxeter-gram-form/gram-forms} are defined over the real number fields of @ex:noncrystallographic-base-rings rather than over $\ZZ$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:finite-crystallographic-coxeter-classification"}
 
 For a finite @{term:def:coxeter-group}, every product of two generators has finite order. The criterion therefore follows from @def:crystallographic-coxeter by excluding $\infty$. In the finite @{term:def:coxeter-diagram/irreducible} list of @thm:spherical-classification, the diagrams satisfying it are $A_n,B_n,D_n,E_6,E_7,E_8,F_4$ and $I_2(6)=G_2$, with the usual identifications in small @{term:def:rank-of-free-module/ranks}. The excluded diagrams are $H_3,H_4$ and $I_2(p)$ for $p\notin\{2,3,4,6\}$. All these finite diagrams are trees, so @thm:crystallographic-lattice applies. A reducible system is the product of its @{term:def:coxeter-diagram/irreducible} components.
 :::
@@ -413,7 +413,7 @@ $$
 In particular $K(M) = \QQ$ exactly when $m_{st}\in\theset{2,3,\infty}$ for all $s\neq t$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coxeter-base-field-degree"}
 
 Choose $\zeta=\zeta_{2m}=\exp(\pi i/m)$. Then $\zeta+\zeta^{-1}=2\cos(\pi/m)$. Complex conjugation restricts to the order-two automorphism $\zeta\mapsto\zeta^{-1}$ of $\QQ(\zeta)$, whose @{term:def:degree-of-field-extension/degree} over $\QQ$ is $\varphi(2m)$. The element $\zeta$ satisfies
 $$
@@ -430,7 +430,7 @@ $G(M)$ has all its entries in $\ZZ$ if and only if $m_{st}\in\theset{2,3,\infty}
 Among the @{term:def:coxeter-matrix/coxeter-matrices} with every $m_{st}$ finite, these are exactly the simply-laced ones.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gram-form-integrality"}
 The entries are the values $2\cos(\pi/m_{st})$ of @def:coxeter-gram-form (@ex:coxeter-form-values), and an entry lies in $\ZZ$ only if it lies in $\QQ$.
 By @prop:coxeter-base-field-degree the @{term:def:degree-of-field-extension/degree} of $\QQ(2\cos(\pi/m))$ over $\QQ$ is $\tfrac12\#(\ZZ/2m\ZZ)^\times$, which equals $1$ exactly when $2m\in\theset{4,6}$, that is when $m\in\theset{2,3}$; the value at $m=\infty$ is $2$.
 The remaining orders therefore give irrational entries, and the three admissible orders give $0$, $1$ and $2$.

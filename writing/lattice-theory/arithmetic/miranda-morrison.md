@@ -111,7 +111,7 @@ $$
 In particular, the final quotient here is the @{term:def:kernel-cokernel} of the genus @{term:def:cells/morphism}, not $\operatorname{MM}(L)$ in general [@MM09, Ch. VIII, Thm. 5.1].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:miranda-morrison"}
 The local lifting theorem and strong approximation for the spin @{term:def:group/group} give the displayed sequence by [@MM09, Ch. VIII, Thms. 2.3 and 5.1]. Two adelic lifts of $\varphi$ differ by an element of $\widetilde\Orth(\widehat L)$, whose determinant–spinor @{term:def:codomain-of-a-map/image} belongs to $\Sigma^\sharp(L)$, proving independence of the lift.
 
 For the final sequence, the @{term:def:kernel-cokernel} of the [canonical]{.other-sense} epimorphism $\operatorname{MM}(L)\to g(L)$ is the @{term:def:codomain-of-a-map/image} of $\Sigma(L)$ under the @{term:def:kernel-cokernel/cokernel} projection. Its @{term:def:kernel-cokernel} on $\Sigma(L)$ is
@@ -145,6 +145,6 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:nikulin-mm-vanishing"}
 Nikulin's surjectivity and uniqueness theorem [@Nik80, Thm. 1.14.2] gives the first two assertions. Exactness of @thm:miranda-morrison then gives the vanishing of both obstruction @{term:def:group/groups}.
 :::

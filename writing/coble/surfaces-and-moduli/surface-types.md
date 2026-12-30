@@ -80,7 +80,7 @@ $$
 On a @{term:def:smooth-projective-surface}, linearly equivalent divisors $D$ and $D'$ have equal @{term:def:intersection-number-divisor-curve/intersection-numbers} with any [nonsingular]{.other-sense} @{term:def:irreducible-closed-subset/irreducible} curve $C$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:intersection-linear-equivalence"}
 Linear [equivalence]{.other-sense} gives $\OO_S(D)\cong\OO_S(D')$ [@Har77, Ch. II, Prop. 6.13]. Their restrictions to $C$ are isomorphic and hence have the same @{term:def:degree-line-bundle-curve/degree}. Apply @def:intersection-number-divisor-curve.
 :::
 
@@ -88,7 +88,7 @@ Linear [equivalence]{.other-sense} gives $\OO_S(D)\cong\OO_S(D')$ [@Har77, Ch. I
 Fix a [nonsingular]{.other-sense} @{term:def:irreducible-closed-subset/irreducible} curve $C$ on a @{term:def:smooth-projective-surface} $S$. The map $D\mapsto D\cdot C$ (@def:intersection-number-divisor-curve) is a homomorphism from the divisor @{term:def:group/group} of $S$ to $\ZZ$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:intersection-additive-divisor"}
 The identity $\OO_S(D+E)\cong\OO_S(D)\otimes\OO_S(E)$ [@Har77, Ch. II, Prop. 6.13] persists after restriction to $C$. @{term:def:degree-line-bundle-curve/initial-degree} is additive on tensor products of @{term:def:finite-locally-free-module/invertible} sheaves [@stacks-0AYX]. Apply @def:intersection-number-divisor-curve.
 :::
 
@@ -96,7 +96,7 @@ The identity $\OO_S(D+E)\cong\OO_S(D)\otimes\OO_S(E)$ [@Har77, Ch. II, Prop. 6.1
 Let $B,C$ be disjoint [nonsingular]{.other-sense} @{term:def:irreducible-closed-subset/irreducible} curves on a @{term:def:smooth-projective-surface} $S$. Then $B\cdot C=0$ (@def:intersection-number-divisor-curve).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:intersection-disjoint-curves"}
 The [canonical]{.other-sense} section of $\OO_S(B)$ vanishes precisely on $B$ [@stacks-01X0], so its restriction to $C$ trivializes $\OO_S(B)|_C$. The trivial line bundle has @{term:def:degree-line-bundle-curve/degree} zero by @def:degree-line-bundle-curve. Apply @def:intersection-number-divisor-curve.
 :::
 
@@ -370,7 +370,7 @@ the @{term:def:orthogonal-sum/orthogonal} direct sum of three @{term:def:hyperbo
 It is @{term:def:even-lattice/even}, unimodular, of @{term:def:signature} $(3, 19)$ [@Huy16, Prop. 1.3.5].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-lattice"}
 Simple connectivity and the universal coefficient theorem give @{term:def:torsion-free-module/torsion-free} $H^2(X;\ZZ)$, and [Poincaré]{.other-sense} duality makes its pairing unimodular.
 The second Stiefel--Whitney class vanishes because $K_X$ is trivial, so Wu's formula makes the pairing @{term:def:even-bilinear-form/even}.
 Noether's formula gives $c_2(X)=12\chi(\OO_X)=24$, hence $b_2=22$.
@@ -448,7 +448,7 @@ $c_2(X)=12\chi(\OO_X)-K_X^2=24$.
 The intersection form has @{term:def:signature} $3-19=-16$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-hodge-diamond"}
 
 For a complex @{term:def:k3-surface/k3-surface} $X$, connectedness gives $h^{0,0}=1$, triviality of $K_X$ gives $h^{2,0}=1$, and simple connectedness gives $b_1=0$. Hodge decomposition and symmetry yield $h^{1,0}=h^{0,1}=0$; Serre duality determines the complementary entries. Thus $\chi(\mathcal O_X)=2$ and Noether's formula, using $K_X=0$, gives $c_2(X)=24$. By the topological Gauss--Bonnet theorem $e(X)=24$. [Poincaré]{.other-sense} duality gives $b_3=b_1=0$ and $b_4=b_0=1$, so $b_2=22$ and $h^{1,1}=20$. The @{term:def:maximal-positive-definite-subspace/positive-index} of the intersection form of a Kähler surface is $1+2h^{2,0}=3$ by the Hodge--Riemann bilinear relations, leaving @{term:def:negative-index/negative-index} $19$.
 :::
@@ -526,7 +526,7 @@ with $v^2=0$.
 With a section, the genus-one fibration is Jacobian.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-elliptic-isotropic"}
 Distinct @{term:def:base-scheme/fibres} are disjoint and linearly equivalent, and an @{term:def:ample-line-bundle} divisor meets a @{term:def:base-scheme/fibre} positively.
 Thus the @{term:def:base-scheme/fibre} class is nonzero and has square zero.
 
@@ -616,7 +616,7 @@ automorphism whose action on $H^{2,0}(X)$ is nontrivial. Then $X$ is
 @{term:def:projective-variety/projective}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:nonsymplectic-k3-projective"}
 Average a Kähler class over $\langle g\rangle$. The invariant real
 subspace of $H^2(X,\RR)$ is of type $(1,1)$, since the invariant
 subspaces of $H^{2,0}$ and $H^{0,2}$ vanish. The invariant subspace is
@@ -658,7 +658,7 @@ A @{term:def:numerical-polarization/polarizing} divisor represents the prescribe
 An @{term:def:enriques-surface} contains no smooth rational curve of square $-1$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-minimal"}
 
 Let $Z$ be an @{term:def:enriques-surface} and let $E\subset Z$ be a smooth rational curve with $E^2 = -1$.
 By @{term:not:divisor-adjunction/adjunction}, $K_Z\cdot E = 2g(E) - 2 - E^2 = -2 + 1 = -1$.
@@ -673,7 +673,7 @@ Then $\pi_1(Z)\cong\ZZ/2\ZZ$, and the universal covering $X\to Z$ is a $K3$ surf
 Its deck @{term:def:group/group} is $\langle\iota\rangle\cong\ZZ/2\ZZ$, where $\iota$ is the @{term:def:enriques-surface/enriques-involution} of @def:enriques-surface.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-universal-cover"}
 
 The @{term:def:enriques-surface} in @def:enriques-surface is the quotient of a @{term:def:k3-surface/k3-surface} $X$ by its fixed-point-free @{term:def:endomorphism-monoid/involution} $\iota$. Over $\CC$ the quotient map is a connected two-sheeted topological covering. The @{term:def:k3-surface/k3-surface} is simply connected, so this covering is universal, and its deck transformations are the identity and $\iota$. The fundamental @{term:def:group/group} of the quotient is isomorphic to this deck @{term:def:group/group}.
 :::
@@ -696,7 +696,7 @@ $$
 The intersection form on the @{term:def:torsion-free-module/torsion-free} quotient of $H^2(Z;\ZZ)$ is isometric to the @{term:def:enriques-lattice} $E_{10}=U\oplus E_8\iso\latII_{1,9}$, of @{term:def:signature} $(1,9)$, of @def:enriques-lattice [@BHPV04, Lemma VIII.15.1(iii)].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-cohomology"}
 The vanishing of $H^1(Z,\OO_Z)$ and $H^2(Z,\OO_Z)$ gives the indicated zeros by Hodge symmetry and makes $c_1$ bijective by the exponential sequence.
 Connectedness and duality give the two outer @{term:def:polarized-integral-vhs/hodge-numbers}.
 As $K_Z$ is @{term:def:torsion-module/torsion}, Noether's formula gives $e(Z)=12$, whence $b_2=h^{1,1}=10$.
@@ -738,7 +738,7 @@ A @{term:def:coble-surface} $S$ is @{term:def:terminal-coble-k3-type} when $\abs
 If $S$ is @{term:def:terminal-coble-k3-type}, then $\abs{-2K_S}$ consists of a single divisor $C$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-boundary-unique"}
 Choose a smooth member $C$ by @def:terminal-coble-k3-type.
 @{term:not:divisor-adjunction/initial-adjunction} gives the sequence
 $$
@@ -761,7 +761,7 @@ For $S$ @{term:def:terminal-coble-k3-type}, a @{term:def:coble-boundary-componen
 Distinct @{term:def:coble-boundary-component/boundary-components} of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} are disjoint.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-boundary-disjoint"}
 The divisor of @lem:coble-boundary-unique is smooth by @def:terminal-coble-k3-type. Its local rings are @{term:def:regular-scheme/regular} local rings, hence [domains]{.other-sense} [@stacks-00NP]. Thus no point lies on two @{term:def:irreducible-closed-subset/irreducible} components.
 :::
 
@@ -769,7 +769,7 @@ The divisor of @lem:coble-boundary-unique is smooth by @def:terminal-coble-k3-ty
 Each @{term:def:coble-boundary-component/boundary-component} of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} is a smooth rational curve [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-boundary-rational"}
 In the @{term:not:divisor-adjunction/adjunction} sequence of @lem:coble-boundary-unique the space $H^0(C,\omega_C)$ vanishes.
 By @lem:coble-boundary-disjoint each smooth component is open and @{term:def:closed-subset/closed} in $C$.
 Its [regular]{.other-sense} differentials therefore vanish too.
@@ -780,7 +780,7 @@ Over the @{term:def:algebraically-closed-field/algebraically-closed} ground fiel
 Each @{term:def:coble-boundary-component/boundary-component} $C_i$ of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} has self-intersection $C_i^2=-4$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-boundary-self-intersection"}
 By @lem:coble-boundary-disjoint and $C\sim-2K_S$ we have $C_i^2=C_i\cdot C=-2K_S\cdot C_i$.
 By @lem:coble-boundary-rational the @{term:not:divisor-adjunction} reads $-2=C_i^2+K_S\cdot C_i=C_i^2/2$.
 :::

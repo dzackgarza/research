@@ -31,7 +31,7 @@ $$
 Hence $h_M$ is @{term:def:polarization/nondegenerate} if and only if $\operatorname{can}_M$ is @{term:def:injective-map/injective}, and @{term:def:polarization/perfect} if and only if $\operatorname{can}_M$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:hyperbolic-adjoint"}
 
 A functional on a @{term:def:preadditive/biproduct} restricts to its two summands, giving the @{term:def:isomorphism-of-objects/isomorphism} $\Hom_R(M\oplus M^{*},R)\cong M^{*}\oplus M^{**}$ that sends $\lambda$ to $(\lambda\circ\iota_M,\lambda\circ\iota_{M^{*}})$.
 Apply it to $\lambda=h_M^{\sharp}(x,\varphi)$, whose value on $(y,\psi)$ is $\psi(x)+\varphi(y)$: the restriction to $M\oplus0$ is $y\mapsto\varphi(y)$, which is $\varphi$, and the restriction to $0\oplus M^{*}$ is $\psi\mapsto\psi(x)$, which is $\operatorname{can}_M(x)$.
@@ -47,7 +47,7 @@ By @def:polarization, nondegeneracy of $h_M$ is vanishing of $\ker h_M^{\sharp}$
 For a @{term:def:finitely-generated-projective-module} $R$-module $M$, the biduality map $\operatorname{can}_M\colon M\to M^{**}$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:double-dual-fg-projective"}
 
 @{term:def:dualizable-object/initial-evaluation} @{term:def:commutative-diagram/commutes} with finite @{term:def:preadditive/biproducts}: $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a @{term:def:preadditive/biproduct} is a pair of functionals and @{term:def:dualizable-object/evaluation} is componentwise.
 For a @{term:def:free-module/free} module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and @{term:def:dualizable-object/evaluation} against the @{term:def:dualizable-object/dual} @{term:def:based-module} returns those values.
@@ -63,7 +63,7 @@ Let $R$ be a Dedekind [domain]{.other-sense} and let $M$ be a @{term:def:finitel
 Then $H(M)$ is a unimodular $R$-lattice in the sense of @def:lattice and @def:unimodular, and $A_{H(M)}^\sharp=0$ (@def:metric-dual). For $R=\bZ$, its @{term:def:discriminant/bilinear-discriminant-form} is $A_{H(M)}=0$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:hyperbolic-lattice"}
 
 The @{term:def:dualizable-object/dual} $M^{*}=\Hom_R(M,R)$ of a @{term:def:finitely-generated-projective-module} module is @{term:def:finitely-generated-projective-module}: a decomposition $M\oplus M'\cong R^{n}$ gives $M^{*}\oplus M'^{*}\cong(R^{n})^{*}\cong R^{n}$, because $\Hom_R(-,R)$ carries finite @{term:def:preadditive/biproducts} to finite @{term:def:preadditive/biproducts}.
 So $M\oplus M^{*}$ is @{term:def:finitely-generated-projective-module} and $H(M)$ is an $R$-lattice in the sense of @def:lattice.
@@ -131,7 +131,7 @@ Let $M$ be an $R$-module for which $\operatorname{can}_M$ is @{term:def:injectiv
 Then $0\oplus M^{*}$ is a @{term:def:lagrangian/lagrangian} of $H(M)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:hyperbolic-metabolic"}
 
 The submodule $0\oplus M^{*}$ is a direct summand of $M\oplus M^{*}$, with complement $M\oplus0$.
 For $\psi\in M^{*}$,
@@ -148,7 +148,7 @@ Let $(X,b_X)$ and $(Y,b_Y)$ be @{term:def:lagrangian/metabolic} @{term:def:polar
 Then $X\perp Y$ is @{term:def:lagrangian/metabolic}, with @{term:def:lagrangian/lagrangian} $N_X\perp N_Y$, and $X\otimes Z$, with the tensor product form of @def:form-tensor, is @{term:def:lagrangian/metabolic}, with @{term:def:lagrangian/lagrangian} $N_X\otimes Z$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:metabolic-closure"}
 
 @{term:def:orthogonal-complement/initial-orthogonal} complementation in an @{term:def:orthogonal-sum} is componentwise, so $(N_X\oplus N_Y)^\perp=N_X\oplus N_Y$. It is a direct summand.
 
@@ -175,7 +175,7 @@ $$
 is a @{term:def:lagrangian/lagrangian}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:negation-is-metabolic"}
 
 This gives additive inverses in $W_{\mathrm{bil}}(R)$, and in $W(R)$ on the @{term:def:form-axioms/symmetric} [domain]{.other-sense} [@MH73, Lem. I.6.2]: the diagonal (@def:diagonal-morphism) $N=\theset{(x,x)}$ is a direct summand with retraction $(x,y)\mapsto x$, it is @{term:def:orthogonal-complement/isotropic} because the two summands carry opposite forms, and an element of its @{term:def:orthogonal-complement/orthogonal-complement} satisfies $b_X(x,z)=b_X(y,z)$ for all $z$, so $x=y$ by perfection.
 :::
@@ -210,7 +210,7 @@ Let $R$ be a ring and let $(L,b_L)$ and $(L',b_{L'})$ be forms over $R$ with @{t
 If both are @{term:def:polarization/nondegenerate} then $L\perp L'$ is @{term:def:polarization/nondegenerate}, and if both are unimodular $R$-lattices then $L\perp L'$ is a unimodular $R$-lattice.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orthogonal-sum-unimodular"}
 
 Under $(L\oplus L')^{*}\cong L^{*}\oplus L'^{*}$ the @{term:def:pairing-adjoints/adjoint} (@def:polarization) of the @{term:def:orthogonal-sum} is $b_{L\perp L'}^{\sharp}=b_L^{\sharp}\oplus b_{L'}^{\sharp}$, by @def:orthogonal-sum: the mixed terms vanish, so the components of $b_{L\perp L'}^{\sharp}(x,x')$ are $b_L^{\sharp}(x)$ and $b_{L'}^{\sharp}(x')$.
 A @{term:def:preadditive/biproduct} @{term:def:cells/morphism} has zero @{term:def:kernel-cokernel} exactly when both components do, and is an @{term:def:isomorphism-of-objects/isomorphism} exactly when both components are, so the two assertions follow from @def:polarization and @def:unimodular.
@@ -232,7 +232,7 @@ If $L$ is @{term:def:polarization/nondegenerate}, this is $A_{S(L)}^\sharp\cong 
 For $R=\bZ$ and $L$ @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}, it is an @{term:def:isomorphism-of-objects/isomorphism} $A_{S(L)}\cong A_L$ in $\mathbf{DiscBil}_{\bZ}^{\simeq}$ (@def:discbil). If $L$ is also @{term:def:even-lattice/even}, it gives $A_{S(L),q}\cong A_{L,q}$ in $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ (@def:discquad).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:stabilization-discriminant"}
 
 The @{term:def:pairing-adjoints/adjoint} (@def:polarization) of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the @{term:def:pairing-adjoints/adjoints}, as in @prop:orthogonal-sum-unimodular, and the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:metric-dual/duals} identifies $b_{S(L)}^{\sharp}$ with $b_L^{\sharp}\oplus h_R^{\sharp}$.
 By @prop:hyperbolic-lattice, $h_R^{\sharp}$ is an @{term:def:isomorphism-of-objects/isomorphism}. @{term:def:kernel-cokernel/initial-cokernels} in $R\text{-}\mathbf{Mod}$ satisfy $\operatorname{coker}(f\oplus g)\cong\operatorname{coker}f\oplus\operatorname{coker}g$, so the asserted module @{term:def:isomorphism-of-objects/isomorphism} follows from $\operatorname{coker}h_R^{\sharp}=0$. For @{term:def:polarization/nondegenerate} $L$, @thm:double-complex identifies these @{term:def:kernel-cokernel/cokernels} with $A_{S(L)}^\sharp$ and $A_L^\sharp$.
@@ -254,7 +254,7 @@ Then $\operatorname{coker}b_{S^{n}(L)}^\sharp\cong\operatorname{coker}b_L^\sharp
 Consequently $S^{n}(L)$ is not unimodular, and $S^{n}(L)$ is not isometric to $H(P)$ for any @{term:def:finitely-generated-projective-module} $R$-module $P$ and any $n\geq0$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:stabilization-not-unimodular"}
 
 Iterating @prop:stabilization-discriminant identifies every $\operatorname{coker}b_{S^{n}(L)}^\sharp$ with the nonzero module $\operatorname{coker}b_L^\sharp$.
 A @{term:def:unimodular/unimodular-lattice} has @{term:def:equivalence-of-categories/invertible} @{term:def:pairing-adjoints/adjoint} by @def:unimodular and @thm:double-complex, so $S^{n}(L)$ is not unimodular.
@@ -302,7 +302,7 @@ Let $R$ be a Dedekind [domain]{.other-sense}.
 @{term:def:witt-class/witt-equivalence} is an @{term:def:equivalence-relation} on isometry classes of @{term:def:form-axioms/symmetric} unimodular $R$-lattices, and it is a congruence: if $X\sim X'$ and $Z\sim Z'$ then $X\perp Z\sim X'\perp Z'$ and $X\otimes Z\sim X'\otimes Z'$ [@MH73, Lem. I.7.2].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:witt-equivalence"}
 
 Reflexivity holds with $Y=Y'=0$, the zero @{term:def:lattice/lattice} being @{term:def:lagrangian/metabolic} with @{term:def:lagrangian/lagrangian} $0$ by @def:lagrangian, and symmetry is symmetry of the defining condition.
 Transitivity, and compatibility with @{term:def:orthogonal-sum} and tensor product, are [@MH73, Lem. I.7.2].
@@ -313,7 +313,7 @@ Transitivity, and compatibility with @{term:def:orthogonal-sum} and tensor produ
 The set $W(R)=W_{\mathrm{sym}}(R)$ of @{term:def:witt-class/witt-classes} of @{term:def:form-axioms/symmetric} unimodular $R$-lattices is a @{term:def:operation-axioms/commutative} ring with $1$, with @{term:def:orthogonal-sum} as addition and tensor product as multiplication [@MH73, Thm. I.7.3].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:witt-ring"}
 
 The two operations are well defined on @{term:def:witt-class/witt-classes} by @lem:witt-equivalence, and the axioms are [@MH73, Thm. I.7.3].
 The tensor product of @{term:def:unimodular/unimodular-lattices} is unimodular by the perfectness clause of @def:form-tensor.
@@ -327,7 +327,7 @@ Then $[X]=0$ in $W(R)$.
 In particular $[H(P)]=0$ for every @{term:def:finitely-generated-projective-module} $R$-module $P$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:metabolic-witt-trivial"}
 
 The zero @{term:def:lattice/lattice} is @{term:def:lagrangian/metabolic}, with @{term:def:lagrangian/lagrangian} $0$.
 Taking $Y=0$ and $Y'=X$ in @def:witt-class, both @{term:def:lagrangian/metabolic} by hypothesis, the isometry $X\perp0\cong0\perp X$ of the @{term:def:braided-symmetric/symmetric} monoidal coherence exhibits $X\sim0$, so the class of $X$ is zero in $W(R)$ of @thm:witt-ring.
@@ -350,7 +350,7 @@ L\xrightarrow{\ \iota_L\ }S(L)\xrightarrow{\ \iota_{S(L)}\ }S^{2}(L)\too\cdots.
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="thm:witt-shift-by-summand"}
 
 The @{term:def:orthogonal-sum} of @{term:def:unimodular/unimodular-lattices} is unimodular by @prop:orthogonal-sum-unimodular, so $F_M$ carries @{term:def:unimodular/unimodular-lattices} to @{term:def:unimodular/unimodular-lattices} and induces a map on $W(R)$.
 On classes it is translation by $[M]$, because $[F_M(X)]=[X\perp M]=[X]+[M]$ by the definition of addition in @thm:witt-ring.
@@ -371,7 +371,7 @@ with $S$ @{term:def:split-form/split} and $A$ anisotropic [@MH73, III §1.1], an
 Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:witt-decomposition"}
 
 This is [@MH73, III §1.1 and §1.7].
 
@@ -408,7 +408,7 @@ Then every @{term:def:form-axioms/symmetric} @{term:def:lagrangian/metabolic} un
 Conversely such an @{term:def:orthogonal-sum} is @{term:def:lagrangian/metabolic} over any $R$, by @prop:hyperbolic-metabolic and the closure of @{term:def:lagrangian/metabolic-forms} under @{term:def:orthogonal-sum} (@prop:metabolic-closure) [@MH73, Lem. I.6.2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:metabolic-is-hyperbolic"}
 
 This is [@MH73, Lem. I.6.3].
 
@@ -464,7 +464,7 @@ The proof uses the asymmetry and reciprocal primary decomposition, as in [@CW01,
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:bilinear-witt-asymmetry-quotient"}
 
 For a unimodular integral Gram matrix $G$, define its rational asymmetry
 $$

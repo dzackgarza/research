@@ -54,7 +54,7 @@ For $e\in L^{\mathrm{prim}}[0]$, define its type by
 Let $L$ be an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} (@def:p-elementary, @def:even-lattice). Its genus is determined by its @{term:def:signature} $(p,q)$, the @{term:def:coble-discriminant-forms} $a$ of its @{term:def:metric-dual/discriminant-group}, and its @{term:def:lattice-coparity} @{term:def:lattice-coparity/delta-l}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:two-elementary-genus"}
 The four invariants agree with those in [@Nik80, Thm. 3.6.2, p. 144]. In particular, Nikulin's [even]{.other-sense} discriminant form is precisely the condition that the @{term:def:discquad} takes integral values modulo $2\ZZ$. This is the genus assertion of that theorem, which does not require indefiniteness.
 :::
 
@@ -78,7 +78,7 @@ $$
 This is the existence and uniqueness classification [@Nik80, Thm. 3.6.2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:two-elementary-classification"}
 
 This is [@Nik80, Thm. 3.6.2].
 :::
@@ -92,7 +92,7 @@ $$
 This is [@Nik80, Thm. 3.6.3].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:two-elementary-surjectivity"}
 
 This is [@Nik80, Thm. 3.6.3].
 :::
@@ -108,7 +108,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:twoelementary-complement-lifting"}
 Let $\gamma_q\colon A_{S,q}\xrightarrow{\sim}A_{T,q}(-1)$ be the discriminant anti-isometry of @thm:nikulin-gluing. For $\varphi\in\Orth(S)$, the discriminant isometry $\gamma_q\circ\rho_{S,q}(\varphi)\circ\gamma_q^{-1}$ is realized by some $\psi\in\Orth(T)$, by surjectivity in @thm:two-elementary-surjectivity. The compatibility equation of @cor:lifting-unimodular then extends $\varphi\perp\psi$ to $L$. The @{term:def:kernel-cokernel} of the restriction consists of those $\psi\in\Orth(T)$ inducing the identity on $A_{T,q}$, namely $\widetilde\Orth(T)$; its extension to $L$ fixes $S$ pointwise.
 :::
 
@@ -119,7 +119,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:twoelementary-mm-obstructions"}
 Nikulin's @{term:def:definiteness/indefinite} classification @thm:two-elementary-classification makes the genus of $L$ a single integral isometry class, so $g(L)=1$. By @thm:two-elementary-surjectivity, the @{term:def:discriminant-rep/discriminant-representation} is onto. Exactness of the full Miranda–Morrison sequence of @thm:miranda-morrison then gives $\operatorname{MM}(L)=0$.
 :::
 
@@ -144,7 +144,7 @@ If $n_+\geq2$ and $n_-\geq2$, the vectors of each type form a single $\Orth(S)$-
 In every case $\qty{v^{\perp_S}}^{\mathrm{nd}}$ is @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $r-2$ and @{term:def:signature} $(n_+-1,n_--1)$, in particular @{term:def:definiteness/negative-definite} when $S$ is @{term:def:definiteness/hyperbolic}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:isotropic-trichotomy"}
 
 The splittings and the existence statement are [@AE22, Prop. 5.5].
 If $g\in\Orth(S)$ maps $v_1$ to $v_2$, then $g$ maps $v_1^{\perp_S}$ onto $v_2^{\perp_S}$ and $\generators{v_1}_{\bZ}$ onto $\generators{v_2}_{\bZ}$, so it induces an isometry of the @{term:def:nondegenerate-reduction/nondegenerate-reductions}.

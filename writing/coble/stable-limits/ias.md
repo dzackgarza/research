@@ -338,7 +338,7 @@ If $M$ has @{term:def:rank-of-free-module/rank} $r$, then $\check M$ has @{term:
 @{term:def:rank-of-free-module/rank} $20-r$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:mirror-lattice-splitting"}
 For $x\in N$, @{term:def:lattice-divisibility/divisibility} makes both $(x,g)/m$ and $(x,f)/m$ integers,
 and
 $$

@@ -9,7 +9,7 @@ $$
 where the groupoid $R\rightrightarrows\bar B$ is the *plane-model groupoid*: its objects over $Y$ are pairs of plane presentations of one family of @{term:def:coble-surface/coble-surfaces}, its @{term:def:cells/morphisms} the @{term:def:isomorphism-of-objects/isomorphisms} of such pairs, and the two maps to $\bar B$ are the two projections.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-stack-as-quotient"}
 
 *Smoothness.* At $b=(Z;p_1,\dots,p_{10})\in V$ the $\PGL_3$-stabilizer is trivial (@lem:d2-plane-sextic-freeness(2)). Grivaux's configuration space $\mathfrak S_{10}$ of ordered, possibly infinitely near, ten-tuples carries the family $\mathfrak X_{10}$ of blowups, and $\mathfrak X_{10}$ is a [complete]{.other-sense} deformation at every point of the locus $\mathfrak S_{10}^{\dagger}$ where $\PGL_3$ acts freely [@Gri18, Prop. 3.1]. Thus every deformation of the surface $S_b$ is locally the @{term:def:pullback-square} of $\mathfrak X_{10}$ along a map to $\mathfrak S_{10}$ through the configuration $(p_1,\dots,p_{10})$. After shrinking the @{term:def:base-scheme/base}, that map factors through the locus of ten distinct points.
 
@@ -54,7 +54,7 @@ and an object with $\Pic(X)^-=0$ is classical in each of its plane presentations
 Consequently $\mcM^{\mathrm{cl}}_\Co$ is an open dense substack of $\mcM_\Co$ and $\mcM^{\mathrm{cl}}_\Co\neq\mcM_\Co$. Every object of $\mcM_\Co$ is a limit of classical objects, so $\mcM_\Co$ has no connected or @{term:def:irreducible-closed-subset/irreducible} component other than the closure of $\mcM^{\mathrm{cl}}_\Co$, and $\mcM_\Co$ is connected because $\mcM^{\mathrm{cl}}_\Co$ is connected by @lem:d2-incidence-connected(3).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-classical-substack-is-open-dense-and-proper"}
 
 *1.* A $(-2)$-curve $N\subset S$ is disjoint from $C$ (@lem:coble-negative-curves), so $\pi^{-1}(N)=N^+\sqcup N^-$ with $\iota(N^+)=N^-$, and $\delta\definedas[N^+]-[N^-]\in\Pic(X)^-$ has $\delta^2=-2-2-0=-4$. If a $(-1)$-curve $E$ meets $C$ in one point, then $\pi^{-1}(E)=E'\union E''$ with $E',E''$ two $(-2)$-curves meeting in one point (@lem:coble-double-point-of-the-sextic(2)); $\iota$ acts on $\pi^{-1}(E)$ as the covering @{term:def:endomorphism-monoid/involution} of $\pi^{-1}(E)\to E$, which exchanges $E'$ and $E''$, so $\delta\definedas[E']-[E'']\in\Pic(X)^-$ has $\delta^2=-2-2-2=-6$. Hence $\mcN\union\mcT\subseteq\mcH$. Let $S\notin\mcN\union\mcT$ and let $\pi_0\colon S\to\PP^2$ be a birational @{term:def:cells/morphism}; one exists by @thm:coble-smooth-antibicanonical-is-a-plane-blowup(2). Its centres are distinct points of $\PP^2$, by the second statement of @lem:coble-negative-curves; so its ten exceptional curves are $(-1)$-curves, each meets $C$ in two distinct points because $S\notin\mcT$, and $\pi_0(C)$ has ten @{term:def:nodal-curve/ordinary-nodes} and no other singular point (@lem:coble-double-point-of-the-sextic(3), @thm:coble-smooth-antibicanonical-is-a-plane-blowup(3)).
 
@@ -93,7 +93,7 @@ $$
 of @{term:def:period-map/periods} whose @{term:def:group-orbit/stabilizer} exceeds the scalar sign is a proper @{term:def:closed-analytic-subset} of positive codimension.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:the-special-isotropy-locus-is-proper"}
 The fixed locus of each nonscalar element is proper analytic: the @{term:def:irreducible-closed-subset/irreducible} @{term:def:hsd-period-domain/period} quadric spans $T_\CC$, and cannot be contained in a finite union of proper eigenspaces. The integral @{term:def:lattice-isometries} acts properly discontinuously, since the [domain]{.other-sense} is the homogeneous space of oriented positive two-planes with compact @{term:def:group-orbit/stabilizers}; compact subsets meet only finitely many fixed loci. The union is locally finite, hence @{term:def:closed-subset/closed} analytic and proper.
 :::
 
@@ -107,7 +107,7 @@ Let $\bar B=[B/S_{10}]$ be the @{term:not:d2-plane-sextic-base/unlabelled-base} 
 4. Hence, on the classical substack, $\mcM^{\mathrm{cl}}_\Co$ is the quotient of $\bar B$ by the plane-model @{term:def:equivalence-of-objects}, the groupoid of @{term:def:isomorphism-of-objects/isomorphisms} of covers with possibly different plane presentations, and the [comparison]{.other-sense} functor is not an @{term:def:equivalence-of-objects}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-plane-model-comparison"}
 
 (1) The objects of the classical substack have, by the classical condition together with the plane model that defines the substack, @{term:def:base-scheme/geometric-fibres} of the form $\Bl_{p_1,\dots,p_{10}}\PP^2$, which are the @{term:def:base-scheme/fibres} of @lem:d2-unpolarised-family(1); the ten points are the nodes of the unique member of $\abs{-2K_S}$, by the Bézout count inside @lem:d2-unpolarised-family(1) (two distinct sextics through them with multiplicity two would meet in $36<40$), so the sextic is recovered from the surface and a plane model. This is the assertion of @rmk:d2-what-is-open(2), which the count settles.
 
@@ -137,7 +137,7 @@ Then:
 3. consequently $\Gamma_\Co(B)$ is not, by universality, the @{term:def:transport-and-monodromy/monodromy-group} of an open substack of $\mcM_\Co$. No statement is made here about $\Gamma_\Co$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:d2a-family-is-universal-nowhere"}
 
 Suppose $\varphi$ is an @{term:def:equivalence-of-objects} onto an open substack $W$. Then $W$ is the @{term:def:replete-subcategory/essential-image} of $\varphi$, so $W$ is nonempty whenever the @{term:def:replete-subcategory/essential-image} is, and it is: at every @{term:def:irreducible-closed-subset/irreducible} ten-nodal sextic $b$ the object of @lem:d2-unpolarised-family(1) is a @{term:def:coble-surface} in the @{term:def:replete-subcategory/essential-image} (@prop:coble-plane-model-comparison(1)). So $W$ contains the class of every classical @{term:def:coble-surface}, in particular of an @{term:def:unnodal-coble-point-set/unnodal} one $S_b$, $b$ an @{term:def:irreducible-closed-subset/irreducible} ten-nodal sextic (@rmk:coble-automorphisms-infinite(1)). An @{term:def:equivalence-of-objects} of stacks induces a bijection on the @{term:def:endomorphism-monoid/automorphism-group} of corresponding objects; but at such a $b$ there is an automorphism of $S_b$, the Bertini @{term:def:endomorphism-monoid/involution} of any eight of the ten nodes, induced by no projectivity, hence by no automorphism of the object of $\bar B$ over it, so $\varphi$ is not full there (@prop:coble-plane-model-comparison(2)). This contradicts the bijection, so no such $W$ exists, which is (1).
 
@@ -151,7 +151,7 @@ Suppose $\varphi$ is an @{term:def:equivalence-of-objects} onto an open substack
 The effective space $B$ classifies labelled plane presentations of ten-nodal sextics; its stack quotient $\bar B=[B/S_{10}]$ classifies unlabelled plane presentations. The stack of such objects with the actual K3 cover retained is a $\mu_2$-gerbe over the effective presentation, trivialized by the family of @lem:d2-unpolarised-family. In particular neither effective presentation is the actual unpolarized stack of Coble covers.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2a-moduli-stack"}
 A plane presentation of the quotient with its nodes and the branch curve is equivalent to the plane sextic and its nodes: blowing up and contracting the marked exceptional curves are inverse constructions locally in families. The projective-frame charts of @lem:d2-plane-sextic-freeness show that the labelled quotient is a space. For fixed quotient and branch, two double covers differ locally by an @{term:def:isomorphism-of-objects/isomorphism} of their square-root line bundles carrying their multiplication sections to one another; the two choices of such @{term:def:isomorphism-of-objects/isomorphism} differ by the deck sign. In families their [discrepancy]{.other-sense} is a square root of the trivial line with its squared trivialization, i.e. a $\mu_2$-torsor on the @{term:def:base-scheme/base}, since the rational @{term:def:base-scheme/fibres} have no nontrivial two-torsion line bundles and fibrewise trivial line bundles are pulled back locally from the @{term:def:base-scheme/base} (proper-flat @{term:def:base-scheme/base-change} for $H^0$ and @{term:def:relative-evaluation/evaluation}, as in @rmk:marked-coble-covers-after-huybrechts). This identifies the cover-retaining presentation stack with the product of the effective presentation and $B\mu_2$ once the specified global cover is chosen. The global classifier of the unmarked Coble objects is not this presentation; the precise failures of that [comparison]{.other-sense} are @prop:coble-plane-model-comparison.
 :::
 
@@ -169,7 +169,7 @@ $$
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-moduli-git"}
 
 For (1), a line contains at most three of the nodes: each node contributes at least two to its intersection with the @{term:def:irreducible-closed-subset/irreducible} sextic. No two nodes coincide. The point-configuration stability criterion [@DO88, Chapter II, Theorem 1] therefore holds strictly: a point contains fewer than $10/3$ entries and a line fewer than $20/3$. On the [stable]{.other-sense} locus the GIT quotient is geometric [@DO88, Chapter II, Proposition 1]. The invariant @{term:def:locally-closed-subset/locally-closed} locus $U$ descends to a @{term:def:locally-closed-subset/locally-closed} locus of this quotient; this can be checked on the principal $\PGL_3$-bundle of ordered frames used in @lem:d2-plane-sextic-freeness. Its points retain the plane presentation. The additional forgetful map and its failure of injectivity are @prop:coble-plane-model-comparison.
 
@@ -194,7 +194,7 @@ $$
 This is the intrinsic period-space assertion of [@DK13, Proposition 3.2].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2a-coble-moduli-quotient"}
 
 Apply [@DK13, Proposition 3.2] to $N=\generators{2}\oplus E(2)=T_\Co$, with the [source]{.other-sense}'s classical restriction immediately preceding the proposition. The passage from its full type-IV @{term:def:hsd-period-domain/domain} to a chosen component is @lem:period-quotient-full-domain. Openness also follows from the openness of the classical substack (@thm:coble-classical-substack-is-open-dense-and-proper(2)) and the local @{term:def:hsd-period-domain/period} charts of @thm:coble-atlas.
 
@@ -242,7 +242,7 @@ Let $S$ be @{term:def:picard-general-coble}.
 4. $S$ has no $(-2)$-curve.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-k3-negative-curves"}
 
 (1) By @{term:not:divisor-adjunction/adjunction} on the @{term:def:k3-surface/k3-surface} $X$, $D^2 = 2p_a(D)-2\ge-2$, so $D$ is a $(-2)$-curve.
 Its class lies in $\Pic(X) = f^*\Pic(S)$, on which $\sigma$ acts trivially, so $\sigma(D)$ and $D$ have the same class, $D\cdot\sigma(D) = D^2<0$, and $\sigma(D) = D$.
@@ -269,7 +269,7 @@ If $D$ is @{term:def:irreducible-closed-subset/irreducible} with $f^*x\cdot D=0$
 Let $S$ be @{term:def:picard-general-coble}. Then the @{term:def:group/group} $G_X$ of Hodge isometries of $T_X = T_\Co$ (@not:k3-automorphism-data) is $\theset{\pm\id}$, and $\sigma_*$ acts on $T_X$ as $-\id$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-hodge-isometries"}
 
 By @prop:k3-ns-transcendental(5) the equality $G_X=\{\pm\id\}$ follows from $\rank T_X=11$.
 
@@ -286,7 +286,7 @@ Let $S$ be @{term:def:picard-general-coble}, and identify $\Pic(X)$ with $\Pic(S
 4. $\Gamma_2$ has finite @{term:def:index} in $\Orth(\Lambda)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-automorphisms"}
 
 For the @{term:def:unnodal-coble-point-set/unnodal-coble-surfaces} the inclusion $\Aut(S)\supseteq W_{10}(2)$, with $W_{10}(2)$ the subgroup of the @{term:def:weyl-group} of $E_{10}$ that acts trivially on $E_{10}/2E_{10}$, is [@CD12, Thm. 3.5, arXiv v2 p. 20], and the equality for a general surface is stated in [@CD12, Remark after the proof of Thm. 3.5, arXiv v2 p. 24].
 
@@ -332,7 +332,7 @@ Let $\bD=\bD(T_\Co)$, let $\Delta(T_\Co)=\theset{\delta\in T_\Co:\delta^2=-2}$ a
 2. Let $\delta\in T_\Co$ have $\delta^2=-4$, and let $\pi\in H_\delta\cap\bD$ lie on no $H_\epsilon$ with $\epsilon\in T_\Co\setminus\QQ\delta$. Such @{term:def:period-map/periods} form a dense subset of $H_\delta\cap\bD$. Let $e_0\in S_\Co$ be the class of square $2$ of @prop:coble-period-domain(1). Then $\pi\in\bD\setminus Z$, and $e_0+\delta$ is a $(-2)$-class of $\Pic(X_\pi)$ with $\iota(e_0+\delta)=e_0-\delta\ne e_0+\delta$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-moved-minus-two-class"}
 
 1. An @{term:def:orthogonal-complement/orthogonal} class of $T_\Co$ is what enlarges $\Pic$. The classes $e_0,\dots,e_{10}$ of @prop:coble-period-domain(1) "span a sublattice of $\Pic(X)$ isometric to $S_\Co$", and they "span $M$ primitively in $\lkt$" (proof of @lem:d2a-coble-moduli-quotient), so $S_\Co$ is @{term:def:saturation/primitive} in $\lkt$ and $\lkt\tensor\QQ=S_\Co\tensor\QQ\oplus T_\Co\tensor\QQ$. The $(1,1)$-classes are the integral classes @{term:def:orthogonal-complement/orthogonal} to the @{term:def:period-map/period} ([@Huy16, Ch. 6, §2.4], in the form @thm:coble-classical-substack-is-open-dense-and-proper uses: "A class $\ell\in H^2(X_0,\ZZ)$ is of type $(1,1)$ on $X_u$ if and only if $\mathcal P(u)\in\ell^{\perp}$"), and $\pi\subseteq T_\Co\tensor\CC$, so a class $m+t$ with $m\in S_\Co\tensor\QQ$ and $t\in T_\Co\tensor\QQ$ is @{term:def:orthogonal-complement/orthogonal} to $\pi$ exactly when $t$ is. Hence if $\Pic(X_\pi)\neq S_\Co$ there is $v\in\Pic(X_\pi)\sm S_\Co$, its second component $t\in T_\Co\tensor\QQ$ is nonzero and @{term:def:orthogonal-complement/orthogonal} to $\pi$, and $t=\delta/n$ for some such $\delta\in T_\Co$; conversely such a $\delta$ lies in $\Pic(X_\pi)$ and not in $S_\Co$.
    *Its square is negative.* If $\delta^2>0$ then $\pi\oplus\RR\delta$ is @{term:def:definiteness/positive-definite} of dimension $3$, and $T_\Co\tensor\RR$ has @{term:def:maximal-positive-definite-subspace/positive-index} $2$ (it has @{term:def:signature} $(2,9)$, @prop:coble-transcendental). If $\delta^2=0$, then $\delta$ lies in no @{term:def:definiteness/positive-definite} subspace of dimension $2$: taking a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-pair} $\delta,\eta$ with $\delta\cdot\eta=1$, one has $T_\Co\tensor\RR=\langle\delta,\eta\rangle\oplus W$ with $W$ of @{term:def:signature} $(1,8)$, and $\delta^{\perp}=W\oplus\RR\delta$, so $\pi\subseteq\delta^{\perp}$ would meet $\RR\delta$ trivially and project to a @{term:def:definiteness/positive-definite} $2$-plane of $W$. So $\delta^2=-2d$ with $d\ge1$, that is $\pi\in\mch_{-2d}$, which is the union "$\Union_{\delta\in N,\ \delta^2=-2d}\theset{[\omega]\in\bD(N)\suchthat\omega\cdot\delta=0}$" of @def:heegner-divisor.
@@ -353,7 +353,7 @@ $$F\colon\Aut_{\mca}(x)\too\Aut_{\mcb}(Fx),\qquad f\longmapsto F(f),$$
 is an @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:endomorphism-monoid/automorphism-groups} of @def:endomorphism-monoid.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:automorphism-group-under-an-equivalence"}
 
 Let $\eta\colon\id_\mca\isoto G\circ F$ and $\epsilon\colon F\circ G\isoto\id_\mcb$ be natural @{term:def:isomorphism-of-objects/isomorphisms}, which exist by [@stacks-001J, Definition 4.2.17]. Since $F$ is a functor, $F(\id_x)=\id_{Fx}$ and $F(f\circ g)=F(f)\circ F(g)$, so $f\mapsto F(f)$ is a homomorphism of the @{term:def:semigroup-monoid/monoids} $\Hom(x,x)\to\Hom(Fx,Fx)$, and it carries units to units, hence restricts to the @{term:def:group/groups} $\Aut$ of @def:endomorphism-monoid.
 
@@ -381,7 +381,7 @@ of @def:group-orbit, which is contained in $\Stab_{\Orth(T_\Co)}(\tilde x)$ and 
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:no-identification-with-the-period-domain"}
 
 1. By @lem:action-groupoid-fibre-product the quotient stack $[U/G]$ is presented by the action groupoid, whose objects over a space $W$ are the continuous maps $W\to U$ and whose @{term:def:cells/morphisms} $x\to y$ are the pairs $(g,x)$ with $g\colon W\to G$ locally constant and $y=gx$. Over a point $W=\mathrm{pt}$ the objects are the points $\tilde x\in U$ and the endomorphisms of $\tilde x$ are the pairs $(g,\tilde x)$ with $g\tilde x=\tilde x$, that is the elements of $G_{\tilde x}$; composition is multiplication in $G$, so $\Aut(\tilde x)=G_{\tilde x}$ (@def:endomorphism-monoid). Since $G\iscontainedin\Orth(T_\Co)$ and $\tilde x$ is a @{term:def:definiteness/positive-definite} $2$-plane in $T_\Co\tensor\RR$ (@def:type-iv-period-domain), $G_{\tilde x}\iscontainedin\Stab_{\Orth(T_\Co)}(\tilde x)$ is finite (@lem:period-stabiliser-finite); and $\bD(T_\Co)$ is of @{term:def:signature} $(2,9)$ (@prop:coble-period-domain(2)), so that lemma applies to it. For $G=1$ the @{term:def:group/group} $G_{\tilde x}$ is trivial.
 

@@ -36,7 +36,7 @@ Let $(W,S)$, $\oC$ and $U$ be as in @def:tits-cone, and for $f\in \oC$ write $I(
 4. $W$ acts properly discontinuously on the interior of $U$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:tits-cone"}
 
 Parts (1) and (2) are [@Bou08, Ch. V §4 no. 6, Prop. 6 and Cor. of Prop. 5; @Hum90, §5.13, Theorem]. Part (3) is [@Dav08, Theorem D.2.6(iii)], which states that the interior of $U$ is $W\cdot C^f$, where $C^f$ is the union of the open faces of the chamber (@def:tits-cone) with finite @{term:def:group-orbit/stabilizers}. Part (4) is [@Dav08, App. D.2, "Some Consequences", after Theorem D.2.7].
 :::
@@ -47,7 +47,7 @@ Let $(W,S)$ be an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-s
 Then $(W,S)$ is @{term:def:coxeter-system-type/spherical} if and only if $U = V^*$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:tits-cone-spherical"}
 
 By @thm:coxeter-type-and-geometry(1), $(W,S)$ is @{term:def:coxeter-system-type/spherical} if and only if $W$ is finite, and $W$ is finite if and only if $U = V^*$ [@Hum90, §5.13, Exercise, and §6.4].
 :::
@@ -59,7 +59,7 @@ Then $W$ stabilizes the affine hyperplane $E \definedas \theset{f\in V^* \mid f(
 For the @{term:def:euclidean-structure} on $E$ induced by $G$, each $s\in S$ acts on $E$ as the @{term:def:orthogonal-complement/orthogonal} @{term:def:reflection-group/reflection} in the affine hyperplane $E\intersect\theset{f \mid f(\alpha_s) = 0}$ [@Hum90, §6.5].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:euclidean-affine-hyperplane"}
 
 This is [@Hum90, §6.5], where the vector $\lambda$ spanning the @{term:def:two-witnesses} is $\delta$.
 :::
@@ -84,7 +84,7 @@ Let $I\iscontainedin S$.
    In this case the negative-definite @{term:def:lattice/lattice} $\eta^{\perp L}/\eta$ has @{term:def:coxeter-group/rank} $n-1$, and the @{term:def:group-orbit/stabilizer} of $[\eta]$ in $W$ is $W_I$, acting on $(\eta^{\perp L}/\eta)\tensor_\ZZ\RR \cong \EE^{\,n-1}$ as the @{term:def:euclidean-coxeter-system/euclidean} @{term:def:reflection-group} with diagram $\Sigma_I$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:polytope-vertex-subdiagram"}
 Suppose first that $\Sigma_I$ is @{term:def:elliptic-subdiagram/elliptic} of @{term:def:coxeter-subdiagram/rank} $n$.
 Then $G[I,I]$ is @{term:def:definiteness/negative-definite} of @{term:def:coxeter-group/rank} $n$, so the $\alpha_s$ with $s\in I$ are linearly independent and $\dim A_I = n$.
 Since $\restrictionof{\beta_L}{A_I}$ is @{term:def:polarization/nondegenerate}, $L_\RR = A_I\perp A_I^{\perp}$, so $A_I^{\perp}$ is a line of @{term:def:signature} $(1,0)$, spanned by a vector $v$ with $v^2 > 0$.
@@ -103,7 +103,7 @@ Since $\eta$ is @{term:def:isotropic-subspace/isotropic} and $L$ has @{term:def:
 Sending an ideal vertex $[\eta]$ of $P$ to the set $I$ of all @{term:not:coxeter-polytope-faces/walls} of $P$ through $[\eta]$ is a bijection from the ideal vertices of $P$ onto a set of @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of $\Sigma$ of @{term:def:coxeter-subdiagram/rank} $n-1$, and each such $\Sigma_I$ is @{term:def:parabolic-subdiagram/maximal} among the @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of $\Sigma$, in the sense of @def:parabolic-subdiagram.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:ideal-vertices-are-parabolic"}
 Let $[\eta]$ be an ideal vertex and $I$ the set of @{term:not:coxeter-polytope-faces/walls} through it, so $A_I \iscontainedin \eta^{\perp}$ and $\Sigma_I$ is @{term:def:definiteness/parabolic} of @{term:def:coxeter-subdiagram/rank} $n-1$ by @prop:polytope-vertex-subdiagram.
 Suppose $\Sigma_J$ is @{term:def:elliptic-subdiagram/parabolic} with $J\containing I$.
 Writing $r\leq 1$ for the dimension of the @{term:def:two-witnesses} of $\restrictionof{\beta_L}{A_J}$, one has $\dim A_J - r = \rank(\restrictionof{\beta_L}{A_J})\leq n_-(L_\RR) = n$, so $\dim A_J\leq n+1$; and $\dim A_J = n+1$ would make $A_J = L_\RR$, whose form is @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,n)$ rather than negative semidefinite.
@@ -125,7 +125,7 @@ Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} with finitely man
 3. $P$ has infinite volume if and only if its closure in the @{term:def:hyperbolic-model/projective} model has a vertex outside $\overline{\HH^n_L}$ [@Vin67, §3, (9); @Vin85, Ch. I §4, no. 1].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coxeter-polytope-volume"}
 
 This is [@Vin67, §3, eqs. (8) and (9)] and [@Vin85, Ch. I, §4.1].
 :::
@@ -142,7 +142,7 @@ Then
 3. $\vol(P) = \infty$ if and only if some $\Sigma_{S\sm\theset{s}}$ is @{term:def:definiteness/hyperbolic}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coxeter-simplex-volume"}
 
 Since $P$ is a simplex, the $\alpha_s$ for $s\in S$ form a @{term:def:based-module} of $L_\RR$, and the closure of $P$ in the @{term:def:hyperbolic-model/projective} (@def:hyperbolic-model) model is the convex hull of the $n+1$ points $v_s$, where $v_s$ spans the line $A_{S\sm\theset{s}}^{\perp}$.
 So $A_{S\sm\theset{s}} = v_s^{\perp}$, and $\Sigma_{S\sm\theset{s}}$ has the @{term:def:coxeter-gram-form} $\restrictionof{\beta_L}{v_s^\perp}$.
@@ -163,7 +163,7 @@ In $\HH^2$ the compact Coxeter simplices are the triangles of @ex:hyperbolic-tri
 Up to @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:coxeter-diagram/coxeter-diagrams} there are nine compact Coxeter simplices in $\HH^3$ and five in $\HH^4$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:compact-coxeter-simplices"}
 
 The @{term:def:hyperbolic-coxeter/compact-hyperbolic} @{term:def:coxeter-group/coxeter-groups} of [@Hum90, §6.8] are those of an @{term:def:coxeter-diagram/irreducible} @{term:def:coxeter-group/coxeter-system} with @{term:def:polarization/nondegenerate} form $B$, not @{term:def:definiteness/positive-definite}, such that the diagram with any one vertex removed is @{term:def:definiteness/positive-definite}; under $G = -2B$ this is the condition of @cor:coxeter-simplex-volume(1).
 That they exist only in @{term:def:coxeter-group/ranks} $3$, $4$ and $5$ is [@Hum90, §6.9].
@@ -195,7 +195,7 @@ The @{term:def:coxeter-system-type/spherical} solutions are $(2,2,r)$, $(2,3,3)$
 Every dihedral angle of a @{term:def:coxeter-polytope} in $\EE^n$, $S^n$ or $\HH^n$ is at most $\pi/2$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coxeter-polytope-acute"}
 
 By @def:coxeter-polytope each dihedral angle is $\pi/m$ for an integer $m\geq 2$.
 :::
@@ -226,7 +226,7 @@ Vinberg's algorithm constructs a fundamental chamber (@def:weyl-chamber) $P\isco
 The algorithm terminates in finitely many steps if and only if $\Gamma$ has finite @{term:def:covolume} in $\Orth(L)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:vinberg-algorithm"}
 
 The algorithm is [@Vin75, §1.4]; its form for a @{term:not:reflection-groups-sign-convention}, and the [equivalence]{.other-sense} of finite @{term:def:index} $[\Orth(L):\Gamma]<\infty$ with termination, are [@Vin75, §3.2].
 :::
@@ -246,7 +246,7 @@ Let $D$ be a @{term:def:coxeter-subdiagram} without @{term:def:coxeter-vinberg-d
 2. Conversely, the @{term:def:coxeter-diagram} of a compact, respectively finite-volume, Coxeter simplex in $\HH^d$ is a @{term:def:lanner-subgraph}, respectively a @{term:def:lanner-subgraph/quasi-lann-r-subgraph}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:lanner-simplices"}
 
 This is [@LM22, §3.4], stated there for the cosine matrix $C_W$ with diagonal entries $2$, which is $-G$ for the @{term:def:coxeter-gram-form} $G$ of @def:coxeter-gram-form.
 There a @{term:def:coxeter-group} is Lannér, respectively quasi-Lannér, if $\det C_W < 0$ and every proper subset of $S$ generates a @{term:def:coxeter-system-type/spherical}, respectively @{term:def:coxeter-system-type/spherical} or [irreducible]{.other-sense} affine, @{term:def:coxeter-group}; these are the @{term:def:elliptic-subdiagram/elliptic} and connected @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of @def:coxeter-system-type.
@@ -261,7 +261,7 @@ Let $\Gamma$ be a @{term:def:coxeter-vinberg-diagram} without @{term:def:coxeter
 If $\Gamma$ contains no @{term:def:lanner-subgraph}, and every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is contained in a @{term:def:parabolic-subdiagram} of [maximal]{.other-sense} @{term:def:coxeter-subdiagram/rank}, then $\Gamma$ is [complete]{.other-sense}: the accepted roots bound a finite-volume polytope and the algorithm may be stopped.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:vinberg-completeness-criterion"}
 
 This is the sufficient direction of [@Vin75, Thm. 2.6 bis], in the form used in [@Ale22, proof of Thm. 1.5].
 :::
@@ -274,7 +274,7 @@ Let $P$ be a finite-volume @{term:def:coxeter-polytope} with @{term:def:reflecti
 Then the @{term:def:group-orbit/stabilizer} of $[\eta]$ in $W$ is $W_I$, and $W_I$ acts on $(\eta^{\perp L}/\eta)\tensor_\ZZ\RR\cong\EE^{\,n-1}$ as a @{term:def:euclidean-coxeter-system/euclidean} @{term:def:reflection-group} with a compact @{term:def:fundamental-domain}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-cross-section"}
 
 By @cor:ideal-vertices-are-parabolic, $\Sigma_I$ is @{term:def:definiteness/parabolic} of @{term:def:coxeter-subdiagram/rank} $n-1$, and by @prop:polytope-vertex-subdiagram(2) the @{term:def:group-orbit/stabilizer} of $[\eta]$ is $W_I$, acting on $\EE^{\,n-1}$ as the @{term:def:euclidean-coxeter-system/euclidean} @{term:def:reflection-group} with diagram $\Sigma_I$.
 By @prop:parabolic-subdiagram-product, $W_I$ is the direct product of the [irreducible]{.other-sense} @{term:def:euclidean-coxeter-system/euclidean} @{term:def:coxeter-group/coxeter-systems} $(W_{I_j}, I_j)$ of the components $\Sigma_{I_j}$ of $\Sigma_I$.
@@ -295,7 +295,7 @@ Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} with finitely man
    For an @{term:def:arithmetic-group} $\Gamma\leq\Orth(M)$ that @{term:def:group-orbit/preserves} a connected component $D$ of the @{term:def:hsd-period-domain/period-domain} of $M$, the @{term:def:hsd-boundary-component/rational-boundary-component} of each such $J$ contains that of $I$ in its boundary, and the $1$-cusps of $\bbcpt{D/\Gamma}$ incident to the $0$-cusp of $I$, in the sense of [@Sca87, (2.1.10)], are the $\Gamma$-orbits of these $J$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:maximal-parabolic-ideal-vertices"}
 
 (1) By @cor:ideal-vertices-are-parabolic the map is @{term:def:injective-map/injective}, and its values are @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of @{term:def:coxeter-subdiagram/rank} $n-1$.
 Let $\Sigma_J$ be a @{term:def:elliptic-subdiagram/parabolic-subdiagram}.

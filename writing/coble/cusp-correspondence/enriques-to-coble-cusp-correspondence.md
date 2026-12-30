@@ -37,7 +37,7 @@ $$
 We then have $\divisibility_{\ten}(w_1) = 2$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:divisibilityTcoOne"}
 
 By @lem:divisibilityAlwaysTwoTco, $v_1$ has @{term:def:lattice-divisibility/divisibility} $2$ in $T_\Co$; moreover it is @{term:def:isotropic-subspace/isotropic}.
 By @thm:unpolarized-cusps and @prop:tco-split-maximal, $\Orth^+(T_\Co)$ is transitive on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors}, with quotient $\latI_{1,8}(2)$ at any of them, so $v_1$ represents *the* $0$-cusp of $F^{\mathrm{un}}_\Co$ and $$(v_1)^{\perp T_\Co}/v_1 \cong \latI_{1,8}(2) = (9,9,1) \cong \generators{2} \oplus E_8(2).$$ The @{term:conv:stable-subgroup/stable} @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$ has $527$ @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} (@thm:coble-zero-cusp-count(2), one @{term:def:group-orbit/orbit} per nonzero @{term:def:descent-class/isotropic-class} by @thm:coble-integral-lifting-fibre(1), (2)); they lie in one $\Orth^+(T_\Co)$-orbit, so all $527$ $0$-cusps of the @{term:conv:stable-subgroup/stable} quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ have boundary @{term:def:lattice/lattice} $\latI_{1,8}(2)$.
@@ -64,7 +64,7 @@ Thus $\beta_{\ten}(\tilde e', \ten) = \beta_{\ten}(\tilde e', U(2)) = 2\bZ$ sinc
 The 0-cusp $(9,9,1)_1$ in $F^{\mathrm{un}}_\Co$ maps to the 0-cusp $(10, 8, 0)_1$ in $F^K_\En$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:w1_perp_calculation"}
 
 The cusp correspondence follows from computing the @{term:def:lattice/lattice} $w_1^{\perp \ten}/w_1$ under the @{term:def:primitive-embedding/primitive-embedding} $\eta$, since $\eta(v_1) = w_1$ and $v_1$ is the @{term:def:isotropic-subspace/isotropic-vector} corresponding to $(9,9,1)_1$ in $F^{\mathrm{un}}_\Co$:
 
@@ -93,7 +93,7 @@ So $\eta(v_1)$ sits at the $(10,8,0)_1$ cusp.
 The @{term:def:isotropic-subspace/isotropic} plane $\tilde J = \generators{\eta(v_1), \eta(v_2)}$ lies at the Enriques $1$-cusp $(8,6,0)_0$, while $J = \generators{v_1, v_2}$ lies at the Coble $1$-cusp $(7,7,1)_0$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:1_cusp_correspondence"}
 
 Write $T_\Co = B(2)$ with $B = \latI_{2,9}$ (@prop:tco-as-twist), and let $J$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane of $T_\Co$, for instance $J = \generators{v_1, v_2}$ with $v_1 = e'$ and $v_2 = 2h+\alpha_1+\alpha_2$ in the @{term:def:based-module} $\generators{2}\oplus U(2)\oplus E_8(2)$. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $l\subset J$, the proof of @thm:plane-transitivity-tco gives $l^{\perp B}/l\cong\latI_{1,8}$, and $J/l$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of it; by the proof of @prop:rank-nine-line-transitivity, its quotient is $\latI_{0,7}$. So $J^{\perp T_\Co}/J\cong\latI_{0,7}(2)\cong A_1^{\oplus 7}$, of type $(7,7,1)$, and every $1$-cusp of $\fco$ has boundary @{term:def:lattice/lattice} $(7,7,1)_0$.
 It remains to identify the @{term:def:isomorphism-of-objects/isomorphism} type of the @{term:def:codomain-of-a-map/image} $\tilde J^{\perp \ten}/\tilde J$ in $\ten$.
@@ -127,7 +127,7 @@ $$v_1^{\perp T_\Co}/v_1\cong(9,9,1)_1, \qquad J^{\perp T_\Co}/J\cong(7,7,1)_0$$
 are the corresponding Coble boundary @{term:def:lattice/lattices}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:cusp_correspondence"}
 
 The vector $\eta(v_1)$ is @{term:def:isotropic-subspace/isotropic} with $\divisibility_\ten(\eta(v_1)) = 2$ by @lem:divisibilityTcoOne, and its boundary @{term:def:lattice/lattice} is $(10,8,0)_1$ by @lem:w1_perp_calculation. The plane $\tilde J$ is @{term:def:isotropic-subspace/isotropic} with boundary @{term:def:lattice/lattice} $(8,6,0)_0$ by @lem:1_cusp_correspondence. The Coble boundary @{term:def:lattice/lattices} are computed in the proofs of @lem:divisibilityTcoOne and @lem:1_cusp_correspondence.
 :::
@@ -141,7 +141,7 @@ Let $\mcm_{\mathrm{Enr}}\subset\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)$ be the 
 3. The boundary curve of the @{term:def:isotropic-subspace/isotropic} plane $\tilde J$ of @lem:1_cusp_correspondence is $X$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-bb-boundary-curves"}
 
 Items 1 and 2 are the cited results. For item 3, $\tilde J^{\perp}/\tilde J\cong(8,6,0)_0$ by @lem:1_cusp_correspondence. Its @{term:def:metric-dual/discriminant-group} has order $2^6$, and the @{term:def:metric-dual/discriminant-group} of $E_8(2)$ has order $2^8$. So $\tilde J$ is not in the @{term:def:group-orbit/orbit} of $P_1$, and by item 1 its boundary curve is $X$.
 :::
@@ -170,7 +170,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:cusp_map_dP"}
 
 The map on 0-cusps follows from identifying $\tilde w_1 = e' \in \tdp = \generators{e,f} \oplus \generators{e', f'}\oplus \generators{\alpha_1,\cdots,\alpha_8}\oplus \generators{\tilde \alpha_1,\cdots, \tilde \alpha_8}$ and noting
 
@@ -195,7 +195,7 @@ Thus $\tilde w_2$ is @{term:def:two-elementary-isotropic-types/odd}, and we appl
 The negative-definite @{term:def:lattice/lattice} $\tilde J_\dP^{\perp \tdp}/\tilde J_\dP \cong (16,0,0)_0$ of @lem:cusp_map_dP is isometric to $D_{16}^+$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:rank_16_cusp_D16"}
 
 By @thm:definite-unimodular-class-numbers, the @{term:def:even-lattice/even} negative-definite @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $16$ are $E_8^{\oplus 2}$ and $D_{16}^+$.
 The @{term:def:root-system-base/root-system} of $E_8^{\oplus 2}$ has two @{term:def:orthogonal-complement/orthogonal} components, each of @{term:def:rank-of-free-module/rank} $8$; the @{term:def:root-system-base/root-system} of $D_{16}^+$ is the [irreducible]{.other-sense} system $D_{16}$.
@@ -227,7 +227,7 @@ Let $\delta \in \ten$ be the $(-2)$ vector of @lem:coble-heegner-vector.
 2. The @{term:def:codomain-of-a-map/image} in $\fentwo = \bD(\ten)/\gent$ of the union of the hyperplane sections $\bD(\alpha^{\perp})$ over all $(-2)$ vectors $\alpha \in \ten$ equals the @{term:def:codomain-of-a-map/image} of $\bD(\delta^{\perp})$, and the map $\bD(\delta^{\perp}) \to \fentwo$ factors through $\bD(\delta^{\perp})/\Stab_{\gent}(\ZZ\delta)$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-root-orbit-unique"}
 
 (1) Let $\alpha \in \ten$ have $\alpha^2 = -2$.
 By @thm:coble-heegner-line-unique there is $g \in \gent$ with $g(\ZZ\delta) = \ZZ\alpha$, so $g(\delta) = \pm\alpha$.
@@ -246,7 +246,7 @@ For every @{term:def:isotropic-subspace/isotropic} $e \in T_\Co$, every value $\
 Hence, for $e$ @{term:def:saturation/primitive} and nonzero, $\divisibility_{\ten}(\eta(e))$ is [even]{.other-sense}, and the line $\ZZ\eta(e)$ lies in the $0$-cusp $(10,8,0)_1$ of $F^K_{\En}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-isotropic-even-in-ten"}
 
 By @cor:eta-is-heegner-complement, $\eta(T_\Co) = \ZZ\zeta \oplus U(2) \oplus E_8(2)$ inside $\ten = U \oplus U(2) \oplus E_8(2)$, with $U = \ZZ u \oplus \ZZ w$ and $\zeta = u + w$.
 Write $\eta(e) = a\zeta + y$ with $a \in \ZZ$ and $y \in U(2) \oplus E_8(2) = E_{10}(2)$.
@@ -267,7 +267,7 @@ Use the marked @{term:def:lattice/lattice} of @prop:gamma-co-images(3), $T_\En=U
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-root-orbits-cusp-five"}
 
 **The [exact]{.other-sense} coordinates and the invariant.** In the above @{term:def:based-module} (column vectors), the cusp vector and the three root vectors are
 $$
@@ -325,7 +325,7 @@ Call the pair admissible when some lift of $r$ in $I^{\perp\ten}$, respectively 
    In particular the test is not preserved along the incidence at Sterk's cusp $3$ to the $1$-cusp $\{1,3\}$, and along the incidence at cusp $5$ to the $1$-cusp $\{1,5\}$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-cusp-admissibility"}
 
 **(1).** Let $I = \ZZ e$ and let $\alpha\in e^{\perp\ten}$ be a lift of $r$.
 Every lift is $\alpha + ke$ with $k\in\ZZ$, and $(\alpha + ke)^2 = \alpha^2$ because $\alpha\perp e$ and $e^2 = 0$; so the square of every lift equals $r^2$, and the same argument applies at a plane $J$, whose @{term:def:two-witnesses} $J$ pairs trivially with $J^{\perp\ten}$.
@@ -386,7 +386,7 @@ $$\Stab_{\Gamma_\En}(\ZZ k) = \mathrm{Ext}\qty{\widetilde\Orth^+(T_\Co)}\times\g
 3. The map $\Phi$ is well defined.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-strong-lifting"}
 
 The two @{term:def:lattice/lattices} and the gluing. By [@AEGS25, Def. 2.3], $\ten=U\oplus\Delta^-(U)\oplus\Delta^-(E_8)\cong U\oplus U(2)\oplus E_8(2)$ is the @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $(12,10,0)_2$ of @{term:def:signature} $(2,10)$; by [@DK13, (3.6)], the Coble @{term:def:lattice/lattice} is $T_\Co = \generators{2}\oplus\mathbb{E}(2) = \generators{h}\oplus U(2)\oplus E_8(2)$, where $\mathbb{E} = E_8\oplus U$ is the @{term:def:enriques-lattice} --- of @{term:def:rank-of-free-module/rank} $10$, unimodular, so $A_{\mathbb E} = 0$, and doubled to give the $U(2)\oplus E_8(2)$ summand. The @{term:def:lattice/lattice} $T_\Co$ is the @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2,9)$ of the same display [@DK13, (3.6)]. In the notation of @lem:primitive_embedding_eta, $\eta$ sends $h$ to $\tilde e+\tilde f$ and is the identity on $U(2)\oplus E_8(2)$, the vectors $\tilde e,\tilde f$ being the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of $U$ with $\tilde e\cdot\tilde f = 1$. Then
 $$k^2 = (\tilde e-\tilde f)^2 = -2,\qquad k\cdot\eta(T_\Co) = 0,\qquad \ten/(\eta(T_\Co)\oplus\ZZ k)\cong U/(\ZZ(\tilde e+\tilde f)\oplus\ZZ(\tilde e-\tilde f))\cong\ZZ/2,$$
@@ -422,7 +422,7 @@ The homomorphism $\mathrm{Ext}$ of @thm:coble-strong-lifting fixes $k$ and restr
 Let $G\leq\Orth^+(T_\Co)$. Each $\varphi\in G$ extends to an element of $\Gamma_\En$ fixing $k$ if and only if $G\subseteq\widetilde\Orth^+(T_\Co)$. In that case the extensions are unique and form the subgroup $\mathrm{Ext}(G)$. It equals $\Stab_{\Gamma_\En}(k)$ if and only if $G=\widetilde\Orth^+(T_\Co)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-strong-lifting"}
 
 By @thm:coble-strong-lifting(1), (2), restriction to $\eta(T_\Co)$ and extension fixing $k$ are inverse @{term:def:isomorphism-of-objects/isomorphisms} between $\Stab_{\Gamma_\En}(k)$ and $\widetilde\Orth^+(T_\Co)$. Taking subgroups gives the criterion and the equality assertion.
 :::
@@ -432,7 +432,7 @@ By @thm:coble-strong-lifting(1), (2), restriction to $\eta(T_\Co)$ and extension
 On the component of the invariant-marked Coble stack of @cor:coble-invariant-marking-monodromy the entire anti-invariant monodromy lifts, with @{term:def:codomain-of-a-map/image} $\Stab_{\Gamma_\En}(k)$. On the unmarked stack the subgroup admitting this lift is the proper subgroup $\widetilde\Orth^+(T_\Co)$ of $\Gamma_\Co$. On the labelled plane presentation all elements of its monodromy lift.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-lifting-under-conjecture"}
 
 The invariant marking gives precisely the @{term:conv:stable-subgroup/stable} positive @{term:def:codomain-of-a-map/image} by @cor:coble-invariant-marking-monodromy. The unmarked @{term:def:codomain-of-a-map/image} is the full positive @{term:def:group/group} and has nontrivial discriminant action by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has @{term:def:codomain-of-a-map/image} contained in the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} by @thm:gamma-co-is-stable(1). Apply @prop:gamma-co-strong-lifting to each @{term:def:group/group}.
 :::
@@ -444,7 +444,7 @@ $$G\backslash I(T_\Co)\longrightarrow\Gamma\backslash I(\ten).$$
 For $\Gamma=\Gamma_\En$ it applies to the invariant-marked stack and the labelled presentation. For the full and degree-two Enriques @{term:def:group/groups} it applies to the respective unmarked and degree-two Coble @{term:def:transport-and-monodromy/monodromy-groups}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-correspondence-descends"}
 
 Given $g\in G$, the definition of the restricted @{term:def:group-orbit/stabilizer} supplies $\gamma\in\Gamma$ stabilizing $\ZZ k$ with $\eta g=\gamma\eta$ on $T_\Co$. Thus $\eta(g\ell)$ and $\eta(\ell)$ are in the same @{term:def:codomain-of-a-map/target} @{term:def:group-orbit/orbit}. The stated inclusions of @{term:def:transport-and-monodromy/monodromy-groups} follow from @cor:coble-lifting-under-conjecture, @prop:gamma-co-images and @thm:gamma-co-is-the-stack-monodromy.
 :::
@@ -461,7 +461,7 @@ Then $\Gamma\subseteq\ker\rho$.
 Both kinds of isometries therefore satisfy the discriminant condition of @prop:gamma-co-strong-lifting. Under the meridian hypothesis of @prop:monodromy-contains-root-reflections the corresponding Picard--Lefschetz operators are among these @{term:def:reflection-in-a-vector/reflections}. Since the unmarked Coble stack has monodromy $\Orth^+(T_\Co)$ with nontrivial discriminant action (@thm:gamma-co-is-the-stack-monodromy), these two kinds alone cannot generate its monodromy.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:meridian-kernel"}
 
 For $x\in L^\vee$ and $\delta\in L$ one has $(x,\delta)\in\ZZ$ by the definition of $L^\vee$, so
 $$s_\delta(x) - x = -\frac{2(x,\delta)}{(\delta,\delta)}\,\delta = (x,\delta)\,\delta \in L .$$
@@ -476,7 +476,7 @@ Fix the plane frame of the @{term:not:coble-ten-point-blowup/k3-double-cover} in
 $$G_B\subseteq\discriminantkernel{T_\Co}\quad\Longleftrightarrow\quad\text{the monodromy on }A_M\text{ is trivial}.$$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:gamma-co-lifting-criterion"}
 
 Indeed the two discriminant actions are conjugate by the gluing anti-isometry. Since the classes $[e_i/2]$ generate $A_M$, the criterion holds precisely when transport along every @{term:def:based-loop} fixes each of those classes. A @{term:def:based-loop} interchanging exceptional classes $e_i$ and $e_j$ acts nontrivially. Together with @lem:monodromy-is-spinor-positive this gives the criterion of @prop:gamma-co-strong-lifting for $G_B$.
 
@@ -497,7 +497,7 @@ The same argument applies to the other gluing of the Coble @{term:def:lattice/la
 Every vector in the @{term:def:codomain-of-a-map/image} of $\Phi$ has @{term:def:lattice-divisibility/divisibility} $2$ in $\ten$. Hence $\Phi$ is not surjective: the $\Gamma_\En$-orbit of $\tilde e$, which has @{term:def:lattice-divisibility/divisibility} $1$ and boundary @{term:def:lattice/lattice} $\tilde e^{\perp\ten}/\tilde e\cong U(2)\oplus E_8(2) = (10,10,0)_1$, is not in the @{term:def:codomain-of-a-map/image}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-map-not-onto"}
 
 @{term:def:lattice-divisibility/initial-divisibility} is an isometry invariant, so it is constant on $\Gamma_\En$-orbits, and $\divisibility_\ten(\tilde e) = 1$ because $\tilde e\cdot\tilde f = 1$. So it suffices to show that $\divisibility_\ten(\eta(v))$ is [even]{.other-sense} for every @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v\in T_\Co$.
 
@@ -520,7 +520,7 @@ Conversely, if $[v_\gamma] = [v_{\gamma'}]$, say $v_{\gamma'} = \varphi v_\gamma
 Let $v, v'$ be @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vectors of $T_\Co$. If $\eta(v)$ and $\eta(v')$ lie in the same $\Gamma_\En$-orbit, then $v\equiv v'\pmod{2T_\Co}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-map-separates-mod-two"}
 
 Put $x = \eta(v)$ and $x' = \eta(v')$, which have @{term:def:lattice-divisibility/divisibility} $2$ in $\ten$ by @prop:cusp-map-not-onto, and let $\gamma\in\Gamma_\En$ with $\gamma x = x'$. The class
 $$\bar x \definedas \tfrac12 x \bmod \ten \in A_\ten = \ten^\vee/\ten$$
@@ -532,7 +532,7 @@ is defined, and @{term:def:isotropic-subspace/isotropic} because $x^2 = 0$. Then
 The @{term:def:group-orbit/orbit} map $\Phi$ is @{term:def:injective-map/injective}: if $v, v'$ are @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ and $\eta(v)$, $\eta(v')$ lie in one $\Gamma_\En$-orbit, then $v$ and $v'$ lie in one $\widetilde\Orth^+(T_\Co)$-orbit.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-map-injective"}
 
 By @prop:cusp-map-separates-mod-two, $v\equiv v'\pmod{2T_\Co}$, so $\tfrac12 v - \tfrac12 v'\in T_\Co$ and the classes $v^* = \tfrac12 v + T_\Co$ and $v'^*$ of @prop:coble-primitive-isotropic-classes are equal. By @thm:coble-zero-cusp-count, parts 1 and 2, the map $\widetilde\Orth^+(T_\Co) v\mapsto v^*$ is @{term:def:injective-map/injective}. Hence $\widetilde\Orth^+(T_\Co) v = \widetilde\Orth^+(T_\Co) v'$.
 :::
@@ -542,7 +542,7 @@ By @prop:cusp-map-separates-mod-two, $v\equiv v'\pmod{2T_\Co}$, so $\tfrac12 v -
 The classes of the vectors in the @{term:def:codomain-of-a-map/image} of $\Phi$ are exactly the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$: $v\mapsto[\eta(v)/2]$ is a bijection from the $\widetilde\Orth^+(T_\Co)$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ onto them.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-map-surjective-on-classes"}
 
 The @{term:def:codomain-of-a-map/image} lies in the set. For @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v\in T_\Co$, $\eta(v)$ is @{term:def:saturation/primitive} of @{term:def:lattice-divisibility/divisibility} $2$ (@lem:divisibilityAlwaysTwoTco, @prop:cusp-map-not-onto), so $[\eta(v)/2]$ is defined, and it is @{term:def:isotropic-subspace/isotropic} because $v^2 = 0$. A class is $\Gamma_\En$-invariant, because $\Gamma_\En\subseteq\discriminantkernel{\ten}$ acts trivially on $A_\ten$, so $v\mapsto[\eta(v)/2]$ is well defined on @{term:def:group-orbit/orbits}.
 
@@ -560,7 +560,7 @@ Thus the @{term:def:codomain-of-a-map/image} realizes every nonzero @{term:def:d
 The @{term:conv:stable-subgroup/stable} cusp map $\Phi$ is a bijection onto the divisibility-$2$ cusps of $\bD(\ten)/\Gamma_\En$. Its composite with passage to the full Enriques quotient has a single @{term:def:codomain-of-a-map/image} point.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cusp-map-onto-criterion"}
 
 By @prop:cusp-map-surjective-on-classes, $v\mapsto[\eta(v)/2]$ identifies the @{term:conv:stable-subgroup/stable} Coble line @{term:def:group-orbit/orbits} with the nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$. For the @{term:def:discriminant-rep/discriminant-kernel} in $\Orth(\ten)$, @thm:sterk-line-fibres identifies the divisibility-$2$ line @{term:def:group-orbit/orbits} with the same classes. Passing to its positive subgroup $\Gamma_\En$ @{term:def:group-orbit/preserves} these line @{term:def:group-orbit/orbits} by @thm:enriques-spinor-orbit-agreement. In both @{term:def:lattice/lattices} $-\mathrm{id}$ @{term:def:group-orbit/preserves} the component of the @{term:def:hsd-period-domain/period-domain} and acts trivially on the exponent-two @{term:def:metric-dual/discriminant-group}, so the two @{term:def:saturation/primitive} generators of a line define the same @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbit}. Under the two identifications $\Phi$ sends each divided class to the corresponding Enriques class. In the full @{term:def:group/group} the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of @{term:def:lattice-divisibility/divisibility} $2$ form one @{term:def:group-orbit/orbit} (see [@Ste91, Prop. 4.5]).
 

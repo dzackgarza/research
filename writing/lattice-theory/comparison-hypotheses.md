@@ -26,7 +26,7 @@ $$
 Then conjugation by $\phi$ identifies $O(L)$ with $O(L')$ and transports @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes and flags, their incidence and @{term:def:group-orbit/stabilizers}. For a chosen subgroup $\Gamma\le O(L)$ the transported @{term:def:group/group} is exactly $\phi\Gamma\phi^{-1}$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:orbit-transport-under-integral-identification"}
 The scalar cancels in the isometry equation, so conjugation and its inverse give the @{term:def:group/group} @{term:def:isomorphism-of-objects/isomorphism}. An integral module @{term:def:isomorphism-of-objects/isomorphism} [preserves]{.other-sense} @{term:def:saturation} and therefore primitivity; the scalar @{term:def:group-orbit/preserves} the zero-pairing equations and incidence. The equality of @{term:def:group-orbit/stabilizers} follows by applying $\phi$ to the equation defining each fixed submodule or flag.
 :::
 

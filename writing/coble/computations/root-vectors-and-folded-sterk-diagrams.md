@@ -134,7 +134,7 @@ The vectors $v_1,\dots,v_{22}$ span a sublattice of @{term:def:rank-of-free-modu
 The displayed vectors $v_1,\ldots,v_{22}$, with their displayed signs, integrally generate $L=U(2)\oplus E_8^{\oplus2}$. Under $\alpha_i\leftrightarrow v_{i+1}$ they are the simple roots of the full integral-root @{term:def:reflection-in-a-vector/reflection} chamber in [@AEGS25, §3.4 and Figure 5, pp. 591–592]. All their distinct pairings are nonnegative.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:eighteen-two-zero-vinberg-diagram"}
 
 The dual-weight convention in @not:coordinates-on-l-20-2-0 is $(\alpha_i,w_j)=\delta_{ij}$. Pairing the displayed vectors gives precisely the following nonzero off-diagonal entries; all others vanish.
 
@@ -167,7 +167,7 @@ The normalization of $\ofentwo$ is semitoroidal for the @{term:def:semitoroidal-
 It is toroidal over the $0$-cusps $2$ and $4$, over the $1$-cusps adjacent to them and over the $1$-cusp $35$, and strictly semitoroidal over the remaining cusps [@AEGS25, Thm. 5.9].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:aegs-toroidal-cusps"}
 By [@AEGS25, Theorem 5.9] the normalized compactification uses the five restricted @{term:def:semitoroidal-compactification/semifans}.
 The irrelevant @{term:def:reflection-in-a-vector/reflection} subgroup produces a fan exactly for $k=2,4$ by [@AEGS25, Lemma 5.6].
 At a one-dimensional cusp the criterion is that no connected component of the @{term:def:parabolic-subdiagram/maximal} @{term:def:elliptic-subdiagram/parabolic} diagram consist entirely of irrelevant vertices.

@@ -23,7 +23,7 @@ There are no linear terms.
 The curve $B=(f=0)$ has an @{term:def:nodal-curve} at $p$ if and only if $a_{00}=0$ and $a_{11}^2-4a_{20}a_{02}\ne0$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:node-condition"}
 The first condition says that $p\in B$.
 Invariance kills the linear part.
 The second condition says that the quadratic tangent [cone]{.other-sense} is @{term:def:polarization/nondegenerate}.
@@ -68,7 +68,7 @@ The second fixes the $A_1$-point.
 The quotient $X^\sharp/\iota_{\Co}$ has a singularity of type $\frac{1}{4}(1,1)$ at the @{term:def:codomain-of-a-map/image} of the node.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:local-quarter"}
 
 The node of the branch curve lifts to an $A_1$ singularity of the double cover, so
 $$
@@ -95,7 +95,7 @@ Its quotient is an @{term:def:enriques-surface}.
 The invariant $(4,4)$ family obtained by varying $a_{00}$ gives an explicit equivariant smoothing of the @{term:def:singular-coble} to Enriques quotients.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:explicit-smoothing"}
 
 By @prop:local-quarter the singular quotient is $\bA^2/\mu_4$ of type $\frac14(1,1)$ at the @{term:def:codomain-of-a-map/image} of the node, and the smoothing is the family obtained by restoring the constant term killed there.
 The @{term:def:polarization/nondegenerate} quadratic part gives a smoothing of the node when $a_{00}\ne0$ is sufficiently small. Smoothness away from $p$ and avoidance of the other three fixed points are open conditions, so after shrinking the parameter neighbourhood the branch curve is smooth and avoids all four fixed points for every nonzero parameter. The K3 cover $X$ is then smooth and $\iota_{\Co}$ acts freely. For the étale quotient $\pi:X\to S$, the identity $\pi^*K_S=K_X\sim0$ and the @{term:not:lattice-basic-invariants} give $2K_S\sim0$. Trace [splits]{.other-sense} $H^1(S,\OO_S)$ into $H^1(X,\OO_X)=0$, so $q(S)=0$. Moreover $H^0(S,K_S)=H^0(X,K_X)^{\iota_\Co}=0$, since the @{term:def:endomorphism-monoid/involution} is nonsymplectic. Thus $K_S\not\sim0$, and $S$ is Enriques.

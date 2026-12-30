@@ -19,7 +19,7 @@ $$
 in particular $g\in\discriminantkernel{T_\En}$ exactly when $\bar\rho_{T_\Co}(\varphi)$ acts trivially on $A_{E_{10}(2)}$, and, since $\bar\rho_{T_\Co}(\varphi)$ fixes $[h/2]$ and $A_{T_\Co} = \generators{[h/2]}\perp A_{E_{10}(2)}$, exactly when $\bar\rho_{T_\Co}(\varphi) = \id$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:gluing-discriminant-identification"}
 
 The @{term:cons:embedding-gluing-data}. $S$ is @{term:def:even-lattice/even}, and $H$ has order $2$ and is @{term:def:isotropic-subspace/isotropic}: the element $(h/2,\delta/2)$ has
 $$
@@ -55,7 +55,7 @@ $$
 3. $R_{\gent} = \bar\rho^{-1}(P)$, where $P\leq\Orth(q_{T_\Co})$ is the @{term:def:group-orbit/stabilizer} of the decomposition $[h/2]^{\perp} = A_{U(2)}\oplus A_{E_8(2)}$ of the proof. It is a subgroup of $\Orth(T_\Co)$ of @{term:def:index} $[\Orth(q_{T_\Co}) : P] = 2^7\cdot17\cdot31 = 67\,456$ (Step 6 of the proof), and it contains $\ker\bar\rho$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-images"}
 
 Step 0: the two @{term:def:lattice/lattices} and the gluing. $T_\Co = \generators{h}\perp U(2)\perp E_8(2)$ and $T_\En = U\perp U(2)\perp E_8(2)$, and $\delta = \tilde e-\tilde f$ has $\delta^2 = -2$ and $\delta^{\perp T_\En} = \eta(T_\Co)$ (@lem:primitive_embedding_eta). By Nikulin's gluing theorem (@thm:nikulin-gluing, which is [@Nik80, Prop. 1.5.1]) an @{term:def:even-lattice/even} @{term:def:overlattice} of $T_\Co\perp\generators{\delta}$ is the same thing as an @{term:def:discriminant/isotropic-subgroup} $H\subseteq A_{T_\Co}\oplus A_{\generators{\delta}}$, and $A_{(T_\Co\perp\generators{\delta})_H} = H^{\perp}/H$ as quadratic forms, the form on the quotient being the one induced by $q_{T_\Co}\oplus q_{\generators{\delta}}$ on $H^{\perp}$; here $H = \generators{(h/2,\delta/2)}$. Isotropy of this $H$ is the single congruence
 $$
@@ -148,7 +148,7 @@ Its @{term:def:codomain-of-a-map/image} is the Heegner divisor $(\mch_{-2}\cap D
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:normalization"}
 
 Restriction carries $\Stab_{\Gamma^+}(\delta)$ onto $R_\Gamma^+$: a lift fixing the negative vector $\delta$ @{term:def:group-orbit/preserves} the chosen component precisely when its restriction to $\delta^\perp$ does, because the positive two-plane has the same @{term:def:orientation-classes/orientation} in both @{term:def:lattice/lattices}. Hence @prop:gamma-co-images and the descent criterion (@rmk:descent-of-an-equivariant-inclusion) define $f^\Gamma$. The setwise @{term:def:group-orbit/stabilizer} of $T_\Co$ is $\Stab_{\Gamma^+}(\ZZ\delta)$. Its restriction has exactly the same @{term:def:codomain-of-a-map/image}: the @{term:def:reflection-in-a-vector/reflection} $s_\delta$ is integral, acts trivially on the @{term:def:metric-dual/discriminant-group}, and is spinor-positive because $\delta^2=-2$; hence it belongs to each of the three positive @{term:def:group/groups}. If $g\delta=-\delta$, then $s_\delta g$ fixes $\delta$ and has the same restriction to $T_\Co$. The @{term:def:codomain-of-a-map/target} is the @{term:def:hsd-period-domain/period} quotient $D_{T_\En}^+/\Gamma^+$ and not the complement $(D_{T_\En}^+\sm\mch_{-2})/\Gamma^+$ of @sec-moduli-construction. The full @{term:def:lattice-isometries} of $T_\En$ has one @{term:def:group-orbit/orbit} of square-$-2$ vectors by the paragraph following [@AEGS25, Definition 2.7, p. 587], which cites Nikulin’s Theorem 2.13 in reference [37]. The vector @{term:def:group-orbit/stabilizer} of $\delta$ maps onto $\Orth(q_{T_\En})$: @prop:gamma-co-images(2) and its Step 2 identify its restrictions with all of $\Orth(T_\Co)$ and identify the discriminant action through the @{term:def:two-elementary-isotropic-types/characteristic} complement $A^0\cong A_{T_\En}$; surjectivity follows from [@Nik80, Theorem 3.6.3] for the @{term:def:even-lattice/even} @{term:def:definiteness/indefinite} $2$-elementary $T_\Co$. Given a full-group transporter of $\delta$ to another root, multiply on the right by a vector-stabilizing lift of the inverse discriminant action. Then correct its component, if necessary, by minus the identity on the @{term:def:orthogonal-sum/orthogonal} summand $U(2)$ and identity elsewhere in $T_\En$. This fixes $\delta$, is trivial on the @{term:def:metric-dual/discriminant-group} and reverses the component. Thus the positive @{term:def:discriminant-rep/discriminant-kernel} already acts transitively on these roots, and is contained in each $\Gamma^+$. Consequently the @{term:def:codomain-of-a-map/image} of the one @{term:not:hyperbolic-polytope-setting/mirror} quotient is the entire Heegner divisor $(\mch_{-2}\cap D_{T_\En}^+)/\Gamma^+$, not its complement.
 

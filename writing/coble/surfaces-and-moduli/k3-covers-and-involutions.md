@@ -14,7 +14,7 @@ $$
 In particular, if $B\in\abs{-2K_Y}$ and $\mcl = -K_Y$, then $K_X = \OO_X$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:double-cover-canonical-bundle"}
 
 The first two statements are the case $n = 2$ of [@BHPV04, Lemmas I.17.1(iii) and I.17.2].
 Substituting $\mcl = -K_Y$ gives $K_X = \pi^*(K_Y - K_Y) = \OO_X$.
@@ -28,7 +28,7 @@ Then $X$ is a smooth @{term:def:k3-surface/k3-surface} (see [@DK25, Prop. 9.1.1]
 For a very general such $S$, $\Pic(X)$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $10+n$ whose @{term:def:metric-dual/discriminant-group} has @{term:def:rank-of-free-module/rank} $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-canonical-cover"}
 Locally the cover has equation $z^2=s$.
 Along the branch locus $s$ is a local parameter, and off it the cover is étale.
 The simple zeros also preclude a square in the function field.
@@ -101,7 +101,7 @@ Then the following hold [@AEGS25, Sec. 2.1].
 5. The $\tau$-invariant polynomials $f$ of bidegree $(4,4)$ are the linear combinations of $13$ monomials. They define a point of an open subset $U\subset\PP^{12}$, and the quotient $U/(D_4 \semidirect (\CC^\times)^2)$ has dimension $10$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-cover-p1xp1-involutions"}
 The smooth branch divisor gives a smooth connected cover.
 As $\OO_Y(2,2)=\omega_Y^{-1}$, @{term:not:divisor-adjunction/adjunction} gives $\omega_X=\OO_X$ and $\pi_*\OO_X=\OO_Y\oplus\omega_Y$ gives $h^1(\OO_X)=0$.
 Changing the sign of $z$ is the deck transformation.
@@ -210,7 +210,7 @@ invert either coordinate and interchange the two factors. The generic
 quotient of $U$ by $G$ has dimension $10$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:horikawa-monomials-normalizer"}
 The @{term:def:endomorphism-monoid/involution} acts on the displayed monomial by $(-1)^{a+b}$, which gives
 the two sets of [exponent]{.other-sense} pairs. A @{term:def:projective-action/projective} transformation of $\PP^1$
 commuting with $x\mapsto-x$ @{term:def:group-orbit/preserves} its fixed set $\{0,\infty\}$,
@@ -237,7 +237,7 @@ K_X+\epsilon R
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:horikawa-pair-volumes"}
 The double-cover formula gives $K_X=\pi^*(K_Y+B/2)$ and
 $\pi^*B=2R$. The map $q$ is étale and $q^*R_Z=R$
 [@AEGS25, §2.1], so $K_X=q^*K_Z$ and the second covering equality
@@ -290,7 +290,7 @@ The isometries $\Idp$, $\Ien$ and $\Inik$ of @def:lattice-involutions-k3 are @{t
 So $\theset{\id, \Idp, \Ien, \Inik}$ is a subgroup of $\Orth(\lkt)$ isomorphic to $\ZZ_2^2$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-cover-lattice-involutions-klein"}
 
 Each formula in @def:lattice-involutions-k3 changes signs of summands and exchanges two summands of the same isometry class, so its square is the identity.
 For $v = (u_1, u_2, u_3, \alpha_1, \alpha_2)$, the formulas give
@@ -328,7 +328,7 @@ Their isometry classes and their invariants $(r,a,\delta)_n$, where $n = n_+$ is
 | $L_{\Nik}^{-}$ | $E_8(2)$ | $8$ | $(0,8)$ | $(8,8,0)_0$ | $\ZZ_2^8$ |
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-cover-eigenlattices"}
 Use the integral decomposition and the three formulas in @def:lattice-involutions-k3.
 For an exchange of two copies of $M$, the two eigensublattices are $(x,x)$ and $(x,-x)$, each with form $2M$.
 A negative exchange reverses their roles.
@@ -348,7 +348,7 @@ Let $X$ be a @{term:def:k3-surface/k3-surface} and let $\iota\in\Aut(X)$ be an @
 Then $H^2(X,\ZZ)^{\iota}$ contains no class of square $-2$, and consequently $\iota$ fixes no smooth rational curve on $X$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:del-pezzo-invariant-has-no-roots"}
 
 With an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) $a,b$ of $U(2)$ satisfying $a\cdot b = 2$, the vectors are $ma+nb$ and have square $4mn$, so $-2$ is not attained; an integral class fixed by $\iota$ lies in $H^2(X,\ZZ)^{\iota}$, and the class of a smooth rational curve fixed by $\iota$ is such a class of square $-2$.
 :::
@@ -367,7 +367,7 @@ Then $\iota\iota'$ is an @{term:def:endomorphism-monoid/involution} if and only 
 If a generator $\sigma$ of $H^{2,0}(X)$ satisfies $\iota^*\sigma = \iota'^*\sigma = -\sigma$, then $(\iota\iota')^*\sigma = +\sigma$; with commutation as well, $\iota\iota'$ is therefore a symplectic @{term:def:endomorphism-monoid/involution}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:product-of-involutions"}
 
 If $\iota\iota'$ is an @{term:def:endomorphism-monoid/involution} then $\iota\iota'\iota\iota' = \id$, and multiplying on the left by $\iota$ and on the right by $\iota'$, both of which are their own inverses, gives $\iota'\iota = \iota\iota'$.
 Conversely $(\iota\iota')^2 = \iota\iota'\iota\iota' = \iota^2\iota'^2 = \id$ whenever the two commute, the middle step being the only place commutation is used.
@@ -384,7 +384,7 @@ The @{term:not:invariant-coinvariant-sublattices} of $H^2(X;\ZZ)$ under $\iota^*
 Its @{term:def:orthogonal-complement/orthogonal-complement} is isometric to $\ten = U\oplus U(2)\oplus E_8(2)$, of @{term:def:signature} $(2,10)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-cover-eigenlattices"}
 
 Write $\lkt = E_8\oplus E_8\oplus U\oplus U\oplus U$ and let $\rho(x, y, z_1, z_2, z_3) = (y, x, -z_1, z_3, z_2)$.
 There is an isometry $\varphi\colon H^2(X;\ZZ)\iso\lkt$ with $\varphi\circ\iota^* = \rho\circ\varphi$ [@BHPV04, Lemma VIII.19.1].
@@ -416,7 +416,7 @@ $$
 In particular $\Orth^+(T)$ has @{term:def:index} two in $\Orth(T)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:period-quotient-full-domain"}
 
 Let $g\in\Gamma$ exchange the two components.
 Every $\Gamma$-orbit in $\Omega_T$ meets $\bD(T)$: a point of the other component is mapped into $\bD(T)$ by $g$.
@@ -442,7 +442,7 @@ Then the points of $(\Omega_{\ten}\setminus\widetilde\Delta)/\Gamma^K_{\En}$ are
 The @{term:def:group/group} $\Gamma^K_{\En}$ contains an isometry that exchanges the two components of $\Omega_{\ten}$, so this quotient is also $(\bD(\ten)\setminus\widetilde\Delta)/\Gamma^K_{\En}$ in the notation of @def:type-iv-period-domain (@lem:period-quotient-full-domain).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-period-domain"}
 The Enriques @{term:def:period-map/period} theorem for a numerical marking removes precisely the @{term:not:hyperbolic-polytope-setting/mirrors} of the vectors of square $-2$ in the @{term:def:orthogonal-complement/orthogonal-complement} of $E_{10}(2)$, which is $\ten$.
 Forgetting the marking takes the quotient by the remaining action on the @{term:def:metric-dual/discriminant-group}, giving the full @{term:def:lattice-isometries/orthogonal} quotient [@CDL25, Theorem 5.3.9 and §5.3 following Corollary 5.3.10].
 Transitivity on the vectors of square $-2$ is [@Nam85, Theorem 2.13].

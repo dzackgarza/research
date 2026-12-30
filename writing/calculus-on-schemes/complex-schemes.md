@@ -16,7 +16,7 @@
 Let $(X,\mathcal O_X)=(X,C^\infty(X,\mathbb R))$ be as in @conv:calculus-complex-setting. The @{term:def:base-scheme/fiber-product} $X_{\mathbb C}$ of locally ringed spaces is $(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$. The projection $\pi$ is the identity on the underlying space and $f\mapsto f\otimes1$ on functions. The automorphism $\tau$ is the identity on the underlying space and $f\otimes z\mapsto f\otimes\bar z$ on functions; we write $\bar f:=\tau^\#(f)$. Thus an $\mathcal O_{X_{\mathbb C}}$-module is a sheaf on $X$, and $\pi^*E=E\otimes_{\mathbb R}\mathbb C$ for an $\mathcal O_X$-module $E$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-complexification-space"}
 A section $f+ig$ of $\mathcal O_X\otimes_{\mathbb R}\mathbb C$ near $x$ with $(f(x),g(x))\neq(0,0)$ has the inverse $(f-ig)(f^2+g^2)^{-1}$. Hence each @{term:def:stalk/stalk} $\mathcal O_{X,x}\otimes_{\mathbb R}\mathbb C$ is a local ring with [maximal]{.other-sense} ideal $\mathfrak m_x\otimes_{\mathbb R}\mathbb C$, and $(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ is a locally ringed space over $\operatorname{Spec}\mathbb C$.
 
 Let $T$ be a locally ringed space. A @{term:def:cells/morphism} $T\to\operatorname{Spec}\mathbb C$ over $\operatorname{Spec}\mathbb R$ is a homomorphism of $\mathbb R$-algebras $\mathbb C\to\mathcal O_T(T)$ [@stacks-01I1]. Together with a @{term:def:cells/morphism} $(q,q^\#)\colon T\to X$ it gives a homomorphism $q^{-1}(\mathcal O_X\otimes_{\mathbb R}\mathbb C)\to\mathcal O_T$. On the @{term:def:stalk/stalk} at $t$, the preimage of $\mathfrak m_t$ contains $\mathfrak m_{q(t)}\otimes_{\mathbb R}\mathbb C$, which is [maximal]{.other-sense}, so the homomorphism is local. Conversely, a @{term:def:cells/morphism} $T\to(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ gives such a pair by composition. This is the universal property of the @{term:def:base-scheme/fiber-product}. $\square$
@@ -170,7 +170,7 @@ We say that $(X,J)$ is a @{term:def:calculus-integrable/complex-scheme} if $J$ i
 Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@def:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is @{term:def:calculus-integrable/integrable}, it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-holomorphic-functions-local"}
 The map $\bar\partial$ is a $\mathbb C$-linear @{term:def:calculus-derivation}, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique [maximal]{.other-sense} ideal of the @{term:def:stalk/stalk}. If $J$ is @{term:def:calculus-integrable/integrable}, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
 :::
 
@@ -187,7 +187,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-integrable-criteria"}
 The [equivalences]{.other-sense} are [@Huy05, Proposition 2.6.15, Proposition 2.6.17 and Corollary 2.6.18]. For the formula, $\bar\partial f(v)=df(v)=\partial_v(f)$ for $v\in\mathcal T^{0,1}_{X_{\mathbb C}}$, because $\partial f$ is zero on $\mathcal T^{0,1}_{X_{\mathbb C}}$. The formula for $d\alpha(u,v)$ in @lem:calculus-bracket-lie, extended $\mathbb C$-linearly, gives
 $$
 d(\bar\partial f)(u,v)=\partial_u\partial_v(f)-\partial_v\partial_u(f)-\bar\partial f([u,v])=df([u,v])-\bar\partial f([u,v])=\partial f([u,v]),
@@ -211,7 +211,7 @@ Thus @{term:not:calculus-nijenhuis} is $\mathcal O_X$-linear in its second varia
 For an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$, the tensor of @not:calculus-nijenhuis vanishes if and only if $J$ is @{term:def:calculus-integrable/integrable}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:calculus-nijenhuis"}
 The sections $v+i.J(v)=2\bar\eta(v)$, $v\in\mathcal T_X$, generate $\mathcal T^{0,1}_{X_{\mathbb C}}$ as an $\mathcal O_{X_{\mathbb C}}$-module (@rmk:calculus-eigensheaves). For $f,g\in\mathcal O_{X_{\mathbb C}}$ and $Z_1,Z_2\in\mathcal T_{X_{\mathbb C}}$, the rule of @lem:calculus-bracket-lie gives
 $$
 [f.Z_1,g.Z_2]=fg.[Z_1,Z_2]+f\partial_{Z_1}(g).Z_2-g\partial_{Z_2}(f).Z_1,
@@ -271,6 +271,6 @@ $$
 For an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$, the operator of @def:calculus-holomorphic-function is $\bar\partial_J=-2i\,\bar\partial$, with $\bar\partial$ as in @def:calculus-types. Hence $\mathcal O^J_{X_{\mathbb C}}=\mathcal O^h_{X_{\mathbb C}}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:calculus-j-holomorphic-functions"}
 On $u\in\mathcal T^{1,0}_{X_{\mathbb C}}$, $df(J_{\mathbb C}u)-i\,df(u)=df(i.u)-i\,df(u)=0$. On $u\in\mathcal T^{0,1}_{X_{\mathbb C}}$, $df(J_{\mathbb C}u)-i\,df(u)=-2i\,df(u)=-2i\,\bar\partial f(u)$. Thus $\bar\partial_J(f)$ is of type $(0,1)$ and is $-2i\,\bar\partial f$. $\square$
 :::

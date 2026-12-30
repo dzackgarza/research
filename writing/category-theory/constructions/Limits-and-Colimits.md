@@ -190,7 +190,7 @@ with @{term:def:limit/limit-cone} $\lambda_j=p_j\circ e$ for the equalizer $e$.
 Consequently a category with equalizers and all small products is @{term:def:complete/complete}, and a category with a @{term:def:initial-terminal}, binary products, and equalizers is @{term:def:complete/finitely-complete} (see [@Mac98, §V.2, Theorem 1 and Corollaries 1–2]).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:limits-from-products-equalizers"}
 
 This is [@Mac98, §V.2, Theorem 1 and Corollaries 1-2].
 :::
@@ -246,7 +246,7 @@ A functor $\mathbf 1\to\mca$ is an object of $\mca$, and a natural transformatio
 Hence the @{term:def:kan-extension/left-kan-extension} $\operatorname{Lan}_{!}T$ is the @{term:def:limit/colimit} of $T$, with its universal transformation the @{term:def:limit/colimit} cocone, and dually $\operatorname{Ran}_{!}T$ is the limit of $T$ [@Mac98, §X.7].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:limits-as-kan"}
 
 This is [@Mac98, §X.7].
 :::

@@ -63,7 +63,7 @@ and the factorization is functorial: a @{term:def:commutative-diagram/commutativ
 The object $\operatorname{Im}(f)$ is the @{term:def:codomain-of-a-map/domain} of $m$ and $\operatorname{Coim}(f)$ the @{term:def:codomain-of-a-map/codomain} of $e$ [@Mac98, §VIII.3, Proposition 1].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:canonical-factorization"}
 
 This is [@Mac98, §VIII.3, Proposition 1].
 :::
@@ -90,7 +90,7 @@ $$
 In a @{term:def:commutative-diagram} with @{term:def:exact-pair/exact} rows and five vertical @{term:def:cells/morphisms}, if the four outer ones are @{term:def:isomorphism-of-objects/isomorphisms} then so is the middle one (five lemma) [@Mac98, §VIII.4, Lemmas 1, 4, and 5].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:diagram-lemmas"}
 
 This is [@Mac98, §VIII.4, Lemmas 1, 4 and 5].
 :::
@@ -145,7 +145,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:extension-restriction-adjunction"}
 For $M\in A\text{-}\mathbf{Mod}$ and $N\in B\text{-}\mathbf{Mod}$, a $B$-linear map $g\colon B\tensor_A M\to N$ gives the $A$-linear map $m\mapsto g(1\tensor m)$ into $\Res_\varphi N$. Conversely an $A$-linear map $h\colon M\to\Res_\varphi N$ gives $b\tensor m\mapsto bh(m)$ by the balanced tensor-product property. The constructions are inverse and natural in $M,N$.
 :::
 
@@ -233,7 +233,7 @@ $$
 is an @{term:def:isomorphism-of-objects/isomorphism} by [@Lam99, (2.9) and (2.11)].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:projective-dualizable"}
 
 By the @{term:def:dualizable-object/dual} @{term:def:based-module} lemma for a @{term:def:finitely-generated-projective-module} module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
 $$

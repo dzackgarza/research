@@ -15,7 +15,7 @@ Every @{term:def:relatively-minimal-fibration/relatively-minimal} @{term:def:hal
 [@DZ99, §2.4].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:halphen-surface-fibres"}
 The @{term:def:canonical-bundle} formula for a @{term:def:relatively-minimal-fibration/relatively-minimal} rational genus-one fibration gives the Halphen description and the multiple-fibre alternatives of [@DZ99, §2.4].
 If $n=1$, a $(-1)$-curve meets $-K_V$ once by @{term:not:divisor-adjunction/adjunction}, hence is a section.
 A section precludes a @{term:def:multiple-fibre} since the @{term:def:intersection-number-divisor-curve/intersection-number} with a @{term:def:multiple-fibre} is divisible by its multiplicity.
@@ -41,7 +41,7 @@ $$
 after interchanging the half-fibres if necessary [@CD89].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:enriques-elliptic-half-fibres"}
 @{term:not:divisor-adjunction/initial-adjunction} and numerical triviality of $K_Z$ give $E^2=0$.
 Distinct smooth integral members have no common component, so their zero @{term:def:intersection-number-divisor-curve/intersection-number} rules out @{term:def:base-point-linear-system/base-points}.
 The general member is connected, hence the pencil gives a genus-one fibration.
@@ -115,7 +115,7 @@ If the @{term:def:base-scheme/fibre} is of type $\tilde A_1^*$ or $\tilde A_2^*$
 In case 2 the @{term:def:base-scheme/fibre} is of type $\tilde A_k$ with $k\leq8$, and in case 1 the two @{term:def:base-scheme/fibres} are of types $\tilde A_k$ and $\tilde A_m$, or their degenerations $\tilde A_k^*$ and $\tilde A_m^*$, with $k + m\leq8$ [@DK25, proof of Cor. 9.1.5].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:terminal-coble-halphen-blowup"}
 The plane contraction and the genus-one pencil of [@DK25, Proposition 9.1.4] give precisely the two alternatives.
 In @{term:def:halphen-surface-index/index} one each @{term:def:base-scheme/fibre} represents $-K$ and two @{term:def:base-scheme/fibres} are needed, whereas in @{term:def:index} two a single simple @{term:def:base-scheme/fibre} represents $-2K$.
 At a tangency of two smooth branches the first blowup makes them transverse and a second separates them.
@@ -138,7 +138,7 @@ The blowup of a singular point of $F$ is a non-terminal @{term:def:coble-surface
 The blowup of the singular points of this curve is a @{term:def:terminal-coble-surface} of K3 type whose number $n$ of @{term:def:coble-boundary-component/boundary-components} is the number of components of $F$ [@DK25, Ex. 9.1.7].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-sextic-halphen-pencil"}
 On the blowup of the nine chosen centres the @{term:def:strict-transform} of the sextic has class $-2K$ and square zero.
 Nine linear conditions on the ten cubic coefficients leave a nonzero cubic.
 Its double and the @{term:def:irreducible-closed-subset/irreducible} sextic have no common component and zero intersection after resolving the nine @{term:def:base-point-linear-system/base-points}.
@@ -171,7 +171,7 @@ $$
 For $n = 1$ it is $9$, the number of moduli of general Halphen surfaces of @{term:def:index} $2$ [@DK25, Rem. 9.1.9].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:terminal-coble-deformations"}
 The vanishings in @{term:def:graded-object/degrees} zero and two are [@DK25, Proposition 9.1.8].
 Riemann--Roch gives $\chi(\Theta_{V/k})=2K_V^2-10\chi(\OO_V)=-2n-10$, giving the remaining dimension.
 For deformations preserving the branch divisor use the logarithmic tangent sequence
@@ -201,7 +201,7 @@ Then
 Conversely, the blow-up of a singular point of an @{term:def:irreducible-closed-subset/irreducible} non-multiple @{term:def:base-scheme/fiber} of a Halphen surface of @{term:def:halphen-surface-index/index} 2 is a surface $X$ with these properties [@CD12, Prop. 3.1].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble_halphen_blowdown"}
 
 The proof follows [@CD12, §3.1 and proof of Prop. 3.1].
 

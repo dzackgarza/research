@@ -24,7 +24,7 @@ $$
 They hold whenever $\beta_L$ is @{term:def:form-axioms/symmetric}. If $L$ is @{term:def:polarization/nondegenerate}, the restricted forms on both @{term:def:kernel-cokernel/kernels} are @{term:def:polarization/nondegenerate}. If $L$ is unimodular, both @{term:def:kernel-cokernel/kernels} are unimodular, including in the nonsymmetric case.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:unimodular-splits"}
 The two @{term:def:pairing-adjoints/adjoints} of the finite @{term:def:projective-module/projective} unimodular module $S$ are @{term:def:isomorphism-of-objects/isomorphisms}: locally they are [represented]{.other-sense} by an @{term:def:equivalence-of-categories/invertible} matrix and its transpose. Preservation of the restricted form gives
 $r_{\mathrm L}\iota=r_{\mathrm R}\iota=\mathrm{id}_S$.
 Their @{term:def:kernel-cokernel/kernels} are the stated annihilators by definition, so each sequence
@@ -59,7 +59,7 @@ Then there exists $w\in L$ with $\beta_L(v, w) = 1$.
 In particular $\divisibility_L(v) = 1$ for every @{term:def:saturation/primitive-vector} $v\in L$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:unimodular-divisibility"}
 
 The @{term:def:isomorphism-of-objects/isomorphism} $\beta_L^\sharp:L\simeq L^\vee$ sends the @{term:def:saturation/primitive-vector} $v$ to a @{term:def:saturation/primitive} integral functional. In a $\ZZ$-basis, primitivity of a functional means that its coefficients have greatest common divisor one, equivalently that its @{term:def:codomain-of-a-map/image} is $\ZZ$. Therefore some $w\in L$ satisfies $\beta_L(v,w)=1$, and $\beta_L(v,L)=\ZZ$. This argument uses no symmetry and does not require $v$ to be @{term:def:isotropic-subspace/isotropic}.
 :::
@@ -81,7 +81,7 @@ U, & L \text{ even},\\
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="cor:hyperbolic-splitting"}
 
 Let $e\in L$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}.
 By @lem:unimodular-divisibility choose $w\in L$ with $\beta_L(e, w) = 1$, and set $k\definedas w^2$.
@@ -116,7 +116,7 @@ Every @{term:def:even-lattice/even} @{term:def:lattice/lattice} admits a @{term:
 A @{term:def:unimodular/unimodular-lattice} is [maximal]{.other-sense}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:maximal-overlattice-exists"}
 
 By @thm:nikulin-gluing,
 $$
@@ -142,7 +142,7 @@ Dawes uses the term @{term:def:split-maximal} for this decomposition hypothesis 
 Every @{term:def:maximal-lattice/maximal} @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$ with $n\geq5$ is $U^{\oplus2}$-decomposable.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:maximal-splits-for-large-n"}
 
 This is the decomposition result recorded in [@Daw22 §3.1], where it is attributed to
 Attwell-Duval; for smaller $n$, see also [@Nik80 Cor. 1.13.5].
@@ -161,7 +161,7 @@ Let $L'$ be an @{term:def:even-lattice/even} (@def:form-axioms) @{term:def:maxim
    $E_1^{\perp L'}/E_1\cong E_2^{\perp L'}/E_2$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:split-maximal-isotropic-transitivity"}
 
 Both statements are in [@Daw22 §3.1]: Algorithm 3.3 constructs $\tau(x,y)$ from the
 two displayed @{term:def:hyperbolic-plane/hyperbolic} summands, and the Attwell-Duval criterion gives the second
@@ -176,7 +176,7 @@ Every @{term:def:characteristic-vector} of $\latI_{p,q}$ has square $\equiv p-q\
 $p-q\not\equiv0\pmod 8$, no @{term:def:isotropic-subspace/isotropic} vector of $\latI_{p,q}$ is @{term:def:characteristic-vector/characteristic}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:characteristic-vectors-of-Ipq"}
 
 Let $e_1,\dots,e_{p+q}$ be the standard @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}, with $e_i^2=1$ for $i\leq p$ and $e_i^2=-1$ for
 $i>p$, and let $c=\sum_ic_ie_i$ be @{term:def:characteristic-vector/characteristic}. For $x=e_i$ the condition reads $\pm c_i\equiv\pm1\pmod 2$,
@@ -194,7 +194,7 @@ This is the rank-one case of the extension theorem for @{term:def:unimodular/uni
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:odd-unimodular-rank-one-transitivity"}
 
 Write $B=\latI_{2,9}$ and let $v\in B$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}. Unimodularity gives $y\in B$ with $(v,y)=1$. We may take $y^2$ [even]{.other-sense}. Indeed, if $y^2$ is [odd]{.other-sense}, then $v$ is not a @{term:def:characteristic-vector}, by @lem:characteristic-vectors-of-Ipq. Choose $z$ with $z^2\not\equiv(v,z)\pmod 2$. Then $z' = z-(v,z)y$ is @{term:def:orthogonal-complement/orthogonal} to $v$ and has [odd]{.other-sense} square. Replace $y$ by $y+z'$.
 
@@ -224,7 +224,7 @@ The @{term:def:group/group} $\widetilde\Orth(L)$ is transitive on the vectors of
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:stable-roots-of-doubled-unimodular-summand"}
 
 Give $L_\QQ$ half its form, and write $e,f$ for the @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} of $U$. In the rescaled space put
 $$
@@ -254,7 +254,7 @@ $l^{\perp L}=l\perp M$, so $l^{\perp L}/l\cong M$. Moreover:
 2. if $L=\latI_{1,8}$, then $M\cong\latI_{0,7}$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:odd-unimodular-isotropic-splitting"}
 
 By @cor:hyperbolic-splitting, $L$ being @{term:def:odd-lattice/odd}, $L=P\perp M$ with $l\subset P\cong\latI_{1,1}$, and $M$ is
 unimodular of @{term:def:signature} $(p-1,q-1)$ because $P$ is unimodular of @{term:def:signature} $(1,1)$. Let $e,f$ be an
@@ -277,7 +277,7 @@ Let $B$ be a @{term:def:polarization/nondegenerate} integral @{term:def:unimodul
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:odd-rank-scaled-unimodular-line-transitivity"}
 
 The form of $B$ is @{term:def:odd-lattice/odd} because an @{term:def:even-lattice/even} unimodular integral @{term:def:lattice/lattice} has [even]{.other-sense} @{term:def:rank-of-free-module/rank} (its reduction modulo $2$ is @{term:def:polarization/nondegenerate} @{term:def:alternating-form/alternating}). By the @{term:def:definiteness/indefinite} unimodular classification, $B\cong\latI_{p,q}$ [@PS24, Theorem 2.3.1, p. 62]. In particular $B$ has a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}, the sum of a positive and a negative unit vector. In that diagonal model every @{term:def:characteristic-vector} has all coordinates [odd]{.other-sense}, and its square is congruent to $p-q$ modulo $8$ by @lem:characteristic-vectors-of-Ipq. Since the @{term:def:rank-of-free-module/rank} is [odd]{.other-sense}, $p-q$ is [odd]{.other-sense}; no @{term:def:isotropic-subspace/isotropic-vector} is @{term:def:characteristic-vector/characteristic}.
 
@@ -293,7 +293,7 @@ Let $L$ be $\latI_{1,8}$ or its @{term:def:form-twist} $\latI_{1,8}(2)$, of @{te
 and $\Orth^+(L)$ both act transitively on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $L$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:rank-nine-line-transitivity"}
 
 Twisting by $2$ @{term:def:group-orbit/preserves} the module, the isometry @{term:def:group/group} as a subgroup of $\GL_9(\ZZ)$ and isotropy, so it
 suffices to treat $L=\latI_{1,8}$.
@@ -323,7 +323,7 @@ Then
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:rank-nine-vector-transitivity"}
 
 Twisting by $2$ @{term:def:group-orbit/preserves} the module, the isometry @{term:def:group/group} as a subgroup of $\GL_9(\bZ)$ and isotropy, as in @prop:rank-nine-line-transitivity, so it suffices to treat $L=\latI_{1,8}$.
 
@@ -348,7 +348,7 @@ $\spinornorm_\bR(\id_P\perp\varphi)=\spinornorm_\bR(\varphi)$, so $\id_P\perp\va
 when $\varphi\in\Orth^+(M)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:split-isometry-spinor-norm"}
 
 By the Cartan--Dieudonné theorem write $\varphi\otimes\bR=s_{u_1}\cdots s_{u_k}$ with anisotropic
 $u_i\in M\otimes\bR$. Each @{term:def:reflection-in-a-vector/reflection} $s_{u_i}$ of $B\otimes\bR$ fixes $P\otimes\bR$ pointwise and restricts
@@ -362,7 +362,7 @@ of the real spinor @{term:def:spinor-norm/norm}.
 $\Orth^+(\latI_{2,9})$ acts transitively on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $\latI_{2,9}$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:I29-plus-line-transitivity"}
 
 Let $B=\latI_{2,9}$ and let $l,l'$ be @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines. By
 @lem:odd-unimodular-isotropic-splitting(1), $B=P\perp M=P'\perp M'$ with $l=\ZZ(e+f)\subset P$,

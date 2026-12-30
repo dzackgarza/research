@@ -57,7 +57,7 @@ $$
 is a @{term:def:pairing-adjoints/perfect-pairing} for every @{term:def:finitely-generated-projective-module} $A$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:perfect-pairing-projective"}
 @{term:def:finitely-generated-projective-module/initial-finitely-generated-projective} modules are @{term:def:dualizable-object}, and the biduality @{term:def:cells/morphism} $B\longrightarrow B^{\vee\vee}$ is an @{term:def:isomorphism-of-objects/isomorphism} by @prop:projective-dualizable. The @{term:def:pairing-adjoints/right-adjoint} is the composite
 $$
 B\xrightarrow{\sim}B^{\vee\vee}
@@ -96,7 +96,7 @@ $$
 has @{term:def:pairing-adjoints/adjoints} canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is [flat]{.other-sense} over $R$, the two @{term:def:exact-pair/exact-sequences} of @def:pairing-adjoints remain @{term:def:exact-pair/exact} after @{term:def:module-base-change/base-change}, so their @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} commute with scalar extension. If $S$ is faithfully [flat]{.other-sense}, $b$ is a @{term:def:pairing-adjoints/nondegenerate-pairing}, respectively a @{term:def:pairing-adjoints/perfect-pairing}, if and only if $b_S$ is.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:pairing-duality-base-change"}
 Dualizability gives natural @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 S\tensor_R\Hom_R(A,W)

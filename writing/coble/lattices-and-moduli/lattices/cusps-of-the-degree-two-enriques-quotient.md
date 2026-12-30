@@ -13,7 +13,7 @@ For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-iso
 3. If $\varPi$ contains no vector of @{term:def:lattice-divisibility/divisibility} one, then $D(\varPi)$ has order $4$, its three nonzero elements are the classes $[p/2]$ of the @{term:def:saturation/primitive} $p\in\varPi$, and $\varPi^\perp/\varPi\cong D_8^*(2)$, where $D_8^*$ carries the negative of the @{term:def:euclidean-structure/euclidean} form.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:ten-plane-classes"}
 
 (1) The vectors $e$, $e'$ and $z$ are @{term:def:isotropic-subspace/isotropic}, since $(2e+2f)^2=8$ and $\alpha^2=-2\cdot4=-8$. The summand $U(2)$ is @{term:def:orthogonal-complement/orthogonal} to $U\perp E_8(2)$, so $(e,e')=(z,e')=0$. These are precisely the orthogonality relations required for the two displayed planes; $(e,z)=2$ is nonzero.
 The vector $\alpha/2$ corresponds to $e_1\notin E_8$, so $z$ is @{term:def:saturation/primitive} in $U\oplus E_8(2)$, and $e'$ is @{term:def:saturation/primitive} in $U(2)$; a span of @{term:def:saturation/primitive-vectors} of two @{term:def:orthogonal-sum/orthogonal} summands is @{term:def:saturation/primitive} in their sum, so $\varPi_2$ is @{term:def:saturation/primitive}, and so is $\varPi_1$.
@@ -67,7 +67,7 @@ Let $\eta\in\ten$ be a @{term:def:saturation/primitive} @{term:def:isotropic-sub
    If $D\ni d$ is an @{term:def:discriminant/isotropic-subgroup}, then $T_{d,c}$ acts trivially on $D^\perp/D$, and trivially on $D$ when $c\in D^\perp$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:half-vector-eichler"}
 
 Squares of vectors of $\ten^* = U\oplus\tfrac12U(2)\oplus\tfrac12E_8(2)$ are integers: $(ae'+bf')^2/4 = ab$, and $y^2/4 = -\abs{y_0}^2/2\in\ZZ$ for $y\in E_8(2)$ in the coordinates of @prop:ten-plane-classes.
 For $x/2\in\ten^*$ and $t\in\ten$ one has $(x+2t)^2/4 = x^2/4+(x,t)+t^2$ with $(x,t)+t^2\in2\ZZ$, so $q([x/2]) = x^2/4\bmod 2$ is well defined, and $\beta_q$ is its polar form because $(x+y)^2/4 = x^2/4+y^2/4+(x,y)/2$.
@@ -112,7 +112,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:ten-base-stabilizers"}
 
 *The line $\ZZ e$.* The isometries $\id_U\oplus g$ with $g\in\Orth(\sen)$, $\sen = U(2)\oplus E_8(2)$, fix $e$, and they act on $A = A_{\sen}$ through $g$.
 $\sen$ is @{term:def:even-lattice/even}, @{term:def:definiteness/indefinite} and $2$-elementary, so $\Orth(\sen)\to\Orth(A,q)$ is surjective (@thm:two-elementary-surjectivity).
@@ -148,7 +148,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:line-stabilizer-image"}
 
 For $g\in\Orth(\ten)$ one has $c(g\ZZ v) = \rho(g)\,c(\ZZ v)$, because $g$ [preserves]{.other-sense} @{term:def:lattice-divisibility/divisibility}.
 By the rank-one classification of [@Ste91, Prop. 4.5] (also Allcock, Lemma 1 and Corollary 4, with the saturated-subspace correspondence in @prop:ten-plane-classes), there are exactly two @{term:def:group-orbit/orbits} on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines. The lines $\ZZ e$ and $\ZZ e'$ have distinct divisibilities $1$ and $2$, so one can choose $g\in\Orth(\ten)$ with $g\ZZ v_0=\ZZ v$ for $v_0=e$ or $e'$.
@@ -167,7 +167,7 @@ Let $\Gamma\leq\Orth(\ten)$ contain $K$, and put $H = \rho(\Gamma)$.
 Two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines $\ell,\ell'\subseteq\ten$ are $\Gamma$-equivalent if and only if $c(\ell')\in H\,c(\ell)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:sterk-line-fibres"}
 
 If $\ell' = \gamma\ell$ with $\gamma\in\Gamma$, then $c(\ell') = \rho(\gamma)c(\ell)$.
 Conversely let $c(\ell') = h\,c(\ell)$ with $h\in H$.
@@ -184,7 +184,7 @@ Let $L$ be a @{term:def:lattice/lattice} for which $\Orth^+(L)$ of @def:lattice-
 Then $\Gamma$ and $\Gamma^+$ have the same @{term:def:group-orbit/orbits} on $X$ if and only if $\Stab_\Gamma(x)\not\subseteq\Orth^+(L)$ for every $x\in X$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:spinor-orbit-agreement"}
 
 Since $[\Gamma:\Gamma^+]=2$, the complement $\Gamma\setminus\Gamma^+$ is a coset of $\Gamma^+$, so a product of two elements of $\Gamma\setminus\Gamma^+$ lies in $\Gamma^+$, and a product of one element of each lies in $\Gamma\setminus\Gamma^+$.
 
@@ -215,7 +215,7 @@ Then $\Lambda\leq\Gamma(2)$, and for a @{term:def:saturation/primitive} $(a,c)\i
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:congruence-two-transitivity"}
 
 *The three moves.*
 $A^k$ and $B^k$ lie in $\Lambda$ for every $k\in\bZ$ and act by
@@ -260,7 +260,7 @@ Within the [odd part]{.other-sense}, $\Lambda$ is transitive on each of the pari
 Let $N$ be a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} and $g\in\Orth(N_\bR)$ unipotent. Then $\spinornorm_\bR(g)=1$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:unipotent-spinor-trivial"}
 
 Put $V\definedas N\otimes_\bZ\bR$; unipotence says that $n\definedas g-\id$ is @{term:def:nilpotency-index/nilpotent}.
 Then
@@ -319,7 +319,7 @@ are again integral isometries.
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:enriques-level-two-transvections"}
 
 *The vector $z$.*
 $r_1^2=r_2^2=-4$ and $\beta(r_1,r_2)=0$, so $\alpha^2=-8$.
@@ -409,7 +409,7 @@ while $E_1^2$ acts on $P_1$ by $[a:c]\mapsto[a:2a+c]$. Then:
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:enriques-flag-witnesses"}
 
 *The witnesses at the [base]{.other-sense} lines.*
 $\sigma_U$ negates $e$ and fixes $e'$, so it fixes $\ZZ e$ and stabilizes $P_1$; $\tau_0$ fixes $e$, negates $e'$ and fixes $z$, so it fixes $\ZZ e'$, $\ZZ z$ and stabilizes both $P_1$ and $P_2$.
@@ -457,7 +457,7 @@ Then $\Gamma$ and $\Gamma^+$ have the same @{term:def:group-orbit/orbits} on
 For the lines the same holds for @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors}: $-\id_N$ lies in $\ker\rho$ and in $\Orth^+(N)$, being level two because $A_\ten$ is annihilated by $2$ and spinor-positive by @lem:minus-identity-spinor-norm at @{term:def:maximal-positive-definite-subspace/positive-index} two, so $-\id_N\in\Gamma\intersect\Gamma^+$ and the two generators of a line lie in one @{term:def:group-orbit/orbit} of both @{term:def:group/groups}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:enriques-spinor-orbit-agreement"}
 
 *Notation.*
 Write $e,f$ for the @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} of the summand $U$, $e',f'$ for that of $U(2)$, and $r_1,r_2$ for two @{term:def:orthogonal-complement/orthogonal} roots of the summand $E_8(2)$ — the roots corresponding to $e_1-e_2$ and $e_1+e_2$ in the coordinates of @prop:ten-plane-classes, of square $-4$ — with $\alpha\definedas r_1+r_2$ and $z\definedas 2e+2f+\alpha$.
@@ -510,7 +510,7 @@ Let $N = \ten$, let $M\leq\Orth(A_\ten,q_\ten)$ and $\Gamma=\rho^{-1}(M)$, so th
    On a $\Gamma$-set $X$ their @{term:def:group-orbit/orbits} agree exactly when $\Stab_\Gamma(x)$ meets $\Gamma\setminus\Orth^+(N)$ for every $x\in X$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:enriques-preimage-vs-positive"}
 
 (1) $\tau_0\in\widetilde\Orth(N)\subseteq\Gamma$ is spinor-negative (@lem:enriques-level-two-transvections), so for $g\in\Gamma$ one has $g\tau_0\in\Gamma$ with $\rho(g\tau_0)=\rho(g)$ and $\spinornorm_\bR(g\tau_0)=-\spinornorm_\bR(g)$.
 So exactly one of $g$ and $g\tau_0$ lies in $\Gamma^+$, which gives $\Gamma=\Gamma^+\sqcup\Gamma^+\tau_0$ and $\rho(\Gamma^+)=\rho(\Gamma)$.
@@ -537,7 +537,7 @@ Then:
 2. two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} planes $\varPi,\varPi'$ are $\Gamma$-equivalent if and only if $D(\varPi')\in H\,D(\varPi)$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:enriques-integral-plane-stabilizers"}
 
 For $g\in\Orth(\ten)$ one has $D(g\varPi) = \rho(g)D(\varPi)$, so, as in the proof of @lem:line-stabilizer-image, it suffices by @prop:ten-plane-classes(1) to prove the first equality for $\varPi_1$ and $\varPi_2$.
 For $\varPi_1$ it is @lem:ten-base-stabilizers, since $D(\varPi_1) = \generators{d_1}$.
@@ -628,7 +628,7 @@ Use the four $M$-orbits $A$, $B$, $C$, $D$ of nonzero @{term:def:discriminant/is
 So the Baily--Borel compactification of $\fentwo$ has five $0$-dimensional and nine $1$-dimensional @{term:def:hsd-boundary-component/boundary-components}, with the incidence of item 3 [@Ste91, §4.2, §4.4].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:enriques-degree-two-arithmetic"}
 
 $\gent = \rho^{-1}(M)$ contains $K$ (@prop:sterk-group-identification).
 
@@ -680,7 +680,7 @@ Any other admissible anti-isometry gives a preimage conjugate to $\gent$ in $\Or
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:gamma-transport-identity"}
 
 The @{term:def:metric-dual/discriminant-groups} of $U(2)$ and of $E_8(2)$ are the same in the two @{term:def:lattice/lattices}, because both @{term:def:lattice/lattices} contain those summands isometrically; $U$ contributes nothing. So the [canonical]{.other-sense} identification is an isometry of quadratic spaces, and $\gamma = \id$ is an anti-isometry because negating a $\ZZ/2\ZZ$-valued form changes nothing.
 The generators act on the discriminant through their own summands and trivially on the other, so the @{term:def:codomain-of-a-map/images} of the nine isometries of $\ten$ are the nine generators of the @{term:def:group/group} in @thm:coble-heegner-finite-orbits' first item and equal the $\gamma$-transport of @prop:gamma-en-two-gluing's @{term:def:codomain-of-a-map/image}.
@@ -758,7 +758,7 @@ For a @{term:def:numerical-polarization/polarization} $h$ of an @{term:def:enriq
 3. The $0$- and $1$-dimensional cusps of $\mathcal M_{\En,h}$ are the $\Gamma_h^+$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and planes of $\ten$, and $\Gamma_h^+\backslash\mathcal B(\ten)$ is computed for every $h$ [@SH23, §3.6, Tables 1 and 2].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:sh23-enriques-moduli-groups"}
 Reduction on the @{term:def:metric-dual/discriminant-group} identifies the possible @{term:def:group/groups} with the @{term:def:codomain-of-a-map/inverse-images} of the finite @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} of @{term:def:numerical-polarization/polarizations} (see [@SH23, equation (5)]).
 The @{term:def:group-orbit/orbit} and conjugacy calculation of [@SH23, Theorems 3.3 and 3.5] gives the $87$ classes.
 By [@SH23, Theorem 3.1] a vector of square $1240$ realizes the @{term:conv:stable-subgroup/stable} @{term:def:group/group}.
@@ -782,7 +782,7 @@ are bijections, where $\mathcal I_k$ denotes @{term:def:saturation/primitive} @{
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:sh23-full-preimage-positive-comparison"}
 
 Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite @{term:def:codomain-of-a-map/images}; its second gives the two @{term:def:group-orbit/orbit} bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The argument uses the spinor-negative elements of $\ker\rho$ in every object @{term:def:group-orbit/stabilizer}. An arbitrary proper subgroup of $\rho^{-1}(M_h)$ with the same finite @{term:def:codomain-of-a-map/image} need not contain these elements. The finite @{term:def:codomain-of-a-map/image} $M_h$ is determined by the @{term:def:numerical-polarization/polarization} family in [@SH23, §2, (5)].
 

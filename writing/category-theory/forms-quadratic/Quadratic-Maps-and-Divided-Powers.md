@@ -51,7 +51,7 @@ $$
 where $\pi_M([x])=p_M(x)$. The @{term:def:R-quadratic-maps/homogeneous-quadratic} module is presented by the corresponding @{term:def:kernel-cokernel/cokernel} with the additional relations $[rx]-r^2[x]$; equivalently, there is a natural epimorphism $P_R^2(M)\twoheadrightarrow\Gamma_R^2(M)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:universal-quadratic-presentations"}
 An $R$-module @{term:def:cells/morphism} $F_R(M)\to W$ is uniquely determined by its values $q(x)$ on the generators. Its restriction to $K_R(M)$ vanishes if and only if the @{term:def:R-quadratic-maps} $d_q$ is additive in both variables and satisfies $d_q(rx,sy)=rs\,d_q(x,y)$ and each @{term:def:R-quadratic-maps/second-scalar-cross-action} $q_{[r]}$ is $R$-linear. These are the conditions of @def:R-quadratic-maps; the @{term:def:kernel-cokernel/cokernel} universal property (@def:kernel-cokernel) establishes the first representing @{term:def:isomorphism-of-objects/isomorphism}. Adding $[rx]=r^2[x]$ forces homogeneity, giving the second representing @{term:def:isomorphism-of-objects/isomorphism}. The resulting degree-two homogeneous relations are the relations for the degree-two summand of the divided-power algebra.
 :::
 
@@ -67,7 +67,7 @@ between the quadratic-form presheaf of @def:form-presheaves and the @{term:def:R
 It is natural in $M$: for $f\colon M\to N$ it takes the @{term:def:pullback-square} $f^*$ of @def:form-presheaves to precomposition with $f$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:quad-presheaf-homogeneous"}
 
 By @def:form-presheaves, $\operatorname{Quad}_{R,W}(M)$ is the $R$-module of $R$-linear maps $\Gamma_R^2(M)\to W$, and $\gamma_M$ is universal among maps $q\colon M\to W$ with $q(rx)=r^2q(x)$ for all $r\in R$ and $R$-bilinear @{term:def:polarization-functors/polarization} $d_q$.
 These conditions say that $q_{[r]}=0$ for every $r$ and that $d_q$ is $R$-bilinear; since the zero map is a @{term:def:cells/morphism} of $R$-modules, they are exactly the conditions of @def:R-quadratic-maps for a @{term:def:R-quadratic-maps/homogeneous-quadratic-map}.

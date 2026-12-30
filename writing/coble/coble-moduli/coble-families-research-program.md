@@ -36,7 +36,7 @@ For each @{term:def:lattice/lattice} $M$ of @tbl-coble-lattices, the invariant $
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-lattices-genus-zero"}
 
 By @prop:coble-table-invariants, $r = 10+n$ and $a = 12-n$, so $22-r-a = 0$ and $r-a = 2n-2$.
 
@@ -47,7 +47,7 @@ By @prop:coble-table-invariants, $r = 10+n$ and $a = 12-n$, so $22-r-a = 0$ and 
 In the notation of [@CDL25, §5.4], the @{term:def:ample-line-bundle} lattice-polarized K3 functor $\mathrm{K3}_{M_1}^{a}$ for $M_1=E_{10}(2)\oplus A_1$ embeds into $\mathrm{K3}_{E_{10}(2)}$; its @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} is open in $\mcm_{\mathrm{Coble}}$, and its coarse space parametrizes marked @{term:def:coble-surface/coble-surfaces} with $n=1$ [@CDL25, Proposition 5.4.6]. The following paragraph records the analogous @{term:def:period-map/period} loci for every row $M$ of @{term:def:rank-of-free-module/rank} $10+n$: they are open in @{term:def:irreducible-closed-subset/irreducible-closed-subsets} of codimension $n-1$ in $\Gamma^\sharp_{\mathrm{Enr}}\backslash\mch(-2)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-families-in-enriques-moduli"}
 For the first row the extra $A_1$ imposes a single root hyperplane in the $E_{10}(2)$ @{term:def:hsd-period-domain/period-domain}.
 Restricting to the @{term:def:ample-line-bundle} locus gives the open @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and the marked interpretation of [@CDL25, Proposition 5.4.6].
 For the remaining rows apply the extension immediately after that proposition to the @{term:def:lattice/lattices} in [@CDL25, Table 5.1].
@@ -99,7 +99,7 @@ Let $M$ be an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/la
 3. They are the rows of @tbl-coble-lattices.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-row-is-g-zero"}
 
 $M$ is @{term:def:even-lattice/even} and @{term:def:saturation/primitive} in $\lkt$ of @{term:def:rank-of-free-module/rank} $r$, so $N \definedas M^{\perp\lkt}$ is @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $22 - r = a$ and @{term:def:signature} $(2,\, 19 - (r-1)) = (2,\, a-2)$, and its discriminant form is $q_N \cong -q_M$ [@Nik80, Cor. 1.6.2, printed p. 112].
 So $N$ is $2$-elementary with $a(N) = a$ and $\delta(N) = \delta$, and two applications of @thm:two-elementary-classification are needed: one to $M$, with $(\delta; t_+, t_-, a) = (\delta; 1, 21-a, a)$, and one to $N$, with $(\delta; 2, a-2, a)$.
@@ -125,7 +125,7 @@ Hence @tbl-coble-lattices has one row for each $n$ from $1$ to $10$ and two rows
 The triple $(14,8,0)$ lies on the @{term:def:facet-maximal-face/edge} and is a @{term:def:lattice/lattice}, but it is not one of the eleven: by (2) of the proof the complement $N$ of $(14,8,0)$ would be an @{term:def:even-lattice} of @{term:def:signature} $(2,6)$ with $(\delta; t_+, t_-, a) = (0; 2, 6, 8)$, and the condition attached to $a = t_+ + t_-$, which holds there with equality, requires $2 - 6 = -4 \equiv 0 \pmod 8$, which fails.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-row-ten-and-eleven"}
 
 The substitution $n = 12 - a$ bijects $\{2, \dots, 11\}$ with $\{10, \dots, 1\}$ and carries $(22-a, a, 1)$ to $(10+n, 12-n, 1)$; $a = 4$ is $n = 8$.
 The exclusion of $(14,8,0)$ is the computation of the proof of @thm:coble-row-is-g-zero read at its complement.
@@ -151,7 +151,7 @@ Consequently:
 3. $\bD(N_n)$ has complex dimension $10 - n$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-n-twist-form"}
 
 The complement column of @tbl-coble-lattices is @prop:coble-table-invariants, namely $N_n = \latI_{2,10-n}(2)$ in the ten rows with $\delta = 1$, and $N_n = U(2)^{\oplus 2} = (U^{\oplus 2})(2)$ in the row $(18,4,0)$, whose @{term:def:negative-index/negative-index} is $10 - 8 = 2$.
 The @{term:def:lattice/lattice} $\latI_{2,10-n}$ is @{term:def:odd-lattice/odd} unimodular of @{term:def:signature} $(2, 10-n)$ and $U^{\oplus 2}$ is @{term:def:even-bilinear-form/even} unimodular of @{term:def:signature} $(2,2)$, so in each row $N_n = B_n(2)$ with $B_n$ unimodular of that @{term:def:signature}.
@@ -174,7 +174,7 @@ An isometry of $T$ is an isometry of $B$, because the two forms differ by the sc
 4. For the @{term:def:invariant_coinvariant_lattices/invariant-lattices} $M=(17,5,1),(18,4,1),(19,3,1)$, $W_r(M)$ has infinite @{term:def:index} in $\Orth(M)$. Its fundamental chamber and @{term:def:reflection-in-a-vector/reflection} @{term:def:semitoroidal-compactification/semifan} still exist; this @{term:def:semitoroidal-compactification/semifan} is not a fan.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-n-boundaries-verdict"}
 
 (1) is @prop:coble-n-twist-form. For (2), the vector $(1,0,1)$ is @{term:def:saturation/primitive} and @{term:def:isotropic-subspace/isotropic} in the diagonal form $\operatorname{diag}(2,2,-2)$; the @{term:def:negative-index/negative-index} bounds the dimension of a @{term:def:isotropic-subspace/totally-isotropic-subspace} by one. The boundary interpretation is the isotropic-subspace description of Baily--Borel @{term:def:hsd-boundary-component/boundary-components}. For (3), a @{term:def:definiteness/positive-definite} @{term:def:lattice/lattice} has no nonzero @{term:def:isotropic-subspace/isotropic-vector}; its two oriented positive-plane components are points. For (4), use @thm:nonreflective-r-plus-a-22 and the fundamental-chamber and reflection-semifan definitions [@AE22, §3A and Definition 3.5]. Infinite @{term:def:covolume} excludes the fan property, not the chamber.
 :::
@@ -196,7 +196,7 @@ At each @{term:def:isotropic-subspace/isotropic} line $I$, compute the @{term:no
 For every $n$ the covering @{term:def:endomorphism-monoid/involution} $\sigma$ of the K3 cover $f\colon X\to S$ of @prop:coble-k3-cover is non-symplectic.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-cover-involution-nonsymplectic"}
 
 At a smooth point of the branch divisor $C_i\subset S$ the map $f$ is, in suitable coordinates, $(u,v)\mapsto (u,v^2)$, so $\sigma(u,w) = (u,-w)$ and $\sigma^*(\dd u\wedge \dd w) = -\dd u\wedge \dd w$.
 Over $\CC$, a nonzero global holomorphic two-form on the @{term:def:k3-surface/k3-surface} is nowhere vanishing and spans $H^0(X,\Omega_X^2)$. Its [pullback]{.other-sense} by $\sigma$ is therefore a scalar multiple. At a point of the branch curve the induced action on the cotangent determinant sends $\dd u\wedge\dd w$ to its negative; evaluating the global form at that fixed point forces the scalar to be $-1$. Thus the covering @{term:def:endomorphism-monoid/involution} is nonsymplectic.
@@ -211,7 +211,7 @@ $$
 Moreover, $\abs{mR}=\{mR\}$ for every positive integer $m$, so $R$ is not big. Thus the fixed divisor alone does not give the @{term:def:numerical-polarization/polarizing} divisor required for the stable-pair construction.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-n-recognizable-verdict"}
 
 The description of $R$ is @prop:coble-k3-cover(3); disjointness and $K_X=0$ give the intersection formula. If $D\sim mR$ is effective and $a_i$ is its multiplicity along $\bar C_i$, then
 $$
@@ -249,7 +249,7 @@ $$
 and its translates coarsen the @{term:def:reflection-in-a-vector/reflection} chamber decomposition. If $W_{\mathrm{irr}}=\{1\}$, the two decompositions coincide.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-n-semifan-verdict"}
 
 Each generalized @{term:def:closed-cone/cone} is the indicated union of @{term:def:reflection-in-a-vector/reflection} chambers [@AE22, Definition 9.1; @AEGS25, §5.2, p. 610]. For the trivial subgroup this union is $C$ itself.
 :::

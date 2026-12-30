@@ -37,7 +37,7 @@ $$
 The first equality also holds on the classical open substack.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:gamma-co-is-the-stack-monodromy"}
 
 *Marked families.* Put $M=S_\Co$, $T=T_\Co$, and fix the @{term:def:endomorphism-monoid/involution} $\rho=\id_M\oplus(-\id_T)$ of the unimodular K3 @{term:def:lattice/lattice} $\Lambda$. Its two eigensublattices are @{term:def:saturation/primitive}; the notation denotes the extension to $\Lambda$ through their discriminant gluing. By [@AEH24, Definition 2.2, Lemma 2.7 and Remark 2.8, manuscript pp. 4--6] and [@AE25, Theorem 3.11], the fine analytic space $M_\rho$ represents marked K3 families with an actual automorphism over the @{term:def:base-scheme/base}, its @{term:def:period-map/period-map} is locally an analytic @{term:def:isomorphism-of-objects/isomorphism}, and over a @{term:def:period-map/period} $x$ its points correspond to the Kähler chambers meeting the @{term:def:invariant_coinvariant_lattices/invariant-lattice}. Here $\rho$ has order two, $M$ has @{term:def:signature} $(1,10)$ and $T$ has @{term:def:signature} $(2,9)$, so the relevant [domain]{.other-sense} is the type IV @{term:def:hsd-period-domain/domain} with the anti-invariant root arrangement removed. The fibrewise quotient is the @{term:def:coble-surface} by @thm:coble-period-surjectivity(1)--(4); its relative quotient, multiplication and deck @{term:def:endomorphism-monoid/involution} over small analytic charts are constructed in @rmk:marked-coble-covers-after-huybrechts.
 
@@ -91,7 +91,7 @@ Together with @thm:gamma-co-sextic-group(3), this establishes the [strict]{.othe
 Fix the actual @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M_0$ with an ample-side chamber $C_0$ and ramification label $\alpha_0$ taken from a @{term:def:picard-general-coble} cover, and let the invariant-marked stack consist of the cover-retaining objects together with an isometry of their invariant integral cohomology local system to the constant $M_0$. At the component of the indicated basepoint its anti-invariant monodromy @{term:def:codomain-of-a-map/image} is precisely $\widetilde\Orth^+(T_\Co)$. This holds on the classical locus of that component too. The analogous assertion holds if the degree-two numerical class is retained, with the basepoint carrying the corresponding @{term:def:nef-cone/nef-class}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-invariant-marking-monodromy"}
 A @{term:not:paths-of-a-groupoid-quotient/loop} in the invariant-marked stack acts identically on $M_0$, so its discriminant action on $T_\Co$ is trivial by the unimodular gluing criterion. The oriented @{term:def:hsd-period-domain/period} component is preserved. Conversely let $g\in\widetilde\Orth^+(T_\Co)$. The pair $(\id_{M_0},g)$ respects the glue and extends integrally to the K3 @{term:def:lattice/lattice}. The @{term:def:path-connectedness} from a general @{term:def:period-map/period} $x$ to $gx$ in the fixed-chamber section of @thm:gamma-co-is-the-stack-monodromy uses actual families over analytic charts. Its invariant marking is constant and the endpoint re-marking is the identity on $M_0$, so this is a @{term:not:paths-of-a-groupoid-quotient/loop} in the invariant-marked stack with anti-invariant transport $g$ up to inversion. In the polarized case the same lift fixes the actual @{term:def:numerical-polarization/polarization} and the local nefness argument of that theorem supplies the required polarized charts. At any other basepoint in this component, conjugation by @{term:def:transport-and-monodromy/parallel-transport} identifies the @{term:def:codomain-of-a-map/images}; the @{term:conv:stable-subgroup/stable} positive subgroup is normal in the positive @{term:def:lattice-isometries}.
 :::
 
@@ -99,7 +99,7 @@ A @{term:not:paths-of-a-groupoid-quotient/loop} in the invariant-marked stack ac
 Let $\mathcal X$ be a connected analytic stack with an étale presentation by a smooth analytic manifold $N$, with locally biholomorphic @{term:def:globular-boundary} and @{term:def:globular-boundary/target} maps on its arrow space. Let $\mathcal V\subseteq\mathcal X$ be open and suppose that the complement in $N$ of its @{term:def:codomain-of-a-map/inverse-image} is a proper @{term:def:closed-analytic-subset} of positive codimension on each component. For a basepoint in $\mathcal V$, $\pi_1(\mathcal V)\to\pi_1(\mathcal X)$ is surjective.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:the-generic-locus-sees-the-whole-group"}
 Use the groupoid @{term:def:path-connectedness} description @lem:g-paths-exhaust-the-fundamental-groupoid. Represent a @{term:def:based-loop} by finitely many @{term:def:path-connectedness/paths} in $N$ and arrows at the junctions; choose small coordinate neighborhoods of the @{term:def:path-connectedness} endpoints and local bisections through the arrows. Move each intermediate junction off the @{term:def:closed-analytic-subset}, using the corresponding bisection to move its partner. This is possible because the @{term:def:codomain-of-a-map/inverse-image} of the open substack is [saturated]{.other-sense} and dense in every such coordinate neighborhood. Keep the basepoint fixed. Subdivide the original @{term:def:path-connectedness/paths} into finitely many coordinate balls, move the subdivision points into the same dense open set, and join the moved points within the complements in those balls. These complements are @{term:def:path-connectedness/unhyphenated} by the real-codimension-two argument of @thm:gamma-co-is-the-stack-monodromy. The original and replaced @{term:not:paths-of-a-groupoid-quotient/paths} with the short endpoint motions are homotopic in the coordinate balls, which are @{term:def:path-connectedness/contractible}; the bisections give the compatible arrow motions at their ends. Concatenation gives a stack homotopy rel basepoint. The resulting @{term:not:paths-of-a-groupoid-quotient/loop} lies entirely in $\mathcal V$, as required. @{term:def:pullback-of-local-system/initial-pullback-of-a-local-system} along the inclusion therefore has the same monodromy @{term:def:codomain-of-a-map/image} as the original.
 :::
 
@@ -108,7 +108,7 @@ Use the groupoid @{term:def:path-connectedness} description @lem:g-paths-exhaust
 The universal monodromy of $\bT$ on $\mcM^{\mathrm{cl}}_\Co$ is $\Orth^+(T_\Co)$ and in particular contains $\widetilde\Orth^+(T_\Co)$. It is generated by the chosen presentation @{term:def:codomain-of-a-map/image} $\Gamma_\Co(\bar B)$ and the transports $\rho(\lambda_r)$ of all arrows $r$ in the plane-model groupoid of @prop:pi1-of-the-plane-model-quotient. The integral @{term:def:codomain-of-a-map/image} of the particular effective labelled family remains the separate question @qst:gamma-co-sign-is-realised.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-on-the-coble-stack"}
 
 The [exact]{.other-sense} universal @{term:def:codomain-of-a-map/image} on the classical locus is @thm:gamma-co-is-the-stack-monodromy, proved by @{term:not:paths-of-a-groupoid-quotient/paths} of actual marked families and their endpoint @{term:def:isomorphism-of-objects/isomorphisms}. The generation statement is @prop:pi1-of-the-plane-model-quotient(3)--(4). The local system of the chosen labelled family is the @{term:def:pullback-of-local-system/pullback} of $\bT$ along $B\to\mcM^{\mathrm{cl}}_\Co$, so its @{term:def:codomain-of-a-map/image} is a subgroup of that universal @{term:def:codomain-of-a-map/image}.
 :::
@@ -120,7 +120,7 @@ The [exact]{.other-sense} universal @{term:def:codomain-of-a-map/image} on the c
 Let $\mathcal S\to B$ be a Coble family over a connected complex manifold with anti-invariant local system of @{term:def:stalk/fibre} $T_\Co$ (@def:coble-family-unpolarized). Choose the component $D^+\subset\bD(T_\Co)$ containing a marked @{term:def:period-map/period}. The @{term:def:codomain-of-a-map/image} of the monodromy on $T_\Co$ is contained in $\Orth^+(T_\Co)=\Theta_\bR(T_\Co)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:monodromy-is-spinor-positive"}
 
 @{term:def:transport-and-monodromy/initial-parallel-transport} is an isometry (@prop:local-system-of-lattices-monodromy). The @{term:def:period-map/period-map} on the connected universal cover of $B$ takes values in $D^+$. By equivariance (@eq-period-map-equivariance), a @{term:def:based-loop} takes a @{term:def:period-map/period} in $D^+$ to another point of $D^+$, hence its isometry @{term:def:group-orbit/preserves} that component.
 
@@ -136,7 +136,7 @@ For the unmarked stack the @{term:def:codomain-of-a-map/image} is all of $\Orth^
 The family and the local system of @lem:d2-unpolarised-family(3) and @lem:d2-local-system descend to the @{term:def:base-scheme/base} $B$ of the principal bundle of @lem:d2-plane-sextic-freeness(3), and the @{term:def:transport-and-monodromy/monodromy-group} of $\bT$ over $B$ is $\rho\qty{\pi_1(B,s)}=\rho\qty{\pi_1(V,s)}$, the @{term:def:group/group} $\Gamma_\Co(B)$ of the presentation $B$ (@def:gamma-co-groups(1)). It is distinct from $\Gamma_\Co=\Orth^+(T_\Co)$, the actual universal @{term:def:codomain-of-a-map/image} of @thm:gamma-co-is-the-stack-monodromy. The @{term:def:group/group} is a subgroup of $\Orth(T_\Co)$ and lies in $\Orth^+(T_\Co)$ (@lem:monodromy-is-spinor-positive).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-labelled-base-monodromy"}
 
 The family and $\bT$ are $\PGL_3$-equivariant (@lem:d2-unpolarised-family(3)), so they descend to the @{term:def:base-scheme/base} $B$ of the principal bundle $V\to B$. A @{term:def:based-loop} of $B$ lifts to a @{term:def:path-connectedness} of $V$ by local triviality and compactness of $[0,1]$; the lift ends at $gs$ for some $g\in\PGL_3$, and since $\PGL_3$ is connected a @{term:def:path-connectedness} from $e$ to $g$ turns it into a @{term:def:based-loop} of $V$ over the given @{term:def:based-loop}. Hence $\pi_1(V,s)\to\pi_1(B,[s])$ is surjective. The @{term:def:transport-and-monodromy/monodromy-group} of the descended system on $B$ is $\rho\qty{\pi_1(B,[s])}$, and its @{term:def:pullback-square} to $V$ is $\bT$, so it equals $\rho\qty{\pi_1(V,s)}=\Gamma_\Co(B)$, which is the labelled-base @{term:def:transport-and-monodromy/monodromy-group}. Transport is an isometry (@prop:local-system-of-lattices-monodromy), so $\Gamma_\Co(B)\leq\Orth(T_\Co)$, and the monodromy of a family over a connected @{term:def:base-scheme/base} lies in the component of the @{term:def:lattice-isometries} that @{term:def:group-orbit/preserves} the @{term:def:period-map/period} (@lem:monodromy-is-spinor-positive).
 :::
@@ -151,7 +151,7 @@ Let $B=V/\PGL_3$ and $\bar B=[B/S_{10}]$ with the genuine cover family of @lem:d
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:gamma-co-is-stable"}
 The two upper bounds follow from the actual labelled @{term:def:lattice/lattice} classes and unimodular gluing: the labelled @{term:def:group/group} fixes them, and the unlabelled @{term:def:group/group} permutes the ten exceptional classes, hence has discriminant action in $\Theta$. @{term:def:orientation-classes/initial-orientation} of the @{term:def:period-map/period} plane is preserved. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:codomain-of-a-map/image} of the marked $H,\Delta$ @{term:def:group-orbit/stabilizer} is $\Gamma_{10A_1}=\Orth^+(Q)\cap\bar\rho^{-1}(\Theta)$ by discriminant gluing. Indeed, every such marked isometry permutes the exceptional classes and fixes $H$, so its action on the discriminant of $Q$ lies in $\Theta$ by @lem:relabelling-discriminant-action. Conversely an isometry of $Q$ with this action pairs with the corresponding permutation on the span of $H,\Delta$. The pair @{term:def:group-orbit/preserves} the graph of the gluing isometry and therefore extends to the K3 @{term:def:lattice/lattice} by @cor:lifting-unimodular. It fixes $H$ and permutes $\Delta$, as required.
 
 The effective unlabelled nodal-sextic quotient is the orbifold of the [irreducible]{.other-sense} type $10A_1$ in [Yu--Zheng--Zhong, arXiv:2505.16727, Theorem 3.4, p. 8, Proposition 6.5(i), Proposition 6.6, p. 24, and Lemma 6.7, p. 25](https://arxiv.org/pdf/2505.16727). Its @{term:def:irreducible-closed-subset/irreducible} @{term:def:nodal-curve/nodal} hypothesis holds by the definition of $V$; the @{term:def:lattice/lattice} $P=\langle H\rangle\oplus A_1^{10}$ and the $S_{10}$ action on its discriminant are exactly those of @lem:d2-local-system. The cited statements prove an @{term:def:isomorphism-of-objects/isomorphism} of effective orbifolds
@@ -203,7 +203,7 @@ Let $\widehat V\to V$ be the $\mathbb C^*$-torsor of nonzero sextic equations in
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:sign-is-a-loop-of-the-labelled-base"}
 The tautological section trivializes the [base]{.other-sense} line on $\widehat V$, so the half-line is the relative anticanonical line and the family is globally defined. The invariant labelled classes are fixed and transport @{term:def:group-orbit/preserves} @{term:def:orientation-classes/orientation}, giving the @{term:conv:stable-subgroup/stable} positive upper bound. The maps $\widehat V\to V\to B$ are locally trivial with connected @{term:def:base-scheme/fibres} $\mathbb C^*$ and $\PGL_3$. Thus their maps on fundamental @{term:def:group/groups} are onto: lift a [base]{.other-sense} @{term:def:based-loop} and close it by a @{term:def:path-connectedness} in the @{term:def:injective-map/fibre}. All genuine cover lifts of this plane family have identical @{term:def:projective-action/projective} transport, since they differ locally by the central deck sign, and their quotient and branch are the same. Therefore @thm:gamma-co-is-stable(2) gives the full @{term:def:projective-action/projective} @{term:def:codomain-of-a-map/image} on $\widehat V$.
 
 For a fixed sextic equation $F$, the @{term:def:based-loop} of equations $tF$ with $|t|=1$ is a @{term:def:based-loop} of $\widehat V$ fixing the labelled nodes. Over the double cover $t=u^2$ it trivializes by scaling the covering coordinate by $u$; the @{term:def:path-connectedness} from $u=1$ to $u=-1$ therefore has monodromy the deck @{term:def:endomorphism-monoid/involution}, which acts as $-\id$ on $Q$. Together with @{term:def:projective-variety/projective} surjectivity this proves full integral @{term:def:codomain-of-a-map/image}. The @{term:def:based-loop} is constant after projecting to $V$ or $B$.
@@ -227,7 +227,7 @@ Let $\Gamma_\Co(B)$ and $\Gamma_\Co(\bar B)$ be the @{term:def:transport-and-mon
 2. On the @{term:not:d2-plane-sextic-base/unlabelled-base} $\bar B$, $\bar\rho(\Gamma_\Co(\bar B))\subseteq\Theta\definedas\gamma\,\bar\rho_M(\mathfrak S_{10})\,\gamma^{-1}$, where $\gamma\colon A_M\to A_N(-1)$ is the gluing isometry of @lem:coble-discriminant-actions-conjugate and $\mathfrak S_{10}$ permutes $e_1,\dots,e_{10}$ and fixes $e_0$. The @{term:def:group/group} $\Theta$ is isomorphic to $\mathfrak S_{10}$, of order $10!$, and is a proper subgroup of $\Orth(q_{T_\Co})$ of @{term:def:index} $2^{13}\cdot3\cdot17\cdot31=12\,951\,552$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-geometric-bound"}
 
 (1) is @thm:gamma-co-is-stable. For (2), a point of $\bar B$ is a sextic together with its ten nodes as a set (@not:d2-plane-sextic-base), so the class $e_0=f^*H$ of the @{term:def:pullback-of-divisor/pullback} of a line is the value of a global section of $\bV|_{\bar B}$, while the ten classes $e_1,\dots,e_{10}$ are permuted. A monodromy operator therefore fixes $e_0$ and acts on $M$ by an element of $\mathfrak S_{10}$, and @lem:coble-discriminant-actions-conjugate gives $\bar\rho(\Gamma_\Co(\bar B))\subseteq\gamma\bar\rho_M(\mathfrak S_{10})\gamma^{-1}$. That $\Theta\cong\mathfrak S_{10}$, and its @{term:def:index}, is the computation of the same paragraph: the classes $[e_i/2]$, $i\ge1$, are permuted among themselves and $[e_0/2]$ is fixed, so $\mathfrak S_{10}\to\Orth(q_M)$ is @{term:def:injective-map/injective}, $|\Theta|=10!$, and $[\Orth(q_{T_\Co}):\Theta]=\abs{\Orth(q_{T_\Co})}/10!=2^{13}\cdot3\cdot17\cdot31$ by @prop:coble-discriminant-group.
 :::
@@ -241,7 +241,7 @@ of @lem:d2-labelled-base-monodromy and @lem:d2-local-system(4), the @{term:def:b
 2. $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=\abs{\bar\rho\qty{\Gamma_\Co(\bar B)}}$, and $\bar\rho(\Gamma_\Co(\bar B))=\Theta$; so this @{term:def:index} is $\abs{\Theta}=10!=3\,628\,800$ (@prop:gamma-co-geometric-bound(2), @lem:relabelling-discriminant-action(3)).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:gamma-co-labelled-index"}
 
 The map $B\to\bar B$ is a principal $S_{10}$-bundle of stacks (@lem:d2-labelling-cover), so $\pi_1(B,s)$ is the @{term:def:kernel-cokernel} of the surjection $\pi_1(\bar B,s)\to S_{10}$; the classes $\varepsilon_i$ are permuted by the elements of $S_{10}$ and fixed by no other generator (@lem:d2-local-system(4)).
 
@@ -260,7 +260,7 @@ For the actual family on $B$ of @lem:d2-unpolarised-family, the monodromy is con
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-monodromy-in-discriminant-kernel"}
 The eleven classes in @lem:d2-local-system(2) are global @{term:def:transport-and-monodromy/flat-sections}, span the @{term:def:saturation/primitive} @{term:def:invariant_coinvariant_lattices/invariant-lattice}, and are fixed by transport. The discriminant actions on the two @{term:def:saturation/primitive} @{term:def:orthogonal-complement/orthogonal} @{term:def:lattice/lattices} in the unimodular K3 @{term:def:lattice/lattice} agree through their anti-isometry, so the action on $A_{T_\Co}$ is trivial. The Hodge two-plane @{term:def:orientation-classes/orientation} gives the positive condition. The @{term:def:projective-variety/projective} equality is @thm:gamma-co-is-stable, which applies the effective nodal-sextic orbifold theorem.
 :::
 
@@ -274,7 +274,7 @@ A nonempty intersection with the type IV @{term:def:hsd-period-domain/domain} re
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-arrangement-classes"}
 The two projections have denominator dividing two because the @{term:def:metric-dual/discriminant-groups} of the @{term:def:saturation/primitive} invariant and anti-invariant @{term:def:lattice/lattices} have @{term:def:exponent-of-abelian-group/exponent} two. The $H$-coefficient is zero by orthogonality, and $\gamma\ne0$ by primitivity of $L$ (it is a direct summand of the @{term:def:saturation/primitive} $M$). The equation follows by taking squares. A nonzero vector in a real space of @{term:def:signature} $(2,n)$ can be perpendicular to a positive-definite two-plane if and only if its square is negative: the @{term:def:orthogonal-complement/orthogonal-complement} of such a plane is @{term:def:definiteness/negative-definite}, and conversely the complement of a negative vector has @{term:def:maximal-positive-definite-subspace/positive-index} two. An @{term:def:isotropic-subspace/isotropic} projected vector therefore has no perpendicular @{term:def:period-map/period} in the [domain]{.other-sense}.
 
 Every @{term:def:2elementary-roots} $\delta\in Q$ itself is an allowed $r$, with $\lambda=0$, $\gamma=2\delta$. For an additional @{term:not:hyperbolic-polytope-setting/mirror} take $\lambda=\ell_1+\ell_2$, of square $-4$. The anti-isometric @{term:def:codomain-of-a-map/image} of $[\lambda/2]$ lies in the @{term:def:two-elementary-isotropic-types/characteristic} element's perpendicular of $A_Q$, is nonzero and has quadratic value $1$ modulo $2$. The hyperbolic-plane vector $u=e'-f'\in U(2)\subset Q$ is @{term:def:saturation/primitive} of square $-4$, and $[u/2]$ is another such [nonsingular]{.other-sense} class. The quadratic form on the @{term:def:two-elementary-isotropic-types/characteristic} perpendicular is @{term:def:polarization/nondegenerate} over $\mathbb F_2$ (@lem:coble-discriminant-blocks); Witt extension gives an isometry carrying one [nonsingular]{.other-sense} class to the other, and extend it by the identity on the @{term:def:two-elementary-isotropic-types/characteristic} line. By @thm:two-elementary-surjectivity [@Nik80, Theorem 3.6.3, p. 144], this finite isometry lifts to $\Orth(Q)$. Thus there is a @{term:def:saturation/primitive} $\gamma$ of square $-4$ with the required glued class. The vector $r=(\lambda+\gamma)/2$ lies in the @{term:def:unimodular/unimodular-lattice}, is perpendicular to $H$, and has square $-2$. Its @{term:not:hyperbolic-polytope-setting/mirror} meets the [domain]{.other-sense} and is not a short-root @{term:not:hyperbolic-polytope-setting/mirror}: proportional rational vectors of squares $-4$ and $-2$ would have squared ratio $2$ or $1/2$, impossible for a rational ratio.
@@ -289,7 +289,7 @@ Every @{term:def:2elementary-roots} $\delta\in Q$ itself is an allowed $r$, with
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2-vanishing-reflections"}
 Squares in $E_{10}(2)$ are multiples of four, which gives (1), and (2) is the preceding @{term:def:lattice/lattice} lemma. A @{term:def:reflection-in-a-vector/reflection} in a square-minus-two vector is integral and fixes every @{term:def:lattice-discriminant-class/discriminant-class}, because its difference on a @{term:def:lattice-discriminant-class} is an integral multiple of the root. It @{term:def:group-orbit/preserves} the @{term:def:hsd-period-domain/period} component by fixing a positive plane pointwise. Its @{term:def:projective-action/projective} @{term:def:codomain-of-a-map/image} is realized by @thm:gamma-co-is-stable. For a double-cover family extending across the origin as a transverse smoothing of a single @{term:def:ordinary-double-point}, local monodromy is the Picard--Lefschetz @{term:def:reflection-in-a-vector/reflection} (see [@Huy16, Chapter 7, §5.4, proof of Proposition 5.5]). Part (4) follows from the full equation-marked @{term:def:codomain-of-a-map/image} in @prop:sign-is-a-loop-of-the-labelled-base.
 :::
 
@@ -303,7 +303,7 @@ The universal K3 cover family does not descend to the intrinsic @{term:def:hsd-p
 Let $\bar B$ be the @{term:not:d2-plane-sextic-base/unlabelled-base} of @def:coble-family-unpolarized(2), let $\mcx\to\mcs\to\bar B$ be the family of @lem:d2-unpolarised-family(3), and let $\bT$ be the local system of @lem:d2-local-system. Let $T=10A_1$, let $\mcv_T$ be the space of sextics of type $T$ and $\mcm_T=\mcv_T/\PGL_3$ [@YZZ25, §2.1], and let $Q_F=P_F^{\perp\Lambda_F}$ be the local system of [@YZZ25, §3.1]. Then the family $\mcx\to\mcs\to\bar B$ and the family $X_F\to\mcv_T$ of [@YZZ25, §2.3] have the same [base]{.other-sense} up to labelling, the same @{term:def:base-scheme/fibres}, and stalkwise the same @{term:def:lattice/lattice} with the same generators; the local system $\bT$ has @{term:def:stalk/stalk} $Q_F$ and the generating classes $H_F,\ell_1,\dots,\ell_{10}$ of [@YZZ25, §3.1]. Their @{term:def:projective-variety/projective} equivariant [comparison]{.other-sense} is @thm:gamma-co-is-stable; an integral [comparison]{.other-sense} also requires equality of the central characters.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:d2a-family-is-yzz"}
 
 *The [bases]{.other-sense}.* A point of $\bar B$ is an @{term:def:irreducible-closed-subset/irreducible} plane sextic with its ten nodes as a set (@not:d2-plane-sextic-base), that is a sextic of the [irreducible]{.other-sense} type $T=10A_1$; a sextic of type $T$ determines its singular set, so forgetting the labelling is a surjection $V\to\mcv_T$ whose @{term:def:base-scheme/fibres} are the $10!$ orderings of the nodes, and quotienting by $S_{10}$ and $\PGL_3$ identifies $\bar B$ with $\mcm_T$.
 
@@ -330,7 +330,7 @@ $$[\Orth^+(T_\Co):\Gamma_{10A_1}]=\frac{\abs{\Orth(q_{T_\Co})}}{10!}=2^{13}\cdot
 4. $\widetilde\Orth^+(T_\Co)\subsetneq\Gamma_{10A_1}\subsetneq\Orth^+(T_\Co)$. The actual effective-family @{term:def:codomain-of-a-map/images} satisfy $\Gamma_\Co(B)\subseteq\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$ and $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=10!$ by @lem:gamma-co-labelled-index. Both [projective]{.other-sense} @{term:def:codomain-of-a-map/images} are the entire corresponding @{term:def:projective-action/projective} @{term:def:group/groups}, by @thm:gamma-co-is-stable. Both integral indices in the corresponding ambient @{term:def:group/group} are equal and at most two. The unmarked stack has the full positive @{term:def:group/group}, and is not the unlabelled presentation.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:gamma-co-sextic-group"}
 
 (0). A point of $\bar B$ is an @{term:def:irreducible-closed-subset/irreducible} plane sextic with its ten nodes as a set (@not:d2-plane-sextic-base), which is the datum of a sextic of the [irreducible]{.other-sense} type $T=10A_1$ in the sense of [@YZZ25, §2.1]; reducible sextics with ten nodes form a different type and are not points of $\bar B$. By @lem:d2a-family-is-yzz the two families have the same [base]{.other-sense}, the same @{term:def:base-scheme/fibres} and stalkwise the same @{term:def:lattice/lattice}.
 
@@ -356,7 +356,7 @@ $P\Gamma_T=\Gamma_T/\{\pm\id\}$, and [@YZZ25, §6.1] states that $P\Gamma_T\back
 3. The universal unmarked stack has $\Gamma_\Co=\Orth^+(T_\Co)$ and the actual degree-two stack has $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The @{term:conv:stable-subgroup/stable} quotient is associated instead to the invariant-marked stack (@cor:coble-invariant-marking-monodromy).
 :::
 
-::: {.proof}
+::: {.proof proves="cor:gamma-co-inclusions"}
 By @thm:gamma-co-is-stable the @{term:def:projective-variety/projective} labelled @{term:def:codomain-of-a-map/image} is the whole projectivization of the @{term:conv:stable-subgroup/stable} @{term:def:group/group}.
 The @{term:def:kernel-cokernel} of projectivization consists of the two signs, giving the @{term:def:index} bound.
 The @{term:def:based-loop} of @prop:sign-is-a-loop-of-the-labelled-base supplies the missing possibility $-\id$ in the nonzero-equation family, and the deck transformation supplies it in the cover presentation.
@@ -379,7 +379,7 @@ $$1\to\pi_1(B)\to\pi_1(\bar B)\to S_{10}\to1.$$
 5. The classical universal stack is the quotient by the full plane-model groupoid of @prop:coble-stack-as-quotient, not merely the quotient by node permutations. Its @{term:def:codomain-of-a-map/image} is $\Gamma_\Co=\Orth^+(T_\Co)$; the effective unlabelled presentation has strictly smaller @{term:def:codomain-of-a-map/image}. In particular the universal discriminant @{term:def:codomain-of-a-map/image} cannot be obtained from the labelled monodromy and permutations alone.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:gamma-co-from-the-labelled-stack"}
 (1)--(3) are @lem:d2-label-lift, @thm:gamma-co-is-stable and @lem:relabelling-discriminant-action. A @{term:def:based-loop} preserving the labels fixes the @{term:def:invariant_coinvariant_lattices/invariant-lattice} pointwise, and a permutation of those labels acts faithfully on its exponent-two @{term:def:metric-dual/discriminant-group}; this gives the @{term:def:index} independently of the central sign. (4) follows since an automorphism @{term:def:group-orbit/preserves} the Hodge plane and the @{term:def:group-orbit/stabilizer} on $T_\Co$ is finite (@lem:period-stabiliser-finite). On the specified generic locus the only possible actions are the two scalar signs, and both occur by deck inertia. For the level-two assertion use the integral @{term:def:orthogonal-sum/orthogonal} decomposition $\Pic(S)=\ZZ K_S\perp K_S^\perp$ (since $K_S^2=-1$), and $M=\Pic(S)(2)$. Thus
 $$A_M=\langle f^*K_S/2\rangle\perp (K_S^\perp/2K_S^\perp).$$
 Every surface automorphism fixes $K_S$. The level-two condition makes its action on the second summand the identity; consequently it fixes all of $A_M$, and gluing gives trivial action on $A_T$. This applies to the subgroup $W_{10}(2)$ in the @{term:def:codomain-of-a-map/image} of $\Aut(S)$ for @{term:def:unnodal-coble-point-set/unnodal-coble-surfaces} by [@CD12, Theorem 3.5]. The discriminant action of arbitrary special-object automorphisms need not be settled by that theorem. (5) follows from @thm:gamma-co-is-the-stack-monodromy on the classical locus and @thm:gamma-co-sextic-group(3), since the latter @{term:def:group/group} has @{term:def:index} $12\,951\,552$ in $\Orth^+(T_\Co)$. The generation by all the plane-model arrows (including isotropy) is @prop:pi1-of-the-plane-model-quotient.
@@ -409,7 +409,7 @@ The right side is the extension across a transverse, unramified smoothing on the
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-boundary-integral-vhs"}
 
 *Analytic [comparison]{.other-sense} of the objects.* A locally @{term:def:projective-morphism-of-schemes/projective} family of proper complex spaces with an @{term:def:endomorphism-monoid/involution} is, locally on its analytic @{term:def:base-scheme/base}, embedded in a relative @{term:def:projective-morphism-of-schemes} by a power of an @{term:def:ample-line-bundle/ample-line-bundle} with the exchange linearization. The analytic relative Hilbert functor of @{term:def:projective-morphism-of-schemes/projective} @{term:def:scheme-as-lrs/schemes} over $\CC$ is @{term:def:classifying-object/represented} by the analytification of the algebraic Hilbert @{term:def:scheme-as-lrs/scheme}: Simpson, “Moduli of @{term:def:permutation-representation/representations} of the fundamental @{term:def:group/group} of a smooth @{term:def:projective-variety} I”, [Proposition 5.3](https://www.numdam.org/item/PMIHES_1994__79__47_0.pdf), a [comparison]{.other-sense} of the @{term:def:flat-morphism/flat} coherent-quotient functors over analytic @{term:def:base-scheme/bases}. Applied to the structure-sheaf quotient, this represents the embedded @{term:def:flat-morphism/flat} family; the equivariant @{term:def:isomorphism-of-objects/isomorphism} data are @{term:def:classifying-object/represented} by the graph Hilbert functor on the product, with both projections @{term:def:isomorphism-of-objects/isomorphisms}, and the composition and @{term:def:endomorphism-monoid/involution} equations are preserved by analytification. Conversely the algebraic charts give analytic families, so these local identifications and descent on both sides prove the @{term:def:equivalence-of-objects} on objects and arrows, including nonreduced complex @{term:def:base-scheme/bases}. Choosing the @{term:def:ample-line-bundle} bundle only on a chart is sufficient, because the @{term:def:isomorphism-of-objects/isomorphism} graphs concern the unpolarized families. Smooth surjective algebraic atlases analytify to locally [split]{.other-sense} covers, and the @{term:def:isomorphism-of-objects/isomorphism} [comparisons]{.other-sense} identify their descent data. For a smooth Coble cover as in @def:coble-moduli-functor, local projectivity follows from the relative @{term:def:ample-line-bundle} line construction in @thm:gamma-co-is-the-stack-monodromy; the quotient identification of @lem:involution-stack works also analytically (finite invariants and the local double cover equation). This gives the [comparison]{.other-sense} for the analytic Coble stack. The inverse contraction/resolution constructions also agree with their analytic versions: in @{term:def:projective-variety/projective} local charts they are the relative section Proj and the blowup of the intrinsic fixed ideal; the latter agrees by the Rees algebra construction, and its [canonical]{.other-sense} inverse is unique. These [comparisons]{.other-sense} identify the universal families.
 
@@ -444,7 +444,7 @@ The construction of @thm:coble-equivariant-one-node-boundary admits a numerical 
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:coble-one-node-boundary-degree-two"}
 
 For any @{term:def:scheme-as-lrs/scheme} chart of $\mathcal P$, the structure sheaf of the @{term:def:classifying-object/universal-family} has direct [image]{.other-sense} $\OO_Y$ universally, by the @{term:def:base-scheme/fibre} cohomology and proper @{term:def:flat-morphism/flat} @{term:def:base-scheme/base-change}. The relative Picard functor is the fppf sheafification of line-bundle classes, @{term:def:classifying-object/represented} by an algebraic space by [@stacks-0D24], and @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} by the relative Picard stack construction. The fixed subsheaf under the @{term:def:endomorphism-monoid/involution} is @{term:def:classifying-object/represented} by the equalizer. It is étale over the @{term:def:base-scheme/base}: for square-zero thickenings the [ordinary]{.other-sense} line-bundle obstruction of an invariant class lies in the invariant part of $H^2(\OO)$ with the @{term:def:base-scheme/base} ideal as coefficients, which vanishes by the eigenspace computation in @thm:coble-equivariant-one-node-boundary. The relative first cohomology vanishes as well, so the extension of the class is unique locally. These are computations for relative classes, not for bundles with a fixed trivialization; locally one represents the class by a line bundle and may choose a linearization as in the proof of that theorem. Thus existence and uniqueness descend and the fixed relative Picard functor is formally étale, hence étale.
 
@@ -475,7 +475,7 @@ It respects the limiting Hodge filtrations, arrows and inertia. Its @{term:def:i
 For a family classified by a @{term:def:cells/morphism} $B\to\mathcal D^{\mathrm{an}}$, its Coble local system is the @{term:def:pullback-of-local-system/pullback} of this universal boundary system. This statement concerns the fixed anti-invariant @{term:def:lattice/lattice}, which need not be the full @{term:not:k3-automorphism-data/transcendental-lattice} at a special Picard @{term:def:injective-map/fibre}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-family-identification"}
 @thm:coble-equivariant-one-node-boundary identifies $\mathcal D$ with the actual cover-retaining Coble stack by contraction and blowup of the fixed section, compatibly with arbitrary @{term:def:base-scheme/base-change} and arrows. @thm:coble-boundary-integral-vhs proves the displayed integral [comparison]{.other-sense} using the universal transverse smoothing, Picard--Lefschetz invariants and integral specialization. The numerical refinement and its @{term:def:numerical-polarization/polarization} compatibility are @cor:coble-one-node-boundary-degree-two.
 
 The operation $j_*$ here is performed on that universal unramified transverse smoothing before restriction and @{term:def:pullback-square}. It cannot be recomputed after an arbitrary ramified change of smoothing parameter: after $t=u^2$ the local @{term:def:reflection-in-a-vector/reflection} monodromy becomes trivial, but the specialization @{term:def:codomain-of-a-map/image} remains $\delta^\perp$, not the larger @{term:def:invariant_coinvariant_lattices/invariant-lattice}. This is the base-change distinction in @thm:coble-boundary-integral-vhs.
@@ -501,7 +501,7 @@ $$
 The @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(\ZZ\delta)$ on $T_\Co=\delta^\perp$ equals the @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(\delta)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-monodromy-in-stabilizer"}
 A @{term:not:paths-of-a-groupoid-quotient/loop} of the degree-two cover stack @{term:def:group-orbit/preserves} the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M$, the global ramification class $\alpha=-\pi^*K_S$, and the specified relative-Picard class $\tilde h$. The two-label ambient-image calculation in the proof of @thm:gamma-co-is-the-stack-monodromy shows, by integral unimodular gluing, that the restriction to $T_\Co$ of this ambient @{term:def:group-orbit/stabilizer} is exactly $R_{\gent}$. @{term:def:transport-and-monodromy/initial-parallel-transport} @{term:def:group-orbit/preserves} the chosen connected component of the oriented Hodge two-plane, so its @{term:def:codomain-of-a-map/image} lies in the positive subgroup. That theorem proves the reverse inclusion by marked @{term:def:path-connectedness/paths}.
 
 If an element of $\gent$ carries $\delta$ to $-\delta$, composing with $s_\delta$ fixes $\delta$ and does not change its restriction to $\delta^\perp$. The @{term:def:reflection-in-a-vector/reflection} $s_\delta$ acts trivially on the @{term:def:metric-dual/discriminant-group} and belongs to $\gent$, as in @prop:gamma-co-images. Thus the two @{term:def:group-orbit/stabilizers} have the same restriction @{term:def:codomain-of-a-map/image}.
@@ -515,7 +515,7 @@ Put $R=R_{\gent}=\bar\rho^{-1}(P)$ as in @prop:gamma-co-images(3), and $H=R\cap\
 4. $\Gamma_{\Co,2}=H=\Gamma^{\mathrm{cong}}_{\Co,2}\cap\Orth^+(T_\Co)=\Gamma^{\mathrm{Hdg}}_{\Co,2}$. The four-label @{term:def:hsd-arithmetic-subgroup/arithmetic} centralizer has this @{term:def:codomain-of-a-map/image}, but the memberwise chamber-preserving @{term:def:codomain-of-a-map/image} need not have it at a special direct-construction member, as @thm:reflected-pair-integral-gluing and @prop:direct-eq-heegner explain.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-monodromy-versus-enriques"}
 The geometric monodromy equality, including the @{term:def:orientation-classes/orientation} inclusion and the reverse inclusion by actual @{term:not:paths-of-a-groupoid-quotient/paths}, is @thm:gamma-co-is-the-stack-monodromy. The @{term:def:reflection-in-a-vector/reflection} assertion is @prop:gamma-co-reflective-set(2). Its other coset proves the component @{term:def:index} two and, with the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:index} $67\,456$ from @prop:gamma-co-images(3), the asserted @{term:def:index} in the full @{term:def:group/group}. The definitions and @prop:direct-eq-heegner identify the @{term:def:arithmetic-group/arithmetic-groups}; the restriction on the memberwise special chamber is essential.
 :::
 
@@ -531,7 +531,7 @@ Let $H=R_{\gent}\cap\Orth^+(T_\Co)$ and $\Gamma_{10A_1}=\Orth^+(T_\Co)\cap\bar\r
 4. $[H:\Gamma_{\Co,2}]=1$ and $[R_{\gent}:\Gamma_{\Co,2}]=2$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-monodromy-equality-false"}
 Assertion (3) is @thm:gamma-co-is-the-stack-monodromy. For (2), reduction on the positive @{term:def:group/group} is onto, since a @{term:def:reflection-in-a-vector/reflection} in the @{term:def:discriminant-rep/discriminant-kernel} changes the component, and the finite @{term:def:group-orbit/stabilizer} indices are @prop:gamma-co-images(3) and @thm:gamma-co-sextic-group(3). Containment of $H$ in $\Gamma_{10A_1}$ would force the @{term:def:index} of the latter to be no greater, contrary to the displayed numbers. Together with (3) this proves (1). $\bar B$ retains a plane presentation and does not classify all Coble covers (@prop:coble-plane-model-comparison). Finally (4) follows from (3) and the component @{term:def:index} in @thm:coble-monodromy-versus-enriques(2).
 :::
 
@@ -549,7 +549,7 @@ if and only if both
 2. $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\Co,2}$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-monodromy-reverse-reduction"}
 Since $R_{\gent} = \bar\rho^{-1}(P)$ and $\widetilde\Orth^+(T_\Co) = \ker\bar\rho\intersect\Orth^+(T_\Co)$, the @{term:def:group/group} $R_{\gent}\intersect\Orth^+(T_\Co)$ is the preimage in $\Orth^+(T_\Co)$ of $P$.
 
 If (1) and (2) hold and $g\in R_{\gent}\intersect\Orth^+(T_\Co)$, choose $\gamma\in\Gamma_{\Co,2}$ with $\bar\rho(\gamma) = \bar\rho(g)$, which (1) permits; then $g\gamma^{-1}\in\Orth^+(T_\Co)$ and $\bar\rho(g\gamma^{-1}) = \id$, so $g\gamma^{-1}\in\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\Co,2}$ by (2), and $g\in\Gamma_{\Co,2}$.

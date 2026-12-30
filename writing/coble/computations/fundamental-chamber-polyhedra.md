@@ -32,7 +32,7 @@ The set $C$ of @cons:chamber-cone is a polyhedral @{term:def:closed-cone/cone} w
 When $C$ is pointed, its only vertex as a polyhedron is $0$, which is not a point of $\HH^n_L$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:chamber-cone-apex"}
 
 Every hyperplane $\beta_L(r_i,-) = 0$ passes through $0$, and $C$ is the intersection of the corresponding @{term:def:closed-half-space/closed-half-spaces}, so $C$ is a polyhedral @{term:def:closed-cone/cone} with apex $0$.
 A pointed polyhedral @{term:def:closed-cone/cone} has $0$ as its only vertex.
@@ -54,7 +54,7 @@ Under these conditions $C \iscontainedin \overline{C_L^+}$ and the closure of $C
 The rays with $v^2 > 0$ are the [ordinary]{.other-sense} vertices and the rays with $v^2 = 0$ the ideal vertices of @prop:polytope-vertex-subdiagram, so by @thm:coxeter-polytope-volume(2) the polytope is compact exactly when no extremal ray is @{term:def:orthogonal-complement/isotropic}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:chamber-cone-criterion"}
 
 *The three conditions are necessary.*
 If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral @{term:def:closed-cone/cone} meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
@@ -121,7 +121,7 @@ For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a @{t
 In the ultraparallel case $t=4\cosh^2 d$, where $d$ is the distance between the @{term:not:hyperbolic-polytope-setting/mirrors} (@def:hyperbolic-model).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:bond-invariant-rational"}
 
 By @prop:primitive-root-integrality,
 $$
@@ -165,7 +165,7 @@ Consequently the only finite orders of $s_vs_w$ are $2,3,4$. Order $3$ requires 
 In the @{term:def:definiteness/hyperbolic} case a mixed-length pair of distinct @{term:not:hyperbolic-polytope-setting/mirrors} cannot be asymptotically @{term:def:coxeter-vinberg-diagram/parallel}. A nonorthogonal mixed-length @{term:not:coxeter-polytope-faces} pair meets at angle $\pi/4$ when $|k|=1$, and is ultraparallel when $|k|\geq2$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:two-elementary-bond-values"}
 
 By @thm:2elementary-roots-characterization, a negative root has square $-2$ or $-4$, with @{term:def:lattice-divisibility/divisibility} $2$ in the latter case. Thus whenever one of the roots is long, $p$ is [even]{.other-sense}. Substitution into @def:bond-invariant gives the three families. In particular $t=1$ occurs only in the equal-square families, $t=2$ only in the mixed-square family, and $t=3$ in none of them. For mixed [lengths]{.other-sense}, $t=4$ would require $k^2=2$. The order and geometric assertions follow from @prop:bond-invariant-rational.
 :::

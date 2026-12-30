@@ -13,7 +13,7 @@ Let $S$ be a smooth @{term:def:projective-variety/projective} rational surface a
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:sym-cotangent-birational"}
 
 *On $\PP^2$.* The Euler sequence $0\to\Omega^1\to\OO(-1)^{\oplus3}\to\OO\to0$ embeds $\Omega^1$ in $\OO(-1)^{\oplus3}$, hence $\operatorname{Sym}^m\Omega^1$ in $\operatorname{Sym}^m\qty(\OO(-1)^{\oplus3})\cong\OO(-m)^{\oplus N}$, whose sections vanish for $m\geq1$. So $H^0\qty(\PP^2,\operatorname{Sym}^m\Omega^1)=0$.
 
@@ -90,7 +90,7 @@ Let $S$ be a smooth complex @{term:def:projective-variety/projective} surface, l
 3. Hence the double point of $Z$ over $E$ is an @{term:def:nodal-curve} in case 1 and an @{term:def:two-elementary-isotropic-types/ordinary} cusp in case 2.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-double-point-of-the-sextic"}
 
 The @{term:def:pullback-square} $\pi^*E$ has square $2E^2=-2$. Its restriction as a double cover of $E\cong\PP^1$ is given by a section of a degree-two line bundle, with zero divisor $C|_E$. Two simple zeros give a smooth connected double cover of genus zero by Riemann–Hurwitz. One double zero gives a square section over $\CC$, and hence two copies of $\PP^1$ meeting transversely at the unique zero: locally the equation of the restriction is $w^2=y^2u(y)$ with $u(0)\neq0$. Since $K_X=\pi^*(K_S+C/2)$ is numerically trivial, @{term:not:divisor-adjunction/adjunction} gives square $-2$ for each smooth rational component.
 
@@ -107,7 +107,7 @@ Let $S$ be a @{term:def:coble-surface} in the sense of [@DZ99, Introduction] —
 4. Suppose the ten $p_i$ are distinct points of $\PP^2$. Then $Z$ has exactly ten double points, each of $\delta=1$, and each is an @{term:def:nodal-curve} or an @{term:def:two-elementary-isotropic-types/ordinary} cusp; the node occurs exactly when $C$ meets $E_i$ in two distinct points and the cusp exactly when it meets it in one point of multiplicity two (@lem:coble-double-point-of-the-sextic). In the plane model of [@DZ99, §5.1] the ten points are distinct as soon as the nine @{term:def:base-point-linear-system/base-points} of the Halphen pencil are, which is the case of the classical class (@rmk:which-coble-surfaces-have-a-plane-model).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-smooth-antibicanonical-is-a-plane-blowup"}
 
 *1.* By hypothesis $C\equiv-2K_S$. Since $S$ is rational, [@DZ99, Lemma 1.2(1)] computes the [arithmetic]{.other-sense} genus of a divisor as $\pa(D)=h^0(D+K_S)$, so $\pa(C)=h^0(-K_S)=0$ because $\abs{-K_S}=\emptyset$; a smooth connected curve of [arithmetic]{.other-sense} genus $0$ is $\PP^1$. @{term:not:divisor-adjunction/initial-adjunction} on $S$ then gives $-2=2\pa(C)-2=C^2+K_S\cdot C=4K_S^2-2K_S^2$, that is $K_S^2=-1$ and $C^2=4K_S^2=-4$. For minimality, a nontrivial birational @{term:def:cells/morphism} of $S$ onto another @{term:def:coble-surface} $S'$ presents $S$ as the blow-up of $S'$ at $k\geq1$ points, so $K_S^2=K_{S'}^2-k$, which with $K_{S'}^2\leq-1$ for every @{term:def:coble-surface} (see [@DZ99, §1.1]) contradicts $K_S^2=-1$; that is the statement of [@DZ99, §1.1] that a @{term:def:coble-surface} with $K^2=-1$ is [minimal]{.other-sense}.
 
@@ -125,7 +125,7 @@ Let $S$ be a @{term:def:coble-surface} in the sense of [@DZ99, Introduction] —
 Let $S$ be as in @thm:coble-smooth-antibicanonical-is-a-plane-blowup. An @{term:def:irreducible-closed-subset/irreducible} curve $D\subset S$ with $D^2<0$ is $C$, or a $(-1)$-curve with $D\cdot C=2$, or a $(-2)$-curve with $D\intersect C=\emptyset$ [@CD12, Lemma 2.1(2)]. If $\pi\colon S\to\PP^2$ is a birational @{term:def:cells/morphism} and a centre $p_j$ of $\pi$ lies on the @{term:def:strict-transform} of the exceptional curve of an earlier centre $p_i$, then the @{term:def:strict-transform} in $S$ of the exceptional curve of $p_i$ is a $(-2)$-curve.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-negative-curves"}
 
 Let $D\neq C$. Then $D\cdot C\geq0$, so $D\cdot K_S\leq0$, and $2\pa(D)-2=D^2+D\cdot K_S<0$ gives $\pa(D)=0$ and $D^2+D\cdot K_S=-2$. So $D$ is a smooth rational curve with $(D^2,D\cdot K_S)$ equal to $(-1,-1)$ or $(-2,0)$, and $D\cdot C=-2D\cdot K_S$ is $2$ or $0$. The @{term:def:strict-transform} $R$ of the exceptional curve of $p_i$ is a smooth rational curve with $R^2\leq-2$, and $R\neq C$ because $\pi$ contracts $R$ and does not contract $C$.
 :::
@@ -136,7 +136,7 @@ Let $D\neq C$. Then $D\cdot C\geq0$, so $D\cdot K_S\leq0$, and $2\pa(D)-2=D^2+D\
 2. Let $Z\subset\PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} rational sextic whose singular points, the infinitely near ones included, are double points, and let $S_Z\to\PP^2$ be the composite of the blow-ups at the singular points of $Z$ and of its successive @{term:def:strict-transform/strict-transforms}. Then $S_Z$ is a blow-up of $\PP^2$ at ten points, the @{term:def:strict-transform} $C$ of $Z$ is a smooth rational curve, $\abs{-2K_{S_Z}}=\theset{C}$ and $\abs{-K_{S_Z}}=\emptyset$. So $S_Z$, with the double cover branched along $C$ and its @{term:def:endomorphism-monoid/involution}, is an object of $\mcM_\Co$ over $\CC$ (@def:coble-moduli-functor).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-plane-models-are-double-point-sextics"}
 
 *1.* Let $E_i\subset S$ be the total transform of the exceptional curve of $p_i$ and $m_i\definedas\mult_{p_i}C_{i-1}$. Each blow-up subtracts $m_i$ times the exceptional curve from the total transform of $C_{i-1}$, so $[C]=6H-\tsum_im_iE_i$ in $\Pic(S)=\ZZ H\oplus\bigoplus_i\ZZ E_i$. By @thm:coble-smooth-antibicanonical-is-a-plane-blowup(2), whose step *5* uses only that $\pi$ is a birational @{term:def:cells/morphism} onto $\PP^2$, $[C]=6H-2\tsum_iE_i$; hence $m_i=2$. A singular point of some $C_i$ that is not a later centre has a neighbourhood mapped isomorphically from $S$, and $C$ is smooth; so every singular point of every $C_i$ is a centre. The count is @thm:coble-smooth-antibicanonical-is-a-plane-blowup(3).
 
@@ -169,7 +169,7 @@ These normal-form and factorization calculations are also given in `computations
 Let $d\in E_8$ with $d^2\equiv2\pmod4$. Then $d=\alpha+2y$ with $\alpha\in E_8$ a root and $y\in E_8$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:e8-classes-of-roots-modulo-two"}
 
 The form $\bar q_{E_8}$ of @lem:even-unimodular-mod-two-form has $136$ zeros on the $256$ classes of $E_8/2E_8$, so it takes the value $1$ on $120$ classes, and $d$ lies in one of them. A root $\alpha$ has $\bar q_{E_8}(\alpha)=1$. If two roots $\alpha\neq\beta$ are congruent modulo $2E_8$, then $(\alpha-\beta)^2\leq-8$, a nonzero element of $2E_8$ having square at most $-8$, so $\alpha\cdot\beta=-2-\tfrac12(\alpha-\beta)^2\geq2$ and $\beta=-\alpha$ by the Cauchy--Schwarz inequality. So the $240$ roots (@ex:E8-roots) fill $120$ classes, which are all the classes on which $\bar q_{E_8}=1$.
 :::
@@ -179,7 +179,7 @@ The form $\bar q_{E_8}$ of @lem:even-unimodular-mod-two-form has $136$ zeros on 
 Let $S$ be as in @thm:coble-smooth-antibicanonical-is-a-plane-blowup, and suppose that $S$ contains $(-2)$-curves $N_1,\dots,N_8$ whose @{term:def:nodal-curve/dual-graph} is the Dynkin diagram $E_8$. Then $S$ contains no ten pairwise disjoint $(-1)$-curves. In particular no birational @{term:def:cells/morphism} $S\to\PP^2$ has ten distinct centres, and $S$ is not classical.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-e8-configuration-excludes-ten-distinct-centres"}
 
 The @{term:def:lattice/lattice}. The Gram matrix of the classes $[N_k]$ is the negative of the @{term:def:cartan-matrix} of $E_8$, of determinant $1$; so they span an @{term:def:even-lattice/even} negative-definite unimodular sublattice $\Lambda\subset\Pic(S)$ of @{term:def:rank-of-free-module/rank} $8$, which is $E_8$ (@thm:E8-characterization); so $\Pic(S)=\Lambda\oplus\Lambda^{\perp}$ with $\Lambda^{\perp}$ of @{term:def:finite-locally-free-module/rank} $3$, and $K_S\in\Lambda^{\perp}$ because $N_k\cdot K_S=0$ (@lem:coble-negative-curves).
 
@@ -211,7 +211,7 @@ By @prop:type-i-e8-summand it contains eight $(-2)$-curves with @{term:def:effec
 In particular the ten points of the plane model are not ten distinct points at which $Z$ has an @{term:def:nodal-curve}.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:type-i-one-boundary-not-classical"}
 
 The first sentence is @prop:strong-coble-is-terminal-coble and @thm:coble-smooth-antibicanonical-is-a-plane-blowup(2)--(3).
 The eight $(-2)$-curves are @prop:type-i-e8-summand(2), and the E8 configuration is of $(-2)$-curves as @prop:coble-e8-configuration-excludes-ten-distinct-centres requires.
@@ -242,7 +242,7 @@ $$
 The same assertions hold for the analytic functors.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-relative-branch-equivalence"}
 
 On every @{term:def:base-scheme/geometric-fibre} $C_b\cong\PP^1$ and $C_b^2=-4$ by @thm:coble-smooth-antibicanonical-is-a-plane-blowup(1). Since the @{term:def:base-scheme/fibres} of $f$ are rational, $H^i(S_b,\OO_{S_b})=0$ for $i>0$. The line bundle $\omega_{S/B}^{\otimes2}(C)$ is fibrewise trivial; proper cohomology and @{term:def:base-scheme/base-change} therefore make $J$ [invertible]{.other-sense}, compatible with arbitrary @{term:def:base-scheme/base-change}, and identify its @{term:def:relative-evaluation/evaluation} with an @{term:def:isomorphism-of-objects/isomorphism}
 $f^*J\cong\omega_{S/B}^{\otimes2}(C)$. The same argument gives $f_*\OO_S=\OO_B$ universally. These conclusions apply over nonreduced @{term:def:base-scheme/bases}: the higher @{term:def:base-scheme/fibre} cohomology vanishes, so the degree-zero direct [image]{.other-sense} is @{term:def:finite-locally-free-module/locally-free} and base-change compatible [@stacks-0CTM].
@@ -266,7 +266,7 @@ $$
 on $B$. The forgetful map to the pair stack is a $\mu_2$-gerbe. Its rigidification by the deck subgroup is the pair stack.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-cover-root-gerbe"}
 
 The line bundle $\omega_{S/B}^{\otimes2}(C)$ is trivial on every @{term:def:base-scheme/geometric-fibre}. For a rational surface the higher cohomology of the structure sheaf vanishes. Proper @{term:def:flat-morphism/flat} cohomology and @{term:def:base-scheme/base-change} consequently make $J$ an @{term:def:finite-locally-free-module/invertible-sheaf} compatible with @{term:def:base-scheme/base-change}, and @{term:def:relative-evaluation/evaluation} $f^*J\to\omega_{S/B}^{\otimes2}(C)$ is an @{term:def:isomorphism-of-objects/isomorphism}, checked on @{term:def:base-scheme/fibres}. The same argument gives $f_*\OO_S=\OO_B$ universally.
 
@@ -282,7 +282,7 @@ $$
 Rigidification of $\mathcal K$ by the deck subgroup $\mu_2$ is equivalent to $\mathcal C$. The same statements hold analytically.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-moduli-functor-stack"}
 
 Proper @{term:def:finite-presentation-of-morphism/finitely-presented} algebraic spaces, @{term:def:finite-locally-free-module/invertible} sheaves, their maps and their effective Cartier divisors have effective fppf descent. The relative conditions in the two definitions are preserved and detected after faithfully @{term:def:flat-morphism/flat} @{term:def:base-scheme/base-change}; in particular the @{term:def:relative-evaluation/evaluation} construction of @prop:coble-relative-branch-equivalence descends. A double cover descends by descending its rank-two algebra, eigensheaves and multiplication. These statements prove the fppf stack assertions; gluing complex spaces and holomorphic line bundles proves the analytic assertions.
 
@@ -329,7 +329,7 @@ Let $Y$ be a @{term:def:scheme-as-lrs/scheme} of @{term:def:finite-presentation-
 3. If there is an @{term:def:isomorphism-of-objects/isomorphism} of quasi-coherent descent data between $N$, with the descent datum induced by $\tau$, and $\omega_{S/Y}$, with its [canonical]{.other-sense} descent datum, then $m$ becomes a global section $s$ of $\omega_{S/Y}^{-2}$ and the triple $(S/Y,\pi,\tau)$ returns to @def:coble-moduli-functor-z with the required [comparison]{.other-sense}.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-fppf-cover-data"}
 
 *1. Descent of the algebra.* The cover $a$ is an fpqc covering of algebraic spaces [@stacks-0DFQ]. The original cover-groupoid descent datum gives a quasi-coherent descent datum on $\mcA'=\pi'_*\OO_{X'}$, and its multiplication, unit and deck @{term:def:endomorphism-monoid/involution} are @{term:def:cells/morphisms} compatible with that datum. Stacks Proposition 74.4.1 is effective and @{term:def:faithful-functor/fully-faithful} for quasi-coherent sheaves on algebraic spaces [@stacks-04W8], so these maps descend to $\mcB$, $\mu$, $\eta$ and $\tau$. The algebra identities, the @{term:def:endomorphism-monoid/involution} identity and $\tau^2=\id$ hold after the faithfully @{term:def:flat-morphism/flat} @{term:def:base-scheme/base-change} $a$, hence hold on $S$.
 
@@ -344,7 +344,7 @@ The original cover-groupoid cocycle does not by itself supply the identification
 There are a @{term:def:scheme-as-lrs/scheme} $Y$ of @{term:def:finite-presentation-of-morphism} over $S_0$, a finite étale cover $Y'\to Y$, an object $\xi'$ of @def:coble-moduli-functor-z over $Y'$ with a descent datum, and a descent-compatible @{term:def:ample-line-bundle/relatively-ample} line bundle on its surface such that the surface and line descend effectively and projectively, but no object of @def:coble-moduli-functor-z over $Y$ realizes the cover descent datum. Quasi-coherent descent instead returns a finite @{term:def:projective-module/projective} cover whose anti-invariant line is $\omega_{S/Y}\tensor q^*L$ for a nontrivial two-torsion line bundle $L$ on $Y$, with every @{term:def:base-scheme/geometric-fibre} the required K3 cover.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-fppf-original-cover-descent-fails"}
 Start with an admissible classical @{term:def:coble-surface} $\Sigma_\CC$ over $\CC$, obtained by blowing up the ten distinct nodes of an @{term:def:irreducible-closed-subset/irreducible} rational plane sextic, and its branch section $\sigma_\CC$ (@lem:d2-unpolarised-family(1)--(2)). The finite-presentation condition on the @{term:def:base-scheme/base} in @def:coble-moduli-functor-z is satisfied by a [finitely generated]{.other-sense} $\ZZ[1/2]$-subalgebra $R\subset\CC$, chosen as follows.
 
 Choose such an $R$ containing coordinates of the ten points, enlarging it and inverting finitely many nonzero elements so that they are disjoint sections of $\PP^2_R$. Let $\Sigma$ be their blowup. It is @{term:def:projective-variety/projective} and smooth over $R$ ([@stacks-0FUT]); its formation @{term:def:relative-evaluation/commutes} with arbitrary @{term:def:base-scheme/base-change} here, since near each section the blowup has the two affine charts of the coordinate ideal $(u,v)$, with equations $v=ut$ and $u=vt'$. Hence each @{term:def:base-scheme/geometric-fibre} is a blowup of the plane at ten distinct points and is rational. By [@stacks-01ZM], applied to the directed system of [finitely generated]{.other-sense} subalgebras of $\CC$, the section $\sigma_\CC$ of $\omega_{\Sigma_\CC/\CC}^{-2}$ descends to a section $\sigma$ of $\omega_{\Sigma/R}^{-2}$ after enlarging $R$: the total space of this line bundle and the section @{term:def:cells/morphism} are of @{term:def:finite-presentation-of-morphism}, and the section identity descends by part (3). Formation of the relative @{term:def:canonical-bundle/canonical} line @{term:def:relative-evaluation/commutes} with @{term:def:base-scheme/base-change} because $\Sigma/R$ is smooth. Write $C=V(\sigma)$. Its complex @{term:def:base-scheme/fibre} is a nonempty smooth connected curve; after further enlargement of $R$, $C\to\Spec R$ is smooth, surjective and of relative dimension one by [@stacks-081C] and [@stacks-0EY2], applied to the @{term:def:finite-presentation-of-morphism/finitely-presented} zero @{term:def:scheme-as-lrs/scheme}. It is proper as a @{term:def:closed-subscheme} of $\Sigma$.
@@ -379,7 +379,7 @@ Let $Y$ be a @{term:def:scheme-as-lrs/scheme} of @{term:def:finite-presentation-
 3. if, in addition, the anti-invariant line $N$ and the relative @{term:def:canonical-bundle/canonical-sheaf} $\omega_{S/Y}$ are identified as descent data as in @lem:coble-fppf-cover-data(3), then the cover is the original relative $(-K)$-double cover, its deck @{term:def:endomorphism-monoid/involution} recovers $\iota'$, and its section of $\omega_{S/Y}^{-2}$ recovers the original branch section. Without this additional identification, projectivity of the descended surface does not imply effective descent in the original groupoid (@prop:coble-fppf-original-cover-descent-fails).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-fppf-invariant-polarization"}
 
 *1. Algebraic-space descent.* Stacks Lemma 99.13.3 states that the category of @{term:def:flat-morphism/flat}, proper, @{term:def:finite-presentation-of-morphism/finitely-presented} algebraic spaces is a stack in groupoids over $\mathit{Sch}_{fppf}$ [@stacks-0D1G]. Its objects are @{term:def:cells/morphisms} $S\to Y$ of algebraic spaces which are @{term:def:flat-morphism/flat}, proper and of @{term:def:finite-presentation-of-morphism}; a @{term:def:scheme-as-lrs/scheme} is an algebraic space; and $S'\to Y'$ has all three properties by @def:coble-moduli-functor-z. Thus the object part of the stack axiom gives an algebraic space $S\to Y$, @{term:def:flat-morphism/flat}, proper and of @{term:def:finite-presentation-of-morphism}, with $S_{Y'}\iso S'$ and with the descended @{term:def:isomorphism-of-objects/isomorphism} cocycle. Alternatively Stacks Lemma 80.11.3(2) states directly that a finite-type fppf descent datum for algebraic spaces is effective [@stacks-0ADV]; its finite-type hypothesis holds because @{term:def:finite-presentation-of-morphism} implies finite type, and its part (2), unlike part (1), imposes no countability condition on the cover. Neither statement asserts that $S$ is a @{term:def:scheme-as-lrs/scheme} or that $S\to Y$ is @{term:def:projective-variety/projective}.
 
@@ -398,7 +398,7 @@ $$(-K_S)^2=K_S^2=-1<0,\qquad (-2K_S)^2=C^2=-4<0.$$
 Consequently neither the anticanonical nor the anti-bicanonical @{term:def:finite-locally-free-module/invertible-sheaf}, nor any nonzero integral tensor power $\OO_S(-mK_S)$, is @{term:def:ample-line-bundle}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:anti-bicanonical-is-not-a-polarization"}
 By @thm:coble-smooth-antibicanonical-is-a-plane-blowup(1), $K_S^2=-1$ and $C^2=-4$; by definition $C\equiv-2K_S$. If $\OO_S(-mK_S)$ were @{term:def:ample-line-bundle} for $m\neq0$, the Nakai--Moishezon criterion on the @{term:def:smooth-projective-surface} $S$ would give $(-mK_S)^2=m^2K_S^2=-m^2>0$, a contradiction. For $m=0$ the sheaf is $\OO_S$, which is not @{term:def:ample-line-bundle} because $S$ is a positive-dimensional proper @{term:def:scheme-as-lrs/scheme}; the two displayed cases are $m=2$ and $m=1$. Thus the anti-bicanonical data do not by themselves supply the @{term:def:ample-line-bundle/relatively-ample} sheaf required in @lem:coble-fppf-invariant-polarization.
 :::
 
@@ -428,7 +428,7 @@ Let $\mathcal K^{\mathrm{pre}}$ be the original projective-scheme functor of @de
 3. The anti-bicanonical sheaf cannot supply a @{term:def:numerical-polarization/polarization}: @prop:anti-bicanonical-is-not-a-polarization proves that its @{term:def:base-scheme/fibre} self-intersection is negative. Nor do base-change stability, geometric-fibre projectivity, or the analytic fine-moduli theorem imply that the descended surface family is a @{term:def:scheme-as-lrs/scheme} @{term:def:projective-morphism-of-schemes/projective} over its @{term:def:base-scheme/base}; the counterexamples of Stacks 08J0 and 08KE show why the first two shortcuts fail.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-moduli-functor-fppf"}
 
 1. Sections of the underlying scheme-morphism sheaves have the usual equalizer description, and compatibility with the covers and @{term:def:endomorphism-monoid/involutions} is preserved by @{term:def:pullback-square}. This proves the morphism-sheaf assertion.
 
@@ -449,7 +449,7 @@ Then $\mathcal C^{\#}$ is an fppf stack, the inclusion $\mathcal C^{\mathrm{pre}
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-cover-fppf-stackification"}
 
 *The ambient stack.* Consider first all triples with $f$ @{term:def:flat-morphism/flat} proper of @{term:def:finite-presentation-of-morphism}, $\pi$ @{term:def:finite-locally-free-module/finite-locally-free} of @{term:def:finite-locally-free-module/rank} two and $\tau^2=1$, without the local-presentation condition. For an fppf descent datum, [@stacks-0D1G] descends the underlying surface $S$, with its [comparison]{.other-sense} @{term:def:isomorphism-of-objects/isomorphisms}. The pulled-back surface covers form an fppf cover of the descended algebraic space. Their rank-two algebras and all structure @{term:def:cells/morphisms} (unit, multiplication, @{term:def:endomorphism-monoid/involution}) descend by [@stacks-04W8]. Algebra identities and the @{term:def:endomorphism-monoid/involution} identity hold after @{term:def:pullback-square} and thus hold on the descended algebra, by full faithfulness. Local freeness and @{term:def:finite-locally-free-module/rank} two descend faithfully @{term:def:flat-morphism/flat} locally. Relative spectrum gives $X\to S$, @{term:def:finite-locally-free-module/finite-locally-free} of @{term:def:finite-locally-free-module/rank} two, with the [comparison]{.other-sense} @{term:def:isomorphism-of-objects/isomorphisms} and @{term:def:endomorphism-monoid/involution}. @{term:def:cells/initial-morphisms} descend by the same full faithfulness, together with descent of the surface @{term:def:isomorphism-of-objects/isomorphisms}. Hence the ambient fibred groupoid is a stack.
 
@@ -471,7 +471,7 @@ The rationality test on the atlas uses the Castelnuovo criterion in arbitrary @{
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-cover-stackification-algebraic"}
 
 *The big-site extension.* The ambient descent argument and the characterization by locally original presentations of @prop:coble-cover-fppf-stackification work unchanged on the big site: all @{term:def:cells/morphisms} of families and covers have the @{term:def:finite-presentation-of-morphism}, flatness and properness hypotheses there, independently of the finiteness of the @{term:def:base-scheme/base} over $S_0$. Over a @{term:def:base-scheme/base} of @{term:def:finite-presentation-of-morphism} over $S_0$, an fppf covering on the big site can be refined by affine opens of its @{term:def:codomain-of-a-map/sources} over affine opens of the @{term:def:base-scheme/base}. These @{term:def:codomain-of-a-map/sources} are @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} over the noetherian @{term:def:base-scheme/base}, and the chosen affine opens are of finite type and hence @{term:def:finite-presentation-of-morphism} over $S_0$. Thus this extension restricts to the same $\mathcal C^{\#}$ on the original site.
 
@@ -510,7 +510,7 @@ Finite type and smoothness are proved in @thm:coble-stackification-smooth-finite
 Over $S_0=\Spec\ZZ[1/2]$, the big-site algebraic stack $\mathcal C^{\#}$ of @prop:coble-cover-stackification-algebraic has unramified diagonal. It is therefore Deligne--Mumford in the sense of the Stacks Project. Its diagonal is not quasi-compact, and in particular it is neither quasi-separated nor separated.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-cover-stackification-dm"}
 Let $k$ be an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} different from two and $\xi=(S,X,\tau)$ a geometric point. An fppf local original presentation restricts to one over $k$: a nonempty @{term:def:scheme-as-lrs/scheme} @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} over $k$ has a $k$-point. In particular $S$ is a smooth @{term:def:projective-variety/projective} rational surface and $X\to S$ is a double cover with smooth nonempty anti-bicanonical branch. In local coordinates its equation is $z^2=s$; away from the branch it is étale and on the branch $ds$ is nonzero. Hence $X$ is smooth. The @{term:def:canonical-bundle/canonical} formula gives $\omega_X\cong\OO_X$, and the cover algebra $\OO_S\oplus\omega_S$ gives
 $$H^1(X,\OO_X)=H^1(S,\OO_S)\oplus H^1(S,\omega_S)=0,$$
 using rationality and Serre duality. Also $H^0(X,\OO_X)=k$, since $H^0(S,\omega_S)=0$. The cover is finite over @{term:def:projective-variety/projective} $S$, so $X$ is a connected @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface}. For the @{term:def:canonical-bundle/canonical} formula see @prop:coble-fppf-original-cover-descent-fails and the [cyclic]{.other-sense} cover construction of @lem:d2-unpolarised-family(2).
@@ -528,7 +528,7 @@ The intrinsic cover-retaining stackification $\mathcal C^{\#}$ over $S_0=\Spec\Z
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-stackification-smooth-finite-type"}
 
 Local @{term:def:finite-presentation-of-morphism}. In @prop:coble-cover-stackification-algebraic the stack of polarized @{term:def:scheme-as-lrs/schemes} is limit preserving by [@stacks-0D1L], and is algebraic by Theorem 99.14.15 there. Hence it is @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} by [@stacks-0CMY] (equivalently, the characterization of locally @{term:def:finite-presentation-of-morphism/finitely-presented} @{term:def:cells/morphisms} by @{term:def:preserve-reflect-create}). The section space used in that proof is affine of @{term:def:finite-presentation-of-morphism} by Proposition 99.3.10 (08K6); the branch and @{term:def:base-scheme/fibre} conditions are open, as proved there. Thus the auxiliary stack $\mathcal U$ is @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} over $S_0$. A smooth @{term:def:scheme-as-lrs/scheme} atlas of $\mathcal U$ composed with its smooth surjection to $\mathcal C^{\#}$ gives a smooth @{term:def:scheme-as-lrs/scheme} atlas @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} over $S_0$. Definition 101.27.1 (06Q2) gives local @{term:def:finite-presentation-of-morphism} of $\mathcal C^{\#}\to S_0$.
 
@@ -580,7 +580,7 @@ and surface Riemann--Roch give $\chi(\Theta_S)=2K_S^2-10\chi(\OO_S)=-12$, using 
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:involution-stack"}
 
 (1) Apply [@stacks-0D1G] to smooth proper algebraic-space families of @{term:def:finite-presentation-of-morphism}. Smoothness and the @{term:def:base-scheme/geometric-fibre} conditions descend. The @{term:def:endomorphism-monoid/involution} descends by full faithfulness of fppf descent, and the identity $\iota^2=1$ is checked after the covering. The condition of admitting a projective-scheme presentation fppf locally is itself local and invariant under @{term:def:isomorphism-of-objects/isomorphism}. The original groupoid embeds fully faithfully and every object of the stack is locally in its @{term:def:codomain-of-a-map/image}, which is the stackification property.
 
@@ -617,7 +617,7 @@ Let $p\colon X\to S$ be the Coble double cover, with $X$ a $\mathrm{K3}$ surface
 3. $H^2(S,\Theta_S)=0$, so the versal deformation functor of $S$ is smooth with tangent $H^1(S,\Theta_S)$, and $h^1(S,\Theta_S)=12$. Thus the tangent space of the smooth-branch pair has codimension three in the tangent space to the versal deformation of $S$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:coble-deformations-are-not-all-of-Def-S"}
 1. $h^1(\Theta_X)=20$ for a $\mathrm{K3}$ surface; $H^2(X,\CC)=M_\CC\oplus(T_\Co)_\CC$ with $\rank M=11$, and the @{term:def:period-map/period} plane $\Pi$ is a positive $2$-plane inside $(T_\Co)_\RR$, so $H^{1,1}(X,\CC)$ has complex dimension $20$ and @{term:def:lattice-split/splits} as $M_\CC$ of complex dimension $11$ and $\qty(\Pi^{\perp}\intersect(T_\Co)_\RR)_\CC$ of complex dimension $11-2=9$; since $\iota$ acts as $-1$ on $T_\Co$, the anti-invariant part is the complexification of the second real summand. The contraction $\Theta_X\iso\Omega^1_X$ sends $w$ to $\iota_w\omega$, and $\alpha_{\iota_*w}=\iota^*\iota_w\omega=-\iota_w\iota^*\omega=-\iota^*\alpha_w$ because $\iota^*\omega=-\omega$; so the invariant part of $H^1(X,\Theta_X)$ is the anti-invariant part of $H^{1,1}(X,\CC)$. Serre duality also gives $H^2(X,\Theta_X)=H^0(X,\Omega^1_X)^*=0$, and $H^0(X,\Theta_X)=0$.
 
 2. The double cover formulas apply [@CvS06, Propositions 2.1 and 2.2(a)--(b)] since $S$ and $C$ are smooth, $p$ is a double cover, and, with $\mathcal L=\omega_S^{-1}$,
@@ -657,7 +657,7 @@ Let $(S,C)$ be as in @lem:coble-deformations-are-not-all-of-Def-S, and let $f:\m
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-one-boundary-deformation-germ"}
 *A smooth miniversal chart.* Choose a sufficiently positive @{term:def:projective-morphism-of-schemes/projective} embedding of $S$. For a square-zero lifting, $H^2(S,\OO_S)=0$ removes the line-bundle obstruction in the units sequence. After replacing the embedding bundle by a sufficiently positive power, higher cohomology vanishing lets a @{term:def:based-module} of its sections lift; Nakayama's lemma then @{term:def:group-orbit/preserves} the @{term:def:projective-morphism-of-schemes/projective} embedding. Thus the embedded Hilbert deformation chart is formally smooth over the abstract deformation functor. Algebraicity of the polarized-proper stack [@stacks-0D4X] supplies an algebraic chart. Taking a slice transverse to the auxiliary embedding directions makes its Kodaira--Spencer map an @{term:def:isomorphism-of-objects/isomorphism} and gives the stipulated miniversal $B$. By @lem:coble-deformations-are-not-all-of-Def-S, this $B$ is smooth with $\dim T_bB=h^1(S,\Theta_S)=12$. An arbitrary versal chart can contain additional smooth parameters; the absolute dimensions in the statement refer to the miniversal chart.
 
 *Cohomology of the anti-bicanonical line.* By assumption $h^0(S,L_b)=1$. Serre duality gives $h^2(S,L_b)=h^0(S,3K_S)$. The latter @{term:def:group/group} is zero: on the blow-down $S\to\PP^2$, a section restricts to a section on the complement of the centres, extends across their finite union, and $3K_{\PP^2}=\OO_{\PP^2}(-9)$ has no sections. Riemann--Roch now gives
@@ -721,7 +721,7 @@ $$
 Here $\mathcal I_f\mathcal O_T$ is the @{term:def:codomain-of-a-map/image} ideal of the pulled-back inclusion, not the abstract tensor product of the ideal module. Equivalently $f\in\mathcal C(B)$ exactly when $R^1f_*L$ is @{term:def:finite-locally-free-module/locally-free} of @{term:def:finite-locally-free-module/rank} three. Thus $\mathcal C\hookrightarrow\mathcal C^{\mathrm{fib}}$ is @{term:def:faithful-functor/fully-faithful} and @{term:def:representable-morphism/representable} by locally @{term:def:finite-presentation-of-morphism/finitely-presented} @{term:def:closed-subscheme/closed-immersions} locally defined by @{term:def:nilpotency-index/nilpotent} ideals. The two functors agree on every reduced @{term:def:base-scheme/base}. They do not agree on all nonreduced @{term:def:base-scheme/bases}.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-relative-branch-fitting-locus"}
 
 @{term:def:base-scheme/initial-fibre} cohomology. On a @{term:def:base-scheme/geometric-fibre} $F$, rationality gives $\chi(\OO_F)=1$. Since $-2K_F$ is nonzero effective, $K_F$ has negative @{term:def:degree-line-bundle-curve/degree} against an @{term:def:ample-line-bundle/ample-class}, so $H^0(F,2K_F)=H^0(F,3K_F)=0$. Riemann--Roch for $-K_F$, Serre duality and $H^0(F,-K_F)=0$ give $1+K_F^2=-h^1(F,-K_F)\le0$. @{term:not:divisor-adjunction/initial-adjunction} on the smooth connected curve $C_F\sim-2K_F$ gives $g(C_F)=1+K_F^2\ge0$. Hence $K_F^2=-1$, $C_F\cong\PP^1$, $C_F^2=-4$, and
 $$
@@ -769,7 +769,7 @@ The @{term:def:enriques-partial-compactification} $\mcM^{\partial}_\En$ is its f
 4. No family of smooth @{term:def:k3-surface/k3-surfaces} with a fibrewise @{term:def:endomorphism-monoid/involution} over a connected @{term:def:base-scheme/base} in @{term:def:characteristic-of-field/characteristic} different from two can have both a free-involution @{term:def:base-scheme/fibre} and a nonfree-involution @{term:def:base-scheme/fibre}. Thus the smooth @{term:def:endomorphism-monoid/involution} functor with these two alternatives is a disjoint union of open and @{term:def:closed-subset/closed} substacks, not a geometric boundary compactification of the Enriques stack.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-enriques-maps-and-the-vhs"}
 The @{term:def:saturation/primitive} @{term:not:hyperbolic-polytope-setting/mirror} embedding and restricted @{term:def:arithmetic-group} are those of @thm:normalization. Its stack-level restriction uses the subgroup preserving the line of $\delta$ (the sign on the line is immaterial to $\delta^\perp$). The constant @{term:def:lattice/lattice} and its @{term:def:orthogonal-complement/orthogonal} subsystem are equivariant for that @{term:def:group/group}, giving the indicated subsystem on the quotient. On the actual family the inverse quotient and its @{term:def:base-scheme/base-change} are proved in @rmk:marked-coble-covers-after-huybrechts; @{term:def:pullback-square} of the universal cohomology and the integral @{term:def:kernel-cokernel} description commute with local trivialization.
 
 For (4), write $X\to B$ for the smooth proper family and $F$ for the fixed @{term:def:scheme-as-lrs/scheme}. It is the equalizer of the @{term:def:endomorphism-monoid/involution} and the identity, hence @{term:def:closed-subset/closed}, proper and @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation} over $B$. It is smooth over $B$: in the infinitesimal lifting criterion for smoothness, take a square-zero extension with ideal $I$ of an affine test @{term:def:scheme-as-lrs/scheme} and a fixed point over the @{term:def:closed-subscheme}. Locally a lift to $X$ exists by smoothness. Its difference from its involute belongs to the torsor of lifts under the @{term:def:pullback-square} of $T_{X/B}\otimes I$. If $d$ is the displacement of that lift by the @{term:def:endomorphism-monoid/involution}, then the linearized @{term:def:endomorphism-monoid/involution} sends $d$ to $-d$. Translating the lift by $d/2$ makes it fixed. This proves local infinitesimal lifting for $F$, and @{term:def:finite-presentation-of-morphism} gives smoothness. The @{term:def:codomain-of-a-map/image} of $F\to B$ is therefore open (smoothness) and @{term:def:closed-subset/closed} (properness). The complement is the @{term:def:free-group-action/free} locus. The same local argument holds for complex spaces.
@@ -780,7 +780,7 @@ The stack $\mcM^{\partial}_\En$ is the disjoint union of $\mathfrak{Inv}\simeq\m
 
 :::
 
-::: {.proof}
+::: {.proof proves="lem:enriques-partial-compactification-stack"}
 The description by locally @{term:def:projective-variety/projective} proper algebraic spaces follows from effective descent just as in @lem:involution-stack(1); the complementary open-and-closed conditions follow from @prop:coble-enriques-maps-and-the-vhs(4). For the @{term:def:free-group-action/free} locus the quotient is a finite étale double cover. Over a geometric point $X\to S$, the Euler [characteristic]{.other-sense} divides by two, so $\chi(\OO_S)=1$, and $H^1(\OO_S)=0$ by the invariant summand. Thus $H^2(\OO_S)=0$. Since $\pi^*\omega_S=\omega_X\cong\OO_X$, the @{term:not:lattice-basic-invariants} gives $\omega_S^2=\OO_S$ and $\omega_S$ is nontrivial by $H^2(\OO_S)=0$. This is a smooth @{term:def:enriques-surface} in [odd]{.other-sense} @{term:def:characteristic-of-field/characteristic}. If $\pi_*\OO_X=\OO_S\oplus N$, then $N^2=\OO_S$ and $H^0(\omega_S\otimes N)$ is one-dimensional by projection formula and $H^0(\omega_X)=k$. A @{term:def:torsion-module/torsion} line bundle with a nonzero section on a @{term:def:projective-variety} is trivial, hence $N=\omega_S$. Conversely the nontrivial [canonical]{.other-sense} @{term:def:torsion-module/torsion} line with a choice of its square trivialization gives the connected étale K3 cover, with $\omega_X$ trivial and $H^1(\OO_X)=0$ by the double-cover formula and duality.
 
 Over a family $f:S\to Y$ of smooth @{term:def:enriques-surface/enriques-surfaces} in [odd]{.other-sense} @{term:def:characteristic-of-field/characteristic}, $Rf_*\OO_S=\OO_Y$ by cohomology and @{term:def:base-scheme/base-change} and $h^1=h^2=0$. The same argument for the fibrewise trivial $\omega_{S/Y}^2$ gives a line bundle $J=f_*\omega_{S/Y}^2$ and $\omega_{S/Y}^2=f^*J$. Any relative étale K3 cover has anti-invariant summand $N$ restricting to the @{term:def:canonical-bundle/canonical} line; @{term:def:relative-evaluation/evaluation} of $f_*(N\otimes\omega_{S/Y}^{-1})$ therefore gives $N=\omega_{S/Y}\otimes f^*A$ for a [base]{.other-sense} line bundle $A$. The multiplication is an @{term:def:isomorphism-of-objects/isomorphism} $N^2\cong\OO_S$, or equivalently $A^2\cong J^{-1}$ because $f_*\OO_S=\OO_Y$. Thus the covers are the gerbe of square roots of $J^{-1}$, fppf locally nonempty and locally isomorphic, and its relative automorphisms are exactly $\mu_2$. The required local projectivity follows from existence of an @{term:def:ample-line-bundle} bundle on each @{term:def:projective-variety/projective} geometric Enriques @{term:def:base-scheme/fibre} and the smoothness of the relative Picard stack when $H^2(\OO)=0$: over affine square-zero extensions the unit sequence and projection formula kill the obstruction $H^2(f^*I)$ as in @prop:coble-cover-stackification-algebraic. The @{term:def:ample-line-bundle/relatively-ample} locus is open (Stacks Project, Lemma 74.13.2, Tag 0D3D), hence a smooth surjection gives local @{term:def:projective-morphism-of-schemes/projective} presentations. Finite covers of them are locally @{term:def:projective-variety/projective} as well.
@@ -808,7 +808,7 @@ The forward construction contracts the fixed rational curve in the K3 cover; the
 
 :::
 
-::: {.proof}
+::: {.proof proves="thm:coble-equivariant-one-node-boundary"}
 
 *Relative contraction.* Work first on a locally Noetherian @{term:def:projective-variety/projective} chart of the @{term:def:base-scheme/base} of an object of $\mathcal C^\#$. By @lem:involution-stack the cover $X$ is a smooth K3 family and its fixed @{term:def:scheme-as-lrs/scheme} $R$ is a smooth relative rational curve, a Cartier divisor with @{term:def:base-scheme/fibre} self-intersection $-2$. Choose a @{term:def:ample-line-bundle/relatively-ample} @{term:def:finite-locally-free-module/invertible-sheaf} $A$, and write line bundles additively. Shrink the chart so that $d=A\cdot R>0$ is constant. Put $L=2A+dR$. On every @{term:def:base-scheme/fibre}, $L\cdot R=0$, $L^2=4A^2+2d^2$, and $L\cdot C>0$ for every integral curve $C\ne R$. The divisor $L-R$ has positive intersection with every curve (including $R$, where the intersection is $2$), and square $4A^2+2d^2-2>0$. The Nakai--Moishezon criterion and the @{term:def:base-scheme/fibre} criterion for relative ampleness therefore give relative ampleness of $L-R$.
 
