@@ -503,7 +503,7 @@ This is [@Ale22, proof of Lem. 4.1].
 Let $X$ be a complex @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface} with @{term:not:k3-automorphism-data/neron-severi-lattice} $S$ an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention}. Use $P_S,G_X,a,b$ as in @not:k3-automorphism-data. There is an @{term:def:exact-pair}
 $$
 1\longrightarrow \ker(b|_{G_X})\longrightarrow\Aut(X)
-\xrightarrow{\ f\mapsto f_*|_S\ } a^{-1}\bigl(b(G_X)\bigr)\longrightarrow 1.
+\xrightarrow{\ f\mapsto f_*|_S\ } a^{-1}\qty{b(G_X)}\longrightarrow 1.
 $$
 The first term after $1$ is finite. The last subgroup has finite @{term:def:index} in
 $P_S\cong\Orth^+(S)/W_2(S)$.

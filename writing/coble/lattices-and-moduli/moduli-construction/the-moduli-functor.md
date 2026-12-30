@@ -467,7 +467,7 @@ In particular the twisted algebra of @prop:coble-fppf-original-cover-descent-fai
 
 The stackification $\mathcal C^{\#}$ of @prop:coble-cover-fppf-stackification is the restriction to @{term:def:scheme-as-lrs/schemes} of @{term:def:finite-presentation-of-morphism} over $S_0=\Spec\ZZ[1/2]$ of an algebraic stack over $S_0$. More precisely, extend the same original-object and local-presentation definitions to the big fppf site of all $S_0$-schemes. The resulting stack has a smooth surjective presentation by an algebraic stack of relatively polarized surfaces together with a branch section, where the choice of @{term:def:numerical-polarization/polarization} and the identification of the anti-invariant line with the @{term:def:canonical-bundle/canonical} line are auxiliary atlas data, not structure on the @{term:def:codomain-of-a-map/target}.
 
-The rationality test on the atlas uses the Castelnuovo criterion in arbitrary @{term:def:characteristic-of-field/characteristic} [@Zar58, criterion $p_a=P_2=0$, pp. 303--315].
+The rationality test on the atlas uses the Castelnuovo criterion in arbitrary $1 (see $2).
 
 :::
 
