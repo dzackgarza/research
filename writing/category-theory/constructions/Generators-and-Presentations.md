@@ -44,6 +44,20 @@ If $I=\varnothing$, any surjection $R^{(I)}=0\twoheadrightarrow M$ forces $M=0$.
 An object of the homotopy @{term:def:fiber-over-point/fibre} is $((N,t),\varphi)$ with $\varphi\colon N\xrightarrow{\sim}M$. Send it to the surjection $\varphi t\colon R^{(I)}\twoheadrightarrow M$. A @{term:def:cells/morphism} to $((N',t'),\varphi')$ is a map $f$ with $ft=t'$ and $\varphi'f=\varphi$. The second equality forces $f=(\varphi')^{-1}\varphi$, and the first then holds exactly when $\varphi t=\varphi't'$. Every surjection $s$ is the @{term:def:codomain-of-a-map/image} of $((M,s),\id_M)$, so this is an @{term:def:equivalence-of-objects} with the discrete category of surjections. The [strict]{.other-sense} @{term:def:fiber-over-point/fibre} consists of these representatives and their identity @{term:def:cells/morphisms}.
 :::
 
+::: {.proposition #prop:basis-is-structure title="A basis is structure"}
+
+The @{term:def:fiber-over-point/fibre} of $U_{\mathrm{bas}}$ over $M$ is equivalent to the discrete category on $\operatorname{Bas}_I(M)$.
+
+By @def:property-structure-stuff a @{term:def:faithful-functor} with discrete @{term:def:fiber-over-point/fibres} presents structure: a @{term:def:based-module} is a chosen object of the @{term:def:fiber-over-point/fibre}, while freeness of @def:free-module is the property that the @{term:def:fiber-over-point/fibre} be nonempty for some $I$.
+
+A @{term:def:generating-frame/generating-frame} requires $e$ to be surjective; a @{term:def:based-module} requires it to be an @{term:def:isomorphism-of-objects/isomorphism}.
+:::
+
+::: {.proof}
+
+An object of the @{term:def:fiber-over-point/fibre} is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A @{term:def:cells/morphism} to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each @{term:def:based-module} $e$ is the @{term:def:codomain-of-a-map/image} of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the @{term:def:fiber-over-point/fibre} condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same @{term:def:codomain-of-a-map/image} exactly when there is a unique @{term:def:cells/morphism} between them, so this map is an @{term:def:equivalence-of-objects} with the discrete category on $\operatorname{Bas}_I(M)$.
+:::
+
 ::: {.definition #def:coordinatized-module title="The two morphism conventions" defines="$\operatorname{Coord}_I(R)$"}
 
 Let @{term:def:coordinatized-module} be the category with the same objects as $\operatorname{GenFrame}_I(R)$ in which a @{term:def:cells/morphism} $(M,s)\to(N,t)$ is an arbitrary $R$-linear map $M\to N$.
@@ -66,7 +80,7 @@ Two lifts of $f$ differ by a map with @{term:def:codomain-of-a-map/image} in $\k
 If $s$ and $t$ are @{term:def:isomorphism-of-objects/isomorphisms}, the lift is unique and equals $t^{-1}fs$.
 
 Let $b$ be an $R$-valued bilinear form on $M$.
-The @{term:def:pullback-square} $s^*b$ has Gram matrix $G_s=(b(s(e_i),s(e_j)))_{i,j\in I}$.
+The form $s^*b(x,y)=b(sx,sy)$ has Gram matrix $G_s=(b(s(e_i),s(e_j)))_{i,j\in I}$.
 For $u\in\Aut_R(R^{(I)})$ with matrix $P$, the @{term:def:generating-frame/generating-frame} $su$ satisfies
 $$
 G_{su}=P^{\mathsf T}G_sP.
@@ -78,7 +92,7 @@ $$
 Projectivity of $R^{(I)}$ lifts $fs$ through the surjection $t$; in the finite case this is [@stacks-07JX]. Each $A(e_i)$ has finite support, giving the stated matrix. For two lifts, $t(A-A')=0$, so $A-A'$ factors uniquely through $\ker t$. If $t$ is @{term:def:equivalence-of-categories/invertible}, $A=t^{-1}fs$ is forced.
 
 For nonuniqueness take $R\ne0$, $I=\{1,2\}$, $M=N=R$, $s=t\colon(a,b)\mapsto a$, and $f=\id_R$. Both $A=\id_{R^2}$ and $A'=\operatorname{diag}(1,0)$ lift $f$.
-For the Gram identity, bilinearity gives $b(su(e_i),su(e_j))=\sum_{k,l}P_{ki}G_{s,kl}P_{lj}$. Each sum is finite because the $i$th and $j$th columns of $P$ have finite support. Thus the identity holds for arbitrary $I$; its finite case is @prop:gram-congruence.
+For the Gram identity, bilinearity gives $b(su(e_i),su(e_j))=\sum_{k,l}P_{ki}G_{s,kl}P_{lj}$. Each sum is finite because the $i$th and $j$th columns of $P$ have finite support. Thus the identity holds for arbitrary $I$, including when the generators satisfy relations.
 @{term:def:generating-frame/initial-generating-frames} need not lie in one $\Aut_R(R^{(I)})$-orbit: for $R=\bZ$, $I=\{1\}$ and $M=\bZ/5\bZ$, the surjections $s(1)=\bar1$ and $s'(1)=\bar2$ cannot satisfy $s'=su$, since $u=\pm1$.
 :::
 
@@ -100,7 +114,7 @@ Over $R=\bZ$: the module $\bZ$ is @{term:def:module-subcategories} and has infin
 
 ::: {.definition #def:finite-presentation title="Finite presentations" defines="finite presentation; finitely presented; finite-presentations|finite presentations; locally of finite presentation"}
 
-A @{term:def:finite-presentation} of an $R$-module $M$ is an @{term:def:exact-complex/exact} sequence
+A @{term:def:finite-presentation} of an $R$-module $M$ is an @{term:def:exact-pair}
 $$
 R^{m}\xrightarrow{\ d_M\ }R^{n}\xrightarrow{\ q_M\ }M\too0
 $$
@@ -147,37 +161,6 @@ For every $r\in R$ the pair $(A_1,A_0)=(r,r)$ is a @{term:def:cells/morphism} of
 The left square @{term:def:commutative-diagram/commutes} because $\id\circ r=r\circ\id$, and the right square @{term:def:commutative-diagram/commutes} because both composites $R\to0$ are zero.
 Since $0\neq1$ in $R$, the pairs $(0,0)$ and $(1,1)$ are two different lifts of $f$.
 So the pair $(A_1,A_0)$ of @prop:presentation-lift is not determined by $f$.
-:::
-
-::: {.proposition #prop:presentation-lifts-homotopic title="Two lifts of one map are chain homotopic"}
-
-Let $(A_1,A_0)$ and $(A_1',A_0')$ be @{term:def:cells/morphisms} of $\operatorname{FinPres}(R)$ between the same two @{term:def:finite-presentation/finite-presentations}, both over $f\colon M\to N$.
-Extend the presentation of $M$ to a @{term:def:resolution/projective-resolution} $P$ of $M$ with $P_1\to P_0$ equal to $d_M$, and the presentation of $N$ to a resolution $Q$ of $N$ with $Q_1\to Q_0$ equal to $d_N$.
-Then each of the two @{term:def:cells/morphisms} extends to a @{term:def:chain-complexes/chain-map} $P\to Q$ over $f$, and any two such @{term:def:chain-complexes/chain-maps} are chain homotopic.
-In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m'}$.
-:::
-
-::: {.proof}
-
-The extensions exist: by @def:resolution the modules $\ker d_M$ and $\ker d_N$ have @{term:def:resolution/projective-resolutions}, and splicing them onto the presentations gives $P$ and $Q$.
-The pair $(A_1,A_0)$ is a @{term:def:chain-complexes/chain-map} $P\to Q$ in @{term:def:graded-object/degrees} (@def:chain-complexes) $0$ and $1$ over $f$, because the two squares of @def:presentation-category commute.
-For @{term:def:graded-object/degree} $2$, the composite $A_1d^P_2$ satisfies $d_NA_1d^P_2=A_0d_Md^P_2=0$, so it @{term:def:landing-factorization/lands-in} $\ker d_N=\im d^Q_2$, by exactness of $Q$.
-Since $P_2$ is @{term:def:projective-module/projective}, it lifts along $Q_2\twoheadrightarrow\im d^Q_2$ to $f_2$ with $d^Q_2f_2=A_1d^P_2$.
-The higher @{term:def:graded-object/degrees} follow by the same induction as in the proof of @thm:resolution-comparison.
-The same argument extends $(A_1',A_0')$.
-Both @{term:def:chain-complexes/chain-maps} lift $f$, so they are chain homotopic by @thm:resolution-comparison.
-A @{term:def:chain-homotopy-equivalence} $s$ satisfies $f_0-f_0'=d^Q_1s_0$ in @{term:def:graded-object/degree} $0$, because $P_{-1}=0$, and this is the last assertion with $h_0=s_0$.
-:::
-
-::: {.definition #def:fp-n title="Modules of type $FP_n$" defines="type $FP_n$"}
-
-For $n\ge0$, an $R$-module $M$ is of @{term:def:fp-n} if it admits a @{term:def:resolution/projective-resolution}
-$$
-\cdots\too P_1\too P_0\too M\too0
-$$
-in which $P_i$ is @{term:def:module-subcategories} for $0\le i\le n$.
-Type $FP_0$ is finite generation and type $FP_1$ is @{term:def:finite-presentation}.
-A chosen partial resolution @{term:def:module-subcategories} through @{term:def:graded-object/degree} (@def:resolution) $n$ is structure on $M$; type $FP_n$ is the property asserting that one exists.
 :::
 
 ## Finite presentations over the integers: mixed modules and selected maps {#sec-integral-presentation-examples}

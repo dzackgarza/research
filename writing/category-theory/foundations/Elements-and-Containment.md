@@ -41,6 +41,16 @@ For a subset [represented]{.other-sense} as a finite union of intervals, its [ma
 The measure of a measurable subset is evaluated using a specified measure, here Lebesgue measure on $\mathbb R$; a sigma-algebra alone does not select such a measure.
 :::
 
+::: {.proposition #prop:subobject-in-slice title="Representatives of subobjects as subterminal objects"}
+A representative $m\colon X\to Y$ of a @{term:def:subobject-relation} is a subterminal object of the slice $C_{/Y}$. Conversely each subterminal object in the slice represents a @{term:def:subobject-relation}. If the @{term:def:pullback-square} $X\times_YX$ exists, this condition is equivalent to the diagonal $X\to X\times_YX$ being an @{term:def:isomorphism-of-objects/isomorphism}.
+:::
+
+::: {.proof}
+For each $t\colon T\to Y$, two maps from $t$ to $m$ are maps $u,v$ satisfying $mu=t=mv$. Thus there is at most one such map from each object of the slice exactly when $m$ is monic. For the @{term:def:pullback-square}, monicity of $m$ implies equality of its projections, which makes the diagonal and either projection inverse by the @{term:def:pullback-square} property. Conversely, if the diagonal is an @{term:def:isomorphism-of-objects/isomorphism} then the projections agree, so every pair $u,v$ with $mu=mv$ factors through equal projections and $u=v$.
+:::
+
+In [ordinary]{.other-sense} $\mathbf{Cat}$, a monic functor is @{term:def:injective-map/injective} on objects and @{term:def:faithful-functor/faithful}: cancellation against functors out of the @{term:def:terminal-category} tests injectivity, and cancellation against functors out of the walking arrow tests faithfulness. Conversely these two properties imply cancellation of arbitrary functors. In $\operatorname{Cat}_{\infty,\infty}$ the condition is the diagonal @{term:def:equivalence-of-objects}; the corresponding full @{term:def:equivalence-of-objects/equivalences} between [image]{.other-sense} objects must be present.
+
 ## Fibers of a morphism {#sec-fibers}
 
 ::: {.definition #def:fiber-over-point title="The fiber over a point" defines="fiber of $f$ over $y$; fibres; fibre; fiber; fibers"}
@@ -58,7 +68,6 @@ X \arrow[d,"f"]\\
 \end{tikzcd}
 
 The @{term:def:fiber-over-point}, denoted $f^{-1}(y)$, is $F_y$.
-When $C$ is pointed and $y$ is the zero point, this is the @{term:def:fiber-over-point/fiber} of @def:fiber-cofiber.
 :::
 
 Let $U\colon C\to\mathbf{Set}$ be an underlying-set functor corepresented by $P$ as in @def:element-functor, and represent an element $y\in U(Y)$ by $y\colon P\to Y$. Form the @{term:def:pullback-square}

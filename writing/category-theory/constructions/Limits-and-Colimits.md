@@ -120,7 +120,6 @@ Writing $p\leq p'$ when such a @{term:def:cells/morphism} exists gives a reflexi
 A @{term:def:preorder-category} is a @{term:def:preorder-category/poset} when the relation is antisymmetric, so that $p\leq p'$ and $p'\leq p$ imply $p=p'$ [@Mac98, §I.2].
 :::
 
-
 ::: {.definition #def:galois-connection title="Antitone Galois connections" defines="antitone Galois connection; Galois connection"}
 For @{term:def:preorder-category/posets} $P,Q$, an @{term:def:galois-connection} consists of order-reversing maps $F\colon P\to Q$ and $G\colon Q\to P$ such that, for every $p\in P$ and $q\in Q$,
 $$
@@ -148,6 +147,13 @@ $$
 [@Mac98, §II.7].
 
 For an @{term:def:free-category/undirected-graph} the incidence map assigns to each @{term:def:free-category/edge} an unordered pair of vertices, with repetition allowed. Different @{term:def:free-category/edges} may have the same endpoints. A @{term:def:free-category/loop} has both endpoints equal. Forgetting the direction sends an @{term:def:free-category/edge} $a$ to the pair $\{\del_0 a,\del_1 a\}$ with multiplicities. In an undirected @{term:def:free-category/path} one may traverse an @{term:def:free-category/edge} in either direction.
+:::
+
+::: {.definition #def:commutative-diagram title="Commutative diagrams" defines="commutative diagram; commutes; commutative; commutative-diagrams|commutative diagrams"}
+
+A diagram (@def:diagram) presented as a @{term:def:free-category} of @{term:def:cells/morphisms} in a category @{term:def:commutative-diagram/commutes} if any two @{term:def:free-category/paths} of composable arrows in the graph with the same @{term:def:globular-boundary} and the same @{term:def:globular-boundary/target} have the same composite; the diagram is then a @{term:def:commutative-diagram}, as in [@Rie16, §1.6].
+
+For @{term:def:cells/morphisms} $f\colon X\to Y$, $u\colon X\to X$ and $v\colon Y\to Y$, we say that $f$ @{term:def:commutative-diagram/commutes} with the given endomorphisms when $fu=vf$. In particular, two endomorphisms $f,u$ of the same object commute if $fu=uf$.
 :::
 
 ::: {.definition #def:presented-category title="Presented categories" defines="presented category"}

@@ -35,6 +35,7 @@ The @{term:def:pullback-square/pushout} notation for its apex is
 $$
 \operatorname{Cof}(f)=Y\amalg_X *.
 $$
+In the notation of @def:fiber-over-point, $\operatorname{Fib}(f)$ is the @{term:def:fiber-over-point/fiber} over the zero point.
 These definitions specialize in pointed spaces to the usual homotopy @{term:def:fiber-cofiber} and homotopy @{term:def:fiber-cofiber/cofiber}.
 :::
 
@@ -69,6 +70,184 @@ $$
 \Sigma X=*\amalg_X *.
 $$
 In pointed spaces these are the usual loop-space and reduced-suspension constructions.
+:::
+
+## Suspensions and walking arrows
+
+::: {.definition #def:bicomplete-cat-infinity title="Limits, loops, and suspensions" defines="loop object; omega-x-x|$\Omega_xX$; sigma-a|$\Sigma A$"}
+
+The @{term:def:higher-category} $\mathbf{Cat}_{\infty,\infty}$ has an @{term:def:initial-terminal/initial-object} $\varnothing$ and a @{term:def:initial-terminal} $*$, and it is @{term:def:complete/bicomplete}.
+For a pointed @{term:def:higher-category} $(X,x)$, where $x\colon *\to X$, define the @{term:def:bicomplete-cat-infinity} @{term:def:bicomplete-cat-infinity/omega-x-x} by
+$$
+\Omega_xX:=*\times_X*.
+$$
+For a @{term:def:higher-category} $A$, define its suspension (@def:loops-suspension) by the @{term:def:pullback-square/pushout}
+
+\begin{tikzcd}
+A
+  \arrow[r]
+  \arrow[d]
+&
+*
+  \arrow[d]
+\\
+*
+  \arrow[r]
+  \arrow[ru, phantom, very near start, "\ulcorner"]
+&
+\Sigma A.
+\end{tikzcd}
+
+The two coprojections $*\to\Sigma A$ make $\Sigma A$ bipointed.
+:::
+
+::: {.example #ex:initial-terminal-cat title="The initial and terminal higher categories"}
+
+Closedness makes $-\times C$ a @{term:def:adjunction/left-adjoint}, so it @{term:def:preserve-reflect-create/preserves} @{term:def:limit/colimits} and in particular the @{term:def:initial-terminal/initial-object}:
+$$
+\varnothing\times C\simeq\varnothing,
+\qquad
+*\times C\simeq C,
+\qquad
+\varnothing\amalg C\simeq C.
+$$
+For hom-objects, $[\varnothing,C]\simeq*$ for every $C$, since $\varnothing$ is initial; $[C,\varnothing]\simeq\varnothing$ whenever $C$ has a point, since evaluating a point of $[C,\varnothing]$ at a point of $C$ would give a point of $\varnothing$, and a @{term:def:higher-category} with no points is $\varnothing$; and $[\varnothing,\varnothing]\simeq*$.
+The initial category is the empty category $\varnothing$, and the @{term:def:terminal-category} is the one-object category $*$. They are not equivalent: there is no functor $*\to\varnothing$. A @{term:def:preadditive/zero-object} would be equivalent to both the initial and @{term:def:initial-terminal/terminal-objects}, which would give such a functor. Hence $\mathbf{Cat}_{\infty,\infty}$ has no @{term:def:preadditive/zero-object}.
+:::
+
+::: {.definition #def:B01-construction title="The $B_{01}$ construction" defines="bipointed higher category; endpoint hom functor; omega-01|$\Omega_{01}$; b-01|$B_{01}$; bipointed-higher-categories|bipointed higher categories"}
+
+The @{term:def:higher-category} of @{term:def:B01-construction/bipointed-higher-categories} is the @{term:def:comma-category}
+$$
+((*\amalg *)\downarrow\id_{\mathbf{Cat}_{\infty,\infty}}).
+$$
+Its objects are @{term:def:cells/morphisms}
+$$
+x_0\amalg x_1\colon *\amalg *\too X.
+$$
+The @{term:def:B01-construction/endpoint-hom-functor} is
+$$
+\Omega_{01}\colon
+((*\amalg *)\downarrow\id_{\mathbf{Cat}_{\infty,\infty}})
+\too\mathbf{Cat}_{\infty,\infty},
+\qquad
+(X;x_0,x_1)\longmapsto[x_0,x_1]_X.
+$$
+Assume that $\Omega_{01}$ has a @{term:def:adjunction/left-adjoint}
+$$
+B_{01}\dashv\Omega_{01}.
+$$
+For a @{term:def:higher-category} $A=\int_*h_A$, the @{term:def:B01-construction} $B_{01}A$ has distinguished objects $0,1$ and hom-objects displayed by
+
+\begin{tikzcd}[column sep=huge]
+0
+  \arrow[r, bend left=18, "A"]
+  \arrow[loop left, "*"]
+&
+1
+  \arrow[l, bend left=18, "\varnothing"]
+  \arrow[loop right, "*"] .
+\end{tikzcd}
+
+Composition is given by the identity actions on $A$ and the unique @{term:def:cells/morphisms} from $\varnothing$.
+The suspension (@def:loops-suspension) $\Sigma A$ is the @{term:def:pullback-square/pushout} in @def:bicomplete-cat-infinity.
+The object $B_{01}A$ is characterized by the @{term:def:adjunction} $B_{01}\dashv\Omega_{01}$.
+:::
+
+::: {.definition #def:spheres title="Spheres" defines="sphere; s-n|$S^{n}$; spheres|spheres; s--1|$S^{-1}$"}
+
+Define the @{term:def:spheres} @{term:def:spheres/s-n} recursively by
+$$
+S^{-1}:=\varnothing,
+\qquad
+S^{n}:=\Sigma S^{n-1}\quad(n\geq0).
+$$
+Since the @{term:def:pullback-square/pushout} of $*\from\varnothing\to*$ is the coproduct, $S^{0}=*\amalg*$, the bipointed object indexing the @{term:def:comma-category} of @def:B01-construction.
+:::
+
+For $n\geq1$ the two hemispheres are the [cones]{.other-sense} on the equator, giving the suspension description of @def:spheres.
+
+::: {.definition #def:walking-arrow title="Walking arrows and ordinal categories" defines="$[0]$; value-1|$[1]$; s|$s$; t|$t$; ordinal-category-n|ordinal category $[n]$; walking chain"}
+
+Define
+$$
+[0]:=*,
+\qquad
+[1]:=B_{01}*.
+$$
+Write $s,t\colon[0]\to[1]$ for the two distinguished objects.
+For each integer $n\geq2$, define the ordinal category $[n]$, the @{term:def:walking-arrow/walking-chain} of $n$ composable arrows, by
+$$
+[n]:=
+\underbrace{[1]\amalg_{[0]}[1]\amalg_{[0]}\cdots\amalg_{[0]}[1]}_{n\text{ copies}},
+$$
+where each @{term:def:pullback-square/pushout} identifies the @{term:def:globular-boundary/target} of one copy with the @{term:def:globular-boundary} of the next.
+For a @{term:def:higher-category} $C$, the hom-object
+$$
+[[n],C]_{\mathbf{Cat}_{\infty,\infty}}
+$$
+is the @{term:def:higher-category} of functors $[n]\to C$ and their @{term:def:cells/higher-cells}.
+:::
+
+::: {.proposition #prop:iterated-hom-cells title="Cells of an iterated hom-object"}
+
+Write $[x,y]^{(1)}_C:=[x,y]_C$ and, for a choice of @{term:def:globular-boundary/parallel} $k$-cells $u,v$ of $C$, write $[u,v]^{(k+1)}_C$ for the @{term:def:internal-hom} formed at the $k$-th stage of @def:cells.
+By construction the $n$-cells of $[u,v]^{(k)}_C$ are the $(n+k)$-cells of $C$ that are @{term:def:globular-boundary/parallel} over the chosen $u,v$; in particular its $0$-cells are the $k$-cells of $C$ between them.
+Passing from $C$ to a @{term:def:internal-hom} therefore lowers the dimension of every cell by one, and its @{term:def:adjunction/adjoint} direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
+:::
+
+::: {.proof}
+
+Apply the @{term:def:adjunction} characterizing the @{term:def:closed-monoidal/internal-hom} (@def:internal-hom) twice and the universal property (@def:universal-arrow) of the coproduct.
+:::
+
+::: {.definition #def:mapping-spaces title="Walking-arrow presentation and mapping types" defines="underlying mapping type; map-c-x-y|$\operatorname{Map}_C(x,y)$; map-cat-infty-infty-c-d|$\operatorname{Map}_{\mathbf{Cat}_{\infty,\infty}}(C,D)$; groupoid-completed homotopy type; homotopy category"}
+
+Precomposition with $s$ and $t$ gives
+$$
+(s^*,t^*)\colon
+[[1],C]_{\mathbf{Cat}_{\infty,\infty}}
+\too
+[[0],C]_{\mathbf{Cat}_{\infty,\infty}}
+\times
+[[0],C]_{\mathbf{Cat}_{\infty,\infty}}
+\simeq
+C\times C.
+$$
+For points $x,y\colon*\to C$, the @{term:def:internal-hom} is the specified object of @def:internal-hom. Its presentation by an endpoint @{term:def:fiber-over-point/fibre} requires an arrow object with the correct transformations: in an [ordinary]{.other-sense} category the [strict]{.other-sense} @{term:def:fiber-over-point/fibre} of the functor category is its discrete Hom-set; in a @{term:def:higher-category} an [ordinary]{.other-sense} cartesian internal functor object need not retain the noninvertible @{term:def:cells/higher-cells} of the local hom. The following square is a required [comparison]{.other-sense} to be constructed in the chosen higher model, not a consequence of cartesian closedness alone:
+
+\begin{tikzcd}
+{[x,y]_C}
+  \arrow[r]
+  \arrow[d]
+&
+{[[1],C]_{\mathbf{Cat}_{\infty,\infty}}}
+  \arrow[d, "{(s^*,t^*)}"]
+\\
+*
+  \arrow[r, "{(x,y)}"']
+  \arrow[ru, phantom, very near start, "\lrcorner"]
+&
+C\times C.
+\end{tikzcd}
+
+Its equivalence-sensitive mapping type is the @{term:def:core/core}
+$$
+\operatorname{Map}_C(x,y):=[x,y]_C^\simeq.
+$$
+Likewise,
+$$
+\operatorname{Map}_{\mathbf{Cat}_{\infty,\infty}}(C,D)
+:=
+[C,D]_{\mathbf{Cat}_{\infty,\infty}}^\simeq.
+$$
+The @{term:def:mapping-spaces/groupoid-completed-homotopy-type} $\Pi_\infty[x,y]_C$ need not agree with the mapping type, as @prop:completion-is-not-mapping-core shows. For the established $(\infty,1)$ category of categories, this mapping-space formula is [Kerodon, Construction 5.5.3.1 and Remark 5.5.3.5](https://kerodon.net/tag/0208).
+
+The @{term:def:mapping-spaces/homotopy-category} of the underlying $(\infty,1)$-category has the same objects as $C$ and @{term:def:cells/morphism} sets $\pi_0\operatorname{Map}_C(x,y)$. Composition descends to components since it [preserves]{.other-sense} @{term:def:path-connectedness/paths}. The associativity and unit homotopies give equalities on components.
+:::
+
+::: {.question #qst:higher-arrow-and-truncation-model title="Compare the arrow presentation and truncation tower in the chosen higher model"}
+Which arrow object and which transformations over identity endpoints recover every specified @{term:def:internal-hom}? How do the answers differ for [strict]{.other-sense}, pseudonatural and lax squares? Do the truncation @{term:def:adjunction/adjunctions} of @def:infinity-category-universe exist compatibly with the finite-dimensional @{term:def:core/core} construction, and how do they relate local cell dimension to mapping-space truncation? The unbounded model is the one sought in @qst:unbounded-higher-family-classifier. [Research #843](https://github.com/dzackgarza/research/issues/843).
 :::
 
 ## Evaluation with a variable point {#sec-evaluation-variable-point}
@@ -135,12 +314,58 @@ $$
 What does a @{term:def:loops-suspension/loop} *at* $A$ in the space of objects give? The @{term:def:core/core} $\mathcal C^\simeq$ retains only @{term:def:equivalence-of-objects/equivalences}, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components @{term:def:equivalence-of-categories/invertible} under composition.
 :::
 
+## Extending the sequences {#sec-extended-sequences}
+
+For $f\colon X\to Y$ the @{term:def:fiber-cofiber} square of @def:fiber-cofiber may be extended to the left, since the @{term:def:fiber-cofiber} of $\operatorname{Fib}(f)\to X$ is computed by a pasted @{term:def:pullback-square} square and is $\Omega Y$:
+$$
+\cdots\too
+\Omega X\too
+\Omega Y\too
+\operatorname{Fib}(f)\too
+X\xrightarrow{\;f\;}Y .
+$$
+Dually the @{term:def:fiber-cofiber/cofiber} square extends to the right,
+$$
+X\xrightarrow{\;f\;}Y\too
+\operatorname{Cof}(f)\too
+\Sigma X\too
+\Sigma Y\too\cdots,
+$$
+each stage being the @{term:def:fiber-cofiber} or @{term:def:fiber-cofiber/cofiber} of the preceding @{term:def:cells/morphism} (see [@nlab:fiber_sequence]).
+
+::: {.definition #def:based-loop title="Loop and base point" defines="loop; based loop; base point of a loop; loops; based; base point; loop-based-at-x-0|loop based at $x_0$"}
+A @{term:def:based-loop} in a topological space $X$ is a @{term:def:path-connectedness} $f\colon[0,1]\to X$ with $f(0)=f(1)=x_0$. The common endpoint $x_0$ is its @{term:def:based-loop/base-point}, and $f$ is a @{term:def:based-loop/loop-based-at-x-0}. The set of homotopy classes, relative to the endpoints, of @{term:def:based-loop/loops} @{term:def:based-loop/based} at $x_0$ is the fundamental @{term:def:group/group} $\pi_1(X,x_0)$ [@Hat02, Chapter 1, §1.1].
+:::
+
+::: {.definition #def:homotopy-groups title="Homotopy groups of a pointed space" defines="homotopy group; pi-n-x-x|$\pi_n(X,x)$; omega-n-x-x|$\Omega^n_xX$; homotopy-groups|homotopy groups"}
+
+Let $\mcs_*$ be the $\infty$-category of pointed spaces.
+For $(X,x)\in\mcs_*$ and $n\geq0$, set
+$$
+\pi_n(X,x):=\pi_0\qty{\Omega^n_xX},
+$$
+where $\Omega^0_xX:=X$ and $\Omega^{n}_xX:=\Omega_x\Omega^{n-1}_xX$, each @{term:def:loops-suspension} taken at the basepoint supplied by the previous stage.
+For $n\geq1$ the composition of @{term:def:based-loop/loops} (@def:loops-suspension) makes $\pi_n(X,x)$ a @{term:def:group/group}, and for $n\geq2$ an abelian @{term:def:group/group}.
+These are the @{term:def:group/groups} appearing in the truncation conditions of @def:truncated and in the long @{term:def:exact-pair} of @{term:def:homotopy-groups/homotopy-groups}.
+:::
+
 ::: {.definition #def:fiber-sequence title="Fiber sequences" defines="fiber sequence"}
 
 A composable pair $F\to E\to B$ is a @{term:def:fiber-sequence} when $F$ is equivalent to the homotopy @{term:def:fiber-cofiber} over a specified basepoint of $B$.
-Applying @{term:def:homotopy-groups/homotopy-groups} gives the long @{term:def:exact-complex/exact} sequence.
+Applying @{term:def:homotopy-groups/homotopy-groups} gives the long @{term:def:exact-pair}.
 Its component-level portion is the pointed-set sequence of @sec-pi0-fiber.
 :::
+
+## Connected components and fibers {#sec-pi0-fiber}
+
+The functor $\pi_0\colon\mcs\to\mathbf{Set}$ sends a space to its set of components.
+It does not preserve arbitrary homotopy @{term:def:pullback-square/pullbacks}.
+For a @{term:def:fiber-sequence} $F\to E\to B$, the associated @{term:def:exact-pair} of @{term:def:exact-pair/pointed-sets} contains
+$$
+\pi_1(B,b)\too\pi_0(F)\too\pi_0(E)
+\too\pi_0(B).
+$$
+Consequently, the @{term:def:injective-map/fiber} of $\pi_0(E)\to\pi_0(B)$ need not equal $\pi_0(F)$ [@May99, Ch. 9 §3, last display].
 
 ## The spaces of the sphere spectrum {#sec-sphere-spectrum-spaces}
 
@@ -167,35 +392,4 @@ Research question: [research#879](https://github.com/dzackgarza/research/issues/
 Under disjoint union, the groupoid of finite sets and bijections has classifying space $\coprod_{m\geq0}B\mathfrak S_m$. The Barratt–Priddy–Quillen theorem identifies its @{term:def:group/group} completion with $QS^0$ [@Seg74, Prop. 3.5 and §4]. On components, @{term:def:group/group} completion sends cardinality in $\mathbb N$ to @{term:def:degree-of-polynomial/degree} in $\ZZ$. In @{term:def:degree-of-polynomial/degree} zero it gives a @{term:def:homology/homology} @{term:def:isomorphism-of-objects/isomorphism} $B\mathfrak S_\infty\to Q_0S^0$, where $\mathfrak S_\infty=\bigcup_m\mathfrak S_m$ under the inclusions fixing the new letter.
 
 The transpositions generate $\mathfrak S_\infty$, are conjugate, and have order two. The sign map detects their common class in the abelianization. Hence $H_1(B\mathfrak S_\infty;\ZZ)=\ZZ/2$. The fundamental @{term:def:group/group} of the infinite @{term:def:loops-suspension/loop} space $Q_0S^0$ is abelian, so its degree-one Hurewicz map is an @{term:def:isomorphism-of-objects/isomorphism}. This computes $\pi_1(Q_0S^0)=\ZZ/2$ from permutations and gives $\pi_1^{\mathrm s}(S^0)=\ZZ/2$ by @qst:stable-stem-from-qs.
-:::
-
-## Extending the sequences {#sec-extended-sequences}
-
-For $f\colon X\to Y$ the @{term:def:fiber-cofiber} square of @def:fiber-cofiber may be extended to the left, since the @{term:def:fiber-cofiber} of $\operatorname{Fib}(f)\to X$ is computed by a pasted @{term:def:pullback-square} square and is $\Omega Y$:
-$$
-\cdots\too
-\Omega X\too
-\Omega Y\too
-\operatorname{Fib}(f)\too
-X\xrightarrow{\;f\;}Y .
-$$
-Dually the @{term:def:fiber-cofiber/cofiber} square extends to the right,
-$$
-X\xrightarrow{\;f\;}Y\too
-\operatorname{Cof}(f)\too
-\Sigma X\too
-\Sigma Y\too\cdots,
-$$
-each stage being the @{term:def:fiber-cofiber} or @{term:def:fiber-cofiber/cofiber} of the preceding @{term:def:cells/morphism} (see [@nlab:fiber_sequence]).
-
-::: {.definition #def:homotopy-groups title="Homotopy groups of a pointed space" defines="homotopy group; pi-n-x-x|$\pi_n(X,x)$; omega-n-x-x|$\Omega^n_xX$; homotopy-groups|homotopy groups"}
-
-Let $\mcs_*$ be the $\infty$-category of pointed spaces.
-For $(X,x)\in\mcs_*$ and $n\geq0$, set
-$$
-\pi_n(X,x):=\pi_0\qty{\Omega^n_xX},
-$$
-where $\Omega^0_xX:=X$ and $\Omega^{n}_xX:=\Omega_x\Omega^{n-1}_xX$, each @{term:def:bicomplete-cat-infinity} taken at the basepoint supplied by the previous stage.
-For $n\geq1$ the composition of @{term:def:based-loop/loops} (@def:loops-suspension) makes $\pi_n(X,x)$ a @{term:def:group/group}, and for $n\geq2$ an abelian @{term:def:group/group}.
-These are the @{term:def:group/groups} appearing in the truncation conditions of @def:truncated and in the long @{term:def:exact-complex/exact} sequence of @{term:def:homotopy-groups/homotopy-groups}.
 :::

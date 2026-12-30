@@ -82,7 +82,7 @@ $$
 The predicate $P_W$ asserts existence of an @{term:def:equivalence-of-objects} over $W$; its [comparison]{.other-sense} with the canonical-identification predicate is part of @qst:equality-construction.
 
 ::: {.proposition #prop:slice-equivalence-predicate title="The fixed-base existence predicate is an equivalence relation"}
-The proposition $P_W$ is reflexive, @{term:def:form-axioms/symmetric} and transitive.
+The proposition $P_W$ is reflexive, @{term:def:equivalence-relation/symmetric} and transitive.
 :::
 
 ::: {.proof}

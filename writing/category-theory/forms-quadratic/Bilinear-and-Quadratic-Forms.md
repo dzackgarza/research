@@ -447,7 +447,7 @@ and two Gram matrices present isomorphic forms exactly when they are congruent i
 
 ::: {.proof}
 
-If $e'_j=\Sum_iP_{ij}e_i$ then
+The change of coordinates in @prop:generating-frame-matrix-lifts specializes to finite @{term:def:based-module/bases}. If $e'_j=\Sum_iP_{ij}e_i$ then
 $$
 G'_{ij}=b(e'_i,e'_j)=\Sum_{k,l}P_{ki}\,G_{kl}\,P_{lj}=(P^{\mathsf T}GP)_{ij}
 $$

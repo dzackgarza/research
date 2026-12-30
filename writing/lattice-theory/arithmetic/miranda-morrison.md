@@ -81,7 +81,7 @@ $$
 \twoheadrightarrow g(L)
 \too0.
 $$
-Strong approximation identifies its distinguished pointed set with the @{term:def:genus/class-set} $\Cl(L)=\pi_0\operatorname{Gen}(L)$ of @def:genus [@MM09, Ch. VIII, Cor. 3.2].
+Strong approximation identifies its distinguished @{term:def:exact-pair/pointed-set} with the @{term:def:genus/class-set} $\Cl(L)=\pi_0\operatorname{Gen}(L)$ of @def:genus [@MM09, Ch. VIII, Cor. 3.2].
 :::
 
 ::: {.theorem #thm:miranda-morrison title="The Miranda–Morrison exact sequence"}

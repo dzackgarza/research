@@ -35,7 +35,7 @@ Locally homogeneous means homogeneous on an open cover of $\operatorname{Spec}A$
 
 ## Lifting torsors
 
-Let $S=\operatorname{Spec}R$. The phrase *fppf locally* means after a faithfully @{term:def:flat-morphism/flat} cover @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation}. A torsor under a @{term:def:group/group} sheaf $K$ is a sheaf with a $K$-action which is locally isomorphic to $K$ acting on itself. Its class lies in the pointed set $H^1_{\mathrm{fppf}}(S,K)$; the distinguished class is the trivial torsor.
+Let $S=\operatorname{Spec}R$. The phrase *fppf locally* means after a faithfully @{term:def:flat-morphism/flat} cover @{term:def:finite-presentation-of-morphism/locally-of-finite-presentation}. A torsor under a @{term:def:group/group} sheaf $K$ is a sheaf with a $K$-action which is locally isomorphic to $K$ acting on itself. Its class lies in the @{term:def:exact-pair/pointed-set} $H^1_{\mathrm{fppf}}(S,K)$; the distinguished class is the trivial torsor.
 
 ::: {.proposition #prop:clifford-lift-obstruction title="Local existence and global lifting"}
 
@@ -43,7 +43,7 @@ Let $p\colon G\to H$ be a homomorphism of fppf sheaves of @{term:def:group/group
 $$
 1\longrightarrow K\longrightarrow G\longrightarrow I\longrightarrow1
 $$
-is @{term:def:exact-complex/exact}. For $g\in I(S)$, the @{term:def:fiber-cofiber} $P_g=p^{-1}(g)$ is a right $K$-torsor. There is an @{term:def:exact-pair} of pointed sets
+is @{term:def:exact-complex/exact}. For $g\in I(S)$, the @{term:def:fiber-cofiber} $P_g=p^{-1}(g)$ is a right $K$-torsor. There is an @{term:def:exact-pair} of @{term:def:exact-pair/pointed-sets}
 $$
 1\longrightarrow K(S)\longrightarrow G(S)\longrightarrow I(S)
 \xrightarrow{\delta}H^1_{\mathrm{fppf}}(S,K),\qquad

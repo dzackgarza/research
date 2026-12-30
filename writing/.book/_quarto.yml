@@ -20,21 +20,21 @@ book:
       chapters:
         - category-theory/foundations/Higher-Categories-and-Universes.md
         - category-theory/foundations/Categorical-Foundations.md
-        - category-theory/foundations/Truncation-and-Classifiers.md
         - category-theory/constructions/Limits-and-Colimits.md
-        - category-theory/constructions/Loops-and-Suspension.md
+        - category-theory/foundations/Mathematical-Framework.md
+        - category-theory/foundations/Elements-and-Containment.md
+        - category-theory/foundations/Truncation-and-Classifiers.md
         - category-theory/foundations/Identification.md
         - category-theory/foundations/Equality.md
     - part: Algebraic structure
       chapters:
-        - category-theory/foundations/Mathematical-Framework.md
         - category-theory/monoidal-stable/Monoidal-Categories.md
         - category-theory/forms-quadratic/Modules-and-Forms.md
-        - category-theory/constructions/Generators-and-Presentations.md
+        - category-theory/constructions/Loops-and-Suspension.md
+        - category-theory/foundations/Generic-Elements.md
         - category-theory/constructions/Joins-Meets-and-Closure.md
         - category-theory/foundations/Distinguished-Functors.md
-        - category-theory/foundations/Elements-and-Containment.md
-        - category-theory/foundations/Generic-Elements.md
+        - category-theory/constructions/Generators-and-Presentations.md
     - part: Forms and Witt theory
       chapters:
         - category-theory/forms-quadratic/Bilinear-and-Quadratic-Forms.md

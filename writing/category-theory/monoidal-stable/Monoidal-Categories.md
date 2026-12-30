@@ -87,7 +87,7 @@ $$
 \Hom_V(a\tensor b,\,c)\;\cong\;\Hom_V(a,\,[b,c]),
 $$
 natural in $a$ and $c$.
-The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:def:operation-axioms/commutative} ring $R$, $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is @{term:def:closed-subset/closed} with $[B,A]=\Hom_R(B,A)$, and $\mathbf{Set}$ and $\mathbf{Cat}$ are @{term:def:closed-subset/closed} for their cartesian structures [@Mac98, §VII.7].
+The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:def:operation-axioms/commutative} ring $R$, $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is @{term:def:closed-monoidal/closed} with $[B,A]=\Hom_R(B,A)$, and $\mathbf{Set}$ and $\mathbf{Cat}$ are @{term:def:closed-monoidal/closed} for their cartesian structures [@Mac98, §VII.7].
 The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The [canonical]{.other-sense} @{term:def:cells/morphism} $a\to[[a,e],e]$ need not be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
@@ -107,47 +107,6 @@ $$
 (\operatorname{ev}_a\tensor 1_{a^\vee})\circ(1_{a^\vee}\tensor\operatorname{coev}_a)=1_{a^\vee}
 $$
 [@PS14, Def. 2.1].
-:::
-
-::: {.proposition #prop:projective-dualizable title="Finitely generated projective modules are dualizable"}
-
-Let $R$ be a @{term:def:operation-axioms/commutative} ring, let $A$ be a @{term:def:finitely-generated-projective-module} $R$-module, and put $A^\vee\definedas\Hom_R(A,R)$.
-Then $A$ is @{term:def:dualizable-object} in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ with @{term:def:dualizable-object/dual} $A^\vee$ and @{term:def:dualizable-object/evaluation} $\operatorname{ev}_A(f\tensor a)=f(a)$.
-The biduality @{term:def:cells/morphism}
-$$
-\varepsilon_A\colon A\too A^{\vee\vee},
-\qquad
-\varepsilon_A(a)(f)=f(a),
-$$
-is an @{term:def:isomorphism-of-objects/isomorphism} by [@Lam99, (2.9) and (2.11)].
-:::
-
-::: {.proof}
-
-By the @{term:def:dualizable-object/dual} @{term:def:based-module} lemma for a @{term:def:finitely-generated-projective-module} module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
-$$
-a=\sum_{i=1}^n a_i\,f_i(a)
-\qquad\text{for all }a\in A.
-$$
-Define $\operatorname{coev}_A\colon R\too A\tensor_RA^\vee$ by $1\mapsto\sum_i a_i\tensor f_i$.
-
-For $f\in A^\vee$ and $a\in A$, applying $f$ to the displayed equation gives $f(a)=\sum_i f(a_i)f_i(a)$, so
-$$
-f=\sum_{i=1}^n f(a_i)\,f_i .
-$$
-
-The first triangle identity sends $a$ to $\sum_i a_i\tensor f_i\tensor a$ and then to $\sum_i a_if_i(a)=a$.
-The second sends $f$ to $\sum_i f\tensor a_i\tensor f_i$ and then to $\sum_i f(a_i)f_i=f$.
-Thus $(A^\vee,\operatorname{coev}_A,\operatorname{ev}_A)$ exhibits $A$ as @{term:def:dualizable-object}.
-
-If $\varepsilon_A(a)=0$, then $f_i(a)=0$ for every $i$, so $a=\sum_i a_if_i(a)=0$.
-Given $\varphi\in A^{\vee\vee}$, put $a\definedas\sum_i a_i\,\varphi(f_i)$.
-For every $f\in A^\vee$,
-$$
-\varepsilon_A(a)(f)=\sum_{i=1}^n f(a_i)\,\varphi(f_i)=\varphi\qty{\sum_{i=1}^n f(a_i)f_i}=\varphi(f),
-$$
-so $\varepsilon_A(a)=\varphi$.
-Hence the $R$-linear map $\varepsilon_A$ is bijective, and so an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ## Internal algebraic objects {#sec-internal-objects}
@@ -197,7 +156,8 @@ where $\delta\colon c\to c\times c$ is the diagonal (@def:diagonal-morphism) and
 
 ::: {.remark #rmk:group-objects-of-set-top-man title="Classical, topological and Lie groups"}
 
-@{term:def:group-object/group-objects} of $\mathbf{Set}$, of $\mathbf{Top}$, and of the category of @{term:def:smooth-manifold/smooth-manifolds} are @{term:def:group/classical-groups}, topological @{term:def:group/groups}, and Lie @{term:def:real-lie-group/groups}; in particular $\mathbf{Grp}=\operatorname{Grp}(\mathbf{Set})$.
+The two inverse identities in @def:group give the inverse diagram of @def:group-object for the cartesian product.
+Thus @{term:def:group-object/group-objects} of $\mathbf{Set}$, of $\mathbf{Top}$, and of the category of @{term:def:smooth-manifold/smooth-manifolds} are @{term:def:group/classical-groups}, topological @{term:def:group/groups}, and Lie @{term:def:real-lie-group/groups}; in particular $\mathbf{Grp}=\operatorname{Grp}(\mathbf{Set})$.
 :::
 
 The inverse axiom uses the diagonal, which the cartesian structure supplies; @{term:def:group-object/group-objects-2} are therefore defined for a cartesian monoidal structure, while @{term:def:monoid-object/monoid} objects need only the data of @def:monoidal-category.
@@ -205,7 +165,7 @@ The inverse axiom uses the diagonal, which the cartesian structure supplies; @{t
 ## The Grothendieck group of a monoidal structure {#sec-k0}
 
 ::: {.construction #cons:monoidal-localization title="Quillen's symmetric monoidal localization" defines="$C^{-1}C$"}
-Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small @{term:def:core/core} $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a @{term:def:monoidal-category/strict} monoidal model of $C$, Quillen's localization @{term:cons:monoidal-localization} has objects $(x,y)$ with $x,y\in C$. A @{term:def:cells/morphism} $(x,y)\to(x',y')$ is @{term:def:classifying-object/represented} by an object $t\in C$ and @{term:def:isomorphism-of-objects/isomorphisms}
+Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small @{term:def:core/core} $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a @{term:def:monoidal-category/strict} monoidal model of $C$, Quillen's localization @{term:cons:monoidal-localization} has objects $(x,y)$ with $x,y\in C$. A @{term:def:cells/morphism} $(x,y)\to(x',y')$ has a representative given by an object $t\in C$ and @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 f\colon t\tensor x\isoto x',\qquad g\colon t\tensor y\isoto y'.
 $$

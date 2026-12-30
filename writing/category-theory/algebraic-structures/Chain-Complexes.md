@@ -359,6 +359,37 @@ The homotopy is built by the same induction, from the observation that $d^Q_n\qt
 Only projectivity of the $P_n$, exactness of both augmented complexes and additivity are used; the $Q_n$ need not be @{term:def:projective-module/projective}.
 :::
 
+::: {.proposition #prop:presentation-lifts-homotopic title="Two lifts of one map are chain homotopic"}
+
+Let $(A_1,A_0)$ and $(A_1',A_0')$ be @{term:def:cells/morphisms} of $\operatorname{FinPres}(R)$ between the same two @{term:def:finite-presentation/finite-presentations}, both over $f\colon M\to N$.
+Extend the presentation of $M$ to a @{term:def:resolution/projective-resolution} $P$ of $M$ with $P_1\to P_0$ equal to $d_M$, and the presentation of $N$ to a resolution $Q$ of $N$ with $Q_1\to Q_0$ equal to $d_N$.
+Then each of the two @{term:def:cells/morphisms} extends to a @{term:def:chain-complexes/chain-map} $P\to Q$ over $f$, and any two such @{term:def:chain-complexes/chain-maps} are chain homotopic.
+In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m'}$.
+:::
+
+::: {.proof}
+
+The extensions exist: by @def:resolution the modules $\ker d_M$ and $\ker d_N$ have @{term:def:resolution/projective-resolutions}, and splicing them onto the presentations gives $P$ and $Q$.
+The pair $(A_1,A_0)$ is a @{term:def:chain-complexes/chain-map} $P\to Q$ in @{term:def:graded-object/degrees} (@def:chain-complexes) $0$ and $1$ over $f$, because the two squares of @def:presentation-category commute.
+For @{term:def:graded-object/degree} $2$, the composite $A_1d^P_2$ satisfies $d_NA_1d^P_2=A_0d_Md^P_2=0$, so it @{term:def:landing-factorization/lands-in} $\ker d_N=\im d^Q_2$, by exactness of $Q$.
+Since $P_2$ is @{term:def:projective-module/projective}, it lifts along $Q_2\twoheadrightarrow\im d^Q_2$ to $f_2$ with $d^Q_2f_2=A_1d^P_2$.
+The higher @{term:def:graded-object/degrees} follow by the same induction as in the proof of @thm:resolution-comparison.
+The same argument extends $(A_1',A_0')$.
+Both @{term:def:chain-complexes/chain-maps} lift $f$, so they are chain homotopic by @thm:resolution-comparison.
+A @{term:def:chain-homotopy-equivalence} $s$ satisfies $f_0-f_0'=d^Q_1s_0$ in @{term:def:graded-object/degree} $0$, because $P_{-1}=0$, and this is the last assertion with $h_0=s_0$.
+:::
+
+::: {.definition #def:fp-n title="Modules of type $FP_n$" defines="type $FP_n$"}
+
+For $n\ge0$, an $R$-module $M$ is of @{term:def:fp-n} if it admits a @{term:def:resolution/projective-resolution}
+$$
+\cdots\too P_1\too P_0\too M\too0
+$$
+in which $P_i$ is @{term:def:module-subcategories} for $0\le i\le n$.
+Type $FP_0$ is finite generation and type $FP_1$ is @{term:def:finite-presentation}.
+A chosen partial resolution @{term:def:module-subcategories} through @{term:def:graded-object/degree} (@def:resolution) $n$ is structure on $M$; type $FP_n$ is the property asserting that one exists.
+:::
+
 ::: {.definition #def:syzygy title="Syzygies" defines="$i$th syzygy module"}
 
 Let
