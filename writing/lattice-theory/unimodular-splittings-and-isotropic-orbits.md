@@ -2,15 +2,6 @@
 
 ## Splitting of unimodular sublattices
 
-::: {.definition #def:lattice-split title="Orthogonal splitting" defines="orthogonal splitting; splits; Split; split-2|split"}
-
-Let $\iota_S:S\hookrightarrow L$ and $\iota_T:T\hookrightarrow L$ be embeddings of bilinear @{term:def:lattice/lattices}. They give an $R$-linear map
-$$
-j:S\oplus T\longrightarrow L,\qquad (s,t)\longmapsto\iota_S(s)+\iota_T(t).
-$$
-They give an @{term:def:lattice-split} when this map is an isometry $S\perp T\simeq L$. Equivalently, $j$ is an @{term:def:isomorphism-of-objects/isomorphism} of modules and both mixed pairings $\beta_L(\iota_S S,\iota_T T)$ and $\beta_L(\iota_T T,\iota_S S)$ vanish.
-:::
-
 ::: {.proposition #prop:unimodular-splits title="Unimodular sublattices and their two orthogonal complements"}
 
 Let $R$ be a Dedekind [domain]{.other-sense} and $\iota:S\hookrightarrow L$ an isometric embedding of $R$-lattices with $S$ unimodular. With the two @{term:def:pairing-adjoints/adjoints} and restriction maps of @def:polarization and @def:orthogonal-complement, put
@@ -385,52 +376,4 @@ to $l'$.
 
 For @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} $v,v'$, an element $g\in\Orth^+(B)$ with $g(\ZZ v)=\ZZ v'$ has $g(v)=\pm v'$,
 and $-\id_B\in\Orth^+(B)$ by @lem:minus-identity-spinor-norm, since the @{term:def:maximal-positive-definite-subspace/positive-index} is $2$.
-:::
-
-::: {.theorem #thm:plane-transitivity-tco title="Primitive isotropic planes of $T_\Co$"}
-
-$\Orth^+(T_\Co)$ acts transitively on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes of $T_\Co$.
-:::
-
-::: {.proof}
-
-By @prop:tco-as-twist $T_\Co=B(2)$ with $B=\latI_{2,9}$. Twisting by $2$ @{term:def:group-orbit/preserves} the module, isometries,
-orthogonality and isotropy, so $\Orth^+(T_\Co)=\Orth^+(B)$ as subgroups of $\GL(B)$, and the @{term:def:saturation/primitive}
-@{term:def:isotropic-subspace/isotropic} planes of the two @{term:def:lattice/lattices} are the same set.
-
-Let $J,J'$ be @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes of $B$, and choose @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines $l\subset J$ and
-$l'\subset J'$; a @{term:def:saturation/primitive-vector} of a @{term:def:saturation/primitive-sublattice} is @{term:def:saturation/primitive} in $B$. By
-@lem:I29-plus-line-transitivity some $g\in\Orth^+(B)$ carries $l$ to $l'$. [Split]{.other-sense} $B=P'\perp M'$ at $l'$ by
-@lem:odd-unimodular-isotropic-splitting(1), so $l'^{\perp B}=l'\perp M'$ with $M'\cong\latI_{1,8}$. An
-@{term:def:isotropic-subspace/isotropic} plane $K\supset l'$ lies in $l'^{\perp B}$, and $K=l'\oplus(K\cap M')$ with $K\cap M'$ a @{term:def:saturation/primitive}
-@{term:def:isotropic-subspace/isotropic} line of $M'$, because the $M'$-component of an element of $K$ lies in $K$. Apply this to $K=g(J)$
-and $K=J'$. By @prop:rank-nine-line-transitivity some $\varphi\in\Orth^+(M')$ carries $g(J)\cap M'$ to
-$J'\cap M'$. Then $\id_{P'}\perp\varphi\in\Orth^+(B)$ by @lem:split-isometry-spinor-norm, it fixes $l'$, and it
-carries $g(J)$ to $J'$. So $(\id_{P'}\perp\varphi)\circ g\in\Orth^+(B)$ carries $J$ to $J'$.
-:::
-
-::: {.corollary #cor:tco-isotropic-splitting title="Isotropic quotients of $T_\Co$"}
-
-Let $l$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line and $J$ a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane of $T_\Co$. Then
-$T_\Co=\latI_{1,1}(2)\perp\latI_{1,8}(2)$ with $l\subset\latI_{1,1}(2)$, and
-$$
-l^{\perp T_\Co}/l\cong\latI_{1,8}(2),\qquad J^{\perp T_\Co}/J\cong\latI_{0,7}(2).
-$$
-Moreover $T_\Co\cong U(2)\perp U(2)\perp\latI_{0,7}(2)$.
-:::
-
-::: {.proof}
-
-By @prop:tco-as-twist, $T_\Co=B(2)$ with $B=\latI_{2,9}$. Twisting by $2$ @{term:def:group-orbit/preserves} the underlying module,
-orthogonality and isotropy, so it suffices to prove the untwisted statements for $B$ and @{term:def:form-twist} the result.
-The splitting and $l^{\perp B}/l\cong\latI_{1,8}$ are @lem:odd-unimodular-isotropic-splitting(1).
-
-For $J$, choose a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $l\subset J$ and @{term:def:split-form/split} $B=P\perp M$ at $l$. As in the proof of
-@thm:plane-transitivity-tco, $J=l\oplus\ZZ m$ with $\ZZ m$ a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of
-$M\cong\latI_{1,8}$. Then $J^{\perp B}=\theset{x\in l\perp M\st x\cdot m=0}=l\perp m^{\perp M}$, and
-$m^{\perp M}=\ZZ m\perp N$ with $N\cong\latI_{0,7}$ by @lem:odd-unimodular-isotropic-splitting(2). Hence
-$J^{\perp B}=J\perp N$ and $J^{\perp B}/J\cong\latI_{0,7}$.
-
-The @{term:def:lattice/lattice} $U\perp U\perp\latI_{0,7}$ is @{term:def:odd-lattice/odd}, unimodular and @{term:def:definiteness/indefinite} of @{term:def:signature} $(2,9)$, so it is
-isometric to $B$ by @thm:indefinite-unimodular-classification.
 :::

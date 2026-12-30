@@ -5,7 +5,7 @@ Fix a @{term:def:operation-axioms/commutative} ring $R$ and take the value modul
 
 ## The hyperbolic form on a module and its dual {#sec-hyperbolic-form}
 
-::: {.definition #def:hyperbolic-form title="Hyperbolic forms" defines="$M^{*}$; hyperbolic form; h-m|$H(M)$; hyperbolic forms; initial-hyperbolic-forms|Hyperbolic forms"}
+::: {.definition #def:hyperbolic-form title="Hyperbolic forms" defines="$M^{*}$; hyperbolic form; h-m|$H(M)$; hyperbolic forms; hyperbolic; initial-hyperbolic-forms|Hyperbolic forms"}
 
 Let $M$ be an $R$-module and write $M^{*}=\Hom_R(M,R)$.
 The @{term:def:hyperbolic-form/hyperbolic-form} on $M\oplus M^{*}$ is

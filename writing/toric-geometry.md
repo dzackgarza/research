@@ -85,11 +85,6 @@ M\longrightarrow\operatorname{Div}_T(X_\Sigma)
 $$
 The first map is @{term:def:injective-map/injective} when the ray generators span $N_{\mathbb R}$; otherwise a character can be [invertible]{.other-sense} on all of $X_\Sigma$ and have zero divisor. The matrix of @{term:def:saturation/primitive} ray generators therefore computes the class @{term:def:group/group}, including its @{term:def:torsion-module/torsion} (see [@CLS11, §4.1]).
 
-::: {.definition #def:facet-maximal-face title="Facet of a polytope" defines="maximal face of a polytope; maximal face; facet; facets|facets; edge; edges; initial-facets|Facets"}
-Let $P$ be a polytope. A face of $P$ is a set $P\cap\{x:cx=c_0\}$ for a valid inequality $cx\leq c_0$ of $P$; it is proper when it differs from $P$. A @{term:def:facet-maximal-face/maximal-face} of $P$ is a proper face not contained in another proper face. Such a face is a @{term:def:facet-maximal-face/facet}, and the @{term:def:facet-maximal-face/facets} of $P$ are exactly its faces of dimension $\dim P-1$ [@Zie95, §2.1].
-A one-dimensional face is an @{term:def:facet-maximal-face/edge}.
-:::
-
 For a smooth @{term:def:complete-toric-variety/complete} $n$-dimensional toric variety, the divisor sequence gives
 $$
 0\longrightarrow M\longrightarrow\mathbb Z^{\Sigma(1)}

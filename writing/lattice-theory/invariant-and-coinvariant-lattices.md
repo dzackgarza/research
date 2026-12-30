@@ -236,7 +236,7 @@ Equality of dimensions gives $\lambda_-\colon V_-\isoto V_+^{\perp}$, and $V_+^{
 ::: {.proposition #prop:involution_decomposition title="The eigensublattices and their gluing"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and let $G=\generators{I}$ for an isometry $I\in\Orth(L)$ satisfying $I^2=\id_L$.
-The invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} $L^G$ and $L_G$ are @{term:def:primitive-embedding/primitive} and mutually @{term:def:orthogonal-complement/orthogonal}.
+The @{term:def:invariant_coinvariant_lattices/invariant-lattice} $L^G$ and the @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice} $L_G$ are @{term:def:saturation/primitive} and mutually @{term:def:orthogonal-complement/orthogonal}.
 Moreover, each $v\in L$ decomposes orthogonally, up to a factor of $2$, as
 $$
 2\cdot v = v_+ + v_-,

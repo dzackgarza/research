@@ -212,22 +212,3 @@ $$
 
 This is Milgram's theorem [@MH73, Ch. II §5, Rem. 2], proved in Appendix 4 of the same book.
 :::
-
-::: {.corollary #cor:primitive-complement-signature title="Signature congruence for primitive complements"}
-
-Let $\iota\colon S\injects\Lambda$ be a @{term:def:primitive-embedding} into an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice}, and let $\kappa\colon T\injects\Lambda$ represent its @{term:def:orthogonal-complement/orthogonal-complement}.
-The gluing construction of @cons:embedding-gluing-data gives an isometry $A_{S,q}\isoto A_{T,q}(-1)$.
-Hence
-$$
-\operatorname{Br}(A_{S,q})
-=
--\operatorname{Br}(A_{T,q})
-\quad\text{in }\bZ/8\bZ,
-$$
-and @thm:milgram gives $\signature{S}+\signature{T}\equiv0\pmod8$.
-:::
-
-::: {.proof}
-
-The restricted form on $S_{\bR}$ is @{term:def:polarization/nondegenerate}, hence @{term:def:polarization/perfect}. Applying @thm:orthogonal-decomposition after @{term:def:extension-of-scalars} gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so @{term:def:signature/signatures} add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
-:::

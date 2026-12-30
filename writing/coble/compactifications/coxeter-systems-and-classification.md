@@ -5,42 +5,17 @@
 Simple roots are negative-definite directions of @{term:not:lattice-basic-invariants} $-2$, following the algebraic-geometry convention of @def:root-lattice, so a @{term:def:coxeter-system-type/spherical} @{term:def:coxeter-group/coxeter-system} has a @{term:def:definiteness/negative-definite} @{term:def:coxeter-gram-form}.
 :::
 
-## Coxeter matrices and their Gram forms
+## Gram forms and geometric representations
 
-::: {.definition #def:coxeter-matrix title="Coxeter matrices" defines="Coxeter matrix; coxeter-matrices|Coxeter matrices"}
+::: {.definition #def:coxeter-gram-form title="The Gram form of a Coxeter matrix" defines="Gram form; g-m|$G(M)$; gram-forms|Gram forms"}
 
-Let $S$ be a finite set.
-A @{term:def:coxeter-matrix} on $S$ is a @{term:def:form-axioms/symmetric} matrix $M = (m_{st})_{s,t\in S}$ with
+Let $M$ be a @{term:def:coxeter-matrix} on $S$.
+The @{term:def:coxeter-gram-form} of $M$ is the @{term:def:form-axioms/symmetric} bilinear form $G(M)$ on the real vector space $\RR^S$ with @{term:def:based-module} $\theset{\alpha_s}_{s\in S}$ determined by
 $$
-m_{ss} = 1,
-\qquad
-m_{st} = m_{ts} \in \theset{2,3,4,\dots}\unioninfty
-\quad (s\neq t)
-.
+G(M)_{st} \definedas \beta(\alpha_s,\alpha_t) = 2\cos\!\qty{\frac{\pi}{m_{st}}}
+,
 $$
-:::
-
-::: {.definition #def:coxeter-diagram title="Coxeter diagrams" defines="Coxeter diagram; Coxeter graph; sigma-m|$\Sigma(M)$; coxeter-graphs|Coxeter graphs; coxeter-diagrams|Coxeter diagrams"}
-Let $M$ be a @{term:def:coxeter-matrix} on $S$. Its @{term:def:coxeter-diagram} $\Sigma(M)$ is the graph on the vertex set $S$ with an @{term:def:free-category/edge} $\theset{s,t}$ whenever $m_{st}\geq 3$, labelled by $m_{st}$ when $m_{st}\geq 4$.
-:::
-
-::: {.example #ex:four-generator-coxeter-matrix title="Reading a four-generator Coxeter diagram"}
-
-Let
-$$
-M=\begin{pmatrix}
-1&3&2&4\\
-3&1&7&3\\
-2&7&1&2\\
-4&3&2&1
-\end{pmatrix}.
-$$
-Thus the @{term:def:coxeter-group} $W(M)$ of @def:coxeter-group has involutory generators $r_1,r_2,r_3,r_4$ and pairwise orders
-$$
-(r_1r_2)^3=(r_1r_3)^2=(r_1r_4)^4
-=(r_2r_3)^7=(r_2r_4)^3=(r_3r_4)^2=e.
-$$
-The missing @{term:def:coxeter-diagram-edge/edges} $1$--$3$ and $3$--$4$ stand for order $2$.
+read on the diagonal as $G(M)_{ss} = 2\cos\pi = -2$, and as $G(M)_{st} = 2$ when $m_{st} = \infty$.
 :::
 
 The rank-two case is visible in the elementary chamber of angle $\pi/m$:
@@ -55,15 +30,17 @@ For $m=3$, the roots of $A_2$ meet at angle $2\pi/3$, while their perpendicular 
 The simple roots and reflecting @{term:not:hyperbolic-polytope-setting/mirrors} of $A_2$.
 :::
 
-::: {.definition #def:coxeter-gram-form title="The Gram form of a Coxeter matrix" defines="Gram form; g-m|$G(M)$; gram-forms|Gram forms"}
+::: {.definition #def:geometric-representation title="Geometric representation of a Coxeter group" defines="geometric representation of a Coxeter group; geometric representation"}
 
-Let $M$ be a @{term:def:coxeter-matrix} on $S$.
-The @{term:def:coxeter-gram-form} of $M$ is the @{term:def:form-axioms/symmetric} bilinear form $G(M)$ on the real vector space $\RR^S$ with @{term:def:based-module} $\theset{\alpha_s}_{s\in S}$ determined by
+Let $(W,S)$ be a @{term:def:coxeter-group/coxeter-system} with @{term:def:coxeter-matrix} $(m_{st})$ (@def:coxeter-matrix).
+Let $V$ be a real vector space with @{term:def:based-module} $\theset{\alpha_s}_{s\in S}$, and let $B$ be the @{term:def:form-axioms/symmetric} bilinear form on $V$ with
 $$
-G(M)_{st} \definedas \beta(\alpha_s,\alpha_t) = 2\cos\!\qty{\frac{\pi}{m_{st}}}
-,
+B(\alpha_s,\alpha_t)=-\cos\frac{\pi}{m_{st}},
 $$
-read on the diagonal as $G(M)_{ss} = 2\cos\pi = -2$, and as $G(M)_{st} = 2$ when $m_{st} = \infty$.
+read as $-1$ when $m_{st}=\infty$.
+For $s\in S$ put $\sigma_s(\lambda)=\lambda-2B(\alpha_s,\lambda)\alpha_s$.
+There is a unique homomorphism $\sigma\colon W\to\operatorname{GL}(V)$ with $\sigma(s)=\sigma_s$, and $\sigma(W)$ @{term:def:group-orbit/preserves} $B$.
+This homomorphism is the @{term:def:geometric-representation/geometric-representation} of $W$ [@Hum90, §5.3].
 :::
 
 ::: {.theorem #thm:coxeter-geometric-representation title="The faithful geometric representation"}
@@ -72,26 +49,6 @@ For a @{term:def:coxeter-matrix} $M$, the @{term:def:reflection-in-a-vector/refl
 
 ::: {.proof}
 The cited @{term:def:geometric-representation/geometric-representation} theorem applies to the real vector space with @{term:def:based-module} indexed by $S$, without an assumption of integrality on its Gram matrix. The cited authors use the form $B_M(\alpha_s,\alpha_t)=-\cos(\pi/m_{st})$, so $G(M)=-2B_M$, and their @{term:def:reflection-in-a-vector/reflection} $\sigma_s(x)=x-2B_M(\alpha_s,x)\alpha_s$ is the @{term:def:reflection-in-a-vector/reflection} $s_{\alpha_s}(x)=x+\beta(x,\alpha_s)\alpha_s$.
-:::
-
-::: {.proposition #prop:coxeter-normalized-pairing title="Normalized pairings of a Coxeter matrix"}
-
-Let $M$ be a @{term:def:coxeter-matrix} on $S$ and $s\neq t$ in $S$.
-The normalized pairing in the [canonical]{.other-sense} @{term:def:coxeter-gram-form} of @def:coxeter-gram-form, for its @{term:def:based-module} vectors $\alpha_s,\alpha_t$, is
-$$
-g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
-= \frac{G(M)_{st}}{2}
-= \cos\!\qty{\frac{\pi}{m_{st}}}
-,
-$$
-read as $g_{st} = 1$ when $m_{st} = \infty$.
-In particular $g_{st}\leq 1$.
-For actual @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this [canonical]{.other-sense} value when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect or are asymptotically @{term:def:coxeter-vinberg-diagram/parallel}; for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors} the actual entry is $\cosh d>1$, where $d$ is their distance.
-:::
-
-::: {.proof}
-
-By @def:coxeter-gram-form, $\alpha_s^2 = \alpha_t^2 = -2$, so $\sqrt{\alpha_s^2\,\alpha_t^2} = 2$, and $\beta(\alpha_s,\alpha_t) = G(M)_{st}$ is $2\cos(\pi/m_{st})$ for $m_{st} < \infty$ and $2$ for $m_{st} = \infty$. The [comparison]{.other-sense} with actual @{term:not:coxeter-polytope-faces/walls} follows from @def:coxeter-vinberg-diagram.
 :::
 
 ::: {.example #ex:coxeter-form-values title="The values at small orders"}
@@ -105,20 +62,20 @@ m & 2 & 3 & 4 & 5 & 6 & \infty \\\hline
 $$
 :::
 
-::: {#not:schlafli-matrix-normalization .notation title="The opposite normalization" defines="Schläfli matrix; c|$C$"}
-
-Much of the reflection-group literature normalizes simple roots to $\alpha_s^2 = +2$ and attaches to $M$ the @{term:not:schlafli-matrix-normalization} $C_{st} = -2\cos(\pi/m_{st})$, with $C_{ss} = 2$.
-Then $C = -G(M)$, and the definiteness conditions of @def:coxeter-system-type are read with the opposite sign: a @{term:def:coxeter-system-type/spherical} system has $C$ @{term:def:definiteness/positive-definite}.
-:::
-
 ## Classification by definiteness
 
 ::: {.definition #def:coxeter-system-type title="Spherical Coxeter systems" defines="spherical Coxeter system; elliptic Coxeter system; spherical|spherical; elliptic|elliptic"}
-An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is @{term:def:coxeter-system-type/spherical}, also called @{term:def:coxeter-system-type/elliptic}, if the @{term:def:coxeter-gram-form} of its @{term:def:coxeter-matrix} is @{term:def:definiteness/negative-definite}.
+An @{term:def:coxeter-diagram/irreducible} @{term:def:coxeter-group/coxeter-system} is @{term:def:coxeter-system-type/spherical}, also called @{term:def:coxeter-system-type/elliptic}, if the @{term:def:coxeter-gram-form} of its @{term:def:coxeter-matrix} is @{term:def:definiteness/negative-definite}.
 :::
 
 ::: {.definition #def:euclidean-coxeter-system title="Euclidean Coxeter systems" defines="euclidean Coxeter system; parabolic Coxeter system; euclidean|euclidean; parabolic|parabolic; initial-euclidean|Euclidean"}
 An [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} is @{term:def:euclidean-coxeter-system/euclidean}, also called @{term:def:euclidean-coxeter-system/parabolic}, if its @{term:def:coxeter-gram-form} is negative semidefinite with one-dimensional @{term:def:two-witnesses}.
+:::
+
+::: {#not:schlafli-matrix-normalization .notation title="The opposite normalization" defines="Schläfli matrix; c|$C$"}
+
+Much of the reflection-group literature normalizes simple roots to $\alpha_s^2 = +2$ and attaches to $M$ the @{term:not:schlafli-matrix-normalization} $C_{st} = -2\cos(\pi/m_{st})$, with $C_{ss} = 2$.
+Then $C = -G(M)$, and the definiteness conditions of @def:coxeter-system-type are read with the opposite sign: a @{term:def:coxeter-system-type/spherical} system has $C$ @{term:def:definiteness/positive-definite}.
 :::
 
 The @{term:def:definiteness/lorentzian-signature} condition on an [irreducible]{.other-sense} @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ is $\operatorname{sig}(\RR^S,G)=(1,n-1,0)$. The more restrictive definition of a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system}, which imposes a condition on its chamber, is @def:hyperbolic-coxeter. A form with at least two positive directions satisfies none of the @{term:def:coxeter-system-type/spherical}, @{term:def:euclidean-coxeter-system/euclidean}, or @{term:def:definiteness/lorentzian-signature} conditions.
@@ -184,6 +141,30 @@ The subgroup $W_I$ is a @{term:def:coxeter-subdiagram/standard-parabolic-subgrou
 The @{term:def:coxeter-subdiagram} $\Sigma_I$ is @{term:def:elliptic-subdiagram/parabolic} when each of its connected components is @{term:def:euclidean-coxeter-system/euclidean}.
 :::
 
+## Elliptic and parabolic subdiagrams
+
+::: {.definition #def:elliptic-subdiagram defines="elliptic subdiagram; parabolic subdiagram; hyperbolic subdiagram; parabolic-subdiagrams|parabolic subdiagrams; elliptic-subdiagrams|elliptic subdiagrams; elliptic|elliptic; parabolic; hyperbolic; parabolics; initial-parabolic|Parabolic; initial-elliptic-subdiagrams|Elliptic subdiagrams" title="Elliptic subdiagrams"}
+
+Let $G$ be a @{term:def:coxeter-vinberg-diagram} with vertices the simple roots $v_i$.
+A @{term:def:coxeter-subdiagram} $D\iscontainedin G$ is:
+
+- @{term:def:elliptic-subdiagram/elliptic} if its Gram matrix $(v_i\cdot v_j)$ is @{term:def:definiteness/negative-definite};
+
+- @{term:def:elliptic-subdiagram/parabolic} (@def:definiteness) if the Gram matrix of each of its connected components is negative semidefinite with a one-dimensional @{term:def:kernel-cokernel};
+
+- @{term:def:elliptic-subdiagram/hyperbolic} (@def:definiteness) if its Gram matrix is @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1, k-1)$, where $k$ is the number of vertices of $D$.
+:::
+
+::: {#rmk:subdiagram-opposite-normalization .remark title="The opposite normalization for subdiagrams"}
+
+For roots of @{term:not:lattice-basic-invariants} $+2$, the three conditions of @def:elliptic-subdiagram read @{term:def:definiteness/positive-definite}, @{term:def:definiteness/positive-semidefinite} with a one-dimensional @{term:def:kernel-cokernel} on each connected component, and @{term:def:signature} $(k-1,1)$.
+:::
+
+::: {.definition #def:parabolic-subdiagram defines="maximal parabolic subdiagram; maximal-parabolic-subdiagrams|maximal parabolic subdiagrams; initial-maximal-parabolic-subdiagram|Maximal parabolic subdiagram; maximal|maximal; initial-maximal-parabolic-subdiagrams|Maximal parabolic subdiagrams" title="Parabolic subdiagrams"}
+
+A @{term:def:elliptic-subdiagram/parabolic-subdiagram} (@def:parabolic-subdiagram) is @{term:def:parabolic-subdiagram/maximal} if it is not properly contained in a larger @{term:def:elliptic-subdiagram/parabolic-subdiagram}.
+:::
+
 ::: {.proposition #prop:parabolic-subdiagram-product title="The Coxeter system of a parabolic subdiagram"}
 
 Let $\Sigma_I$ be a @{term:def:elliptic-subdiagram/parabolic-subdiagram} with connected components $\Sigma_{I_1},\dots,\Sigma_{I_r}$.
@@ -230,6 +211,46 @@ For (1), the restriction of a @{term:def:definiteness/negative-definite} form to
 For (2), apply the upper bound of @prop:signature-under-restriction with $n_+(G) = 1$.
 :::
 
+## Faces and normalized pairings
+
+::: {#not:coxeter-polytope-faces .notation defines="wall; h-s|$H_s$; a-i|$A_I$; walls|walls; initial-wall|Wall; initial-walls|Walls" title="Faces of a Coxeter polytope"}
+
+Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} with @{term:not:coxeter-polytope-faces/walls} $H_s = \alpha_s^{\perp}$ indexed by a finite set $S$, and @{term:def:coxeter-vinberg-diagram} $\Sigma$ (@def:coxeter-vinberg-diagram).
+For $I\iscontainedin S$ write
+$$
+A_I \definedas \spanof_\RR\theset{\, \alpha_s \mid s\in I \,} \iscontainedin L_\RR
+.
+$$
+The Gram matrix $G[I,I]$ is the Gram matrix of a spanning set of $A_I$, so its @{term:def:coxeter-group/rank} equals the @{term:def:coxeter-group/rank} of $\restrictionof{\beta_L}{A_I}$; that common value is the @{term:def:coxeter-group/rank} of $\Sigma_I$ in the sense of @def:coxeter-subdiagram.
+:::
+
+::: {.proposition #prop:coxeter-normalized-pairing title="Normalized pairings of a Coxeter matrix"}
+
+Let $M$ be a @{term:def:coxeter-matrix} on $S$ and $s\neq t$ in $S$.
+The normalized pairing in the [canonical]{.other-sense} @{term:def:coxeter-gram-form} of @def:coxeter-gram-form, for its @{term:def:based-module} vectors $\alpha_s,\alpha_t$, is
+$$
+g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
+= \frac{G(M)_{st}}{2}
+= \cos\!\qty{\frac{\pi}{m_{st}}}
+,
+$$
+read as $g_{st} = 1$ when $m_{st} = \infty$.
+In particular $g_{st}\leq 1$.
+For actual @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this [canonical]{.other-sense} value when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect or are asymptotically @{term:def:coxeter-vinberg-diagram/parallel}; for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors} the actual entry is $\cosh d>1$, where $d$ is their distance.
+:::
+
+::: {.proof}
+
+By @def:coxeter-gram-form, $\alpha_s^2 = \alpha_t^2 = -2$, so $\sqrt{\alpha_s^2\,\alpha_t^2} = 2$, and $\beta(\alpha_s,\alpha_t) = G(M)_{st}$ is $2\cos(\pi/m_{st})$ for $m_{st} < \infty$ and $2$ for $m_{st} = \infty$. The [comparison]{.other-sense} with actual @{term:not:coxeter-polytope-faces/walls} follows from @def:coxeter-vinberg-diagram.
+:::
+
+::: {.definition #def:covolume defines="covolume; covolumes" title="Covolume"}
+
+Let $\Gamma\leq\Isom(\HH^n_L)$ be a discrete subgroup.
+Its @{term:def:covolume} is the @{term:def:hyperbolic-volume} $\vol(\HH^n_L/\Gamma)$ of the @{term:def:orbifold-quotient-structure/quotient-orbifold}.
+If $\Gamma$ is generated by the @{term:def:reflection-in-a-vector/reflections} in the @{term:not:coxeter-polytope-faces/walls} of a @{term:def:coxeter-polytope} $P$ (@def:coxeter-polytope), then $P$ is a @{term:def:fundamental-domain/strict-fundamental-domain} and $\vol(\HH^n_L/\Gamma) = \vol(P)$.
+:::
+
 ## The spherical and euclidean classifications
 
 ::: {.theorem #thm:spherical-classification title="Classification of spherical Coxeter systems"}
@@ -259,16 +280,6 @@ The cited statements classify the connected @{term:def:coxeter-diagram/coxeter-g
 ::: {#not:dihedral-diagrams .notation title="The diagrams $I_2(p)$" defines="$I_2(p)$"}
 
 @{term:not:dihedral-diagrams} denotes the rank-two diagram with $m_{12} = p$, so that $I_2(3)\cong A_2$, $I_2(4)\cong B_2$ and $I_2(6)\cong G_2$.
-:::
-
-::: {.proposition #prop:bn-cn-coxeter-system title="$B_n$ and $C_n$ have one Coxeter system"}
-
-The @{term:def:root-system-base/root-systems} $B_n$ and $C_n$ of @def:root-system-Bn-Cn are distinct @{term:def:crystallographic-coxeter/crystallographic} @{term:def:root-system-base/root-systems} with the same @{term:def:weyl-group}, the @{term:def:coxeter-group} of type $B_n$ [@Hum90, §2.9].
-:::
-
-::: {.proof}
-
-This is [@Hum90, §2.9].
 :::
 
 ::: {.theorem #thm:euclidean-classification title="Classification of euclidean Coxeter systems"}
@@ -330,6 +341,16 @@ whose coefficients at $\alpha_1,\dots,\alpha_8$ are those of the highest root of
 A @{term:def:coxeter-matrix} $M$ on $S$ is @{term:def:crystallographic-coxeter/crystallographic} if $m_{st}\in\theset{2,3,4,6,\infty}$ for all $s\neq t$.
 :::
 
+::: {.proposition #prop:bn-cn-coxeter-system title="$B_n$ and $C_n$ have one Coxeter system"}
+
+The @{term:def:root-system-base/root-systems} $B_n$ and $C_n$ of @def:root-system-Bn-Cn are distinct @{term:def:crystallographic-coxeter/crystallographic} @{term:def:root-system-base/root-systems} with the same @{term:def:weyl-group}, the @{term:def:coxeter-group} of type $B_n$ [@Hum90, §2.9].
+:::
+
+::: {.proof}
+
+This is [@Hum90, §2.9].
+:::
+
 ::: {.theorem #thm:crystallographic-lattice title="A lattice preserved by the reflection group"}
 
 Let $M$ be a @{term:def:coxeter-matrix} on $S$, and let $W(M)$ act on $\RR^S$ by the @{term:def:reflection-in-a-vector/reflections} $s_{\alpha_s}$ of @def:coxeter-gram-form.
@@ -340,6 +361,18 @@ In general, $W(M)$ @{term:def:group-orbit/preserves} a @{term:def:lattice/lattic
 ::: {.proof}
 
 This is [@Hum90, §6.6, Proposition], stated there for the @{term:def:geometric-representation/geometric-representation} with form $B$; the @{term:def:reflection-in-a-vector/reflections} of @def:coxeter-gram-form are those of $B$, since $G = -2B$.
+:::
+
+::: {.proposition #prop:finite-crystallographic-coxeter-classification title="Crystallographic finite Coxeter systems"}
+
+A finite @{term:def:coxeter-group/coxeter-system} is @{term:def:crystallographic-coxeter/crystallographic} in the sense of @def:crystallographic-coxeter if and only if every off-diagonal Coxeter-matrix entry satisfies $m_{ij}\in\theset{2,3,4,6}$.
+Here $m_{ij}=\operatorname{ord}(s_i s_j)$ is the order of the product of two simple @{term:def:reflection-in-a-vector/reflections}, not one of the eigenvalue @{term:def:coxeter-exponent/exponents} $m_1,\ldots,m_n$ in @def:coxeter-exponent.
+The remaining @{term:def:coxeter-diagram/irreducible} finite @{term:def:reflection-group/reflection-groups} (@def:group) $H_3$, $H_4$ and $I_2(p)$ for $p\notin\theset{2,3,4,6}$ preserve no @{term:def:lattice/lattice} of full @{term:def:rank-of-free-module/rank} (@thm:crystallographic-lattice), and so are finite @{term:def:coxeter-group/coxeter-systems} that are the @{term:def:weyl-group} of no @{term:def:root-system-base/root-system} in a @{term:def:lattice/lattice}; their @{term:def:coxeter-gram-form/gram-forms} are defined over the real number fields of @ex:noncrystallographic-base-rings rather than over $\ZZ$.
+:::
+
+::: {.proof}
+
+For a finite @{term:def:coxeter-group}, every product of two generators has finite order. The criterion therefore follows from @def:crystallographic-coxeter by excluding $\infty$. In the finite @{term:def:coxeter-diagram/irreducible} list of @thm:spherical-classification, the diagrams satisfying it are $A_n,B_n,D_n,E_6,E_7,E_8,F_4$ and $I_2(6)=G_2$, with the usual identifications in small @{term:def:rank-of-free-module/ranks}. The excluded diagrams are $H_3,H_4$ and $I_2(p)$ for $p\notin\{2,3,4,6\}$. All these finite diagrams are trees, so @thm:crystallographic-lattice applies. A reducible system is the product of its @{term:def:coxeter-diagram/irreducible} components.
 :::
 
 ::: {.example #ex:crystallographic-rescaling title="Rescaling to an integral form"}

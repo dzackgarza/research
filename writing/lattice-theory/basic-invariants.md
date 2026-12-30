@@ -92,3 +92,24 @@ The defining @{term:def:based-module} $e,f$ of the @{term:def:lattice/lattice} $
 A vector $c$ of a @{term:def:unimodular/unimodular-lattice} $L$ is @{term:def:characteristic-vector/characteristic} if $c\cdot x\equiv x^2\pmod 2$ for every
 $x\in L$.
 :::
+
+## Orthogonal splittings and positive cones
+
+::: {.definition #def:lattice-split title="Orthogonal splitting" defines="orthogonal splitting; splits; Split; split-2|split"}
+
+Let $\iota_S:S\hookrightarrow L$ and $\iota_T:T\hookrightarrow L$ be embeddings of bilinear @{term:def:lattice/lattices}. They give an $R$-linear map
+$$
+j:S\oplus T\longrightarrow L,\qquad (s,t)\longmapsto\iota_S(s)+\iota_T(t).
+$$
+They give an @{term:def:lattice-split} when this map is an isometry $S\perp T\simeq L$. Equivalently, $j$ is an @{term:def:isomorphism-of-objects/isomorphism} of modules and both mixed pairings $\beta_L(\iota_S S,\iota_T T)$ and $\beta_L(\iota_T T,\iota_S S)$ vanish.
+:::
+
+::: {#not:reflection-groups-sign-convention .notation title="Sign convention" defines="hyperbolic lattice; positive cone; c-l|$C_L$; hyperbolic lattices; positive cones; hyperbolic; initial-hyperbolic|Hyperbolic"}
+
+An @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} $L$ of @{term:def:signature} $(1, n)$ is called @{term:not:reflection-groups-sign-convention/hyperbolic} (@def:definiteness); its @{term:not:reflection-groups-sign-convention/positive-cone}
+$$
+C_L \definedas \theset{ v\in L_\RR \mid v^2 > 0 }
+$$
+has two connected components. The hyperplane $v^{\perp}$ @{term:def:orthogonal-complement/orthogonal} to a vector $v$ of negative square meets both components.
+We fix one component $C_L^+$.
+:::

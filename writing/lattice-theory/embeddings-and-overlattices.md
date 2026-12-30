@@ -59,37 +59,6 @@ $(S^{\perp L})^{\perp L}\isoto\Sat_L(\iota)$.
 Hence $(2)\Longleftrightarrow(6)$.
 :::
 
-## Primitive-embedding groupoid and orbit sets
-
-::: {.definition #def:coble-embedding-equivalence title="The groupoid of primitive embeddings" defines="groupoid of primitive embeddings; emb-s-l|$\Emb(S,L)$; fixed-target isomorphism classes; primitive-subobject orbit set; mathbf-primemb-s|$\mathbf{PrimEmb}_S$"}
-
-Fix a @{term:def:lattice/lattice} $S$.
-Let @{term:def:coble-embedding-equivalence/mathbf-primemb-s} be the @{term:def:core/core} of the @{term:def:subcategory} of the undercategory
-$S/\mathbf{Lat}_\ZZ$ on @{term:def:primitive-embedding/primitive} @{term:def:cells/morphisms}.
-Thus its objects are @{term:def:primitive-embedding/primitive-embeddings} $\iota\colon S\injects M$, and a @{term:def:cells/morphism}
-from $\iota_1\colon S\injects M_1$ to $\iota_2\colon S\injects M_2$ is an isometry
-$\varphi\colon M_1\isoto M_2$ for which the triangle
-
-\begin{tikzcd}
-& S \arrow[dl,"\iota_1"'] \arrow[dr,"\iota_2"] & \\
-M_1 \arrow[rr,"\varphi"'] && M_2
-\end{tikzcd}
-
-@{term:def:commutative-diagram/commutes}.
-
-For a fixed @{term:def:codomain-of-a-map/target} $L$, write
-$\Emb(S,L)\definedas\operatorname{PrimEmb}(S,L)$ for the set of @{term:def:primitive-embedding} @{term:def:cells/morphisms}.
-Postcomposition by $\Orth(L)$ gives the fixed-target @{term:def:isomorphism-of-objects/isomorphism} classes
-$\Orth(L)\backslash\Emb(S,L)$.
-The commuting right action of $\Orth(S)$ gives the primitive-subobject (@def:subobject-relation) @{term:def:group-orbit/orbit} set
-$\Orth(L)\backslash\Emb(S,L)/\Orth(S)$.
-
-Nikulin's primitive-embedding classification [@Nik80 Prop. 1.15.1] classifies the
-fixed-source @{term:def:isomorphism-of-objects/isomorphism} classes $\Orth(L)\backslash\Emb(S,L)$ by the corresponding
-@{term:cons:embedding-gluing-data}; passing to @{term:def:saturation/primitive} @{term:def:subobject-relation/subobjects} introduces the additional right
-$\Orth(S)$-action.
-:::
-
 ## Overlattices and gluing
 
 ::: {.definition #def:overlattice title="Overlattices and their discriminant subobjects" defines="overlattice; h-iota|$H_\iota$; overlattices"}
@@ -216,6 +185,56 @@ $$
 $$
 If $L$ is unimodular, the two projections are @{term:def:isomorphism-of-objects/isomorphisms} and $A_{S,q}\isoto A_{T,q}(-1)$.
 This is the primitive-embedding gluing construction of [@Nik80, §1.4--1.5].
+:::
+
+## Primitive-embedding groupoid and orbit sets
+
+::: {.definition #def:coble-embedding-equivalence title="The groupoid of primitive embeddings" defines="groupoid of primitive embeddings; emb-s-l|$\Emb(S,L)$; fixed-target isomorphism classes; primitive-subobject orbit set; mathbf-primemb-s|$\mathbf{PrimEmb}_S$"}
+
+Fix a @{term:def:lattice/lattice} $S$.
+Let @{term:def:coble-embedding-equivalence/mathbf-primemb-s} be the @{term:def:core/core} of the @{term:def:subcategory} of the undercategory
+$S/\mathbf{Lat}_\ZZ$ on @{term:def:primitive-embedding/primitive} @{term:def:cells/morphisms}.
+Thus its objects are @{term:def:primitive-embedding/primitive-embeddings} $\iota\colon S\injects M$, and a @{term:def:cells/morphism}
+from $\iota_1\colon S\injects M_1$ to $\iota_2\colon S\injects M_2$ is an isometry
+$\varphi\colon M_1\isoto M_2$ for which the triangle
+
+\begin{tikzcd}
+& S \arrow[dl,"\iota_1"'] \arrow[dr,"\iota_2"] & \\
+M_1 \arrow[rr,"\varphi"'] && M_2
+\end{tikzcd}
+
+@{term:def:commutative-diagram/commutes}.
+
+For a fixed @{term:def:codomain-of-a-map/target} $L$, write
+$\Emb(S,L)\definedas\operatorname{PrimEmb}(S,L)$ for the set of @{term:def:primitive-embedding} @{term:def:cells/morphisms}.
+Postcomposition by $\Orth(L)$ gives the fixed-target @{term:def:isomorphism-of-objects/isomorphism} classes
+$\Orth(L)\backslash\Emb(S,L)$.
+The commuting right action of $\Orth(S)$ gives the primitive-subobject (@def:subobject-relation) @{term:def:group-orbit/orbit} set
+$\Orth(L)\backslash\Emb(S,L)/\Orth(S)$.
+
+Nikulin's primitive-embedding classification [@Nik80 Prop. 1.15.1] classifies the
+fixed-source @{term:def:isomorphism-of-objects/isomorphism} classes $\Orth(L)\backslash\Emb(S,L)$ by the corresponding
+@{term:cons:embedding-gluing-data}; passing to @{term:def:saturation/primitive} @{term:def:subobject-relation/subobjects} introduces the additional right
+$\Orth(S)$-action.
+:::
+
+::: {.corollary #cor:primitive-complement-signature title="Signature congruence for primitive complements"}
+
+Let $\iota\colon S\injects\Lambda$ be a @{term:def:primitive-embedding} into an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice}, and let $\kappa\colon T\injects\Lambda$ represent its @{term:def:orthogonal-complement/orthogonal-complement}.
+The gluing construction of @cons:embedding-gluing-data gives an isometry $A_{S,q}\isoto A_{T,q}(-1)$.
+Hence
+$$
+\operatorname{Br}(A_{S,q})
+=
+-\operatorname{Br}(A_{T,q})
+\quad\text{in }\bZ/8\bZ,
+$$
+and @thm:milgram gives $\signature{S}+\signature{T}\equiv0\pmod8$.
+:::
+
+::: {.proof}
+
+The restricted form on $S_{\bR}$ is @{term:def:polarization/nondegenerate}, hence @{term:def:polarization/perfect}. Applying @thm:orthogonal-decomposition after @{term:def:extension-of-scalars} gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so @{term:def:signature/signatures} add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
 :::
 
 ## Finite-index sublattices and their characters {#sec-sublattice-characters}
@@ -764,9 +783,9 @@ T'_A\perp(-T'_A)\cong H_A^n,
 $$
 by the complementary diagonal and antidiagonal @{term:def:orthogonal-complement/isotropic} summands; two is @{term:def:equivalence-of-categories/invertible} in $A$. The same device applies to formed $A$-projectives after integralization.
 
-First add $C$ and then $-T'$ to both numerator and denominator of $y$. Its denominator is now @{term:def:definiteness/hyperbolic} over $A$. Add $-W$ to both terms of $x$ and add @{term:def:hyperbolic-plane/hyperbolic-planes} to both terms on whichever side has smaller denominator @{term:def:rank-of-free-module/rank}. The denominators now match by an actual adelic isometry. Equality of the two virtual numerator classes implies an actual common formed $A$-stabilizer $Z$. Enlarge it by the preceding device to a @{term:def:definiteness/hyperbolic} formed space, so the same @{term:def:group-orbit/stabilizer} is available over both $K$ and $B$. After adding it to both numerators and denominators, there are actual adelic identifications of both pairs. Apply @thm:adelic-form-groupoid-descent separately to these two pairs. The difference of their descended $R$-lattices maps to $(x,y)$.
+First add $C$ and then $-T'$ to both numerator and denominator of $y$. Its denominator is now @{term:def:hyperbolic-form/hyperbolic} over $A$. Add $-W$ to both terms of $x$ and add @{term:def:hyperbolic-plane/hyperbolic-planes} to both terms on whichever side has smaller denominator @{term:def:rank-of-free-module/rank}. The denominators now match by an actual adelic isometry. Equality of the two virtual numerator classes implies an actual common formed $A$-stabilizer $Z$. Enlarge it by the preceding device to a @{term:def:hyperbolic-form/hyperbolic} formed space, so the same @{term:def:group-orbit/stabilizer} is available over both $K$ and $B$. After adding it to both numerators and denominators, there are actual adelic identifications of both pairs. Apply @thm:adelic-form-groupoid-descent separately to these two pairs. The difference of their descended $R$-lattices maps to $(x,y)$.
 
-**Injectivity over $\ZZ$.** If $[L]-[M]$ maps to zero, its rational vanishing gives equal ordered real @{term:def:signature/signatures}. Its vanishing over $B$ gives an actual formed $B$-stabilizer $T$ with $L_B\perp T\cong M_B\perp T$. Enlarge $T$ to a formed $T''$ whose generic extension is @{term:def:definiteness/hyperbolic}, and descend the compatible rational @{term:def:hyperbolic-model/hyperbolic} space and $T''$ to a global @{term:def:lattice/lattice} $N$. Then $L\perp N$ and $M\perp N$ are in the same genus.
+**Injectivity over $\ZZ$.** If $[L]-[M]$ maps to zero, its rational vanishing gives equal ordered real @{term:def:signature/signatures}. Its vanishing over $B$ gives an actual formed $B$-stabilizer $T$ with $L_B\perp T\cong M_B\perp T$. Enlarge $T$ to a formed $T''$ whose generic extension is @{term:def:hyperbolic-form/hyperbolic}, and descend the compatible rational @{term:def:hyperbolic-form/hyperbolic} space and $T''$ to a global @{term:def:lattice/lattice} $N$. Then $L\perp N$ and $M\perp N$ are in the same genus.
 
 In the @{term:def:even-lattice/even} convention, adding $U$ gives an integral isometry by @lem:even-genus-hyperbolic-stability. In the unrestricted @{term:def:form-axioms/symmetric} convention, add $\langle1\rangle\perp U$ to both. They become @{term:def:odd-lattice/odd} @{term:def:definiteness/indefinite}, with @{term:def:rank-of-free-module/rank} at least two greater than each odd-primary discriminant @{term:def:coble-discriminant-forms/length} and at least three greater than the dyadic [length]{.other-sense}. [@Nik80, Thm. 1.16.10, p. 132] gives uniqueness in that genus, hence an integral isometry. Cancelling the common summands in @{term:def:group/group} completion proves injectivity in both conventions.
 :::
@@ -1082,14 +1101,4 @@ $$
 The module @{term:def:kernel-cokernel} of $F_m$ is $(\frac1mL)/L\simeq L/mL$ and its value @{term:def:kernel-cokernel} is precisely $W_m(L)$; restricting the pairing gives $\kappa_m$. Thus @prop:bilmod-cokernels gives $\ker F_m=K_m(L)$. Both components of $F_m$ are onto. For the value map, the Smith factors of a nonzero-rank Gram matrix are multiplied by $m$ on twisting, so $N_b(L(m))=|m|N_b(L)$; in @{term:def:rank-of-free-module/rank} zero both value modules vanish. The mixed pairings with the module @{term:def:kernel-cokernel} lie in the value @{term:def:kernel-cokernel} because $F_m$ @{term:def:form-categories/preserves} the form. Applying the @{term:def:kernel-cokernel/cokernel} formula therefore recovers $A_L$, proving the full @{term:def:kernel-cokernel}–@{term:def:kernel-cokernel/cokernel} assertion. If $L$ is unimodular, its discriminant object is zero and this yields $A_{L(m)}\simeq K_m(L)$.
 
 The value @{term:def:kernel-cokernel} cannot be replaced by the @{term:def:codomain-of-a-map/image} of $\kappa_m$. For $L=\langle2\rangle$ and $m=2$, the latter @{term:def:codomain-of-a-map/image} is zero while $W_m(L)=\frac12\mathbb Z/\mathbb Z$. The category retains the entire value module [even]{.other-sense} when the restricted form does not generate it.
-:::
-
-::: {.definition #def:simultaneous-discriminant-spinor-kernel title="Simultaneous discriminant and spinor kernel" defines="simultaneous discriminant and spinor kernel; widetilde-orth-l|$\widetilde\Orth^+(L)$"}
-Let $\Orth^+(L)\injects\Orth(L)$ be the spinor @{term:def:kernel-cokernel} of @def:lattice-spinor-kernels. Define @{term:def:simultaneous-discriminant-spinor-kernel/widetilde-orth-l} by the @{term:def:pullback-square}
-
-\begin{tikzcd}
-\widetilde\Orth^+(L) \arrow[r] \arrow[d] & \widetilde\Orth(L) \arrow[d] \\
-\Orth^+(L) \arrow[r] & \Orth(L).
-\end{tikzcd}
-
 :::

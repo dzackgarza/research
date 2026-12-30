@@ -131,7 +131,7 @@ Every section differs from $s$ by a homomorphism $\lambda\colon K_v\too\ZZ$, the
 
 ::: {.lemma #lem:isotropic-complement-structure title="The orthogonal complement of a primitive isotropic vector"}
 
-With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is @{term:def:saturation/primitive} of @{term:def:rank-of-free-module/rank} $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n-2$ with @{term:def:polarization/nondegenerate} @{term:def:numerical-polarization/polarization}, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
+With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is @{term:def:saturation/primitive} of @{term:def:rank-of-free-module/rank} $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n-2$ with @{term:def:polarization/nondegenerate} bilinear form, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
 Moreover $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$.
 :::
 
@@ -140,7 +140,7 @@ Moreover $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$.
 The functional $\beta_L(v,-)\colon L\to\ZZ$ has @{term:def:codomain-of-a-map/image} $d\ZZ$, so its @{term:def:kernel-cokernel} $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L/M_v\cong d\ZZ$; in particular $M_v$ is @{term:def:saturation/primitive} in $L$.
 The @{term:def:two-witnesses} of the restriction of $\beta_L$ to $M_v$ is $(M_{v,\QQ})^{\perp}\cap M_v$, and the @{term:def:orthogonal-complement/orthogonal-complement} of $M_{v,\QQ}$ in $L_\QQ$ is $\QQ v$ because $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L$ is @{term:def:polarization/nondegenerate}; so the @{term:def:two-witnesses} is $\QQ v\cap L=\ZZ v$, by primitivity of $v$.
 Again by primitivity, $\QQ v\cap M_v=\ZZ v$, so $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$ and $K_v$ is @{term:def:torsion-free-module/torsion-free} of @{term:def:rank-of-free-module/rank} $n-2$.
-The @{term:def:numerical-polarization/polarization} of $K_v$ is the restriction of $\beta_L$ to $M_v$ modulo its @{term:def:two-witnesses}, hence integral and @{term:def:polarization/nondegenerate}, and its values are [even]{.other-sense} because $L$ is @{term:def:even-lattice/even} and $v^2=0$.
+The bilinear form of $K_v$ is the restriction of $\beta_L$ to $M_v$ modulo its @{term:def:two-witnesses}, hence integral and @{term:def:polarization/nondegenerate}, and its values are [even]{.other-sense} because $L$ is @{term:def:even-lattice/even} and $v^2=0$.
 
 :::
 

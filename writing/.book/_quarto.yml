@@ -78,29 +78,36 @@ book:
     - modular-forms-and-hecke-operators.md
     - part: Arithmetic of lattices
       chapters:
+        - lattice-theory/arithmetic/spinor-norm.md
+        - lattice-theory/discriminant-forms-and-genus.md
         - lattice-theory/embeddings-and-overlattices.md
         - lattice-theory/comparison-hypotheses.md
-        - lattice-theory/unimodular-splittings-and-isotropic-orbits.md
-        - lattice-theory/embeddings/orthogonal-complements.md
-        - lattice-theory/arithmetic/spinor-norm.md
         - lattice-theory/arithmetic/eichler-transvections.md
         - lattice-theory/arithmetic/clifford-lifting-and-spinor-obstructions.md
         - lattice-theory/automorphism-lifting-through-a-gluing.md
-        - lattice-theory/arithmetic/primitive-vector-stabilizer-generators.md
+        - lattice-theory/arithmetic/miranda-morrison.md
+        - lattice-theory/embeddings/orthogonal-complements.md
+        - lattice-theory/invariant-and-coinvariant-lattices.md
+    - part: Roots and reflection groups
+      chapters:
+        - coble/compactifications/reflection-groups-and-vinberg.md
         - lattice-theory/root-systems.md
-        - lattice-theory/discriminant-forms-and-genus.md
+        - coble/compactifications/coxeter-systems-and-classification.md
+        - lattice-theory/Coxeter-Systems-and-Lattices.md
+        - coble/compactifications/hyperbolic-coxeter-polytopes.md
+    - part: Classification and embeddings
+      chapters:
         - lattice-theory/examples/standard-lattices.md
         - lattice-theory/classification/unimodular-lattices.md
         - lattice-theory/classification/two-elementary-discriminant-forms.md
-        - lattice-theory/arithmetic/miranda-morrison.md
         - lattice-theory/classification/two-elementary-lattices.md
+        - lattice-theory/unimodular-splittings-and-isotropic-orbits.md
         - lattice-theory/definite/minima-and-regularity.md
-        - lattice-theory/hyperbolic/constructive-real-rational-splitting.md
-        - lattice-theory/hyperbolic/integral-hyperbolic-index.md
         - lattice-theory/hyperbolic/effective-integral-embedding-bounds.md
+        - lattice-theory/arithmetic/primitive-vector-stabilizer-generators.md
+        - lattice-theory/hyperbolic/integral-hyperbolic-index.md
+        - lattice-theory/hyperbolic/constructive-real-rational-splitting.md
         - lattice-theory/hyperbolic/norm-fibres-and-embedding-loci.md
-        - lattice-theory/Coxeter-Systems-and-Lattices.md
-        - lattice-theory/invariant-and-coinvariant-lattices.md
         - lattice-theory/examples/k3-enriques-lattices.md
         - lattice-theory/arithmetic/integral-lattice-algorithms.md
         - lattice-theory/arithmetic/integral-trace-lattices.md
@@ -114,6 +121,7 @@ book:
         - coble/open-problems/open-problems.md
         - coble/surfaces-and-moduli/surface-types.md
         - coble/surfaces-and-moduli/k3-covers-and-involutions.md
+        - coble/compactifications/dynkin-foldings.md
         - coble/surfaces-and-moduli/k3-automorphisms.md
         - coble/surfaces-and-moduli/polarizations-and-loci.md
         - coble/coble-surfaces/coble-surface-basics.md
@@ -154,12 +162,8 @@ book:
         - coble/lattices-and-moduli/lattices/restricted-stabilizers-and-normalization.md
         - coble/lattices-and-moduli/lattices/cusps-of-the-degree-two-enriques-quotient.md
         - coble/lattices-and-moduli/marked-coble-covers-and-the-period-map.md
-    - part: Reflection groups and compactifications
+    - part: Reflective lattices and compactifications
       chapters:
-        - coble/compactifications/reflection-groups-and-vinberg.md
-        - coble/compactifications/coxeter-systems-and-classification.md
-        - coble/compactifications/dynkin-foldings.md
-        - coble/compactifications/hyperbolic-coxeter-polytopes.md
         - coble/compactifications/reflective-two-elementary-lattices.md
         - coble/compactifications/toroidal-and-semitoroidal.md
         - coble/compactifications/recognizable-divisors.md

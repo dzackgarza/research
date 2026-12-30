@@ -273,7 +273,7 @@ $$
 $$
 
 It remains to identify $\det(B)$ with $[N_V:P]$. An element $x=\sum_i\lambda_i v_i$ of $V$ lies in $N$ exactly when $\beta_{L_{\bQ}}(x,L)\subseteq\bZ$, and since $\beta_{L_{\bQ}}(x,M)=0$ this is the single condition $B^{\mathsf T}\lambda\in\bZ^r$.
-Hence $N_V=(B^{\mathsf T})^{-1}\bZ^r$, whose @{term:def:covolume} in $V$ is $\abs{\det B}^{-1}$ times that of $P=\sum_i\bZ v_i$; therefore $[N_V:P]=\abs{\det B}$.
+Hence $N_V=(B^{\mathsf T})^{-1}\bZ^r$ in the coordinates $v_i$. Multiplication by $B^{\mathsf T}$ identifies $N_V/P$ with $\bZ^r/B^{\mathsf T}\bZ^r$. The Smith normal form gives $[N_V:P]=\abs{\det B}$.
 With $\cardinality{A_L}=\abs{\det G}$ and $\cardinality{A_Q}=\abs{\det G_Q}=\abs{\disc Q}$, the displayed identity follows.
 :::
 

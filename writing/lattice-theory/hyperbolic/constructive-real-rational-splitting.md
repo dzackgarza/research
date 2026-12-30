@@ -49,7 +49,7 @@ Under the hypotheses of @prop:certified-real-signature, one can construct an @{t
 
 ::: {.proof}
 
-For a @{term:def:based-module} $u_1,\ldots,u_s$ of the remaining [nonsingular]{.other-sense} space, inspect the finite family $u_i$ and $u_i+u_j$. At least one has nonzero square: otherwise @{term:def:numerical-polarization/polarization} (@def:polarization-functors) makes every Gram entry zero. Refine the enclosures of all their squares until one excludes zero. Let that vector be $v$, put $d=q(v)\ne0$ and $s_j=b(v,u_j)$, and replace each remaining vector by
+For a @{term:def:based-module} $u_1,\ldots,u_s$ of the remaining [nonsingular]{.other-sense} space, inspect the finite family $u_i$ and $u_i+u_j$. At least one has nonzero square: otherwise @{term:def:polarization-functors/polarization} (@def:polarization-functors) makes every Gram entry zero. Refine the enclosures of all their squares until one excludes zero. Let that vector be $v$, put $d=q(v)\ne0$ and $s_j=b(v,u_j)$, and replace each remaining vector by
 $$w_j=d u_j-s_jv.$$
 These vectors lie in $v^\perp$. The column change has block matrix
 $$E=\begin{pmatrix}1&-s^T\\0&dI\end{pmatrix},\qquad

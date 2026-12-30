@@ -116,6 +116,15 @@ In dimension at least two a @{term:def:polarization/nondegenerate} binary diagon
 The bad-reduction distinction is visible in
 $L=\langle2\rangle\perp\langle6\rangle\perp\langle12\rangle$ at $p=3$. The sign changes on the last two coordinate lines both act trivially on the @{term:def:two-witnesses} quotient and both have determinant $-1$, while their local normalized spinor classes are $[-3]$ and $[-6]$. Their ratio is the nonsquare unit $2$ in $\QQ_3$. The @{term:def:two-witnesses} quotient and full determinant therefore do not recover the local character. The graded formula supplies the odd-prime data of @def:mm-integral-spinor-data; no dyadic analogue follows from this pro-$p$ argument.
 
+::: {.definition #def:simultaneous-discriminant-spinor-kernel title="Simultaneous discriminant and spinor kernel" defines="simultaneous discriminant and spinor kernel; widetilde-orth-l|$\widetilde\Orth^+(L)$"}
+Let $\Orth^+(L)\injects\Orth(L)$ be the spinor @{term:def:kernel-cokernel} of @def:lattice-spinor-kernels. Define @{term:def:simultaneous-discriminant-spinor-kernel/widetilde-orth-l} by the @{term:def:pullback-square}
+
+\begin{tikzcd}
+\widetilde\Orth^+(L) \arrow[r] \arrow[d] & \widetilde\Orth(L) \arrow[d] \\
+\Orth^+(L) \arrow[r] & \Orth(L).
+\end{tikzcd}
+
+:::
 
 ::: {.convention #conv:spinor-positive-subgroup title="Spinor-positive subgroups" defines="spinor-positive subgroup; g-plus|$G^+$; so-plus-l|$\SO^+(L)$; widetilde-orth-plus-l|$\widetilde\Orth^+(L)$; spinor-positive subgroups"}
 
