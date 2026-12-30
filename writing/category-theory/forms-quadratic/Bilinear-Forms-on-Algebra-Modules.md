@@ -15,7 +15,7 @@ $$
 $$
 satisfying the associativity and unitality diagrams [@nlab:associative_algebra].
 Equivalently, $A$ is a ring equipped with a ring homomorphism $R\to A$ whose @{term:def:codomain-of-a-map/image} lies in the centre of $A$.
-A homomorphism of @{term:def:associative-bilinear-form/associative} unital $R$-algebras is an $R$-linear map preserving $\mu$ and $\eta$.
+A homomorphism of @{term:def:operation-axioms/associative} unital $R$-algebras is an $R$-linear map preserving $\mu$ and $\eta$.
 Write $R\text{-}\mathbf{Alg}$ for the resulting category, and
 $$
 U\colon R\text{-}\mathbf{Alg}\too R\text{-}\mathbf{Mod}
@@ -38,7 +38,7 @@ By the tensor-hom @{term:def:adjunction} this Hom-module is $\Bil_{R,R}(M)$ (@de
 
 ::: {.definition #def:algebra-bilinear-form title="Algebra bilinear forms" defines="algebra bilinear form; algebra-bilinear-forms|algebra bilinear forms"}
 
-Let $A$ be an @{term:def:associative-bilinear-form/associative} unital $R$-algebra.
+Let $A$ be an @{term:def:operation-axioms/associative} unital $R$-algebra.
 The tensor product $A\tensor_R A$ in $R\text{-}\mathbf{Alg}$ is the @{term:def:semigroup-monoid/monoid} in $R\text{-}\mathbf{Mod}$ whose underlying module is $U(A)\tensor_R U(A)$ and whose multiplication is
 $$
 (a\tensor_R b)(c\tensor_R d)=ac\tensor_R bd
@@ -55,8 +55,8 @@ The forgetful functor $U$ sends an @{term:def:algebra-bilinear-form} $\phi$ to a
 
 ::: {.definition #def:algebra-generating-set title="Algebra generating sets and module bases" defines="$R\langle S\rangle$; module basis; algebra generating set; generates-a-as-a-unital-r-algebra|generates $A$ as a unital $R$-algebra"}
 
-Let $A$ be an @{term:def:associative-bilinear-form/associative} unital $R$-algebra.
-The @{term:def:free-module/free} unital @{term:def:associative-bilinear-form/associative} $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of @{term:def:concrete-category/underlying-sets} extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
+Let $A$ be an @{term:def:operation-axioms/associative} unital $R$-algebra.
+The @{term:def:free-module/free} unital @{term:def:operation-axioms/associative} $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of @{term:def:concrete-category/underlying-sets} extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
 
 - $A$ is @{term:def:free-module/free} as an $R$-module on a set $E=\{e_i\}_{i\in I}$ when $U(A)\cong R^{(I)}$ on that @{term:def:based-module}.
   Every $v\in A$ is then uniquely $v=\Sum_{i\in I} v^i e_i$ with finite support in $I$.

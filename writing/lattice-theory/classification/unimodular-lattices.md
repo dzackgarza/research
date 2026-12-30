@@ -28,6 +28,34 @@ For each @{term:def:signature} $(p,q)$ with $p,q>0$, there is exactly one @{term
 The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral @{term:def:lattice/lattices} of the indicated @{term:def:signature} and parity. Their uniqueness is the @{term:def:definiteness/indefinite} unimodular classification of [@Ser73, Ch. V, Thm. 6]. In the @{term:def:even-lattice/even} case unimodularity gives $A_{L,q}=0$ by @def:discriminant, hence $\operatorname{Br}(A_{L,q})=0$ by @def:brown-invariant; applying @thm:milgram gives the asserted congruence. The displayed models realize every permitted @{term:def:signature}.
 :::
 
+### The integral Witt ring
+
+::: {.theorem #thm:witt-group-of-z title="The Witt ring of $\mathbb Z$"}
+
+The @{term:def:signature} on @{term:def:form-axioms/symmetric} unimodular forms is a ring @{term:def:isomorphism-of-objects/isomorphism}
+$$
+\sigma\colon W(\bZ)\xrightarrow{\ \sim\ }\bZ,
+\qquad
+\sigma\bqty{\langle1\rangle}=1,
+$$
+with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
+:::
+
+::: {.proof}
+
+The @{term:def:isomorphism-of-objects/isomorphism} is [@MH73, Cor. II.4.4].
+Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module/bases} is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
+Surjectivity is [represented]{.other-sense} by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
+For injectivity, a @{term:def:form-axioms/symmetric} @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has @{term:def:rank-of-free-module/rank} zero or is @{term:def:definiteness/indefinite} with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both @{term:def:lagrangian/metabolic}.
+:::
+
+::: {.example #ex:witt-classes-over-z title="Witt classes over $\mathbb Z$"}
+
+By @thm:witt-group-of-z the class $[\langle1\rangle]$ has infinite order in $W(\bZ)$, and $\sigma[\langle-1\rangle]=-1$, so $[\langle-1\rangle]=-[\langle1\rangle]$.
+The @{term:def:lattice/lattice} $H(\bZ)$ has @{term:def:signature} $(1,1)$, so $\sigma[H(\bZ)]=0$, in agreement with @prop:metabolic-witt-trivial.
+By @thm:witt-shift-by-summand, $F_{\langle1\rangle}$ translates $W(\bZ)$ by $1$ and $F_{H(\bZ)}$ acts as the identity.
+:::
+
 ## Definite unimodular lattices {#sec-definite-unimodular-classification}
 
 ::: {.theorem #thm:definite-unimodular-class-numbers title="Class numbers of definite unimodular lattices"}

@@ -164,6 +164,23 @@ the relation $(s_i s_j)^{m_{ij}} = e$ being imposed only when $m_{ij} < \infty$.
 The pair $(W,S)$ is the associated @{term:def:coxeter-group/coxeter-system}, of @{term:def:coxeter-group/rank} $\abs{S}$, and $M$ is its @{term:def:coxeter-matrix}.
 :::
 
+::: {.definition #def:even-odd-part-reflection-group title="Even and odd parts of a reflection group" defines="even part of a reflection group; odd part of a reflection group; even part; odd part"}
+
+Let $W$ be a finite @{term:def:reflection-group} acting on a real vector space.
+The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:def:kernel-cokernel} of the determinant: the normal subgroup of elements of determinant $1$ (the rotation subgroup), which are the products of an [even]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections} (see [@Hum90, §2.12 and §5.2]).
+If $W$ is nontrivial, $W^+$ has @{term:def:index} $2$ and the @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an [odd]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections}. If $W$ is trivial, its @{term:def:even-odd-part-reflection-group/odd-part} is empty.
+:::
+
+::: {.definition #def:coxeter-exponent title="Coxeter elements and exponents" defines="Coxeter element; Coxeter number; Coxeter exponent; exponents of a finite reflection group; coxeter-elements|Coxeter elements; coxeter-numbers|Coxeter numbers; exponents; Coxeter exponents"}
+
+Let $W$ be an [irreducible]{.other-sense} essential finite @{term:def:reflection-group} (@def:coxeter-group) with simple @{term:def:reflection-in-a-vector/reflections} $s_1,\ldots,s_n$.
+A @{term:def:coxeter-exponent} is a product $s_1\cdots s_n$ in some order; all @{term:def:coxeter-exponent/coxeter-elements} are conjugate, and their common order is the @{term:def:coxeter-exponent/coxeter-number} $h$.
+Set $\zeta_h=\exp(2\pi i/h)$. The eigenvalues of a @{term:def:coxeter-exponent} are $\zeta_h^{m_1},\ldots,\zeta_h^{m_n}$ with $1\le m_1\le\cdots\le m_n<h$.
+The integers $m_i$ are the @{term:def:coxeter-exponent/exponents} of $W$ [@Hum90, §3.16, p. 75, as corrected in the second-printing errata; @Bou08, Ch. V, §6, no. 2, Def. 2].
+For another @{term:def:primitive-root-of-unity/primitive} root $\eta=\zeta_h^a$ with $\gcd(a,h)=1$, the eigenvalue labels $r_i\in\{1,\ldots,h-1\}$ satisfying $\eta^{r_i}=\zeta_h^{m_i}$ obey $ar_i\equiv m_i\pmod h$; they need not be the @{term:def:exponent-of-abelian-group/exponents}. Convert the labels to the displayed normalization before using them as @{term:def:coxeter-exponent/coxeter-exponents} or invariant @{term:def:degree-of-polynomial/degrees}.
+For $I_2(5)$, the product of the two simple @{term:def:reflection-in-a-vector/reflections} in lines meeting at angle $\pi/5$ is a rotation through $\pm 2\pi/5$, with eigenvalues $\zeta_5,\zeta_5^{-1}$. Its @{term:def:exponent-of-abelian-group/exponents} are $(1,4)$, whereas the increasing labels relative to $\zeta_5^2$ are $(2,3)$.
+:::
+
 ::: {.definition #def:coxeter-polytope defines="Coxeter polytope; h-i|$H_i$; Coxeter polytopes" title="Coxeter polytopes"}
 
 A @{term:def:coxeter-polytope} $P$ in $X = \EE^n$, $S^n$, or $\HH^n$ is a polytope such that:

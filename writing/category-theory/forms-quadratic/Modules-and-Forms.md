@@ -29,6 +29,14 @@ The @{term:def:kernel-cokernel/cokernel} is the coequalizer of the same pair [@M
 For a homomorphism of @{term:def:group/groups} the equalizer consists of the elements sent to the identity. In a module category it is the submodule sent to zero.
 :::
 
+::: {.definition #def:characteristic-of-field title="Characteristic of a field" defines="characteristic of a field; characteristic|characteristic; initial-characteristic|Characteristic"}
+
+Let $K$ be a field.
+The ring homomorphism $\mathbb Z\to K$, $n\mapsto n\cdot1$, has @{term:def:kernel-cokernel} $n_0\mathbb Z$ for a unique integer $n_0\ge0$.
+The @{term:def:characteristic-of-field/characteristic} of $K$ is $n_0$: the least $n>0$ with $n\cdot1=0$ in $K$ if such $n$ exists, and $0$ otherwise.
+It is $0$ or a prime number $p$ [@Lan05, Ch. II, §1].
+:::
+
 ::: {.definition #def:abelian-category title="Abelian categories" defines="abelian category; abelian-categories|abelian categories; image; images"}
 
 An @{term:def:abelian-category} is an @{term:def:preadditive/additive-category} in which every @{term:def:cells/morphism} has a @{term:def:kernel-cokernel} and a @{term:def:kernel-cokernel/cokernel} and, for every @{term:def:cells/morphism} $f$, the [canonical]{.other-sense} map

@@ -21,7 +21,7 @@ The fixed-value @{term:def:module-pairing/category-of-pairings} $\mathbf{Pair}_{
 $$
 (f,g)\colon(A,B,b)\too(A',B',b')
 $$
-satisfying $b=b'\circ(f\tensor_Rg)$. @{term:def:pullback-square/initial-pullback} along the diagonal (@def:diagonal-morphism) $M\mapsto(M,M)$ gives the bilinear-form presheaf $\Bil_{R,W}$ of @def:form-presheaves. A pairing of two possibly different modules does not require symmetry or a choice of identification between them.
+satisfying $b=b'\circ(f\tensor_Rg)$. A pairing of two possibly different modules does not require symmetry or a choice of identification between them.
 :::
 
 ::: {.definition #def:pairing-adjoints title="The adjoints and their exact sequences" defines="left adjoint; right adjoint; b-ell|$b^\ell$; b-r|$b^r$; left radical; right radical; radic-ell-b|$\radic_\ell(b)$; radic-r-b|$\radic_r(b)$; left coradical; right coradical; corad-ell-b|$\operatorname{corad}_\ell(b)$; corad-r-b|$\operatorname{corad}_r(b)$; left nondegenerate pairing; right nondegenerate pairing; nondegenerate pairing; perfect pairing; radicals; coradical; nondegenerate; perfect; radical; right radicals; adjoint; adjoints; right adjoints"}
@@ -85,7 +85,6 @@ S\subseteq{}^{\perp_A}T
 \quad\Longleftrightarrow\quad
 T\subseteq S^{\perp_B}.
 $$
-For $A=B=M$ and $b$ @{term:def:form-axioms/symmetric}, the two constructions agree with the orthogonal-complement functor of @prop:orthogonal-galois-connection.
 :::
 
 ::: {.proposition #prop:pairing-duality-base-change title="Flat base change of adjoints and radicals"}

@@ -43,7 +43,7 @@ $$
 &[rsx]-r^2[sx]-s[rx]+r^2s[x].
 \end{aligned}
 $$
-Then there is an @{term:def:exact-complex/exact} sequence in $R\text{-}\mathbf{Mod}$
+Then there is an @{term:def:exact-pair} in $R\text{-}\mathbf{Mod}$
 $$
 0\too K_R(M)\too F_R(M)
 \xrightarrow{\pi_M}P_R^2(M)\too0,

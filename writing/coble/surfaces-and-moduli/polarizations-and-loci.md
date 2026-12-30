@@ -10,6 +10,21 @@ The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is i
 A @{term:def:numerical-polarization/polarizing} divisor represents the prescribed @{term:def:numerical-polarization/polarization} class. In a quasi-polarized problem we use the prescribed big and @{term:def:nef-cone/nef-class} instead.
 :::
 
+::: {.definition #def:lattice-polarization-k3 title="Lattice polarization of a K3 surface" defines="lattice polarization of a K3 surface; lattice polarization; m--polarized-k3-surface|$M$-polarized K3 surface; ample"}
+
+Let $M$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(1,t)$ and $X$ a @{term:def:k3-surface/k3-surface}.
+A @{term:def:lattice-polarization-k3/lattice-polarization} of $X$ by $M$ is a @{term:def:primitive-embedding} $j\colon M\hookrightarrow\operatorname{Pic}(X)$ (@def:primitive-embedding); the pair $(X,j)$ is an @{term:def:lattice-polarization-k3/m--polarized-k3-surface}.
+Let $C(M)^{+}$ be the set of vectors of $M$ in the @{term:not:reflection-groups-sign-convention/positive-cone} of $M$ that pair positively with a fixed set $\Delta(M)^{+}$ of positive roots, the vectors of @{term:not:lattice-basic-invariants} $-2$.
+The @{term:def:numerical-polarization/polarization} is @{term:def:lattice-polarization-k3/ample} when $j(C(M)^{+})$ contains an @{term:def:ample-line-bundle/ample-class} (see [@Dol96, §1, Definition]).
+:::
+
+::: {.definition #def:polarization-vector title="Polarization vector" defines="polarization vector"}
+
+Let $X$ be a @{term:def:k3-surface/k3-surface} with a @{term:def:numerical-polarization/polarization} $L$, an @{term:def:ample-line-bundle/ample-line-bundle} that is @{term:def:saturation/primitive} in $\operatorname{Pic}(X)$ and has @{term:def:numerical-polarization/degree} $2d=(L)^2$ [@Huy16, Ch. 2, Def. 4.1].
+The @{term:def:polarization-vector} is the class $h=c_1(L)\in\operatorname{Pic}(X)$, a vector of @{term:not:lattice-basic-invariants} $2d$ in the @{term:def:lattice/lattice} $\operatorname{Pic}(X)$.
+For a @{term:def:rank-of-free-module/rank} one @{term:def:lattice-polarization-k3/lattice-polarization} $j\colon\bZ\,h_0\hookrightarrow\operatorname{Pic}(X)$ (@def:lattice-polarization-k3) it is $j(h_0)$ [@Dol96, §1].
+:::
+
 An @{term:def:ample-line-bundle} @{term:def:numerical-polarization} differs from a *numerical
 quasi-polarization*, for which the representative is big and @{term:def:nef-cone/nef}.
 The latter permits curves @{term:def:orthogonal-complement/orthogonal} to the class. For @{term:def:k3-surface/k3-surfaces} the

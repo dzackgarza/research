@@ -14,7 +14,7 @@ $$
 \definedas
 \Hom_{R\text{-}\mathbf{Mod}}\qty{T_R(M)_2,W}.
 $$
-For $f\colon M\to N$, @{term:def:pullback-square} is
+This is $\operatorname{Pair}_{R,W}(M,M)$ of @def:module-pairing. Restrict the presheaf of pairings along the diagonal (@def:diagonal-morphism) $M\mapsto(M,M)$. For $f\colon M\to N$, the induced map is
 $$
 f^*\colon\Bil_{R,W}(N)\too\Bil_{R,W}(M),
 \qquad
@@ -34,14 +34,14 @@ $$
 [rx+y]-[rx]-[y]&=r\qty{[x+y]-[x]-[y]}.
 \end{aligned}
 $$
-The map $\gamma_M\colon M\to\Gamma_R^2(M)$, $x\mapsto[x]$, is universal among maps $q\colon M\to W$ satisfying $q(rx)=r^2q(x)$ and having $R$-bilinear @{term:def:polarization-functors/polarization}.
+The map $\gamma_M\colon M\to\Gamma_R^2(M)$, $x\mapsto[x]$, is universal among maps $q\colon M\to W$ satisfying $q(rx)=r^2q(x)$ and having $R$-bilinear difference $(x,y)\mapsto q(x+y)-q(x)-q(y)$.
 Hence
 $$
 \operatorname{Quad}_{R,W}(M)
 \definedas
 \Hom_{R\text{-}\mathbf{Mod}}\qty{\Gamma_R^2(M),W}.
 $$
-For $f\colon M\to N$, the @{term:def:cells/morphism} $\Gamma_R^2(f)[x]=[f(x)]$ gives @{term:def:pullback-square} by precomposition, so
+For $f\colon M\to N$, the @{term:def:cells/morphism} $\Gamma_R^2(f)[x]=[f(x)]$ acts by precomposition, so
 $$
 \operatorname{Quad}_{R,W}\colon(R\text{-}\mathbf{Mod})^{\opop}\too R\text{-}\mathbf{Mod}
 $$
@@ -129,6 +129,42 @@ $$
 q_b=U(2W\injects W)\circ U(\widetilde q_b).
 $$
 :::
+
+## Diagonal and polarization {#sec-polarization-functors}
+
+::: {.definition #def:polarization-functors title="Diagonal and polarization functors" defines="$\diag$; diagonal functor; polar|$\operatorname{polar}$; polarization functor; symbil-r-w|$\Symbil_{R,W}$; polarization"}
+Diagonal and @{term:def:polarization-functors/polarization} define natural transformations
+$$
+\diag\colon\Symbil_{R,W}
+\Longrightarrow\operatorname{Quad}_{R,W},
+\qquad
+\operatorname{polar}\colon\operatorname{Quad}_{R,W}
+\Longrightarrow\Symbil_{R,W},
+$$
+with
+$$
+\diag(b)(x)=b(x,x),
+\qquad
+\operatorname{polar}(q)(x,y)=q(x+y)-q(x)-q(y).
+$$
+Here @{term:def:polarization-functors/symbil-r-w} is the $R$-submodule-valued presheaf of @{term:def:form-axioms/symmetric} bilinear forms.
+The composites satisfy
+$$
+\operatorname{polar}(\diag(b))=2b,
+\qquad
+\diag(\operatorname{polar}(q))=2q.
+$$
+If multiplication by $2$ is @{term:def:equivalence-of-categories/invertible} on $W$, the inverse of $\diag$ is $\frac12\operatorname{polar}$. For general $W$ the two natural transformations still induce functors in opposite directions between the corresponding categories of elements.
+
+For discriminant forms, the @{term:def:isomorphism-of-objects/isomorphism}
+$$
+\bQ/2\bZ\too\bQ/\bZ,
+\qquad w\longmapsto w/2,
+$$
+followed by @{term:def:polarization-functors/polarization} gives the bilinearization functor from $\bQ/2\bZ$-valued quadratic forms to $\bQ/\bZ$-valued @{term:def:form-axioms/symmetric} bilinear forms.
+:::
+
+## Symmetry and adjoints
 
 ::: {.proposition #prop:form-symmetry-relations title="Relations between alternation, skew-symmetry and evenness"}
 Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmetric}. If multiplication by $2$ on $W$ is @{term:def:injective-map/injective}, every @{term:def:skew-symmetric-form} is @{term:def:alternating-form/alternating}. If multiplication by $2$ on $W$ is surjective, every bilinear form is @{term:def:even-bilinear-form/even}.
@@ -240,7 +276,7 @@ M
 =
 b(\iota(t),x).
 $$
-Define the @{term:def:orthogonal-complement} ${}^{\perp_b}T$, the @{term:def:orthogonal-complement/right-orthogonal-complement} $T^{\perp_b}$, and the corresponding @{term:def:polarization/coradicals} by the @{term:def:exact-complex/exact} sequences in $R\text{-}\mathbf{Mod}$
+Define the @{term:def:orthogonal-complement} ${}^{\perp_b}T$, the @{term:def:orthogonal-complement/right-orthogonal-complement} $T^{\perp_b}$, and the corresponding @{term:def:polarization/coradicals} by the @{term:def:exact-pair/exact-sequences} in $R\text{-}\mathbf{Mod}$
 $$
 0
 \too
@@ -320,8 +356,10 @@ $$
 
 ::: {.proof}
 
+Take $A=B=M$ in @def:general-pairing-orthogonals. Symmetry identifies its two functors.
+
 In $R\text{-}\mathbf{Mod}$ a @{term:def:subobject-relation} of $M$ is determined by the @{term:def:codomain-of-a-map/image} of any representative, and $S\subseteq T$ holds exactly when the @{term:def:abelian-category/image} of $S$ is contained in the @{term:def:abelian-category/image} of $T$.
-By the @{term:def:exact-complex/exact} sequence that defines $S^{\perp_b}$, the @{term:def:abelian-category/image} of $\kappa_\iota^{\mathrm R}$ is
+By the @{term:def:exact-pair} that defines $S^{\perp_b}$, the @{term:def:abelian-category/image} of $\kappa_\iota^{\mathrm R}$ is
 $$
 \{x\in M : b(y,x)=0\text{ for all }y\in\iota(S)\},
 $$
@@ -462,7 +500,6 @@ $$
 A_{ij}=\frac{2\,b(\alpha_i,\alpha_j)}{b(\alpha_j,\alpha_j)} ,
 $$
 normalized by the second [index]{.other-sense}.
-For the simple roots of a @{term:def:root-system-base/root-system} these entries are the @{term:def:cartan-matrix/cartan-integers}, as in [@Hum72, §11.1].
 
 Write $G=(b(\alpha_i,\alpha_j))_{i,j}$ for the Gram matrix of the family, obtained by pulling $b$ back to $R^\ell$ along $e_i\mapsto\alpha_i$ as in @prop:gram-matrix-free-module. Then
 $$
@@ -637,6 +674,26 @@ For $\sigma\colon R\to\bR$, $p(t)\mapsto p(0)$, the scalar-extended form is zero
 Hence $\operatorname{sig}_\sigma(M,b)=(0,0,1)$.
 :::
 
+::: {.definition #def:definiteness title="Definiteness" defines="degenerate; positive definite; negative definite; definite; indefinite; hyperbolic form; Lorentzian signature; parabolic form; hyperbolic|hyperbolic; parabolic|parabolic; lorentzian|Lorentzian; initial-positive-definite|Positive definite; initial-indefinite|Indefinite; degenerates; initial-hyperbolic|Hyperbolic; initial-definite|Definite; positive semidefinite"}
+
+Let $b$ be a @{term:def:form-axioms/symmetric} bilinear form of @{term:def:signature} $(p,q,r)$ and set $n=p+q+r$.
+Then $b$ is
+
+- @{term:def:definiteness} if $r>0$;
+
+- @{term:def:definiteness/positive-semidefinite} if $q=0$,
+
+- @{term:def:definiteness/positive-definite} if $(p,q,r)=(n,0,0)$, and @{term:def:definiteness/negative-definite} if $(p,q,r)=(0,n,0)$;
+
+- @{term:def:definiteness/definite} if it is @{term:def:definiteness/positive-definite} or @{term:def:definiteness/negative-definite};
+
+- @{term:def:definiteness/indefinite} if $p\geq1$ and $q\geq1$;
+
+- @{term:def:definiteness/hyperbolic}, or of @{term:def:definiteness/lorentzian-signature}, if $n\geq2$ and $(p,q,r)=(1,n-1,0)$;
+
+- @{term:def:definiteness/parabolic} if $n\geq2$ and $(p,q,r)=(0,n-1,1)$.
+:::
+
 ::: {.theorem #thm:sylvester title="Sylvester's law of inertia"}
 
 Let $F$ be an ordered field and let $b$ be a @{term:def:polarization/perfect} @{term:def:form-axioms/symmetric} bilinear form on a finite-dimensional $F$-vector space $V$.
@@ -659,24 +716,16 @@ For @{term:def:definiteness} $b$, let $N$ be a complement of $\radic(V)$.
 Every pairing with $\radic(V)$ vanishes, so $V\cong\radic(V)\perp N$; the restriction $b|_N$ is @{term:def:polarization/perfect}, because an element of $N$ pairing to zero with $N$ pairs to zero with all of $V$; and the @{term:def:polarization/perfect} case applied to $N$ gives $V\cong V^{+}\perp V^{-}\perp\radic(V)$ and $p+q+r=\dim V$.
 :::
 
-::: {.definition #def:definiteness title="Definiteness" defines="degenerate; positive definite; negative definite; definite; indefinite; hyperbolic form; Lorentzian signature; parabolic form; hyperbolic|hyperbolic; parabolic|parabolic; lorentzian|Lorentzian; initial-positive-definite|Positive definite; initial-indefinite|Indefinite; degenerates; initial-hyperbolic|Hyperbolic; initial-definite|Definite; positive semidefinite"}
+::: {.definition #def:euclidean-structure title="Euclidean structure" defines="euclidean structure; euclidean space; initial-euclidean-space|Euclidean space; initial-euclidean-structure|Euclidean structure; Euclidean; euclidean-2|euclidean"}
 
-Let $b$ be a @{term:def:form-axioms/symmetric} bilinear form of @{term:def:signature} $(p,q,r)$ and set $n=p+q+r$.
-Then $b$ is
+A @{term:def:euclidean-structure} on a finite-dimensional real vector space $V$ is a @{term:def:definiteness/positive-definite} @{term:def:form-axioms/symmetric} bilinear form $(\lambda,\mu)$ on $V$.
+The space $V$ together with it is a @{term:def:euclidean-structure/euclidean-space}&#32;[@Hum90, §1.1].
+:::
 
-- @{term:def:definiteness} if $r>0$;
+::: {.definition #def:closed-cone title="Closed cone" defines="cone in a real vector space; closed cone; cone|cone; closed-cones|closed cones; cones|cones; initial-cone|Cone; initial-cones|Cones"}
 
-- @{term:def:definiteness/positive-semidefinite} if $q=0$,
-
-- @{term:def:definiteness/positive-definite} if $(p,q,r)=(n,0,0)$, and @{term:def:definiteness/negative-definite} if $(p,q,r)=(0,n,0)$;
-
-- @{term:def:definiteness/definite} if it is @{term:def:definiteness/positive-definite} or @{term:def:definiteness/negative-definite};
-
-- @{term:def:definiteness/indefinite} if $p\geq1$ and $q\geq1$;
-
-- @{term:def:definiteness/hyperbolic}, or of @{term:def:definiteness/lorentzian-signature}, if $n\geq2$ and $(p,q,r)=(1,n-1,0)$;
-
-- @{term:def:definiteness/parabolic} if $n\geq2$ and $(p,q,r)=(0,n-1,1)$.
+A @{term:def:closed-cone/cone} in a real vector space $V$ is a subset $C\subseteq V$ that is [closed]{.other-sense} under multiplication by positive scalars: $\lambda x\in C$ for all $x\in C$ and $\lambda>0$.
+A @{term:def:closed-cone/closed-cone} is a @{term:def:closed-cone/cone} that is a @{term:def:closed-subset} of $V$.
 :::
 
 ::: {#conv:negative-definite-root-lattices .convention defines="negative definite root lattice; negative definite root lattices" title="Sign of the root lattices"}
@@ -722,75 +771,11 @@ $$
 with $i(V)=0$ exactly when the form is anisotropic and $i(V)=\tfrac12\dim V$ exactly when the form is @{term:def:split-form/split} (see [@MH73, III §1.2]).
 :::
 
-::: {.theorem #thm:witt-decomposition title="Witt decomposition"}
+::: {.definition #def:isotropic-subspace title="Isotropic subspaces" defines="isotropic subspace; totally isotropic subspace; isotropic vector; isotropic-subspaces|isotropic subspaces; isotropic-vectors|isotropic vectors; initial-isotropic-vectors|Isotropic vectors; isotropic; totally isotropic; maximal; isotropics; initial-isotropic|Isotropic; isotropic classes; isotropic class; totally isotropic subspaces"}
 
-Every @{term:def:polarization/perfect} @{term:def:form-axioms} on a finite-dimensional vector space $V$ over a field $F$ decomposes as
-$$
-V\cong S\perp A
-$$
-with $S$ @{term:def:split-form/split} and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to @{term:def:isomorphism-of-objects/isomorphism} by the @{term:def:witt-class} of $V$ [@MH73, III §1.7].
-Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
-:::
-
-::: {.proof}
-
-This is [@MH73, III §1.1 and §1.7].
-
-Existence does not need $2$ to be a unit: if $v$ is @{term:def:orthogonal-complement/isotropic} and $b(v,w)=\lambda\neq0$, then $P=\langle v,w\rangle$ has Gram matrix with determinant $-\lambda^2$, nonzero in the field, so $P$ @{term:def:lattice-split/splits} off by @thm:orthogonal-decomposition, and the line $\langle v\rangle$ is a @{term:def:lagrangian/lagrangian} of $P$ because $b(v,\alpha v+\beta w)=\beta\lambda$ vanishes exactly on $\langle v\rangle$ — whatever $b(w,w)$ is.
-So the induction produces $S\perp A$ with $A$ anisotropic over any field.
-
-Since $A$ is anisotropic, $i(S\perp A)+i(S)\leq\dim S=2i(S)$ [@MH73, III Lem. 1.3 and the paragraph following its proof].
-Every @{term:def:isotropic-subspace/totally-isotropic-subspace} of $S$ is also @{term:def:orthogonal-complement/totally-isotropic} in $S\perp A$, so the reverse inequality gives $i(V)=i(S)$.
-The anisotropic representative of a @{term:def:witt-class} is unique up to @{term:def:isomorphism-of-objects/isomorphism} over every field, including @{term:def:characteristic-of-field/characteristic} $2$ [@MH73, III Thm. 1.7].
-For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard @{term:def:orthogonal-complement/isotropic} line in $A$ has dimension $1=\tfrac12\dim A$, so $i(S\perp A)=1$ whereas $i(S)=0$.
-:::
-
-::: {.example #ex:witt-index-over-Q title="Witt index and signature"}
-
-Over a real @{term:def:closed-subset/closed} field every positive element is a square, so by @thm:sylvester a @{term:def:polarization/perfect} @{term:def:form-axioms} of @{term:def:signature} $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
-Each summand $\langle1\rangle\perp\langle-1\rangle$ is @{term:def:split-form/split} (see [@MH73, I §6.1]), so the @{term:def:witt-index} is $\min(p,q)$.
-
-Over $\bQ$ the @{term:def:witt-index} can be strictly smaller.
-The form $x^{2}+y^{2}-3z^{2}$ has @{term:def:signature} $(2,1,0)$, so $\min(p,q)=1$, and it is anisotropic over $\bQ$, so its @{term:def:witt-index} is $0$.
-For a @{term:def:saturation/primitive} integral solution of $x^{2}+y^{2}=3z^{2}$, reduction modulo $3$ forces $3\mid x$ and $3\mid y$ because $-1$ is not a square modulo $3$; then $9\mid3z^{2}$ gives $3\mid z$, contradicting primitivity.
-:::
-
-::: {#not:signature-pair-and-integer .notation title="The signature as a pair and as an integer" defines="signature at the ordering; signature"}
-For a @{term:def:polarization/nondegenerate} @{term:def:form-axioms} over an ordered field $F$, the @{term:def:signature} is the pair $(p,q)$ of @def:signature.
-[@MH73, III §2.5] calls the integer $p-q$ the @{term:not:signature-pair-and-integer}. This integer depends only on the @{term:def:witt-class}. It is additive over @{term:def:orthogonal-sum/orthogonal-sums} and multiplicative over tensor products, and so defines a ring homomorphism $W(F)\to\bZ$ [@MH73, III Lem. 2.6].
-:::
-
-## Diagonal and polarization {#sec-polarization-functors}
-
-::: {.definition #def:polarization-functors title="Diagonal and polarization functors" defines="$\diag$; diagonal functor; polar|$\operatorname{polar}$; polarization functor; symbil-r-w|$\Symbil_{R,W}$; polarization"}
-Diagonal and @{term:def:polarization-functors/polarization} define natural transformations
-$$
-\diag\colon\Symbil_{R,W}
-\Longrightarrow\operatorname{Quad}_{R,W},
-\qquad
-\operatorname{polar}\colon\operatorname{Quad}_{R,W}
-\Longrightarrow\Symbil_{R,W},
-$$
-with
-$$
-\diag(b)(x)=b(x,x),
-\qquad
-\operatorname{polar}(q)(x,y)=q(x+y)-q(x)-q(y).
-$$
-Here @{term:def:polarization-functors/symbil-r-w} is the $R$-submodule-valued presheaf of @{term:def:form-axioms/symmetric} bilinear forms.
-The composites satisfy
-$$
-\operatorname{polar}(\diag(b))=2b,
-\qquad
-\diag(\operatorname{polar}(q))=2q.
-$$
-If $2$ is @{term:def:equivalence-of-categories/invertible} on $W$, division by $2$ gives inverse @{term:def:equivalence-of-objects/equivalences} between @{term:def:form-axioms/symmetric} bilinear forms and quadratic forms.
-For a general value module, they define @{term:def:globular-boundary/parallel} functors whose composites are multiplication by $2$.
-
-For discriminant forms, the @{term:def:isomorphism-of-objects/isomorphism}
-$$
-\bQ/2\bZ\too\bQ/\bZ,
-\qquad w\longmapsto w/2,
-$$
-followed by @{term:def:polarization-functors/polarization} gives the bilinearization functor from $\bQ/2\bZ$-valued quadratic forms to $\bQ/\bZ$-valued @{term:def:form-axioms/symmetric} bilinear forms.
+Let $(V,b)$ be a finite-dimensional @{term:def:form-axioms/symmetric} bilinear space over a field of @{term:def:characteristic-of-field/characteristic} not $2$ and set $q(v)=b(v,v)$.
+A nonzero vector $v$ is @{term:def:isotropic-subspace/isotropic} if $q(v)=0$.
+A subspace $W\subseteq V$ is @{term:def:isotropic-subspace/isotropic} (also @{term:def:isotropic-subspace/totally-isotropic}) if $q(w)=0$ for all $w\in W$, equivalently $b|_{W\times W}=0$ [@Ger08, Def. 2.3].
+The greatest dimension of an @{term:def:isotropic-subspace} of a [regular]{.other-sense} space is its @{term:def:witt-index} $i(V)$ (@def:witt-index) [@Ger08, Ch. 2, after Prop. 2.42].
+An @{term:def:isotropic-subspace} of this greatest dimension is @{term:def:isotropic-subspace/maximal}.
 :::

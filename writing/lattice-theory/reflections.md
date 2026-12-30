@@ -41,7 +41,7 @@ Thus $s_v\in\Orth(L_K)$.
 
 ::: {.proposition #prop:reflection-integrality title="Integral reflections and their obstruction"}
 
-Let $L\in\mathbf{Lat}_R$ have @{term:def:form-axioms/symmetric} pairing, and let $v\in L$ be anisotropic. Write the @{term:def:exact-complex/exact} sequence in $R\text{-}\mathbf{Mod}$
+Let $L\in\mathbf{Lat}_R$ have @{term:def:form-axioms/symmetric} pairing, and let $v\in L$ be anisotropic. Write the @{term:def:exact-pair} in $R\text{-}\mathbf{Mod}$
 $$
 0\too U(L)\xrightarrow{\iota_L}L_K
 \longrightarrow\operatorname{coker}(\iota_L)\too0.

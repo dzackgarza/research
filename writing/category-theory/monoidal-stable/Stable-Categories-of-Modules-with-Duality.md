@@ -54,13 +54,6 @@ For $M$ @{term:def:finitely-generated-projective-module}, the @{term:def:hyperbo
 
 ## Complexes, duality, and $L$-groups {#sec-poincare-complexes}
 
-::: {.definition #def:chain-complexes title="Chain complexes in an additive category" defines="chain complex; chain map; ch-mca|$\mathbf{Ch}(\mca)$; chain-maps|chain maps; initial-chain-maps|Chain maps; chain-complexes|chain complexes; initial-chain-complexes|Chain complexes"}
-
-Let $\mca$ be an @{term:def:preadditive/additive-category}.
-A @{term:def:chain-complexes} in $\mca$ is a family of objects $C_n$ together with @{term:def:cells/morphisms} $d_n\colon C_n\to C_{n-1}$ satisfying $d_{n-1}d_n=0$.
-@{term:def:chain-complexes/initial-chain-maps} are the degreewise @{term:def:cells/morphisms} commuting with the differentials, and $\mathbf{Ch}(\mca)$ is again additive [@Wei94, §1.1–1.2].
-:::
-
 ::: {.theorem #thm:dold-kan title="The Dold–Kan correspondence"}
 
 Let $\mca$ be an @{term:def:abelian-category} and let $X$ be a simplicial object of $\mca$, with face maps $d_i$.
@@ -75,7 +68,7 @@ Then $N$ is an @{term:def:equivalence-of-objects} between the category of simpli
 ::: {.proof}
 
 This is [@Wei94, Thm. 8.4.1].
-Normalization throws away the @{term:def:definiteness} simplices: the quotient of $X_n$ by the subspace spanned by the @{term:def:codomain-of-a-map/images} of the degeneracy maps is canonically $N(X)_n$, so $N$ keeps exactly the information $d_0$ needs and no more [@Wei94, §8.3].
+Normalization throws away the [degenerate]{.other-sense} simplices: the quotient of $X_n$ by the subspace spanned by the @{term:def:codomain-of-a-map/images} of the degeneracy maps is canonically $N(X)_n$, so $N$ keeps exactly the information $d_0$ needs and no more [@Wei94, §8.3].
 Enough @{term:def:projective-module/projectives} (@def:module-subcategories) is not used; the statement is for any abelian $\mca$.
 :::
 
@@ -91,7 +84,6 @@ For a counterexample to unconditional exactness, take $\mcc=\mca=\mathbf{Ab}$, $
 For a ring homomorphism $k\to R$, the forgetful functor $U:R\text{-}\mathbf{Mod}\to k\text{-}\mathbf{Mod}$ with @{term:def:adjunction/left-adjoint} $F(V)=R\tensor_kV$ yields the @{term:def:comonad-resolution/relative-bar-resolution}: its degree-$n$ term is $R^{\tensor_k(n+1)}\tensor_kM$, and the augmented complex is @{term:def:exact-complex/exact} over $R$ and @{term:def:split-short-exact-sequence/split} @{term:def:exact-complex/exact} over $k$; its terms need not be @{term:def:projective-module/projective} $R$-modules [@Wei94, 8.6.12].
 In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module @{term:def:adjunction/left-adjoint} $F(S)=R^{(S)}$, the cotriple yields an [ordinary]{.other-sense} @{term:def:resolution/free-resolution} of every $R$-module, suitable for computing [ordinary]{.other-sense} left-derived functors of additive functors [@Wei94, 8.6.14].
 :::
-
 
 ::: {.definition #def:n-dual-complex title="The $n$-dual of a complex" defines="$C^{r}$; n--dual|$n$-dual; dual"}
 
@@ -121,6 +113,162 @@ For $U=\widetilde K_0(A)$, the [symmetric]{.other-sense} @{term:def:group/group}
 
 ::: {.proof}
 In @{term:def:graded-object/degree} zero, a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence} is an @{term:def:isomorphism-of-objects/isomorphism} of the single module. The @{term:def:form-axioms/symmetric} and quadratic structures therefore give the respective @{term:def:epsilon-symmetric-form/nonsingular} forms. The identification of their @{term:def:projective-module/projective} @{term:def:poincare-complex/poincare} cobordisms with the corresponding Witt relations is [@Ran98, Ex. 20.11, p. 214]. The restriction on $U$ records exactly the data in Definition 20.10.
+:::
+
+## Forms on a chain complex {#sec-complex-forms}
+
+Work in $\mathbf{Ch}(R\text{-}\mathbf{Mod})$ and fix an $R$-module $W$.
+A $W$-valued bilinear form on an $R$-module $M$ is an element of $\Hom_R(M\tensor_RM,W)$ (@def:module-bilinear-form), and the form categories $\mathcal B_{R,W}$ of @def:form-categories are the categories of elements of the presheaves so obtained.
+
+::: {.definition #def:complex-tensor-product title="The tensor product of complexes" defines="tensor product complex; c-tensor-rd|$C\tensor_RD$"}
+
+For $C,D\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ the @{term:def:complex-tensor-product} $C\tensor_RD$ has
+$$
+(C\tensor_RD)_n=\bigoplus_{p+q=n}C_p\tensor_RD_q,
+\qquad
+d(x\tensor_R y)=d^Cx\tensor_R y+(-1)^p\,x\tensor_R d^Dy
+$$
+for $x\in C_p$ and $y\in D_q$ [@Wei94, 2.7.1, Thm. 3.6.3].
+
+The transposition
+$$
+\tau\colon C\tensor_RD\too D\tensor_RC,
+\qquad
+\tau(x\tensor_R y)=(-1)^{pq}\,y\tensor_R x,
+$$
+@{term:def:commutative-diagram/commutes} with the two differentials and is an @{term:def:isomorphism-of-objects/isomorphism} of complexes; it is the symmetry of @def:braided-symmetric for this tensor product.
+:::
+
+::: {.definition #def:value-complex title="Value complexes" defines="value complex; w-langle-n-rangle|$W\langle n\rangle$"}
+
+Regard $W$ as the complex concentrated in @{term:def:graded-object/degree} zero. For $n\in\bZ$ define $W\langle n\rangle:=W[-n]$, using @def:translation; thus @{term:def:value-complex/w-langle-n-rangle} has $W$ in @{term:def:graded-object/degree} $n$, zero modules elsewhere, and zero differentials. This placement notation is distinct from the translate $W[n]$, which is concentrated in @{term:def:graded-object/degree} $-n$.
+:::
+
+::: {.definition #def:complex-form title="Bilinear forms on a complex" defines="$W$-valued bilinear form of degree $n$ on $C$; symmetric"}
+
+Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$.
+A @{term:def:complex-form} (@def:graded-object) is a @{term:def:chain-complexes/chain-map}
+$$
+\beta\colon C\tensor_RC\too W\langle n\rangle.
+$$
+
+Since $W\langle n\rangle$ vanishes outside @{term:def:graded-object/degree} $n$, such a @{term:def:chain-complexes/chain-map} is one $R$-linear map
+$$
+\beta_n\colon\bigoplus_{p+q=n}C_p\tensor_RC_q\too W,
+$$
+equivalently a family of $R$-bilinear maps $\beta_{p,q}\colon C_p\times C_q\to W$ indexed by the pairs with $p+q=n$.
+The differentials of $W\langle n\rangle$ are zero, so the condition that $\beta$ be a @{term:def:chain-complexes/chain-map} is $\beta_n\circ d_{n+1}=0$, which reads
+$$
+\beta_{p-1,q}(d^Cx,y)+(-1)^p\beta_{p,q-1}(x,d^Cy)=0
+\qquad(x\in C_p,\ y\in C_q,\ p+q=n+1).
+$$
+This is the compatibility of the form with the differential.
+
+The form is @{term:def:complex-form/symmetric} if $\beta\circ\tau=\beta$, that is if
+$$
+\beta_{q,p}(y,x)=(-1)^{pq}\beta_{p,q}(x,y)
+\qquad(x\in C_p,\ y\in C_q,\ p+q=n).
+$$
+:::
+
+::: {.proposition #prop:complex-form-adjoint title="The adjoint chain map and the $n$-dual"}
+
+Let $W=R$ with the identity @{term:def:ring-with-involution/involution}, and let $C^{n-*}$ be the $n$-dual complex of @def:n-dual-complex, so that $(C^{n-*})_r=\Hom_R(C_{n-r},R)$ with differential $(-1)^r(d^C)^{*}$.
+For a bilinear form $\beta$ of @{term:def:graded-object/degree} (@def:complex-form) $n$ on $C$ set
+$$
+\beta^{\sharp}_r\colon C_r\too(C^{n-*})_r,
+\qquad
+\beta^{\sharp}_r(x)=(-1)^{r}\,\beta_{r,n-r}(x,-).
+$$
+Then $\beta\mapsto\beta^{\sharp}$ is a bijection from the bilinear forms of @{term:def:graded-object/degree} $n$ on $C$ to the @{term:def:chain-complexes/chain-maps} $C\to C^{n-*}$.
+
+The nondegeneracy condition for this [strict]{.other-sense} form is that $\beta^\sharp$ be a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}. A @{term:def:poincare-complex/poincare} complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading [equivalence]{.other-sense} alone does not supply those coherence data.
+:::
+
+::: {.proof}
+
+For each $r$, an $R$-bilinear map $C_r\times C_{n-r}\to R$ is the same as an $R$-linear map $C_r\to\Hom_R(C_{n-r},R)$, by the universal property of the hom module, and the sign $(-1)^r$ is a bijection of each such set with itself, so the two families correspond.
+
+For $x\in C_r$ and $y\in C_{n-r+1}$,
+$$
+\beta^{\sharp}_{r-1}(d^Cx)(y)=(-1)^{r-1}\beta_{r-1,n-r+1}(d^Cx,y),
+\qquad
+\qty{(-1)^r(d^C)^{*}\beta^{\sharp}_r(x)}(y)=(-1)^{2r}\beta_{r,n-r}(x,d^Cy),
+$$
+the second because the differential of the $n$-dual is $(-1)^r(d^C)^{*}$ by @def:n-dual-complex, and because $(-1)^r\beta^\sharp_r(x)$ evaluates at $y$ as $(-1)^r$ times $\beta^{\sharp}_r(x)(d^Cy)=(-1)^r\beta_{r,n-r}(x,d^Cy)$.
+So $\beta^{\sharp}$ @{term:def:commutative-diagram/commutes} with the differentials exactly when
+$$
+(-1)^{r-1}\beta_{r-1,n-r+1}(d^Cx,y)=(-1)^{2r}\beta_{r,n-r}(x,d^Cy),
+$$
+that is, multiplying by $(-1)^{r-1}$, exactly when $\beta_{r-1,n-r+1}(d^Cx,y)+(-1)^{r}\beta_{r,n-r}(x,d^Cy)=0$ for all $r$, which is the condition of @def:complex-form with $p=r$ and $q=n+1-r$.
+
+If $C$ is bounded and degreewise @{term:def:finitely-generated-projective-module}, then so is $C^{n-*}$; @prop:projective-quasi-isomorphism-homotopy makes @{term:def:quasi-isomorphism} and @{term:def:chain-homotopy-equivalence/chain-equivalence} equivalent for $\beta^\sharp$. No such implication is asserted for the arbitrary module complexes in the first part of the proposition; @ex:acyclic-noncontractible-complex shows why that restriction is necessary.
+:::
+
+::: {.proposition #prop:form-on-homology title="The induced pairing on homology"}
+
+Let $\beta$ be a $W$-valued bilinear form of @{term:def:graded-object/degree} (@def:complex-form) $n$ on $C$ and let $p+q=n$.
+The assignment
+$$
+\bar\beta_{p,q}\qty{[x],[y]}=\beta_{p,q}(x,y)
+\qquad(x\in Z_p(C),\ y\in Z_q(C))
+$$
+is a well-defined $R$-bilinear map $H_p(C)\times H_q(C)\to W$.
+Put $T=C\tensor_RC$ and denote its differential by $d_n^T\colon T_n\to T_{n-1}$. If $\beta_n=\gamma\circ d_n^T$ for an $R$-linear $\gamma\colon T_{n-1}\to W$, then $\bar\beta_{p,q}=0$.
+:::
+
+::: {.proof}
+
+Let $x\in Z_p(C)$ and $y\in C_{q+1}$.
+In $(C\tensor_RC)_{n+1}$ one has $d(x\tensor_R y)=d^Cx\tensor_R y+(-1)^px\tensor_R d^Cy=(-1)^px\tensor_R d^Cy$, because $x$ is a cycle; so $0=\beta_n\qty{d(x\tensor_R y)}=(-1)^p\beta_{p,q}(x,d^Cy)$, since $\beta$ is a @{term:def:chain-complexes/chain-map} into a complex with zero differentials, and hence $\beta_{p,q}(x,d^Cy)=0$.
+Similarly, for $x'\in C_{p+1}$ and $y\in Z_q(C)$ one has $d(x'\tensor_R y)=d^Cx'\tensor_R y$, so $\beta_{p,q}(d^Cx',y)=0$.
+Thus $\beta_{p,q}$ annihilates $Z_p(C)\times B_q(C)$ and $B_p(C)\times Z_q(C)$, and $B_p\subseteq Z_p$ makes it descend to a pairing $H_p(C)\times H_q(C)\to W$, which is the assignment displayed.
+
+If $\beta_n=\gamma\circ d_n^T$ and $x,y$ are cycles with $p+q=n$, then $d_n^T(x\tensor_R y)=d^Cx\tensor_R y+(-1)^px\tensor_R d^Cy=0$. Hence $\beta_{p,q}(x,y)=\gamma\qty{d_n^T(x\tensor_R y)}=0$.
+:::
+
+::: {.proposition #prop:degreewise-isometry title="Degreewise isometries"}
+
+Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ and let $b_p\colon C_p\times C_p\to W$ be $R$-bilinear for every $p\in\bZ$.
+Suppose every differential of $C$ @{term:def:form-categories/preserves} these forms:
+$$
+b_{p-1}(d^Cx,d^Cy)=b_p(x,y)
+\qquad(x,y\in C_p,\ p\in\bZ).
+$$
+Then $b_p=0$ for every $p$.
+:::
+
+::: {.proof}
+
+Apply the hypothesis in @{term:def:graded-object/degree} $p$, then in @{term:def:graded-object/degree} $p-1$ to the vectors $d^Cx,d^Cy\in C_{p-1}$, which is where that instance of the hypothesis lives; for $x,y\in C_p$,
+$$
+b_p(x,y)=b_{p-1}(d^Cx,d^Cy)=b_{p-2}\qty{(d^C)^2x,(d^C)^2y}=b_{p-2}(0,0)=0,
+$$
+the last step because $(d^C)^2=0$ and a bilinear form vanishes on a pair with a zero entry.
+:::
+
+::: {.proposition #prop:complex-form-degree-2m title="Forms of degree $2m$"}
+
+Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ and let $n=2m$.
+
+1. If $C$ is concentrated in @{term:def:graded-object/degree} $m$, then $(C\tensor_RC)_n=C_m\tensor_RC_m$, the compatibility condition of @def:complex-form is vacuous, and a $W$-valued bilinear form of @{term:def:graded-object/degree} $n$ on $C$ is a $W$-valued bilinear form on the module $C_m$ in the sense of @def:form-presheaves.
+
+2. For every $C$, a @{term:def:form-axioms} $\beta$ of @{term:def:graded-object/degree} $n$ induces on $H_m(C)$ a pairing satisfying
+$$
+\bar\beta_{m,m}(\eta,\xi)=(-1)^m\,\bar\beta_{m,m}(\xi,\eta),
+$$
+so that pairing is @{term:def:form-axioms/symmetric} for [even]{.other-sense} $m$ and @{term:def:skew-symmetric-form/skew-symmetric} for [odd]{.other-sense} $m$.
+:::
+
+::: {.proof}
+
+For (1), $C_p=0$ for $p\neq m$, so the only summand $C_p\tensor_RC_q$ of $(C\tensor_RC)_n$ that can be nonzero is $C_m\tensor_RC_m$.
+In the compatibility condition of @def:complex-form, $p+q=2m+1$, so $p\neq m$ or $q\neq m$; then $x=0$ or $y=0$, and both terms vanish.
+A form of @{term:def:graded-object/degree} $n$ is therefore one $R$-linear map $C_m\tensor_RC_m\to W$, that is, an element of $\Bil_{R,W}(C_m)$ of @def:form-presheaves.
+
+For (2), the pairing $\bar\beta_{m,m}$ on $H_m(C)$ is well defined and $R$-bilinear by @prop:form-on-homology.
+The symmetry condition of @def:complex-form with $p=q=m$ gives $\beta_{m,m}(y,x)=(-1)^{m^2}\beta_{m,m}(x,y)$ for $x,y\in C_m$, and $(-1)^{m^2}=(-1)^m$.
+For cycles $x,y$ with $\xi=[x]$ and $\eta=[y]$, this is the displayed identity.
 :::
 
 For a @{term:def:operation-axioms/commutative} Dedekind [domain]{.other-sense} $R$, identity @{term:def:ring-with-involution/involution} and $\epsilon=1$, this is the classical Witt @{term:def:group/group} of @{term:def:form-axioms/symmetric} unimodular forms. @{term:def:hyperbolic-form/initial-hyperbolic-forms} are zero by their displayed @{term:def:lagrangian/lagrangians} (@prop:hyperbolic-metabolic).
@@ -372,7 +520,7 @@ There is no circle action on $M\mapsto THH^{Hk}(HD;HM)$, natural in all $D$-bimo
 
 ::: {.proof}
 The [flat]{.other-sense} discrete [comparison]{.other-sense} [@EKMM07, Theorem IX.1.7] identifies the @{term:def:homotopy-groups/homotopy-groups} with $HH_*^k(D;M)$. The circle's degree-one operator at the [regular]{.other-sense} coefficient is Connes' operator
-$B:HH_0(D)=D\to HH_1(D)=\Omega^1_{D/k}$, $a\mapsto da$, up to @{term:def:orientation-classes/orientation} sign (Loday, *[Cyclic]{.other-sense} [Homology]{.other-sense}*, second edition, Propositions 2.3.3–2.3.4). In normalized Hochschild chains this is [represented]{.other-sense} by $1\otimes a$, which maps to $da$; in particular $B(1)=0$ and $B(t)=\pm dt\ne0$. Multiplication by $t$ is a bimodule endomorphism of the [regular]{.other-sense} coefficient. On $HH_0$ and $HH_1$ its induced map multiplies by $t$, since it acts on the coefficient factor of the @{term:def:chain-complexes}. Naturality would imply $B(t)=tB(1)=0$, a contradiction. The usual action is functorial in algebra maps, not in arbitrary endomorphisms of the coefficient bimodule.
+$B:HH_0(D)=D\to HH_1(D)=\Omega^1_{D/k}$, $a\mapsto da$, up to the sign from the choice of generator of $H_1(S^1)$ (Loday, *[Cyclic]{.other-sense} [Homology]{.other-sense}*, second edition, Propositions 2.3.3–2.3.4). In normalized Hochschild chains this is [represented]{.other-sense} by $1\otimes a$, which maps to $da$; in particular $B(1)=0$ and $B(t)=\pm dt\ne0$. Multiplication by $t$ is a bimodule endomorphism of the [regular]{.other-sense} coefficient. On $HH_0$ and $HH_1$ its induced map multiplies by $t$, since it acts on the coefficient factor of the @{term:def:chain-complexes}. Naturality would imply $B(t)=tB(1)=0$, a contradiction. The usual action is functorial in algebra maps, not in arbitrary endomorphisms of the coefficient bimodule.
 :::
 
 Algebraic $K$-theory of a ring and of an [exact]{.other-sense} category, and the @{term:def:group/groups} $K_n(A)=\pi_nK(A)$, are those of [@Wei13].
@@ -482,9 +630,9 @@ Its @{term:def:endomorphism-monoid/automorphism-group} in the sequential @{term:
 $$
 G=\varinjlim_n\Orth(A_4\perp U^{\perp n}),\qquad g\longmapsto g\perp1.
 $$
-Filtered @{term:def:limit/colimits} of spaces commute with finite limits, hence with @{term:def:based-loop/based-loop} spaces ([Kerodon, Theorem 9.1.5.1](https://kerodon.net/tag/05XR)); the inclusions here are @{term:def:injective-map/injective}. Realize $G$ on $A_4\perp\bigperp_{i\ge1}U_i$, with each element fixing a tail. Let $K$ be the analogous stabilized @{term:def:lattice-isometries} of the @{term:def:definiteness/hyperbolic} complement, acting trivially on $A_4$.
+Filtered @{term:def:limit/colimits} of spaces commute with finite limits, hence with @{term:def:based-loop/based-loop} spaces ([Kerodon, Theorem 9.1.5.1](https://kerodon.net/tag/05XR)); the inclusions here are @{term:def:injective-map/injective}. Realize $G$ on $A_4\perp\bigperp_{i\ge1}U_i$, with each element fixing a tail. Let $K$ be the analogous stabilized @{term:def:lattice-isometries} of the @{term:def:hyperbolic-plane/hyperbolic} complement, acting trivially on $A_4$.
 
-Both $G$ and $K$ are centerless. For a central element, exchange the finitely many planes on which it is supported with disjoint tail planes. Centrality forces it to fix the entire @{term:def:definiteness/hyperbolic} complement. For $G$, its remaining restriction to $A_4$ must commute with every integral transvection
+Both $G$ and $K$ are centerless. For a central element, exchange the finitely many planes on which it is supported with disjoint tail planes. Centrality forces it to fix the entire @{term:def:hyperbolic-plane/hyperbolic} complement. For $G$, its remaining restriction to $A_4$ must commute with every integral transvection
 $$
 t_a(e)=e,\qquad t_a(f)=f+a-\frac{a^2}{2}e,\qquad
 t_a(x)=x-(a,x)e\quad(x,a\in A_4).

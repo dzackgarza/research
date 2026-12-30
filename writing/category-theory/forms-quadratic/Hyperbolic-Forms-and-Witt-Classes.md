@@ -118,7 +118,7 @@ $$
 A @{term:def:lagrangian/lagrangian} of $(M,b)$ is a direct summand $N\iscontainedin M$ with $N=N^{\perp}$.
 The form $(M,b)$ is @{term:def:lagrangian/metabolic} if it admits a @{term:def:lagrangian/lagrangian}. This definition is used here on the ambient bilinear category. Its @{term:def:form-axioms/symmetric} specialization is the one in [@MH73, §I.6; @Ran98, Def. 20.1]; those references do not identify arbitrary nonsymmetric @{term:def:lagrangian/metabolic-forms} with @{term:def:form-axioms/symmetric} @{term:def:hyperbolic-form/hyperbolic-forms}.
 
-For a symplectic vector space over a field, the same equation $N=N^\perp$ characterizes a @{term:def:lagrangian/initial-lagrangian} subspace. A submanifold of a symplectic manifold is @{term:def:lagrangian/initial-lagrangian} if its tangent space is @{term:def:lagrangian/initial-lagrangian} at every point. A fibration is @{term:def:lagrangian/initial-lagrangian} when its @{term:def:regular-scheme/regular} @{term:def:fiber-over-point/fibres} have this property.
+For a symplectic vector space over a field, the same equation $N=N^\perp$ characterizes a @{term:def:lagrangian/initial-lagrangian} subspace. A submanifold of a symplectic manifold is @{term:def:lagrangian/initial-lagrangian} if its tangent space is @{term:def:lagrangian/initial-lagrangian} at every point. A fibration is @{term:def:lagrangian/initial-lagrangian} when its @{term:def:fiber-over-point/fibres} over [regular]{.other-sense} values have this property.
 :::
 
 ::: {#not:split-and-metabolic .notation title="Split and metabolic" defines="split form"}
@@ -332,7 +332,7 @@ In particular $[H(P)]=0$ for every @{term:def:finitely-generated-projective-modu
 The zero @{term:def:lattice/lattice} is @{term:def:lagrangian/metabolic}, with @{term:def:lagrangian/lagrangian} $0$.
 Taking $Y=0$ and $Y'=X$ in @def:witt-class, both @{term:def:lagrangian/metabolic} by hypothesis, the isometry $X\perp0\cong0\perp X$ of the @{term:def:braided-symmetric/symmetric} monoidal coherence exhibits $X\sim0$, so the class of $X$ is zero in $W(R)$ of @thm:witt-ring.
 
-The @{term:not:reflection-groups-sign-convention} $H(P)$ of @def:hyperbolic-form is @{term:def:lagrangian/metabolic} by @prop:hyperbolic-metabolic, applied with the @{term:def:isomorphism-of-objects/isomorphism} $\operatorname{can}_P$ of @lem:double-dual-fg-projective.
+The @{term:def:hyperbolic-form/hyperbolic-form} $H(P)$ of @def:hyperbolic-form is @{term:def:lagrangian/metabolic} by @prop:hyperbolic-metabolic, applied with the @{term:def:isomorphism-of-objects/isomorphism} $\operatorname{can}_P$ of @lem:double-dual-fg-projective.
 :::
 
 ::: {.theorem #thm:witt-shift-by-summand title="Which summand shifts the Witt class"}
@@ -359,31 +359,47 @@ In a @{term:def:group/group}, translation by an element is the identity exactly 
 For $M=H(R)$ the class is zero by @prop:metabolic-witt-trivial, so $[S(L)]=[L]$ for every @{term:def:form-axioms/symmetric} unimodular $L$ and, iterating, $[S^{n}(L)]=[L]$; the class is therefore constant along the displayed tower.
 :::
 
-::: {.theorem #thm:witt-group-of-z title="The Witt ring of $\mathbb Z$"}
+### Witt decomposition over a field
 
-The @{term:def:signature} on @{term:def:form-axioms/symmetric} unimodular forms is a ring @{term:def:isomorphism-of-objects/isomorphism}
+::: {.theorem #thm:witt-decomposition title="Witt decomposition"}
+
+Every @{term:def:polarization/perfect} @{term:def:form-axioms} on a finite-dimensional vector space $V$ over a field $F$ decomposes as
 $$
-\sigma\colon W(\bZ)\xrightarrow{\ \sim\ }\bZ,
-\qquad
-\sigma\bqty{\langle1\rangle}=1,
+V\cong S\perp A
 $$
-with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
+with $S$ @{term:def:split-form/split} and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to @{term:def:isomorphism-of-objects/isomorphism} by the @{term:def:witt-class} of $V$ [@MH73, III §1.7].
+Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 :::
 
 ::: {.proof}
 
-The @{term:def:isomorphism-of-objects/isomorphism} is [@MH73, Cor. II.4.4].
-Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module/bases} is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
-Surjectivity is [represented]{.other-sense} by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
-For injectivity, a @{term:def:form-axioms/symmetric} @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has @{term:def:rank-of-free-module/rank} zero or is @{term:def:definiteness/indefinite} with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both @{term:def:lagrangian/metabolic}.
+This is [@MH73, III §1.1 and §1.7].
+
+Existence does not need $2$ to be a unit: if $v$ is @{term:def:orthogonal-complement/isotropic} and $b(v,w)=\lambda\neq0$, then $P=\langle v,w\rangle$ has Gram matrix with determinant $-\lambda^2$, nonzero in the field, so @thm:orthogonal-decomposition gives $V=P\perp P^\perp$, and the line $\langle v\rangle$ is a @{term:def:lagrangian/lagrangian} of $P$ because $b(v,\alpha v+\beta w)=\beta\lambda$ vanishes exactly on $\langle v\rangle$ — whatever $b(w,w)$ is.
+So the induction produces $S\perp A$ with $A$ anisotropic over any field.
+
+Since $A$ is anisotropic, $i(S\perp A)+i(S)\leq\dim S=2i(S)$ [@MH73, III Lem. 1.3 and the paragraph following its proof].
+Every @{term:def:isotropic-subspace/totally-isotropic-subspace} of $S$ is also @{term:def:orthogonal-complement/totally-isotropic} in $S\perp A$, so the reverse inequality gives $i(V)=i(S)$.
+The anisotropic representative of a @{term:def:witt-class} is unique up to @{term:def:isomorphism-of-objects/isomorphism} over every field, including @{term:def:characteristic-of-field/characteristic} $2$ [@MH73, III Thm. 1.7].
+For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard @{term:def:orthogonal-complement/isotropic} line in $A$ has dimension $1=\tfrac12\dim A$, so $i(S\perp A)=1$ whereas $i(S)=0$.
 :::
 
-::: {.example #ex:witt-classes-over-z title="Witt classes over $\mathbb Z$"}
+::: {.example #ex:witt-index-over-Q title="Witt index and signature"}
 
-By @thm:witt-group-of-z the class $[\langle1\rangle]$ has infinite order in $W(\bZ)$, and $\sigma[\langle-1\rangle]=-1$, so $[\langle-1\rangle]=-[\langle1\rangle]$.
-The @{term:def:lattice/lattice} $H(\bZ)$ has @{term:def:signature} $(1,1)$, so $\sigma[H(\bZ)]=0$, in agreement with @prop:metabolic-witt-trivial.
-By @thm:witt-shift-by-summand, $F_{\langle1\rangle}$ translates $W(\bZ)$ by $1$ and $F_{H(\bZ)}$ acts as the identity.
+Over a real @{term:def:closed-subset/closed} field every positive element is a square, so by @thm:sylvester a @{term:def:polarization/perfect} @{term:def:form-axioms} of @{term:def:signature} $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
+Each summand $\langle1\rangle\perp\langle-1\rangle$ is @{term:def:split-form/split} (see [@MH73, I §6.1]), so the @{term:def:witt-index} is $\min(p,q)$.
+
+Over $\bQ$ the @{term:def:witt-index} can be strictly smaller.
+The form $x^{2}+y^{2}-3z^{2}$ has @{term:def:signature} $(2,1,0)$, so $\min(p,q)=1$, and it is anisotropic over $\bQ$, so its @{term:def:witt-index} is $0$.
+For a @{term:def:saturation/primitive} integral solution of $x^{2}+y^{2}=3z^{2}$, reduction modulo $3$ forces $3\mid x$ and $3\mid y$ because $-1$ is not a square modulo $3$; then $9\mid3z^{2}$ gives $3\mid z$, contradicting primitivity.
 :::
+
+::: {#not:signature-pair-and-integer .notation title="The signature as a pair and as an integer" defines="signature at the ordering; signature"}
+For a @{term:def:polarization/nondegenerate} @{term:def:form-axioms} over an ordered field $F$, the @{term:def:signature} is the pair $(p,q)$ of @def:signature.
+[@MH73, III §2.5] calls the integer $p-q$ the @{term:not:signature-pair-and-integer}. This integer depends only on the @{term:def:witt-class}. It is additive over @{term:def:orthogonal-sum/orthogonal-sums} and multiplicative over tensor products, and so defines a ring homomorphism $W(F)\to\bZ$ [@MH73, III Lem. 2.6].
+:::
+
+### Metabolic forms over rings
 
 ::: {.theorem #thm:metabolic-is-hyperbolic title="Metabolic forms when $2$ is a unit"}
 
@@ -424,7 +440,6 @@ Both $X$ and $H(\bZ)$ are unimodular of @{term:def:signature} $(1,1)$.
 Since $b(e_1,e_1)=1$, the @{term:def:lattice/lattice} $X$ is @{term:def:odd-lattice/odd}, while $H(\bZ)$ is @{term:def:even-lattice/even}, so $X$ and $H(\bZ)$ are not isometric.
 In $\bZ$ the element $2$ is not a unit, and the hypothesis of @thm:metabolic-is-hyperbolic fails.
 :::
-
 
 ## The full bilinear metabolic group {#sec-bilinear-witt-group}
 

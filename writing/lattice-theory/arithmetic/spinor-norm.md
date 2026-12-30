@@ -24,7 +24,7 @@ $$
 =
 \bqty{-\frac{\beta(w,w)}2}.
 $$
-Define $\SO(V)$ and $\Theta_F(V)$ by the @{term:def:exact-complex/short-exact-sequences}
+Define $\SO(V)$ and $\Theta_F(V)$ by the @{term:def:exact-pair/short-exact-sequences}
 $$
 1
 \too
@@ -52,21 +52,21 @@ $$
 
 ::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral symmetric lattice" defines="spinor kernel of an integral lattice; theta-f-l|$\Theta_F(L)$; orth-plus-l|$\Orth^+(L)$; so-f-l|$\SO_F(L)$"}
 
-Let $L$ be a finite-rank @{term:def:free-module/free} integral module with a @{term:def:form-axioms/symmetric} pairing @{term:def:regular-scheme/nonsingular} over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines @{term:def:lattice-spinor-kernels/so-f-l} without a nondegeneracy assumption on the reduced form.
+Let $L$ be a finite-rank @{term:def:free-module/free} integral module with a @{term:def:form-axioms/symmetric} pairing @{term:def:polarization/nondegenerate} over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines @{term:def:lattice-spinor-kernels/so-f-l} without a nondegeneracy assumption on the reduced form.
 
 The spinor character is defined here only if $\operatorname{char}F\ne2$ and the scalar-extended @{term:def:form-axioms} on $L_F$ is @{term:def:polarization/nondegenerate}, as required by @def:spinor-norm. Under these hypotheses, put
 $$
 \Theta_F(L)=\ker\qty{\Orth(L)\longrightarrow
 \Orth(L_F)\xrightarrow{\spinornorm_F}F^\times/(F^\times)^2}.
 $$
-Each character gives the @{term:def:exact-complex/short-exact-sequence} from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in @{term:def:characteristic-of-field/characteristic} zero and at an [odd]{.other-sense} prime $p$ exactly when $p\nmid\det B$.
+Each character gives the @{term:def:exact-pair/short-exact-sequence} from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in @{term:def:characteristic-of-field/characteristic} zero and at an [odd]{.other-sense} prime $p$ exactly when $p\nmid\det B$.
 
 Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad [odd]{.other-sense} prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the [ordinary]{.other-sense} field spinor @{term:def:spinor-norm/norm} of the @{term:def:definiteness} reduction. @{term:def:characteristic-of-field/initial-characteristic} two requires a separate construction.
 :::
 
 ::: {.proposition #prop:odd-prime-graded-spinor-character title="Intrinsic odd-prime determinant and spinor characters"}
 
-Let $p$ be [odd]{.other-sense}, $R=\ZZ_p$, $k=\mathbf F_p$, and let $(L,b)$ be finite @{term:def:free-module/free} over $R$ with an integral @{term:def:form-axioms/symmetric} pairing @{term:def:regular-scheme/nonsingular} over $\QQ_p$. Set
+Let $p$ be [odd]{.other-sense}, $R=\ZZ_p$, $k=\mathbf F_p$, and let $(L,b)$ be finite @{term:def:free-module/free} over $R$ with an integral @{term:def:form-axioms/symmetric} pairing @{term:def:polarization/nondegenerate} over $\QQ_p$. Set
 $$
 L(i)=\{x\in L:b(x,L)\subset p^iR\},\qquad
 F_i=(L(i)+pL)/pL,\qquad

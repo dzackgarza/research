@@ -254,6 +254,15 @@ q(X) \definedas h^{0,1}(X) = h^1(X, \OO_X) = 0
 $$
 :::
 
+::: {.definition #def:nef-cone title="Nef cone" defines="nef cone; nef-x|$\operatorname{Nef}(X)$; nef class; nef-classes|nef classes; nef-cones|nef cones; nef; initial-nef|Nef"}
+
+Let $X$ be a @{term:def:smooth-projective-surface}.
+A class $\alpha\in\operatorname{NS}(X)_{\bR}$ is @{term:def:nef-cone/nef} if $(\alpha\cdot C)\ge0$ for every curve $C\subset X$.
+The @{term:def:nef-cone} $\operatorname{Nef}(X)\subseteq\operatorname{NS}(X)_{\bR}$ is the @{term:def:closed-cone/cone} of @{term:def:nef-cone/nef-classes}; it is convex and is the closure of the @{term:def:ample-cone} (see [@Huy16, Ch. 8, Def. 1.1; @Laz04, Def. 1.4.20]).
+For a @{term:def:k3-surface/k3-surface} the @{term:def:ample-cone} is that of @def:ample-cone.
+More generally, a $\QQ$-Cartier divisor on a proper variety is @{term:def:nef-cone/nef} when it has nonnegative intersection with every integral curve [@KM98, Notation 0.4(3)]. Over a @{term:def:base-scheme/base} one tests the curves contracted by the structure @{term:def:cells/morphism}.
+:::
+
 Terminology for Calabi–Yau varieties varies. In the convention used
 here, *weak Calabi–Yau* means smooth and @{term:def:projective-variety/projective} with
 $\omega_X\simeq\mathcal O_X$; the *strong* condition also asks for

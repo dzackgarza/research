@@ -8,6 +8,10 @@ A @{term:def:path-connectedness} in a topological space $X$ from $p$ to $q$ is a
 A space $X$ is @{term:def:path-connectedness/contractible} if the identity map is homotopic to a constant map. An $n$-dimensional @{term:def:path-connectedness/sphere} is a space homeomorphic to $\{x\in\mathbb R^{n+1}:\sum_i x_i^2=1\}$.
 :::
 
+::: {.definition #def:closed-subset title="Closed subset" defines="closed subset; closed set; closed subsets; closed; closed sets"}
+A subset $A$ of a topological space $X$ is @{term:def:closed-subset/closed} if $X-A$ is open [@Mun00, §17].
+:::
+
 ::: {.example #ex:strict-inverse-in-core title="Strict inverses in a functor category"}
 
 [Strict]{.other-sense} invertibility is not invariant under a @{term:def:path-connectedness} in the functor @{term:def:core/core}. For the groupoid $D$ with two objects and exactly one @{term:def:cells/morphism} between each ordered pair, $\mathrm{id}_D$ is strictly @{term:def:equivalence-of-categories/invertible} and is naturally isomorphic to a @{term:def:diagram/constant-functor}, which is not bijective on objects and hence has no [strict]{.other-sense} inverse. The unbounded @{term:def:equivalence-of-objects} space of @def:equivalence-of-objects remains the component-invariant construction.

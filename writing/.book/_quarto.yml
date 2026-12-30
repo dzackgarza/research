@@ -35,17 +35,58 @@ book:
         - category-theory/constructions/Joins-Meets-and-Closure.md
         - category-theory/foundations/Distinguished-Functors.md
         - category-theory/constructions/Generators-and-Presentations.md
-    - part: Forms and Witt theory
+    - part: Forms, pairings and complexes
       chapters:
-        - category-theory/forms-quadratic/Bilinear-and-Quadratic-Forms.md
         - category-theory/forms-quadratic/Pairings-and-Perfect-Duality.md
+        - category-theory/forms-quadratic/Bilinear-and-Quadratic-Forms.md
         - category-theory/forms-quadratic/Torsion-Pairings-and-Linking-Forms.md
         - category-theory/forms-quadratic/Quadratic-Maps-and-Divided-Powers.md
         - category-theory/forms-quadratic/Bilinear-Forms-on-Algebra-Modules.md
+        - category-theory/algebraic-structures/Chain-Complexes.md
+    - part: lattice-theory/index.md
+      chapters:
+        - lattice-theory/Lattices-and-Discriminant-Forms.md
+        - lattice-theory/basic-invariants.md
+        - lattice-theory/local/two-adic-lattices.md
+        - lattice-theory/arithmetic/levels-and-characters.md
+        - lattice-theory/Isometries-and-Arithmetic-Invariants.md
+        - lattice-theory/reflections.md
+    - part: Witt classes and stable categories
+      chapters:
         - category-theory/forms-quadratic/Hyperbolic-Forms-and-Witt-Classes.md
         - category-theory/monoidal-stable/Stable-Categories-of-Modules-with-Duality.md
         - category-theory/forms-quadratic/Morphisms-of-Form-Modules.md
-        - category-theory/algebraic-structures/Chain-Complexes.md
+    - part: Arithmetic of lattices
+      chapters:
+        - lattice-theory/embeddings-and-overlattices.md
+        - lattice-theory/comparison-hypotheses.md
+        - lattice-theory/unimodular-splittings-and-isotropic-orbits.md
+        - lattice-theory/embeddings/orthogonal-complements.md
+        - lattice-theory/arithmetic/spinor-norm.md
+        - lattice-theory/arithmetic/eichler-transvections.md
+        - lattice-theory/arithmetic/clifford-lifting-and-spinor-obstructions.md
+        - lattice-theory/automorphism-lifting-through-a-gluing.md
+        - lattice-theory/arithmetic/primitive-vector-stabilizer-generators.md
+        - lattice-theory/root-systems.md
+        - lattice-theory/discriminant-forms-and-genus.md
+        - lattice-theory/examples/standard-lattices.md
+        - lattice-theory/classification/unimodular-lattices.md
+        - lattice-theory/classification/two-elementary-discriminant-forms.md
+        - lattice-theory/arithmetic/miranda-morrison.md
+        - lattice-theory/classification/two-elementary-lattices.md
+        - lattice-theory/definite/minima-and-regularity.md
+        - lattice-theory/hyperbolic/constructive-real-rational-splitting.md
+        - lattice-theory/hyperbolic/integral-hyperbolic-index.md
+        - lattice-theory/hyperbolic/effective-integral-embedding-bounds.md
+        - lattice-theory/hyperbolic/norm-fibres-and-embedding-loci.md
+        - lattice-theory/Coxeter-Systems-and-Lattices.md
+        - lattice-theory/invariant-and-coinvariant-lattices.md
+        - lattice-theory/examples/k3-enriques-lattices.md
+        - lattice-theory/arithmetic/integral-lattice-algorithms.md
+        - lattice-theory/arithmetic/integral-trace-lattices.md
+        - lattice-theory/arithmetic/indefinite-binary-class-numbers.md
+        - lattice-theory/arithmetic/kneser-neighbors-and-orthogonal-modular-forms.md
+        - lattice-theory/arithmetic/finite-automorphism-groups-and-polynomial-certificates.md
     - part: Reference
       chapters:
         - category-theory/references/Mathematical-Sources.md
@@ -80,43 +121,6 @@ book:
         - coble/coble-moduli/coble-surface-structure-and-classification.md
         - coble/coble-moduli/coble-surfaces-with-finite-automorphism-group.md
         - coble/coble-surfaces/rational-sextic-calculations.md
-    - part: lattice-theory/index.md
-      chapters:
-        - lattice-theory/Lattices-and-Discriminant-Forms.md
-        - lattice-theory/basic-invariants.md
-        - lattice-theory/local/two-adic-lattices.md
-        - lattice-theory/arithmetic/levels-and-characters.md
-        - lattice-theory/embeddings-and-overlattices.md
-        - lattice-theory/comparison-hypotheses.md
-        - lattice-theory/unimodular-splittings-and-isotropic-orbits.md
-        - lattice-theory/embeddings/orthogonal-complements.md
-        - lattice-theory/Isometries-and-Arithmetic-Invariants.md
-        - lattice-theory/reflections.md
-        - lattice-theory/arithmetic/spinor-norm.md
-        - lattice-theory/arithmetic/eichler-transvections.md
-        - lattice-theory/arithmetic/clifford-lifting-and-spinor-obstructions.md
-        - lattice-theory/automorphism-lifting-through-a-gluing.md
-        - lattice-theory/arithmetic/primitive-vector-stabilizer-generators.md
-        - lattice-theory/root-systems.md
-        - lattice-theory/discriminant-forms-and-genus.md
-        - lattice-theory/examples/standard-lattices.md
-        - lattice-theory/classification/unimodular-lattices.md
-        - lattice-theory/classification/two-elementary-discriminant-forms.md
-        - lattice-theory/arithmetic/miranda-morrison.md
-        - lattice-theory/classification/two-elementary-lattices.md
-        - lattice-theory/definite/minima-and-regularity.md
-        - lattice-theory/hyperbolic/constructive-real-rational-splitting.md
-        - lattice-theory/hyperbolic/integral-hyperbolic-index.md
-        - lattice-theory/hyperbolic/effective-integral-embedding-bounds.md
-        - lattice-theory/hyperbolic/norm-fibres-and-embedding-loci.md
-        - lattice-theory/Coxeter-Systems-and-Lattices.md
-        - lattice-theory/invariant-and-coinvariant-lattices.md
-        - lattice-theory/examples/k3-enriques-lattices.md
-        - lattice-theory/arithmetic/integral-lattice-algorithms.md
-        - lattice-theory/arithmetic/integral-trace-lattices.md
-        - lattice-theory/arithmetic/indefinite-binary-class-numbers.md
-        - lattice-theory/arithmetic/kneser-neighbors-and-orthogonal-modular-forms.md
-        - lattice-theory/arithmetic/finite-automorphism-groups-and-polynomial-certificates.md
     - part: The Coble lattice
       chapters:
         - coble/lattices-and-moduli/special-lattices.md

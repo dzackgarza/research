@@ -179,12 +179,6 @@ two displayed @{term:def:hyperbolic-plane/hyperbolic} summands, and the Attwell-
 
 ## Primitive isotropic sublattices of odd unimodular lattices
 
-::: {.definition #def:characteristic-vector title="Characteristic vectors" defines="characteristic vector; characteristic; characteristic vectors"}
-
-A vector $c$ of a @{term:def:unimodular/unimodular-lattice} $L$ is @{term:def:characteristic-vector/characteristic} if $c\cdot x\equiv x^2\pmod 2$ for every
-$x\in L$.
-:::
-
 ::: {.lemma #lem:characteristic-vectors-of-Ipq title="Characteristic vectors of $\latI_{p,q}$"}
 
 Every @{term:def:characteristic-vector} of $\latI_{p,q}$ has square $\equiv p-q\pmod 8$. Hence, if

@@ -1,39 +1,25 @@
-# Chain complexes, forms, and derived functors {#sec-chain-complexes}
+# Chain complexes, resolutions, and derived functors {#sec-chain-complexes}
 
-Let $\mca$ be an @{term:def:preadditive/additive-category}, let $R$ be a @{term:def:operation-axioms/commutative} ring, and let $W$ be an $R$-module.
-@{term:def:chain-complexes/initial-chain-complexes} in $\mca$, @{term:def:chain-complexes/chain-maps}, and the @{term:def:preadditive/additive-category} $\mathbf{Ch}(\mca)$ are @def:chain-complexes; @{term:def:abelian-category/abelian-categories} are @def:abelian-category.
+Let $\mca$ be an @{term:def:preadditive/additive-category} and let $R$ be a @{term:def:operation-axioms/commutative} ring.
 Write $d^C_n\colon C_n\to C_{n-1}$ for the differentials of $C$.
 
 ## The category of chain complexes {#sec-chain-complex-category}
+
+::: {.definition #def:chain-complexes title="Chain complexes in an additive category" defines="chain complex; chain map; ch-mca|$\mathbf{Ch}(\mca)$; chain-maps|chain maps; initial-chain-maps|Chain maps; chain-complexes|chain complexes; initial-chain-complexes|Chain complexes"}
+
+Let $\mca$ be an @{term:def:preadditive/additive-category}.
+A @{term:def:chain-complexes} in $\mca$ is a family of objects $C_n$ together with @{term:def:cells/morphisms} $d_n\colon C_n\to C_{n-1}$ satisfying $d_{n-1}d_n=0$.
+@{term:def:chain-complexes/initial-chain-maps} are the degreewise @{term:def:cells/morphisms} commuting with the differentials, and $\mathbf{Ch}(\mca)$ is again additive [@Wei94, §1.1–1.2].
+:::
 
 The object $C_n$ is the @{term:def:codomain-of-a-map/domain} of $d^C_n$ and the @{term:def:codomain-of-a-map/codomain} of $d^C_{n+1}$, so the differentials determine the objects.
 A @{term:def:chain-complexes} is therefore the same datum as a family of @{term:def:cells/morphisms} $(d_n)_{n\in\bZ}$ of $\mca$ in which the @{term:def:codomain-of-a-map/codomain} of $d_{n+1}$ is the @{term:def:codomain-of-a-map/domain} of $d_n$ and every composite $d_nd_{n+1}$ vanishes.
 
 An additive functor $F\colon\mca\to\mathcal B$ induces $\mathbf{Ch}(F)\colon\mathbf{Ch}(\mca)\to\mathbf{Ch}(\mathcal B)$ with $\mathbf{Ch}(F)(C)_n=F(C_n)$ and differentials $F(d^C_n)$, and this assignment respects composition of additive functors.
 
-::: {.theorem #thm:chain-complexes-abelian title="Complexes over an abelian category"}
-
-If $\mca$ is abelian, then $\mathbf{Ch}(\mca)$ is abelian. A sequence
-$$
-0\to A\to B\to C\to0
-$$
-in $\mathbf{Ch}(\mca)$ is @{term:def:exact-complex/exact} if and only if, for every $n$, the sequence
-$$
-0\to A_n\to B_n\to C_n\to0
-$$
-is @{term:def:exact-pair/exact} in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
-:::
-
-::: {.proof}
-
-This is [@Wei94, Thm. 1.2.3 and Ex. 1.2.4].
-@{term:def:kernel-cokernel/initial-kernels} and @{term:def:kernel-cokernel/cokernels} of a @{term:def:chain-complexes/chain-map} are taken in each @{term:def:graded-object/degree} with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the @{term:def:isomorphism-of-objects/isomorphism} of the abelian [base]{.other-sense} (@def:abelian-category) and hence, by the degreewise criterion for a @{term:def:chain-complexes/chain-map} to be an @{term:def:isomorphism-of-objects/isomorphism}, one of complexes.
-Since @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} are degreewise, monic, epic and exactness are checked in each @{term:def:graded-object/degree}, which is the second assertion.
-:::
-
 ## Homology and exactness {#sec-homology-and-exactness}
 
-Assume $\mca$ abelian for the remainder of the chapter.
+Assume $\mca$ abelian (@def:abelian-category) for the remainder of the chapter.
 
 ::: {.definition #def:homology title="Cycles, boundaries, and homology" defines="$n$-cycle; n-boundary|$n$-boundary; homology; z-n-c|$Z_n(C)$; b-n-c|$B_n(C)$; h-n-c|$H_n(C)$; n--cycles|$n$-cycles; n--boundaries|$n$-boundaries; singular homology"}
 
@@ -63,6 +49,26 @@ $$
 0\to A\xrightarrow{\,i\,}B\xrightarrow{\,p\,}C\to0
 $$
 is the complex concentrated in @{term:def:graded-object/degrees} $2,1,0$ with $d_2=i$ and $d_1=p$, together with the assertion that this complex is @{term:def:exact-complex/exact}: exactness at $2$ says $i$ is monic, exactness at $1$ says $\im i$ and $\ker p$ are the same @{term:def:subobject-relation} of $B$, and exactness at $0$ says $p$ is epic.
+:::
+
+::: {.theorem #thm:chain-complexes-abelian title="Complexes over an abelian category"}
+
+If $\mca$ is abelian, then $\mathbf{Ch}(\mca)$ is abelian. A sequence
+$$
+0\to A\to B\to C\to0
+$$
+in $\mathbf{Ch}(\mca)$ is @{term:def:exact-pair/exact} if and only if, for every $n$, the sequence
+$$
+0\to A_n\to B_n\to C_n\to0
+$$
+is @{term:def:exact-pair/exact} in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
+:::
+
+::: {.proof}
+
+This is [@Wei94, Thm. 1.2.3 and Ex. 1.2.4].
+@{term:def:kernel-cokernel/initial-kernels} and @{term:def:kernel-cokernel/cokernels} of a @{term:def:chain-complexes/chain-map} are taken in each @{term:def:graded-object/degree} with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the @{term:def:isomorphism-of-objects/isomorphism} of the abelian [base]{.other-sense} (@def:abelian-category) and hence, by the degreewise criterion for a @{term:def:chain-complexes/chain-map} to be an @{term:def:isomorphism-of-objects/isomorphism}, one of complexes.
+Since @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} are degreewise, monic, epic and exactness are checked in each @{term:def:graded-object/degree}, which is the second assertion.
 :::
 
 ::: {.definition #def:quasi-isomorphism title="Quasi-isomorphisms" defines="quasi-isomorphism; quasi-isomorphisms"}
@@ -110,25 +116,6 @@ $$ f_n-g_n=d^D_{n+1}h_n+h_{n-1}d^C_n. $$
 A @{term:def:chain-homotopy-equivalence/chain-equivalence} means a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}: a @{term:def:chain-complexes/chain-map} $f$ admitting a @{term:def:chain-complexes/chain-map} $g$ in the reverse direction for which $gf$ and $fg$ are chain homotopic to the respective identities. A complex is @{term:def:chain-homotopy-equivalence/contractible} if its identity is chain homotopic to zero [@Wei94, §1.4].
 :::
 
-::: {.proposition #prop:projective-quasi-isomorphism-homotopy title="When a quasi-isomorphism is a chain equivalence"}
-Every @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence} is a @{term:def:quasi-isomorphism}. Conversely, a @{term:def:quasi-isomorphism} between bounded-below complexes of @{term:def:projective-module/projective-modules} is a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}.
-:::
-
-::: {.proof}
-Homotopic maps induce the same map on @{term:def:homology/homology}, proving the first assertion. For the converse, the @{term:def:mapping-cone} of a @{term:def:quasi-isomorphism} is acyclic by @def:mapping-cone and remains bounded below and degreewise @{term:def:projective-module/projective}. Every such acyclic complex $E$ is @{term:def:chain-homotopy-equivalence/contractible}: starting at its lowest @{term:def:graded-object/degree}, [split]{.other-sense}
-$$0\to Z_n(E)\to E_n\to Z_{n-1}(E)\to0$$
-inductively. The first cycle module is @{term:def:projective-module/projective}; each succeeding one is a direct summand of a @{term:def:projective-module}. In the resulting coordinates $E_n=Z_n(E)\oplus Z_{n-1}(E)$ the differential is $(x,y)\mapsto(y,0)$, and $(x,y)\mapsto(0,x)$ is a contracting homotopy. For the sign convention of @def:mapping-cone, the negative of the upper-right block of a contracting homotopy of $\cone(f)$ is a @{term:def:chain-complexes/chain-map} $g:D\to C$; the two diagonal equations in $dh+hd=1$ say $gf\simeq1_C$ and $fg\simeq1_D$. Thus $f$ is a @{term:def:chain-homotopy-equivalence/chain-equivalence}.
-:::
-
-::: {.example #ex:acyclic-noncontractible-complex title="A quasi-isomorphism without a chain homotopy inverse"}
-The complex
-$$
-0\to\ZZ/2\xrightarrow{\,1\mapsto2\,}\ZZ/4
- \xrightarrow{\ \mathrm{mod}\,2\ }\ZZ/2\to0
-$$
-is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has @{term:def:abelian-category/image} in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a @{term:def:quasi-isomorphism} but not a @{term:def:chain-homotopy-equivalence/chain-equivalence}. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ @{term:def:homology/homology} at both ends.
-:::
-
 ## Translation, truncation, and the mapping cone {#sec-translation-cone}
 
 ::: {.definition #def:translation title="Translation" defines="$p$th translate; c-p|$C[p]$"}
@@ -173,160 +160,23 @@ $$
 and $f$ is a @{term:def:quasi-isomorphism} if and only if $\cone(f)$ is @{term:def:exact-complex/exact} (see [@Wei94, Cor. 1.5.4]).
 :::
 
-## Forms on a chain complex {#sec-complex-forms}
-
-Work in $\mathbf{Ch}(R\text{-}\mathbf{Mod})$.
-A $W$-valued bilinear form on an $R$-module $M$ is an element of $\Hom_R(M\tensor_RM,W)$ (@def:module-bilinear-form), and the form categories $\mathcal B_{R,W}$ of @def:form-categories are the categories of elements of the presheaves so obtained.
-
-::: {.definition #def:complex-tensor-product title="The tensor product of complexes" defines="tensor product complex; c-tensor-rd|$C\tensor_RD$"}
-
-For $C,D\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ the @{term:def:complex-tensor-product} $C\tensor_RD$ has
-$$
-(C\tensor_RD)_n=\bigoplus_{p+q=n}C_p\tensor_RD_q,
-\qquad
-d(x\tensor_R y)=d^Cx\tensor_R y+(-1)^p\,x\tensor_R d^Dy
-$$
-for $x\in C_p$ and $y\in D_q$ [@Wei94, 2.7.1, Thm. 3.6.3].
-
-The transposition
-$$
-\tau\colon C\tensor_RD\too D\tensor_RC,
-\qquad
-\tau(x\tensor_R y)=(-1)^{pq}\,y\tensor_R x,
-$$
-@{term:def:commutative-diagram/commutes} with the two differentials and is an @{term:def:isomorphism-of-objects/isomorphism} of complexes; it is the symmetry of @def:braided-symmetric for this tensor product.
-:::
-
-::: {.definition #def:value-complex title="Value complexes" defines="value complex; w-langle-n-rangle|$W\langle n\rangle$"}
-
-Regard $W$ as the complex concentrated in @{term:def:graded-object/degree} zero. For $n\in\bZ$ define $W\langle n\rangle:=W[-n]$, using @def:translation; thus @{term:def:value-complex/w-langle-n-rangle} has $W$ in @{term:def:graded-object/degree} $n$, zero modules elsewhere, and zero differentials. This placement notation is distinct from the translate $W[n]$, which is concentrated in @{term:def:graded-object/degree} $-n$.
-:::
-
-::: {.definition #def:complex-form title="Bilinear forms on a complex" defines="$W$-valued bilinear form of degree $n$ on $C$; symmetric"}
-
-Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$.
-A @{term:def:complex-form} (@def:graded-object) is a @{term:def:chain-complexes/chain-map}
-$$
-\beta\colon C\tensor_RC\too W\langle n\rangle.
-$$
-
-Since $W\langle n\rangle$ vanishes outside @{term:def:graded-object/degree} $n$, such a @{term:def:chain-complexes/chain-map} is one $R$-linear map
-$$
-\beta_n\colon\bigoplus_{p+q=n}C_p\tensor_RC_q\too W,
-$$
-equivalently a family of $R$-bilinear maps $\beta_{p,q}\colon C_p\times C_q\to W$ indexed by the pairs with $p+q=n$.
-The differentials of $W\langle n\rangle$ are zero, so the condition that $\beta$ be a @{term:def:chain-complexes/chain-map} is $\beta_n\circ d_{n+1}=0$, which reads
-$$
-\beta_{p-1,q}(d^Cx,y)+(-1)^p\beta_{p,q-1}(x,d^Cy)=0
-\qquad(x\in C_p,\ y\in C_q,\ p+q=n+1).
-$$
-This is the compatibility of the form with the differential.
-
-The form is @{term:def:complex-form/symmetric} if $\beta\circ\tau=\beta$, that is if
-$$
-\beta_{q,p}(y,x)=(-1)^{pq}\beta_{p,q}(x,y)
-\qquad(x\in C_p,\ y\in C_q,\ p+q=n).
-$$
-:::
-
-::: {.proposition #prop:complex-form-adjoint title="The adjoint chain map and the $n$-dual"}
-
-Let $W=R$ with the identity @{term:def:ring-with-involution/involution}, and let $C^{n-*}$ be the $n$-dual complex of @def:n-dual-complex, so that $(C^{n-*})_r=\Hom_R(C_{n-r},R)$ with differential $(-1)^r(d^C)^{*}$.
-For a bilinear form $\beta$ of @{term:def:graded-object/degree} (@def:complex-form) $n$ on $C$ set
-$$
-\beta^{\sharp}_r\colon C_r\too(C^{n-*})_r,
-\qquad
-\beta^{\sharp}_r(x)=(-1)^{r}\,\beta_{r,n-r}(x,-).
-$$
-Then $\beta\mapsto\beta^{\sharp}$ is a bijection from the bilinear forms of @{term:def:graded-object/degree} $n$ on $C$ to the @{term:def:chain-complexes/chain-maps} $C\to C^{n-*}$.
-
-The nondegeneracy condition for this [strict]{.other-sense} form is that $\beta^\sharp$ be a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}. A @{term:def:poincare-complex/poincare} complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading [equivalence]{.other-sense} alone does not supply those coherence data.
+::: {.proposition #prop:projective-quasi-isomorphism-homotopy title="When a quasi-isomorphism is a chain equivalence"}
+Every @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence} is a @{term:def:quasi-isomorphism}. Conversely, a @{term:def:quasi-isomorphism} between bounded-below complexes of @{term:def:projective-module/projective-modules} is a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}.
 :::
 
 ::: {.proof}
-
-For each $r$, an $R$-bilinear map $C_r\times C_{n-r}\to R$ is the same as an $R$-linear map $C_r\to\Hom_R(C_{n-r},R)$, by the universal property of the hom module, and the sign $(-1)^r$ is a bijection of each such set with itself, so the two families correspond.
-
-For $x\in C_r$ and $y\in C_{n-r+1}$,
-$$
-\beta^{\sharp}_{r-1}(d^Cx)(y)=(-1)^{r-1}\beta_{r-1,n-r+1}(d^Cx,y),
-\qquad
-\qty{(-1)^r(d^C)^{*}\beta^{\sharp}_r(x)}(y)=(-1)^{2r}\beta_{r,n-r}(x,d^Cy),
-$$
-the second because the differential of the $n$-dual is $(-1)^r(d^C)^{*}$ by @def:n-dual-complex, and because $(-1)^r\beta^\sharp_r(x)$ evaluates at $y$ as $(-1)^r$ times $\beta^{\sharp}_r(x)(d^Cy)=(-1)^r\beta_{r,n-r}(x,d^Cy)$.
-So $\beta^{\sharp}$ @{term:def:commutative-diagram/commutes} with the differentials exactly when
-$$
-(-1)^{r-1}\beta_{r-1,n-r+1}(d^Cx,y)=(-1)^{2r}\beta_{r,n-r}(x,d^Cy),
-$$
-that is, multiplying by $(-1)^{r-1}$, exactly when $\beta_{r-1,n-r+1}(d^Cx,y)+(-1)^{r}\beta_{r,n-r}(x,d^Cy)=0$ for all $r$, which is the condition of @def:complex-form with $p=r$ and $q=n+1-r$.
-
-If $C$ is bounded and degreewise @{term:def:finitely-generated-projective-module}, then so is $C^{n-*}$; @prop:projective-quasi-isomorphism-homotopy makes @{term:def:quasi-isomorphism} and @{term:def:chain-homotopy-equivalence/chain-equivalence} equivalent for $\beta^\sharp$. No such implication is asserted for the arbitrary module complexes in the first part of the proposition; @ex:acyclic-noncontractible-complex shows why that restriction is necessary.
+Homotopic maps induce the same map on @{term:def:homology/homology}, proving the first assertion. For the converse, the @{term:def:mapping-cone} of a @{term:def:quasi-isomorphism} is acyclic by @def:mapping-cone and remains bounded below and degreewise @{term:def:projective-module/projective}. Every such acyclic complex $E$ is @{term:def:chain-homotopy-equivalence/contractible}: starting at its lowest @{term:def:graded-object/degree}, [split]{.other-sense}
+$$0\to Z_n(E)\to E_n\to Z_{n-1}(E)\to0$$
+inductively. The first cycle module is @{term:def:projective-module/projective}; each succeeding one is a direct summand of a @{term:def:projective-module}. In the resulting coordinates $E_n=Z_n(E)\oplus Z_{n-1}(E)$ the differential is $(x,y)\mapsto(y,0)$, and $(x,y)\mapsto(0,x)$ is a contracting homotopy. For the sign convention of @def:mapping-cone, the negative of the upper-right block of a contracting homotopy of $\cone(f)$ is a @{term:def:chain-complexes/chain-map} $g:D\to C$; the two diagonal equations in $dh+hd=1$ say $gf\simeq1_C$ and $fg\simeq1_D$. Thus $f$ is a @{term:def:chain-homotopy-equivalence/chain-equivalence}.
 :::
 
-::: {.proposition #prop:form-on-homology title="The induced pairing on homology"}
-
-Let $\beta$ be a $W$-valued bilinear form of @{term:def:graded-object/degree} (@def:complex-form) $n$ on $C$ and let $p+q=n$.
-The assignment
+::: {.example #ex:acyclic-noncontractible-complex title="A quasi-isomorphism without a chain homotopy inverse"}
+The complex
 $$
-\bar\beta_{p,q}\qty{[x],[y]}=\beta_{p,q}(x,y)
-\qquad(x\in Z_p(C),\ y\in Z_q(C))
+0\to\ZZ/2\xrightarrow{\,1\mapsto2\,}\ZZ/4
+ \xrightarrow{\ \mathrm{mod}\,2\ }\ZZ/2\to0
 $$
-is a well-defined $R$-bilinear map $H_p(C)\times H_q(C)\to W$.
-Put $T=C\tensor_RC$ and denote its differential by $d_n^T\colon T_n\to T_{n-1}$. If $\beta_n=\gamma\circ d_n^T$ for an $R$-linear $\gamma\colon T_{n-1}\to W$, then $\bar\beta_{p,q}=0$.
-:::
-
-::: {.proof}
-
-Let $x\in Z_p(C)$ and $y\in C_{q+1}$.
-In $(C\tensor_RC)_{n+1}$ one has $d(x\tensor_R y)=d^Cx\tensor_R y+(-1)^px\tensor_R d^Cy=(-1)^px\tensor_R d^Cy$, because $x$ is a cycle; so $0=\beta_n\qty{d(x\tensor_R y)}=(-1)^p\beta_{p,q}(x,d^Cy)$, since $\beta$ is a @{term:def:chain-complexes/chain-map} into a complex with zero differentials, and hence $\beta_{p,q}(x,d^Cy)=0$.
-Similarly, for $x'\in C_{p+1}$ and $y\in Z_q(C)$ one has $d(x'\tensor_R y)=d^Cx'\tensor_R y$, so $\beta_{p,q}(d^Cx',y)=0$.
-Thus $\beta_{p,q}$ annihilates $Z_p(C)\times B_q(C)$ and $B_p(C)\times Z_q(C)$, and $B_p\subseteq Z_p$ makes it descend to a pairing $H_p(C)\times H_q(C)\to W$, which is the assignment displayed.
-
-If $\beta_n=\gamma\circ d_n^T$ and $x,y$ are cycles with $p+q=n$, then $d_n^T(x\tensor_R y)=d^Cx\tensor_R y+(-1)^px\tensor_R d^Cy=0$. Hence $\beta_{p,q}(x,y)=\gamma\qty{d_n^T(x\tensor_R y)}=0$.
-:::
-
-::: {.proposition #prop:degreewise-isometry title="Degreewise isometries"}
-
-Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ and let $b_p\colon C_p\times C_p\to W$ be $R$-bilinear for every $p\in\bZ$.
-Suppose every differential of $C$ @{term:def:form-categories/preserves} these forms:
-$$
-b_{p-1}(d^Cx,d^Cy)=b_p(x,y)
-\qquad(x,y\in C_p,\ p\in\bZ).
-$$
-Then $b_p=0$ for every $p$.
-:::
-
-::: {.proof}
-
-Apply the hypothesis in @{term:def:graded-object/degree} $p$, then in @{term:def:graded-object/degree} $p-1$ to the vectors $d^Cx,d^Cy\in C_{p-1}$, which is where that instance of the hypothesis lives; for $x,y\in C_p$,
-$$
-b_p(x,y)=b_{p-1}(d^Cx,d^Cy)=b_{p-2}\qty{(d^C)^2x,(d^C)^2y}=b_{p-2}(0,0)=0,
-$$
-the last step because $(d^C)^2=0$ and a bilinear form vanishes on a pair with a zero entry.
-:::
-
-::: {.proposition #prop:complex-form-degree-2m title="Forms of degree $2m$"}
-
-Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ and let $n=2m$.
-
-1. If $C$ is concentrated in @{term:def:graded-object/degree} $m$, then $(C\tensor_RC)_n=C_m\tensor_RC_m$, the compatibility condition of @def:complex-form is vacuous, and a $W$-valued bilinear form of @{term:def:graded-object/degree} $n$ on $C$ is a $W$-valued bilinear form on the module $C_m$ in the sense of @def:form-presheaves.
-
-2. For every $C$, a @{term:def:form-axioms} $\beta$ of @{term:def:graded-object/degree} $n$ induces on $H_m(C)$ a pairing satisfying
-$$
-\bar\beta_{m,m}(\eta,\xi)=(-1)^m\,\bar\beta_{m,m}(\xi,\eta),
-$$
-so that pairing is @{term:def:form-axioms/symmetric} for [even]{.other-sense} $m$ and @{term:def:skew-symmetric-form/skew-symmetric} for [odd]{.other-sense} $m$.
-:::
-
-::: {.proof}
-
-For (1), $C_p=0$ for $p\neq m$, so the only summand $C_p\tensor_RC_q$ of $(C\tensor_RC)_n$ that can be nonzero is $C_m\tensor_RC_m$.
-In the compatibility condition of @def:complex-form, $p+q=2m+1$, so $p\neq m$ or $q\neq m$; then $x=0$ or $y=0$, and both terms vanish.
-A form of @{term:def:graded-object/degree} $n$ is therefore one $R$-linear map $C_m\tensor_RC_m\to W$, that is, an element of $\Bil_{R,W}(C_m)$ of @def:form-presheaves.
-
-For (2), the pairing $\bar\beta_{m,m}$ on $H_m(C)$ is well defined and $R$-bilinear by @prop:form-on-homology.
-The symmetry condition of @def:complex-form with $p=q=m$ gives $\beta_{m,m}(y,x)=(-1)^{m^2}\beta_{m,m}(x,y)$ for $x,y\in C_m$, and $(-1)^{m^2}=(-1)^m$.
-For cycles $x,y$ with $\xi=[x]$ and $\eta=[y]$, this is the displayed identity.
+is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has @{term:def:abelian-category/image} in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a @{term:def:quasi-isomorphism} but not a @{term:def:chain-homotopy-equivalence/chain-equivalence}. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ @{term:def:homology/homology} at both ends.
 :::
 
 ## Resolutions {#sec-resolutions}
@@ -402,19 +252,6 @@ The @{term:def:syzygy} of $M$ is $\im\varphi_i$ [@Eis95, §1.10].
 A surjection $F_0\twoheadrightarrow M$ determines its @{term:def:kernel-cokernel}; a @{term:def:free-module/free} module surjecting onto that @{term:def:kernel-cokernel} is a further choice, and the resolution records the whole sequence of such choices together with the chosen @{term:def:generating-frame/generating-family} of each syzygy module.
 :::
 
-::: {.theorem #thm:hilbert-syzygy title="The Hilbert syzygy theorem"}
-
-Let $k$ be a field and $R=k[x_1,\dots,x_r]$.
-Every @{term:def:module-subcategories} graded $R$-module has a graded @{term:def:resolution/free-resolution} of [length]{.other-sense} at most $r$ by @{term:def:module-subcategories} @{term:def:free-module/free} modules [@Eis95, Thm. 1.13].
-:::
-
-::: {.proof}
-
-This is [@Eis95, Thm. 1.13].
-The proof uses exactness of the Koszul complex $K(x_1,\dots,x_r)$ on a [regular]{.other-sense} sequence, which makes it a @{term:def:resolution/free-resolution} of $k$ of [length]{.other-sense} $r$ [@Eis95, Cor. 17.5], and the coincidence of the @{term:def:minimal-resolution/minimal} resolution with the computation of Tor [@Eis95, Cor. 19.5].
-With those, the bound is $\Tor^R_i(M,k)\cong F_i\tensor_Rk$ for the @{term:def:minimal-resolution/minimal-resolution} $F$ of $M$ supplied by @thm:minimal-free-resolution-existence-splitting, which vanishes for $i>r$ because $K(x)$ does, so $F_i=0$ for $i>r$.
-:::
-
 ::: {.definition #def:minimal-resolution title="Minimal free resolutions" defines="minimal free resolution; minimal|minimal; minimal resolution"}
 
 Let $(R,\mathfrak m)$ be a @{term:def:operation-axioms/commutative} local ring, or a nonnegatively graded @{term:def:operation-axioms/commutative} algebra over a field $k$ with $R_0=k$ and $\mathfrak m=R_{>0}$ (in the latter case all modules and maps in the resolution are graded).
@@ -434,14 +271,27 @@ In either the local or graded setting, if $M$ admits a degreewise finite @{term:
 
 ::: {.proof}
 
-Write $K_0=M$. In the local case, choose lifts of a @{term:def:based-module} of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:kernel-cokernel} $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required @{term:def:exact-complex/exact} @{term:def:minimal-resolution/minimal} complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space @{term:def:based-module/bases} and give each [free]{.other-sense} generator the @{term:def:graded-object/degree} of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal @{term:def:graded-object/degree}; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous @{term:def:degree-of-polynomial/degree} would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each @{term:def:kernel-cokernel} is finite.
+Write $K_0=M$. In the local case, choose lifts of a @{term:def:based-module} of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:kernel-cokernel} $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required @{term:def:exact-complex/exact} @{term:def:minimal-resolution/minimal} complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space @{term:def:based-module/bases} and give each [free]{.other-sense} generator the @{term:def:graded-object/degree} of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal @{term:def:graded-object/degree}; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous @{term:def:graded-object/degree} would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each @{term:def:kernel-cokernel} is finite.
 
 For splitting, use @thm:resolution-comparison to choose @{term:def:chain-complexes/chain-maps} $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its @{term:def:kernel-cokernel/cokernel} is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite @{term:def:free-module/free}, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
 
-A @{term:def:split-short-exact-sequence/split} injection $F_i\to G_i$ remains @{term:def:injective-map/injective} modulo $\mathfrak m$. The @{term:def:abelian-category/images} of a finite @{term:def:based-module} of $F_i$ have finite support in a @{term:def:based-module} of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is @{term:def:equivalence-of-categories/invertible} modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space @{term:def:degree-of-polynomial/degree}, with homogeneous coordinates of the same @{term:def:degree-of-polynomial/degrees} as the @{term:def:globular-boundary} generators; the selected @{term:def:free-module/free} summand then has the same multiset of generator @{term:def:graded-object/degrees} as $F_i$. Its projection matrix has determinant of @{term:def:graded-object/degree} zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected @{term:def:free-module/free} summand is therefore an @{term:def:isomorphism-of-objects/isomorphism}. In the decomposition of $G_i$ into the selected summand and the span of the remaining @{term:def:based-module} vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining @{term:def:based-module} vectors, so is @{term:def:free-module/free} (graded @{term:def:free-module/free} in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
+A @{term:def:split-short-exact-sequence/split} injection $F_i\to G_i$ remains @{term:def:injective-map/injective} modulo $\mathfrak m$. The @{term:def:abelian-category/images} of a finite @{term:def:based-module} of $F_i$ have finite support in a @{term:def:based-module} of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is @{term:def:equivalence-of-categories/invertible} modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space @{term:def:graded-object/degree}, with homogeneous coordinates of the same @{term:def:graded-object/degrees} as the @{term:def:globular-boundary} generators; the selected @{term:def:free-module/free} summand then has the same multiset of generator @{term:def:graded-object/degrees} as $F_i$. Its projection matrix has determinant of @{term:def:graded-object/degree} zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected @{term:def:free-module/free} summand is therefore an @{term:def:isomorphism-of-objects/isomorphism}. In the decomposition of $G_i$ into the selected summand and the span of the remaining @{term:def:based-module} vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining @{term:def:based-module} vectors, so is @{term:def:free-module/free} (graded @{term:def:free-module/free} in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
 
 The augmentations of $F$ and $G$ agree under $a$, hence $C$ is @{term:def:exact-complex/exact}, with zero augmentation. A bounded-below @{term:def:exact-complex/exact} complex of @{term:def:projective-module/projective-modules} is @{term:def:chain-homotopy-equivalence/contractible}: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the @{term:def:exact-pair/exact-sequences} $0\to Z_i\to C_i\to Z_{i-1}\to0$ @{term:def:split-short-exact-sequence/split} inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is @{term:def:projective-module/projective} and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is [minimal]{.other-sense}, its direct summand $C$ is [minimal]{.other-sense}. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero @{term:def:free-module}, of any @{term:def:rank-of-free-module/rank}, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the @{term:def:minimal-resolution/minimal-resolution} is unique up to @{term:def:isomorphism-of-objects/isomorphism}.
 
+:::
+
+::: {.theorem #thm:hilbert-syzygy title="The Hilbert syzygy theorem"}
+
+Let $k$ be a field and $R=k[x_1,\dots,x_r]$.
+Every @{term:def:module-subcategories} graded $R$-module has a graded @{term:def:resolution/free-resolution} of [length]{.other-sense} at most $r$ by @{term:def:module-subcategories} @{term:def:free-module/free} modules [@Eis95, Thm. 1.13].
+:::
+
+::: {.proof}
+
+This is [@Eis95, Thm. 1.13].
+The proof uses exactness of the Koszul complex $K(x_1,\dots,x_r)$ on a [regular]{.other-sense} sequence, which makes it a @{term:def:resolution/free-resolution} of $k$ of [length]{.other-sense} $r$ [@Eis95, Cor. 17.5], and the coincidence of the @{term:def:minimal-resolution/minimal} resolution with the computation of Tor [@Eis95, Cor. 19.5].
+With those, the bound is $\Tor^R_i(M,k)\cong F_i\tensor_Rk$ for the @{term:def:minimal-resolution/minimal-resolution} $F$ of $M$ supplied by @thm:minimal-free-resolution-existence-splitting, which vanishes for $i>r$ because $K(x)$ does, so $F_i=0$ for $i>r$.
 :::
 
 ::: {.example #ex:minimal-resolution-nonexistence-idempotent-maximal-ideal title="Failure of minimal free resolutions over a non-Noetherian local domain"}
@@ -493,7 +343,7 @@ $$
 [@Wei94, §2.7].
 For @{term:def:projective-module/projective} $A$, $\Tor^R_n(A,B)=0$ for $n\ne0$ [@Wei94, §2.6] and $\Ext^i_R(A,B)=0$ for $i\ne0$ [@Wei94, §2.5].
 
-For a @{term:def:lattice/lattice} $L$, projectivity kills $\Tor^R_1(L,K/R)$ and keeps $\Hom_R(L,-)$ @{term:def:exact-complex/exact} on the coefficient sequence
+If $R$ is a [domain]{.other-sense} with fraction field $K$ and $L$ is a @{term:def:projective-module/projective} $R$-module, projectivity kills $\Tor^R_1(L,K/R)$ and keeps $\Hom_R(L,-)$ @{term:def:exact-pair/exact} on the coefficient sequence
 $$
 0\to R\to K\to K/R\to0.
 $$

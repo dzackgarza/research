@@ -1,31 +1,5 @@
 # Levels, modularity, and discriminant characters {#sec-lattice-levels-characters}
 
-::: {.definition #def:lattice-level title="Arithmetic level" defines="quadratic level; bilinear denominator; n-q-l|$N_q(L)$; n-b-l|$N_b(L)$"}
-
-Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice}.
-Its @{term:def:lattice-level} is
-$$
-N_q(L)
-\definedas
-\min\theset{
-N>0
-\st
-N\,\beta_{L_\bQ}(x,x)\in2\bZ
-\text{ for every }x\in L^\#
-}.
-$$
-Equivalently, after choosing an ordered @{term:def:based-module} with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral and its diagonal entries lie in $2\bZ$.
-For @{term:def:even-lattice/even} $L$, this is the level used in the theory of theta series [@Han13; @SSP99].
-Its @{term:def:lattice-level/bilinear-denominator} is the @{term:def:exponent-of-abelian-group/exponent} of the finite @{term:def:group/group} $L^\#/L$,
-$$
-N_b(L)\definedas\exp(L^\#/L),
-$$
-and
-$$
-N_q(L)\in\theset{N_b(L),\,2N_b(L)}.
-$$
-:::
-
 ::: {.definition #def:modular-lattice-global title="$N$-modular lattices" defines="$N$-modular lattice; n--modular|$N$-modular"}
 
 Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} and $N>0$.

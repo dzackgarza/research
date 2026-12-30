@@ -8,24 +8,12 @@ Roots are negative-definite directions, so a @{term:not:hyperbolic-polytope-sett
 
 ## Notions used for chambers and polyhedra
 
-::: {.definition #def:euclidean-structure title="Euclidean structure" defines="euclidean structure; euclidean space; initial-euclidean-space|Euclidean space; initial-euclidean-structure|Euclidean structure; Euclidean; euclidean-2|euclidean"}
-
-A @{term:def:euclidean-structure} on a finite-dimensional real vector space $V$ is a @{term:def:definiteness/positive-definite} @{term:def:form-axioms/symmetric} bilinear form $(\lambda,\mu)$ on $V$.
-The space $V$ together with it is a @{term:def:euclidean-structure/euclidean-space}&#32;[@Hum90, §1.1].
-:::
-
 ::: {.definition #def:closed-half-space title="Closed half-space" defines="closed half-space; open half-space; closed-half-spaces|closed half-spaces"}
 
 Let $V$ be a real vector space and $f\colon V\to\RR$ a nonzero linear functional.
 The @{term:def:closed-half-space} of $f$ is $\theset{x\in V \mid f(x)\geq 0}$, and the @{term:def:closed-half-space/open-half-space} of $f$ is $\theset{x\in V\mid f(x)>0}$.
 The @{term:def:closed-half-space} is the union of the @{term:def:closed-half-space/open-half-space} with the hyperplane $\ker f$.
 On a @{term:def:euclidean-structure/euclidean-space} with $f=(\,\cdot\,,\alpha)$ for a nonzero $\alpha$, the @{term:def:closed-half-space} is the union $H_\alpha\union A_\alpha$ of the hyperplane $H_\alpha=\alpha^{\perp}$ with the @{term:def:closed-half-space/open-half-space} $A_\alpha=\theset{\lambda\mid(\lambda,\alpha)>0}$ [@Hum90, §1.12].
-:::
-
-::: {.definition #def:closed-cone title="Closed cone" defines="cone in a real vector space; closed cone; cone|cone; closed-cones|closed cones; cones|cones; initial-cone|Cone; initial-cones|Cones"}
-
-A @{term:def:closed-cone/cone} in a real vector space $V$ is a subset $C\subseteq V$ that is [closed]{.other-sense} under multiplication by positive scalars: $\lambda x\in C$ for all $x\in C$ and $\lambda>0$.
-A @{term:def:closed-cone/closed-cone} is a @{term:def:closed-cone/cone} that is a @{term:def:closed-subset} of $V$.
 :::
 
 For a @{term:def:euclidean-structure/euclidean-space} and a @{term:def:weyl-chamber/simple-system} $\Delta$, the set $\theset{\lambda\mid(\lambda,\alpha)\geq 0 \text{ for all }\alpha\in\Delta}$, an intersection of @{term:def:closed-half-space/closed-half-spaces}, is a @{term:def:closed-subset/closed} convex @{term:def:closed-cone/cone} (see [@Hum90, §1.12]).
