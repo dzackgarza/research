@@ -75,9 +75,9 @@ import networkx as nx
 import panflute as pf
 import yaml
 
+from pandoc_authoring import BLOCK_PREFIX, LANGUAGE, PREFIX_CLASS, book_key_kind, resolve
 from docs_terms import DEFINING, TERM_PREFIX, Registry, chapter_list, defined_terms, forms, parse
 
-AMSTHM_REFS = "_extensions/local/amsthm-refs/amsthm-refs.lua"
 
 LOGICAL = frozenset({
     "theorem", "lemma", "corollary", "proposition", "observation", "claim", "conjecture",
@@ -89,15 +89,7 @@ COMMENTARY = frozenset({
 })
 
 PROVABLE = frozenset({"theorem", "lemma", "corollary", "proposition", "observation", "claim"})
-BLOCK_PREFIX = {
-    "theorem": "thm", "lemma": "lem", "proposition": "prop", "corollary": "cor",
-    "definition": "def", "remark": "rmk", "example": "ex", "conjecture": "conj",
-    "claim": "clm", "observation": "obs", "question": "qst", "problem": "prob",
-    "assumption": "ass", "warning": "warn", "exercise": "exr",
-    "construction": "cons", "notation": "not", "convention": "conv",
-}
 REFERENCE = "reference"
-RESULT_KEY_PREFIXES = ("stacks-", "nlab:")
 RESULT_LABELS = {
     "Thm.": ("theorems", "theorem", "thms", "thm", "th"),
     "Prop.": ("propositions", "proposition", "props", "prop"),
@@ -133,7 +125,7 @@ _BARE_NUMBER = re.compile(r"(?<![\w.§])\(?(?:[IVXLC]+\.\d+(?:\.\d+)*|\d+(?:\.\d
 
 def cited_results(key: str, locator: str) -> list[str]:
     """The node ids of the results that `[@key, locator]` names; empty for a whole work."""
-    if key.startswith(RESULT_KEY_PREFIXES):
+    if key.startswith("nlab:") or resolve(key).url is not None:
         return [key]
     out: list[str] = []
 
@@ -170,7 +162,6 @@ def cited_results(key: str, locator: str) -> list[str]:
     for match in _BARE_NUMBER.finditer(rest):
         add(f"{key} {match.group(0)}")
     return out
-QUARTO_CROSSREF_PREFIXES = ("sec-", "fig-", "tbl-", "eq-")
 
 
 
@@ -318,13 +309,7 @@ class Finding:
 
 
 def theorem_prefixes(project: Path) -> set[str]:
-    import re
-
-    text = (project / AMSTHM_REFS).read_text()
-    table = re.search(r"local ref_prefixes = \{(.*?)\}", text, re.S)
-    if table is None:
-        sys.exit(f"docs-deps: no ref_prefixes table in {project / AMSTHM_REFS}")
-    return set(re.findall(r'(\w+)"?\]?\s*=\s*true', table.group(1)))
+    return set(PREFIX_CLASS)
 
 
 @dataclass(frozen=True)
@@ -339,6 +324,7 @@ class Contents:
     """What one statement or proof holds, not counting nested numbered blocks or proofs."""
 
     cited: list[tuple[str, str]] = dataclasses.field(default_factory=list)
+    leading_text: list[str] = dataclasses.field(default_factory=list)
     paragraphs: list[tuple[str, set[str], str]] = dataclasses.field(default_factory=list)
     marked_terms: list[set[str]] = dataclasses.field(default_factory=list)
 
@@ -356,6 +342,7 @@ def contents(elem: pf.Element, block_classes: set[str]) -> Contents:
         if isinstance(e, pf.Cite):
             if any(c.id.startswith(TERM_PREFIX) for c in e.citations):
                 words.append(" ¤ ")
+            found.leading_text.extend(["".join(words[-32:])] * len(e.citations))
             found.cited.extend((c.id, pf.stringify(pf.Span(*c.suffix)).strip(" ,"))
                                for c in e.citations)
             return
@@ -394,10 +381,10 @@ def _descendants(e: pf.Element) -> list[pf.Element]:
 def children(e: pf.Element) -> list[pf.Element]:
     out: list[pf.Element] = []
     content = getattr(e, "content", None)
-    if content is not None and not isinstance(e, pf.Cite):
-        out.extend(content)
     if isinstance(e, pf.Table):
         out.extend([e.head, *e.content, e.foot])
+    elif content is not None and not isinstance(e, pf.Cite):
+        out.extend(content)
     for attr in ("caption", "term"):
         sub = getattr(e, attr, None)
         if isinstance(sub, pf.Element):
@@ -493,8 +480,9 @@ def lint_chapter(doc: pf.Doc, chapter: str, block_classes: set[str],
                 else:
                     kind = next(iter(kinds))
                     prefix = BLOCK_PREFIX.get(kind)
-                    if (not prefix or prefix not in prefixes
-                            or not re.fullmatch(re.escape(prefix) + r":[\w.-]+", e.identifier)):
+                    family, _, suffix = e.identifier.partition(":")
+                    if prefix and (family not in prefixes or PREFIX_CLASS[family] != kind
+                                   or not re.fullmatch(r"[\w.-]+", suffix)):
                         report(Kind.BLOCK_SYNTAX,
                                f"{e.identifier or '(no ID)'} does not have the registered {kind} ID prefix "
                                f"{prefix or '(none)'}:", e.identifier)
@@ -575,9 +563,20 @@ def lint_chapter(doc: pf.Doc, chapter: str, block_classes: set[str],
     return findings
 
 
-def build(project: Path, *, lint: bool = False) -> tuple[nx.DiGraph, list[Finding]]:
+@dataclass(frozen=True)
+class WorkCitation:
+    chapter: str
+    source: str
+    work: str
+    locator: str
+    part: str
+    leading_text: str
+    targets: tuple[str, ...]
+
+
+def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] | None = None) -> tuple[nx.DiGraph, list[Finding]]:
     config = yaml.safe_load((project / "_quarto.yml").read_text())
-    block_classes = set(config["custom-numbered-blocks"]["classes"])
+    block_classes = set(BLOCK_PREFIX) | set(LANGUAGE["numberedOnly"])
     unclassified = block_classes - LOGICAL - COMMENTARY
     if unclassified:
         sys.exit(f"docs-deps: block kinds {sorted(unclassified)} are neither LOGICAL nor "
@@ -585,7 +584,7 @@ def build(project: Path, *, lint: bool = False) -> tuple[nx.DiGraph, list[Findin
     prefixes = theorem_prefixes(project)
     graph = nx.DiGraph()
     findings: list[Finding] = []
-    citations: list[tuple[str, str, str, str, str]] = []
+    citations: list[tuple[str, str, str, str, str, str]] = []
     prose: dict[tuple[str, str], Contents] = {}
     definers: dict[str, set[str]] = {}
     registry = Registry()
@@ -606,7 +605,9 @@ def build(project: Path, *, lint: bool = False) -> tuple[nx.DiGraph, list[Findin
                 kinds = set(block.classes) & block_classes if isinstance(block, pf.Div) else set()
                 if isinstance(block, pf.Div) and kinds:
                     ident = block.identifier
-                    if not ident:
+                    if not ident and kinds.intersection(LANGUAGE["numberedOnly"]):
+                        ident = f"{chapter}#{position}"
+                    elif not ident:
                         ident = f"{chapter}#{position}"
                         findings.append(Finding(Kind.MISSING_ID, chapter, (ident,)))
                     if ident in graph:
@@ -621,8 +622,8 @@ def build(project: Path, *, lint: bool = False) -> tuple[nx.DiGraph, list[Findin
                     )
                     position += 1
                     found = contents(block, block_classes)
-                    for cited, locator in found.cited:
-                        citations.append((chapter, ident, cited, locator, "statement"))
+                    for (cited, locator), lead in zip(found.cited, found.leading_text, strict=True):
+                        citations.append((chapter, ident, cited, locator, "statement", lead))
                     prose[ident, "statement"] = found
                     if graph.nodes[ident]["kind"] in DEFINING:
                         terms = defined_terms(block.attributes.get("defines", ""))
@@ -644,8 +645,8 @@ def build(project: Path, *, lint: bool = False) -> tuple[nx.DiGraph, list[Findin
                     else:
                         graph.nodes[previous]["proved"] = True
                         found = contents(block, block_classes)
-                        for cited, locator in found.cited:
-                            citations.append((chapter, previous, cited, locator, "proof"))
+                        for (cited, locator), lead in zip(found.cited, found.leading_text, strict=True):
+                            citations.append((chapter, previous, cited, locator, "proof", lead))
                         prose[previous, "proof"] = found
                     previous = None
                 else:
@@ -670,23 +671,26 @@ def build(project: Path, *, lint: bool = False) -> tuple[nx.DiGraph, list[Findin
         findings.append(Finding(Kind.INVALID_TERM_REFERENCE, error.chapter, (),
                                 f"@{error.key}: {error.reason}"))
 
-    for chapter, source, cited, locator, part in citations:
-        if cited.startswith(TERM_PREFIX):
+    for chapter, source, cited, locator, part, lead in citations:
+        kind = book_key_kind(cited)
+        if kind == "term":
             try:
                 target = registry.resolve(cited).owner
             except ValueError:
                 continue
             add_edge(source, target, part)
             continue
-        if cited in graph:
+        if cited in graph and graph.nodes[cited]["kind"] in BLOCK_PREFIX:
             add_edge(source, cited, part)
             continue
-        if ":" in cited and cited.split(":", 1)[0] in prefixes:
+        if kind == "theorem":
             findings.append(Finding(Kind.DANGLING, chapter, (source, cited)))
             continue
-        if cited.startswith(QUARTO_CROSSREF_PREFIXES):
+        if kind == "crossref":
             continue
         results = cited_results(cited, locator)
+        if literature is not None:
+            literature.append(WorkCitation(chapter, source, cited, locator, part, lead, tuple(results)))
         for result in results:
             if result not in graph:
                 graph.add_node(result, kind=REFERENCE, work=cited, chapter=chapter,
@@ -788,6 +792,8 @@ def main() -> None:
                         help="custom-numbered-blocks registry (._htmlbook_xref.json) "
                              "to take printed block numbers from")
     parser.add_argument("--check", action="store_true", help="exit 1 when there are findings")
+    parser.add_argument("--literature", action="store_true",
+                        help="export Literature Links and link citations in the rendered site")
     args = parser.parse_args()
     if not args.lint_only and args.out is None:
         parser.error("--out is required unless --lint-only is selected")
@@ -803,7 +809,10 @@ def main() -> None:
         if len(matches) != 1:
             parser.error(f"{args.chapter!r} is not one configured book chapter")
         selected = matches[0]
-    graph, findings = build(args.project, lint=args.lint_only)
+    if args.literature and (args.lint_only or args.registry is None):
+        parser.error("--literature requires --registry and a publication output")
+    literature = [] if args.literature else None
+    graph, findings = build(args.project, lint=args.lint_only, literature=literature)
     if selected:
         findings = [f for f in findings if f.chapter == selected
                     or (f.kind in {Kind.CYCLE, Kind.DUPLICATE_ID} and
@@ -818,6 +827,9 @@ def main() -> None:
                 indent=1))
     else:
         write(graph, findings, args.out)
+        if literature is not None:
+            from docs_literature_links import publish
+            publish(graph, literature, args.project, args.registry, args.out, cited_results, LOGICAL)
     for finding in findings:
         code = f"[{POLICY_CODE[finding.kind]}] " if args.lint_only else ""
         if args.lint_only:

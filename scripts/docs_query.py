@@ -59,6 +59,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import docs_dependency_graph as ddg
 import docs_terms
+import pandoc_authoring
 
 if TYPE_CHECKING:
     from txtai import Embeddings
@@ -145,6 +146,7 @@ def scan(file: str, lines: list[str], spans: dict[str, Span], headings: list[Hea
         if opened:
             attrs = re.sub(r'"[^"]*"', '""', opened.group(2))
             classes = _ATTR_CLASS.findall(attrs) if attrs.startswith("{") else [attrs]
+            classes = [pandoc_authoring.CLASS_NAMES.get(c, c) for c in classes]
             match = _ATTR_ID.search(attrs) if attrs.startswith("{") else None
             ident = match.group(1) if match else None
             if ident is None:
@@ -172,6 +174,7 @@ def scan(file: str, lines: list[str], spans: dict[str, Span], headings: list[Hea
 def fingerprint(project: Path, chapters: list[str]) -> str:
     digest = hashlib.sha256(str(INDEX_VERSION).encode())
     paths = [project / "_quarto.yml", Path(__file__), Path(ddg.__file__), Path(docs_terms.__file__),
+             Path(pandoc_authoring.__file__), *pandoc_authoring.INPUTS,
              *(project / c for c in chapters)]
     for path in paths:
         stat = path.stat()
@@ -628,8 +631,9 @@ def cmd_where(index: Index, args: argparse.Namespace) -> None:
     """Every `@key` in the chapters: its locator, the enclosing block and the heading."""
     key = re.escape(args.key)
     if index.graph.nodes.get(args.key, {}).get("kind") in ddg.DEFINING:
-        key = r"(?:term:" + key + r"(?:/[a-z0-9-]+)?|" + key + ")"
-    pattern = re.compile(r"(?<![\w@])-?@" + key + r"(?![\w:/.-]*[\w])(?:,\s*([^;\]]*))?")
+        key = r"(?:" + re.escape(ddg.TERM_PREFIX) + key + r"(?:/[a-z0-9-]+)?|" + key + ")"
+    pattern = re.compile(r"(?<![\w@])-?@(?:\{" + key + r"\}|" + key
+                         + r"(?![\w:/.-]*[\w]))(?:,\s*([^;\]]*))?")
     rows = []
     for chapter in index.chapters:
         file = index.files[chapter]

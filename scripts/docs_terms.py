@@ -20,16 +20,19 @@ from pathlib import Path
 import panflute as pf
 import yaml
 
-DEFINING = frozenset({"definition", "construction", "notation", "convention"})
-TERM_PREFIX = "term:"
-NAMED_FORM = re.compile(r"^([a-z][a-z0-9-]*)\s*\|\s*(.+)$")
-PLAIN_FORM = re.compile(r"[A-Za-z0-9]+(?:[ -][A-Za-z0-9]+)*")
+from pandoc_authoring import CLASS_NAMES, DEFINING, TERM_PREFIX, Form, forms, term_uses
 
 
 def parse(path: Path) -> tuple[pf.Doc, list[str]]:
     done = subprocess.run(["pandoc", "-f", "markdown", "-t", "json", str(path)],
                           capture_output=True, text=True, check=True)
     doc = pf.load(io.StringIO(done.stdout))
+
+    def normalize(element: pf.Element, _: pf.Doc) -> None:
+        if isinstance(element, pf.Div):
+            element.classes = [CLASS_NAMES.get(name, name) for name in element.classes]
+
+    doc.walk(normalize)
     warnings = [" ".join(line.split()) for line in done.stderr.splitlines() if line.strip()]
     return doc, warnings
 
@@ -51,27 +54,6 @@ def chapter_list(book: dict) -> list[str]:
 
     walk(book["chapters"])
     return out
-
-
-@dataclasses.dataclass(frozen=True)
-class Form:
-    display: str
-    selector: str | None
-
-
-def forms(defines: str) -> list[Form]:
-    result = []
-    for raw in defines.split(";"):
-        display = " ".join(raw.split())
-        if not display:
-            continue
-        named = NAMED_FORM.fullmatch(display)
-        if named:
-            result.append(Form(named[2], named[1]))
-        else:
-            selector = display.lower().replace(" ", "-") if PLAIN_FORM.fullmatch(display) else None
-            result.append(Form(display, selector))
-    return result
 
 
 def defined_terms(defines: str) -> list[str]:
@@ -128,34 +110,15 @@ class Registry:
 
     def collect(self, doc: pf.Doc, chapter: str) -> None:
         def visit(element: pf.Element, _: pf.Doc) -> None:
-            if isinstance(element, pf.Div):
-                if DEFINING.intersection(element.classes):
-                    self.register(element.identifier, chapter, element.attributes.get("defines", ""))
-                if "@" + TERM_PREFIX in element.attributes.get("title", ""):
-                    self.errors.append(TermError(chapter, element.attributes["title"], "term citations must be inline Markdown, not a raw title attribute"))
-            elif isinstance(element, pf.Cite):
-                keys = [c.id for c in element.citations if c.id.startswith(TERM_PREFIX)]
-                if not keys:
-                    return
-                key = keys[0]
-                citation = element.citations[0]
-                if (len(element.citations) != 1 or citation.mode != "AuthorInText"
-                        or citation.prefix or citation.suffix):
-                    self.errors.append(TermError(chapter, key, "write one bare term citation, without a locator or citation cluster"))
-                parent = element.parent
-                while parent is not None:
-                    if isinstance(parent, (pf.Emph, pf.Strong, pf.Link, pf.Image, pf.Span,
-                                           pf.Strikeout, pf.SmallCaps, pf.Superscript, pf.Subscript)):
-                        self.errors.append(TermError(chapter, key, "term styling and links belong to the renderer, not a wrapper"))
-                        break
-                    parent = parent.parent
-                self.uses.extend((chapter, k) for k in keys)
-            elif isinstance(element, (pf.Math, pf.RawInline)) and "@" + TERM_PREFIX in element.text:
-                self.errors.append(TermError(chapter, element.text, "term citations must be outside raw TeX or HTML"))
-            elif isinstance(element, pf.Str) and TERM_PREFIX in element.text and "@" + TERM_PREFIX in element.text:
-                if not isinstance(element.parent, pf.Cite):
-                    self.errors.append(TermError(chapter, element.text, "malformed term citation"))
+            if isinstance(element, pf.Div) and DEFINING.intersection(element.classes):
+                self.register(element.identifier, chapter, element.attributes.get("defines", ""))
+
         doc.walk(visit)
+        for node, key, reason in term_uses(doc.to_json()):
+            if reason:
+                self.errors.append(TermError(chapter, key, reason))
+            if node["t"] == "Cite":
+                self.uses.append((chapter, key))
 
     def validate(self, *, all_forms: bool = False) -> list[TermError]:
         errors = list(self.errors)
@@ -205,11 +168,28 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--project", type=Path, default=Path("."))
     parser.add_argument("--registry", type=Path)
+    parser.add_argument("--lint-context", type=Path,
+                        help="write Flowmark term selectors from the book sources")
+    parser.add_argument("--buffer", type=Path,
+                        help="exclude the active file so Flowmark supplies its current declarations")
     args = parser.parse_args()
+    if args.buffer and not args.lint_context:
+        parser.error("--buffer requires --lint-context")
     if args.registry:
         args.registry.unlink(missing_ok=True)
     registry = build_registry(args.project)
-    errors = registry.validate()
+    if args.lint_context:
+        terms: dict[str, list[str]] = {}
+        for key, entries in registry.entries.items():
+            for entry in entries:
+                if args.buffer and (args.project / entry.chapter).resolve() == args.buffer.resolve():
+                    continue
+                selector = key.removeprefix(TERM_PREFIX + entry.owner).removeprefix("/")
+                terms.setdefault(entry.owner, []).append(selector)
+        args.lint_context.write_text(json.dumps({"references": {"terms": terms}}) + "\n")
+        if not args.registry:
+            return
+    errors = registry.validate(all_forms=True)
     if errors:
         for error in errors:
             print(f"{error.chapter}: @{error.key}: {error.reason}", file=sys.stderr)
