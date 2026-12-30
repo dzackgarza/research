@@ -112,14 +112,22 @@ and restriction identifies the left-hand side with $R\backslash\mathcal Y_k$, th
 $(3)$ The $0$-cusps of $F_{\En,2}$ are the $\gent$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, and Sterk's five representatives exhaust them [@Ste91, (4.2.3)], so the cusp set of $F_{\En,2}$ is the disjoint union of the five @{term:def:group-orbit/orbits} and (2) applies over each. For the second bijection, send the $R$-orbit of $\ell$ to the $\gent$-orbit of $(\ell,\delta)$, and the $\gent$-orbit of $(\ell,\alpha)$ to the $R$-orbit of $\gamma\ell$, where $\gamma\in\gent$ is any element with $\gamma\alpha = \delta$; that $\gamma\ell\subset T_\Co$ and that its $R$-orbit does not depend on $\gamma$ are the computations of (2), and the two assignments are inverse by construction.
 :::
 
-::: {.theorem #thm:b2-one-cusps title="B2 for $1$-cusps"}
-The same statement with "line" replaced by "plane": the $1$-cusps of $D(T_\Co)/R$ are the $\gent$-orbits of pairs $(\Pi,\alpha)$ in which $\Pi\subset\ten$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane and $\alpha\in\ten$ is a $(-2)$-vector with $\alpha\perp\Pi$; the @{term:def:injective-map/fibre} over Sterk's $1$-cusp $[\Pi]$ is the set of $\Stab_{\gent}(\Pi)$-orbits of $(-2)$-vectors $\alpha\perp\Pi$, the @{term:def:group-orbit/stabilizer} being taken in the plane $[\Pi]$.
-
-For such a $\Pi$ the quotient $\Pi^{\perp\ten}/\Pi$ is @{term:def:definiteness/negative-definite}, so there are finitely many $(-2)$-classes in $\Pi^{\perp\ten}/\Pi$; that the @{term:def:injective-map/fibre} itself is finite is @lem:one-cusp-fibre-finite.
+::: {.lemma #lem:ze-translates-in-gent title="The $\ZZ e'$-translates of $\delta$ are realised by $\gent$"}
+Let $E\colon\ten\to\ten$ be the Eichler transvection
+$$
+E(x) \definedas x+(x,e')\,e-(x,e)\,e' .
+$$
+Then $E\in\gent$, $E(e') = e'$, $E(\delta) = \delta+e'$ and $E^k(\delta) = \delta+k e'$ for every $k\in\ZZ$.
 :::
 
 ::: {.proof}
-Every step of the proof of @thm:b2-zero-cusps uses only that $\ell$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace} of $\ten$ and that a @{term:def:saturation/primitive} @{term:def:isotropic-subspace} of $T_\Co$ is one of $\ten$ (@lem:primitivity-tco-in-ten), so it applies verbatim to @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. The identification of the $1$-cusps of $F_{\En,2}$ with the $\gent$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes is [@AEGS25, Def. 2.9]; Sterk's nine $1$-cusps are [@Ste91, §4.3]. The quotient $\Pi^{\perp}/\Pi$ has @{term:def:signature} $(0,8)$, because $\Pi$ is a @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic} plane in a @{term:def:lattice/lattice} of @{term:def:signature} $(2,10)$, so a @{term:def:definiteness/negative-definite} integral @{term:def:lattice/lattice} has finitely many vectors of a given @{term:not:lattice-basic-invariants} --- finitely many $(-2)$-classes, but not yet finitely many @{term:def:group-orbit/orbits} on their lifts; the lifts are controlled by @lem:one-cusp-fibre-finite below.
+*Integrality.* On the @{term:def:based-module} $e,f,e',f',\alpha_1,\dots,\alpha_8$ of $\ten$ one has $E(e) = e$, $E(f) = f-e'$, $E(e') = e'$, $E(f') = f'+2e$ and $E(\alpha_i) = \alpha_i$, all integral. This is the case $\eta = e'$, $a = e$ of the Eichler transformation of [@GHS08, §3.1, Lemma 3.1 and the integrality assertion after (10)], as quoted in @lem:cusp-root-lift-independence; the computation is `computations/reports/coble_789-transvection-and-isometry.py`.
+
+*Isometry.* Expanding $(E x,E y)$ for $x,y\in\ten$ with $e^2 = (e')^2 = e\cdot e' = 0$ (the sum $U\oplus U(2)\oplus E_8(2)$ is @{term:def:orthogonal-complement/orthogonal}, so $e$ and $e'$ are perpendicular), the correction terms cancel in pairs: $(Ex,Ey)-(x,y) = (x,e)(y,e')-(y,e)(x,e')+(x,e')(e,y)-(x,e)(e',y)$, and this vanishes because $(e,y) = (y,e)$ and $(e',y) = (y,e')$.
+
+*The translates.* $(\delta,e') = 0$ and $(\delta,e) = -1$, so $E(\delta) = \delta+e'$; $E$ is linear and fixes $e'$, so $E^k(\delta) = \delta+k e'$ for $k\geq 0$, and $E^{-1}$ gives the negative multiples.
+
+*Membership in $\gent$.* For $y$ in the @{term:def:metric-dual/dual-lattice} $\ten^\vee = U\oplus\tfrac12U(2)\oplus\tfrac12E_8(2)$ one has $E(y)-y = (y,e')e-(y,e)e'$, and both pairings are integers: $(y,e')$ because the $U(2)$-component of $y$ is half-integral and pairs integrally with $e'$, and $(y,e)$ because the $U$-component is integral and the other summands are @{term:def:orthogonal-complement/orthogonal} to $e$. Hence $E(y)-y\in\ten$ and $E$ acts trivially on $A_{\ten} = \ten^\vee/\ten$. So $E\in\ker\rho_{\ten}\subseteq\gent$, the last inclusion because $\gent = \rho^{-1}(M)$ is the preimage of the summand-preserving subgroup of $\Orth(A_{\ten},q)$ [@AEGS25, Def. 2.6; @Ste91, Prop. 2.7].
 :::
 
 ::: {.lemma #lem:one-cusp-fibre-finite title="The fibre over a $1$-cusp is finite"}
@@ -140,6 +148,16 @@ It @{term:def:group-orbit/preserves} $\Pi$. $E_{u,z}(u) = u+(u,u)z-(u,z)u-\tfrac
 *The ideal.* Since $\alpha,z\in\ten$ the value $(\alpha,z)$ is an integer; the set of them is a subgroup of $\ZZ$, say $d_u\ZZ$. Because $\alpha\in\Pi^{\perp}\subset u^{\perp}$ one has $(\alpha,\alpha) = -2\in d_u\ZZ$, so $d_u\mid 2$. Hence $2u\in d_u\ZZ\cdot u$ and the @{term:def:group-orbit/orbit} contains $\alpha+2u$; the same argument with $v$ in place of $u$ gives $\alpha+2v$.
 
 *Finiteness.* The @{term:def:group-orbit/orbit} of $\alpha$ therefore contains $\alpha+2\Pi$, so the @{term:def:group-orbit/orbits} on the lifts of a $(-2)$-class are a quotient of $\Pi/2\Pi\cong(\ZZ/2)^2$ and number at most four. The $(-2)$-classes of $\Pi^{\perp}/\Pi$ are finite because that @{term:def:lattice/lattice} is @{term:def:definiteness/negative-definite}. So the @{term:def:injective-map/fibre} is finite.
+:::
+
+::: {.theorem #thm:b2-one-cusps title="B2 for $1$-cusps"}
+In the plane version of @thm:b2-zero-cusps, the $1$-cusps of $D(T_\Co)/R$ are the $\gent$-orbits of pairs $(\Pi,\alpha)$ in which $\Pi\subset\ten$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane and $\alpha\in\ten$ is a $(-2)$-vector with $\alpha\perp\Pi$; the @{term:def:injective-map/fibre} over Sterk's $1$-cusp $[\Pi]$ is the set of $\Stab_{\gent}(\Pi)$-orbits of $(-2)$-vectors $\alpha\perp\Pi$, the @{term:def:group-orbit/stabilizer} being taken in the plane $[\Pi]$.
+
+For such a $\Pi$ the quotient $\Pi^{\perp\ten}/\Pi$ is @{term:def:definiteness/negative-definite}, so there are finitely many $(-2)$-classes in $\Pi^{\perp\ten}/\Pi$; that the @{term:def:injective-map/fibre} itself is finite is @lem:one-cusp-fibre-finite.
+:::
+
+::: {.proof}
+Every step of the proof of @thm:b2-zero-cusps uses only that $\ell$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace} of $\ten$ and that a @{term:def:saturation/primitive} @{term:def:isotropic-subspace} of $T_\Co$ is one of $\ten$ (@lem:primitivity-tco-in-ten), so it applies verbatim to @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. The identification of the $1$-cusps of $F_{\En,2}$ with the $\gent$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes is [@AEGS25, Def. 2.9]; Sterk's nine $1$-cusps are [@Ste91, §4.3]. The quotient $\Pi^{\perp}/\Pi$ has @{term:def:signature} $(0,8)$, because $\Pi$ is a @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic} plane in a @{term:def:lattice/lattice} of @{term:def:signature} $(2,10)$, so a @{term:def:definiteness/negative-definite} integral @{term:def:lattice/lattice} has finitely many vectors of a given @{term:not:lattice-basic-invariants} --- finitely many $(-2)$-classes, but not yet finitely many @{term:def:group-orbit/orbits} on their lifts; the lifts are controlled by @lem:one-cusp-fibre-finite below.
 :::
 
 ::: {.lemma #lem:one-cusp-over-cusp-one-empty title="The four $1$-cusps over Sterk's cusp $1$ have empty fibre"}
@@ -164,32 +182,6 @@ The isometry $-\id_{T_\En}$ belongs to $\gent$, fixes every @{term:def:isotropic
 
 The @{term:def:group/group} $A_{T_\En}$ has @{term:def:exponent-of-abelian-group/exponent} two, so $-\id$ acts trivially on it, hence belongs to $\gent$ by [@AEGS25, Def. 2.6, printed p. 587] and [@Ste91, Prop. 2.7]. Reduction is equivariant, and every quotient root lifts to a root because the square descends. If two pairs are equivalent, choose a @{term:def:group-orbit/stabilizer} element taking one quotient class to the other or its negative, compose if necessary with $-\id$, then use transitivity of lifts. This proves injectivity under the stated hypothesis.
 
-:::
-
-::: {.lemma #lem:k-pi-orthogonal-lines title="The sixteen classes of $K_\Pi$ are eight orthogonal lines, and $\Orth(K_\Pi)$ permutes them transitively"}
-Let $\Pi$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane of $\ten$ of one of the five types with nonempty @{term:def:injective-map/fibre}. Then the sixteen vectors of square $-2$ in $K_\Pi = \Pi^{\perp\ten}/\Pi$ are eight antipodal pairs whose representatives $l_1,\dots,l_8$ are pairwise @{term:def:orthogonal-complement/orthogonal}, they span a sublattice $\generators{-2}^{\oplus8}$ of @{term:def:index} $2$, and
-$$
-K_\Pi = \generators{l_1,\dots,l_8} + \ZZ\cdot\tfrac12(l_1+\cdots+l_8).
-$$
-Consequently the @{term:def:codomain-of-a-map/image} of $\Orth(K_\Pi)$ in the signed permutations of the eight lines is all of $\{\pm1\}^8\rtimes\mathfrak{S}_8$, so it permutes the eight pairs as the full [symmetric]{.other-sense} @{term:def:group/group} and is transitive on them.
-:::
-
-::: {.proof}
-The computation is `computations/reports/coble_789-kpi-gluing.py`, whose transcript is printed beside it. For each of the five planes it reuses the [exact]{.other-sense} quotient of @thm:five-one-cusps-nonempty (unimodular complement, [exact]{.other-sense} Gram matrix $G_0$ with $\det G_0 = 64$, exhaustive enumeration of the sixteen vectors of square $-2$ by rational $LDL^{\mathsf T}$ pruning), checks that the eight representatives are pairwise @{term:def:orthogonal-complement/orthogonal} and have determinant $2$, so that they span a sublattice $A$ of @{term:def:index} $2$ with $A\cong\generators{-2}^{\oplus8}$. A vector $w\in K_\Pi$ outside $A$ has half-integral coordinates in the @{term:def:based-module} $l_j$, by the @{term:def:index}; the run computes them and finds all eight half-integral in every one of the five cases, so the gluing class in $A^{*}/A\cong(\ZZ/2)^8$ is the all-ones vector, which is the displayed identity.
-
-For the last sentence: an isometry of $K_\Pi$ permutes its sixteen vectors of square $-2$, hence @{term:def:group-orbit/preserves} $A$ and induces a signed permutation $l_i\mapsto\varepsilon_i l_{\sigma(i)}$ of the eight lines. Every signed permutation @{term:def:group-orbit/preserves} the @{term:def:overlattice}: writing $v = \tfrac12(l_1+\cdots+l_8)$ for the gluing vector, one has
-$$
-g(v)-v = \tfrac12\textstyle\sum_{i}(\varepsilon_i-1)\,l_{\sigma(i)} = -\sum_{i:\varepsilon_i=-1} l_{\sigma(i)}\in A,
-$$
-because $(\varepsilon_i-1)/2$ is $0$ or $-1$. So $g(v)\in K_\Pi$ for every sign pattern and every permutation, the @{term:def:codomain-of-a-map/image} of $\Orth(K_\Pi)$ in the signed permutations is all of $\{\pm1\}^8\rtimes\mathfrak{S}_8$, and its @{term:def:codomain-of-a-map/image} in $\mathfrak{S}_8$ is onto.
-:::
-
-::: {.lemma #lem:reflections-fix-the-pairs title="Reflections act trivially on the eight pairs"}
-Let $\Pi$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane and $\alpha\in\Pi^{\perp\ten}$ a $(-2)$-vector. Then the @{term:def:reflection-in-a-vector/reflection} $s_\alpha$ permutes the sixteen vectors of square $-2$ of $K_\Pi$, and it fixes each of the eight antipodal pairs. Consequently no product of @{term:def:reflection-in-a-vector/reflections} in $(-2)$-vectors perpendicular to $\Pi$ moves a pair, and the @{term:def:group-orbit/orbits} of $\Stab_{\gent}(\Pi)$ on the eight pairs are the @{term:def:group-orbit/orbits} of its @{term:def:codomain-of-a-map/image} modulo the @{term:def:reflection-in-a-vector/reflection} subgroup.
-:::
-
-::: {.proof}
-$s_\alpha$ fixes $\alpha^{\perp}$ pointwise and sends $\alpha$ to $-\alpha$; it @{term:def:group-orbit/preserves} $\Pi$ because $\alpha\perp\Pi$. On $K_\Pi$ it therefore fixes the class of $\alpha$ up to sign and fixes every class @{term:def:orthogonal-complement/orthogonal} to $\alpha$. By @lem:k-pi-orthogonal-lines the sixteen vectors of square $-2$ are eight antipodal pairs with pairwise @{term:def:orthogonal-complement/orthogonal} representatives $l_1,\dots,l_8$, so $s_\alpha$, for $\alpha$ in the line $\ZZ l_i$, fixes $l_j$ for $j\neq i$ and sends $l_i$ to $-l_i$: it fixes all eight pairs. A product of such @{term:def:reflection-in-a-vector/reflections} fixes all eight pairs as well.
 :::
 
 ::: {.lemma #lem:divisibility-decides-one-cusp title="Divisibility of a $(-2)$-class in $\Pi^{\perp\ten}/\Pi$ decides its lifts"}
@@ -222,8 +214,33 @@ The index-two extension of the @{term:def:orthogonal-complement/orthogonal} norm
 
 :::
 
-The total over these five types is seven, by @thm:b2-plane-root-pair-orbits, which computes the actual action on the pairs from the Enriques @{term:def:group-orbit/stabilizers}.
+::: {.lemma #lem:k-pi-orthogonal-lines title="The sixteen classes of $K_\Pi$ are eight orthogonal lines, and $\Orth(K_\Pi)$ permutes them transitively"}
+Let $\Pi$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane of $\ten$ of one of the five types with nonempty @{term:def:injective-map/fibre}. Then the sixteen vectors of square $-2$ in $K_\Pi = \Pi^{\perp\ten}/\Pi$ are eight antipodal pairs whose representatives $l_1,\dots,l_8$ are pairwise @{term:def:orthogonal-complement/orthogonal}, they span a sublattice $\generators{-2}^{\oplus8}$ of @{term:def:index} $2$, and
+$$
+K_\Pi = \generators{l_1,\dots,l_8} + \ZZ\cdot\tfrac12(l_1+\cdots+l_8).
+$$
+Consequently the @{term:def:codomain-of-a-map/image} of $\Orth(K_\Pi)$ in the signed permutations of the eight lines is all of $\{\pm1\}^8\rtimes\mathfrak{S}_8$, so it permutes the eight pairs as the full [symmetric]{.other-sense} @{term:def:group/group} and is transitive on them.
+:::
 
+::: {.proof}
+The computation is `computations/reports/coble_789-kpi-gluing.py`, whose transcript is printed beside it. For each of the five planes it reuses the [exact]{.other-sense} quotient of @thm:five-one-cusps-nonempty (unimodular complement, [exact]{.other-sense} Gram matrix $G_0$ with $\det G_0 = 64$, exhaustive enumeration of the sixteen vectors of square $-2$ by rational $LDL^{\mathsf T}$ pruning), checks that the eight representatives are pairwise @{term:def:orthogonal-complement/orthogonal} and have determinant $2$, so that they span a sublattice $A$ of @{term:def:index} $2$ with $A\cong\generators{-2}^{\oplus8}$. A vector $w\in K_\Pi$ outside $A$ has half-integral coordinates in the @{term:def:based-module} $l_j$, by the @{term:def:index}; the run computes them and finds all eight half-integral in every one of the five cases, so the gluing class in $A^{*}/A\cong(\ZZ/2)^8$ is the all-ones vector, which is the displayed identity.
+
+For the last sentence: an isometry of $K_\Pi$ permutes its sixteen vectors of square $-2$, hence @{term:def:group-orbit/preserves} $A$ and induces a signed permutation $l_i\mapsto\varepsilon_i l_{\sigma(i)}$ of the eight lines. Every signed permutation @{term:def:group-orbit/preserves} the @{term:def:overlattice}: writing $v = \tfrac12(l_1+\cdots+l_8)$ for the gluing vector, one has
+$$
+g(v)-v = \tfrac12\textstyle\sum_{i}(\varepsilon_i-1)\,l_{\sigma(i)} = -\sum_{i:\varepsilon_i=-1} l_{\sigma(i)}\in A,
+$$
+because $(\varepsilon_i-1)/2$ is $0$ or $-1$. So $g(v)\in K_\Pi$ for every sign pattern and every permutation, the @{term:def:codomain-of-a-map/image} of $\Orth(K_\Pi)$ in the signed permutations is all of $\{\pm1\}^8\rtimes\mathfrak{S}_8$, and its @{term:def:codomain-of-a-map/image} in $\mathfrak{S}_8$ is onto.
+:::
+
+::: {.lemma #lem:reflections-fix-the-pairs title="Reflections act trivially on the eight pairs"}
+Let $\Pi$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane and $\alpha\in\Pi^{\perp\ten}$ a $(-2)$-vector. Then the @{term:def:reflection-in-a-vector/reflection} $s_\alpha$ permutes the sixteen vectors of square $-2$ of $K_\Pi$, and it fixes each of the eight antipodal pairs. Consequently no product of @{term:def:reflection-in-a-vector/reflections} in $(-2)$-vectors perpendicular to $\Pi$ moves a pair, and the @{term:def:group-orbit/orbits} of $\Stab_{\gent}(\Pi)$ on the eight pairs are the @{term:def:group-orbit/orbits} of its @{term:def:codomain-of-a-map/image} modulo the @{term:def:reflection-in-a-vector/reflection} subgroup.
+:::
+
+::: {.proof}
+$s_\alpha$ fixes $\alpha^{\perp}$ pointwise and sends $\alpha$ to $-\alpha$; it @{term:def:group-orbit/preserves} $\Pi$ because $\alpha\perp\Pi$. On $K_\Pi$ it therefore fixes the class of $\alpha$ up to sign and fixes every class @{term:def:orthogonal-complement/orthogonal} to $\alpha$. By @lem:k-pi-orthogonal-lines the sixteen vectors of square $-2$ are eight antipodal pairs with pairwise @{term:def:orthogonal-complement/orthogonal} representatives $l_1,\dots,l_8$, so $s_\alpha$, for $\alpha$ in the line $\ZZ l_i$, fixes $l_j$ for $j\neq i$ and sends $l_i$ to $-l_i$: it fixes all eight pairs. A product of such @{term:def:reflection-in-a-vector/reflections} fixes all eight pairs as well.
+:::
+
+The total over these five types is seven, by @thm:b2-plane-root-pair-orbits, which computes the actual action on the pairs from the Enriques @{term:def:group-orbit/stabilizers}.
 
 ::: {.theorem #thm:b2-plane-root-pair-orbits title="The root-pair orbits of the five Enriques plane stabilizers"}
 
@@ -295,45 +312,6 @@ For $ABC$ there is nothing to prove. For $ACC$ and $ADD$, retain the splitting $
 For $CCD$, $J$ is the graph of an isometry $W\to W'\subset E$, with $V=(W')^\perp$. The swap of the two @{term:def:isotropic-subspace/isotropic} nonzero classes of $W$, together with its transported swap on $W'$ and the identity on $(W')^\perp$, acts on $J$ by the required transposition and fixes $V$. For $AAA$ choose a @{term:def:hyperbolic-plane/hyperbolic} splitting of $E$ along $J$ and a @{term:def:dualizable-object/dual} @{term:def:isotropic-subspace/isotropic} plane. The Levi action $A\oplus A^{-t}$ on this @{term:def:hyperbolic-plane/hyperbolic} summand, extended by the identity on its perpendicular and on $W$, realizes every $A\in\GL(J)$ and is trivial on $V$.
 
 Hence the joint @{term:def:codomain-of-a-map/image} contains $L_J\times1$. For every $p\in P_J$ it contains some $(l,p)$; multiplication by $(l^{-1},1)$ gives $(1,p)$. This proves the equality.
-
-:::
-
-::: {.theorem #thm:b2-boundary-modular-isomorphisms title="The Coble one-cusps map isomorphically onto the corresponding normalized Enriques boundary curves"}
-
-Let $\Pi$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane of $T_\En$, and let $\alpha\in\Pi^\perp$ have square $-2$. Put $G=\gent\cap\Orth^+(T_\En)$ and $G_\alpha=\Stab_G(\alpha)$. The restriction @{term:def:codomain-of-a-map/images} of the two integral @{term:def:group-orbit/stabilizers} on the actual plane agree:
-$$
-\operatorname{im}\qty{\Stab_{G_\alpha}(\Pi)\to\GL(\Pi)}
-=\operatorname{im}\qty{\Stab_G(\Pi)\to\GL(\Pi)}
-=\{A\in\SL(\Pi):\bar A\in L_J\},
-\qquad J=D(\Pi).
-$$
-Here $\bar A$ acts on $\Pi/2\Pi\cong J$ and $L_J$ is the @{term:def:group/group} of @prop:b2-joint-plane-root-action. In an oriented integral @{term:def:based-module} the @{term:def:group/groups} and the B2 @{term:def:injective-map/fibre} sizes are as follows; $\Gamma(2)$ is the principal level-two subgroup and $\Gamma_0(2)$ is the @{term:def:codomain-of-a-map/inverse-image} of the @{term:def:group-orbit/stabilizer} of one nonzero class of $\mathbf F_2^2$.
-
-| Enriques one-cusp label | B2 @{term:def:injective-map/fibre} size | Modular @{term:def:group/group} (up to @{term:def:based-module}) | @{term:def:degree-of-finite-morphism/initial-degree} over $X(1)$ | Zero-cusp labels : widths |
-|---|---:|---|---:|---|
-| $245$ | $1$ | $\Gamma(2)$ | $6$ | $2:2,\ 4:2,\ 5:2$ |
-| $45$ | $1$ | $\Gamma_0(2)$ | $3$ | $5:1,\ 4:2$ |
-| $35$ | $2$ | $\Gamma_0(2)$ | $3$ | $5:1,\ 3:2$ |
-| $34$ | $1$ | $\Gamma_0(2)$ | $3$ | $3:1,\ 4:2$ |
-| $55$ | $2$ | $\SL_2(\ZZ)$ | $1$ | $5:1$ |
-
-In particular, on normalizations of the closures of one-dimensional Baily--Borel strata, each component of the @{term:def:hsd-arithmetic-subgroup/arithmetic} Coble quotient over one of these Enriques one-cusps maps isomorphically to the normalized Enriques boundary curve. This statement uses the restricted @{term:def:arithmetic-group} $R\cap\Orth^+(T_\Co)$, not an identification with geometric monodromy.
-
-:::
-
-::: {.proof}
-
-A plane with a perpendicular root cannot contain a divisibility-one vector, by @prop:ten-plane-classes(2): its quotient would be $E_8(2)$, which has no vector of square $-2$. Thus $\Pi/2\Pi\cong D(\Pi)$ via $v\mapsto[v/2]$, equivariantly for its integral @{term:def:group-orbit/stabilizer}. An integral isometry preserving $\Pi$ @{term:def:group-orbit/preserves} a chosen component of the type IV @{term:def:hsd-period-domain/domain} exactly when its action on $\Pi$ has positive determinant. Indeed the pairing of any oriented positive real two-plane with $\Pi_\RR$ is a [nonsingular]{.other-sense} pairing, since $\Pi_\RR^\perp$ has no positive vector. Its @{term:def:orientation-classes/orientation} sign distinguishes the two components. Hence both restriction @{term:def:codomain-of-a-map/images} lie in $\SL(\Pi)$, and their reductions lie in $L_J$.
-
-By @thm:enriques-integral-plane-stabilizers(1), the positive integral plane @{term:def:group-orbit/stabilizer} in $G$ maps onto $\Stab_M(J)$ on the discriminant form. For $l\in L_J$, take an integral positive lift $g$ of an element of $\Stab_M(J)$ acting on $(J,V)$ by $(l,1)$, which exists by @prop:b2-joint-plane-root-action. The trivial action on $V$ means that the induced isometry of $K_\Pi$ fixes each antipodal root pair, by the @{term:def:permutation-representation/faithful} permutation description in @thm:b2-plane-root-pair-orbits. In particular the class of $g\alpha$ in $K_\Pi$ is $\pm[\alpha]$. If necessary compose with the @{term:def:reflection-in-a-vector/reflection} in $\alpha$; it fixes $\Pi$ pointwise, is discriminant-trivial since $\alpha^2=-2$, and @{term:def:group-orbit/preserves} the positive component since $\alpha$ is negative. The resulting isometry sends $\alpha$ to $\alpha+p$ for some $p\in\Pi$ and still induces $l$ on $J$.
-
-Choose $z\in\Pi^\perp$ with $(\alpha,z)=1$: this is the divisibility-one assertion for the root class in $K_\Pi$ of @thm:five-one-cusps-nonempty(2). If $p\ne0$, the integral Eichler transvection $E_{p,z}$, with parameter $z$, fixes $\Pi$ pointwise and sends $\alpha+p$ to $\alpha$. Its discriminant action is trivial by the integrality calculation of @lem:one-cusp-fibre-finite, and it @{term:def:group-orbit/preserves} the positive component because the corresponding real transvections $E_{p,tz}$, $t\in[0,1]$, join it continuously to the identity. For $p=0$ use the identity. Thus $\Stab_{G_\alpha}(\Pi)$ already induces all of $L_J$ modulo two, not merely the subgroup preserving the chosen root pair.
-
-It remains to lift the principal congruence subgroup on the integral plane. By @thm:stable-roots-of-doubled-unimodular-summand with $E=U\perp E_8$, the perpendicular @{term:def:lattice/lattice} $\alpha^\perp$ is $I_{2,9}(2)$ and the @{term:def:mm-integral-spinor-data} of its @{term:def:lattice-isometries} extends to the @{term:def:mm-integral-spinor-data} of $\Orth(T_\En)$ fixing $\alpha$. The @{term:def:saturation/primitive} plane $\Pi$ lies in $\alpha^\perp$ and is still @{term:def:saturation/primitive} there. In the unscaled @{term:def:lattice/lattice} $I_{2,9}$, transport it to the standard plane of the decomposition $U_1\perp U_2\perp\langle-1\rangle^7$ by @thm:plane-transitivity-tco. In that splitting every $A\in\Gamma(2)$ has the integral Levi lift $A\oplus A^{-t}\oplus\id$ trivial modulo two and hence trivial on the @{term:def:metric-dual/discriminant-group} of the scaled @{term:def:lattice/lattice}. Transport the lift back and extend fixing $\alpha$. The determinant on $\Pi$ is $+1$, so this is an element of $\Stab_{G_\alpha}(\Pi)$. This proves both restriction [images]{.other-sense} equal the entire @{term:def:codomain-of-a-map/inverse-image} of $L_J$.
-
-By the B2 correspondence, all the Coble planes above the Enriques plane @{term:def:group-orbit/orbit} are obtained from the root @{term:def:group-orbit/orbits} just considered. More precisely choose an integral transporter in $\gent$ taking $\alpha$ to $\delta$ by @thm:stable-roots-of-doubled-unimodular-summand and @prop:b2-sterk-labels. It identifies the @{term:def:group-orbit/stabilizer} fixing $\alpha$ with the @{term:def:group-orbit/stabilizer} fixing $\delta$ and @{term:def:group-orbit/preserves} the positive subgroup under conjugation. Its restriction identifies the plane with the corresponding plane in $T_\Co$. The @{term:def:hsd-boundary-component/rational-boundary-component} is a half-plane in $\PP(\Pi_\CC)\setminus\PP(\Pi_\RR)$, and the action there factors through the @{term:def:projective-action} of the restriction @{term:def:group/group} (see [@AEGS25, Def. 2.9, printed p. 588]). The embedding of @{term:def:hsd-period-domain/period-domains} induces the identity on this same @{term:def:hsd-boundary-component} (or the corresponding component after transport). The restriction @{term:def:group/groups} being equal, the quotient modular curves and their compactifications are isomorphic. Equivalently the induced map of normalized boundary closures is the degree-one @{term:def:cells/morphism} defined by these identical modular quotients.
-
-The three possible reductions in $\SL_2(\mathbf F_2)$ give the modular subgroups and indices $6,3,1$ as in @prop:coble-boundary-modular-cover-degrees; the reduction map is onto by elementary shears. Each contains $-\id$. For a rational cusp the width is the least positive power of its unit translation lying in the subgroup. Modulo two the translation acts as the transposition fixing the corresponding nonzero vector, so the widths are $(2,2,2)$ for trivial reduction, $(1,2)$ for a transposition @{term:def:group/group} (one fixed class and one pair), and $(1)$ for the full @{term:def:group/group}. The types and their labels from @prop:b2-sterk-labels and the repeated-class actions in @prop:b2-joint-plane-root-action give the indicated labels and widths. The number of components in each @{term:def:injective-map/fibre} is @thm:b2-plane-root-pair-orbits. This also recovers the seven curve @{term:def:degree-line-bundle-curve/degrees} of @prop:coble-boundary-modular-cover-degrees directly from the local Enriques @{term:def:group-orbit/stabilizers}, without its Coble @{term:def:group-orbit/orbit} record.
 
 :::
 
@@ -412,24 +390,6 @@ satisfies $N^{\mathsf T}GN = G$, $\det N = -1$ and $N(e-f) = e+f+\alpha_1$. Henc
 
 ::: {.proof}
 The products $N^{\mathsf T}GN$ and $N(e-f)$ are computed in @{term:def:exact-complex/exact} integer [arithmetic]{.other-sense} in `computations/reports/coble_789-transvection-and-isometry.py`, whose transcript `-run.txt` prints `N^T G_K N = G_K: True`, `det N = -1` and `N(e-f) = e+f+a_1: True`. The matrix gives an explicit transporter for this pair; the general transitivity proof is @thm:ou-e8-transitive.
-:::
-
-::: {.lemma #lem:ze-translates-in-gent title="The $\ZZ e'$-translates of $\delta$ are realised by $\gent$"}
-Let $E\colon\ten\to\ten$ be the Eichler transvection
-$$
-E(x) \definedas x+(x,e')\,e-(x,e)\,e' .
-$$
-Then $E\in\gent$, $E(e') = e'$, $E(\delta) = \delta+e'$ and $E^k(\delta) = \delta+k e'$ for every $k\in\ZZ$.
-:::
-
-::: {.proof}
-*Integrality.* On the @{term:def:based-module} $e,f,e',f',\alpha_1,\dots,\alpha_8$ of $\ten$ one has $E(e) = e$, $E(f) = f-e'$, $E(e') = e'$, $E(f') = f'+2e$ and $E(\alpha_i) = \alpha_i$, all integral. This is the case $\eta = e'$, $a = e$ of the Eichler transformation of [@GHS08, §3.1, Lemma 3.1 and the integrality assertion after (10)], as quoted in @lem:cusp-root-lift-independence; the computation is `computations/reports/coble_789-transvection-and-isometry.py`.
-
-*Isometry.* Expanding $(E x,E y)$ for $x,y\in\ten$ with $e^2 = (e')^2 = e\cdot e' = 0$ (the sum $U\oplus U(2)\oplus E_8(2)$ is @{term:def:orthogonal-complement/orthogonal}, so $e$ and $e'$ are perpendicular), the correction terms cancel in pairs: $(Ex,Ey)-(x,y) = (x,e)(y,e')-(y,e)(x,e')+(x,e')(e,y)-(x,e)(e',y)$, and this vanishes because $(e,y) = (y,e)$ and $(e',y) = (y,e')$.
-
-*The translates.* $(\delta,e') = 0$ and $(\delta,e) = -1$, so $E(\delta) = \delta+e'$; $E$ is linear and fixes $e'$, so $E^k(\delta) = \delta+k e'$ for $k\geq 0$, and $E^{-1}$ gives the negative multiples.
-
-*Membership in $\gent$.* For $y$ in the @{term:def:metric-dual/dual-lattice} $\ten^\vee = U\oplus\tfrac12U(2)\oplus\tfrac12E_8(2)$ one has $E(y)-y = (y,e')e-(y,e)e'$, and both pairings are integers: $(y,e')$ because the $U(2)$-component of $y$ is half-integral and pairs integrally with $e'$, and $(y,e)$ because the $U$-component is integral and the other summands are @{term:def:orthogonal-complement/orthogonal} to $e$. Hence $E(y)-y\in\ten$ and $E$ acts trivially on $A_{\ten} = \ten^\vee/\ten$. So $E\in\ker\rho_{\ten}\subseteq\gent$, the last inclusion because $\gent = \rho^{-1}(M)$ is the preimage of the summand-preserving subgroup of $\Orth(A_{\ten},q)$ [@AEGS25, Def. 2.6; @Ste91, Prop. 2.7].
 :::
 
 ::: {.corollary #cor:fibre-cusp-two title="The fibre over Sterk's cusp $2$ is a single point"}
@@ -568,4 +528,112 @@ The chamber in `computations/reports/coble_TEn-chambers-run.txt` has @{term:not:
 
 The discriminant-kernel action on each divisibility-two line quotient determines the zero-cusp @{term:def:injective-map/fibres} (@thm:b2-all-line-fibres), including the three cases where the @{term:def:codomain-of-a-map/image} of the marked Enriques @{term:def:group-orbit/stabilizer} in the full @{term:def:lattice-isometries} of the cusp @{term:def:lattice/lattice} is proper [@Ste91, §§4.3.7--4.3.9]. For planes, the modular subgroups of [@Ste91, §§4.3.16--4.3.17] act on $\Pi$. Their action on $K_\Pi$, and hence on its root pairs, is a separate @{term:def:permutation-representation/representation}. The latter is determined in @thm:b2-plane-root-pair-orbits from the [exact]{.other-sense} discriminant @{term:def:codomain-of-a-map/image} of the Enriques plane @{term:def:group-orbit/stabilizer} on $D(\Pi)^\perp/D(\Pi)$. The resulting graph is @thm:cusp-diagram-tco. It is also the cusp graph for the geometric monodromy quotient: @thm:gamma-co-is-the-stack-monodromy identifies $\Gamma_{\Co,2}$ with the positive subgroup of $R$, and @thm:o2-positive-parabolic-families(1) identifies its cusp and flag @{term:def:group-orbit/orbits} with those of $R$.
 
+:::
+
+## The generalized Coxeter semifan at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ {#sec-coble-pair-semifan}
+
+The degree-$2$ @{term:def:numerical-polarization} in @thm:coble-pair-ksba determines the actual classical open locus of the degree-$2$ Coble @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient of @def:coble-family-degree-two (@lem:d2-degree-two-base). Its @{term:def:period-map/period} @{term:def:group/group} is
+$$
+\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co),\qquad
+R_{\gent}=\text{the image of }\Stab_{\gent}(\delta)\text{ in }\Orth(T_\Co),
+$$
+by @thm:gamma-co-is-the-stack-monodromy. The quotient by $R_{\gent}$, which allows both components, is the @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization of the Heegner divisor $\Delta_2$ of $\fentwo$ (@thm:normalization); restricting to one component gives the quotient by $\Gamma_{\Co,2}$ (@prop:coble-polarized-actual-period-loci). This is not an identification of the whole @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient with the actual smooth classical locus. The vector is $\delta=e-f$ of square $-2$ and $T_\Co=\delta^{\perp T_\En}$ (@prop:cusp-white-root-complements). The @{term:def:semitoroidal-compactification/semifans} at the four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps are inherited by restriction from the Enriques @{term:def:semitoroidal-compactification/semifans} through @thm:semifan-restriction. Their identification with the normalization of the actual degree-$2$ stable-pair closure, formed using the contracted pairs, is @cor:coble-polarized-semitoroidal-closures. The unmarked half --- the @{term:def:coxeter-semifan} at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ --- is @thm:coble-coxeter-semifan.
+
+The definitions used are those of [@AEGS25]: the @{term:def:coxeter-semifan} (Definition 5.1); the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} $\mathcal F^{\mathrm{gen}}(I\sqcup J)$ of a [split]{.other-sense} of the diagram into relevant and @{term:def:generalized-coxeter-semifan/irrelevant-roots}, with $C_{\mathrm{gen}} = \bigcup_{h\in W_{\mathrm{irr}}} hC$ (after [@AET23], §4D and [2], §9A); and the marking of the Enriques diagrams (Definition 5.3, with Definition 5.4 and Lemma 5.5). The fan and rank-two conclusions use the actual restricted chambers and the local criterion of @thm:semifan-restriction, rather than inferring them from the ambient Enriques fan verdict.
+
+::: {.theorem #thm:coble-pair-semifan title="The actual restricted generalized Coxeter semifans at the four arithmetic Coble cusps"}
+Let $\delta = e-f$, $T_\Co = \delta^{\perp T_\En}$, $R_{\gent}$ the @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)) and $F_{\Co,2} = \bD(T_\Co)/\Gamma_{\Co,2}$ as above, and for $k = 2,3,4,5$ let $\mathcal F^{k}$ be the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} of [@AEGS25], Definitions 5.3--5.4 with Lemma 5.5, at the $0$-cusp $k$ of $\fentwo$. Then:
+
+**(0) The cusps.** The @{term:def:lattice/lattice} @{term:def:group/group} $R = \bar\rho^{-1}(P)$ has exactly four @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$, one over each of Sterk's $0$-cusps $k = 2,3,4,5$ and none over cusp $1$, and the $0$-cusps of $D(T_\Co)/R$ are those four (@thm:cusp-fibres-four, with @thm:four-r-orbits and @thm:orbit-per-cusp); these four are also precisely the cusps of the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for the actual @{term:def:group/group} $\Gamma_{\Co,2}=R\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy and @thm:o2-positive-parabolic-families, which proves equality of the integral line @{term:def:group-orbit/orbit} sets, not equality of the two @{term:def:group/groups}. They sit one over each of the cusps $k = 2,3,4,5$ of $\fentwo$: the cusp over $k$ is the one [represented]{.other-sense} by the printed Enriques cusp vector $\eta_k$ of @ex:sterk-isotropic-divisibilities, which is @{term:def:orthogonal-complement/orthogonal} to $\delta$ and so is a vector of $T_\Co$. The $P$-orbit of the class $\bar\eta \definedas \tfrac12\eta \bmod T_\En$ in $A_{T_\En}$ separates them, and runs through the four @{term:def:group-orbit/orbits} of @prop:coble-cong-point-stabilizer(2):
+$$
+k = 2 \leftrightarrow \mathcal O_{2} \ (2 \text{ classes}), \qquad
+k = 3 \leftrightarrow \mathcal O_{120}, \qquad
+k = 4 \leftrightarrow \mathcal O_{270}, \qquad
+k = 5 \leftrightarrow \mathcal O_{135}.
+$$
+Cusp $1$ of $\fentwo$ carries no vector of @{term:def:lattice-divisibility/divisibility} $2$, hence no Coble cusp lies over it (@prop:cusp-map-not-onto, @lem:divisibilityAlwaysTwoTco). At all four the boundary @{term:def:lattice/lattice} is
+$$
+K \;=\; \qty{\eta^{\perp T_\En}\cap\delta^{\perp T_\En}}/\ZZ\eta \;\cong\; (9,9,1)_1 \;=\; \generators{2}\oplus E_8(2),
+$$
+of @{term:def:rank-of-free-module/rank} $9$, determinant $-2^9$ and @{term:def:signature} $(1,8)$.
+
+**(1) The chamber and the effective marking.** For each $k=2,3,4,5$, take the @{term:not:coxeter-polytope-faces} Gram matrix in figure order in the record `computations/reports/coble_enriques-white-root-facets-run.txt`. The cut is respectively node $10,5,9,11$. The restricted Coxeter chamber $C_\delta=C\cap\delta^\perp$ has respectively $9,11,10,13$ actual, distinct @{term:def:reflective-lattice/reflective} @{term:def:facet-maximal-face/facets}. The original Enriques irrelevant sets are read from [@AEGS25, Def. 5.4, Figs. 5, 7, 8], with the same figure order as these matrices. They are not sets of indices in the printed Sterk order.
+
+The actual restricted @{term:def:semitoroidal-compactification/semifans} $\mathcal F^k\cap\delta^\perp$ are @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} with the following effective marks, by the dihedral restriction rule @thm:semifan-restriction(3):
+
+| over cusp $k$ | $2$ | $3$ | $4$ | $5$ |
+|:---|:---|:---|:---|:---|
+| ambient cut node | $10$ | $5$ | $9$ | $11$ |
+| ambient irrelevant nodes | $4$ | $10,11,12$ | $10,11$ | $9,10,11,12,13,14$ |
+| effective irrelevant @{term:not:coxeter-polytope-faces/walls} | $4$ | $10,12$ | $10,11$ | $9,10,12,13,14$ |
+| distinct restricted @{term:not:coxeter-polytope-faces/walls} | $9$ | $11$ | $10$ | $13$ |
+| finite effective irrelevant @{term:def:reflection-group} | yes | yes | yes | no |
+
+At cusp $3$ the cut node $5$ is relevant and adjacent to irrelevant node $11$ by a double bond. The projected @{term:not:coxeter-polytope-faces} $11$ is therefore relevant; deleting only the ambient $11$-wall does not join the opposite half-rays of the normal slice. At cusp $5$ the cut node $11$ itself is irrelevant: the dihedral criterion applies also in this case, and every other irrelevant ambient mark descends.
+
+(2) The effective irrelevant @{term:def:group/groups}. At cusps $2,3,4$ their Gram matrices are $(-4)$, $\mathrm{diag}(-4,-4)$, $\mathrm{diag}(-4,-4)$, respectively, and their @{term:def:group/groups} are $S_2,S_2^2,S_2^2$. At cusp $5$, in order $9,10,12,13,14$, the Gram matrix is
+$$
+\begin{pmatrix}
+-2&0&0&0&2\\
+0&-2&0&2&0\\
+0&0&-2&0&2\\
+0&2&0&-2&4\\
+2&0&2&4&-4
+\end{pmatrix}.
+$$
+It has @{term:def:rank-of-free-module/rank} five and @{term:def:signature} $(1,4)$, not negative semidefinite. The effective irrelevant @{term:def:group/group} is infinite, already containing the affine [reflection]{.other-sense} subgroup on the independent @{term:not:coxeter-polytope-faces/walls} $10,13$.
+
+**(3) The actual fans and their Type II behavior.** All four restricted Coxeter chambers are rational polyhedral @{term:def:closed-cone/cones} of finite @{term:def:hyperbolic-volume}. The actual generalized @{term:def:semitoroidal-compactification/semifans} are fans at cusps $2,3,4$, and not at cusp $5$. The following are counts of raw extreme rays in the indicated Coxeter chamber, not @{term:def:group-orbit/orbit} counts under @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group-orbit/stabilizers} or a count of divisors of the coarsened compactification.
+
+| over cusp $k$ | $2$ | $3$ | $4$ | $5$ |
+|:---|---:|---:|---:|---:|
+| [ordinary]{.other-sense} extreme rays | $8$ | $22$ | $18$ | $61$ |
+| ideal extreme rays | $1$ | $3$ | $3$ | $9$ |
+| rays outside the @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} | $0$ | $0$ | $0$ | $0$ |
+| actual generalized @{term:def:semitoroidal-compactification/semifan} is a fan | yes | yes | yes | no |
+| ideal rays with infinite effective irrelevant @{term:def:hsd-parabolic-subgroup} | $0$ | $0$ | $0$ | $2$ |
+
+The two non-toroidal incidences in the chamber at cusp $5$ have full active @{term:not:coxeter-polytope-faces} sets
+$$
+\{2,3,4,6,7,8,9,10,12,14\},\qquad
+\{1,2,4,5,6,8,9,10,12,13\}.
+$$
+Their effective irrelevant subsets contain, respectively, the affine triples $9,12,14$ and the affine pair $10,13$. Every other ideal ray in the four chambers is toroidal. The actual rank-two cusp of the normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} closure is obtained by taking the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbits} of these rays; the toroidal verdict is invariant on such @{term:def:group-orbit/orbits}. No assertion that these raw counts are counts for the geometric monodromy subgroup is made.
+:::
+
+::: {.proof}
+*(0)* The four cusps are @thm:four-r-orbits, and the sharper form is @thm:orbit-per-cusp: $R$ has four @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$, and the @{term:def:group-orbit/orbit} of Sterk's representative $\eta_k$ lies over Sterk's cusp $k$ for $k = 2,3,4,5$, in the $P$-orbits of sizes $2$, $120$, $270$, $135$. So it is enough to exhibit four @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ in four different $R$-orbits, each lying over the Enriques cusp claimed for it, which the assignment $k\leftrightarrow\mathcal O$ above does. The printed representatives of @ex:sterk-isotropic-divisibilities are @{term:def:isotropic-subspace/isotropic} with @{term:def:lattice-divisibility/divisibility} $2$ in $T_\En$; every one of them is @{term:def:orthogonal-complement/orthogonal} to $\delta$ (the transcript prints $\eta_k\cdot\delta = 0$ for $k = 2,3,4,5$), hence lies in $T_\Co = \delta^{\perp T_\En}$; and the Enriques cusp $[\eta_k]$ is $k$ by construction. They are pairwise inequivalent under $R = \rho^{-1}(P)$ because the $P$-orbit of $\bar\eta = \tfrac12\eta \bmod T_\En$ is an invariant of the $R$-orbit: $R$ acts on $A_{T_\Co}$ through $P$ (@prop:gamma-co-images(3), @def:gamma-co-groups(4)), and $\bar\eta$ is carried with it. The @{term:def:group/group} $\Gamma_{\Co,2}$ equals $R\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, and is distinct from $R$. Every integral line @{term:def:group-orbit/stabilizer} in $R$ has a component-reversing element in the @{term:def:mm-integral-spinor-data} by @thm:o2-positive-parabolic-families; multiplying an orientation-reversing transporter by that element leaves its @{term:def:codomain-of-a-map/image} of the line unchanged. Thus the @{term:def:group-orbit/orbits} of $R$ and $\Gamma_{\Co,2}$ on lines agree exactly, and none of these four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps [splits]{.other-sense}. The transcripts print the [canonical]{.other-sense} representatives of the four classes in $\{0,\tfrac12\}^{12}$; their $U$ coordinates vanish, and their $U(2)$ and $E_8(2)$ coordinates are
+$$
+2:\ (1,0) \text{ with } E_8(2)\text{ trivial}, \quad
+3:\ (1,1) \text{ with } E_8(2)\text{ nontrivial}, \quad
+4:\ (0,1) \text{ with } E_8(2)\text{ nontrivial}, \quad
+5:\ (0,0) \text{ with } E_8(2)\text{ nontrivial},
+$$
+which are in four different @{term:def:group-orbit/orbits} of $P$: these are the @{term:def:group-orbit/orbits} $\mathcal O_2 = \{u_1,u_2\}$, $\mathcal O_{120}$, $\mathcal O_{270}$ and $\mathcal O_{135}$ of @prop:coble-cong-point-stabilizer(2), whose description there is by the vanishing of the $E_8(2)$ component and by the three classes $u_1,u_2,u_3$ of $A_{U(2)}$ with $q(u_1) = q(u_2) = 0 \ne q(u_3)$, and isotropy forces the $E_8(2)$ component of a class with $u$-part $u_3$ to have value $1$. So the four @{term:def:group-orbit/orbits} are the four, and the exhibit is [complete]{.other-sense}. Cusp $1$ is not among them: its representative has @{term:def:lattice-divisibility/divisibility} $1$ in $T_\En$, and every @{term:def:saturation/primitive-vector} of $T_\Co$ has @{term:def:lattice-divisibility/divisibility} $2$ (@lem:divisibilityAlwaysTwoTco), which is @prop:cusp-map-not-onto. For the boundary @{term:def:lattice/lattice}: the four cusp vectors are @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of one @{term:def:lattice/lattice} and $\Orth(T_\Co)$ is transitive on those (@thm:unpolarized-cusps), so the four boundary @{term:def:lattice/lattices} are isometric; the one over cusp $2$ is computed as $\generators{2}\oplus E_8(2)$ in the restricted @{term:def:semitoroidal-compactification/semifan} theorem, which is $(9,9,1)_1$ of @{term:def:rank-of-free-module/rank} $9$, determinant $-2^9$ and @{term:def:signature} $(1,8)$.
+
+*(1)* The [exact]{.other-sense} input is the four @{term:not:coxeter-polytope-faces} Gram matrices in figure order, with their cut roots, in `computations/reports/coble_enriques-white-root-facets-run.txt`. To identify the marking in that order, compare the graphs in [@AEGS25, Figs. 7, 8] with those matrices. At cusp $2$ node $4$ is the off-boundary spur. At cusp $3$ the two chains $1,2,3,4,5$ and $1,6,7,8,9$ lie on the folded outer boundary, the interior chain between the two @{term:def:coxeter-vinberg-diagram/white} corners is $9,10,11,5$, and node $12$ is the spur attached to $1$. The interior folded nodes are exactly $10,11,12$. At cusp $4$ the outer chain is $1,2,3,4,5$, with boundary branches $1,6,7$ and $5,8,9$; the two interior spurs are $10,11$. At cusp $5$ the outer cycle is $1,\ldots,8$ and the interior nodes are $9,\ldots,14$. This reads the marking from the fold of the interior vertices of Figure 5, as required by Definition 5.4; it also recovers the ambient finite-versus-infinite distinction of Lemma 5.6.
+
+For the cut node $d$ write the projected normal as $\nu_i=r_i+\tfrac12(r_i,r_d)r_d$; its Gram is
+$$
+P_{ij}=G_{ij}+\tfrac12G_{id}G_{jd}.
+$$
+The [exact]{.other-sense} computation `computations/reports/coble_796_actual_restriction.py`, with output `coble_796_actual_restriction-run.txt`, checks @{term:def:rank-of-free-module/rank} nine, negative squares, and nonproportionality of every pair of projected normals using the @{term:def:rank-of-free-module/rank} of their two full Gram rows. A pair with $P_{ij}^2=P_{ii}P_{jj}$ need not be proportional; it may be a pair of independent @{term:def:coxeter-vinberg-diagram/parallel} @{term:not:hyperbolic-polytope-setting/mirrors}. The computation also checks that every inequality defines an actual @{term:def:facet-maximal-face/facet}, by the spanning @{term:def:rank-of-free-module/rank} of the extreme rays in its zero set. Thus (B5) of @thm:semifan-restriction holds. The ambient pairings with the cut are zero or two, the latter only for roots of square $-4$, so the ambient angles are $\pi/2$ and $\pi/4$. The projected normals are integral and the corresponding @{term:def:reflection-in-a-vector/reflections} are restrictions of ambient isometries preserving the perpendicular, by the dihedral half-turn in the proof of that theorem. Their intersecting dihedral angles are $\pi/2,\pi/3,\pi/4$, by the full projected Gram and the angle tables in @prop:facet-angles-aegs. These verify the other @{term:not:hyperbolic-polytope-setting/mirror} hypotheses. The actual ambient @{term:def:refinement-coarsening-of-fan/coarsening} is the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} by [@AEGS25, Lem. 5.5]; hence the effective marking follows from @thm:semifan-restriction(3). At cusp $3$ the nonorthogonal cut meets nodes $4,11$, of which only $11$ is ambient irrelevant; at cusp $4$ the nonorthogonal incidence is node $8$, which is relevant. At cusp $5$ both the cut and the nonorthogonally incident node $13$ are irrelevant.
+
+*(2)* Taking the submatrices of $P$ on the effective irrelevant sets gives the four displayed Gram matrices. Negative definiteness of the first three and orthogonality of their generators yield the stated finite @{term:def:group/groups}. At cusp $5$ the full five-by-five matrix has nonzero determinant of positive sign and contains a positive direction in the subspace on @{term:not:coxeter-polytope-faces/walls} $13,14$ (their two-by-two principal determinant is $-8$). As it is a Gram matrix in a @{term:def:definiteness/lorentzian} space, its @{term:def:signature} is therefore $(1,4)$. The pair $10,13$ is independent and has Gram $\qty{\begin{smallmatrix}-2&2\\2&-2\end{smallmatrix}}$, hence the @{term:not:hyperbolic-polytope-setting/mirrors} are @{term:def:coxeter-vinberg-diagram/parallel} with distinct normals and their two @{term:def:reflection-in-a-vector/reflections} generate an infinite affine dihedral @{term:def:group/group}. In particular no semidefinite-radical description of the entire five-wall @{term:def:group/group} is valid.
+
+*(3)* The rational polyhedral chamber assertion also follows directly from the ambient Coxeter fans of [@AEGS25, §5.1, Lem. 5.2]: intersection of a rational polyhedral @{term:def:closed-cone/cone} in the rational closure of the ambient @{term:not:reflection-groups-sign-convention/positive-cone} with the rational hyperplane is rational polyhedral. To compute its rays, choose a @{term:def:based-module} of nine independent projected normals using the rank-nine Gram matrix. Write its [invertible]{.other-sense} Gram as $G_B$ and all @{term:not:coxeter-polytope-faces} linear forms in these coordinates as the rows of $A$. The halfspace @{term:def:closed-cone/cone} $\{x:Ax\ge0\}$ is pointed, since the normals span. Every extreme ray is the common @{term:def:kernel-cokernel} of eight independent active rows; conversely a feasible ray with eight independent active rows is extreme. The computation enumerates every eight-subset of the rows, retains precisely the one-dimensional feasible @{term:def:kernel-cokernel/kernels} in either sign, and normalizes the ray to @{term:def:saturation/primitive} integral coordinates before removing duplicates. It checks that all ray generators are in the same @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} by their pairings with the sum of the rays, that this sum is timelike and lies strictly inside every halfspace, and that their span has @{term:def:rank-of-free-module/rank} nine. It classifies their squares exactly using $G_B$ and asserts the displayed counts, with no outside rays. The finite-volume criterion is @thm:coxeter-polytope-volume.
+
+A finite effective irrelevant @{term:def:group/group} merges finitely many of these rational polyhedral chambers, and their convex union is again rational polyhedral. The trace @{term:def:semitoroidal-compactification/semifan} is then a fan. At cusp $5$ its [maximal]{.other-sense} merged @{term:def:closed-cone/cone} contains the initial full-dimensional chamber and is preserved by the infinite subgroup generated by @{term:def:reflection-in-a-vector/reflections} in the effective irrelevant @{term:not:coxeter-polytope-faces/walls}. If it were a rational polyhedral @{term:def:closed-cone/cone}, it would be pointed (it lies in a @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone}) and that subgroup would permute its finite set of @{term:def:saturation/primitive} @{term:def:lattice/lattice} extreme-ray generators. An element fixing them all is the identity since the @{term:def:closed-cone/cone} is full dimensional. This would make the subgroup finite, a contradiction. Thus this is a nonfan assertion for the actual ambient intersection, not for an unproved auxiliary marking.
+
+At each ideal ray take its entire active set of @{term:not:coxeter-polytope-faces/walls}, given by the zero entries of $Ax$. In the @{term:def:euclidean-structure/euclidean} @{term:def:elliptic-subdiagram/parabolic} arrangement on a horosphere, only the @{term:not:coxeter-polytope-faces/walls} through that ray contribute to the @{term:def:group-orbit/stabilizer}. The effective irrelevant subset of the active set generates the subgroup whose union of fundamental tiles defines the coarsened tile. By @thm:semifan-restriction(4) and [@AE23, Def. 5.11, Ex. 5.12] the corresponding Type II contraction is nonzero exactly when that subgroup is infinite. The active-root Gram is negative semidefinite because the roots are perpendicular to an @{term:def:isotropic-subspace/isotropic-vector}; the subgroup is finite exactly when its effective irrelevant principal submatrix is @{term:def:definiteness/negative-definite}. The [exact]{.other-sense} computation tests its @{term:def:rank-of-free-module/rank} against its size at every ideal ray (a zero-size set is finite). At cusp $5$ the two singular submatrices contain the displayed affine triple and pair; all other submatrices are [nonsingular]{.other-sense}. At cusps $2,3,4$ the entire effective irrelevant @{term:def:group/group} is already finite, so all adjacent rank-two cusps are toroidal, as must hold for a fan. This proves the table.
+:::
+
+::: {.remark #rmk:coble-pair-semifan-marking title="The effective marking at a cut mirror"}
+
+Literal inheritance of relevance is not the rule for a nonorthogonal @{term:not:hyperbolic-polytope-setting/mirror} restriction. At an ambient [even]{.other-sense} dihedral ridge, deleting one @{term:not:coxeter-polytope-faces} type alone does not join the two opposite rays of the restricted line. The criterion is @thm:semifan-restriction(3). In particular cusp $3$ has an effective finite irrelevant @{term:def:group/group} [even]{.other-sense} though its ambient Enriques @{term:def:group/group} is infinite. At cusp $5$ the cut is irrelevant, so the same rule does give the other five marks, whose full Gram is @{term:def:definiteness/indefinite}. The nonfan result there is established for the actual intersection.
+
+:::
+
+::: {.remark #rmk:coble-pair-semifan-scope title="What is inherited and what is not"}
+The theorem gives the @{term:def:semitoroidal-compactification/semifans} at the four @{term:def:hsd-arithmetic-subgroup/arithmetic} $0$-cusps of the actual degree-$2$ monodromy quotient: the equality $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ is @thm:gamma-co-is-the-stack-monodromy, and @thm:o2-positive-parabolic-families proves that the four line @{term:def:group-orbit/orbits} do not [split]{.other-sense}. The normalization of the KSBA closure of the actual polarized locus is identified with this restricted @{term:def:semitoroidal-compactification/semifan} by @cor:coble-polarized-semitoroidal-closures and @thm:coble-semitoroidal-normalized-closure. Neither the @{term:def:hsd-arithmetic-subgroup/arithmetic} [comparison]{.other-sense} nor the normalization produces a [canonical]{.other-sense} @{term:def:numerical-polarization/polarization} or a marking for the unpolarized stack. In fact @thm:coble-symmetrized-compactification supplies a common-refinement compactification of its @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient without requiring the degree-$2$ @{term:def:semitoroidal-compactification/semifan} to descend unchanged. The intrinsic marking at the unpolarized cusp is still missing (@warn:coble-marking).
 :::

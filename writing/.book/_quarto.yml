@@ -197,26 +197,27 @@ book:
         - coble/cusp-correspondence/cusp-diagram-calculations.md
         - coble/compactifications/reflection-data-and-replacements.md
         - coble/cusp-correspondence/cusp-diagrams-by-moduli-space.md
-        - coble/cusp-correspondence/cusps-over-sterk-cusps.md
+        - coble/computations/sterk-root-counts-and-computed-chambers.md
+        - coble/heegner-report/coble-heegner-research-report/restriction-of-a-generalized-coxeter-semifan.md
         - coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md
+        - coble/cusp-correspondence/cusps-over-sterk-cusps.md
+        - coble/heegner-report/coble-heegner-research-report/reflection-theory-and-coxeter-data.md
+        - coble/coble-moduli/cusp-correspondence-morphism-chain.md
     - part: Stable limits
       chapters:
         - coble/stable-limits/abcde-surfaces.md
         - coble/stable-limits/ias.md
         - coble/stable-limits/nonsymplectic-k3-models.md
-        - coble/stable-limits/ksba.md
         - coble/stable-limits/polarizing-divisors-for-coble-moduli.md
+        - coble/stable-limits/ksba.md
     - part: 'Results for $F_{\mathrm{En},2}$'
       chapters:
         - coble/results-f-en-2/main-theorem-and-cusps.md
         - coble/results-f-en-2/classifying-map-and-involution.md
         - coble/results-f-en-2/ksba-semitoroidal-comparison.md
-    - part: Computational methods
+    - part: Computational methods and results
       chapters:
         - coble/computations/computational-toolchain-and-recipe.md
-    - part: Computed results
-      chapters:
-        - coble/computations/sterk-root-counts-and-computed-chambers.md
         - coble/computations/coxiter-results-for-cusp-lattices.md
         - coble/computations/root-vectors-and-folded-sterk-diagrams.md
         - coble/computations/sterk-integral-affine-data.md
@@ -230,13 +231,10 @@ book:
         - coble/heegner-report/coble-heegner-research-report.md
         - coble/heegner-report/coble-heegner-research-report/the-aegs-framework.md
         - coble/heegner-report/coble-heegner-research-report/direct-moduli-functors-arithmetic-groups-and-period-spaces.md
-        - coble/heegner-report/coble-heegner-research-report/reflection-theory-and-coxeter-data.md
         - coble/heegner-report/coble-heegner-research-report/integral-affine-structures-dlt-quotients-and-stable-models.md
         - coble/heegner-report/coble-heegner-research-report/fans-semifans-and-semitoroidal-compactifications.md
         - coble/heegner-report/coble-heegner-research-report/the-ksba-moduli-space-and-the-two-target-theorems.md
         - coble/heegner-report/coble-heegner-research-report/proof-strategies-and-research-programs.md
-        - coble/heegner-report/coble-heegner-research-report/restriction-of-a-generalized-coxeter-semifan.md
-        - coble/coble-moduli/cusp-correspondence-morphism-chain.md
     - part: Reference
       chapters:
         - coble/appendix-reference/coxeter-and-dynkin-diagrams.md

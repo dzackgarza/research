@@ -108,7 +108,6 @@ The diagram has a unique trivalent node and three branches of different [lengths
 An eight-dimensional simplex has $\binom{9}{j+1}$ faces of dimension $j$, giving the stated vector.
 :::
 
-
 ::: {.theorem #thm:coble-coxeter-semifan title="The Coxeter semifan at the one $0$-cusp of $F^{\mathrm{un}}_\Co$"}
 Let $G$ be the nine-node chamber diagram of @thm:coble-cusp-chamber at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ and $W = W^{(2,4)}(\bar T)$ its @{term:def:reflection-group}. Then:
 
@@ -189,7 +188,6 @@ The numbers follow in $K_S^{\perp}$: $h\cdot K_S = 0$ because $h$ is a @{term:de
 :::
 
 The [strict]{.other-sense} positivity of $W\cdot C$ on the resolution is proved in @thm:coble-pair-ksba.
-
 
 ::: {.proposition #prop:coble-negative-curves title="The curves of negative square on an unnodal Coble surface, and $W$ on each"}
 Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} @{term:def:coble-surface}, so that $\Pic(S) = E\perp\ZZ K_S$ with $E = K_S^{\perp}\cong\II_{1,9}$ @{term:def:even-bilinear-form/even} unimodular, and let $C$ be an @{term:def:irreducible-closed-subset/irreducible} curve with $C^2<0$. Write $C = x + mK_S$ with $x\in E$ and $m = -K_S\cdot C$, so that $\mathfrak c\cdot C = 2m$ and $W\cdot C = 2\,(h\cdot x) - m$. Then:
@@ -278,112 +276,4 @@ In $\tdp$ the @{term:def:codomain-of-a-map/image} of $v_0$ is $e'\in U(2)$ and $
 
 The @{term:def:coxeter-diagram} $G_{(9,9,1)_1}$ of $v_0^{\perp T_\Co}/\generators{v_0}\cong\generators{2}\oplus E_8(2)$ (@fig-coble-coxeter-diagrams) has exactly one @{term:def:parabolic-subdiagram}, of type $\wB_7(2)$ (@fig-coble-cusp-9-9-1-parabolics).
 By @thm:unpolarized-cusps the $0$-cusp $v_0$ is incident to exactly one $\Orth^+(T_\Co)$-orbit of $1$-cusps.
-:::
-
-## The generalized Coxeter semifan at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ {#sec-coble-pair-semifan}
-
-The degree-$2$ @{term:def:numerical-polarization} in @thm:coble-pair-ksba determines the actual classical open locus of the degree-$2$ Coble @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient of @def:coble-family-degree-two (@lem:d2-degree-two-base). Its @{term:def:period-map/period} @{term:def:group/group} is
-$$
-\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co),\qquad
-R_{\gent}=\text{the image of }\Stab_{\gent}(\delta)\text{ in }\Orth(T_\Co),
-$$
-by @thm:gamma-co-is-the-stack-monodromy. The quotient by $R_{\gent}$, which allows both components, is the @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization of the Heegner divisor $\Delta_2$ of $\fentwo$ (@thm:normalization); restricting to one component gives the quotient by $\Gamma_{\Co,2}$ (@prop:coble-polarized-actual-period-loci). This is not an identification of the whole @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient with the actual smooth classical locus. The vector is $\delta=e-f$ of square $-2$ and $T_\Co=\delta^{\perp T_\En}$ (@prop:cusp-white-root-complements). The @{term:def:semitoroidal-compactification/semifans} at the four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps are inherited by restriction from the Enriques @{term:def:semitoroidal-compactification/semifans} through @thm:semifan-restriction. Their identification with the normalization of the actual degree-$2$ stable-pair closure, formed using the contracted pairs, is @cor:coble-polarized-semitoroidal-closures. The unmarked half --- the @{term:def:coxeter-semifan} at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ --- is @thm:coble-coxeter-semifan.
-
-The definitions used are those of [@AEGS25]: the @{term:def:coxeter-semifan} (Definition 5.1); the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} $\mathcal F^{\mathrm{gen}}(I\sqcup J)$ of a [split]{.other-sense} of the diagram into relevant and @{term:def:generalized-coxeter-semifan/irrelevant-roots}, with $C_{\mathrm{gen}} = \bigcup_{h\in W_{\mathrm{irr}}} hC$ (after [@AET23], §4D and [2], §9A); and the marking of the Enriques diagrams (Definition 5.3, with Definition 5.4 and Lemma 5.5). The fan and rank-two conclusions use the actual restricted chambers and the local criterion of @thm:semifan-restriction, rather than inferring them from the ambient Enriques fan verdict.
-
-::: {.theorem #thm:coble-pair-semifan title="The actual restricted generalized Coxeter semifans at the four arithmetic Coble cusps"}
-Let $\delta = e-f$, $T_\Co = \delta^{\perp T_\En}$, $R_{\gent}$ the @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)) and $F_{\Co,2} = \bD(T_\Co)/\Gamma_{\Co,2}$ as above, and for $k = 2,3,4,5$ let $\mathcal F^{k}$ be the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} of [@AEGS25], Definitions 5.3--5.4 with Lemma 5.5, at the $0$-cusp $k$ of $\fentwo$. Then:
-
-**(0) The cusps.** The @{term:def:lattice/lattice} @{term:def:group/group} $R = \bar\rho^{-1}(P)$ has exactly four @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$, one over each of Sterk's $0$-cusps $k = 2,3,4,5$ and none over cusp $1$, and the $0$-cusps of $D(T_\Co)/R$ are those four (@thm:cusp-fibres-four, with @thm:four-r-orbits and @thm:orbit-per-cusp); these four are also precisely the cusps of the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient for the actual @{term:def:group/group} $\Gamma_{\Co,2}=R\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy and @thm:o2-positive-parabolic-families, which proves equality of the integral line @{term:def:group-orbit/orbit} sets, not equality of the two @{term:def:group/groups}. They sit one over each of the cusps $k = 2,3,4,5$ of $\fentwo$: the cusp over $k$ is the one [represented]{.other-sense} by the printed Enriques cusp vector $\eta_k$ of @ex:sterk-isotropic-divisibilities, which is @{term:def:orthogonal-complement/orthogonal} to $\delta$ and so is a vector of $T_\Co$. The $P$-orbit of the class $\bar\eta \definedas \tfrac12\eta \bmod T_\En$ in $A_{T_\En}$ separates them, and runs through the four @{term:def:group-orbit/orbits} of @prop:coble-cong-point-stabilizer(2):
-$$
-k = 2 \leftrightarrow \mathcal O_{2} \ (2 \text{ classes}), \qquad
-k = 3 \leftrightarrow \mathcal O_{120}, \qquad
-k = 4 \leftrightarrow \mathcal O_{270}, \qquad
-k = 5 \leftrightarrow \mathcal O_{135}.
-$$
-Cusp $1$ of $\fentwo$ carries no vector of @{term:def:lattice-divisibility/divisibility} $2$, hence no Coble cusp lies over it (@prop:cusp-map-not-onto, @lem:divisibilityAlwaysTwoTco). At all four the boundary @{term:def:lattice/lattice} is
-$$
-K \;=\; \qty{\eta^{\perp T_\En}\cap\delta^{\perp T_\En}}/\ZZ\eta \;\cong\; (9,9,1)_1 \;=\; \generators{2}\oplus E_8(2),
-$$
-of @{term:def:rank-of-free-module/rank} $9$, determinant $-2^9$ and @{term:def:signature} $(1,8)$.
-
-**(1) The chamber and the effective marking.** For each $k=2,3,4,5$, take the @{term:not:coxeter-polytope-faces} Gram matrix in figure order in the record `computations/reports/coble_enriques-white-root-facets-run.txt`. The cut is respectively node $10,5,9,11$. The restricted Coxeter chamber $C_\delta=C\cap\delta^\perp$ has respectively $9,11,10,13$ actual, distinct @{term:def:reflective-lattice/reflective} @{term:def:facet-maximal-face/facets}. The original Enriques irrelevant sets are read from [@AEGS25, Def. 5.4, Figs. 5, 7, 8], with the same figure order as these matrices. They are not sets of indices in the printed Sterk order.
-
-The actual restricted @{term:def:semitoroidal-compactification/semifans} $\mathcal F^k\cap\delta^\perp$ are @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} with the following effective marks, by the dihedral restriction rule @thm:semifan-restriction(3):
-
-| over cusp $k$ | $2$ | $3$ | $4$ | $5$ |
-|:---|:---|:---|:---|:---|
-| ambient cut node | $10$ | $5$ | $9$ | $11$ |
-| ambient irrelevant nodes | $4$ | $10,11,12$ | $10,11$ | $9,10,11,12,13,14$ |
-| effective irrelevant @{term:not:coxeter-polytope-faces/walls} | $4$ | $10,12$ | $10,11$ | $9,10,12,13,14$ |
-| distinct restricted @{term:not:coxeter-polytope-faces/walls} | $9$ | $11$ | $10$ | $13$ |
-| finite effective irrelevant @{term:def:reflection-group} | yes | yes | yes | no |
-
-At cusp $3$ the cut node $5$ is relevant and adjacent to irrelevant node $11$ by a double bond. The projected @{term:not:coxeter-polytope-faces} $11$ is therefore relevant; deleting only the ambient $11$-wall does not join the opposite half-rays of the normal slice. At cusp $5$ the cut node $11$ itself is irrelevant: the dihedral criterion applies also in this case, and every other irrelevant ambient mark descends.
-
-(2) The effective irrelevant @{term:def:group/groups}. At cusps $2,3,4$ their Gram matrices are $(-4)$, $\mathrm{diag}(-4,-4)$, $\mathrm{diag}(-4,-4)$, respectively, and their @{term:def:group/groups} are $S_2,S_2^2,S_2^2$. At cusp $5$, in order $9,10,12,13,14$, the Gram matrix is
-$$
-\begin{pmatrix}
--2&0&0&0&2\\
-0&-2&0&2&0\\
-0&0&-2&0&2\\
-0&2&0&-2&4\\
-2&0&2&4&-4
-\end{pmatrix}.
-$$
-It has @{term:def:rank-of-free-module/rank} five and @{term:def:signature} $(1,4)$, not negative semidefinite. The effective irrelevant @{term:def:group/group} is infinite, already containing the affine [reflection]{.other-sense} subgroup on the independent @{term:not:coxeter-polytope-faces/walls} $10,13$.
-
-**(3) The actual fans and their Type II behavior.** All four restricted Coxeter chambers are rational polyhedral @{term:def:closed-cone/cones} of finite @{term:def:hyperbolic-volume}. The actual generalized @{term:def:semitoroidal-compactification/semifans} are fans at cusps $2,3,4$, and not at cusp $5$. The following are counts of raw extreme rays in the indicated Coxeter chamber, not @{term:def:group-orbit/orbit} counts under @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group-orbit/stabilizers} or a count of divisors of the coarsened compactification.
-
-| over cusp $k$ | $2$ | $3$ | $4$ | $5$ |
-|:---|---:|---:|---:|---:|
-| [ordinary]{.other-sense} extreme rays | $8$ | $22$ | $18$ | $61$ |
-| ideal extreme rays | $1$ | $3$ | $3$ | $9$ |
-| rays outside the @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} | $0$ | $0$ | $0$ | $0$ |
-| actual generalized @{term:def:semitoroidal-compactification/semifan} is a fan | yes | yes | yes | no |
-| ideal rays with infinite effective irrelevant @{term:def:hsd-parabolic-subgroup} | $0$ | $0$ | $0$ | $2$ |
-
-The two non-toroidal incidences in the chamber at cusp $5$ have full active @{term:not:coxeter-polytope-faces} sets
-$$
-\{2,3,4,6,7,8,9,10,12,14\},\qquad
-\{1,2,4,5,6,8,9,10,12,13\}.
-$$
-Their effective irrelevant subsets contain, respectively, the affine triples $9,12,14$ and the affine pair $10,13$. Every other ideal ray in the four chambers is toroidal. The actual rank-two cusp of the normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} closure is obtained by taking the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbits} of these rays; the toroidal verdict is invariant on such @{term:def:group-orbit/orbits}. No assertion that these raw counts are counts for the geometric monodromy subgroup is made.
-:::
-
-::: {.proof}
-*(0)* The four cusps are @thm:four-r-orbits, and the sharper form is @thm:orbit-per-cusp: $R$ has four @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$, and the @{term:def:group-orbit/orbit} of Sterk's representative $\eta_k$ lies over Sterk's cusp $k$ for $k = 2,3,4,5$, in the $P$-orbits of sizes $2$, $120$, $270$, $135$. So it is enough to exhibit four @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ in four different $R$-orbits, each lying over the Enriques cusp claimed for it, which the assignment $k\leftrightarrow\mathcal O$ above does. The printed representatives of @ex:sterk-isotropic-divisibilities are @{term:def:isotropic-subspace/isotropic} with @{term:def:lattice-divisibility/divisibility} $2$ in $T_\En$; every one of them is @{term:def:orthogonal-complement/orthogonal} to $\delta$ (the transcript prints $\eta_k\cdot\delta = 0$ for $k = 2,3,4,5$), hence lies in $T_\Co = \delta^{\perp T_\En}$; and the Enriques cusp $[\eta_k]$ is $k$ by construction. They are pairwise inequivalent under $R = \rho^{-1}(P)$ because the $P$-orbit of $\bar\eta = \tfrac12\eta \bmod T_\En$ is an invariant of the $R$-orbit: $R$ acts on $A_{T_\Co}$ through $P$ (@prop:gamma-co-images(3), @def:gamma-co-groups(4)), and $\bar\eta$ is carried with it. The @{term:def:group/group} $\Gamma_{\Co,2}$ equals $R\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, and is distinct from $R$. Every integral line @{term:def:group-orbit/stabilizer} in $R$ has a component-reversing element in the @{term:def:mm-integral-spinor-data} by @thm:o2-positive-parabolic-families; multiplying an orientation-reversing transporter by that element leaves its @{term:def:codomain-of-a-map/image} of the line unchanged. Thus the @{term:def:group-orbit/orbits} of $R$ and $\Gamma_{\Co,2}$ on lines agree exactly, and none of these four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps [splits]{.other-sense}. The transcripts print the [canonical]{.other-sense} representatives of the four classes in $\{0,\tfrac12\}^{12}$; their $U$ coordinates vanish, and their $U(2)$ and $E_8(2)$ coordinates are
-$$
-2:\ (1,0) \text{ with } E_8(2)\text{ trivial}, \quad
-3:\ (1,1) \text{ with } E_8(2)\text{ nontrivial}, \quad
-4:\ (0,1) \text{ with } E_8(2)\text{ nontrivial}, \quad
-5:\ (0,0) \text{ with } E_8(2)\text{ nontrivial},
-$$
-which are in four different @{term:def:group-orbit/orbits} of $P$: these are the @{term:def:group-orbit/orbits} $\mathcal O_2 = \{u_1,u_2\}$, $\mathcal O_{120}$, $\mathcal O_{270}$ and $\mathcal O_{135}$ of @prop:coble-cong-point-stabilizer(2), whose description there is by the vanishing of the $E_8(2)$ component and by the three classes $u_1,u_2,u_3$ of $A_{U(2)}$ with $q(u_1) = q(u_2) = 0 \ne q(u_3)$, and isotropy forces the $E_8(2)$ component of a class with $u$-part $u_3$ to have value $1$. So the four @{term:def:group-orbit/orbits} are the four, and the exhibit is [complete]{.other-sense}. Cusp $1$ is not among them: its representative has @{term:def:lattice-divisibility/divisibility} $1$ in $T_\En$, and every @{term:def:saturation/primitive-vector} of $T_\Co$ has @{term:def:lattice-divisibility/divisibility} $2$ (@lem:divisibilityAlwaysTwoTco), which is @prop:cusp-map-not-onto. For the boundary @{term:def:lattice/lattice}: the four cusp vectors are @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of one @{term:def:lattice/lattice} and $\Orth(T_\Co)$ is transitive on those (@thm:unpolarized-cusps), so the four boundary @{term:def:lattice/lattices} are isometric; the one over cusp $2$ is computed as $\generators{2}\oplus E_8(2)$ in the restricted @{term:def:semitoroidal-compactification/semifan} theorem, which is $(9,9,1)_1$ of @{term:def:rank-of-free-module/rank} $9$, determinant $-2^9$ and @{term:def:signature} $(1,8)$.
-
-*(1)* The [exact]{.other-sense} input is the four @{term:not:coxeter-polytope-faces} Gram matrices in figure order, with their cut roots, in `computations/reports/coble_enriques-white-root-facets-run.txt`. To identify the marking in that order, compare the graphs in [@AEGS25, Figs. 7, 8] with those matrices. At cusp $2$ node $4$ is the off-boundary spur. At cusp $3$ the two chains $1,2,3,4,5$ and $1,6,7,8,9$ lie on the folded outer boundary, the interior chain between the two @{term:def:coxeter-vinberg-diagram/white} corners is $9,10,11,5$, and node $12$ is the spur attached to $1$. The interior folded nodes are exactly $10,11,12$. At cusp $4$ the outer chain is $1,2,3,4,5$, with boundary branches $1,6,7$ and $5,8,9$; the two interior spurs are $10,11$. At cusp $5$ the outer cycle is $1,\ldots,8$ and the interior nodes are $9,\ldots,14$. This reads the marking from the fold of the interior vertices of Figure 5, as required by Definition 5.4; it also recovers the ambient finite-versus-infinite distinction of Lemma 5.6.
-
-For the cut node $d$ write the projected normal as $\nu_i=r_i+\tfrac12(r_i,r_d)r_d$; its Gram is
-$$
-P_{ij}=G_{ij}+\tfrac12G_{id}G_{jd}.
-$$
-The [exact]{.other-sense} computation `computations/reports/coble_796_actual_restriction.py`, with output `coble_796_actual_restriction-run.txt`, checks @{term:def:rank-of-free-module/rank} nine, negative squares, and nonproportionality of every pair of projected normals using the @{term:def:rank-of-free-module/rank} of their two full Gram rows. A pair with $P_{ij}^2=P_{ii}P_{jj}$ need not be proportional; it may be a pair of independent @{term:def:coxeter-vinberg-diagram/parallel} @{term:not:hyperbolic-polytope-setting/mirrors}. The computation also checks that every inequality defines an actual @{term:def:facet-maximal-face/facet}, by the spanning @{term:def:rank-of-free-module/rank} of the extreme rays in its zero set. Thus (B5) of @thm:semifan-restriction holds. The ambient pairings with the cut are zero or two, the latter only for roots of square $-4$, so the ambient angles are $\pi/2$ and $\pi/4$. The projected normals are integral and the corresponding @{term:def:reflection-in-a-vector/reflections} are restrictions of ambient isometries preserving the perpendicular, by the dihedral half-turn in the proof of that theorem. Their intersecting dihedral angles are $\pi/2,\pi/3,\pi/4$, by the full projected Gram and the angle tables in @prop:facet-angles-aegs. These verify the other @{term:not:hyperbolic-polytope-setting/mirror} hypotheses. The actual ambient @{term:def:refinement-coarsening-of-fan/coarsening} is the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} by [@AEGS25, Lem. 5.5]; hence the effective marking follows from @thm:semifan-restriction(3). At cusp $3$ the nonorthogonal cut meets nodes $4,11$, of which only $11$ is ambient irrelevant; at cusp $4$ the nonorthogonal incidence is node $8$, which is relevant. At cusp $5$ both the cut and the nonorthogonally incident node $13$ are irrelevant.
-
-*(2)* Taking the submatrices of $P$ on the effective irrelevant sets gives the four displayed Gram matrices. Negative definiteness of the first three and orthogonality of their generators yield the stated finite @{term:def:group/groups}. At cusp $5$ the full five-by-five matrix has nonzero determinant of positive sign and contains a positive direction in the subspace on @{term:not:coxeter-polytope-faces/walls} $13,14$ (their two-by-two principal determinant is $-8$). As it is a Gram matrix in a @{term:def:definiteness/lorentzian} space, its @{term:def:signature} is therefore $(1,4)$. The pair $10,13$ is independent and has Gram $\qty{\begin{smallmatrix}-2&2\\2&-2\end{smallmatrix}}$, hence the @{term:not:hyperbolic-polytope-setting/mirrors} are @{term:def:coxeter-vinberg-diagram/parallel} with distinct normals and their two @{term:def:reflection-in-a-vector/reflections} generate an infinite affine dihedral @{term:def:group/group}. In particular no semidefinite-radical description of the entire five-wall @{term:def:group/group} is valid.
-
-*(3)* The rational polyhedral chamber assertion also follows directly from the ambient Coxeter fans of [@AEGS25, §5.1, Lem. 5.2]: intersection of a rational polyhedral @{term:def:closed-cone/cone} in the rational closure of the ambient @{term:not:reflection-groups-sign-convention/positive-cone} with the rational hyperplane is rational polyhedral. To compute its rays, choose a @{term:def:based-module} of nine independent projected normals using the rank-nine Gram matrix. Write its [invertible]{.other-sense} Gram as $G_B$ and all @{term:not:coxeter-polytope-faces} linear forms in these coordinates as the rows of $A$. The halfspace @{term:def:closed-cone/cone} $\{x:Ax\ge0\}$ is pointed, since the normals span. Every extreme ray is the common @{term:def:kernel-cokernel} of eight independent active rows; conversely a feasible ray with eight independent active rows is extreme. The computation enumerates every eight-subset of the rows, retains precisely the one-dimensional feasible @{term:def:kernel-cokernel/kernels} in either sign, and normalizes the ray to @{term:def:saturation/primitive} integral coordinates before removing duplicates. It checks that all ray generators are in the same @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} by their pairings with the sum of the rays, that this sum is timelike and lies strictly inside every halfspace, and that their span has @{term:def:rank-of-free-module/rank} nine. It classifies their squares exactly using $G_B$ and asserts the displayed counts, with no outside rays. The finite-volume criterion is @thm:coxeter-polytope-volume.
-
-A finite effective irrelevant @{term:def:group/group} merges finitely many of these rational polyhedral chambers, and their convex union is again rational polyhedral. The trace @{term:def:semitoroidal-compactification/semifan} is then a fan. At cusp $5$ its [maximal]{.other-sense} merged @{term:def:closed-cone/cone} contains the initial full-dimensional chamber and is preserved by the infinite subgroup generated by @{term:def:reflection-in-a-vector/reflections} in the effective irrelevant @{term:not:coxeter-polytope-faces/walls}. If it were a rational polyhedral @{term:def:closed-cone/cone}, it would be pointed (it lies in a @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone}) and that subgroup would permute its finite set of @{term:def:saturation/primitive} @{term:def:lattice/lattice} extreme-ray generators. An element fixing them all is the identity since the @{term:def:closed-cone/cone} is full dimensional. This would make the subgroup finite, a contradiction. Thus this is a nonfan assertion for the actual ambient intersection, not for an unproved auxiliary marking.
-
-At each ideal ray take its entire active set of @{term:not:coxeter-polytope-faces/walls}, given by the zero entries of $Ax$. In the @{term:def:euclidean-structure/euclidean} @{term:def:elliptic-subdiagram/parabolic} arrangement on a horosphere, only the @{term:not:coxeter-polytope-faces/walls} through that ray contribute to the @{term:def:group-orbit/stabilizer}. The effective irrelevant subset of the active set generates the subgroup whose union of fundamental tiles defines the coarsened tile. By @thm:semifan-restriction(4) and [@AE23, Def. 5.11, Ex. 5.12] the corresponding Type II contraction is nonzero exactly when that subgroup is infinite. The active-root Gram is negative semidefinite because the roots are perpendicular to an @{term:def:isotropic-subspace/isotropic-vector}; the subgroup is finite exactly when its effective irrelevant principal submatrix is @{term:def:definiteness/negative-definite}. The [exact]{.other-sense} computation tests its @{term:def:rank-of-free-module/rank} against its size at every ideal ray (a zero-size set is finite). At cusp $5$ the two singular submatrices contain the displayed affine triple and pair; all other submatrices are [nonsingular]{.other-sense}. At cusps $2,3,4$ the entire effective irrelevant @{term:def:group/group} is already finite, so all adjacent rank-two cusps are toroidal, as must hold for a fan. This proves the table.
-:::
-
-::: {.remark #rmk:coble-pair-semifan-marking title="The effective marking at a cut mirror"}
-
-Literal inheritance of relevance is not the rule for a nonorthogonal @{term:not:hyperbolic-polytope-setting/mirror} restriction. At an ambient [even]{.other-sense} dihedral ridge, deleting one @{term:not:coxeter-polytope-faces} type alone does not join the two opposite rays of the restricted line. The criterion is @thm:semifan-restriction(3). In particular cusp $3$ has an effective finite irrelevant @{term:def:group/group} [even]{.other-sense} though its ambient Enriques @{term:def:group/group} is infinite. At cusp $5$ the cut is irrelevant, so the same rule does give the other five marks, whose full Gram is @{term:def:definiteness/indefinite}. The nonfan result there is established for the actual intersection.
-
-:::
-
-::: {.remark #rmk:coble-pair-semifan-scope title="What is inherited and what is not"}
-The theorem gives the @{term:def:semitoroidal-compactification/semifans} at the four @{term:def:hsd-arithmetic-subgroup/arithmetic} $0$-cusps of the actual degree-$2$ monodromy quotient: the equality $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ is @thm:gamma-co-is-the-stack-monodromy, and @thm:o2-positive-parabolic-families proves that the four line @{term:def:group-orbit/orbits} do not [split]{.other-sense}. The normalization of the KSBA closure of the actual polarized locus is identified with this restricted @{term:def:semitoroidal-compactification/semifan} by @cor:coble-polarized-semitoroidal-closures and @thm:coble-semitoroidal-normalized-closure. Neither the @{term:def:hsd-arithmetic-subgroup/arithmetic} [comparison]{.other-sense} nor the normalization produces a [canonical]{.other-sense} @{term:def:numerical-polarization/polarization} or a marking for the unpolarized stack. In fact @thm:coble-symmetrized-compactification supplies a common-refinement compactification of its @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient without requiring the degree-$2$ @{term:def:semitoroidal-compactification/semifan} to descend unchanged. The intrinsic marking at the unpolarized cusp is still missing (@warn:coble-marking).
 :::

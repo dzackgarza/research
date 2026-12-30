@@ -1,17 +1,19 @@
 # Enriques to Coble correspondence {#sec-enriques-coble-correspondence}
 
-::: {.theorem #thm:cusp_correspondence title="The map of cusps induced by the lattice embedding"}
+::: {#cons:coble-embedding-extensions .construction title="The Coble period mirror for the three Enriques arithmetic groups" defines="$\eta$; tilde-eta|$\tilde\eta$"}
 
-Let $\eta\colon T_\Co\injects\ten$ be the @{term:def:primitive-embedding/primitive-embedding}, $v_1, v_2$ the @{term:def:isotropic-subspace/isotropic-vectors} of @lem:divisibilityTcoOne and $\tilde J = \generators{\eta(v_1), \eta(v_2)}$. Then $\tilde J$ is an @{term:def:isotropic-subspace/isotropic} plane, $\eta(v_1)$ is @{term:def:isotropic-subspace/isotropic} with $\divisibility_\ten(\eta(v_1)) = 2$, and
-$$\eta(v_1)^{\perp\ten}/\eta(v_1)\cong(10,8,0)_1, \qquad \tilde J^{\perp\ten}/\tilde J\cong(8,6,0)_0,$$
-the boundary @{term:def:lattice/lattices} of the $0$-cusp $(10,8,0)_1$ and the $1$-cusp $(8,6,0)_0$ of the Enriques cusp diagram; while
-$$v_1^{\perp T_\Co}/v_1\cong(9,9,1)_1, \qquad J^{\perp T_\Co}/J\cong(7,7,1)_0$$
-are the corresponding Coble boundary @{term:def:lattice/lattices}.
-:::
+On a family of smooth Coble covers $(X\to S,\iota)$ the geometric map retains $(X,\iota)$. On its @{term:def:codomain-of-a-map/image} the inverse takes the relative quotient $X/\langle\iota\rangle$, which @{term:def:relative-evaluation/commutes} with @{term:def:base-scheme/base-change} (@prop:coble-enriques-maps-and-the-vhs(3)). The @{term:def:period-map/period} of the cover is the Hodge line of its anti-invariant cohomology, transported using the marking torsor (@thm:coble-period-map-of-the-stack). For the singular-pair problem, taking the quotient after contraction and reconstructing a resolved family from the index-one cover are additional geometric operations. Their compatibility with @{term:def:base-scheme/base-change} and automorphisms is the [equivalence]{.other-sense} asked for in @prob:cover-singular-equivalence.
 
-::: {.proof}
+On @{term:def:hsd-period-domain/period-domains} the @{term:def:lattice/lattice} embedding @{term:cons:coble-embedding-extensions} instead sends a line $[\omega]$ to $[\eta_\CC(\omega)]$ in the @{term:not:hyperbolic-polytope-setting/mirror} of $\delta$. For each Enriques @{term:def:group/group} $\Gamma$ of @def:gamma-co-groups its descent is
+$$
+f^\Gamma\colon\bD(T_\Co)/R_\Gamma\longrightarrow\bD(\ten)/\Gamma,
+$$
+where $R_\Gamma$ is the restriction of the @{term:def:group-orbit/stabilizer} of $\ZZ\delta$. This map normalizes the Heegner divisor (@thm:normalization). Its Baily--Borel extension is $\overline f^\Gamma$ by @lem:locally_closed_embedding_BB. At @{term:def:numerical-polarization/degree} two the further map $\tilde\eta$ is the composite of $\overline f^{\gent}$ with the Baily--Borel extension of $\fentwo\to\fttz$ from @prop:fen2-forgetful-maps(1) and [@AEGS25, Lem. 3.2]. Equivariance for $T_\Co\subset\ten$ follows from the restriction @{term:def:isomorphism-of-objects/isomorphism} $\Stab_{\gent}(\delta)\iso R_{\gent}$ (@prop:gamma-co-images(3)), and the map out of a proper subgroup of $H$ is the composite with the finite quotient map.
 
-The vector $\eta(v_1)$ is @{term:def:isotropic-subspace/isotropic} with $\divisibility_\ten(\eta(v_1)) = 2$ by @lem:divisibilityTcoOne, and its boundary @{term:def:lattice/lattice} is $(10,8,0)_1$ by @lem:w1_perp_calculation. The plane $\tilde J$ is @{term:def:isotropic-subspace/isotropic} with boundary @{term:def:lattice/lattice} $(8,6,0)_0$ by @lem:1_cusp_correspondence. The Coble boundary @{term:def:lattice/lattices} are computed in the proofs of @lem:divisibilityTcoOne and @lem:1_cusp_correspondence.
+On the boundary, $\overline f^\Gamma$ sends the cusp indexed by $\ZZ v$ to the cusp indexed by $\ZZ\eta(v)$ (@lem:cusp-map-of-a-period-lattice-embedding). Its @{term:def:group-orbit/orbit} depends on the @{term:def:codomain-of-a-map/target} @{term:def:group/group} (@prop:gamma-co-images).
+
+
+The quotient maps from the @{term:conv:stable-subgroup/stable} @{term:def:group/groups} to the full @{term:def:group/groups} commute with $f^\Gamma$. Both composites send $[\omega]$ to the full @{term:def:group-orbit/orbit} of $[\eta_\CC(\omega)]$. At the boundary this sends the $527$ @{term:def:ksba-compactification/stable} line classes to a single unpolarized cusp. On the full Coble quotient, the @{term:def:mirror-move/mirror-moves} for $(11,11,1)_1$ record the incidence of its unique zero-dimensional cusp with the one-dimensional boundary (@fig-mirror-moves-coble-simplified). For a geometric family the passage to any of these @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients uses its actual marking data and monodromy (@prop:coble-enriques-maps-and-the-vhs).
 :::
 
 ::: {#fig-enriques-coble-correspondence .figure}
@@ -116,6 +118,20 @@ $$
 The first term is [even]{.other-sense}. The second term is [even]{.other-sense} because every pairing in $E_8(2)$ is @{term:def:even-lattice/even}. Since $\tilde e\cdot w_2 = 2\,\tilde e\cdot\tilde f = 2$, the @{term:def:lattice-divisibility/divisibility} is exactly $2$.
 :::
 
+::: {.theorem #thm:cusp_correspondence title="The map of cusps induced by the lattice embedding"}
+
+Let $\eta\colon T_\Co\injects\ten$ be the @{term:def:primitive-embedding/primitive-embedding}, $v_1, v_2$ the @{term:def:isotropic-subspace/isotropic-vectors} of @lem:divisibilityTcoOne and $\tilde J = \generators{\eta(v_1), \eta(v_2)}$. Then $\tilde J$ is an @{term:def:isotropic-subspace/isotropic} plane, $\eta(v_1)$ is @{term:def:isotropic-subspace/isotropic} with $\divisibility_\ten(\eta(v_1)) = 2$, and
+$$\eta(v_1)^{\perp\ten}/\eta(v_1)\cong(10,8,0)_1, \qquad \tilde J^{\perp\ten}/\tilde J\cong(8,6,0)_0,$$
+the boundary @{term:def:lattice/lattices} of the $0$-cusp $(10,8,0)_1$ and the $1$-cusp $(8,6,0)_0$ of the Enriques cusp diagram; while
+$$v_1^{\perp T_\Co}/v_1\cong(9,9,1)_1, \qquad J^{\perp T_\Co}/J\cong(7,7,1)_0$$
+are the corresponding Coble boundary @{term:def:lattice/lattices}.
+:::
+
+::: {.proof}
+
+The vector $\eta(v_1)$ is @{term:def:isotropic-subspace/isotropic} with $\divisibility_\ten(\eta(v_1)) = 2$ by @lem:divisibilityTcoOne, and its boundary @{term:def:lattice/lattice} is $(10,8,0)_1$ by @lem:w1_perp_calculation. The plane $\tilde J$ is @{term:def:isotropic-subspace/isotropic} with boundary @{term:def:lattice/lattice} $(8,6,0)_0$ by @lem:1_cusp_correspondence. The Coble boundary @{term:def:lattice/lattices} are computed in the proofs of @lem:divisibilityTcoOne and @lem:1_cusp_correspondence.
+:::
+
 ::: {.proposition #prop:enriques-bb-boundary-curves title="The one-dimensional boundary components of the Enriques and Coble moduli spaces"}
 
 Let $\mcm_{\mathrm{Enr}}\subset\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)$ be the moduli space of @{term:def:enriques-surface/enriques-surfaces} in the @{term:def:hsd-period-domain/period} quotient of [@CDL25, Thm. 5.9.8], with @{term:def:period-map/period} @{term:def:lattice/lattice} $\ten = U\oplus U(2)\oplus E_8(2)$, and let $\overline{\mcm}_{\mathrm{Enr}}$ be its Baily--Borel compactification. The complement $\mcm_{\mathrm{Cob}}\definedas\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)\setminus\mcm_{\mathrm{Enr}}$ is an @{term:def:irreducible-closed-subset/irreducible} divisor, isomorphic to the moduli space of @{term:def:coble-surface/coble-surfaces} of K3 type [@CDL25, Thm. 5.9.8(1)]. Let $X\definedas\overline{\SL_2(\bZ)\backslash\bH}$.
@@ -198,6 +214,161 @@ Consecutive vectors in the list pair to $\pm 1$.
 Since $\tilde J_\dP$ is @{term:def:isotropic-subspace/isotropic}, it lies in the @{term:def:two-witnesses} of the form on $\tilde J_\dP^\perp$, so the @{term:def:codomain-of-a-map/images} in the quotient are roots with the same pairings.
 These twelve classes are independent. In a linear relation among the twelve vectors and $\tilde w_1,\tilde w_2$, the $e'$ and $\alpha_2$ coordinates first force the coefficients of $\tilde w_1,\tilde w_2$ to vanish. The coordinates $\alpha_3,\alpha_5,\ldots,\alpha_8$ and $\tilde\alpha_3,\tilde\alpha_5,\ldots,\tilde\alpha_8$ then eliminate all but $\tilde\alpha_1+f$ and $\tilde\alpha_1+e$; their $f$ and $e$ coordinates eliminate those two as well.
 The @{term:def:codomain-of-a-map/images} thus span a rank-$12$ sublattice of one @{term:def:effective-irreducible-root/irreducible} root component. Hence $\tilde J_\dP^\perp/\tilde J_\dP\not\cong E_8^{\oplus2}$, and the quotient is $D_{16}^+$.
+:::
+
+## Boundary cusp data
+
+::: {.corollary #cor:coble-root-orbit-unique title="The $(-2)$ vectors of $\ten$ form one $\gent$-orbit"}
+
+Let $\delta \in \ten$ be the $(-2)$ vector of @lem:coble-heegner-vector.
+
+1. Every $(-2)$ vector of $\ten$ lies in the $\gent$-orbit of $\delta$.
+
+2. The @{term:def:codomain-of-a-map/image} in $\fentwo = \bD(\ten)/\gent$ of the union of the hyperplane sections $\bD(\alpha^{\perp})$ over all $(-2)$ vectors $\alpha \in \ten$ equals the @{term:def:codomain-of-a-map/image} of $\bD(\delta^{\perp})$, and the map $\bD(\delta^{\perp}) \to \fentwo$ factors through $\bD(\delta^{\perp})/\Stab_{\gent}(\ZZ\delta)$.
+:::
+
+::: {.proof}
+
+(1) Let $\alpha \in \ten$ have $\alpha^2 = -2$.
+By @thm:coble-heegner-line-unique there is $g \in \gent$ with $g(\ZZ\delta) = \ZZ\alpha$, so $g(\delta) = \pm\alpha$.
+The isometry $-\id$ of $\lkt$ @{term:def:group-orbit/preserves} $\ten$ and $\tdp$. Its restriction $-\id_{\ten}$ lies in $\gent$ as defined in @def:gamma-co-groups: the @{term:def:metric-dual/discriminant-group} of $\ten$ has @{term:def:exponent-of-abelian-group/exponent} $2$, so the induced discriminant action is the identity.
+Replacing $g$ by $-g$ when $g(\delta) = -\alpha$ gives an element of $\gent$ that sends $\delta$ to $\alpha$.
+
+(2) By (1), for each $\alpha$ there is $g \in \gent$ with $g(\bD(\delta^{\perp})) = \bD(\alpha^{\perp})$, so the two hyperplane sections have the same @{term:def:codomain-of-a-map/image} in the quotient by $\gent$.
+An element of $\Stab_{\gent}(\ZZ\delta)$ @{term:def:group-orbit/preserves} $\delta^{\perp}$ and hence $\bD(\delta^{\perp})$, and it identifies points of $\bD(\delta^{\perp})$ that already have the same @{term:def:codomain-of-a-map/image} in $\fentwo$.
+So the map factors through the quotient by $\Stab_{\gent}(\ZZ\delta)$.
+:::
+
+::: {.proposition #prop:coble-isotropic-even-in-ten title="Isotropic vectors of $T_\Co$ have even divisibility in $\ten$"}
+
+Let $\eta \colon T_\Co \injects \ten$ be the @{term:def:primitive-embedding} of @lem:primitive_embedding_eta.
+For every @{term:def:isotropic-subspace/isotropic} $e \in T_\Co$, every value $\eta(e) \cdot x$ with $x \in \ten$ is [even]{.other-sense}.
+Hence, for $e$ @{term:def:saturation/primitive} and nonzero, $\divisibility_{\ten}(\eta(e))$ is [even]{.other-sense}, and the line $\ZZ\eta(e)$ lies in the $0$-cusp $(10,8,0)_1$ of $F^K_{\En}$.
+:::
+
+::: {.proof}
+
+By @cor:eta-is-heegner-complement, $\eta(T_\Co) = \ZZ\zeta \oplus U(2) \oplus E_8(2)$ inside $\ten = U \oplus U(2) \oplus E_8(2)$, with $U = \ZZ u \oplus \ZZ w$ and $\zeta = u + w$.
+Write $\eta(e) = a\zeta + y$ with $a \in \ZZ$ and $y \in U(2) \oplus E_8(2) = E_{10}(2)$.
+The @{term:def:lattice/lattice} $E_{10}$ is @{term:def:even-lattice/even}, so $y^2 \in 4\ZZ$.
+From $0 = \eta(e)^2 = 2a^2 + y^2$ it follows that $a^2$ is [even]{.other-sense}, so $a$ is [even]{.other-sense}.
+Now $\eta(e) \cdot u = \eta(e) \cdot w = a$, and $\eta(e) \cdot z = y \cdot z \in 2\ZZ$ for $z \in E_{10}(2)$.
+These vectors span $\ten$, so every value $\eta(e) \cdot x$ is [even]{.other-sense}.
+
+For $e$ @{term:def:saturation/primitive} and nonzero, $\eta(e)$ is @{term:def:saturation/primitive} and @{term:def:isotropic-subspace/isotropic} in $\ten$, and its @{term:def:lattice-divisibility/divisibility} is [even]{.other-sense}.
+The two $0$-cusps of $F^K_{\En}$ are distinguished by the @{term:def:lattice-divisibility/divisibility} $1$ or $2$ of a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} (see [@AEGS25, §3.2]).
+By @thm:cusp_correspondence the vector $\eta(v_1)$ has @{term:def:lattice-divisibility/divisibility} $2$ and boundary @{term:def:lattice/lattice} $(10,8,0)_1$.
+So the divisibility-two $0$-cusp is $(10,8,0)_1$, and $\ZZ\eta(e)$ lies in it.
+:::
+
+::: {.proposition #prop:coble-root-orbits-cusp-five title="The two marked cusp-five root orbits, by an invariant of the entire arithmetic group"}
+
+Use the marked @{term:def:lattice/lattice} of @prop:gamma-co-images(3), $T_\En=U\perp U(2)\perp E_8(2)$, with @{term:def:based-module/bases} $e,f$, $e',f'$ and the numbered negative $E_8$ simple roots, in the Cartan convention of the root-vector calculation `computations/reports/coble_759-lift-1314.py` for [@Ste91, (4.3.9), printed p. 24, Fig. 12]. Set $\delta=e-f$, $T=T_\Co=\delta^\perp$, and let $\eta=\eta_5$ be the @{term:def:saturation/primitive} cusp representative. On the three printed admissible $T$-roots $r_{12},r_{13},r_{14}$, the @{term:def:group-orbit/orbits} for $R_{\gent}$ are $\{12\}$ and $\{13,14\}$, for [exact]{.other-sense} vector transport as well as transport of their classes up to sign in $\eta^\perp/\ZZ\eta$ by the @{term:def:group-orbit/stabilizer} of the cusp line. The same partition holds for $R_{\gent}\cap\Orth^+(T)$, hence for the actual $\Gamma_{\Co,2}$ by @thm:gamma-co-is-the-stack-monodromy.
+
+:::
+
+::: {.proof}
+
+**The [exact]{.other-sense} coordinates and the invariant.** In the above @{term:def:based-module} (column vectors), the cusp vector and the three root vectors are
+$$
+\begin{aligned}
+\eta&=(2,2,0,0,-4,-5,-7,-10,-8,-6,-4,-2)^t,\\
+r_{12}&=(1,1,3,3,-2,1,2,2,1,0,0,0)^t,\\
+r_{13}&=(1,1,3,4,-2,2,3,4,3,2,1,0)^t,\\
+r_{14}&=(1,1,2,3,-2,0,1,0,0,0,0,0)^t.
+\end{aligned}
+$$
+These are the same marked coordinates as the earlier root calculation: writing $C$ for the $E_8$ @{term:def:cartan-matrix}, $a_i$ for the simple-root columns and $\bar a_i=-\sum_j(C^{-1})_{ji}a_j$, one has $\eta=2e+2f+\bar a_1$. In the changed @{term:def:based-module} $\tilde e=e+e'+f'-a_1$, $\tilde f=f+e'+f'-a_1$, $\tilde a=(e'-f',a_2,f'+a_3,a_4,\ldots,a_8)$, the three roots are respectively $\tilde e+\tilde f+\overline{\tilde a}_6-\overline{\tilde a}_3$, $\tilde e+\tilde f+\overline{\tilde a}_1+\overline{\tilde a}_8-\overline{\tilde a}_3$, and $\tilde e+\tilde f+\tilde a_3$. Here $\overline{\tilde a}_i$ is twice the @{term:def:dualizable-object/dual} of $\tilde a_i$ for the restricted bilinear form (its sign agrees with the negative-definite Gram matrix). The coordinate equalities, primitivity, $\eta^2=0$, $r_j^2=-2$, and all pairings with $\delta$ and $\eta$ are checked by [exact]{.other-sense} assertions in `computations/reports/coble_759-cusp5-discriminant-and-orientation.py`, with the passing output in `coble_759-cusp5-discriminant-and-orientation-run.txt`.
+
+The @{term:def:lattice/lattice} $T=\ZZ(e+f)\perp U(2)\perp E_8(2)$ is twice a unimodular integral @{term:def:lattice/lattice}. Thus $v\mapsto[v/2]$ is defined for every $v\in T$, and the projection of this class to the marked summand $W=A_{U(2)}$ has coordinates $(v_{e'}\bmod2,v_{f'}\bmod2)$ in the @{term:def:based-module} $[e'/2],[f'/2]$. The quadratic form on $W$ is $q_W(x,y)=xy\in\mathbb F_2$. For an element of $R_{\gent}=\bar\rho^{-1}(P)$ the discriminant action @{term:def:group-orbit/preserves} $W$ and its @{term:def:orthogonal-complement/orthogonal-complement} by @prop:gamma-co-images(3); the projection @{term:def:commutative-diagram/commutes} with this action, and $q_W$ is invariant. The four projection values for $\eta,r_{12},r_{13},r_{14}$ are $(0,0),(1,1),(1,0),(0,1)$, respectively. Hence $q_W$ is $1$ on $r_{12}/2$ and $0$ on both other divided root classes. This proves that no element of $R_{\gent}$ carries $r_{12}$ to $r_{13}$ or $r_{14}$. It proves more: [even]{.other-sense} a @{term:def:codomain-of-a-map/target} $\pm r_j+k\eta$ with $j\in\{13,14\}$ and any integer $k$ has the same singular projection, because signs disappear in the exponent-two @{term:def:metric-dual/discriminant-group} and $\eta/2$ projects to zero. This excludes every transporter of the cusp-quotient classes by an element preserving the cusp line.
+
+**An orientation-preserving transporter.** Use the following integral matrix $A$ in the same @{term:def:based-module}; the displayed rows are its rows, not its @{term:def:codomain-of-a-map/images} of @{term:def:based-module} vectors:
+$$
+A=\begin{pmatrix}
+1&0&0&0&0&0&0&0&0&0&0&0\\
+0&1&0&0&0&0&0&0&0&0&0&0\\
+0&0&4&3&6&-2&-2&0&0&0&0&0\\
+0&0&3&4&6&-2&-2&0&0&0&0&0\\
+0&0&0&0&1&0&0&0&0&0&0&0\\
+0&0&6&6&12&-3&-4&0&0&0&0&0\\
+0&0&6&6&12&-4&-3&0&0&0&0&0\\
+0&0&10&10&20&-6&-6&0&0&0&0&1\\
+0&0&8&8&16&-5&-5&0&0&0&1&0\\
+0&0&6&6&12&-4&-4&0&0&1&0&0\\
+0&0&4&4&8&-3&-3&0&1&0&0&0\\
+0&0&2&2&4&-2&-2&1&0&0&0&0
+\end{pmatrix}.
+$$
+With $G=U\perp 2U\perp(-2C)$, direct multiplication gives $A^tGA=G$, $A^2=1$, $A\delta=\delta$, $A\eta=\eta$, and $Ar_{13}=r_{14}$, $Ar_{14}=r_{13}$. These equalities are also asserted by the certificate above, which checks its action on all fourteen labelled roots. The matrix has zero entries modulo $2$ in both off-diagonal blocks connecting $U(2)$ and $E_8(2)$, and fixes $e,f$. Since $U$ is unimodular and the other summands are twice unimodular, their @{term:def:lattice-discriminant-class/discriminant-classes} are the half-basis classes modulo the corresponding integral @{term:def:lattice/lattice}. It follows that the discriminant action @{term:def:group-orbit/preserves} both marked summands, so $A\in\gent$ by @prop:sterk-group-identification(2), and its restriction to $T$ lies in $R_{\gent}$.
+
+The vectors $p=e+f$ and $q=(0,0,5,3,0,6,6,10,8,6,4,2)^t$ lie in $T$, have pairings $p^2=2$, $q^2=12$, $(p,q)=0$, and satisfy $Ap=p$, $Aq=q$ (again [exact]{.other-sense} multiplication). The oriented positive plane they span is fixed pointwise. Therefore the restriction [preserves]{.other-sense} each component of the @{term:def:hsd-period-domain}: the @{term:def:hsd-period-domain/period} line spanned by $p/\sqrt{2}+iq/\sqrt{12}$, and its conjugate, are fixed. Thus $A|_T\in R_{\gent}\cap\Orth^+(T)$. This same witness fixes the cusp and interchanges the two [exact]{.other-sense} vectors, hence also the cusp-quotient classes. Combined with the invariant this proves the [complete]{.other-sense} stated partition. The equality with the polarized @{term:def:transport-and-monodromy/monodromy-group} is @thm:gamma-co-is-the-stack-monodromy.
+
+
+:::
+
+::: {.theorem #thm:coble-cusp-admissibility title="The admissibility test for Coble roots at a cusp"}
+
+Let $\delta\in\ten$ be the $(-2)$ vector of @lem:coble-heegner-vector, so that $\delta^{\perp\ten} = T_\Co$.
+For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $I = \ZZ e$ and a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane $J$ of $\ten$, write $K_I = e^{\perp\ten}/\ZZ e$ and $K_J = J^{\perp\ten}/J$ for the boundary @{term:def:lattice/lattices} of @prop:sterk-cusp-quotients.
+A marked $0$-cusp is a $\gent$-orbit of a pair $(I, r)$ with $r$ a root of $K_I$; a marked $1$-cusp is a $\gent$-orbit of a pair $(J, r)$ with $r$ a root of $K_J$; $(I, r)$ is incident to $(J, r)$ when $I \subset J$ and the two roots have a common lift $\alpha\in J^{\perp\ten}$, whose @{term:def:codomain-of-a-map/images} in $K_I$ and $K_J$ are the two roots.
+Call the pair admissible when some lift of $r$ in $I^{\perp\ten}$, respectively $J^{\perp\ten}$, lies in the $\gent$-orbit of the Coble root $\delta$.
+
+1. **The test.** $(I, r)$, respectively $(J, r)$, is admissible if and only if $r^2 = -2$.
+   Then every lift is a $(-2)$ vector of $\ten$ @{term:def:orthogonal-complement/orthogonal} to $I$, respectively $J$, the @{term:def:reflection-in-a-vector/reflection} in every lift lies in $\gent$, and the pair is $\gent$-equivalent to one marked by $\delta$ itself.
+2. **The $0$-cusps.** A $0$-cusp carries a marking if and only if its boundary @{term:def:lattice/lattice} contains a class of square $-2$.
+   The marked cusps are exactly Sterk's cusps $2,3,4,5$; his representatives $\eta_2,\dots,\eta_5$ are @{term:def:orthogonal-complement/orthogonal} to $\delta$, so $\delta$ itself is a lift at each of the four, and among his printed @{term:def:weyl-chamber/simple-systems} the admissible roots are exactly the @{term:def:coxeter-vinberg-diagram/white} nodes: cusp $2$: his root $10$; cusp $3$: his roots $8$ and $12$; cusp $4$: his roots $8$ and $10$; cusp $5$: his roots $11$--$14$.
+   His roots $10$, $8$, $8$ and $11$ are $\pm\delta$.
+3. **The $1$-cusps.** A $1$-cusp carries a marking if and only if $J^{\perp\ten}$ contains a $(-2)$ vector of $\ten$, if and only if some $\gent$-translate of the plane lies in $T_\Co$.
+   The four $1$-cusps whose closures contain cusp $1$ --- those of types $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{1,5\}$ in the type notation of [@Ste91, §4.3.15, printed p. 26] --- carry none; the remaining five, of types $\{2,4,5\}$, $\{3,4\}$, $\{3,5\}$, $\{4,5\}$ and $\{5,5\}$, each carry markings, and each has exactly $16$ classes of square $-2$ in its boundary @{term:def:lattice/lattice}.
+4. **Preservation along incidences.** If $(I, r)$ is incident to $(J, r)$, then $(I, r)$ is admissible exactly when $(J, r)$ is.
+   An admissible pair at a $0$-cusp extends to an admissible pair at an incident $1$-cusp if and only if that $1$-cusp carries a marking, so the extension fails exactly along the four incidences from a marked cusp $x\in\{2,3,4,5\}$ to the $1$-cusp of type $\{1,x\}$.
+   In particular the test is not preserved along the incidence at Sterk's cusp $3$ to the $1$-cusp $\{1,3\}$, and along the incidence at cusp $5$ to the $1$-cusp $\{1,5\}$.
+:::
+
+::: {.proof}
+
+**(1).** Let $I = \ZZ e$ and let $\alpha\in e^{\perp\ten}$ be a lift of $r$.
+Every lift is $\alpha + ke$ with $k\in\ZZ$, and $(\alpha + ke)^2 = \alpha^2$ because $\alpha\perp e$ and $e^2 = 0$; so the square of every lift equals $r^2$, and the same argument applies at a plane $J$, whose @{term:def:two-witnesses} $J$ pairs trivially with $J^{\perp\ten}$.
+If $r^2 = -2$, then $\alpha$ is a $(-2)$ vector of $\ten$, and by @cor:coble-root-orbit-unique(1) there is $g\in\gent$ with $g(\delta) = \alpha$, so some lift of $r$ lies in the $\gent$-orbit of $\delta$.
+Conversely, if a lift equals $g(\delta)$, then $r^2 = \delta^2 = -2$.
+For the @{term:def:reflection-in-a-vector/reflection}: a $(-2)$ vector $\alpha$ of $\ten$ has $s_\alpha(x) = x + (x, \alpha)\alpha$ for every $x$ of the @{term:def:metric-dual/dual-lattice} $\ten^*$, and $(x,\alpha)\in\ZZ$, so $s_\alpha$ maps every class of $A_{\ten} = \ten^*/\ten$ to itself; hence $s_\alpha$ lies in the @{term:def:mm-integral-spinor-data}, which is contained in $\gent$ by @prop:sterk-group-identification(2).
+This holds for every lift of $r$, each of which is again a $(-2)$ vector by the first paragraph; in contrast to the $(-4)$ roots, no discriminant condition on a lift intervenes (@lem:sterk-reflection-lift-criterion(3)).
+Finally, if $g(\delta) = \alpha\perp e$, then $g^{-1}$ carries the pair $(I, r)$ to the pair $(\ZZ g^{-1}(e), \bar\delta)$, where $\bar\delta$ is the @{term:def:codomain-of-a-map/image} of $\delta$ in $g^{-1}(e)^{\perp\ten}/\ZZ g^{-1}(e)$ and $g^{-1}(e)$ is an @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$.
+
+**(2).** A $0$-cusp $[I]$ carries a marking exactly when some root $r$ of $K_I$ has $r^2 = -2$: such an $r$ is admissible by (1), and an admissible $r$ has that square.
+For cusp $1$, @prop:sterk-cusp-quotients gives $K_{\eta_1} \cong U(2)\oplus E_8(2)$, in which every square is a multiple of $4$: a vector $ae'+bf'$ of the $U(2)$ summand has square $4ab$, and the $E_8(2)$ summand is twice an @{term:def:even-lattice}.
+So cusp $1$ carries no marking.
+For cusps $2$--$5$ the pairing $\delta\cdot\eta_j$ decides.
+Write $\ten$ in the @{term:def:based-module} $e, f, e', f', \alpha_1,\dots,\alpha_8$ of @prop:sterk-cusp-quotients, so that $u = e$, $w = f$ and $\delta = u-w$. Let $C$ be the $E_8$ @{term:def:cartan-matrix}, so this summand has Gram matrix $-2C$. Write $\bar\alpha_i$ for twice its @{term:def:dualizable-object/dual} @{term:def:based-module}, with the convention of @prop:coble-root-orbits-cusp-five:
+$$
+(\bar\alpha_i,\alpha_j)=2\delta_{ij},
+\qquad
+\bar\alpha_i=-\sum_j(C^{-1})_{ji}\alpha_j.
+$$
+Each of $\eta_2 = e'$, $\eta_3 = e'+f'+\bar\alpha_8$ and $\eta_4 = 2e'+f'+\bar\alpha_1$ lies in the $U(2)\oplus E_8(2)$ summand, on which $\delta$ vanishes, and $\eta_5 = 2e+2f+\bar\alpha_1$ has $U$-part $2u+2w$ with $\delta\cdot(2u+2w) = -2+2 = 0$ and $E_8(2)$-part on which $\delta$ vanishes.
+So $\delta\perp\eta_j$ for $j = 2,\dots,5$, the @{term:def:codomain-of-a-map/image} of $\delta$ in $K_{\eta_j}$ is a root of square $-2$, and $\delta$ itself marks the cusp; cusp $1$ is excluded by the @{term:def:lattice/lattice} type just given, so the marked cusps are exactly $2,3,4,5$ [@Ste91, Prop. 4.2.3, printed p. 16].
+The inventory of the admissible printed roots, with the identifications of the @{term:def:coxeter-vinberg-diagram/white} nodes with $\pm\delta$, is the first half of `computations/reports/coble_cusp-admissibility-run.txt`, which also verifies that the @{term:def:reflection-in-a-vector/reflection} in every lift $r + k\eta_j$, $-6\leq k\leq 6$, of every @{term:def:coxeter-vinberg-diagram/white} node lies in $\gent$.
+
+**(3).** The first [equivalence]{.other-sense} repeats the argument of (2) at a plane: a marking exists exactly when some root of $K_J$ has square $-2$, and the classes of square $-2$ of $K_J$ are exactly the @{term:def:codomain-of-a-map/images} of the $(-2)$ vectors of $\ten$ in $J^{\perp\ten}$, because every lift of such a class lies in $J^{\perp\ten}$ with the same square.
+For the second [equivalence]{.other-sense}, if $[J]$ carries a marking with lift $\alpha = g(\delta)$, then $\delta\perp g^{-1}(J)$, so the translate $g^{-1}(J)$ lies in $\delta^{\perp\ten} = T_\Co$; conversely a translate contained in $T_\Co$ is @{term:def:orthogonal-complement/orthogonal} to $\delta$, and $\delta$ is a $(-2)$ vector.
+For the exclusion of the four types containing $1$: if some translate $g(J)$ lies in $T_\Co$, then every @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of $g(J)$ lies in $T_\Co$ and has [even]{.other-sense} @{term:def:lattice-divisibility/divisibility} in $\ten$ by @prop:coble-isotropic-even-in-ten, so no line of the plane represents cusp $1$, and the type of the plane in the notation of [@Ste91, §4.3.15, printed p. 26] avoids $1$.
+The four $1$-cusps whose closures contain cusp $1$ are exactly the four of Sterk's first kind, built from two inequivalent @{term:def:isotropic-subspace/isotropic-vectors} (see [@Ste91, §4.3.16, printed p. 27]), and they are of types $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{1,5\}$: cusp $1$ is incident with four $1$-cusps [@AEGS25, Lemma 5.2, printed p. 610], all of the first kind, since none of the five remaining types listed at [@Ste91, §4.3.17, printed p. 28] contains $1$, and the four first-kind types are then forced by the incidence counts $4,2,3,4,5$.
+The verdicts, the counts of $16$ classes of square $-2$, and explicit $(-2)$ vectors in $J^{\perp\ten}$ witnessing them, are the second half of `computations/reports/coble_cusp-admissibility-run.txt`: the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of Sterk's five printed diagrams, with their @{term:def:two-witnesses/radicals} @{term:def:saturation/saturated} to planes, realize exactly the nine $1$-cusps of the diagram of [@Ste91, §4.4, Fig. 14, printed p. 28], with the incidences that figure shows, and the count of square-$(-2)$ classes is the same for every representative of a given type.
+At each of the five second-kind types the transcript exhibits a printed @{term:def:elliptic-subdiagram/parabolic-subdiagram} whose @{term:def:two-witnesses} is @{term:def:orthogonal-complement/orthogonal} to $\delta$, so that the plane of Sterk's representative and that @{term:def:two-witnesses} lies in $T_\Co$ and is marked by $\delta$ itself.
+
+**(4).** If $(I, r)$ is incident to $(J, r)$ with common lift $\alpha$, then $(I, r)$ is admissible exactly when $r^2 = -2$ exactly when $(J, r)$ is, by (1).
+For the extension statement, let $[I]$ be a marked $0$-cusp, so that after applying an element of $\gent$ the line is spanned by an @{term:def:isotropic-subspace/isotropic-vector} $e$ of $T_\Co$ and the marking is by $\delta$; let $[J]$ be incident to $[I]$.
+If some representative $J'$ of $[J]$ lies in $T_\Co$ and contains a vector of the class of $[I]$, then $I' \subset J' \subset T_\Co$ with $\delta\perp J'$, and the pair $(I', \bar\delta)$ is incident to the admissible pair $(J', \bar\delta)$.
+Such a $J'$ exists exactly when $[J]$ carries a marking, by (3), and the class of $[I]$ occurs among the lines of $J'$ because the type of $J'$ is the type of $[J]$.
+Conversely, if an admissible pair at $[I]$ is incident to a pair at $[J]$, then that pair is admissible by the first sentence, so $[J]$ carries a marking.
+The four failures are read off the cusp diagram: each marked cusp $x\in\{2,3,4,5\}$ is incident with exactly one $1$-cusp of a type containing $1$ [@Ste91, §4.4, Fig. 14, printed p. 28], that $1$-cusp is unmarked by (3), and every other incidence from $x$ ends at a marked $1$-cusp.
+:::
+
+::: {.remark #rmk:cusp-admissibility-reflection title="Reflections in admissible cusp roots"}
+
+At Sterk's cusps $3$ and $5$, the @{term:def:folding-bc} @{term:def:endomorphism-monoid/involutions} are composed with @{term:def:lattice/lattice} @{term:def:reflection-in-a-vector/reflections} (see [@AEGS25, Lemma 3.10, p. 594]). For admissible roots, by @thm:coble-cusp-admissibility(1) the @{term:def:reflection-in-a-vector/reflection} in every lift of a square-$(-2)$ root lies in $\gent$ unconditionally, the discriminant @{term:def:codomain-of-a-map/image} of a $(-2)$ @{term:def:reflection-in-a-vector/reflection} being trivial, so the lift-dependence that @lem:sterk-reflection-lift-criterion(3) records for the printed $(-4)$ roots at cusps $2$, $3$ and $4$ cannot arise for the marking.
+What fails at cusps $3$ and $5$ --- as at cusps $2$ and $4$ --- is the cusp-level extension along the incidence to the $1$-cusp of type $\{1,3\}$, respectively $\{1,5\}$, which carries no marking at all.
+The transcript `computations/reports/coble_cusp-admissibility-run.txt` also records, for every printed @{term:def:elliptic-subdiagram/parabolic-subdiagram}, which @{term:def:coxeter-vinberg-diagram/white} nodes descend along it; that datum is a datum of Sterk's frame rather than of the $\gent$-class, since it says only that the printed root is @{term:def:orthogonal-complement/orthogonal} to the printed @{term:def:two-witnesses}.
 :::
 
 ## The orbit map on $0$-cusps {#sec-cusp-orbit-map}
@@ -366,17 +537,6 @@ The @{term:def:group-orbit/orbit} map $\Phi$ is @{term:def:injective-map/injecti
 By @prop:cusp-map-separates-mod-two, $v\equiv v'\pmod{2T_\Co}$, so $\tfrac12 v - \tfrac12 v'\in T_\Co$ and the classes $v^* = \tfrac12 v + T_\Co$ and $v'^*$ of @prop:coble-primitive-isotropic-classes are equal. By @thm:coble-zero-cusp-count, parts 1 and 2, the map $\widetilde\Orth^+(T_\Co) v\mapsto v^*$ is @{term:def:injective-map/injective}. Hence $\widetilde\Orth^+(T_\Co) v = \widetilde\Orth^+(T_\Co) v'$.
 :::
 
-::: {.proposition #prop:cusp-map-onto-criterion title="Stable Coble cusps over the divisibility-two Enriques lines"}
-
-The @{term:conv:stable-subgroup/stable} cusp map $\Phi$ is a bijection onto the divisibility-$2$ cusps of $\bD(\ten)/\Gamma_\En$. Its composite with passage to the full Enriques quotient has a single @{term:def:codomain-of-a-map/image} point.
-:::
-
-::: {.proof}
-
-By @prop:cusp-map-surjective-on-classes, $v\mapsto[\eta(v)/2]$ identifies the @{term:conv:stable-subgroup/stable} Coble line @{term:def:group-orbit/orbits} with the nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$. For the @{term:def:mm-integral-spinor-data} in $\Orth(\ten)$, @thm:sterk-line-fibres identifies the divisibility-$2$ line @{term:def:group-orbit/orbits} with the same classes. Passing to its positive subgroup $\Gamma_\En$ @{term:def:group-orbit/preserves} these line @{term:def:group-orbit/orbits} by @thm:enriques-spinor-orbit-agreement. In both @{term:def:lattice/lattices} $-\mathrm{id}$ @{term:def:group-orbit/preserves} the component of the @{term:def:hsd-period-domain/period-domain} and acts trivially on the exponent-two @{term:def:metric-dual/discriminant-group}, so the two @{term:def:saturation/primitive} generators of a line define the same @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbit}. Under the two identifications $\Phi$ sends each divided class to the corresponding Enriques class. In the full @{term:def:group/group} the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of @{term:def:lattice-divisibility/divisibility} $2$ form one @{term:def:group-orbit/orbit} (see [@Ste91, Prop. 4.5]).
-
-:::
-
 ::: {.proposition #prop:cusp-map-surjective-on-classes title="The divisibility-$2$ classes are exactly the classes of the image of $\Phi$"}
 
 The classes of the vectors in the @{term:def:codomain-of-a-map/image} of $\Phi$ are exactly the $527$ nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$: $v\mapsto[\eta(v)/2]$ is a bijection from the $\widetilde\Orth^+(T_\Co)$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ onto them.
@@ -393,6 +553,17 @@ The @{term:def:codomain-of-a-map/image} has $527$ elements. $\Phi$ is @{term:def
 *There are exactly $527$.* $|A_{\ten}| = 2^{10}$ because $\det\ten = 2^{10}$ (@lem:primitive_embedding_eta's @{term:def:lattice/lattice}) and the count of nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$ is $527$, exactly as for $T_\Co$; both counts are computed from the Gram matrices in `computations/reports/coble_658-image-census-probe-run.txt`, the $T_\Co$ count reproducing the $527$ of @thm:coble-zero-cusp-count(2).
 
 Thus the @{term:def:codomain-of-a-map/image} realizes every nonzero @{term:def:discriminant/isotropic} @{term:def:lattice-discriminant-class/discriminant-class}.
+:::
+
+::: {.proposition #prop:cusp-map-onto-criterion title="Stable Coble cusps over the divisibility-two Enriques lines"}
+
+The @{term:conv:stable-subgroup/stable} cusp map $\Phi$ is a bijection onto the divisibility-$2$ cusps of $\bD(\ten)/\Gamma_\En$. Its composite with passage to the full Enriques quotient has a single @{term:def:codomain-of-a-map/image} point.
+:::
+
+::: {.proof}
+
+By @prop:cusp-map-surjective-on-classes, $v\mapsto[\eta(v)/2]$ identifies the @{term:conv:stable-subgroup/stable} Coble line @{term:def:group-orbit/orbits} with the nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$. For the @{term:def:mm-integral-spinor-data} in $\Orth(\ten)$, @thm:sterk-line-fibres identifies the divisibility-$2$ line @{term:def:group-orbit/orbits} with the same classes. Passing to its positive subgroup $\Gamma_\En$ @{term:def:group-orbit/preserves} these line @{term:def:group-orbit/orbits} by @thm:enriques-spinor-orbit-agreement. In both @{term:def:lattice/lattices} $-\mathrm{id}$ @{term:def:group-orbit/preserves} the component of the @{term:def:hsd-period-domain/period-domain} and acts trivially on the exponent-two @{term:def:metric-dual/discriminant-group}, so the two @{term:def:saturation/primitive} generators of a line define the same @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbit}. Under the two identifications $\Phi$ sends each divided class to the corresponding Enriques class. In the full @{term:def:group/group} the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of @{term:def:lattice-divisibility/divisibility} $2$ form one @{term:def:group-orbit/orbit} (see [@Ste91, Prop. 4.5]).
+
 :::
 
 So $\Phi$ embeds the $527$ $0$-cusps of the @{term:conv:stable-subgroup/stable} quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ (@thm:coble-zero-cusp-count(2), one $0$-cusp per nonzero @{term:def:descent-class/isotropic-class}, the @{term:def:injective-map/fibre} over one class being a single @{term:def:group-orbit/orbit}, by @thm:coble-integral-lifting-fibre(1), (2)) into the set of $\Gamma_\En$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of @{term:def:lattice-divisibility/divisibility} $2$ in $\ten$. The @{term:def:group-orbit/orbit} of such a vector $\tilde w$ is in the @{term:def:codomain-of-a-map/image} exactly when some $\gamma\in\Gamma_\En$ carries $\tilde w$ into $\eta(T_\Co)=k^{\perp\ten}$, that is, when
