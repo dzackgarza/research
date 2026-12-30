@@ -799,10 +799,12 @@ The chamber $\mcc$ is part of the datum of @def:labeled-centralizer-image. It is
 :::
 
 ::: {.definition #def:geometric-monodromy title="geometric monodromy group" defines="geometric monodromy group; gamma-co-2-geom|$\Gamma_{\Co,2}^{\mathrm{geom}}$; geometric monodromy groups"}
-Let $\mathfrak R_2^{\mathrm{node}}$ be the full analytic substack of $\mathfrak R_2$ whose geometric objects are the one-node Horikawa cover tuples of @prop:one-node-family and @prop:tuple-of-the-construction, with the labelled conjugacy type of @thm:reflected-pair-integral-gluing and a chosen @{term:def:hsd-period-domain/period} component. Its arrows are all @{term:def:isomorphism-of-objects/isomorphisms} of those tuples, not only changes of plane coordinates. It retains the actual cover, both @{term:def:endomorphism-monoid/involutions}, the relative Picard class and the contraction. The local marked families and connectedness are proved in @thm:B25.
+Let $\mathfrak R_2^{\mathrm{node}}$ be the full analytic substack of $\mathfrak R_2$ whose geometric objects are the one-node Horikawa cover tuples of @prop:one-node-family and @prop:tuple-of-the-construction, with the labelled conjugacy type of @thm:reflected-pair-integral-gluing and a chosen @{term:def:hsd-period-domain/period} component. Its arrows are all @{term:def:isomorphism-of-objects/isomorphisms} of those tuples, not only changes of plane coordinates. It retains the actual cover, both @{term:def:endomorphism-monoid/involutions}, the relative Picard class and the contraction.
 
 Define @{term:def:geometric-monodromy/gamma-co-2-geom} to be the @{term:def:codomain-of-a-map/image} of the fundamental @{term:def:group/group} of this analytic stack on the universal anti-invariant integral local system $\mathbf T$. A [base]{.other-sense} object and marking identify the @{term:def:codomain-of-a-map/image} with a subgroup of $\Orth(T_\Co)$, determined up to conjugacy. This is universal monodromy for this specified auxiliary cover-tuple problem. It is distinct by definition from the @{term:def:codomain-of-a-map/image} of a particular parameter family, from a member's chamber @{term:def:group-orbit/stabilizer}, and from the universal @{term:def:codomain-of-a-map/image} on the intrinsic $\mathcal K_2$ before their [comparisons]{.other-sense} are proved.
 :::
+
+The local marked families and connectedness needed to compare choices of marked object are proved in @thm:B25.
 
 Finally, the degree-$2$ marking gives an @{term:def:orthogonal-sum/orthogonal} decomposition $A_{T_{\mathrm{En}}} \cong A_{U(2)}\perp A_{E_8(2)}$, and hence the finite subgroup $P:=O(q_{U(2)})\cross O(q_{E_8(2)})$.
 
