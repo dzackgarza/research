@@ -37,8 +37,20 @@ The @{term:def:codomain-of-a-map/inverse-image} of an @{term:def:finite-locally-
 If $f$ is surjective, the @{term:def:pullback-of-divisor/pullback} $f^*D$ of a divisor $D$ on $X$ is the divisor on $S$ with $f^*\OO_X(D)=\OO_S(f^*D)$ [@Bea96, Fact I.1].
 :::
 
-::: {.definition #def:degree-line-bundle-curve title="Degree of a line bundle on a proper curve" defines="degree of a line bundle on a proper curve; degree|degree; initial-degree|Degree; degrees"}
+::: {.definition #def:degree-line-bundle-curve title="Degrees on curves and projective varieties" defines="degree of a line bundle on a proper curve; degree|degree; initial-degree|Degree; degrees; projective degree"}
 For a proper curve $C$ over a field and an @{term:def:finite-locally-free-module/invertible-sheaf} $L$ on $C$, its @{term:def:degree-line-bundle-curve/degree} is $\deg L=\chi(C,L)-\chi(C,\OO_C)$ [@stacks-0AYR].
+
+For a proper $d$-dimensional @{term:def:scheme-as-lrs/scheme} $Z$ over a field
+and an @{term:def:ample-line-bundle/ample-line-bundle} $L$, the
+@{term:def:degree-line-bundle-curve/degree} of $Z$ with respect to $L$ is
+$$
+\deg_L Z=(L^d\cdot Z)=d!\,[n^d]\,\chi(Z,L^{\otimes n}),
+$$
+where $[n^d]$ extracts the coefficient of $n^d$ in the Hilbert polynomial
+[@stacks-0BEW]. For $Z\subseteq\PP^N$ we use $L=\OO_Z(1)$ and call this
+number the @{term:def:degree-line-bundle-curve/projective-degree}.
+For a @{term:def:locally-closed-subset/locally-closed} variety in $\PP^N$ we take the
+@{term:def:degree-line-bundle-curve/projective-degree} of its closure.
 :::
 
 ::: {.definition #def:intersection-number-divisor-curve title="Intersection number of a divisor and a curve" defines="intersection number of a divisor and a curve; d-cdot-c|$D\cdot C$; intersection-number|intersection number; intersection numbers; initial-intersection-numbers|Intersection numbers"}
@@ -102,8 +114,8 @@ A @{term:def:resolution-of-base-points-of-a-pencil/resolution-of-the-base-points
 
 ::: {.definition #def:degree-of-plane-pencil title="Degree of a pencil of plane curves" defines="degree of a pencil of curves; degree|degree; pencil-of-plane-curves-of-degree-d|pencil of plane curves of degree $d$; degrees; initial-degrees|Degrees"}
 
-For a plane curve defined by a homogeneous equation $F=0$, the @{term:def:degree-of-polynomial/degree} of the curve is the @{term:def:degree-of-polynomial/degree} of $F$ (@def:degree-of-polynomial).
-A @{term:def:degree-of-plane-pencil/pencil-of-plane-curves-of-degree-d} is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of @{term:def:degree-of-plane-pencil/degree} $d$; the integer $d$ is its @{term:def:degree-of-plane-pencil/degree}, as in [@CD89, §5.6, on Halphen pencils].
+For a plane curve defined by a homogeneous equation $F=0$, the @{term:def:degree-line-bundle-curve/degree} of the curve is the @{term:def:degree-of-polynomial/degree} of $F$.
+A @{term:def:degree-of-plane-pencil/pencil-of-plane-curves-of-degree-d} is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of @{term:def:degree-of-polynomial/degree} $d$; the integer $d$ is its @{term:def:degree-of-plane-pencil/degree}, as in [@CD89, §5.6, on Halphen pencils].
 :::
 
 ::: {.definition #def:cremona-equivalence-of-sextics title="Cremona equivalence of nodal sextics" defines="Cremona equivalence of plane models; Cremona equivalent; Cremona equivalence class"}
@@ -458,7 +470,7 @@ $\deg(\pi)=1$. Thus the étale fundamental @{term:def:group/group} is trivial.
 @{term:not:divisor-adjunction/initial-adjunction} gives $K_X\sim0$ for a smooth quartic $X\subset\PP^3$,
 a smooth intersection of a quadric and a cubic in $\PP^4$, and a
 smooth intersection of three quadrics in $\PP^5$: in each case the
-sum of the defining [degrees]{.other-sense} equals the dimension of the ambient
+sum of the defining @{term:def:degree-of-polynomial/degrees} equals the dimension of the ambient
 @{term:def:projective-morphism-of-schemes} plus one. The standard cohomology sequence for a
 @{term:def:complete-intersection-variety} gives $H^1(X,\OO_X)=0$, so each is a @{term:def:k3-surface/k3-surface} (see [@Huy16, §1.2]). Their @{term:def:coble-polarization-classes/hyperplane-classes} have squares $4$, $6$ and
 $8$, respectively.
@@ -501,7 +513,7 @@ $$
 h^0(X,L)=\chi(X,L)=2+\frac{L^2}{2}.
 $$
 Thus $|L|$, when basepoint-free, maps to
-$\PP^{\,1+L^2/2}$. In @{term:def:degree-of-finite-morphism/degree} $4$ the map can be hyperelliptic,
+$\PP^{\,1+L^2/2}$. In @{term:def:degree-line-bundle-curve/degree} $4$ the map can be hyperelliptic,
 of @{term:def:degree-of-finite-morphism/degree} two onto a quadric, or birational onto a quartic surface;
 the @{term:def:numerical-polarization/degree} alone does not choose the model
 [@Huy16, §2.1; @Sai74, Thm. 5.2].

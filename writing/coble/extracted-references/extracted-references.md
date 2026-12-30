@@ -41,7 +41,7 @@ Michela Artebani, Alessandra Sarti. “Symmetries of Order four on @{term:def:k3
 Grigoriy Blekherman, Jonathan Hauenstein, John Christian Ottem, Kristian Ranestad, Bernd Sturmfels. “Algebraic boundaries of Hilbert’s SOS @{term:def:closed-cone/cones}” (2012). [@BHO+12] [PDF](<file:///home/dzack/Zotero/storage/ECK574NP/Blekherman%20et%20al.%20-%202011%20-%20Algebraic%20boundaries%20of%20Hilbert%27s%20SOS%20cones.pdf>).
 
 - Identifies the Zariski closure of the extreme nonnegative ternary sextics outside the sums-of-squares @{term:def:closed-cone/cone} with the Severi variety of rational plane sextics. Computes its dimension $17$ and [degree]{.other-sense} $26\,312\,976$ in $\mathbf P^{27}$. Thm. 2.
-- Determines the unique nondiscriminant component of the algebraic boundary of each SOS @{term:def:closed-cone/cone} for ternary sextics and quaternary quartics. Their [degrees]{.other-sense} are $83\,200$ and $38\,475$, respectively. Thm. 1.
+- Determines the unique nondiscriminant component of the algebraic boundary of each SOS @{term:def:closed-cone/cone} for ternary sextics and quaternary quartics. Their @{term:def:degree-line-bundle-curve/degrees} are $83\,200$ and $38\,475$, respectively. Thm. 1.
 
 ## CD12 {#sec-coble-extracted-cd12}
 

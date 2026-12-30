@@ -2,7 +2,7 @@
 
 ## The main theorem
 
-The degree-six polarized Enriques model arising from Enriques' original construction has a stable-pair compactification described for a four-dimensional subfamily [@Sch22]. The full family has dimension ten. Numerical @{term:def:degree-line-bundle-curve/degree} two is the smallest positive @{term:def:numerical-polarization/degree} for an Enriques @{term:def:numerical-polarization/polarization}. Its universal K3 cover also has a nonsymplectic @{term:def:endomorphism-monoid/involution} whose fixed locus contains a curve, so the stable-pair theory of @{term:def:k3-surface/k3-surfaces} with such @{term:def:endomorphism-monoid/involutions} applies [@AE22].
+The degree-six polarized Enriques model arising from Enriques' original construction has a stable-pair compactification described for a four-dimensional subfamily [@Sch22]. The full family has dimension ten. Numerical @{term:def:numerical-polarization/degree} two is the smallest positive @{term:def:numerical-polarization/degree} for an Enriques @{term:def:numerical-polarization/polarization}. Its universal K3 cover also has a nonsymplectic @{term:def:endomorphism-monoid/involution} whose fixed locus contains a curve, so the stable-pair theory of @{term:def:k3-surface/k3-surfaces} with such @{term:def:endomorphism-monoid/involutions} applies [@AE22].
 
 ::: {.theorem #thm:fen2_main title="Compactification of $\fentwo$"}
 

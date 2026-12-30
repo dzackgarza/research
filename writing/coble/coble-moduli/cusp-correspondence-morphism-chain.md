@@ -14,7 +14,7 @@ tags:
 
 ::: {.proposition #prop:fen2-forgetful-maps title="The two morphisms out of $\fentwo$"}
 
-Let $\fttz=\bD(\tdp)/\Gamma_\dP$ be the moduli space of @{term:def:k3-surface/k3-surfaces} of [degree]{.other-sense} $4$ with a del Pezzo @{term:def:endomorphism-monoid/involution} (see [@AEGS25, §1, Def. 2.7]).
+Let $\fttz=\bD(\tdp)/\Gamma_\dP$ be the moduli space of @{term:def:k3-surface/k3-surfaces} of @{term:def:numerical-polarization/degree} $4$ with a del Pezzo @{term:def:endomorphism-monoid/involution} (see [@AEGS25, §1, Def. 2.7]).
 
 1. The inclusion $\bD(T_\En)\subset\bD(\tdp)$ induces a finite, generically @{term:def:injective-map/injective} @{term:def:cells/morphism} $\fentwo\to\fttz$, and $\fentwo$ is the normalization of a @{term:def:closed-subvariety} of $\fttz$ [@AEGS25, Lemma 2.8].
 2. The inclusion $\gent\subseteq\Gamma^K_\En$ of a subgroup of finite @{term:def:index} induces a @{term:def:cells/morphism} $\fentwo\to F_{(10,10,0)}=\bD(T_\En)/\Gamma^K_\En$ of @{term:def:degree-of-finite-morphism/degree} $2^7\cdot17\cdot31$ [@AEGS25, §2.3; @Ste91, Rem. 2.12].

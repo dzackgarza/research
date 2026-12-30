@@ -149,7 +149,7 @@ The normalized semitoroidal [comparison]{.other-sense} and projectivity are esta
 
 ## Questions with worked answers
 
-For Scattone's odd-prime case, @qst:scattone-prime-boundary-curves asks for the multiplicities of $Y_1(1)$ and $Y_1(q)$ in the boundary. @prop:scattone-prime-boundary-count expresses each as a sum over plane @{term:def:group-orbit/orbits} for the specified @{term:def:degree-of-finite-morphism/degree}.
+For Scattone's odd-prime case, @qst:scattone-prime-boundary-curves asks for the multiplicities of $Y_1(1)$ and $Y_1(q)$ in the boundary. @prop:scattone-prime-boundary-count expresses each as a sum over plane @{term:def:group-orbit/orbits} for the specified @{term:def:numerical-polarization/degree}.
 
 For a genus-one degeneration, @ex:genus-one-monodromy-powers answers @qst:genus-one-monodromy-types by expressing the integral monodromy in the generators $S$ and $T$ and computing the @{term:def:nilpotency-index} after @{term:def:base-scheme/base-change}.
 

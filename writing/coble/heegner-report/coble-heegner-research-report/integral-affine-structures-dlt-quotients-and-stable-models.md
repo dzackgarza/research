@@ -104,7 +104,7 @@ The retained component, its gluing and branch-point coordinates, and the direct 
 ::: {.proof}
 - **<1>1.** The zero diagram is $\widetilde D_{16}$, with its positive null monodromy vector. Figure 9 identifies this maximal-parabolic diagram as $1$-cusp $245$. Discarding the irrelevant connected components gives the normalized K3 stable-component type $\widetilde D_{16}$ [@AEGS25, Figure 9 and §7.2].
 - **<1>2.** Figure 4 draws $245$ with one rectangular border; the double rectangles in that figure are $12,13,14,15$. Figure 3 and the paragraph following it associate the single rectangle with $(8,6,0)_0$, whose Type II segment is fixed, and distinguish it from the segment-flipping case $(8,8,0)_0$. Proposition 4.8 then gives component preservation, four fixed points on every [elliptic]{.other-sense} double curve, and no other fixed points on $X_0$. [@AEGS25, Figures 3--4 and Proposition 4.8.]
-- **<1>3.** Apply <1>2 to the assumed length-one @{term:def:dlt-model/half-divisor-model}. Each $V_i$ is preserved, not exchanged. The quotient map $E\to D_i$ has @{term:def:degree-line-bundle-curve/degree} two, with exactly four simple branch points, and Riemann--Hurwitz reads
+- **<1>3.** Apply <1>2 to the assumed length-one @{term:def:dlt-model/half-divisor-model}. Each $V_i$ is preserved, not exchanged. The quotient map $E\to D_i$ has @{term:def:degree-of-finite-morphism/degree} two, with exactly four simple branch points, and Riemann--Hurwitz reads
   $$
   0=2g(E)-2=2(2g(D_i)-2)+4,
   $$
@@ -184,8 +184,8 @@ Then:
   $$
   0\to\mathcal L^{\otimes m}\xrightarrow{t}\mathcal L^{\otimes m}\to L^{\otimes m}\to0.
   $$
-  Its long @{term:def:exact-pair}, together with <1>1, gives both $H^i(Z,L^{\otimes m})=0$ for $i>0$ and the required restriction @{term:def:isomorphism-of-objects/isomorphism} in @{term:def:degree-line-bundle-curve/degree} $m$.
-  In @{term:def:degree-line-bundle-curve/degree} zero, proper flatness and the connected integral generic @{term:def:base-scheme/fibre} give $H^0(\mathcal Z,\mathcal O_{\mathcal Z})=A$, while connectedness, reducedness and projectivity of $Z$ give $H^0(Z,\mathcal O_Z)=\bC$.
+  Its long @{term:def:exact-pair}, together with <1>1, gives both $H^i(Z,L^{\otimes m})=0$ for $i>0$ and the required restriction @{term:def:isomorphism-of-objects/isomorphism} in @{term:def:graded-object/degree} $m$.
+  In @{term:def:graded-object/degree} zero, proper flatness and the connected integral generic @{term:def:base-scheme/fibre} give $H^0(\mathcal Z,\mathcal O_{\mathcal Z})=A$, while connectedness, reducedness and projectivity of $Z$ give $H^0(Z,\mathcal O_Z)=\bC$.
   Restriction identifies these unit components and [preserves]{.other-sense} multiplication. Taking a Veronese does not change relative Proj, and relative Proj @{term:def:relative-evaluation/commutes} with this @{term:def:base-scheme/base-change}, proving the second assertion.
 - **<1>3.** Apply Fujino's relative basepoint-free theorem to $(\mathcal Z,0)$ with $\mathcal L$ and real coefficient $a=1$: $\mathcal L$ is relatively @{term:def:nef-cone/nef} and $\mathcal L-K_{\mathcal Z}$ is relatively @{term:def:nef-cone/nef} and log big over $C$.
   Consequently $\mathcal O_{\mathcal Z}(m\mathcal L)$ is relatively generated for $m\gg0$ [@Fuj14, Theorem 1.16], so its central restriction $L$ is semiample.

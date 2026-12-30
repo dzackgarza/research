@@ -143,7 +143,7 @@ Let $\mcm_{\mathrm{Enr}}\subset\Gamma_{\mathrm{Enr}}\backslash\bD(\ten)$ be the 
 
 ::: {.proof}
 
-Items 1 and 2 are the cited results. For item 3, $\tilde J^{\perp}/\tilde J\cong(8,6,0)_0$ by @lem:1_cusp_correspondence. Its discriminant @{term:def:group/group} has order $2^6$, and the @{term:def:metric-dual/discriminant-group} of $E_8(2)$ has order $2^8$. So $\tilde J$ is not in the @{term:def:group-orbit/orbit} of $P_1$, and by item 1 its boundary curve is $X$.
+Items 1 and 2 are the cited results. For item 3, $\tilde J^{\perp}/\tilde J\cong(8,6,0)_0$ by @lem:1_cusp_correspondence. Its @{term:def:metric-dual/discriminant-group} has order $2^6$, and the @{term:def:metric-dual/discriminant-group} of $E_8(2)$ has order $2^8$. So $\tilde J$ is not in the @{term:def:group-orbit/orbit} of $P_1$, and by item 1 its boundary curve is $X$.
 :::
 
 ::: {.lemma #lem:cusp_map_dP title="Images in the del Pezzo lattice"}

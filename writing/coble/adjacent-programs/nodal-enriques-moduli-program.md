@@ -132,7 +132,7 @@ For every cusp and admissible monodromy invariant $\lambda$, use the polarized i
 
 ::: {.proposition #prop:nodal-transcendental-not-two-elementary title="$T_{\Nod}$ is not $2$-elementary"}
 
-The discriminant @{term:def:group/group} of $T_{\Nod} = \generators{4}\oplus U\oplus E_8(2)$ is
+The @{term:def:metric-dual/discriminant-group} of $T_{\Nod} = \generators{4}\oplus U\oplus E_8(2)$ is
 $$
 A^\sharp_{T_{\Nod}} \cong \ZZ/4\ZZ\oplus(\ZZ/2\ZZ)^{8},
 $$
@@ -176,7 +176,7 @@ This supplies an [arithmetic]{.other-sense} method for the full-group @{term:def
 1. Let $Q$ be the quadratic form of @{term:def:coxeter-subdiagram/rank} $10$ of the Dynkin diagram $T_{2,4,6}$, let $W$ be its @{term:def:weyl-group}, and let $\overline W(2)$ be the unique normal subgroup of $W$ that contains the $2$-congruence subgroup $W(2)$ and has $W/\overline W(2)\cong\mathrm{Sp}(8,\mathbb F_2)$.
    Over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\notin\theset{2,3,5,7,17}$, the @{term:def:endomorphism-monoid/automorphism-group} of a generic @{term:def:nodal-enriques-surface/nodal} @{term:def:enriques-surface} is isomorphic to $\overline W(2)$, and any two [nonsingular]{.other-sense} rational curves on a generic @{term:def:nodal-enriques-surface} differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
 
-2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano @{term:def:numerical-polarization/polarization} $H$ whose @{term:def:cells/morphism} $\varphi_H\colon X\to\PP^5$ maps $X$ onto a @{term:def:polarization/nondegenerate} surface (@def:nondegenerate-projective-variety) of [degree]{.other-sense} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
+2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano @{term:def:numerical-polarization/polarization} $H$ whose @{term:def:cells/morphism} $\varphi_H\colon X\to\PP^5$ maps $X$ onto a @{term:def:polarization/nondegenerate} surface (@def:nondegenerate-projective-variety) of @{term:def:degree-line-bundle-curve/degree} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
 
 3. Let $S$ be the @{term:def:nodal-enriques-surface} of a quartic symmetroid $D\subset\PP^3$, let $X$ be the @{term:def:nodal-enriques-surface/nodal} quartic double solid ramified in $D$, and let $X^+$ be a small resolution of $X$.
    Let $\mathcal A_S\subset D^b(S)$ be the @{term:def:orthogonal-complement/orthogonal} subcategory of the completely @{term:def:orthogonal-complement/orthogonal} exceptional collection $\theset{\mathcal O_S(-F_i^+)}_{i=1}^{10}$, where $F_i^+$ is the half-fibre of the $i$-th [elliptic]{.other-sense} pencil on $S$ corresponding to $X^+$ as in [@IK15, Remark 4.4].

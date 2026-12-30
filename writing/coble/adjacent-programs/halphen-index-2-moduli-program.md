@@ -191,7 +191,7 @@ point is zero, a contradiction.
 If a line bundle $\mathcal O_Y(D)$ has finite @{term:def:group-orbit/orbit}, choose $n>0$
 with $t_{na}^*\mathcal O_Y(D)\simeq\mathcal O_Y(D)$. Represent its
 restriction to the geometric generic @{term:def:base-scheme/fiber} by $\sum_i d_i[P_i]$.
-Its @{term:def:degree-of-finite-morphism/degree} is $d=\sum_i d_i=D\cdot F$. @{term:def:pullback-of-divisor/initial-pullback} replaces $P_i$ by
+Its @{term:def:degree-line-bundle-curve/degree} is $d=\sum_i d_i=D\cdot F$. @{term:def:pullback-of-divisor/initial-pullback} replaces $P_i$ by
 $P_i-na$, so the difference of the two divisor classes corresponds
 to $-dna$ in the degree-zero Picard @{term:def:group/group}, by the degree-and-sum
 criterion [@Sil09, III, Cor. 3.5, p. 63]. Thus $dna=0$, forcing
@@ -261,7 +261,7 @@ positive intersection with an @{term:def:ample-line-bundle} divisor), whereas
 Riemann--Roch and Serre duality give
 $h^0(L)+h^0(L^{-1})\geq\chi(L)=2$.
 Thus the finite-orbit claim holds for numerical classes as well.
-A big class has positive generic-fiber @{term:def:degree-of-finite-morphism/degree}.
+A big class has positive generic-fiber @{term:def:degree-line-bundle-curve/degree}.
 :::
 
 Consequently the proposed functorially chosen @{term:def:numerical-polarization/polarizing} divisor in

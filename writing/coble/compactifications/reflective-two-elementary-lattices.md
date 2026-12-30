@@ -37,7 +37,7 @@ This is stated in [@Ale22, §1], where the bound $r\leq 20$ or $r = 22$ is attri
 
 ::: {.proof}
 
-The discriminant @{term:def:group/group} $(\ZZ/2)^a$ is a quotient of $\dualof{S}\cong\ZZ^r$, so $a\leq r$.
+The @{term:def:metric-dual/discriminant-group} $(\ZZ/2)^a$ is a quotient of $\dualof{S}\cong\ZZ^r$, so $a\leq r$.
 The bound on $r$ is [@Ess96, Thm. 1]: no @{term:def:lattice/lattice} of @{term:def:signature} $(n,1)$ with $n\geq 22$ or $n = 20$ has a @{term:def:reflection-group} of finite @{term:def:index}, and here $r = n+1$.
 Finiteness follows because an @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} is determined by its @{term:def:signature} and $(r,a,\delta)$ (@thm:two-elementary-classification), and $\delta\in\theset{0,1}$.
 :::

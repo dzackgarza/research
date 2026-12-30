@@ -291,9 +291,9 @@ Let $S$ be @{term:def:picard-general-coble}, and identify $\Pic(X)$ with $\Pic(S
 For the @{term:def:unnodal-coble-point-set/unnodal-coble-surfaces} the inclusion $\Aut(S)\supseteq W_{10}(2)$, with $W_{10}(2)$ the subgroup of the @{term:def:weyl-group} of $E_{10}$ that acts trivially on $E_{10}/2E_{10}$, is [@CD12, Thm. 3.5, arXiv v2 p. 20], and the equality for a general surface is stated in [@CD12, Remark after the proof of Thm. 3.5, arXiv v2 p. 24].
 
 
-(1) By @thm:k3-aut-fibre-product, $\varphi\mapsto(\varphi_*|_{\Pic(X)},\varphi_*|_{T_X})$ is an @{term:def:isomorphism-of-objects/isomorphism} from $\Aut(X)$ onto the @{term:def:base-scheme/fibre-product} $P_S\times_QG_X$.
+(1) By @thm:k3-aut-fibre-product, $\varphi\mapsto(\varphi_*|_{\Pic(X)},\varphi_*|_{T_X})$ is an @{term:def:isomorphism-of-objects/isomorphism} from $\Aut(X)$ onto the @{term:def:pullback-square/fibre-product} $P_S\times_QG_X$.
 By @lem:coble-hodge-isometries, $G_X=\theset{\pm\id}$. The @{term:def:group/group} $A_{T_X}$ is $2$-elementary, so $-\id$ acts trivially on it and $b(\pm\id)=1$.
-The @{term:def:base-scheme/fibre-product} is therefore $\ker a\times\theset{\pm\id} = A_1\times\theset{\pm\id}$, and $\sigma$ is the element $(\id,-\id)$ by @lem:coble-hodge-isometries.
+The @{term:def:pullback-square/fibre-product} is therefore $\ker a\times\theset{\pm\id} = A_1\times\theset{\pm\id}$, and $\sigma$ is the element $(\id,-\id)$ by @lem:coble-hodge-isometries.
 
 (2) *The inclusion $\supseteq$.* Let $g'\in\Gamma_2$ and $g\definedas\id_{\ZZ K_S}\perp g'$.
 The @{term:def:metric-dual/dual-lattice} of $\Pic(X) = \Pic(S)(2)$ is $\tfrac12\Pic(X)$, so $A_{\Pic(X)}\cong\Pic(S)/2\Pic(S)$, and $g$ acts trivially on it. So $g\in\widetilde\Orth(\Pic(X))$.

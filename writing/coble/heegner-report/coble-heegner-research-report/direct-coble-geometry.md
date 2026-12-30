@@ -118,7 +118,7 @@ f(x,y)={}&29x^4y^4+23x^4y^2+19x^4
 \end{aligned}
 $$
 
-Each monomial of $f$ has [exponents]{.other-sense} at most $4$ in each variable and [even]{.other-sense} total @{term:def:degree-line-bundle-curve/degree}, so $f$ is a $\tau$-invariant section of $\mathcal O_Y(4,4)$.
+Each monomial of $f$ has [exponents]{.other-sense} at most $4$ in each variable and [even]{.other-sense} total @{term:def:degree-of-polynomial/degree}, so $f$ is a $\tau$-invariant section of $\mathcal O_Y(4,4)$.
 The constant term of $f$ is $0$, and its quadratic part $x^2+xy+2y^2$ has discriminant $1-8=-7\ne0$.
 So by @lem:node-condition the curve $B=(f=0)$ has an @{term:def:nodal-curve} at the $\tau$-fixed point $p=(0,0)$.
 

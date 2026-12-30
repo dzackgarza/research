@@ -132,7 +132,7 @@ The second statement is @cor:pf-unipotent-monodromy(3) applied to the single Jor
 
 ::: {.question #qst:braid-monodromy-on-homology title="How does a braid of branch values act on the homology of the covering curve?"}
 
-Fix a projection $x\colon C_t\to\PP^1$ of a family of smooth connected @{term:def:projective-variety/projective} curves over a punctured disc. Suppose its @{term:def:degree-line-bundle-curve/degree} is constant and its distinct branch values move without collision. A positive @{term:def:based-loop} in the parameter traces a braid of branch values. Which braids lift to the reference cover? What determines the lift for the given family? From the lift, how can one compute an integral matrix on $H_1(C_{t_0},\ZZ)$ and its Jordan form over $\CC$, including for covers of @{term:def:degree-of-finite-morphism/degree} greater than two?
+Fix a projection $x\colon C_t\to\PP^1$ of a family of smooth connected @{term:def:projective-variety/projective} curves over a punctured disc. Suppose its @{term:def:degree-of-finite-morphism/degree} is constant and its distinct branch values move without collision. A positive @{term:def:based-loop} in the parameter traces a braid of branch values. Which braids lift to the reference cover? What determines the lift for the given family? From the lift, how can one compute an integral matrix on $H_1(C_{t_0},\ZZ)$ and its Jordan form over $\CC$, including for covers of @{term:def:degree-of-finite-morphism/degree} greater than two?
 :::
 
 ::: {.construction #cons:branch-braid-lift title="Lifting the braid with its action on the sheets" defines="lift of a branch braid"}

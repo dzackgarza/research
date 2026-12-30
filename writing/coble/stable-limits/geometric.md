@@ -18,7 +18,7 @@ Squaring $C\sim-2K_S$ and using @lem:coble-boundary-disjoint and @lem:coble-boun
 Since $S$ is rational, Noether's formula gives $e(S)=12-K_S^2$ and the divisor classes span second cohomology, of @{term:def:rank-of-free-module/rank} $e(S)-2$.
 The bound on $n$ is [@DK25, Corollary 9.1.5].
 By [@DK25, Proposition 9.1.3] there is a plane contraction with the asserted double-point centres.
-Pushing forward the anti-bicanonical class gives [degree]{.other-sense} six.
+Pushing forward the anti-bicanonical class gives @{term:def:degree-of-plane-pencil/degree} six.
 Each noncontracted component is rational by @lem:coble-boundary-rational and birationality.
 Each blowup lowers the @{term:def:canonical-bundle/canonical} square by one, so $9-N=-n$.
 :::

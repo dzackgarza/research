@@ -307,7 +307,7 @@ For a @{term:def:scheme-as-lrs/scheme} $Y$, @{term:def:projective-morphism-of-sc
 :::
 
 ::: {.definition #def:degree-of-finite-morphism title="Degree of a finite morphism of curves" defines="degree of a finite morphism; degree of a finite morphism of curves; degree; degrees; initial-degree|Degree"}
-Let $f\colon X\to Y$ be a finite dominant @{term:def:cells/morphism} of integral curves and $K(X),K(Y)$ their function fields. The @{term:def:degree-of-finite-morphism/degree} of $f$ is the field-extension @{term:def:degree-of-finite-morphism/degree} $[K(X):K(Y)]$ (@def:degree-of-field-extension) [@Har77, Chapter II, §6].
+Let $f\colon X\to Y$ be a finite dominant @{term:def:cells/morphism} of integral curves and $K(X),K(Y)$ their function fields. The @{term:def:degree-of-finite-morphism/degree} of $f$ is the field-extension @{term:def:degree-of-field-extension/degree} $[K(X):K(Y)]$ [@Har77, Chapter II, §6].
 More generally, for a dominant @{term:def:cells/morphism} of integral @{term:def:scheme-as-lrs/schemes} locally of finite type with finite extension of function fields, we use the same formula for the generic @{term:def:degree-of-finite-morphism/degree} (see [@stacks-02NV, Definition 29.52.8]). For a @{term:def:finite-locally-free-module/finite-locally-free} @{term:def:cells/morphism} the @{term:def:degree-of-finite-morphism/degree} is the @{term:def:finite-locally-free-module/rank} of $f_*\mathcal O_X$ when this @{term:def:finite-locally-free-module/rank} is constant [@stacks-02K9, Definition 29.49.1].
 :::
 

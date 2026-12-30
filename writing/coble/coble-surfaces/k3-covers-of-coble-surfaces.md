@@ -106,7 +106,7 @@ $$
 and combining $\chi(\OO_X) = 1 - h^1(\OO_X) + h^2(\OO_X)$ with $h^1(\OO_X) = 0$ gives $p_g(X) = h^2(\OO_X) = 1$.
 A @{term:def:smooth-projective-surface} with $\omega_X\cong\OO_X$ and $h^1(\OO_X) = 0$ is a @{term:def:k3-surface/k3-surface}, which is the first claim.
 
-For the @{term:def:intersection-number-divisor-curve/intersection-numbers}, $\pi$ is finite of @{term:def:graded-object/degree} $2$, so $\pi_*\pi^{*} = 2$ on divisor classes, and the projection formula gives
+For the @{term:def:intersection-number-divisor-curve/intersection-numbers}, $\pi$ is finite of @{term:def:degree-of-finite-morphism/degree} $2$, so $\pi_*\pi^{*} = 2$ on divisor classes, and the projection formula gives
 $$
 \pi^{*}D\cdot\pi^{*}D' = D\cdot\pi_*\pi^{*}D' = D\cdot 2D' = 2(D\cdot D')
 .
@@ -133,7 +133,7 @@ $$
 ::: {.proof}
 
 If $f^*D = 0$ then $2D = f_* f^* D = 0$, and $\Pic(S)\cong\latI_{1, 10}$ is @{term:def:torsion-free-module/torsion-free}, so $D = 0$; thus $f^*$ is @{term:def:injective-map/injective}.
-As $f$ has @{term:def:graded-object/degree} $2$, one has $f_* f^* = 2$, and the projection formula gives, for all $D, D'\in\Pic(S)$,
+As $f$ has @{term:def:degree-of-finite-morphism/degree} $2$, one has $f_* f^* = 2$, and the projection formula gives, for all $D, D'\in\Pic(S)$,
 $$
 \qty{f^*D \cdot f^*D'} = D \cdot f_* f^* D' = D\cdot 2D' = 2\qty(D\cdot D')
 .

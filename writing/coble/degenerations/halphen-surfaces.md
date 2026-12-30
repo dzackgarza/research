@@ -172,7 +172,7 @@ For $n = 1$ it is $9$, the number of moduli of general Halphen surfaces of @{ter
 :::
 
 ::: {.proof}
-The vanishings in @{term:def:degree-line-bundle-curve/degrees} zero and two are [@DK25, Proposition 9.1.8].
+The vanishings in @{term:def:graded-object/degrees} zero and two are [@DK25, Proposition 9.1.8].
 Riemann--Roch gives $\chi(\Theta_{V/k})=2K_V^2-10\chi(\OO_V)=-2n-10$, giving the remaining dimension.
 For deformations preserving the branch divisor use the logarithmic tangent sequence
 $$

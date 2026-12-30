@@ -169,7 +169,7 @@ Put $s\definedas g|_S$ and $t\definedas g|_T$.
 Then $s\in P_S$ because $\Amp(X)\iscontainedin S\tensor\RR$, and $t\in G_X$ because $H^{2,0}(X)\iscontainedin T\tensor\CC$ by @prop:k3-ns-transcendental (3).
 By @cor:lifting-unimodular, $\bar s\circ\gamma=\gamma\circ\bar t$ in the bilinear @{term:def:metric-dual/discriminant-groups}.
 The forgetful map $\Orth(A_{S,q})\to\Orth(A_S)$ is a monomorphism and $\gamma_q$ has the same underlying map as $\gamma$ (@def:discriminant-rep, @cor:lifting-unimodular).
-So the condition is equivalent to $a(s)=b(t)$, and $(s,t)$ lies in the @{term:def:base-scheme/fibre-product}.
+So the condition is equivalent to $a(s)=b(t)$, and $(s,t)$ lies in the @{term:def:pullback-square/fibre-product}.
 The pair determines $g$ by the uniqueness clause of @thm:automorphism-lifting-criterion.
 
 Conversely, let $(s,t)\in P_S\times G_X$ with $a(s)=b(t)$.
@@ -188,7 +188,7 @@ In @not:k3-automorphism-data, put $A_1\definedas\ker a=P_S\intersect\widetilde\O
 
 ::: {.proof}
 
-In the @{term:def:base-scheme/fibre-product} of @thm:k3-aut-fibre-product, the pairs with second component $1$ are the pairs $(s,1)$ with $a(s)=b(1)=1$, that is, $s\in A_1$.
+In the @{term:def:pullback-square/fibre-product} of @thm:k3-aut-fibre-product, the pairs with second component $1$ are the pairs $(s,1)$ with $a(s)=b(1)=1$, that is, $s\in A_1$.
 The pairs with first component $1$ are the pairs $(1,t)$ with $b(t)=1$.
 Since $\gamma_q$ is an @{term:def:isomorphism-of-objects/isomorphism} and $\Orth(A_{T,q})\to\Orth(A_T)$ is a monomorphism, $b(t)=1$ if and only if $\bar t=1$ in $\Orth(A_T)$.
 :::
@@ -400,11 +400,11 @@ In @cons:k3-aut-group-generators:
 (1) The action of $P_S$ on $H$ is transitive, and the @{term:def:group-orbit/stabilizer} of $1$ is $\ker a=N$; so $[P_S:N]=\abs{H}$.
 @lem:schreier-stabilizer, applied to this action with the point $1$ and the elements $r_h$, gives $N=\generators{Y_N}$.
 
-(2) A pair $(s,t)$ in the @{term:def:base-scheme/fibre-product} has $b(t)=a(s)\in H$, so $t\in K$.
+(2) A pair $(s,t)$ in the @{term:def:pullback-square/fibre-product} has $b(t)=a(s)\in H$, so $t\in K$.
 For $t\in K$ there is $s\in P_S$ with $a(s)=b(t)$, so the projection is onto $K$.
 Its @{term:def:kernel-cokernel} is the set of pairs $(s,1)$ with $a(s)=1$, that is, $N\times\theset{1}$.
 
-(3) Let $(s,t)$ be in the @{term:def:base-scheme/fibre-product}.
+(3) Let $(s,t)$ be in the @{term:def:pullback-square/fibre-product}.
 By (2), $t\in K$, so $t$ is a word $\omega$ in the $t_i^{\pm1}$.
 The same word $\omega$ in the pairs $(s_i,t_i)^{\pm1}$ has second component $t$.
 So $(s,t)\,\omega^{-1}$ lies in $N\times\theset{1}$, which the pairs $(n,1)$ with $n\in Y_N$ generate by (1).

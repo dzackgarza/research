@@ -415,11 +415,11 @@ In particular $K(M) = \QQ$ exactly when $m_{st}\in\theset{2,3,\infty}$ for all $
 
 ::: {.proof}
 
-Choose $\zeta=\zeta_{2m}=\exp(\pi i/m)$. Then $\zeta+\zeta^{-1}=2\cos(\pi/m)$. Complex conjugation restricts to the order-two automorphism $\zeta\mapsto\zeta^{-1}$ of $\QQ(\zeta)$, whose [degree]{.other-sense} over $\QQ$ is $\varphi(2m)$. The element $\zeta$ satisfies
+Choose $\zeta=\zeta_{2m}=\exp(\pi i/m)$. Then $\zeta+\zeta^{-1}=2\cos(\pi/m)$. Complex conjugation restricts to the order-two automorphism $\zeta\mapsto\zeta^{-1}$ of $\QQ(\zeta)$, whose @{term:def:degree-of-field-extension/degree} over $\QQ$ is $\varphi(2m)$. The element $\zeta$ satisfies
 $$
 T^2-(\zeta+\zeta^{-1})T+1=0
 $$
-over $\QQ(\zeta+\zeta^{-1})$. Since $m\ge2$, $\zeta$ is nonreal, whereas this latter field is real. The extension therefore has [degree]{.other-sense} two, and $\QQ(\zeta+\zeta^{-1})$ is the fixed field of conjugation. Every conjugate of $\zeta+\zeta^{-1}$ has the form $\zeta^a+\zeta^{-a}$ and is real, so this is the [maximal]{.other-sense} totally real subfield. Its [degree]{.other-sense} is $\varphi(2m)/2$.
+over $\QQ(\zeta+\zeta^{-1})$. Since $m\ge2$, $\zeta$ is nonreal, whereas this latter field is real. The extension therefore has @{term:def:degree-of-field-extension/degree} two, and $\QQ(\zeta+\zeta^{-1})$ is the fixed field of conjugation. Every conjugate of $\zeta+\zeta^{-1}$ has the form $\zeta^a+\zeta^{-a}$ and is real, so this is the [maximal]{.other-sense} totally real subfield. Its @{term:def:degree-of-field-extension/degree} is $\varphi(2m)/2$.
 
 For [even]{.other-sense} $n\ge4$, the equality $\varphi(n)=2$ holds exactly for $n=4,6$. Indeed, every prime $p\mid n$ has $p-1\mid\varphi(n)$, so $p\in\{2,3\}$. Writing $n=2^a3^b$ with $a\ge1$, Euler's formula gives $\varphi(n)=2^{a-1}$ if $b=0$, and $\varphi(n)=2^a3^{b-1}$ if $b\ge1$. These equal two only for $(a,b)=(2,0)$ and $(1,1)$. Thus the finite orders giving rational Gram entries are $m=2,3$, with entries $0,1$. The order $m=\infty$ contributes the entry $2$ of @def:coxeter-gram-form. This proves the criterion for $K(M)=\QQ$.
 :::

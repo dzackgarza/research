@@ -155,7 +155,7 @@ Thus [even]{.other-sense} for the [regular]{.other-sense} integral module, the n
 ## Discriminant annihilators of integral group actions {#sec-discriminant-invariants}
 
 ::: {.theorem #thm:coinvariant-discriminant-annihilator title="Discriminant annihilators of fixed and complementary lattices"}
-For $G,L$ as in @def:invariant_coinvariant_lattices, put $n=\cardinality{G}$. Assume the integral discriminant @{term:def:group/group} $A_L^\sharp$ is annihilated by $n$ and the @{term:def:codomain-of-a-map/image} of $G\too\Orth(L)$ lies in the bilinear @{term:def:mm-integral-spinor-data} $\widetilde\Orth(L)$ of @def:discriminant-rep. Then the discriminant annihilator ideals satisfy
+For $G,L$ as in @def:invariant_coinvariant_lattices, put $n=\cardinality{G}$. Assume the integral @{term:def:metric-dual/discriminant-group} $A_L^\sharp$ is annihilated by $n$ and the @{term:def:codomain-of-a-map/image} of $G\too\Orth(L)$ lies in the bilinear @{term:def:mm-integral-spinor-data} $\widetilde\Orth(L)$ of @def:discriminant-rep. Then the discriminant annihilator ideals satisfy
 $$
 (n)\subseteq\operatorname{Ann}_{\bZ}(A_{L^G}^\sharp),
 \qquad
@@ -274,7 +274,7 @@ Adding the two expressions gives $v_+ + v_- = 2v$, and the summands are @{term:d
 ::: {.proposition #prop:coinvariant_involution_2elementary title="The discriminant of the coinvariant lattice"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be $2$-elementary and let $I\in\widetilde\Orth(L)$ be an @{term:def:endomorphism-monoid/involution}.
-Then the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $L^{\generators{I}}$ and @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice} $L_{\generators{I}}$ have $2$-elementary discriminant @{term:def:group/groups}.
+Then the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $L^{\generators{I}}$ and @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice} $L_{\generators{I}}$ have $2$-elementary @{term:def:metric-dual/discriminant-groups}.
 :::
 
 ::: {.proof}
