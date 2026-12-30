@@ -26,8 +26,9 @@ On a @{term:def:euclidean-structure/euclidean-space} with $f=(\,\cdot\,,\alpha)$
 
 A @{term:def:closed-cone/cone} in a real vector space $V$ is a subset $C\subseteq V$ that is [closed]{.other-sense} under multiplication by positive scalars: $\lambda x\in C$ for all $x\in C$ and $\lambda>0$.
 A @{term:def:closed-cone/closed-cone} is a @{term:def:closed-cone/cone} that is a @{term:def:closed-subset} of $V$.
-For a @{term:def:euclidean-structure/euclidean-space} and a @{term:def:weyl-chamber/simple-system} $\Delta$, the set $\theset{\lambda\mid(\lambda,\alpha)\geq 0 \text{ for all }\alpha\in\Delta}$, an intersection of @{term:def:closed-half-space/closed-half-spaces}, is a @{term:def:closed-subset/closed} convex @{term:def:closed-cone/cone} (see [@Hum90, §1.12]).
 :::
+
+For a @{term:def:euclidean-structure/euclidean-space} and a @{term:def:weyl-chamber/simple-system} $\Delta$, the set $\theset{\lambda\mid(\lambda,\alpha)\geq 0 \text{ for all }\alpha\in\Delta}$, an intersection of @{term:def:closed-half-space/closed-half-spaces}, is a @{term:def:closed-subset/closed} convex @{term:def:closed-cone/cone} (see [@Hum90, §1.12]).
 
 ::: {.definition #def:reflection-group title="Reflection group" defines="reflection group; reflection of a euclidean space; reflection-groups|reflection groups; reflection|reflection; reflections"}
 

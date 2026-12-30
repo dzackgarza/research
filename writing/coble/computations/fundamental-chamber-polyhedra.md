@@ -115,7 +115,7 @@ For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a @{t
 | $1$ | $3$ | Dihedral angle $\pi/3$ |
 | $2$ | $4$ | Dihedral angle $\pi/4$ |
 | $3$ | $6$ | Dihedral angle $\pi/6$ |
-| $4$ | $\infty$ | Asymptotically @{term:def:coxeter-vinberg-diagram/parallel} |
+| $4$ | $\infty$ | Asymptotically @{term:def:hyperbolic-model/parallel} |
 | $>4$ | $\infty$ | Ultraparallel |
 
 In the ultraparallel case $t=4\cosh^2 d$, where $d$ is the distance between the @{term:not:hyperbolic-polytope-setting/mirrors} (@def:hyperbolic-model).

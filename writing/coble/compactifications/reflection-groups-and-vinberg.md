@@ -8,7 +8,7 @@ $$
 C_L \definedas \theset{ v\in L_\RR \mid v^2 > 0 }
 $$
 has two connected components, and the hyperplane $v^{\perp}$ @{term:def:orthogonal-complement/orthogonal} to a root $v$ is the @{term:def:orthogonal-complement/orthogonal} hyperplane of a negative-norm vector.
-Fixing one component $C_L^+$ identifies $L_\RR$ with a model of @{term:def:hyperbolic-model/hyperbolic} $n$-space.
+We fix one component $C_L^+$.
 :::
 
 ## Reflections and the Weyl group
@@ -106,10 +106,10 @@ since then $(\omega_i, \alpha_k^\vee) = \Sum_{j} (G^{-1})_{ij}\,G_{jk} = \delta_
 
 ## Hyperbolic lattices and their polytopes
 
-::: {.definition #def:hyperbolic-model defines="unit hyperboloid model; bb-n-l|$\BB^n_L$; h-v|$H_v$; v-cdot-w|$v\cdot w$; projective-klein-model|projective (Klein) model; hh-n-l|$\HH^n_L$; projective; hyperbolic; initial-hyperbolic|Hyperbolic; hyperbolic plane" title="The hyperboloid model"}
+::: {.definition #def:hyperbolic-model defines="unit hyperboloid model; bb-n-l|$\BB^n_L$; h-v|$H_v$; v-cdot-w|$v\cdot w$; projective-klein-model|projective (Klein) model; hh-n-l|$\HH^n_L$; projective; hyperbolic; initial-hyperbolic|Hyperbolic; hyperbolic plane; parallel; asymptotically parallel" title="The hyperboloid model"}
 
 Let $L$ be a @{term:not:reflection-groups-sign-convention} and $C_L^+$ one connected component of its @{term:not:reflection-groups-sign-convention/positive-cone} $C_L$ (@not:reflection-groups-sign-convention).
-The intersection pairing induces a @{term:def:definiteness/hyperbolic} metric on $L_\RR$, and the associated @{term:def:hyperbolic-model/hyperbolic} $n$-space $\HH^n_L$ admits two standard models:
+The negative of the intersection pairing restricts to a @{term:def:definiteness/positive-definite} metric on the tangent spaces of the unit hyperboloid in $C_L^+$. The associated @{term:def:hyperbolic-model/hyperbolic} $n$-space $\HH^n_L$ admits two standard models.
 
 - the @{term:def:hyperbolic-model}
   $$
@@ -137,9 +137,9 @@ On the unit hyperboloid, where $v^2 = w^2 = 1$, this reads $\cosh d(v,w) = \beta
 To a vector $v$ with $v^2 < 0$ we associate the hyperplane $H_v \definedas v^{\perp}\intersect \HH^n_L$.
 For linearly independent unit normals $v,w$ (so $v^2=w^2=-1$), put $v\cdot w \definedas \beta_L(v,w)$. The relative position of the distinct hyperplanes is determined by $|v\cdot w|$ (cf. [@Bog23, §3.1], with the opposite sign of the form):
 
-- $|v\cdot w| < 1$: the hyperplanes meet (@def:replete-full-meet) in the interior of $\HH^n_L$; their smaller unoriented angle $\theta$ satisfies $\cos\theta=|v\cdot w|$;
+- $|v\cdot w| < 1$: the hyperplanes intersect in the interior of $\HH^n_L$; their smaller unoriented angle $\theta$ satisfies $\cos\theta=|v\cdot w|$;
 
-- $|v\cdot w| = 1$: the hyperplanes are asymptotically @{term:def:coxeter-vinberg-diagram/parallel}, meeting at an ideal point of the boundary $\partial\HH^n_L$;
+- $|v\cdot w| = 1$: the hyperplanes are @{term:def:hyperbolic-model/asymptotically-parallel}, meeting at an ideal point of the boundary $\partial\HH^n_L$;
 
 - $|v\cdot w| > 1$: the hyperplanes are ultraparallel (divergent), at distance $d$ with $\cosh d=|v\cdot w|$.
 :::
@@ -216,7 +216,7 @@ g_{ij}=
 \cosh d(H_i,H_j), & H_i,H_j\text{ are ultraparallel},
 \end{cases}
 $$
-where $d(H_i,H_j)>0$ in the last case is their distance. In both disjoint cases $m_{ij}=\infty$; the weighted @{term:def:coxeter-vinberg-diagram} retains the distance data absent from the [ordinary]{.other-sense} @{term:def:coxeter-matrix} (@prop:bond-invariant-rational for integral roots).
+where $d(H_i,H_j)>0$ in the last case is their distance. In both disjoint cases $m_{ij}=\infty$; the weighted @{term:def:coxeter-vinberg-diagram} retains the distance data absent from the [ordinary]{.other-sense} @{term:def:coxeter-matrix}.
 
 @{term:def:coxeter-diagram-edge/initial-edges} between distinct vertices are drawn according to the following conventions:
 
@@ -224,7 +224,7 @@ where $d(H_i,H_j)>0$ in the last case is their distance. In both disjoint cases 
 
 - @{term:def:coxeter-vinberg-diagram/multiple-or-labeled-lines} if $3\leq m_{ij}<\infty$, when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect in the interior of $\HH^n_L$;
 
-- @{term:def:coxeter-vinberg-diagram/thick-bold} if $g_{ij}=1$ (asymptotically @{term:def:coxeter-vinberg-diagram/parallel} @{term:not:hyperbolic-polytope-setting/mirrors});
+- @{term:def:coxeter-vinberg-diagram/thick-bold} if $g_{ij}=1$ (@{term:def:hyperbolic-model/asymptotically-parallel} @{term:not:hyperbolic-polytope-setting/mirrors});
 
 - @{term:def:coxeter-vinberg-diagram/dotted}, with weight $g_{ij}=\cosh d(H_i,H_j)>1$, for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors}.
 
@@ -232,6 +232,8 @@ For $2$-elementary @{term:def:lattice/lattices}, vertices are drawn @{term:def:c
 
 Two disjoint @{term:not:hyperbolic-polytope-setting/mirrors} whose closures meet in a point at infinity are asymptotically @{term:def:coxeter-vinberg-diagram/parallel}. We also call the corresponding pair of vertices @{term:def:coxeter-vinberg-diagram/parallel}.
 :::
+
+For integral roots, @prop:bond-invariant-rational recovers the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors} from the integer $t=4g_{ij}^2$.
 
 ## Elliptic and parabolic subdiagrams
 

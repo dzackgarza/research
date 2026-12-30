@@ -5,13 +5,15 @@ Throughout, $R$ is a Dedekind [domain]{.other-sense} with fraction field $K$, th
 ::: {.notation #not:lattice-basic-invariants title="Norm and norm shells" defines="norm; norm shell; l-a|$L[a]$; norms; initial-norms|Norms; initial-norm|Norm"}
 
 Let $L$ be an integral @{term:def:lattice/lattice}.
-The @{term:not:lattice-basic-invariants} of $v\in L$ is the value of the form at the diagonal (@def:polarization-functors), $\beta_L(v,v)$; the notation $q_L$ is reserved for the @{term:def:discriminant/quadratic-discriminant-form} of @def:discriminant.
+The @{term:not:lattice-basic-invariants} of $v\in L$ is the value of the form at the diagonal (@def:polarization-functors), $\beta_L(v,v)$.
 For $a\in\bZ$ the @{term:not:lattice-basic-invariants/norm-shell} of $a$ is the set of vectors of that @{term:not:lattice-basic-invariants},
 $$
 L[a]\definedas\theset{v\in L\st \beta_L(v,v)=a}\subseteq L.
 $$
 When $L$ is @{term:def:even-lattice/even} every @{term:not:lattice-basic-invariants} is [even]{.other-sense}, so $L[a]$ is empty for [odd]{.other-sense} $a$.
 :::
+
+The notation $q_L$ is reserved for the @{term:def:discriminant/quadratic-discriminant-form} of @def:discriminant.
 
 ::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice; odd; initial-odd|Odd"}
 
