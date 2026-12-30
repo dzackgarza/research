@@ -68,7 +68,6 @@ is the complex concentrated in @{term:def:graded-object/degrees} $2,1,0$ with $d
 ::: {.definition #def:quasi-isomorphism title="Quasi-isomorphisms" defines="quasi-isomorphism; quasi-isomorphisms"}
 
 A @{term:def:chain-complexes/chain-map} $u\colon C\to D$ is a @{term:def:quasi-isomorphism} if $H_n(u)$ is an @{term:def:isomorphism-of-objects/isomorphism} for every $n$ [@Wei94, Def. 1.1.2].
-These are the @{term:def:model-category/weak-equivalences} (@def:quasi-isomorphism) of the model structure of @thm:projective-model-structure.
 :::
 
 ::: {.theorem #thm:homology-les title="The long exact homology sequence"}
@@ -343,7 +342,7 @@ $$
 is @{term:def:exact-complex/exact}.
 It is a @{term:def:resolution/projective-resolution} if every $P_i$ is @{term:def:projective-module/projective} and a @{term:def:resolution/free-resolution} if every $P_i$ is @{term:def:free-module/free} (see [@Wei94, Def. 2.2.4]).
 Every $R$-module has a @{term:def:resolution/projective-resolution}, and every object of an @{term:def:abelian-category} with enough @{term:def:projective-module/projectives} has one [@Wei94, Lem. 2.2.5].
-A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the @{term:def:projective-module/projective} model structure on bounded-below complexes. For modules, the free-on-sets cotriple of @def:comonad-resolution produces an [ordinary]{.other-sense} @{term:def:resolution/free-resolution} (see [@Wei94, 8.6.14]); the relative bar cotriple of [@Wei94, 8.6.12] gives an @{term:def:exact-complex/exact} resolution whose terms need not be @{term:def:projective-module/projective}.
+A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the @{term:def:projective-module/projective} model structure on bounded-below complexes.
 :::
 
 ::: {.theorem #thm:resolution-comparison title="Comparison of resolutions"}

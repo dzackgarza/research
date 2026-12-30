@@ -21,7 +21,7 @@ $$
 :::
 
 ::: {.definition #def:coxeter-diagram title="Coxeter diagrams" defines="Coxeter diagram; Coxeter graph; sigma-m|$\Sigma(M)$; coxeter-graphs|Coxeter graphs; coxeter-diagrams|Coxeter diagrams"}
-Let $M$ be a @{term:def:coxeter-matrix} on $S$. Its @{term:def:coxeter-diagram} $\Sigma(M)$ is the graph on the vertex set $S$ with an @{term:def:coxeter-diagram-edge/edge} $\theset{s,t}$ whenever $m_{st}\geq 3$, labelled by $m_{st}$ when $m_{st}\geq 4$.
+Let $M$ be a @{term:def:coxeter-matrix} on $S$. Its @{term:def:coxeter-diagram} $\Sigma(M)$ is the graph on the vertex set $S$ with an @{term:def:free-category/edge} $\theset{s,t}$ whenever $m_{st}\geq 3$, labelled by $m_{st}$ when $m_{st}\geq 4$.
 :::
 
 ::: {.example #ex:four-generator-coxeter-matrix title="Reading a four-generator Coxeter diagram"}

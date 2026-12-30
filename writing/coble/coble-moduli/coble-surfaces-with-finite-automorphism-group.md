@@ -78,7 +78,6 @@ Over $\CC$ the [comparison]{.other-sense} for arbitrary $n$ is [@Kon21, Proposit
 
 Let $S$ be a @{term:def:strong-coble-surface}.
 An effective class $\alpha\in\CM(S)$ with $\alpha^2=-2$ is an @{term:def:effective-irreducible-root/effective-root}, and $\alpha$ is @{term:def:effective-irreducible-root/irreducible} if $\abs{\alpha-\beta}=\varnothing$ for every other @{term:def:effective-irreducible-root/effective-root} $\beta$ [@Kon21, §3].
-Since $\abs{-2K_S}=\theset{B_1+\cdots+B_n}$, the curves of negative self-intersection on $S$ are the @{term:def:coble-boundary-component/boundary-components} and the $(-2)$- and $(-1)$-curves, so an @{term:def:effective-irreducible-root} is either the class of a $(-2)$-curve or the class of a $(-1)$-curve boosted by half of two @{term:def:coble-boundary-component/boundary-components} (@lem:effective-root-dichotomy).
 The @{term:def:effective-irreducible-root/dual-graph} of a set of @{term:def:effective-irreducible-root/effective-irreducible-roots} has that set as its vertex set and joins two vertices by a single @{term:def:free-category/edge} when their @{term:def:intersection-number-divisor-curve/intersection-number} is $1$, by $m$ lines when it is $m$ [@Kon21, §2].
 :::
 
@@ -102,6 +101,8 @@ so $\alpha\cdot\alpha'=1$ if and only if $E$ and $E'$ are disjoint and the two r
 For (3): $\alpha\cdot C=2e\cdot C$ for a $(-2)$-root $C$ as soon as $C$ is disjoint from the boundary, and $E\cdot C\in\ZZ$.
 
 :::
+
+Since $\abs{-2K_S}=\theset{B_1+\cdots+B_n}$, the curves of negative self-intersection on $S$ are the @{term:def:coble-boundary-component/boundary-components} and the $(-2)$- and $(-1)$-curves, so an @{term:def:effective-irreducible-root} is either the class of a $(-2)$-curve or the class of a $(-1)$-curve plus half of two @{term:def:coble-boundary-component/boundary-components} (@lem:effective-root-dichotomy).
 
 ::: {.definition #def:coble-r-invariant title="The $R$-invariant in characteristic $p\neq2$" defines="R-invariant of a Coble surface; r-invariant|$R$-invariant"}
 

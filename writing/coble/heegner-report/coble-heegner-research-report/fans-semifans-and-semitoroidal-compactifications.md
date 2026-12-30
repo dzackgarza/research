@@ -67,7 +67,7 @@ Indeed, this is the @{term:def:codomain-of-a-map/image} of the character-ring ma
 $$
 \rho_{\bR}(\sigma^\vee)=(\sigma\cap N_\bR)^\vee.
 $$
-The normalization of a [finitely generated]{.other-sense} @{term:def:semigroup-monoid/monoid} algebra is the algebra of its @{term:def:semigroup-monoid/saturation} in the generated @{term:def:group/group} (see [@CLS11, Prop. 1.3.8]). Thus the normalized chart is
+The normalization of a [finitely generated]{.other-sense} @{term:def:semigroup-monoid/monoid} algebra is the algebra of its @{term:def:monoid-saturation} in the generated @{term:def:group/group} (see [@CLS11, Prop. 1.3.8]). Thus the normalized chart is
 $$
 \operatorname{Spec}\bC[(\sigma\cap N_\bR)^\vee\cap N^\vee].
 $$

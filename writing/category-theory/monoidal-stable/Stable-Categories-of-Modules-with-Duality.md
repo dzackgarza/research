@@ -92,6 +92,7 @@ For a ring homomorphism $k\to R$, the forgetful functor $U:R\text{-}\mathbf{Mod}
 In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module @{term:def:adjunction/left-adjoint} $F(S)=R^{(S)}$, the cotriple yields an [ordinary]{.other-sense} @{term:def:resolution/free-resolution} of every $R$-module, suitable for computing [ordinary]{.other-sense} left-derived functors of additive functors [@Wei94, 8.6.14].
 :::
 
+
 ::: {.definition #def:n-dual-complex title="The $n$-dual of a complex" defines="$C^{r}$; n--dual|$n$-dual; dual"}
 
 Let $A$ be a @{term:def:ring-with-involution} and $C$ an $A$-module @{term:def:chain-complexes}, and write $C^{r}=(C_r)^{*}$.
@@ -138,7 +139,7 @@ Its @{term:def:model-category/homotopy-category} is the localization at the @{te
 Let $\mca$ be an @{term:def:abelian-category} with enough @{term:def:projective-module/projectives} (@def:module-subcategories) and let $C_{+}(\mca)$ be the category of @{term:def:chain-complexes/chain-complexes} in $\mca$ that are bounded below.
 Then $C_{+}(\mca)$ is a @{term:def:model-category} in which
 
-- the weak @{term:def:equivalence-of-objects/equivalences} are the maps inducing @{term:def:isomorphism-of-objects/isomorphisms} on @{term:def:homology/homology},
+- the @{term:def:model-category/weak-equivalences} are the @{term:def:quasi-isomorphism/quasi-isomorphisms}, the maps inducing @{term:def:isomorphism-of-objects/isomorphisms} on @{term:def:homology/homology},
 
 - the fibrations are the epimorphisms, and
 

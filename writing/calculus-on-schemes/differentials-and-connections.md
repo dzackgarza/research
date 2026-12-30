@@ -15,7 +15,14 @@ Between sheaves, $\operatorname{Hom}$, $\operatorname{End}$ and $\operatorname{D
 ::: {.convention #conv:calculus-manifold-as-scheme title="Schemes and their local models" defines="smooth manifold regarded as a scheme"}
 A @{term:def:scheme-as-lrs/scheme} of this part is a locally ringed space $X$ that admits an atlas $\coprod_{i\in I}L_i\to X$ by local models $L_i$, with open immersions as the @{term:def:grothendieck-topology-generalization/admissible-morphisms}. The local models $(\operatorname{Spec}A,\mathcal O_{\operatorname{Spec}A})$, for $A$ a @{term:def:operation-axioms/commutative} ring, give the @{term:def:scheme-as-lrs/schemes} of algebraic geometry (@def:scheme-as-lrs). The local models $(\mathbb R^n,C^\infty_{\mathbb R^n})$, with Hausdorffness and second countability imposed on $X$, give the @{term:def:smooth-manifold/smooth-manifolds}.
 
-A @{term:conv:calculus-manifold-as-scheme} is the locally ringed space $(X,\mathcal O_X):=(X,C^\infty(X,\mathbb R))$ over $k=\mathbb R$: it is a @{term:def:scheme-as-lrs/scheme} in this sense, with the second class of local models. The map $\pi\colon X\to\operatorname{Spec}\mathbb R$ is the @{term:def:cells/morphism} of locally ringed spaces that corresponds to the $\mathbb R$-algebra structure of $\mathcal O_X(X)$ [@stacks-01I1]. For this pair, $\mathcal T_{X/\mathbb R}:=\operatorname{Der}_{\pi^{-1}\mathcal O_{\mathbb R}}(\mathcal O_X,\mathcal O_X)$ is the sheaf of smooth @{term:def:calculus-tangent/vector-fields} (see [@Ram04, Chapter 2, Proposition 1.3 and Definition 1.4]), $\Omega_{X/\mathbb R}:=\mathcal T_{X/\mathbb R}^\vee$ is the sheaf of smooth $1$-forms, and the @{term:def:calculus-de-rham/exterior-derivative} is that of smooth forms [@Ram04, Chapter 2, Definition 6.1]. Each definition of this part that is stated for a smooth @{term:def:scheme-as-lrs/scheme} $X$ over $k$ applies to this pair with these sheaves.
+A @{term:conv:calculus-manifold-as-scheme} is the locally ringed space $(X,\mathcal O_X):=(X,C^\infty_X)$ over $k=\mathbb R$: it is a @{term:def:scheme-as-lrs/scheme} in this sense, with the second class of local models. The map $\pi\colon X\to\operatorname{Spec}\mathbb R$ is the @{term:def:cells/morphism} of locally ringed spaces that corresponds to the $\mathbb R$-algebra structure of $\mathcal O_X(X)$ [@stacks-01I1].
+
+Here $\mathcal O_X(U)=C^\infty(U,\mathbb R)$. We use the sheaves
+$$
+\mathcal T_{X/\mathbb R}=\operatorname{Der}_{\pi^{-1}\mathcal O_{\mathbb R}}(\mathcal O_X,\mathcal O_X),\qquad
+\Omega_{X/\mathbb R}=\mathcal T_{X/\mathbb R}^\vee,
+$$
+with $df(v)=v(f)$ [@Ram04, Chapter 2, Proposition 1.3 and Definition 1.4].
 :::
 
 ## Derivations and differentials {#sec-calculus-derivations}
@@ -118,6 +125,8 @@ Both algebras in the section calculation are discrete, so these components are p
 ::: {.definition #def:calculus-de-rham title="Forms and the exterior derivative" defines="$\Omega^p_{X/k}$; exterior derivative"}
 Set $\Omega^p_{X/k}:=\bigwedge^p_{\mathcal O_X}\Omega_{X/k}$ for $p\geq0$, with $\Omega^0_{X/k}=\mathcal O_X$ and $\Omega^1_{X/k}=\Omega_{X/k}$. Since $\mathcal T_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free} (@prop:calculus-universal-differentials), $\Omega^p_{X/k}\cong\operatorname{Hom}_{\mathcal O_X}(\bigwedge^p\mathcal T_{X/k},\mathcal O_X)$; in @{term:def:graded-object/degree} two the identification is $(\alpha\wedge\beta)(v,w)=\alpha(v)\beta(w)-\alpha(w)\beta(v)$. The @{term:def:calculus-de-rham/exterior-derivative} $d\colon\Omega^p_{X/k}\to\Omega^{p+1}_{X/k}$ is the differential of the de Rham complex of $X$ over $k$ [@The25, Definition 17.30.1, Tag 0FKM] when $X$ is a smooth @{term:def:scheme-as-lrs/scheme}, and the @{term:def:calculus-de-rham/exterior-derivative} of smooth forms [@Ram04, Chapter 2, Definition 6.1] when $X$ is a @{term:def:smooth-manifold/smooth-manifold}. In both cases it is $\pi^{-1}\mathcal O_k$-linear, it is $d\colon\mathcal O_X\to\Omega_{X/k}$ in @{term:def:graded-object/degree} zero, and it satisfies $d\circ d=0$ and $d(\alpha\wedge\beta)=d\alpha\wedge\beta+(-1)^p\alpha\wedge d\beta$ for $\alpha\in\Omega^p_{X/k}$ [@Ram04, Chapter 2, Proposition 6.7].
 :::
+
+Thus on a @{term:conv:calculus-manifold-as-scheme} the @{term:def:calculus-de-rham/exterior-derivative} on smooth forms extends the differential of a function, with $df(v)=v(f)$ for each of the smooth @{term:def:calculus-tangent/vector-fields} $v$. The definitions below apply to this model with these sheaves.
 
 ::: {.definition #def:calculus-valued-forms title="$E$-valued $p$-forms" defines="$E$-valued $p$-forms; omega-p-x-k-e|$\Omega^p_{X/k}(E)$; sheaf-of-e-valued-p-forms|sheaf of $E$-valued $p$-forms"}
 For an $\mathcal O_X$-module $E$, define the @{term:def:calculus-valued-forms/sheaf-of-e-valued-p-forms} (relative to $k$) as

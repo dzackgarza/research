@@ -475,7 +475,7 @@ k & 2 & 3 & 4 & 5\\ \hline
 \text{size of the }P\text{-orbit of }[\eta_k] & 2 & 120 & 270 & 135
 \end{array}
 $$
-Because $v\mapsto[v/2]$ is a bijection from the $R$-orbits on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$ onto the $P$-orbits on the $527$ nonzero @{term:def:descent-class/isotropic-classes} (see [@thm:coble-zero-cusp-count(1), with $\bar\rho(R) = P$ by @prop:gamma-co-images(3)]), the $R$-orbit lying over Sterk's cusp $k$ is the @{term:def:group-orbit/orbit} of $[\eta_k]$, and the four $R$-orbits of @thm:four-r-orbits are exactly the four cusps' @{term:def:group-orbit/orbits}.
+Because $v\mapsto[v/2]$ is a bijection from the $R$-orbits on @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$ onto the $P$-orbits on the $527$ nonzero @{term:def:descent-class/isotropic-classes} (see @thm:coble-zero-cusp-count(1), with $\bar\rho(R) = P$ by @prop:gamma-co-images(3)), the $R$-orbit lying over Sterk's cusp $k$ is the @{term:def:group-orbit/orbit} of $[\eta_k]$, and the four $R$-orbits of @thm:four-r-orbits are exactly the four cusps' @{term:def:group-orbit/orbits}.
 :::
 
 ::: {.proof}

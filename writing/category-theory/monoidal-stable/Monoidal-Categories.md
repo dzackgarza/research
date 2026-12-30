@@ -186,7 +186,7 @@ A @{term:def:monoid-object/monoid} in the @{term:def:monoidal-category/strict-mo
 ::: {.definition #def:group-object title="Group objects" defines="group object; group; groups; Group objects; group-objects-2|group objects; initial-group|Group"}
 
 Let $\mcc$ have finite products and a @{term:def:initial-terminal} $1$.
-A @{term:def:group-object} of $\mcc$ is a @{term:def:semigroup-monoid/monoid} $\langle c,\mu,\eta\rangle$ for the cartesian structure together with a @{term:def:cells/morphism} $\zeta\colon c\to c$ such that
+A @{term:def:group-object} of $\mcc$ is a @{term:def:monoid-object/monoid} $\langle c,\mu,\eta\rangle$ for the cartesian structure together with a @{term:def:cells/morphism} $\zeta\colon c\to c$ such that
 $$
 \mu\circ(1\times\zeta)\circ\delta=\eta\circ{!}_c
 \qquad\text{and}\qquad

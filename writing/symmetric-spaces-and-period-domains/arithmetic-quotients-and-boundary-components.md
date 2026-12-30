@@ -1,7 +1,12 @@
 # Arithmetic quotients and boundary components {#sec-hsd-arithmetic-boundary}
 
+::: {.definition #def:commensurability title="Commensurability" defines="commensurable"}
+
+Two subgroups of a @{term:def:group/group} are @{term:def:commensurability} when their intersection has finite @{term:def:index} in both [@BH62, §6.1; @Vin67, §5].
+:::
+
 :::{.definition #def:hsd-arithmetic-subgroup title="Arithmetic subgroups" defines="$G(\mathbb Z)$; arithmetic subgroup; arithmetic subgroups; arithmetic; initial-arithmetic|Arithmetic; initial-arithmetic-subgroups|Arithmetic subgroups; initial-arithmetic-subgroup|Arithmetic subgroup"}
-Let $G$ be a linear algebraic @{term:def:group-object/group} over $\mathbb Q$ with a fixed @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation} $G\hookrightarrow\operatorname{GL}_m$. Put $G(\mathbb Z)=G(\mathbb Q)\cap\operatorname{GL}_m(\mathbb Z)$. A subgroup $\Gamma\subset G(\mathbb Q)$ is @{term:def:hsd-arithmetic-subgroup/arithmetic} if it is @{term:def:arithmetic-group/commensurable} with $G(\mathbb Z)$. This condition is independent of the chosen @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation} (see [@BB66, 3.1]).
+Let $G$ be a linear algebraic @{term:def:group-object/group} over $\mathbb Q$ with a fixed @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation} $G\hookrightarrow\operatorname{GL}_m$. Put $G(\mathbb Z)=G(\mathbb Q)\cap\operatorname{GL}_m(\mathbb Z)$. A subgroup $\Gamma\subset G(\mathbb Q)$ is @{term:def:hsd-arithmetic-subgroup/arithmetic} if it is @{term:def:commensurability} with $G(\mathbb Z)$. This condition is independent of the chosen @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation} (see [@BB66, 3.1]).
 :::
 
 :::{.definition #def:hsd-parabolic-subgroup title="Parabolic subgroups" defines="parabolic subgroup; rational parabolic; parabolic; parabolics; initial-parabolic|Parabolic"}

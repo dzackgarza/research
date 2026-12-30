@@ -84,10 +84,9 @@ A @{term:def:hyperbolic-polyhedron} in @{term:def:hyperbolic-model/hh-n-l} is th
 A @{term:def:hyperbolic-polyhedron} has finite @{term:def:hyperbolic-volume} if and only if it is the convex hull of finitely many points, proper or improper; a @{term:def:hyperbolic-polyhedron} of finite volume is a @{term:def:hyperbolic-polyhedron/hyperbolic-polytope}&#32;[@Vin75, §2, item 4].
 :::
 
-::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group; commensurable; arithmetic groups; arithmetic-groups-2|Arithmetic Groups"}
+::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group; arithmetic groups; arithmetic-groups-2|Arithmetic Groups"}
 
-An @{term:def:arithmetic-group} is a @{term:def:group/group} $\Gamma$ that is an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} of $G(\mathbb Q)$ for a linear algebraic @{term:def:group-object/group} $G$ over $\mathbb Q$ with a fixed @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation}: $\Gamma$ is @{term:def:arithmetic-group/commensurable} with $G(\mathbb Z)$.
-Two subgroups of a @{term:def:group/group} are @{term:def:arithmetic-group/commensurable} when their intersection has finite @{term:def:index} in both [@BH62, §6.1; @Vin67, §5].
+An @{term:def:arithmetic-group} is a @{term:def:group/group} $\Gamma$ that is an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} of $G(\mathbb Q)$ for a linear algebraic @{term:def:group-object/group} $G$ over $\mathbb Q$ with a fixed @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation}: $\Gamma$ is @{term:def:commensurability} with $G(\mathbb Z)$.
 :::
 
 ## The Tits cone
