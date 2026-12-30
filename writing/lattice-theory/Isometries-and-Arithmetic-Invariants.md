@@ -68,7 +68,7 @@ $$
 is @{term:def:exact-pair/exact}.
 :::
 
-::: {.convention #conv:stable-subgroup title="Stable subgroups" defines="stable subgroup; widetilde-g|$\widetilde G$; stable subgroups; stable; initial-stable|Stable"}
+::: {.convention #conv:stable-subgroup title="Stable subgroups" defines="stable subgroup; widetilde-g|$\widetilde G$; stable subgroups; stable; initial-stable|Stable; discriminant kernel"}
 
 For a subgroup $G\le\Orth(L)$, define @{term:conv:stable-subgroup/widetilde-g} by the @{term:def:pullback-square}
 

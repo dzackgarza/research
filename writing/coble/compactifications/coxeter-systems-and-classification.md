@@ -162,7 +162,7 @@ For roots of @{term:not:lattice-basic-invariants} $+2$, the three conditions of 
 
 ::: {.definition #def:parabolic-subdiagram defines="maximal parabolic subdiagram; maximal-parabolic-subdiagrams|maximal parabolic subdiagrams; initial-maximal-parabolic-subdiagram|Maximal parabolic subdiagram; maximal|maximal; initial-maximal-parabolic-subdiagrams|Maximal parabolic subdiagrams" title="Parabolic subdiagrams"}
 
-A @{term:def:elliptic-subdiagram/parabolic-subdiagram} (@def:parabolic-subdiagram) is @{term:def:parabolic-subdiagram/maximal} if it is not properly contained in a larger @{term:def:elliptic-subdiagram/parabolic-subdiagram}.
+A @{term:def:elliptic-subdiagram/parabolic-subdiagram} is @{term:def:parabolic-subdiagram/maximal} if it is not properly contained in a larger @{term:def:elliptic-subdiagram/parabolic-subdiagram}.
 :::
 
 ::: {.proposition #prop:parabolic-subdiagram-product title="The Coxeter system of a parabolic subdiagram"}

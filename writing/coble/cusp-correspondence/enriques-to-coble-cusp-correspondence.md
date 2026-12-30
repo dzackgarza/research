@@ -157,7 +157,7 @@ $$
 \end{aligned}
 $$
 
-The first identification is forced: $(18,0,0)_1$ is the unique @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of its (@{term:def:definiteness/indefinite})) @{term:def:signature}.
+The first identification is forced: $(18,0,0)_1$ is the unique @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of its @{term:def:definiteness/indefinite} @{term:def:signature}.
 The second @{term:def:lattice/lattice} is @{term:def:even-lattice/even}, unimodular, and negative-definite of @{term:def:rank-of-free-module/rank} $16$, and is thus determined only up to the two such isometry classes.
 
 Under the composite from the @{term:not:hyperbolic-polytope-setting/mirror} quotient for $\gent$ through $\fentwo$ to $\fttz$ (@cons:coble-embedding-extensions), the indicated representatives have the following boundary @{term:def:lattice/lattices}:
@@ -201,7 +201,7 @@ By @thm:definite-unimodular-class-numbers, the @{term:def:even-lattice/even} neg
 The @{term:def:root-system-base/root-system} of $E_8^{\oplus 2}$ has two @{term:def:orthogonal-complement/orthogonal} components, each of @{term:def:rank-of-free-module/rank} $8$; the @{term:def:root-system-base/root-system} of $D_{16}^+$ is the [irreducible]{.other-sense} system $D_{16}$.
 It therefore suffices to exhibit a chain of roots of $\tilde J_\dP^\perp/\tilde J_\dP$ in which consecutive roots are not @{term:def:orthogonal-complement/orthogonal} and which spans a sublattice of @{term:def:rank-of-free-module/rank} greater than $8$.
 
-Label the simple roots of each $E_8$ summand as in Bourbaki, so that $\alpha_1 \perp \alpha_2$, as $\tilde w_2^2 = 0$ requires, and $\alpha_3$ meets $\alpha_1$, as in the proof above.
+Label the simple roots of each $E_8$ summand as in Bourbaki, so that $\alpha_1 \perp \alpha_2$, as $\tilde w_2^2 = 0$ requires, and $\alpha_3$ meets $\alpha_1$, as in @lem:cusp_map_dP.
 Put $s = \alpha_3 + \alpha_4$ and $\tilde s = \tilde\alpha_3 + \tilde\alpha_4$.
 The twelve vectors
 
@@ -331,7 +331,7 @@ Call the pair admissible when some lift of $r$ in $I^{\perp\ten}$, respectively 
 Every lift is $\alpha + ke$ with $k\in\ZZ$, and $(\alpha + ke)^2 = \alpha^2$ because $\alpha\perp e$ and $e^2 = 0$; so the square of every lift equals $r^2$, and the same argument applies at a plane $J$, whose @{term:def:two-witnesses} $J$ pairs trivially with $J^{\perp\ten}$.
 If $r^2 = -2$, then $\alpha$ is a $(-2)$ vector of $\ten$, and by @cor:coble-root-orbit-unique(1) there is $g\in\gent$ with $g(\delta) = \alpha$, so some lift of $r$ lies in the $\gent$-orbit of $\delta$.
 Conversely, if a lift equals $g(\delta)$, then $r^2 = \delta^2 = -2$.
-For the @{term:def:reflection-in-a-vector/reflection}: a $(-2)$ vector $\alpha$ of $\ten$ has $s_\alpha(x) = x + (x, \alpha)\alpha$ for every $x$ of the @{term:def:metric-dual/dual-lattice} $\ten^*$, and $(x,\alpha)\in\ZZ$, so $s_\alpha$ maps every class of $A_{\ten} = \ten^*/\ten$ to itself; hence $s_\alpha$ lies in the @{term:def:mm-integral-spinor-data}, which is contained in $\gent$ by @prop:sterk-group-identification(2).
+For the @{term:def:reflection-in-a-vector/reflection}: a $(-2)$ vector $\alpha$ of $\ten$ has $s_\alpha(x) = x + (x, \alpha)\alpha$ for every $x$ of the @{term:def:metric-dual/dual-lattice} $\ten^*$, and $(x,\alpha)\in\ZZ$, so $s_\alpha$ maps every class of $A_{\ten} = \ten^*/\ten$ to itself; hence $s_\alpha$ lies in the @{term:def:discriminant-rep/discriminant-kernel}, which is contained in $\gent$ by @prop:sterk-group-identification(2).
 This holds for every lift of $r$, each of which is again a $(-2)$ vector by the first paragraph; in contrast to the $(-4)$ roots, no discriminant condition on a lift intervenes (@lem:sterk-reflection-lift-criterion(3)).
 Finally, if $g(\delta) = \alpha\perp e$, then $g^{-1}$ carries the pair $(I, r)$ to the pair $(\ZZ g^{-1}(e), \bar\delta)$, where $\bar\delta$ is the @{term:def:codomain-of-a-map/image} of $\delta$ in $g^{-1}(e)^{\perp\ten}/\ZZ g^{-1}(e)$ and $g^{-1}(e)$ is an @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$.
 
@@ -562,7 +562,7 @@ The @{term:conv:stable-subgroup/stable} cusp map $\Phi$ is a bijection onto the 
 
 ::: {.proof}
 
-By @prop:cusp-map-surjective-on-classes, $v\mapsto[\eta(v)/2]$ identifies the @{term:conv:stable-subgroup/stable} Coble line @{term:def:group-orbit/orbits} with the nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$. For the @{term:def:mm-integral-spinor-data} in $\Orth(\ten)$, @thm:sterk-line-fibres identifies the divisibility-$2$ line @{term:def:group-orbit/orbits} with the same classes. Passing to its positive subgroup $\Gamma_\En$ @{term:def:group-orbit/preserves} these line @{term:def:group-orbit/orbits} by @thm:enriques-spinor-orbit-agreement. In both @{term:def:lattice/lattices} $-\mathrm{id}$ @{term:def:group-orbit/preserves} the component of the @{term:def:hsd-period-domain/period-domain} and acts trivially on the exponent-two @{term:def:metric-dual/discriminant-group}, so the two @{term:def:saturation/primitive} generators of a line define the same @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbit}. Under the two identifications $\Phi$ sends each divided class to the corresponding Enriques class. In the full @{term:def:group/group} the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of @{term:def:lattice-divisibility/divisibility} $2$ form one @{term:def:group-orbit/orbit} (see [@Ste91, Prop. 4.5]).
+By @prop:cusp-map-surjective-on-classes, $v\mapsto[\eta(v)/2]$ identifies the @{term:conv:stable-subgroup/stable} Coble line @{term:def:group-orbit/orbits} with the nonzero @{term:def:descent-class/isotropic-classes} of $A_{\ten}$. For the @{term:def:discriminant-rep/discriminant-kernel} in $\Orth(\ten)$, @thm:sterk-line-fibres identifies the divisibility-$2$ line @{term:def:group-orbit/orbits} with the same classes. Passing to its positive subgroup $\Gamma_\En$ @{term:def:group-orbit/preserves} these line @{term:def:group-orbit/orbits} by @thm:enriques-spinor-orbit-agreement. In both @{term:def:lattice/lattices} $-\mathrm{id}$ @{term:def:group-orbit/preserves} the component of the @{term:def:hsd-period-domain/period-domain} and acts trivially on the exponent-two @{term:def:metric-dual/discriminant-group}, so the two @{term:def:saturation/primitive} generators of a line define the same @{term:conv:stable-subgroup/stable} @{term:def:group-orbit/orbit}. Under the two identifications $\Phi$ sends each divided class to the corresponding Enriques class. In the full @{term:def:group/group} the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of @{term:def:lattice-divisibility/divisibility} $2$ form one @{term:def:group-orbit/orbit} (see [@Ste91, Prop. 4.5]).
 
 :::
 

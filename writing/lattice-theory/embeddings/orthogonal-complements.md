@@ -410,14 +410,14 @@ Then:
    \bar g_Q=\varphi_P^{-1}\circ\bar g_D\circ\varphi_P,
    $$
    so $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ has the same @{term:def:kernel-cokernel} as $\Stab_{\Orth(L)}(P)\too\Aut(D(P)^{\perp}/D(P))$, namely $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)$;
-3. the @{term:def:kernel-cokernel} of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:mm-integral-spinor-data} of @def:discriminant-rep; so the map of item 2 is @{term:def:injective-map/injective} exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and it is not @{term:def:injective-map/injective} when $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.
+3. the @{term:def:kernel-cokernel} of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:discriminant-rep/discriminant-kernel} of @def:discriminant-rep; so the map of item 2 is @{term:def:injective-map/injective} exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and it is not @{term:def:injective-map/injective} when $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.
 :::
 
 ::: {.proof}
 
 For item 1, naturality in @thm:isotropic-reduction-discriminant gives $\rho_L(g)D(P)=D(gP)=D(P)$ whenever $gP=P$.
 For item 2, the commuting square of @thm:isotropic-reduction-discriminant states $\bar g_D\circ\varphi_P=\varphi_{gP}\circ\bar g_Q$; when $g\in\Stab_{\Orth(L)}(P)$ one has $gP=P$ and $gQ=Q$, so it reads $\bar g_D\circ\varphi_P=\varphi_P\circ\bar g_Q$, that is the displayed formula, and composing with $\varphi_P$ identifies the two @{term:def:kernel-cokernel/kernels}.
-For item 3, the @{term:def:kernel-cokernel} of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ is $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)$ by item 2, and it contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:mm-integral-spinor-data} of @def:discriminant-rep: those isometries act trivially on $A_L$, hence on every subgroup and subquotient of it, and hence on $A_Q$ by item 2.
+For item 3, the @{term:def:kernel-cokernel} of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ is $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)$ by item 2, and it contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:discriminant-rep/discriminant-kernel} of @def:discriminant-rep: those isometries act trivially on $A_L$, hence on every subgroup and subquotient of it, and hence on $A_Q$ by item 2.
 So the action in item 2 is @{term:def:permutation-representation/faithful} exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and in particular it fails to be @{term:def:permutation-representation/faithful} whenever $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.
 :::
 

@@ -87,7 +87,7 @@ $$
 \definedas
 \theset{(o_b)_{b\in O}\st o_b\in\operatorname{Or}^+_b,\ \gamma^*o_{\gamma(0)}=o_{\gamma(1)}\text{ for every path }\gamma\text{ in }O}.
 $$
-The sheaf $\operatorname{Or}^-_{\bL}$ of @{term:def:free-module-orientation/orientation} (@def:orientation-sheaf) classes of @{term:def:maximal-positive-definite-subspace/maximal} negative-definite subspaces (@def:negative-index) is $\operatorname{Or}^+$ of $(\bL,-\beta)$.
+The sheaf $\operatorname{Or}^-_{\bL}$ of @{term:def:free-module-orientation/orientation} classes of @{term:def:maximal-positive-definite-subspace/maximal} negative-definite subspaces (@def:negative-index) is $\operatorname{Or}^+$ of $(\bL,-\beta)$.
 :::
 
 ::: {.proposition #prop:orientation-sheaf-section title="Monodromy lies in $\Orth^+$ exactly when $\operatorname{Or}^+_{\bL}$ has a global section"}

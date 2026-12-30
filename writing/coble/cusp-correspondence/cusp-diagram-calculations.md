@@ -23,18 +23,24 @@ Blue (resp. red) indicate @{term:def:lattice/lattices} which are valid (resp. in
 By @thm:unpolarized-cusps there is one $\Orth^+(T_\Co)$-orbit of $0$-cusps, [represented]{.other-sense} by an @{term:def:isotropic-subspace/isotropic-vector} $v_0$ with
 
 $$
-v_0^{\perp T_{\Co}}/\generators{v_0} \cong (9,9,1)_1 \cong \generators{2} \oplus E_{8}(2)
+v_0^{\perp T_{\Co}}/\generators{v_0} \cong (9,9,1)_1 \cong \generators{2} \oplus E_{8}(2).
+$
+
+The @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$ has $527$ @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} (@lem:stable-orthogonal-not-transitive), one for each nonzero @{term:def:descent-class/isotropic-class} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2)), the @{term:def:injective-map/fibre} over one class being a single @{term:def:group-orbit/orbit} (@thm:coble-integral-lifting-fibre(2)), and the @{term:def:discriminant-rep/discriminant-kernel} has $527$ as well.
+
+By @cor:coble-integral-incidence-rows(2) there is a single
+$\Orth^+(T_\Co)$-orbit of flags. Thus the
+@{term:def:group-orbit/stabilizer} of $\ZZ v_0$ acts transitively on the
+@{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic}
+planes containing it. Choose such a plane $J=\generators{v_0,v_1}$.
+Then
+
+$$
+J^{\perp T_{\Co}}/J \cong (7,7,1)_0 \cong A_1^{\oplus 7}.
 $$
 
-The @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$ is not transitive on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} (@lem:stable-orthogonal-not-transitive); it has $527$ @{term:def:group-orbit/orbits} of them, one for each nonzero @{term:def:descent-class/isotropic-class} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2)), the @{term:def:injective-map/fibre} over one class being a single @{term:def:group-orbit/orbit} (@thm:coble-integral-lifting-fibre(2)), and the @{term:def:mm-integral-spinor-data} has $527$ as well.
-This $0$-cusp $v_0$ is incident to one $\Orth^+(T_\Co)$-orbit of $1$-cusps, [represented]{.other-sense} by an @{term:def:isotropic-subspace/isotropic} plane $J = \generators{v_0, v_1}$ with
-
-$$
-J^{\perp T_{\Co}}/\generators{J} \cong (7,7,1)_0 \cong A_1^{\oplus 7} ,
-$$
-
-where $v_1 \in v_0^{\perp T_{\Co}}/\generators{v_0}$.
-In the diagrammatic language of [@AE22 Fig. 1, Thm. 5.10], this corresponds to a composite of two @{term:def:two-elementary-isotropic-types/even-ordinary} @{term:def:mirror-move/mirror-moves}, with $H = U(2)$, summarized in the following @{term:def:mirror-move} diagram:
+The second @{term:def:mirror-move} uses the class of $v_1$ in $v_0^{\perp T_{\Co}}/\generators{v_0}$.
+In the diagrammatic language of [@AE22, Fig. 1, Thm. 5.10], this corresponds to a composite of two @{term:def:two-elementary-isotropic-types/even-ordinary} @{term:def:mirror-move/mirror-moves}, with $H = U(2)$, summarized in the following @{term:def:mirror-move} diagram:
 
 ::: {#fig-mirror-moves-coble-simplified .figure}
 \begin{tikzpicture}
@@ -45,6 +51,52 @@ The @{term:def:mirror-move/mirror-moves} for $S_{\Co} = (11,11,1)_1$.
 :::
 
 The $0$-cusp $v_0$ corresponds to a Type $\rm{III}$ boundary, and the $1$-cusp $J$ to a Type $\rm{II}$ boundary.
+
+## A representative flag and its images
+
+Use the coordinates of @lem:primitive_embedding_eta and the @{term:def:primitive-embedding}
+$(h,x,y)\mapsto(e+f,x,y,y)$ of @lem:sequence_of_embeddings.
+This is the marking obtained by changing the sign on the second
+$E_8$ summand in @thm:chain-matrices(3). With the Bourbaki numbering
+$\alpha_1\cdot\alpha_2=0$ and $\alpha_1\cdot\alpha_3=2$ in $E_8(2)$.
+Set
+$$
+v_0=e',\qquad v_1=2h+\alpha_1+\alpha_2,\qquad
+J=\generators{v_0,v_1}.
+$$
+Here $v_0^2=v_0\cdot v_1=0$ and $v_1^2=4\cdot2-4-4=0$.
+Projection onto the $e'$ and $\alpha_1$ coordinates identifies $J$ with
+$\ZZ^2$, so $J$ is @{term:def:saturation/primitive}.
+This gives a representative of the flag @{term:def:group-orbit/orbit}
+of @cor:coble-integral-incidence-rows(2) (see also [@AE22, Prop. 5.5]).
+The pairings $v_0\cdot f'=v_1\cdot\alpha_3=2$ and
+$T_\Co\cong \latI_{2,9}(2)$ give
+$$
+\divisibility_{T_\Co}(v_0,v_1)
+\definedas \qty{\divisibility_{T_\Co}(v_0),\divisibility_{T_\Co}(v_1)}
+=(2,2).
+$$
+
+::: {.example #ex:coble-cusp-divisibilities title="Divisibilities of $v_0$ and $v_1$"}
+
+| @{term:def:lattice/initial-lattice} | @{term:def:codomain-of-a-map/initial-image} of $v_0$ | @{term:def:codomain-of-a-map/initial-image} of $v_1$ | @{term:def:lattice-divisibility/initial-divisibility} |
+| :-------- | :------------- | :----------------------------------------------------------------- | :----------- |
+| $T_{\Co}$ | $e'$ | $2h + \alpha_1 + \alpha_2$ | $(2, 2)$ |
+| $\ten$ | $e'$ | $2e + 2f + \alpha_1 + \alpha_2$ | $(2, 2)$ |
+| $\tdp$ | $e'$ | $2e + 2f + \alpha_1 + \tilde\alpha_1 + \alpha_2 + \tilde \alpha_2$ | $(2, 1)$ |
+
+: @{term:def:codomain-of-a-map/initial-images} of the @{term:def:isotropic-subspace/isotropic-vectors} of $T_{\Co}$ and their divisibilities. {#tbl-coble-cusp-divisibilities}
+
+In $\ten$ the pairings of $e'$ with $f'$ and of
+$2e+2f+\alpha_1+\alpha_2$ with $e$ are both two.
+All pairings of either vector with $\ten$ are even, since
+$U(2)\oplus E_8(2)$ has form divisible by two and the $U$ coordinates
+are both even.
+
+In $\tdp$ the @{term:def:codomain-of-a-map/image} of $v_0$ is $e'\in U(2)$ and $e'f' = 2$, so $\divisibility_{\tdp}(v_0) = 2$. Since $v_1\alpha_3 = 1$, $\divisibility_{\tdp}(v_1) = 1$.
+:::
+
+## The reflection chamber and its semifan
 
 ::: {.theorem #thm:coble-cusp-chamber title="The reflection chamber at the one $0$-cusp of $F^{\mathrm{un}}_\Co$"}
 Let $v_0$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$, $\bar T = v_0^{\perp}/\langle v_0\rangle\cong(9,9,1)_1 = \generators{2}\oplus E_8(2)$ its boundary @{term:def:lattice/lattice}, and $W^{(2,4)}(\bar T)$ the @{term:def:reflection/reflection-group} of $\bar T$, generated by the @{term:def:reflection-in-a-vector/reflections} in all $(-2)$- and $(-4)$-roots ([@AN06, List of Notations and Thm. 3.1]). Then $F^{\mathrm{un}}_\Co = \bD(T_\Co)/\Orth(T_\Co)$ (@def:gamma-co-groups) has one $0$-cusp (@thm:unpolarized-cusps, in the $\Orth(T_\Co)$ case), and at it the chamber of $W^{(2,4)}(\bar T)$ is the simplex with nine @{term:not:coxeter-polytope-faces/walls} whose adjacencies are
@@ -108,6 +160,12 @@ The diagram has a unique trivalent node and three branches of different [lengths
 An eight-dimensional simplex has $\binom{9}{j+1}$ faces of dimension $j$, giving the stated vector.
 :::
 
+::: {.example #ex:coble-cusp-parabolic title="The maximal parabolic subdiagram at $v_0$"}
+
+The @{term:def:coxeter-diagram} $G_{(9,9,1)_1}$ of $v_0^{\perp T_\Co}/\generators{v_0}\cong\generators{2}\oplus E_8(2)$ (@fig-coble-coxeter-diagrams) has exactly one @{term:def:parabolic-subdiagram}, of type $\wB_7(2)$ (@fig-coble-cusp-9-9-1-parabolics).
+It is the diagram at the unique ideal vertex computed in @thm:coble-cusp-chamber. The transitivity on incident flags is @cor:coble-integral-incidence-rows(2).
+:::
+
 ::: {.theorem #thm:coble-coxeter-semifan title="The Coxeter semifan at the one $0$-cusp of $F^{\mathrm{un}}_\Co$"}
 Let $G$ be the nine-node chamber diagram of @thm:coble-cusp-chamber at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ and $W = W^{(2,4)}(\bar T)$ its @{term:def:reflection-group}. Then:
 
@@ -133,6 +191,8 @@ For a specified relevant/irrelevant partition, the generalized Coxeter construct
 ::: {.remark #rmk:reflection-data-synthesis title="Chambers and semitoroidal boundary strata"}
 At a fixed $0$-cusp, the boundary strata of a @{term:def:semitoroidal-compactification} correspond to the @{term:def:group-orbit/orbits} of @{term:def:closed-cone/cones} of its admissible @{term:def:semitoroidal-compactification/semifan} under the cusp @{term:def:group-orbit/stabilizer} (see [@AE23, Theorem 5.13]). For a @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan}, these @{term:def:closed-cone/cones} depend on the relevance partition as well as on the @{term:def:reflection-in-a-vector/reflection} chamber. The cusp @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} for the Coble and Enriques quotients are given in @sec-reflection-data-and-replacements.
 :::
+
+## The boundary and ampleness of the Coble pair
 
 ::: {.proposition #prop:coble-pair-boundary title="The boundary of the Coble pair, derived from the degree-$2$ construction"}
 Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} @{term:def:coble-surface} over $\CC$ with a single smooth rational anti-bicanonical curve $\mathfrak c$ and a @{term:def:coble-polarization-classes} $h=[F_1+F_2]$ as in @rmk:d2-degree-two-vs-DK13. Let $\varphi_h\colon S\to D\subset\PP^4$ be the map given by $\abs{2h}$ onto a $4$-nodal quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} $D$, let $\sigma$ be its deck transformation, and let $W$ be the fixed curve of $\sigma$. Then:
@@ -237,6 +297,8 @@ So $W$ is @{term:def:ample-line-bundle}. For the pair: $K_S+\tfrac12\mathfrak c+
 
 In @prop:coble-pair-boundary(5), the criterion now applies. The ampleness of $W$ follows from @thm:coble-pair-ksba.
 
+## Relevance markings at the cusps
+
 ::: {.remark #rmk:coble-relevance-state title="Relevance markings at the cusps"}
 The ramification @{term:def:semitoroidal-compactification/semifans} of $F_{(2,2,0)}$ are the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} of [@AE22, §9A]: the @{term:def:generalized-coxeter-semifan/relevant-roots} lie on the boundary of the square or triangle in [@AEGS25, Figure 5]. Restricting them to $T_\En$ gives the @{term:def:semitoroidal-compactification/semifans} of $\fentwo$ [@AEGS25, Definition 5.3]. Lemmas 3.8 and 5.5 identify the restriction with the folded @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} carrying the marking of Definition 5.4.
 
@@ -257,32 +319,4 @@ The boundary @{term:def:lattice/lattice} is $v_0^{\perp}/\generators{v_0}\cong(9
 The automorphism claim is immediate from the bond list: the single label-$4$ bond pins its endpoints, the arm $4-2$ has [length]{.other-sense} one and the arm $1-3$ [length]{.other-sense} two, so the branch node, the two short arms and the long arm are each determined, and every node is fixed.
 
 For the last clause: the adjacent $1$-cusp has boundary @{term:def:lattice/lattice} $(7,7,1)_0 = A_1^{\oplus 7}$, and the @{term:def:parabolic-subdiagram} selected by the ideal vertex of the chamber at $v_0$ is affine; @thm:coble-cusp-chamber identifies it as the unique eight-node deletion, of type $\wt B_7(2)$.
-:::
-
-By [@AE22, Prop. 5.5] such @{term:def:isotropic-subspace/isotropic-vectors} are unique up to $\Orth(T_\Co)$, with representatives
-
-- $v_0 = e'$,
-
-- $v_1 = 2h + \alpha_1 + \alpha_2$.
-
-Then $v_0^2 = v_1^2 = 0$, $v_1 \in v_0^{\perp T_{\Co}}/\generators{v_0}$ and $v_0v_1 = 0$, so $J \definedas \generators{v_0, v_1}$ is an @{term:def:isotropic-subspace/isotropic} plane.
-Write $\divisibility_{T_{\Co}}(v_0, v_1) \definedas \qty{\divisibility_{T_{\Co}}(v_0), \divisibility_{T_{\Co}}(v_1)}$; then $\divisibility_{T_{\Co}}(v_0, v_1) = (2, 2)$.
-
-::: {.example #ex:coble-cusp-divisibilities title="Divisibilities of $v_0$ and $v_1$"}
-
-| @{term:def:lattice/initial-lattice} | @{term:def:codomain-of-a-map/initial-image} of $v_0$ | @{term:def:codomain-of-a-map/initial-image} of $v_1$ | @{term:def:lattice-divisibility/initial-divisibility} |
-| :-------- | :------------- | :----------------------------------------------------------------- | :----------- |
-| $T_{\Co}$ | $e'$ | $2h + \alpha_1 + \alpha_2$ | $(2, 2)$ |
-| $\ten$ | $e'$ | $2e + 2f + \alpha_1 + \alpha_2$ | $(2, 2)$ |
-| $\tdp$ | $e'$ | $2e + 2f + \alpha_1 + \tilde\alpha_1 + \alpha_2 + \tilde \alpha_2$ | $(2, 1)$ |
-
-: @{term:def:codomain-of-a-map/initial-images} of the @{term:def:isotropic-subspace/isotropic-vectors} of $T_{\Co}$ and their divisibilities. {#tbl-coble-cusp-divisibilities}
-
-In $\tdp$ the @{term:def:codomain-of-a-map/image} of $v_0$ is $e'\in U(2)$ and $e'f' = 2$, so $\divisibility_{\tdp}(v_0) = 2$. Since $v_1\alpha_3 = 1$, $\divisibility_{\tdp}(v_1) = 1$.
-:::
-
-::: {.example #ex:coble-cusp-parabolic title="The maximal parabolic subdiagram at $v_0$"}
-
-The @{term:def:coxeter-diagram} $G_{(9,9,1)_1}$ of $v_0^{\perp T_\Co}/\generators{v_0}\cong\generators{2}\oplus E_8(2)$ (@fig-coble-coxeter-diagrams) has exactly one @{term:def:parabolic-subdiagram}, of type $\wB_7(2)$ (@fig-coble-cusp-9-9-1-parabolics).
-By @thm:unpolarized-cusps the $0$-cusp $v_0$ is incident to exactly one $\Orth^+(T_\Co)$-orbit of $1$-cusps.
 :::

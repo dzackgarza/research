@@ -155,7 +155,7 @@ Thus [even]{.other-sense} for the [regular]{.other-sense} integral module, the n
 ## Discriminant annihilators of integral group actions {#sec-discriminant-invariants}
 
 ::: {.theorem #thm:coinvariant-discriminant-annihilator title="Discriminant annihilators of fixed and complementary lattices"}
-For $G,L$ as in @def:invariant_coinvariant_lattices, put $n=\cardinality{G}$. Assume the integral @{term:def:metric-dual/discriminant-group} $A_L^\sharp$ is annihilated by $n$ and the @{term:def:codomain-of-a-map/image} of $G\too\Orth(L)$ lies in the bilinear @{term:def:mm-integral-spinor-data} $\widetilde\Orth(L)$ of @def:discriminant-rep. Then the discriminant annihilator ideals satisfy
+For $G,L$ as in @def:invariant_coinvariant_lattices, put $n=\cardinality{G}$. Assume the integral @{term:def:metric-dual/discriminant-group} $A_L^\sharp$ is annihilated by $n$ and the @{term:def:codomain-of-a-map/image} of $G\too\Orth(L)$ lies in the bilinear @{term:def:discriminant-rep/discriminant-kernel} $\widetilde\Orth(L)$ of @def:discriminant-rep. Then the discriminant annihilator ideals satisfy
 $$
 (n)\subseteq\operatorname{Ann}_{\bZ}(A_{L^G}^\sharp),
 \qquad

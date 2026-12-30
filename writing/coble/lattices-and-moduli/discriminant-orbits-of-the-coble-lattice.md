@@ -520,7 +520,7 @@ Every $G$-orbit is $Hx\cup H\sigma x$, and these two are either equal or disjoin
 
 ::: {.proposition #prop:discriminant-kernel-orbits title="The discriminant kernel and the stable group have the same isotropic orbits"}
 
-Let $B=\latI_{2,9}$, $T_\Co=B(2)$, let $K=\discriminantkernel{T_\Co}$ be the @{term:def:mm-integral-spinor-data} and $\widetilde\Orth^+(T_\Co)=\Orth^+(T_\Co)\intersect K$. Then
+Let $B=\latI_{2,9}$, $T_\Co=B(2)$, let $K=\discriminantkernel{T_\Co}$ be the @{term:def:discriminant-rep/discriminant-kernel} and $\widetilde\Orth^+(T_\Co)=\Orth^+(T_\Co)\intersect K$. Then
 
 1. $K\neq\widetilde\Orth^+(T_\Co)$, and $[K:\widetilde\Orth^+(T_\Co)]=2$;
 2. $K$ and $\widetilde\Orth^+(T_\Co)$ have the same @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vectors of $T_\Co$, and the same @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines.

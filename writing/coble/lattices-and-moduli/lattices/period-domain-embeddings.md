@@ -75,7 +75,6 @@ $$
 $$
 
 and thus an inclusion of @{term:def:hsd-period-domain/type-iv-period-domains} $\bD(T_\Co)\injects\bD(\tdp)$.
-The three matrices, in the standard @{term:def:based-module} of the marking of @thm:theta-co-coordinates, are displayed later in the book.
 :::
 
 ::: {.proof}
@@ -104,6 +103,8 @@ For a @{term:def:primitive-embedding} $\iota\colon E_{10}\injects L$, @prop:unim
 By @cons:embedding-gluing-data, its @{term:def:gluing-datum-of-a-pair} is the graph of an isometry between a subgroup of $A_{E_{10}}$ and a subgroup of $A_{E_{10}^{\perp L}}$; since $A_{E_{10}}=0$, the datum is trivial and the embedding is determined by the isometry class of the complement.
 Similarly, by [@Nik80 Cor. 1.5.2, Thm. 3.6.3], the homomorphism $\Orth(\lkt)\to \Orth(T_\Co)$ is surjective.
 :::
+
+In the standard @{term:def:based-module} of the marking of @thm:theta-co-coordinates, the three inclusions have the matrices of @thm:chain-matrices(2). The isometry in part (3) of that theorem relates the two sign conventions on the second $E_8$ summand.
 
 ::: {.lemma #lem:locally_closed_embedding_BB title="Extension of an equivariant period-domain map"}
 

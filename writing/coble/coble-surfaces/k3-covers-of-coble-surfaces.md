@@ -197,7 +197,7 @@ A choice of such a @{term:def:based-module} is a marking of $S$, and it defines 
 ::: {.proof}
 
 For $N = 0$, $\Pic(\PP^2)\cong\bZ$ with generator the class $h$ of a line, $h^2 = 1$ [@Har77, V Ex. 1.4.2], and $K_{\PP^2} = -3h$ [@Har77, V Ex. 1.4.4].
-For $N\geq 1$, @prop:blowup-geometric-basis holds for $S_{N-1}$ by induction, with @{term:def:based-module} $e_0', \ldots, e_{N-1}'$.
+For $N\geq 1$, assume the assertion for $S_{N-1}$, with @{term:def:based-module} $e_0', \ldots, e_{N-1}'$.
 By [@Har77, V.3.2], $\Pic(S_N)\cong\Pic(S_{N-1})\oplus\bZ\,E_N$ by $\pi_N^*$ and $1\mapsto E_N$, with $(\pi_N^*D)\cdot(\pi_N^*D') = D\cdot D'$, $(\pi_N^*D)\cdot E_N = 0$ and $E_N^2 = -1$.
 So $e_i = \pi_N^* e_i'$ for $i < N$ and $e_N = [E_N]$ form a @{term:def:based-module} of $\Pic(S_N)$ with the stated @{term:def:intersection-number-divisor-curve/intersection-numbers}, which is (1).
 By [@Har77, V.3.3], $K_{S_N} = \pi_N^*K_{S_{N-1}} + E_N = -3e_0 + e_1 + \cdots + e_{N-1} + e_N$, which is (2).

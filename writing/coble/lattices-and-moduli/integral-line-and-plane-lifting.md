@@ -15,7 +15,7 @@ O\definedas\Orth(T_\Co),\qquad
 \widetilde O\definedas\ker\rho,\qquad
 \widetilde O^+\definedas\widetilde O\intersect\Orth^+(T_\Co),
 $$
-where @{term:def:o2-groups/widetilde-o} is the @{term:def:mm-integral-spinor-data} and $\widetilde O^+$ its spinor-positive part, $\Orth^+$ being the @{term:def:kernel-cokernel} of the normalized real spinor @{term:def:spinor-norm/norm} (@conv:spinor-positive-subgroup);
+where @{term:def:o2-groups/widetilde-o} is the @{term:def:discriminant-rep/discriminant-kernel} and $\widetilde O^+$ its spinor-positive part, $\Orth^+$ being the @{term:def:kernel-cokernel} of the normalized real spinor @{term:def:spinor-norm/norm} (@conv:spinor-positive-subgroup);
 and let $R_\Gamma\definedas\bar\rho^{-1}(P)$ be the restricted @{term:def:group-orbit/stabilizer} of @def:gamma-co-groups(4), that is the @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(\delta)$ in $\Orth(\delta^{\perp T_\En})=\Orth(T_\Co)$ (@prop:gamma-co-images(3)). The four @{term:def:group/groups} of this section are $O$, $\widetilde O$, $\widetilde O^+$ and $R_\Gamma$. They satisfy
 $$
 \widetilde O^+\leq\widetilde O\leq O,\qquad
