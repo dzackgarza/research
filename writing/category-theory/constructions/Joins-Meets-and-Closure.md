@@ -25,7 +25,7 @@ Its universal property (@def:universal-arrow) is the greatest lower bound in $\o
 
 ::: {.definition #def:join-diagram title="Joins" defines="join of replete full subcategories"}
 
-The @{term:def:join-diagram} of $A$ and $B$ is the @{term:def:property-structure-stuff/replete-full-subcategory} on the objects lying in $A$ or $B$.
+The @{term:def:join-diagram} $A$ and $B$ is the @{term:def:property-structure-stuff/replete-full-subcategory} on the objects lying in $A$ or $B$.
 It is the least upper bound in $\operatorname{RFull}(C)$.
 Thus disjunction of two object properties is a valid property and defines a @{term:def:subcategory}.
 :::

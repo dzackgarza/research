@@ -83,13 +83,13 @@ In the smooth setting of @conv:calculus-complex-setting, given an $\mathcal O_{X
 $$
 E\oplus\tau_X^*E\to\tau_X^*E\oplus\tau_X^*(\tau_X^*E)\cong\tau_X^*E\oplus E
 $$
-that swaps the two factors. This satisfies $(\tau_X^*\eta)\circ\eta=\operatorname{id}_F$, so we let $E_{\mathbb R}$ be the corresponding $\mathcal O_X$-module, the sheaf of fixed sections of $F$ under the exchange (@def:calculus-real-structure). The same exchange descent datum gives a quasi-coherent module on an algebraic real @{term:def:scheme-as-lrs/scheme} $Y$ when $E$ is quasi-coherent on $Y_{\mathbb C}$.
+that swaps the two factors. This satisfies $(\tau_X^*\eta)\circ\eta=\operatorname{id}_F$, so we let @{term:cons:calculus-realification} be the corresponding $\mathcal O_X$-module, the sheaf of fixed sections of $F$ under the exchange (@def:calculus-real-structure). The same exchange descent datum gives a quasi-coherent module on an algebraic real @{term:def:scheme-as-lrs/scheme} $Y$ when $E$ is quasi-coherent on $Y_{\mathbb C}$.
 :::
 
 ## The splitting into types {#sec-calculus-types}
 
 ::: {.notation #not:calculus-eigensheaves title="The two eigensheaves of a complex structure" defines="$E^{1,0}$; e-0-1|$E^{0,1}$"}
-Let $(E,J)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). Letting $\pi\colon X_{\mathbb C}\to X$, we have a complexified $\mathcal O_{X_{\mathbb C}}$-module $\pi^*E$ where $J$ extends to $\pi^*J\in\operatorname{End}_{\mathcal O_{X_{\mathbb C}}}(\pi^*E)$, which yields an eigensheaf decomposition $\pi^*E=E^{1,0}\oplus E^{0,1}$ where
+Let $(E,J)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). Letting $\pi\colon X_{\mathbb C}\to X$, we have a complexified $\mathcal O_{X_{\mathbb C}}$-module $\pi^*E$ where $J$ extends to $\pi^*J\in\operatorname{End}_{\mathcal O_{X_{\mathbb C}}}(\pi^*E)$, whose two eigensheaves @{term:not:calculus-eigensheaves} and @{term:not:calculus-eigensheaves/e-0-1} give the decomposition $\pi^*E=E^{1,0}\oplus E^{0,1}$. Explicitly,
 $$
 E^{1,0}=\{s\in\pi^*E\mid\pi^*J(s)=i.s\},\qquad E^{0,1}=\{s\in\pi^*E\mid\pi^*J(s)=-i.s\}.
 $$
@@ -204,7 +204,7 @@ with the @{term:def:calculus-bracket/bracket} of @def:calculus-bracket. In $N_J(
 $$
 (Jv)(f)Jw-(Jv)(f)Jw-v(f)J^2w-v(f)w=0.
 $$
-Thus $N_J$ is $\mathcal O_X$-linear in its second variable, and skew-symmetry gives linearity in its first.
+Thus @{term:not:calculus-nijenhuis} is $\mathcal O_X$-linear in its second variable, and skew-symmetry gives linearity in its first.
 :::
 
 ::: {.lemma #lem:calculus-nijenhuis title="Integrability in terms of the bracket on $\mathcal T_X$"}

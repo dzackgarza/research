@@ -172,7 +172,7 @@ Each category of structured objects comes with a specified forgetful functor.
 ::: {.definition #def:property-structure-stuff title="Property, structure, and stuff" defines="property of objects; structure on objects; stuff; replete full subcategory; mcc-p|$\mcc_P$"}
 Let $U\colon\mcs\to\mcc$ be a forgetful functor.
 
-- If $U$ is @{term:def:faithful-functor/fully-faithful}, it describes at most a @{term:def:property-structure-stuff} of objects of $\mcc$.
+- If $U$ is @{term:def:faithful-functor/fully-faithful}, it describes at most a @{term:def:property-structure-stuff} of $\mcc$.
 
 - If $U$ is @{term:def:faithful-functor/faithful}, it describes at most @{term:def:property-structure-stuff/structure-on-objects} of $\mcc$.
 

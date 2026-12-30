@@ -105,7 +105,7 @@ Finite generation is the property of @def:module-subcategories that asserts that
 
 ::: {.definition #def:finite-module title="Finiteness of the underlying set" defines="finite underlying set"}
 
-Finiteness of the @{term:def:concrete-category/underlying-set} is a @{term:def:property-structure-stuff} of objects (@def:property-structure-stuff) of $\mathbf{Set}$; the modules with @{term:def:finite-module} are its @{term:def:pullback-square} along the underlying-set functor $R\text{-}\mathbf{Mod}\to\mathbf{Set}$ in the sense of @def:axiom-through-functor.
+Finiteness of the @{term:def:concrete-category/underlying-set} is a @{term:def:property-structure-stuff} of $\mathbf{Set}$. The modules with @{term:def:finite-module} are its @{term:def:pullback-square} along the underlying-set functor $R\text{-}\mathbf{Mod}\to\mathbf{Set}$ in the sense of @def:axiom-through-functor.
 A module with @{term:def:finite-module} is @{term:def:module-subcategories}: its entire @{term:def:concrete-category/underlying-set} is a finite generating set. The converse fails.
 Over $R=\bZ$: the module $\bZ$ is @{term:def:module-subcategories} and has infinite @{term:def:concrete-category/underlying-set}, $\bQ/\bZ$ has infinite @{term:def:concrete-category/underlying-set} and admits no finite @{term:def:generating-frame/generating-frame}, and $\bZ/n\bZ$ has both properties.
 :::
