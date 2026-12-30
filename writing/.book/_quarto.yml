@@ -134,9 +134,34 @@ book:
         - coble/coble-moduli/coble-surface-structure-and-classification.md
         - coble/coble-moduli/coble-surfaces-with-finite-automorphism-group.md
         - coble/coble-surfaces/rational-sextic-calculations.md
+    - part: Lattice periods and cusps
+      chapters:
+        - coble/lattices-and-moduli/local-systems-of-lattices-and-monodromy.md
+        - coble/lattices-and-moduli/k3-periods-and-monodromy.md
+        - coble/computations/lattice-algorithms-by-signature.md
+        - coble/computations/isotropic-orbits-and-tits-buildings.md
+        - coble/compactifications/scattone-cusp-method.md
+    - part: Degenerations and models
+      chapters:
+        - integral-affine-geometry.md
+        - coble/degenerations/kulikov-models.md
+        - coble/degenerations/divisor-and-dlt-models.md
+        - coble/degenerations/morrison-flowerpot-degenerations.md
+        - coble/computations/periods-and-local-monodromy.md
+        - coble/degenerations/halphen-surfaces.md
+    - part: The one-node construction
+      chapters:
+        - coble/heegner-report/coble-heegner-research-report/terminology-notation-and-standard-background.md
+        - coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md
+        - coble/heegner-report/coble-heegner-research-report/the-resolved-surface-and-the-stable-divisor.md
+        - coble/lattices-and-moduli/coble-moduli-basics.md
     - part: The Coble lattice
       chapters:
         - coble/lattices-and-moduli/special-lattices.md
+        - coble/lattices-and-moduli/coble-lattice-table.md
+        - coble/compactifications/reflective-two-elementary-lattices.md
+        - coble/compactifications/recognizable-divisors.md
+        - coble/lattices-and-moduli/nodal-enriques-lattices.md
         - coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md
         - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-heegner-line.md
         - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-sign-involution.md
@@ -147,13 +172,8 @@ book:
         - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/cusps-and-flag-incidence-of-the-stable-quotient.md
         - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-reflective-set-of-the-stable-group.md
         - coble/lattices-and-moduli/integral-line-and-plane-lifting.md
-        - coble/lattices-and-moduli/coble-lattice-table.md
-        - coble/lattices-and-moduli/nodal-enriques-lattices.md
     - part: Moduli spaces and period domains
       chapters:
-        - coble/lattices-and-moduli/local-systems-of-lattices-and-monodromy.md
-        - coble/lattices-and-moduli/k3-periods-and-monodromy.md
-        - coble/lattices-and-moduli/coble-moduli-basics.md
         - coble/lattices-and-moduli/moduli-construction/constructions-of-the-moduli-space.md
         - coble/lattices-and-moduli/moduli-construction/the-two-coble-families.md
         - coble/lattices-and-moduli/moduli-construction/the-moduli-functor.md
@@ -167,27 +187,15 @@ book:
         - coble/lattices-and-moduli/lattices/restricted-stabilizers-and-normalization.md
         - coble/lattices-and-moduli/lattices/cusps-of-the-degree-two-enriques-quotient.md
         - coble/lattices-and-moduli/marked-coble-covers-and-the-period-map.md
-    - part: Reflective lattices and compactifications
-      chapters:
-        - coble/compactifications/reflective-two-elementary-lattices.md
-        - coble/compactifications/recognizable-divisors.md
-        - coble/compactifications/scattone-cusp-method.md
-        - coble/compactifications/reflection-data-and-replacements.md
-    - part: Degenerations
-      chapters:
-        - coble/degenerations/kulikov-models.md
-        - coble/degenerations/divisor-and-dlt-models.md
-        - coble/degenerations/halphen-surfaces.md
-        - coble/degenerations/morrison-flowerpot-degenerations.md
     - part: The cusp correspondence
       chapters:
         - coble/cusp-correspondence/cusp-diagram-calculations.md
+        - coble/compactifications/reflection-data-and-replacements.md
         - coble/cusp-correspondence/cusp-diagrams-by-moduli-space.md
         - coble/cusp-correspondence/cusps-over-sterk-cusps.md
         - coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md
     - part: Stable limits
       chapters:
-        - integral-affine-geometry.md
         - coble/stable-limits/abcde-surfaces.md
         - coble/stable-limits/ias.md
         - coble/stable-limits/nonsymplectic-k3-models.md
@@ -196,35 +204,28 @@ book:
     - part: 'Results for $F_{\mathrm{En},2}$'
       chapters:
         - coble/results-f-en-2/main-theorem-and-cusps.md
-        - coble/results-f-en-2/ksba-semitoroidal-comparison.md
         - coble/results-f-en-2/classifying-map-and-involution.md
+        - coble/results-f-en-2/ksba-semitoroidal-comparison.md
     - part: Computational methods
       chapters:
         - coble/computations/computational-toolchain-and-recipe.md
-        - coble/computations/lattice-algorithms-by-signature.md
-        - coble/computations/isotropic-orbits-and-tits-buildings.md
         - coble/computations/discriminant-form-descent.md
-        - coble/computations/periods-and-local-monodromy.md
     - part: Computed results
       chapters:
+        - coble/computations/sterk-root-counts-and-computed-chambers.md
         - coble/computations/coxiter-results-for-cusp-lattices.md
         - coble/computations/root-vectors-and-folded-sterk-diagrams.md
-        - coble/computations/sterk-root-counts-and-computed-chambers.md
         - coble/computations/sterk-integral-affine-data.md
         - coble/computations/coble-lattice-isotropic-candidates.md
     - part: Open problems and research programs
       chapters:
         - coble/open-problems/open-problems.md
         - coble/coble-moduli/coble-families-research-program.md
-        - coble/coble-moduli/cusp-correspondence-morphism-chain.md
         - coble/adjacent-programs/nodal-enriques-moduli-program.md
         - coble/adjacent-programs/halphen-index-2-moduli-program.md
         - coble/heegner-report/coble-heegner-research-report.md
-        - coble/heegner-report/coble-heegner-research-report/terminology-notation-and-standard-background.md
         - coble/heegner-report/coble-heegner-research-report/the-aegs-framework.md
-        - coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md
         - coble/heegner-report/coble-heegner-research-report/coble-lattice-conventions.md
-        - coble/heegner-report/coble-heegner-research-report/the-resolved-surface-and-the-stable-divisor.md
         - coble/heegner-report/coble-heegner-research-report/direct-moduli-functors-arithmetic-groups-and-period-spaces.md
         - coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.md
         - coble/heegner-report/coble-heegner-research-report/reflection-theory-and-coxeter-data.md
@@ -233,6 +234,7 @@ book:
         - coble/heegner-report/coble-heegner-research-report/the-ksba-moduli-space-and-the-two-target-theorems.md
         - coble/heegner-report/coble-heegner-research-report/proof-strategies-and-research-programs.md
         - coble/heegner-report/coble-heegner-research-report/restriction-of-a-generalized-coxeter-semifan.md
+        - coble/coble-moduli/cusp-correspondence-morphism-chain.md
     - part: Reference
       chapters:
         - coble/appendix-reference/coxeter-and-dynkin-diagrams.md

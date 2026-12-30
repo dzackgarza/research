@@ -177,7 +177,6 @@ This is in $L^+=\pi^*\mathrm{CM}(S)$, since it is the @{term:def:pullback-square
 
 :::
 
-
 ::: {.corollary #cor:one-boundary-coble-roots-are-curves title="With one boundary component every effective irreducible root is a curve"}
 
 Let $S$ be a @{term:def:strong-coble-surface} with $n=1$ @{term:def:coble-boundary-component/boundary-component} $B_1$.
@@ -340,32 +339,6 @@ Restricting to the rows with the given @{term:def:characteristic-of-field/charac
 
 The $(-2)$/$(-1)$ [split]{.other-sense} in the table is the one computed in [@Kon21, §6]: case (1) fixes all twelve vertices of $\Gamma_{\mathrm{I}}$ as $(-2)$-curves when $n=1$ and ten of them when $n=2$; case (2) gives twelve $(-2)$-curves; case (4) sixteen $(-2)$-curves and the four $(-1)$-roots of the @{term:def:coxeter-subdiagram} (C) of [@Kon21, Figure 4]; case (5) ten $(-2)$-curves from the ten nodes and ten $(-1)$-roots for $n=5$, and twenty $(-2)$-curves for $n=1$; case (6) twenty $(-2)$-curves; cases (7) and (8) are described in @lem:kondo-possible-characteristics below.
 
-::: {.corollary #cor:kondo-finite-aut-over-c title="Over the complex numbers there are exactly three"}
-
-Let $S$ be a @{term:def:strong-coble-surface} over $\CC$ with finite @{term:def:endomorphism-monoid/automorphism-group}.
-Then $S$ is isomorphic to one of: the type $\mathrm{I}$ surface with one @{term:def:coble-boundary-component/boundary-component} (@prop:kondo-type-i-one-boundary), the type $\mathrm{I}$ surface with two @{term:def:coble-boundary-component/boundary-components}, and the type $\mathrm{II}$ surface with one @{term:def:coble-boundary-component/boundary-component}.
-Each has twelve @{term:def:effective-irreducible-root/effective-irreducible-roots}, and no other @{term:def:strong-coble-surface} over $\CC$ has finitely many automorphisms.
-:::
-
-::: {.proof}
-
-The three rows of @thm:kondo-finite-aut-classification whose @{term:def:characteristic-of-field/characteristic} column reads "any $p\neq2$" are exactly these, and each is realized over $\CC$ by the construction of the cited examples, whose equations have coefficients in $\ZZ[1/2]$ [@Kon21, Example 4.1, Example 4.3, Example 4.5]. The remaining six rows have $p=3$ or $p=5$ forced, by @lem:kondo-possible-characteristics.
-
-:::
-
-::: {.corollary #cor:kondo-finite-aut-locus-finite title="Finiteness of the object, and the count of roots"}
-
-Let $p\neq2$. The @{term:def:strong-coble-surface/strong-coble-surfaces} over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p$ with finite @{term:def:endomorphism-monoid/automorphism-group} form at most nine @{term:def:isomorphism-of-objects/isomorphism} classes, so in the moduli of @{term:def:coble-surface/coble-surfaces} the strong objects with finite @{term:def:endomorphism-monoid/automorphism-group} are finitely many points, not a positive-dimensional family.
-The number of @{term:def:effective-irreducible-root/effective-irreducible-roots} of such a surface is $12$, $20$ or $40$, and it is $12$ for the three complex ones.
-
-:::
-
-::: {.proof}
-
-Finiteness is @thm:kondo-finite-aut-classification, which gives existence *and* uniqueness per row ("each type is unique"). The counts are the column $k$; its values are $12$, $20$, $40$.
-
-:::
-
 The classification assumes the strong Coble condition of @prop:strong-coble-is-terminal-coble. Can a @{term:def:coble-surface} with nonreduced anti-bicanonical divisor have finite @{term:def:endomorphism-monoid/automorphism-group}?
 
 ## Characteristic and number of boundary components
@@ -410,6 +383,32 @@ For type $\mathrm{VII}$, [@Kon21, §6, case (6), p. 39] first gives $n\in\theset
 For type $\mathrm{MI}$, the four @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} give $n=6$ if $p\neq3$ and $n=2$ if $p=3$. Under $n=6$, the first fibration makes all triads $(-2)$-curves, all duads $(-1)$-roots, and all synthemes $(-2)$-curves (after interchanging duads and synthemes if necessary). In the fibration $(\mathrm{I}_4,\mathrm{I}_4,\mathrm{I}_2,\mathrm{I}_2)$ attached to $\tilde A_3+\tilde A_3+\tilde A_1+\tilde A_1$, one $\mathrm{I}_2$ @{term:def:base-scheme/fibre} is blown up and the other is not; but one $\tilde A_1$ consists of a duad and a syntheme, while the other consists of triads. These root-kind assignments are incompatible, so $p=3$ and $n=2$ [@Kon21, §6, case (7); @Kon21, Lemma 4.18].
 
 For type $\mathrm{MII}$, the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} force $p=3$ and $n\in\theset{2,8}$. If $n=2$, the quasi-elliptic fibration $(\IV,\IV,\IV,\IV)$ would make all forty vertices $(-2)$-curves, whereas the blown-up $\mathrm{I}_2$ @{term:def:base-scheme/fibre} in $(\mathrm{I}_4,\mathrm{I}_4,\mathrm{I}_2,\mathrm{I}_2)$ supplies a $(-1)$-root. Thus $n=8$ [@Kon21, §6, case (8); @Kon21, Lemma 4.21]. Types $\mathrm I$ and $\mathrm{II}$ instead have examples in every @{term:def:characteristic-of-field/characteristic} $p\neq2$, and types $\mathrm{III}$ and $\mathrm{IV}$ are empty by their fibration configurations [@Kon21, §6, cases (1)--(4)].
+:::
+
+::: {.corollary #cor:kondo-finite-aut-over-c title="Over the complex numbers there are exactly three"}
+
+Let $S$ be a @{term:def:strong-coble-surface} over $\CC$ with finite @{term:def:endomorphism-monoid/automorphism-group}.
+Then $S$ is isomorphic to one of: the type $\mathrm{I}$ surface with one @{term:def:coble-boundary-component/boundary-component} (@prop:kondo-type-i-one-boundary), the type $\mathrm{I}$ surface with two @{term:def:coble-boundary-component/boundary-components}, and the type $\mathrm{II}$ surface with one @{term:def:coble-boundary-component/boundary-component}.
+Each has twelve @{term:def:effective-irreducible-root/effective-irreducible-roots}, and no other @{term:def:strong-coble-surface} over $\CC$ has finitely many automorphisms.
+:::
+
+::: {.proof}
+
+The three rows of @thm:kondo-finite-aut-classification whose @{term:def:characteristic-of-field/characteristic} column reads "any $p\neq2$" are exactly these, and each is realized over $\CC$ by the construction of the cited examples, whose equations have coefficients in $\ZZ[1/2]$ [@Kon21, Example 4.1, Example 4.3, Example 4.5]. The remaining six rows have $p=3$ or $p=5$ forced, by @lem:kondo-possible-characteristics.
+
+:::
+
+::: {.corollary #cor:kondo-finite-aut-locus-finite title="Finiteness of the object, and the count of roots"}
+
+Let $p\neq2$. The @{term:def:strong-coble-surface/strong-coble-surfaces} over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p$ with finite @{term:def:endomorphism-monoid/automorphism-group} form at most nine @{term:def:isomorphism-of-objects/isomorphism} classes, so in the moduli of @{term:def:coble-surface/coble-surfaces} the strong objects with finite @{term:def:endomorphism-monoid/automorphism-group} are finitely many points, not a positive-dimensional family.
+The number of @{term:def:effective-irreducible-root/effective-irreducible-roots} of such a surface is $12$, $20$ or $40$, and it is $12$ for the three complex ones.
+
+:::
+
+::: {.proof}
+
+Finiteness is @thm:kondo-finite-aut-classification, which gives existence *and* uniqueness per row ("each type is unique"). The counts are the column $k$; its values are $12$, $20$, $40$.
+
 :::
 
 ::: {.remark #rmk:kondo-supersingular-covers title="Picard rank and the characteristic-five restrictions"}
@@ -469,7 +468,6 @@ With $p=5$ established in both cases, the $\tilde A_4+\tilde A_4$ @{term:def:cox
 For the characteristic-three examples of type V with $n=2$ and type VI with $n=5$, [@Kon21, Propositions 4.8 and 4.11] gives root @{term:def:lattice/lattices} of @{term:def:rank-of-free-module/rank} eleven, so the general inequality $\rho\ge10+\rank K$ already implies supersingularity by Lemma 8.3 of [@Mat23K3Mu]. For the types MI and MII the covers are the Fermat quartic and the Kummer surface of the product of two supersingular [elliptic]{.other-sense} curves, respectively, both supersingular of Artin invariant $1$ [@Kon21, Examples 4.17 and 4.20].
 
 :::
-
 
 ## Uniqueness and the type MI orbit count
 
@@ -574,21 +572,7 @@ $$
 
 :::
 
-::: {.corollary #cor:type-i-one-boundary-not-classical title="The one-boundary type I surface has no presentation by ten distinct nodes"}
-
-Over $\CC$, let $S$ be the surface of @prop:kondo-type-i-one-boundary(4).
-Then $S$ is a @{term:def:strong-coble-surface} with one @{term:def:coble-boundary-component/boundary-component}, so by @thm:coble-smooth-antibicanonical-is-a-plane-blowup it is $\Bl_{p_1,\dots,p_{10}}\PP^2$ for ten points, possibly infinitely near, its anti-bicanonical curve is $C=6H-2\sum_iE_i$, and its @{term:def:codomain-of-a-map/image} $Z$ is an @{term:def:irreducible-closed-subset/irreducible} plane sextic with $\delta(Z)=10$.
-By @prop:type-i-e8-summand it contains eight $(-2)$-curves with @{term:def:effective-irreducible-root/dual-graph} $E_8$, so by @prop:coble-e8-configuration-excludes-ten-distinct-centres $S$ has no ten pairwise disjoint $(-1)$-curves and no birational @{term:def:cells/morphism} to $\PP^2$ with ten distinct centres.
-In particular the ten points of the plane model are not ten distinct points at which $Z$ has an @{term:def:nodal-curve}.
-:::
-
-::: {.proof}
-
-The first sentence is @prop:strong-coble-is-terminal-coble and @thm:coble-smooth-antibicanonical-is-a-plane-blowup(2)--(3).
-The eight $(-2)$-curves are @prop:type-i-e8-summand(2), and the E8 configuration is of $(-2)$-curves as @prop:coble-e8-configuration-excludes-ten-distinct-centres requires.
-That proposition gives the absence of ten pairwise disjoint $(-1)$-curves; the exceptional curves of a @{term:def:cells/morphism} with ten distinct centres are ten pairwise disjoint $(-1)$-curves, so no such @{term:def:cells/morphism} exists. By @thm:coble-smooth-antibicanonical-is-a-plane-blowup(4), if a plane model had ten distinct centres, $Z$ would have exactly ten double points, each an @{term:def:nodal-curve} or an [ordinary]{.other-sense} cusp. Such a model is excluded here, and in particular a presentation by ten distinct @{term:def:nodal-curve/ordinary-nodes} is impossible.
-
-:::
+The obstruction in @prop:type-i-e8-summand is applied to plane presentations in @cor:type-i-one-boundary-not-classical.
 
 ::: {.remark #rmk:kondo-what-the-classification-does-not-decide title="Comparison with the sextics having an $A_{15}$ point"}
 

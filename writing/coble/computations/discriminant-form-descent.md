@@ -21,20 +21,7 @@ A counting problem about @{term:def:saturation/primitive} @{term:def:isotropic-s
 
 ## The mechanism {#sec-descent-mechanism}
 
-::: {.definition #def:descent-class title="The descent class of a primitive vector" defines="descent class; v-star|$v^*$; isotropic class; c-l|$\mathcal C(L)$; isotropic-classes|isotropic classes"}
-
-Let $L$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} with discriminant @{term:def:group/group} $A_L=L^\sharp/L$ and discriminant form $q_L$.
-For a nonzero $v\in L$ the @{term:def:lattice-divisibility/divisibility} $\divisibility_L(v)$ of @def:lattice-divisibility is a positive integer, and
-$$
-v^* \definedas \frac{v}{\divisibility_L(v)} \in A_L
-$$
-is its @{term:def:descent-class}.
-Write
-$$
-\mathcal C(L) \definedas \theset{c \in A_L \st q_L(c) = 0}
-$$
-for the set of @{term:def:descent-class/isotropic-classes}, the zero class included.
-:::
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}. We use $v^*\in A_L$ and $\mathcal C(L)$ as in @def:descent-class.
 
 ::: {.lemma #lem:descent-well-defined title="The descent class is isotropic and equivariant"}
 
@@ -44,7 +31,7 @@ Then $q_L(v^*) = 0$, so $v^* \in \mathcal C(L)$; and for every $g \in \Orth(L)$ 
 
 ::: {.proof}
 
-$v$ @{term:def:saturation/primitive} means $v/\divisibility_L(v) \in L^\sharp$, so $v^*$ is a class, and $q_L(v^*) = (v^*)^2 \bmod 2\bZ = v^2/\divisibility_L(v)^2 = 0$ because $v$ is @{term:def:isotropic-subspace/isotropic}.
+By @def:lattice-divisibility, $v/\divisibility_L(v)\in L^\sharp$. Thus $q_L(v^*) = (v^*)^2 \bmod 2\bZ = v^2/\divisibility_L(v)^2 = 0$ because $v$ is @{term:def:isotropic-subspace/isotropic}.
 An isometry @{term:def:form-categories/preserves} $\beta$, hence $\divisibility_L(gv) = \divisibility_L(v)$, and it passes to $A_L$ because it maps $L$ to $L$; so $(gv)^* = \rho_{L,q}(g)(v^*)$.
 :::
 
@@ -207,8 +194,6 @@ These inclusions give well-defined endpoint maps: replacing $q$ by $hqu$ with $h
 The number of flag @{term:def:group-orbit/orbits} alone is not a certificate of the number of distinct endpoint pairs. With a joint character in place of $\rho_{L,q}$ and its @{term:def:kernel-cokernel} contained in $\Gamma$, the same proof applies to the joint @{term:def:codomain-of-a-map/image}. For a fixed discriminant chain the formula preceding this proposition is used separately on every full $G$-orbit attaining that chain.
 
 :::
-
-
 
 ## Forgetting a flag, and the incidence bijections {#sec-descent-forget}
 
@@ -708,30 +693,34 @@ Items 2 and 3 of @thm:discriminant-transport-functor give $\alpha_{g'}(L_0)=\alp
 Since $mM\subseteq e_2L\subseteq L$, @lem:orbit-reduction-injective identifies $\mathcal O$ with the set of the $\bar L_{0,m}$, and the first two statements make the assignment on @{term:def:cells/morphisms} well defined.
 :::
 
-::: {.lemma #lem:schreier-stabilizer title="Schreier generators for the stabilizer of a point"}
+::: {.theorem #thm:schreier-discriminant-image title="The Schreier elements give the discriminant image of the stabilizer"}
 
-Let a @{term:def:group/group} $G$ act on a set $\Sigma$, let $S\subseteq G$ satisfy $G=\generators{S}$ and $S^{-1}=S$, let $\alpha\in\Sigma$, and for each $\beta$ in the @{term:def:group-orbit/orbit} $G\alpha$ choose $t_\beta\in G$ with $t_\beta\alpha=\beta$ and $t_\alpha=\id$.
-Then
-$$ \Stab_G(\alpha)=\generators{t_{s\beta}^{-1}\,s\,t_\beta\st s\in S,\ \beta\in G\alpha}. $$
+Take the data of @def:stabilizer-congruence-data with $m\geq1$ and $mM\subseteq L$, and let $S\subseteq G$ be a finite [symmetric]{.other-sense} generating set: $G=\generators{S}$, $S^{-1}=S$ and $\abs{S}<\infty$.
+Let $\Sigma_m$ be the @{term:def:group-orbit/orbit} of $\bar L_m$ in the finite module $M/mM$ under $\pi_m(G)$.
+For each $p\in\Sigma_m$ choose $t_p\in G$ with $\pi_m(t_p)\bar L_m=p$ and $t_{\bar L_m}=\id$, and put $L_p\definedas t_pL$; by @lem:orbit-reduction-injective the @{term:def:lattice/lattice} $L_p$ depends only on $p$.
+For $s\in S$ and $p\in\Sigma_m$, with $sp$ denoting the @{term:def:codomain-of-a-map/image} of $p$ under $\pi_m(s)$, put
+$$ k_{s,p}\definedas t_{sp}^{-1}\,s\,t_p. $$
+Then:
+
+1. $\pi_m(k_{s,p})$ fixes $\bar L_m$, so $k_{s,p}\in\Stab_G(L)$ by @lem:congruence-stabilizer-preimage, and $k_{s,p}$ is an integral self-isometry of $L$;
+2. $\Stab_G(L)=\generators{k_{s,p}\st s\in S,\ p\in\Sigma_m}$;
+3. with $L_{sp}\definedas sL_p$, one has $L_{sp}=t_{sp}L$, and
+$$ \rho_L(\Stab_G(L))=\generators{\rho_L(k_{s,p})},\qquad \rho_L(k_{s,p})=\alpha_{t_{sp}}(L)^{-1}\circ\alpha_s(L_p)\circ\alpha_{t_p}(L), $$
+a composite of discriminant isometries between integral @{term:def:lattice/lattices} of the @{term:def:group-orbit/orbit} $\mathcal O$.
 :::
 
 ::: {.proof}
 
-Each $t_{s\beta}^{-1}st_\beta$ carries $\alpha$ to $t_{s\beta}^{-1}(s\beta)=\alpha$, so the right-hand @{term:def:group/group} lies in $\Stab_G(\alpha)$.
+For item 1, $\pi_m(k_{s,p})$ carries $\bar L_m$ to $\pi_m(t_{sp})^{-1}\pi_m(s)p=\pi_m(t_{sp})^{-1}(sp)=\bar L_m$; so $k_{s,p}\in\Stab_G(\bar L_m)$, which is $\Stab_G(L)$ by @lem:congruence-stabilizer-preimage at the modulus $m$ with $mM\subseteq L$.
 
-Conversely let $g\in\Stab_G(\alpha)$.
-Since $S^{-1}=S$ and $G=\generators{S}$, write $g$ as a word in the letters of $S$ and write it in decreasing @{term:def:index} order,
-$$ g=s_r\,s_{r-1}\cdots s_1,\qquad s_i\in S; $$
-put $g_0\definedas\id$, $g_i\definedas s_i g_{i-1}=s_i\,s_{i-1}\cdots s_1$ and $\beta_i\definedas g_i\alpha$, so that each $g_i$ is an initial segment of the word for $g$ read from the right.
-Then
-$$ s_i\beta_{i-1}=s_i\,g_{i-1}\alpha=g_i\alpha=\beta_i=t_{\beta_i}\alpha, $$
-so $k_i\definedas t_{\beta_i}^{-1}s_it_{\beta_{i-1}}$ is one of the displayed elements.
-The product taken in decreasing [index]{.other-sense} order telescopes,
-$$ k_r\,k_{r-1}\cdots k_1=\qty(t_{\beta_r}^{-1}s_rt_{\beta_{r-1}})\qty(t_{\beta_{r-1}}^{-1}s_{r-1}t_{\beta_{r-2}})\cdots\qty(t_{\beta_1}^{-1}s_1t_{\beta_0})=t_{\beta_r}^{-1}\,s_r s_{r-1}\cdots s_1\,t_{\beta_0}=t_{\beta_r}^{-1}\,g\,t_{\beta_0}, $$
-and $\beta_r=g\alpha=\alpha$ because $g\in\Stab_G(\alpha)$, so $t_{\beta_r}=t_\alpha=\id$ and $t_{\beta_0}=t_\alpha=\id$; hence $k_r\cdots k_1=g$.
-So $g$ lies in the displayed subgroup.
+Item 2 is @lem:schreier-stabilizer applied to the action of $G$ on the @{term:def:group-orbit/orbit} $\Sigma_m$ of $\bar L_m$: the displayed elements there are exactly the $k_{s,p}$, the @{term:def:group-orbit/orbit} of $\bar L_m$ is $\Sigma_m$, and its @{term:def:group-orbit/stabilizer} is $\Stab_G(L)$ by item 1.
+
+For item 3, the @{term:def:lattice/lattices} $L_{sp}=st_pL$ and $t_{sp}L$ lie in $\mathcal O$, so both contain $mM$ by @lem:orbit-reduction-injective, and both reduce to the submodule $sp$; that lemma then gives $L_{sp}=t_{sp}L$.
+Since $k_{s,p}$ stabilizes $L$, $\rho_L(k_{s,p})=\alpha_{k_{s,p}}(L)$ by item 3 of @thm:discriminant-transport-functor, and functoriality of $\alpha$ along $L\xrightarrow{t_p}L_p\xrightarrow{s}L_{sp}\xrightarrow{t_{sp}^{-1}}L$ gives
+$$ \alpha_{k_{s,p}}(L)=\alpha_{t_{sp}^{-1}}(L_{sp})\circ\alpha_s(L_p)\circ\alpha_{t_p}(L), $$
+with $\alpha_{t_{sp}^{-1}}(L_{sp})=\alpha_{t_{sp}}(L)^{-1}$ because $\alpha_{t_{sp}^{-1}t_{sp}}(L)=\alpha_{\id}(L)=\id$.
+The @{term:def:codomain-of-a-map/image} statement follows from item 2.
 :::
-
 
 ::: {.theorem #thm:integral-maximal-isotropic-stabilizer-family title="Complete integral generators for a maximal isotropic plane and its flags"}
 
@@ -822,7 +811,6 @@ For illustration, in the @{term:def:based-module} $(u,v,p,q,d)$ with $J=2I$, $H=
 
 :::
 
-
 ::: {.corollary #cor:complete-integral-plane-parabolic title="The complete integral parabolic from its actual quotient image"}
 
 For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic} plane in an integral @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, the quotient @{term:def:lattice/lattice} in @thm:smith-parabolic-block-decision is @{term:def:definiteness/negative-definite} or zero. The integral setwise @{term:def:group-orbit/stabilizer} admits the following [complete]{.other-sense} finite @{term:def:group/generating-family}: generators of its unipotent [radical]{.other-sense}, integral lifts of generators of the plane projection with quotient action identity, and integral lifts of generators of the actual quotient @{term:def:codomain-of-a-map/image}. Neither the plane projection nor the quotient @{term:def:codomain-of-a-map/image} is required to be surjective. The corresponding @{term:def:pointwise-stabilizer-of-sublattice} has a [complete]{.other-sense} @{term:def:group/generating-family} consisting of the same @{term:def:two-witnesses} generators and integral lifts of generators of its actual pointwise quotient @{term:def:codomain-of-a-map/image}. Both quotient-image indices are exactly computable, including when the @{term:def:codomain-of-a-map/images} are proper.
@@ -842,35 +830,6 @@ For the @{term:def:pointwise-stabilizer-of-sublattice}, put $B=I_2$ in @thm:smit
 
 For explicit proper and coupled @{term:def:codomain-of-a-map/images}, take $H=0$, $J=2I_2$, $A=-4I_2$. With $K=\operatorname{diag}(1,0)$, the mixed equation modulo two is $K=UKC^t$, with $U$ [invertible]{.other-sense}. Thus $C$ must preserve the @{term:def:kernel-cokernel} of $K$ modulo two; the permutation interchanging the two quotient directions is excluded. Both independent sign changes lift: in the @{term:def:based-module} $(u,v,p,q,d,f)$, one sends $d$ to $p-d$, the other sends $f$ to $-f$, fixing all remaining @{term:def:based-module} vectors. Consequently the quotient @{term:def:codomain-of-a-map/image} is the four-element diagonal sign @{term:def:group/group} in the eight-element signed permutation @{term:def:group/group}. With $K=I_2$ instead, the mixed equation modulo two forces $UC^t=I_2$. A quotient swap cannot lift with identity plane action, but simultaneously swapping $u,v$, $p,q$ and $d,f$ is an integral isometry. The independent quotient signs lift by $d\mapsto p-d$ and $f\mapsto q-f$ with all other @{term:def:based-module} vectors fixed. Thus the quotient @{term:def:codomain-of-a-map/image} is all eight elements, [even]{.other-sense} though the pointwise-plane @{term:def:codomain-of-a-map/image} is proper. These examples distinguish an [exact]{.other-sense} proper quotient @{term:def:codomain-of-a-map/image} and a coupled @{term:def:codomain-of-a-map/image} from an incomplete family of generators.
 
-:::
-
-::: {.theorem #thm:schreier-discriminant-image title="The Schreier elements give the discriminant image of the stabilizer"}
-
-Take the data of @def:stabilizer-congruence-data with $m\geq1$ and $mM\subseteq L$, and let $S\subseteq G$ be a finite [symmetric]{.other-sense} generating set: $G=\generators{S}$, $S^{-1}=S$ and $\abs{S}<\infty$.
-Let $\Sigma_m$ be the @{term:def:group-orbit/orbit} of $\bar L_m$ in the finite module $M/mM$ under $\pi_m(G)$.
-For each $p\in\Sigma_m$ choose $t_p\in G$ with $\pi_m(t_p)\bar L_m=p$ and $t_{\bar L_m}=\id$, and put $L_p\definedas t_pL$; by @lem:orbit-reduction-injective the @{term:def:lattice/lattice} $L_p$ depends only on $p$.
-For $s\in S$ and $p\in\Sigma_m$, with $sp$ denoting the @{term:def:codomain-of-a-map/image} of $p$ under $\pi_m(s)$, put
-$$ k_{s,p}\definedas t_{sp}^{-1}\,s\,t_p. $$
-Then:
-
-1. $\pi_m(k_{s,p})$ fixes $\bar L_m$, so $k_{s,p}\in\Stab_G(L)$ by @lem:congruence-stabilizer-preimage, and $k_{s,p}$ is an integral self-isometry of $L$;
-2. $\Stab_G(L)=\generators{k_{s,p}\st s\in S,\ p\in\Sigma_m}$;
-3. with $L_{sp}\definedas sL_p$, one has $L_{sp}=t_{sp}L$, and
-$$ \rho_L(\Stab_G(L))=\generators{\rho_L(k_{s,p})},\qquad \rho_L(k_{s,p})=\alpha_{t_{sp}}(L)^{-1}\circ\alpha_s(L_p)\circ\alpha_{t_p}(L), $$
-a composite of discriminant isometries between integral @{term:def:lattice/lattices} of the @{term:def:group-orbit/orbit} $\mathcal O$.
-:::
-
-::: {.proof}
-
-For item 1, $\pi_m(k_{s,p})$ carries $\bar L_m$ to $\pi_m(t_{sp})^{-1}\pi_m(s)p=\pi_m(t_{sp})^{-1}(sp)=\bar L_m$; so $k_{s,p}\in\Stab_G(\bar L_m)$, which is $\Stab_G(L)$ by @lem:congruence-stabilizer-preimage at the modulus $m$ with $mM\subseteq L$.
-
-Item 2 is @lem:schreier-stabilizer applied to the action of $G$ on the @{term:def:group-orbit/orbit} $\Sigma_m$ of $\bar L_m$: the displayed elements there are exactly the $k_{s,p}$, the @{term:def:group-orbit/orbit} of $\bar L_m$ is $\Sigma_m$, and its @{term:def:group-orbit/stabilizer} is $\Stab_G(L)$ by item 1.
-
-For item 3, the @{term:def:lattice/lattices} $L_{sp}=st_pL$ and $t_{sp}L$ lie in $\mathcal O$, so both contain $mM$ by @lem:orbit-reduction-injective, and both reduce to the submodule $sp$; that lemma then gives $L_{sp}=t_{sp}L$.
-Since $k_{s,p}$ stabilizes $L$, $\rho_L(k_{s,p})=\alpha_{k_{s,p}}(L)$ by item 3 of @thm:discriminant-transport-functor, and functoriality of $\alpha$ along $L\xrightarrow{t_p}L_p\xrightarrow{s}L_{sp}\xrightarrow{t_{sp}^{-1}}L$ gives
-$$ \alpha_{k_{s,p}}(L)=\alpha_{t_{sp}^{-1}}(L_{sp})\circ\alpha_s(L_p)\circ\alpha_{t_p}(L), $$
-with $\alpha_{t_{sp}^{-1}}(L_{sp})=\alpha_{t_{sp}}(L)^{-1}$ because $\alpha_{t_{sp}^{-1}t_{sp}}(L)=\alpha_{\id}(L)=\id$.
-The @{term:def:codomain-of-a-map/image} statement follows from item 2.
 :::
 
 ::: {.proposition #prop:spinor-congruence-obstruction title="The real spinor character does not descend to the congruence quotient in general"}

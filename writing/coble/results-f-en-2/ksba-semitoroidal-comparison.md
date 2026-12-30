@@ -1,41 +1,5 @@
 # KSBA and semitoroidal compactifications of $\fentwo$
 
-## The isomorphism theorem
-
-::: {.theorem #thm:ksba_semitoroidal_En2 title="Isomorphism between KSBA and semitoroidal compactifications of $\fentwo$"}
-
-Let $\fentwo$ be the moduli space of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces}, and let $\ksbacpt{\fentwo}$ be its @{term:def:ksba-compactification/ksba-compactification}.
-There is an @{term:def:isomorphism-of-objects/isomorphism}
-$$
-\normalize{\semifancpt{\fentwo}{\semitorfan}}
-\xrightarrow{\ \sim\ }
-\normksbacpt{\fentwo}
-$$
-where $(-)^\nu$ denotes normalization.
-The left-hand side is the @{term:def:semitoroidal-compactification} corresponding to an explicit collection
-$$
-\semitorfan = \{\, \semifan{F}_1,\ \torfan_2,\ \semifan{F}_3,\ \torfan_4,\ \semifan{F}_5 \,\}
-$$
-of @{term:def:semitoroidal-compactification/semifans}, one for each $0$-cusp of the Baily--Borel compactification $\bbcpt{\fentwo}$, and the right-hand side is the @{term:def:ksba-compactification/ksba-compactification} (see [@AEGS25, Thm. 1.1]).
-:::
-
-::: {.proof}
-
-The proof is [@AEGS25, proof of Thm. 5.9].
-For a @{term:def:recognizable-divisor} $R$, the normalization of the @{term:def:ksba-compactification/ksba-compactification} of K3 pairs $(X, \eps R)$ is semitoroidal (@thm:recognizable-semitoroidal).
-The ramification divisor of a nonsymplectic @{term:def:endomorphism-monoid/involution} is @{term:def:recognizable-divisor/recognizable} (@ex:recognizable-divisors; [@AEH24, Thm. 3.24]).
-For $\fttz$ the @{term:def:semitoroidal-compactification/semifan} of this compactification is the ramification @{term:def:semitoroidal-compactification/semifan} $\semifan{F}_{\ram}$ [@AE22, Thm. 9.10].
-
-Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ in $\ksbacpt{\fttz}$.
-The @{term:def:ksba-compactification/stable} K3 family and its @{term:def:enriques-surface/enriques-involution} are defined over the normalized stack $\mathfrak E$ with coarse space $B^\nu$ in @prop:enriques-involution-extends. The same proposition gives the coarse classifying @{term:def:cells/morphism} $\normalize{B}\to\ksbacpt{\fentwo}$.
-The normalization $\normalize{B}$ is the @{term:def:semitoroidal-compactification} induced by $\semifan{F}_{\ram}$ (@prop:normalized-nl-closure-semitoroidal), with the collection $\semitorfan$ of @prop:enriques-semifan-coarsening [@AEGS25, Def. 5.3, Lem. 5.5].
-
-By @prop:enriques-semifan-coarsening(1,2), finiteness of the classifying @{term:def:cells/morphism} follows once the @{term:def:maximal-cone-of-fan/maximal-cones} of the @{term:def:refinement-coarsening-of-fan/coarsening} $\semifan{G}_k$ are the @{term:def:maximal-cone-of-fan/maximal-cones} of $\semifan{F}_k$.
-If the @{term:def:refinement-coarsening-of-fan/coarsening} were @{term:def:refinement-coarsening-of-fan/strict}, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the [maximal]{.other-sense} number of double curves.
-This contradicts @prop:enriques-semifan-coarsening(3).
-The toroidal and strictly semitoroidal cusps are given by [@AEGS25, Lem. 5.7].
-:::
-
 ## Descent of semitoroidal data
 
 ::: {.proposition #prop:normalized-nl-closure-semitoroidal title="Descent of semifans to $\normalize{B}$"}
@@ -70,4 +34,40 @@ The normalization $B^\nu$ of the reduced @{term:def:nl-locus-enriques/noether-le
 
 ::: {.proof}
 The coarse KSBA space is @{term:def:projective-variety/projective} (see [@AEGS25, §2.4]), and $B$ is @{term:def:closed-subset/closed} in it, hence @{term:def:projective-variety/projective}. Normalization of a variety over $\CC$ is finite, and the normalization of a @{term:def:projective-variety} is @{term:def:projective-variety/projective} (Stacks Project, Lemma 33.27.2, Tag 0GK4 [@stacks-0GK4]). This is the first assertion of [prop:normalization-pullback-family](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#prop:normalization-pullback-family).
+:::
+
+## The isomorphism theorem
+
+::: {.theorem #thm:ksba_semitoroidal_En2 title="Isomorphism between KSBA and semitoroidal compactifications of $\fentwo$"}
+
+Let $\fentwo$ be the moduli space of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces}, and let $\ksbacpt{\fentwo}$ be its @{term:def:ksba-compactification/ksba-compactification}.
+There is an @{term:def:isomorphism-of-objects/isomorphism}
+$$
+\normalize{\semifancpt{\fentwo}{\semitorfan}}
+\xrightarrow{\ \sim\ }
+\normksbacpt{\fentwo}
+$$
+where $(-)^\nu$ denotes normalization.
+The left-hand side is the @{term:def:semitoroidal-compactification} corresponding to an explicit collection
+$$
+\semitorfan = \{\, \semifan{F}_1,\ \torfan_2,\ \semifan{F}_3,\ \torfan_4,\ \semifan{F}_5 \,\}
+$$
+of @{term:def:semitoroidal-compactification/semifans}, one for each $0$-cusp of the Baily--Borel compactification $\bbcpt{\fentwo}$, and the right-hand side is the @{term:def:ksba-compactification/ksba-compactification} (see [@AEGS25, Thm. 1.1]).
+:::
+
+::: {.proof}
+
+The proof is [@AEGS25, proof of Thm. 5.9].
+For a @{term:def:recognizable-divisor} $R$, the normalization of the @{term:def:ksba-compactification/ksba-compactification} of K3 pairs $(X, \eps R)$ is semitoroidal (@thm:recognizable-semitoroidal).
+The ramification divisor of a nonsymplectic @{term:def:endomorphism-monoid/involution} is @{term:def:recognizable-divisor/recognizable} (@ex:recognizable-divisors; [@AEH24, Thm. 3.24]).
+For $\fttz$ the @{term:def:semitoroidal-compactification/semifan} of this compactification is the ramification @{term:def:semitoroidal-compactification/semifan} $\semifan{F}_{\ram}$ [@AE22, Thm. 9.10].
+
+Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ in $\ksbacpt{\fttz}$.
+The @{term:def:ksba-compactification/stable} K3 family and its @{term:def:enriques-surface/enriques-involution} are defined over the normalized stack $\mathfrak E$ with coarse space $B^\nu$ in @prop:enriques-involution-extends. The same proposition gives the coarse classifying @{term:def:cells/morphism} $\normalize{B}\to\ksbacpt{\fentwo}$.
+The normalization $\normalize{B}$ is the @{term:def:semitoroidal-compactification} induced by $\semifan{F}_{\ram}$ (@prop:normalized-nl-closure-semitoroidal), with the collection $\semitorfan$ of @prop:enriques-semifan-coarsening [@AEGS25, Def. 5.3, Lem. 5.5].
+
+By @prop:enriques-semifan-coarsening(1,2), finiteness of the classifying @{term:def:cells/morphism} follows once the @{term:def:maximal-cone-of-fan/maximal-cones} of the @{term:def:refinement-coarsening-of-fan/coarsening} $\semifan{G}_k$ are the @{term:def:maximal-cone-of-fan/maximal-cones} of $\semifan{F}_k$.
+If the @{term:def:refinement-coarsening-of-fan/coarsening} were @{term:def:refinement-coarsening-of-fan/strict}, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the [maximal]{.other-sense} number of double curves.
+This contradicts @prop:enriques-semifan-coarsening(3).
+The toroidal and strictly semitoroidal cusps are given by [@AEGS25, Lem. 5.7].
 :::

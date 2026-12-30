@@ -272,6 +272,20 @@ The [exact]{.other-sense} open set $O$ of @thm:B24 is connected, dense in the ch
 Theorem @thm:B24 proves that the excluded hyperplanes are exactly the restrictions of K3 roots @{term:def:orthogonal-complement/orthogonal} to the invariant @{term:def:ample-line-bundle/ample-class} $A=2H-\alpha$, and proves their local finiteness and the connectedness of their complement. A component-preserving label isometry fixes $A$ and permutes those roots, so its restriction [preserves]{.other-sense} $O$.
 :::
 
+::: {.theorem #thm:sign-is-isotropy title="Deck inertia and the integral monodromy image"}
+
+Every one-node cover tuple has the automorphisms
+$$
+\{\id,I_\Co,I_{\mathrm{dP}},I_\Co I_{\mathrm{dP}}\}\cong(\ZZ/2)^2.
+$$
+Its deck element $I_\Co$ acts by $-\id_T$ on the universal anti-invariant integral local system. The @{term:def:transport-and-monodromy/monodromy-representation} therefore contains that sign.
+:::
+
+::: {.proof}
+
+The two @{term:def:endomorphism-monoid/involutions} are the commuting automorphisms of @prop:tuple-of-the-construction. They preserve the class, the exceptional curve, the prescribed contraction, and each other's labels. Their distinct cohomological actions make the four displayed automorphisms distinct. By the definition of the anti-invariant @{term:def:lattice/lattice}, $I_\Co$ restricts to $-\id_T$. A local system on the analytic stack assigns an automorphism of its @{term:def:base-scheme/fibre} to each isotropy arrow, so this action is in its fundamental-group monodromy.
+:::
+
 ::: {.theorem #thm:B25 title="B2.5. Universal monodromy of the one-node cover-tuple stack"}
 
 Let $\mathfrak R_2^{\mathrm{node}}$ be the analytic stack in @def:geometric-monodromy, and let $\Gamma_{\mathrm{lab}}\subset\Orth^+(T_\Co)$ be the restriction @{term:def:codomain-of-a-map/image} of the ambient isometries preserving $(I_\Co,I_{\mathrm{dP}},H,\alpha)$ and the chosen @{term:def:hsd-period-domain/period} component. Then its universal anti-invariant integral local system has monodromy
@@ -327,20 +341,6 @@ $$
 All tuple data descend: $j$ @{term:def:commutative-diagram/commutes} with $\iota_\Co$, the @{term:def:numerical-polarization/polarization} is invariant, and the contraction is equivariant. This is finite étale descent in the defined stack. On the quotient surface $S$ the deck @{term:def:endomorphism-monoid/involution} is the identity, so its descended family is $S\times\CC^*$. Lifting a @{term:def:based-loop} of winding number one in the $t$-line interchanges $z$ and $-z$; the descent @{term:def:isomorphism-of-objects/isomorphism} is $\iota_\Co$, whose action on $T$ is $-\id_T$. This is also the scalar-branch @{term:def:form-twist} of @rmk:d2b-sign-is-a-loop-of-a-family.
 
 A local system pulled back along a @{term:def:cells/morphism} of stacks has trivial action by an automorphism mapped to the identity. Here the deck @{term:def:endomorphism-monoid/involution} maps to the identity after forgetting its subgroup and on the coarse space, but acts by $-\id_T\ne\id_T$. Thus the integral system cannot descend. Projectivizing kills this scalar action, and the descent argument of @prop:coble-cover-vhs-rigidification applies with the retained auxiliary labels.
-:::
-
-::: {.theorem #thm:sign-is-isotropy title="Deck inertia and the integral monodromy image"}
-
-Every one-node cover tuple has the automorphisms
-$$
-\{\id,I_\Co,I_{\mathrm{dP}},I_\Co I_{\mathrm{dP}}\}\cong(\ZZ/2)^2.
-$$
-Its deck element $I_\Co$ acts by $-\id_T$ on the universal anti-invariant integral local system. The @{term:def:transport-and-monodromy/monodromy-representation} therefore contains that sign.
-:::
-
-::: {.proof}
-
-The two @{term:def:endomorphism-monoid/involutions} are the commuting automorphisms of @prop:tuple-of-the-construction. They preserve the class, the exceptional curve, the prescribed contraction, and each other's labels. Their distinct cohomological actions make the four displayed automorphisms distinct. By the definition of the anti-invariant @{term:def:lattice/lattice}, $I_\Co$ restricts to $-\id_T$. A local system on the analytic stack assigns an automorphism of its @{term:def:base-scheme/fibre} to each isotropy arrow, so this action is in its fundamental-group monodromy.
 :::
 
 The marked-family argument of @thm:B25 determines the full @{term:def:codomain-of-a-map/image} $\Gamma_{\mathrm{lab}}$.

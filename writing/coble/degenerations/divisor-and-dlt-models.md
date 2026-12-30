@@ -1,5 +1,26 @@
 # Divisor models and dlt degenerations {#sec-divisor-dlt-models}
 
+## Divisor models
+
+::: {.definition #def:coble-divisor-model title="Divisor model" defines="divisor model; divisor-models|divisor models; initial-divisor-models|Divisor models"}
+
+Let $\mcx^*\to C^*=C\setminus\{0\}$ be a family of smooth @{term:def:k3-surface/k3-surfaces}, let $L^*$ be a relatively big and @{term:def:nef-cone/nef} line bundle on
+$\mcx^*$, and let $\mcr^*\in|L^*|$ have no vertical components.
+A @{term:def:coble-divisor-model} is a Kulikov extension $\mcx\to(C,0)$ together
+with a relatively @{term:def:nef-cone/nef} line bundle $L$ extending $L^*$ and an
+extension $\mcr\in|L|$ of $\mcr^*$ such that $\mcr_0$ contains no
+stratum of $\mcx_0$ [@AE23, Definitions 3.10--3.11].
+:::
+
+The last condition excludes a component, double curve, or triple point
+as a stratum contained in $\mcr_0$; it permits proper intersections
+with double curves. In Type III, restriction gives the associated
+@term:def:integral-affine-divisor by taking
+$L_i=L|_{V_i}$ on a component $V_i$, and taking the weight
+$n_{ij}=L_i\cdot D_{ij}$ [@ABE22, Definition 5.19]. Quotients by the
+[regular]{.other-sense} @{term:def:enriques-surface/enriques-involution} are the separate @{term:def:dlt-model/half-divisor-models} of
+@def:dlt-model [@AEGS25, Definition 4.7].
+
 ## dlt models and involution pairs
 
 ::: {.definition #def:dlt-model title="dlt models and half-divisor models" defines="dlt model; half-divisor model; mcz|$\mcz$; mcz-mcr-mcz|$(\mcz,\mcr_{\mcz})$; half-divisor-models|half-divisor models; dlt-models|dlt models; initial-dlt-models|Dlt models"}
@@ -77,26 +98,7 @@ For an interval both the identity and @{term:def:reflection-in-a-vector/reflecti
 For the indicated @{term:def:dlt-model/half-divisor-models} (see [@AEGS25, Proposition 4.8]) identifies these quotients with the @{term:def:dual-complex/dual-complexes} downstairs and assigns the antipodal case to cusp $1$ and the hemisphere case to cusps $2$ through $5$.
 :::
 
-## Divisor models
-
-::: {.definition #def:coble-divisor-model title="Divisor model" defines="divisor model; divisor-models|divisor models; initial-divisor-models|Divisor models"}
-
-Let $\mcx^*\to C^*=C\setminus\{0\}$ be a family of smooth @{term:def:k3-surface/k3-surfaces}, let $L^*$ be a relatively big and @{term:def:nef-cone/nef} line bundle on
-$\mcx^*$, and let $\mcr^*\in|L^*|$ have no vertical components.
-A @{term:def:coble-divisor-model} is a Kulikov extension $\mcx\to(C,0)$ together
-with a relatively @{term:def:nef-cone/nef} line bundle $L$ extending $L^*$ and an
-extension $\mcr\in|L|$ of $\mcr^*$ such that $\mcr_0$ contains no
-stratum of $\mcx_0$ [@AE23, Definitions 3.10--3.11].
-:::
-
-The last condition excludes a component, double curve, or triple point
-as a stratum contained in $\mcr_0$; it permits proper intersections
-with double curves. In Type III, restriction gives the associated
-@term:def:integral-affine-divisor by taking
-$L_i=L|_{V_i}$ on a component $V_i$, and taking the weight
-$n_{ij}=L_i\cdot D_{ij}$ [@ABE22, Definition 5.19]. Quotients by the
-[regular]{.other-sense} @{term:def:enriques-surface/enriques-involution} are the separate @{term:def:dlt-model/half-divisor-models} of
-@def:dlt-model [@AEGS25, Definition 4.7].
+## Integral affine data
 
 ::: {.theorem #thm:ia-data-verdict title="Combinatorial type and limiting periods"}
 

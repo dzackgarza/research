@@ -188,6 +188,32 @@ For a subgroup $H\le G$, the @{term:def:index} $[G:H]$ is the cardinality of the
 If $G$ is finite, $[G:H]=\cardinality{G}/\cardinality{H}$.
 :::
 
+## Stabilizer generators
+
+::: {.lemma #lem:schreier-stabilizer title="Schreier generators for the stabilizer of a point"}
+
+Let a @{term:def:group/group} $G$ act on a set $\Sigma$, let $S\subseteq G$ satisfy $G=\generators{S}$ and $S^{-1}=S$, let $\alpha\in\Sigma$, and for each $\beta$ in the @{term:def:group-orbit/orbit} $G\alpha$ choose $t_\beta\in G$ with $t_\beta\alpha=\beta$ and $t_\alpha=\id$.
+Then
+$$ \Stab_G(\alpha)=\generators{t_{s\beta}^{-1}\,s\,t_\beta\st s\in S,\ \beta\in G\alpha}. $$
+:::
+
+::: {.proof}
+
+Each $t_{s\beta}^{-1}st_\beta$ carries $\alpha$ to $t_{s\beta}^{-1}(s\beta)=\alpha$, so the right-hand @{term:def:group/group} lies in $\Stab_G(\alpha)$.
+
+Conversely let $g\in\Stab_G(\alpha)$.
+Since $S^{-1}=S$ and $G=\generators{S}$, write $g$ as a word in the letters of $S$ and write it in decreasing @{term:def:index} order,
+$$ g=s_r\,s_{r-1}\cdots s_1,\qquad s_i\in S; $$
+put $g_0\definedas\id$, $g_i\definedas s_i g_{i-1}=s_i\,s_{i-1}\cdots s_1$ and $\beta_i\definedas g_i\alpha$, so that each $g_i$ is an initial segment of the word for $g$ read from the right.
+Then
+$$ s_i\beta_{i-1}=s_i\,g_{i-1}\alpha=g_i\alpha=\beta_i=t_{\beta_i}\alpha, $$
+so $k_i\definedas t_{\beta_i}^{-1}s_it_{\beta_{i-1}}$ is one of the displayed elements.
+The product taken in decreasing [index]{.other-sense} order telescopes,
+$$ k_r\,k_{r-1}\cdots k_1=\qty(t_{\beta_r}^{-1}s_rt_{\beta_{r-1}})\qty(t_{\beta_{r-1}}^{-1}s_{r-1}t_{\beta_{r-2}})\cdots\qty(t_{\beta_1}^{-1}s_1t_{\beta_0})=t_{\beta_r}^{-1}\,s_r s_{r-1}\cdots s_1\,t_{\beta_0}=t_{\beta_r}^{-1}\,g\,t_{\beta_0}, $$
+and $\beta_r=g\alpha=\alpha$ because $g\in\Stab_G(\alpha)$, so $t_{\beta_r}=t_\alpha=\id$ and $t_{\beta_0}=t_\alpha=\id$; hence $k_r\cdots k_1=g$.
+So $g$ lies in the displayed subgroup.
+:::
+
 ## Adjoints, similarities and the index of an embedding {#sec-adjoint-similarity}
 
 ::: {.definition #def:adjoint-morphism title="The adjoint of a module morphism" defines="$f^\vee$; adjoint; f-star|$f^*$; adjoints|adjoints"}

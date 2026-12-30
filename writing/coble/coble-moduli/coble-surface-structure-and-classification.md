@@ -588,7 +588,7 @@ The first three assertions are the corrected form of [@DZ99, Prop. 6.4], retaini
 
 ::: {.proof}
 
-Negative definiteness is the @{term:def:free-category/path} criterion. By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the @{term:def:effective-irreducible-root/dual-graph} is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. @{term:not:divisor-adjunction/initial-adjunction} and $D\sim-2K_X$ give
+*The intersection matrix.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the @{term:def:nodal-curve/dual-graph} is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. @{term:not:divisor-adjunction/initial-adjunction} and $D\sim-2K_X$ give
 $$
 C_i^2+d_i=D\cdot C_i=-2K_X\cdot C_i=4+2C_i^2,
 \qquad\text{hence } C_i^2=d_i-4.
@@ -599,7 +599,7 @@ Q(x)
  =-\!\!\sum_{i-j\text{ an edge}}\!\!(x_i-x_j)^2
   -\sum_i(4-2d_i)x_i^2 .
 $$
-On a @{term:def:free-category/path}, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is @{term:def:definiteness/negative-definite}. On a cycle all valencies are two, and $Q(1,\ldots,1)=-2n+2n=0$, so it is not @{term:def:definiteness/negative-definite}. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the central diagonal contribution is at least $-9$ and those of the three neighbours total at least $-9$, while the three chosen @{term:def:free-category/edge} contributions total $18$ and every remaining contribution is nonnegative. Hence $Q(x)\ge-9-9+18=0$, so negative definiteness excludes a fork. This proves the [equivalence]{.other-sense} of the two descriptions in (1), and also uniqueness: if $F$ is the componentwise common part of $D$ and an effective $E\sim D$, put $A=D-F$ and $B=E-F$. Then $A$ is supported on $D$, and $A\sim B$ with no common component between $A$ and $B$. If $A\ne0$, then $A^2<0$ by negative definiteness, whereas $A^2=A\cdot B\ge0$; hence $A=0$. Then $B\sim0$, and projectivity forces $B=0$, so $E=D$.
+On a linear chain, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is @{term:def:definiteness/negative-definite}. On a cycle all valencies are two, and $Q(1,\ldots,1)=-2n+2n=0$, so it is not @{term:def:definiteness/negative-definite}. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the central diagonal contribution is at least $-9$ and those of the three neighbours total at least $-9$, while the three chosen off-diagonal pairs of terms contribute $18$ and every remaining contribution is nonnegative. Hence $Q(x)\ge-9-9+18=0$, so negative definiteness excludes a fork. This proves the [equivalence]{.other-sense} of the two descriptions in (1), and also uniqueness: if $F$ is the componentwise common part of $D$ and an effective $E\sim D$, put $A=D-F$ and $B=E-F$. Then $A$ is supported on $D$, and $A\sim B$ with no common component between $A$ and $B$. If $A\ne0$, then $A^2<0$ by negative definiteness, whereas $A^2=A\cdot B\ge0$; hence $A=0$. Then $B\sim0$, and projectivity forces $B=0$, so $E=D$.
 
 *Projectivity.* Let $H$ be @{term:def:ample-line-bundle} and solve $Ma=-(H\cdot C_i)_i$. [Split]{.other-sense} $a$ into positive and negative parts. If the nonpositive part $a_-$ is nonzero, then
 $$

@@ -1,7 +1,5 @@
 # The moduli functor of Coble surfaces {#sec-coble-moduli-functor}
 
-
-
 ::: {.definition #def:involution-stack title="The K3 involution stack with one rational fixed curve" defines="stack of surfaces with involution"}
 
 Over $S_0=\Spec\ZZ[1/2]$, first consider the original projective-scheme groupoid of pairs $(X\to Y,\iota)$ with $X$ a smooth @{term:def:projective-morphism-of-schemes/projective} family of @{term:def:k3-surface/k3-surfaces} and $\iota$ an @{term:def:endomorphism-monoid/involution} over $Y$ whose geometric fixed @{term:def:scheme-as-lrs/scheme} is a single smooth rational curve. @{term:def:cells/initial-morphisms} are equivariant Cartesian @{term:def:isomorphism-of-objects/isomorphisms}. The resulting @{term:def:involution-stack}, its fppf stackification $\mathfrak{Inv}$, consists of the same pairs with $X$ a smooth proper algebraic space of @{term:def:finite-presentation-of-morphism} over $Y$, admitting projective-scheme presentations fppf locally on $Y$. The geometric fixed-curve condition is unchanged.
@@ -153,7 +151,6 @@ whose first map is given by the $\rho$-markings, a $\Gamma_\rho$-torsor over eac
 *The classical objects.* A presentation (iii) by ten distinct nodes is a further condition on the object and does not follow from (i) and (ii). It holds for the classical objects, whose @{term:def:base-scheme/fibre} data are those of @lem:d2-unpolarised-family(1), and these form an open dense substack. It fails for $S_{Z_8}$ and $S_{Z_{64}}$, each of which contains eight $(-2)$-curves with @{term:def:nodal-curve/dual-graph} $E_8$ (@ex:coble-sextics-with-an-a15-point, @prop:coble-e8-configuration-excludes-ten-distinct-centres). An object for which it fails has a class of square $-4$ or $-6$ in $\Pic(X)^-$; in the @{term:def:hsd-period-domain/period} coordinates this condition cuts out a locally finite union of hypersurfaces (@thm:coble-classical-substack-is-open-dense-and-proper(1), (3)).
 :::
 
-
 ::: {.definition #def:coble-surface-family title="Families of smooth Coble surfaces with one boundary curve" defines="smooth one-boundary Coble family; c|$\mathcal C$"}
 
 On locally Noetherian @{term:def:calculus-integrable/complex-schemes}, let $\mathcal C(B)$ be the groupoid of smooth proper @{term:def:finite-presentation-of-morphism/finitely-presented} families of algebraic spaces $f:S\to B$ with @{term:def:projective-variety/projective} rational @{term:def:base-scheme/geometric-fibres} $S_b$ satisfying
@@ -223,7 +220,6 @@ The last @{term:def:isomorphism-of-objects/isomorphism} comes from $0\to\OO_F\to
 
 In the smooth twelve-dimensional versal chart, the entries of $d$ are three transverse parameters $t_1,t_2,t_3$. The branch-pair germ is the @{term:def:closed-subset/closed} locus where all three vanish; the fibrewise functor permits their @{term:def:codomain-of-a-map/images} to generate a locally @{term:def:nilpotency-index/nilpotent} ideal. It is locally the functor of the formal completion along that locus on the specified test @{term:def:base-scheme/bases}. Transverse arcs pulled back to $\operatorname{Spec}\CC[t]/(t^m)$ give obstruction ideal $(t)$ of arbitrarily large nilpotence order. Thus no fixed finite thickening supplies the fibrewise functor.
 :::
-
 
 ::: {.definition #def:coble-branch-pair title="Families of smooth Coble branch pairs" defines="Coble branch pair; plural|Coble branch pairs; c-br|$\mathcal C^{\mathrm{br}}$"}
 
@@ -446,6 +442,22 @@ $$
 By the Riemann--Roch formula $\chi(X,\OO(\Gamma))=\tfrac12\Gamma^2+2=1$ [@Huy16, Ch. 1, (2.5)] and Serre duality, $\Gamma$ or $-\Gamma$ is effective. Exchanging $i$ and $j$ replaces $(\alpha,x,\Gamma)$ by $(-\alpha,-x,-\Gamma)$, so let $\Gamma$ be the class of an effective divisor $G$. Then $\pi^*E_j+G+\iota^*G$ is an effective divisor linearly equivalent to $\pi^*E_i$. Push forward by $\pi$: this sends $\operatorname{div}(g)$ to the divisor of the @{term:not:lattice-basic-invariants} of $g$, and $\pi_*\pi^*=2$ on divisors, so $2E_j+2\pi_*G$ is linearly equivalent to $2E_i$, and $E_j+\pi_*G$ to $E_i$ because $\Pic(S)$ is @{term:def:torsion-free-module/torsion-free}. The curve $E_i$ is @{term:def:irreducible-closed-subset/irreducible} of negative square, hence the only effective divisor in its class; so $E_j+\pi_*G=E_i$ as divisors, which is false for two distinct prime divisors $E_i,E_j$.
 
 *The plane models.* The exceptional curves of a birational @{term:def:cells/morphism} $S\to\PP^2$ with ten distinct centres are ten pairwise disjoint $(-1)$-curves, and a classical $S$ has such a @{term:def:cells/morphism}.
+:::
+
+::: {.corollary #cor:type-i-one-boundary-not-classical title="The one-boundary type I surface has no presentation by ten distinct nodes"}
+
+Over $\CC$, let $S$ be the surface of @prop:kondo-type-i-one-boundary(4).
+Then $S$ is a @{term:def:strong-coble-surface} with one @{term:def:coble-boundary-component/boundary-component}, so by @thm:coble-smooth-antibicanonical-is-a-plane-blowup it is $\Bl_{p_1,\dots,p_{10}}\PP^2$ for ten points, possibly infinitely near, its anti-bicanonical curve is $C=6H-2\sum_iE_i$, and its @{term:def:codomain-of-a-map/image} $Z$ is an @{term:def:irreducible-closed-subset/irreducible} plane sextic with $\delta(Z)=10$.
+By @prop:type-i-e8-summand it contains eight $(-2)$-curves with @{term:def:effective-irreducible-root/dual-graph} $E_8$, so by @prop:coble-e8-configuration-excludes-ten-distinct-centres $S$ has no ten pairwise disjoint $(-1)$-curves and no birational @{term:def:cells/morphism} to $\PP^2$ with ten distinct centres.
+In particular the ten points of the plane model are not ten distinct points at which $Z$ has an @{term:def:nodal-curve}.
+:::
+
+::: {.proof}
+
+The first sentence is @prop:strong-coble-is-terminal-coble and @thm:coble-smooth-antibicanonical-is-a-plane-blowup(2)--(3).
+The eight $(-2)$-curves are @prop:type-i-e8-summand(2), and the E8 configuration is of $(-2)$-curves as @prop:coble-e8-configuration-excludes-ten-distinct-centres requires.
+That proposition gives the absence of ten pairwise disjoint $(-1)$-curves; the exceptional curves of a @{term:def:cells/morphism} with ten distinct centres are ten pairwise disjoint $(-1)$-curves, so no such @{term:def:cells/morphism} exists. By @thm:coble-smooth-antibicanonical-is-a-plane-blowup(4), if a plane model had ten distinct centres, $Z$ would have exactly ten double points, each an @{term:def:nodal-curve} or an [ordinary]{.other-sense} cusp. Such a model is excluded here, and in particular a presentation by ten distinct @{term:def:nodal-curve/ordinary-nodes} is impossible.
+
 :::
 
 ::: {.theorem #thm:coble-classical-substack-is-open-dense-and-proper title="The classical substack is open, dense and proper"}
@@ -709,7 +721,6 @@ Then $\mathcal C^{\#}$ is an fppf stack, the inclusion $\mathcal C^{\mathrm{pre}
 
 In particular the twisted algebra of @prop:coble-fppf-original-cover-descent-fails is an object: its normalized-frame torsor gives precisely such a local presentation.
 
-
 ::: {.proposition #prop:coble-cover-stackification-algebraic title="Algebraicity of the cover stackification"}
 
 The stackification $\mathcal C^{\#}$ of @prop:coble-cover-fppf-stackification is the restriction to @{term:def:scheme-as-lrs/schemes} of @{term:def:finite-presentation-of-morphism} over $S_0=\Spec\ZZ[1/2]$ of an algebraic stack over $S_0$. More precisely, extend the same original-object and local-presentation definitions to the big fppf site of all $S_0$-schemes. The resulting stack has a smooth surjective presentation by an algebraic stack of relatively polarized surfaces together with a branch section, where the choice of @{term:def:numerical-polarization/polarization} and the identification of the anti-invariant line with the @{term:def:canonical-bundle/canonical} line are auxiliary atlas data, not structure on the @{term:def:codomain-of-a-map/target}.
@@ -766,7 +777,6 @@ For a locally finite type algebraic space over a field, zero tangent space at a 
 
 Over $\CC$ choose an @{term:def:unnodal-coble-point-set/unnodal} classical @{term:def:coble-surface}, as in @rmk:coble-automorphisms-infinite(1). Its @{term:def:endomorphism-monoid/automorphism-group} contains infinitely many elements ([@CD12, Theorem 3.5], or @lem:coble-automorphism-group-is-infinite). Each automorphism @{term:def:group-orbit/preserves} the unique branch divisor and acts on the one-dimensional space of anti-bicanonical sections by a nonzero scalar. Its natural action on the @{term:def:canonical-bundle/canonical} line, adjusted by a square root of the scalar or its inverse according to the direction of the @{term:def:isomorphism-of-objects/isomorphism}, therefore induces a cover-algebra @{term:def:isomorphism-of-objects/isomorphism} commuting with the deck @{term:def:endomorphism-monoid/involution}. Hence $G(\CC)$ surjects onto this infinite @{term:def:group/group}. An unramified algebraic space over an @{term:def:algebraically-closed-field} is étale over that field (flatness over a field and local @{term:def:finite-presentation-of-morphism}), and its underlying space is discrete, as is seen from its étale @{term:def:scheme-as-lrs/scheme} charts. A quasi-compact such space has finitely many points. Thus this $G$ is not quasi-compact. It is a @{term:def:base-scheme/base-change} of the diagonal of $\mathcal C^{\#}$, so the diagonal is not quasi-compact. Quasi-separatedness and separatedness both require a quasi-compact diagonal.
 :::
-
 
 ::: {.theorem #thm:coble-stackification-smooth-finite-type title="Boundedness and smoothness of the algebraic Coble stack"}
 
@@ -855,7 +865,6 @@ For the algebraic properties of $\mathcal E$, use the moduli problem of algebrai
 (1) is @lem:enriques-partial-compactification-stack and the open-and-closed fixed-locus argument in @prop:coble-enriques-maps-and-the-vhs(4). (2) is the stated @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:period-map/period} description and normalization theorem, with the [exact]{.other-sense} smooth @{term:def:codomain-of-a-map/image} and the obstruction to a geometric family on the whole divisor given in @lem:d2-degree-two-base. For (3), the double-cover equation yields the @{term:def:pullback-of-divisor/pullback} identity and the canonical-line construction identifies the ramification class. Its square is $2K_S^2=-2$. The pairing with the @{term:def:pullback-of-divisor/pullback} of $K_S$ is $-2K_S^2=2$, so it cannot be perpendicular to the entire @{term:def:invariant_coinvariant_lattices/invariant-lattice}. This is why the @{term:def:hsd-arithmetic-subgroup/arithmetic} root embedding alone does not furnish a family of smooth @{term:def:enriques-surface/enriques-involutions} degenerating to this @{term:def:endomorphism-monoid/involution}.
 :::
 
-
 ### The one-node boundary of the Enriques cover stack
 
 ::: {.definition #def:enriques-one-node-cover-stack title="The equivariant one-node partial boundary" defines="stack of one-node Enriques covers"}
@@ -942,7 +951,6 @@ The open and the @{term:def:closed-subset/closed} pieces are quasi-compact by th
 
 :::
 
-
 ::: {.theorem #thm:coble-boundary-integral-vhs title="The universal integral anti-invariant VHS on the one-node boundary"}
 
 Write $P=\mathcal P_{\CC}^{\rm an}$, $D=\mathcal D_{\CC}^{\rm an}$, $U=P\sm D$, and $i:D\hookrightarrow P$, $j:U\hookrightarrow P$. These are the analytifications of the algebraic stacks of @thm:coble-equivariant-one-node-boundary. Their analytic objects are the corresponding locally @{term:def:projective-variety/projective} proper complex-space families with @{term:def:endomorphism-monoid/involution}, and $D$ is equivalent to the actual analytic cover-retaining Coble stack. Let $f:\mathcal Z\to P$ be the universal singular-or-smooth K3 family, with @{term:def:endomorphism-monoid/involution} $\tau$, and let $\mathbb T_U=\ker(\tau^*+\id\mid R^2 f_{U,*}\ZZ)$ be the universal integral anti-invariant system of actual Enriques covers. There is a [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} of integral @{term:def:lattice/lattice} local systems on $D$
@@ -981,7 +989,6 @@ on the atlas is the specialization map just computed on its boundary @{term:def:
 The expression $i^{-1}j_*$ is formed on the universal transverse boundary; direct [image]{.other-sense} from an open immersion does not commute with arbitrary @{term:def:base-scheme/base-change}. For example after $t=u^2$ the meridional monodromy on the full nearby system is trivial, and its invariants then include the vanishing root. Restriction of the universal [comparison]{.other-sense} to any family on the boundary is by @{term:def:pullback-of-local-system/pullback} of the boundary local systems, not by forming an open direct [image]{.other-sense} from the empty open of that family. For a ramified transverse smoothing the specialization @{term:def:codomain-of-a-map/image} is still $\delta^\perp$ (as computed by simultaneous resolution), not the larger @{term:def:group/group} of invariants of the ramified meridian. This is why the universal [comparison]{.other-sense} must use the intrinsic contraction and specialization map. The algebraic contraction and resolution do commute with arbitrary @{term:def:base-scheme/base-change} by @thm:coble-equivariant-one-node-boundary; the integral VHS statement is over $\CC$, and does not assert the existence of an integral Betti local system over $S_0$.
 
 :::
-
 
 ::: {.corollary #cor:coble-one-node-boundary-degree-two title="The numerical degree-two label on the one-node boundary"}
 

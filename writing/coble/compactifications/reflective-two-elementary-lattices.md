@@ -209,21 +209,6 @@ For a $2$-elementary @{term:def:lattice/lattice} $l(A_S) = a(S)$, and each @{ter
 Therefore $M \notin \mathcal F_{\langle 0\rangle}$, whence $M \notin \mathcal F$: $W_2(M)$ has infinite @{term:def:index} in $\Orth(M)$.
 :::
 
-::: {.corollary #cor:coble-table-reflectivity title="Reflectivity of the Coble lattices"}
-
-The @{term:def:lattice/lattices} $(17,5,1)$, $(18,4,1)$ and $(19,3,1)$ of the rows $n = 7, 8, 9$ of @tbl-coble-lattices are not @{term:def:reflective-lattice/reflective}, and Vinberg's algorithm for their @{term:def:group/groups} $W_r$ does not terminate.
-The @{term:def:lattice/lattices} of the other eight rows are @{term:def:reflective-lattice/reflective}.
-None of the eleven is @{term:def:reflective-lattice/two-reflective}.
-For the K3 cover $X$ of a general @{term:def:coble-surface} in the corresponding family, $\Aut X$ is infinite in every row.
-:::
-
-::: {.proof}
-
-Every row of @tbl-coble-lattices has $r + a = (10+n) + (12-n) = 22$ by @prop:coble-table-invariants.
-The first two assertions are @thm:nonreflective-r-plus-a-22 together with @cor:vinberg-terminates-reflective, the third is @thm:coble-table-not-two-reflective, and the last combines @thm:coble-table-not-two-reflective with @thm:k3-automorphism-sequence.
-Each @{term:def:lattice/lattice} $M$ of the table is an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention} distinct from $\EnriquesInvariants$ that embeds primitively in $\lkt$ with the complement listed in @tbl-coble-lattices, so @thm:k3-automorphism-sequence applies to a @{term:def:k3-surface/k3-surface} $X$ with $S_X = M$: $\Aut X$ is finite exactly when $S_X$ is @{term:def:reflective-lattice/two-reflective}, and no @{term:def:lattice/lattice} of the table is.
-:::
-
 ::: {.remark #rmk:reflection-data-hypotheses title="Finite reflection chambers"}
 Reflectivity gives a finite-volume chamber for $W_r(S)$, and two-reflectivity gives one for $W_2(S)$, by @cor:vinberg-terminates-reflective. A stable-pair compactification additionally requires its geometric @{term:not:coxeter-polytope-faces} marking and contraction rule, as in @sec-reflection-data-and-replacements.
 :::
@@ -506,6 +491,21 @@ In particular $\Aut(X)$ is finite if and only if $S_X$ is @{term:def:reflective-
 
 This is [@Ale22, Lem. 4.1], and the last assertion is [@Ale22, §1].
 The proof of [@Ale22, Lem. 4.1] uses the Torelli theorem, by which $\Aut(X)\to\Orth^+(S)/W_2(S)$ has finite @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} and the @{term:def:kernel-cokernel} consists of the automorphisms descending to $(Y, B)$; the surjectivity of $\Orth(H)\to\Orth(A_H, q_H)$ for @{term:def:definiteness/indefinite} $2$-elementary $H$ (@thm:two-elementary-surjectivity), which lifts an isometry of $S$ to one of $\lkt$; and @thm:reflection-group-quotient together with $\Orth^+(S) = \Sym(P_r)\ltimes W_r(S)$ [@Vin83, §1.1], which give $\Orth^+(S)/W_2(S)\cong\Sym(P_r)\ltimes W(\Gamma_4)$.
+:::
+
+::: {.corollary #cor:coble-table-reflectivity title="Reflectivity of the Coble lattices"}
+
+The @{term:def:lattice/lattices} $(17,5,1)$, $(18,4,1)$ and $(19,3,1)$ of the rows $n = 7, 8, 9$ of @tbl-coble-lattices are not @{term:def:reflective-lattice/reflective}, and Vinberg's algorithm for their @{term:def:group/groups} $W_r$ does not terminate.
+The @{term:def:lattice/lattices} of the other eight rows are @{term:def:reflective-lattice/reflective}.
+None of the eleven is @{term:def:reflective-lattice/two-reflective}.
+For the K3 cover $X$ of a general @{term:def:coble-surface} in the corresponding family, $\Aut X$ is infinite in every row.
+:::
+
+::: {.proof}
+
+Every row of @tbl-coble-lattices has $r + a = (10+n) + (12-n) = 22$ by @prop:coble-table-invariants.
+The first two assertions are @thm:nonreflective-r-plus-a-22 together with @cor:vinberg-terminates-reflective, the third is @thm:coble-table-not-two-reflective, and the last combines @thm:coble-table-not-two-reflective with @thm:k3-automorphism-sequence.
+Each @{term:def:lattice/lattice} $M$ of the table is an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention} distinct from $\EnriquesInvariants$ that embeds primitively in $\lkt$ with the complement listed in @tbl-coble-lattices, so @thm:k3-automorphism-sequence applies to a @{term:def:k3-surface/k3-surface} $X$ with $S_X = M$: $\Aut X$ is finite exactly when $S_X$ is @{term:def:reflective-lattice/two-reflective}, and no @{term:def:lattice/lattice} of the table is.
 :::
 
 ::: {.theorem #thm:long-root-subdiagrams title="Long-root subdiagrams on the line $r + a = 22$"}

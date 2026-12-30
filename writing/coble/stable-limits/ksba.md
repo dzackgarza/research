@@ -346,36 +346,7 @@ Prove that $K_{\bar S}+\eps R$ is $\QQ$-Cartier and @{term:def:ample-line-bundle
 A finite-cover argument must identify the pulled-back log @{term:def:canonical-bundle/canonical-divisor} and all ramification coefficients. For a normal degree-two quotient, the formula $R=\frac12\rho^*B$ with reduced $R$ requires $B$ to be the reduced codimension-one branch divisor, with ramification [index]{.other-sense} two over each component; it cannot be inferred from reducedness on the generic @{term:def:base-scheme/fibre}. The unresolved uniform ABCDE quotient [comparison]{.other-sense} is @qst:abcde-two-covers. For pairs on the smooth Coble resolution, the separate @{term:def:codomain-of-a-map/target} and its different log volume are @qst:coble-resolved-contracted-ksba-comparison and @prop:coble-two-pair-log-volumes.
 :::
 
-::: {.proposition #prop:coble-quarter-singularity title="The node fixed by the involution descends to a $\frac{1}{4}(1,1)$ point"}
-
-Let $Y = \PP^1 \times \PP^1$ with $\tau(x,y) = (-x,-y)$, let $B = (f = 0)$ be a $\tau$-invariant curve of bidegree $(4,4)$, and let $X^\sharp = \theset{z^2 = f(x,y)}$ be the double cover of $Y$ branched along $B$ [@Hor77, p. 54].
-Suppose that $B$ passes through exactly one $\tau$-fixed point $p$, that the quadratic term of $f$ at $p$ is @{term:def:polarization/nondegenerate}, and that $B$ is smooth away from $p$.
-Let $\iota_{\Co}(x,y,z) = (-x,-y,-z)$; this is the formula of the @{term:def:enriques-surface/enriques-involution} $\ien$ (@def:enriques-surface) of @sec-aegs-projective.
-
-1. The curve $B$ has an @{term:def:nodal-curve} at $p$, and $X^\sharp$ has an $A_1$ singularity over $p$ that $\iota_{\Co}$ fixes.
-
-2. The quotient $\bar S = X^\sharp/\iota_{\Co}$ has a [cyclic]{.other-sense} quotient singularity of type $\frac{1}{4}(1,1)$ at the @{term:def:codomain-of-a-map/image} of this $A_1$ point.
-
-3. Let $r \colon \wX \to X^\sharp$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}, with exceptional curve $E$, let $\psi \colon \wX \to \wV$ be the quotient by the lift of $\iota_{\Co}$, and let $C = \psi(E)$. Then $C^2 = -4$ and $\abs{-2K_{\wV}} = \theset{C}$. The @{term:def:cells/morphism} $\mu \colon \wV \to \bar S$ induced by $r$ contracts $C$ to the $\frac{1}{4}(1,1)$ point and is an @{term:def:isomorphism-of-objects/isomorphism} over its complement.
-:::
-
-::: {.proof}
-
-(1) The curve $B$ has an @{term:def:nodal-curve} at $p$ by @lem:node-condition.
-By the proof of @prop:local-quarter, $X^\sharp$ is analytically $\theset{xy - z^2 = 0}$ over $p$, which is an $A_1$ singularity.
-This point is $(p, 0)$, because $f(p) = 0$, and $\iota_{\Co}(p, 0) = (\tau(p), 0) = (p, 0)$.
-
-(2) This is @prop:local-quarter.
-
-(3) $C^2 = -4$ is computed in @sec-anti-bicanonical, and $\abs{-2K_{\wV}} = \theset{C}$ is @prop:antibicanonical-system.
-Let $q \colon X^\sharp \to \bar S$ be the quotient map.
-The resolution $r$ @{term:def:commutative-diagram/commutes} with the two @{term:def:endomorphism-monoid/involutions}, so it induces $\mu$ with $\mu \circ \psi = q \circ r$.
-Hence $\mu(C) = q(r(E))$, which is the @{term:def:codomain-of-a-map/image} of the $A_1$ point, and by (2) this is the $\frac{1}{4}(1,1)$ point.
-The curve $E$ is the ramification curve over $C$, so $(\psi^{-1}C)_{\mathrm{red}}=E$ and $\psi^*C=2E$.
-Over the complement of the $A_1$ point, $r$ restricts to an equivariant @{term:def:isomorphism-of-objects/isomorphism} $\wX \setminus E \to X^\sharp \setminus r(E)$.
-So $\mu$ restricts to an @{term:def:isomorphism-of-objects/isomorphism} $\wV \setminus C \to \bar S \setminus \mu(C)$.
-Since $\mu$ contracts the entire unique anti-bicanonical divisor $C$, the @{term:def:discrepancy} formula gives $2K_{\wV}+C=\mu^*(2K_{\bar S})$, and therefore $2K_{\bar S}\sim0$ by @thm:coble-log-enriques-resolution.
-:::
+The local contraction in this question is computed in @prop:coble-quarter-singularity.
 
 ## The restricted ramification semifan
 
@@ -409,7 +380,6 @@ The @{term:def:period-map/period-map} of the contracted degree-two pairs $(Z,\ep
 
 @cor:coble-polarized-semitoroidal-closures identifies the normalized closure with the @{term:def:semitoroidal-compactification} for the restricted @{term:def:semitoroidal-compactification/semifans}. Compose this existing identification with the semitoroidal @{term:def:cells/morphism} to the Baily--Borel compactification in @cor:toroidal-to-baily-borel. On the interior, the composite is the original @{term:def:period-map/period-map}.
 :::
-
 
 ::: {.proposition #prop:marking-line-no-coble-lift title="The transported node class has no lift in $T_\Co$"}
 
@@ -533,7 +503,6 @@ The additional root assignment $\kappa$ and its constancy on stable-pair @{term:
 
 The universal cover-stack @{term:def:transport-and-monodromy/monodromy-groups} of @def:gamma-co-groups(1) and @def:gamma-co-groups(5) satisfy $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)\subset\Gamma_\Co=\Orth^+(T)$ by @thm:gamma-co-is-the-stack-monodromy. Their @{term:def:hsd-arithmetic-subgroup/arithmetic} forgetful map has generic @{term:def:degree-of-finite-morphism/degree} $67\,456$, and the four polarized zero-cusps map to the single unpolarized zero-cusp. The transposition of the two roots in the full @{term:def:lattice-isometries} recorded in `computations/reports/coble_760-witness-12-13-run.txt` does not preserve the required marked discriminant blocks.
 :::
-
 
 ::: {.definition #def:coble-additional-root-marking title="Additional root data on a Coble degeneration" defines="additional root marking; additional root markings"}
 
@@ -771,7 +740,6 @@ The vectors $p=e+f$ and $q=(0,0,5,3,0,6,6,10,8,6,4,2)^t$ lie in $T$, have pairin
 
 
 :::
-
 
 ::: {.warning #warn:no-moduli-loss-vacuity title="Ambient isometries and polarized root orbits"}
 

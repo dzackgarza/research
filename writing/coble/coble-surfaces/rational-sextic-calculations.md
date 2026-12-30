@@ -92,7 +92,6 @@ Each @{term:def:codomain-of-a-map/image} is an @{term:def:irreducible-closed-sub
 The equation for each was recovered independently by finding the one-dimensional @{term:def:kernel-cokernel} of degree-six substitution over $\bQ$ and clearing denominators; both [exact]{.other-sense} equations are recorded in [the [arithmetic]{.other-sense} script](../scripts/certificates/rational_sextic_example.py). For each, direct substitution gives zero over $\bZ$; at the same prime $101$ the base-point gcd is $1$, at least one leading coefficient is nonzero, the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$, and the bad singularity ideals have Gröbner [basis]{.other-sense} $[1]$ in all three affine charts. The proof of @ex:explicit-ten-nodal-sextic applies without change. Whether the three parametrizations give distinct moduli points remains undetermined.
 :::
 
-
 ::: {.remark #rmk:thas-desargues-source title="Thas's Desargues construction"}
 The primary [source]{.other-sense} is C. Thas ([Charles Thas in the Ghent University bibliography](https://biblio.ugent.be/publication/199127)), *A rational sextic associated with a Desargues configuration*, Geometriae Dedicata 51 (1994), 163--180, [@Tha94], §3, pp. 167--170. Its configuration consists of ten distinct points and ten distinct lines arising from perspective triangles, with exactly three configuration points on each configuration line and three configuration lines through each point. The projectivity-locus construction yields the configuration conic and a rational sextic with the ten prescribed nodes. Uniqueness among integral sextics follows separately from Bézout, since ten shared singular points would contribute at least forty intersections to two sextics, exceeding thirty-six.
 
@@ -158,7 +157,6 @@ Write $H$ for the @{term:def:pullback-of-divisor/pullback} of a line and $E_i$ f
 :::
 
 The different affine coordinate @{term:def:degree-of-plane-pencil/degrees} of Thas's parametrization and the three examples in @ex:explicit-ten-nodal-sextic and @ex:two-more-explicit-ten-nodal-sextics do not prove @{term:def:projective-action/projective} inequivalence. Such a [comparison]{.other-sense} requires a @{term:def:projective-action/projective} invariant, for instance the incidence of the nodes.
-
 
 ::: {.proposition #prop:generic-nine-nodes-twelve-completions title="Nine prescribed nodes do not determine the tenth node"}
 
@@ -259,7 +257,6 @@ E. Shustin, [*Enumeration of non-nodal real plane rational curves*, Math. Z. 307
 
 
 :::
-
 
 ::: {.proposition #prop:rational-sextic-severi title="The Severi variety of rational sextics"}
 
@@ -435,6 +432,23 @@ $$
 $$
 the $30\times 28$ matrix over $\QQ$ of the map $M$ of @prop:sextic-node-conditions, in the monomial @{term:def:based-module} $x^iy^jz^{6-i-j}$, has @{term:def:rank-of-free-module/rank} $28$.
 This is a computation in SageMath with [exact]{.other-sense} rational [arithmetic]{.other-sense}.
+:::
+
+## Moduli of singular sextics
+
+::: {.notation #not:sextic-singular-type title="Moduli of sextics of a fixed singular type" defines="$\mcv_T$; mcm-t|$\mcm_T$; wh-x|$\wh X$; x|$X$; h|$H$; l|$L$; delta|$\Delta$; p|$P$; q|$Q$; singular type; singular types"}
+
+For an ADE root @{term:def:lattice/lattice} $R$, a @{term:not:sextic-singular-type/singular-type} $T$ is a chosen @{term:def:irreducible-closed-subset/irreducible} component of the stratum of reduced sextics whose singularities have root @{term:def:lattice/lattice} $R$, as in [@YZZ25, Introduction and §2.1]. Write $\mcv_T$ for the corresponding sextic forms, so $\PP\mcv_T$ is that component, and
+$$
+\mcm_T \definedas \PP\mcv_T \modmod \SL_3
+$$
+for the moduli space of such curves, the quotient being taken in the sense of geometric invariant theory [@YZZ25 §2.1].
+Let $\wh X$ be the double cover of $\PP^2$ branched along $Z$, let $X$ be its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} --- a @{term:def:k3-surface/k3-surface} --- and let $H\in\Pic(X)$ be the @{term:def:pullback-of-divisor/pullback} of the line class, so $H^2 = 2$.
+The exceptional curves of $X\to\wh X$ span a copy $L\iscontainedin\Pic(X)$ of the root @{term:def:lattice/lattice} $R$, with the exceptional classes as a @{term:def:root-system-base/base} $\Delta$.
+Write $P$ for the @{term:def:saturation/primitive} hull of $\generators H\oplus L$ in $H^2(X;\ZZ)$ and $Q \definedas P^{\perp H^2(X;\ZZ)}$, of @{term:def:signature/signatures} $(1,\rank R)$ and $(2, 19 - \rank R)$ [@YZZ25 §2.3].
+For a general member of $\mcv_T$ one has $\Pic(X) = P$ [@YZZ25 §3.3].
+
+For $R=A_1^{\oplus10}$, let $T_{\mathrm{irr}}$ denote the type with integral rational branch sextic. Throughout the one-boundary Coble @{term:def:period-map/period} and GIT constructions the older symbols $\Gamma_{10A_1}$, $\Sigma_{10A_1}$ and $\mathcal H_{10A_1}^*$ mean the @{term:def:group/group}, stratum and arrangement for this specified $T_{\mathrm{irr}}$.
 :::
 
 ::: {.proposition #prop:sextic-equisingular-dimension title="Dimension of the space of sextics of a fixed singular type"}

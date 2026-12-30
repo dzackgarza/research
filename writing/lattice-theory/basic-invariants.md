@@ -46,6 +46,20 @@ $$
 under the @{term:def:kernel-cokernel/cokernel} @{term:def:cells/morphism} $\pi_L\colon L^\#\twoheadrightarrow A_L^\sharp$ of @def:discriminant.
 :::
 
+::: {.definition #def:descent-class title="Descent to the discriminant group" defines="descent class; v-star|$v^*$; isotropic class; c-l|$\mathcal C(L)$; isotropic-classes|isotropic classes"}
+
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} with @{term:def:metric-dual/discriminant-group} $A_L=L^\sharp/L$ and @{term:def:discriminant/quadratic-discriminant-form} $q_L$.
+For $0\ne v\in L$, its @{term:def:descent-class} is the @{term:def:lattice-discriminant-class/discriminant-class} of @def:lattice-discriminant-class. In descent calculations we abbreviate the class $[v^*]$ to $v^*$ when working in $A_L$. Thus in this convention
+$$
+v^* \definedas \frac{v}{\divisibility_L(v)}+L\in A_L.
+$$
+Write
+$$
+\mathcal C(L) \definedas \theset{c \in A_L \st q_L(c) = 0}
+$$
+for the set of @{term:def:descent-class/isotropic-classes}, the zero class included.
+:::
+
 ::: {.definition #def:orthonormal-basis title="Orthonormal bases" defines="orthonormal basis; orthonormal-bases|Orthonormal bases; orthonormal-bases-e4afc65|orthonormal bases; orthonormal|orthonormal"}
 
 Let $V$ be a finite-dimensional real inner product space with @{term:not:lattice-basic-invariants} $\|v\|=\sqrt{\langle v,v\rangle}$.

@@ -39,48 +39,6 @@ Two basic examples of @{term:def:recognizable-divisor/recognizable-divisors}:
 
 ## Comparison with the Coxeter semifan
 
-::: {.lemma #lem:unigonal-hyperplane-fan title="The semifan on the unigonal hyperplane, for every $d$"}
-
-Let $\eta$ be the $0$-cusp of $F_{2d}$ with $p_*(\delta)=1$, with $t^\perp=\langle-2d\rangle^\perp=U\oplus E_8(-1)^{\oplus2}$ as in @lem:unigonal-restriction, and let $P\subset t^\perp$ be the chamber of the Coxeter fan of $t^\perp$. Then the restriction of $\mcf_{R_{\rcop},\eta}$ to $t^\perp$ is the fan of [@ABE22, §4C, printed p. 14]: it cuts $P$ by the four hyperplanes $\beta_L^\perp$, $\gamma_L^\perp$, $\beta_R^\perp$, $\gamma_R^\perp$ into nine @{term:def:closed-cone/cones} $\sigma_{LR}$, of which $\sigma_{22}$ is one, and every one of the nine is a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$. In particular the restriction does not depend on $d$: the same nine-cone fan occurs on the unigonal hyperplane at the unigonal cusp of every $F_{2d}$, because that hyperplane is $U\oplus E_8(-1)^{\oplus2}$ for every $d$ and the four cutting classes are classes of it.
-:::
-
-::: {.proof}
-
-By @lem:unigonal-restriction(iii) the restricted fan is the fan of [@ABE22, §4C, printed p. 14], which cuts the Coxeter chamber $P$ of $U\oplus E_8(-1)^{\oplus2}$ by the four hyperplanes $\beta_L^\perp,\gamma_L^\perp,\beta_R^\perp,\gamma_R^\perp$ into the nine @{term:def:closed-cone/cones} $\sigma_{LR}$; $\sigma_{22}$ is the one used in @lem:rcop-refinement-criterion, whose @{term:def:facet-maximal-face/facets} lie on $\gamma_L^\perp$ and $\beta_L^\perp$. By @lem:unigonal-restriction(iv) each of the nine is a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$ and not a slice. For the independence of $d$: $\bar T=\langle-2d\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ at every such cusp (@lem:cusp-lattice-p-greater-one with $k=d$), so $t^\perp=U\oplus E_8(-1)^{\oplus2}$ independently of $d$, and $\beta_L,\gamma_L,\beta_R,\gamma_R$ are classes of that summand [@ABE22, §4C, printed p. 14]; a fan defined by classes of $t^\perp$ and by the Coxeter chamber of $t^\perp$ is the same fan for every $d$.
-:::
-
-::: {.lemma #lem:unigonal-restriction title="Restriction at the cusp with $p_*=1$"}
-
-Let $\eta$ be the $0$-cusp of $F_{2d}$ with $p_*(\delta)=1$, so that $k=d$ (@lem:cusp-census), with boundary @{term:def:lattice/lattice} $\bar T=\langle-2d\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ and $t$ a generator of the $\langle-2d\rangle$ summand, $t^2=-2d$. Then: (i) the restriction of $\mcf_{R_{\rcop},\eta}$ to $t^\perp$ is a fan; (ii) $t^\perp\cap C^+$ is a union of @{term:def:closed-cone/cones} of $\mcf_{R_{\rcop},\eta}$; (iii) that fan is the fan of [@ABE22, §4C, printed p. 14]; and (iv) each @{term:def:maximal-cone-of-fan/maximal-cone} of it is itself a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$, not only a slice of a $19$-dimensional one. All four are [@AE23, Thm. 10.16, printed p. 38] with its proof.
-:::
-
-::: {.proof}
-
-The cusp with $p_*(\delta)=1$ is the one the unigonal locus meets (@lem:unigonal-locus-cusp-support), and its boundary @{term:def:lattice/lattice} is $\langle-2d\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ with $k=d$ (@lem:cusp-lattice-p-greater-one). [@AE23, Thm. 10.16, printed p. 38] states that the restriction of $\mcf_{R_{\rcop}}$ to $\langle-2d\rangle^\perp$ is a fan and that $\langle-2d\rangle^\perp\cap C_\delta^+$ is a union of @{term:def:closed-cone/cones} of $\mcf_{R_{\rcop}}$, which are (i) and (ii) for $t^\perp=\langle-2d\rangle^\perp$; its proof identifies that restriction with the fan of [@ABE22, §4C, printed p. 14], which is (iii), and shows that each of its @{term:def:maximal-cone-of-fan/maximal-cones} is a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop}}$ rather than only a slice, which is (iv).
-:::
-
-::: {.lemma #lem:f2-argument-does-not-transfer title="The $F_2$ determination does not transfer to the cusps with $p_*>1$ and $k=1$"}
-
-Let $\eta$ be a $0$-cusp of $F_{2N^2}$ with $N\ge2$ whose class $\{\pm q\}$ is a unit modulo $N$, so that $p_*(\delta)>1$ and $k=d/p_*^2=1$ (@lem:cusp-census). Its boundary @{term:def:lattice/lattice} is $\langle-2\rangle\oplus U\oplus E_8(-1)^{\oplus2}$, with the twenty-four-root Coxeter fan of the $F_2$ cusp [@AET23, Definition 4.1 and Figure 1, pp. 21--22]. The closure of the unigonal locus is disjoint from $\eta$ (@lem:unigonal-locus-cusp-support). The nine-cone restriction in @lem:f2-cusp-is-the-refinement-case is obtained from that locus at the cusp with $p_*=1$ [@AE23, Theorem 10.16, p. 38]; the @{term:def:semitoroidal-compactification/semifan} at $\eta$ is among those to be determined in @qst:recognizable-semifan.
-:::
-
-::: {.proof}
-
-The @{term:def:lattice/lattice} is @lem:cusp-lattice-p-greater-one at $k=1$. By @lem:unigonal-locus-cusp-support, a degeneration of an [elliptic]{.other-sense} @{term:def:k3-surface/k3-surface} with $L=s+(d+1)f$ has $p_*(\delta)=1$. Since $\eta$ has $p_*(\delta)>1$, it is outside the cusp locus of this restricting family.
-:::
-
-::: {.lemma #lem:f2-cusp-is-the-refinement-case title="The unigonal trace of the rational-curve semifan strictly refines its Coxeter chamber"}
-
-At the unique $0$-cusp of $F_2$, write $K=\ZZ t\perp M$, where $t^2=-2$ and $M=U\oplus E_8(-1)^{\oplus2}$, with $E_8(-1)$ denoting the @{term:def:definiteness/negative-definite} $E_8$ @{term:def:lattice/lattice} in this formula. The restriction of $\mathfrak F_{R_{\mathrm{rc}},\eta}$ to the unigonal hyperplane $t^\perp=M_\RR$ is the [elliptic]{.other-sense} rational-curve fan of [@ABE22, §4C, p. 14], subdividing its Coxeter chamber into nine @{term:def:closed-cone/cones}. These @{term:def:maximal-cone-of-fan/maximal-cones} of the restricted fan are actual @{term:def:closed-cone/cones} of the ambient rational-curve @{term:def:semitoroidal-compactification/semifan}, as in the proof of [@AE23, Theorem 10.16, pp. 37--38].
-
-This proves a @{term:def:refinement-coarsening-of-fan/strict} refinement on the unigonal hyperplane. It does not classify the whole $F_2$ @{term:def:semitoroidal-compactification/semifan} off that hyperplane, and $F_2$ is a degree-two K3 moduli space, not a Coble moduli space.
-:::
-
-::: {.proof}
-
-The cited restriction theorem identifies the fan with the nine-cone decomposition of [@ABE22]. The ambient Coxeter decomposition restricts to the Coxeter decomposition of $M$: if $r=at+w$ has square $-2$, then $w^2=2a^2-2$. For $a\ne0$ and $w\ne0$, $w^2\ge0$, so $w^\perp$ contains no positive vector in the @{term:def:definiteness/lorentzian} space $M_\RR$. For $a=0$ one obtains an $M$-root @{term:not:hyperbolic-polytope-setting/mirror}; for $w=0$ one obtains $r=\pm t$. Thus there are no additional ambient $(-2)$ @{term:not:hyperbolic-polytope-setting/mirrors} cutting the interior of an $M$-chamber. The nine proper subcones strictly refine that chamber. @lem:rcop-refinement-criterion gives the resulting failure of global @{term:def:refinement-coarsening-of-fan/coarsening}.
-:::
-
 ::: {.lemma #lem:semifan-determined-on-one-chamber title="Whole-cone orbit representatives meeting a Coxeter chamber"}
 
 Let $\Sigma$ be a @{term:def:semitoroidal-compactification/semifan} invariant under a @{term:def:reflection/reflection-group} $W$, with $C^+=\bigcup_{w\in W}w\mathfrak C$. Then
@@ -361,6 +319,16 @@ Consequently $u^\perp$ in $\bar T$ is $z^\perp=U(e_2,f_2)\oplus E_8(-1)^{\oplus2
 One has $u\cdot\delta=p(e_1\cdot e_1)+pd_0q^2(e_1\cdot f_1)-pd_0q^2(f_1\cdot e_1)-pd_0^2q^4(f_1\cdot f_1)=pd_0q^2-pd_0q^2=0$, so $u\in\delta^\perp$. In the notation of the cited proof, $\delta=av+pu$ and $z=rv+su$ with $as-pr=1$, hence $az-r\delta=arv+asu-arv-rpu=(as-pr)u=u$, and since $z$ generates $\langle u,v\rangle/\ZZ\delta$ the class of $u$ in $\bar T$ is $az$. As $\delta^\perp=\langle u,v\rangle\oplus H(e_2,f_2)\oplus E_8^{\oplus2}$ and $z\in\langle u,v\rangle$, the @{term:def:orthogonal-complement/orthogonal-complement} of $z$ in $\bar T$ contains $U(e_2,f_2)\oplus E_8(-1)^{\oplus2}$ and has @{term:def:rank-of-free-module/rank} $18=\operatorname{rank}\bar T-1$, so it equals it, and $z$ being @{term:def:saturation/primitive} the sum $\langle z\rangle\oplus z^\perp=\bar T$ is @{term:def:orthogonal-complement/orthogonal}. A vector $v\in\bar T$ has $v^\perp=z^\perp$ exactly when $v\in(z^\perp)^\perp=\ZZ z$, that is $v=cz$, and then $v^2=-2kc^2$. This lies in $\{-2,-4\}$ exactly when $kc^2\in\{1,2\}$, and equals $-2$ exactly when $k=1$ with $c=\pm1$.
 :::
 
+::: {.lemma #lem:wall-criterion title="A necessary condition for (W) at any $0$-cusp"}
+
+Let $\eta$ be a $0$-cusp of $F_{2d}$ with boundary @{term:def:lattice/lattice} $\bar T=\delta^\perp/\delta$, and let $\sigma$ be an $18$-dimensional @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$ whose span $H$ is a hyperplane of $\bar T_\RR$. If $H$ is not the @{term:not:hyperbolic-polytope-setting/mirror} of a vector of $\bar T$ of square $-2$ or $-4$, then (W) fails at $\eta$. In particular, at the cusps with $d=p^2$, whose boundary @{term:def:lattice/lattice} is that of the $F_2$ cusp (@lem:cusp-lattice-p-greater-one) and whose Coxeter fan is cut by the $24$ $(-2)$-roots [@AET23, Def. 4.1 and Fig. 1, printed pp. 21--22], (W) there implies that every $18$-dimensional @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$ spans one of those $24$ root @{term:not:hyperbolic-polytope-setting/mirrors}.
+:::
+
+::: {.proof}
+
+A @{term:def:closed-cone/cone} of the @{term:def:coxeter-semifan} of dimension $18$ is a @{term:def:facet-maximal-face/facet} of a $19$-dimensional chamber (@def:coxeter-semifan), hence is contained in the @{term:not:hyperbolic-polytope-setting/mirror} of a simple root of the diagram [@AET23, Lemma 4.4, printed p. 22], and the simple roots of the diagrams used here are vectors of square $-2$ or $-4$: the $(-2)$-vectors in every diagram read here [@AET23, Def. 4.1, printed p. 21; @Nik79b, printed p. 1402], together with the $(-4)$-vectors of @{term:def:lattice-divisibility/divisibility} $2$ where the boundary @{term:def:lattice/lattice} is $2$-elementary [@AE22, §3A, printed p. 10]. At the cusps with $k\ge2$ no diagram is printed (@lem:cusp-lattice-p-greater-one), so the criterion is applied there through the $(-2)$ part of the list, which every printed diagram contains. If $\sigma$ were a union of @{term:def:closed-cone/cones} of the @{term:def:semitoroidal-compactification/semifan}, the @{term:def:closed-cone/cones} contained in $\sigma$ would cover it. A locally finite family of @{term:def:closed-cone/closed-cones} of dimension at most $17$ is countable, and its union has empty interior in the $18$-dimensional space $\operatorname{span}\sigma$, so by Baire it cannot fill $\sigma$. Hence one of the @{term:def:closed-cone/cones} has dimension $18$ and spans $\sigma$; being a @{term:def:facet-maximal-face/facet} of a chamber it lies in a root @{term:not:hyperbolic-polytope-setting/mirror}, and that @{term:not:hyperbolic-polytope-setting/mirror} is $H$. So if $H$ is no root @{term:not:hyperbolic-polytope-setting/mirror}, no such cover exists and (W) fails. At the unigonal cusp of $F_{2d}$ with $d\ge3$ the hyperplane $\langle-2d\rangle^\perp$ is no @{term:not:hyperbolic-polytope-setting/mirror} of a vector of square $-2$ or $-4$, which gives the failure proved above; at $d=2$ it is the @{term:not:hyperbolic-polytope-setting/mirror} of the $(-4)$-vector $g$, and the @{term:def:facet-maximal-face/facet} $h_\beta$ is used there instead.
+:::
+
 ::: {.lemma #lem:generalized-unigonal-constraint title="What (W) forces on the generalized unigonal hyperplane"}
 
 Let $\eta$ be a $0$-cusp of $F_{2d}$ with $p_*(\delta)=p>1$ and $k=d/p^2$, and let $z$ be the generator of the $\langle-2k\rangle$ summand of $\bar T$ of @lem:generalized-unigonal-hyperplane, so that $z^\perp=U(e_2,f_2)\oplus E_8(-1)^{\oplus2}$. Assume
@@ -426,16 +394,6 @@ Let $L$ be an @{term:def:even-lattice}, $\delta\in L$ @{term:def:saturation/prim
 Two lifts differ by $t\delta$, and $(\tilde x+t\delta)^2=\tilde x^2+2t(\tilde x\cdot\delta)+t^2\delta^2=\tilde x^2$ because $\tilde x\in\delta^\perp$ and $\delta^2=0$; the form on $N$ is induced from $\delta^\perp$, so $\tilde x^2=x^2=-2$. For $y\in L$ the product $y\cdot\tilde x$ is an integer, $L$ being @{term:def:even-bilinear-form/even}, so $s_{\tilde x}(y)=y+(y\cdot\tilde x)\tilde x$ lies in $L$; further $s_{\tilde x}(\delta)=\delta+(\delta\cdot\tilde x)\tilde x=\delta$, and $s_{\tilde x}$ is the @{term:def:reflection-in-a-vector/reflection} in the line spanned by $\tilde x$, so it induces the @{term:def:reflection-in-a-vector/reflection} $s_x$ on $N$. For $v\in L^*$ one has $v\cdot\tilde x\in\ZZ$, so $s_{\tilde x}(v)-v=(v\cdot\tilde x)\tilde x\in L$, that is, $s_{\tilde x}$ acts trivially on $A_L=L^*/L$. So $s_{\tilde x}$ lies in the @{term:def:group/group} of changes of marking $\Gamma$ of [@AE23, Cor. 2.9, printed p. 5], which for the degree-$2d$ problem is the isometry @{term:def:group/group} of $L_{2d}$, and it fixes the cusp $\ZZ\delta$; by the invariance of a @{term:def:semitoroidal-compactification/semifan} under the @{term:def:group-orbit/stabilizer} of its cusp [@AE23, Def. 5.9 and Def. 5.11, printed pp. 13--14] the @{term:def:semitoroidal-compactification/semifan} $\mcf_{R_{\rcop},\eta}$ is invariant under $s_{\tilde x}$. Letting $x$ run over the $(-2)$-vectors of $\bar T=\delta^\perp/\delta$, the @{term:def:semitoroidal-compactification/semifan} is invariant under $W_2(\bar T)$.
 :::
 
-::: {.lemma #lem:wall-criterion title="A necessary condition for (W) at any $0$-cusp"}
-
-Let $\eta$ be a $0$-cusp of $F_{2d}$ with boundary @{term:def:lattice/lattice} $\bar T=\delta^\perp/\delta$, and let $\sigma$ be an $18$-dimensional @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$ whose span $H$ is a hyperplane of $\bar T_\RR$. If $H$ is not the @{term:not:hyperbolic-polytope-setting/mirror} of a vector of $\bar T$ of square $-2$ or $-4$, then (W) fails at $\eta$. In particular, at the cusps with $d=p^2$, whose boundary @{term:def:lattice/lattice} is that of the $F_2$ cusp (@lem:cusp-lattice-p-greater-one) and whose Coxeter fan is cut by the $24$ $(-2)$-roots [@AET23, Def. 4.1 and Fig. 1, printed pp. 21--22], (W) there implies that every $18$-dimensional @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$ spans one of those $24$ root @{term:not:hyperbolic-polytope-setting/mirrors}.
-:::
-
-::: {.proof}
-
-A @{term:def:closed-cone/cone} of the @{term:def:coxeter-semifan} of dimension $18$ is a @{term:def:facet-maximal-face/facet} of a $19$-dimensional chamber (@def:coxeter-semifan), hence is contained in the @{term:not:hyperbolic-polytope-setting/mirror} of a simple root of the diagram [@AET23, Lemma 4.4, printed p. 22], and the simple roots of the diagrams used here are vectors of square $-2$ or $-4$: the $(-2)$-vectors in every diagram read here [@AET23, Def. 4.1, printed p. 21; @Nik79b, printed p. 1402], together with the $(-4)$-vectors of @{term:def:lattice-divisibility/divisibility} $2$ where the boundary @{term:def:lattice/lattice} is $2$-elementary [@AE22, §3A, printed p. 10]. At the cusps with $k\ge2$ no diagram is printed (@lem:cusp-lattice-p-greater-one), so the criterion is applied there through the $(-2)$ part of the list, which every printed diagram contains. If $\sigma$ were a union of @{term:def:closed-cone/cones} of the @{term:def:semitoroidal-compactification/semifan}, the @{term:def:closed-cone/cones} contained in $\sigma$ would cover it. A locally finite family of @{term:def:closed-cone/closed-cones} of dimension at most $17$ is countable, and its union has empty interior in the $18$-dimensional space $\operatorname{span}\sigma$, so by Baire it cannot fill $\sigma$. Hence one of the @{term:def:closed-cone/cones} has dimension $18$ and spans $\sigma$; being a @{term:def:facet-maximal-face/facet} of a chamber it lies in a root @{term:not:hyperbolic-polytope-setting/mirror}, and that @{term:not:hyperbolic-polytope-setting/mirror} is $H$. So if $H$ is no root @{term:not:hyperbolic-polytope-setting/mirror}, no such cover exists and (W) fails. At the unigonal cusp of $F_{2d}$ with $d\ge3$ the hyperplane $\langle-2d\rangle^\perp$ is no @{term:not:hyperbolic-polytope-setting/mirror} of a vector of square $-2$ or $-4$, which gives the failure proved above; at $d=2$ it is the @{term:not:hyperbolic-polytope-setting/mirror} of the $(-4)$-vector $g$, and the @{term:def:facet-maximal-face/facet} $h_\beta$ is used there instead.
-:::
-
 ::: {.lemma #lem:p-cusp-meets-unigonal title="Every $p_*>1$ cusp shares a $1$-cusp with the unigonal cusp"}
 
 Let $\eta$ be a $0$-cusp of $F_{2d}$ with $p_*(\delta_\eta)=p>1$. Write $d=N^2d_0$ with $d_0$ squarefree, let $h=\gcd(q,N)$ for the class $\{\pm q\}$ of $\eta$, so that $p=N/h$ [@AE23, §10C, printed p. 37], and put $a=q/h$ and $k=d/p^2=d_0h^2$. Let $g$ generate the $\langle-2d\rangle$ summand of $L_{2d}$ and let $e_1,f_1$ be the @{term:def:based-module} of the first @{term:def:hyperbolic-plane}. Then
@@ -456,6 +414,50 @@ Let $F_H\hookrightarrow F_{2d}$ be the unigonal locus, of [elliptic]{.other-sens
 ::: {.proof}
 
 In the proof of [@AE23, Thm. 10.16, printed pp. 38--39] the cusps met by the unigonal locus are those of a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $\delta\in H^\perp$, and the proof records that such a $\delta$ has invariant $\delta^*=0$ (loc. cit.), that is $p_*(\delta)=1$. All $\delta$ with $p_*(\delta)=1$ are $\Gamma$-equivalent [@AE23, Thm. 10.16, printed p. 38], so there is a single such cusp. At a cusp with $p_*>1$ the hypothesis of [@AE23, Thm. 10.16, printed p. 38] fails, and with it the identification of the restriction of $R_{\rcop}$ with ABE22's divisor on which the theorem's proof rests.
+:::
+
+## The unigonal restriction in degree two
+
+::: {.lemma #lem:unigonal-restriction title="Restriction at the cusp with $p_*=1$"}
+
+Let $\eta$ be the $0$-cusp of $F_{2d}$ with $p_*(\delta)=1$, so that $k=d$ (@lem:cusp-census), with boundary @{term:def:lattice/lattice} $\bar T=\langle-2d\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ and $t$ a generator of the $\langle-2d\rangle$ summand, $t^2=-2d$. Then: (i) the restriction of $\mcf_{R_{\rcop},\eta}$ to $t^\perp$ is a fan; (ii) $t^\perp\cap C^+$ is a union of @{term:def:closed-cone/cones} of $\mcf_{R_{\rcop},\eta}$; (iii) that fan is the fan of [@ABE22, §4C, printed p. 14]; and (iv) each @{term:def:maximal-cone-of-fan/maximal-cone} of it is itself a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$, not only a slice of a $19$-dimensional one. All four are [@AE23, Thm. 10.16, printed p. 38] with its proof.
+:::
+
+::: {.proof}
+
+The cusp with $p_*(\delta)=1$ is the one the unigonal locus meets (@lem:unigonal-locus-cusp-support), and its boundary @{term:def:lattice/lattice} is $\langle-2d\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ with $k=d$ (@lem:cusp-lattice-p-greater-one). [@AE23, Thm. 10.16, printed p. 38] states that the restriction of $\mcf_{R_{\rcop}}$ to $\langle-2d\rangle^\perp$ is a fan and that $\langle-2d\rangle^\perp\cap C_\delta^+$ is a union of @{term:def:closed-cone/cones} of $\mcf_{R_{\rcop}}$, which are (i) and (ii) for $t^\perp=\langle-2d\rangle^\perp$; its proof identifies that restriction with the fan of [@ABE22, §4C, printed p. 14], which is (iii), and shows that each of its @{term:def:maximal-cone-of-fan/maximal-cones} is a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop}}$ rather than only a slice, which is (iv).
+:::
+
+::: {.lemma #lem:unigonal-hyperplane-fan title="The semifan on the unigonal hyperplane, for every $d$"}
+
+Let $\eta$ be the $0$-cusp of $F_{2d}$ with $p_*(\delta)=1$, with $t^\perp=\langle-2d\rangle^\perp=U\oplus E_8(-1)^{\oplus2}$ as in @lem:unigonal-restriction, and let $P\subset t^\perp$ be the chamber of the Coxeter fan of $t^\perp$. Then the restriction of $\mcf_{R_{\rcop},\eta}$ to $t^\perp$ is the fan of [@ABE22, §4C, printed p. 14]: it cuts $P$ by the four hyperplanes $\beta_L^\perp$, $\gamma_L^\perp$, $\beta_R^\perp$, $\gamma_R^\perp$ into nine @{term:def:closed-cone/cones} $\sigma_{LR}$, of which $\sigma_{22}$ is one, and every one of the nine is a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$. In particular the restriction does not depend on $d$: the same nine-cone fan occurs on the unigonal hyperplane at the unigonal cusp of every $F_{2d}$, because that hyperplane is $U\oplus E_8(-1)^{\oplus2}$ for every $d$ and the four cutting classes are classes of it.
+:::
+
+::: {.proof}
+
+By @lem:unigonal-restriction(iii) the restricted fan is the fan of [@ABE22, §4C, printed p. 14], which cuts the Coxeter chamber $P$ of $U\oplus E_8(-1)^{\oplus2}$ by the four hyperplanes $\beta_L^\perp,\gamma_L^\perp,\beta_R^\perp,\gamma_R^\perp$ into the nine @{term:def:closed-cone/cones} $\sigma_{LR}$; $\sigma_{22}$ is the one used in @lem:rcop-refinement-criterion, whose @{term:def:facet-maximal-face/facets} lie on $\gamma_L^\perp$ and $\beta_L^\perp$. By @lem:unigonal-restriction(iv) each of the nine is a @{term:def:closed-cone/cone} of $\mcf_{R_{\rcop},\eta}$ and not a slice. For the independence of $d$: $\bar T=\langle-2d\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ at every such cusp (@lem:cusp-lattice-p-greater-one with $k=d$), so $t^\perp=U\oplus E_8(-1)^{\oplus2}$ independently of $d$, and $\beta_L,\gamma_L,\beta_R,\gamma_R$ are classes of that summand [@ABE22, §4C, printed p. 14]; a fan defined by classes of $t^\perp$ and by the Coxeter chamber of $t^\perp$ is the same fan for every $d$.
+:::
+
+::: {.lemma #lem:f2-argument-does-not-transfer title="The $F_2$ determination does not transfer to the cusps with $p_*>1$ and $k=1$"}
+
+Let $\eta$ be a $0$-cusp of $F_{2N^2}$ with $N\ge2$ whose class $\{\pm q\}$ is a unit modulo $N$, so that $p_*(\delta)>1$ and $k=d/p_*^2=1$ (@lem:cusp-census). Its boundary @{term:def:lattice/lattice} is $\langle-2\rangle\oplus U\oplus E_8(-1)^{\oplus2}$, with the twenty-four-root Coxeter fan of the $F_2$ cusp [@AET23, Definition 4.1 and Figure 1, pp. 21--22]. The closure of the unigonal locus is disjoint from $\eta$ (@lem:unigonal-locus-cusp-support). The nine-cone restriction in @lem:f2-cusp-is-the-refinement-case is obtained from that locus at the cusp with $p_*=1$ [@AE23, Theorem 10.16, p. 38]; the @{term:def:semitoroidal-compactification/semifan} at $\eta$ is among those to be determined in @qst:recognizable-semifan.
+:::
+
+::: {.proof}
+
+The @{term:def:lattice/lattice} is @lem:cusp-lattice-p-greater-one at $k=1$. By @lem:unigonal-locus-cusp-support, a degeneration of an [elliptic]{.other-sense} @{term:def:k3-surface/k3-surface} with $L=s+(d+1)f$ has $p_*(\delta)=1$. Since $\eta$ has $p_*(\delta)>1$, it is outside the cusp locus of this restricting family.
+:::
+
+::: {.lemma #lem:f2-cusp-is-the-refinement-case title="The unigonal trace of the rational-curve semifan strictly refines its Coxeter chamber"}
+
+At the unique $0$-cusp of $F_2$, write $K=\ZZ t\perp M$, where $t^2=-2$ and $M=U\oplus E_8(-1)^{\oplus2}$, with $E_8(-1)$ denoting the @{term:def:definiteness/negative-definite} $E_8$ @{term:def:lattice/lattice} in this formula. The restriction of $\mathfrak F_{R_{\mathrm{rc}},\eta}$ to the unigonal hyperplane $t^\perp=M_\RR$ is the [elliptic]{.other-sense} rational-curve fan of [@ABE22, §4C, p. 14], subdividing its Coxeter chamber into nine @{term:def:closed-cone/cones}. These @{term:def:maximal-cone-of-fan/maximal-cones} of the restricted fan are actual @{term:def:closed-cone/cones} of the ambient rational-curve @{term:def:semitoroidal-compactification/semifan}, as in the proof of [@AE23, Theorem 10.16, pp. 37--38].
+
+This proves a @{term:def:refinement-coarsening-of-fan/strict} refinement on the unigonal hyperplane. It does not classify the whole $F_2$ @{term:def:semitoroidal-compactification/semifan} off that hyperplane, and $F_2$ is a degree-two K3 moduli space, not a Coble moduli space.
+:::
+
+::: {.proof}
+
+The cited restriction theorem identifies the fan with the nine-cone decomposition of [@ABE22]. The ambient Coxeter decomposition restricts to the Coxeter decomposition of $M$: if $r=at+w$ has square $-2$, then $w^2=2a^2-2$. For $a\ne0$ and $w\ne0$, $w^2\ge0$, so $w^\perp$ contains no positive vector in the @{term:def:definiteness/lorentzian} space $M_\RR$. For $a=0$ one obtains an $M$-root @{term:not:hyperbolic-polytope-setting/mirror}; for $w=0$ one obtains $r=\pm t$. Thus there are no additional ambient $(-2)$ @{term:not:hyperbolic-polytope-setting/mirrors} cutting the interior of an $M$-chamber. The nine proper subcones strictly refine that chamber. @lem:rcop-refinement-criterion gives the resulting failure of global @{term:def:refinement-coarsening-of-fan/coarsening}.
 :::
 
 ::: {.lemma #lem:shared-one-cusp-lattice title="The lattice of the shared $1$-cusp"}

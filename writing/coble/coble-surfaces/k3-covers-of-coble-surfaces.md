@@ -68,33 +68,6 @@ The fixed locus in @prop:nikulin-fixed-locus has $g=0$, $k=n-1$.
 The very general Picard assertion now follows from @prop:coble-canonical-cover.
 :::
 
-::: {.corollary #cor:coble-k3-cover-lattice-chain title="The lattices of the K3 cover of a Coble surface"}
-
-In the setting of @prop:coble-k3-cover,
-$$
-f^*\Pic(S) \;\cong\; \latI_{1, N}(2) \;\iscontainedin\; M \;=\; \Pic(X)_0 \;\iscontainedin\; \Pic(X),
-$$
-the @{term:def:lattice/lattices} $f^*\Pic(S)$ and $M$ have @{term:def:rank-of-free-module/rank} $10+n$, and $\rank\Pic(X)\geq 10+n$.
-The first inclusion is an equality if and only if $n=1$.
-For a general $S$ the second inclusion is an equality.
-
-:::
-
-::: {.proof}
-
-By @prop:blowup-geometric-basis (3), $f^*$ is @{term:def:injective-map/injective} with @{term:def:codomain-of-a-map/image} $f^*\Pic(S)\cong\latI_{1,N}(2)$.
-By @prop:coble-k3-cover (2), $\rank\Pic(S) = \rho(S) = 10+n$, so $\rank f^*\Pic(S) = 10+n$.
-By @prop:coble-k3-cover (5), $f^*\Pic(S)$ has finite @{term:def:index} in $M$, so $\rank M = 10+n$.
-Since $\latI_{1,N}$ is unimodular, @prop:scaled-discriminant-ses gives $A_{\latI_{1,N}(2)}\cong(\bZ/2)^{N+1}$, so $\abs{\det f^*\Pic(S)} = 2^{N+1}$.
-By @prop:coble-k3-cover (5), $M$ is $2$-elementary with $a(M) = 21-N$, so $\abs{\det M} = 2^{21-N}$.
-The square of the @{term:def:index} $[M : f^*\Pic(S)]$ is the quotient of these determinants, $2^{N+1}/2^{21-N} = 2^{2N-20} = 2^{2(n-1)}$, where $N = 9+n$ by @prop:coble-k3-cover (4).
-So $[M : f^*\Pic(S)] = 2^{n-1}$, which is $1$ if and only if $n = 1$.
-Since $M\iscontainedin\Pic(X)$, $\rank\Pic(X)\geq 10+n$.
-For a general $S$, $\Pic(X)$ has @{term:def:rank-of-free-module/rank} $10+n$ and $a(\Pic(X)) = 12-n = a(M)$ by @prop:coble-k3-cover (5) and (6).
-Both @{term:def:lattice/lattices} are $2$-elementary, so $\abs{\det\Pic(X)} = 2^{12-n} = \abs{\det M}$, and the @{term:def:index} $[\Pic(X):M]$, whose square is $\abs{\det M}/\abs{\det\Pic(X)}$, is $1$.
-
-:::
-
 ::: {.proposition #prop:double-cover-is-k3 title="The branched double cover is a K3 surface"}
 
 Let $S$ be a smooth rational surface, let $\mcl\definedas\OO_S(-K_S)$, and let $s\in H^0(S, \mcl^{\tensor_{\OO_S} 2})$ have smooth divisor $B\in\abs{-2K_S}$.
@@ -233,5 +206,32 @@ For (3), the divisor $C\in\abs{-2K_S}$ is the disjoint union of the smooth curve
 So @prop:double-cover-is-k3 applies to $f$ and gives $f^*D\cdot f^*D' = 2(D\cdot D')$ for all $D, D'\in\Pic(S)$.
 If $f^*D = 0$ then $2D = f_*f^*D = 0$, and $\Pic(S)$ is @{term:def:torsion-free-module/torsion-free} by (1), so $D = 0$.
 Thus $f^*$ is @{term:def:injective-map/injective}, and by (1) the Gram matrix of $f^*e_0, \ldots, f^*e_N$ is $\diag(2, -2, \ldots, -2)$, which is the Gram matrix of $\latI_{1,N}(2)$.
+
+:::
+
+::: {.corollary #cor:coble-k3-cover-lattice-chain title="The lattices of the K3 cover of a Coble surface"}
+
+In the setting of @prop:coble-k3-cover,
+$$
+f^*\Pic(S) \;\cong\; \latI_{1, N}(2) \;\iscontainedin\; M \;=\; \Pic(X)_0 \;\iscontainedin\; \Pic(X),
+$$
+the @{term:def:lattice/lattices} $f^*\Pic(S)$ and $M$ have @{term:def:rank-of-free-module/rank} $10+n$, and $\rank\Pic(X)\geq 10+n$.
+The first inclusion is an equality if and only if $n=1$.
+For a general $S$ the second inclusion is an equality.
+
+:::
+
+::: {.proof}
+
+By @prop:blowup-geometric-basis (3), $f^*$ is @{term:def:injective-map/injective} with @{term:def:codomain-of-a-map/image} $f^*\Pic(S)\cong\latI_{1,N}(2)$.
+By @prop:coble-k3-cover (2), $\rank\Pic(S) = \rho(S) = 10+n$, so $\rank f^*\Pic(S) = 10+n$.
+By @prop:coble-k3-cover (5), $f^*\Pic(S)$ has finite @{term:def:index} in $M$, so $\rank M = 10+n$.
+Since $\latI_{1,N}$ is unimodular, @prop:scaled-discriminant-ses gives $A_{\latI_{1,N}(2)}\cong(\bZ/2)^{N+1}$, so $\abs{\det f^*\Pic(S)} = 2^{N+1}$.
+By @prop:coble-k3-cover (5), $M$ is $2$-elementary with $a(M) = 21-N$, so $\abs{\det M} = 2^{21-N}$.
+The square of the @{term:def:index} $[M : f^*\Pic(S)]$ is the quotient of these determinants, $2^{N+1}/2^{21-N} = 2^{2N-20} = 2^{2(n-1)}$, where $N = 9+n$ by @prop:coble-k3-cover (4).
+So $[M : f^*\Pic(S)] = 2^{n-1}$, which is $1$ if and only if $n = 1$.
+Since $M\iscontainedin\Pic(X)$, $\rank\Pic(X)\geq 10+n$.
+For a general $S$, $\Pic(X)$ has @{term:def:rank-of-free-module/rank} $10+n$ and $a(\Pic(X)) = 12-n = a(M)$ by @prop:coble-k3-cover (5) and (6).
+Both @{term:def:lattice/lattices} are $2$-elementary, so $\abs{\det\Pic(X)} = 2^{12-n} = \abs{\det M}$, and the @{term:def:index} $[\Pic(X):M]$, whose square is $\abs{\det M}/\abs{\det\Pic(X)}$, is $1$.
 
 :::
