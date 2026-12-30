@@ -373,3 +373,81 @@ If $\iota\iota'$ is an @{term:def:endomorphism-monoid/involution} then $\iota\io
 Conversely $(\iota\iota')^2 = \iota\iota'\iota\iota' = \iota^2\iota'^2 = \id$ whenever the two commute, the middle step being the only place commutation is used.
 Independently of commutation, $(\iota\iota')^* = \iota'^*\circ\iota^*$, so $(\iota\iota')^*\sigma = \iota'^*(\iota^*\sigma) = \iota'^*(-\sigma) = \sigma$: the factor $H^{2,0}(X)$ is one dimensional and each @{term:def:endomorphism-monoid/involution} acts on it by a scalar, so the product acts by $(-1)(-1) = +1$ whatever the order of composition.
 :::
+
+## Eigenlattices and periods of Enriques surfaces
+
+::: {.proposition #prop:enriques-cover-eigenlattices title="Eigenlattices of an Enriques involution"}
+
+Let $X\to Z$ be the $K3$ cover of an @{term:def:enriques-surface}, with @{term:def:enriques-surface/enriques-involution} $\iota$.
+Then there is an isometry $\varphi\colon H^2(X;\ZZ)\iso\lkt$ with $\varphi\circ\iota^* = \Ien\circ\varphi$, for $\Ien$ as in @def:lattice-involutions-k3.
+The @{term:not:invariant-coinvariant-sublattices} of $H^2(X;\ZZ)$ under $\iota^*$ is isometric to $\sen = E_{10}(2)=U(2)\oplus E_8(2)$.
+Its @{term:def:orthogonal-complement/orthogonal-complement} is isometric to $\ten = U\oplus U(2)\oplus E_8(2)$, of @{term:def:signature} $(2,10)$.
+:::
+
+::: {.proof}
+
+Write $\lkt = E_8\oplus E_8\oplus U\oplus U\oplus U$ and let $\rho(x, y, z_1, z_2, z_3) = (y, x, -z_1, z_3, z_2)$.
+There is an isometry $\varphi\colon H^2(X;\ZZ)\iso\lkt$ with $\varphi\circ\iota^* = \rho\circ\varphi$ [@BHPV04, Lemma VIII.19.1].
+After the summands are put in the order $U\oplus U\oplus U\oplus E_8\oplus E_8$, the @{term:def:endomorphism-monoid/involution} $\rho$ is $\Ien$ of @def:lattice-involutions-k3.
+So $\varphi$ maps the invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} of $\iota^*$ isometrically to $\sen$ and $\ten$, whose isometry classes and @{term:def:signature/signatures} are given in @prop:k3-cover-eigenlattices.
+:::
+
+::: {.definition #def:type-iv-period-domain title="Type IV period domain and its arithmetic quotients" defines="$\Omega_T$; b-d-t|$\bD(T)$; b-d-t-gamma|$\bD(T)/\Gamma$; orth-plus-t-star|$\Orth^+(T)^*$"}
+
+Let $T$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$ with $n\geq1$, and let @{term:def:type-iv-period-domain} be the set of @def:period-component-character.
+It has two connected components.
+Fix one of them and call it $\bD(T)$.
+By @prop:period-spinor-character, the @{term:def:group/group} $\Orth^+(T)$ of @def:lattice-spinor-kernels is the @{term:def:group-orbit/stabilizer} of $\bD(T)$ in $\Orth(T)$.
+For a subgroup $\Gamma\iscontainedin\Orth(T)$, write
+$$
+\bD(T)/\Gamma\definedas\bD(T)/\qty{\Gamma\intersect\Orth^+(T)},
+\qquad
+\Orth^+(T)^*\definedas\Orth^+(T)\intersect\discriminantkernel{T}.
+$$
+:::
+
+::: {.lemma #lem:period-quotient-full-domain title="Quotients of the full period domain"}
+
+In the notation of @def:type-iv-period-domain, let $\Gamma\iscontainedin\Orth(T)$ contain an element that exchanges the two components of $\Omega_T$.
+Put $\Gamma^+=\Gamma\cap\Orth^+(T)$. The inclusion $\bD(T)\injects\Omega_T$ induces the quotient identification
+$$
+\bD(T)/\Gamma^+\iso\Omega_T/\Gamma.
+$$
+In particular $\Orth^+(T)$ has @{term:def:index} two in $\Orth(T)$.
+:::
+
+::: {.proof}
+
+Let $g\in\Gamma$ exchange the two components.
+Every $\Gamma$-orbit in $\Omega_T$ meets $\bD(T)$: a point of the other component is mapped into $\bD(T)$ by $g$.
+Let $x,y\in\bD(T)$ and $\gamma\in\Gamma$ with $\gamma x=y$.
+The isometry $\gamma$ is a homeomorphism of $\Omega_T$, so it maps the component $\bD(T)$ of $x$ onto the component of $y$, which is $\bD(T)$.
+Hence $\gamma\in\Gamma^+$, and the map of @{term:def:group-orbit/orbit} sets is @{term:def:injective-map/injective}. More precisely the action groupoid of $\Gamma^+$ on $\bD(T)$ is the full subgroupoid of the $\Gamma$-action groupoid on $\Omega_T$ meeting every @{term:def:group-orbit/orbit}, so it induces the same quotient and an @{term:def:equivalence-of-objects} of quotient stacks.
+The last statement is the case $\Gamma=\Orth(T)$: the component character $\Orth(T)\to\theset{\pm1}$ of @def:period-component-character is surjective, and its @{term:def:kernel-cokernel} is $\Orth^+(T)$.
+:::
+
+If $T$ has an @{term:def:orthogonal-sum/orthogonal} summand $U$, then $\Gamma$ contains such an element as soon as it contains $\sigma_U\definedas(-\id_U)\oplus\id_{U^{\perp T}}$.
+Indeed $-\id_U=s_{e+f}\circ s_{e-f}$ for a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} $e,f$ of $U$, the vector $e+f$ is positive and $e-f$ is negative, so $\sigma_U$ is the product of one @{term:def:reflection-in-a-vector/reflection} in a positive vector and one in a negative vector, and @prop:period-spinor-character gives it component character $-1$.
+The isometry $\sigma_U$ acts trivially on $A_T$, so it lies in $\discriminantkernel{T}$.
+
+::: {.proposition #prop:enriques-period-domain title="The Enriques period domain"}
+
+Let
+$$
+\Omega_{\ten}\definedas\theset{[x]\in\PP(\ten\tensor\CC) \mid x\cdot x = 0,\ x\cdot\bar x > 0}
+$$
+be the @{term:def:hsd-period-domain} of $\ten$, with its two connected components.
+Let $\Gamma^K_{\En} = \Orth(\ten)$, and let $\widetilde\Delta\subset\Omega_{\ten}$ be the union of the hyperplane sections $\alpha^\perp$ over the vectors $\alpha\in\ten$ with $\alpha^2 = -2$; these vectors form one $\Gamma^K_{\En}$-orbit.
+Then the points of $(\Omega_{\ten}\setminus\widetilde\Delta)/\Gamma^K_{\En}$ are in bijection with the @{term:def:isomorphism-of-objects/isomorphism} classes of @{term:def:enriques-surface/enriques-surfaces} (see [@AEGS25, Defs. 2.5–2.7]).
+The @{term:def:group/group} $\Gamma^K_{\En}$ contains an isometry that exchanges the two components of $\Omega_{\ten}$, so this quotient is also $(\bD(\ten)\setminus\widetilde\Delta)/\Gamma^K_{\En}$ in the notation of @def:type-iv-period-domain (@lem:period-quotient-full-domain).
+:::
+
+::: {.proof}
+The Enriques @{term:def:period-map/period} theorem for a numerical marking removes precisely the @{term:not:hyperbolic-polytope-setting/mirrors} of the vectors of square $-2$ in the @{term:def:orthogonal-complement/orthogonal-complement} of $E_{10}(2)$, which is $\ten$.
+Forgetting the marking takes the quotient by the remaining action on the @{term:def:metric-dual/discriminant-group}, giving the full @{term:def:lattice-isometries/orthogonal} quotient [@CDL25, Theorem 5.3.9 and §5.3 following Corollary 5.3.10].
+Transitivity on the vectors of square $-2$ is [@Nam85, Theorem 2.13].
+In the summand $U$ choose @{term:def:isotropic-subspace/isotropic} generators $e,f$ with $e\cdot f=1$.
+@{term:def:reflection-in-a-vector/initial-reflection} in $e+f$ is integral and reverses the @{term:def:orientation-classes/orientation} of a positive two-plane containing $e+f$.
+It exchanges the components and @{term:def:group-orbit/preserves} the @{term:not:hyperbolic-polytope-setting/mirror} arrangement.
+Every @{term:def:group-orbit/orbit} therefore meets the chosen component, and two points in that component are equivalent precisely under $\Orth^+(\ten)$.
+:::

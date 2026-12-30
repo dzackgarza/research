@@ -13,33 +13,7 @@ notes: |-
 
 # Periods, Picard--Fuchs operators, and local monodromy of a one-parameter family
 
-
-## Periods and the period map
-
-::: {.definition #def:period-map title="Period matrix and period map" defines="period matrix; pi-t|$\Pi(t)$; period map; p|$\mathcal P$; omega-i|$\omega_i$; p-x|$P_X$; omega|$\omega$; projective period map; period-maps|period maps; period; period point; periods; initial-period|Period; period points; initial-periods|Periods"}
-
-Let $\pi\colon\mathcal X\to M$ be a smooth @{term:def:projective-morphism-of-schemes/projective} family of complex $m$-folds (or a smooth proper Kähler family) over a connected complex manifold $M$ or a connected complex quasi-projective [base]{.other-sense} taken in the analytic topology. Fix a reference @{term:def:fiber-over-point/fibre} $X=X_{t_0}$ and a @{term:def:based-module} $\Sigma_0,\ldots,\Sigma_{k-1}$ of $H_m(X,\ZZ)/\mathrm{tors}$. @{term:def:transport-and-monodromy/initial-parallel-transport} along a @{term:def:path-connectedness} from $t_0$ to $t$ gives cycles $\Sigma_i(t)$ on $X_t$. Integration identifies the de Rham class of a @{term:def:closed-subset/closed} $m$-form $\Omega$ with the functional
-$$
-H_m(X_t,\ZZ)/\mathrm{tors}\longrightarrow\CC,\qquad
-\Sigma\longmapsto\int_\Sigma\Omega.
-$$
-Indeed integration on cycles gives the de Rham [comparison]{.other-sense} with singular cohomology, and [evaluation]{.other-sense} on integral @{term:def:homology/homology} identifies $H^m(X_t,\CC)$ with this space of functionals. For a @{term:def:cells/morphism} $f\colon Y\to X_t$, the [comparison]{.other-sense} respects @{term:def:pullback-square} because $\int_\gamma f^*\Omega=\int_{f_*\gamma}\Omega$.
-
-In a local holomorphic frame $\omega_1(t),\ldots,\omega_p(t)$ of $F^m_t=H^{m,0}(X_t)$, the @{term:def:period-map} is
-$$
-\Pi(t)_{ji}=\int_{\Sigma_i(t)}\omega_j(t).
-$$
-Its rows are the coordinates of these classes in the cohomology @{term:def:based-module} [dual]{.other-sense} to the transported cycles. Replacing the frame by $\omega'_j=\sum_l C_{jl}\omega_l$ and the cycles by $\Sigma'_i=\sum_l\Sigma_l B_{li}$ gives $\Pi'=C\Pi B$. Left multiplication @{term:def:group-orbit/preserves} the row space. Right multiplication expresses that same subspace in the new coordinates.
-
-Transport on the universal cover $\widetilde M$ therefore gives a @{term:def:calculus-holomorphic-map/holomorphic-map} to $\Gr(p,H^m(X,\CC))$. For a polarized variation the full Hodge filtration gives the @{term:def:period-map/period-map} $\mathcal P\colon M\to\mathcal D/\Gamma$, where $\mathcal D$ classifies filtrations of the prescribed @{term:def:polarized-integral-vhs/hodge-numbers} satisfying the Hodge--Riemann relations and $\Gamma$ is the @{term:def:transport-and-monodromy/monodromy-group}. The row space above records its top filtration piece.
-
-When $p=1$, as for a @{term:def:k3-surface/k3-surface}, choose a local generator $\Omega_t$ of the Hodge line and put $\omega_i(t)=\int_{\Sigma_i(t)}\Omega_t$. The @{term:def:period-map/projective-period-map} in a @{term:def:calculus-horizontal-section/flat} marking is
-$$
-\omega\colon\widetilde M\to\PP(H^m(X,\CC)),\qquad
-\tilde t\longmapsto P_{X_t,\tilde t}=[\omega_0(t):\cdots:\omega_{k-1}(t)].
-$$
-For a marked @{term:def:k3-surface/k3-surface} with marking $\varphi\colon H^2(X_t,\ZZ)\isoto\lkt$, the @{term:def:period-map/period-point} is the line $\varphi_{\CC}(H^{2,0}(X_t))\subset\lkt\otimes\CC$. Rescaling $\Omega_t$ fixes the point. A deck transformation acts on it by @{term:def:projective-action/projective-monodromy}. Over $M$ the Hodge line defines a section of the projectivized cohomology bundle, and the marked @{term:def:period-map/period} descends to the quotient by $\Gamma$. A global @{term:def:calculus-horizontal-section/flat} marking gives a map to the fixed @{term:def:projective-morphism-of-schemes} itself.
-:::
+For the matrix of integrals and the marked line we use @def:period-map.
 
 ## From the family equation to monodromy
 

@@ -393,11 +393,6 @@ All four degree-two cusps have boundary @{term:def:lattice/lattice} $(9,9,1)_1$,
 
 ## Terminal Coble surfaces
 
-::: {#def:terminal-coble-surface .definition title="Terminal" defines="terminal Coble surface; terminal|terminal; terminal-coble-surfaces|terminal Coble surfaces; initial-terminal|Terminal"}
-
-A @{term:def:coble-surface} is @{term:def:terminal-coble-surface/terminal} when it is not the @{term:def:codomain-of-a-map/image} of any birational but not biregular @{term:def:cells/morphism} from another @{term:def:coble-surface} (see [@DZ99, §1.1]).
-:::
-
 ::: {.example #ex:terminal-coble-one-boundary title="The plane sextic with one boundary component"}
 In the one-component case of @thm:coble-smooth-antibicanonical-is-a-plane-blowup, the surface is the blowup of the plane at the ten double points of a sextic, including infinitely near points when necessary. The unique smooth bi-anticanonical curve has square $-4$ by that theorem. The converse in [@DZ99, Prop. 6.4(2)] therefore gives terminality (@def:terminal-coble-surface).
 :::

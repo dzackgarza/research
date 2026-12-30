@@ -574,18 +574,6 @@ Since $v$ is @{term:def:saturation/primitive}, $m = 1$, so $v$ is the @{term:def
 
 ## The ample cone
 
-::: {.definition #def:ample-cone title="Ample cone" defines="ample cone; a-x|$A(X)$; ample-cones|ample cones"}
-
-Let $X$ be a @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface} with Picard @{term:def:lattice/lattice} $S_X$.
-The @{term:def:ample-cone} $A(X)\iscontainedin S_X\tensor_\ZZ\RR$ is the set of @{term:def:ample-line-bundle/ample-classes}.
-It is one connected component of
-$$
-\theset{ x\in S_X\tensor_\ZZ\RR \;\middle|\; x^2 > 0,\ x\cdot d \neq 0 \text{ for every short root } d \text{ of } S_X }
-,
-$$
-that is, one chamber (@def:weyl-chamber) of the complement of the @{term:not:hyperbolic-polytope-setting/mirrors} of the roots inside the @{term:not:reflection-groups-sign-convention/positive-cone}, in the sense of @def:weyl-chamber.
-:::
-
 For an integral divisor class $L$ on a @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface},
 Nakai--Moishezon gives
 $L$ @{term:def:ample-line-bundle} if and only if $L^2>0$ and $L\cdot C>0$ for every

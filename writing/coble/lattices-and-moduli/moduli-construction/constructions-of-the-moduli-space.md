@@ -117,44 +117,6 @@ Transitivity from @prop:enriques-period-domain identifies the @{term:def:codomai
 The K3 cover gives the @{term:def:period-map/period-map} to the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient of the nine-dimensional type-IV @{term:def:hsd-period-domain/domain} of $T_\Co$.
 Let $\lkt = U^3 \oplus E_8^2$ be the [canonical]{.other-sense} K3 @{term:def:lattice/lattice}.
 
-::: {.definition #def:type-iv-period-domain title="Type IV period domain and its arithmetic quotients" defines="$\Omega_T$; b-d-t|$\bD(T)$; b-d-t-gamma|$\bD(T)/\Gamma$; orth-plus-t-star|$\Orth^+(T)^*$"}
-
-Let $T$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$ with $n\geq1$, and let @{term:def:type-iv-period-domain} be the set of @def:period-component-character.
-It has two connected components.
-Fix one of them and call it $\bD(T)$.
-By @prop:period-spinor-character, the @{term:def:group/group} $\Orth^+(T)$ of @def:lattice-spinor-kernels is the @{term:def:group-orbit/stabilizer} of $\bD(T)$ in $\Orth(T)$.
-For a subgroup $\Gamma\iscontainedin\Orth(T)$, write
-$$
-\bD(T)/\Gamma\definedas\bD(T)/\qty{\Gamma\intersect\Orth^+(T)},
-\qquad
-\Orth^+(T)^*\definedas\Orth^+(T)\intersect\discriminantkernel{T}.
-$$
-:::
-
-::: {.lemma #lem:period-quotient-full-domain title="Quotients of the full period domain"}
-
-In the notation of @def:type-iv-period-domain, let $\Gamma\iscontainedin\Orth(T)$ contain an element that exchanges the two components of $\Omega_T$.
-Put $\Gamma^+=\Gamma\cap\Orth^+(T)$. The inclusion $\bD(T)\injects\Omega_T$ induces the quotient identification
-$$
-\bD(T)/\Gamma^+\iso\Omega_T/\Gamma.
-$$
-In particular $\Orth^+(T)$ has @{term:def:index} two in $\Orth(T)$.
-:::
-
-::: {.proof}
-
-Let $g\in\Gamma$ exchange the two components.
-Every $\Gamma$-orbit in $\Omega_T$ meets $\bD(T)$: a point of the other component is mapped into $\bD(T)$ by $g$.
-Let $x,y\in\bD(T)$ and $\gamma\in\Gamma$ with $\gamma x=y$.
-The isometry $\gamma$ is a homeomorphism of $\Omega_T$, so it maps the component $\bD(T)$ of $x$ onto the component of $y$, which is $\bD(T)$.
-Hence $\gamma\in\Gamma^+$, and the map of @{term:def:group-orbit/orbit} sets is @{term:def:injective-map/injective}. More precisely the action groupoid of $\Gamma^+$ on $\bD(T)$ is the full subgroupoid of the $\Gamma$-action groupoid on $\Omega_T$ meeting every @{term:def:group-orbit/orbit}, so it induces the same quotient and an @{term:def:equivalence-of-objects} of quotient stacks.
-The last statement is the case $\Gamma=\Orth(T)$: the component character $\Orth(T)\to\theset{\pm1}$ of @def:period-component-character is surjective, and its @{term:def:kernel-cokernel} is $\Orth^+(T)$.
-:::
-
-If $T$ has an @{term:def:orthogonal-sum/orthogonal} summand $U$, then $\Gamma$ contains such an element as soon as it contains $\sigma_U\definedas(-\id_U)\oplus\id_{U^{\perp T}}$.
-Indeed $-\id_U=s_{e+f}\circ s_{e-f}$ for a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} $e,f$ of $U$, the vector $e+f$ is positive and $e-f$ is negative, so $\sigma_U$ is the product of one @{term:def:reflection-in-a-vector/reflection} in a positive vector and one in a negative vector, and @prop:period-spinor-character gives it component character $-1$.
-The isometry $\sigma_U$ acts trivially on $A_T$, so it lies in $\discriminantkernel{T}$.
-
 For any primitively embedded @{term:def:lattice/lattice} $S\injects \lkt$, letting $T \definedas S^{\perp \lkt}$, there is a Hodge-theoretic description of the coarse moduli space $F_S$ of $S$-polarized @{term:def:k3-surface/k3-surfaces} given by
 $$
 F_S \definedas \bD(T)/\Orth^+(T)^*

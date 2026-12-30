@@ -118,12 +118,17 @@ book:
       chapters:
         - coble/annotated-bibliography.md
         - coble/introduction/000-introduction.md
-        - coble/open-problems/open-problems.md
         - coble/surfaces-and-moduli/surface-types.md
+        - coble/appendix-reference/adjunction-and-ramification-formulae.md
         - coble/surfaces-and-moduli/k3-covers-and-involutions.md
         - coble/compactifications/dynkin-foldings.md
-        - coble/surfaces-and-moduli/k3-automorphisms.md
         - coble/surfaces-and-moduli/polarizations-and-loci.md
+        - coble/surfaces-and-moduli/k3-automorphisms.md
+        - coble/degenerations/anticanonical-pairs-and-singularities.md
+        - toric-geometry.md
+        - coble/computations/fundamental-chamber-polyhedra.md
+        - coble/compactifications/toroidal-and-semitoroidal.md
+        - coble/stable-limits/geometric.md
         - coble/coble-surfaces/coble-surface-basics.md
         - coble/coble-surfaces/k3-covers-of-coble-surfaces.md
         - coble/coble-moduli/coble-surface-structure-and-classification.md
@@ -165,14 +170,12 @@ book:
     - part: Reflective lattices and compactifications
       chapters:
         - coble/compactifications/reflective-two-elementary-lattices.md
-        - coble/compactifications/toroidal-and-semitoroidal.md
         - coble/compactifications/recognizable-divisors.md
         - coble/compactifications/scattone-cusp-method.md
         - coble/compactifications/reflection-data-and-replacements.md
     - part: Degenerations
       chapters:
         - coble/degenerations/kulikov-models.md
-        - coble/degenerations/anticanonical-pairs-and-singularities.md
         - coble/degenerations/divisor-and-dlt-models.md
         - coble/degenerations/halphen-surfaces.md
         - coble/degenerations/morrison-flowerpot-degenerations.md
@@ -184,9 +187,7 @@ book:
         - coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md
     - part: Stable limits
       chapters:
-        - toric-geometry.md
         - integral-affine-geometry.md
-        - coble/stable-limits/geometric.md
         - coble/stable-limits/abcde-surfaces.md
         - coble/stable-limits/ias.md
         - coble/stable-limits/nonsymplectic-k3-models.md
@@ -201,7 +202,6 @@ book:
       chapters:
         - coble/computations/computational-toolchain-and-recipe.md
         - coble/computations/lattice-algorithms-by-signature.md
-        - coble/computations/fundamental-chamber-polyhedra.md
         - coble/computations/isotropic-orbits-and-tits-buildings.md
         - coble/computations/discriminant-form-descent.md
         - coble/computations/periods-and-local-monodromy.md
@@ -214,6 +214,7 @@ book:
         - coble/computations/coble-lattice-isotropic-candidates.md
     - part: Open problems and research programs
       chapters:
+        - coble/open-problems/open-problems.md
         - coble/coble-moduli/coble-families-research-program.md
         - coble/coble-moduli/cusp-correspondence-morphism-chain.md
         - coble/adjacent-programs/nodal-enriques-moduli-program.md
@@ -234,7 +235,6 @@ book:
         - coble/heegner-report/coble-heegner-research-report/restriction-of-a-generalized-coxeter-semifan.md
     - part: Reference
       chapters:
-        - coble/appendix-reference/adjunction-and-ramification-formulae.md
         - coble/appendix-reference/coxeter-and-dynkin-diagrams.md
         - coble/reference-tables/lattice-and-diagram-conventions.md
         - coble/extracted-references/extracted-references.md

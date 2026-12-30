@@ -1,65 +1,5 @@
 # Geometric preliminaries {#sec-geometric-preliminaries}
 
-::: {.definition #def:coble-surface title="Coble surface" defines="Coble surface; coble-surfaces|Coble surfaces"}
-
-A @{term:def:coble-surface} is a @{term:def:smooth-projective-surface} $S$ that is rational and whose @{term:def:complete-linear-system/complete-linear-systems} satisfy $\abs{-K_S} = \varnothing$ and $\abs{-2K_S} \neq \varnothing$ [@DM20, Sec. 5.1; @DK25, Sec. 9.1].
-:::
-
-::: {.definition #def:terminal-coble-k3-type title="Terminal of K3 type" defines="terminal of K3 type; terminal-coble-surface-of-k3-type|terminal Coble surface of K3 type"}
-A @{term:def:coble-surface} $S$ is @{term:def:terminal-coble-k3-type} when $\abs{-2K_S}$ contains a smooth divisor [@DM20, Sec. 5.1].
-:::
-
-::: {.lemma #lem:coble-boundary-unique title="Uniqueness of the bi-anticanonical divisor"}
-If $S$ is @{term:def:terminal-coble-k3-type}, then $\abs{-2K_S}$ consists of a single divisor $C$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
-:::
-
-::: {.proof}
-Choose a smooth member $C$ by @def:terminal-coble-k3-type.
-@{term:not:divisor-adjunction/initial-adjunction} gives the sequence
-$$
-0\longrightarrow\omega_S\longrightarrow\OO_S(-K_S)
-\longrightarrow\omega_C\longrightarrow0.
-$$
-The middle sheaf has no sections and $H^1(S,\omega_S)=0$ by rationality and duality, so $H^0(C,\omega_C)=0$.
-Each connected component $C_i$ is therefore a smooth curve of genus zero.
-Disjointness and $C\sim-2K_S$ give $K_S\cdot C_i=-C_i^2/2$.
-@{term:not:divisor-adjunction/initial-adjunction} on $C_i$ now gives $C_i^2=-4$.
-Every member of the same system has negative intersection with each $C_i$, hence contains all of $C$.
-The residual effective divisor is linearly trivial and must vanish.
-:::
-
-::: {.definition #def:coble-boundary-component title="Boundary component of a Coble surface" defines="Coble boundary component; boundary component of a Coble surface; boundary-components|boundary components; boundary-component|boundary component; Coble boundary components"}
-For $S$ @{term:def:terminal-coble-k3-type}, a @{term:def:coble-boundary-component/boundary-component} is an @{term:def:irreducible-closed-subset/irreducible} component of the unique divisor $C$ of @lem:coble-boundary-unique.
-:::
-
-::: {.lemma #lem:coble-boundary-disjoint title="Disjointness of the boundary curves"}
-Distinct @{term:def:coble-boundary-component/boundary-components} of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} are disjoint.
-:::
-
-::: {.proof}
-The divisor of @lem:coble-boundary-unique is smooth by @def:terminal-coble-k3-type. Its local rings are @{term:def:regular-scheme/regular} local rings, hence [domains]{.other-sense} [@stacks-00NP]. Thus no point lies on two @{term:def:irreducible-closed-subset/irreducible} components.
-:::
-
-::: {.lemma #lem:coble-boundary-rational title="Rationality of the boundary curves"}
-Each @{term:def:coble-boundary-component/boundary-component} of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} is a smooth rational curve [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
-:::
-
-::: {.proof}
-In the @{term:not:divisor-adjunction/adjunction} sequence of @lem:coble-boundary-unique the space $H^0(C,\omega_C)$ vanishes.
-By @lem:coble-boundary-disjoint each smooth component is open and @{term:def:closed-subset/closed} in $C$.
-Its [regular]{.other-sense} differentials therefore vanish too.
-Over the @{term:def:algebraically-closed-field/algebraically-closed} ground field this smooth @{term:def:projective-variety/projective} curve of genus zero is rational.
-:::
-
-::: {.lemma #lem:coble-boundary-self-intersection title="Self-intersection of a boundary curve"}
-Each @{term:def:coble-boundary-component/boundary-component} $C_i$ of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} has self-intersection $C_i^2=-4$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
-:::
-
-::: {.proof}
-By @lem:coble-boundary-disjoint and $C\sim-2K_S$ we have $C_i^2=C_i\cdot C=-2K_S\cdot C_i$.
-By @lem:coble-boundary-rational the @{term:not:divisor-adjunction} reads $-2=C_i^2+K_S\cdot C_i=C_i^2/2$.
-:::
-
 ::: {.proposition #prop:terminal-coble-basic-rational title="Numerical invariants and plane models of terminal Coble surfaces"}
 
 Let $S$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n$ @{term:def:coble-boundary-component/boundary-components}.
@@ -167,7 +107,7 @@ Thus $C$ is contracted, to the node in the branch construction.
 ::: {.proposition #prop:polarized-enriques-double-cover title="The double cover defined by a degree-$2$ numerical polarization"}
 
 Let $Z$ be an @{term:def:enriques-surface} with $ADE$ singularities, and let $[\mcl_Z]\in\Pic(Z)/\ZZ_2$ be an @{term:def:ample-line-bundle} @{term:def:numerical-polarization} of @{term:def:numerical-polarization/degree} $2$.
-Let $\mathcal{M} = \mcl_Z^{\tensor_{\OO_Z} 2}$, a $2$-divisible @{term:def:numerical-polarization/polarization} (@def:polarization-functors) of @{term:def:numerical-polarization/degree} $8$.
+Let $\mathcal{M} = \mcl_Z^{\tensor_{\OO_Z} 2}$, a $2$-divisible @{term:def:numerical-polarization/polarization} (@def:numerical-polarization) of @{term:def:numerical-polarization/degree} $8$.
 Then $\abs{\mathcal{M}}$ is basepoint-free and defines a double cover $\rho\colon Z\to W$ onto a quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} $W$ with singularities of type $4A_1$ or $A_3 + 2A_1$.
 The ramification divisor $R_Z\in\abs{\mathcal{M}}$ of $\rho$ is @{term:def:ample-line-bundle}, and the pair $(Z, \eps R_Z)$ is log @{term:def:mmp-singularities/canonical} for $0 < \eps \ll 1$ [@AEGS25, Sec. 1].
 :::
@@ -175,9 +115,9 @@ The ramification divisor $R_Z\in\abs{\mathcal{M}}$ of $\rho$ is @{term:def:ample
 ::: {.proof}
 Replacing $\mcl_Z$ by its [canonical]{.other-sense} [twist]{.other-sense} leaves $\mathcal M$ unchanged, and its square as a numerical class is $4\cdot2=8$.
 The general and special models of [@AEGS25, §§2.1 and 2.2] realize the [complete]{.other-sense} system as the map to the quartic quotient, with the two singularity configurations indicated.
-Its @{term:def:pullback-of-divisor/pullback} of a hyperplane is @{term:def:ample-line-bundle}, so it contracts no curves and its @{term:def:degree-line-bundle-curve/degree} is $8/4=2$.
+Its @{term:def:pullback-of-divisor/pullback} of a hyperplane is @{term:def:ample-line-bundle}, so it contracts no curves and the intersection formula gives $8=4\deg(\rho)$, hence $\deg(\rho)=2$.
 The branch construction identifies the ramification with a member of the doubled system, hence with an @{term:def:ample-line-bundle} divisor.
-Since the @{term:def:ade-surfaces} is klt and this divisor is Cartier, a log resolution gives a positive log @{term:def:mmp-singularities/canonical} threshold.
+The Du Val singularities of $Z$ are @{term:def:mmp-singularities/canonical}, hence klt. On a log resolution the discrepancies for $(Z,\eps R_Z)$ vary linearly in $\eps$ and exceed $-1$ at $\eps=0$. Only finitely many exceptional curves and components of the @{term:def:strict-transform} have to be checked.
 This proves the assertion for sufficiently small positive $\eps$.
 :::
 

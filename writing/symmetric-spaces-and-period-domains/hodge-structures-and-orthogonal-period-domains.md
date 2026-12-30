@@ -185,3 +185,135 @@ Deligne--Mumford and its coarse space is quasiprojective. The @{term:def:hsd-per
 quotient describes the coarse space after the @{term:def:ample-line-bundle} root hyperplanes
 are removed [@Huy16, Ch. 7; @GHS13, Thm. 2.9].
 :::
+
+## Local systems of lattices {#sec-local-systems-of-lattices-definition}
+
+Let $B$ be an arcwise connected, locally simply connected topological space. We use the transport maps of @def:transport-and-monodromy.
+
+::: {.definition #def:local-system-of-lattices title="Local system of lattices" defines="local system of lattices; morphism of local systems of lattices; morphism"}
+
+A @{term:def:local-system-of-lattices} on $B$ is a pair $(\bL,\beta)$ in which $\bL$ is a local system on $B$ whose @{term:def:stalk/stalks} are @{term:def:module-subcategories} @{term:def:free-module/free} abelian @{term:def:group/groups} and
+$$
+\beta\colon\bL\tensor_{\underline{\ZZ}_B}\bL\too\underline{\ZZ}_B
+$$
+is a @{term:def:cells/morphism} of sheaves of abelian @{term:def:group/groups}.
+A @{term:def:local-system-of-lattices/morphism} $(\bL,\beta)\to(\bL',\beta')$ is a @{term:def:cells/morphism} of sheaves $\phi\colon\bL\to\bL'$ with $\beta'\circ(\phi\tensor\phi)=\beta$.
+:::
+
+Each @{term:def:stalk/stalk} $(\bL_b,\beta_b)$ of a @{term:def:local-system-of-lattices} is a $\ZZ$-lattice in the sense of @def:lattice.
+
+::: {.proposition #prop:local-system-of-lattices-monodromy title="Transport is an isometry"}
+
+Let $(\bL,\beta)$ be a @{term:def:local-system-of-lattices} on $B$ and let $s\in B$.
+
+1. For every @{term:def:path-connectedness} $\gamma$ in $B$, the transport $\gamma^*\colon\bL_{\gamma(0)}\to\bL_{\gamma(1)}$ is an isometry for $\beta_{\gamma(0)}$ and $\beta_{\gamma(1)}$.
+   The @{term:def:transport-and-monodromy/monodromy-representation} is therefore a @{term:def:group/group} @{term:def:cells/morphism}
+$$
+\rho\colon\pi_1(B,s)\too\Aut(\bL_s,\beta_s).
+$$
+2. All @{term:def:stalk/stalks} of $(\bL,\beta)$ are isometric.
+   Symmetry (@def:form-axioms), the @{term:def:alternating-form/alternating} property (@def:alternating-form) and nondegeneracy of $\beta_b$ (@def:polarization), and the @{term:def:signature} of a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} $\beta_b$ (@def:signature), are independent of $b$.
+3. Let $(L,\beta_L)$ be a $\ZZ$-lattice and choose $\tilde s\in\widetilde B$ over $s$, where $\pi\colon\widetilde B\to B$ is the universal cover.
+   Every @{term:def:group/group} @{term:def:cells/morphism} $\rho\colon\pi_1(B,s)\to\Aut(L,\beta_L)$ is the @{term:def:transport-and-monodromy/monodromy-representation} of a @{term:def:local-system-of-lattices} $(\bL,\beta)$ on $B$, under an isometry $(\bL_s,\beta_s)\iso(L,\beta_L)$ determined by $\tilde s$.
+:::
+
+::: {.proof}
+
+For (1), let $x,y\in\Gamma\qty{[0,1],\gamma^{-1}\bL}$.
+The @{term:def:pullback-square} $\gamma^{-1}\beta$ is a @{term:def:cells/morphism} of sheaves $\gamma^{-1}\bL\tensor\gamma^{-1}\bL\to\underline{\ZZ}_{[0,1]}$, so $(\gamma^{-1}\beta)(x\tensor y)$ is a section of $\underline{\ZZ}_{[0,1]}$: a locally constant function $[0,1]\to\ZZ$ whose value at $u$ is $\beta_{\gamma(u)}(x_u,y_u)$.
+The interval is connected, so the values at $u=0$ and $u=1$ are equal:
+$$
+\beta_{\gamma(0)}(x_0,y_0)=\beta_{\gamma(1)}(x_1,y_1)=\beta_{\gamma(1)}(\gamma^*x_0,\gamma^*y_0).
+$$
+
+Statement (2) follows from (1), because $B$ is arcwise connected.
+
+For (3), the local system with monodromy $\rho$ has sections
+$$
+\Gamma(O,\bL)=\theset{\sigma\colon\pi^{-1}(O)\to L\text{ locally constant}\st\sigma(\gamma u)=\rho(\gamma)\sigma(u)}
+$$
+over an open set $O\iscontainedin B$, and @{term:def:dualizable-object/evaluation} at $\tilde s$ is an @{term:def:isomorphism-of-objects/isomorphism} $\bL_s\iso L$ [@Voi07, proof of Corollary 3.10, (3.1)].
+For two such sections, the function $u\mapsto\beta_L(\sigma(u),\tau(u))$ on $\pi^{-1}(O)$ is locally constant, and it is invariant under $\pi_1(B,s)$ because each $\rho(\gamma)$ is an isometry.
+It is therefore the @{term:def:pullback-square} of a unique locally constant function $O\to\ZZ$, and this defines $\beta$; [evaluation]{.other-sense} at $\tilde s$ is an isometry by construction.
+:::
+
+When the @{term:def:stalk/stalks} are @{term:def:form-axioms/symmetric}, $\Aut(\bL_s,\beta_s)$ is the @{term:def:lattice-isometries} $\Orth(\bL_s)$ of @sec-isometry-groups; when they are @{term:def:alternating-form/alternating} and @{term:def:polarization/nondegenerate}, it is the symplectic @{term:def:group/group} $\Sp(\bL_s)$.
+
+::: {.lemma #lem:sublocal-system-of-constant-sheaf title="A local system inside a constant sheaf is constant"}
+
+Let $M$ be a $\ZZ$-lattice, and let $(\bL,\beta)$ be a @{term:def:local-system-of-lattices} with $\bL\iscontainedin\underline M_B$ a subsheaf and $\beta$ the restriction of $\beta_M$.
+Then the @{term:def:transport-and-monodromy/monodromy-representation} of $\bL$ is trivial, and $\bL$ is isomorphic to the constant sheaf $\underline{(\bL_s)}_B$.
+:::
+
+::: {.proof}
+
+For a @{term:def:based-loop} $\gamma$ at $s$, the sheaf $\gamma^{-1}\bL$ is a subsheaf of $\underline M_{[0,1]}$, whose sections over $[0,1]$ are the constant functions.
+Hence $\gamma^*=\id_{\bL_s}$.
+A local system with trivial @{term:def:transport-and-monodromy/monodromy-representation} is constant [@Voi07, Corollary 3.10].
+:::
+
+## Polarized variations of Hodge structure {#sec-polarized-vhs}
+
+::: {.definition #def:polarized-integral-vhs title="Polarized integral variation of Hodge structure" defines="Hodge structure of weight $k$ on $L$ polarized by $Q$; h-p-q|$H^{p,q}$; Hodge numbers; h-p-q-2|$h^{p,q}$; polarization form; s|$S$; polarized-integral-variation-of-hodge-structure-of-weight-k|polarized integral variation of Hodge structure of weight $k$; polarization; polarizations"}
+
+Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ @{term:def:polarization/nondegenerate}, @{term:def:form-axioms/symmetric} if $k$ is [even]{.other-sense} and @{term:def:alternating-form/alternating} if $k$ is [odd]{.other-sense}.
+A @{term:def:polarized-integral-vhs} is a decreasing filtration $F^\bullet$ of $L_\CC$ by complex subspaces such that the subspaces
+$$
+H^{p,q}\definedas F^p\cap\overline{F^q},\qquad p+q=k,
+$$
+satisfy $L_\CC=\bigoplus_{p+q=k}H^{p,q}$ and
+$$
+Q\qty{H^{p,q},H^{r,s}}=0\ \text{ unless }(r,s)=(q,p),
+\qquad
+(-1)^{\frac{k(k-1)}2}\,i^{p-q}\,Q(v,\bar v)>0\ \text{ for }0\neq v\in H^{p,q}
+$$
+[@Voi07a, Definition 7.7 and §10.1.3].
+Its @{term:def:polarized-integral-vhs/hodge-numbers} are $h^{p,q}\definedas\dim_\CC H^{p,q}$.
+
+Let $B$ be a connected complex manifold.
+A @{term:def:polarized-integral-vhs/polarized-integral-variation-of-hodge-structure-of-weight-k} on $B$ is a triple $(\bL,Q,F^\bullet)$ in which $(\bL,Q)$ is a @{term:def:local-system-of-lattices} on $B$ and $F^\bullet$ is a decreasing filtration of the holomorphic vector bundle $\bL\tensor_\ZZ\OO_B$ by holomorphic subbundles, such that
+
+1. for every $b\in B$, the @{term:def:fiber-over-point/fibre} $F^\bullet_b$ is a Hodge structure of weight $k$ on $\bL_b$ polarized by $Q_b$;
+2. $\nabla F^p\iscontainedin F^{p-1}\tensor\Omega^1_B$ for every $p$, where $\nabla$ is the @{term:def:calculus-flat} on $\bL\tensor_\ZZ\OO_B$ with $\ker\nabla=\bL\tensor_\ZZ\underline{\CC}_B$
+
+[@Sch73, §2].
+The @{term:def:polarized-integral-vhs/polarization-form} of [@Sch73, (2.10)] is $S=(-1)^{k(k-1)/2}Q$.
+:::
+
+::: {.lemma #lem:hodge-real-pieces title="Signs of the polarization on the real Hodge pieces"}
+
+Let $F^\bullet$ be a Hodge structure (@def:polarized-integral-vhs) of [even]{.other-sense} weight $k=2m$ on $L$ polarized by $Q$, and put $\epsilon\definedas(-1)^{m+1}$.
+For $j\ge0$ define the real subspaces
+$$
+R_j\definedas\qty{H^{m+j,m-j}\oplus H^{m-j,m+j}}\cap L_\RR
+$$
+of $L_\RR$, so that $R_0=H^{m,m}\cap L_\RR$; only finitely many are nonzero.
+
+1. $L_\RR=\bigoplus_{j\ge0}R_j$, the summands are pairwise @{term:def:orthogonal-complement/orthogonal} for $Q$, and $(-1)^{m+j}Q$ is @{term:def:definiteness/positive-definite} on $R_j$.
+2. The subspace
+$$
+W^{\mathrm{odd}}_F\definedas\bigoplus_{j\text{ odd}}R_j
+$$
+is a subspace of [maximal]{.other-sense} dimension (@def:maximal-positive-definite-subspace) among those on which $\epsilon Q$ is @{term:def:definiteness/positive-definite}, and
+$$
+W^{\mathrm{ev}}_F\definedas\bigoplus_{j\text{ even}}R_j
+$$
+is a subspace of [maximal]{.other-sense} dimension among those on which $-\epsilon Q$ is @{term:def:definiteness/positive-definite}.
+3. For $j>0$, the map $R_j\to H^{m+j,m-j}$ sending $x$ to its component in $H^{m+j,m-j}$ is an @{term:def:isomorphism-of-objects/isomorphism} of real vector spaces.
+:::
+
+::: {.proof}
+
+Complex conjugation exchanges $H^{p,q}$ and $H^{q,p}$, so the components $x^{p,q}$ of a real vector $x$ satisfy $\overline{x^{p,q}}=x^{q,p}$.
+This gives the decomposition in (1) and the @{term:def:isomorphism-of-objects/isomorphism} in (3), whose inverse is $v\mapsto v+\bar v$.
+Orthogonality holds because $Q$ pairs $H^{p,q}$ nontrivially only with $H^{q,p}$.
+For $j>0$ and $x=v+\bar v$ with $v\in H^{m+j,m-j}$, one has $Q(v,v)=Q(\bar v,\bar v)=0$, so
+$$
+Q(x,x)=2Q(v,\bar v),
+\qquad
+(-1)^{\frac{k(k-1)}2}\,i^{2j}=(-1)^{m+j},
+$$
+and the positivity condition of @def:polarized-integral-vhs gives $(-1)^{m+j}Q(x,x)>0$ for $x\neq0$.
+For $j=0$ the same condition applied to $v=x\in R_0$ gives $(-1)^mQ(x,x)>0$.
+Statement (2) follows: $L_\RR=W^{\mathrm{odd}}_F\perp W^{\mathrm{ev}}_F$ with $\epsilon Q$ @{term:def:definiteness/positive-definite} on the first summand and @{term:def:definiteness/negative-definite} on the second, so their dimensions are the two indices of the @{term:def:signature} of $Q$ (@thm:sylvester).
+:::

@@ -111,11 +111,6 @@ A @{term:def:degree-of-plane-pencil/pencil-of-plane-curves-of-degree-d} is a pen
 Two @{term:def:irreducible-closed-subset/irreducible} sextic curves $C$ and $C'$ in $\PP^2$ with nodes are @{term:def:cremona-equivalence-of-sextics/cremona-equivalent} if there is a Cremona transformation $T$ whose fundamental points are among the nodes of $C$ such that $T(C)=C'$ [@MS87, §7].
 :::
 
-::: {.definition #def:nodal-k3-surface title="Nodal K3 surface" defines="nodal K3 surface; nodal-k3-surface-2|nodal $K3$ surface; nodal-k3-surfaces|nodal K3 surfaces; nodal"}
-
-A @{term:def:nodal-k3-surface} is a normal surface whose only singularity is an @{term:def:ordinary-double-point} of type $A_1$ and whose @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a @{term:def:k3-surface/k3-surface}. The exceptional curve over the node is a smooth rational curve of self-intersection $-2$, as in [@Mez21, Rem. 4.3.9 and §4.5].
-:::
-
 ::: {.definition #def:relatively-minimal-fibration title="Relatively minimal fibration" defines="relatively minimal fibration; relatively-minimal|relatively minimal"}
 
 A fibration $f\colon X\to B$ from a smooth surface is @{term:def:relatively-minimal-fibration/relatively-minimal} if no @{term:def:base-scheme/fibre} contains a $(-1)$-curve [@BHPV04, Ch. III, Sect. 8].
@@ -126,6 +121,13 @@ A fibration $f\colon X\to B$ from a smooth surface is @{term:def:relatively-mini
 Let $f\colon X\to B$ be a fibration from a smooth surface.
 A singular @{term:def:base-scheme/fibre} $X_s=\sum n_iC_i$ is a @{term:def:multiple-fibre} of multiplicity $n$ if $n=\gcd\{n_i\}>1$.
 Then $X_s=n\cdot F$ for an effective divisor $F$ [@BHPV04, Ch. III, Sect. 8].
+:::
+
+::: {#def:halphen-surface-index .definition title="Index, Halphen pencil, Halphen surface" defines="rational elliptic surface; rational genus-one surface; Halphen index; rational-elliptic-surfaces|rational elliptic surfaces; halphen-pencil-of-index-m|Halphen pencil of index $m$; halphen-surface-of-index-m|Halphen surface of index $m$; index; initial-index|Index"}
+
+A @{term:def:halphen-surface-index/rational-genus-one-surface} is a smooth @{term:def:projective-variety/projective} rational surface $Y$ with a @{term:def:relatively-minimal-fibration} $\pi: Y\to\PP^1$ whose generic [fiber]{.other-sense} is a smooth geometrically integral curve of genus one. The term @{term:def:halphen-surface-index} is also used here without requiring a section; a section makes the fibration Jacobian.
+Its @{term:def:halphen-surface-index/index} is the [minimal]{.other-sense} $m$ with $\pi$ given by $|-mK_Y|$.
+A @{term:def:halphen-surface-index/halphen-pencil-of-index-m} is the plane pencil associated with such a fibration by a blowdown to $\PP^2$: its members have @{term:def:degree-of-plane-pencil/degree} $3m$ and nine, possibly infinitely near, @{term:def:base-point-linear-system/base-points} of multiplicity $m$ [@MZ21, §1]. Its resolved @{term:def:halphen-surface-index/rational-genus-one-surface} is a @{term:def:halphen-surface-index/halphen-surface-of-index-m}. The minimality of $m$ is part of the @{term:def:halphen-surface-index/index} condition.
 :::
 
 ::: {.definition #def:nodal-curve title="Ordinary nodes of a curve" defines="ordinary node; ordinary double point; nodal; nodal curve; initial-nodal|Nodal; ordinary double points; nodal curves; ordinary nodes; dual graph; dual graphs"}
@@ -156,6 +158,63 @@ A resolution of singularities $\pi\colon Y\to X$ of a normal surface $X$ is @{te
 
 A @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} is a normal surface $S$ whose @{term:def:canonical-bundle/canonical-sheaf} $\omega_S$ is @{term:def:finite-locally-free-module/invertible}, with $\omega_S^{-1}$ @{term:def:ample-line-bundle} and all singularities rational double points [@Dol12, Def. 8.1.12].
 Its @{term:def:degree-of-del-pezzo-surface/degree} is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
+:::
+
+## Singularities in the minimal model program
+
+::: {.definition #def:discrepancy defines="discrepancy; a-e-x-d|$a(E, X, D)$; discrep-x-d|$\operatorname{discrep}(X, D)$" title="Discrepancies"}
+
+Let $(X, D)$ be a normal pair with $K_X + D$ $\QQ$-Cartier, and let $f\colon Y \to X$ be a birational @{term:def:cells/morphism} from a normal variety $Y$.
+The @{term:def:discrepancy} $a(E, X, D)$ of an $f$-exceptional prime divisor $E$ is defined by
+$$
+K_Y + D_Y = f^*(K_X + D) + \Sum_E a(E, X, D)\, E
+,
+$$
+where $D_Y = f_*^{-1}D$ is the birational transform of $D$ [@KM98, Def. 2.25].
+The @{term:def:discrepancy} of $(X, D)$ is
+$$
+\operatorname{discrep}(X, D) \definedas \inf_E \theset{a(E, X, D) \mid E \text{ is an exceptional divisor over } X}
+$$
+[@KM98, Def. 2.28].
+:::
+
+::: {.definition #def:mmp-singularities defines="terminal pair; canonical pair; kawamata-log-terminal-klt-pair|Kawamata log terminal (klt) pair; purely-log-terminal-plt-pair|purely log terminal (plt) pair; log-canonical-lc-pair|log canonical (lc) pair; canonical|canonical; kawamata-log-terminal-klt|Kawamata log terminal (klt); purely-log-terminal-plt|purely log terminal (plt); terminal; log-canonical-lc|log canonical (lc)" title="Singularities of pairs"}
+
+With discrepancies as in @def:discrepancy, write $D = \Sum_i a_i D_i$ with distinct prime divisors $D_i$.
+The pair $(X, D)$ is
+
+- @{term:def:mmp-singularities/terminal} if $\operatorname{discrep}(X, D) > 0$;
+
+- @{term:def:mmp-singularities/canonical} if $\operatorname{discrep}(X, D) \geq 0$;
+
+- @{term:def:mmp-singularities/kawamata-log-terminal-klt} if $\operatorname{discrep}(X, D) > -1$ and $\lfloor D\rfloor\leq0$;
+
+- @{term:def:mmp-singularities/purely-log-terminal-plt} if $\operatorname{discrep}(X, D) > -1$;
+
+- @{term:def:mmp-singularities/log-canonical-lc} if $\operatorname{discrep}(X, D) \geq -1$
+
+[@KM98, Def. 2.34].
+:::
+
+::: {.definition #def:divisorial-log-terminal title="Divisorial log terminal pairs" defines="divisorial log terminal (dlt) pair; divisorial-log-terminal|divisorial log terminal"}
+
+Let $X$ be a normal variety and let $D = \Sum_i a_i D_i$ be a sum of distinct prime divisors with $0\leq a_i\leq1$, such that $m(K_X + D)$ is Cartier for some $m > 0$.
+The pair $(X, D)$ is @{term:def:divisorial-log-terminal/divisorial-log-terminal} (dlt)* if there is a @{term:def:closed-subset} $Z\subset X$ such that:
+
+1. $X\sm Z$ is smooth and $D|_{X\sm Z}$ is an snc divisor;
+
+2. if $f\colon Y\to X$ is birational and $E\subset Y$ is an @{term:def:irreducible-closed-subset/irreducible} divisor with $\operatorname{center}_X E\subset Z$, then $a(E, X, D) > -1$
+
+[@KM98, Def. 2.37].
+:::
+
+::: {.definition #def:demi-normal-slc defines="demi-normal scheme; semi-log-canonical-slc-pair|semi-log canonical (slc) pair; demi-normal|demi-normal; semi-log-canonical-slc|semi-log canonical (slc)" title="Demi-normality and semi-log-canonicity"}
+
+- A @{term:def:scheme-as-lrs/scheme} $X$ is @{term:def:demi-normal-slc/demi-normal} if it satisfies Serre's condition $S_2$ and each of its codimension-$1$ points is a @{term:def:regular-scheme/regular} point or a node [@Kol23a, Def. 11.10].
+
+- Let $X$ be @{term:def:demi-normal-slc/demi-normal}, with normalization $\pi\colon\bar X\to X$ and conductors $\Sigma\subset X$ and $\bar\Sigma\subset\bar X$.
+  Let $D$ be an effective $\RR$-divisor on $X$ whose support contains no @{term:def:irreducible-closed-subset/irreducible} component of $\Sigma$, and let $\bar D$ be the divisorial part of $\pi^{-1}(D)$.
+  The pair $(X, D)$ is @{term:def:demi-normal-slc/semi-log-canonical-slc} if $K_X + D$ is $\RR$-Cartier and $(\bar X, \bar\Sigma + \bar D)$ is log @{term:def:mmp-singularities/canonical} (see [@Kol23a, Def. 11.11]).
 :::
 
 ::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log-del-pezzo-surface-of-index-leq-2|log del Pezzo surface of index $\leq 2$; index; log del Pezzo surfaces"}
@@ -254,6 +313,23 @@ q(X) \definedas h^{0,1}(X) = h^1(X, \OO_X) = 0
 $$
 :::
 
+::: {.definition #def:nodal-k3-surface title="Nodal K3 surface" defines="nodal K3 surface; nodal-k3-surface-2|nodal $K3$ surface; nodal-k3-surfaces|nodal K3 surfaces; nodal"}
+
+A @{term:def:nodal-k3-surface} is a normal surface whose only singularity is an @{term:def:ordinary-double-point} of type $A_1$ and whose @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a @{term:def:k3-surface/k3-surface}. The exceptional curve over the node is a smooth rational curve of self-intersection $-2$, as in [@Mez21, Rem. 4.3.9 and §4.5].
+:::
+
+::: {.definition #def:ample-cone title="Ample cone" defines="ample cone; a-x|$A(X)$; ample-cones|ample cones"}
+
+Let $X$ be a @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface} with Picard @{term:def:lattice/lattice} $S_X$.
+The @{term:def:ample-cone} $A(X)\iscontainedin S_X\tensor_\ZZ\RR$ is the set of @{term:def:ample-line-bundle/ample-classes}.
+It is one connected component of
+$$
+\theset{ x\in S_X\tensor_\ZZ\RR \;\middle|\; x^2 > 0,\ x\cdot d \neq 0 \text{ for every short root } d \text{ of } S_X }
+,
+$$
+that is, one chamber (@def:weyl-chamber) of the complement of the @{term:not:hyperbolic-polytope-setting/mirrors} of the roots inside the @{term:not:reflection-groups-sign-convention/positive-cone}, in the sense of @def:weyl-chamber.
+:::
+
 ::: {.definition #def:nef-cone title="Nef cone" defines="nef cone; nef-x|$\operatorname{Nef}(X)$; nef class; nef-classes|nef classes; nef-cones|nef cones; nef; initial-nef|Nef"}
 
 Let $X$ be a @{term:def:smooth-projective-surface}.
@@ -303,6 +379,33 @@ $$
 \varphi\colon H^2(X; \ZZ) \iso \lkt
 $$
 [@Huy16, Sec. 6.3.3].
+:::
+
+### Markings and periods
+
+::: {.definition #def:period-map title="Period matrix and period map" defines="period matrix; pi-t|$\Pi(t)$; period map; p|$\mathcal P$; omega-i|$\omega_i$; p-x|$P_X$; omega|$\omega$; projective period map; period-maps|period maps; period; period point; periods; initial-period|Period; period points; initial-periods|Periods"}
+
+Let $\pi\colon\mathcal X\to M$ be a smooth @{term:def:projective-morphism-of-schemes/projective} family of complex $m$-folds (or a smooth proper Kähler family) over a connected complex manifold $M$ or a connected complex quasi-projective [base]{.other-sense} taken in the analytic topology. Fix a reference @{term:def:fiber-over-point/fibre} $X=X_{t_0}$ and a @{term:def:based-module} $\Sigma_0,\ldots,\Sigma_{k-1}$ of $H_m(X,\ZZ)/\mathrm{tors}$. @{term:def:transport-and-monodromy/initial-parallel-transport} along a @{term:def:path-connectedness} from $t_0$ to $t$ gives cycles $\Sigma_i(t)$ on $X_t$. Integration identifies the de Rham class of an $m$-form $\Omega$ with $d\Omega=0$ with the functional
+$$
+H_m(X_t,\ZZ)/\mathrm{tors}\longrightarrow\CC,\qquad
+\Sigma\longmapsto\int_\Sigma\Omega.
+$$
+Indeed integration on cycles gives the de Rham [comparison]{.other-sense} with singular cohomology, and [evaluation]{.other-sense} on integral @{term:def:homology/homology} identifies $H^m(X_t,\CC)$ with this space of functionals. For a @{term:def:cells/morphism} $f\colon Y\to X_t$, the [comparison]{.other-sense} is natural because $\int_\gamma f^*\Omega=\int_{f_*\gamma}\Omega$.
+
+In a local holomorphic frame $\omega_1(t),\ldots,\omega_p(t)$ of $F^m_t=H^{m,0}(X_t)$, the @{term:def:period-map} is
+$$
+\Pi(t)_{ji}=\int_{\Sigma_i(t)}\omega_j(t).
+$$
+Its rows are the coordinates of these classes in the cohomology @{term:def:based-module} [dual]{.other-sense} to the transported cycles. Replacing the frame by $\omega'_j=\sum_l C_{jl}\omega_l$ and the cycles by $\Sigma'_i=\sum_l\Sigma_l B_{li}$ gives $\Pi'=C\Pi B$. Left multiplication by the change of frame leaves the row space unchanged. Right multiplication expresses that same subspace in the new coordinates.
+
+Transport on the universal cover $\widetilde M$ therefore gives a @{term:def:calculus-holomorphic-map/holomorphic-map} to $\Gr(p,H^m(X,\CC))$. For a polarized variation the full Hodge filtration gives the @{term:def:period-map/period-map} $\mathcal P\colon M\to\mathcal D/\Gamma$, where $\mathcal D$ classifies filtrations of the prescribed @{term:def:polarized-integral-vhs/hodge-numbers} satisfying the Hodge--Riemann relations and $\Gamma$ is the @{term:def:transport-and-monodromy/monodromy-group}. The row space above records its top filtration piece.
+
+When $p=1$, as for a @{term:def:k3-surface/k3-surface}, choose a local generator $\Omega_t$ of the Hodge line and put $\omega_i(t)=\int_{\Sigma_i(t)}\Omega_t$. The @{term:def:period-map/projective-period-map} in a @{term:def:calculus-horizontal-section/flat} marking is
+$$
+\omega\colon\widetilde M\to\PP(H^m(X,\CC)),\qquad
+\tilde t\longmapsto P_{X_t,\tilde t}=[\omega_0(t):\cdots:\omega_{k-1}(t)].
+$$
+For a marked @{term:def:k3-surface/k3-surface} with marking $\varphi\colon H^2(X_t,\ZZ)\isoto\lkt$, the @{term:def:period-map/period-point} is the line $\varphi_{\CC}(H^{2,0}(X_t))\subset\lkt\otimes\CC$. Rescaling $\Omega_t$ fixes the point. A deck transformation acts on it by @{term:def:projective-action/projective-monodromy}. Over $M$ the Hodge line defines a section of the projectivized cohomology bundle, and the marked @{term:def:period-map/period} descends to the quotient by $\Gamma$. A global @{term:def:calculus-horizontal-section/flat} marking gives a map to the fixed @{term:def:projective-morphism-of-schemes} itself.
 :::
 
 ::: {.proposition #prop:k3-hodge-diamond title="Hodge diamond of a K3 surface"}
@@ -493,7 +596,7 @@ into $H^2_{\mathrm{\acute et}}(X,\mathbb Q_\ell(1))$, whose dimension is
 $22$ [@Huy16, §§1.3, 3.2]. In contrast, over $\mathbb C$ the Hodge
 bound is $\rho(X)\leq h^{1,1}(X)=20$.
 
-## Enriques surfaces
+### Nonsymplectic automorphisms
 
 ::: {.proposition #prop:nonsymplectic-k3-projective title="Nonsymplectic finite-order automorphisms force projectivity"}
 Let $X$ be a compact complex @{term:def:k3-surface/k3-surface} and $g$ a finite-order
@@ -512,6 +615,8 @@ of a positive line bundle $L$ by the Lefschetz $(1,1)$ theorem.
 Then $c_1(L)^2>0$, so $X$ is @{term:def:projective-variety/projective} (see [@BHPV04, Ch. IV, Thm. 6.2]).
 :::
 
+## Enriques surfaces
+
 ::: {.definition #def:enriques-surface title="Enriques surface" defines="Enriques surface; Enriques involution; enriques-surfaces|Enriques surfaces; enriques-involutions|Enriques involutions; enriques-surfaces-2|Enriques Surfaces"}
 
 An @{term:def:enriques-surface} is a non-rational algebraic surface $Z$ of Kodaira dimension $\kappa(Z) = 0$ for which
@@ -521,6 +626,19 @@ $$
 and the @{term:def:canonical-bundle/canonical-class} $K_Z$ is a nontrivial $2$-torsion element of $\Pic(Z)$.
 
 Equivalently, $Z=X/\langle\iota\rangle$ for a $K3$ surface $X$ and a fixed-point-free @{term:def:endomorphism-monoid/involution} $\iota$, called an @{term:def:enriques-surface/enriques-involution}.
+:::
+
+::: {#def:nodal-enriques-surface .definition title="Nodal and unnodal" defines="nodal Enriques surface; unnodal Enriques surface; nodal-enriques-surfaces|nodal Enriques surfaces; nodal|nodal; unnodal|unnodal; initial-nodal|Nodal; initial-nodal-enriques-surfaces|Nodal Enriques surfaces"}
+
+An @{term:def:enriques-surface} $Y$ is @{term:def:nodal-enriques-surface/nodal} if it contains a smooth rational $(-2)$-curve, and @{term:def:nodal-enriques-surface/unnodal} otherwise [@CDL25, §5.6].
+:::
+
+::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization; degree|degree; polarization|polarization; degree of the numerical polarization; degrees; polarizations; initial-degree|Degree; Numerical polarizations; numerical-polarizations-2|numerical polarizations; initial-numerical-polarization|Numerical polarization; polarizing; initial-polarizations|Polarizations"}
+
+A @{term:def:numerical-polarization} $[h]$ on an algebraic surface $Z$ --- for instance an @{term:def:enriques-surface} --- is the numerical class of $h \definedas c_1(\mcl)$ for an @{term:def:ample-line-bundle/ample-line-bundle} $\mcl\in\Pic(Z)$, often written $[\mcl]$.
+The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is its self-intersection $h^2$, computed in $\Num(Z)$.
+
+A @{term:def:numerical-polarization/polarizing} divisor represents the prescribed @{term:def:numerical-polarization/polarization} class. In a quasi-polarized problem we use the prescribed big and @{term:def:nef-cone/nef-class} instead.
 :::
 
 ::: {.proposition #prop:enriques-minimal title="Enriques surfaces are minimal"}
@@ -545,7 +663,7 @@ Its deck @{term:def:group/group} is $\langle\iota\rangle\cong\ZZ/2\ZZ$, where $\
 
 ::: {.proof}
 
-The @{term:def:enriques-surface} in @def:enriques-surface is the quotient of a @{term:def:k3-surface/k3-surface} $X$ by its fixed-point-free @{term:def:endomorphism-monoid/involution} $\iota$. Over $\CC$ the quotient map is a connected topological covering of @{term:def:numerical-polarization/degree} two. The @{term:def:k3-surface/k3-surface} is simply connected, so this covering is universal, and its deck transformations are the identity and $\iota$. The fundamental @{term:def:group/group} of the quotient is isomorphic to this deck @{term:def:group/group}.
+The @{term:def:enriques-surface} in @def:enriques-surface is the quotient of a @{term:def:k3-surface/k3-surface} $X$ by its fixed-point-free @{term:def:endomorphism-monoid/involution} $\iota$. Over $\CC$ the quotient map is a connected two-sheeted topological covering. The @{term:def:k3-surface/k3-surface} is simply connected, so this covering is universal, and its deck transformations are the identity and $\iota$. The fundamental @{term:def:group/group} of the quotient is isomorphic to this deck @{term:def:group/group}.
 :::
 
 ::: {.proposition #prop:enriques-cohomology title="Hodge numbers and cohomology of an Enriques surface"}
@@ -588,42 +706,71 @@ The @{term:def:signature} is $1-9=-8$, so Rokhlin's divisibility-by-$16$
 theorem for @{term:def:closed-subset/closed} smooth spin four-manifolds does not apply.
 :::
 
-::: {.proposition #prop:enriques-cover-eigenlattices title="Eigenlattices of an Enriques involution"}
+## Coble surfaces and their boundaries
 
-Let $X\to Z$ be the $K3$ cover of an @{term:def:enriques-surface}, with @{term:def:enriques-surface/enriques-involution} $\iota$.
-Then there is an isometry $\varphi\colon H^2(X;\ZZ)\iso\lkt$ with $\varphi\circ\iota^* = \Ien\circ\varphi$, for $\Ien$ as in @def:lattice-involutions-k3.
-The @{term:not:invariant-coinvariant-sublattices} of $H^2(X;\ZZ)$ under $\iota^*$ is isometric to $\sen = E_{10}(2)=U(2)\oplus E_8(2)$.
-Its @{term:def:orthogonal-complement/orthogonal-complement} is isometric to $\ten = U\oplus U(2)\oplus E_8(2)$, of @{term:def:signature} $(2,10)$.
+::: {.definition #def:coble-surface title="Coble surface" defines="Coble surface; coble-surfaces|Coble surfaces"}
+
+A @{term:def:coble-surface} is a @{term:def:smooth-projective-surface} $S$ that is rational and whose @{term:def:complete-linear-system/complete-linear-systems} satisfy $\abs{-K_S} = \varnothing$ and $\abs{-2K_S} \neq \varnothing$ [@DM20, Sec. 5.1; @DK25, Sec. 9.1].
+:::
+
+::: {#def:terminal-coble-surface .definition title="Terminal" defines="terminal Coble surface; terminal|terminal; terminal-coble-surfaces|terminal Coble surfaces; initial-terminal|Terminal"}
+
+A @{term:def:coble-surface} is @{term:def:terminal-coble-surface/terminal} when it is not the @{term:def:codomain-of-a-map/image} of any birational but not biregular @{term:def:cells/morphism} from another @{term:def:coble-surface} (see [@DZ99, §1.1]).
+:::
+
+::: {.definition #def:terminal-coble-k3-type title="Terminal of K3 type" defines="terminal of K3 type; terminal-coble-surface-of-k3-type|terminal Coble surface of K3 type"}
+A @{term:def:coble-surface} $S$ is @{term:def:terminal-coble-k3-type} when $\abs{-2K_S}$ contains a smooth divisor [@DM20, Sec. 5.1].
+:::
+
+::: {.lemma #lem:coble-boundary-unique title="Uniqueness of the bi-anticanonical divisor"}
+If $S$ is @{term:def:terminal-coble-k3-type}, then $\abs{-2K_S}$ consists of a single divisor $C$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
 :::
 
 ::: {.proof}
-
-Write $\lkt = E_8\oplus E_8\oplus U\oplus U\oplus U$ and let $\rho(x, y, z_1, z_2, z_3) = (y, x, -z_1, z_3, z_2)$.
-There is an isometry $\varphi\colon H^2(X;\ZZ)\iso\lkt$ with $\varphi\circ\iota^* = \rho\circ\varphi$ [@BHPV04, Lemma VIII.19.1].
-After the summands are put in the order $U\oplus U\oplus U\oplus E_8\oplus E_8$, the @{term:def:endomorphism-monoid/involution} $\rho$ is $\Ien$ of @def:lattice-involutions-k3.
-So $\varphi$ maps the invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} of $\iota^*$ isometrically to $\sen$ and $\ten$, whose isometry classes and @{term:def:signature/signatures} are given in @prop:k3-cover-eigenlattices.
+Choose a smooth member $C$ by @def:terminal-coble-k3-type.
+@{term:not:divisor-adjunction/initial-adjunction} gives the sequence
+$$
+0\longrightarrow\omega_S\longrightarrow\OO_S(-K_S)
+\longrightarrow\omega_C\longrightarrow0.
+$$
+The middle sheaf has no sections and $H^1(S,\omega_S)=0$ by rationality and duality, so $H^0(C,\omega_C)=0$.
+Each connected component $C_i$ is therefore a smooth curve of genus zero.
+Disjointness and $C\sim-2K_S$ give $K_S\cdot C_i=-C_i^2/2$.
+@{term:not:divisor-adjunction/initial-adjunction} on $C_i$ now gives $C_i^2=-4$.
+Every member of the same system has negative intersection with each $C_i$, hence contains all of $C$.
+The residual effective divisor is linearly trivial and must vanish.
 :::
 
-::: {.proposition #prop:enriques-period-domain title="The Enriques period domain"}
+::: {.definition #def:coble-boundary-component title="Boundary component of a Coble surface" defines="Coble boundary component; boundary component of a Coble surface; boundary-components|boundary components; boundary-component|boundary component; Coble boundary components"}
+For $S$ @{term:def:terminal-coble-k3-type}, a @{term:def:coble-boundary-component/boundary-component} is an @{term:def:irreducible-closed-subset/irreducible} component of the unique divisor $C$ of @lem:coble-boundary-unique.
+:::
 
-Let
-$$
-\Omega_{\ten}\definedas\theset{[x]\in\PP(\ten\tensor\CC) \mid x\cdot x = 0,\ x\cdot\bar x > 0}
-$$
-be the @{term:def:hsd-period-domain} of $\ten$, with its two connected components.
-Let $\Gamma^K_{\En} = \Orth(\ten)$, and let $\widetilde\Delta\subset\Omega_{\ten}$ be the union of the hyperplane sections $\alpha^\perp$ over the vectors $\alpha\in\ten$ with $\alpha^2 = -2$; these vectors form one $\Gamma^K_{\En}$-orbit.
-Then the points of $(\Omega_{\ten}\setminus\widetilde\Delta)/\Gamma^K_{\En}$ are in bijection with the @{term:def:isomorphism-of-objects/isomorphism} classes of @{term:def:enriques-surface/enriques-surfaces} (see [@AEGS25, Defs. 2.5–2.7]).
-The @{term:def:group/group} $\Gamma^K_{\En}$ contains an isometry that exchanges the two components of $\Omega_{\ten}$, so this quotient is also $(\bD(\ten)\setminus\widetilde\Delta)/\Gamma^K_{\En}$ in the notation of @def:type-iv-period-domain (@lem:period-quotient-full-domain).
+::: {.lemma #lem:coble-boundary-disjoint title="Disjointness of the boundary curves"}
+Distinct @{term:def:coble-boundary-component/boundary-components} of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} are disjoint.
 :::
 
 ::: {.proof}
-The Enriques @{term:def:period-map/period} theorem for a numerical marking removes precisely the @{term:not:hyperbolic-polytope-setting/mirrors} of the vectors of square $-2$ in the @{term:def:orthogonal-complement/orthogonal-complement} of $E_{10}(2)$, which is $\ten$.
-Forgetting the marking takes the quotient by the remaining action on the @{term:def:metric-dual/discriminant-group}, giving the full @{term:def:lattice-isometries/orthogonal} quotient [@CDL25, Theorem 5.3.9 and §5.3 following Corollary 5.3.10].
-Transitivity on the vectors of square $-2$ is [@Nam85, Theorem 2.13].
-In the summand $U$ choose @{term:def:isotropic-subspace/isotropic} generators $e,f$ with $e\cdot f=1$.
-@{term:def:reflection-in-a-vector/initial-reflection} in $e+f$ is integral and reverses the @{term:def:orientation-classes/orientation} of a positive two-plane containing $e+f$.
-It exchanges the components and @{term:def:group-orbit/preserves} the @{term:not:hyperbolic-polytope-setting/mirror} arrangement.
-Every @{term:def:group-orbit/orbit} therefore meets the chosen component, and two points in that component are equivalent precisely under $\Orth^+(\ten)$.
+The divisor of @lem:coble-boundary-unique is smooth by @def:terminal-coble-k3-type. Its local rings are @{term:def:regular-scheme/regular} local rings, hence [domains]{.other-sense} [@stacks-00NP]. Thus no point lies on two @{term:def:irreducible-closed-subset/irreducible} components.
+:::
+
+::: {.lemma #lem:coble-boundary-rational title="Rationality of the boundary curves"}
+Each @{term:def:coble-boundary-component/boundary-component} of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} is a smooth rational curve [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
+:::
+
+::: {.proof}
+In the @{term:not:divisor-adjunction/adjunction} sequence of @lem:coble-boundary-unique the space $H^0(C,\omega_C)$ vanishes.
+By @lem:coble-boundary-disjoint each smooth component is open and @{term:def:closed-subset/closed} in $C$.
+Its [regular]{.other-sense} differentials therefore vanish too.
+Over the @{term:def:algebraically-closed-field/algebraically-closed} ground field this smooth @{term:def:projective-variety/projective} curve of genus zero is rational.
+:::
+
+::: {.lemma #lem:coble-boundary-self-intersection title="Self-intersection of a boundary curve"}
+Each @{term:def:coble-boundary-component/boundary-component} $C_i$ of a @{term:def:coble-surface} @{term:def:terminal-coble-k3-type} has self-intersection $C_i^2=-4$ [@DM20, Sec. 5.1; @DZ99, Prop. 6.4(2)].
+:::
+
+::: {.proof}
+By @lem:coble-boundary-disjoint and $C\sim-2K_S$ we have $C_i^2=C_i\cdot C=-2K_S\cdot C_i$.
+By @lem:coble-boundary-rational the @{term:not:divisor-adjunction} reads $-2=C_i^2+K_S\cdot C_i=C_i^2/2$.
 :::
 
 ## $ADE$ and $BC$ surfaces
@@ -631,6 +778,14 @@ Every @{term:def:group-orbit/orbit} therefore meets the chosen component, and tw
 ::: {#not:surface-root-lattice-sign .notation title="Sign convention for root lattices" defines="negative definite root lattice; negative definite root lattices"}
 
 The root @{term:def:lattice/lattices} $A_n$, $D_n$ and $E_n$ here are @{term:not:surface-root-lattice-sign/negative-definite-root-lattices}, with roots of square $-2$; see @def:root-lattice and @def:lattice-En.
+:::
+
+::: {.definition #def:priming title="Priming" defines="priming; primings; initial-priming|Priming"}
+
+Let $(Y, C)$ be an $ADE$ surface, let $P_1, \dots, P_k$ be distinct points of $C$ that are @{term:def:regular-scheme/nonsingular} on $Y$ and on $C$, and choose ideals $I_i \simeq (y, x^2)$ supported at $P_i$ and transverse to $C$.
+Let $Y'\to Y$ be the weighted blowup at $\prod_i I_i$, let $C'$ be the @{term:def:strict-transform} of $C$, and let $L_0 = -2(K_{Y'} + C')$.
+Assume that $L_0$ is big, @{term:def:nef-cone/nef} and semiample.
+The @{term:def:priming} of $(Y, C)$ is the pair obtained by composing the blowup with the contraction given by $\abs{N L_0}$ for $N\gg 0$, with boundary the @{term:def:strict-transform} of $C$ [@AT17, Def. 3.13].
 :::
 
 ::: {.definition #def:ade-surface title="ADE surface" defines="$ADE$ surface"}
@@ -643,14 +798,6 @@ An @{term:def:ade-surface} is a normal surface $(Y, C)$ with reduced boundary $C
 Each $ADE$ surface $(Y,C)$ is a @term:def:log-del-pezzo-pair-index-two: the pair is log @{term:def:mmp-singularities/canonical}, and $-2(K_Y+C)$ is Cartier and @{term:def:ample-line-bundle} (see [@AT17, Def. 3.1]).
 The $ADE$ surfaces are of type III in the sense of [@AT17, Lem. 2.5], so the pair $(Y, C)$ is not klt [@AT17, Def. 3.1, Lem. 2.5].
 The construction associates to each $ADE$ surface a shape: a decorated $ADE$ Dynkin diagram, and the $ADE$ root @{term:def:lattice/lattice} obtained by deleting the decorations [@AT17, Sec. 3].
-:::
-
-::: {.definition #def:priming title="Priming" defines="priming; primings; initial-priming|Priming"}
-
-Let $(Y, C)$ be an $ADE$ surface, let $P_1, \dots, P_k$ be distinct points of $C$ that are @{term:def:regular-scheme/nonsingular} on $Y$ and on $C$, and choose ideals $I_i \simeq (y, x^2)$ supported at $P_i$ and transverse to $C$.
-Let $Y'\to Y$ be the weighted blowup at $\prod_i I_i$, let $C'$ be the @{term:def:strict-transform} of $C$, and let $L_0 = -2(K_{Y'} + C')$.
-Assume that $L_0$ is big, @{term:def:nef-cone/nef} and semiample.
-The @{term:def:priming} of $(Y, C)$ is the pair obtained by composing the blowup with the contraction given by $\abs{N L_0}$ for $N\gg 0$, with boundary the @{term:def:strict-transform} of $C$ [@AT17, Def. 3.13].
 :::
 
 ::: {.definition #def:folding-bc title="Folding" defines="folding; foldings|foldings; initial-folding|Folding"}
@@ -685,122 +832,3 @@ K_Y^2 = (-2\ell_1 - 2\ell_2)^2 = 8\,(\ell_1\cdot\ell_2) = 8
 $$
 so that $Y$ is a @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of @{term:def:degree-of-del-pezzo-surface/degree} $8$ (@def:degree-of-del-pezzo-surface).
 :::
-
-## The toric surface $W$
-
-::: {.proposition #prop:toric-surface-w title="The toric surface $W$"}
-
-Let $Y = \PP^1\times\PP^1$ and let $\tau\colon (x, y)\mapsto(-x, -y)$ be the coordinate @{term:def:endomorphism-monoid/involution}, which has $4$ fixed points.
-The quotient $W = Y/\tau$ is a quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} with four $A_1$ singularities.
-Both $Y$ and $W$ are toric, for the same polytope
-$$
-Q_{4, 4} \definedas [0, 4]^2
-,
-$$
-with the @{term:def:lattice/lattices}
-$$
-M_Y = \ZZ^2,
-\qquad
-M_W = \ZZ^2_{\mathrm{ev}}
-\definedas \theset{ (i, j)\in\ZZ^2 \mid i + j\in 2\ZZ }
-$$
-[@AEGS25, Sec. 2.1].
-:::
-
-::: {.proof}
-The coordinate @{term:def:endomorphism-monoid/involution} acts as $-1$ in both tangent directions at each of the four fixed points and acts freely elsewhere.
-Each quotient singularity is therefore of type $A_1$.
-For the quotient map $p$, there is no divisorial ramification, so $p^*K_W=K_Y$.
-The anticanonical divisor is Cartier and @{term:def:ample-line-bundle} by the local description and finite @{term:def:pullback-of-divisor/pullback}, and $2K_W^2=K_Y^2=8$.
-On the dense @{term:def:split-torus/torus} the quotient retains exactly the characters $x^iy^j$ with $(-1)^{i+j}=1$.
-Thus the quotient changes the character @{term:def:toric-lattice} to $M_W$ and keeps the same fan over $\RR$.
-The sections of $-2K_Y$ have bidegree $(4,4)$, and the invariant ones are exactly the @{term:def:lattice/lattice} points of $Q_{4,4}$ in $M_W$, giving the indicated @{term:def:numerical-polarization/polarizations}.
-:::
-
-## Moduli of elliptic $K3$ surfaces
-
-::: {.definition #def:moduli-elliptic-k3 title="The moduli space $F_{\mathrm{ell}}$" defines="$F_{\mathrm{ell}}$; s|$s$; f|$f$"}
-
-The moduli space @{term:def:moduli-elliptic-k3} is the moduli space of $K3$ surfaces polarized by the @{term:def:hyperbolic-plane} $U = \latII_{1,1}$, with a choice of vectors $s, f\in U$ such that $s^2 = -2$, $f^2 = 0$ and $s\cdot f = 1$.
-For a suitable marking these are [elliptic]{.other-sense} surfaces $X\to\PP^1$ with section $s$ and @{term:def:base-scheme/fiber} (@def:fiber-over-point) $f$ [@ABE22, Sec. 1].
-:::
-
-::: {.proposition #prop:elliptic-period-lattice title="The period lattice of $F_{\mathrm{ell}}$"}
-
-Let $U_1\iscontainedin\lkt$ be a @{term:def:hyperbolic-plane/hyperbolic} summand. Then
-$$
-T_{\mathrm{ell}} \definedas U_1^{\perp\,\lkt} \cong U^2\oplus E_8^{2} = \latII_{2,18}
-,
-$$
-of @{term:def:signature} $(2, 18)$.
-:::
-
-::: {.proof}
-
-Write $\lkt = U_1\oplus U\oplus U\oplus E_8\oplus E_8$ as in @prop:k3-lattice.
-The summands are mutually @{term:def:orthogonal-complement/orthogonal} and $U_1$ is unimodular, so $U_1^{\perp\,\lkt} = U\oplus U\oplus E_8\oplus E_8$.
-Its @{term:def:signature} is $(3,19) - (1,1) = (2,18)$, and it is @{term:def:even-lattice/even} and unimodular, so it is $\latII_{2,18}$.
-:::
-
-::: {.theorem #thm:abe-elliptic-compactifications title="Two stable pair compactifications of $F_{\mathrm{ell}}$"}
-
-The ramification and rational-curve divisors give the following compactifications [@ABE22, Sec. 1, Thms. 1.1 and 1.2].
-
-1. Ramification divisor compactification $\overline{F}^{\,\operatorname{ram}}$.
-   Alexeev--Brunyate--Engel [@ABE22, §2B, immediately before Def. 2.14] use the pseudoelliptic model $\bar X$ obtained by contracting the section on the Weierstrass model; the finite degree-two map $\bar X\to\PP(1,1,4)$ is the quotient by the [elliptic]{.other-sense} @{term:def:endomorphism-monoid/involution}. The @{term:def:numerical-polarization/polarizing} divisor is the @{term:def:codomain-of-a-map/image} $\bar R$ of the nonzero two-torsion trisection, not the full ramification on the uncontracted surface, which also contains $s$. On the smooth @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} put $H=s+2f$, so $H^2=2$ and $H\cdot s=0$; the @{term:def:pullback-of-divisor/pullback} of $\bar R$ has class $3H$. In the generic smooth Weierstrass case the full ramification has class $s+3H$ and is not @{term:def:nef-cone/nef}, since $(s+3H)\cdot s=-2$.
-
-   Mayer's fixed-component classification [@May72, Prop. 8 and Scholium, pp. 13--14], specialized to @{term:def:numerical-polarization/degree} two, gives the unigonal case $H=s+2f$ with fixed section $s$. Laza [@Laz16, §1.3, p. 232, case (U), and §4.3, p. 253, eq. (4.8)] gives the quartic-cone map by the @{term:def:base-point-free-linear-system/base-point-free} system $\abs{2H}$, not $\abs H$ as printed before [@ABE22, Def. 2.14]. Indeed $\abs H$ has residual system $\abs{2f}$ mapping to a plane conic. The $\abs{2H}$ map factors through the contracted ADE model $\bar X$ and the finite double cover; it is not finite on the smooth resolution. On the generic locus the finite cover itself is not @{term:def:flat-morphism/flat} at the vertex: Laza's normal form gives completed rings $\mathbb C[[u,v]]^{\mu_4}\subset\mathbb C[[u,v]]^{\mu_2}$ for scalar actions, with vertex @{term:def:base-scheme/fibre} $\mathbb C[x_0,x_1,x_2]/(x_0,x_1,x_2)^2$ of [length]{.other-sense} four (see the [calculation in research#903](https://github.com/dzackgarza/research/issues/903#issuecomment-7463978224)). This distinction does not alter the fan [comparison]{.other-sense}.
-   The normalization of $\overline{F}^{\,\operatorname{ram}}$ is the @{term:def:toroidal-compactification} for the $\Gamma$-orbit of one chamber (@cons:chamber-cone), which is the union of $4$ Coxeter chambers.
-
-2. Rational curve divisor compactification $\overline{F}^{\,\mathrm{rc}}$.
-   The @{term:def:numerical-polarization/polarizing} divisor is $R = s + m\Sum_{i=1}^{24} f_i$, where $f_i$ are the $24$ singular @{term:def:base-scheme/fibers} (@def:fiber-over-point) counted with multiplicity, and any $m\geq 1$ gives the same result.
-   The normalization of $\overline{F}^{\,\mathrm{rc}}$ is the @{term:def:toroidal-compactification} for the $\Gamma$-orbit of a subdivision of the Coxeter chamber into $9$ sub-chambers.
-
-Here $\Gamma = O^+(\latII_{1,17})$.
-The Baily--Borel boundary of $F_{\mathrm{ell}}$ consists of a unique $0$-cusp and two $1$-cusps [@ABE22, Sec. 2C].
-For the two $1$-cusps, with @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic} planes $J\subset\latII_{2,18}$, the @{term:def:lattice/lattices} $J^\perp/J$ are $E_8^{2}$ and $D_{16}^{+} = \latII_{0,16}$ [@ABE22, Sec. 7I, proof of Thm. 7.58].
-:::
-
-::: {.proof}
-On the smooth Weierstrass model $s^2=-2$, $s\cdot f=1$ and $f^2=0$.
-Thus $H=s+2f$ has square two and contracts $s$ under $\abs{2H}$.
-In Weierstrass coordinates the equation of the nonzero two-torsion is $y=0$, of class $3s+6f$.
-The pencil of @{term:def:base-scheme/fibres} contributes the three sections of $2f$, and the fixed section accounts for the system $\abs H$ as in [@May72, Proposition 8].
-The quartic @{term:def:closed-cone/cone} and the contraction are given by [@Laz16, §4.3, equation (4.8)].
-At its vertex the scalar invariants of @{term:def:degree-of-polynomial/degree} divisible by four form the [base]{.other-sense} ring, and the covering ring consists of [even]{.other-sense} series.
-Modulo the [maximal]{.other-sense} ideal of the @{term:def:base-scheme/base}, only $1,u^2,uv,v^2$ survive and every product of two quadratics vanishes.
-This proves the @{term:def:base-scheme/fibre} and flatness assertions.
-
-The two choices of divisors now agree with those of [@ABE22, §2B].
-Apply [@ABE22, Theorem 1.1] to the @{term:def:codomain-of-a-map/image} of the trisection and [@ABE22, Theorem 1.2] to the section with the weighted singular @{term:def:base-scheme/fibres}.
-Their respective fans join four chambers and subdivide one into nine.
-The cusp description is [@ABE22, §2C].
-For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane, splitting off two @{term:def:hyperbolic-plane/hyperbolic-planes} leaves a @{term:def:definiteness/negative-definite} @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:rank-of-free-module/rank} $16$.
-The two isometry classes and their occurrence are given in [@ABE22, proof of Theorem 7.58].
-:::
-
-### The unigonal quotient and its vertex
-
-On the general smooth Weierstrass locus the fiberwise inversion quotient $p:X\to\mathbb F_4$ has branch divisor $a+B$, where $a$ is the negative section, $b$ is a ruling @{term:def:base-scheme/fiber}, $a^2=-4$, $a\cdot b=1$, $b^2=0$, and $B\in\abs{3a+12b}$ is disjoint from $a$. Indeed the Weierstrass @{term:def:base-scheme/fiber} coordinate $x$ is a section of $L^2$, where $L=(R^1\pi_*\OO_X)^\vee\cong\OO_{\PP^1}(2)$ by relative duality and $K_X\sim0$. The quotient forgets $y$ in the Weierstrass equation $y^2=x^3+Ax+B'$ and compactifies the total space of $L^2$ by its section at infinity. The cubic has @{term:def:degree-line-bundle-curve/degree} three on each ruling @{term:def:base-scheme/fiber} and misses the section at infinity, giving the class $3a+12b$. Conversely, $\abs{3a+12b}$ is @{term:def:base-point-free-linear-system/base-point-free} since $3a+12b=3(a+4b)$, and its general member is smooth and disjoint from $a$ by Bertini and $(3a+12b)\cdot a=0$. The branch class $a+B\sim -2K_{\mathbb F_4}$ gives $K_X\sim0$ and $p_*\OO_X=\OO_{\mathbb F_4}\oplus\OO_{\mathbb F_4}(K_{\mathbb F_4})$ by the double-cover formula. Rationality of $\mathbb F_4$ and Serre duality give $h^0(X,\OO_X)=1$ and $h^1(X,\OO_X)=0$. Thus the double cover is a smooth K3. A general ruling @{term:def:base-scheme/fiber} lifts to a double cover branched at four distinct points, with the ramification section as its origin. By genus-one Riemann--Roch the degree-one line bundle on a smooth [elliptic]{.other-sense} @{term:def:base-scheme/fiber} with divisor its origin has a one-dimensional space of sections, whose nonzero sections vanish at the origin; hence every section of $\OO_X(H)$ vanishes along $s$. Removing that fixed component gives $H^0(X,\OO_X(H))\cong H^0(X,\OO_X(2f))\cong H^0(\PP^1,\OO_{\PP^1}(2))$, by connected @{term:def:base-scheme/fibers} and the projection formula. The moving system maps to a conic, not a surface.
-
-Since $p^*a=2s$, $p^*b=f$ and $K_{\mathbb F_4}=-2a-6b$, the full ramification is $s+C\sim p^*(-K_{\mathbb F_4})=4s+6f$. Thus $C\sim3H$, $C\cdot s=0$ and $(s+C)\cdot s=-2$. Also $2H=p^*(a+4b)$. The double-cover decomposition $p_*\OO_X=\OO_{\mathbb F_4}\oplus\OO_{\mathbb F_4}(K_{\mathbb F_4})$ shows that every section of $2H$ comes from $\abs{a+4b}$: the other summand is $H^0(\mathbb F_4,\OO(-a-2b))=0$ by its negative intersection with $b$. The latter system maps $\mathbb F_4$ to the quartic @{term:def:closed-cone/cone}, contracting $a$. Consequently the Stein factorization is
-$$
-X\xrightarrow{c}\bar X\xrightarrow{\bar p}\PP(1,1,4)\subset\PP^5 .
-$$
-On this locus $c$ contracts precisely $s$ to an $A_1$ point. The @{term:def:codomain-of-a-map/image} of $H$ gives the degree-two @{term:def:ample-line-bundle} @{term:def:numerical-polarization/polarization} on $\bar X$, whereas $H^2=2$ and $H\cdot s=0$ on $X$. The @{term:def:numerical-polarization/polarizing} divisor of the ramification compactification pulls back to $C$, not $s+C$. The rational-curve divisor compactification instead retains the section on the Weierstrass model. In particular the undoubled system in [@ABE22, Sec. 2B, arXiv:2002.07127v5, p. 9] must be replaced by $\abs{2H}$ as in [@Laz16, Sec. 1.3, p. 232].
-
-The quotient $\bar p$ is finite but not @{term:def:flat-morphism/flat} at the vertex. Over an @{term:def:algebraically-closed-field} $k$ of @{term:def:characteristic-of-field/characteristic} zero use the normal form of [@Laz16, Sec. 4.3, Eq. (4.8), p. 253]:
-$$
-S=k[x_0,x_1,x_2,y]/(x_0x_2-x_1^2),\qquad
-\bar X=\operatorname{Proj}S[z]/(z^2-F_6),\qquad F_6=y^3+yg_4(x)+g_6(x),
-$$
-with $\deg x_i=1$, $\deg y=2$, $\deg z=3$ and $g_i$ homogeneous of @{term:def:degree-of-polynomial/degree} $i$. Substitution $(x_0,x_1,x_2,y)=(u^2,uv,v^2,w)$ identifies $S$ with the second Veronese of $k[u,v,w]$ of weights $(1,1,4)$ with its @{term:def:graded-object/degrees} halved. The graded decomposition $S\oplus S(-3)$ gives $\bar p_*\OO_{\bar X}=\OO_Y\oplus\OO_Y(-6)$ for $Y=\PP(1,1,4)$, in the original weights, by degree-zero localization. The anti-invariant summand is a reflexive divisorial sheaf, not a line bundle at the vertex.
-
-On the chart $y=1$ the residual sign sends $(x_i,z)$ to $(-x_i,-z)$. The completed equation for $z$ has two branches because $F_6$ has constant term $1$ and $2$ is [invertible]{.other-sense}. The residual sign exchanges the branches. Choosing the branch through $z=1$ identifies the completed local cover ring with $A=k[[x_0,x_1,x_2]]/(x_0x_2-x_1^2)$ and the quotient with $D=A^j$, where $j(x_i)=-x_i$. Equivalently $A=k[[u,v]]^{\mu_2}$ and $D=k[[u,v]]^{\mu_4}$ for the scalar actions. The anti-invariants $M$ are the series of @{term:def:degree-of-finite-morphism/degrees} $2\bmod4$, generated over $D$ by $u^2,uv,v^2$. Every positive-degree invariant monomial is a product of two anti-invariant monomials, so $MM=\mathfrak m_D$. In particular
-$$
-A/\mathfrak m_D A=k[x_0,x_1,x_2]/(x_0,x_1,x_2)^2,\qquad
-\dim_k A/\mathfrak m_D A=4.
-$$
-The vertex @{term:def:base-scheme/fiber} is one geometric point of [length]{.other-sense} four, whereas the generic @{term:def:degree-of-finite-morphism/degree} is two. Finite flatness over this Noetherian @{term:def:base-scheme/base} would imply local freeness of @{term:def:rank-of-free-module/rank} two [@stacks-02KB], a contradiction. The point is fixed by the descended @{term:def:endomorphism-monoid/involution} [even]{.other-sense} though the divisorial branch curve avoids the vertex. The ring $D$ is normal as the invariant subring of a normal ring under a finite @{term:def:group/group}. The Cohen--Macaulay ring $A$ has depth two over $D$ (a system of parameters of $D$ is one for $A$ by finiteness), so its @{term:def:torsion-free-module/torsion-free} direct summand $M$ is reflexive. Off the vertex $M$ is [invertible]{.other-sense} with multiplication an @{term:def:isomorphism-of-objects/isomorphism}; thus $(M\otimes_D M)^{**}\cong D$ on this completed germ although $MM=\mathfrak m_D$.
-
-The same local obstruction occurs in the one-node Coble boundary of @thm:coble-equivariant-one-node-boundary. Over a [complete]{.other-sense} Noetherian local @{term:def:base-scheme/base} $T$ with $2$ [invertible]{.other-sense} and $t\in\mathfrak m_T$, put $A_T=T[[x_0,x_1,x_2]]/(x_0x_2-x_1^2-t)$ and $D_T=A_T^j$ for the same sign action. The anti-invariant summand $M_T=\sum_i D_Tx_i$ has multiplication @{term:def:codomain-of-a-map/image} $J=(x_ix_l)_{0\le i\le l\le2}\subset D_T$, since [odd]{.other-sense} monomials factor by a variable and positive [even]{.other-sense} monomials by a quadratic. The fixed @{term:def:scheme-as-lrs/scheme} is cut out by $(x_0,x_1,x_2)$ on the cover. The invariant projector gives $D_T/J\cong T/(t)$, so $V(J)$ is its scheme-theoretic [image]{.other-sense}. On $\operatorname{Spec}D_T\setminus V(J)$ some $x_i^2$ is [invertible]{.other-sense}, so $M_T=D_Tx_i$ there and the cover is the étale square-root algebra of a unit. Indeed, $A_T/JA_T\cong (T/(t))[x_0,x_1,x_2]/(x_0,x_1,x_2)^2$, since the quadratic monomials vanish and the hypersurface relation then sets $t=0$. Over each geometric point of $V(J)$ this is the length-four algebra above. Hence the rank-two @{term:def:finite-locally-free-module/finite-locally-free} locus is exactly the complement of $V(J)$ on this chart. The sign projectors $(1\pm j)/2$ exhibit both eigensummands as direct summands and hence commute with @{term:def:base-scheme/base-change} of the cover algebra; the @{term:def:base-scheme/base-change} need not be @{term:def:flat-morphism/flat}. A root line and a Cartier branch section on the smooth resolved quotient therefore do not supply the cover algebra on the contracted one-node quotient.
