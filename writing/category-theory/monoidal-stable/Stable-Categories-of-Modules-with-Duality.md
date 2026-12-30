@@ -578,13 +578,13 @@ $$
 \{\chi-\chi^*:\chi\in\operatorname{Hom}(L,L^*)\},
 \qquad \psi+\psi^*=B.
 $$
-Existence follows by writing half the diagonal and one triangular half of the off-diagonal of $B$; uniqueness follows because every @{term:def:skew-symmetric-form/skew-symmetric} integral matrix is $\chi-\chi^*$. The class, unlike such a triangular representative, is @{term:def:based-module} independent. See [@Ran98, Definition 20.1, printed p. 208](https://webhomes.maths.ed.ac.uk/~v1ranick/books/knot.pdf#page=241).
+Existence follows by writing half the diagonal and one triangular half of the off-diagonal of $B$; uniqueness follows because every @{term:def:skew-symmetric-form/skew-symmetric} integral matrix is $\chi-\chi^*$. The class, unlike such a triangular representative, is @{term:def:based-module} independent. See [@Ran98, Definition 20.1, printed p. 208].
 
 Put $K=(L\xrightarrow{B}L^*)$ in @{term:def:graded-object/degrees} $0,-1$. In the quadratic chain model $W\otimes_{\ZZ[C_2]}(K\otimes K)$ of [@Ran98, Definition 20.2], a representative of its boundary class has $\Psi_0:L=K^{-1}\to K_0=L$ equal to the identity, its other component of [index]{.other-sense} zero equal to zero, and $\Psi_1:L\to L^*$ equal to $-\psi$; the higher components vanish. The cycle equation is $B-\psi-\psi^*=0$. Its symmetrized index-zero duality is the identity on both terms, so it is Poincare. Since $B$ is rationally @{term:def:equivalence-of-categories/invertible}, $K$ is rationally acyclic, and its only @{term:def:homology/homology} is the finite @{term:def:group/group} $\operatorname{coker}B$.
 
 Replacing $\psi$ by $\psi+\chi-\chi^*$ changes this quadratic cycle by a boundary: take the degree-zero quadratic chain whose only nonzero component is the index-two map $-\chi:L\to L^*$. In the displayed quadratic chain model the differential on that component is $-\chi+\chi^*$, because interchange of the two degree-$(-1)$ factors has a minus sign. Thus the class $\eta_B=[\Psi]\in Q_{-1}(K,+1)$ is independent of every triangular or @{term:def:based-module} choice. For an integral isometry $f:L\to L'$, the [canonical]{.other-sense} chain @{term:def:isomorphism-of-objects/isomorphism} is $(f,(f^{-1})^*)$. It [preserves]{.other-sense} $\Psi_0$, and its transported representative of $\psi$ differs from $\psi'$ by $\chi-\chi^*$; the same calculation gives $f_\%\eta_B=\eta_{B'}$. These @{term:def:chain-complexes/chain-maps} compose strictly. Consequently $B\mapsto(K,\eta_B)$ and $f\mapsto[(f,(f^{-1})^*)]$ define the asserted functor to the explicitly specified groupoid, without selecting any @{term:def:cells/morphism} coherence $\chi$.
 
-This is the algebraic boundary construction in [@Ran98, Proposition 20.21 and Definition 20.22, printed pp. 219--220](https://webhomes.maths.ed.ac.uk/~v1ranick/books/knot.pdf#page=252). Its linking identification is given by [@COP25, Definitions 7.24--7.25, 7.29 and 7.38, Proposition 7.41](https://www.maths.gla.ac.uk/~mpowell/Z2-Uniqueness.pdf#page=38).
+This is the algebraic boundary construction in [@Ran98, Proposition 20.21 and Definition 20.22, printed pp. 219--220]. Its linking identification is given by [@COP25, Definitions 7.24--7.25, 7.29 and 7.38, Proposition 7.41].
 
 Identify $\operatorname{coker}B$ with $L^\#/L$ by $[x]\mapsto[B^{-1}x]$. In @{term:def:dualizable-object/dual} coordinates the output is
 $$
@@ -611,7 +611,7 @@ $$
 C(L)=\{w\in L^\#:(w,z)\equiv z^2\pmod{2\ZZ}\ \text{for all }z\in L\},
 $$
 put $Q_w([x])=(x^2-(w,x))/2\bmod\ZZ$. The [characteristic]{.other-sense} condition makes this independent of the representative of $[x]$; its polar form is $b_L$. The difference for $w$ and $w+2v$ is $-b_L([v],-)$. Since the pairing is @{term:def:polarization/perfect},
-$C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [@DM05, Theorem 2.10 and Corollary 2.11](https://arxiv.org/pdf/math/0301040#page=7). A chosen @{term:def:characteristic-vector/characteristic} class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
+$C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [@DM05, Theorem 2.10 and Corollary 2.11]. A chosen @{term:def:characteristic-vector/characteristic} class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
 :::
 
 ::: {.proposition #prop:stable-realization-of-hyperbolic-localization title="The stabilized lattice core is not a full stable core"}

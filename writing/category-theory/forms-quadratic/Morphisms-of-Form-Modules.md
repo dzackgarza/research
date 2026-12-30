@@ -158,7 +158,7 @@ For $R$ a Dedekind [domain]{.other-sense} with $4\cdot1_R\neq0$ the same conclus
 
 ::: {.proof}
 
-An @{term:def:preadditive/additive-category} is an $\mathbf{Ab}$-category with a @{term:def:preadditive/zero-object} and finite products [@Wei94, §A.4].
+An @{term:def:preadditive/additive-category} is an $\mathbf{Ab}$-category with a @{term:def:preadditive/zero-object} and finite products [@Wei94, §A.4, paragraph before Definition A.4.2].
 A @{term:def:preadditive/zero-object} is an object that is both initial and @{term:def:initial-terminal/terminal}, so a category with no @{term:def:initial-terminal} has no @{term:def:preadditive/zero-object} and is not additive.
 By @thm:form-no-terminal this applies to $\mathcal B_{R,R}$, and to $\mathbf{Lat}_R$ when $R$ is a Dedekind [domain]{.other-sense}, under the hypothesis $4\cdot1_R\neq0$.
 An @{term:def:abelian-category} is additive by @def:abelian-category, so neither category is abelian.

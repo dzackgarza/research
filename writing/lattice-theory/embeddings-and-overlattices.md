@@ -536,7 +536,7 @@ In $H\perp\langle2\rangle$, the span of $e+z,f+z$ has Gram matrix
 $\qty{\begin{smallmatrix}2&3\\3&2\end{smallmatrix}}$, isometric to $V_2$; its @{term:def:orthogonal-complement/orthogonal} line has square class $10$. Hence $[H]=[V_2]+b$. This proves a surjection
 $\ZZ\langle x_1,x_2\rangle\oplus(\ZZ/4)\langle a\rangle\oplus(\ZZ/2)\langle b\rangle\to Q_2^\square$.
 
-For injectivity use $(r,d,u,\sigma_2)$, where $\det L=2^du$, $u\in(\ZZ/8)^\times$, and $\sigma_2$ is computed in a rational diagonalization by summing the [odd parts]{.other-sense} and adding four for each coefficient $2^ku$ with [odd]{.other-sense} $k$ and $u\equiv\pm3\pmod8$. This rational invariant is additive [@AGM20, §3]; it is not the oddity of a chosen Jordan symbol. Rational isometry and the integral determinant identity show all four coordinates descend. The @{term:def:free-module/free} coordinates of $x_1,x_2$ are $(1,1),(1,2)$. On the @{term:def:torsion-module/torsion} generators,
+For injectivity use $(r,d,u,\sigma_2)$, where $\det L=2^du$, $u\in(\ZZ/8)^\times$, and $\sigma_2$ is computed in a rational diagonalization by summing the [odd parts]{.other-sense} and adding four for each coefficient $2^ku$ with [odd]{.other-sense} $k$ and $u\equiv\pm3\pmod8$. Concatenating diagonalizations proves additivity of this rational invariant. Its correction term distinguishes it from the oddity of a chosen Jordan symbol [@AGM20, §3, definition of the $2$-signature before Lemma 3.1, pp. 8--9]. Rational isometry and the integral determinant identity show all four coordinates descend. The @{term:def:free-module/free} coordinates of $x_1,x_2$ are $(1,1),(1,2)$. On the @{term:def:torsion-module/torsion} generators,
 $$
 (u(a),\sigma_2(a))=(3,6),\qquad
 (u(b),\sigma_2(b))=(5,0).

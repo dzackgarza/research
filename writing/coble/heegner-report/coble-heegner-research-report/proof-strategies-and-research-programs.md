@@ -136,7 +136,7 @@ The singular Coble pair recovers the quartic del Pezzo quotient, the two double-
 The simultaneous eigenspaces, @{term:def:saturation/primitive} closures and marked integral gluing of the one-node construction are computed in @prop:tuple-of-the-construction, @prop:det-saturation-del-pezzo and @thm:reflected-pair-integral-gluing. The one-node chamber-free labels are conjugate by @thm:a21-labels. The chamber varies among members with the same labels (@thm:chamber-clause-fails), and the number of nodes is invariant under labelled isometry (@prop:node-count-invariant). The [exact]{.other-sense} higher-node del Pezzo @{term:def:saturation} is @prop:del-pezzo-saturation-higher-k.
 :::
 
-The period and marked-family arguments are @thm:B24 and @thm:B25.
+The @{term:def:period-map/period} and marked-family arguments are @thm:B24 and @thm:B25.
 
 ::: {.question #qst:b25-sign-holonomy title="Sign holonomy for the cover stack and for a chosen presentation"}
 

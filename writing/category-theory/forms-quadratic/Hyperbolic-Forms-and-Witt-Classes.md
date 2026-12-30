@@ -459,6 +459,9 @@ $$
 W_{\mathrm{bil}}(\ZZ)\longrightarrow\bigoplus_{n\ge3}\ZZ/2
 $$
 which vanishes on the @{term:def:codomain-of-a-map/image} of $W(\ZZ)$. Consequently $W_{\mathrm{bil}}(\ZZ)$ is not @{term:def:module-subcategories} and the @{term:def:form-axioms/symmetric} inclusion is not surjective.
+
+The proof uses the asymmetry and reciprocal primary decomposition, as in [@CW01, §1].
+
 :::
 
 ::: {.proof}
@@ -488,8 +491,6 @@ T_{G_n}=\begin{pmatrix}1-n^2&-n\\ n&1\end{pmatrix},
 p_n(t)=\det(tI-T_{G_n})=t^2+(n^2-2)t+1.
 $$
 The discriminant $n^2(n^2-4)$ is not a rational square, since $(n-1)^2<n^2-4<n^2$. Hence the $p_n$ are distinct monic [irreducible]{.other-sense} self-reciprocal polynomials. The homomorphism $[G]\mapsto(\nu_{p_n}(G))_{n\ge3}$ has finite support for each finite-rank form, and $[G_n]$ maps to the $n$th standard @{term:def:based-module} vector. This proves surjectivity. For a @{term:def:form-axioms} $G$, $T_G=I$, so every displayed invariant vanishes.
-
-The asymmetry and reciprocal-primary decomposition are also the starting point in @CW01 [§1].
 :::
 
 ::: {.example #ex:bilinear-metabolic-signature-obstruction title="A metabolic nonsymmetric form has no signature class"}

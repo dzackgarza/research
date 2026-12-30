@@ -21,7 +21,7 @@ $$
 where $U_e$ is the intersection of $\Gamma$ with the unipotent [radical]{.other-sense} of the rational vector @{term:def:group-orbit/stabilizer}, and $\Gamma_e$ is its restriction @{term:def:codomain-of-a-map/image} on $\oT_e$.
 The @{term:def:arithmetic-group} $\Gamma_e$, not the full @{term:def:lattice-isometries} of $\oT_e$, is the @{term:def:group/group} relevant to the cusp @{term:def:reflection-in-a-vector/reflection} problem.
 
-For the full orthogonal quotient the two orbits are given by @thm:unpolarized-cusps.
+For $O^+(T_\Co)$, @thm:unpolarized-cusps gives one @{term:def:group-orbit/orbit} of lines and one of planes.
 
 ## Reduction to the discriminant form {#sec-finite-shadow}
 

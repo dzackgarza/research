@@ -15,7 +15,7 @@ Let $(X,J,g)$ be an @{term:def:calculus-kahler-structure/almost-complex-riemanni
 $$
 \tilde\nabla^E(J^E)=0,\qquad\text{that is,}\qquad\nabla^E\circ J^E=(1\otimes J^E)\circ\nabla^E.
 $$
-For a smooth vector bundle this is equivalent to invariance of $J^E$ under @{term:def:calculus-connection/parallel-transport}. Indeed $\nabla_{\dot\gamma}(J^Es)=(\tilde\nabla_{\dot\gamma}^EJ^E)s$ along a parallel section $s$, and initial values of $s$ and velocities of $\gamma$ can be prescribed freely.
+For a smooth vector bundle this is equivalent to invariance of $J^E$ under @{term:def:calculus-connection/parallel-transport}. Indeed $\nabla_{\dot\gamma}(J^Es)=(\tilde\nabla_{\dot\gamma}^EJ^E)s$ along a @{term:def:calculus-horizontal-section/parallel} section $s$, and initial values of $s$ and velocities of $\gamma$ can be prescribed freely.
 :::
 
 ::: {.remark #rmk:calculus-kahler-skew-form title="Kähler structures and skew-symmetric forms"}

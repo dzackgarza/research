@@ -3,7 +3,7 @@
 
 The actual @{term:def:base-scheme/bases} defining the two @{term:def:group/groups} are the cover-retaining moduli stacks of @thm:coble-chamber-stack-presentations. The explicit plane families constructed below map to these stacks and pull back their universal VHS (@lem:d2-unpolarised-family, @lem:d2-local-system). Their effective presentation @{term:def:group/groups} need not be the universal @{term:def:group/groups}. The classical @{term:def:period-map/period-map} of [@DK13, Prop. 3.2] is compared in @lem:d2a-period-map, and the degree-two @{term:def:period-map/period-map} has @{term:def:codomain-of-a-map/image} in the normalization of $\Delta_2$ as specified in @lem:d2-degree-two-base, not an identification of its @{term:def:base-scheme/base} with the entire divisor. The actual universal @{term:def:group/groups} and VHS are computed in @thm:gamma-co-is-the-stack-monodromy and @thm:coble-vhs-marking-cover.
 
-The incidence locus and the quotient bases are those of @not:d2-plane-sextic-base.
+The incidence locus and the quotient @{term:def:base-scheme/bases} are those of @not:d2-plane-sextic-base.
 
 ::: {.proposition #prop:coble-node-configuration-presentation title="Node configurations and plane-sextic presentations"}
 

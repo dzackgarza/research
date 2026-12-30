@@ -31,7 +31,7 @@ Let $S$ be a smooth @{term:def:projective-variety/projective} rational surface o
 Then $S$ is a @{term:def:strong-coble-surface} with $n$ @{term:def:coble-boundary-component/boundary-components} in the sense of @def:strong-coble-surface if and only if it is a @{term:def:terminal-coble-k3-type/terminal-coble-surface-of-k3-type} with $n$ @{term:def:coble-boundary-component/boundary-components}.
 In that case $B_i^2=-4$, $K_S\cdot B_i=2$, $K_S^2=-n$, $\rho(S)=10+n$ and $n\le 10$ [@Kon21, §3; @DK25, §9.1, Corollary 9.1.5; @prop:terminal-coble-basic-rational].
 Let $\pi\colon X\too S$ be the [canonical]{.other-sense} double cover defined by $\OO_S(-K_S)$.
-If $p\neq2$, then $\pi$ is separable, branched along $B_1+\cdots+B_n$, and $X$ is smooth and is a @{term:def:k3-surface/k3-surface} (see [@DK25, Proposition 9.1.1 and the $p\neq2$ case of its proof; @KK21, Introduction]).
+If $p\neq2$, then $\pi$ is separable, branched along $B_1+\cdots+B_n$, and $X$ is smooth and is a @{term:def:k3-surface/k3-surface} (see [@DK25, Proposition 9.1.1 and the $p\neq2$ case of its proof; @KK21, Introduction, discussion of the double cover before Theorem 1.1]).
 If $p=2$, then $\pi$ is a purely inseparable $\mu_2$-cover, and $X$ is K3-like: $\omega_X\iso\OO_X$ and $H^1(X,\OO_X)=0$.
 Let $A$ be the conductrix, defined by $(\eta)=-\sum_{i=1}^nB_i+2A$.
 If $A=0$, then $X$ has some singular point, all its singularities are rational double points, and its [minimal]{.other-sense} @{term:def:regular-scheme/nonsingular} model is a supersingular @{term:def:k3-surface/k3-surface}; the @{term:def:k3-surface/k3-surface} is that resolution, not the cover $X$.
@@ -46,7 +46,7 @@ So $D$ is the only member of $\abs{-2K_S}$ and is a disjoint union of $(-4)$-cur
 
 From @{term:def:terminal-coble-surface/terminal} to strong. Conversely, @lem:coble-boundary-unique gives the unique smooth member $D$. Its components are disjoint by @lem:coble-boundary-disjoint and smooth rational by @lem:coble-boundary-rational. Thus they give the data of @def:strong-coble-surface.
 
-The numerical invariants and the bound are those of @prop:terminal-coble-basic-rational. The separable smooth K3 cover for $p\neq2$ is [@Kon21, §1; @DK25, Proposition 9.1.1, the $p\neq2$ case of its proof; @KK21, Introduction], and the characteristic-$2$ statements are [@KK21, Introduction, Theorem 1.1, Theorem 3.1, Theorem 3.6, Proposition 3.17, Corollary 3.18].
+The numerical invariants and the bound are those of @prop:terminal-coble-basic-rational. The separable smooth K3 cover for $p\neq2$ is [@Kon21, §1, opening paragraph before Theorem 1.1; @DK25, Proposition 9.1.1, the $p\neq2$ case of its proof; @KK21, Introduction, discussion of the double cover before Theorem 1.1], and the characteristic-$2$ statements are [@KK21, Introduction, Theorem 1.1, Theorem 3.1, Theorem 3.6, Proposition 3.17, Corollary 3.18].
 
 :::
 
@@ -164,7 +164,7 @@ as a rational @{term:def:lattice/lattice} with the unscaled pairing. The vectors
 
 **The boundary vectors.**
 
-Let $b_i=\widetilde B_i\in\operatorname{Pic}(X)$, so $b_i^2=-2$, $(b_i,b_j)=0$ for $i\ne j$. The isometric embedding of $K_H(2)$ into $L^-$ in @def:coble-r-invariant uses the scaled pairing. The vector $(b_i+b_j)/2$ in the rational Picard space has square $-1$, so it cannot lie in the @{term:def:even-lattice/even} K3 Picard @{term:def:lattice/lattice}. As an element of the rational space with pairing divided by two, it would have square $-1/2$, not $-1$. Each individual $b_i$ corresponds to a norm-$-1$ vector in the unscaled $K_H$ [@Kon21, p. 13].
+Let $b_i=\widetilde B_i\in\operatorname{Pic}(X)$, so $b_i^2=-2$, $(b_i,b_j)=0$ for $i\ne j$. The isometric embedding of $K_H(2)$ into $L^-$ in @def:coble-r-invariant uses the scaled pairing. The vector $(b_i+b_j)/2$ in the rational Picard space has square $-1$, so it cannot lie in the @{term:def:even-lattice/even} K3 Picard @{term:def:lattice/lattice}. As an element of the rational space with pairing divided by two, it would have square $-1/2$, not $-1$. Each individual $b_i$ corresponds to a norm-$-1$ vector in the unscaled $K_H$ [@Kon21, §3, final paragraph on $R$-invariants after Proposition 3.16, p. 13].
 
 In the unimodular rational-surface Picard @{term:def:lattice/lattice} $\operatorname{Pic}(S)$, the only relation among $[B_i]$ modulo 2 is the all-ones relation. To see this, suppose $\sum \epsilon_iB_i=2D$ in the Picard @{term:def:group/group}, $\epsilon_i\in\{0,1\}$. @{term:def:pullback-of-divisor/initial-pullback} gives $\sum\epsilon_i b_i=\pi^*D$ in $\operatorname{Pic}(X)$ (cancel 2, since K3 Picard @{term:def:group/groups} are @{term:def:group/torsion-free}). For an actual divisor representative $D$, the difference of the two invariant divisors is $\operatorname{div}(u)$. Therefore $\sigma(u)/u=\pm1$. If $+1$, $u$ is a rational function from $S$ and its valuations at the ramification curves are all [even]{.other-sense}. If $-1$, $u=t h$ for $h\in k(S)^\times$ and a square-root generator $t$ of the [canonical]{.other-sense} cover. Its square has [odd]{.other-sense} valuation along every branch component, so $v_{b_i}(t)$ is [odd]{.other-sense} for every $i$; multiplying by $h$ changes these valuations by [even]{.other-sense} numbers. The @{term:def:pullback-of-divisor/pullback} divisor $\pi^*D$ has [even]{.other-sense} coefficients at all $b_i$. Thus the $\epsilon_i$ are all equal, proving the assertion. The all-ones relation holds since $\sum B_i=-2K_S$.
 
@@ -231,7 +231,7 @@ Let $S$ be a @{term:def:strong-coble-surface} with @{term:def:coble-boundary-com
 
 ::: {.proof}
 
-(1)--(3) are the cited numbered statements. For (4): special bi-sections are defined in [@Kon21, §1, §3]; extremality is [@Kon21, Proposition 3.10]; and the existence of a special fibration from a root is [@Kon21, Lemma 3.13], whose proof separates $n=1,2$, where $\CM(S)\iso E_{10}$ and Cossec's theorem for @{term:def:enriques-surface/enriques-surfaces} (see [@Kon21, Proposition 3.12]) transfers, from $n\ge3$, where the bi-section of the Halphen model is examined case by case.
+(1)--(3) are the cited numbered statements. For (4): special bi-sections are defined in [@Kon21, §1 and §3, definition preceding Proposition 3.12]; extremality is [@Kon21, Proposition 3.10]; and the existence of a special fibration from a root is [@Kon21, Lemma 3.13], whose proof separates $n=1,2$, where $\CM(S)\iso E_{10}$ and Cossec's theorem for @{term:def:enriques-surface/enriques-surfaces} (see [@Kon21, Proposition 3.12]) transfers, from $n\ge3$, where the bi-section of the Halphen model is examined case by case.
 
 :::
 
@@ -245,7 +245,7 @@ The two kinds of root of @lem:effective-root-dichotomy are exactly the two ways 
 Let $S$ be a @{term:def:strong-coble-surface} in @{term:def:characteristic-of-field/characteristic} $p\neq2$ with $\Aut(S)$ finite.
 Then:
 
-1. every genus one fibration on $S$ has extremal Jacobian [@Kon21, Proposition 3.10]; each of the extremal fibrations of [@Kon21, §2, Table 3] that [@Kon21, §6] allows has a reducible @{term:def:base-scheme/fibre}, whose vertices are [represented]{.other-sense} by $(-1)$- and $(-2)$-roots [@Kon21, Remark 3.14], so $S$ carries an @{term:def:effective-irreducible-root};
+1. every genus one fibration on $S$ has extremal Jacobian [@Kon21, Proposition 3.10]; each of the extremal fibrations of [@Kon21, §2, Table 3] that [@Kon21, §6, case analysis following Lemma 6.1] allows has a reducible @{term:def:base-scheme/fibre}, whose vertices are [represented]{.other-sense} by $(-1)$- and $(-2)$-roots [@Kon21, Remark 3.14], so $S$ carries an @{term:def:effective-irreducible-root};
 2. some genus one fibration on $S$ is special;
 3. let $\Gamma$ be the graph of @{term:def:effective-irreducible-root/effective-irreducible-roots} obtained from a special fibration by iterating (2) on the new fibrations produced by a special bi-section, and assume that $\Gamma$ has no $m$-tuple lines with $m\ge3$; then $W(\Gamma)$ has finite @{term:def:index} in $\Orth(\CM(S))$ if and only if every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is a component of a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ of @{term:def:rank-of-free-module/rank} $\rank\CM(S)-2=8$, and in that case $\Gamma$ is the whole set of @{term:def:effective-irreducible-root/effective-irreducible-roots}.
 
@@ -254,7 +254,7 @@ Then:
 
 ::: {.proof}
 
-(1) is [@Kon21, Proposition 3.10], together with the reading of [@Kon21, §2, Table 3] and [@Kon21, §6]: the extremal fibration has a reducible @{term:def:base-scheme/fibre}, and its components are roots.
+(1) is [@Kon21, Proposition 3.10], together with the reading of [@Kon21, §2, Table 3] and [@Kon21, §6, case analysis following Lemma 6.1]: the extremal fibration has a reducible @{term:def:base-scheme/fibre}, and its components are roots.
 
 (2) is [@Kon21, Lemma 3.13] applied to the root of (1).
 
@@ -279,7 +279,7 @@ Then the @{term:def:effective-irreducible-root/dual-graph} of all @{term:def:eff
 ::: {.proof}
 
 The proof is the induction of @lem:kondo-finite-aut-engine over the types of the singular @{term:def:base-scheme/fibres} of a special fibration, ordered as in [@Kon21, §5, (4.4)--(4.28)], and it uses three lemmas: a reducible @{term:def:multiple-fibre} is of type $\tilde A_m$, and is of type $\mathrm{I}_n$ when it consists of $(-2)$-curves [@Kon21, Lemma 5.3]; a diagram of type $D_4$ can be realized only by $(-2)$-curves, because the intersection of a $(-2)$-root with a $(-1)$-root is [even]{.other-sense} [@Kon21, Lemma 5.4]; and a special bi-section meets only the simple components of a @{term:def:base-scheme/fibre} of type $\II^*$, $\III^*$, $\IV^*$ or $\mathrm{I}_n^*$ [@Kon21, Lemma 5.5].
-The steps [@Kon21, §5, (4.18), (4.23.2), (4.24.3), (4.24.4), (4.26)] are the ones where the cited 1986 proof used automorphisms of a complex @{term:def:k3-surface/k3-surface}; they are replaced by the arguments producing $\Gamma_{\mathrm{MII}}$, $\Gamma_{\mathrm{MI}}$ and the two exclusions by extremal @{term:def:halphen-surface-index/rational-elliptic-surfaces}, and the two remaining multiple-fibre configurations are excluded by Martin's Lemma 10.12, as cited at [@Kon21, §5].
+The steps [@Kon21, §5, (4.18), (4.23.2), (4.24.3), (4.24.4), (4.26)] are the ones where the cited 1986 proof used automorphisms of a complex @{term:def:k3-surface/k3-surface}; they are replaced by the arguments producing $\Gamma_{\mathrm{MII}}$, $\Gamma_{\mathrm{MI}}$ and the two exclusions by extremal @{term:def:halphen-surface-index/rational-elliptic-surfaces}, and the two remaining multiple-fibre configurations are excluded by the multiple-fibre argument [@Kon21, §5, proof of Corollary 5.2, citing reference 17, Lemma 10.12].
 :::
 
 ## The classification
@@ -291,17 +291,17 @@ Then $W(\Gamma)$ has finite @{term:def:index} in $\Orth(\CM(S))$, $\Aut(S)$ is f
 
 ::: {.proof}
 
-The Coble--Mukai @{term:def:lattice/lattice} has @{term:def:signature} $(1,9)$ [@KK21, Introduction]. Vinberg's criterion [@Kon21, Theorem 2.3] therefore applies to a finite set $\Delta$ of $(-2)$-vectors precisely when $\Gamma$ is non-degenerate, contains no $m$-tuple lines with $m\ge3$, and every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is a connected component of a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of @{term:def:rank-of-free-module/rank} $n-1=8$; then $W(\Gamma)$ has finite @{term:def:index} in $\Orth(\CM(S))$.
+The Coble--Mukai @{term:def:lattice/lattice} has @{term:def:signature} $(1,9)$ [@KK21, Introduction, discussion of the Coble–Mukai lattice before Theorem 1.2]. Vinberg's criterion [@Kon21, Theorem 2.3] therefore applies to a finite set $\Delta$ of $(-2)$-vectors precisely when $\Gamma$ is non-degenerate, contains no $m$-tuple lines with $m\ge3$, and every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is a connected component of a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of @{term:def:rank-of-free-module/rank} $n-1=8$; then $W(\Gamma)$ has finite @{term:def:index} in $\Orth(\CM(S))$.
 Here $\Delta$ has $12$, $20$ or $40$ elements in the cited examples. Figures 2--6 have only single and double lines, and the definitions of the remaining two graphs likewise give only these two multiplicities [@Kon21, Figures 2--6, Example 4.17, Example 4.20], so no $m$-tuple line with $m\ge3$ occurs.
 For the graph types of Examples 4.1, 4.5, 4.7, 4.9 and 4.15, non-degeneracy is part of Kondō's graphwise assertion quoted below, whose fibration @{term:def:based-module} is [@Kon21, Remark 3.6]: the reducible @{term:def:base-scheme/fibres} of an extremal genus-one fibration together with a special bi-section generate $\CM(S)\tensor\QQ$, hence $K(\Gamma)$ is strictly convex. For $\mathrm{MI}$ and $\mathrm{MII}$, [@Kon21, Lemma 4.18, Lemma 4.21] say explicitly that every @{term:def:parabolic-subdiagram/maximal} @{term:def:elliptic-subdiagram/parabolic} diagram defines a special genus-one fibration, so the same remark applies without assuming that the displayed roots are already [complete]{.other-sense}. The two transferred cases are handled below by graph and @{term:def:lattice/lattice} identification, not by assuming completeness.
 
 | graph | Vinberg's rank-$8$ condition and its [source]{.other-sense} |
 |---|---|
-| $\Gamma_{\mathrm I}$ | [@Kon21, Example 4.1] states that the [complete]{.other-sense} graph satisfies Theorem 2.3. The rank-$8$ completions recorded in [@Kon21, §6, case (1)] are $\tilde E_8$, $\tilde E_7+\tilde A_1$ and $\tilde A_7+\tilde A_1$, of @{term:def:rank-of-free-module/ranks} $8$, $7+1$ and $7+1$. Example 4.3 uses this same abstract graph for the one-boundary surface. |
-| $\Gamma_{\mathrm{II}}$ | [@Kon21, Example 4.5] states the condition; [@Kon21, §6, case (2)] records $\tilde D_8$ and $\tilde D_5+\tilde A_3$, of @{term:def:rank-of-free-module/ranks} $8$ and $5+3$. |
-| $\Gamma_{\mathrm V}$ | [@Kon21, Example 4.7] states the condition; [@Kon21, §6, case (4)] records $\tilde D_6+\tilde A_1+\tilde A_1$, $\tilde E_7+\tilde A_1$ and $\tilde E_6+\tilde A_2$, of @{term:def:rank-of-free-module/ranks} $6+1+1$, $7+1$ and $6+2$. |
-| $\Gamma_{\mathrm{VI}}$ | [@Kon21, Example 4.9] states the condition; [@Kon21, §6, case (5)] records $\tilde E_6+\tilde A_2$, $\tilde A_4+\tilde A_4$, $\tilde A_5+\tilde A_2+\tilde A_1$ and $\tilde D_5+\tilde A_3$, of @{term:def:rank-of-free-module/ranks} $6+2$, $4+4$, $5+2+1$ and $5+3$. Example 4.12 uses this same abstract graph in @{term:def:characteristic-of-field/characteristic} $5$. |
-| $\Gamma_{\mathrm{VII}}$ | [@Kon21, Example 4.15] states the condition; [@Kon21, §6, case (6)] records $\tilde A_4+\tilde A_4$, $\tilde A_8$ and $\tilde A_5+\tilde A_2+\tilde A_1$, of @{term:def:rank-of-free-module/ranks} $4+4$, $8$ and $5+2+1$. |
+| $\Gamma_{\mathrm I}$ | [@Kon21, Example 4.1] states that the [complete]{.other-sense} graph satisfies the criterion [@Kon21, Theorem 2.3]. The rank-$8$ completions recorded in [@Kon21, §6, case (1) following Lemma 6.1] are $\tilde E_8$, $\tilde E_7+\tilde A_1$ and $\tilde A_7+\tilde A_1$, of @{term:def:rank-of-free-module/ranks} $8$, $7+1$ and $7+1$. Example 4.3 uses this same abstract graph for the one-boundary surface. |
+| $\Gamma_{\mathrm{II}}$ | [@Kon21, Example 4.5] states the condition; [@Kon21, §6, case (2) following Lemma 6.1] records $\tilde D_8$ and $\tilde D_5+\tilde A_3$, of @{term:def:rank-of-free-module/ranks} $8$ and $5+3$. |
+| $\Gamma_{\mathrm V}$ | [@Kon21, Example 4.7] states the condition; [@Kon21, §6, case (4) following Lemma 6.1] records $\tilde D_6+\tilde A_1+\tilde A_1$, $\tilde E_7+\tilde A_1$ and $\tilde E_6+\tilde A_2$, of @{term:def:rank-of-free-module/ranks} $6+1+1$, $7+1$ and $6+2$. |
+| $\Gamma_{\mathrm{VI}}$ | [@Kon21, Example 4.9] states the condition; [@Kon21, §6, case (5) following Lemma 6.1] records $\tilde E_6+\tilde A_2$, $\tilde A_4+\tilde A_4$, $\tilde A_5+\tilde A_2+\tilde A_1$ and $\tilde D_5+\tilde A_3$, of @{term:def:rank-of-free-module/ranks} $6+2$, $4+4$, $5+2+1$ and $5+3$. Example 4.12 uses this same abstract graph in @{term:def:characteristic-of-field/characteristic} $5$. |
+| $\Gamma_{\mathrm{VII}}$ | [@Kon21, Example 4.15] states the condition; [@Kon21, §6, case (6) following Lemma 6.1] records $\tilde A_4+\tilde A_4$, $\tilde A_8$ and $\tilde A_5+\tilde A_2+\tilde A_1$, of @{term:def:rank-of-free-module/ranks} $4+4$, $8$ and $5+2+1$. |
 | $\Gamma_{\mathrm{MI}}$ | [@Kon21, Lemma 4.18] proves directly that every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} is a component of one of its @{term:def:parabolic-subdiagram/maximal} diagrams; their component-rank multisets are $\{5,2,1\}$, $\{4,4\}$, $\{3,3,1,1\}$ and $\{2,2,2,2\}$, each summing to $8$. |
 | $\Gamma_{\mathrm{MII}}$ | [@Kon21, Lemma 4.21] proves the same statement, with component-rank multisets $\{7,1\}$, $\{5,2,1\}$, $\{3,3,1,1\}$ and $\{2,2,2,2\}$. |
 
@@ -348,7 +348,7 @@ The classification assumes the strong Coble condition of @prop:strong-coble-is-t
 Let $S$ be a @{term:def:strong-coble-surface} over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\neq2$ whose @{term:def:effective-irreducible-root/dual-graph} of @{term:def:effective-irreducible-root/effective-irreducible-roots} is of one of the types of @thm:kondo-possible-dual-graphs.
 
 1. For types $\mathrm{I},\ldots,\mathrm{VII}$ the @{term:def:lattice/lattice} $\CM(S)$ is $E_{10}$; for types $\mathrm{MI}$ and $\mathrm{MII}$ its determinant is $-2^l$ for some $l\ge0$ [@Kon21, Lemma 6.1].
-2. The @{term:def:characteristic-of-field/characteristic} and the number of @{term:def:coble-boundary-component/boundary-components} are then as follows [@Kon21, §6, cases (1)--(8)]:
+2. The @{term:def:characteristic-of-field/characteristic} and the number of @{term:def:coble-boundary-component/boundary-components} are then as follows [@Kon21, §6, cases (1)--(8) following Lemma 6.1]:
 
 | type | $p$ | $n$ | the restriction that decides it |
 |---|---|---|---|
@@ -366,7 +366,7 @@ Let $S$ be a @{term:def:strong-coble-surface} over an @{term:def:algebraically-c
 ::: {.proof}
 
 (1) is [@Kon21, Lemma 6.1]: for types $\mathrm{I}$--$\mathrm{VII}$ the argument passes to the @{term:def:enriques-surface} of the same type, whose $(-2)$-curves generate $E_{10}$ by the Enriques reducibility lemma of Cossec--Dolgachev--Liedtke, and for $\mathrm{MI}$, $\mathrm{MII}$ a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of type $\tilde A_7+\tilde A_1$ or $\tilde A_3+\tilde A_3+\tilde A_1+\tilde A_1$ together with a bi-section generates a finite-index sublattice of determinant $\pm2^j$.
-(2) uses [@Kon21, §6, cases (1)--(8)]. A @{term:def:elliptic-subdiagram/parabolic-subdiagram} determines a genus-one fibration by @prop:coble-fibration-dictionary(2)--(3); its Halphen model determines the @{term:def:coble-boundary-component/boundary-components} through the singular @{term:def:base-scheme/fibres} that are blown up. [@Kon21, Lemmas 3.3 and 5.4] determine the kinds of roots. The characteristic-$5$ deductions in cases (5) and (6) use the proof in @rmk:kondo-supersingular-covers, not a prior assumption of the classification in Table 2.
+(2) uses [@Kon21, §6, cases (1)--(8) following Lemma 6.1]. A @{term:def:elliptic-subdiagram/parabolic-subdiagram} determines a genus-one fibration by @prop:coble-fibration-dictionary(2)--(3); its Halphen model determines the @{term:def:coble-boundary-component/boundary-components} through the singular @{term:def:base-scheme/fibres} that are blown up. [@Kon21, Lemmas 3.3 and 5.4] determine the kinds of roots. The characteristic-$5$ deductions in cases (5) and (6) use the proof in @rmk:kondo-supersingular-covers, not a prior assumption of the classification in Table 2.
 
 :::
 
@@ -478,8 +478,8 @@ Each of the nine rows of @thm:kondo-finite-aut-classification contains one @{ter
 
 ::: {.proof}
 
-For $n=1$, that is types $\mathrm{I}$, $\mathrm{II}$, $\mathrm{VI}$ and $\mathrm{VII}$, uniqueness is [@Kon21, §7], citing Martin's Propositions 3.4, 4.3, 8.5 and 9.4, which classify @{term:def:enriques-surface/enriques-surfaces} of the corresponding type in @{term:def:characteristic-of-field/characteristic} $\neq2$; the passage to the @{term:def:coble-surface} is licensed because the $R$-invariant and the graph agree.
-For type $\mathrm{I}$ with $n=2$ the construction of [@Kon21, Example 4.1] is reversed to produce the same divisors on $\PP^1\times\PP^1$; Martin's argument does not apply directly because it uses a fibration of type $(\III^*,\mathrm{I}_2)$, whereas here the corresponding fibration is $(\III^*,\III)$.
+For $n=1$, that is types $\mathrm{I}$, $\mathrm{II}$, $\mathrm{VI}$ and $\mathrm{VII}$, uniqueness follows by applying the classification [@Kon21, §7, proof of Theorem 1.1, case $n=1$, citing reference 17, Propositions 3.4, 4.3, 8.5 and 9.4] of @{term:def:enriques-surface/enriques-surfaces} of the corresponding type in @{term:def:characteristic-of-field/characteristic} $\neq2$; the passage to the @{term:def:coble-surface} is licensed because the $R$-invariant and the graph agree.
+For type $\mathrm{I}$ with $n=2$ the construction of [@Kon21, Example 4.1] is reversed to produce the same divisors on $\PP^1\times\PP^1$; the same argument does not apply directly because it uses a fibration of type $(\III^*,\mathrm{I}_2)$, whereas here the corresponding fibration is $(\III^*,\III)$.
 For type $\mathrm{V}$ with $n=2$ the divisors are recovered as in the previous case; for type $\mathrm{VI}$ with $n=5$ the surface is recovered from the unique Jacobian rational [elliptic]{.other-sense} fibration of type $(\mathrm{I}_6,\mathrm{I}_3,\III)$ [@Kon21, Remark 4.10]; for type $\mathrm{MI}$ the count below; for type $\mathrm{MII}$ from the uniqueness of the supersingular [elliptic]{.other-sense} curve.
 
 :::
@@ -495,12 +495,12 @@ The @{term:def:group-orbit/stabilizer} of a pair of skew lines is $\Aut(S)\times
 $$
 4536\cdot2880 = 13\,063\,680 = 2^9\cdot3^6\cdot5\cdot7 = \abs{\mathrm{PGU}_4(\FF_9)},
 $$
-which acts on the set of pairs of skew lines; so the action is transitive and the type $\mathrm{MI}$ surface is unique [@Kon21, §7].
+which acts on the set of pairs of skew lines; so the action is transitive and the type $\mathrm{MI}$ surface is unique [@Kon21, §7, proof of Theorem 1.1, type MI].
 :::
 
 ::: {.proof}
 
-The numbers are those of [@Kon21, §7], including $\abs{\mathrm{Aut}(S)}=\abs{\Aut(S_6)}=1440$ [@Kon21, Proposition 4.19] and $\abs{\mathrm{PGU}_4(\FF_9)}=2^9\cdot3^6\cdot5\cdot7$.
+The numbers are those of [@Kon21, §7, proof of Theorem 1.1, type MI], including $\abs{\mathrm{Aut}(S)}=\abs{\Aut(S_6)}=1440$ [@Kon21, Proposition 4.19] and $\abs{\mathrm{PGU}_4(\FF_9)}=2^9\cdot3^6\cdot5\cdot7$.
 The @{term:def:hsd-arithmetic-subgroup/arithmetic} is [exact]{.other-sense}: $112\cdot81/2=56\cdot81=4536$; $4536\cdot2880=13\,063\,680$; and $2^9\cdot3^6\cdot5\cdot7=512\cdot729\cdot35=13\,063\,680$.
 The factor $2$ is the covering @{term:def:endomorphism-monoid/involution}, which acts on the pair of skew lines cutting out the branch divisor, as $\pi^*(B_i)=2\tilde B_i$ records.
 
@@ -555,7 +555,7 @@ hence $F_{2-\alpha}(v,u)=-F_\alpha(u,v)$. The remaining four branch @{term:def:b
 Let $S$ be the surface of @prop:kondo-type-i-one-boundary(4), over $\CC$.
 
 1. $\CM(S)\iso E_{10}$ and $\CM(S)=K_S^{\perp}$, and the twelve $(-2)$-curve classes span $\CM(S)\tensor\QQ$.
-2. The graph $\Gamma_{\mathrm{I}}$ contains a @{term:def:elliptic-subdiagram/parabolic-subdiagram} $\tilde E_8$ [@Kon21, §6, case (1)], and since all twelve vertices are $(-2)$-curves, deleting the extending vertex of that $\tilde E_8$ leaves eight of them whose @{term:def:effective-irreducible-root/dual-graph} is $E_8$.
+2. The graph $\Gamma_{\mathrm{I}}$ contains a @{term:def:elliptic-subdiagram/parabolic-subdiagram} $\tilde E_8$ [@Kon21, §6, case (1) following Lemma 6.1], and since all twelve vertices are $(-2)$-curves, deleting the extending vertex of that $\tilde E_8$ leaves eight of them whose @{term:def:effective-irreducible-root/dual-graph} is $E_8$.
 3. Those eight classes span a @{term:def:saturation/primitive} unimodular sublattice $E_8\subset\CM(S)$ whose @{term:def:orthogonal-complement/orthogonal-complement} is the @{term:def:hyperbolic-plane} $U$:
 $$
 \CM(S) = E_8\oplus U .
@@ -566,7 +566,7 @@ $$
 
 (1) $\CM(S)\iso E_{10}$ and $\CM(S)=K_S^{\perp}$ are @prop:kondo-coble-mukai-is-e10 for $n=1$. @lem:kondo-exhibited-graph-finiteness, whose type $\mathrm I$ input is the same graph $\Gamma_{\mathrm I}$ of [@Kon21, Example 4.1] transferred to Example 4.3, gives finite @{term:def:index} of $W(\Gamma_{\mathrm I})$ in $\Orth(\CM(S))$. A @{term:def:reflection-group} of finite @{term:def:index} cannot fix a nonzero vector, so the twelve root classes generate $\CM(S)\tensor\QQ$.
 
-(2) The @{term:def:elliptic-subdiagram/parabolic-subdiagram} of type $\tilde E_8$ is [@Kon21, §6, case (1)]. Its nine vertices are $(-2)$-curves by @cor:one-boundary-coble-roots-are-curves, and the affine diagram $\tilde E_8$ is the Dynkin diagram $E_8$ with one vertex attached to the vertex adjacent to the branch node; deleting that vertex leaves $E_8$.
+(2) The @{term:def:elliptic-subdiagram/parabolic-subdiagram} of type $\tilde E_8$ is [@Kon21, §6, case (1) following Lemma 6.1]. Its nine vertices are $(-2)$-curves by @cor:one-boundary-coble-roots-are-curves, and the affine diagram $\tilde E_8$ is the Dynkin diagram $E_8$ with one vertex attached to the vertex adjacent to the branch node; deleting that vertex leaves $E_8$.
 
 (3) $E_8$ is unimodular, so its @{term:def:codomain-of-a-map/image} in the @{term:def:unimodular/unimodular-lattice} $\CM(S)$ is @{term:def:saturation/primitive}: a @{term:def:saturation/primitive-vector} of a @{term:def:unimodular/unimodular-lattice} with unimodular @{term:def:orthogonal-complement/orthogonal-complement} spans a direct summand, and here $A_{E_8}=0$ gives $\CM(S)=E_8\oplus E_8^{\perp}$. The complement is @{term:def:even-lattice/even}, unimodular and of @{term:def:signature} $(1,1)$ — the @{term:def:signature} is $(1,9)-(0,8)$ — and the @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(1,1)$ is $U$ [@thm:indefinite-unimodular-classification; @def:enriques-lattice].
 

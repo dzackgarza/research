@@ -267,7 +267,7 @@ For the occurrence: the value of a $\tau$-invariant section at the $\tau$-fixed 
 
 ::: {.proposition #prop:monodromy-contains-root-reflections title="Meridians for the normalized one-node family"}
 
-Use the coefficient normalization at the fixed corner $q\ne p$ in @prop:one-node-family. Let $r\ne p$ be a fixed corner, and let $f_0$ be an invariant section with @{term:def:nodal-curve/ordinary-nodes} precisely at $p,r$, smooth elsewhere and nonzero at the other two corners. Choose the corner monomial $m_r$ with value $1$ at $r$ and $0$ at the other corners, and put $f_s=f_0+s m_r$. For a sufficiently small disc, $[f_s]\in B$ when $s\ne0$. Let $\delta$ be the cohomology class Poincaré dual to the vanishing @{term:def:path-connectedness/sphere} of real dimension two at the additional node, transported to the reference @{term:def:base-scheme/fibre}; then $\delta\in T_\Co$ and $\delta^2=-2$.
+Use the coefficient normalization at the fixed corner $q\ne p$ in @prop:one-node-family. Let $r\ne p$ be a fixed corner, and let $f_0$ be an invariant section with @{term:def:nodal-curve/ordinary-nodes} precisely at $p,r$, smooth elsewhere and nonzero at the other two corners. Choose the corner monomial $m_r$ with value $1$ at $r$ and $0$ at the other corners, and put $f_s=f_0+s m_r$. For a sufficiently small disc, $[f_s]\in B$ when $s\ne0$. Let $\delta$ be the integral cohomology class that sends a transverse two-cycle to its signed count of intersections with the oriented vanishing @{term:def:path-connectedness/sphere} at the additional node, transported to the reference @{term:def:base-scheme/fibre}; then $\delta\in T_\Co$ and $\delta^2=-2$.
 
 The positive meridian $s\mapsto s e^{2\pi i\theta}$ has transport
 $$
@@ -281,7 +281,7 @@ for the normalized family of @prop:one-node-family.
 
 ::: {.proof}
 
-The two-node invariant sections exist by @prop:node-count-invariant. The corner monomial @{term:def:group-orbit/preserves} the node at $p$, and smooths the node at $r$ with a nonzero first-order smoothing parameter. Smoothness elsewhere and nondegeneracy at $p$ persist after shrinking the disc.
+The two-node invariant sections exist by @prop:node-count-invariant. The corner monomial leaves the node at $p$ unchanged and smooths the node at $r$ with a nonzero first-order smoothing parameter. Smoothness elsewhere and nondegeneracy at $p$ persist after shrinking the disc.
 
 First use the unnormalized equations $z^2=f_s$ and resolve the persistent node at $p$. The central @{term:def:base-scheme/fibre} has one remaining $A_1$ singularity, at $r$. Its vanishing @{term:def:path-connectedness/sphere} has square $-2$, and the Picard--Lefschetz formula gives transport $s_\delta:x\mapsto x+(x,\delta)\delta$ [@Huy16, author's draft, Chapter 7, §5.4, proof of Proposition 5.5]. In local Morse coordinates, $\iota_\Co$ negates all three coordinates of the vanishing @{term:def:path-connectedness/sphere}. Its restriction to that @{term:def:path-connectedness/sphere} is the antipodal map of $S^2$, of [degree]{.other-sense} $-1$. Thus $\iota_\Co^*\delta=-\delta$, so $\delta\in T_\Co$.
 

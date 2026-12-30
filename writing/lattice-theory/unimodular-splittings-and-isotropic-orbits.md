@@ -173,33 +173,32 @@ two displayed @{term:def:hyperbolic-plane/hyperbolic} summands, and the Attwell-
 ::: {.lemma #lem:characteristic-vectors-of-Ipq title="Characteristic vectors of $\latI_{p,q}$"}
 
 Every @{term:def:characteristic-vector} of $\latI_{p,q}$ has square $\equiv p-q\pmod 8$. Hence, if
-$p-q\not\equiv0\pmod 8$, no @{term:def:isotropic-subspace/isotropic} vector of $\latI_{p,q}$ is @{term:def:characteristic-of-field/characteristic}.
+$p-q\not\equiv0\pmod 8$, no @{term:def:isotropic-subspace/isotropic} vector of $\latI_{p,q}$ is @{term:def:characteristic-vector/characteristic}.
 :::
 
 ::: {.proof}
 
 Let $e_1,\dots,e_{p+q}$ be the standard @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}, with $e_i^2=1$ for $i\leq p$ and $e_i^2=-1$ for
-$i>p$, and let $c=\sum_ic_ie_i$ be @{term:def:characteristic-of-field/characteristic}. For $x=e_i$ the condition reads $\pm c_i\equiv\pm1\pmod 2$,
+$i>p$, and let $c=\sum_ic_ie_i$ be @{term:def:characteristic-vector/characteristic}. For $x=e_i$ the condition reads $\pm c_i\equiv\pm1\pmod 2$,
 so every $c_i$ is [odd]{.other-sense} and $c_i^2\equiv1\pmod 8$. Hence
 $c^2=\sum_{i\leq p}c_i^2-\sum_{i>p}c_i^2\equiv p-q\pmod 8$; this is the case $L=\latI_{p,q}$ of van der
 Blij's congruence $c^2\equiv\sigma(L)\pmod 8$ [@Nik80, §1.9]. An @{term:def:isotropic-subspace/isotropic-vector} has square $0$, so it is
-not @{term:def:characteristic-of-field/characteristic} when $p-q\not\equiv0\pmod 8$.
+not @{term:def:characteristic-vector/characteristic} when $p-q\not\equiv0\pmod 8$.
 :::
 
 ::: {.proposition #prop:odd-unimodular-rank-one-transitivity title="The odd lattice $B = \latI_{2,9}$: primitive isotropic vectors, full orthogonal group"}
 
 $\Orth(\latI_{2,9})$ acts transitively on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vectors of $\latI_{2,9}$.
+
+This is the rank-one case of the extension theorem for @{term:def:unimodular/unimodular-lattices} [@Jam68, Theorem, p. 303]. The numerical hypothesis holds with equality, since $11-|2-9|=4=2(1+1)$. The following argument gives the extension directly.
+
 :::
 
 ::: {.proof}
 
-James' integral Witt theorem [@Jam68, Theorem, p. 303]: for $L$ unimodular, an isometry between @{term:def:saturation/primitive-sublattices} $J$, $K$ with $r(L)-\abs{\fs(L)}\geq2(r(J)+1)$ extends to an isometry of $L$ if and only
-if it carries @{term:def:characteristic-vector/characteristic-vectors} to @{term:def:characteristic-vector/characteristic-vectors}. For $B=\latI_{2,9}$ one has
-$r-\abs{\fs}=11-7=4=2(1+1)$, so the inequality holds for a @{term:def:saturation/primitive} rank-one $J$ with equality, and
-it is the only hypothesis besides the @{term:def:characteristic-of-field/characteristic} clause. Given two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} $v$,
-$w$, the isometry $\langle v\rangle\to\langle w\rangle$, $v\mapsto w$, therefore extends provided
-neither line is @{term:def:characteristic-of-field/characteristic}. Neither is, by @lem:characteristic-vectors-of-Ipq, since
-$2-9=-7\not\equiv0\pmod 8$; so the clause is vacuous and the isometry extends.
+Write $B=\latI_{2,9}$ and let $v\in B$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}. Unimodularity gives $y\in B$ with $(v,y)=1$. We may take $y^2$ [even]{.other-sense}. Indeed, if $y^2$ is [odd]{.other-sense}, then $v$ is not a @{term:def:characteristic-vector}, by @lem:characteristic-vectors-of-Ipq. Choose $z$ with $z^2\not\equiv(v,z)\pmod 2$. Then $z' = z-(v,z)y$ is @{term:def:orthogonal-complement/orthogonal} to $v$ and has [odd]{.other-sense} square. Replace $y$ by $y+z'$.
+
+Now $u=y-(y^2/2)v$ has square zero and $(v,u)=1$. The @{term:def:hyperbolic-plane} spanned by $v,u$ is unimodular, so subtracting $(x,u)v+(x,v)u$ from each $x\in B$ gives an integral @{term:def:orthogonal-sum/orthogonal} splitting. The complement is unimodular of @{term:def:signature} $(1,8)$ and @{term:def:odd-lattice/odd}, since the plane is @{term:def:even-lattice/even} and $B$ is @{term:def:odd-lattice/odd}. Thus it is isometric to $\latI_{1,8}$ by @thm:indefinite-unimodular-classification. For two choices of $v$, identify the ordered @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-bases} and choose an isometry of the complements. Their direct sum carries the first vector to the second.
 :::
 
 ::: {.example #ex:I22-two-isotropic-orbits title="Two orbits of primitive isotropic vectors of $\latI_{2,2}$"}
@@ -241,7 +240,7 @@ b_N(x,k)=q_N(x)\pmod{\ZZ}\quad (x\in A_N).
 $$
 Indeed $A_N=\langle k\rangle\perp A_{E(2)}$, $b_N(k,k)=q_N(k)=1/2$ modulo $\ZZ$, and $q_{E(2)}$ takes integral values by evenness and unimodularity of $E$. Nondegeneracy makes $k$ unique. Therefore every isometry of $N$ fixes $k$ on the @{term:def:metric-dual/discriminant-group}, and the gluing criterion [@Nik80, Prop. 1.4.1, Cor. 1.5.2] extends it, with the identity on $r_0$, uniquely to $L$. This gives the first restriction @{term:def:isomorphism-of-objects/isomorphism}.
 
-The @{term:def:isotropic-subspace/isotropic} gluing subgroup has perpendicular quotient canonically isometric to $k^\perp=A_{E(2)}$ in $A_N$: each class of the perpendicular modulo the gluing subgroup has a unique representative of the form $(0,x)$ with $x\in k^\perp$. Thus its discriminant action is precisely the restriction of the action on $A_N$ to $k^\perp$. Every isometry of $A_N$ fixes $k$, so restriction induces $\Orth(A_N)\cong\Orth(A_L)$, with inverse extension by the identity on $\langle k\rangle$. Since $N$ is @{term:def:even-lattice/even}, @{term:def:definiteness/indefinite} and $2$-elementary, Nikulin's Theorem 3.6.3 [@Nik80, printed pp. 144--145] gives surjectivity of $\Orth(N)\to\Orth(A_N)$. Consequently the root @{term:def:group-orbit/stabilizer} surjects onto $\Orth(A_L)$, and its @{term:def:discriminant-rep/discriminant-kernel} is exactly the @{term:def:codomain-of-a-map/inverse-image} of $\widetilde\Orth(N)$ under restriction. Given a transporter $g$ with $gr_0=r$, choose $h_0\in\Stab_{\Orth(L)}(r_0)$ of the same discriminant action; then $gh_0^{-1}\in\widetilde\Orth(L)$ sends $r_0$ to $r$. Conjugating the two @{term:def:group-orbit/stabilizer} @{term:def:isomorphism-of-objects/isomorphisms} by a transporter gives the result at every root.
+The @{term:def:isotropic-subspace/isotropic} gluing subgroup has perpendicular quotient canonically isometric to $k^\perp=A_{E(2)}$ in $A_N$: each class of the perpendicular modulo the gluing subgroup has a unique representative of the form $(0,x)$ with $x\in k^\perp$. Thus its discriminant action is precisely the restriction of the action on $A_N$ to $k^\perp$. Every isometry of $A_N$ fixes $k$, so restriction induces $\Orth(A_N)\cong\Orth(A_L)$, with inverse extension by the identity on $\langle k\rangle$. Since $N$ is @{term:def:even-lattice/even}, @{term:def:definiteness/indefinite} and $2$-elementary, the map $\Orth(N)\to\Orth(A_N)$ is surjective [@Nik80, Theorem 3.6.3, printed pp. 144--145]. Consequently the root @{term:def:group-orbit/stabilizer} surjects onto $\Orth(A_L)$, and its @{term:def:discriminant-rep/discriminant-kernel} is exactly the @{term:def:codomain-of-a-map/inverse-image} of $\widetilde\Orth(N)$ under restriction. Given a transporter $g$ with $gr_0=r$, choose $h_0\in\Stab_{\Orth(L)}(r_0)$ of the same discriminant action; then $gh_0^{-1}\in\widetilde\Orth(L)$ sends $r_0$ to $r$. Conjugating the two @{term:def:group-orbit/stabilizer} @{term:def:isomorphism-of-objects/isomorphisms} by a transporter gives the result at every root.
 
 :::
 

@@ -296,7 +296,7 @@ using $\Orth(E_8) = W(E_8)$, since $-\id = w_0$ lies in $W(E_8)$.
 
 The @{term:def:codomain-of-a-map/image}.
 By @prop:twisted-unimodular-discriminant, $\rho_{S_\Co}(g) = \id$ exactly for $g\equiv\id\bmod 2$ on $C/2C$.
-Of the three factors: $1$ and $s_K$ are trivial there, because $s_K(x) = x + 2b(x,K)K$ when $K^2 = -1$; $-\id_{E_8}$ is trivial because $-1\equiv1\bmod2$; $s_v$ is not, because $s_v(F_1) = F_1 + b(F_1,v)v = F_1 - v = F_2$ and $F_2 - F_1 = -v$ is not in $2C$, $v$ being @{term:def:saturation/primitive}; and $W(E_8)$ meets the @{term:def:kernel-cokernel} in $\theset{\pm1}$, that being the @{term:def:kernel-cokernel} of $W(E_8)\to\Orth(E_8/2E_8)$ ([@CCN+85], as in @prop:gamma-co-heegner-strict).
+Of the three factors: $1$ and $s_K$ are trivial there, because $s_K(x) = x + 2b(x,K)K$ when $K^2 = -1$; $-\id_{E_8}$ is trivial because $-1\equiv1\bmod2$; $s_v$ is not, because $s_v(F_1) = F_1 + b(F_1,v)v = F_1 - v = F_2$ and $F_2 - F_1 = -v$ is not in $2C$, $v$ being @{term:def:saturation/primitive}; and $W(E_8)$ meets the @{term:def:kernel-cokernel} in $\theset{\pm1}$, that being the @{term:def:kernel-cokernel} of $W(E_8)\to\Orth(E_8/2E_8)$ by @lem:weyl-E8-mod-two (see also @prop:gamma-co-heegner-strict and [@CCN+85, Tables 2 and 6] for the orders).
 So the @{term:def:kernel-cokernel} has order $2\cdot2 = 4$ and
 $$
 \abs{\rho_{S_\Co}(\Stab_{\Orth(S_\Co)}(\tilde h_\Co))} = \frac{4\abs{W(E_8)}}{4} = \abs{W(E_8)} = 696\,729\,600
@@ -657,7 +657,7 @@ $R_-$ is the set of $(-2)$ vectors of $\ten$ and the class of vectors in @qst:co
 $$
 \theset{g\in\Orth(L) \st g\circ I = I\circ g,\quad g(e+f, e+f, 0) = (e+f, e+f, 0)},
 $$
-where $e+f\in L_+ = M(2)$ has square $4$ [@Ste91, §2], and [@Ste91, Prop. 2.7] characterises it as the set of isometries whose discriminant action @{term:def:group-orbit/preserves} the two summands $\tfrac12\mathbf H(2)/\mathbf H(2)$ and $\tfrac12 E_8(-2)/E_8(-2)$ of $L_-^*/L_-$.
+where $e+f\in L_+ = M(2)$ has square $4$ [@Ste91, §2, definition preceding Proposition 2.7], and [@Ste91, Prop. 2.7] characterises it as the set of isometries whose discriminant action @{term:def:group-orbit/preserves} the two summands $\tfrac12\mathbf H(2)/\mathbf H(2)$ and $\tfrac12 E_8(-2)/E_8(-2)$ of $L_-^*/L_-$.
 Read on $\ten$ these are the definition of $\gent$ [@AEGS25, Def. 2.6] and its description by the summands $A_{U(2)}$ and $A_{E_8(2)}$ of $A_{\ten}$, which is @prop:sterk-group-identification(1), (2).
 The @{term:def:index} of $\Gamma$ in $\Orth(\ten)$ is $2^7\cdot17\cdot31=67\,456$ [@Ste91, Remark 2.12] (@prop:gamma-en-two-index).
 

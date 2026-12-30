@@ -1286,7 +1286,7 @@ Let $B$ be a @{term:def:scheme-as-lrs/scheme} of finite type over $\CC$, let $Y=
 
 ## The congruence subgroup
 
-Use the arithmetic and geometric groups of @sec-four-groups. The local marked families and connectedness needed to compare choices of marked object are proved in @thm:B25.
+Use the @{term:def:hsd-arithmetic-subgroup/arithmetic} and geometric @{term:def:group/groups} of @sec-four-groups. The local marked families and connectedness needed to compare choices of marked object are proved in @thm:B25.
 
 Finally, the degree-$2$ marking gives an @{term:def:orthogonal-sum/orthogonal} decomposition $A_{T_{\mathrm{En}}} \cong A_{U(2)}\perp A_{E_8(2)}$, and hence the finite subgroup $P:=O(q_{U(2)})\cross O(q_{E_8(2)})$.
 

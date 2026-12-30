@@ -83,7 +83,7 @@ A class $\ell\in H^2(X_0,\ZZ)$ is of type $(1,1)$ on $X_u$ if and only if $\math
 
 ## The plane-model map
 
-The next lemma concerns the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/stabilizer}, not the @{term:def:endomorphism-monoid/automorphism-group} of an actual cover. The latter is determined by strong Torelli with its Kähler chamber and can have a @{term:def:kernel-cokernel} on $T$ (@thm:coble-chamber-stack-presentations).
+The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/stabilizer} is treated in @lem:the-special-isotropy-locus-is-proper. Strong Torelli determines the @{term:def:endomorphism-monoid/automorphism-group} of a cover from its Kähler chamber. The action of that @{term:def:group/group} on $T$ can have a nontrivial @{term:def:kernel-cokernel} (@thm:coble-chamber-stack-presentations).
 
 ::: {.lemma #lem:the-special-isotropy-locus-is-proper title="The special projective period stabilizer locus is proper closed analytic"}
 For $G=\Orth^+(T_\Co)$ or its @{term:conv:stable-subgroup/stable} positive subgroup acting on $D^+$, the locus

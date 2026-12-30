@@ -189,6 +189,9 @@ For a @{term:def:lattice-split/split-2} integral binary plane $U$, a nonzero squ
 ::: {.proposition #prop:arbitrary-embedding-filter-undecidable title="Undecidability of unrestricted filtered emptiness"}
 
 There is no total emptiness algorithm for arbitrary decidable predicate subsets of $\operatorname{Emb}_{\bZ}(U,U\perp\langle2\rangle)$.
+
+This is a reduction from the halting problem. For the closely related question of whether a specified symbol is ever printed, see [@Tur37, §8, p. 248].
+
 :::
 
 ::: {.proof}
@@ -197,7 +200,7 @@ Choose a @{term:def:based-module} $e,f,a$ of $L=U\perp\langle2\rangle$ with $b(e
 $$j_n(e)=e,\qquad j_n(f)=f+na-n^2e.$$
 The Gram equation makes each $j_n$ an embedding. Conversely, an embedding $j$ with $j(e)=e$ has $j(f)=xe+f+na$; its zero square forces $x=-n^2$. Restricting to nonnegative $a$-coordinate therefore selects precisely the $j_n$.
 
-For any fixed program $C$, let $P_C(j_n)$ mean that $C$ halts within $n$ steps, and set $P_C$ false outside that coordinate locus. This predicate is decidable on each input map by a finite simulation. Its locus is nonempty if and only if $C$ halts. A uniform emptiness algorithm would decide the halting problem [@Tur37].
+For any fixed program $C$, let $P_C(j_n)$ mean that $C$ halts within $n$ steps, and set $P_C$ false outside that coordinate locus. This predicate is decidable on each input map by a finite simulation. Its locus is nonempty if and only if $C$ halts. A uniform emptiness algorithm would therefore decide whether a given program halts. By taking the program that runs $P$ on its own code, it would decide whether $P(P)$ halts. Let $D(P)$ run forever if that decision is affirmative and halt otherwise. On input $D$, this gives a contradiction.
 :::
 
 The predicates in this proof need not be invariant under @{term:def:codomain-of-a-map/target} isometries. Invariant predicates admit the finite search of @prop:invariant-embedding-filter.
