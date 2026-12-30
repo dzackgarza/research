@@ -167,6 +167,17 @@ Choose a @{term:def:period-map/period} $x$ in this perpendicular with $T_{\En}\c
 Suppose a smooth polarized Coble cover had @{term:def:period-map/period} mapping to $y$. In its normalized $T=\delta^\perp$ marking, its @{term:def:period-map/period} $z$ would equal $gx$ for some $g\in\gent$ (taking both components if necessary). Hence $g^{-1}\delta$ is one of the four roots of $A_0$. There is another square-minus-two vector $v\in A_0$ perpendicular to it: take $r$ for $g^{-1}\delta=\pm\delta$ and $\delta$ for $g^{-1}\delta=\pm r$. Then $gv\in T$ has square $-2$ and is perpendicular to $z$. By necessity of avoiding $Z_T$ no smooth Coble cover with this @{term:def:period-map/period} exists. This excludes *every* preimage branch over $y$, not just the one with the initially chosen $\delta$. Therefore $y$ is the required counterexample to surjectivity onto the full $\Delta_2$. The @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization in (1) remains valid; the failure is the proposed moduli interpretation of all its points, not a failure of that finite @{term:def:hsd-arithmetic-subgroup/arithmetic} map.
 :::
 
+::: {.proposition #prop:coble-is-the-boundary-divisor title="The arithmetic Heegner divisor and smooth involution types"}
+1. The smooth stack union of @def:enriques-partial-compactification has two open-and-closed parts, the canonical-cover gerbe over smooth Enriques families and the actual Coble-cover stack. The latter is not a divisor in the former.
+2. Over $\CC$ the smooth Enriques @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} is the complement of the root arrangement in the appropriate @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient of $\bD(\ten)$ [@DK13, §3]. The @{term:def:hsd-arithmetic-subgroup/arithmetic} root embedding gives the Heegner divisor whose normalization is the corresponding restricted-arithmetic quotient as in @thm:normalization. The actual Coble @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} is the smooth open of that normalization, for the @{term:def:group/group} specified in @lem:d2-degree-two-base and @prop:coble-enriques-maps-and-the-vhs. The geometric divisor is instead $\mathcal D\subset\mathcal P$ of @thm:coble-equivariant-one-node-boundary, whose universal families are compared in @thm:coble-boundary-integral-vhs.
+3. The class of the fixed curve in a smooth Coble cover satisfies $R=\pi^*(-K_S)$, $R^2=-2$ and $\pi^*C=2R$. It is invariant under the deck @{term:def:endomorphism-monoid/involution}. It is perpendicular to $\pi^*(K_S^\perp)$, not to the entire @{term:def:invariant_coinvariant_lattices/invariant-lattice}. The root-lattice @{term:def:hsd-arithmetic-subgroup/arithmetic} embedding into $\ten$ is the separate isometry construction @prop:gamma-co-images, not a specialization map of the universal smooth families.
+
+:::
+
+::: {.proof}
+(1) is @lem:enriques-partial-compactification-stack and the open-and-closed fixed-locus argument in @prop:coble-enriques-maps-and-the-vhs(4). (2) is the stated @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:period-map/period} description and normalization theorem, with the [exact]{.other-sense} smooth @{term:def:codomain-of-a-map/image} and the obstruction to a geometric family on the whole divisor given in @lem:d2-degree-two-base. For (3), the double-cover equation yields the @{term:def:pullback-of-divisor/pullback} identity and the canonical-line construction identifies the ramification class. Its square is $2K_S^2=-2$. The pairing with the @{term:def:pullback-of-divisor/pullback} of $K_S$ is $-2K_S^2=2$, so it cannot be perpendicular to the entire @{term:def:invariant_coinvariant_lattices/invariant-lattice}. This is why the @{term:def:hsd-arithmetic-subgroup/arithmetic} root embedding alone does not furnish a family of smooth @{term:def:enriques-surface/enriques-involutions} degenerating to this @{term:def:endomorphism-monoid/involution}.
+:::
+
 ::: {.theorem #thm:coble-degree-two-torelli title="Torelli for actual nef degree-two Coble pairs on their exact period locus"}
 
 With the marking and the actual @{term:def:group/groups} of @lem:d2-degree-two-base, the @{term:def:period-map/period-map} gives a bijection on @{term:def:isomorphism-of-objects/isomorphism} classes of complex objects of the classical D2b problem with $D_{\mathrm{cl}}/H$, and of the wider smooth polarized problem with $(D^+\setminus Z_T)/H$. The map to $\Delta_2$ is the composite of this @{term:def:period-map/period-map} with the @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization map, and its @{term:def:codomain-of-a-map/image} is proper by @lem:d2-degree-two-base(4).
@@ -197,64 +208,6 @@ The cover and @{term:def:endomorphism-monoid/involution} have not changed in (1)
 The actual polarized stack forgets to the cover-retaining classical stack. In compatible markings its monodromy is $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The @{term:def:hsd-period-domain/period} quotient is the @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization of $\Delta_2$.
 :::
 
-::: {.lemma #lem:d2b-family-over-the-labelled-base title="A family of degree-$2$ quasi-polarized Coble surfaces over the base $B=V/\PGL_3$"}
-
-Let $b=(Z;p_1,\dots,p_{10})\in V$ and, for each label $i$, let $C_i\subset\PP^2$ be a cubic through the nine nodes other than $p_i$. Write $H,E_k$ for the line and exceptional classes on $S_b$ and $\pi:X_b\to S_b$ for the K3 cover. Set
-$$
-F_i=3H-\sum_{k\ne i}E_k\in\Pic(S_b),
-\qquad
-\pi^*F_i=3\varepsilon_0-\sum_{k\ne i}\varepsilon_k\in\bM_b
-$$
-in the notation of @lem:d2-local-system(2).
-
-1. $F_i^2=0$ and $F_i\cdot K_S=0$; $F_i$ is @{term:def:nef-cone/nef}.
-2. For $i\neq j$ the class $h_{ij}\definedas F_i+F_j$ is @{term:def:saturation/primitive}, @{term:def:nef-cone/nef}, of square $2$, and lies in $K_S^{\perp}$; hence $(S_b,h_{ij})$ is a degree-$2$ quasi-polarized @{term:def:coble-surface} in the sense of @def:coble-polarization-classes.
-3. The $F_i$ define relative Picard sections. The classes $\tilde h_{ij}=\pi^*h_{ij}$ are @{term:def:transport-and-monodromy/flat-sections} of $\bM$ of square four. Adjoining $h_{ij}$ to the cover family of @lem:d2-unpolarised-family gives an object of @def:coble-family-degree-two over $V$ descending to $B=V/\PGL_3$.
-:::
-
-::: {.proof}
-
-(1) A cubic through the nine given points exists since the vector space of ternary cubics has dimension ten. Cantat--Dolgachev [@CD12, Prop. 3.1 and proof, pp. 875–876] prove that blowing down a $(-1)$-curve on a @{term:def:coble-surface} with @{term:def:irreducible-closed-subset/irreducible} anti-bicanonical curve gives an index-two Halphen surface, using the disjoint-divisor argument; see @lem:coble_halphen_blowdown. We apply their argument in the labelled plane model. Blow up only the nine nodes other than $p_i$, writing
-$$
-Y_i=\Bl_{\{p_j:j\neq i\}}\PP^2,\qquad f_i=3H-\sum_{j\neq i}E_j=-K_{Y_i},\qquad f_i^2=0 .
-$$
-The @{term:def:strict-transform/strict-transforms} $Z'_i$ and $C'_i$ of $Z$ and $C_i$ have classes $2f_i$ and $f_i$. They have no common component: $Z$ is @{term:def:irreducible-closed-subset/irreducible}, so every component of $C_i$ meets it properly. Bézout and the double points of $Z$ give
-$$
-18=Z\cdot C_i
-\geq 2\sum_{j\neq i}\mult_{p_j}(C_i)+2\mult_{p_i}(C_i)
-\geq 18 .
-$$
-Equality holds throughout. Thus $C_i$ is smooth at each of the nine nodes, $p_i\notin C_i$, and there are no further plane intersections or residual tangencies. Consequently $Z'_i$ and $2C'_i$ are distinct effective members of $|2f_i|$ with disjoint supports: their intersection product is $Z'_i\cdot(2C'_i)=4f_i^2=0$, whereas effective divisors without a common component have nonnegative local intersection multiplicities. Their defining sections therefore generate a @{term:def:base-point-free-linear-system/base-point-free} pencil on $Y_i$. This is the index-two Halphen pencil identified for the classical Coble sextic in [@DZ99, §5.1]. Pulling it back to $S=\Bl_{p_i}Y_i$ gives a @{term:def:base-point-free-linear-system/base-point-free} pencil on $S$, so $f_i$, and hence its @{term:def:pullback-of-divisor/pullback} $F_i$, is @{term:def:nef-cone/nef} on every @{term:def:base-scheme/fibre}, without assuming $C_i$ @{term:def:irreducible-closed-subset/irreducible}. Finally $F_i^2=0$ and $F_i\cdot K_S=0$.
-
-(2) $F_i\cdot F_j=9-8=1$ for $i\neq j$, so $h_{ij}^2=0+2\cdot1+0=2$, and $h_{ij}\cdot K_S=0+0=0$. The coefficients at $E_i$ and $E_j$ are both $-1$, so it is @{term:def:saturation/primitive}. The sum of two @{term:def:nef-cone/nef-classes} is @{term:def:nef-cone/nef}. This is the condition in @def:coble-polarization-classes.
-
-(3) The line and exceptional classes on the blow-up are invariant under the coordinate changes, so they descend as relative Picard sections on $B$ by @lem:d2-unpolarised-family(3). The eleven classes in @lem:d2-local-system(2) are their @{term:def:pullback-of-divisor/pullbacks}. Their displayed integral combinations give the asserted @{term:def:transport-and-monodromy/flat-sections}, with $(\pi^*h_{ij})^2=2h_{ij}^2=4$.
-:::
-
-::: {.corollary #cor:d2b-labelled-period-image title="Transport and periods of the labelled degree-two family"}
-
-For the family of @lem:d2b-family-over-the-labelled-base write $H=R_{\gent}\cap\Orth^+(T_\Co)$.
-
-1. Its @{term:def:transport-and-monodromy/monodromy-group} is $\Gamma_\Co(B)$ and is contained in $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\Co,2}$.
-2. The @{term:def:period-map/period-map} of this family @{term:def:landing-factorization/lands-in} $D^+/\Gamma_{\Co,2}$ with $\Gamma_{\Co,2}=H$ and has open @{term:def:codomain-of-a-map/image}.
-:::
-
-::: {.proof}
-
-(1) The @{term:def:numerical-polarization} does not change the anti-invariant local system. The family defines a @{term:def:cells/morphism} to the actual polarized stack, so the @{term:def:codomain-of-a-map/image} inclusion also follows by @{term:def:pullback-of-local-system/pullback} of that local system. The @{term:conv:stable-subgroup/stable} containment is @thm:gamma-co-is-stable(1), and the second containment is @thm:gamma-co-is-the-stack-monodromy.
-
-(2) The marked @{term:def:period-map/period} of this family is that of its underlying unpolarized family. Its local lifts have open @{term:def:codomain-of-a-map/image} by @lem:d2a-period-map(3), and its transport lies in $H$ by (1). Quotienting these local @{term:def:codomain-of-a-map/images} by $H$ therefore gives an open @{term:def:codomain-of-a-map/image} in $D^+/H$. The smooth classical locus in this @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization is $D_{\mathrm{cl}}/H$ by @lem:d2-degree-two-base.
-:::
-
-::: {.lemma #lem:d2b-degree-two-family-carries-the-sign title="An equation-marked degree-two family realizes the sign"}
-
-Let $\widehat V$ consist of a labelled ten-nodal sextic with a nonzero defining polynomial. On it take the double cover with the multiplication section given by that polynomial and the @{term:def:numerical-polarization} $\tilde h_{ij}$ of @lem:d2b-family-over-the-labelled-base(3). Then the monodromy of its $T_\Co$ local system is the full @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} and in particular contains $-\id$.
-:::
-
-::: {.proof}
-The scalar-coordinate @{term:def:based-loop} of @prop:sign-is-a-loop-of-the-labelled-base acts as the deck sign. Forgetting the @{term:def:numerical-polarization} leaves the local system unchanged by @lem:d2b-forgets-to-d2a(1). The full @{term:def:codomain-of-a-map/image} on $\widehat V$ is proved in that proposition. The actual D2b stack contains this family and retains its covering @{term:def:endomorphism-monoid/involution}; its sign is also proved independently in @lem:d2b-sign-is-in-gamma-co-2.
-:::
-
 ::: {.lemma #lem:d2b-sign-is-in-gamma-co-2 title="$-\id_{T_\Co}$ lies in $\Gamma_{\Co,2}$"}
 
 Let $\Gamma_{\Co,2}$ be the universal anti-invariant @{term:def:transport-and-monodromy/monodromy-group} on $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ of @def:gamma-co-groups(5), with the relative Picard datum of @def:coble-family-degree-two. Then
@@ -270,6 +223,15 @@ The covering @{term:def:endomorphism-monoid/involution} is an automorphism of ev
 *Its action on $T_\Co$ is $-\id$.* By @lem:d2-local-system(2)--(3) the local system $\bM$ has @{term:def:stalk/fibre} $M=f^*H^2(S)$, spanned by the classes of $f^*H,f^*E_1,\dots,f^*E_{10}$ and @{term:def:saturation/primitive} in $H^2(X,\ZZ)$, and $\bT=\bM^{\perp\bV}$ has @{term:def:base-scheme/fibre} $T_\Co=M^{\perp}$. By @prop:coble-cover-marking, restated as @ex:marked-classical-coble-cover, the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $H^2(X,\ZZ)^\iota$ is $M$ and $\iota$ acts on $T_\Co$ by $-\id$; explicitly, for $x\in T_\Co$ and $y\in M$ one has $\iota x\cdot y=x\cdot\iota y=0$, so $\iota x\in T_\Co$, and then $x+\iota x\in H^2(X,\ZZ)^\iota\cap T_\Co=M\cap M^\perp=0$.
 
 The automorphism is a @{term:def:based-loop}, and the @{term:def:based-loop} acts as $-\id$. An automorphism of an object of a stack is an element of the inertia @{term:def:group/group} at that point, and the inertia @{term:def:group/group} of a topological stack maps to its fundamental @{term:def:group/group}: over the constant @{term:def:path-connectedness} at the point, with the automorphism as the endpoint identification, it gives the @{term:def:based-loop} $\omega_x(\gamma)$ of [@Noo05, Definition 17.2], whose action on a covering of stacks is computed in [@Noo05, §18.2, the paragraph before Lemma 18.14] as composition with $\gamma$; the @{term:def:transport-and-monodromy/monodromy-representation} of a local system on a topological stack is $\rho\colon\pi_1(X,x)\to\Aut(T)$ of @thm:monodromy-exact-sequence. A local system on a stack is a functor on its fundamental groupoid, so its @{term:def:transport-and-monodromy/monodromy-representation} assigns to this @{term:def:based-loop} the action of $\gamma$ on the @{term:def:base-scheme/fibre} (@def:geometric-monodromy, where the orbifold @{term:def:transport-and-monodromy/monodromy-group} is defined on the fundamental groupoid; the same principle is used in the proof of @thm:sign-is-isotropy, and @rmk:d2-marked-moduli-and-the-sign records the resulting gerbe structure for the @{term:def:marked-coble-cover/marked-coble-covers}). The same contribution is recorded for the local system of @{term:def:invariant_coinvariant_lattices/invariant-lattices} at @lem:coble-invariant-lattice-in-families(4), where an automorphism of an object acts on the @{term:def:base-scheme/fibre} and the @{term:def:transport-and-monodromy/monodromy-group} of the system on the stack contains its @{term:def:codomain-of-a-map/image}. With $\gamma=\iota$ that action is $-\id$ on $T_\Co$, so the @{term:def:codomain-of-a-map/image} of this @{term:def:based-loop} in $\Gamma_{\Co,2}$ is $-\id$.
+:::
+
+::: {.lemma #lem:d2b-degree-two-family-carries-the-sign title="An equation-marked degree-two family realizes the sign"}
+
+Let $\widehat V$ consist of a labelled ten-nodal sextic with a nonzero defining polynomial. On it take the double cover with the multiplication section given by that polynomial and the @{term:def:numerical-polarization} $\tilde h_{ij}$ of @lem:d2b-family-over-the-labelled-base(3). Then the monodromy of its $T_\Co$ local system is the full @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} and in particular contains $-\id$.
+:::
+
+::: {.proof}
+The scalar-coordinate @{term:def:based-loop} of @prop:sign-is-a-loop-of-the-labelled-base acts as the deck sign. Forgetting the @{term:def:numerical-polarization} leaves the local system unchanged by @lem:d2b-forgets-to-d2a(1). The full @{term:def:codomain-of-a-map/image} on $\widehat V$ is proved in that proposition. The actual D2b stack contains this family and retains its covering @{term:def:endomorphism-monoid/involution}; its sign is also proved independently in @lem:d2b-sign-is-in-gamma-co-2.
 :::
 
 ::: {.remark #rmk:d2b-sign-is-a-loop-of-a-family title="The loop is realised by a family over $\CC^*$"}

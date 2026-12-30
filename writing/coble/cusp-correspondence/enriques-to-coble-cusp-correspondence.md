@@ -241,22 +241,6 @@ The @{term:def:kernel-cokernel} of $\mathrm{res}$ and the line @{term:def:group-
 *$\Phi$ is well defined.* If $v' = \varphi v$ with $\varphi\in\widetilde\Orth^+(T_\Co)$, then $\eta(v') = \mathrm{Ext}(\varphi)\eta(v)$ with $\mathrm{Ext}(\varphi)\in\Gamma_\En$, so $\eta(v)$ and $\eta(v')$ lie in one $\Gamma_\En$-orbit.
 :::
 
-::: {.lemma #lem:monodromy-is-spinor-positive title="The monodromy of a family of Coble surfaces lies in $\Orth^+(T_\Co)$"}
-
-Let $\mathcal S\to B$ be a Coble family over a connected complex manifold with anti-invariant local system of @{term:def:stalk/fibre} $T_\Co$ (@def:coble-family-unpolarized). Choose the component $D^+\subset\bD(T_\Co)$ containing a marked @{term:def:period-map/period}. The @{term:def:codomain-of-a-map/image} of the monodromy on $T_\Co$ is contained in $\Orth^+(T_\Co)=\Theta_\bR(T_\Co)$.
-:::
-
-::: {.proof}
-
-@{term:def:transport-and-monodromy/initial-parallel-transport} is an isometry (@prop:local-system-of-lattices-monodromy). The @{term:def:period-map/period-map} on the connected universal cover of $B$ takes values in $D^+$. By equivariance (@eq-period-map-equivariance), a @{term:def:based-loop} takes a @{term:def:period-map/period} in $D^+$ to another point of $D^+$, hence its isometry @{term:def:group-orbit/preserves} that component.
-
-The component @{term:def:group-orbit/stabilizer}. The @{term:def:lattice/lattice} $T_\Co$ carries the weight-$2$ Hodge structure of its @{term:not:coble-ten-point-blowup/k3-double-cover}, with @{term:def:polarized-integral-vhs/hodge-numbers} $h^{2,0}=1$ --- a holomorphic $2$-form is anti-invariant under the non-symplectic @{term:def:endomorphism-monoid/involution} --- and $h^{1,1}=9$, the @{term:def:signature} being $(2,9)$ (@prop:coble-transcendental). So the case $h^{m,m}>0$ of @thm:period-domain-component-stabilizer applies with $m=1$ and $\epsilon=1$, and
-$$\Stab_{G_\bR}(D^+)=\Theta_\bR(T_\Co\otimes\bR).$$
-By @conv:spinor-positive-subgroup this is $\Orth^+(T_\Co)$, and $\rho(\gamma)$ lies there.
-
-For the unmarked stack the @{term:def:codomain-of-a-map/image} is all of $\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. In particular it contains a @{term:def:reflection-in-a-vector/reflection} in a vector $\delta$ of square $-2$. This @{term:def:reflection-in-a-vector/reflection} has determinant $-1$ and real spinor @{term:def:spinor-norm/norm} $[-\delta^2/2]=[1]$.
-:::
-
 ::: {.remark #rmk:coble-strong-lifting-group title="The group in the strong lifting"}
 
 The homomorphism $\mathrm{Ext}$ of @thm:coble-strong-lifting fixes $k$ and restricts on $\eta(T_\Co)$ to the given isometry of $T_\Co$. Its [domain]{.other-sense} is the @{term:conv:stable-subgroup/stable} positive @{term:def:group/group}. For a particular Coble family over a connected @{term:def:base-scheme/base} $B$, write $G_B$ for the @{term:def:codomain-of-a-map/image} of its anti-invariant monodromy in $\Orth^+(T_\Co)$ (@lem:monodromy-is-spinor-positive). The following criterion determines when all elements of $G_B$ admit such a lift.
@@ -313,18 +297,6 @@ $$s_\delta(x) - x = -\frac{2(x,\delta)}{(\delta,\delta)}\,\delta = (x,\delta)\,\
 Likewise, for $x\in L^\vee$ and $u,v\in L$, both $(x,u)$ and $(x,v)$ are integers, so
 $$\tau_{u,v}(x) - x = (x\cdot u)\,v - (x\cdot v)\,u \in L .$$
 Each generator therefore acts trivially on $A_L = L^\vee/L$, and $\rho$ is a homomorphism, so $\rho$ is trivial on the subgroup they generate.
-:::
-
-::: {.lemma #lem:coble-discriminant-actions-conjugate title="The two discriminant actions of an isometry of the K3 lattice"}
-
-Choose the ten-point plane presentation of @not:coble-ten-point-blowup for a @{term:def:coble-surface}. On its @{term:not:coble-ten-point-blowup/k3-double-cover} let $M=\generators{e_0,\dots,e_{10}}\cong\generators{2}\oplus\generators{-2}^{\oplus 10}$ be the @{term:def:invariant_coinvariant_lattices/invariant-lattice} in the resulting plane frame, and let $N\definedas M^{\perp\lkt}$ be its @{term:def:orthogonal-complement/orthogonal-complement} in $\lkt = \latII_{3,19}$, so that $N\cong T_\Co$ and $q_N\cong -q_M$ [@DK13, (3.6); @Nik80, Cor. 1.6.2]; in particular $M$ is @{term:def:primitive-embedding/primitive} in $\lkt$ and $A_M\cong(\ZZ/2)^{11}$. Since $\lkt$ is unimodular, the gluing subgroup of $M\oplus N$ is the graph of an isometry $\gamma\colon A_M\isoto A_N(-1)$ (@cor:lifting-unimodular). Let $g\in\Orth(\lkt)$ preserve $M$ and $N$, with $\psi\definedas\restrictionof{g}{M}$, $\varphi\definedas\restrictionof{g}{N}$ and $\bar\psi\definedas\rho_M(\psi)$, $\bar\varphi\definedas\rho_N(\varphi)$. Then
-$$\bar\varphi = \gamma\,\bar\psi\,\gamma^{-1}.$$
-A subgroup $G\subseteq\Orth(\lkt)$ preserving both summands therefore acts trivially on $A_N = A_{T_\Co}$ exactly when it acts trivially on $A_M$. In particular an isometry carrying $e_i$ to $e_j$ with $i\neq j$ moves the class of $\tfrac12 e_i$, and so acts nontrivially on $A_{T_\Co}$.
-:::
-
-::: {.proof}
-
-The isometry $g$ @{term:def:group-orbit/preserves} $M\oplus N$ and $\lkt$, hence @{term:def:group-orbit/preserves} the gluing subgroup, which is the graph $\theset{(x,\gamma x)\st x\in A_M}$ in $A_M\oplus A_N$. For $x\in A_M$ the class $(x,\gamma x)$ is in it, so $(\bar\psi x,\bar\varphi\gamma x)$ is in it as well, and the graph meets the @{term:def:injective-map/fibre} over $\bar\psi x$ in one point: $\bar\varphi\gamma x = \gamma\bar\psi x$. That is $\bar\varphi\circ\gamma = \gamma\circ\bar\psi$, the displayed identity. For the last claim, $\bar\psi$ sends $[e_i/2]$ to $[e_j/2]\neq[e_i/2]$, because $e_j-e_i$ has a coordinate equal to $1$ and so does not lie in $2M$.
 :::
 
 ::: {.corollary #cor:gamma-co-lifting-criterion title="What decides the lifting for the monodromy group"}

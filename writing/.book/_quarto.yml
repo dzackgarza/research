@@ -171,23 +171,27 @@ book:
         - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/comparison-of-the-arithmetic-groups.md
         - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-one-node-direct-projective-construction.md
         - coble/heegner-report/coble-heegner-research-report/coble-lattice-conventions.md
-        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md
-        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/generators-of-the-level-two-kernel.md
-        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/cusps-and-flag-incidence-of-the-stable-quotient.md
-        - coble/lattices-and-moduli/integral-line-and-plane-lifting.md
     - part: Moduli spaces and period domains
       chapters:
         - coble/lattices-and-moduli/moduli-construction/constructions-of-the-moduli-space.md
+        - coble/lattices-and-moduli/lattices/local-systems-on-quotient-stacks.md
         - coble/lattices-and-moduli/moduli-construction/the-two-coble-families.md
         - coble/lattices-and-moduli/moduli-construction/the-moduli-functor.md
+        - coble/lattices-and-moduli/marked-coble-covers-and-the-period-map.md
         - coble/lattices-and-moduli/moduli-construction/the-classical-substack.md
         - coble/lattices-and-moduli/moduli-construction/the-family-of-unpolarized-coble-surfaces.md
+        - coble/lattices-and-moduli/lattices/monodromy-groups.md
         - coble/lattices-and-moduli/moduli-construction/the-family-of-degree-two-polarized-coble-surfaces.md
         - coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.md
-        - coble/lattices-and-moduli/lattices/local-systems-on-quotient-stacks.md
-        - coble/lattices-and-moduli/lattices/monodromy-groups.md
+    - part: Integral cusp lifting and incidence
+      chapters:
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/generators-of-the-level-two-kernel.md
         - coble/lattices-and-moduli/lattices/cusps-of-the-degree-two-enriques-quotient.md
-        - coble/lattices-and-moduli/marked-coble-covers-and-the-period-map.md
+        - coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/cusps-and-flag-incidence-of-the-stable-quotient.md
+        - coble/computations/discriminant-form-descent.md
+        - coble/lattices-and-moduli/integral-line-and-plane-lifting.md
     - part: The cusp correspondence
       chapters:
         - coble/cusp-correspondence/cusp-diagram-calculations.md
@@ -210,7 +214,6 @@ book:
     - part: Computational methods
       chapters:
         - coble/computations/computational-toolchain-and-recipe.md
-        - coble/computations/discriminant-form-descent.md
     - part: Computed results
       chapters:
         - coble/computations/sterk-root-counts-and-computed-chambers.md
@@ -227,7 +230,6 @@ book:
         - coble/heegner-report/coble-heegner-research-report.md
         - coble/heegner-report/coble-heegner-research-report/the-aegs-framework.md
         - coble/heegner-report/coble-heegner-research-report/direct-moduli-functors-arithmetic-groups-and-period-spaces.md
-        - coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.md
         - coble/heegner-report/coble-heegner-research-report/reflection-theory-and-coxeter-data.md
         - coble/heegner-report/coble-heegner-research-report/integral-affine-structures-dlt-quotients-and-stable-models.md
         - coble/heegner-report/coble-heegner-research-report/fans-semifans-and-semitoroidal-compactifications.md

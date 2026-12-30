@@ -60,22 +60,6 @@ K3 @{term:def:hsd-period-domain/period} space (@lem:fen2_normalization) give a c
 this inverse question.
 :::
 
-::: {.proposition #prop:coble-cover-root-gerbe title="The Coble-cover gerbe over families of branch pairs"}
-
-Work over locally Noetherian @{term:def:calculus-integrable/complex-schemes}. Let $(f:S\to B,C)$ be a branch-pair family of @def:coble-branch-pair. Consider the cover groupoid of @def:coble-moduli-functor over this pair. Over $(S,C)$ the category of double covers with this branch divisor and the deck @{term:def:endomorphism-monoid/involution} is the category of square roots of the line bundle
-$$
-J=f_*(\omega_{S/B}^{\otimes2}(C))
-$$
-on $B$. The forgetful map to the pair stack is a $\mu_2$-gerbe. Its rigidification by the deck subgroup is the pair stack.
-:::
-
-::: {.proof}
-
-The line bundle $\omega_{S/B}^{\otimes2}(C)$ is trivial on every @{term:def:base-scheme/geometric-fibre}. For a rational surface the higher cohomology of the structure sheaf vanishes. Proper @{term:def:flat-morphism/flat} cohomology and @{term:def:base-scheme/base-change} consequently make $J$ an @{term:def:finite-locally-free-module/invertible-sheaf} compatible with @{term:def:base-scheme/base-change}, and @{term:def:relative-evaluation/evaluation} $f^*J\to\omega_{S/B}^{\otimes2}(C)$ is an @{term:def:isomorphism-of-objects/isomorphism}, checked on @{term:def:base-scheme/fibres}. The same argument gives $f_*\OO_S=\OO_B$ universally.
-
-A double cover branched at $C$ is specified by a line bundle $L$ with an @{term:def:isomorphism-of-objects/isomorphism} $L^{\otimes2}\cong\OO_S(C)$: its algebra is $\OO_S\oplus L^{-1}$ with multiplication given by the [canonical]{.other-sense} section of $\OO_S(C)$. On the @{term:def:base-scheme/geometric-fibres} of the Coble family $L_b\cong\omega_{S_b}^{-1}$, by torsion-freeness of the Picard @{term:def:group/group} of the rational surface. Applying the same @{term:def:relative-evaluation/evaluation} argument to $L\otimes\omega_{S/B}$ gives $L=\omega_{S/B}^{-1}\otimes f^*M$ for an @{term:def:finite-locally-free-module/invertible-sheaf} $M$ on $B$. The square-root @{term:def:isomorphism-of-objects/isomorphism} is equivalent to $M^{\otimes2}\cong J$, since @{term:def:pullback-of-divisor/pullback} is @{term:def:faithful-functor/fully-faithful} on line bundles by $f_*\OO_S=\OO_B$. The @{term:def:equivalence-of-objects} respects arrows and arbitrary @{term:def:base-scheme/base-change} in the stated category. Square roots exist locally in the étale topology and their relative automorphisms are precisely multiplication by $\mu_2$; these are the deck automorphisms. Every @{term:def:isomorphism-of-objects/isomorphism} of branch pairs lifts étale locally because the corresponding square roots are locally isomorphic, and any two such lifts differ by a unique deck transformation. Thus after quotienting the @{term:def:isomorphism-of-objects/isomorphism} sheaves by the central deck subgroup, the resulting functor is @{term:def:faithful-functor/fully-faithful} and locally essentially surjective. Stackification gives the branch-pair stack; this is the rigidification by that subgroup.
-:::
-
 The proof also explains the fibrewise-trivial line bundle and base-change arguments used in @lem:enriques-partial-compactification-stack and @prop:coble-cover-fppf-stackification.
 
 ::: {.remark #rmk:coble-relative-branch-locus title="The relative branch locus as a Fitting subscheme"}

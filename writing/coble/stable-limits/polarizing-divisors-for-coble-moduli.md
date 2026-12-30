@@ -4,132 +4,7 @@ A @{term:def:ksba-compactification/ksba-compactification} of a moduli space of K
 In the [sources]{.other-sense} the divisor is a *[canonical]{.other-sense} choice*: a rational section of the [projective]{.other-sense} bundle of a relatively big and @{term:def:nef-cone/nef} line bundle over the moduli stack, equivalently an @{term:def:ample-line-bundle} divisor on the generic surface [@AE23, Def. 6.1, arXiv v3 p. 16], or an algebraically varying big and @{term:def:nef-cone/nef} divisor defined over a Zariski dense subset of the moduli space [@AEH24, Def. 3.3, arXiv v2 p. 8].
 A polarized object retains a chosen @{term:def:ample-line-bundle/ample-line-bundle} or class, and its automorphisms preserve that choice. A divisor assigned canonically to an unpolarized object is preserved by every automorphism of that object.
 
-## The surface and its automorphisms
-
-::: {.notation #not:coble-polarizing-setting title="The surface, its K3 cover and the level-two group" defines="$\bar C$; s-co|$S_\Co$; e-0|$e_0$; lambda|$\Lambda$; x-a|$x_A$; c-lambda|$\mathcal C_\Lambda$; level-two group; gamma-2|$\Gamma_2$"}
-
-On this page $S = \Bl_{p_1,\dots,p_{10}}\PP^2$, the classes $H, E_1,\dots,E_{10}$ and the @{term:not:coble-ten-point-blowup/k3-double-cover} $f\colon X\to S$ are as in @not:coble-ten-point-blowup, where $p_1,\dots,p_{10}$ are the nodes of an @{term:def:irreducible-closed-subset/irreducible} rational plane sextic $B$ [@DK13, §3, arXiv v1 p. 5].
-The curve $C\iscontainedin S$ is the @{term:def:strict-transform/proper-transform} of $B$. It is the only member of $\abs{-2K_S}$, it is a smooth rational curve, and $C = -2K_S$ in $\Pic(S)$, so $C^2 = -4$ (@lem:coble-boundary-self-intersection, @prop:canonical-perp-is-e10).
-The @{term:def:endomorphism-monoid/involution} $\sigma$ is the covering @{term:def:endomorphism-monoid/involution} of $f$, and $\bar C\definedas f^{-1}(C)$ is its fixed curve, a $(-2)$-curve with $f^*C = 2\bar C$ (@prop:coble-k3-cover).
-The @{term:def:lattice/lattice} $S_\Co\definedas f^*\Pic(S)$ is the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $H^2(X,\ZZ)^{\sigma}$, it is isometric to $\latI_{1,10}(2)$, and $T_\Co$ is its @{term:def:orthogonal-complement/orthogonal-complement} in $H^2(X,\ZZ)$ (@prop:coble-invariant-lattice; [@DK13, (3.7), arXiv v1 p. 5]).
-Put $e_0\definedas f^*H$.
-
-Put $\Lambda\definedas K_S^{\perp}\iscontainedin\Pic(S)$.
-Then $\Pic(S) = \ZZ K_S\perp\Lambda$ and $\Lambda\cong E_{10}$ (@prop:canonical-perp-is-e10 and its proof).
-For an @{term:def:ample-line-bundle/ample-class} $A$ on $S$ put $x_A\definedas A+(A\cdot K_S)K_S$. Then $x_A\cdot K_S = 0$ and $x_A^2 = A^2+(A\cdot K_S)^2>0$, because $K_S^2=-1$.
-Let $\mathcal C_\Lambda$ be the connected component of $\theset{x\in\Lambda\tensor\RR\st x^2>0}$ that contains the classes $x_A$. The @{term:def:ample-cone} of $S$ is connected, so there is one such component.
-The @{term:not:coble-polarizing-setting/level-two-group} of $\Lambda$ is
-$$
-\Gamma_2\definedas\theset{g\in\Orth(\Lambda)\st g(\mathcal C_\Lambda)=\mathcal C_\Lambda,\ g(x)-x\in 2\Lambda\ \text{for all } x\in\Lambda}.
-$$
-:::
-
-::: {.definition #def:picard-general-coble title="Picard-general Coble surface" defines="Picard-general"}
-
-The surface $S$ of @not:coble-polarizing-setting is @{term:def:picard-general-coble} if $\Pic(X) = f^*\Pic(S)$.
-:::
-
-@{term:def:picard-general-coble} surfaces exist, and their @{term:def:period-map/periods} are dense.
-The @{term:def:period-map/periods} of the surfaces $X$ fill an open subset of $\bD(T_\Co)/\Orth(T_\Co)$ [@DK13, Prop. 3.2, arXiv v1 p. 5].
-The @{term:def:lattice/lattice} $S_\Co$ is @{term:def:saturation/primitive}, so $\Pic(X)\neq S_\Co$ exactly when the @{term:def:period-map/period} of $X$ is @{term:def:orthogonal-complement/orthogonal} to a nonzero vector of $T_\Co$, and the @{term:def:period-map/periods} with that property form a countable union of proper @{term:def:closed-analytic-subset/closed-analytic-subsets} of $\bD(T_\Co)$.
-
-::: {.lemma #lem:coble-k3-negative-curves title="Curves of negative square on the K3 cover, and the classes orthogonal to the canonical class"}
-
-Let $S$ be @{term:def:picard-general-coble}.
-
-1. An @{term:def:irreducible-closed-subset/irreducible} curve $D\iscontainedin X$ with $D^2<0$ is $\bar C$ or $f^*E$ for a $(-1)$-curve $E\iscontainedin S$.
-2. For every $(-1)$-curve $E\iscontainedin S$ and every $x\in\mathcal C_\Lambda$ one has $x\cdot E>0$.
-3. For every $x\in\mathcal C_\Lambda$ the class $f^*x$ is @{term:def:nef-cone/nef} with $(f^*x)^2>0$, and $\bar C$ is the only @{term:def:irreducible-closed-subset/irreducible} curve $D$ with $f^*x\cdot D = 0$.
-4. $S$ has no $(-2)$-curve.
-:::
-
-::: {.proof}
-
-(1) By @{term:not:divisor-adjunction/adjunction} on the @{term:def:k3-surface/k3-surface} $X$, $D^2 = 2p_a(D)-2\ge-2$, so $D$ is a $(-2)$-curve.
-Its class lies in $\Pic(X) = f^*\Pic(S)$, on which $\sigma$ acts trivially, so $\sigma(D)$ and $D$ have the same class, $D\cdot\sigma(D) = D^2<0$, and $\sigma(D) = D$.
-If $\sigma$ is the identity on $D$ then $D$ lies in the fixed locus of $\sigma$, and $D=\bar C$.
-Otherwise put $E\definedas f(D)$. Then $f^{-1}(E) = D\cup\sigma(D) = D$, and $f$ is unramified at the generic point of $D$, so $f^*E = D$ and $2E^2 = (f^*E)^2 = -2$, that is $E^2=-1$.
-The curve $E$ is @{term:def:irreducible-closed-subset/irreducible} and is not $C$, so $K_S\cdot E = -\tfrac12 C\cdot E\le0$. @{term:not:divisor-adjunction/initial-adjunction} on $S$ gives $2p_a(E)-2 = -1+K_S\cdot E$, so $K_S\cdot E$ is [odd]{.other-sense} and at least $-1$; hence $K_S\cdot E=-1$ and $p_a(E)=0$. So $E$ is a $(-1)$-curve.
-
-(2) Put $E'\definedas E-K_S$. Then $E'\cdot K_S = -1+1 = 0$, so $E'\in\Lambda$, and $E'^2 = -1+2-1 = 0$. The class $E'$ is not zero, because $E$ is effective and $K_S$ is not.
-For $x\in\Lambda\tensor\RR$ one has $x\cdot E = x\cdot E'$.
-The @{term:def:lattice/lattice} $\Lambda$ has @{term:def:signature} $(1,9)$, so no vector of positive square is @{term:def:orthogonal-complement/orthogonal} to a nonzero @{term:def:isotropic-subspace/isotropic-vector}: the form would be @{term:def:calculus-real-positivity} on their span, of dimension $2$, and that span would meet a @{term:def:definiteness/negative-definite} subspace of dimension $9$.
-So $x\mapsto x\cdot E'$ has no zero on the connected set $\mathcal C_\Lambda$.
-At $x_A$ its value is $A\cdot E+(A\cdot K_S)(K_S\cdot E) = A\cdot E+\tfrac12A\cdot C>0$.
-
-(3) One has $f^*x\cdot\bar C = x\cdot C = -2x\cdot K_S = 0$ and $f^*x\cdot f^*E = 2x\cdot E>0$ by (2), and $(f^*x)^2 = 2x^2>0$.
-The class $f^*A$ is @{term:def:ample-line-bundle} and $f^*x_A\cdot f^*A = 2(A^2+(A\cdot K_S)^2)>0$, so $f^*x_A$ lies in the component $\mathcal C_S$ of the @{term:not:reflection-groups-sign-convention/positive-cone} of $\Pic(X)\tensor\RR$ that contains the @{term:def:ample-cone} (@lem:k3-positive-cone-component); $f^*\mathcal C_\Lambda$ is connected, so it lies in $\mathcal C_S$.
-A class of $\mathcal C_S$ that is nonnegative on every $(-2)$-curve is @{term:def:nef-cone/nef} (see [@AE22, §4D, arXiv v2 p. 17]), and by (1) the $(-2)$-curves are $\bar C$ and the curves $f^*E$. So $f^*x$ is @{term:def:nef-cone/nef}.
-If $D$ is @{term:def:irreducible-closed-subset/irreducible} with $f^*x\cdot D=0$, then $D^2<0$ by the Hodge [index]{.other-sense} theorem, and by (1) and the two @{term:def:intersection-number-divisor-curve/intersection-numbers} $D=\bar C$.
-
-(4) Let $G\iscontainedin S$ be a $(-2)$-curve. Then $G\neq C$ and $K_S\cdot G = 0$, so $G\cdot C = 0$ and $f$ is unramified over $G\cong\PP^1$. So $f^{-1}(G)$ is a disjoint union of two curves that $\sigma$ exchanges, each of square $-2$. By the proof of (1) every @{term:def:irreducible-closed-subset/irreducible} curve of negative square on $X$ is preserved by $\sigma$, which is a contradiction.
-:::
-
-::: {.lemma #lem:coble-hodge-isometries title="The Hodge isometries of the transcendental lattice"}
-
-Let $S$ be @{term:def:picard-general-coble}. Then the @{term:def:group/group} $G_X$ of Hodge isometries of $T_X = T_\Co$ (@not:k3-automorphism-data) is $\theset{\pm\id}$, and $\sigma_*$ acts on $T_X$ as $-\id$.
-:::
-
-::: {.proof}
-
-Let $g\in G_X$ and let $\omega$ span $H^{2,0}(X)$.
-The isometry $g$ @{term:def:group-orbit/preserves} the real plane $(H^{2,0}\oplus H^{0,2})\intersect(T_X\tensor\RR)$, on which the form is @{term:def:definiteness/positive-definite}, and its @{term:def:orthogonal-complement/orthogonal-complement} in $T_X\tensor\RR$, on which the form is @{term:def:definiteness/negative-definite}. So $g$ lies in a compact @{term:def:group/group} and in the discrete @{term:def:group/group} $\Orth(T_X)$, and has finite order.
-Let $g\omega = \zeta\omega$, with $\zeta$ a @{term:def:primitive-root-of-unity/primitive} $m$-th root of unity, and let $K\iscontainedin T_X\tensor\QQ$ be the @{term:def:kernel-cokernel} of $\Phi_m(g)$, for $\Phi_m$ the $m$-th cyclotomic polynomial.
-Eigenvectors of an isometry for the eigenvalues $\mu,\mu'$ are @{term:def:orthogonal-complement/orthogonal} unless $\mu\mu'=1$, so the sum $K'$ of the @{term:def:kernel-cokernel/kernels} of the other cyclotomic factors is @{term:def:orthogonal-complement/orthogonal} to $K$ and to $\omega$.
-The integral classes of $K'$ are then of type $(1,1)$, so they lie in $\Pic(X)\intersect T_X = 0$.
-Hence $K = T_X\tensor\QQ$, the [characteristic]{.other-sense} polynomial of $g$ is a power of $\Phi_m$, and $\varphi(m)$ divides $\rank T_X = 11$.
-Since $\varphi(m)$ is [even]{.other-sense} for $m>2$, this gives $m\in\theset{1,2}$ and $g=\pm\id$.
-
-The @{term:def:endomorphism-monoid/involution} $\sigma_*$ has @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S_\Co$ (@prop:coble-invariant-lattice), which meets $T_X$ in $0$. So $\sigma_*$ has no nonzero fixed vector in $T_X$, and it is $-\id$ there.
-:::
-
-::: {.proposition #prop:coble-automorphisms title="The automorphism groups of a Picard-general Coble surface and of its K3 cover"}
-
-Let $S$ be @{term:def:picard-general-coble}, and identify $\Pic(X)$ with $\Pic(S)(2) = (\ZZ K_S\perp\Lambda)(2)$ through $f^*$.
-
-1. The map $\varphi\mapsto\varphi_*|_{\Pic(X)}$ has @{term:def:kernel-cokernel} $\theset{\id,\sigma}$, and its @{term:def:codomain-of-a-map/image} is the @{term:def:group/group} $A_1 = P_S\intersect\widetilde\Orth(\Pic(X))$ of @cor:k3-aut-projection-kernels. So $\Aut(X)\cong A_1\times\generators{\sigma}$.
-2. $A_1 = \theset{\id_{\ZZ K_S}\perp g\st g\in\Gamma_2}$.
-3. Every automorphism of $X$ @{term:def:commutative-diagram/commutes} with $\sigma$, and $\Aut(S)\cong\Aut(X)/\generators{\sigma}\cong\Gamma_2$. The @{term:def:group/group} $\Aut(S)$ fixes $K_S$ and acts on $\Lambda$ through $\Gamma_2$.
-4. $\Gamma_2$ has finite @{term:def:index} in $\Orth(\Lambda)$.
-:::
-
-::: {.proof}
-
-For the @{term:def:unnodal-coble-point-set/unnodal-coble-surfaces} the inclusion $\Aut(S)\supseteq W_{10}(2)$, with $W_{10}(2)$ the subgroup of the @{term:def:weyl-group} of $E_{10}$ that acts trivially on $E_{10}/2E_{10}$, is [@CD12, Thm. 3.5, arXiv v2 p. 20], and the equality for a general surface is stated in [@CD12, Remark after the proof of Thm. 3.5, arXiv v2 p. 24].
-
-
-(1) By @thm:k3-aut-fibre-product, $\varphi\mapsto(\varphi_*|_{\Pic(X)},\varphi_*|_{T_X})$ is an @{term:def:isomorphism-of-objects/isomorphism} from $\Aut(X)$ onto the @{term:def:base-scheme/fibre-product} $P_S\times_QG_X$.
-By @lem:coble-hodge-isometries, $G_X=\theset{\pm\id}$. The @{term:def:group/group} $A_{T_X}$ is $2$-elementary, so $-\id$ acts trivially on it and $b(\pm\id)=1$.
-The @{term:def:base-scheme/fibre-product} is therefore $\ker a\times\theset{\pm\id} = A_1\times\theset{\pm\id}$, and $\sigma$ is the element $(\id,-\id)$ by @lem:coble-hodge-isometries.
-
-(2) *The inclusion $\supseteq$.* Let $g'\in\Gamma_2$ and $g\definedas\id_{\ZZ K_S}\perp g'$.
-The @{term:def:metric-dual/dual-lattice} of $\Pic(X) = \Pic(S)(2)$ is $\tfrac12\Pic(X)$, so $A_{\Pic(X)}\cong\Pic(S)/2\Pic(S)$, and $g$ acts trivially on it. So $g\in\widetilde\Orth(\Pic(X))$.
-It remains to show that $g$ @{term:def:group-orbit/preserves} $\Amp(X)$.
-Let $\Delta$ be the set of classes of square $-2$ in $\Pic(X)$. A *chamber* is a connected component of the complement in $\mathcal C_S$ of the hyperplanes $\delta^{\perp}$, $\delta\in\Delta$, and $\Amp(X)$ is a chamber (@cons:chamber-cone).
-For $\delta\in\Delta$, Riemann--Roch on the @{term:def:k3-surface/k3-surface} gives $\chi(\OO_X(\delta))=2+\delta^2/2=1$; Serre duality implies $h^0(\delta)+h^0(-\delta)\ge1$. Both signs cannot be effective because an @{term:def:ample-line-bundle/ample-class} pairs strictly positively with any nonzero effective divisor. Thus exactly one sign is effective.
-
-Let $x\in\mathcal C_\Lambda$ and $p\definedas f^*x$.
-By @lem:coble-k3-negative-curves(3), $p$ is @{term:def:nef-cone/nef} of positive square and $\bar C$ is the only @{term:def:irreducible-closed-subset/irreducible} curve @{term:def:orthogonal-complement/orthogonal} to $p$. If an @{term:def:effective-irreducible-root/effective-root} $\delta\in\Delta$ satisfies $\delta\cdot p=0$, take any effective representative $D=\sum_i m_iD_i$, with distinct @{term:def:irreducible-closed-subset/irreducible} curves $D_i$ and positive integer multiplicities $m_i$. Nefness gives $p\cdot D_i\ge0$ for all $i$, and $\sum_i m_i(p\cdot D_i)=0$ forces each summand to vanish. The Hodge [index]{.other-sense} theorem gives $D_i^2<0$ because $p^2>0$ and the class of each $D_i$ is nonzero (it pairs positively with an @{term:def:ample-line-bundle/ample-class}). @lem:coble-k3-negative-curves(3) then forces every $D_i$ to be $\bar C$. Thus $D=m\bar C$, and $-2=D^2=-2m^2$ gives $m=1$. Thus $\bar C$ is the only @{term:def:effective-irreducible-root/effective-root} @{term:def:orthogonal-complement/orthogonal} to $p$.
-Only finitely many classes of $\Delta$ are @{term:def:orthogonal-complement/orthogonal} to a point of a compact neighbourhood $V$ of $p$ in $\mathcal C_S$: for $y\in V$ the form $N_y(v)\definedas 2(v\cdot y)^2/y^2-v^2$ is @{term:def:definiteness/positive-definite} and depends continuously on $y$, and a class $\delta\in\Delta$ with $\delta\cdot y=0$ has $N_y(\delta)=2$, so these classes lie in a bounded subset of the @{term:def:lattice/lattice}.
-So $p$ has a convex open neighbourhood $U_p\iscontainedin\mathcal C_S$ that meets no hyperplane $\delta^{\perp}$, $\delta\in\Delta$, other than $\bar C^{\perp}$.
-The half $U_p^+\definedas\theset{y\in U_p\st y\cdot\bar C>0}$ is convex and meets no hyperplane, so it lies in one chamber. For an @{term:def:ample-line-bundle/ample-class} $A'$ and small $t>0$ the class $p+tA'$ is @{term:def:ample-line-bundle} and lies in $U_p^+$. So $U_p^+\iscontainedin\Amp(X)$.
-
-The class $p'\definedas g(p) = f^*(g'x)$ is of the same kind, because $g'x\in\mathcal C_\Lambda$. So $g$ @{term:def:group-orbit/preserves} $\mathcal C_S$, it permutes the classes of $\Delta$, and it permutes the chambers.
-Since $g$ fixes the class $\bar C = -f^*K_S$, the set $g(U_p^+)$ consists of classes that are positive on $\bar C$, and it contains points of $U_{p'}$; so it meets $U_{p'}^+\iscontainedin\Amp(X)$.
-The chamber $g(\Amp(X))$ contains $g(U_p^+)$, so it meets $\Amp(X)$, and $g(\Amp(X))=\Amp(X)$, that is $g\in P_S$.
-
-*The inclusion $\iscontainedin$.* Let $s\in A_1$, and let $\varphi\in\Aut(X)$ be the automorphism with $\varphi_* = s\perp\id_{T_X}$.
-Then $\varphi_*$ @{term:def:commutative-diagram/commutes} with $\sigma_*$, so $\varphi$ @{term:def:commutative-diagram/commutes} with $\sigma$ by (1), and $\varphi$ @{term:def:group-orbit/preserves} the fixed curve $\bar C$.
-So $s$ fixes $f^*K_S = -\bar C$, and $s = \id_{\ZZ K_S}\perp s'$ with $s'\in\Orth(\Lambda)$.
-The @{term:def:group/group} $P_S$ @{term:def:group-orbit/preserves} $\mathcal C_S$ (@lem:k3-positive-cone-component), and $f^*\mathcal C_\Lambda$ is the set of classes of $\mathcal C_S$ @{term:def:orthogonal-complement/orthogonal} to $\bar C$; so $s'(\mathcal C_\Lambda)=\mathcal C_\Lambda$.
-Since $s$ acts trivially on $\Pic(S)/2\Pic(S)$ and $\Lambda$ is a direct summand of $\Pic(S)$, $s'$ acts trivially on $\Lambda/2\Lambda$. So $s'\in\Gamma_2$.
-
-(3) By (1) the element $\sigma_*$ is central, and $\varphi\mapsto\varphi_*$ is @{term:def:injective-map/injective}, so every $\varphi\in\Aut(X)$ @{term:def:commutative-diagram/commutes} with $\sigma$ and descends to $S = X/\sigma$. An automorphism of $X$ over $S$ is $\id$ or $\sigma$.
-An automorphism $\psi$ of $S$ @{term:def:group-orbit/preserves} $C$, the only member of $\abs{-2K_S}$. The cover $f$ is defined by the line bundle $\OO_S(-K_S)$ and a section of its square with zero locus $C$ (@prop:coble-k3-cover), and $\psi$ carries these data to themselves up to a scalar on the section; so $\psi$ lifts to $X$.
-Hence $\Aut(S)\cong\Aut(X)/\generators{\sigma}\cong A_1$, and the action on $\Pic(S)$ is the one in (2), because $f^*\psi_* = \varphi_*f^*$ for a lift $\varphi$ of $\psi$.
-
-(4) The @{term:def:kernel-cokernel} of $\Orth(\Lambda)\to\mathrm{GL}(\Lambda/2\Lambda)$ has finite @{term:def:index}, and the subgroup of $\Orth(\Lambda)$ that @{term:def:group-orbit/preserves} $\mathcal C_\Lambda$ has @{term:def:index} $2$. $\Gamma_2$ is their intersection.
-:::
+We use @not:coble-polarizing-setting and the automorphism calculation of @prop:coble-automorphisms.
 
 ::: {.lemma #lem:finite-index-no-finite-orbit title="A subgroup of finite index has no nonzero vector with a finite orbit"}
 
@@ -584,7 +459,6 @@ Orthogonality of $A$ gives all the remaining displayed intersection identities. 
 
 :::
 
-
 ::: {.remark #rmk:cusp2-two-a7-action-obstruction title="The root action does not preserve the two-$A_7$ contraction"}
 [Even]{.other-sense} under the common-resolution and effective-root hypotheses of @prop:cusp2-two-a7-cover-model, that numerical candidate is not a component-preserving equivariant model for the prescribed root action. @{term:def:reflection-in-a-vector/initial-reflection} in the middle root sends the outer class $E_7$ to $E_7+E_8$. Its @{term:def:codomain-of-a-map/image} modulo the span of the discarded side chains is the nonzero class of $\bar E$. The standard prescribed composite sends the same outer class to $-(E_8+E_9)$, whose @{term:def:codomain-of-a-map/image} is likewise nonzero. Under the alternative sign convention it would negate the retained effective $\bar E$, impossible against its positive @{term:def:numerical-polarization/polarization} @{term:def:numerical-polarization/degree}. Thus the contraction @{term:def:kernel-cokernel} is not preserved.
 
@@ -600,7 +474,6 @@ Start with one marked normal conductor curve $(\Gamma,D)$. Ampleness and @{term:
 
 Each gluing @{term:def:isomorphism-of-objects/isomorphism} between two marked components is a torsor under one of these finite @{term:def:group/groups}, so all individual gluing-isomorphism @{term:def:scheme-as-lrs/schemes} are finite. Taking the product over the finite graph, and then taking the conductor @{term:def:pullback-square/pushout}, leaves finitely many @{term:def:isomorphism-of-objects/isomorphism} classes of full @{term:def:ksba-compactification/stable-pairs}: the specified conductor identifications determine at most one such @{term:def:pullback-square/pushout}. Separately, a normalized polarized component has @{term:def:ample-line-bundle} log-canonical divisor and therefore finite @{term:def:endomorphism-monoid/automorphism-group}, so it admits only finitely many prescribed @{term:def:endomorphism-monoid/involutions}. For the cusp-41 self-gluing example (`computations/reports/coble_650-gluing-rigidity.py`), a Type II flip has precisely three fixed-point-free two-torsion translations.
 :::
-
 
 ::: {.proposition #prop:coble-typeii-stable-four-point-conductor title="Stable positive-degree single-rectangle conductors"}
 Let $V$ be a smooth anticanonical surface with an integral smooth [elliptic]{.other-sense} curve $E\in|-K_V|$, a big @{term:def:nef-cone/nef} $\QQ$-Cartier divisor $H$, and an @{term:def:endomorphism-monoid/involution} preserving both with finite fixed locus and four fixed points on $E$. Contract the $H$-null curves, and then form the Enriques quotient, or perform these operations in the opposite order. If $H\cdot E>0$, the contraction is an @{term:def:isomorphism-of-objects/isomorphism} around each of the four points: their $A_1$ singularities on the normalized @{term:conv:stable-subgroup/stable} quotient, the rational conductor, its four branch points, and its [elliptic]{.other-sense} double-cover modulus survive unchanged. In a two-end single rectangle the two $H\!\mid_E$ [degrees]{.other-sense} have the same sign, so exactly one end cannot collapse while the other survives.
@@ -659,7 +532,6 @@ Subtracting it from the preceding equality gives
 $\operatorname{Ram}(f^\nu)+D_X=0$ there. Both divisors are effective, so neither a ramification divisor nor a conductor component occurs above $U$. Purity of the branch locus [@stacks-0BMB, Lemma 58.21.4] then makes the finite normal cover étale over $U$: the @{term:def:codomain-of-a-map/target} is [regular]{.other-sense} and the map is unramified in codimension one. The @{term:def:codomain-of-a-map/source} is already normal over $U$, since the reduced conductor is absent.
 :::
 
-
 ::: {.proposition #prop:coble-fixed-j-resolved-constant-family title="The elliptic modulus is constant on a resolved-constant Type II family"}
 Use the common weighted model of @thm:coble-weighted-model-over-graph. Let $B$ be an @{term:def:irreducible-closed-subset/irreducible} graph family whose contracted special @{term:def:base-scheme/fibres} lie in the Type II retained-conductor stratum, and suppose that the resolved reduction $\phi_0$ is constant on $B$, with normalized central resolved pair $F_0$. Then:
 1. the contracted Baily--Borel [elliptic]{.other-sense} modulus is constant;
@@ -684,7 +556,6 @@ Here $R_0$ is the genus-eight fixed curve of the resolved del Pezzo @{term:def:e
 
 For each $b\in B$, a local branch of a hyperplane section through a point above $b$ on the common weighted model supplies a generic-$U$ trait. Its resolved central pair is $F_0$, so the contracted Baily--Borel modulus belongs to the finite set just obtained. The Baily--Borel map followed by the [elliptic]{.other-sense} $j$-map is algebraic on the Type II boundary; its @{term:def:codomain-of-a-map/image} on @{term:def:irreducible-closed-subset/irreducible} $B$ is @{term:def:irreducible-closed-subset/irreducible} and finite, hence one point. This proves constancy. Constructibility of the Type II and component/conductor strata allows a further shrink to one cusp class and fixed combinatorics. Choose a representative rational @{term:def:isotropic-subspace/isotropic} plane $J$ for that class.
 :::
-
 
 ::: {.theorem #thm:coble-extra-node-normalized-limits title="Extra-node normalized stable limits"}
 For the explicit fixed-node pencil defined below, the resolved and contracted normalized central @{term:def:ksba-compactification/stable-pairs} are $F_{\mathrm{res}}$ and $F_{\mathrm{con}}$, with the component counts, singularities, conductors and log divisors given below. Both are single-component normal pairs with empty conductor. The two coefficient families of relative log @{term:def:mmp-singularities/canonical} section rings commute with arbitrary @{term:def:base-scheme/base-change}. The normalized graph @{term:def:base-scheme/fibre} over the point of $Y_{\mathrm{res}}$ determined by $F_{\mathrm{res}}$ is finite.
@@ -923,7 +794,6 @@ Let $y\in Y_{\rm res}$ be the normalized point determined by the @{term:def:clos
 The coordinate calculations are in `computations/reports/coble_650-fixed-pencil-first.py`, `coble_650-fixed-pencil-charts.py`, and their `-run.txt` transcripts.
 :::
 
-
 ::: {.proposition #prop:extra-node-reverse-fibre title="The reverse normalized fibre at the extra-node endpoint"}
 Use $F_{\rm con}=(Z_c,\varepsilon\bar W)$ from @thm:coble-extra-node-normalized-limits and its normalized coarse class $z\in Y_{\rm con}$. Then $\pi_1^{-1}(z)$ is finite. Every generic-$U$ contracted @{term:def:ksba-compactification/stable} trait whose @{term:def:closed-subset/closed} pair is $F_{\rm con}$ admits a simultaneous Wahl extraction whose resolved @{term:def:ksba-compactification/stable} @{term:def:closed-subset/closed} pair is $F_{\rm res}$ with its marking.
 :::
@@ -992,7 +862,6 @@ Thus @thm:coble-extra-node-normalized-limits and the reverse family constructed 
 
 The fixed-node pencil has the normal central quotient constructed in @thm:coble-extra-node-normalized-limits. Its central @{term:def:base-scheme/fibre} is therefore not a union $F_0\cup C$ of two surface components. A smoothing of the node has a different local equation and need not have this central quotient.
 
-
 ::: {.proposition #prop:coble-quarter-ade-normalized-fibres title="Finite normalized fibres with one $\frac14(1,1)$ singularity and Du Val singularities elsewhere"}
 Let $z$ be a @{term:def:closed-subset/closed} point of $Y_{\rm con}$ whose underlying @{term:def:ksba-compactification/stable-pair} $(Z_0,\varepsilon\bar W_0)$ has a geometrically integral normal surface, exactly one $1/4(1,1)$ singularity and only Du Val singularities elsewhere. Then $\pi_1^{-1}(z)$ is finite. Likewise, let $\mu_0:X_0\to Z_0$ be the [minimal]{.other-sense} extraction of the $\frac14(1,1)$ singularity alone, with exceptional curve $C$, put $W_0'=\mu_0^*\bar W_0-C/2$, and let $y$ be the corresponding normalized resolved endpoint. Then $\pi_0^{-1}(y)$ is finite. Moreover, all such matched endpoints lie in one common open subset of $G^\nu$ on which both projections are @{term:def:isomorphism-of-objects/isomorphisms} onto their open @{term:def:codomain-of-a-map/images} in the normal closures; each @{term:def:base-scheme/fibre} over these endpoints is one reduced point. Here $W_0'$ is the divisorial specialization, not necessarily the @{term:def:strict-transform} under increased branch contact.
 :::
@@ -1058,7 +927,6 @@ $$V=\pi_0^{-1}(U_0)\cap\pi_1^{-1}(U_1)$$
 is an open subset of $G^\nu$ containing every matched graph point above the endpoints with one $\frac14(1,1)$ singularity and Du Val singularities elsewhere. Its two projections are @{term:def:isomorphism-of-objects/isomorphisms} onto their open @{term:def:codomain-of-a-map/images} in $Y_{\rm res}$ and $Y_{\rm con}$, so the dense-locus correspondence is an @{term:def:isomorphism-of-objects/isomorphism} on those common open @{term:def:codomain-of-a-map/images}.
 :::
 
-
 ::: {.proposition #prop:coble-normal-klt-contracted-typei title="Normal klt contracted limits have Type I period monodromy"}
 Keep $U$, $Y_{\mathrm{con}}$ and $\varepsilon$ as in @thm:coble-two-pair-arcwise-models. Let $(\mathcal Z,\varepsilon\overline{\mathcal W})\to(T,0)$ be a contracted @{term:def:ksba-compactification/stable} family from that theorem with generic point in $U$, including coefficient traits over extension fields of $\CC$ and their finite extensions. Write $(Z_0,\varepsilon\bar W_0)$ for its special pair. If $Z_0$ is geometrically integral, normal and klt, then the prescribed generic [canonical]{.other-sense} K3 cover admits a smooth proper algebraic-space model after a finite extension of $T$. The pulled-back étale realization of the actual K3 cohomology has zero monodromy logarithm. On complex analytic arcs, the actual integral K3 VHS has Type I limiting monodromy.
 
@@ -1104,7 +972,6 @@ $$
 contrary to log canonicity of the @{term:def:ksba-compactification/stable-pair}.
 :::
 
-
 ::: {.question #qst:coble-resolved-contracted-ksba-comparison title="Boundary comparison of the resolved and contracted KSBA compactifications"}
 
 
@@ -1131,7 +998,6 @@ The finite @{term:def:cells/morphism} in @thm:coble-degree-two-compactification(
 On the dense locus of @prop:coble-nodal-ksba-specialization, the pair $(Z,\eps\bar W)$ determines the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} $S$, the exceptional curve $C$, and the @{term:def:strict-transform} $W$. The equality $W\sim K_S+2h$ of @prop:coble-pair-class(1) recovers $h$ uniquely in the @{term:def:group/torsion-free} @{term:def:group/group} $\Pic(S)$ (the smooth @{term:def:coble-surface} is a rational surface). The polarized pair determines its @{term:def:period-map/period} by @prop:coble-polarized-moduli(2) and @prop:coble-degree-two-space(2). Hence the finite map is generically @{term:def:injective-map/injective}, and in @{term:def:characteristic-of-field/characteristic} zero a generically @{term:def:injective-map/injective} finite dominant @{term:def:cells/morphism} of integral varieties is birational. The @{term:def:codomain-of-a-map/source} is normal, which gives the claimed normalization by the universal property of normalization.
 
 :::
-
 
 ::: {.theorem #thm:coble-semitoroidal-normalized-closure title="Normalization of a type IV subdomain closure"}
 
@@ -1172,7 +1038,6 @@ For the plane model take $V=T_\Co\otimes\QQ\subset V'=e_0^\perp\otimes\QQ$. The 
 For the numerical degree-two model use $V=T_\Co\otimes\QQ=\delta^\perp\subset T_\En\otimes\QQ$ and the ambient @{term:def:group/group} $\Gamma_{\En,2}$, which contains the @{term:def:mm-integral-spinor-data} by unimodular gluing with the identity on $S_\En$ fixing the @{term:def:numerical-polarization/polarization}. The setwise @{term:def:group-orbit/stabilizer} of the rational line $\QQ\delta$ sends its @{term:def:saturation/primitive-vector} to $\pm\delta$; the @{term:def:reflection-in-a-vector/reflection} in $\delta$ belongs to $\Gamma_{\En,2}$ and is trivial on its perpendicular, so its @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image} is exactly $R_{\gent}$. The interior map is generically @{term:def:injective-map/injective} by @prop:coble-degree-two-space(2) and its referenced normalization. Apply @thm:coble-semitoroidal-normalized-closure with [@AEGS25, Thm. 5.9]. The normalization of $W_\Delta$ is the asserted restricted compactification, and @cor:coble-degree-two-ksba-normalization identifies it with the normalization of $\bar\Delta$.
 
 :::
-
 
 The published theorem for a fixed curve of genus at least $2$ does apply to the K3 cover of a surface with a degree-$2$ @{term:def:numerical-polarization/polarization}, for a second @{term:def:endomorphism-monoid/involution}.
 The K3 cover of a surface of @prop:coble-quarter-singularity is the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of a double cover of $\PP^1\times\PP^1$ branched along a curve of bidegree $(4,4)$ with one node. Such resolutions, with the covering @{term:def:endomorphism-monoid/involution}, form the family of type $(3,3,1)$: it is the $(+1,+1)$-move from $(2,2,0)$, on which the fixed curve of genus $9$ acquires a node and the fixed curve of the limit has genus $8$ [@AE22, Lemma 4.10, arXiv v2 p. 19].

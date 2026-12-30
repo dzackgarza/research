@@ -56,32 +56,6 @@ F^K_{\mathrm{En}}
 The tower relates the degree-two @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients $F_{\Co,2}$ and $\fentwo$, the full Coble and Enriques @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients $\fco$ and $F^K_\En$, and the degree-$(2,2,0)$ K3 quotient $\fttz\injects F_4$. The lower-right term is $F^K_\En=\bD(\ten)/\Orth^+(\ten)$, using @def:type-iv-period-domain. The inclusion $\gent\cap\Orth^+(\ten)\subseteq\Orth^+(\ten)$ gives the displayed Enriques forgetful map. The stable-group quotient $\fen$ instead maps to $\fentwo$, because $\widetilde\Orth^+(\ten)\subseteq\gent\cap\Orth^+(\ten)$ by @prop:sterk-group-identification(2); it is not the @{term:def:codomain-of-a-map/target} of this forgetful map.
 The Coble forgetful @{term:def:hsd-arithmetic-subgroup/arithmetic} map is $F_{\Co,2}\to F_\Co$, in this direction: the actual @{term:def:group/group} inclusion is $R_{\gent}\cap\Orth^+(T_\Co)\subset\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. Its finite generic @{term:def:degree-of-finite-morphism/degree} is $67\,456$, since the common central @{term:def:projective-action/projective} @{term:def:kernel-cokernel} $\{\pm\id\}$ belongs to both @{term:def:group/groups}. The inverse-direction quotient map induced by the identity of the @{term:def:codomain-of-a-map/domain} does not exist. This is a statement about @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients; the forgetful @{term:def:cells/morphism} of the actual smooth moduli stacks need not be identified with the whole finite map.
 
-## The GIT construction
-
-::: {.proposition #prop:coble-moduli-git title="The GIT space of labelled plane presentations"}
-
-1. Let $U\subset(\PP^2)^{10}$ be the locus of ordered ten-tuples that are the @{term:def:nodal-curve/ordinary-nodes} of an @{term:def:irreducible-closed-subset/irreducible} sextic, as in @not:d2-plane-sextic-base. Its geometric quotient $B_{\mathrm{pts}}=U/\PGL_3$ is a @{term:def:locally-closed-subset/locally-closed} [subvariety]{.other-sense} of the equal-weight GIT quotient. It classifies labelled plane presentations. The map forgetting the plane presentation to the intrinsic classical moduli space of @not:coble-classical-moduli-space is a different quotient.
-2. A general point of $(\PP^2)^{10}$ has trivial @{term:def:group-orbit/stabilizer} in $\PGL_3$, so its $\PGL_3$-orbit has dimension $\dim\PGL_3 = 3^2-1 = 8$ and codimension
-$$
-\dim (\PP^2)^{10} - \dim \PGL_3 = 2\cdot 10 - 8 = 12
-.
-$$
-3. The set of ten nodes of an @{term:def:irreducible-closed-subset/irreducible} plane sextic is subject to three conditions and contains nine absolute constants [@Cob19, §2, (10)].
-
-:::
-
-::: {.proof}
-
-For (1), a line contains at most three of the nodes: each node contributes at least two to its intersection with the @{term:def:irreducible-closed-subset/irreducible} sextic. No two nodes coincide. The point-configuration stability criterion [@DO88, Chapter II, Theorem 1] therefore holds strictly: a point contains fewer than $10/3$ entries and a line fewer than $20/3$. On the [stable]{.other-sense} locus the GIT quotient is geometric [@DO88, Chapter II, Proposition 1]. The invariant @{term:def:locally-closed-subset/locally-closed} locus $U$ descends to a @{term:def:locally-closed-subset/locally-closed} locus of this quotient; this can be checked on the principal $\PGL_3$-bundle of ordered frames used in @lem:d2-plane-sextic-freeness. Its points retain the plane presentation. The additional forgetful map and its failure of injectivity are @prop:coble-plane-model-comparison.
-
-For (2), a general $10$-tuple contains four points $q_1, \ldots, q_4$, no three of them on a line.
-Choose coordinates with $q_1 = [1:0:0]$, $q_2 = [0:1:0]$, $q_3 = [0:0:1]$ and $q_4 = [1:1:1]$.
-A matrix $g\in\GL_3$ that fixes the lines spanned by the first three standard @{term:def:based-module} vectors is diagonal.
-If $g$ also fixes the line spanned by $(1,1,1)$, its diagonal entries are equal, so $g$ is a scalar and its class in $\PGL_3$ is the identity.
-So the @{term:def:group-orbit/stabilizer} is trivial, and the @{term:def:group-orbit/orbit} map $\PGL_3\to(\PP^2)^{10}$ has @{term:def:codomain-of-a-map/image} of dimension $\dim\PGL_3$.
-
-:::
-
 ## The Horikawa model
 
 ::: {.proposition #prop:horikawa-model title="The Horikawa model"}
@@ -166,6 +140,63 @@ $$
 [@DK13, (3.2)].
 :::
 
+::: {.proposition #prop:coble-period-domain title="The period domain of Coble surfaces"}
+
+Let $C\iscontainedin\PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} plane sextic with ten nodes $p_1, \ldots, p_{10}$, let $S$ be the blowup of $\PP^2$ at $p_1, \ldots, p_{10}$, and let $X$ be the double cover of $S$ branched along the @{term:def:strict-transform/proper-transform} of $C$.
+Let $E_0$ be the @{term:def:pullback-of-divisor/pullback} to $X$ of a line in $\PP^2$, and let $E_1, \ldots, E_{10}$ be the @{term:def:codomain-of-a-map/inverse-images} in $X$ of the exceptional curves over $p_1, \ldots, p_{10}$.
+
+1. $X$ is a @{term:def:k3-surface/k3-surface}, and the classes $e_0, e_1, \ldots, e_{10}$ of $E_0, E_1, \ldots, E_{10}$ span a sublattice of $\Pic(X)$ isometric to
+$$
+S_\Co \definedas \generators{2}\oplus \generators{-2}^{10} = \latI_{1, 10}(2) = (11, 11, 1)_1 \cong \generators{-2} \oplus E_{10}(2)
+.
+$$
+The @{term:def:lattice/lattice} $S_\Co$ is $2$-elementary of @{term:def:signature} $(1, 10)$ with $A_{S_\Co}\cong(\bZ/2\bZ)^{11}$ [@DK13, §3].
+2. The @{term:def:orthogonal-complement/orthogonal-complement} of this sublattice in $H^2(X,\ZZ)\cong\lkt$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2, 9)$ with discriminant form $-q_{S_\Co}$ [@DK13, §3; @Nik80, Cor. 1.6.2]. Its @{term:def:isomorphism-of-objects/isomorphism} class is determined by $-q_{S_\Co}$ [@DK13, §3; @Nik80, Thm. 3.6.2], so
+$$
+T_\Co \definedas S_\Co^{\perp \lkt} = (11, 11, 1)_2 \cong \generators{2} \oplus E_{10}(2)
+.
+$$
+:::
+
+::: {.proof}
+The @{term:def:strict-transform/proper-transform} of the sextic is a smooth rational member of $\abs{-2K_S}$.
+There is no cubic through the ten nodes by Bézout, and the negative square of the @{term:def:strict-transform} makes it the unique anti-bicanonical member.
+Thus @prop:coble-canonical-cover gives the @{term:def:k3-surface/k3-surface}.
+@{term:def:pullback-of-divisor/initial-pullback} doubles the diagonal intersection matrix of the line and the ten exceptional classes, so the @{term:def:metric-dual/discriminant-group} and @{term:def:signature} follow immediately.
+Before scaling, the @{term:def:characteristic-vector} $K_S$ has square $-1$ and @{term:def:lattice-split/splits} off with @{term:def:even-lattice/even} unimodular complement $E_{10}$.
+
+The invariant integral @{term:def:lattice/lattice} of this @{term:def:endomorphism-monoid/involution} is @{term:def:saturation/primitive}.
+It is algebraic since the holomorphic two-form is anti-invariant.
+Its one fixed rational curve gives $r=a=11$ by @prop:nikulin-fixed-locus.
+It contains $S_\Co$ of the same @{term:def:rank-of-free-module/rank} and discriminant order, so equality holds.
+Its perpendicular thus has opposite discriminant form by [@Nik80, Corollary 1.6.2].
+The @{term:def:signature} is $(2,9)$ and the parity invariant is one.
+The @{term:def:definiteness/indefinite} $2$-elementary classification [@Nik80, Theorem 3.6.2] identifies it with $\generators{2}\oplus E_{10}(2)$, which has exactly these invariants.
+:::
+
+::: {.remark #rmk:coble-orthogonal-quotient title="The orthogonal quotient of the Coble period domain"}
+
+The quotient $D_{T_\Co}^+/\Orth^+(T_\Co)$ is a normal @{term:def:projective-variety/quasi-projective-variety} of dimension $9$, and the intrinsic classical moduli space $\mcm_\Co$ of @not:coble-classical-moduli-space is isomorphic to an open subset of it (@lem:d2a-coble-moduli-quotient).
+:::
+
+::: {.proposition #prop:coble-moduli-heegner-divisor title="The Coble moduli space as a Heegner divisor"}
+
+The @{term:def:lattice/lattice} $T_\Co\cong\generators{2}\oplus E_{10}(2)$ is isometric to the @{term:def:orthogonal-complement/orthogonal-complement} of a $(-2)$-vector in $\ten = U\oplus E_{10}(2)$.
+The quotient of the $(-2)$-Heegner divisor $\mch_{-2}$ in $\bD(\ten)$ by $\Orth(\ten)$ is birationally isomorphic to $\mcm_\Co$ [@DK13, §3].
+:::
+
+::: {.proof}
+Write $u,v$ for @{term:def:isotropic-subspace/isotropic} generators of $U$ with $u\cdot v=1$.
+Then $\alpha=u-v$ has square $-2$ and its perpendicular is $\ZZ(u+v)\perp E_{10}(2)$.
+This is $T_\Co$ by @prop:coble-period-domain.
+By @prop:enriques-period-domain the @{term:not:hyperbolic-polytope-setting/mirrors} form one @{term:def:group-orbit/orbit}.
+The @{term:def:lattice/lattice} $\ten$ is obtained from $\ZZ\alpha\perp T_\Co$ by adjoining $(\alpha+u+v)/2$.
+In $T_\Co$ with the form divided by two, $u+v$ is a @{term:def:characteristic-vector} and its residue modulo two is unique by unimodularity.
+Every isometry of $T_\Co$ therefore @{term:def:group-orbit/preserves} the gluing and extends fixing $\alpha$.
+Away from intersections of distinct @{term:not:hyperbolic-polytope-setting/mirrors} the quotient thus agrees with the corresponding open part of the @{term:def:lattice-isometries/orthogonal} quotient of $T_\Co$.
+By [@DK13, Proposition 3.2] the classical moduli space is open in this latter quotient, giving the birational identification.
+:::
+
 ::: {.proposition #prop:enriques-nodal-coble-heegner title="Enriques, nodal Enriques and Coble surfaces in the Enriques period domain"}
 
 Let $\ten = U\oplus E_{10}(2)$ be the @{term:def:orthogonal-complement/orthogonal-complement} in $\lkt$ of the @{term:def:pullback-square} $E_{10}(2)$ of the numerical @{term:def:lattice/lattice} of an @{term:def:enriques-surface} to its K3 cover.
@@ -207,85 +238,6 @@ The distinction between the two arrangements is developed further in @prop:coble
 
 The @{term:def:hsd-period-domain/period-domain} $D_{\ten}$ together with the hyperplanes $v_i^{\perp\ten}$ cut out by vectors $v_i$ of fixed negative @{term:not:lattice-basic-invariants}.
 The quotient by $\Orth(\ten)$ of the union $\mch_{-2}$ of the hyperplanes of the vectors of @{term:not:lattice-basic-invariants} $-2$ is birationally isomorphic to $\mcm_\Co$ (@prop:coble-moduli-heegner-divisor).
-:::
-
-::: {.proposition #prop:coble-period-domain title="The period domain of Coble surfaces"}
-
-Let $C\iscontainedin\PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} plane sextic with ten nodes $p_1, \ldots, p_{10}$, let $S$ be the blowup of $\PP^2$ at $p_1, \ldots, p_{10}$, and let $X$ be the double cover of $S$ branched along the @{term:def:strict-transform/proper-transform} of $C$.
-Let $E_0$ be the @{term:def:pullback-of-divisor/pullback} to $X$ of a line in $\PP^2$, and let $E_1, \ldots, E_{10}$ be the @{term:def:codomain-of-a-map/inverse-images} in $X$ of the exceptional curves over $p_1, \ldots, p_{10}$.
-
-1. $X$ is a @{term:def:k3-surface/k3-surface}, and the classes $e_0, e_1, \ldots, e_{10}$ of $E_0, E_1, \ldots, E_{10}$ span a sublattice of $\Pic(X)$ isometric to
-$$
-S_\Co \definedas \generators{2}\oplus \generators{-2}^{10} = \latI_{1, 10}(2) = (11, 11, 1)_1 \cong \generators{-2} \oplus E_{10}(2)
-.
-$$
-The @{term:def:lattice/lattice} $S_\Co$ is $2$-elementary of @{term:def:signature} $(1, 10)$ with $A_{S_\Co}\cong(\bZ/2\bZ)^{11}$ [@DK13, §3].
-2. The @{term:def:orthogonal-complement/orthogonal-complement} of this sublattice in $H^2(X,\ZZ)\cong\lkt$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2, 9)$ with discriminant form $-q_{S_\Co}$ [@DK13, §3; @Nik80, Cor. 1.6.2]. Its @{term:def:isomorphism-of-objects/isomorphism} class is determined by $-q_{S_\Co}$ [@DK13, §3; @Nik80, Thm. 3.6.2], so
-$$
-T_\Co \definedas S_\Co^{\perp \lkt} = (11, 11, 1)_2 \cong \generators{2} \oplus E_{10}(2)
-.
-$$
-:::
-
-::: {.proof}
-The @{term:def:strict-transform/proper-transform} of the sextic is a smooth rational member of $\abs{-2K_S}$.
-There is no cubic through the ten nodes by Bézout, and the negative square of the @{term:def:strict-transform} makes it the unique anti-bicanonical member.
-Thus @prop:coble-canonical-cover gives the @{term:def:k3-surface/k3-surface}.
-@{term:def:pullback-of-divisor/initial-pullback} doubles the diagonal intersection matrix of the line and the ten exceptional classes, so the @{term:def:metric-dual/discriminant-group} and @{term:def:signature} follow immediately.
-Before scaling, the @{term:def:characteristic-vector} $K_S$ has square $-1$ and @{term:def:lattice-split/splits} off with @{term:def:even-lattice/even} unimodular complement $E_{10}$.
-
-The invariant integral @{term:def:lattice/lattice} of this @{term:def:endomorphism-monoid/involution} is @{term:def:saturation/primitive}.
-It is algebraic since the holomorphic two-form is anti-invariant.
-Its one fixed rational curve gives $r=a=11$ by @prop:nikulin-fixed-locus.
-It contains $S_\Co$ of the same @{term:def:rank-of-free-module/rank} and discriminant order, so equality holds.
-Its perpendicular thus has opposite discriminant form by [@Nik80, Corollary 1.6.2].
-The @{term:def:signature} is $(2,9)$ and the parity invariant is one.
-The @{term:def:definiteness/indefinite} $2$-elementary classification [@Nik80, Theorem 3.6.2] identifies it with $\generators{2}\oplus E_{10}(2)$, which has exactly these invariants.
-:::
-
-For the classical quotient of @not:coble-classical-moduli-space, the identification of geometric points with surface @{term:def:isomorphism-of-objects/isomorphism} classes is proved in @lem:d2a-coble-moduli-quotient.
-
-::: {.lemma #lem:d2a-coble-moduli-quotient title="The classical Coble moduli space as a period quotient"}
-
-The locus $D_{\mathrm{cl}}^{\mathrm{un}}$ is open, and the classical surface @{term:def:isomorphism-of-objects/isomorphism} classes are parametrized by
-$$
-M_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co)
-\subset D_{T_\Co}^+/\Orth^+(T_\Co)
-\cong\Omega_{T_\Co}/\Orth(T_\Co).
-$$
-This is the intrinsic period-space assertion of [@DK13, Proposition 3.2].
-:::
-
-::: {.proof}
-
-Apply [@DK13, Proposition 3.2] to $N=\generators{2}\oplus E(2)=T_\Co$, with the [source]{.other-sense}'s classical restriction immediately preceding the proposition. The passage from its full type-IV @{term:def:hsd-period-domain/domain} to a chosen component is @lem:period-quotient-full-domain. Openness also follows from the openness of the classical substack (@thm:coble-classical-substack-is-open-dense-and-proper(2)) and the local @{term:def:hsd-period-domain/period} charts of @thm:coble-atlas.
-
-The fixed @{term:def:lattice/lattice} in this statement is the @{term:def:orthogonal-complement/orthogonal-complement} $N=M^\perp$ of the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M$ in K3 cohomology. The Hodge space $H^{2,0}(X)$ is a complex line in $N_\CC$; its real and imaginary parts span the oriented positive real two-plane defining the @{term:def:period-map/period}. The actual @{term:not:k3-automorphism-data/transcendental-lattice} is $\Pic(X)^\perp\subseteq N$, with equality on the locus $\Pic(X)=M$. Extra algebraic classes can make this inclusion [strict]{.other-sense}. The period-space statement concerns the fixed @{term:def:lattice/lattice} $N$ throughout.
-
-The GIT sentence at the beginning of [@DK13, §3] and its later intrinsic @{term:def:period-map/period} statement require this distinction: ordered configurations modulo projectivities retain a plane presentation. The [comparison]{.other-sense} with surface @{term:def:isomorphism-of-objects/isomorphism} classes forgets that presentation and has additional identifications (@prop:coble-plane-model-comparison).
-:::
-
-::: {.remark #rmk:coble-orthogonal-quotient title="The orthogonal quotient of the Coble period domain"}
-
-The quotient $D_{T_\Co}^+/\Orth^+(T_\Co)$ is a normal @{term:def:projective-variety/quasi-projective-variety} of dimension $9$, and the intrinsic classical moduli space $\mcm_\Co$ of @not:coble-classical-moduli-space is isomorphic to an open subset of it (@lem:d2a-coble-moduli-quotient).
-:::
-
-::: {.proposition #prop:coble-moduli-heegner-divisor title="The Coble moduli space as a Heegner divisor"}
-
-The @{term:def:lattice/lattice} $T_\Co\cong\generators{2}\oplus E_{10}(2)$ is isometric to the @{term:def:orthogonal-complement/orthogonal-complement} of a $(-2)$-vector in $\ten = U\oplus E_{10}(2)$.
-The quotient of the $(-2)$-Heegner divisor $\mch_{-2}$ in $\bD(\ten)$ by $\Orth(\ten)$ is birationally isomorphic to $\mcm_\Co$ [@DK13, §3].
-:::
-
-::: {.proof}
-Write $u,v$ for @{term:def:isotropic-subspace/isotropic} generators of $U$ with $u\cdot v=1$.
-Then $\alpha=u-v$ has square $-2$ and its perpendicular is $\ZZ(u+v)\perp E_{10}(2)$.
-This is $T_\Co$ by @prop:coble-period-domain.
-By @prop:enriques-period-domain the @{term:not:hyperbolic-polytope-setting/mirrors} form one @{term:def:group-orbit/orbit}.
-The @{term:def:lattice/lattice} $\ten$ is obtained from $\ZZ\alpha\perp T_\Co$ by adjoining $(\alpha+u+v)/2$.
-In $T_\Co$ with the form divided by two, $u+v$ is a @{term:def:characteristic-vector} and its residue modulo two is unique by unimodularity.
-Every isometry of $T_\Co$ therefore @{term:def:group-orbit/preserves} the gluing and extends fixing $\alpha$.
-Away from intersections of distinct @{term:not:hyperbolic-polytope-setting/mirrors} the quotient thus agrees with the corresponding open part of the @{term:def:lattice-isometries/orthogonal} quotient of $T_\Co$.
-By [@DK13, Proposition 3.2] the classical moduli space is open in this latter quotient, giving the birational identification.
 :::
 
 ::: {.theorem #thm:coble-moduli-rational title="Rationality of the Coble moduli space"}
