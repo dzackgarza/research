@@ -51,29 +51,6 @@ Does this dichotomy extend to [nodal]{.other-sense} @{term:def:coble-surface/cob
 On the locus of @def:coble-family-degree-two where $h_{\Co,y}$ is @{term:def:polarization/nondegenerate} it @{term:def:lattice-split/splits} as $F_1+F_2$ with $F_i$ @{term:def:nef-cone/nef} and $F_i^2=0$, and then $\tilde h_y=f^*F_1+f^*F_2$ is the vector $h=e+f$ of [@AEGS25, Def. 2.5] (@lem:d2-degree-two-polarization(3), @lem:d2b-polarization-is-a-class(2)); on the @{term:def:definiteness} locus it does not (@lem:d2b-polarization-is-a-class(3)), and that case is part of that moduli problem.
 :::
 
-::: {.definition #def:coble-family-degree-two title="Degree-two quasi-polarized surface and cover families" defines="degree-$2$ quasi-polarized Coble surface; c-2|$\mathcal C_2$; k-2|$\mathcal K_2$; delta-2|$\Delta_2$"}
-
-For $f:S\to B$ in $\mathcal C(B)$, a relative degree-two class is a section
-$$
-h\in\operatorname{Pic}_{S/B}(B)
-$$
-of the relative Picard fppf sheaf [@stacks-0D24] such that every geometric-fibre class is as in @def:coble-polarization-classes, so
-$$
-h_b\text{ is nef},\qquad h_b^2=2,\qquad h_b\cdot K_{S_b}=0.
-$$
-The groupoid $\mathcal C_2(B)$ has objects $(f,h)$ and arrows @{term:def:isomorphism-of-objects/isomorphisms} of surface families pulling back the @{term:def:codomain-of-a-map/target} relative Picard section to the @{term:def:codomain-of-a-map/source} section. Its cover version $\mathcal K_2(B)$ has objects $(f,\pi,\iota,h)$ with $(f,\pi,\iota)\in\mathcal K(B)$ and the same condition on $h$; arrows also commute with $\pi,\iota$. @{term:def:pullback-square/initial-pullback} in both groupoids is Cartesian @{term:def:base-scheme/base-change} with @{term:def:pullback-square} of the relative Picard section. In the analytic versions use the holomorphic relative Picard sheaf.
-
-The superscript $\mathrm{cl}$ restricts either groupoid to @{term:def:base-scheme/fibres} admitting a plane presentation by ten distinct nodes, without choosing such a presentation. The existing D2b stack is
-$\mcM_{\Co,2}=\mathcal K_2^{\mathrm{an},\mathrm{cl}}$.
-Its forgetful @{term:def:cells/morphism} is
-$$
-q_2:\mathcal K_2^{\mathrm{an},\mathrm{cl}}
-\longrightarrow\mathcal C_2^{\mathrm{an},\mathrm{cl}},
-\qquad (f,\pi,\iota,h)\longmapsto(f,h).
-$$
-The K3 relative Picard class used in the @{term:def:period-map/period} calculation is $\tilde h=\pi^*h$. Write @{term:def:coble-family-degree-two/delta-2} for the @{term:def:hsd-arithmetic-subgroup/arithmetic} Heegner divisor $\mch_{-2}/\gent\subseteq\fentwo$, including all its @{term:def:hsd-period-domain/period} points.
-:::
-
 The normalization of this divisor is described in @lem:d2-degree-two-base(1).
 
 ::: {.definition #def:coble-ample-family title="Ample polarized Coble families" defines="ample polarized Coble family; c-d-amp|$\mathcal C_d^{\mathrm{amp}}$; ample polarized Coble families"}

@@ -21,25 +21,7 @@ $$
 where $U_e$ is the intersection of $\Gamma$ with the unipotent [radical]{.other-sense} of the rational vector @{term:def:group-orbit/stabilizer}, and $\Gamma_e$ is its restriction @{term:def:codomain-of-a-map/image} on $\oT_e$.
 The @{term:def:arithmetic-group} $\Gamma_e$, not the full @{term:def:lattice-isometries} of $\oT_e$, is the @{term:def:group/group} relevant to the cusp @{term:def:reflection-in-a-vector/reflection} problem.
 
-## The unpolarized Coble boundary {#sec-unpolarized-cusps}
-
-::: {.theorem #thm:unpolarized-cusps title="unpolarized Coble cusps"}
-The quotient $O^+(T_{\Co})\backslash\bD_{\Co}$ has one @{term:def:group-orbit/orbit} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and one @{term:def:group-orbit/orbit} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes.
-For representatives $e$ and $J$,
-
-$$
-e^\perp/e\cong I_{1,8}(2),
-\qquad
-J^\perp/J\cong I_{0,7}(2).
-$$
-
-:::
-
-::: {.proof}
-By @prop:tco-as-twist, $T_\Co=I_{2,9}(2)$, so $O^+(T_\Co)=O^+(I_{2,9})$ and the two @{term:def:lattice/lattices} have the same
-@{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and planes. Transitivity on lines is @lem:I29-plus-line-transitivity, and on
-planes it is @thm:plane-transitivity-tco. The quotients are given by @cor:tco-isotropic-splitting.
-:::
+For the full orthogonal quotient the two orbits are given by @thm:unpolarized-cusps.
 
 ## Reduction to the discriminant form {#sec-finite-shadow}
 

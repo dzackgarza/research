@@ -114,17 +114,6 @@ Start with an invariant $(4,4)$ curve with @{term:def:nodal-curve/ordinary-nodes
 
 ## The lattice labels and the chamber
 
-::: {.theorem #thm:a21-labels title="The labels of any two tuples of the one-node direct-projective construction are conjugate"}
-
-Let $\mathfrak L$, $\mathfrak L'$ be tuples of the direct @{term:def:projective-variety/projective} construction arising from one-node members, in the sense of @rmk:coble-rigidity. Then there is $\gamma\in\Orth(\lkt)$ mapping the @{term:def:endomorphism-monoid/involutions} to the @{term:def:endomorphism-monoid/involutions}, the degree-$4$ class to the degree-$4$ class, and the @{term:def:effective-irreducible-root/effective-root} to the @{term:def:effective-irreducible-root/effective-root}:
-$$\gamma S_{\Co} = S'_{\Co},\qquad \gamma S_{\mathrm{dP}} = S'_{\mathrm{dP}},\qquad \gamma H = H',\qquad \gamma\alpha = \alpha'.$$
-:::
-
-::: {.proof}
-
-By @prop:one-node-connected both parameter points lie in one connected $B$, so they are joined by a @{term:def:path-connectedness}; the family of @prop:one-node-family is smooth and proper over $B$ with $\mathcal H$ and $\mathcal D$ @{term:def:flat-morphism/flat}; @thm:one-node-transport applied to the @{term:def:path-connectedness} gives the conclusion.
-:::
-
 ::: {.theorem #thm:one-node-transport title="Parallel transport preserves the lattice labels"}
 
 In the situation of @prop:one-node-family let $\theta$ be a @{term:def:path-connectedness} in $B$ from $b$ to $b'$, and let $\psi_\theta\colon H^2(\widehat X_b,\ZZ)\iso H^2(\widehat X_{b'},\ZZ)$ be the Gauss–Manin @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic). Then $\psi_\theta H_b = H_{b'}$, $\psi_\theta\alpha_b = \alpha_{b'}$, and $\psi_\theta$ intertwines $\widehat\iota_{\Co,b},\widehat\iota_{\mathrm{dP},b}$ with $\widehat\iota_{\Co,b'},\widehat\iota_{\mathrm{dP},b'}$; hence, after markings, there is $\gamma\in\Orth(\lkt)$ with
@@ -134,6 +123,17 @@ $$\gamma S_{\Co,b} = S_{\Co,b'},\qquad \gamma S_{\mathrm{dP},b} = S_{\mathrm{dP}
 ::: {.proof}
 
 @{term:def:transport-and-monodromy/initial-parallel-transport} is an isometry of the @{term:def:stalk/fibres} of $R^2\widehat\pi_*\ZZ$ and is compatible with @{term:def:transport-and-monodromy/flat-sections}, which $c_1(\mathcal H)$ and $[\mathcal D]$ are (@prop:one-node-family, part 4); that gives the first two. The @{term:def:endomorphism-monoid/involutions} act on the total space, so transport intertwines them; a $(+1)$-eigenspace is determined by its @{term:def:endomorphism-monoid/involution}, so the fixed @{term:def:lattice/lattices} go to fixed @{term:def:lattice/lattices}. Choosing markings and composing the transports gives $\gamma$.
+:::
+
+::: {.theorem #thm:a21-labels title="The labels of any two tuples of the one-node direct-projective construction are conjugate"}
+
+Let $\mathfrak L$, $\mathfrak L'$ be tuples of the direct @{term:def:projective-variety/projective} construction arising from one-node members, in the sense of @rmk:coble-rigidity. Then there is $\gamma\in\Orth(\lkt)$ mapping the @{term:def:endomorphism-monoid/involutions} to the @{term:def:endomorphism-monoid/involutions}, the degree-$4$ class to the degree-$4$ class, and the @{term:def:effective-irreducible-root/effective-root} to the @{term:def:effective-irreducible-root/effective-root}:
+$$\gamma S_{\Co} = S'_{\Co},\qquad \gamma S_{\mathrm{dP}} = S'_{\mathrm{dP}},\qquad \gamma H = H',\qquad \gamma\alpha = \alpha'.$$
+:::
+
+::: {.proof}
+
+By @prop:one-node-connected both parameter points lie in one connected $B$, so they are joined by a @{term:def:path-connectedness}; the family of @prop:one-node-family is smooth and proper over $B$ with $\mathcal H$ and $\mathcal D$ @{term:def:flat-morphism/flat}; @thm:one-node-transport applied to the @{term:def:path-connectedness} gives the conclusion.
 :::
 
 ::: {.lemma #lem:face-at-H title="Contracted curves and the nef face through $H$"}
@@ -215,71 +215,6 @@ The equality of centralizers in @thm:chamber-pinned-by-labels is therefore a sta
 
 :::
 
-::: {.theorem #thm:effective-roots-are-the-h-positive-ones title="At every member the effective classes of square $-2$ are the member's $H$-positive ones, with $\alpha_b$"}
-
-In the situation of @prop:one-node-family, at every member $b$ of the construction,
-$$\Delta_b = \set{\gamma\in\Pic(\widehat X_b) : \gamma^2 = -2,\ H_b\cdot\gamma>0}\cup\set{\alpha_b},$$
-and $\alpha_b$ is the only class of $\Delta_b$ @{term:def:orthogonal-complement/orthogonal} to $H_b$.
-
-So @thm:chamber-pinned-by-labels, part 1, holds at every member once $S_{\Co,b}$ is replaced by the member's own Picard @{term:def:lattice/lattice}, and the member's arrangement is a function of $H_b$ and $\Pic(\widehat X_b)$ alone.
-:::
-
-::: {.proof}
-
-Let $\gamma\in\Pic(\widehat X_b)$ have $\gamma^2 = -2$. If the effective sign of $\pm\gamma$ is $\gamma$ then $H_b\cdot\gamma\ge0$ because $H_b$ is @{term:def:nef-cone/nef} (@prop:tuple-of-the-construction, part 3) and $\gamma$ is a nonnegative combination of effective curves; and if $H_b\cdot\gamma = 0$ then $\gamma = \alpha_b$ by @lem:face-at-H, part 4.
-
-Conversely, let $h\definedas H_b\cdot\gamma>0$. Riemann--Roch gives $h^0(\gamma)+h^0(-\gamma) = 1+h^1(\gamma)\ge1$, and $H_b\cdot(-\gamma) = -h<0$ with $H_b$ @{term:def:nef-cone/nef} excludes $h^0(-\gamma)>0$; so $h^0(\gamma)>0$ and $\gamma$ is effective. This is the argument @thm:chamber-clause-fails runs on its $H$-degree-one classes, and it does not use the @{term:def:degree-line-bundle-curve/degree} beyond its sign.
-:::
-
-::: {.theorem #thm:chamber-subscript-is-a-condition title="A label-preserving isometry that moves the chamber"}
-
-Let $b$ be the member of @thm:chamber-clause-fails, with the two $H_b$-degree-one components $C_+,C_-$ of its ruling @{term:def:base-scheme/fibre}, of square $-2$, of sum $C_++C_-\in S_{\Co,b}$, and let $v\definedas C_+-\widehat\iota_{\Co,b}C_+$ be the class of square $-4$ in $T_{\Co,b}\intersect\Pic(\widehat X_b)$ of @thm:direct-period-meets-minus-four (@rmk:chamber-pinned-scope). Then there is a class $\delta\in T_\Co$ of square $-2$ with $v\cdot\delta\neq0$, and for such a class
-$$g\definedas s_\delta\;\in\;Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha},\qquad
-g\;\notin\;Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc}.$$
-The restriction $g|_{T_\Co}$ is the identity modulo $2T_\Co$, so it lies in $\ker\rho_{T_\Co}$. The full chamber-preserving restriction @{term:def:codomain-of-a-map/image} is computed in @thm:chamber-subscript-image.
-
-:::
-
-::: {.proof}
-
-*The class $\delta$ exists.* The classes of square $-2$ of $T_\Co$ span $T_\Co\tensor\QQ$, so a nonzero vector of $T_\Co$ pairs nontrivially with one of them, and $v^2 = -4$ makes $v$ nonzero. For the span: write $B\cong\latI_{2,9}$ with $T_\Co = B(2)$ and $B = \langle u_1,u_2\rangle\perp\langle c_1,\dots,c_9\rangle$ (@prop:tco-as-twist); the vectors $c_j$ and $u_i + c_1 + c_2$ have square $-1$ in $B$, hence $-2$ in $T_\Co$, and a vector @{term:def:orthogonal-complement/orthogonal} to all of them is @{term:def:orthogonal-complement/orthogonal} to the $c_j$, hence lies in $\langle u_1,u_2\rangle\otimes\QQ$, and @{term:def:orthogonal-complement/orthogonal} to $u_1+c_1+c_2$ and to $u_2+c_1+c_2$, hence @{term:def:orthogonal-complement/orthogonal} to $u_1$ and $u_2$, hence zero.
-
-*$g$ fixes the labels.* The class $\delta$ lies in $T_\Co$, so $s_\delta$ is the identity on $S_\Co$ and, $H$ and $\alpha$ lying in $S_\Co$, fixes both; and $I_\Co$ and $I_{\mathrm{dP}}$ act on $T_\Co$ by $-\id$ (@prop:coble-transcendental, and the action of $I_{\mathrm{dP}}$ computed in @prop:direct-eq-heegner), so both commute with $s_\delta$ and both leave $S_\Co$ invariant, so $g$ @{term:def:commutative-diagram/commutes} with both.
-
-*Discriminant action.* Every pairing in $T_\Co=B(2)$ is @{term:def:even-lattice/even}. Thus for $x\in T_\Co$, $s_\delta(x)-x=(x\cdot\delta)\delta\in2T_\Co$, so $s_\delta|_{T_\Co}\equiv\id\pmod{2T_\Co}$. Since $T_\Co^\vee=\tfrac12T_\Co$, its discriminant action is trivial.
-
-*The class $v$.* $\widehat\iota_{\Co,b}$ covers $\tau$, which carries the ruling @{term:def:base-scheme/fibre} over $x=1$ to the one over $x=-1$ (@thm:direct-period-meets-minus-four, proof), so $C_+$ and $\widehat\iota_{\Co,b}C_+$ lie in disjoint @{term:def:base-scheme/fibres}; $v$ is anti-invariant, hence in $T_\Co$, and $C_++\widehat\iota_{\Co,b}C_+$ is invariant, hence in $S_{\Co,b}$. The class $C_+-C_-$ is not anti-invariant, since $\widehat\iota_{\Co,b}$ does not carry the @{term:def:base-scheme/fibre} over $x=1$ to itself, and it does not lie in $T_\Co$.
-
-*$g$ moves the arrangement.* Write $m\definedas C_+\cdot\delta = \tfrac12 v\cdot\delta$, which is nonzero because $C_++\widehat\iota_{\Co,b}C_+$ lies in $S_{\Co,b}$ and $\delta\perp S_\Co$. Then
-$$g(C_+) = C_+ + (C_+\cdot\delta)\,\delta = C_+ + m\delta,$$
-again of square $-2$; and it is not a class of $\widehat X_b$: if $C_+ + m\delta$ were algebraic at the member, then $m\delta\in\Pic(\widehat X_b)$ with $m\neq0$, and $\Pic(\widehat X_b)$ being @{term:def:saturation/primitive} in $\lkt$ this would put $\delta$ in it, whereas no @{term:def:period-map/period} of the construction lies on a @{term:not:coxeter-polytope-faces} of a class of square $-2$ in $T_\Co$ (@thm:B24, part 1, @thm:direct-period-misses-root-walls). So $g(C_+)$ is not algebraic at $b$, hence not effective, and $g\Delta_b\neq\Delta_b$.
-
-*$g$ moves the chamber.* Both $\mathfrak c_b$ and $g\mathfrak c_b$ contain $A_b$, since $A = 2H-\alpha$ lies in $S_\Co$, is fixed by $g$ and is @{term:def:ample-line-bundle}. If the two chambers were equal, $g$ would carry each @{term:def:facet-maximal-face/facet} of $\mathfrak c_b$ to a @{term:def:facet-maximal-face/facet}, and the @{term:def:facet-maximal-face/facets} lie in the @{term:not:coxeter-polytope-faces/walls} $\gamma^\perp$ for $\gamma\in\Delta_b$ with the sign fixed by $A$-positivity (@def:coble-kahler-chamber); so $g$ would permute the classes of $\Delta_b$, contradicting the previous paragraph. Hence $g\mathfrak c_b\neq\mathfrak c_b$, that is $g\notin Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc}$.
-:::
-
-::: {.lemma #lem:known-part-of-the-picard-lattice-at-the-test-member title="A sublattice of $\Pic(\widehat X_{b_\star})$"}
-
-At the member $b_\star$ of @thm:direct-period-meets-minus-four, let $D_{1,\pm}$ be the two components of the ruling @{term:def:base-scheme/fibre} over $x=1$, $D_{-1,\pm}\definedas\widehat\iota_{\Co,b_\star}D_{1,\pm}$ those over $x=-1$, $f\definedas\widehat\pi^*h_1$ the @{term:def:base-scheme/fibre} class, and $v\definedas D_{1,+}-D_{-1,+}$. Then
-
-1. $D_{1,+}+D_{1,-} = D_{-1,+}+D_{-1,-} = f$, $D_{\pm1,\pm}^2=-2$, and $s_0\definedas D_{1,+}+D_{-1,+}\in S_{\Co,b}$;
-2. $v\in T_\Co$ has $v^2=-4$, is @{term:def:saturation/primitive}, and has @{term:def:lattice-divisibility/divisibility} $2$ in $T_\Co$;
-3. the @{term:def:lattice/lattice} $M\definedas S_{\Co,b}+\ZZ D_{1,+}$ spanned by $S_{\Co,b}$ and the four components is the index-two @{term:def:overlattice} of $S_{\Co,b}\perp\langle v\rangle$ glued by $D_{1,+}=\tfrac12(s_0+v)$, of @{term:def:rank-of-free-module/rank} $12$, @{term:def:signature} $(1,11)$ and $\abs{\det M}=2^{11}$;
-4. $M\subseteq\Pic(\widehat X_{b_\star})$ and $T_{\Co,b_\star}\subseteq v^{\perp T_\Co}$, a @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $10$, @{term:def:signature} $(2,8)$ and $\abs{\det}=2^{11}$; so $\rho(\widehat X_{b_\star})\ge12$.
-
-The difference $C_+-C_-$ of the two components over one @{term:def:base-scheme/fibre} is not in $T_\Co$: it is $2D_{1,+}-f$, and its @{term:def:codomain-of-a-map/image} $2D_{-1,+}-f$ is a different class.
-:::
-
-::: {.proof}
-
-(1) @thm:direct-period-meets-minus-four and its proof give the components, their squares and $D_{1,+}\cdot D_{1,-}=2$. $\widehat\iota_{\Co,b_\star}$ covers $\tau$, which @{term:def:group-orbit/preserves} the ruling $h_1$, so $f$ is invariant; $s_0$ is invariant because $\widehat\iota_{\Co,b_\star}$ is an @{term:def:endomorphism-monoid/involution} exchanging $D_{1,+}$ and $D_{-1,+}$, and $S_{\Co,b}$ is the @{term:def:invariant_coinvariant_lattices/invariant-lattice}.
-
-(2) $v$ is anti-invariant, so $v\in T_\Co$; $v^2=-4$ and primitivity are @thm:direct-period-meets-minus-four. $T_\Co = B(2)$ with $B$ unimodular (@prop:tco-as-twist), so $v\cdot T_\Co = 2(v'\cdot B)$ for $v=v'$ read in $B$, and $v'$ is @{term:def:saturation/primitive} in $B$, so $v'\cdot B=\ZZ$ and the @{term:def:lattice-divisibility/divisibility} is $2$.
-
-(3) $D_{1,-}=f-D_{1,+}$ and $D_{-1,\pm}$ lie in $S_{\Co,b}+\ZZ D_{1,+}$, and $2D_{1,+}=s_0+v$. $D_{1,+}\notin S_{\Co,b}\perp\langle v\rangle$, since $v\cdot D_{1,+} = -2$ and $\tfrac{v\cdot D_{1,+}}{v^2}=\tfrac12$. So the @{term:def:index} is $2$ and $\abs{\det M}=2^{11}\cdot4/4=2^{11}$, with $\abs{\det S_{\Co,b}}=2^{11}$ (@prop:coble-invariant-lattice).
-
-(4) The components are curves, so $M\subseteq\Pic$; the @{term:not:k3-automorphism-data/transcendental-lattice} is @{term:def:orthogonal-complement/orthogonal} to $v$ and lies in $T_\Co$. $\abs{\det v^{\perp T_\Co}} = \abs{\det T_\Co}\cdot\abs{v^2}/\divisibility(v)^2 = 2^{11}\cdot4/4$.
-:::
-
 ::: {.lemma #lem:chamber-condition-is-period-condition title="The chamber condition is a linear condition on the period"}
 
 In the situation of @thm:chamber-subscript-is-a-condition, let $g\in Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$, let $\omega_b$ be a holomorphic $2$-form on $\widehat X_b$, and put $N_b=\Pic(\widehat X_b)$. For an effective class $\gamma$ of square $-2$, $g\gamma$ is effective if and only if $g^{-1}\omega_b\perp\gamma$. For the actual chamber in $N_b\otimes\RR$ one has the stronger [equivalence]{.other-sense}
@@ -318,20 +253,21 @@ In the situation of @prop:one-node-family the @{term:def:transport-and-monodromy
 Monodromy is @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) along @{term:def:based-loop/loops} (@def:loops-suspension), which by @thm:one-node-transport @{term:def:group-orbit/preserves} each of the four pieces.
 :::
 
-::: {.corollary #cor:d1-minus-two-half title="The excluded $(-2)$ mirrors"}
+::: {.proposition #prop:node-count-invariant title="The number of $\tau$-fixed nodes is an invariant of the tuple"}
 
-In the situation of @prop:one-node-family, every Heegner divisor $\delta^\perp$ with $\delta\in T_\Co$ of square $-2$ lies in the complement of the @{term:def:period-map/period} @{term:def:codomain-of-a-map/image}. Thus every such @{term:not:hyperbolic-polytope-setting/mirror}, and hence every $\Gamma^{\mathrm{dir}}_{\Co,2}$-orbit of these @{term:not:hyperbolic-polytope-setting/mirrors}, is excluded.
+Let $f,f'$ be $\tau$-invariant sections of $\OO_Y(4,4)$ whose branch curves have exactly $k$, respectively $k'$, @{term:def:nodal-curve/ordinary-nodes} at $\tau$-fixed points and are otherwise smooth with @{term:def:polarization/nondegenerate} quadratic part at those points, and let $\mathfrak L,\mathfrak L'$ be the tuples @prop:tuple-of-the-construction attaches to them. Then $\mathfrak L$ and $\mathfrak L'$ are conjugate in $\Orth(\lkt)$ only if $k = k'$. Both $k = 1$ and $k = 2$ occur.
 :::
 
 ::: {.proof}
 
-That the @{term:def:codomain-of-a-map/image} meets no such @{term:not:coxeter-polytope-faces} is @thm:B24, part 1, whose statement is exactly that no @{term:def:period-map/period} of the construction lies on $\delta^\perp$ for $\delta$ of square $-2$.
-A @{term:not:coxeter-polytope-faces} disjoint from the @{term:def:codomain-of-a-map/image} is a subset of the complement, which is the discriminant; and since this holds for every class of square $-2$, for every @{term:def:group-orbit/orbit} of @{term:not:coxeter-polytope-faces/walls} at least one member — in fact every member — lies in the discriminant.
+A conjugation preserving the labels carries $I_{\mathrm{dP}}$ to $I'_{\mathrm{dP}}$, and conjugate @{term:def:endomorphism-monoid/involutions} have isometric @{term:def:invariant_coinvariant_lattices/invariant-lattices}, of @{term:def:rank-of-free-module/ranks} $k+2$ and $k'+2$ by @prop:tuple-of-the-construction; hence $k = k'$.
+
+For the occurrence: the value of a $\tau$-invariant section at the $\tau$-fixed point $([1:0],[1:0])$ is the coefficient of $x_0^4y_0^4$, and correspondingly $x_0^4y_1^4$, $x_1^4y_0^4$, $x_1^4y_1^4$ at the other three fixed points. These four monomials are independent, and every other invariant monomial vanishes at all four points, so the conditions $f(p) = 0$ at chosen fixed points and $f\neq0$ at the others are independent hyperplane conditions in the $\bP^{12}$ of @sec-invariant-system. By @lem:node-condition the general member of each stratum has an @{term:def:nodal-curve} at each chosen fixed point; degeneracy of the quadratic part there and nodes elsewhere are proper @{term:def:closed-subset/closed} conditions, so the general member has neither. Taking one, respectively two, chosen points gives $k = 1$ and $k = 2$.
 :::
 
 ::: {.proposition #prop:monodromy-contains-root-reflections title="Meridians for the normalized one-node family"}
 
-Use the coefficient normalization at the fixed corner $q\ne p$ in @prop:one-node-family. Let $r\ne p$ be a fixed corner, and let $f_0$ be an invariant section with @{term:def:nodal-curve/ordinary-nodes} precisely at $p,r$, smooth elsewhere and nonzero at the other two corners. Choose the corner monomial $m_r$ with value $1$ at $r$ and $0$ at the other corners, and put $f_s=f_0+s m_r$. For a sufficiently small disc, $[f_s]\in B$ when $s\ne0$. Let $\delta$ be the @{term:def:coble-marked-root/vanishing-class} of the additional node, transported to the reference @{term:def:stalk/fibre}; then $\delta\in T_\Co$ and $\delta^2=-2$.
+Use the coefficient normalization at the fixed corner $q\ne p$ in @prop:one-node-family. Let $r\ne p$ be a fixed corner, and let $f_0$ be an invariant section with @{term:def:nodal-curve/ordinary-nodes} precisely at $p,r$, smooth elsewhere and nonzero at the other two corners. Choose the corner monomial $m_r$ with value $1$ at $r$ and $0$ at the other corners, and put $f_s=f_0+s m_r$. For a sufficiently small disc, $[f_s]\in B$ when $s\ne0$. Let $\delta$ be the cohomology class Poincaré dual to the vanishing @{term:def:path-connectedness/sphere} of real dimension two at the additional node, transported to the reference @{term:def:base-scheme/fibre}; then $\delta\in T_\Co$ and $\delta^2=-2$.
 
 The positive meridian $s\mapsto s e^{2\pi i\theta}$ has transport
 $$
@@ -352,6 +288,8 @@ First use the unnormalized equations $z^2=f_s$ and resolve the persistent node a
 If $r=q$, then $f_s(q)=s$, and the normalized family has equation $z'^2=f_s/s$. Over the double cover on which $\sqrt s$ is single-valued, the @{term:def:isomorphism-of-objects/isomorphism} to the unnormalized family is $z=\sqrt s\,z'$. After one meridian, this @{term:def:isomorphism-of-objects/isomorphism} changes by $\iota_{\mathrm{dP}}$. Since $\iota_{\mathrm{dP}}$ acts as $-\id$ on $T_\Co$, the normalized transport is $-s_\delta$. If $r\ne q$, then $f_s(q)=f_0(q)\ne0$ is constant. Its square root gives an @{term:def:isomorphism-of-objects/isomorphism} over the entire disc, so the transport remains $s_\delta$.
 :::
 
+Here the smoothing retains one branch node. In @def:coble-marked-root the last node is smoothed and the resulting class lies in $T_\En$.
+
 ::: {.question #qst:one-node-integral-reflection-monodromy title="Which integral reflections occur in the one-node family's monodromy?"}
 
 For the specified coefficient-normalized family over $B$ in @prop:one-node-family, let $\Gamma_B$ be the @{term:def:codomain-of-a-map/image} of $\pi_1(B,b)$ on $T_\Co$. Is
@@ -361,48 +299,6 @@ W(T_\Co)=\langle s_\delta:\delta\in T_\Co,\ \delta^2=-2\rangle
 $$
 For each integral root $\delta$, does a @{term:def:based-loop} of this same family have transport $s_\delta$? Determine the @{term:def:codomain-of-a-map/image} $\Gamma_B\subseteq\Gamma_{\rm lab}$ and whether it contains $-\id_{T_\Co}$. The meridian at the normalization corner in @prop:monodromy-contains-root-reflections gives $-s_\delta$; its @{term:def:projective-action/projective} @{term:def:codomain-of-a-map/image} alone does not determine either of these integral membership questions.
 :::
-
-::: {.theorem #thm:d1-minus-four-half title="The $(-4)$ mirrors met by the period image"}
-
-Let $L\definedas\set{c\in A_{T_\Co} : q_{T_\Co}(c) = 1}$, the level set of @rmk:coble-discriminant-levels, which has $496$ classes, and let $B\subseteq L$ be the $121$ classes that @thm:B24, part 2 carries there and whose @{term:not:coxeter-polytope-faces/walls} the @{term:def:codomain-of-a-map/image} misses.
-Then $B\neq L$, and both $B$ and $L\setminus B$ are [stable]{.other-sense} under $\Gamma_{\mathrm{lab}}$ and every memberwise subgroup $\Gamma^{\mathrm{dir}}_{\Co,2}(b)$. They are unions of $P$-orbits (@def:group-orbit). For each class in $L\setminus B$, the @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} meets its @{term:not:coxeter-polytope-faces}. In particular, the excluded-wall classes do not meet every $P$-orbit in $L$.
-:::
-
-::: {.proof}
-
-*The size.* $|L| = 496$ is the level count of @rmk:coble-discriminant-levels, reproduced from the Gram matrix of $T_\Co = \langle 2\rangle\perp U(2)\perp E_8(2)$ by the record `computations/reports/coble_663-d1-level-orbits.py` and its transcript.
-$|B| = 121$ is @thm:B24, part 2.
-
-*The stability.* Use $A=2H-\alpha$, $L_0=I_{1,10}$ and $K=A^{\perp L_0}$ from @thm:B24. The set is
-$$
-B=\{\gamma_\Co([a/2]):a\in K,\ a^2_{L_0}=-2\}.
-$$
-Every element of $\Gamma_{\mathrm{lab}}$ has an ambient lift preserving $S_\Co$ and fixing $H,\alpha$, hence fixing $A$. Its action on $S_\Co=L_0(2)$ @{term:def:group-orbit/preserves} $K$ and its roots. Compatibility with the gluing anti-isometry $\gamma_\Co$ therefore @{term:def:group-orbit/preserves} $B$. Since $\rho_{T_\Co}(\Gamma_{\mathrm{lab}})=P$ by @thm:B25, the set $B$ is $P$-stable. Every memberwise direct @{term:def:group/group} is a subgroup of $\Gamma_{\mathrm{lab}}$, so it @{term:def:group-orbit/preserves} $B$ as well.
-
-*The consequence.* Since $121<496$, the $P$-stable complement $L\setminus B$ is nonempty. By @thm:B24, part 2, the missed @{term:not:coxeter-polytope-faces/walls} are exactly those with classes in $B$. Each $P$-orbit in the complement therefore consists of @{term:not:coxeter-polytope-faces} classes met by the @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and contains no excluded-wall class.
-:::
-
-::: {.corollary #cor:d1-concrete-witness title="An exhibited class of the level set whose wall the image meets"}
-
-Let $v$ be the class of @thm:direct-period-meets-minus-four — a @{term:def:saturation/primitive} class of square $-4$ in $T_{\Co,b_\star}\intersect\Pic(\widehat X_{b_\star})$, whose @{term:def:period-map/period} lies on $v^\perp$ — and let $L$ and $B$ be as in @thm:d1-minus-four-half. Then
-
-1. the class $[v/2]$ lies in $L$;
-2. $[v/2]\notin B$, and its @{term:def:group-orbit/orbit} under $P = \gamma_\Co P_{S_\En}\gamma_\Co^{-1}$ lies in $L\setminus B$;
-3. every class of that @{term:def:group-orbit/orbit} has its @{term:not:coxeter-polytope-faces} met by the @{term:def:codomain-of-a-map/image}.
-
-Thus $L\setminus B$ contains the whole $P$-orbit of $[v/2]$.
-:::
-
-::: {.proof}
-
-(1) $v^2 = -4$ gives $q_{T_\Co}([v/2]) = v^2/4 = -1\equiv1\pmod 2$, so $[v/2]$ lies at the level $1$ (@prop:coble-transcendental for the normalization of $q$).
-
-(2) The @{term:def:period-map/period} of $b_\star$ lies on $v^\perp$ (@thm:direct-period-meets-minus-four), so $v^\perp$ is met by the @{term:def:codomain-of-a-map/image}; but the @{term:not:coxeter-polytope-faces/walls} the @{term:def:codomain-of-a-map/image} misses are exactly the @{term:not:coxeter-polytope-faces/walls} of the classes of $B$ (@thm:B24, part 2, as @thm:d1-minus-four-half uses it). So $[v/2]\notin B$, and $B$ being [stable]{.other-sense} under $P$ (@thm:d1-minus-four-half), the @{term:def:group-orbit/orbit} of $[v/2]$ misses $B$ too.
-
-(3) is the argument of @thm:d1-minus-four-half: a class of $L\setminus B$ has a @{term:not:coxeter-polytope-faces} the @{term:def:codomain-of-a-map/image} meets.
-:::
-
-The $P$-orbits on $L$ have sizes $240,135,120,1$ (`computations/reports/coble_663-d1-level-orbits.py`). Since $B$ is invariant and has cardinality $121$, it is the union of the two smallest @{term:def:group-orbit/orbits}: $121=120+1$ is the only subset sum of these four @{term:def:group-orbit/orbit} sizes with that value. The geometric witness in @cor:d1-concrete-witness is the class $[v/2]\in L\setminus B$ from @thm:direct-period-meets-minus-four.
 
 ## The del Pezzo invariant lattice and the del Pezzo slots
 
@@ -434,18 +330,6 @@ $$1=\eta\cdot f_b=\sum_v q_v\,(e_b\cdot f_b)=2\sum_v q_v,$$
 which is impossible. Hence $e_b$ is @{term:def:saturation/primitive} in $L$, and the same argument with the rulings exchanged shows that $f_b$ is @{term:def:saturation/primitive}.
 
 *Conclusion.* By Step 5 neither $e_b/2$ nor $f_b/2$ lies in $L$, so by Step 2 the @{term:def:index} is not $2$, and $[S:\Lambda]=1$ by Step 1.
-:::
-
-::: {.proposition #prop:node-count-invariant title="The number of $\tau$-fixed nodes is an invariant of the tuple"}
-
-Let $f,f'$ be $\tau$-invariant sections of $\OO_Y(4,4)$ whose branch curves have exactly $k$, respectively $k'$, @{term:def:nodal-curve/ordinary-nodes} at $\tau$-fixed points and are otherwise smooth with @{term:def:polarization/nondegenerate} quadratic part at those points, and let $\mathfrak L,\mathfrak L'$ be the tuples @prop:tuple-of-the-construction attaches to them. Then $\mathfrak L$ and $\mathfrak L'$ are conjugate in $\Orth(\lkt)$ only if $k = k'$. Both $k = 1$ and $k = 2$ occur.
-:::
-
-::: {.proof}
-
-A conjugation preserving the labels carries $I_{\mathrm{dP}}$ to $I'_{\mathrm{dP}}$, and conjugate @{term:def:endomorphism-monoid/involutions} have isometric @{term:def:invariant_coinvariant_lattices/invariant-lattices}, of @{term:def:rank-of-free-module/ranks} $k+2$ and $k'+2$ by @prop:tuple-of-the-construction; hence $k = k'$.
-
-For the occurrence: the value of a $\tau$-invariant section at the $\tau$-fixed point $([1:0],[1:0])$ is the coefficient of $x_0^4y_0^4$, and correspondingly $x_0^4y_1^4$, $x_1^4y_0^4$, $x_1^4y_1^4$ at the other three fixed points. These four monomials are independent, and every other invariant monomial vanishes at all four points, so the conditions $f(p) = 0$ at chosen fixed points and $f\neq0$ at the others are independent hyperplane conditions in the $\bP^{12}$ of @sec-invariant-system. By @lem:node-condition the general member of each stratum has an @{term:def:nodal-curve} at each chosen fixed point; degeneracy of the quadratic part there and nodes elsewhere are proper @{term:def:closed-subset/closed} conditions, so the general member has neither. Taking one, respectively two, chosen points gives $k = 1$ and $k = 2$.
 :::
 
 ::: {.proposition #prop:rank-two-slot-boundary title="The rank-two del Pezzo slot"}

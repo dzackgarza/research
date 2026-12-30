@@ -305,48 +305,6 @@ $$
 
 ## The congruence comparison {#sec-congruence-comparison}
 
-::: {.definition #def:congruence-group title="The congruence group and block-compatibility" defines="$P$; congruence group; gamma-cong-co-2|$\Gamma^{\mathrm{cong}}_{\Co,2}$; block-compatible"}
-
-Let
-$$
-P \definedas \Orth(q_{U(2)})\times\Orth(q_{E_8(2)}) \leq \Orth(A_{T_\Co}, q_{T_\Co}),
-$$
-made a subgroup of $\Orth(A_{T_\Co},q_{T_\Co})$ by the identity on $\ZZ\tfrac12\zeta$, which every isometry of $q_{T_\Co}$ fixes (@prop:coble-discriminant-group).
-The @{term:def:congruence-group/congruence-group} is $\Gamma^{\mathrm{cong}}_{\Co,2}\definedas\rho_{T_\Co}^{-1}(P)\leq\Orth(T_\Co)$.
-The gluing $\gamma$ of @prop:gamma-en-two-gluing, respectively $\gamma_\Co$ of @prop:theta-co-exists, is @{term:def:congruence-group/block-compatible} if it maps the $U(2)$ block $A_{U(2)}$ of its @{term:def:codomain-of-a-map/source} onto the $U(2)$ block $A_{U(2)}$ of $A_{T_\Co}$.
-:::
-
-::: {.lemma #lem:coble-discriminant-blocks title="The $U(2)$ block of the Coble discriminant forms"}
-
-Let $A^0 = A_{U(2)}\perp A_{E_8(2)}$, of order $1024$, with the @{term:def:discquad} $q$ of $U(2)\oplus E_8(2)$ or of its negative.
-Let $A$ be either $A^0$ or a @{term:def:polarization/nondegenerate} finite quadratic form $\ZZ k\perp A^0$ with $k$ of order $2$; these are the shapes of $A_{S_\En}$, and of $A_{S_\Co}$ with $k = [K/2]$ and $A_{T_\Co}$ with $k = [\zeta/2]$.
-Then:
-
-1. the only $\Orth(q_{E_8(2)})$-invariant subgroups of $A_{E_8(2)}$ are $0$ and $A_{E_8(2)}$, and $A_{U(2)}$ is the only subgroup of $A^0$ of order $4$ invariant under $\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$;
-2. the @{term:def:group-orbit/orbits} of $\Orth(q_{A^0})$ on $A^0$ are $\set{0}$, the $527$ nonzero classes with $q = 0$, and the $496$ classes with $q = 1$;
-3. if $A = \ZZ k\perp A^0$, every isometry of $q_A$ fixes $k$, restriction to $A^0$ is an @{term:def:isomorphism-of-objects/isomorphism} $\Orth(q_A)\iso\Orth(q_{A^0})$, and the @{term:def:group-orbit/orbits} of $\Orth(q_A)$ on $A$ are the @{term:def:group-orbit/orbits} of (2) and their translates by $k$, of sizes $1, 1, 527, 527, 496, 496$;
-4. $\Stab_{\Orth(q_A)}\qty{A_{U(2)}} = \Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$, and some $g\in\Orth(q_A)$ has $g(A_{U(2)})\neq A_{U(2)}$; so if an anti-isometry $\gamma$ with @{term:def:codomain-of-a-map/source} $A$ is @{term:def:congruence-group/block-compatible}, then $\gamma\circ g$ is not;
-5. if $A'$ is a second form of the shapes above with the same two summands $A_{U(2)}$, $A_{E_8(2)}$ — as $A_{S_\En}$ and $A_{T_\En}$ are — then there is an anti-isometry $A\too A'$ with $\gamma(A_{U(2)}) = A_{U(2)}$, and one without that property.
-:::
-
-::: {.proof}
-
-Write $H = A_{U(2)}$ and $E = A_{E_8(2)} = E_8/2E_8$.
-On $A^0$ the form $q$ takes values in $\ZZ/2\ZZ$, so $(A^0,q)$ is a quadratic space over $\bF_2$; its bilinear form is @{term:def:polarization/nondegenerate} because $A^0$ is an @{term:def:orthogonal-sum/orthogonal} summand of a @{term:def:polarization/nondegenerate} discriminant form, so Witt's extension theorem applies to it and to $E$.
-On $H$ the three nonzero classes $[e'/2]$, $[f'/2]$ and $[(e'+f')/2]$, for a standard @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) $e',f'$ of $U(2)$ with $e'\cdot f' = 2$, have the values $q = \tfrac14(e')^2 = 0$, $\tfrac14(f')^2 = 0$ and $\tfrac14(e'+f')^2 = 1$; on $E$ the $120$ classes of value $1$ are the @{term:def:codomain-of-a-map/images} of the $240$ roots of $E_8$, and the other $135$ nonzero classes have value $0$.
-
-(1) Let $W\leq E$ be a nonzero $\Orth(q_E)$-invariant subgroup and $x\in W$ nonzero. By Witt's extension theorem $\Orth(q_E)$ is transitive on the nonzero classes of each value of $q$, so $W$ contains every nonzero class of value $q(x)$. If $q(x) = 1$, these are the @{term:def:codomain-of-a-map/images} of the roots, which span $E$. If $q(x) = 0$, then $W$ has at least $136 > 128 = \tfrac12\abs{E}$ elements. In both cases $W = E$.
-Let $W\leq A^0$ be a subgroup of order $4$ invariant under $\Orth(q_H)\times\Orth(q_E)$. Its projection to $E$ along $H$ is $\Orth(q_E)$-invariant of order at most $4 < 256$, hence $0$. So $W\leq H$, and $W = H$.
-
-(2) For $h\in H$ and $e\in E$ one has $q(h+e) = q(h)+q(e)$. So $3\cdot136+1\cdot120 = 528$ classes of $A^0$ have value $0$, the zero class included, and $3\cdot120+1\cdot136 = 496$ have value $1$. By Witt's extension theorem the nonzero classes of one value form one @{term:def:group-orbit/orbit}.
-
-(3) Since $k\perp A^0$ and $b_A$ is @{term:def:polarization/nondegenerate}, $b(k,k) = \tfrac12$. For $x = \epsilon k+a$ with $a\in A^0$ one has $b(a,a)\equiv q(a)\equiv0\pmod 1$, so $b(x,x) = \tfrac\epsilon2 = b(x,k)$. If $c\in A$ also satisfies $b(x,x) = b(x,c)$ for every $x$, then $c-k$ is @{term:def:orthogonal-complement/orthogonal} to $A$, so $c = k$. An isometry @{term:def:group-orbit/preserves} $b$, so it fixes $k$ and @{term:def:group-orbit/preserves} $k^\perp = A^0$; conversely every isometry of $q_{A^0}$ extends by $k\mapsto k$. The @{term:def:group-orbit/orbits} follow from (2), because $q(k+a) = q(k)+q(a)$.
-
-(4) An isometry that @{term:def:group-orbit/preserves} $H$ fixes $k$ by (3) when $A = \ZZ k\perp A^0$, so it @{term:def:group-orbit/preserves} $A^0$ and hence $H^\perp\intersect A^0 = E$; this gives the @{term:def:group-orbit/stabilizer}. The class of value $1$ in $H$ and the @{term:def:codomain-of-a-map/image} $r\in E$ of a root lie in one @{term:def:group-orbit/orbit} by (2) and (3), so some $g$ maps the first to $r\notin H$, and $g(H)\neq H$. If $\gamma(H) = H$, then $\gamma(g(H))\neq\gamma(H) = H$.
-
-(5) The map that is the identity on each of the two summands is an isometry $A\too A'$ carrying $H$ to $H$, and both $q_A$ and $q_{A'}$ take values in $\tfrac12\ZZ/\ZZ$, where $q = -q$; so that map is an anti-isometry, and composing it with the $g$ of (4) gives one that moves the block.
-:::
-
 ::: {.lemma #lem:overgroups-of-gamma-co title="Overgroups of the stable group in $\Orth^+(T_\Co)$"}
 
 Let $G$ be a @{term:def:group/group} with $\widetilde\Orth^+(T_\Co)\leq G\leq\Orth^+(T_\Co)$. Then
@@ -415,34 +373,6 @@ The three $\Orth(q_{S_\En})$-orbits on $A_{S_\En}$ have sizes $1$, $496$ and $52
 There also exists an anti-isometry $A_{S_\En}\to A_{T_\En}(-1)$ carrying the four-element $U(2)$ block into neither @{term:def:codomain-of-a-map/target} block; an explicit example is given in part (b) of `computations/reports/coble_a20-enriques-gluing-block.py`, with its discriminant-form and block-image calculations in `computations/reports/coble_a20-enriques-gluing-block-run.txt`.
 The pair of discriminant forms does not select a @{term:def:congruence-group/block-compatible} anti-isometry. The gluing induced by a marked embedding $S_\En\injects\lkt$ is part of the labelled-embedding datum of @rmk:coble-rigidity.
 For the @{term:def:primitive-embedding/primitive-embeddings} and marked classes of @prop:coble-enriques-ambient-isometry, both induced gluing anti-isometries are @{term:def:congruence-group/block-compatible} (@prop:coble-block-compatibility).
-:::
-
-::: {.proposition #prop:coble-block-compatibility title="Both marked gluings are block-compatible"}
-
-The gluing anti-isometries $\gamma$ of @prop:gamma-en-two-gluing and $\gamma_\Co$ of @prop:theta-co-exists are @{term:def:congruence-group/block-compatible} in the sense of @def:congruence-group.
-Precisely, in the model of @prop:coble-enriques-ambient-isometry with
-$$
-S_\En = \Delta(U_2,U_3)\oplus\Delta(E_{8,1},E_{8,2}),\quad S_\Co = S_\En\oplus\ZZ\alpha,
-$$
-$$
-T_\En = U_1\oplus\Delta^-(U_2,U_3)\oplus\Delta^-(E_{8,1},E_{8,2}),\quad T_\Co = \langle\zeta\rangle\oplus\Delta^-(U_2,U_3)\oplus\Delta^-(E_{8,1},E_{8,2}),
-$$
-where $\zeta = e_0+e_1$ has $\zeta^2 = 2$:
-
-1. each of $\gamma\colon A_{S_\En}\iso A_{T_\En}$ and $\gamma_\Co\colon A_{S_\Co}\iso A_{T_\Co}$ carries the $U(2)$ block of its @{term:def:codomain-of-a-map/source} onto the $U(2)$ block $\Delta^-(U_2,U_3)$ of its @{term:def:codomain-of-a-map/target}, and the $E_8(2)$ block onto the $E_8(2)$ block $\Delta^-(E_{8,1},E_{8,2})$ of its @{term:def:codomain-of-a-map/target};
-2. the restriction to the two blocks is a bijection there: every one of the $1024$ classes of the two blocks has exactly one @{term:def:codomain-of-a-map/image}, and the eight generators of the $E_8(2)$ block are carried to eight distinct classes of the @{term:def:codomain-of-a-map/target} block;
-3. $\gamma_\Co$ carries the remaining square-$2$ direction $[\alpha/2]$ to $[\zeta/2]$, which is $[\overline{K_S/2}]\mapsto[\bar\zeta/2]$ of @lem:coble-discriminant-blocks(3) under $\alpha = -f^*K_S$.
-:::
-
-::: {.proof}
-
-The block @{term:def:codomain-of-a-map/images} are computed in `computations/reports/coble_a21-ambient-extension.py`, part 6.
-
-*The gluing graph.* Let $x\in S^*$ represent a class of $A_S$ and $y\in T^*$ a class of $A_T$, with $S,T$ one of the two complementary pairs. By Nikulin's gluing theorem (@thm:nikulin-gluing) the class $\gamma(x)$ is the unique class of $A_T$ [represented]{.other-sense} by a $y$ with $x+y\in\lkt$; in the standard @{term:def:based-module} of $\lkt$ used by @prop:coble-enriques-ambient-isometry that membership is the integrality of the coordinate vector $x+y$. So the search over the @{term:def:codomain-of-a-map/target} block — four classes for $U(2)$, $256$ for $E_8(2)$, built as the classes of $u/2$ for $u$ running over the block vectors — is exhaustive. That each representative $u/2$ is a @{term:def:lattice-discriminant-class} is checked by the pairing test $u\cdot S\subseteq 2\ZZ$; the classes are the ones of @lem:coble-discriminant-blocks, the $U(2)$ block being the del Pezzo slot and the $E_8(2)$ block being $\Delta(E_{8,1},E_{8,2})$.
-
-*The Coble side.* The three nonzero classes of the $U(2)$ block of $A_{S_\Co}$ land on the three nonzero classes of the $U(2)$ block of $A_{T_\Co}$; the eight generators of the $E_8(2)$ block land on the classes of the eight @{term:def:codomain-of-a-map/target} block generators, one each; all $255$ nonzero classes of the block have exactly one @{term:def:codomain-of-a-map/image} inside it; and $[\alpha/2]$ lands on $[\zeta/2]$. Hence $\gamma_\Co(A_{U(2)}) = A_{U(2)}$ and $\gamma_\Co$ @{term:def:group-orbit/preserves} the $E_8(2)$ block.
-
-*The Enriques side.* The same three statements hold with $A_{S_\En}$ and $A_{T_\En}$ in place of $A_{S_\Co}$ and $A_{T_\Co}$, so $\gamma(A_{U(2)}) = A_{U(2)}$ as well.
 :::
 
 ::: {.corollary #cor:gamma-hdg-is-congruence title="The Heegner and $\theta$ descriptions coincide with the congruence one"}
@@ -600,152 +530,151 @@ Every value and every entry below is in `computations/reports/coble_a13-chain-ma
 **The invariants.** The Gram matrices of the four displayed @{term:def:based-module/bases} are computed in the record; the determinants and @{term:def:signature/signatures} are those of the @{term:def:orthogonal-sum/orthogonal-sums} the displays name, and the decompositions $\generators{2}\oplus U(2)\oplus E_8(2)$, $U\oplus U(2)\oplus E_8(2)$, $U\oplus U(2)\oplus E_8^2$ are the displays themselves. The Smith normal forms are those of the Gram matrices: $2^{11}$ for $T_\Co$, $1^2,2^{10}$ for $T_\En$, $1^{18},2^2$ for $T_{\mathrm{dP}}$, and $1^{22}$ for the unimodular $\lkt$.
 :::
 
-## The four-label group and the chamber-preserving group
+## Finite orbits and the Heegner root
 
-::: {.theorem #thm:reflected-pair-integral-gluing title="Integral comparison of the actual one-node labels with the reflected AEGS pair"}
+::: {.theorem #thm:coble-heegner-finite-orbits title="The finite image and its isotropic orbits"}
 
-Let $b$ be any one-node member of @prop:tuple-of-the-construction. In the AEGS marking of $\lkt=U_1\perp U_2\perp U_3\perp E_{8,1}\perp E_{8,2}$, take $\alpha=a-b'$ and $\beta=a+b'$ for a standard @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} $(a,b')$ of $U_1$. Write $J_\Co=s_\alpha I_\En$ and $J_{\mathrm{dP}}=s_\alpha I_{\mathrm{dP}}$ with the two operators of [@AEGS25, Def. 2.3, p. 586]. There exists an integral marking of the actual resolved cover intertwining $(I_{\Co,b},I_{\mathrm{dP},b})$ with $(J_\Co,J_{\mathrm{dP}})$, carrying $H_b$ to $h$ and the @{term:def:effective-irreducible-root/effective-root} $\alpha_b$ to $\alpha$. The unreflected smooth pair cannot be conjugate to the actual pair. After restricting the four-label centralizer to the chosen @{term:def:hsd-period-domain/period} component, its restriction @{term:def:codomain-of-a-map/image} is exactly the Heegner @{term:def:codomain-of-a-map/image} in $\Orth^+(T_\Co)$. No memberwise chamber condition is imposed in this equality.
+With the notation of @prop:polarization-stabilizer-enriques and @lem:coble-heegner-vector:
+
+1. the @{term:def:codomain-of-a-map/image} of the integral @{term:def:group-orbit/stabilizer} in the @{term:def:metric-dual/discriminant-group},
+   $$
+   G \definedas \im\qty{\Stab_{\Orth(\sen)}(h)\to\Orth(A_{\sen}, q_{\sen})}
+   ,
+   $$
+   has order $\abs{W(E_8)} = 696\,729\,600$, and is generated by the @{term:def:codomain-of-a-map/images} of the swap of the two @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors $u_0, w_0$ of the $U$ summand of $C$, which fixes $h$, and of the @{term:def:reflection-in-a-vector/reflections} in the simple roots of the $E_8$ summand;
+
+2. the corresponding @{term:def:group/group} $G_\Co\leq\Orth(A_{T_\Co}, q_{T_\Co})$, obtained by transporting $G$ along $\gamma$ and restricting to the Coble Heegner complement $\delta^{\perp\ten} = T_\Co$, has order $\abs{W(E_8)}$ and acts on the $528$ @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ with @{term:def:group-orbit/orbit} [lengths]{.other-sense}
+   $$
+   [\,1,\ 2,\ 120,\ 135,\ 270\,]
+   ;$$
+
+3. let $c\in A_{T_\Co}$ be the class of the transported @{term:def:numerical-polarization/polarization}, the @{term:def:codomain-of-a-map/image} of the class $[h/2]\in A_{\sen}$ under $\gamma$; the finite @{term:def:group-orbit/stabilizer} $H\definedas\Stab_{\Orth(q_{T_\Co})}(c)$ has order $94\,755\,225\,600$, contains $G_\Co$ with @{term:def:index} $136$, and acts on the same $528$ @{term:def:descent-class/isotropic-classes} with @{term:def:group-orbit/orbit} [lengths]{.other-sense} $[\,1,\ 255,\ 272\,]$.
 :::
 
 ::: {.proof}
 
-The AEGS formulas give $I_\En(v,u,u',e,e')=(-v,u',u,e',e)$ and $I_{\mathrm{dP}}(v,u,u',e,e')=(-v,u',u,-e,-e')$. Hence the common reflected model has
+Let $A^0\subset A_{T_\Co}$ be the index-$2$ subgroup of @prop:coble-discriminant-group, identified with $A_{\ten}$ as in the proof of @prop:gamma-co-in-heegner-group.
+An @{term:def:descent-class/isotropic-class} has $q_{T_\Co} = 0\in\ZZ/2\ZZ$, so it lies in $A^0$, and restriction to $A^0$ is an @{term:def:isomorphism-of-objects/isomorphism} $\Orth(q_{T_\Co})\iso\Orth(q_{T_\Co}|_{A^0})$ by @prop:coble-discriminant-group.
+The forms $q_{\sen}$ and $q_{T_\Co}|_{A^0}$ take values in $\ZZ/2\ZZ$, where $-1 = 1$, so the anti-isometry $\gamma\colon A_{\sen}\iso A^0$ is an isometry.
+Conjugation by $\gamma$ therefore carries $G$ to $G_\Co$, the @{term:def:group-orbit/stabilizer} of $[h/2]$ to $H$, and the @{term:def:descent-class/isotropic-classes} of $A_{\sen}$ to those of $A_{T_\Co}$.
+So all three items may be computed on $A_{\sen} = A_{U(2)}\perp A_{E_8(2)}$, and since $\gamma$ is a bijection, $\abs{G_\Co} = \abs{G}$.
+
+(1) By @prop:polarization-stabilizer-enriques, $\Stab_{\Orth(\sen)}(h) = \theset{\pm1}\times W(E_8)$.
+The first factor is generated by the @{term:def:reflection-in-a-vector/reflection} $s_{u_0-w_0}$, which in $C$ sends $u_0$ to $u_0 + \qty{u_0\cdot(u_0-w_0)}(u_0-w_0) = w_0$ and so is the swap $u_0\leftrightarrow w_0$; the second is generated by the @{term:def:reflection-in-a-vector/reflections} in the simple roots of $E_8$.
+So the @{term:def:codomain-of-a-map/images} of these isometries generate $G$, and $\abs{G} = \abs{W(E_8)}$ is the last step of the proof of @prop:gamma-co-heegner-strict.
+Each of these isometries @{term:def:group-orbit/preserves} the splitting $A_{\sen} = A_{U(2)}\perp A_{E_8(2)}$, so $G\leq P\definedas\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$; by @prop:gamma-cong-eq-heegner(1), $\abs{P} = \abs{W(E_8)} = \abs{G}$, hence $G = P$.
+
+(2) By the proof of @prop:gamma-cong-eq-heegner(1), $q_{U(2)}$ takes the values $0, 0, 1$ on the nonzero classes $[u_0/2]$, $[w_0/2]$, $[h/2]$, and $\Orth(q_{U(2)})$ has the @{term:def:group-orbit/orbits} $\theset{0}$, $\theset{[h/2]}$ and $\theset{[u_0/2], [w_0/2]}$.
+By the proof of @prop:coble-q-fibers, $q_{E_8(2)}$ is a @{term:def:polarization/nondegenerate} quadratic form of plus type on the $8$-dimensional $\bF_2$-space $E_8/2E_8$ with $136$ zeros, so it has $135$ nonzero singular vectors and $256 - 136 = 120$ [nonsingular]{.other-sense} vectors.
+Witt's extension theorem, applied as in the proof of @thm:coble-isotropic-class-orbits, makes $\Orth(q_{E_8(2)})$ transitive on each of these two sets; its @{term:def:group-orbit/orbits} are $\theset{0}$, the $135$ nonzero singular vectors and the $120$ [nonsingular]{.other-sense} vectors.
+The @{term:def:group-orbit/orbits} of the product $P$ on $A_{U(2)}\perp A_{E_8(2)}$ are the products of these @{term:def:group-orbit/orbits}, and a class $(a,y)$ is @{term:def:isotropic-subspace/isotropic} exactly when $q_{U(2)}(a) = q_{E_8(2)}(y)$.
+The @{term:def:isotropic-subspace/isotropic} @{term:def:group-orbit/orbits} are therefore
+
+| $a$ | $y$ | @{term:def:group-orbit/orbit} [length]{.other-sense} |
+| --- | --- | --- |
+| $0$ | $0$ | $1$ |
+| $[u_0/2]$ or $[w_0/2]$ | $0$ | $2$ |
+| $[h/2]$ | [nonsingular]{.other-sense} | $120$ |
+| $0$ | nonzero singular | $135$ |
+| $[u_0/2]$ or $[w_0/2]$ | nonzero singular | $2\cdot 135 = 270$ |
+
+and their [lengths]{.other-sense} sum to $528$, the number of @{term:def:descent-class/isotropic-classes} in @prop:coble-q-fibers.
+
+(3) $G$ fixes $[h/2]$, since it is the @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of $h$, so $G_\Co\leq H$.
+The class $c$ has $q_{T_\Co}(c) = -q_{\sen}([h/2]) = -1 = 1$ in $\ZZ/2\ZZ$.
+The classes of $A_{T_\Co}$ with $q_{T_\Co} = 1$ lie in $A^0$ and are the $496$ classes of the @{term:def:injective-map/fiber} $\inverseof{Q}(2)$ of @prop:coble-q-fibers.
+The form $q_{T_\Co}|_{A^0}\cong q_{E_{10}(2)}$ is @{term:def:polarization/nondegenerate}, so by Witt's extension theorem $\Orth(q_{T_\Co})$ is transitive on these $496$ classes, and by @prop:coble-discriminant-group
 $$
-S=\Delta U(2)\perp\Delta E_8(2)\perp\ZZ\alpha,\quad
-S_{\mathrm{dP}}=\Delta U(2)\perp\ZZ\alpha,\quad
-T=\ZZ\beta\perp\Delta^- U(2)\perp\Delta^-E_8(2).
-$$
-Here $\Delta U(2)$ denotes the diagonal copy of the unscaled $U$ in $U_2\perp U_3$, with its induced form (similarly for the other diagonal and antidiagonal copies). Both reflected @{term:def:endomorphism-monoid/involutions} fix $\alpha$; the unreflected pair has invariant @{term:def:rank-of-free-module/ranks} $10,2$ while the actual one-node pair has invariant @{term:def:rank-of-free-module/ranks} $11,3$.
-
-On the actual member, $S_b\cong\latI_{1,10}(2)$ (@lem:one-node-picard-rank) and $S_{\mathrm{dP},b}=\ZZ e_b+\ZZ f_b+\ZZ\alpha_b\cong U(2)\perp\langle-2\rangle$ (@prop:det-saturation-del-pezzo). The quotient $p:\widehat X_b\to W_b=\widehat X_b/I_{\Co,b}$ is smooth since the fixed locus consists of the exceptional smooth rational curve, with local action a @{term:def:reflection-in-a-vector/reflection} transverse to that curve. The double cover formula, with branch half-line bundle $L$ on $W_b$, gives $p^*L=\OO_{\widehat X_b}(\alpha_b)$ and $p^*(K_{W_b}+L)=K_{\widehat X_b}=0$. Thus $p^*K_{W_b}=-\alpha_b$ in cohomology. Transfer identifies the rational cohomology of the quotient with the invariant rational cohomology, of @{term:def:rank-of-free-module/rank} $11$; the @{term:def:free-module/free} integral intersection @{term:def:lattice/lattice} of the smooth compact oriented surface $W_b$ is unimodular by Poincare duality. Its @{term:def:pullback-square}, with form multiplied by two, has determinant of absolute value $2^{11}$, equal to that of $S_b$, and is contained in $S_b$, so is all of $S_b$. The @{term:def:canonical-bundle/canonical-class} is @{term:def:characteristic-of-field/characteristic} by the Wu formula. It follows that $\alpha_b$ is @{term:def:characteristic-of-field/characteristic} for the halved integral form on $S_b$. In that halved form $e_b,f_b$ span a unimodular $U$, and $\alpha_b$ is an @{term:def:orthogonal-complement/orthogonal} unit of square $-1$, so their @{term:def:orthogonal-complement/orthogonal-complement} is @{term:def:even-lattice/even} unimodular @{term:def:definiteness/negative-definite} of @{term:def:rank-of-free-module/rank} eight, hence $E_8$ (uniqueness of the @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:rank-of-free-module/rank} eight). Therefore there is an isometry $\psi:S_b\to S$ taking the two specified ruling classes to the diagonal @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis}, and $\alpha_b$ to $\alpha$. In particular it takes $H_b=e_b+f_b$ to $h$ and the actual rank-three del Pezzo @{term:def:invariant_coinvariant_lattices/invariant-lattice} to the model's rank-three del Pezzo @{term:def:invariant_coinvariant_lattices/invariant-lattice}.
-
-To extend integrally, let $\gamma_b:A_{S_b}\to A_{T_b}$ and $\gamma:A_S\to A_T$ be the actual anti-isometries of the primitive-complement gluings in the two unimodular K3 @{term:def:lattice/lattices}. The ambient @{term:def:overlattice/overlattices} are precisely the @{term:def:codomain-of-a-map/inverse-images} of their graphs in the respective @{term:def:metric-dual/dual} direct sums [@Nik80, Prop. 1.6.1, pp. 111--112]. Both complements have @{term:def:signature} $(2,9)$ and the same $2$-elementary discriminant form (opposite that of the isometric @{term:def:invariant_coinvariant_lattices/invariant-lattices}); by [@Nik80, Thm. 3.6.2, p. 144] take an isometry $\varphi_0:T_b\to T$. The automorphism $\bar\varphi_0^{-1}\gamma\bar\psi\gamma_b^{-1}$ of $A_{T_b}$ @{term:def:form-categories/preserves} the @{term:def:discquad}, and lifts to $\chi\in\Orth(T_b)$ by [@Nik80, Thm. 3.6.3, pp. 144--145], since $T_b$ is @{term:def:even-lattice/even}, @{term:def:definiteness/indefinite} and $2$-elementary. Set $\varphi=\varphi_0\chi$. Now $\bar\varphi\gamma_b=\gamma\bar\psi$, so $\psi\perp\varphi$ maps the entire actual gluing graph onto the model graph. It extends integrally to the K3 @{term:def:lattice/lattices}. It conjugates both @{term:def:endomorphism-monoid/involutions} because it carries their respective fixed rational subspaces to the fixed rational subspaces (an @{term:def:orthogonal-complement/orthogonal} @{term:def:endomorphism-monoid/involution} is determined by this subspace). For the plane-model @{term:def:numerical-polarization/polarization} $\tilde h_\Co$ of @prop:coble-cover-marking, the two ruling classes $F_1,F_2$ give the very same labelled @{term:def:orthogonal-sum/orthogonal} decomposition by @prop:coble-enriques-polarized-match. Apply the same graph-gluing argument to identify that labelled @{term:def:lattice/lattice} with the actual one-node model: the plane-model $H=\tilde h_\Co$ goes to $h$ and the ramification class goes to $\alpha$ (compose with the model root @{term:def:reflection-in-a-vector/reflection} if the opposite sign convention for $\delta$ was chosen). The rank-two operator of @prop:coble-cover-marking corresponds to the unreflected del Pezzo operator, and its composition with the ramification @{term:def:reflection-in-a-vector/reflection} corresponds to the actual rank-three geometric operator.
-
-In this marking an ambient four-label isometry fixing $\alpha$ @{term:def:commutative-diagram/commutes} with $s_\alpha$ and therefore with the unreflected operators as well. Conversely any lift of an element of the AEGS Heegner @{term:def:group-orbit/stabilizer} @{term:def:commutative-diagram/commutes} with $I_\En$ and fixes $h$ by Def. 2.6; it @{term:def:group-orbit/preserves} the line $\ZZ\alpha$, and after composing with $s_\alpha$ if necessary fixes $\alpha$ without changing its restriction to $T$. On $S_\En=U(2)\perp E_8(2)$ the only @{term:def:isotropic-subspace/isotropic-vectors} pairing $2$ with $h$ are the two diagonal @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors: writing such a vector as $xe+yf+r$ gives $x+y=1$ and $4xy+r^2=0$, so $xy=x(1-x)\le0$ and $r^2\le0$ force $r=0$, $x=0$ or $1$. Thus the lift @{term:def:group-orbit/preserves} the diagonal $U(2)$, hence @{term:def:commutative-diagram/commutes} with $I_{\mathrm{dP}}$, whose invariant rational subspace is precisely this plane. It also @{term:def:commutative-diagram/commutes} with both reflected @{term:def:endomorphism-monoid/involutions}. This proves equality of the four-label restriction @{term:def:codomain-of-a-map/image} with the Heegner @{term:def:codomain-of-a-map/image}. At a member with $N_b=S_b$ the chamber is automatic.
+\abs{H} = \frac{46\,998\,591\,897\,600}{496} = 94\,755\,225\,600,
+\qquad
+[H:G_\Co] = \frac{94\,755\,225\,600}{696\,729\,600} = 136
+.$$
+For the @{term:def:group-orbit/orbits}, work in $A_{\sen}$ with $c = [h/2]$.
+A nonzero @{term:def:descent-class/isotropic-class} $x$ is not $[h/2]$, because $q([h/2]) = 1$, so $x$ and $[h/2]$ span a plane, whose quadratic form is fixed by $q(x) = 0$, $q([h/2]) = 1$ and the value $b(x, [h/2])\in\theset{0,\tfrac12}$.
+By Witt's extension theorem, two nonzero @{term:def:descent-class/isotropic-classes} with the same value of $b(x,[h/2])$ are exchanged by an isometry fixing $[h/2]$, so the nonzero @{term:def:descent-class/isotropic-classes} form at most two $H$-orbits, indexed by that value.
+For $x = (a,y)$ one has $b(x,[h/2]) = b(a,[h/2])$, which is $0$ for $a\in\theset{0,[h/2]}$ and $\tfrac12$ for $a\in\theset{[u_0/2],[w_0/2]}$, because distinct nonzero classes of $A_{U(2)}$ pair to $\tfrac12$.
+By the table in (2), the first value occurs on $135 + 120 = 255$ classes and the second on $2 + 270 = 272$ classes, so the $H$-orbits have [lengths]{.other-sense} $1$, $255$ and $272$.
 :::
 
-At the split-fibre member, the chamber-preserving @{term:def:codomain-of-a-map/image} is a proper subgroup (@thm:chamber-subscript-image).
+::: {.corollary #cor:coble-heegner-orbit-refinement title="Refinement of the two orbit decompositions"}
 
-
-::: {.proposition #prop:direct-eq-heegner title="The four-label group and the generic chamber-preserving group equal the Heegner group"}
-
-Let $\Gamma_{\mathrm{lab}}$ be the restriction @{term:def:codomain-of-a-map/image} of the subgroup of $Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ preserving the chosen component $D^+_{T_\Co}$, and let $\Gamma^{\mathrm{Hdg}}_{\Co,2}$ be the @{term:def:group/group} of @def:heegner-stabilizer-image.
-Then
+In the notation of @thm:coble-heegner-finite-orbits, the $H$-orbit of [length]{.other-sense} $255$ is the union of the $G_\Co$-orbits of [lengths]{.other-sense} $135$ and $120$, and the $H$-orbit of [length]{.other-sense} $272$ is the union of those of [lengths]{.other-sense} $2$ and $270$.
+For an @{term:def:descent-class/isotropic-class} $x$ whose $G_\Co$-orbit has [length]{.other-sense} $n$ and whose $H$-orbit has [length]{.other-sense} $m$,
 $$
-\Gamma_{\mathrm{lab}} = \Gamma^{\mathrm{Hdg}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co).
+[\Stab_H(x):\Stab_{G_\Co}(x)] = \frac{136\,n}{m},
 $$
-The memberwise chamber-preserving @{term:def:group/group} of @def:labeled-centralizer-image satisfies
-$$
-\Gamma^{\mathrm{dir}}_{\Co,2}(b)\subseteq\Gamma_{\mathrm{lab}}.
-$$
-If $\Pic(\widehat X_b)=S_{\Co,b}$, then $\Gamma^{\mathrm{dir}}_{\Co,2}(b)=\Gamma_{\mathrm{lab}}$. At the split-fibre member of @thm:chamber-subscript-image the inclusion is [strict]{.other-sense}.
-:::
-
-::: {.proof}
-
-*The $S$-side of the centralizer.*
-The decomposition of @prop:coble-enriques-ambient-isometry gives:
-
-1. $\alpha^{\perp}\cap S_\Co = S_\En$, since $S_\Co=S_\En\oplus\ZZ\alpha$;
-2. $I_{\mathrm{dP}}$ acts on $S_\Co$ by $+1$ on the slot $\Delta(U_2,U_3)$, by $-1$ on $\Delta(E_{8,1},E_{8,2})$ and by $-1$ on $\ZZ\alpha$ for the unreflected operator (by $+1$ for the actual reflected operator), and by $-\id$ on $T_\Co$.
-
-So an isometry of $\lkt$ commuting with $I_\Co$ and $I_{\mathrm{dP}}$ is a pair preserving $S_\Co$ and $T_\Co$ and, inside $S_\Co$, the three pieces; if it fixes $\alpha$ it @{term:def:group-orbit/preserves} $\alpha^{\perp}\cap S_\Co = S_\En$, and restriction to $S_\En$ is @{term:def:injective-map/injective} because an isometry acting trivially on $S_\En$ and on $\alpha$ is the identity.
-Conversely every $\psi\in\Stab_{\Orth(S_\En)}(h)$ extends by $\id$ on $\ZZ\alpha$, fixes the three pieces, and hence @{term:def:commutative-diagram/commutes} with $I_{\mathrm{dP}}$ and fixes $H = h$ and $\alpha$.
-Therefore
-$$
-\{\,\psi \mid (\psi,\varphi)\in Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}\,\} = \Stab_{\Orth(S_\En)}(h),
-$$
-whose discriminant @{term:def:codomain-of-a-map/image} is $P_{S_\En}$ of order $\abs{W(E_8)}$ (@prop:gamma-co-heegner-strict).
-
-The @{term:def:codomain-of-a-map/image} in $\Orth(A_{T_\Co})$.
-The glue condition is $\bar\varphi\gamma_\Co=\gamma_\Co\bar\psi$ (@thm:automorphism-lifting-criterion). A lift with negative component sign can be multiplied by $(\id_{S_\Co},s_\zeta)$, where $\zeta^2=2$ is the vector of @prop:gamma-co-reflective-set(2). This pair glues because $s_\zeta$ is discriminant-trivial, fixes $H,\alpha$, and @{term:def:commutative-diagram/commutes} with both @{term:def:endomorphism-monoid/involutions}, which act as $-\id$ on $T_\Co$. It reverses the @{term:def:hsd-period-domain/period} component without changing the discriminant action. Hence the component-preserving centralizer has the same discriminant @{term:def:codomain-of-a-map/image} as the unrestricted one, and
-$$
-\rho_{T_\Co}\qty{\Gamma_{\mathrm{lab}}}
-= \gamma_\Co P_{S_\En}\gamma_\Co^{-1}
-= \Stab_{\Orth(q_{T_\Co})}\qty{\gamma_\Co(A_{U(2)})}
-= P,
-$$
-the second equality by @lem:coble-discriminant-blocks(4) and the third by @prop:coble-block-compatibility.
-
-The @{term:def:kernel-cokernel} and the sign.
-For $\varphi\in\widetilde\Orth^+(T_\Co)$ the pair $(\id_{S_\Co},\varphi)$ acts trivially on both discriminant forms, so it glues; it fixes $H$ and $\alpha$ and @{term:def:commutative-diagram/commutes} with both @{term:def:endomorphism-monoid/involutions}, since $I_{\mathrm{dP}}$ is $-\id$ on $T_\Co$ by fact 2.
-Hence $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\mathrm{lab}}$, and the same inclusion holds for $\Gamma^{\mathrm{Hdg}}_{\Co,2}$ (@prop:gamma-co-in-heegner-group).
-An element of $\Orth^+(T_\Co)$ whose discriminant action lies in $P$ therefore differs from one of $\Gamma_{\mathrm{lab}}$ by an element of $\widetilde\Orth^+(T_\Co)$, so
-$$
-\Gamma_{\mathrm{lab}} = \rho_{T_\Co}^{-1}(P)\intersect\Orth^+(T_\Co) = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co),
-$$
-and by @cor:gamma-hdg-is-congruence that is $\Gamma^{\mathrm{Hdg}}_{\Co,2}$.
-
-*The chamber.*
-
-At a one-node member with $\Pic(\widehat X_b)=S_{\Co,b}$, the chamber is determined by $H_b$ and $\alpha_b$ (@thm:chamber-pinned-by-labels). Thus
-$$Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc} = Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}.$$
-The equality also holds after intersecting both centralizers with the chosen-component subgroup, giving $\Gamma^{\mathrm{dir}}_{\Co,2}(b)=\Gamma_{\mathrm{lab}}$. At any member the chamber @{term:def:group-orbit/stabilizer} is a subgroup of the four-label centralizer, which gives the asserted inclusion; its strictness at the split-fibre member is @thm:chamber-subscript-image. For a member with larger Picard @{term:def:lattice/lattice}, an element preserving its @{term:def:period-map/period} @{term:def:group-orbit/preserves} its chamber by @lem:chamber-preserved-on-period.
-:::
-
-::: {.remark #rmk:root-arrangement-answered title="The root arrangement"}
-
-Every $g\in Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ @{term:def:group-orbit/preserves} the $(-2)$-root arrangement $\Delta_b$ of the tuple and its chamber, at a member whose Picard @{term:def:lattice/lattice} is the @{term:def:invariant_coinvariant_lattices/invariant-lattice}: there $\Delta_b$ is the set of classes of square $-2$ pairing positively with $H_b$, together with $\alpha_b$, and the chamber is the set of classes of $\mathcal C_b$ positive on all of $\Delta_b$, so both are functions of the two labels (@thm:chamber-pinned-by-labels).
-
-For an algebraic class of square $-2$, exactly one sign is effective. Its positive pairing with $H_b$ determines that sign; the only @{term:def:effective-irreducible-root/effective-root} @{term:def:orthogonal-complement/orthogonal} to $H_b$ is $\alpha_b$ (@thm:chamber-pinned-by-labels). Elements acting trivially on $S_{\Co,b}$ fix its @{term:not:reflection-groups-sign-convention/positive-cone} pointwise.
-
-When the Picard @{term:def:lattice/lattice} is larger, its additional algebraic roots can cut the chamber more finely. At the split-fibre member, @thm:chamber-subscript-is-a-condition exhibits a label-preserving isometry moving the chamber, and @thm:chamber-subscript-image computes the resulting proper restriction @{term:def:codomain-of-a-map/image}. The period-preserving subgroup still @{term:def:group-orbit/preserves} the chamber at every member (@lem:chamber-preserved-on-period).
-:::
-
-::: {.lemma #lem:chamber-preserved-on-period title="The chamber is preserved by the part of the centralizer that preserves the member's period"}
-
-In the situation of @prop:one-node-family, let $b$ be a member, let $\psi\colon H^2(\widehat X_b,\ZZ)\iso\lkt$ be a marking, and let $g\in Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ satisfy $g\psi(\omega_b)\in\CC\psi(\omega_b)$ for a holomorphic $2$-form $\omega_b$ on $\widehat X_b$.
-Then $\psi^{-1}g\psi$ @{term:def:group-orbit/preserves} the chamber $\mathfrak c_b$ and the arrangement $\Delta_b$ of @def:coble-kahler-chamber.
-
-Thus the period-preserving four-label centralizer equals its chamber-preserving subgroup at every member, including those with larger Picard @{term:def:lattice/lattice}.
+which is $1$ for $n = 2$, $135$ for $n = 270$, $72$ for $n = 135$ and $64$ for $n = 120$.
 :::
 
 ::: {.proof}
 
-Put $\gamma\definedas\psi^{-1}g\psi$, an isometry of $H^2(\widehat X_b,\ZZ)$; the hypothesis says it carries $\omega_b$ to a multiple of itself, so it is a @{term:not:k3-automorphism-data/hodge-isometry}.
-It fixes $H_b$ and $\alpha_b$ because $g$ fixes $H$ and $\alpha$, hence it fixes $A_b = 2H_b-\alpha_b$, and $A_b$ is @{term:def:ample-line-bundle} on every member of the construction (@lem:chamber-from-marked-period).
-A @{term:not:k3-automorphism-data/hodge-isometry} carrying an @{term:def:ample-line-bundle/ample-class} to an @{term:def:ample-line-bundle/ample-class} is the @{term:def:pullback-square} of an automorphism: that is the form of the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] used in @lem:chamber-from-marked-period, applied here with the two @{term:def:ample-line-bundle/ample-classes} equal.
-So $\gamma = \varphi^*$ for some $\varphi\in\Aut(\widehat X_b)$, and an automorphism @{term:def:group-orbit/preserves} the effective classes: $\gamma\Delta_b = \Delta_b$, and $\gamma$ permutes the @{term:not:coxeter-polytope-faces/walls} $\delta^\perp$, $\delta\in\Delta_b$, of $\mathfrak c_b$.
-Since $\gamma A_b = A_b$ and $A_b$ is @{term:def:ample-line-bundle}, $\mathfrak c_b$ and $\gamma\mathfrak c_b$ are both components of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ containing the @{term:def:ample-line-bundle/ample-class} $A_b$; components are disjoint, so they are equal.
+The first claim is the last step of the proof of @thm:coble-heegner-finite-orbits(3).
+For the indices, $\abs{\Stab_H(x)} = \abs{H}/m$ and $\abs{\Stab_{G_\Co}(x)} = \abs{G_\Co}/n$, and $\abs{H}/\abs{G_\Co} = 136$.
+The four values are $136\cdot 2/272 = 1$, $136\cdot 270/272 = 135$, $136\cdot 135/255 = 72$ and $136\cdot 120/255 = 64$.
 :::
 
-::: {.theorem #thm:divisibility-of-the-difference-class title="If the Picard rank is twelve, the known part is the whole Picard lattice"}
+::: {.proposition #prop:gamma-en-two-index title="The index of $\gent$"}
 
-In the notation of @lem:known-part-of-the-picard-lattice-at-the-test-member, if $\rho(\widehat X_{b_\star})=12$ then $\Pic(\widehat X_{b_\star})=M$ and $T_{\Co,b_\star}=v^{\perp T_\Co}$.
-:::
-
-::: {.proof}
-With $\rho=12$ both inclusions of @lem:known-part-of-the-picard-lattice-at-the-test-member, part 4, are of finite @{term:def:index}, say $j=[\Pic:M]$ and $k=[v^{\perp T_\Co}:T_{\Co,b_\star}]$. $\Pic$ and $T_{\Co,b_\star}$ are mutual @{term:def:orthogonal-complement/orthogonal-complements} in the unimodular $\lkt$, so $\abs{\det\Pic}=\abs{\det T_{\Co,b_\star}}$, that is $2^{11}/j^2 = 2^{11}k^2$, and $j=k=1$.
-:::
-
-::: {.remark #rmk:dichotomy-not-decided-by-the-root-exclusion title="The Picard rank of the split-fibre member"}
-
-The @{term:def:endomorphism-monoid/involution} $\widehat\iota_{\Co,b_\star}$ carries the ruling @{term:def:base-scheme/fibre} over $x=1$ to that over $x=-1$, so $C_+-C_-$ is not the anti-invariant difference class. The known class is $v$ of @thm:direct-period-meets-minus-four, of @{term:def:lattice-divisibility/divisibility} determined in @thm:divisibility-of-the-difference-class. It gives $\rho\ge12$; the precise Picard number of this member remains to be determined. At a prime of good reduction, a Frobenius calculation with no eigenvalue $p\zeta$ on the ten-dimensional complement of the known algebraic anti-invariant class would give $\rho=12$.
-
-Those counts were run at $p=11,13,17,19,23$, $n\le5$ (`computations/reports/coble_766_a20_picard_number.py`, with `coble_766_a20_counts.gp`; transcript `coble_766_a20_picard_number-run.txt`). They give $\rho\le13$, not $\rho=12$. These primes are of good reduction (the branch curve is smooth on $\PP^1\times\PP^1$ over $\overline{\FF}_p$ away from an @{term:def:nodal-curve} at $(0,0)$). The traces of $F^n$ and of $F^n\circ\widehat\iota_{\Co,b_\star}$ on $H^2$ come from the counts of the member and of its @{term:def:form-twist} by $\widehat\iota_{\Co,b_\star}$, the lift $z\mapsto-z$ over $\tau$ being the one whose invariant part has every trace in $p^n\ZZ$, as $S_{\Co,b}$ requires; on the anti-invariant $11$-dimensional part, $v$ is defined over $\QQ$ and contributes the eigenvalue $p$. On the complement $v^\perp$ the normalized [characteristic]{.other-sense} polynomial $Q$ of $F/p$ has @{term:def:degree-of-polynomial/degree} $10$ and satisfies $Q(t)=\pm t^{10}Q(1/t)$; Newton's identities [@vL07, Lemma 2.4, arXiv v2 p. 4] give its coefficients up to $t^5$.
-
-- At $p=17$ and $p=23$ the coefficient of $t^5$ is nonzero, so the sign is $+1$, and $Q=(t-1)^2(t+1)^2Q_6$: the bound there is $16$.
-- At $p=11,13,19$ the coefficient of $t^5$ is $0$. With the sign $+1$, $Q$ has no cyclotomic factor and $\rho\le12$ [@vL07, Prop. 2.2 and Cor. 2.3, arXiv v2 p. 3]. With the sign $-1$, $Q=(t-1)(t+1)Q_8$, the bound is $14$, and by the Artin--Tate formula over $\FF_{p^2}$ the class of $\disc\NS(\widehat X_{b_\star,\overline{\FF}_p})$ in $\QQ^*/\QQ^{*2}$ is that of $R(p)R(-p)$, $R(t)=p^8Q_8(t/p)$, the Brauer @{term:def:group/group} of an [elliptic]{.other-sense} surface having square order: $7$ at $p=11$, $6$ at $p=13$, $870$ at $p=19$.
-
-So $\rho\le13$: if the sign is $+1$ at $11$ or at $19$, $\rho=12$; if it is $-1$ at both, the two bounds are $14$ and the discriminants differ by a non-square, so $\rho\le13$ [@vL07, Remark 2, arXiv v2 p. 6]. The argument uses Artin--Tate for [ordinary]{.other-sense} reductions in @{term:def:characteristic-of-field/characteristic} $p\ge5$, as cited there. At $11$ and $19$ the reductions are [ordinary]{.other-sense} because the traces $52$ and $110$ of $F$ on $H^2$ are respectively coprime to $11$ and $19$. What is open is $\rho=12$ against $\rho=13$. No tested prime gives the bound $12$, which is what an [odd]{.other-sense} geometric Picard number forces at every prime. The curves $x=A(y)/B(y)$, $\deg A,\deg B\le2$, whose preimage [splits]{.other-sense} (`computations/reports/coble_766_a20_curve_search.py`) exist over $\FF_{11}$ (one $\tau$-pair) and $\FF_{17}$ (two), and none over $\FF_{13}$; no curve $y=A(x)/B(x)$ of that @{term:def:degree-line-bundle-curve/degree} and no $(1,1)$-curve [splits]{.other-sense} over $\FF_{11}$. Of these, only one $\tau$-pair at $17$ lifts to $\ZZ_{17}$ (`coble_766_a20_curve_lift.py`), so it comes from a curve $C$ over $\overline\QQ$; its class $w=C_+-\widehat\iota_{\Co,b_\star}C_+$ has $w^2=-4$ and $w\cdot v=4$ (`coble_766_a20_curve_class.py`), so $w+v$ is anti-invariant, algebraic and of square $0$, hence $0$, the anti-invariant part of $\NS$ being @{term:def:definiteness/negative-definite}. So $w=-v$, and this curve adds no class.
-:::
-
-::: {.theorem #thm:chamber-subscript-image title="The full chamber-preserving image is strictly smaller at the split-fibre member"}
-
-Use the actual chamber of @def:labeled-centralizer-image, in the real Picard space of the member. At the one-node member $b_\star$ of @thm:direct-period-meets-minus-four, the restriction @{term:def:codomain-of-a-map/image} of the chamber-preserving four-label centralizer in $\Orth^+(T_\Co)$ is a proper subgroup of the Heegner @{term:def:codomain-of-a-map/image}. More generally, after the labelled identification of @thm:reflected-pair-integral-gluing, its @{term:def:codomain-of-a-map/image} at a one-node member $b$ is
+With $\rho$, $K$ and $M$ as in @prop:sterk-group-identification,
 $$
-\Gamma^{\mathrm{dir}}_{\Co,2}(b)=
-\Gamma^{\mathrm{Hdg}}_{\Co,2}\intersect
-\Stab_{\Orth^+(T_\Co)}(\Pic(\widehat X_b)\intersect T_\Co).
+[\Orth(\ten) : \gent] \;=\; [\Orth(A_{\ten},q_{\ten}) : M] \;=\; 2^7\cdot 17\cdot 31 \;=\; 67\,456 .
 $$
-In particular the full Heegner @{term:def:codomain-of-a-map/image} is larger than the chamber-preserving @{term:def:codomain-of-a-map/image} at $b_\star$.
 :::
 
 ::: {.proof}
 
-Write $N_b=\Pic(\widehat X_b)$ and $V_b=N_b\intersect T_\Co$. An isometry preserving the actual chamber @{term:def:group-orbit/preserves} $N_b\otimes\RR$, since the chamber is open and nonempty in this space. The Picard @{term:def:lattice/lattice} is @{term:def:saturation/primitive} in $\lkt$ by the integral $(1,1)$ criterion, so $N_b=(N_b\otimes\RR)\intersect\lkt$ and such an isometry @{term:def:group-orbit/preserves} $N_b$. Every four-label lift @{term:def:group-orbit/preserves} $S_\Co$ and $T_\Co$, and $N_b\otimes\QQ=S_\Co\otimes\QQ\perp V_b\otimes\QQ$ because $S_\Co\subset N_b$ and the @{term:def:endomorphism-monoid/involution} @{term:def:group-orbit/preserves} $N_b$. Consequently a four-label lift @{term:def:group-orbit/preserves} $N_b$ if and only if its restriction to $T_\Co$ @{term:def:group-orbit/preserves} $V_b$ (use primitivity of $N_b$ and of $V_b$ in $T_\Co$). Conversely, a four-label lift preserving $N_b$ @{term:def:group-orbit/preserves} the @{term:def:effective-irreducible-root/effective-roots}: for any root $\gamma$ with $H\cdot\gamma>0$, Riemann--Roch and nefness give effectivity; the only @{term:def:effective-irreducible-root/effective-root} @{term:def:orthogonal-complement/orthogonal} to $H$ is $\alpha$ by @lem:face-at-H, part 4. The lift fixes $H$ and $\alpha$, and hence @{term:def:group-orbit/preserves} the positive chamber containing the @{term:def:ample-cone}. This proves the displayed subgroup formula, using the four-label @{term:def:codomain-of-a-map/image} in @thm:reflected-pair-integral-gluing.
+By @prop:sterk-group-identification, $\gent = \rho^{-1}(M)$ and $\rho$ is surjective, so $\rho$ induces a bijection $\Orth(\ten)/\gent\to\Orth(A_{\ten},q_{\ten})/M$.
+Because $U$ is unimodular, $A_{\ten} = A_{E_{10}(2)}$, so $\abs{\Orth(A_{\ten},q_{\ten})} = 2^{21}\cdot3^5\cdot5^2\cdot7\cdot17\cdot31$ by @prop:coble-discriminant-group.
+By @prop:gamma-en-two-gluing, $M = \rho(\gent)$ is the $\gamma$-transport of the @{term:def:codomain-of-a-map/image} of $\Stab_{\Orth(\sen)}(h)$ in $\Orth(q_{\sen})$, which has order $\abs{W(E_8)} = 2^{14}\cdot3^5\cdot5^2\cdot7$ by @thm:coble-heegner-finite-orbits(1).
+The quotient of the two orders is $2^7\cdot17\cdot31$.
+This is the @{term:def:index} computed in [@Ste91, Rem. 2.12].
+:::
 
-For strictness take the actual integral algebraic class $v=D_{1,+}-\widehat\iota_{\Co,b_\star}D_{1,+}$, where the two curves are on the disjoint [split]{.other-sense} @{term:def:injective-map/fibres} over $1,-1$; it belongs to $V_{b_\star}$ and has square $-4$ (@thm:direct-period-meets-minus-four and @lem:known-part-of-the-picard-lattice-at-the-test-member). The roots of square $-2$ of $T_\Co$ span $T_\Co\otimes\QQ$: in $B=\latI_{2,9}$ they include the nine negative coordinate vectors $c_j$ and the two vectors $u_i+c_1+c_2$, where the $u_i$ are positive unit vectors. Thus some root $\delta\in T_\Co$ has $(v,\delta)\ne0$. No such root is algebraic on $\widehat X_{b_\star}$: otherwise one of $\pm\delta$ is effective by Riemann--Roch, and being perpendicular to $H$ must be $\alpha$, impossible since $\alpha\in S_\Co$. This uses the actual @{term:def:cells/morphism} defined by $H$, the resolution followed by the finite double cover of $Y$; it contracts only the exceptional curve.
+::: {.theorem #thm:coble-root-orbit-uniqueness-published title="The $(-2)$ vectors of $\ten$ are one $\gent$-orbit"}
 
-The integral @{term:def:reflection-in-a-vector/reflection} $s_\delta(x)=x+(x,\delta)\delta$ fixes $S_\Co$ pointwise. Its restriction to $T_\Co$ acts trivially on $A_{T_\Co}$ since $T_\Co=B(2)$ and $s_\delta\equiv1\bmod 2T_\Co$ there. Hence the pair $(1,s_\delta|_{T_\Co})$ @{term:def:group-orbit/preserves} the actual graph of the gluing anti-isometry and extends to $\lkt$ (indeed the displayed integral @{term:def:reflection-in-a-vector/reflection} is that extension). It is in $\Orth^+(T_\Co)$ since it fixes a positive two-plane in $\delta^\perp$ pointwise. In the Enriques marking it fixes $S_\En$ and $\alpha$, @{term:def:commutative-diagram/commutes} with $I_\En$ and fixes $h$, so is in the @{term:def:codomain-of-a-map/image} of the Heegner @{term:def:group-orbit/stabilizer} in [@AEGS25, Def. 2.6, p. 587]. But $s_\delta v=v+(v,\delta)\delta$ is not algebraic: if it were, primitivity of the Picard @{term:def:lattice/lattice} would imply $\delta\in N_{b_\star}$. No lift whatsoever of this particular restriction can preserve the chamber, because every such lift acts on $v$ by this very formula. Thus the full restriction @{term:def:codomain-of-a-map/image} is proper [even]{.other-sense} if its finite discriminant @{term:def:codomain-of-a-map/image} is all of $P$.
+Let $\delta = u-w\in\ten$ be the Heegner vector of @lem:coble-heegner-vector.
+
+1. The set $R_- \definedas \theset{\alpha\in\ten \st \alpha^2 = -2}$ is one $\gent$-orbit of $\ten$, namely the @{term:def:group-orbit/orbit} of $\delta$.
+2. The Coble roots are the $(-2)$ vectors of $\ten$, and they are one $\gent$-orbit.
+
+The statement is [@Ste91, 2.10 and the sentence after it], proved at [@Ste91, 3.6] on [@Ste91, 3.3], for Sterk's @{term:def:group/group} $\Gamma$; that @{term:def:group/group} is $\gent$ (@prop:sterk-group-identification(1)), so the statement transfers to $\gent$.
+Sterk compares this with full-group transitivity [@Nam85, Theorem 2.13]. Part (1) also implies @thm:coble-heegner-line-unique.
+:::
+
+::: {.proof}
+
+Sterk's root set, @{term:def:group/group} and vectors agree with those in (1)--(2), as follows.
+
+(i) @{term:def:lattice/initial-lattice} and signs. By [@Ste91, 1.3] the K3 @{term:def:lattice/lattice} is $L = \mathbf H^{\oplus 3}\oplus E_8(-1)^{\oplus 2}$ with the @{term:def:enriques-surface/enriques-involution} $I\colon (m,m',h)\mapsto (m',m,-h)$, and its anti-invariant @{term:def:lattice/lattice} is
+$$
+L_- = \theset{(m,-m,h) \st m\in M,\ h\in\mathbf H} \cong \mathbf H\oplus M(2) = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)
+$$
+for $M = \mathbf H\oplus E_8(-1)$, of @{term:def:signature} $(2,10)$ [@Ste91, 1.3, 1.4].
+That is $\ten = U\oplus U(2)\oplus E_8(2)$ summand by summand, with the same signs: $\mathbf H = U$, and $E_8(-2)$ is the negative-definite $E_8$ with its form doubled, which is $E_8(2)$ for the $E_8$ of @def:enriques-lattice, @{term:def:definiteness/negative-definite} as that definition says and as [@AEGS25, §2.3] repeats, where the same @{term:def:lattice/lattice} is written $T_\En = (12,10,0)_2$.
+$R_-$ is the set of $(-2)$ vectors of $\ten$ and the class of vectors in @qst:coble_root_orbit_uniqueness is the same class on both sides.
+
+(ii) @{term:def:group/initial-group}. Sterk's $\Gamma$ is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of
+$$
+\theset{g\in\Orth(L) \st g\circ I = I\circ g,\quad g(e+f, e+f, 0) = (e+f, e+f, 0)},
+$$
+where $e+f\in L_+ = M(2)$ has square $4$ [@Ste91, §2], and [@Ste91, Prop. 2.7] characterises it as the set of isometries whose discriminant action @{term:def:group-orbit/preserves} the two summands $\tfrac12\mathbf H(2)/\mathbf H(2)$ and $\tfrac12 E_8(-2)/E_8(-2)$ of $L_-^*/L_-$.
+Read on $\ten$ these are the definition of $\gent$ [@AEGS25, Def. 2.6] and its description by the summands $A_{U(2)}$ and $A_{E_8(2)}$ of $A_{\ten}$, which is @prop:sterk-group-identification(1), (2).
+The @{term:def:index} of $\Gamma$ in $\Orth(\ten)$ is $2^7\cdot17\cdot31=67\,456$ [@Ste91, Remark 2.12] (@prop:gamma-en-two-index).
+
+**(iii) The class of vectors.** A $(-2)$ vector is @{term:def:saturation/primitive}: if $\alpha = k\beta$ with $\abs{k}\geq 2$, then $\alpha^2 = k^2\beta^2$ is divisible by $4$, the @{term:def:lattice/lattice} being @{term:def:even-bilinear-form/even}.
+Hence the set in (2) is a subset of $R_-$ that contains $\delta$ (@lem:coble-heegner-vector) and is $\gent$-invariant, since an isometry carries $\alpha^{\perp\ten}$ to an isometric @{term:def:lattice/lattice}; so it equals $R_-$ as soon as $R_-$ is one @{term:def:group-orbit/orbit}, and (2) follows from (1).
+
+**Integral discriminant-kernel transitivity.** Apply @thm:stable-roots-of-doubled-unimodular-summand to $L_-=U\perp E(2)$ with $E=U\perp E_8$ @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$. This gives $\delta^{\perp L_-}\cong I_{2,9}(2)$, and transitivity on the actual vectors of square $-2$ under $\ker\rho_{L_-}$. Since $\gent$ is the discriminant preimage of the block @{term:def:group-orbit/stabilizer}, it contains this @{term:def:kernel-cokernel}. This proves (1) and hence (2). Sterk's conclusion thus follows also from Allcock's Lemma 1 (arXiv:math/9905166, manuscript p. 2) and Nikulin's Theorem 3.6.3 (printed pp. 144--145).
+:::
+
+::: {.remark #rmk:coble-root-orbit-uniqueness-conventions title="Lattice, group and period-domain conventions"}
+
+
+The sign: the set is $\theset{x \st x^2 = -2}$ and not $\theset{x \st x^2 = 2}$, on $L_- = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)$, which is $\ten$ with the signs of @def:enriques-lattice and of [@AEGS25, §2.3].
+The @{term:def:group/group}: Sterk's $\Gamma$ is $\gent$, of @{term:def:index} $67\,456$ in $\Orth(\ten)$.
+The vectors: they are vectors of the @{term:def:lattice/lattice} and not lines, and not classes modulo $\ten$, so (1) is the statement @thm:coble-heegner-line-unique gives only after projectivising.
+
+Sterk's $\Omega_-$ is the union of the two components of the @{term:def:hsd-period-domain/period-domain}, and $\Gamma$ contains the isometry $-\id_{\mathbf H}\oplus\id$ interchanging them [@Ste91, Rem. 2.9], whereas $\bD(\ten)$ is one component (AEGS 2025, Def. 2.5).
+That element is $\sigma_U = -\id_U\oplus\id_{U(2)}\oplus\id_{E_8(2)}$, which acts trivially on $A_{\ten}$ because $U$ is unimodular, so it lies in $\ker\rho\subseteq\gent$ (@prop:sterk-group-identification(2)) and the two descriptions of the @{term:def:group/group} agree on it.
+The @{term:def:group-orbit/orbit} statement is about the action on the @{term:def:lattice/lattice}, so it is unaffected by which of the two quotients of the @{term:def:hsd-period-domain/period-domain} one forms.
 :::

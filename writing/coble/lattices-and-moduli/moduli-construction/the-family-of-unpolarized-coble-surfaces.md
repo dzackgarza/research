@@ -1,22 +1,6 @@
 # Plane-presentation families of Coble covers {#sec-coble-family-d2a}
 
-::: {.definition #def:coble-family-unpolarized title="D2a: plane-presentation families and their monodromy" defines="plane-presentation families; classical surface locus; plane-presentation-family|plane-presentation family"}
-
-The @{term:def:coble-family-unpolarized/classical-surface-locus} consists of the blow-ups of @{term:def:irreducible-closed-subset/irreducible} plane sextics with ten distinct @{term:def:nodal-curve/ordinary-nodes}. This definition specifies the @{term:def:coble-family-unpolarized} used in D2a; the universal cover stack is $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor.
-
-The objects in the presentation families. Over a complex space $Y$, the data are a smooth @{term:def:projective-morphism-of-schemes/projective} family $\mcs\to Y$ whose @{term:def:base-scheme/fibres} admit such a plane presentation, together with its relative double cover $\pi:\mcx\to\mcs$ and deck @{term:def:endomorphism-monoid/involution} $\iota$. This is an object of $\mathcal K^{\mathrm{an}}(Y)$; a @{term:def:cells/morphism} is a pair of family @{term:def:isomorphism-of-objects/isomorphisms} commuting with $\pi$ and $\iota$. A chosen plane presentation, including labelled nodes when required, is extra data on the @{term:def:base-scheme/bases} below. The cover line satisfies $L^2\cong\OO_{\mcs}(\mcC)$ and need only be locally isomorphic to $\omega_{\mcs/Y}^{-1}$ after a @{term:def:base-scheme/base} [twist]{.other-sense} (@lem:coble-moduli-functor-stack). The families over $B$ and $\bar B$ are the particular global choices constructed in @lem:d2-unpolarised-family.
-A @{term:def:coble-surface} is rational, so $h^{2,0}=0$ on every @{term:def:base-scheme/fibre} and the degree-$2$ Hodge structure of $\mcs$ is of type $(1,1)$ throughout; the variation of Hodge structure on which the monodromy acts is that of the K3 covers, which is the local system of the next item.
-
-The spaces and their maps. The construction gives the same cover family over the labelled space $B\cong B_{\mathrm{pts}}$ and the unlabelled stack $\bar B$. Their maps to $M_\Co$ forget the plane presentation. The universal cover family on $\mathcal K^{\mathrm{an}}$ does not descend to $M_\Co$, because its deck inertia acts nontrivially on the cover and its integral cohomology, acting as $-1$ on the anti-invariant summand.
-
-1. The intrinsic classical @{term:def:hsd-period-domain/period} space. $M_\Co$ is the variety of @not:coble-classical-moduli-space and [@DK13, Proposition 3.2]. It has no retained marking, plane model or cover. A monodromy calculation on a presentation family is a calculation on its specified @{term:def:base-scheme/base} and classifying map.
-2. The @{term:not:d2-plane-sextic-base/unlabelled-base}. the quotient stack $\bar B=[B/S_{10}]=[V/(\PGL_3\times S_{10})]$ of @not:d2-plane-sextic-base, whose coarse space is the space $V/(\SL_3\times S_{10})$ and whose points are @{term:def:irreducible-closed-subset/irreducible} ten-nodal sextics without names for the nodes, with @{term:def:transport-and-monodromy/monodromy-group} $\Gamma_\Co(\bar B)\supseteq\Gamma_\Co(B)$ (@lem:d2-local-system(4)).
-3. The @{term:def:base-scheme/base} $B=V/\PGL_3$. the space $B=V/\PGL_3$ of @not:d2-plane-sextic-base, whose points are sextics with the ten nodes named, up to projectivity. This is the @{term:def:base-scheme/base} whose @{term:def:transport-and-monodromy/monodromy-group} is $\Gamma_\Co(B)=\rho(\pi_1(B,s))$.
-
-
-
-The @{term:def:local-system-of-lattices} is the @{term:def:orthogonal-complement/orthogonal-complement} of the invariant local system $\bM=(R^2f_*\underline{\ZZ}_{\mcx})^{\iota^*}$ in the integral K3 cohomology local system (equivalently the anti-invariant local system); on a plane presentation $\bM$ is the span of the eleven classes of @lem:d2-local-system. No plane frame is required globally on the universal stack. Its @{term:def:base-scheme/fibre} is $T_\Co$, its @{term:def:rank-of-free-module/rank} is $11$, and its @{term:def:stalk/stalks} have @{term:def:signature} $(2,9)$.
-:::
+We use the families and quotient conventions of @def:coble-family-unpolarized.
 
 The effect of rigidification on this local system is described in @prop:coble-cover-vhs-rigidification.
 
@@ -74,9 +58,6 @@ The line $L=\omega_{\mathcal S_V/V}^{-1}\otimes q^*J$ has $L^2\cong\mathcal O(\m
 
 This is precisely the local-object condition in @prop:coble-cover-stackification-algebraic and @lem:coble-moduli-functor-stack.
 
-
-
-
 ::: {.lemma #lem:d2a-moduli-stack title="The plane-presentation quotient"}
 
 The effective space $B$ classifies labelled plane presentations of ten-nodal sextics; its stack quotient $\bar B=[B/S_{10}]$ classifies unlabelled plane presentations. The stack of such objects with the actual K3 cover retained is a $\mu_2$-gerbe over the effective presentation, trivialized by the family of @lem:d2-unpolarised-family. In particular neither effective presentation is the actual unpolarized stack of Coble covers.
@@ -124,7 +105,6 @@ Let $\mcx\to\mcs\to B$ be the family of @lem:d2-unpolarised-family(3).
 
 (1) is [@prop:primitive-cohomology-vhs(1)], the @{term:def:base-scheme/fibres} being @{term:def:k3-surface/k3-surfaces} by @lem:d2-unpolarised-family(1). (2) Each $\mcE_i$ is a relative divisor, so its class is a global section of $\bV$; so is $\mcH$. The @{term:def:base-scheme/fibre} of the span is spanned by the classes $e_0,\dots,e_{10}$ of [@DK13, §3], which is $M$ there, @{term:def:saturation/primitive} in $L_{\mathrm{K3}}$ and of @{term:def:signature} $(1,10)$; primitivity is an open condition on the @{term:def:base-scheme/fibre}, so the span is @{term:def:saturation/primitive} throughout (@prop:coble-is-the-ten-nodal-sextic-type). (3) is the @{term:def:orthogonal-complement/orthogonal-complement} of (2) in (1). (4) The map of quotient stacks $B\to\bar B$ is a principal $S_{10}$-bundle of stacks (@lem:d2-labelling-cover), so $\pi_1(B)$ is a normal subgroup of $\pi_1(\bar B)$ with quotient $S_{10}$ (@lem:d2-label-lift(2)), the @{term:def:pullback-square} $\bT_{\bar B}|_B$ is $\bT$, and the @{term:def:transport-and-monodromy/monodromy-group} of $\bT$ is the @{term:def:codomain-of-a-map/image} of $p_*\pi_1(B)$ in that of $\bT_{\bar B}$ (@lem:coble-family-base-change); hence $\Gamma_\Co(B)\subseteq\Gamma_\Co(\bar B)$. The action of a permutation of the labels on the classes $\varepsilon_i$ is the permutation of the corresponding sections, and $\PGL_3$ acts trivially on the cohomology classes of the @{term:def:base-scheme/fibre}.
 :::
-
 
 ::: {.remark #rmk:d2-presentation-cover-choice title="The choice of a lift of the projective local system"}
 

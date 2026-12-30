@@ -3,21 +3,7 @@
 
 The actual @{term:def:base-scheme/bases} defining the two @{term:def:group/groups} are the cover-retaining moduli stacks of @thm:coble-chamber-stack-presentations. The explicit plane families constructed below map to these stacks and pull back their universal VHS (@lem:d2-unpolarised-family, @lem:d2-local-system). Their effective presentation @{term:def:group/groups} need not be the universal @{term:def:group/groups}. The classical @{term:def:period-map/period-map} of [@DK13, Prop. 3.2] is compared in @lem:d2a-period-map, and the degree-two @{term:def:period-map/period-map} has @{term:def:codomain-of-a-map/image} in the normalization of $\Delta_2$ as specified in @lem:d2-degree-two-base, not an identification of its @{term:def:base-scheme/base} with the entire divisor. The actual universal @{term:def:group/groups} and VHS are computed in @thm:gamma-co-is-the-stack-monodromy and @thm:coble-vhs-marking-cover.
 
-
-::: {.notation #not:d2-plane-sextic-base title="The plane-sextic base and its quotients" defines="$V$; b|$B$; bar-b|$\bar B$; unlabelled base; u|$U$; b-pts|$B_{\mathrm{pts}}$; unlabelled bases"}
-
-Let $\abs{\OO_{\PP^2}(6)}$ be the @{term:def:linear-system-divisors/linear-system} of plane sextics and define its labelled incidence locus @{term:not:d2-plane-sextic-base} by
-$$
-V\definedas\theset{(Z;p_1,\dots,p_{10})\in\abs{\OO_{\PP^2}(6)}\times(\PP^2)^{10}\ \st\ p_1,\dots,p_{10}\ \text{are distinct},\ Z\ \text{is irreducible},\ \operatorname{Sing}Z=\{p_1,\dots,p_{10}\}\ \text{and each } p_i\ \text{is an ordinary double point}} .
-$$
-First impose the vanishing of the first jets of $Z$ at all ten labelled points. On this incidence space, distinctness, irreducibility and nonsingularity of the ten Hessians are open conditions. Near each marked point, the two first derivatives cut out its section by the implicit function theorem. The marked sections are therefore open as well as @{term:def:closed-subset/closed} in the relative singular locus. Its complement to these sections is proper over the incidence space, so excluding its @{term:def:codomain-of-a-map/image} leaves a @{term:def:locally-closed-subset/locally-closed} @{term:def:closed-analytic-subset/analytic-subset} $V$.
-The effective @{term:def:group/group} is $\PGL_3=\SL_3/\mu_3$: the scalars $\mu_3$ are the @{term:def:kernel-cokernel} of $\SL_3\to\PGL_3$ and act trivially on both factors, so $\SL_3$ acts through $\PGL_3$ and $V/\SL_3=V/\PGL_3$; freeness is a statement about $\PGL_3$. The action of $\PGL_3$ on $V$ is @{term:def:free-group-action/free}, and the $\SL_3$-stabilizer of every point of $V$ is $\mu_3$: the fixed points of a non-identity projectivity lie in the union of a line and a point, a line carries at most three nodes of $Z$, and no non-identity projectivity fixes all ten nodes (proved below). Permuting the labels on the second factor extends this to an action of $\PGL_3\times S_{10}$.
-Write
-$$B\definedas V/\PGL_3,\qquad \bar B\definedas[V/(\PGL_3\times S_{10})]=[B/S_{10}]$$
-so that $B$ is a complex analytic space and $V\to B$ is a principal $\PGL_3$-bundle (proved below), while $\bar B$ is the quotient stack of $B$ by the finite @{term:def:group/group} $S_{10}$, whose coarse space is $V/(\SL_3\times S_{10})$; $B\to\bar B$ is the quotient by $S_{10}$. The quotient $[V/(\SL_3\times S_{10})]$ is instead a $\mu_3$-gerbe over the effective quotient $\bar B$, not isomorphic to it: the @{term:def:kernel-cokernel} $\mu_3$ acts trivially on $V$. Likewise $[V/\SL_3]\to B$ is a $\mu_3$-gerbe. The family constructed below descends through the effective @{term:def:projective-action/projective} @{term:def:group/group}, and the pulled-back family on the non-effective presentation has trivial $\mu_3$-action on its cohomology. The two conventions for the presentation therefore yield the same monodromy @{term:def:codomain-of-a-map/image} when using that family.
-Let $U\subset(\PP^2)^{10}$ be the locus of ordered node configurations, with the following @{term:def:locally-closed-subset/locally-closed} structure. On the locus where the ten first jets impose $27$ independent conditions, require the unique sextic up to scalar to be @{term:def:irreducible-closed-subset/irreducible} and to have exactly the ten prescribed @{term:def:ordinary-double-point/ordinary-double-points}. Put
-$B_{\mathrm{pts}}=U/\PGL_3$.
-:::
+The incidence locus and the quotient bases are those of @not:d2-plane-sextic-base.
 
 ::: {.proposition #prop:coble-node-configuration-presentation title="Node configurations and plane-sextic presentations"}
 
@@ -41,7 +27,6 @@ Although the projection in @prop:coble-node-configuration-presentation forgets t
 
 
 $V$ is @{term:def:path-connectedness/unhyphenated}, so $B$, $U$ and $B_{\mathrm{pts}}$ are @{term:def:path-connectedness/unhyphenated} (@lem:d2-incidence-connected).
-
 
 ::: {.lemma #lem:d2-plane-sextic-freeness title="The fixed locus of a projectivity, and the principal bundle $V\to B$"}
 
@@ -92,7 +77,6 @@ each of the $10!$ sets on the right is open in $q^{-1}(\Sigma\intersect N)$, bei
 
 3. Smoothness of $\Sigma$ is [@HM98, Theorem (1.49)(1)], so $V$ is a complex manifold because $q$ is a covering. It is connected by 2, and a connected complex manifold is @{term:def:irreducible-closed-subset/irreducible}. The spaces $B$, $U$ and $B_{\mathrm{pts}}$ are continuous quotient @{term:def:codomain-of-a-map/images} of $V$, so they are @{term:def:irreducible-closed-subset/irreducible}; the same quotient @{term:def:codomain-of-a-map/images} are @{term:def:path-connectedness/unhyphenated} because $V$ is @{term:def:path-connectedness/unhyphenated}. Finally $\bar B=[B/S_{10}]$ has the @{term:def:path-connectedness/unhyphenated} space $B$ as a smooth cover, so it is connected.
 :::
-
 
 ::: {.proposition #prop:d2a-family-is-universal-nowhere title="The D2a family is universal over no open substack of $\mcM_\Co$"}
 

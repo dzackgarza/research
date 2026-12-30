@@ -1,6 +1,5 @@
 # Enriques to Coble correspondence {#sec-enriques-coble-correspondence}
 
-
 ::: {.theorem #thm:cusp_correspondence title="The map of cusps induced by the lattice embedding"}
 
 Let $\eta\colon T_\Co\injects\ten$ be the @{term:def:primitive-embedding/primitive-embedding}, $v_1, v_2$ the @{term:def:isotropic-subspace/isotropic-vectors} of @lem:divisibilityTcoOne and $\tilde J = \generators{\eta(v_1), \eta(v_2)}$. Then $\tilde J$ is an @{term:def:isotropic-subspace/isotropic} plane, $\eta(v_1)$ is @{term:def:isotropic-subspace/isotropic} with $\divisibility_\ten(\eta(v_1)) = 2$, and
@@ -19,29 +18,6 @@ The vector $\eta(v_1)$ is @{term:def:isotropic-subspace/isotropic} with $\divisi
 \input{tikz/fig_Cusp_Correspondence_Co_En.tex}
 
 Cusp correspondence between the boundary @{term:def:lattice/lattices} of $F^{\mathrm{un}}_\Co$ and the cusps $(10,10,0)_1$, $(10,8,0)_1$, $(8,8,0)_0$, $(8,6,0)_0$ of the Enriques diagram of $F^K_\En$.
-:::
-
-::: {.lemma #lem:divisibilityAlwaysTwoTco title="Even divisibility in the Coble lattice"}
-
-Every $v\in T_\Co$ has $\divisibility_{T_\Co}(v)$ [even]{.other-sense}; and $\divisibility_{T_\Co}(v) = 2$ exactly when $\divisibility_L(v) = 1$ for $L=\generators{1}\oplus E_{10}$, that is when $v$ is @{term:def:primitive-embedding/primitive} in $L$, equivalently when its coordinates in a $\ZZ$-basis of $L$ have no common divisor.
-:::
-
-::: {.proof}
-
-Write $T_\Co=L(2)$ for $L\definedas\generators{1}\oplus E_{10}$, which is unimodular: this is the identity
-$$
-T_\Co=\generators{2}\oplus E_{10}(2)=\qty{\generators{1}\oplus E_{10}}(2)
-$$
-of @prop:coble-transcendental. Rescaling the bilinear form does not change the underlying module.
-So $T_\Co$ and $L$ have the same underlying $\bZ$-module and $\beta_{T_\Co}=2\,\beta_L$.
-
-For $v,x\in T_\Co$ then $\beta_{T_\Co}(v,x)=2\beta_L(v,x)$, so every value is [even]{.other-sense}, whether or not $v$ pairs nontrivially with something: $\divisibility_{T_\Co}(v)$ is [even]{.other-sense} for every $v$.
-
-For the second, $\divisibility_{T_\Co}(v)=2\divisibility_L(v)$, so $\divisibility_{T_\Co}(v)=2$ exactly when $\divisibility_L(v)=1$, that is when no integer $m>1$ divides every value $\beta_L(v,x)$.
-Because $L$ is unimodular, $\beta_L^{\sharp}\colon L\to L^{*}$ is an @{term:def:isomorphism-of-objects/isomorphism}, and $\beta_L(v,-)$ is divisible by $m$ exactly when $v\in mL$; so $\divisibility_L(v)=1$ is the indivisibility of the functional $\beta_L(v,-)$, equivalently the primitivity of $v$ in $L$, and in coordinates it is the statement that the gcd of the coordinates of $v$ is one.
-Evaluated in a $\ZZ$-basis with Gram matrix $G$, the @{term:def:lattice-divisibility/divisibility} is the gcd of the entries of $Gv$, which is the gcd of the coordinates of $v$ exactly when $G$ is unimodular; the two gcds are then related by the adjugate, whose entries are integral.
-The gcd of the coordinates is itself basis-independent, since one $\ZZ$-basis of $L$ changes to another by a unimodular matrix.
-@{term:def:lattice-divisibility/initial-divisibility} one implies primitivity in every integral @{term:def:lattice/lattice}: if $v=mw$ with $m>1$, then every pairing $(v,x)=m(w,x)$ is divisible by $m$. The converse can fail in a nonunimodular @{term:def:lattice/lattice}; the generator of $\generators{2}$ is @{term:def:saturation/primitive} and has @{term:def:lattice-divisibility/divisibility} $2$.
 :::
 
 ::: {.lemma #lem:divisibilityTcoOne title="Representatives of isotropic lines"}

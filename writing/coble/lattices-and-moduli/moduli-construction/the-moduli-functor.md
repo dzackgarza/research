@@ -151,22 +151,6 @@ whose first map is given by the $\rho$-markings, a $\Gamma_\rho$-torsor over eac
 *The classical objects.* A presentation (iii) by ten distinct nodes is a further condition on the object and does not follow from (i) and (ii). It holds for the classical objects, whose @{term:def:base-scheme/fibre} data are those of @lem:d2-unpolarised-family(1), and these form an open dense substack. It fails for $S_{Z_8}$ and $S_{Z_{64}}$, each of which contains eight $(-2)$-curves with @{term:def:nodal-curve/dual-graph} $E_8$ (@ex:coble-sextics-with-an-a15-point, @prop:coble-e8-configuration-excludes-ten-distinct-centres). An object for which it fails has a class of square $-4$ or $-6$ in $\Pic(X)^-$; in the @{term:def:hsd-period-domain/period} coordinates this condition cuts out a locally finite union of hypersurfaces (@thm:coble-classical-substack-is-open-dense-and-proper(1), (3)).
 :::
 
-::: {.definition #def:coble-surface-family title="Families of smooth Coble surfaces with one boundary curve" defines="smooth one-boundary Coble family; c|$\mathcal C$"}
-
-On locally Noetherian @{term:def:calculus-integrable/complex-schemes}, let $\mathcal C(B)$ be the groupoid of smooth proper @{term:def:finite-presentation-of-morphism/finitely-presented} families of algebraic spaces $f:S\to B$ with @{term:def:projective-variety/projective} rational @{term:def:base-scheme/geometric-fibres} $S_b$ satisfying
-$\abs{-K_{S_b}}=\emptyset$ and $\abs{-2K_{S_b}}=\{C_b\}$ for a smooth connected curve $C_b$, subject to the following relative conditions:
-$$
-A_f=f_*\omega_{S/B}^{-2}
-$$
-is [invertible]{.other-sense}, its formation @{term:def:relative-evaluation/commutes} with arbitrary @{term:def:base-scheme/base-change}, and the @{term:def:relative-evaluation}
-$$
-f^*A_f\longrightarrow\omega_{S/B}^{-2}
-$$
-has a zero divisor smooth with geometrically connected @{term:def:base-scheme/fibres} over $B$. An object is called a @term:def:coble-surface-family. Its arrows are @{term:def:isomorphism-of-objects/isomorphisms} of families; @{term:def:pullback-square} is Cartesian @{term:def:base-scheme/base-change}. No cover, equation of the branch divisor, trivialization of $A_f$, or plane model is part of the object.
-
-The complex analytic functor $\mathcal C^{\mathrm{an}}$ is defined by the same conditions for proper smooth maps of complex spaces and holomorphic line bundles. The general Coble-surface condition of [@DZ99, Introduction] does not require a unique smooth connected anti-bicanonical curve; the one-boundary condition here specifies the locus used for the @{term:def:lattice/lattice} of type $(11,11,1)$.
-:::
-
 ::: {.definition #def:coble-fibrewise-family title="The fibrewise one-boundary surface functor" defines="$\mathcal C^{\mathrm{fib}}$"}
 
 On locally Noetherian @{term:def:calculus-integrable/complex-schemes}, define @{term:def:coble-fibrewise-family} by assigning to $B$ the groupoid of smooth proper @{term:def:finite-presentation-of-morphism/finitely-presented} families of algebraic spaces $f:S\to B$ whose @{term:def:projective-variety/projective} rational @{term:def:base-scheme/geometric-fibres} satisfy $\abs{-K_{S_b}}=\emptyset$ and $\abs{-2K_{S_b}}=\{C_b\}$ for a smooth connected curve $C_b$. Arrows are @{term:def:isomorphism-of-objects/isomorphisms} of families and @{term:def:pullback-square} is Cartesian @{term:def:base-scheme/base-change}. This definition imposes only geometric-fibre conditions. The relative direct-image and @{term:def:relative-evaluation/evaluation} conditions of @def:coble-surface-family define a full subfunctor $\mathcal C\subseteq\mathcal C^{\mathrm{fib}}$.
@@ -221,15 +205,6 @@ The last @{term:def:isomorphism-of-objects/isomorphism} comes from $0\to\OO_F\to
 In the smooth twelve-dimensional versal chart, the entries of $d$ are three transverse parameters $t_1,t_2,t_3$. The branch-pair germ is the @{term:def:closed-subset/closed} locus where all three vanish; the fibrewise functor permits their @{term:def:codomain-of-a-map/images} to generate a locally @{term:def:nilpotency-index/nilpotent} ideal. It is locally the functor of the formal completion along that locus on the specified test @{term:def:base-scheme/bases}. Transverse arcs pulled back to $\operatorname{Spec}\CC[t]/(t^m)$ give obstruction ideal $(t)$ of arbitrarily large nilpotence order. Thus no fixed finite thickening supplies the fibrewise functor.
 :::
 
-::: {.definition #def:coble-branch-pair title="Families of smooth Coble branch pairs" defines="Coble branch pair; plural|Coble branch pairs; c-br|$\mathcal C^{\mathrm{br}}$"}
-
-Over the same @{term:def:base-scheme/bases}, $\mathcal C^{\mathrm{br}}(B)$ is the groupoid of pairs $(f:S\to B,C)$ in which $f$ is smooth, proper and @{term:def:finite-presentation-of-morphism/finitely-presented} with @{term:def:projective-variety/projective} rational @{term:def:base-scheme/geometric-fibres}, and $C\subset S$ is a relative effective Cartier divisor smooth with geometrically connected @{term:def:base-scheme/fibres} over $B$, such that
-$$
-\abs{-K_{S_b}}=\emptyset,\qquad \abs{-2K_{S_b}}=\{C_b\}
-$$
-for every geometric point $b$. An arrow is an @{term:def:isomorphism-of-objects/isomorphism} of families carrying one divisor to the other; @{term:def:pullback-square} is Cartesian @{term:def:base-scheme/base-change}. These objects are @term:def:coble-branch-pair/plural. The analytic version uses complex spaces.
-:::
-
 ::: {.proposition #prop:coble-relative-branch-equivalence title="The relative anti-bicanonical divisor is intrinsic"}
 
 Forgetting the divisor induces an @{term:def:equivalence-of-objects}
@@ -259,19 +234,6 @@ $$
 gives $f_*\OO_S(C)=\OO_B$ universally. The projection formula applied to
 $\omega_{S/B}^{-2}\cong\OO_S(C)\otimes f^*J^{-1}$
 now gives $A_f\cong J^{-1}$, including its arbitrary-base-change property. Under these @{term:def:isomorphism-of-objects/isomorphisms} @{term:def:relative-evaluation/evaluation} is the [canonical]{.other-sense} section cutting out $C$, tensored with $f^*J^{-1}$. Consequently forgetting $C$ @{term:def:landing-factorization/lands-in} $\mathcal C$ and its @{term:def:relative-evaluation/evaluation} construction recovers $C$ scheme-theoretically. Conversely the divisor obtained from an object of $\mathcal C$ has the required @{term:def:base-scheme/fibres} by @{term:def:base-scheme/base-change}. @{term:def:isomorphism-of-objects/initial-isomorphisms} preserve @{term:def:relative-evaluation/evaluation}, so these two constructions are inverse on arrows as well as objects. Proper analytic cohomology and @{term:def:base-scheme/base-change} give the identical proof for complex spaces.
-:::
-
-::: {.definition #def:coble-moduli-functor title="The stack of K3 covers of smooth Coble surfaces" defines="Coble cover stack; k|$\mathcal K$"}
-
-For a @{term:def:base-scheme/base} $B$ as in @def:coble-surface-family, the @term:def:coble-moduli-functor $\mathcal K(B)$ has objects
-$$
-(S\xrightarrow f B,\ X\xrightarrow\pi S,\ \iota),
-$$
-where $f\in\mathcal C(B)$, $\pi$ is a @{term:def:finite-locally-free-module/finite-locally-free} double cover branched along the divisor of @prop:coble-relative-branch-equivalence, and $\iota$ is its deck @{term:def:endomorphism-monoid/involution}. Equivalently the cover is specified by an @{term:def:finite-locally-free-module/invertible-sheaf} $L$ on $S$, an @{term:def:isomorphism-of-objects/isomorphism}
-$L^{\otimes2}\cong\OO_S(C)$, and the algebra
-$\pi_*\OO_X=\OO_S\oplus L^{-1}$ whose multiplication is the [canonical]{.other-sense} section of $\OO_S(C)$; $\iota$ acts by $1$ and $-1$ on the two summands. Arrows are pairs of @{term:def:isomorphism-of-objects/isomorphisms} of $S$ and $X$ over $B$ commuting with $\pi$ and $\iota$; @{term:def:pullback-square} is Cartesian @{term:def:base-scheme/base-change}.
-
-Write $q:\mathcal K\to\mathcal C$ for forgetting the cover. The analytic version is $\mathcal K^{\mathrm{an}}$. In the complex-analytic cover calculations the notation $\mcM_\Co$ denotes $\mathcal K^{\mathrm{an}}$; it never denotes the surface stack $\mathcal C^{\mathrm{an}}$.
 :::
 
 ::: {.lemma #lem:coble-moduli-functor-stack title="Descent for surfaces and their K3 covers"}

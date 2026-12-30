@@ -31,6 +31,20 @@ For the last claim, an isometry commuting with an @{term:def:endomorphism-monoid
 
 ## The double-plane model of an unnodal Coble surface
 
+::: {.proposition #prop:nef-big-finite-cover title="Nefness under a finite cover, and bigness on a projective surface"}
+
+Let $f\colon X\to S$ be a finite surjective @{term:def:cells/morphism} of @{term:def:projective-variety/projective} varieties over $\CC$ and let $L$ be a line bundle on $S$.
+Then $f^*L$ is @{term:def:nef-cone/nef} if and only if $L$ is @{term:def:nef-cone/nef}.
+If $S$ is a @{term:def:projective-variety/projective} surface and $D$ is a @{term:def:nef-cone/nef} divisor class with $D^2>0$, then $D$ is big.
+:::
+
+::: {.proof}
+
+For a curve $C'\subset X$ the projection formula gives $f^*L\cdot C' = L\cdot f_*C'$, and $f_*C'$ is a nonzero effective $1$-cycle because $f$ is finite, so $L$ @{term:def:nef-cone/nef} implies $f^*L$ @{term:def:nef-cone/nef}.
+Conversely, for a curve $C\subset S$ one has $\deg(f)\,(L\cdot C) = f^*L\cdot f^*C$, where $f^*C$ is a nonzero effective $1$-cycle and $f^*L$ is @{term:def:nef-cone/nef}, so $L\cdot C\ge 0$ and $L$ is @{term:def:nef-cone/nef}.
+For the surface statement, $(K_S-nD)\cdot A<0$ against an @{term:def:ample-line-bundle} $A$ once $n\gg0$, and a nonzero effective class has nonnegative intersection with $A$, so $K_S-nD$ is not effective and $h^2(nD) = h^0(K_S-nD) = 0$; Riemann–Roch then gives $h^0(nD)\ge\chi(nD) = \tfrac12D^2n^2 + O(n)$, which is unbounded because $D^2>0$.
+:::
+
 ::: {.proposition #prop:unnodal-coble-polarization-nef title="The degree-$2$ polarization of an unnodal Coble surface is nef and big"}
 
 Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} @{term:def:coble-surface}, that is one with no $(-2)$-curves, let $F_1\in\abs{f_1}$ and $F_2\in\abs{f_2}$ be half-fibres of its two Halphen fibrations of @{term:def:halphen-surface-index/index} $2$, and put $h = F_1+F_2$, so that $F_i^2 = 0$, $F_1\cdot F_2 = 1$ and $h^2 = 2$.
@@ -119,20 +133,6 @@ The class $K_S$ is @{term:def:orthogonal-complement/orthogonal} to $\mathsf H\su
 (3) With $\mcl = \OO_S(-K_S)$ the @{term:def:canonical-bundle} $K_{\widetilde X} = \pi^*(K_S + \mcl)$ is trivial (@prop:double-cover-canonical-bundle), so $H^{2,0}(\widetilde X)$ is spanned by a nowhere vanishing $2$-form.
 At a point of $R_\pi$, in coordinates with $\mathfrak C = \set{u = 0}$ and $\widetilde X = \set{w^2 = u}$, the functions $(w,v)$ are local coordinates on $\widetilde X$, $I_\Co$ sends $w$ to $-w$, and the local generator $dw\wedge dv$ goes to $-dw\wedge dv$.
 So $I_\Co$ acts by $-1$ on $H^{2,0}(\widetilde X)$, and the two lifts, which differ by $I_\Co$, act on it with opposite signs.
-:::
-
-::: {.proposition #prop:nef-big-finite-cover title="Nefness under a finite cover, and bigness on a projective surface"}
-
-Let $f\colon X\to S$ be a finite surjective @{term:def:cells/morphism} of @{term:def:projective-variety/projective} varieties over $\CC$ and let $L$ be a line bundle on $S$.
-Then $f^*L$ is @{term:def:nef-cone/nef} if and only if $L$ is @{term:def:nef-cone/nef}.
-If $S$ is a @{term:def:projective-variety/projective} surface and $D$ is a @{term:def:nef-cone/nef} divisor class with $D^2>0$, then $D$ is big.
-:::
-
-::: {.proof}
-
-For a curve $C'\subset X$ the projection formula gives $f^*L\cdot C' = L\cdot f_*C'$, and $f_*C'$ is a nonzero effective $1$-cycle because $f$ is finite, so $L$ @{term:def:nef-cone/nef} implies $f^*L$ @{term:def:nef-cone/nef}.
-Conversely, for a curve $C\subset S$ one has $\deg(f)\,(L\cdot C) = f^*L\cdot f^*C$, where $f^*C$ is a nonzero effective $1$-cycle and $f^*L$ is @{term:def:nef-cone/nef}, so $L\cdot C\ge 0$ and $L$ is @{term:def:nef-cone/nef}.
-For the surface statement, $(K_S-nD)\cdot A<0$ against an @{term:def:ample-line-bundle} $A$ once $n\gg0$, and a nonzero effective class has nonnegative intersection with $A$, so $K_S-nD$ is not effective and $h^2(nD) = h^0(K_S-nD) = 0$; Riemann–Roch then gives $h^0(nD)\ge\chi(nD) = \tfrac12D^2n^2 + O(n)$, which is unbounded because $D^2>0$.
 :::
 
 ## The marking of the Coble cover and the del Pezzo slot
@@ -290,6 +290,158 @@ The @{term:def:lattice/lattice} labels do not determine the member's effective c
 @{term:def:transport-and-monodromy/initial-parallel-transport} identifies the Coble labels on the one-node locus (@thm:a21-labels). The [comparison]{.other-sense} with the reflected Enriques labels is @thm:reflected-pair-integral-gluing; at the split-fibre member the full chamber-preserving @{term:def:codomain-of-a-map/image} is proper (@thm:chamber-subscript-image).
 :::
 
+## The rank of the del Pezzo slot
+
+::: {.proposition #prop:del-pezzo-placement title="The del Pezzo slot under the lattice hypotheses"}
+
+Let $\psi$ be an @{term:def:endomorphism-monoid/involution} of $\lkt$ whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} is $\sdp\cong U(2)$, let $H\in\sdp$ with $H^2 = 4$, and suppose that $\psi$ @{term:def:commutative-diagram/commutes} with $I_\Co$ — equivalently, that it @{term:def:group-orbit/preserves} $S_\Co$.
+Then $H = a+b$ for a @{term:def:definiteness/hyperbolic} @{term:def:based-module} $a,b$ of $\sdp$, and the @{term:def:descent-class/isotropic-classes} $a'\in\sdp$ with $a'\cdot H = 2$ are exactly $a$ and $b$.
+Put $A \definedas S_\Co\cap\sdp$ and $B \definedas S_\Co\cap\sdp^{\perp\lkt}$. Then $S_\Co\otimes\QQ = A_\QQ\oplus B_\QQ$ and $2S_\Co\subseteq A\oplus B\subseteq S_\Co$, so $A\oplus B$ has @{term:def:index} a power of $2$ in $S_\Co$.
+$A$ is @{term:def:saturation/primitive} in $S_\Co$ and contains $H$, so $\rank_\ZZ A\in\{1,2\}$; @{term:def:rank-of-free-module/rank} $1$ forces $A = \ZZ H$, and @{term:def:rank-of-free-module/rank} $2$ occurs exactly when $\sdp\subseteq S_\Co$, in which case $[S_\Co:\sdp\oplus B]$ is a power of $2$ and equals $1$ for the candidate of @prop:coble-cover-marking.
+:::
+
+::: {.proof}
+
+In a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} $a,b$ of $U(2)$ write $H = pa+qb$; since $H^2 = 4$ forces $4pq = 4$, one has $(p,q) = (1,1)$ or $(-1,-1)$ and $H = \pm(a+b)$, and replacing $(a,b)$ by $(-a,-b)$ gives $H = a+b$.
+For an @{term:def:isotropic-subspace/isotropic} $a' = \lambda a+\mu b$ one has $(a')^2 = 4\lambda\mu = 0$ and $a'\cdot H = 2(\lambda+\mu)$, so $a'\cdot H = 2$ forces $\lambda\mu = 0$ and $\lambda+\mu = 1$, that is $(\lambda,\mu) = (1,0)$ or $(0,1)$: exactly two solutions, $a$ and $b$, with sum $H$.
+Two @{term:def:endomorphism-monoid/involutions} commute exactly when each @{term:def:group-orbit/preserves} the other's eigenspaces, so $\psi(S_\Co) = S_\Co$. For $x\in S_\Co$ both $x+\psi x$ and $x-\psi x$ then lie in $S_\Co$, the first fixed by $\psi$ and the second negated by it, so they lie in $A$ and in $B$; hence $2S_\Co\subseteq A\oplus B$, and the @{term:def:index} divides $2^{11}$.
+Over $\QQ$ the $(\pm1)$-eigenspaces of $\psi$ meet $S_\Co\otimes\QQ$ in $A_\QQ$ and $B_\QQ$, which therefore span it.
+$A$ is @{term:def:saturation/primitive} in $S_\Co$: if $nx\in A$ with $x\in S_\Co$ and $n\neq0$, then $x\in\sdp$ because $\sdp$ is @{term:def:saturation/primitive} in $\lkt$, and so $x\in A$. It contains $H$, which is @{term:def:saturation/primitive} in $S_\Co$ since $H/2\notin S_\Co$; a @{term:def:saturation/primitive} rank-one sublattice of $S_\Co$ containing a @{term:def:saturation/primitive-vector} is its span, so @{term:def:rank-of-free-module/rank} $1$ gives $A = \ZZ H$. If $\sdp\subseteq S_\Co$ then $B = \sdp^{\perp S_\Co}$, and $\det\sdp\cdot\det B = [S_\Co:\sdp\oplus B]^2\det S_\Co$; for the candidate the three values are $-4$, $-512$ and $2048$, giving @{term:def:index} $1$.
+:::
+
+::: {.lemma #lem:rank-two-slot-unique title="The rank-two del Pezzo slot is unique"}
+
+In @prop:coble-cover-marking let $N'\subseteq S_\Co$ be a sublattice isometric to $U(2)$ that contains $H$.
+Then $N' = \langle f^*F_1, f^*F_2\rangle$.
+Hence an @{term:def:endomorphism-monoid/involution} $\psi$ as in @prop:del-pezzo-placement with $\sdp\subseteq S_\Co$ is the isometry $\phi$ of @prop:coble-cover-marking.
+:::
+
+::: {.proof}
+
+By @prop:del-pezzo-placement, $N'$ has a @{term:def:definiteness/hyperbolic} @{term:def:based-module} $a,b$ with $a+b = H$, so $a$ and $b$ are @{term:def:descent-class/isotropic-classes} of $S_\Co$ with $a\cdot H = b\cdot H = 2$.
+The map $a\mapsto y\definedas 2a-H$ is a bijection from the @{term:def:isotropic-subspace/isotropic} $a\in S_\Co$ with $a\cdot H = 2$ onto the $y\in H^{\perp S_\Co}$ with $y^2 = -4$ and $y\equiv H\pmod{2S_\Co}$.
+Indeed $(2a-H)^2 = 4a^2-4a\cdot H+H^2 = -4$ and $(2a-H)\cdot H = 0$; conversely, for such a $y$ the class $a = (y+H)/2$ lies in $S_\Co$ by the congruence, $(y+H)^2 = y^2+H^2 = 0$ and $(y+H)\cdot H = H^2 = 4$.
+
+Transport the count along the isometry $\psi\colon S_\Co\iso M$ of the proof of @prop:coble-enriques-polarized-match, which sends $H$ to $h = e+f$ and $H^{\perp S_\Co}$ to $\ZZ(e-f)\oplus E_8(2)\oplus\ZZ\delta$.
+A vector $c(e-f)+v+d\delta$ there has square $-4c^2+v^2-2d^2$ with $v^2\in 4\ZZ_{\le0}$, so the vectors of square $-4$ are the $2$ vectors $\pm(e-f)$ and the $240$ vectors $v\in E_8(2)$ with $v^2 = -4$, which are the roots of $E_8$; there are $242$ in all.
+Of these, $\pm(e-f)-(e+f)\in\set{-2f,-2e}$ lies in $2M$, and $v-(e+f)$ does not, because its coefficient of $e$ is [odd]{.other-sense}.
+So the solutions are $a = (\pm(e-f)+h)/2\in\set{e,f}$, whose preimages under $\psi$ are $f^*F_1$ and $f^*F_2$.
+Therefore $\set{a,b} = \set{f^*F_1,f^*F_2}$ and $N' = \langle a,b\rangle = \langle f^*F_1,f^*F_2\rangle$.
+
+An @{term:def:endomorphism-monoid/involution} of $\lkt$ is $-\id$ on the @{term:def:orthogonal-complement/orthogonal-complement} of its @{term:def:invariant_coinvariant_lattices/invariant-lattice}, so it is determined by that @{term:def:lattice/lattice}; with @{term:def:invariant_coinvariant_lattices/invariant-lattice} $\langle f^*F_1,f^*F_2\rangle$ it is $\phi$.
+:::
+
+::: {.proposition #prop:rank-one-slot title="The rank-one del Pezzo slot"}
+
+Let $S_\Co\injects\lkt$ be the @{term:def:primitive-embedding} of @prop:coble-invariant-lattice, with complement $T_\Co = S_\Co^{\perp\lkt}$ and gluing anti-isometry $\gamma_\Co\colon A_{S_\Co}\iso A_{T_\Co}(-1)$ (@prop:theta-co-exists), and let $H\in S_\Co$ be the degree-$4$ class of @prop:coble-cover-marking — the generator of $S_\Co\cap\sdp$ when that intersection has @{term:def:rank-of-free-module/rank} $1$ (@prop:del-pezzo-placement).
+Then:
+1. the values $x\cdot H$ for $x\in S_\Co$ generate $2\bZ$, and $\varphi(x)\definedas -x+\tfrac12(x\cdot H)H$ is an integral isometry of $S_\Co$ with $\varphi^2 = \id$, $\varphi(H) = H$, $\varphi = -\id$ on $H^{\perp S_\Co}$ and fixed @{term:def:lattice/lattice} exactly $\ZZ H$; the eigenspaces $\ZZ H$ and $H^{\perp S_\Co}$ nevertheless span only an index-$2$ sublattice of $S_\Co$;
+2. $q_{T_\Co}\qty{\gamma_\Co(\overline{H/2})} = -1$, and every class of $A_{T_\Co,q}$ of [odd]{.other-sense} value contains a vector of $T_\Co^{\#}$ of square $-1$; there are $496$ such classes among the $2048$;
+3. hence there is $t\in T_\Co^{\#}$ with $t^2 = -1$ and class $\gamma_\Co(\overline{H/2})$, and $b\definedas\tfrac12H+t$ lies in $\lkt$, is @{term:def:isotropic-subspace/isotropic}, satisfies $b\cdot H = 2$, and is @{term:def:orthogonal-complement/orthogonal} to $H^{\perp S_\Co}$;
+4. the @{term:def:endomorphism-monoid/involution} $J$ of $\lkt$ with $(+1)$-eigenspace $\langle H,b\rangle$ is integral, fixes $H$, @{term:def:commutative-diagram/commutes} with $I_\Co$, has @{term:def:invariant_coinvariant_lattices/invariant-lattice} $\langle H,b\rangle\cong U(2) = \sdp$ meeting $S_\Co$ in $\ZZ H$, is conjugate to $I_{\mathrm{dP}}$ of [@AEGS25, Def. 2.3] in $\Orth(\lkt)$, and is nonsymplectic for every action of it on a @{term:def:k3-surface/k3-surface} — so the product $I_\Co J$ is symplectic, both factors acting by $-1$ on the holomorphic $2$-form.
+:::
+
+::: {.proof}
+
+Write $\overline{x}$ for the class in $A_{L,q}$ of $x\in L^{\#}$; by @def:discriminant $q_L(\overline{x}) = x^2$ modulo $2\bZ$.
+(1) In the @{term:def:based-module} $e_0 = f^*H$, $e_i = f^*E_i$ of @prop:coble-invariant-lattice one has $H\cdot e_0 = 12$, $H\cdot e_i = 4$ for $1\le i\le 8$ and $H\cdot e_9 = H\cdot e_{10} = 2$, so those values generate $2\bZ$; and $H/2\notin S_\Co$ because $(H/2)^2 = 1$ is [odd]{.other-sense} while $S_\Co$ is @{term:def:even-lattice/even}. Hence $\varphi$ is integral, and it is $(-\id)\circ s_H$ with $s_H$ the @{term:def:reflection-in-a-vector/reflection} in $H$, an integral isometry because $2(x\cdot H)/H^2 = (x\cdot H)/2\in\bZ$ for $x\in S_\Co$; the scalar $-\id$ @{term:def:commutative-diagram/commutes} with $s_H$, so $\varphi^2 = s_H^2 = \id$. Moreover $\varphi(H) = -H+2H = H$, and $\varphi(x) = -x$ for $x\in H^{\perp S_\Co}$; conversely $\varphi(x) = x$ forces $2x = \tfrac12(x\cdot H)H$, that is $x\in\bQ H$, and then $x\in\ZZ H$ because $H$ is @{term:def:saturation/primitive} in $S_\Co$. Finally $H^2\det(H^{\perp S_\Co}) = 4\cdot 2^{11} = 4\det S_\Co$, so $\ZZ H+(H^{\perp S_\Co})$ has @{term:def:index} $2$ in $S_\Co$, and $2S_\Co$ lies in it by the argument with $x\pm\varphi x$ of @prop:del-pezzo-placement, so the @{term:def:index} is exactly $2$.
+(2) By @prop:tco-split-maximal $T_\Co = B(2)$ with $B = U\oplus U\oplus\latI_{0,7}$, so $T_\Co\cong U(2)\perp U(2)\perp\generators{-2}^{\oplus7}$ and every pairing in $T_\Co$ lies in $2\ZZ$. Hence $\tfrac12T_\Co\subseteq T_\Co^{\#}$, and $\cardinality{A_{T_\Co}} = 2^{11} = [\tfrac12T_\Co:T_\Co]$ by @prop:twisted-unimodular-discriminant, so $T_\Co^{\#} = \tfrac12T_\Co$ and every class of $A_{T_\Co}$ is the class of some $\tfrac12\tau$ with $\tau\in T_\Co$. Replacing $\tau$ by $\tau+2\lambda$ adds $\lambda\in T_\Co$ to $\tfrac12\tau$ and leaves the class alone, while $\qty{\tfrac12\tau+\lambda}^2 = \tfrac14\tau^2+\tau\cdot\lambda+\lambda^2$.
+Take $\tau = \sum_ic_ie_i$ with $c_i\in\set{0,1}$, in the @{term:def:based-module} $e_0,e_1$ of the first $U(2)$, $e_2,e_3$ of the second, and $e_4,\ldots,e_{10}$ the @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} vectors of square $-2$. Two cases cover every class of [odd]{.other-sense} value. If $c_i = 1$ for some $i\le3$, say $c_0 = 1$, then $\tfrac12\tau\cdot e_1 = c_0 = 1$, so $\tfrac12\tau+p e_1$ has square $\tfrac14\tau^2+2p$, which is $-1$ for $p = -\tfrac12\qty{1+\tfrac14\tau^2}\in\bZ$ because $\tfrac14\tau^2$ is [odd]{.other-sense}; and $(c_1,e_0)$, $(c_2,e_3)$, $(c_3,e_2)$ do the same for the other three coordinates. If $c_0 = c_1 = c_2 = c_3 = 0$ then $\tfrac14\tau^2 = -\tfrac12k$, where $k$ is the number of $j$ with $c_{4+j} = 1$, and that is [odd]{.other-sense} exactly for $k = 2$ and $k = 6$: for $k = 2$ the square is already $-1$, and for $k = 6$ one has $\tfrac12\tau\cdot(e_0+e_1+e_j) = 0$ and $(e_0+e_1+e_j)^2 = 2$ for any $j$ with $c_{4+j} = 0$, so $\tfrac12\tau+e_0+e_1+e_j$ has square $-3+2 = -1$. So every class of [odd]{.other-sense} value contains a vector of square $-1$. Since $\gamma_\Co$ is an anti-isometry, $q_{T_\Co}\qty{\gamma_\Co(\overline{H/2})} = -q_{S_\Co}(\overline{H/2}) = -\tfrac14H^2 = -1$, which is [odd]{.other-sense}, so for every gluing anti-isometry $\gamma_\Co$ the class $\gamma_\Co(\overline{H/2})$ is one of the $496$ classes with $q = 1$ (@prop:coble-q-fibers).
+(3) $t\perp S_\Co$ because $t\in T_\Co\otimes\bQ = (S_\Co\otimes\bQ)^{\perp}$, so $b\in(S_\Co\perp T_\Co)^{\#}$, with class $(\overline{H/2},\bar t)$ in the gluing subgroup; that subgroup is the graph of $\gamma_\Co$, so $b$ lies in the @{term:def:overlattice} it cuts out, which is $\lkt$ (@cor:lifting-unimodular). There $b^2 = \tfrac14H^2+t^2 = 1-1 = 0$, $b\cdot H = \tfrac12H^2 = 2$, and $b\perp H^{\perp S_\Co}$ because both summands are.
+(4) Put $J(x)\definedas (x\cdot H)b+(x\cdot b)H-2(x\cdot b)b-x$; the Gram matrix of $H,b$ in that @{term:def:based-module} is $\begin{pmatrix}4&2\\2&0\end{pmatrix}$ with inverse $\begin{pmatrix}0&\tfrac12\\\tfrac12&-1\end{pmatrix}$, so $J$ is twice the projection onto $\langle H,b\rangle_{\bQ}$ minus the identity, and it is an integral combination of $H$, $b$ and $x$ for $x\in\lkt$. Hence $J$ is an isometry of $\lkt$ with $J^2 = \id$; it fixes $H$ and $b$ and negates the @{term:def:orthogonal-complement/orthogonal-complement} of $\langle H,b\rangle$, so its $(+1)$-eigenspace is $\langle H,b\rangle_{\bQ}\cap\lkt$, which is $\langle H,b\rangle$: if $mH+nb = 2y$ with $y\in\lkt$ then $2m+n = (mH+nb)\cdot e_9$ is [even]{.other-sense}, so $n$ is [even]{.other-sense}, and then $mH = 2y-nb$ forces $m$ [even]{.other-sense} because $H$ is @{term:def:saturation/primitive} in $\lkt$. The Gram matrix has determinant $-4$ and is @{term:def:even-lattice/even}, so $\langle H,b\rangle\cong U(2) = \sdp$; and $S_\Co\cap\langle H,b\rangle = \ZZ H$, since $(b+mH)\cdot H = 2+4m\neq0$ for every $m$. For commutation, $I_\Co$ is $+\id$ on $S_\Co$ and $-\id$ on $T_\Co$, so $I_\Co(t) = -t$ and $I_\Co(b) = \tfrac12H-t = H-b$, which @{term:def:group-orbit/preserves} $\langle H,b\rangle$, and an @{term:def:endomorphism-monoid/involution} is determined by its $(+1)$-eigenspace. The coinvariant @{term:def:lattice/lattice} $\langle H,b\rangle^{\perp\lkt}$ is @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $20$ and @{term:def:signature} $(2,18)$, and its discriminant form is that of $U(2)$ up to sign — of order $4$, with integral values — so it is $2$-elementary with $a = 2$ and $\delta = 0$; $T_{\mathrm{dP}} = \Delta^-(U)\perp U\perp E_8^2\cong U(2)\perp U\perp E_8^2$ has the same invariants, so the two are isometric by @thm:two-elementary-classification. An isometry $\sdp\iso\langle H,b\rangle$ then extends to an isometry of $\lkt$: after fixing any isometry of the two complements, the remaining mismatch is an element of $\Orth\qty{A_{\langle H,b\rangle^{\perp}}}$, which @thm:two-elementary-surjectivity realises by an isometry of $\langle H,b\rangle^{\perp}$, and the compatible pair extends by @cor:lifting-unimodular. So $J$ is conjugate to $I_{\mathrm{dP}}$ in $\Orth(\lkt)$, and its @{term:def:group-orbit/orbit} is that of the @{term:def:endomorphism-monoid/involution} of [@AEGS25, Lem. 3.11]. Finally, a symplectic @{term:def:endomorphism-monoid/involution} fixes the holomorphic $2$-form, whose real and imaginary parts span a @{term:def:definiteness/positive-definite} $2$-plane inside the $(+1)$-eigenspace, and $U(2)$ has @{term:def:signature} $(1,1)$, which contains no @{term:def:definiteness/positive-definite} $2$-plane.
+:::
+
+::: {.proposition #prop:no-rank-one-automorphism title="A rank-one del Pezzo slot is induced by no automorphism"}
+
+Let $\widetilde X$ be a @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface} over $\CC$, let $\iota$ be a nonsymplectic @{term:def:endomorphism-monoid/involution} of it with @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S \definedas H^2(\widetilde X,\bZ)^{\iota}$, and let $\iota'$ be an @{term:def:endomorphism-monoid/involution} commuting with $\iota$ whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S'$ is isometric to $U(2)$.
+Let $H\in S\cap S'$ with $H^2 = 4$, suppose $\rank(S\cap S') = 1$, and let $\alpha\in S$ be effective with $\alpha^2 = -2$ and $H\cdot\alpha = 0$.
+Then $\iota'(\alpha) = -\alpha$, and no automorphism of $\widetilde X$ induces $\iota'$.
+:::
+
+::: {.proof}
+
+$S$ is @{term:def:even-bilinear-form/even} because $H^2(\widetilde X,\bZ)$ is, and it has @{term:def:signature} $(1,\cdot)$: $\iota$ is nonsymplectic, so it acts as $-\id$ on $H^{2,0}\oplus H^{0,2}$, and a Kähler class can be averaged over $\set{\id,\iota}$ to an invariant one.
+Hence $H$, of positive square, spans a @{term:def:maximal-positive-definite-subspace}, and $H^{\perp S}$ is @{term:def:definiteness/negative-definite}, the @{term:def:orthogonal-complement/orthogonal-complement} of a non-isotropic vector being @{term:def:polarization/nondegenerate}.
+$\iota'$ @{term:def:commutative-diagram/commutes} with $\iota$, so it @{term:def:group-orbit/preserves} $S$, and $A \definedas S\cap S'$ is the fixed @{term:def:lattice/lattice} of $\iota'$ in $S$; it is @{term:def:saturation/saturated} in $S$ because both factors are @{term:def:saturation/saturated} in $H^2(\widetilde X,\bZ)$.
+By hypothesis $\rank A = 1$ and $H\in A$, so $A = \ZZ H$: $H$ is @{term:def:saturation/primitive} in $S$, since $H/2\in S$ would give $(H/2)^2 = 1$, [odd]{.other-sense} in an @{term:def:even-lattice}.
+Therefore $\iota'$ is $+\id$ on $\ZZ H$ and $-\id$ on $H^{\perp S}$, which is its $(-1)$-eigenspace in $S$.
+The class $\alpha$ lies in $S$ and $\alpha\cdot H = 0$, so $\alpha\in H^{\perp S}$ and $\iota'(\alpha) = -\alpha$.
+If $g\in\Aut(\widetilde X)$ had $g^* = \iota'$, then $g_*\alpha = (g^*)^{-1}\alpha = -\alpha$ would be the class of the effective divisor $g(D)$, for any effective divisor $D$ of class $\alpha$.
+But $\alpha\cdot A_0>0$ for an @{term:def:ample-line-bundle/ample-class} $A_0$, since $\alpha\neq0$ is effective and $\widetilde X$ is @{term:def:projective-variety/projective}, whereas $(-\alpha)\cdot A_0<0$. Contradiction.
+:::
+
+## The discriminant blocks
+
+::: {.definition #def:congruence-group title="The congruence group and block-compatibility" defines="$P$; congruence group; gamma-cong-co-2|$\Gamma^{\mathrm{cong}}_{\Co,2}$; block-compatible"}
+
+Let
+$$
+P \definedas \Orth(q_{U(2)})\times\Orth(q_{E_8(2)}) \leq \Orth(A_{T_\Co}, q_{T_\Co}),
+$$
+made a subgroup of $\Orth(A_{T_\Co},q_{T_\Co})$ by the identity on $\ZZ\tfrac12\zeta$, which every isometry of $q_{T_\Co}$ fixes (@prop:coble-discriminant-group).
+The @{term:def:congruence-group/congruence-group} is $\Gamma^{\mathrm{cong}}_{\Co,2}\definedas\rho_{T_\Co}^{-1}(P)\leq\Orth(T_\Co)$.
+The gluing $\gamma$ of @prop:gamma-en-two-gluing, respectively $\gamma_\Co$ of @prop:theta-co-exists, is @{term:def:congruence-group/block-compatible} if it maps the $U(2)$ block $A_{U(2)}$ of its @{term:def:codomain-of-a-map/source} onto the $U(2)$ block $A_{U(2)}$ of $A_{T_\Co}$.
+:::
+
+::: {.lemma #lem:coble-discriminant-blocks title="The $U(2)$ block of the Coble discriminant forms"}
+
+Let $A^0 = A_{U(2)}\perp A_{E_8(2)}$, of order $1024$, with the @{term:def:discquad} $q$ of $U(2)\oplus E_8(2)$ or of its negative.
+Let $A$ be either $A^0$ or a @{term:def:polarization/nondegenerate} finite quadratic form $\ZZ k\perp A^0$ with $k$ of order $2$; these are the shapes of $A_{S_\En}$, and of $A_{S_\Co}$ with $k = [K/2]$ and $A_{T_\Co}$ with $k = [\zeta/2]$.
+Then:
+
+1. the only $\Orth(q_{E_8(2)})$-invariant subgroups of $A_{E_8(2)}$ are $0$ and $A_{E_8(2)}$, and $A_{U(2)}$ is the only subgroup of $A^0$ of order $4$ invariant under $\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$;
+2. the @{term:def:group-orbit/orbits} of $\Orth(q_{A^0})$ on $A^0$ are $\set{0}$, the $527$ nonzero classes with $q = 0$, and the $496$ classes with $q = 1$;
+3. if $A = \ZZ k\perp A^0$, every isometry of $q_A$ fixes $k$, restriction to $A^0$ is an @{term:def:isomorphism-of-objects/isomorphism} $\Orth(q_A)\iso\Orth(q_{A^0})$, and the @{term:def:group-orbit/orbits} of $\Orth(q_A)$ on $A$ are the @{term:def:group-orbit/orbits} of (2) and their translates by $k$, of sizes $1, 1, 527, 527, 496, 496$;
+4. $\Stab_{\Orth(q_A)}\qty{A_{U(2)}} = \Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$, and some $g\in\Orth(q_A)$ has $g(A_{U(2)})\neq A_{U(2)}$; so if an anti-isometry $\gamma$ with @{term:def:codomain-of-a-map/source} $A$ is @{term:def:congruence-group/block-compatible}, then $\gamma\circ g$ is not;
+5. if $A'$ is a second form of the shapes above with the same two summands $A_{U(2)}$, $A_{E_8(2)}$ — as $A_{S_\En}$ and $A_{T_\En}$ are — then there is an anti-isometry $A\too A'$ with $\gamma(A_{U(2)}) = A_{U(2)}$, and one without that property.
+:::
+
+::: {.proof}
+
+Write $H = A_{U(2)}$ and $E = A_{E_8(2)} = E_8/2E_8$.
+On $A^0$ the form $q$ takes values in $\ZZ/2\ZZ$, so $(A^0,q)$ is a quadratic space over $\bF_2$; its bilinear form is @{term:def:polarization/nondegenerate} because $A^0$ is an @{term:def:orthogonal-sum/orthogonal} summand of a @{term:def:polarization/nondegenerate} discriminant form, so Witt's extension theorem applies to it and to $E$.
+On $H$ the three nonzero classes $[e'/2]$, $[f'/2]$ and $[(e'+f')/2]$, for a standard @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) $e',f'$ of $U(2)$ with $e'\cdot f' = 2$, have the values $q = \tfrac14(e')^2 = 0$, $\tfrac14(f')^2 = 0$ and $\tfrac14(e'+f')^2 = 1$; on $E$ the $120$ classes of value $1$ are the @{term:def:codomain-of-a-map/images} of the $240$ roots of $E_8$, and the other $135$ nonzero classes have value $0$.
+
+(1) Let $W\leq E$ be a nonzero $\Orth(q_E)$-invariant subgroup and $x\in W$ nonzero. By Witt's extension theorem $\Orth(q_E)$ is transitive on the nonzero classes of each value of $q$, so $W$ contains every nonzero class of value $q(x)$. If $q(x) = 1$, these are the @{term:def:codomain-of-a-map/images} of the roots, which span $E$. If $q(x) = 0$, then $W$ has at least $136 > 128 = \tfrac12\abs{E}$ elements. In both cases $W = E$.
+Let $W\leq A^0$ be a subgroup of order $4$ invariant under $\Orth(q_H)\times\Orth(q_E)$. Its projection to $E$ along $H$ is $\Orth(q_E)$-invariant of order at most $4 < 256$, hence $0$. So $W\leq H$, and $W = H$.
+
+(2) For $h\in H$ and $e\in E$ one has $q(h+e) = q(h)+q(e)$. So $3\cdot136+1\cdot120 = 528$ classes of $A^0$ have value $0$, the zero class included, and $3\cdot120+1\cdot136 = 496$ have value $1$. By Witt's extension theorem the nonzero classes of one value form one @{term:def:group-orbit/orbit}.
+
+(3) Since $k\perp A^0$ and $b_A$ is @{term:def:polarization/nondegenerate}, $b(k,k) = \tfrac12$. For $x = \epsilon k+a$ with $a\in A^0$ one has $b(a,a)\equiv q(a)\equiv0\pmod 1$, so $b(x,x) = \tfrac\epsilon2 = b(x,k)$. If $c\in A$ also satisfies $b(x,x) = b(x,c)$ for every $x$, then $c-k$ is @{term:def:orthogonal-complement/orthogonal} to $A$, so $c = k$. An isometry @{term:def:group-orbit/preserves} $b$, so it fixes $k$ and @{term:def:group-orbit/preserves} $k^\perp = A^0$; conversely every isometry of $q_{A^0}$ extends by $k\mapsto k$. The @{term:def:group-orbit/orbits} follow from (2), because $q(k+a) = q(k)+q(a)$.
+
+(4) An isometry that @{term:def:group-orbit/preserves} $H$ fixes $k$ by (3) when $A = \ZZ k\perp A^0$, so it @{term:def:group-orbit/preserves} $A^0$ and hence $H^\perp\intersect A^0 = E$; this gives the @{term:def:group-orbit/stabilizer}. The class of value $1$ in $H$ and the @{term:def:codomain-of-a-map/image} $r\in E$ of a root lie in one @{term:def:group-orbit/orbit} by (2) and (3), so some $g$ maps the first to $r\notin H$, and $g(H)\neq H$. If $\gamma(H) = H$, then $\gamma(g(H))\neq\gamma(H) = H$.
+
+(5) The map that is the identity on each of the two summands is an isometry $A\too A'$ carrying $H$ to $H$, and both $q_A$ and $q_{A'}$ take values in $\tfrac12\ZZ/\ZZ$, where $q = -q$; so that map is an anti-isometry, and composing it with the $g$ of (4) gives one that moves the block.
+:::
+
+::: {.proposition #prop:coble-block-compatibility title="Both marked gluings are block-compatible"}
+
+The gluing anti-isometries $\gamma$ of @prop:gamma-en-two-gluing and $\gamma_\Co$ of @prop:theta-co-exists are @{term:def:congruence-group/block-compatible} in the sense of @def:congruence-group.
+Precisely, in the model of @prop:coble-enriques-ambient-isometry with
+$$
+S_\En = \Delta(U_2,U_3)\oplus\Delta(E_{8,1},E_{8,2}),\quad S_\Co = S_\En\oplus\ZZ\alpha,
+$$
+$$
+T_\En = U_1\oplus\Delta^-(U_2,U_3)\oplus\Delta^-(E_{8,1},E_{8,2}),\quad T_\Co = \langle\zeta\rangle\oplus\Delta^-(U_2,U_3)\oplus\Delta^-(E_{8,1},E_{8,2}),
+$$
+where $\zeta = e_0+e_1$ has $\zeta^2 = 2$:
+
+1. each of $\gamma\colon A_{S_\En}\iso A_{T_\En}$ and $\gamma_\Co\colon A_{S_\Co}\iso A_{T_\Co}$ carries the $U(2)$ block of its @{term:def:codomain-of-a-map/source} onto the $U(2)$ block $\Delta^-(U_2,U_3)$ of its @{term:def:codomain-of-a-map/target}, and the $E_8(2)$ block onto the $E_8(2)$ block $\Delta^-(E_{8,1},E_{8,2})$ of its @{term:def:codomain-of-a-map/target};
+2. the restriction to the two blocks is a bijection there: every one of the $1024$ classes of the two blocks has exactly one @{term:def:codomain-of-a-map/image}, and the eight generators of the $E_8(2)$ block are carried to eight distinct classes of the @{term:def:codomain-of-a-map/target} block;
+3. $\gamma_\Co$ carries the remaining square-$2$ direction $[\alpha/2]$ to $[\zeta/2]$, which is $[\overline{K_S/2}]\mapsto[\bar\zeta/2]$ of @lem:coble-discriminant-blocks(3) under $\alpha = -f^*K_S$.
+:::
+
+::: {.proof}
+
+The block @{term:def:codomain-of-a-map/images} are computed in `computations/reports/coble_a21-ambient-extension.py`, part 6.
+
+*The gluing graph.* Let $x\in S^*$ represent a class of $A_S$ and $y\in T^*$ a class of $A_T$, with $S,T$ one of the two complementary pairs. By Nikulin's gluing theorem (@thm:nikulin-gluing) the class $\gamma(x)$ is the unique class of $A_T$ [represented]{.other-sense} by a $y$ with $x+y\in\lkt$; in the standard @{term:def:based-module} of $\lkt$ used by @prop:coble-enriques-ambient-isometry that membership is the integrality of the coordinate vector $x+y$. So the search over the @{term:def:codomain-of-a-map/target} block — four classes for $U(2)$, $256$ for $E_8(2)$, built as the classes of $u/2$ for $u$ running over the block vectors — is exhaustive. That each representative $u/2$ is a @{term:def:lattice-discriminant-class} is checked by the pairing test $u\cdot S\subseteq 2\ZZ$; the classes are the ones of @lem:coble-discriminant-blocks, the $U(2)$ block being the del Pezzo slot and the $E_8(2)$ block being $\Delta(E_{8,1},E_{8,2})$.
+
+*The Coble side.* The three nonzero classes of the $U(2)$ block of $A_{S_\Co}$ land on the three nonzero classes of the $U(2)$ block of $A_{T_\Co}$; the eight generators of the $E_8(2)$ block land on the classes of the eight @{term:def:codomain-of-a-map/target} block generators, one each; all $255$ nonzero classes of the block have exactly one @{term:def:codomain-of-a-map/image} inside it; and $[\alpha/2]$ lands on $[\zeta/2]$. Hence $\gamma_\Co(A_{U(2)}) = A_{U(2)}$ and $\gamma_\Co$ @{term:def:group-orbit/preserves} the $E_8(2)$ block.
+
+*The Enriques side.* The same three statements hold with $A_{S_\En}$ and $A_{T_\En}$ in place of $A_{S_\Co}$ and $A_{T_\Co}$, so $\gamma(A_{U(2)}) = A_{U(2)}$ as well.
+:::
+
 ## The sign involution in coordinates
 
 ::: {.theorem #thm:theta-co-coordinates title="The sign involution of the Coble embedding in coordinates"}
@@ -441,84 +593,4 @@ The @{term:not:k3-automorphism-data/transcendental-lattice} of $X$ lies in $\Pic
 By @prop:coble-cover-marking, $\phi(\alpha) = -\alpha$.
 By @lem:alpha-is-ramification-class, $\alpha$ is effective and $-\alpha$ is not.
 An automorphism of $X$ carries effective classes to effective classes, so no $\iota\in\Aut(X)$ has $\iota^* = \phi$.
-:::
-
-## The rank of the del Pezzo slot
-
-::: {.proposition #prop:del-pezzo-placement title="The del Pezzo slot under the lattice hypotheses"}
-
-Let $\psi$ be an @{term:def:endomorphism-monoid/involution} of $\lkt$ whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} is $\sdp\cong U(2)$, let $H\in\sdp$ with $H^2 = 4$, and suppose that $\psi$ @{term:def:commutative-diagram/commutes} with $I_\Co$ — equivalently, that it @{term:def:group-orbit/preserves} $S_\Co$.
-Then $H = a+b$ for a @{term:def:definiteness/hyperbolic} @{term:def:based-module} $a,b$ of $\sdp$, and the @{term:def:descent-class/isotropic-classes} $a'\in\sdp$ with $a'\cdot H = 2$ are exactly $a$ and $b$.
-Put $A \definedas S_\Co\cap\sdp$ and $B \definedas S_\Co\cap\sdp^{\perp\lkt}$. Then $S_\Co\otimes\QQ = A_\QQ\oplus B_\QQ$ and $2S_\Co\subseteq A\oplus B\subseteq S_\Co$, so $A\oplus B$ has @{term:def:index} a power of $2$ in $S_\Co$.
-$A$ is @{term:def:saturation/primitive} in $S_\Co$ and contains $H$, so $\rank_\ZZ A\in\{1,2\}$; @{term:def:rank-of-free-module/rank} $1$ forces $A = \ZZ H$, and @{term:def:rank-of-free-module/rank} $2$ occurs exactly when $\sdp\subseteq S_\Co$, in which case $[S_\Co:\sdp\oplus B]$ is a power of $2$ and equals $1$ for the candidate of @prop:coble-cover-marking.
-:::
-
-::: {.proof}
-
-In a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} $a,b$ of $U(2)$ write $H = pa+qb$; since $H^2 = 4$ forces $4pq = 4$, one has $(p,q) = (1,1)$ or $(-1,-1)$ and $H = \pm(a+b)$, and replacing $(a,b)$ by $(-a,-b)$ gives $H = a+b$.
-For an @{term:def:isotropic-subspace/isotropic} $a' = \lambda a+\mu b$ one has $(a')^2 = 4\lambda\mu = 0$ and $a'\cdot H = 2(\lambda+\mu)$, so $a'\cdot H = 2$ forces $\lambda\mu = 0$ and $\lambda+\mu = 1$, that is $(\lambda,\mu) = (1,0)$ or $(0,1)$: exactly two solutions, $a$ and $b$, with sum $H$.
-Two @{term:def:endomorphism-monoid/involutions} commute exactly when each @{term:def:group-orbit/preserves} the other's eigenspaces, so $\psi(S_\Co) = S_\Co$. For $x\in S_\Co$ both $x+\psi x$ and $x-\psi x$ then lie in $S_\Co$, the first fixed by $\psi$ and the second negated by it, so they lie in $A$ and in $B$; hence $2S_\Co\subseteq A\oplus B$, and the @{term:def:index} divides $2^{11}$.
-Over $\QQ$ the $(\pm1)$-eigenspaces of $\psi$ meet $S_\Co\otimes\QQ$ in $A_\QQ$ and $B_\QQ$, which therefore span it.
-$A$ is @{term:def:saturation/primitive} in $S_\Co$: if $nx\in A$ with $x\in S_\Co$ and $n\neq0$, then $x\in\sdp$ because $\sdp$ is @{term:def:saturation/primitive} in $\lkt$, and so $x\in A$. It contains $H$, which is @{term:def:saturation/primitive} in $S_\Co$ since $H/2\notin S_\Co$; a @{term:def:saturation/primitive} rank-one sublattice of $S_\Co$ containing a @{term:def:saturation/primitive-vector} is its span, so @{term:def:rank-of-free-module/rank} $1$ gives $A = \ZZ H$. If $\sdp\subseteq S_\Co$ then $B = \sdp^{\perp S_\Co}$, and $\det\sdp\cdot\det B = [S_\Co:\sdp\oplus B]^2\det S_\Co$; for the candidate the three values are $-4$, $-512$ and $2048$, giving @{term:def:index} $1$.
-:::
-
-::: {.lemma #lem:rank-two-slot-unique title="The rank-two del Pezzo slot is unique"}
-
-In @prop:coble-cover-marking let $N'\subseteq S_\Co$ be a sublattice isometric to $U(2)$ that contains $H$.
-Then $N' = \langle f^*F_1, f^*F_2\rangle$.
-Hence an @{term:def:endomorphism-monoid/involution} $\psi$ as in @prop:del-pezzo-placement with $\sdp\subseteq S_\Co$ is the isometry $\phi$ of @prop:coble-cover-marking.
-:::
-
-::: {.proof}
-
-By @prop:del-pezzo-placement, $N'$ has a @{term:def:definiteness/hyperbolic} @{term:def:based-module} $a,b$ with $a+b = H$, so $a$ and $b$ are @{term:def:descent-class/isotropic-classes} of $S_\Co$ with $a\cdot H = b\cdot H = 2$.
-The map $a\mapsto y\definedas 2a-H$ is a bijection from the @{term:def:isotropic-subspace/isotropic} $a\in S_\Co$ with $a\cdot H = 2$ onto the $y\in H^{\perp S_\Co}$ with $y^2 = -4$ and $y\equiv H\pmod{2S_\Co}$.
-Indeed $(2a-H)^2 = 4a^2-4a\cdot H+H^2 = -4$ and $(2a-H)\cdot H = 0$; conversely, for such a $y$ the class $a = (y+H)/2$ lies in $S_\Co$ by the congruence, $(y+H)^2 = y^2+H^2 = 0$ and $(y+H)\cdot H = H^2 = 4$.
-
-Transport the count along the isometry $\psi\colon S_\Co\iso M$ of the proof of @prop:coble-enriques-polarized-match, which sends $H$ to $h = e+f$ and $H^{\perp S_\Co}$ to $\ZZ(e-f)\oplus E_8(2)\oplus\ZZ\delta$.
-A vector $c(e-f)+v+d\delta$ there has square $-4c^2+v^2-2d^2$ with $v^2\in 4\ZZ_{\le0}$, so the vectors of square $-4$ are the $2$ vectors $\pm(e-f)$ and the $240$ vectors $v\in E_8(2)$ with $v^2 = -4$, which are the roots of $E_8$; there are $242$ in all.
-Of these, $\pm(e-f)-(e+f)\in\set{-2f,-2e}$ lies in $2M$, and $v-(e+f)$ does not, because its coefficient of $e$ is [odd]{.other-sense}.
-So the solutions are $a = (\pm(e-f)+h)/2\in\set{e,f}$, whose preimages under $\psi$ are $f^*F_1$ and $f^*F_2$.
-Therefore $\set{a,b} = \set{f^*F_1,f^*F_2}$ and $N' = \langle a,b\rangle = \langle f^*F_1,f^*F_2\rangle$.
-
-An @{term:def:endomorphism-monoid/involution} of $\lkt$ is $-\id$ on the @{term:def:orthogonal-complement/orthogonal-complement} of its @{term:def:invariant_coinvariant_lattices/invariant-lattice}, so it is determined by that @{term:def:lattice/lattice}; with @{term:def:invariant_coinvariant_lattices/invariant-lattice} $\langle f^*F_1,f^*F_2\rangle$ it is $\phi$.
-:::
-
-::: {.proposition #prop:rank-one-slot title="The rank-one del Pezzo slot"}
-
-Let $S_\Co\injects\lkt$ be the @{term:def:primitive-embedding} of @prop:coble-invariant-lattice, with complement $T_\Co = S_\Co^{\perp\lkt}$ and gluing anti-isometry $\gamma_\Co\colon A_{S_\Co}\iso A_{T_\Co}(-1)$ (@prop:theta-co-exists), and let $H\in S_\Co$ be the degree-$4$ class of @prop:coble-cover-marking — the generator of $S_\Co\cap\sdp$ when that intersection has @{term:def:rank-of-free-module/rank} $1$ (@prop:del-pezzo-placement).
-Then:
-1. the values $x\cdot H$ for $x\in S_\Co$ generate $2\bZ$, and $\varphi(x)\definedas -x+\tfrac12(x\cdot H)H$ is an integral isometry of $S_\Co$ with $\varphi^2 = \id$, $\varphi(H) = H$, $\varphi = -\id$ on $H^{\perp S_\Co}$ and fixed @{term:def:lattice/lattice} exactly $\ZZ H$; the eigenspaces $\ZZ H$ and $H^{\perp S_\Co}$ nevertheless span only an index-$2$ sublattice of $S_\Co$;
-2. $q_{T_\Co}\qty{\gamma_\Co(\overline{H/2})} = -1$, and every class of $A_{T_\Co,q}$ of [odd]{.other-sense} value contains a vector of $T_\Co^{\#}$ of square $-1$; there are $496$ such classes among the $2048$;
-3. hence there is $t\in T_\Co^{\#}$ with $t^2 = -1$ and class $\gamma_\Co(\overline{H/2})$, and $b\definedas\tfrac12H+t$ lies in $\lkt$, is @{term:def:isotropic-subspace/isotropic}, satisfies $b\cdot H = 2$, and is @{term:def:orthogonal-complement/orthogonal} to $H^{\perp S_\Co}$;
-4. the @{term:def:endomorphism-monoid/involution} $J$ of $\lkt$ with $(+1)$-eigenspace $\langle H,b\rangle$ is integral, fixes $H$, @{term:def:commutative-diagram/commutes} with $I_\Co$, has @{term:def:invariant_coinvariant_lattices/invariant-lattice} $\langle H,b\rangle\cong U(2) = \sdp$ meeting $S_\Co$ in $\ZZ H$, is conjugate to $I_{\mathrm{dP}}$ of [@AEGS25, Def. 2.3] in $\Orth(\lkt)$, and is nonsymplectic for every action of it on a @{term:def:k3-surface/k3-surface} — so the product $I_\Co J$ is symplectic, both factors acting by $-1$ on the holomorphic $2$-form.
-:::
-
-::: {.proof}
-
-Write $\overline{x}$ for the class in $A_{L,q}$ of $x\in L^{\#}$; by @def:discriminant $q_L(\overline{x}) = x^2$ modulo $2\bZ$.
-(1) In the @{term:def:based-module} $e_0 = f^*H$, $e_i = f^*E_i$ of @prop:coble-invariant-lattice one has $H\cdot e_0 = 12$, $H\cdot e_i = 4$ for $1\le i\le 8$ and $H\cdot e_9 = H\cdot e_{10} = 2$, so those values generate $2\bZ$; and $H/2\notin S_\Co$ because $(H/2)^2 = 1$ is [odd]{.other-sense} while $S_\Co$ is @{term:def:even-lattice/even}. Hence $\varphi$ is integral, and it is $(-\id)\circ s_H$ with $s_H$ the @{term:def:reflection-in-a-vector/reflection} in $H$, an integral isometry because $2(x\cdot H)/H^2 = (x\cdot H)/2\in\bZ$ for $x\in S_\Co$; the scalar $-\id$ @{term:def:commutative-diagram/commutes} with $s_H$, so $\varphi^2 = s_H^2 = \id$. Moreover $\varphi(H) = -H+2H = H$, and $\varphi(x) = -x$ for $x\in H^{\perp S_\Co}$; conversely $\varphi(x) = x$ forces $2x = \tfrac12(x\cdot H)H$, that is $x\in\bQ H$, and then $x\in\ZZ H$ because $H$ is @{term:def:saturation/primitive} in $S_\Co$. Finally $H^2\det(H^{\perp S_\Co}) = 4\cdot 2^{11} = 4\det S_\Co$, so $\ZZ H+(H^{\perp S_\Co})$ has @{term:def:index} $2$ in $S_\Co$, and $2S_\Co$ lies in it by the argument with $x\pm\varphi x$ of @prop:del-pezzo-placement, so the @{term:def:index} is exactly $2$.
-(2) By @prop:tco-split-maximal $T_\Co = B(2)$ with $B = U\oplus U\oplus\latI_{0,7}$, so $T_\Co\cong U(2)\perp U(2)\perp\generators{-2}^{\oplus7}$ and every pairing in $T_\Co$ lies in $2\ZZ$. Hence $\tfrac12T_\Co\subseteq T_\Co^{\#}$, and $\cardinality{A_{T_\Co}} = 2^{11} = [\tfrac12T_\Co:T_\Co]$ by @prop:twisted-unimodular-discriminant, so $T_\Co^{\#} = \tfrac12T_\Co$ and every class of $A_{T_\Co}$ is the class of some $\tfrac12\tau$ with $\tau\in T_\Co$. Replacing $\tau$ by $\tau+2\lambda$ adds $\lambda\in T_\Co$ to $\tfrac12\tau$ and leaves the class alone, while $\qty{\tfrac12\tau+\lambda}^2 = \tfrac14\tau^2+\tau\cdot\lambda+\lambda^2$.
-Take $\tau = \sum_ic_ie_i$ with $c_i\in\set{0,1}$, in the @{term:def:based-module} $e_0,e_1$ of the first $U(2)$, $e_2,e_3$ of the second, and $e_4,\ldots,e_{10}$ the @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} vectors of square $-2$. Two cases cover every class of [odd]{.other-sense} value. If $c_i = 1$ for some $i\le3$, say $c_0 = 1$, then $\tfrac12\tau\cdot e_1 = c_0 = 1$, so $\tfrac12\tau+p e_1$ has square $\tfrac14\tau^2+2p$, which is $-1$ for $p = -\tfrac12\qty{1+\tfrac14\tau^2}\in\bZ$ because $\tfrac14\tau^2$ is [odd]{.other-sense}; and $(c_1,e_0)$, $(c_2,e_3)$, $(c_3,e_2)$ do the same for the other three coordinates. If $c_0 = c_1 = c_2 = c_3 = 0$ then $\tfrac14\tau^2 = -\tfrac12k$, where $k$ is the number of $j$ with $c_{4+j} = 1$, and that is [odd]{.other-sense} exactly for $k = 2$ and $k = 6$: for $k = 2$ the square is already $-1$, and for $k = 6$ one has $\tfrac12\tau\cdot(e_0+e_1+e_j) = 0$ and $(e_0+e_1+e_j)^2 = 2$ for any $j$ with $c_{4+j} = 0$, so $\tfrac12\tau+e_0+e_1+e_j$ has square $-3+2 = -1$. So every class of [odd]{.other-sense} value contains a vector of square $-1$. Since $\gamma_\Co$ is an anti-isometry, $q_{T_\Co}\qty{\gamma_\Co(\overline{H/2})} = -q_{S_\Co}(\overline{H/2}) = -\tfrac14H^2 = -1$, which is [odd]{.other-sense}, so for every gluing anti-isometry $\gamma_\Co$ the class $\gamma_\Co(\overline{H/2})$ is one of the $496$ classes with $q = 1$ (@prop:coble-q-fibers).
-(3) $t\perp S_\Co$ because $t\in T_\Co\otimes\bQ = (S_\Co\otimes\bQ)^{\perp}$, so $b\in(S_\Co\perp T_\Co)^{\#}$, with class $(\overline{H/2},\bar t)$ in the gluing subgroup; that subgroup is the graph of $\gamma_\Co$, so $b$ lies in the @{term:def:overlattice} it cuts out, which is $\lkt$ (@cor:lifting-unimodular). There $b^2 = \tfrac14H^2+t^2 = 1-1 = 0$, $b\cdot H = \tfrac12H^2 = 2$, and $b\perp H^{\perp S_\Co}$ because both summands are.
-(4) Put $J(x)\definedas (x\cdot H)b+(x\cdot b)H-2(x\cdot b)b-x$; the Gram matrix of $H,b$ in that @{term:def:based-module} is $\begin{pmatrix}4&2\\2&0\end{pmatrix}$ with inverse $\begin{pmatrix}0&\tfrac12\\\tfrac12&-1\end{pmatrix}$, so $J$ is twice the projection onto $\langle H,b\rangle_{\bQ}$ minus the identity, and it is an integral combination of $H$, $b$ and $x$ for $x\in\lkt$. Hence $J$ is an isometry of $\lkt$ with $J^2 = \id$; it fixes $H$ and $b$ and negates the @{term:def:orthogonal-complement/orthogonal-complement} of $\langle H,b\rangle$, so its $(+1)$-eigenspace is $\langle H,b\rangle_{\bQ}\cap\lkt$, which is $\langle H,b\rangle$: if $mH+nb = 2y$ with $y\in\lkt$ then $2m+n = (mH+nb)\cdot e_9$ is [even]{.other-sense}, so $n$ is [even]{.other-sense}, and then $mH = 2y-nb$ forces $m$ [even]{.other-sense} because $H$ is @{term:def:saturation/primitive} in $\lkt$. The Gram matrix has determinant $-4$ and is @{term:def:even-lattice/even}, so $\langle H,b\rangle\cong U(2) = \sdp$; and $S_\Co\cap\langle H,b\rangle = \ZZ H$, since $(b+mH)\cdot H = 2+4m\neq0$ for every $m$. For commutation, $I_\Co$ is $+\id$ on $S_\Co$ and $-\id$ on $T_\Co$, so $I_\Co(t) = -t$ and $I_\Co(b) = \tfrac12H-t = H-b$, which @{term:def:group-orbit/preserves} $\langle H,b\rangle$, and an @{term:def:endomorphism-monoid/involution} is determined by its $(+1)$-eigenspace. The coinvariant @{term:def:lattice/lattice} $\langle H,b\rangle^{\perp\lkt}$ is @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $20$ and @{term:def:signature} $(2,18)$, and its discriminant form is that of $U(2)$ up to sign — of order $4$, with integral values — so it is $2$-elementary with $a = 2$ and $\delta = 0$; $T_{\mathrm{dP}} = \Delta^-(U)\perp U\perp E_8^2\cong U(2)\perp U\perp E_8^2$ has the same invariants, so the two are isometric by @thm:two-elementary-classification. An isometry $\sdp\iso\langle H,b\rangle$ then extends to an isometry of $\lkt$: after fixing any isometry of the two complements, the remaining mismatch is an element of $\Orth\qty{A_{\langle H,b\rangle^{\perp}}}$, which @thm:two-elementary-surjectivity realises by an isometry of $\langle H,b\rangle^{\perp}$, and the compatible pair extends by @cor:lifting-unimodular. So $J$ is conjugate to $I_{\mathrm{dP}}$ in $\Orth(\lkt)$, and its @{term:def:group-orbit/orbit} is that of the @{term:def:endomorphism-monoid/involution} of [@AEGS25, Lem. 3.11]. Finally, a symplectic @{term:def:endomorphism-monoid/involution} fixes the holomorphic $2$-form, whose real and imaginary parts span a @{term:def:definiteness/positive-definite} $2$-plane inside the $(+1)$-eigenspace, and $U(2)$ has @{term:def:signature} $(1,1)$, which contains no @{term:def:definiteness/positive-definite} $2$-plane.
-:::
-
-::: {.proposition #prop:no-rank-one-automorphism title="A rank-one del Pezzo slot is induced by no automorphism"}
-
-Let $\widetilde X$ be a @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface} over $\CC$, let $\iota$ be a nonsymplectic @{term:def:endomorphism-monoid/involution} of it with @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S \definedas H^2(\widetilde X,\bZ)^{\iota}$, and let $\iota'$ be an @{term:def:endomorphism-monoid/involution} commuting with $\iota$ whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S'$ is isometric to $U(2)$.
-Let $H\in S\cap S'$ with $H^2 = 4$, suppose $\rank(S\cap S') = 1$, and let $\alpha\in S$ be effective with $\alpha^2 = -2$ and $H\cdot\alpha = 0$.
-Then $\iota'(\alpha) = -\alpha$, and no automorphism of $\widetilde X$ induces $\iota'$.
-:::
-
-::: {.proof}
-
-$S$ is @{term:def:even-bilinear-form/even} because $H^2(\widetilde X,\bZ)$ is, and it has @{term:def:signature} $(1,\cdot)$: $\iota$ is nonsymplectic, so it acts as $-\id$ on $H^{2,0}\oplus H^{0,2}$, and a Kähler class can be averaged over $\set{\id,\iota}$ to an invariant one.
-Hence $H$, of positive square, spans a @{term:def:maximal-positive-definite-subspace}, and $H^{\perp S}$ is @{term:def:definiteness/negative-definite}, the @{term:def:orthogonal-complement/orthogonal-complement} of a non-isotropic vector being @{term:def:polarization/nondegenerate}.
-$\iota'$ @{term:def:commutative-diagram/commutes} with $\iota$, so it @{term:def:group-orbit/preserves} $S$, and $A \definedas S\cap S'$ is the fixed @{term:def:lattice/lattice} of $\iota'$ in $S$; it is @{term:def:saturation/saturated} in $S$ because both factors are @{term:def:saturation/saturated} in $H^2(\widetilde X,\bZ)$.
-By hypothesis $\rank A = 1$ and $H\in A$, so $A = \ZZ H$: $H$ is @{term:def:saturation/primitive} in $S$, since $H/2\in S$ would give $(H/2)^2 = 1$, [odd]{.other-sense} in an @{term:def:even-lattice}.
-Therefore $\iota'$ is $+\id$ on $\ZZ H$ and $-\id$ on $H^{\perp S}$, which is its $(-1)$-eigenspace in $S$.
-The class $\alpha$ lies in $S$ and $\alpha\cdot H = 0$, so $\alpha\in H^{\perp S}$ and $\iota'(\alpha) = -\alpha$.
-If $g\in\Aut(\widetilde X)$ had $g^* = \iota'$, then $g_*\alpha = (g^*)^{-1}\alpha = -\alpha$ would be the class of the effective divisor $g(D)$, for any effective divisor $D$ of class $\alpha$.
-But $\alpha\cdot A_0>0$ for an @{term:def:ample-line-bundle/ample-class} $A_0$, since $\alpha\neq0$ is effective and $\widetilde X$ is @{term:def:projective-variety/projective}, whereas $(-\alpha)\cdot A_0<0$. Contradiction.
 :::

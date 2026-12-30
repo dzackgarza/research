@@ -141,81 +141,23 @@ Right multiplication by $\bar G_B^{-1}$ [preserves]{.other-sense} dimensions. Fo
 The @{term:def:polarization/nondegenerate} quadratic space $(E/2E,q)$ is [split]{.other-sense}: its positive Gauss sum gives Arf invariant zero. Explicitly, a nonzero @{term:def:isotropic-subspace/isotropic-vector} and a vector pairing to one [split]{.other-sense} a @{term:def:hyperbolic-plane} after replacing the latter by $v+q(v)u$; iteration and the Gauss-sum sign give five @{term:def:hyperbolic-plane/hyperbolic-planes}. In such coordinates write $q=\sum_{i=1}^5u_iv_i$. A Boolean polynomial $f$ of @{term:def:degree-of-polynomial/degree} at most two vanishing on $q=1$ is a multiple of $1+q$. Indeed, toggle one variable from each of two different @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-pairs} while setting both coordinates in a third pair to one. The four [evaluations]{.other-sense} remain on $q=1$, so their second difference kills every cross-pair coefficient. Toggling a single variable then kills every linear coefficient. Thus $f=c+\sum d_i u_iv_i$, and [evaluation]{.other-sense} on each individual pair gives $d_i=c$. There is exactly one relation. The actual root-shadow span therefore has dimension $56-1=55$, proving (2).
 :::
 
-::: {.lemma #lem:block-sign-reduces-to-gamma-four title="The block sign is a word in the reflections times an explicit element of $\Gamma(4)$"}
+::: {.lemma #lem:sign-reduces-to-positive-plane title="The sign element is nine sign changes composed with $-1$ on a positive plane"}
 
-Let $T_\Co = \langle2\rangle\perp U(2)\perp E_8(2)$, let $h(g) = (g-\id)/2\bmod 2$ be the level-two shadow of @lem:root-shadow-residues, and let $\delta_{E_8}=\id_{\langle2\rangle\perp U(2)}\oplus(-\id_{E_8(2)})$ be the block sign of @rmk:block-signs-not-both-in-w. Then the $\bF_2$-span of the $h(s_v)$ over the classes of $T_\Co$ that carry a vector of square $-2$ has dimension $55$ and contains $h(\delta_{E_8})$. More precisely, there are
+Let $B\cong\latI_{2,9}$ be the @{term:def:unimodular/unimodular-lattice} with $T_\Co = B(2)$ (@prop:tco-as-twist), and write
+$$B = \langle u_1,u_2\rangle\perp\langle c_1,\dots,c_9\rangle,\qquad u_i^2 = 1,\quad c_j^2 = -1,$$
+the @{term:def:orthogonal-complement/orthogonal} normal form of $\latI_{2,9}$. Then $c_1,\dots,c_9$ are pairwise @{term:def:orthogonal-complement/orthogonal} vectors of square $-2$ in $T_\Co$, the nine @{term:def:reflection-in-a-vector/reflections} $s_{c_j}$ lie in $W(T_\Co)$, and
+$$\iota = -\id_{T_\Co} = \epsilon\cdot s_{c_1}\cdots s_{c_9},\qquad
+\epsilon\definedas -\id_{\langle u_1,u_2\rangle}\oplus\id_{\langle c_1,\dots,c_9\rangle}.$$
+So $\iota\in W(T_\Co)$ if and only if $\epsilon\in W(T_\Co)$.
 
-1. a product $w$ of $14$ @{term:def:reflection-in-a-vector/reflections} in classes of square $-2$ with $w\equiv\delta_{E_8}\pmod 4$, also recorded in `computations/reports/coble_663-rel-gamma4-reduction-run.txt`;
-2. an element $k\definedas w^{-1}\delta_{E_8}$ with $k\equiv\id\pmod 4$, so $k\in\Gamma(4)$, integral and an [exact]{.other-sense} isometry, and $k\neq\id$.
 
-Hence $\delta_{E_8} = wk$ and
-$$\delta_{E_8}\in W(T_\Co)\iff k\in W(T_\Co),$$
-and the remaining factor belongs to $W(T_\Co)$ by @thm:coble-block-sign-in-w.
 :::
 
 ::: {.proof}
 
-By @lem:root-shadow-residues the shadow is additive and the span has dimension $55$.
-Write $G_B=\operatorname{diag}(1,U,-C)$, where $C$ is the $E_8$ @{term:def:cartan-matrix} with @{term:def:coxeter-diagram-edge/edges}
-$01,12,23,34,45,56,27$ in the numbering $0,\ldots,7$.
-Let $v_i=(-1,-2,-2,z_i)$, where $z_i$ runs through the rows of
-$$
-\begin{pmatrix}
--2&-2&-2&-2&-1&-2&-2&-2 \\
--2&-2&-2&-2&-1&-1&-2&-2 \\
--2&-2&-2&-2&-1&-1&1&-2 \\
--2&-2&-2&-1&-2&0&-1&-1 \\
--2&-2&-2&-1&-2&-1&-2&-1 \\
--2&-2&-2&-1&-2&-1&1&-1 \\
--2&-2&-2&-1&1&0&-1&-1 \\
--2&-2&-1&-2&-2&-2&-2&0 \\
--2&-2&-1&-2&-2&-2&-2&-1 \\
--2&-1&-2&-2&-2&-2&-2&-2 \\
--1&-2&-2&-2&-2&-2&-1&1 \\
--1&-2&-2&-2&-2&-1&0&1 \\
--1&-2&-2&-2&-2&-1&-1&1 \\
--1&-1&0&-2&-2&-2&-2&0
-\end{pmatrix}.
-$$
-Each row gives $z_i^t C z_i=10$, so $v_i^t G_B v_i=1+8-10=-1$.
-Thus $s_{v_i}(x)=x+2(x^t G_B v_i)v_i$ is an integral @{term:def:reflection-in-a-vector/reflection} of $T_\Co=B(2)$.
-For $w=s_{v_1}\cdots s_{v_{14}}$, reduction modulo $2$ gives
-$$
-h(w)=\sum_i v_i v_i^t G_B=\operatorname{diag}(0,0,0,I_8)=h(\delta_{E_8}).
-$$
-Indeed, the column sums of the displayed matrix are [even]{.other-sense} and its column Gram matrix modulo $2$ is $C^{-1}$.
-This proves $w\equiv\delta_{E_8}\pmod4$, so $k=w^{-1}\delta_{E_8}$ is an integral isometry congruent to the identity modulo $4$.
-To see that $k\ne\id$, start with the first coordinate vector and apply the displayed formula for $s_{v_i}$ in increasing order of $i$.
-The successive first coordinates modulo $5$ are
-$$3,0,3,3,4,2,2,2,4,4,1,0,1,2.$$
-The input is fixed by $\delta_{E_8}$, so the output is its $k$-translate.
-Finally $w\in W(T_\Co)$ gives the two implications, and @thm:coble-block-sign-in-w gives $\delta_{E_8}\in W(T_\Co)$.
-:::
-
-::: {.proposition #prop:level-two-shadow-consistent-with-both-answers title="The candidate residue span and the actual root shadow"}
-
-Write $T_\Co=B(2)$ with $B=\langle1\rangle\perp E$ and $E=U\perp E_8(-1)$. For $g\in\Orth(T_\Co)$ congruent to the identity modulo $2$, put $h(g)=(g-\id)/2\bmod2$. Define $q(\bar x)=x^2_E/2\bmod2$ on $E/2E$. Then:
-
-1. The residues of the $(-2)$-vectors of $T_\Co$ are exactly $(1,\bar x)$ with $q(\bar x)=1$. There are $496$ such residues, and every one has an integral root representative.
-2. The @{term:def:codomain-of-a-map/image} $h(W(T_\Co))$ is the span of the actual root shadows and has dimension $55$. The weaker test $v^2_{T_\Co}\equiv-2\pmod4$ admits $1024$ candidate residues; their shadow matrices span a larger space of dimension $56$.
-3. The shadow of $\delta_{E_8}$ lies in the actual root span, as witnessed by the $14$-reflection product of @lem:block-sign-reduces-to-gamma-four. Consequently no linear functional of $h$ vanishing on $W(T_\Co)$ is nonzero at $\delta_{E_8}$. Its integral membership, together with that of $\iota=-\id_T$, $\epsilon'$ and the positive-plane $\epsilon$, is established by @thm:coble-block-sign-in-w.
-4. The distinct hyperbolic-block sign
-   $$\sigma_U=\id_{\langle2\rangle}\oplus(-\id_{U(2)})\oplus\id_{E_8(2)}$$
-   is outside $W(T_\Co)$, and its shadow is outside the actual $55$-dimensional span, although it belongs to the $56$-dimensional candidate span. It differs from the positive-plane $\epsilon$ of @lem:sign-reduces-to-positive-plane.
-
-The candidate test in `computations/reports/coble_663-rel-level2-shadow-run.txt` gives $1024$ classes and a $56$-dimensional span. The actual root span has dimension $55$, by part (2).
-:::
-
-::: {.proof}
-
-Parts (1) and (2) follow from @lem:root-shadow-residues.
-
-The [exact]{.other-sense} product in @lem:block-sign-reduces-to-gamma-four satisfies $w\equiv\delta_{E_8}\pmod4$, so $h(\delta_{E_8})=h(w)$ lies in the actual root span. This proves the linear-functional assertion in (3); the stated integral memberships have the separate proof @thm:coble-block-sign-in-w.
-
-For (4), in coordinates $G_B=\operatorname{diag}(1,U,-C_{E_8})$, put $S=M\bar G_B^{-1}$ and define the linear functional
-$$\Lambda(M)=S_{00}+S_{12}+\sum_{i=3}^{10}S_{ii}
-+\sum_{(i,j)\text{ an }E_8\text{ edge}}S_{3+i,3+j}.$$
-For every root shadow it is $1+q(x)=0$. For the projection $h(\sigma_U)$ onto the $U$-coordinates, the only nonzero entries of $S$ are $S_{12}=S_{21}=1$, so $\Lambda(h(\sigma_U))=1$. Thus the actual shadow already separates $\sigma_U$ from $W$. Independently, $\sigma_U$ acts with determinant $-1$ on the positive plane $\langle\zeta,e+f\rangle$, whereas a negative-root @{term:def:reflection-in-a-vector/reflection} fixes a positive plane in its perpendicular space and @{term:def:group-orbit/preserves} the type-IV component.
+$T_\Co = B(2)$ means $\beta_{T_\Co} = 2b_B$, so a $B$-basis vector of square $-1$ has $T_\Co$-square $-2$, and the displayed @{term:def:orthogonal-sum/orthogonal} decomposition is a $\ZZ$-basis of pairwise @{term:def:orthogonal-complement/orthogonal} vectors. The @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ in $c_j$ is $x\mapsto x + \beta(x,c_j)c_j = x + 2b_B(x,c_j)c_j$, integral because $\beta(c_j,T_\Co)\subseteq 2\ZZ$, so $s_{c_j}\in W(T_\Co)$ by @prop:gamma-co-reflective-set, part 1.
+Their product is $-1$ on $\langle c_1,\dots,c_9\rangle$ and $+1$ on its @{term:def:orthogonal-complement/orthogonal-complement}, and composing with $\epsilon$ gives $-\id_{T_\Co}$ on both pieces.
+Multiplication by an element of $W(T_\Co)$ is a bijection of $\Orth(T_\Co)$, so $\iota\in W(T_\Co)$ exactly when $\epsilon\in W(T_\Co)$.
 :::
 
 ::: {.proposition #prop:kernel-exceeds-short-roots title="The congruence kernel is strictly larger than the short-root reflection group"}
@@ -331,6 +273,83 @@ Second, $K$ contains every element of $\mathcal G$ supported at a single [odd]{.
 Third, the projection of $K$ to $G_2$ (when $2\in T$) contains both lifts of $\delta_{E_8}$. It is the closure $K_2$ of $\widetilde W$ in $G_2$; it contains $\pm1$, and $\pi(K_2)$ is the closure of $W'$ in $\SO(B_2)$, which contains $\delta_{E_8}$ by Step 4.
 
 Now take $x=x_\delta\in\Spin_B$. If $2\in T$, choose $k\in K$ whose $2$-component is that of $x$; otherwise take $k=1$; for each [odd]{.other-sense} $\ell\in T$ the element $x_\ell k_\ell^{-1}\in G_\ell$, supported at $\ell$, lies in $K$; their product with $k$ is the @{term:def:codomain-of-a-map/image} of $x$. So the @{term:def:codomain-of-a-map/image} of $x$ lies in $K$, and $x\in\widetilde W$ by the first point. Projecting to $\SO(B)$ gives $\delta_{E_8}\in W(T_\Co)$. The same argument with $x_v$ in place of $x_\delta$, using Step 4 for $-\id_{T_\Co}s_v$, gives $-\id_{T_\Co}s_v\in W(T_\Co)$, and multiplying by $s_v$ gives $-\id_{T_\Co}\in W(T_\Co)$; then $\epsilon'=\delta_{E_8}(-\id)\in W$, and $\epsilon=\iota\,(s_{c_1}\cdots s_{c_9})^{-1}$ with $\iota=-\id_{T_\Co}$ and $s_{c_j}\in W$ (@lem:sign-reduces-to-positive-plane) lies in $W$ too.
+:::
+
+::: {.lemma #lem:block-sign-reduces-to-gamma-four title="The block sign is a word in the reflections times an explicit element of $\Gamma(4)$"}
+
+Let $T_\Co = \langle2\rangle\perp U(2)\perp E_8(2)$, let $h(g) = (g-\id)/2\bmod 2$ be the level-two shadow of @lem:root-shadow-residues, and let $\delta_{E_8}=\id_{\langle2\rangle\perp U(2)}\oplus(-\id_{E_8(2)})$ be the block sign of @rmk:block-signs-not-both-in-w. Then the $\bF_2$-span of the $h(s_v)$ over the classes of $T_\Co$ that carry a vector of square $-2$ has dimension $55$ and contains $h(\delta_{E_8})$. More precisely, there are
+
+1. a product $w$ of $14$ @{term:def:reflection-in-a-vector/reflections} in classes of square $-2$ with $w\equiv\delta_{E_8}\pmod 4$, also recorded in `computations/reports/coble_663-rel-gamma4-reduction-run.txt`;
+2. an element $k\definedas w^{-1}\delta_{E_8}$ with $k\equiv\id\pmod 4$, so $k\in\Gamma(4)$, integral and an [exact]{.other-sense} isometry, and $k\neq\id$.
+
+Hence $\delta_{E_8} = wk$ and
+$$\delta_{E_8}\in W(T_\Co)\iff k\in W(T_\Co),$$
+and the remaining factor belongs to $W(T_\Co)$ by @thm:coble-block-sign-in-w.
+:::
+
+::: {.proof}
+
+By @lem:root-shadow-residues the shadow is additive and the span has dimension $55$.
+Write $G_B=\operatorname{diag}(1,U,-C)$, where $C$ is the $E_8$ @{term:def:cartan-matrix} with @{term:def:coxeter-diagram-edge/edges}
+$01,12,23,34,45,56,27$ in the numbering $0,\ldots,7$.
+Let $v_i=(-1,-2,-2,z_i)$, where $z_i$ runs through the rows of
+$$
+\begin{pmatrix}
+-2&-2&-2&-2&-1&-2&-2&-2 \\
+-2&-2&-2&-2&-1&-1&-2&-2 \\
+-2&-2&-2&-2&-1&-1&1&-2 \\
+-2&-2&-2&-1&-2&0&-1&-1 \\
+-2&-2&-2&-1&-2&-1&-2&-1 \\
+-2&-2&-2&-1&-2&-1&1&-1 \\
+-2&-2&-2&-1&1&0&-1&-1 \\
+-2&-2&-1&-2&-2&-2&-2&0 \\
+-2&-2&-1&-2&-2&-2&-2&-1 \\
+-2&-1&-2&-2&-2&-2&-2&-2 \\
+-1&-2&-2&-2&-2&-2&-1&1 \\
+-1&-2&-2&-2&-2&-1&0&1 \\
+-1&-2&-2&-2&-2&-1&-1&1 \\
+-1&-1&0&-2&-2&-2&-2&0
+\end{pmatrix}.
+$$
+Each row gives $z_i^t C z_i=10$, so $v_i^t G_B v_i=1+8-10=-1$.
+Thus $s_{v_i}(x)=x+2(x^t G_B v_i)v_i$ is an integral @{term:def:reflection-in-a-vector/reflection} of $T_\Co=B(2)$.
+For $w=s_{v_1}\cdots s_{v_{14}}$, reduction modulo $2$ gives
+$$
+h(w)=\sum_i v_i v_i^t G_B=\operatorname{diag}(0,0,0,I_8)=h(\delta_{E_8}).
+$$
+Indeed, the column sums of the displayed matrix are [even]{.other-sense} and its column Gram matrix modulo $2$ is $C^{-1}$.
+This proves $w\equiv\delta_{E_8}\pmod4$, so $k=w^{-1}\delta_{E_8}$ is an integral isometry congruent to the identity modulo $4$.
+To see that $k\ne\id$, start with the first coordinate vector and apply the displayed formula for $s_{v_i}$ in increasing order of $i$.
+The successive first coordinates modulo $5$ are
+$$3,0,3,3,4,2,2,2,4,4,1,0,1,2.$$
+The input is fixed by $\delta_{E_8}$, so the output is its $k$-translate.
+Finally $w\in W(T_\Co)$ gives the two implications, and @thm:coble-block-sign-in-w gives $\delta_{E_8}\in W(T_\Co)$.
+:::
+
+::: {.proposition #prop:level-two-shadow-consistent-with-both-answers title="The candidate residue span and the actual root shadow"}
+
+Write $T_\Co=B(2)$ with $B=\langle1\rangle\perp E$ and $E=U\perp E_8(-1)$. For $g\in\Orth(T_\Co)$ congruent to the identity modulo $2$, put $h(g)=(g-\id)/2\bmod2$. Define $q(\bar x)=x^2_E/2\bmod2$ on $E/2E$. Then:
+
+1. The residues of the $(-2)$-vectors of $T_\Co$ are exactly $(1,\bar x)$ with $q(\bar x)=1$. There are $496$ such residues, and every one has an integral root representative.
+2. The @{term:def:codomain-of-a-map/image} $h(W(T_\Co))$ is the span of the actual root shadows and has dimension $55$. The weaker test $v^2_{T_\Co}\equiv-2\pmod4$ admits $1024$ candidate residues; their shadow matrices span a larger space of dimension $56$.
+3. The shadow of $\delta_{E_8}$ lies in the actual root span, as witnessed by the $14$-reflection product of @lem:block-sign-reduces-to-gamma-four. Consequently no linear functional of $h$ vanishing on $W(T_\Co)$ is nonzero at $\delta_{E_8}$. Its integral membership, together with that of $\iota=-\id_T$, $\epsilon'$ and the positive-plane $\epsilon$, is established by @thm:coble-block-sign-in-w.
+4. The distinct hyperbolic-block sign
+   $$\sigma_U=\id_{\langle2\rangle}\oplus(-\id_{U(2)})\oplus\id_{E_8(2)}$$
+   is outside $W(T_\Co)$, and its shadow is outside the actual $55$-dimensional span, although it belongs to the $56$-dimensional candidate span. It differs from the positive-plane $\epsilon$ of @lem:sign-reduces-to-positive-plane.
+
+The candidate test in `computations/reports/coble_663-rel-level2-shadow-run.txt` gives $1024$ classes and a $56$-dimensional span. The actual root span has dimension $55$, by part (2).
+:::
+
+::: {.proof}
+
+Parts (1) and (2) follow from @lem:root-shadow-residues.
+
+The [exact]{.other-sense} product in @lem:block-sign-reduces-to-gamma-four satisfies $w\equiv\delta_{E_8}\pmod4$, so $h(\delta_{E_8})=h(w)$ lies in the actual root span. This proves the linear-functional assertion in (3); the stated integral memberships have the separate proof @thm:coble-block-sign-in-w.
+
+For (4), in coordinates $G_B=\operatorname{diag}(1,U,-C_{E_8})$, put $S=M\bar G_B^{-1}$ and define the linear functional
+$$\Lambda(M)=S_{00}+S_{12}+\sum_{i=3}^{10}S_{ii}
++\sum_{(i,j)\text{ an }E_8\text{ edge}}S_{3+i,3+j}.$$
+For every root shadow it is $1+q(x)=0$. For the projection $h(\sigma_U)$ onto the $U$-coordinates, the only nonzero entries of $S$ are $S_{12}=S_{21}=1$, so $\Lambda(h(\sigma_U))=1$. Thus the actual shadow already separates $\sigma_U$ from $W$. Independently, $\sigma_U$ acts with determinant $-1$ on the positive plane $\langle\zeta,e+f\rangle$, whereas a negative-root @{term:def:reflection-in-a-vector/reflection} fixes a positive plane in its perpendicular space and @{term:def:group-orbit/preserves} the type-IV component.
 :::
 
 ::: {.corollary #cor:coble-rel-section title="The block-diagonal section of $\rho_{T_\Co}$ exists, so $(REL)$ holds"}

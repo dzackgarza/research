@@ -1,5 +1,63 @@
 # Discriminant orbits of the Coble lattice {#sec-discriminant-orbits}
 
+## The orthogonal complement lattice {#sec-orthogonal-complement}
+
+Write $T_{\mathrm{En}} \cong U\oplus E(2)$ and $E=U\oplus E_8$.
+
+Choose a standard @{term:def:based-module} $e,f$ of the first copy of $U$, and define $\alpha=e-f$ and $\eta=e+f$.
+
+Then $\alpha^2=-2$, $\eta^2=2$, and $(\alpha,\eta)=0$.
+
+::: {.proposition #prop:coble-transcendental title="Coble anti-invariant lattice"}
+The @{term:def:orthogonal-complement/orthogonal-complement} of $\alpha$ in $T_{\mathrm{En}}$ is
+
+$$
+T_{\Co}
+ :=\alpha^\perp_{T_{\mathrm{En}}}
+ \cong \langle2\rangle\oplus U(2)\oplus E_8(2).
+$$
+
+It has @{term:def:signature} $(2,9)$, @{term:def:rank-of-free-module/rank} $11$, @{term:def:metric-dual/discriminant-group} $(\bZ/2)^{11}$, and $2$-elementary invariant $\delta=1$.
+Equivalently, $T_{\Co}\cong I_{2,9}(2)$.
+:::
+
+::: {.proof}
+
+*The complement inside the first copy of $U$.*
+Write the first summand $U=\bZ e\oplus\bZ f$ with $e^2=f^2=0$ and $e\cdot f=1$, and put $\alpha=e-f$, $\eta=e+f$.
+Then
+$$
+\alpha^2=-2,\qquad \eta^2=2,\qquad \alpha\cdot\eta=(e-f)\cdot(e+f)=e^2-f^2+e\cdot f-f\cdot e=0,
+$$
+and $e=\tfrac12(\eta+\alpha)$, $f=\tfrac12(\eta-\alpha)$, so $\bZ\alpha\oplus\bZ\eta$ is the sublattice of $U$ of @{term:def:index} $2$ with Gram matrix $\operatorname{diag}(-2,2)$.
+An element $x=ae+bf$ satisfies $x\cdot\alpha=(ae+bf)\cdot(e-f)=-a+b$, so $x\in\alpha^{\perp}$ exactly when $a=b$, that is $\alpha^{\perp}\cap U=\bZ\eta=\langle2\rangle$.
+Since $E(2)$ is @{term:def:orthogonal-complement/orthogonal} to $U$, the complement is
+$$
+T_{\Co}=\alpha^{\perp}_{T_{\mathrm{En}}}=\bZ\eta\oplus E(2)\cong\langle2\rangle\oplus U(2)\oplus E_8(2).
+$$
+
+@{term:def:rank-of-free-module/initial-rank} and @{term:def:signature}.
+$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the @{term:def:form-twist}, and $E_8(2)$ is @{term:def:definiteness/negative-definite} of @{term:def:rank-of-free-module/rank} $8$; by @def:signature @{term:def:signature/signatures} add over an @{term:def:orthogonal-sum} of @{term:def:polarization/nondegenerate} summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the @{term:def:rank-of-free-module/rank} is $1+2+8=11$.
+
+@{term:def:metric-dual/initial-discriminant-group}.
+Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its discriminant is a $2$-group; by @prop:discriminant-orthogonal-sum the discriminant of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the discriminants, and here
+$$
+\abs{A_{\langle2\rangle}}=2,\qquad \abs{A_{U(2)}}=4=2^2,\qquad \abs{A_{E_8(2)}}=2^8,
+$$
+the first because $\langle2\rangle$ is @{term:def:rank-of-free-module/rank} one with Gram $(2)$, the second because $\det U(2)=-4$, the third because $\det E_8=1$ makes $\det E_8(2)=2^8$.
+So $\abs{A_{T_{\Co}}}=2^{1+2+8}=2^{11}$, and since $2T_{\Co}^{\#}\subseteq T_{\Co}$ the @{term:def:group/group} is $(\bZ/2)^{11}$.
+
+*The invariant $\delta$.*
+By @def:two-elementary-isotropic-types and the criterion of @thm:two-elementary-classification, $\delta(T_{\Co})=0$ exactly when the quadratic form $q_L$ takes values in $\bZ/2\bZ\subseteq\bQ/2\bZ$.
+For the $\langle2\rangle$ summand with generator $\eta$ of square $2$, the @{term:def:lattice-discriminant-class} is $\eta/2$ and
+$$
+q(\eta/2)=\tfrac{1}{4}\,\eta^2=\tfrac12.
+$$
+The class $[\tfrac12]$ lies outside $\bZ/2\bZ$, so $\delta(T_{\Co})=1$. In the $U(2)$ summand, by contrast, $q((e+f)/2)=1$ lies in $\bZ/2\bZ$.
+
+Finally $T_{\Co}$ is @{term:def:even-lattice/even}: every vector of $\langle2\rangle\perp U(2)\perp E_8(2)$ has [even]{.other-sense} square, $\eta^2 = 2$ being [even]{.other-sense} in $\bZ$. An @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2,9)$ with $A=(\bZ/2)^{11}$ and $\delta=1$ is unique by @thm:two-elementary-classification, and this one is $I_{2,9}(2)$ in the notation of @sec-unimodular-lattice-classification.
+:::
+
 ## The Coble lattice as a twist
 
 ::: {.proposition #prop:tco-as-twist title="$T_\Co$ is a twisted odd unimodular lattice"}
@@ -25,6 +83,29 @@ Twisting distributes over @{term:def:orthogonal-sum/orthogonal} direct sums and 
 
 A @{term:def:form-twist} leaves the underlying $\ZZ$-module unchanged and multiplies the form by a nonzero scalar, so an automorphism of the module @{term:def:form-categories/preserves} $\beta_B$ if and only if it @{term:def:form-categories/preserves} $2\beta_B = \beta_{B(2)}$; this gives $\Orth(T_\Co) = \Orth(B)$.
 The same scaling shows $\beta_{T_\Co}(v,v) = 2\beta_B(v,v)$ vanishes exactly when $\beta_B(v,v)$ does, and primitivity is a property of the module alone.
+:::
+
+::: {.lemma #lem:divisibilityAlwaysTwoTco title="Even divisibility in the Coble lattice"}
+
+Every $v\in T_\Co$ has $\divisibility_{T_\Co}(v)$ [even]{.other-sense}; and $\divisibility_{T_\Co}(v) = 2$ exactly when $\divisibility_L(v) = 1$ for $L=\generators{1}\oplus E_{10}$, that is when $v$ is @{term:def:saturation/primitive} in $L$, equivalently when its coordinates in a $\ZZ$-basis of $L$ have no common divisor.
+:::
+
+::: {.proof}
+
+Write $T_\Co=L(2)$ for $L\definedas\generators{1}\oplus E_{10}$, which is unimodular: this is the identity
+$$
+T_\Co=\generators{2}\oplus E_{10}(2)=\qty{\generators{1}\oplus E_{10}}(2)
+$$
+of @prop:coble-transcendental. Rescaling the bilinear form does not change the underlying module.
+So $T_\Co$ and $L$ have the same underlying $\bZ$-module and $\beta_{T_\Co}=2\,\beta_L$.
+
+For $v,x\in T_\Co$ then $\beta_{T_\Co}(v,x)=2\beta_L(v,x)$, so every value is [even]{.other-sense}, whether or not $v$ pairs nontrivially with something: $\divisibility_{T_\Co}(v)$ is [even]{.other-sense} for every $v$.
+
+For the second, $\divisibility_{T_\Co}(v)=2\divisibility_L(v)$, so $\divisibility_{T_\Co}(v)=2$ exactly when $\divisibility_L(v)=1$, that is when no integer $m>1$ divides every value $\beta_L(v,x)$.
+Because $L$ is unimodular, $\beta_L^{\sharp}\colon L\to L^{*}$ is an @{term:def:isomorphism-of-objects/isomorphism}, and $\beta_L(v,-)$ is divisible by $m$ exactly when $v\in mL$; so $\divisibility_L(v)=1$ is the indivisibility of the functional $\beta_L(v,-)$, equivalently the primitivity of $v$ in $L$, and in coordinates it is the statement that the gcd of the coordinates of $v$ is one.
+Evaluated in a $\ZZ$-basis with Gram matrix $G$, the @{term:def:lattice-divisibility/divisibility} is the gcd of the entries of $Gv$, which is the gcd of the coordinates of $v$ exactly when $G$ is unimodular; the two gcds are then related by the adjugate, whose entries are integral.
+The gcd of the coordinates is itself basis-independent, since one $\ZZ$-basis of $L$ changes to another by a unimodular matrix.
+@{term:def:lattice-divisibility/initial-divisibility} one implies primitivity in every integral @{term:def:lattice/lattice}: if $v=mw$ with $m>1$, then every pairing $(v,x)=m(w,x)$ is divisible by $m$. The converse can fail in a nonunimodular @{term:def:lattice/lattice}; the generator of $\generators{2}$ is @{term:def:saturation/primitive} and has @{term:def:lattice-divisibility/divisibility} $2$.
 :::
 
 ::: {.proposition #prop:tco-split-maximal title="$T_\Co$ is a twist with two hyperbolic summands"}
@@ -103,6 +184,26 @@ $J^{\perp B}=J\perp N$ and $J^{\perp B}/J\cong\latI_{0,7}$.
 
 The @{term:def:lattice/lattice} $U\perp U\perp\latI_{0,7}$ is @{term:def:odd-lattice/odd}, unimodular and @{term:def:definiteness/indefinite} of @{term:def:signature} $(2,9)$, so it is
 isometric to $B$ by @thm:indefinite-unimodular-classification.
+:::
+
+## The unpolarized Coble boundary {#sec-unpolarized-cusps}
+
+::: {.theorem #thm:unpolarized-cusps title="unpolarized Coble cusps"}
+The quotient $O^+(T_{\Co})\backslash\bD_{\Co}$ has one @{term:def:group-orbit/orbit} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and one @{term:def:group-orbit/orbit} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes.
+For representatives $e$ and $J$,
+
+$$
+e^\perp/e\cong I_{1,8}(2),
+\qquad
+J^\perp/J\cong I_{0,7}(2).
+$$
+
+:::
+
+::: {.proof}
+By @prop:tco-as-twist, $T_\Co=I_{2,9}(2)$, so $O^+(T_\Co)=O^+(I_{2,9})$ and the two @{term:def:lattice/lattices} have the same
+@{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and planes. Transitivity on lines is @lem:I29-plus-line-transitivity, and on
+planes it is @thm:plane-transitivity-tco. The quotients are given by @cor:tco-isotropic-splitting.
 :::
 
 ## The discriminant form of $T_\Co$

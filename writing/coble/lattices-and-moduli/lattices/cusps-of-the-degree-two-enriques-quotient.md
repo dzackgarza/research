@@ -1,47 +1,5 @@
 # The group $\gent$ and the cusps of $\fentwo$ {#sec-gamma-en-two-cusps}
 
-::: {.proposition #prop:sterk-group-identification title="The discriminant image of $\gent$"}
-
-Let $\rho\colon\Orth(\ten)\to\Orth(A_{\ten}, q_{\ten})$ be the @{term:def:discriminant-rep/discriminant-representation} and $K = \ker\rho$.
-Identify $\ten = U\oplus U(2)\oplus E_8(2)$ with the @{term:def:lattice/lattice} $L_- = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)$ of [@Ste91, 1.3] summand by summand, and let $e', f'$ be the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of $U(2)$, with $(e', f') = 2$.
-
-1. $\gent$ is the @{term:def:group/group} $\Gamma$ of [@Ste91, §2, Prop. 2.7], and $\gent = \theset{g\in\Orth(\ten) \st \rho(g)\text{ preserves the summands } A_{U(2)} \text{ and } A_{E_8(2)} \text{ of } A_{\ten}}$.
-2. $\rho(\gent) = M\definedas\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$, and $\gent = \rho^{-1}(M)$; in particular $K\subseteq\gent$.
-3. $\gent$ is a proper subgroup of $\Stab_{\Orth(\ten)}\qty{[(e'+f')/2]}$.
-:::
-
-::: {.proof}
-
-(1) The @{term:def:group/group} $\Gamma$ of [@Ste91, Prop. 2.7] is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the @{term:def:polarization-vector}, and $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the same @{term:def:group/group} (see [@AEGS25 Def. 2.6]).
-The description by the two summands is [@Ste91, Prop. 2.7].
-
-(2) Because $U$ is unimodular, $A_{\ten} = A_{U(2)}\perp A_{E_8(2)}$, and an isometry of $q_{\ten}$ @{term:def:group-orbit/preserves} both summands exactly when it is a pair of isometries of the summands.
-So (1) says $\gent = \rho^{-1}(M)$.
-The @{term:def:lattice/lattice} $\ten$ is @{term:def:even-bilinear-form/even}, @{term:def:definiteness/indefinite} and $2$-elementary, so $\rho$ is surjective (@thm:two-elementary-surjectivity), and $\rho(\gent) = M$.
-
-(3) The three nonzero classes of $A_{U(2)}$ are $[e'/2]$, $[f'/2]$ and $[(e'+f')/2]$, with $q$-values $0$, $0$ and $(e'+f')^2/4 = 1$.
-So every element of $\Orth(q_{U(2)})$ fixes $[(e'+f')/2]$, and $\gent$ stabilizes it by (2).
-Since $f'\in\ten$, the classes $[(e'+f')/2]$ and $[(e'-f')/2]$ are equal.
-The isometry $\psi\in\Orth(L_-)$ of [@Ste91, Rem. 2.8] stabilizes $\tfrac12(e'-f')+L_-$ and is not in $\Gamma$.
-:::
-
-::: {.proposition #prop:gamma-en-two-index title="The index of $\gent$"}
-
-With $\rho$, $K$ and $M$ as in @prop:sterk-group-identification,
-$$
-[\Orth(\ten) : \gent] \;=\; [\Orth(A_{\ten},q_{\ten}) : M] \;=\; 2^7\cdot 17\cdot 31 \;=\; 67\,456 .
-$$
-:::
-
-::: {.proof}
-
-By @prop:sterk-group-identification, $\gent = \rho^{-1}(M)$ and $\rho$ is surjective, so $\rho$ induces a bijection $\Orth(\ten)/\gent\to\Orth(A_{\ten},q_{\ten})/M$.
-Because $U$ is unimodular, $A_{\ten} = A_{E_{10}(2)}$, so $\abs{\Orth(A_{\ten},q_{\ten})} = 2^{21}\cdot3^5\cdot5^2\cdot7\cdot17\cdot31$ by @prop:coble-discriminant-group.
-By @prop:gamma-en-two-gluing, $M = \rho(\gent)$ is the $\gamma$-transport of the @{term:def:codomain-of-a-map/image} of $\Stab_{\Orth(\sen)}(h)$ in $\Orth(q_{\sen})$, which has order $\abs{W(E_8)} = 2^{14}\cdot3^5\cdot5^2\cdot7$ by @thm:coble-heegner-finite-orbits(1).
-The quotient of the two orders is $2^7\cdot17\cdot31$.
-This is the @{term:def:index} computed in [@Ste91, Rem. 2.12].
-:::
-
 ::: {.proposition #prop:ten-plane-classes title="The two classes of primitive isotropic planes of $\ten$"}
 
 Write $e,f$ for the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) of $U$ and $e',f'$ for that of $U(2)$, with $(e,f) = 1$ and $(e',f') = 2$.

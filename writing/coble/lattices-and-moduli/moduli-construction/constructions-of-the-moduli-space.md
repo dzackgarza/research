@@ -243,16 +243,7 @@ The @{term:def:signature} is $(2,9)$ and the parity invariant is one.
 The @{term:def:definiteness/indefinite} $2$-elementary classification [@Nik80, Theorem 3.6.2] identifies it with $\generators{2}\oplus E_{10}(2)$, which has exactly these invariants.
 :::
 
-::: {.notation #not:coble-classical-moduli-space title="The intrinsic classical Coble period space" defines="$M_\Co$; mcm-co|$\mcm_\Co$; d-cl-un|$D_{\mathrm{cl}}^{\mathrm{un}}$"}
-
-Let $D_{\mathrm{cl}}^{\mathrm{un}}\subset D_{T_\Co}^+$ be the @{term:def:period-map/periods} of K3 covers whose quotient surface admits a plane model with ten distinct @{term:def:nodal-curve/ordinary-nodes}. Use @{term:not:coble-classical-moduli-space} and @{term:not:coble-classical-moduli-space/mcm-co} for the same classical quotient
-$$
-M_\Co=\mcm_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co).
-$$
-This is the classical Coble moduli variety of [@DK13, Proposition 3.2]. A plane presentation and a labelling of its exceptional curves are not retained.
-:::
-
-The identification of geometric points with surface @{term:def:isomorphism-of-objects/isomorphism} classes is proved in @lem:d2a-coble-moduli-quotient.
+For the classical quotient of @not:coble-classical-moduli-space, the identification of geometric points with surface @{term:def:isomorphism-of-objects/isomorphism} classes is proved in @lem:d2a-coble-moduli-quotient.
 
 ::: {.lemma #lem:d2a-coble-moduli-quotient title="The classical Coble moduli space as a period quotient"}
 
