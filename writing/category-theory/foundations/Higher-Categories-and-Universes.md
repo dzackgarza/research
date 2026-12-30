@@ -2,15 +2,28 @@
 
 The unbounded universe and classifier are assumed to satisfy the structures and compatibilities of @def:universe and @def:family-classifier. Their simultaneous construction is @qst:unbounded-higher-family-classifier; @thm:strong-cocartesian-classifier gives the finite-dimensional classifiers.
 
+::: {.convention #conv:ambient-categories title="Ambient categorical data" defines="ambient $(\infty,\infty)$-category; morphism; morphisms; higher cells; terminal object; pullback; pullbacks; base change; fibres; closed; equivalence; equivalences; full subcategory; replete; higher category; higher categories; closed under composition"}
+
+We take the language of the @{term:conv:ambient-categories} $\mck$ as given. The same conventions apply internally in $\mcu$. In this paragraph and the classifier hypotheses, a @{term:conv:ambient-categories/higher-category} is a category in the chosen $(\infty,\infty)$ model. Its $1$-cells are its @{term:conv:ambient-categories/morphisms}, and the cells of dimension at least two are its @{term:conv:ambient-categories/higher-cells}. An @{term:conv:ambient-categories/equivalence} has an inverse up to reversible $2$-cells. A class is @{term:conv:ambient-categories/replete} if it contains every object equivalent to a member. A @{term:conv:ambient-categories/full-subcategory} retains all the hom-objects between its objects.
+
+Write $*$ for a @{term:conv:ambient-categories/terminal-object}, so that the hom from any object to $*$ is equivalent to the one-object category with only identity cells. For a cospan $X\to B\leftarrow Y$, the @{term:conv:ambient-categories/pullback} $X\times_B Y$ represents pairs of arrows into $X,Y$ together with a coherent identification of their composites to $B$. We use the corresponding universal property on all hom-objects. The map to $Y$ is the @{term:conv:ambient-categories/base-change} of $X\to B$. Restricting along points of $B$ gives its @{term:conv:ambient-categories/fibres}. Allowed arrows are @{term:conv:ambient-categories/closed-under-composition} when the composite of any two composable allowed arrows is allowed.
+
+A monoidal structure is @{term:conv:ambient-categories/closed} on the indicated side when it has objects $[X,Y]$ with natural @{term:conv:ambient-categories/equivalences}
+$$
+\operatorname{Hom}(Z\otimes X,Y)\simeq\operatorname{Hom}(Z,[X,Y]).
+$$
+For the cartesian structure the tensor is the product. We use this vocabulary for the input model before specifying which of its objects carry codes.
+:::
+
 ::: {.definition #def:universe title="Universe and decoded objects" defines="$\mcu$-small morphism; decoded object; decoding-functor-dec-mcu|decoding functor $\operatorname{Dec}_{\mcu}$; x-y-mcu|$[x,y]_{\mcu}$; mcu-small|$\mcu$-small"}
 
-Work in an external cartesian @{term:def:closed-monoidal/closed} $(\infty,\infty)$-category $\mck$ with @{term:def:pullback-square/pullbacks} and @{term:def:initial-terminal} $*$.
-Fix a monoidal @{term:def:closed-monoidal/closed} $(\infty,\infty)$-category $\mcu$ internal to $\mck$, and use its [canonical]{.other-sense} self-enrichment.
+Work in an external cartesian @{term:conv:ambient-categories/closed} $(\infty,\infty)$-category $\mck$ with @{term:conv:ambient-categories/pullbacks} and @{term:conv:ambient-categories/terminal-object} $*$.
+Fix a monoidal @{term:conv:ambient-categories/closed} $(\infty,\infty)$-category $\mcu$ internal to $\mck$, and use its [canonical]{.other-sense} self-enrichment.
 Fix a universe fibration
 $$
 p_{\mcu}\colon\widetilde{\mcu}\too\mcu.
 $$
-A @{term:def:cells/morphism} $q\colon E\to B$ in $\mck$ is @{term:def:universe/mcu-small} if there is an arrow $\chi_q\colon B\to\mcu$ and a cartesian square
+A @{term:conv:ambient-categories/morphism} $q\colon E\to B$ in $\mck$ is @{term:def:universe/mcu-small} if there is an arrow $\chi_q\colon B\to\mcu$ and a cartesian square
 
 \begin{tikzcd}
 E
@@ -27,13 +40,13 @@ B
 \mathcal U.
 \end{tikzcd}
 
-The universe fibration classifies these @{term:def:cells/morphisms}: @{term:def:module-base-change/base-change} induces an @{term:def:equivalence-of-objects} of @{term:def:higher-category/higher-categories}
+The universe fibration classifies these @{term:conv:ambient-categories/morphisms}: @{term:conv:ambient-categories/base-change} induces an @{term:conv:ambient-categories/equivalence} of @{term:conv:ambient-categories/higher-categories}
 $$
 [B,\mcu]_{\mck}
 \simeq
 \mck^{\mcu\text{-small}}_{/B},
 $$
-where the right-hand side is the specified @{term:def:higher-category} of $\mcu$-small arrows over $B$ and their allowed @{term:def:cells/morphisms} and @{term:def:cells/higher-cells}. These @{term:def:cells/morphisms} and cells are part of the universe data, are preserved by @{term:def:pullback-square/base-change}, and agree with those transported by the displayed @{term:def:equivalence-of-objects}. The inclusion into the slice is not assumed full. For categorical families the allowed maps preserve the cocartesian structure, as in @def:family-classifier.
+where the right-hand side is the specified @{term:conv:ambient-categories/higher-category} of $\mcu$-small arrows over $B$ and their allowed @{term:conv:ambient-categories/morphisms} and @{term:conv:ambient-categories/higher-cells}. These @{term:conv:ambient-categories/morphisms} and cells are part of the universe data, are preserved by @{term:conv:ambient-categories/base-change}, and agree with those transported by the displayed @{term:conv:ambient-categories/equivalence}. The inclusion into the slice is not assumed full.
 
 For a point $h_A\colon *\to\mcu$, define its @{term:def:universe/decoded-object} by the cartesian square
 
@@ -52,13 +65,13 @@ A:=\displaystyle\int_*h_A
 \mathcal U.
 \end{tikzcd}
 
-Assume that these @{term:def:pullback-square/pullbacks} extend to a decoding functor
+Assume that these @{term:conv:ambient-categories/pullbacks} extend to a decoding functor
 $$
 \operatorname{Dec}_{\mcu}\colon\mcu\too\mck,
 \qquad
 \operatorname{Dec}_{\mcu}(h_A)=A,
 $$
-which @{term:def:preserve-reflect-create/preserves} the base-change squares used below.
+which takes the indicated cartesian squares to cartesian squares in $\mck$.
 An object of the internal category $\mcu$ is specified by a point $b\colon *\to\mcu$; below the same symbol $b$ denotes that internal object, while $\operatorname{Dec}_{\mcu}(b)$ denotes its external decoding in $\mck$.
 A point of $A$ is a $1$-cell $a\colon *\to A$ in $\mck$.
 
@@ -88,7 +101,7 @@ The size convention, the universe fibration, and the decoding functor are interp
 
 ::: {.definition #def:family-classifier title="Families and classifiers" defines="family over $b$; decoded arrow; g-sharp|$G^{\sharp}$; m-b|$\mathcal M(b)$; mathcal-m--family-over-b|$\mathcal M$-family over $b$; classifier-for-mathcal-m|classifier for $\mathcal M$"}
 
-For points $b,c\colon *\to\mcu$, a @{term:def:family-classifier} is a $1$-cell
+With the decoding of @def:universe, take points $b,c\colon *\to\mcu$. A @{term:def:family-classifier} is a $1$-cell
 $$
 G\colon c\too b
 $$
@@ -98,15 +111,15 @@ Writing $B:=\operatorname{Dec}_{\mcu}(b)$ and $C:=\operatorname{Dec}_{\mcu}(c)$,
 $$
 G^{\sharp}:=\operatorname{Dec}_{\mcu}(G)\colon C\too B.
 $$
-Let $\mathcal M$ be a @{term:def:replete-subcategory/replete} class of $1$-cells in $\mcu$ that is [stable]{.other-sense} under @{term:def:module-base-change/base-change}.
+Let $\mathcal M$ be a @{term:conv:ambient-categories/replete} class of $1$-cells in $\mcu$ that is [stable]{.other-sense} under @{term:conv:ambient-categories/base-change}.
 An @{term:def:family-classifier/mathcal-m--family-over-b} is a family $G\colon c\to b$ that belongs to $\mathcal M$.
-The family data include allowed @{term:def:cells/morphisms} and @{term:def:cells/higher-cells} between its members, @{term:def:closed-under-composition/closed-under-composition} and @{term:def:pullback-square/base-change}. Write $\mathcal M(b)$ for this @{term:def:higher-category} over $b$; its inclusion into $\mcu_{/b}$ need not be full. For cocartesian families the @{term:def:cells/morphisms} are strong: in the $(\infty,1)$ case they are functors over the [base]{.other-sense} preserving cocartesian [edges]{.other-sense}; in the finite higher-dimensional model they satisfy the recursive conditions of @thm:strong-cocartesian-classifier. Write $\mathcal M_{\mathrm{lax}}(b)$ for the @{term:def:subcategory} of the slice on the same objects.
+The family data include allowed @{term:conv:ambient-categories/morphisms} and @{term:conv:ambient-categories/higher-cells} between its members, @{term:conv:ambient-categories/closed-under-composition} and @{term:conv:ambient-categories/base-change}. Write $\mathcal M(b)$ for this @{term:conv:ambient-categories/higher-category} over $b$; its inclusion into $\mcu_{/b}$ need not be full. For cocartesian families the @{term:conv:ambient-categories/morphisms} are strong: in the $(\infty,1)$ case they are functors over the [base]{.other-sense} preserving cocartesian [edges]{.other-sense}; in finite higher dimensions they satisfy the recursive conditions of [@Nui23, Definition 5.10(b),(d)]. Write $\mathcal M_{\mathrm{lax}}(b)$ for the @{term:conv:ambient-categories/full-subcategory} of the slice on the same objects.
 
 A @{term:def:family-classifier/classifier-for-mathcal-m} is a $1$-cell
 $$
 p_{\mathcal M}\colon e_{\mathcal M}\too b_{\mathcal M}
 $$
-for which @{term:def:pullback-square/base-change} induces an @{term:def:equivalence-of-objects}
+for which @{term:conv:ambient-categories/base-change} induces an @{term:conv:ambient-categories/equivalence}
 $$
 [b,b_{\mathcal M}]_{\mcu}
 \simeq
@@ -131,6 +144,8 @@ b_{\mathcal M}.
 \end{tikzcd}
 :::
 
+For categorical families the allowed maps preserve the cocartesian structure, as in @def:family-classifier. The finite-dimensional construction appears in @thm:strong-cocartesian-classifier.
+
 ::: {.proposition #prop:no-full-slice-cocartesian-classifier title="The full-slice cocartesian family functor is not representable"}
 Already for $(\infty,1)$-categories, the functor taking a [base]{.other-sense} $B$ to the @{term:def:subcategory} of $\mathrm{Cat}_{\infty/B}$ on small cocartesian fibrations is not naturally of the form $\operatorname{Fun}(B,K)$.
 :::
@@ -144,7 +159,7 @@ The extra full-slice map is the diagonal section $i\mapsto(i,i)$. An arrow $(u,v
 :::
 
 ::: {.theorem #thm:strong-cocartesian-classifier title="The classifier with strong morphisms"}
-For each finite $d$ in Nuiten's Segal-space model, the $(d+1)$-category of $d$-cocartesian fibrations over an $(\infty,d+1)$-category $B$, with strong @{term:def:cells/morphisms}, is naturally equivalent to
+For each finite $d$ in Nuiten's Segal-space model, the $(d+1)$-category of $d$-cocartesian fibrations over an $(\infty,d+1)$-category $B$, with strong @{term:conv:ambient-categories/morphisms}, is naturally equivalent to
 $$
 \operatorname{Fun}_{d+1}(B,\mathrm{Cat}_d).
 $$
@@ -153,11 +168,11 @@ In the usual $(\infty,1)$ specialization this is $\operatorname{Fun}(B,\mathrm{C
 
 ::: {.proof}
 By [@Nui23, Definition 5.10(b),(d)], the strong maps are precisely the maps used in forming Nuiten's functor $\operatorname{Cocart}_d$.
-Evaluate the natural @{term:def:equivalence-of-objects} of functors of the [base]{.other-sense} in [@Nui23, Theorem 6.20] at $B$.
-On objects this sends a fibration to its @{term:def:fiber-over-point/fibres} with transport along arrows of $B$.
-Since the @{term:def:equivalence-of-objects} is natural in $B$, @{term:def:pullback-square} of a fibration corresponds to precomposition.
-Restricting the sizes of the @{term:def:fiber-over-point/fibres} gives the version in [@Nui23, Theorem 6.25].
-For $d=1$ and a [base]{.other-sense} with @{term:def:equivalence-of-categories/invertible} @{term:def:cells/higher-cells} above dimension one, strong maps preserve cocartesian [edges]{.other-sense}, giving the asserted specialization.
+Evaluate the natural @{term:conv:ambient-categories/equivalence} of functors of the [base]{.other-sense} in [@Nui23, Theorem 6.20] at $B$.
+On objects this sends a fibration to its @{term:conv:ambient-categories/fibres} with transport along arrows of $B$.
+Since the @{term:conv:ambient-categories/equivalence} is natural in $B$, @{term:conv:ambient-categories/pullback} of a fibration corresponds to precomposition.
+Restricting the sizes of the @{term:conv:ambient-categories/fibres} gives the version in [@Nui23, Theorem 6.25].
+For $d=1$ and a [base]{.other-sense} with reversible @{term:conv:ambient-categories/higher-cells} above dimension one, strong maps preserve cocartesian [edges]{.other-sense}, giving the asserted specialization.
 :::
 
 ::: {.question #qst:unbounded-higher-family-classifier title="Construct the compatible unbounded classifier"}
@@ -166,7 +181,7 @@ Does there exist an $(\infty,\infty)$ model with the universe, decoding, strong-
 
 ::: {.definition #def:cat-infty title="The category of higher categories" defines="$\mathbf{Cat}_{\infty,\infty}$; widetilde-cat-infty-infty|$\widetilde{\mathbf{Cat}}_{\infty,\infty}$; p-v|$p_{\mathcal V}$"}
 
-Let $\mathcal M_{\mathrm{cocart}}$ have the base-change-stable objects $G$ in $\mcu$ for which $\operatorname{Dec}_{\mcu}(G)$ is a $\mcu$-small cocartesian fibration in $\mck$, with the specified strong @{term:def:cells/morphisms} and compatible @{term:def:cells/higher-cells} of @def:family-classifier.
+Let $\mathcal M_{\mathrm{cocart}}$ have the base-change-stable arrows $G$ in $\mcu$ for which $\operatorname{Dec}_{\mcu}(G)$ is a $\mcu$-small cocartesian fibration in $\mck$, with the specified strong @{term:conv:ambient-categories/morphisms} and compatible @{term:conv:ambient-categories/higher-cells} of @def:family-classifier.
 Assume, as part of the unbounded model sought in @qst:unbounded-higher-family-classifier, that this strong family theory has a classifier
 $$
 p_{\mathcal M_{\mathrm{cocart}}}\colon
@@ -460,16 +475,12 @@ $$
 i\colon\mcs\hookrightarrow\mathbf{Cat}_{\infty,\infty}
 $$
 be the full inclusion of groupoidal @{term:def:higher-category/higher-categories}.
-Assume the @{term:def:adjunction/adjunctions}
-$$
-\Pi_\infty\dashv i\dashv(-)^\simeq.
-$$
-The @{term:def:adjunction/left-adjoint}
+The functor
 $$
 \Pi_\infty\colon\mathbf{Cat}_{\infty,\infty}\too\mcs
 $$
 is the @{term:def:core} obtained by inverting every @{term:def:cells/morphism}.
-The @{term:def:adjunction/right-adjoint} $C\mapsto C^\simeq$ is the @{term:def:core/core} obtained by retaining every object and only the @{term:def:equivalence-of-objects/equivalences} (see [@Lur18c, Tags 01DQ and 02F5]).
+The functor $C\mapsto C^\simeq$ is the @{term:def:core/core} obtained by retaining every object and only the reversible cells in every positive dimension (@def:equivalence-of-categories) (see [@Lur18c, Tags 01DQ and 02F5]).
 :::
 
 ::: {.definition #def:bicomplete-cat-infinity title="Limits, loops, and suspensions" defines="loop object; omega-x-x|$\Omega_xX$; sigma-a|$\Sigma A$"}
@@ -788,9 +799,11 @@ Let
 $$
 \operatorname{Equiv}_C(X,Y)\subseteq\operatorname{Map}_C(X,Y)
 $$
-be the union of components containing @{term:def:equivalence-of-objects/equivalences}. This is well-defined for the specified reversible-cell @{term:def:core/core}: a reversible $2$-cell from $f$ to $f'$ transports an inverse and its reversible unit and counit by composition and whiskering. Thus $f$ is an @{term:def:equivalence-of-objects} if and only if $f'$ is. The argument applies successively along a @{term:def:path-connectedness} in the @{term:def:core/core}; it fails for arbitrary noninvertible transformations, as @prop:completion-is-not-mapping-core shows.
+be the union of components containing @{term:def:equivalence-of-objects/equivalences}. This is well-defined for the specified reversible-cell @{term:def:core/core}: a reversible $2$-cell from $f$ to $f'$ transports an inverse and its reversible unit and counit by composition and whiskering. Thus $f$ is an @{term:def:equivalence-of-objects} if and only if $f'$ is. The argument applies successively along any zigzag of reversible $2$-cells.
 Write $X\simeq Y$ for the claim that $\operatorname{Equiv}_C(X,Y)$ is nonempty.
 :::
+
+For arbitrary transformations the conclusion can fail, as @prop:completion-is-not-mapping-core shows.
 
 ::: {.remark #rmk:equivalence-of-higher-categories title="Equivalences of higher categories" defines="equivalence of higher categories; c-simeq-d|$C\simeq D$"}
 

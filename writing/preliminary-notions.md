@@ -82,8 +82,10 @@ Let $M$ be a manifold and let $\Gamma$ be a @{term:def:group/group} acting prope
 ::: {.definition #def:path-connectedness title="Path and path-connectedness" defines="path; path-connectedness; unhyphenated|path connected; path-connected; contractible; sphere; paths; spheres; initial-path|Path"}
 A @{term:def:path-connectedness} in a topological space $X$ from $p$ to $q$ is a continuous map $f\colon[0,1]\to X$ with $f(0)=p$ and $f(1)=q$. The space $X$ is @{term:def:path-connectedness/unhyphenated} if for all $p,q\in X$ there is a @{term:def:path-connectedness} in $X$ from $p$ to $q$ [@Lee11, Chapter 4].
 
-A space $X$ is @{term:def:path-connectedness/contractible} if the identity map is homotopic to a constant map. An $n$-dimensional @{term:def:path-connectedness/sphere} is a space homeomorphic to $\{x\in\mathbb R^{n+1}:\sum_i x_i^2=1\}$. Its two [cones]{.other-sense} on the equator give the suspension description of @def:spheres.
+A space $X$ is @{term:def:path-connectedness/contractible} if the identity map is homotopic to a constant map. An $n$-dimensional @{term:def:path-connectedness/sphere} is a space homeomorphic to $\{x\in\mathbb R^{n+1}:\sum_i x_i^2=1\}$.
 :::
+
+For $n\geq1$ the two hemispheres are the [cones]{.other-sense} on the equator, giving the suspension description of @def:spheres.
 
 ::: {.definition #def:based-loop title="Loop and base point" defines="loop; based loop; base point of a loop; loops; based; base point; loop-based-at-x-0|loop based at $x_0$"}
 A @{term:def:based-loop} in a topological space $X$ is a @{term:def:path-connectedness} $f\colon[0,1]\to X$ with $f(0)=f(1)=x_0$. The common endpoint $x_0$ is its @{term:def:based-loop/base-point}, and $f$ is a @{term:def:based-loop/loop-based-at-x-0}. The set of homotopy classes, relative to the endpoints, of @{term:def:based-loop/loops} @{term:def:based-loop/based} at $x_0$ is the fundamental @{term:def:group/group} $\pi_1(X,x_0)$ [@Hat02, Chapter 1, §1.1].

@@ -71,6 +71,15 @@ $$
 in $x\in C$ and $y\in D$. We call $F$ the @{term:def:adjunction/left-adjoint} and $G$ the @{term:def:adjunction/right-adjoint}. For [ordinary]{.other-sense} categories this is a family of natural bijections of hom-sets [@Rie16, Definition 4.1.1].
 :::
 
+::: {.convention #conv:core-adjunctions title="The groupoidal inclusion" defines="groupoidal inclusion"}
+
+For the @{term:conv:core-adjunctions} $i$ of @def:core, assume the @{term:def:adjunction/adjunctions}
+$$
+\Pi_\infty\dashv i\dashv(-)^\simeq.
+$$
+The @{term:def:adjunction/left-adjoint} sends $C$ to its @{term:def:core}. The @{term:def:adjunction/right-adjoint} sends $C$ to its @{term:def:core/core}, whose arrows are the @{term:def:equivalence-of-objects/equivalences} of $C$.
+:::
+
 ::: {.definition #def:commutative-diagram title="Commutative diagrams" defines="commutative diagram; commutes; commutative; commutative-diagrams|commutative diagrams"}
 
 A diagram (@def:diagram) presented as a @{term:def:free-category} of @{term:def:cells/morphisms} in a category @{term:def:commutative-diagram/commutes} if any two @{term:def:free-category/paths} of composable arrows in the graph with the same @{term:def:globular-boundary} and the same @{term:def:globular-boundary/target} have the same composite; the diagram is then a @{term:def:commutative-diagram}, as in [@Rie16, §1.6].
