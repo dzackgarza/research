@@ -18,7 +18,7 @@ $$
 
 :::
 
-The geometric @{term:def:lattice/lattice} $S_\Co$ and its complement $T_\Co$ occur on the explicit double plane of @ex:explicit-ten-nodal-sextic, with a @{term:def:based-module} of $S_\Co$ supplied by the eleven geometric @{term:def:pullback-square/pullbacks}.
+The geometric @{term:def:lattice/lattice} $S_\Co$ and its complement $T_\Co$ occur on the explicit double plane of @prop:explicit-sextic-nodes-and-k3-cover, with a @{term:def:based-module} of $S_\Co$ supplied by the eleven geometric @{term:def:pullback-square/pullbacks}.
 
 ::: {.lemma #lem:primitive_embedding_eta title="The primitive embedding into the Enriques period lattice"}
 

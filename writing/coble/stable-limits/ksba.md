@@ -554,7 +554,7 @@ is an equality of coordinates of one class; it proves no geometric realization o
 
 ::: {.example #ex:coble-cusp-five-type-ii-rays title="Two cusp-five Type II rays orthogonal to the same root"}
 
-Use the roots and Gram matrix of @prop:coble-root-orbits-cusp-five, with $\eta=\eta_5$ and $r_{11}=-\delta$. The two vectors
+Use the roots and Gram matrix of @prop:coble-root-orbits-cusp-five, with $\eta=\eta_5$ and $r_{11}=-\delta$. Put
 $$
 \begin{aligned}
 \lambda_A&=r_1+r_2+r_3+r_4+r_{10}+r_{11}+r_{12}\\
@@ -563,7 +563,10 @@ $$
  &=(2,2,6,7,-4,3,5,6,4,3,2,1)^t
 \end{aligned}
 $$
-are @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} in $\eta^\perp\cap\delta^\perp\cap r_{12}^\perp$. They define the Type II rays $\RR_{\geq0}[\lambda_A]$ and $\RR_{\geq0}[\lambda_B]$ in the real cusp space
+:::
+
+::: {.lemma #lem:cusp-five-type-ii-rays-survive-coarsening title="Survival of the two Type II rays under coarsening"}
+The vectors $\lambda_A$ and $\lambda_B$ of @ex:coble-cusp-five-type-ii-rays are @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} in $\eta^\perp\cap\delta^\perp\cap r_{12}^\perp$. They define the Type II rays $\RR_{\geq0}[\lambda_A]$ and $\RR_{\geq0}[\lambda_B]$ in the real cusp space
 $$
 \qty{((\ZZ\eta)^\perp\cap T_\Co)/\ZZ\eta}\otimes\RR.
 $$
@@ -581,7 +584,7 @@ $$
 Every connected component contains a relevant vertex, so both rays survive the AEGS @{term:def:refinement-coarsening-of-fan/coarsening} (see [@AEGS25, Lemma 5.8 and Fig. 10]).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:cusp-five-type-ii-rays-survive-coarsening"}
 
 Multiplication by the Gram matrix $U\perp2U\perp(-2C_{E_8})$ gives the displayed pairings and the equalities $\lambda_*^2=(\lambda_*,\eta)=(\lambda_*,\delta)=(\lambda_*,r_{12})=0$. The last coordinate is $1$, so the vectors are @{term:def:saturation/primitive}. The Gram matrices on the two zero-pairing sets give the displayed affine diagrams in the convention of [@AEGS25, §6.4 and Fig. 10]. Their relevant vertices include $1,2,3,4,10$ and $6$ in the first case, and $1,2,10$ and $4,5,6$ in the second. This proves survival by the criterion of @prop:fen2-stable-limit-strata. The coordinate calculation is reproduced in the committed computation report for the cusp-five Type II rays.
 
@@ -633,7 +636,7 @@ so those unprojected expressions are not @{term:def:period-map/periods}. These a
 
 ::: {.proposition #prop:coble-type-ii-root-does-not-determine-pair title="The fixed Heegner root does not determine a Type II stable pair"}
 
-Fix $0<\eps\ll1$ and the contracted-pair closure $Y_{\mathrm{con}}$ of @qst:ksba_semitoroidal_comparison_residual. Let $I=\ZZ\eta_5$, and let $J=T_\Co\cap J_*$ be the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane associated with either rational plane $J_*$ of @ex:coble-cusp-five-type-ii-rays. There are two actual degenerations of degree-two contracted Coble pairs to Type II @{term:def:ksba-compactification/stable} limits above this boundary curve with different [elliptic]{.other-sense} $j$-invariants. Their @{term:def:ksba-compactification/stable-pairs} are nonisomorphic, while the transported node class in the fixed Heegner branch is $[\pm\delta]$ for both.
+Fix $0<\eps\ll1$ and the contracted-pair closure $Y_{\mathrm{con}}$ of @qst:ksba_semitoroidal_comparison_residual. Let $I=\ZZ\eta_5$, and let $J=T_\Co\cap J_*$ be the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane associated with either rational plane $J_*$ in the proof of @lem:cusp-five-type-ii-rays-survive-coarsening. There are two actual degenerations of degree-two contracted Coble pairs to Type II @{term:def:ksba-compactification/stable} limits above this boundary curve with different [elliptic]{.other-sense} $j$-invariants. Their @{term:def:ksba-compactification/stable-pairs} are nonisomorphic, while the transported node class in the fixed Heegner branch is $[\pm\delta]$ for both.
 :::
 
 ::: {.proof proves="prop:coble-type-ii-root-does-not-determine-pair"}

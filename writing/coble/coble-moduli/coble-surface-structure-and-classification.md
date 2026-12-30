@@ -651,14 +651,19 @@ by Noether's formula for the smooth rational surface $X'$. The divisor $D'$ is s
 
 ::: {.example #ex:coble-local-index-is-not-global-log-enriques title="Local index two does not imply global log Enriques"}
 
-Let $Y=\mathbb P(1,1,4)$ over $\CC$. It is normal, @{term:def:projective-variety/projective}, rational, and has exactly one singular point, of type $1/4(1,1)$, whose local [canonical]{.other-sense} Cartier @{term:def:index-of-log-del-pezzo-surface/index} is two. Its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is $\mathbb F_4$, with exceptional negative section $s$ and ruling @{term:def:base-scheme/fibre} $f$. Then
+Let $Y=\mathbb P(1,1,4)$ over $\CC$.
+:::
+
+::: {.lemma #lem:weighted-plane-local-and-global-index title="The canonical class of $\mathbb P(1,1,4)$"}
+
+The surface $Y$ of @ex:coble-local-index-is-not-global-log-enriques is normal, @{term:def:projective-variety/projective}, rational, and has exactly one singular point, of type $1/4(1,1)$, whose local [canonical]{.other-sense} Cartier @{term:def:index-of-log-del-pezzo-surface/index} is two. Its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is $\mathbb F_4$, with exceptional negative section $s$ and ruling @{term:def:base-scheme/fibre} $f$. Then
 $$
 s^2=-4,\qquad f^2=0,\qquad s\cdot f=1,\qquad K_{\mathbb F_4}=-2s-6f.
 $$
 The exceptional @{term:def:discrepancy} is $-1/2$, but $-K_{\mathbb F_4}=2s+6f$ is effective and $K_{\mathbb F_4}^2=8$, so $\mathbb F_4$ is not Coble. Equivalently $\mathcal O_Y(2K_Y)\simeq\mathcal O_Y(-12)\not\simeq\mathcal O_Y$, although $2K_Y$ is Cartier. Thus the displayed hypothesis missing from the original wording of [@DZ99, Prop. 6.4(3)] is essential.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:weighted-plane-local-and-global-index"}
 
 The scalar $\mu_4$ chart has invariants $\CC[u^4,u^3v,u^2v^2,uv^3,v^4]$, the @{term:def:closed-cone/cone} over the degree-four rational normal curve. Its resolution is $\mathcal O_{\mathbb P^1}(-4)$, giving $s^2=-4$. @{term:not:divisor-adjunction/initial-adjunction} gives $K\cdot f=-2$ and $K\cdot s=2$, hence $K=-2s-6f$. @{term:not:divisor-adjunction/initial-adjunction} on $s$ gives $K\cdot s=2$, and [comparison]{.other-sense} with $K=\pi^*K_Y+as$ gives $-4a=2$, the stated @{term:def:discrepancy}. The scalar action multiplies a two-form by $\zeta^2$, so $2K_Y$ is Cartier; it is not trivial in the weighted-projective class @{term:def:group/group}. A @{term:def:terminal-coble-surface} with one @{term:def:coble-boundary-component/boundary-component} instead has $K^2=-1$.
 :::

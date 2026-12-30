@@ -25,7 +25,10 @@ f_1&=2s^6+3s^5t+s^4t^2+2s^3t^3+3s^2t^4+st^5+2t^6,\\
 f_2&=3s^6+2s^5t+3s^4t^2+s^3t^3+2s^2t^4+3st^5+t^6.
 \end{aligned}
 $$
-Its reduced @{term:def:codomain-of-a-map/image} $W$ is an @{term:def:irreducible-closed-subset/irreducible} rational sextic with exactly ten @{term:def:nodal-curve/ordinary-nodes}. Its equation is $F=\sum_{i+j+k=6}a_{ijk}x^iy^jz^k$, where for $k=0,\ldots,6$ the following rows give $a_{6-k-j,j,k}$ in increasing order of $j$:
+:::
+
+::: {.proposition #prop:explicit-sextic-nodes-and-k3-cover title="The ten nodes and the lattices of the double cover"}
+The reduced @{term:def:codomain-of-a-map/image} $W$ of the parametrization in @ex:explicit-ten-nodal-sextic is an @{term:def:irreducible-closed-subset/irreducible} rational sextic with exactly ten @{term:def:nodal-curve/ordinary-nodes}. Its equation is $F=\sum_{i+j+k=6}a_{ijk}x^iy^jz^k$, where for $k=0,\ldots,6$ the following rows give $a_{6-k-j,j,k}$ in increasing order of $j$:
 $$
 \begin{array}{c|rrrrrrr}
 k&\multicolumn{7}{c}{a_{6-k-j,j,k}}\\\hline
@@ -43,7 +46,7 @@ $S_\Co\cong\generators{-2}\oplus E_{10}(2)$, whose @{term:def:orthogonal-complem
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:explicit-sextic-nodes-and-k3-cover"}
 
 First work over $\bZ_{(101)}$. The following [exact]{.other-sense} computations, reproduced by [the [arithmetic]{.other-sense} verification script](../scripts/certificates/rational_sextic_example.py), use only polynomial substitution, polynomial gcd, linear algebra and Gröbner [bases]{.other-sense}.
 
@@ -84,12 +87,15 @@ $$
 1&-1&1&3&2&-1&2
 \end{pmatrix}.
 $$
-Each @{term:def:codomain-of-a-map/image} is an @{term:def:irreducible-closed-subset/irreducible} rational plane sextic with ten @{term:def:nodal-curve/ordinary-nodes}, and hence each supplies a @{term:def:coble-surface} and K3 cover with the @{term:def:lattice/lattices} of @ex:explicit-ten-nodal-sextic.
+:::
+
+::: {.lemma #lem:two-further-ten-nodal-images title="Nodality of the two further sextics"}
+Each @{term:def:codomain-of-a-map/image} in @ex:two-more-explicit-ten-nodal-sextics is an @{term:def:irreducible-closed-subset/irreducible} rational plane sextic with ten @{term:def:nodal-curve/ordinary-nodes}, and hence each supplies a @{term:def:coble-surface} and K3 cover with the @{term:def:lattice/lattices} of @prop:explicit-sextic-nodes-and-k3-cover.
 
 :::
 
-::: {.proof}
-The equation for each was recovered independently by finding the one-dimensional @{term:def:kernel-cokernel} of degree-six substitution over $\bQ$ and clearing denominators; both [exact]{.other-sense} equations are recorded in [the [arithmetic]{.other-sense} script](../scripts/certificates/rational_sextic_example.py). For each, direct substitution gives zero over $\bZ$; at the same prime $101$ the base-point gcd is $1$, at least one leading coefficient is nonzero, the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$, and the bad singularity ideals have Gröbner [basis]{.other-sense} $[1]$ in all three affine charts. The proof of @ex:explicit-ten-nodal-sextic applies without change. Whether the three parametrizations give distinct moduli points remains undetermined.
+::: {.proof proves="lem:two-further-ten-nodal-images"}
+The equation for each was recovered independently by finding the one-dimensional @{term:def:kernel-cokernel} of degree-six substitution over $\bQ$ and clearing denominators; both [exact]{.other-sense} equations are recorded in [the [arithmetic]{.other-sense} script](../scripts/certificates/rational_sextic_example.py). For each, direct substitution gives zero over $\bZ$; at the same prime $101$ the base-point gcd is $1$, at least one leading coefficient is nonzero, the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$, and the bad singularity ideals have Gröbner [basis]{.other-sense} $[1]$ in all three affine charts. The proof of @prop:explicit-sextic-nodes-and-k3-cover applies without change. Whether the three parametrizations give distinct moduli points remains undetermined.
 :::
 
 ::: {.remark #rmk:thas-desargues-source title="Thas's Desargues construction"}
@@ -108,7 +114,12 @@ Y(t)&=-16t^5+116t^4-40t^3-8t,\\
 Z(t)&=12t^5+32t^3-116t^2+20t
 \end{aligned}
 $$
-to common @{term:def:degree-of-polynomial/degree} six. Their reduced plane @{term:def:codomain-of-a-map/image} is an @{term:def:irreducible-closed-subset/irreducible} rational sextic with ten rational nodes, indexed by $0,\ldots,9$:
+to common @{term:def:degree-of-polynomial/degree} six.
+
+:::
+
+::: {.proposition #prop:thas-desargues-nodes-and-lines title="Nodes and line classes of the Thas sextic"}
+The reduced plane @{term:def:codomain-of-a-map/image} of the parametrization in @ex:thas-desargues-sextic is an @{term:def:irreducible-closed-subset/irreducible} rational sextic with ten rational nodes, indexed by $0,\ldots,9$:
 $$
 \begin{array}{c|rrr@{\qquad}c|rrr}
 0&1&0&0&5&-1&-8&4\\
@@ -140,11 +151,11 @@ Let $S$ be the blowup of these points and $B$ the @{term:def:strict-transform} o
 
 :::
 
-::: {.proof}
+::: {.proof proves="prop:thas-desargues-nodes-and-lines"}
 
-The [[exact]{.other-sense} [arithmetic]{.other-sense} script](../scripts/certificates/desargues_sextic.py) verifies that the parametrization is base-point [free]{.other-sense}: the three affine polynomials have gcd one and the leading coefficient of $X$ is nonzero. Substitution into the displayed sextic gives zero, and the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$. Thus there is no relation of @{term:def:degree-of-polynomial/degree} five or lower. As in @ex:explicit-ten-nodal-sextic, the @{term:def:codomain-of-a-map/image} @{term:def:degree-of-plane-pencil/degree} times the generic mapping @{term:def:degree-of-finite-morphism/degree} is six, forcing the @{term:def:codomain-of-a-map/image} @{term:def:degree-of-plane-pencil/degree} to be six and the map to be birational.
+The [[exact]{.other-sense} [arithmetic]{.other-sense} script](../scripts/certificates/desargues_sextic.py) verifies that the parametrization is base-point [free]{.other-sense}: the three affine polynomials have gcd one and the leading coefficient of $X$ is nonzero. Substitution into the displayed sextic gives zero, and the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$. Thus there is no relation of @{term:def:degree-of-polynomial/degree} five or lower. As in @prop:explicit-sextic-nodes-and-k3-cover, the @{term:def:codomain-of-a-map/image} @{term:def:degree-of-plane-pencil/degree} times the generic mapping @{term:def:degree-of-finite-morphism/degree} is six, forcing the @{term:def:codomain-of-a-map/image} @{term:def:degree-of-plane-pencil/degree} to be six and the map to be birational.
 
-The script verifies pairwise @{term:def:projective-variety/projective} distinctness of the ten points, vanishing of the equation and all first derivatives, and homogeneous Hessian @{term:def:rank-of-free-module/rank} two at every point. The Hessian argument of @ex:explicit-ten-nodal-sextic identifies each as an @{term:def:nodal-curve}; the genus formula excludes any further singularities. Checking all $\binom{10}{3}=120$ determinants gives exactly the ten triples displayed above. No four points are collinear, and every point belongs to three lines.
+The script verifies pairwise @{term:def:projective-variety/projective} distinctness of the ten points, vanishing of the equation and all first derivatives, and homogeneous Hessian @{term:def:rank-of-free-module/rank} two at every point. The Hessian argument of @prop:explicit-sextic-nodes-and-k3-cover identifies each as an @{term:def:nodal-curve}; the genus formula excludes any further singularities. Checking all $\binom{10}{3}=120$ determinants gives exactly the ten triples displayed above. No four points are collinear, and every point belongs to three lines.
 
 The configuration conic $x^2-yz=0$ satisfies
 $$
@@ -152,7 +163,7 @@ X(t)^2-Y(t)Z(t)=4(3t^6+12t^4-58t^3+15t^2+2)^2.
 $$
 None of the ten nodes lies on this conic.
 
-Write $H$ for the @{term:def:pullback-of-divisor/pullback} of a line and $E_i$ for the exceptional divisors. The argument of @ex:explicit-ten-nodal-sextic gives the @{term:def:coble-surface} and its K3 cover. The @{term:def:strict-transform} of the line indexed by $I$ has class $C_I=H-\sum_{i\in I}E_i$. By @prop:blowup-geometric-basis, $C_I^2=-2$, $K_S\cdot C_I=0$ and $B\cdot C_I=0$. The latter vanishing gives disjointness since the effective curves have no common component. The Gram matrix in the displayed order is $G_{IJ}=1-|I\cap J|$. Its determinant is $-256$, with [characteristic]{.other-sense} polynomial $(\lambda-1)(\lambda+1)^5(\lambda+4)^4$. These ten classes therefore span a rank-ten sublattice of $K_S^\perp$. Since $K_S^2=-1$ and the blowup @{term:def:lattice/lattice} is unimodular, it @{term:def:lattice-split/splits} integrally as $\bZ K_S\perp K_S^\perp$ and $K_S^\perp$ is unimodular. The sublattice [index]{.other-sense} is $\sqrt{256}=16$.
+Write $H$ for the @{term:def:pullback-of-divisor/pullback} of a line and $E_i$ for the exceptional divisors. The argument of @prop:explicit-sextic-nodes-and-k3-cover gives the @{term:def:coble-surface} and its K3 cover. The @{term:def:strict-transform} of the line indexed by $I$ has class $C_I=H-\sum_{i\in I}E_i$. By @prop:blowup-geometric-basis, $C_I^2=-2$, $K_S\cdot C_I=0$ and $B\cdot C_I=0$. The latter vanishing gives disjointness since the effective curves have no common component. The Gram matrix in the displayed order is $G_{IJ}=1-|I\cap J|$. Its determinant is $-256$, with [characteristic]{.other-sense} polynomial $(\lambda-1)(\lambda+1)^5(\lambda+4)^4$. These ten classes therefore span a rank-ten sublattice of $K_S^\perp$. Since $K_S^2=-1$ and the blowup @{term:def:lattice/lattice} is unimodular, it @{term:def:lattice-split/splits} integrally as $\bZ K_S\perp K_S^\perp$ and $K_S^\perp$ is unimodular. The sublattice [index]{.other-sense} is $\sqrt{256}=16$.
 
 :::
 

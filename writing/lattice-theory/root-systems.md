@@ -161,7 +161,10 @@ x=\frac12(\alpha_1+\alpha_3+\cdots+\alpha_{13}+\alpha_{15}),
 \qquad
 y=\frac12(\alpha_1+\alpha_3+\cdots+\alpha_{13}+\alpha_{16}).
 $$
-Each vector pairs integrally with every simple root. Their classes generate
+:::
+
+::: {.lemma #lem:D16-discriminant-generators title="Generators and pairings of the discriminant group of $D_{16}$"}
+The vectors $x,y$ of @ex:D16-discriminant-form each pair integrally with every simple root. Their classes generate
 $D_{16}^{\#}/D_{16}\cong(\ZZ/2\ZZ)^2$, and their Gram matrix is
 $$
 \begin{pmatrix}
@@ -177,7 +180,7 @@ $$
 with the @{term:def:hyperbolic-model/hyperbolic} discriminant form computed in @prop:U2-discriminant.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:D16-discriminant-generators"}
 The eight simple roots in each half-sum are pairwise @{term:def:orthogonal-complement/orthogonal}, so
 $x^2=y^2=8(-2)/4=-4$. The two sums have seven roots in common; their
 distinct branch roots are @{term:def:orthogonal-complement/orthogonal}, giving $x\cdot y=7(-2)/4=-7/2$.

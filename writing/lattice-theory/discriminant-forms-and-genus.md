@@ -119,11 +119,17 @@ So $\alpha$ lies in this set if and only if $\alpha u=\alpha'$ does.
 
 ::: {.example #ex:binary-same-genus-not-isometric title="Two binary lattices of one genus but distinct isometry classes"}
 
-Let $L$ and $M$ have Gram matrices $\operatorname{diag}(1,55)$ and $\operatorname{diag}(5,11)$, respectively. They belong to the same genus but are not integrally isometric. This is the specimen attributed to Milnor--Husemoller, §II, Example 3, p. 44 in the [original lattice-research assertion](https://github.com/dzackgarza/research/blob/889f214f54198fb4e46fce69be1d80a84b062230/computations/scripts/lattice-research/specs/tests/test_lattices.py#L280-L292).
+Let $L$ and $M$ have Gram matrices $\operatorname{diag}(1,55)$ and $\operatorname{diag}(5,11)$, respectively. This is the specimen attributed to Milnor--Husemoller, §II, Example 3, p. 44 in the [original lattice-research assertion](https://github.com/dzackgarza/research/blob/889f214f54198fb4e46fce69be1d80a84b062230/computations/scripts/lattice-research/specs/tests/test_lattices.py#L280-L292).
 
 :::
 
-::: {.proof}
+::: {.lemma #lem:binary-genus-distinct-isometry-classes title="Local isometry and integral inequivalence"}
+
+The lattices $L$ and $M$ of @ex:binary-same-genus-not-isometric belong to the same genus but are not integrally isometric.
+
+:::
+
+::: {.proof proves="lem:binary-genus-distinct-isometry-classes"}
 
 For every [odd]{.other-sense} prime $p$, the matrix
 $$
