@@ -140,43 +140,9 @@ $$
 [@DK13, (3.2)].
 :::
 
-::: {.proposition #prop:coble-period-domain title="The period domain of Coble surfaces"}
-
-Let $C\iscontainedin\PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} plane sextic with ten nodes $p_1, \ldots, p_{10}$, let $S$ be the blowup of $\PP^2$ at $p_1, \ldots, p_{10}$, and let $X$ be the double cover of $S$ branched along the @{term:def:strict-transform/proper-transform} of $C$.
-Let $E_0$ be the @{term:def:pullback-of-divisor/pullback} to $X$ of a line in $\PP^2$, and let $E_1, \ldots, E_{10}$ be the @{term:def:codomain-of-a-map/inverse-images} in $X$ of the exceptional curves over $p_1, \ldots, p_{10}$.
-
-1. $X$ is a @{term:def:k3-surface/k3-surface}, and the classes $e_0, e_1, \ldots, e_{10}$ of $E_0, E_1, \ldots, E_{10}$ span a sublattice of $\Pic(X)$ isometric to
-$$
-S_\Co \definedas \generators{2}\oplus \generators{-2}^{10} = \latI_{1, 10}(2) = (11, 11, 1)_1 \cong \generators{-2} \oplus E_{10}(2)
-.
-$$
-The @{term:def:lattice/lattice} $S_\Co$ is $2$-elementary of @{term:def:signature} $(1, 10)$ with $A_{S_\Co}\cong(\bZ/2\bZ)^{11}$ [@DK13, §3].
-2. The @{term:def:orthogonal-complement/orthogonal-complement} of this sublattice in $H^2(X,\ZZ)\cong\lkt$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2, 9)$ with discriminant form $-q_{S_\Co}$ [@DK13, §3; @Nik80, Cor. 1.6.2]. Its @{term:def:isomorphism-of-objects/isomorphism} class is determined by $-q_{S_\Co}$ [@DK13, §3; @Nik80, Thm. 3.6.2], so
-$$
-T_\Co \definedas S_\Co^{\perp \lkt} = (11, 11, 1)_2 \cong \generators{2} \oplus E_{10}(2)
-.
-$$
-:::
-
-::: {.proof proves="prop:coble-period-domain"}
-The @{term:def:strict-transform/proper-transform} of the sextic is a smooth rational member of $\abs{-2K_S}$.
-There is no cubic through the ten nodes by Bézout, and the negative square of the @{term:def:strict-transform} makes it the unique anti-bicanonical member.
-Thus @prop:coble-canonical-cover gives the @{term:def:k3-surface/k3-surface}.
-@{term:def:pullback-of-divisor/initial-pullback} doubles the diagonal intersection matrix of the line and the ten exceptional classes, so the @{term:def:metric-dual/discriminant-group} and @{term:def:signature} follow immediately.
-Before scaling, the @{term:def:characteristic-vector} $K_S$ has square $-1$ and @{term:def:lattice-split/splits} off with @{term:def:even-lattice/even} unimodular complement $E_{10}$.
-
-The invariant integral @{term:def:lattice/lattice} of this @{term:def:endomorphism-monoid/involution} is @{term:def:saturation/primitive}.
-It is algebraic since the holomorphic two-form is anti-invariant.
-Its one fixed rational curve gives $r=a=11$ by @prop:nikulin-fixed-locus.
-It contains $S_\Co$ of the same @{term:def:rank-of-free-module/rank} and discriminant order, so equality holds.
-Its perpendicular thus has opposite discriminant form by [@Nik80, Corollary 1.6.2].
-The @{term:def:signature} is $(2,9)$ and the parity invariant is one.
-The @{term:def:definiteness/indefinite} $2$-elementary classification [@Nik80, Theorem 3.6.2] identifies it with $\generators{2}\oplus E_{10}(2)$, which has exactly these invariants.
-:::
-
 ::: {.remark #rmk:coble-orthogonal-quotient title="The orthogonal quotient of the Coble period domain"}
 
-The quotient $D_{T_\Co}^+/\Orth^+(T_\Co)$ is a normal @{term:def:projective-variety/quasi-projective-variety} of dimension $9$, and the intrinsic classical moduli space $\mcm_\Co$ of @not:coble-classical-moduli-space is isomorphic to an open subset of it (@lem:d2a-coble-moduli-quotient).
+For $T_\Co$ as in @prop:coble-period-domain, the quotient $D_{T_\Co}^+/\Orth^+(T_\Co)$ is a normal @{term:def:projective-variety/quasi-projective-variety} of dimension $9$, and the intrinsic classical moduli space $\mcm_\Co$ of @not:coble-classical-moduli-space is isomorphic to an open subset of it (@lem:d2a-coble-moduli-quotient).
 :::
 
 ::: {.proposition #prop:coble-moduli-heegner-divisor title="The Coble moduli space as a Heegner divisor"}

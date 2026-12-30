@@ -125,7 +125,7 @@ Let $L$ and $M$ have Gram matrices $\operatorname{diag}(1,55)$ and $\operatornam
 
 ::: {.lemma #lem:binary-genus-distinct-isometry-classes title="Local isometry and integral inequivalence"}
 
-The lattices $L$ and $M$ of @ex:binary-same-genus-not-isometric belong to the same genus but are not integrally isometric.
+The @{term:def:lattice/lattices} $L$ and $M$ of @ex:binary-same-genus-not-isometric belong to the same genus but are not integrally isometric.
 
 :::
 

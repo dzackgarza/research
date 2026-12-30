@@ -15,6 +15,93 @@ $$
 A node contributes one. Thus a sextic with $n$ nodes and no other singularities has [arithmetic]{.other-sense} genus $10$ and normalization of genus $10-n$. Over $\CC$ the normalization is rational exactly when this genus is zero [@stacks-0CE0].
 :::
 
+::: {.proposition #prop:coble-canonical-class title="Canonical class of the blowup of the ten nodes"}
+
+Let $W\subset \PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} sextic whose singular points are exactly ten $A_1$ singularities $p_1, \ldots, p_{10}$.
+Let $\pi\colon S\to\PP^2$ be the blowup of $p_1, \ldots, p_{10}$, with geometric @{term:def:based-module} $e_0, \ldots, e_{10}$ as in @prop:blowup-geometric-basis, and let $C$ be the @{term:def:strict-transform/proper-transform} of $W$.
+Then
+$$
+K_S = -3e_0 + \Sum_{k=1}^{10} e_k,
+\qquad
+K_S^2 = -1,
+\qquad
+C \sim 6e_0 - 2\Sum_{k=1}^{10} e_k = -2K_S
+.
+$$
+The surface $S$ is a @{term:def:coble-surface} (see [@DK13, §3]).
+Coble studied the sets of ten nodes of rational sextics in [@Cob19].
+
+:::
+
+::: {.proof proves="prop:coble-canonical-class"}
+
+The formula for $K_S$ is @prop:blowup-geometric-basis (2).
+By @prop:blowup-geometric-basis (1),
+$$
+K_S^2 = 9e_0^2 + \Sum_{k=1}^{10} e_k^2 = 9 - 10 = -1
+.
+$$
+An $A_1$ singularity of a plane curve is a double point, so $W$ has multiplicity $2$ at each $p_k$.
+The points $p_k$ are distinct points of $\PP^2$, so each blowup is an @{term:def:isomorphism-of-objects/isomorphism} near the other points, and the @{term:def:strict-transform/proper-transform} of $W$ still has multiplicity $2$ at each point blown up later.
+By [@Har77, V.3.6], the @{term:def:pullback-square} of a curve under the blowup of a point of multiplicity $r$ on it is its @{term:def:strict-transform/proper-transform} plus $r$ times the exceptional curve.
+Applied ten times, with $W\sim 6h$ for the class $h$ of a line [@Har77, II.6.4], this gives $6e_0 = C + 2\Sum_{k=1}^{10} e_k$ in $\Pic(S)$, so $C \sim 6e_0 - 2\Sum_k e_k = -2K_S$.
+
+:::
+
+::: {.proposition #prop:antibicanonical-curve title="Invariants of an antibicanonical curve"}
+
+Let $S$ be a @{term:def:coble-surface} of K3 type with $K_S^2 = -1$, and let $C\in\abs{-2K_S}$ be an integral curve.
+Then $C$ is a smooth rational curve and $C^2 = -4$.
+
+:::
+
+::: {.proof proves="prop:antibicanonical-curve"}
+
+By [@Har77, V Ex. 1.3(a)], $2p_a(C) - 2 = C\cdot(C + K_S)$.
+With $C \sim -2K_S$ this gives
+$$
+p_{a}(C)=1+\frac{1}{2}\qty{ C^{2}+C \cdot K_{S} } = 1 + \frac12\qty{4K_S^2 - 2K_S^2} = 1+K_{S}^{2}=0
+.
+$$
+An integral @{term:def:projective-variety/projective} curve with $p_a = 0$ is [nonsingular]{.other-sense} and isomorphic to $\PP^1$ [@Har77, IV Ex. 1.8(b)].
+Finally $C^2 = 4K_S^2 = -4$.
+
+:::
+
+::: {.proposition #prop:coble-period-domain title="The period domain of Coble surfaces"}
+
+Let $C\iscontainedin\PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} plane sextic with ten nodes $p_1, \ldots, p_{10}$, let $S$ be the blowup of $\PP^2$ at $p_1, \ldots, p_{10}$, and let $X$ be the double cover of $S$ branched along the @{term:def:strict-transform/proper-transform} of $C$.
+Let $E_0$ be the @{term:def:pullback-of-divisor/pullback} to $X$ of a line in $\PP^2$, and let $E_1, \ldots, E_{10}$ be the @{term:def:codomain-of-a-map/inverse-images} in $X$ of the exceptional curves over $p_1, \ldots, p_{10}$.
+
+1. $X$ is a @{term:def:k3-surface/k3-surface}, and the classes $e_0, e_1, \ldots, e_{10}$ of $E_0, E_1, \ldots, E_{10}$ span a sublattice of $\Pic(X)$ isometric to
+$$
+S_\Co \definedas \generators{2}\oplus \generators{-2}^{10} = \latI_{1, 10}(2) = (11, 11, 1)_1 \cong \generators{-2} \oplus E_{10}(2)
+.
+$$
+The @{term:def:lattice/lattice} $S_\Co$ is $2$-elementary of @{term:def:signature} $(1, 10)$ with $A_{S_\Co}\cong(\bZ/2\bZ)^{11}$ [@DK13, §3].
+2. The @{term:def:orthogonal-complement/orthogonal-complement} of this sublattice in $H^2(X,\ZZ)\cong\lkt$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2, 9)$ with discriminant form $-q_{S_\Co}$ [@DK13, §3; @Nik80, Cor. 1.6.2]. Its @{term:def:isomorphism-of-objects/isomorphism} class is determined by $-q_{S_\Co}$ [@DK13, §3; @Nik80, Thm. 3.6.2], so
+$$
+T_\Co \definedas S_\Co^{\perp \lkt} = (11, 11, 1)_2 \cong \generators{2} \oplus E_{10}(2)
+.
+$$
+:::
+
+::: {.proof proves="prop:coble-period-domain"}
+The @{term:def:strict-transform/proper-transform} of the sextic is a smooth rational member of $\abs{-2K_S}$.
+There is no cubic through the ten nodes by Bézout, and the negative square of the @{term:def:strict-transform} makes it the unique anti-bicanonical member.
+Thus @prop:coble-canonical-cover gives the @{term:def:k3-surface/k3-surface}.
+@{term:def:pullback-of-divisor/initial-pullback} doubles the diagonal intersection matrix of the line and the ten exceptional classes, so the @{term:def:metric-dual/discriminant-group} and @{term:def:signature} follow immediately.
+Before scaling, the @{term:def:characteristic-vector} $K_S$ has square $-1$ and @{term:def:lattice-split/splits} off with @{term:def:even-lattice/even} unimodular complement $E_{10}$.
+
+The invariant integral @{term:def:lattice/lattice} of this @{term:def:endomorphism-monoid/involution} is @{term:def:saturation/primitive}.
+It is algebraic since the holomorphic two-form is anti-invariant.
+Its one fixed rational curve gives $r=a=11$ by @prop:nikulin-fixed-locus.
+It contains $S_\Co$ of the same @{term:def:rank-of-free-module/rank} and discriminant order, so equality holds.
+Its perpendicular thus has opposite discriminant form by [@Nik80, Corollary 1.6.2].
+The @{term:def:signature} is $(2,9)$ and the parity invariant is one.
+The @{term:def:definiteness/indefinite} $2$-elementary classification [@Nik80, Theorem 3.6.2] identifies it with $\generators{2}\oplus E_{10}(2)$, which has exactly these invariants.
+:::
+
 ::: {.example #ex:explicit-ten-nodal-sextic title="An explicit ten-nodal sextic and its K3 cover"}
 
 Over $\CC$, consider the @{term:def:codomain-of-a-map/image} of $\PP^1$ under the degree-six forms
@@ -353,59 +440,6 @@ Conversely, for any family in the specified @{term:def:locally-closed-subset/loc
 :::
 
 For [comparison]{.other-sense}, [@Lan26, Theorems 1.1 and 4.3] proves the @{term:def:locally-closed-subset/locally-closed} embedding for smooth plane curves of every @{term:def:degree-of-plane-pencil/degree} at least four. His smoothness hypothesis does not directly cover integral @{term:def:nodal-curve/nodal} sextics; the preceding argument gives the @{term:def:nodal-curve/nodal} degree-six statement using the [canonical]{.other-sense} syzygies rather than a uniqueness theorem for linear series on smooth curves. The @{term:def:nodal-curve/nodal} @{term:def:codomain-of-a-map/image} is smooth of dimension $19$, since the integral at-worst-nodal locus is open in the @{term:def:projective-morphism-of-schemes} $\PP^{27}$ of sextic equations and the smooth @{term:def:group/group} $\mathrm{PGL}_3$ has dimension eight. For a fixed number of nodes one can restrict to the corresponding scheme-theoretic equisingular stratum; over nonreduced @{term:def:base-scheme/bases} the number of geometric nodes alone is not a simultaneous-normalization condition (the local family $xy=\epsilon$ over $\CC[\epsilon]/(\epsilon^2)$ has a @{term:def:nodal-curve/nodal} @{term:def:base-scheme/geometric-fibre} but a nonzero smoothing parameter).
-
-::: {.proposition #prop:coble-canonical-class title="Canonical class of the blowup of the ten nodes"}
-
-Let $W\subset \PP^2$ be an @{term:def:irreducible-closed-subset/irreducible} sextic whose singular points are exactly ten $A_1$ singularities $p_1, \ldots, p_{10}$.
-Let $\pi\colon S\to\PP^2$ be the blowup of $p_1, \ldots, p_{10}$, with geometric @{term:def:based-module} $e_0, \ldots, e_{10}$ as in @prop:blowup-geometric-basis, and let $C$ be the @{term:def:strict-transform/proper-transform} of $W$.
-Then
-$$
-K_S = -3e_0 + \Sum_{k=1}^{10} e_k,
-\qquad
-K_S^2 = -1,
-\qquad
-C \sim 6e_0 - 2\Sum_{k=1}^{10} e_k = -2K_S
-.
-$$
-The surface $S$ is a @{term:def:coble-surface} (see [@DK13, §3]).
-Coble studied the sets of ten nodes of rational sextics in [@Cob19].
-
-:::
-
-::: {.proof proves="prop:coble-canonical-class"}
-
-The formula for $K_S$ is @prop:blowup-geometric-basis (2).
-By @prop:blowup-geometric-basis (1),
-$$
-K_S^2 = 9e_0^2 + \Sum_{k=1}^{10} e_k^2 = 9 - 10 = -1
-.
-$$
-An $A_1$ singularity of a plane curve is a double point, so $W$ has multiplicity $2$ at each $p_k$.
-The points $p_k$ are distinct points of $\PP^2$, so each blowup is an @{term:def:isomorphism-of-objects/isomorphism} near the other points, and the @{term:def:strict-transform/proper-transform} of $W$ still has multiplicity $2$ at each point blown up later.
-By [@Har77, V.3.6], the @{term:def:pullback-square} of a curve under the blowup of a point of multiplicity $r$ on it is its @{term:def:strict-transform/proper-transform} plus $r$ times the exceptional curve.
-Applied ten times, with $W\sim 6h$ for the class $h$ of a line [@Har77, II.6.4], this gives $6e_0 = C + 2\Sum_{k=1}^{10} e_k$ in $\Pic(S)$, so $C \sim 6e_0 - 2\Sum_k e_k = -2K_S$.
-
-:::
-
-::: {.proposition #prop:antibicanonical-curve title="Invariants of an antibicanonical curve"}
-
-Let $S$ be a @{term:def:coble-surface} of K3 type with $K_S^2 = -1$, and let $C\in\abs{-2K_S}$ be an integral curve.
-Then $C$ is a smooth rational curve and $C^2 = -4$.
-
-:::
-
-::: {.proof proves="prop:antibicanonical-curve"}
-
-By [@Har77, V Ex. 1.3(a)], $2p_a(C) - 2 = C\cdot(C + K_S)$.
-With $C \sim -2K_S$ this gives
-$$
-p_{a}(C)=1+\frac{1}{2}\qty{ C^{2}+C \cdot K_{S} } = 1 + \frac12\qty{4K_S^2 - 2K_S^2} = 1+K_{S}^{2}=0
-.
-$$
-An integral @{term:def:projective-variety/projective} curve with $p_a = 0$ is [nonsingular]{.other-sense} and isomorphic to $\PP^1$ [@Har77, IV Ex. 1.8(b)].
-Finally $C^2 = 4K_S^2 = -4$.
-
-:::
 
 ## The configuration constraint on the ten nodes
 
