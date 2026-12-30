@@ -67,7 +67,7 @@ $$
 $$
 as the invariant $a = 10$ of $T_\En = (12,10,0)_2$ requires.
 
-*Step 1: the discriminant form of $T_\Co$, and its @{term:def:two-elementary-isotropic-types/characteristic} class.* On the @{term:def:orthogonal-sum/orthogonal} decomposition $A_{T_\Co} = \generators{h/2}\perp A_{U(2)}\perp A_{E_8(2)}$, which is @{term:def:orthogonal-complement/orthogonal} because $T_\Co = \generators{h}\perp E_{10}(2)$ is, the values of $q$ are these:
+*Step 1.* We compute the discriminant form of $T_\Co$ and its @{term:def:two-elementary-isotropic-types/characteristic} class. On the @{term:def:orthogonal-sum/orthogonal} decomposition $A_{T_\Co} = \generators{h/2}\perp A_{U(2)}\perp A_{E_8(2)}$, which is @{term:def:orthogonal-complement/orthogonal} because $T_\Co = \generators{h}\perp E_{10}(2)$ is, the values of $q$ are these:
 
 - $q(h/2) = h^2/4 = 1/2$, and $b(h/2,h/2) = 1/2$;
 - on $A_{U(2)}$, with the classes of $e'/2$ and $f'/2$ for the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} $e',f'$ of $U(2)$, $(e',f') = 2$: $q(e'/2) = q(f'/2) = 0$ and $q((e'+f')/2) = (e'+f')^2/4 = 1$, so the three nonzero classes have $q$-values $0,0,1$, all integers, and $q\bmod1$ vanishes on this block;

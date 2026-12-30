@@ -89,9 +89,9 @@ $$
 
 In $\ten$ the pairings of $e'$ with $f'$ and of
 $2e+2f+\alpha_1+\alpha_2$ with $e$ are both two.
-All pairings of either vector with $\ten$ are even, since
-$U(2)\oplus E_8(2)$ has form divisible by two and the $U$ coordinates
-are both even.
+All pairings of either vector with $\ten$ belong to $2\bZ$, since
+$U(2)\oplus E_8(2)$ has form divisible by two and both $U$ coordinates
+are multiples of two.
 
 In $\tdp$ the @{term:def:codomain-of-a-map/image} of $v_0$ is $e'\in U(2)$ and $e'f' = 2$, so $\divisibility_{\tdp}(v_0) = 2$. Since $v_1\alpha_3 = 1$, $\divisibility_{\tdp}(v_1) = 1$.
 :::
