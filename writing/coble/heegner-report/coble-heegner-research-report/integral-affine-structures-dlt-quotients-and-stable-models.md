@@ -376,7 +376,7 @@ At a fixed point, branch preservation and invariance of the parameter give equiv
 $$
 \iota(x,y,z)=(-x,y,z),\qquad q(x,y,z)=(x^2,y,z),
 $$
-and central equation $t=y$ or $t=yz$. A fixed triple point would require three preserved branch characters with product $1$, contradicting the unique negative eigenvalue. Thus the quotient is smooth along the fixed locus and its central branches are SNC there; elsewhere the quotient is étale. Condition (A) prevents self-identification of meeting central components. Every lc centre is the @{term:def:codomain-of-a-map/image} of a central stratum, and its generic point avoids the [horizontal]{.other-sense} boundary. It therefore meets the SNC locus. The lc-centre criterion for dlt proves the assertion [@dFKX17, §1, item 6].
+and central equation $t=y$ or $t=yz$. A fixed triple point would require three preserved branch characters with product $1$, contradicting the unique negative eigenvalue. Thus the quotient is smooth along the fixed locus and its central branches are SNC there; elsewhere the quotient is étale. Condition (A) prevents self-identification of meeting central components. Every lc centre is the @{term:def:codomain-of-a-map/image} of a central stratum, and its generic point avoids the [horizontal]{.other-sense} boundary. It therefore meets the SNC locus. The lc-centre criterion for dlt proves the assertion [@dFKX17, §1, Notation 6, definition of dlt].
 :::
 
 ::: {.example #ex:free-quotient-nonnormal-component title="A free quotient with a nonnormal central component"}
