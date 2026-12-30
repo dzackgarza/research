@@ -315,7 +315,7 @@ def test_the_lemma_is_proved_from_the_published_sources():
     assert "AET23, §5C, printed p. 29; Fig. 1, printed p. 22" in block
     assert "mirror of a root other than $t^\\perp$" in block
     assert "@prop:semifan-coarsening-extension" in block
-    assert "::: {.proof}" in block
+    assert '::: {.proof proves="lem:rcop-refinement-criterion"' in page
 
 
 def test_the_two_questions_are_reduced_to_one_inventory():

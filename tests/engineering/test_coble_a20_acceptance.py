@@ -40,6 +40,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+from book_pages import proof_text
+
 ROOT = Path(__file__).resolve().parents[2]
 REPORTS = ROOT / "computations/reports"
 
@@ -198,7 +200,7 @@ def test_item1b_block_compatibility_is_neither_vacuous_nor_automatic():
     lemma = _block(page, '{.lemma #lem:coble-discriminant-blocks')
     assert "if $A'$ is a second form of the shapes above with the same two summands" in lemma
     assert "then there is an anti-isometry $A\\too A'$ with $\\gamma(A_{U(2)}) = A_{U(2)}$, and one without that property." in lemma
-    proof = _block(page, "::: {.proof}\n\nWrite $H = A_{U(2)}$")
+    proof = proof_text(page, "lem:coble-discriminant-blocks")
     assert "(5) The map that is the identity on each of the two summands" in proof
     assert "where $q = -q$" in proof
 
@@ -305,8 +307,7 @@ def test_item1c_the_block_test_is_in_the_record_and_the_transcript_decides_it():
     """
     page = _text(PAGE)
     prop = _block(page, "{.proposition #prop:coble-block-compatibility")
-    assert "\\gamma_\\Co(A_{U(2)}) = A_{U(2)}" in _block(
-        page, "{.proof}\n\nThe test is `computations/reports/coble_a21-ambient-extension.py`")
+    assert "\\gamma_\\Co(A_{U(2)}) = A_{U(2)}" in proof_text(page, "prop:coble-block-compatibility")
     assert "not block-compatible" not in prop
 
     cor = _block(page, "{.corollary #cor:gamma-hdg-is-congruence")
@@ -387,7 +388,7 @@ def test_item2b_the_direct_group_equals_the_heegner_one():
     assert "\\Gamma^{\\mathrm{dir}}_{\\Co,2} = \\Gamma^{\\mathrm{Hdg}}_{\\Co,2}" in prop
     assert "@thm:chamber-pinned-by-labels" in prop  # the chamber is in the datum, and redundant
 
-    proof = _block(page, "{.proof}\n\n*The $S$-side of the centralizer.*")
+    proof = proof_text(page, "prop:direct-eq-heegner")
     assert "part 7 of `computations/reports/coble_a21-ambient-extension.py`" in proof
     assert "\\alpha^{\\perp}\\cap S_\\Co = S_\\En" in proof
     assert "@prop:gamma-co-heegner-strict" in proof
@@ -436,7 +437,7 @@ def test_item2b_the_chamber_subscript_stands_and_is_preserved():
     subscript-free variant is what the review rejected.
     """
     page = _text(PAGE)
-    proof = page[page.index("::: {.proof}", page.index("{.proposition #prop:direct-eq-heegner")):]
+    proof = proof_text(page, "prop:direct-eq-heegner")
     chamber = proof[proof.index("*The chamber.*"):]
     assert "carries the subscript $\\mcc$" in chamber
     assert "every element of the centralizer preserves it" in chamber
@@ -463,7 +464,7 @@ def test_item2b_the_theorem_has_its_three_parts_and_its_scope():
     assert "x\\cdot\\delta>0 \\ \\text{for every}\\ \\delta\\in\\Delta_b" in thm
     assert "\\psi(\\Delta_b) = \\Delta_b" in thm and "\\psi(\\mcc_b) = \\mcc_b" in thm
     assert "Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha,\\mcc} = Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha}" in thm
-    proof = _block(page, "{.proof}\n\n*The classes of square $-2$.*")
+    proof = proof_text(page, "thm:chamber-pinned-by-labels")
     assert "Riemann–Roch" in proof
     assert "h^0(\\delta)+h^0(-\\delta) = 1+h^1(\\delta)\\ge1" in proof
     assert "@lem:face-at-H, part 2" in proof
@@ -492,7 +493,7 @@ def test_item3_geometric_entry_is_decided_by_the_direct_period_theorems():
     assert "no period of the construction lies on a wall" in b24
     assert "the reading of B2.4 that identifies it with the complement of the whole divisorial locus" in b24
     assert "is **false**" in b24
-    b24_proof = _block(report, "{.proof}\n\n*The image.*")
+    b24_proof = proof_text(report, "thm:B24")
     assert "smwo_direct-period.md" in b24_proof
     assert "decided member by member rather than by a dominance argument" in b24_proof
     assert "121" in b24_proof
@@ -502,7 +503,7 @@ def test_item3_geometric_entry_is_decided_by_the_direct_period_theorems():
     assert "@thm:no-loop-carries-the-sign" in b25 and "@thm:sign-is-isotropy" in b25
     assert "if the $\\{\\pm1\\}$-cover of the period image is nontrivial" in b25
     assert "if it splits" in b25
-    b25_proof = _block(report, "{.proof}\n\n*The two groups.*")
+    b25_proof = proof_text(report, "thm:B25")
     assert "\\Gamma_{\\mathrm{lab}} = \\Gamma^{\\mathrm{dir}}_{\\Co,2}" in b25_proof
     assert "@lem:chamber-from-marked-period the marked moduli injects" in b25_proof
     assert "the complement of a locally finite union of proper closed analytic subsets" in b25_proof
@@ -623,7 +624,7 @@ def test_absorbed_pair_is_formulated_now_and_decided():
     assert "@prop:direct-eq-heegner" in cor
     assert "@cor:four-groups-decided" in cor
     assert "@thm:no-loop-carries-the-sign" in cor
-    proof = _block(report, "{.proof}\n\n(1) is @thm:sign-is-isotropy")
+    proof = proof_text(report, "cor:g3-g4-decided")
     assert r"s_\zeta\notin\Orth^+(T_\Co)" in proof
     assert r"-\id_{T_\Co}" in proof
     # the two entries are named on a page now, which is what the pair was waiting for
@@ -1234,7 +1235,7 @@ def test_absorbed_ri_unrestricted_form_is_false():
     assert "s_g\\in\\ker\\rho_{T_\\Co}" in prop
     assert "s_g\\notin\\Orth^+(T_\\Co)" in prop
     assert "\\ker\\rho_{T_\\Co}\\neq W(T_\\Co)" in prop
-    proof = _block(page, "{.proof}\n\n(1) $g^2 = 2$")
+    proof = proof_text(page, "prop:kernel-exceeds-short-roots")
     assert "2T_\\Co" in proof
     assert "\\rho_{T_\\Co}(h) = \\id$ means $h\\equiv\\id\\bmod 2" in proof
     assert "maximal positive definite $2$-plane" in proof
@@ -1336,14 +1337,14 @@ def test_item3_the_chamber_step_is_proved_against_its_counterexample():
     lem = _block(report, "{.lemma #lem:chamber-from-marked-period")
     assert "whose periods agree as points of $\\bD(T_\\Co)$" in lem
     assert "their chambers" in lem
-    lem_proof = _block(report, "{.proof}\n\nThe transition isometry $g = ")
+    lem_proof = proof_text(report, "lem:chamber-from-marked-period")
     assert "strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1]" in lem_proof
     assert "2H_b-" in lem_proof
     assert "@thm:chamber-clause-fails" in lem_proof
     assert "not of the labels alone" in lem_proof
     b25 = _block(report, "{.theorem #prob:B25")
     assert "@lem:chamber-from-marked-period" in b25
-    b25_proof = _block(report, "{.proof}\n\n*The two groups.*")
+    b25_proof = proof_text(report, "thm:B25")
     assert "@lem:chamber-from-marked-period the marked moduli injects" in b25_proof
     assert "the period map is injective on marked isomorphism classes" not in b25_proof
 

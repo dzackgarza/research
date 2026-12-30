@@ -21,6 +21,8 @@ remains on either D2a page.
 from __future__ import annotations
 
 import pathlib
+
+from book_pages import proof_text
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -56,10 +58,7 @@ def test_the_lemma_is_a_proved_statement_with_a_numbered_source():
 def test_the_lemma_checks_the_hypotheses_of_the_citation():
     text = MC.read_text(encoding="utf-8")
     assert "#" + LEMMA in text, "the lemma is not on the page"
-    start = text.index("#" + LEMMA)
-    proof = text[start:]
-    proof = proof[proof.index("::: {.proof}"):]
-    proof = proof[:proof.index("\n:::", proof.index("::: {.proof}") + 10)]
+    proof = proof_text(text, LEMMA)
     # exactly the hypotheses the book already establishes for the fibres
     assert "@lem:d2-unpolarised-family(1)" in proof
     assert "K3" in proof

@@ -54,7 +54,7 @@ def test_a1_the_conjecture_is_gone_and_a_theorem_stands_in_its_place():
     text = page()
     assert "conj:coble-zero-cusp-sterk-two" not in text, "the open form is still on the page"
     assert re.search(r"::: \{\.theorem #thm:coble-zero-cusp-sterk-two", text)
-    assert "::: {.proof}" in text
+    assert '::: {.proof proves="thm:coble-zero-cusp-sterk-two"' in text
 
 
 def test_a1_the_page_states_both_halves_of_the_settlement():

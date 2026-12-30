@@ -38,7 +38,7 @@ An **apple** is a **round fruit**.
 Every apple (@def:a) is round [@Smith20, Thm. 2].
 :::
 
-::: {.proof}
+::: {.proof proves="lem:b"}
 ```
 ::: not a fence inside code
 ```
@@ -82,6 +82,16 @@ def test_list_gives_each_block_its_line(tmp_path):
 
 def test_list_filters_unproved_theorem_like_blocks(tmp_path):
     assert query(tmp_path, "list", "--unproved", "--ids").split() == ["thm:c"]
+
+
+def test_show_and_where_resolve_a_proof_by_id_in_another_chapter(tmp_path):
+    first = ONE.replace('proves="lem:b"', 'proves="thm:c"')
+    assert query(tmp_path, "list", "--unproved", "--ids", one=first).split() == ["lem:b"]
+    assert query(tmp_path, "show", "thm:c", one=first).strip() == (
+        "== two.md:3\n" + TWO.split("\n\n")[1] + "\n\n== one.md:13\n" +
+        first[first.index("::: {.proof"):].strip())
+    refs = json.loads(query(tmp_path, "where", "def:a", "--json", one=first))
+    assert [(r["block"], r["part"]) for r in refs] == [("lem:b", "statement"), ("thm:c", "proof")]
 
 
 def test_show_prints_statement_and_proof(tmp_path):
@@ -132,7 +142,7 @@ A round apple is an apple (@def:a) of round shape.
 :::
 """
     first = TWO.replace("By @lem:b, trees bear apples.", "Trees bear round apples (@def:round).")
-    first = first.replace("::: {.remark", "::: {.proof}\nApply @lem:b.\n:::\n\n::: {.remark")
+    first = first.replace("::: {.remark", '::: {.proof proves="thm:c"}\nApply @lem:b.\n:::\n\n::: {.remark')
 
     def catalogue(*args):
         return json.loads(query(tmp_path, "catalogue", "--json", *args, one=first + definitions, two=ONE))
@@ -165,7 +175,7 @@ def test_proof_needs_its_own_explicit_prerequisite(tmp_path):
 Fix a @term:def:a/round-fruit.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:c"}
 Every round fruit has the stated property by @lem:b.
 :::
 """

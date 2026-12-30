@@ -18,7 +18,6 @@ PASSAGES = re.compile(r'<span class="literature-passage-links">.*?</span>', re.D
 class Element:
     tag: str
     scope: tuple[str, str] | None
-    previous_block: str | None = None
     works: list[str] | None = None
     biblioref: str | None = None
     enclosing_links: list[str] | None = None
@@ -45,11 +44,11 @@ class Chapter(HTMLParser):
         scope = parent.scope
         classes = (attrs.get("class") or "").split()
         block = attrs.get("id")
-        if block in self.blocks:
+        if tag == "div" and "proof" in classes:
+            target = attrs.get("data-proves")
+            scope = (target, "proof") if target in self.blocks else None
+        elif block in self.blocks:
             scope = block, "statement"
-        elif tag == "div" and "proof" in classes:
-            scope = (parent.previous_block, "proof") if parent.previous_block else None
-        parent.previous_block = block if block in self.blocks else None
         if tag in VOID:
             return
         element = Element(tag, scope)

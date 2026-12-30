@@ -8,7 +8,7 @@
 The graph is a `networkx.DiGraph`. Its nodes are the numbered blocks (theorem,
 lemma, definition, ... -- the classes `custom-numbered-blocks` lists in
 `_quarto.yml`), keyed by their ids. An edge `a -> b` says that `a` uses `b`: the
-statement of `a`, or the proof that follows it, cites `b` as `@b`, `[@b]` or
+statement of `a`, or a proof linked to `a`, cites `b` as `@b`, `[@b]` or
 `[-@b]`. The references are the whole dependency record, so a block that uses a
 result without citing it is an authoring defect and the graph cannot see it.
 
@@ -20,8 +20,8 @@ names no result: it says where something comes from or summarizes the work, so i
 no node and no edge. Results of other works have no outgoing edges, so every chain of
 uses ends at a definition, an uncited block or the literature.
 
-A `::: {.proof}` div proves the numbered block that immediately precedes it in
-the same enclosing block list. Edge attributes `statement` and `proof` record
+A `::: {.proof proves="lem:example"}` div names its statement by ID anywhere
+in the book. Edge attributes `statement` and `proof` record
 which part of `a` cites `b`. `relation` is `uses` when both blocks belong to the
 logical development (LOGICAL below) and `mentions` when either is commentary.
 
@@ -33,7 +33,7 @@ mathematical prerequisites.
 Findings, each one a defect in the book:
   - a reference to a theorem-family id that no block defines;
   - a cycle of `uses` edges (circular definitions or proofs);
-  - a proof with no numbered block immediately before it;
+  - a proof without a unique theorem-like target;
   - an id that two blocks define;
   - a numbered block with no id (it is a node, keyed `<chapter>#<position>`, but
     nothing can cite it);
@@ -66,6 +66,7 @@ import argparse
 import dataclasses
 import json
 import re
+import shlex
 import sys
 from dataclasses import dataclass
 from enum import StrEnum
@@ -169,6 +170,7 @@ class Kind(StrEnum):
     DANGLING = "dangling"
     CYCLE = "cycle"
     ORPHAN_PROOF = "orphan-proof"
+    PROOF_TARGET_KIND = "proof-target-kind"
     DUPLICATE_ID = "duplicate-id"
     MISSING_ID = "missing-id"
     MISSING_DEFINES = "missing-defines"
@@ -200,7 +202,7 @@ class Kind(StrEnum):
 
 POLICY_CODE = {
     Kind.DANGLING: "XREF-1", Kind.CYCLE: "SEC-6", Kind.ORPHAN_PROOF: "SEC-6",
-    Kind.DUPLICATE_ID: "DEF-4", Kind.MISSING_ID: "DEF-4",
+    Kind.PROOF_TARGET_KIND: "SEC-2", Kind.DUPLICATE_ID: "DEF-4", Kind.MISSING_ID: "DEF-4",
     Kind.MISSING_DEFINES: "DEF-26", Kind.UNCITED_TERM: "XREF-5",
     Kind.INVALID_TERM_REFERENCE: "XREF-5", Kind.PARSE_WARNING: "DEF-4",
     Kind.UNLOCATED_CITATION: "CITE-4", Kind.BLOCK_SYNTAX: "DEF-4",
@@ -222,7 +224,8 @@ POLICY_CODE = {
 REMEDIATION = {
     Kind.DANGLING: "Find the actual prerequisite in the book and cite its registered @family:key; if it does not exist, establish the required result or cite the exact result in the literature. Do not invent an ID.",
     Kind.CYCLE: "Break the displayed circular dependency by establishing the prerequisites independently. Reorder the resulting acyclic development; merely deleting a necessary reference does not prove anything.",
-    Kind.ORPHAN_PROOF: "Attach the argument in a ::: {.proof} fenced div immediately after the numbered statement it proves, at the same nesting level.",
+    Kind.ORPHAN_PROOF: 'Give the proof a unique target, e.g. ::: {.proof proves="lem:descriptive-key"}.',
+    Kind.PROOF_TARGET_KIND: "State the claim in a theorem-like div with its own ID and link the proof to that ID.",
     Kind.DUPLICATE_ID: "Give genuinely distinct blocks distinct stable IDs and update their references; consolidate duplicate definitions or results at their single owner.",
     Kind.MISSING_ID: 'Give the numbered block its typed ID, e.g. ::: {.lemma #lem:descriptive-key title="Mathematical subject"}; use the prefix for its actual class.',
     Kind.MISSING_DEFINES: 'Declare the actual vocabulary on the defining block with defines="term; plural|terms"; use @term:<block-id> in the defining occurrence and @term:<block-id>/plural for the plural.',
@@ -238,9 +241,9 @@ REMEDIATION = {
     Kind.MISSING_TERM_INTRODUCTION: 'Use the actual semantic term reference in the defining sentence. The defining block declares defines="term; plural|terms"; select the first form with @term:<block-id> or a named form with /plural.',
     Kind.UNADDRESSABLE_FORM: "Declare the display with a distinct selector, e.g. name|display, in the existing defines= attribute and cite @term:<block-id>/name; do not change the mathematical wording merely to make a selector.",
     Kind.UNDUE_EMPHASIS: "Remove manual bold emphasis; for a defined term use its semantic citation. A run-in case label has the form **Case 1.** at the beginning of a paragraph or list item.",
-    Kind.MISSING_PROOF: "Supply the mathematical argument in a ::: {.proof} fenced div immediately following this statement, then close it with :::. Establish the stated claim under its hypotheses, not merely a proof-shaped placeholder.",
+    Kind.MISSING_PROOF: 'Link the argument to this statement with ::: {.proof proves="<statement-id>"}.',
     Kind.FORWARD_DEPENDENCY: "Establish the cited prerequisite before this consumer in book.chapters order (and before it within a chapter). If the reference is not a mathematical dependency, correct its placement or the argument; do not remove a necessary dependency.",
-    Kind.INLINE_UNIT: 'Put the actual claim or example in a numbered div, e.g. ::: {.remark #rmk:subject title="Mathematical subject"} ... :::, rather than a prose label. A proof uses ::: {.proof} immediately after its statement.',
+    Kind.INLINE_UNIT: 'Put the claim or example in its own numbered div. Give a claim needing proof a theorem-like class and ID.',
     Kind.AUDIT_METADATA: "Move contributor audit status, internal workflow notes, or provenance bookkeeping to the repository's non-manuscript metadata; express mathematical dependencies with stable citations.",
     Kind.POSITIONAL_REFERENCE: "Replace the positional description with the actual object's or result's name and its stable @family:key or @sec-key reference; use @term:<definition-id> for defined terminology.",
     Kind.MANUAL_DELIMITER: r"Use the corresponding semantic delimiter macro from pandoc-config, e.g. \qty{x} for parentheses or \abs{x} for magnitude, instead of manual \left/\right or \bigl/\bigr sizing. Preserve the intended mathematical delimiters.",
@@ -259,7 +262,7 @@ class Finding:
     """One defect: its kind, the chapter it is in, the block ids it concerns, a detail.
 
     kind is one of "dangling" (blocks = [citing block, missing id]), "cycle" (the
-    blocks of the cycle, in order), "orphan-proof" (no blocks), "duplicate-id"
+    blocks of the cycle, in order), "orphan-proof" (the requested ID, if any), "duplicate-id"
     ([id]), "missing-id" ([the node key `<chapter>#<position>`]), "uncited-term"
     ([using block, defining blocks ...]; detail = the term), "parse-warning" (no
     blocks; detail = pandoc's warning, such as an unclosed div, after which the
@@ -278,6 +281,11 @@ class Finding:
 
     def remediation(self, graph: nx.DiGraph) -> str:
         instruction = REMEDIATION[self.kind]
+        if self.kind == Kind.MISSING_PROOF:
+            ident, = self.blocks
+            if "#" in ident:
+                return "Give the statement a semantic ID before linking its proof."
+            return instruction.replace("<statement-id>", ident)
         if self.kind == Kind.UNCITED_TERM:
             choices = []
             for owner in self.blocks[1:]:
@@ -310,6 +318,12 @@ class Finding:
 
 def theorem_prefixes(project: Path) -> set[str]:
     return set(PREFIX_CLASS)
+
+
+def proof_target(attributes: str) -> str:
+    """Read the Pandoc proves attribute in the line-oriented source tools."""
+    return next((item.removeprefix("proves=") for item in shlex.split(attributes)
+                 if item.startswith("proves=")), "")
 
 
 @dataclass(frozen=True)
@@ -585,7 +599,9 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
     graph = nx.DiGraph()
     findings: list[Finding] = []
     citations: list[tuple[str, str, str, str, str, str]] = []
-    prose: dict[tuple[str, str], Contents] = {}
+    prose: dict[tuple[str, str, str], Contents] = {}
+    proofs: list[tuple[str, str, Contents]] = []
+    duplicates: set[str] = set()
     definers: dict[str, set[str]] = {}
     registry = Registry()
 
@@ -600,7 +616,6 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
 
         def visit_list(blocks: list[pf.Element], in_environment: bool = False) -> None:
             nonlocal position
-            previous: str | None = None
             for block in blocks:
                 kinds = set(block.classes) & block_classes if isinstance(block, pf.Div) else set()
                 if isinstance(block, pf.Div) and kinds:
@@ -611,6 +626,7 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
                         ident = f"{chapter}#{position}"
                         findings.append(Finding(Kind.MISSING_ID, chapter, (ident,)))
                     if ident in graph:
+                        duplicates.add(ident)
                         findings.append(Finding(Kind.DUPLICATE_ID, chapter, (ident,)))
                     graph.add_node(
                         ident,
@@ -624,7 +640,7 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
                     found = contents(block, block_classes)
                     for (cited, locator), lead in zip(found.cited, found.leading_text, strict=True):
                         citations.append((chapter, ident, cited, locator, "statement", lead))
-                    prose[ident, "statement"] = found
+                    prose[chapter, ident, "statement"] = found
                     if graph.nodes[ident]["kind"] in DEFINING:
                         terms = defined_terms(block.attributes.get("defines", ""))
                         graph.nodes[ident]["defines"] = "; ".join(terms)
@@ -638,27 +654,37 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
                         for term in terms:
                             if "$" not in term and re.search(r"[a-z]{3}", term):
                                 definers.setdefault(term.lower(), set()).add(ident)
-                    previous = ident
                 elif isinstance(block, pf.Div) and "proof" in block.classes:
-                    if previous is None:
-                        findings.append(Finding(Kind.ORPHAN_PROOF, chapter))
-                    else:
-                        graph.nodes[previous]["proved"] = True
-                        found = contents(block, block_classes)
-                        for (cited, locator), lead in zip(found.cited, found.leading_text, strict=True):
-                            citations.append((chapter, previous, cited, locator, "proof", lead))
-                        prose[previous, "proof"] = found
-                    previous = None
-                else:
-                    previous = None
-                    if not in_environment and isinstance(block, (pf.Para, pf.Plain)):
-                        passage = contents(block, block_classes)
-                        prose.setdefault((chapter, "prose"), Contents()).paragraphs.extend(passage.paragraphs)
+                    target = block.attributes.get("proves")
+                    if not target:
+                        excerpt = " ".join(pf.stringify(block).split())[:100]
+                        findings.append(Finding(Kind.ORPHAN_PROOF, chapter, (),
+                                                f"missing proves attribute ({excerpt})"))
+                    elif block.content:
+                        proofs.append((chapter, target, contents(block, block_classes)))
+                elif not in_environment and isinstance(block, (pf.Para, pf.Plain)):
+                    passage = contents(block, block_classes)
+                    prose.setdefault((chapter, chapter, "prose"), Contents()).paragraphs.extend(passage.paragraphs)
                 for sub in block_lists(block):
                     visit_list(sub, in_environment or bool(kinds)
                                or (isinstance(block, pf.Div) and "proof" in block.classes))
 
         visit_list(list(doc.content))
+
+    for chapter, target, argument in proofs:
+        if target not in graph or target in duplicates or "#" in target:
+            detail = "ambiguous proof target" if target in duplicates else "unknown proof target"
+            findings.append(Finding(Kind.ORPHAN_PROOF, chapter, (target,), detail))
+            continue
+        node = graph.nodes[target]
+        if node["kind"] not in PROVABLE:
+            findings.append(Finding(Kind.PROOF_TARGET_KIND, chapter, (target,),
+                                    f"proof targets a {node['kind']}"))
+            continue
+        node["proved"] = True
+        for (cited, locator), lead in zip(argument.cited, argument.leading_text, strict=True):
+            citations.append((chapter, target, cited, locator, "proof", lead))
+        prose.setdefault((chapter, target, "proof"), Contents()).paragraphs.extend(argument.paragraphs)
 
     def add_edge(source: str, target: str, part: str) -> None:
         if target == source:
@@ -711,7 +737,7 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
         if len(component) > 1:
             cycle = [u for u, _ in nx.find_cycle(uses.subgraph(component))]
             findings.append(Finding(Kind.CYCLE, graph.nodes[cycle[0]]["chapter"], tuple(cycle)))
-    findings.extend(uncited_terms(graph, prose, definers))
+    findings.extend(uncited_terms(prose, definers))
     if lint:
         for key, entry in registry.export().items():
             owner = entry["owner"]
@@ -720,7 +746,7 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
         for ident, data in graph.nodes(data=True):
             if data["kind"] in PROVABLE and not data["proved"]:
                 findings.append(Finding(Kind.MISSING_PROOF, data["chapter"], (ident,),
-                                        "statement has no following proof"))
+                                        "statement has no linked proof"))
         for source, target, data in graph.edges(data=True):
             if (data["relation"] == "uses" and data["forward"]
                     and (data["proof"] or graph.nodes[target]["kind"] in DEFINING)):
@@ -730,7 +756,7 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
     return graph, findings
 
 
-def uncited_terms(graph: nx.DiGraph, prose: dict[tuple[str, str], Contents],
+def uncited_terms(prose: dict[tuple[str, str, str], Contents],
                   definers: dict[str, set[str]]) -> list[Finding]:
     """Locate raw lexical occurrences, including ones beside an ordinary block reference.
 
@@ -747,8 +773,7 @@ def uncited_terms(graph: nx.DiGraph, prose: dict[tuple[str, str], Contents],
     terms = sorted(definers, key=len, reverse=True)
     pattern = re.compile(r"(?<![\w-])(" + "|".join(map(re.escape, terms)) + r")(?:s|es)?(?![\w-])")
     out: list[Finding] = []
-    for (ident, part), found in prose.items():
-        chapter = ident if part == "prose" else graph.nodes[ident]["chapter"]
+    for (chapter, ident, part), found in prose.items():
         for number, (text, cited, excerpt) in enumerate(found.paragraphs, 1):
             for term in sorted({m.group(1) for m in pattern.finditer(text)}):
                 owners = definers[term]

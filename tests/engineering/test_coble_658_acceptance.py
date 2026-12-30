@@ -41,6 +41,8 @@ module imports nothing outside the standard library and needs no Sage.
 from __future__ import annotations
 
 import pathlib
+
+from book_pages import proof_text
 import re
 
 try:                                        # pytest marks the red item; standalone runs it as red
@@ -92,8 +94,7 @@ def test_the_sign_half_is_stated_in_the_spinor_kernel_and_not_in_SO():
     lemma = block(text, "lem:monodromy-is-spinor-positive")
     assert "\\Gamma_\\Co\\subseteq\\Orth^+(T_\\Co)=\\Theta_\\bR(T_\\Co)" in lemma
     assert "SO^+" not in lemma, "the lemma must not claim containment in SO: reflections are monodromy"
-    proof = text[text.index("#lem:monodromy-is-spinor-positive"):]
-    proof = proof[proof.index("::: {.proof}"):proof.index(":::", proof.index("::: {.proof}") + 10)]
+    proof = proof_text(text, "lem:monodromy-is-spinor-positive")
     assert "(-\\id)" in proof and "spinornorm_\\bR(-\\id_{T_\\Co}) = [(-1)^2] = [1]" in proof
 
 

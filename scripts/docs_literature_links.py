@@ -4,6 +4,7 @@ from __future__ import annotations
 from collections import defaultdict
 from html.parser import HTMLParser
 import json
+from pathlib import Path
 import re
 import subprocess
 from urllib.parse import quote, urljoin
@@ -74,7 +75,7 @@ def book_endpoints(graph, registry, site, config, revision):
                 "location": {"fragment": anchor}, "version": revision,
                 **({"title": title} if title else {}),
             }
-            paths[ident] = page
+            paths[chapter] = page
     if set(registry) != {end["location"]["fragment"] for end in endpoints.values()}:
         raise ValueError("The Quarto registry contains blocks absent from the dependency graph")
     return endpoints, paths
@@ -142,7 +143,8 @@ def publish(graph, citations, project, registry_file, out, cited_results, logica
                       "part": part, "occurrence": ordinal[source, part]}
         location = {"chapter": citation.chapter, "block": anchor, **occurrence}
         links = []
-        by_chapter[paths[source]].append({**location, "links": links})
+        by_chapter[paths.get(citation.chapter, str(Path(citation.chapter).with_suffix(".html")))].append(
+            {**location, "links": links})
         targets = targets_for(citation, cited_results)
         if not targets:
             findings.append({**location, "reason": "Citation supplies no identifiable result"})

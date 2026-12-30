@@ -14,6 +14,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import proof_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LA = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
 
@@ -36,10 +38,7 @@ def test_the_lemma_states_both_inclusions():
 def test_the_reverse_inclusion_uses_the_complement_of_the_other_divisors():
     text = LA.read_text(encoding="utf-8")
     assert "#" + LEMMA in text, "the lemma is not on the page"
-    start = text.index("#" + LEMMA)
-    proof = text[start:]
-    proof = proof[proof.index("::: {.proof}"):]
-    proof = proof[:proof.index("\n:::", 10)]
+    proof = proof_text(text, LEMMA)
     assert "closed analytic" in proof or "proper closed" in proof
     assert "simply connected" in proof or "connected" in proof
 

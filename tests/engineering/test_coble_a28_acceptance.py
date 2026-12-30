@@ -70,8 +70,7 @@ def test_a1_the_theorem_stands_with_its_proof() -> None:
     assert re.search(r"::: \{\.theorem #" + THEOREM + r"\b", text)
     body = block(text, THEOREM)
     assert "nine-node" in body and "no node is deleted" in body
-    after = text[text.index(f"#{THEOREM}"):]
-    assert "::: {.proof}" in after[:4000]
+    assert f'::: {{.proof proves="{THEOREM}"' in text
 
 
 def test_a1_the_page_no_longer_needs_the_lifting_theory_it_named() -> None:

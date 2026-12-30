@@ -46,7 +46,7 @@ USE = """\
 An @term:def:odd-lattice belongs to the indicated collection of @term:def:odd-lattice/plural.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:consumer"}
 Apply @term:def:group/group to @term:not:example-symbol.
 :::
 """

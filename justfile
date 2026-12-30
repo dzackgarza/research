@@ -121,7 +121,7 @@ book-graph ID DEPTH="2":
     just book graph '{{ID}}' --depth {{DEPTH}} --both | dot -Tsvg -o "$out"
     echo "$out"
 
-[doc("List theorems, lemmas, propositions, corollaries, observations and claims that have no proof after them")]
+[doc("List theorems, lemmas, propositions, corollaries, observations and claims without a proof linked by proves=ID")]
 book-unproved:
     @just book list --unproved
 

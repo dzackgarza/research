@@ -18,6 +18,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import proof_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LA = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
 
@@ -49,9 +51,7 @@ def test_the_lemma_says_why_the_reverse_is_out_of_reach():
 
 def test_the_forward_inclusion_cites_it():
     text = LA.read_text(encoding="utf-8")
-    proof = text[text.index("#thm:gamma-co-is-stable"):]
-    proof = proof[proof.index("::: {.proof}"):]
-    proof = proof[:proof.index("\n:::", 10)]
+    proof = proof_text(text, "thm:gamma-co-is-stable")
     assert "@" + LEMMA in proof, "clause 1 must cite the independent source"
 
 

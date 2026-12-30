@@ -23,6 +23,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import proof_text
+
 try:
     import pytest
 except ImportError:                         # pragma: no cover
@@ -50,7 +52,7 @@ def test_the_class_surjectivity_is_on_a_page():
     text = page.read_text(encoding="utf-8")
     assert "#prop:cusp-map-surjective-on-classes" in text
     start = text.index("#prop:cusp-map-surjective-on-classes")
-    block = text[start:text.index("\n:::", text.index("::: {.proof}", start))]
+    block = text[start:text.index("\n:::", start)] + "\n" + proof_text(text, "prop:cusp-map-surjective-on-classes")
     assert "the set of all $527$ nonzero isotropic classes of $A_{\\ten}$" in block
     assert "v\\mapsto[\\eta(v)/2]" in block
 

@@ -19,6 +19,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import proof_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 MC = ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md"
 
@@ -42,10 +44,7 @@ def test_the_lift_lemma_exists_with_the_two_clauses():
 def test_the_lift_uses_connectivity_and_not_a_constant_path():
     text = MC.read_text(encoding="utf-8")
     assert "#" + LEMMA in text, "the lift lemma is not on the page"
-    start = text.index("#" + LEMMA)
-    proof = text[start:]
-    proof = proof[proof.index("::: {.proof}"):]
-    proof = proof[:proof.index("\n:::", proof.index("::: {.proof}") + 10)]
+    proof = proof_text(text, LEMMA)
     assert "@lem:d2-incidence-connected" in proof, "the path must come from connectivity"
 
 
@@ -53,11 +52,7 @@ def test_no_constant_path_represents_a_nontrivial_label():
     text = MC.read_text(encoding="utf-8")
     assert "the constant path at $s$ representing" not in text
     # and the labelling lemma hands the path question to the lift lemma
-    head = text.index("::: {.lemma #lem:d2-labelling-cover")
-    after = text.index("\n::: ", head)
-    cover_proof = text[after:]
-    cover_proof = cover_proof[cover_proof.index("::: {.proof}"):]
-    cover_proof = cover_proof[:cover_proof.index("\n:::", 10)]
+    cover_proof = proof_text(text, "lem:d2-labelling-cover")
     assert "@" + LEMMA in cover_proof, "the labelling cover must cite the lift lemma"
 
 

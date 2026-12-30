@@ -19,6 +19,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import proof_text
+
 try:
     import pytest
 except ImportError:                         # pragma: no cover
@@ -47,7 +49,7 @@ def test_the_conditional_corollary_is_on_a_page():
     text = page.read_text(encoding="utf-8")
     assert "#cor:coble-lifting-under-conjecture" in text
     start = text.index("#cor:coble-lifting-under-conjecture")
-    block = text[start:text.index("\n:::", text.index("::: {.proof}", start))]
+    block = text[start:text.index("\n:::", start)] + "\n" + proof_text(text, "cor:coble-lifting-under-conjecture")
     assert "Assume @conj:gamma-co-stable" in block
     assert "in place of $\\widetilde\\Orth^+(T_\\Co)$" in block
 

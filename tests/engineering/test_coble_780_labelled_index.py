@@ -14,6 +14,8 @@ This test is RED until the lemma is on the page and the two uses are wired to it
 from __future__ import annotations
 
 import pathlib
+
+from book_pages import proof_text
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -30,13 +32,6 @@ def _block(text: str, label: str) -> str:
     return text[body:text.index("\n:::", body)]
 
 
-def _proof_after(text: str, label: str) -> str:
-    end = text.index("\n:::", text.index("#" + label)) + 4
-    rest = text[end:]
-    start = rest.index("::: {.proof}")
-    return rest[start:rest.index("\n:::", start)]
-
-
 def test_the_cover_index_is_a_lemma():
     text = LATTICES.read_text(encoding="utf-8")
     assert "#lem:gamma-co-labelled-index" in text
@@ -44,7 +39,7 @@ def test_the_cover_index_is_a_lemma():
     assert "\\Gamma_\\Co(\\bar B)" in body and "\\Gamma_\\Co(B)" in body
     assert "10!" in body
     # the two inputs: the principal S_10-bundle and the monodromy action on the labels
-    proof = _proof_after(text, "lem:gamma-co-labelled-index")
+    proof = proof_text(text, "lem:gamma-co-labelled-index")
     assert "@lem:d2-labelling-cover" in proof
     assert "@lem:d2-local-system(5)" in proof
     assert "YZZ25, Lemma 6.7" in proof
@@ -57,7 +52,7 @@ def test_the_labeled_identification_is_the_inclusion_and_the_open_equality():
     body = _block(text, "thm:gamma-co-is-stable")
     assert "is a subgroup of $\\widetilde\\Orth^+(T_\\Co)$" in body
     assert "explicit" in body and "surjective" in body.replace("onto", "surjective")
-    proof = _proof_after(text, "thm:gamma-co-is-stable")
+    proof = proof_text(text, "thm:gamma-co-is-stable")
     assert "@rmk:d2-routes-for-the-equality" in proof
 
 

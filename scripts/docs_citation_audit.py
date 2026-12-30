@@ -117,14 +117,13 @@ def citations(paragraph: str) -> list[tuple[str, str, str]]:
 def audit_chapter(path: Path, chapter: str) -> list[Loose]:
     out: list[Loose] = []
     stack: list[tuple[str, str]] = []  # (kind, id) of open divs
-    last_closed = ""  # the block a following proof proves
     paragraph: list[str] = []
     start = 0
 
     def where() -> str:
         for kind, ident in reversed(stack):
             if kind == "proof":
-                return f"proof of {last_closed}" if last_closed else "proof"
+                return f"proof of {CLASS_NAMES.get(ident.partition(':')[0], 'block')} {ident}" if ident else "proof"
             if ident:
                 return f"{kind} {ident} (statement)"
         return ""
@@ -144,14 +143,13 @@ def audit_chapter(path: Path, chapter: str) -> list[Loose]:
             flush()
         if opened:
             ident = re.search(r"#([\w:.-]+)", opened.group(3))
-            kind = opened.group(2)
-            stack.append((CLASS_NAMES.get(kind, kind), ident.group(1) if ident else ""))
+            kind = CLASS_NAMES.get(opened.group(2), opened.group(2))
+            target = graph.proof_target(opened.group(3)) if kind == "proof" else ident.group(1) if ident else ""
+            stack.append((kind, target))
             continue
         if FENCE_CLOSE.match(line):
             if stack:
-                kind, ident = stack.pop()
-                if kind != "proof" and ident:
-                    last_closed = f"{kind} {ident}"
+                stack.pop()
             continue
         if line.strip():
             if not paragraph:

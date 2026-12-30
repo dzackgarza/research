@@ -20,7 +20,7 @@ Running prose summarizes [@Vin75], and @Nik80 classified the forms.
 Every $a$ is $b$ ([@AEGS25], Definition 3.6).
 :::
 
-::: {.proof}
+::: {.proof proves="lem:a"}
 The reduction is [@Ale22, §3]. By [@AEGS25, Lem. 3.9] it ends.
 :::
 """

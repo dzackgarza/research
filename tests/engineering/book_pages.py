@@ -20,3 +20,12 @@ def chapters(page: pathlib.Path) -> list[pathlib.Path]:
 def page_text(page: pathlib.Path) -> str:
     """The text of a page, with the chapter files joined in book order."""
     return "\n".join(path.read_text(encoding="utf-8") for path in chapters(page))
+
+
+def proof_text(text: str, label: str) -> str:
+    """Read the proof for this ID without including intervening statements."""
+    header = rf'^:{{3,}}[ \t]+\{{(?=[^\n]*\.proof\b)(?=[^\n]*\sproves="{re.escape(label)}")'
+    match = re.search(header, text, re.M)
+    if match is None:
+        raise ValueError(f"No proof links to {label}")
+    return text[match.start():text.index("\n:::", match.start())]

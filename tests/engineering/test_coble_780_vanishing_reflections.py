@@ -14,6 +14,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import proof_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LA = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
 
@@ -56,10 +58,7 @@ def test_the_withdrawn_equality_cannot_return():
 
 def test_the_meridian_step_is_not_overstated():
     text = LA.read_text(encoding="utf-8")
-    start = text.index("#" + LEMMA)
-    proof = text[start:]
-    proof = proof[proof.index("::: {.proof}"):]
-    proof = proof[:proof.index("\n:::", 10)]
+    proof = proof_text(text, LEMMA)
     # the meridian identification lives in the Dolgachev lemma now
     assert "@lem:d2-monodromy-in-discriminant-kernel" in proof
     # the local-monodromy input is cited on the page by number
