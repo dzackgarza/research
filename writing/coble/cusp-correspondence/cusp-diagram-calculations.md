@@ -146,7 +146,7 @@ $$
 \Delta \definedas \tfrac12\mathfrak c + \eps W, \qquad K_S+\Delta \equiv \eps W,
 $$
 and $(S,\Delta)$ is lc (hence slc): the two smooth curves form a simple normal crossings divisor, and their coefficients are at most one;
-5. hence $(S,\tfrac12\mathfrak c+\eps W)$ is a KSBA pair with $0<\eps\le\tfrac12$ exactly when $W$ is @{term:def:ample-line-bundle}. The ampleness of $W$ follows from @thm:coble-pair-ksba.
+5. hence $(S,\tfrac12\mathfrak c+\eps W)$ is a KSBA pair with $0<\eps\le\tfrac12$ exactly when $W$ is @{term:def:ample-line-bundle}.
 :::
 
 
@@ -227,6 +227,8 @@ $W^2 = 7>0$ by @prop:coble-pair-class(1).
 
 So $W$ is @{term:def:ample-line-bundle}. For the pair: $K_S+\tfrac12\mathfrak c+\eps W\equiv\eps W$ by @prop:coble-pair-boundary(4), which is @{term:def:ample-line-bundle} since $W$ is; and $(S,\tfrac12\mathfrak c+\eps W)$ is slc by the transverse intersection and simple normal crossings argument of @prop:coble-pair-boundary(4). A pair that is slc with $K+\Delta$ @{term:def:ample-line-bundle} is a KSBA @{term:def:ksba-compactification/stable-pair}.
 :::
+
+In @prop:coble-pair-boundary(5), the criterion now applies. The ampleness of $W$ follows from @thm:coble-pair-ksba.
 
 ::: {.remark #rmk:coble-relevance-state title="Relevance markings at the cusps"}
 The ramification @{term:def:semitoroidal-compactification/semifans} of $F_{(2,2,0)}$ are the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} of [@AE22, §9A]: the @{term:def:generalized-coxeter-semifan/relevant-roots} lie on the boundary of the square or triangle in [@AEGS25, Figure 5]. Restricting them to $T_\En$ gives the @{term:def:semitoroidal-compactification/semifans} of $\fentwo$ [@AEGS25, Definition 5.3]. Lemmas 3.8 and 5.5 identify the restriction with the folded @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} carrying the marking of Definition 5.4.

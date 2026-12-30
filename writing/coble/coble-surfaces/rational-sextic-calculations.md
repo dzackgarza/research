@@ -461,7 +461,7 @@ The stability assertion is Shah's criterion for simple sextics as applied in [@Y
 ::: {.corollary #cor:ten-nodal-sextic-dimension title="Dimension of the space of ten-nodal sextics"}
 
 For a @{term:not:sextic-singular-type/singular-type} $T$ with root @{term:def:lattice/lattice} $A_1^{\oplus 10}$, $\dim\PP\mcv_T = 17$.
-All five @{term:not:sextic-singular-type/singular-types} in @thm:five-ten-nodal-sextic-types have this dimension. Only the component $T_{\mathrm{irr}}$ with integral sextic is the rational @{term:def:nodal-curve/nodal} Severi locus of @prop:rational-sextic-severi.
+Only the component $T_{\mathrm{irr}}$ with integral sextic is the rational @{term:def:nodal-curve/nodal} Severi locus of @prop:rational-sextic-severi.
 
 :::
 

@@ -215,7 +215,7 @@ The @{term:def:group/group} $\Orth(\ten)$ is the @{term:def:group/group} $\Gamma
    The @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit} consists of the vectors $\delta$ of @{term:def:lattice-divisibility/divisibility} two with $\delta^{\perp\ten}\cong T_\Nod = U\oplus\generators{4}\oplus E_8(2)$; let $\mch^{\mathrm{nod}}_{-4}\iscontainedin\mch_{-4}$ be the union of their hyperplanes.
    The divisor $\mcm^{\mathrm{nod}}_\En \definedas \qty{\mch^{\mathrm{nod}}_{-4}\sm\mch_{-2}}/\Orth(\ten)$ parametrizes @{term:def:nodal-enriques-surface/nodal} @{term:def:enriques-surface/enriques-surfaces} by Namikawa's Prop. 6.2.
    The quotient $\bD(T_\Nod)/\Orth(T_\Nod)$ is a @{term:def:projective-variety/quasi-projective-variety} of dimension $9$, and $\mcm^{\mathrm{nod}}_\En$ is birationally isomorphic to it [@DK13, §3, Prop. 3.1].
-   The @{term:def:two-elementary-isotropic-types/odd} @{term:def:group-orbit/orbit} has @{term:def:lattice-divisibility/divisibility} one and complement $U(2)\oplus\generators{4}\oplus E_8(2)$; it does not describe the unigonal degree-two quadric-cone presentation. The latter lies over the @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit}, on the polarization-null arrangement of Gritsenko--Hulek, §3, eqs. (9)--(11) and Remark 3.3, as explained in @prop:coble-and-unigonal-heegner-divisors. This corrects the @{term:def:group-orbit/orbit} identification in [@AEGS25, §2.3, after Def. 2.7]; the [exact]{.other-sense} cone-family monodromy and stable-limit [comparison]{.other-sense} remain separate questions.
+   The @{term:def:two-elementary-isotropic-types/odd} @{term:def:group-orbit/orbit} has @{term:def:lattice-divisibility/divisibility} one and complement $U(2)\oplus\generators{4}\oplus E_8(2)$; it does not describe the unigonal degree-two quadric-cone presentation. The latter lies over the @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit}, on the polarization-null arrangement of Gritsenko--Hulek, §3, eqs. (9)--(11) and Remark 3.3. This corrects the @{term:def:group-orbit/orbit} identification in [@AEGS25, §2.3, after Def. 2.7]; the [exact]{.other-sense} cone-family monodromy and stable-limit [comparison]{.other-sense} remain separate questions.
 3. The quotient $\mch_{-2}/\Orth(\ten)$ is birationally isomorphic to the moduli space $\mcm_\Co$ of @{term:def:coble-surface/coble-surfaces} (@prop:coble-moduli-heegner-divisor).
 :::
 
@@ -237,6 +237,8 @@ The contracted curves are perpendicular to the @{term:def:numerical-polarization
 This places that model on the indicated @{term:def:two-elementary-isotropic-types/even} arrangement.
 The remaining divisor is identified in @prop:coble-moduli-heegner-divisor.
 :::
+
+The distinction between the two arrangements is developed further in @prop:coble-and-unigonal-heegner-divisors.
 
 ::: {#fig-period-domain-hyperplanes .figure}
 \input{tikz/fig_type_iv_hsd.tex}
@@ -358,7 +360,7 @@ The exceptional curves of $X\to\wh X$ span a copy $L\iscontainedin\Pic(X)$ of th
 Write $P$ for the @{term:def:saturation/primitive} hull of $\generators H\oplus L$ in $H^2(X;\ZZ)$ and $Q \definedas P^{\perp H^2(X;\ZZ)}$, of @{term:def:signature/signatures} $(1,\rank R)$ and $(2, 19 - \rank R)$ [@YZZ25 §2.3].
 For a general member of $\mcv_T$ one has $\Pic(X) = P$ [@YZZ25 §3.3].
 
-For $R=A_1^{\oplus10}$ there are five distinct types (@thm:five-ten-nodal-sextic-types). Let $T_{\mathrm{irr}}$ denote the type with integral rational branch sextic. Throughout the one-boundary Coble @{term:def:period-map/period} and GIT constructions the older symbols $\Gamma_{10A_1}$, $\Sigma_{10A_1}$ and $\mathcal H_{10A_1}^*$ mean the @{term:def:group/group}, stratum and arrangement for this specified $T_{\mathrm{irr}}$, not for the union of all five types. The other four have the distinct marked @{term:def:saturation/primitive} hulls of @prop:ten-nodal-sextic-marked-glue.
+For $R=A_1^{\oplus10}$, let $T_{\mathrm{irr}}$ denote the type with integral rational branch sextic. Throughout the one-boundary Coble @{term:def:period-map/period} and GIT constructions the older symbols $\Gamma_{10A_1}$, $\Sigma_{10A_1}$ and $\mathcal H_{10A_1}^*$ mean the @{term:def:group/group}, stratum and arrangement for this specified $T_{\mathrm{irr}}$.
 :::
 
 ::: {.proposition #prop:coble-is-the-ten-nodal-sextic-type title="The Coble lattices belong to the integral ten-nodal sextic component"}
@@ -458,6 +460,8 @@ In each two-component case there is a single nonzero glue word, with intersectio
 
 
 :::
+
+For $R=A_1^{\oplus10}$ there are five distinct types (@thm:five-ten-nodal-sextic-types). Here $T_{\mathrm{irr}}$ denotes the type with integral rational branch sextic. The other four have the distinct marked @{term:def:saturation/primitive} hulls of @prop:ten-nodal-sextic-marked-glue.
 
 ::: {.proposition #prop:sextic-cover-involution-on-root-lattice title="The covering involution on the root lattice"}
 

@@ -687,7 +687,7 @@ For each $b\in B$, a local branch of a hyperplane section through a point above 
 
 
 ::: {.theorem #thm:coble-extra-node-normalized-limits title="Extra-node normalized stable limits"}
-For the explicit fixed-node pencil defined below, the resolved and contracted normalized central @{term:def:ksba-compactification/stable-pairs} are $F_{\mathrm{res}}$ and $F_{\mathrm{con}}$, with the component counts, singularities, conductors and log divisors given below. Both are single-component normal pairs with empty conductor. The two coefficient families of relative log @{term:def:mmp-singularities/canonical} section rings commute with arbitrary @{term:def:base-scheme/base-change}. The normalized graph @{term:def:base-scheme/fibres} over the points of $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$ they determine are finite; the reverse family is constructed in @prop:extra-node-reverse-fibre.
+For the explicit fixed-node pencil defined below, the resolved and contracted normalized central @{term:def:ksba-compactification/stable-pairs} are $F_{\mathrm{res}}$ and $F_{\mathrm{con}}$, with the component counts, singularities, conductors and log divisors given below. Both are single-component normal pairs with empty conductor. The two coefficient families of relative log @{term:def:mmp-singularities/canonical} section rings commute with arbitrary @{term:def:base-scheme/base-change}. The normalized graph @{term:def:base-scheme/fibre} over the point of $Y_{\mathrm{res}}$ determined by $F_{\mathrm{res}}$ is finite.
 :::
 
 ::: {.proof}
@@ -918,8 +918,7 @@ $$
 $$
 by @prop:coble-two-pair-log-volumes. Thus the contracted coarse class of every such trait is $F_{\rm con}$.
 
-Let $y\in Y_{\rm res}$ be the normalized point determined by the @{term:def:closed-subset/closed} model of Sections 2--4. Every @{term:def:closed-subset/closed} normalized graph point $(y,z)$ comes from a stack point as above, so a generic-$U$ trait exists with resolved coarse class $F_{\rm res}$. The contraction identifies its opposite unnormalized coarse class with $F_{\rm con}$. Thus $\pi_1(\pi_0^{-1}(y))$ lies in the finite normalization preimage of $[F_{\rm con}]$. The finite graph normalization then gives finitely many @{term:def:closed-subset/closed} points in $\pi_0^{-1}(y)$, so this finite-type $\mathbb C$-scheme is finite. The reverse @{term:def:base-scheme/fibre} is treated in @prop:extra-node-reverse-fibre.
-
+Let $y\in Y_{\rm res}$ be the normalized point determined by the @{term:def:closed-subset/closed} model of Sections 2--4. Every @{term:def:closed-subset/closed} normalized graph point $(y,z)$ comes from a stack point as above, so a generic-$U$ trait exists with resolved coarse class $F_{\rm res}$. The contraction identifies its opposite unnormalized coarse class with $F_{\rm con}$. Thus $\pi_1(\pi_0^{-1}(y))$ lies in the finite normalization preimage of $[F_{\rm con}]$. The finite graph normalization then gives finitely many @{term:def:closed-subset/closed} points in $\pi_0^{-1}(y)$, so this finite-type $\mathbb C$-scheme is finite.
 
 The coordinate calculations are in `computations/reports/coble_650-fixed-pencil-first.py`, `coble_650-fixed-pencil-charts.py`, and their `-run.txt` transcripts.
 :::
@@ -988,6 +987,8 @@ Compare this marked family with the resolved @{term:def:ksba-compactification/st
 
 Now let $(y,z)$ be any @{term:def:closed-subset/closed} point of the normalized graph over $z$. As in the proof of @thm:coble-extra-node-normalized-limits, a lift to the high-weight stack gives a generic-$U$ trait through it. The extraction just made identifies its opposite *unnormalized* resolved class with $[F_{\rm res}]$. Writing $\nu_{\rm res}:Y_{\rm res}\to\bar Y_{\rm res}$ and $\nu_{\rm con}:Y_{\rm con}\to\bar Y_{\rm con}$ for the normalization maps to the reduced closures, the possible graph points over $z$ consequently lie, through the finite graph normalization, in $\nu_{\rm res}^{-1}([F_{\rm res}])\times\{z\}$. This is finite. The @{term:def:dualizable-object/dual} conclusion for points over $y$ is $\{y\}\times\nu_{\rm con}^{-1}([F_{\rm con}])$. A positive-dimensional finite-type $\mathbb C$-fibre would contain infinitely many @{term:def:closed-subset/closed} $\mathbb C$-points, contradicting these containments. Hence both graph @{term:def:base-scheme/fibres} are finite @{term:def:scheme-as-lrs/schemes}.
 :::
+
+Thus @thm:coble-extra-node-normalized-limits and the reverse family constructed in @prop:extra-node-reverse-fibre give finite normalized graph @{term:def:base-scheme/fibres} over both specified points of $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$.
 
 The fixed-node pencil has the normal central quotient constructed in @thm:coble-extra-node-normalized-limits. Its central @{term:def:base-scheme/fibre} is therefore not a union $F_0\cup C$ of two surface components. A smoothing of the node has a different local equation and need not have this central quotient.
 

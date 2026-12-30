@@ -244,8 +244,6 @@ Let $N=U\oplus E_8(-1)^{\oplus2}\oplus A_1(-1)$ be the boundary @{term:def:latti
 ::: {.proof}
 
 This is [@AET23, Definition 4.2, Theorem 4.3, Lemma 4.4 and Lemma 4.5, printed p. 22], with the diagram $\Gamma$ and the four @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} printed in [@AET23, Fig. 1, printed p. 22]: the @{term:def:coxeter-subdiagram/subdiagrams} drawn there are $A_{17}$, $A_{17}^-$, $D_{10}E_7$, $E_8^2A_1$ and $D_{16}A_1$, five names for the four classes of the lemma. The associated finite @{term:def:root-system-base/root-systems} have @{term:def:rank-of-free-module/rank} $17$, expressed as $17$, $10+7$, $8+8+1$ and $16+1$ respectively. The four root-lattice labels $A_{17}$, $D_{10}\oplus E_7$, $E_8^2\oplus A_1$ and $D_{16}\oplus A_1$ correspond to the four $1$-cusp curves. The same @{term:def:lattice/lattice} appears in [@AE22, §10, printed p. 57] as $T=(19,1,1)\cong N$, and its Vinberg diagram is the one printed in the second panel of [@AE22, Fig. 4, printed p. 57], attributed there to Vinberg--Kaplinskaja and Kondo.
-
-By @lem:rcop-refinement-criterion, the @{term:def:semitoroidal-compactification/semifan} of $R_{\rcop}$ does not coarsen this @{term:def:coxeter-semifan}. Hence no choice of irrelevant vertex set $J$ in this diagram produces it.
 :::
 
 ::: {.remark #rmk:cone-inventory title="Cone counts and diagram-automorphism orbits"}
@@ -332,6 +330,8 @@ By [@ABE22, §4C, Fig. 2 and (4.2)], the [elliptic]{.other-sense} rational-curve
 The nonextension of the coarse classifying map, and hence of any @{term:def:ksba-compactification/stable} family inducing it, follows from @prop:semifan-coarsening-extension.
 
 :::
+
+By @lem:rcop-refinement-criterion, the @{term:def:semitoroidal-compactification/semifan} of $R_{\rcop}$ does not coarsen the @{term:def:coxeter-semifan} of @thm:cone-inventory-printed. Hence no choice of irrelevant vertex set $J$ in this diagram produces it.
 
 ## The $0$-cusps of $F_{2d}$
 

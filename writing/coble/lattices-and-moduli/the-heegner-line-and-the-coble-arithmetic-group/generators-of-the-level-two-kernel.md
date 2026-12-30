@@ -135,8 +135,6 @@ $$
 w=\qty{g_{17}g_{14}^{-1}g_{11}^{-1}g_3}^{10}\in E(8)
 $$
 has leading matrix $(w-I)/8\pmod2$ independent of the 54 classes supplied by the squares of the preceding level-four witnesses. Its successive powers $w^{2^{k-3}}$ supply the extra direction for all $k\ge3$.
-
-The full $55$-dimensional @{term:def:codomain-of-a-map/image} of the $19$-relation normal closure at each deeper level follows from @thm:coble-eichler-normal-closure-two-adic-density.
 :::
 
 ::: {.proof}
@@ -159,6 +157,8 @@ The calculation `test_coble_nineteen_relations_generate_the_full_kernel_modulo_s
 
 The same computation supplies 55 actual elements $h_1,\ldots,h_{55}\in H\cap E(8)$ whose leading matrices $(h_i-I)/8\pmod2$ are independent. For every $m\ge3$, the squaring identity $(I+2^mA)^2\equiv I+2^{m+1}A\pmod{2^{m+2}}$ shows that $h_i^{2^{m-3}}\in H\cap E(2^m)$ have the same 55 independent leading matrices. By @thm:coble-eichler-exact-deep-congruence-ranks, this is the entire quotient $E(2^m)/E(2^{m+1})$. Inductively, from $H\,E(16)=E(2)$ we obtain $H\,E(2^k)=E(2)$ for every $k\ge4$; the lower powers follow immediately.
 :::
+
+The full $55$-dimensional @{term:def:codomain-of-a-map/image} of the $19$-relation normal closure at each deeper level follows from @thm:coble-eichler-normal-closure-two-adic-density.
 
 ::: {.corollary #cor:coble-eichler-odd-congruence-surjectivity title="The Eichler-square normal closure surjects at every odd modulus"}
 
