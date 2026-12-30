@@ -135,11 +135,11 @@ At a fixed $0$-cusp, the boundary strata of a @{term:def:semitoroidal-compactifi
 :::
 
 ::: {.proposition #prop:coble-pair-boundary title="The boundary of the Coble pair, derived from the degree-$2$ construction"}
-Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} @{term:def:coble-surface} with a degree-$2$ @{term:def:numerical-polarization/polarization} $h = [F_1+F_2]$, $\varphi_h\colon S\to D\subset\PP^4$ the map given by $\abs{2h}$ onto a $4$-nodal quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} $D$, $\sigma$ its deck transformation, $W$ the fixed curve of $\sigma$, and $\mathfrak c\in\abs{-2K_S}$ the anti-canonical curve. Then:
+Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} @{term:def:coble-surface} over $\CC$ with a single smooth rational anti-bicanonical curve $\mathfrak c$ and a @{term:def:coble-polarization-classes} $h=[F_1+F_2]$ as in @rmk:d2-degree-two-vs-DK13. Let $\varphi_h\colon S\to D\subset\PP^4$ be the map given by $\abs{2h}$ onto a $4$-nodal quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} $D$, let $\sigma$ be its deck transformation, and let $W$ be the fixed curve of $\sigma$. Then:
 
-1. the fixed locus of $\sigma$ is the smooth curve $W$ of genus $4$ together with three isolated points, so $W$ is the ramification divisor of $\varphi_h$ and the isolated points contribute no component; $\mathfrak c$ maps to a singular point $q$ of $D$, $W$ meets $\mathfrak c$ in two points, and the @{term:def:codomain-of-a-map/image} $\bar W\subset D$ has [arithmetic]{.other-sense} genus $5$ with a double point at $q$ and is a @{term:def:complete-intersection-variety} of a net of quadrics ([@DK13], §8);
-2. $K_S = -\tfrac12\mathfrak c$, since $\mathfrak c\in\abs{-2K_S}$, so $K_S+\tfrac12\mathfrak c\equiv0$; and $\mathfrak c^2 = -4$ gives $K_S^2 = -1$, so $K_S$ is not numerically trivial. On the standard model $S = \Bl_{p_1,\dots,p_{10}}\PP^2$, where $\mathfrak c = 6H-2\sum_iE_i$ and $K_S = -3H+\sum_iE_i$, every exceptional curve has $K_S\cdot E_i = -1$ and $\mathfrak c\cdot E_i = 2$;
-3. consequently $(S,\eps W)$ is not a KSBA pair for any small $\eps>0$: $(K_S+\eps W)\cdot E_i = -1+\eps(W\cdot E_i) < 0$ for $\eps\ll1$, whatever $W$ is;
+1. the fixed locus of $\sigma$ is the smooth curve $W$ of genus $4$ together with three isolated points, so $W$ is the ramification divisor on the finite part of $\varphi_h$ and the isolated points contribute no component; $\mathfrak c$ maps to a singular point $q$ of $D$, $W$ meets $\mathfrak c$ in two points, and the @{term:def:codomain-of-a-map/image} $\bar W\subset D$ has [arithmetic]{.other-sense} genus $5$ with a double point at $q$ and is a @{term:def:complete-intersection-variety} of a net of quadrics [@DK13, §8, opening paragraph, p. 522];
+2. $K_S\sim_\QQ -\tfrac12\mathfrak c$, since $\mathfrak c\in\abs{-2K_S}$, so $K_S+\tfrac12\mathfrak c\equiv0$; and $\mathfrak c^2 = -4$ gives $K_S^2 = -1$, so $K_S$ is not numerically trivial. On the standard model $S = \Bl_{p_1,\dots,p_{10}}\PP^2$, where $\mathfrak c = 6H-2\sum_iE_i$ and $K_S = -3H+\sum_iE_i$, every exceptional curve has $K_S\cdot E_i = -1$ and $\mathfrak c\cdot E_i = 2$;
+3. consequently $(S,\eps W)$ is not a KSBA pair for any small $\eps>0$: $(K_S+\eps W)\cdot E_i = -1+\eps(W\cdot E_i) < 0$ for $\eps\ll1$;
 4. the boundary must carry $\mathfrak c$ with the coefficient that makes the pair numerically Calabi--Yau: for $0<\eps\le\tfrac12$,
 $$
 \Delta \definedas \tfrac12\mathfrak c + \eps W, \qquad K_S+\Delta \equiv \eps W,
@@ -150,13 +150,16 @@ and $(S,\Delta)$ is lc (hence slc): the two smooth curves form a simple normal c
 
 
 ::: {.proof}
-(1) is [@DK13], §8: the deck transformation fixes a smooth curve $W$ of genus $4$ and three isolated points, and the anti-canonical curve is mapped to a singular point of $D$; the ramification divisor of a double cover is its fixed curve, so the ramification of $\varphi_h$ is $W$.
 
-(2) Since $\mathfrak c\in\abs{-2K_S}$, one has $K_S+\tfrac12\mathfrak c\sim_\QQ0$. Squaring gives $4K_S^2 = \mathfrak c^2 = -4$, hence $K_S^2 = -1$. On the blow-up of $\PP^2$ at the ten nodes of a rational sextic, $\mathfrak c$ is the @{term:def:strict-transform/proper-transform} $6H-2\sum_iE_i$ and $K_S = -3H+\sum_iE_i$, so $K_S\cdot E_i = -1$ and $\mathfrak c\cdot E_i = 2$.
+(1) Blow up the node $q=\varphi_h(\mathfrak c)$ of $D$. The map factors through a finite double cover of this partial resolution, and the @{term:def:codomain-of-a-map/inverse-image} of its exceptional $(-2)$-curve is $\mathfrak c$ [@CD12, Lemma 3.10 and proof of Theorem 3.5]. The branch curve is the smooth genus-four @{term:def:strict-transform} of a quadric section through $q$. The three remaining nodes each have a single isolated fixed point over them [@DK25, §9.6, discussion following Theorem 9.6.1]. The smooth branch lifts to $W$ and the isolated points have codimension two, so $W$ gives the ramification divisor of the finite map.
 
-(3) is immediate from (2): $(K_S+\eps W)\cdot E_i = -1+\eps(W\cdot E_i)$, and $W\cdot E_i\ge0$ because $E_i$ is a curve and $W$ is effective; the value is negative for $\eps$ small enough, so $K_S+\eps W$ is not @{term:def:nef-cone/nef} and in particular not @{term:def:ample-line-bundle}.
+The map of $\mathfrak c$ to the exceptional curve is a double cover of rational curves. Hurwitz gives two distinct ramification points in @{term:def:characteristic-of-field/characteristic} zero. These are the intersections with $W$. The two tangent directions at each point have opposite eigenvalues under $\sigma$, hence are transverse. On contracting the exceptional curve on the @{term:def:codomain-of-a-map/target}, the two transverse branches give a double point of $\bar W$ at $q$. The surface $D$ is the intersection of two quadrics [@CD12, discussion following Lemma 3.10], so the quadric section $\bar W$ is of type $(2,2,2)$ in $\PP^4$. Its dualizing sheaf is $\mathcal O_{\bar W}(1)$ of @{term:def:degree-line-bundle-curve/degree} eight, giving $p_a(\bar W)=5$.
 
-(4) adds the two classes: $K_S+\tfrac12\mathfrak c+\eps W\equiv\eps W$ by (2). For log canonicity, the unique curve $\mathfrak c\in|-2K_S|$ is preserved by the @{term:def:endomorphism-monoid/involution} and is not fixed pointwise, since its fixed curve is $W$. Uniqueness follows from $\mathfrak c^2=-4$: any effective member must contain $\mathfrak c$ and its residual effective divisor has trivial class, hence is zero. At each of the two intersection points the @{term:def:endomorphism-monoid/involution} acts by $-1$ on the tangent of $\mathfrak c$ (a nontrivial @{term:def:endomorphism-monoid/involution} of a smooth rational curve) and by $+1$ on the tangent of $W$. The two eigendirections are distinct. Thus the two smooth curves meet transversely and form a simple normal crossings divisor. The pair with coefficients in $[0,1]$ is log @{term:def:mmp-singularities/canonical} by the simple normal crossings criterion, hence slc.
+(2) Since $\mathfrak c\in\abs{-2K_S}$, one has $K_S+\tfrac12\mathfrak c\sim_\QQ0$. Since $\mathfrak c$ is smooth rational, $-2=(K_S+\mathfrak c)\cdot\mathfrak c=\mathfrak c^2/2$. Thus $4K_S^2=\mathfrak c^2=-4$. On the blow-up of $\PP^2$ at the ten nodes of a rational sextic, $\mathfrak c$ is the @{term:def:strict-transform/proper-transform} $6H-2\sum_iE_i$ and $K_S = -3H+\sum_iE_i$, so $K_S\cdot E_i = -1$ and $\mathfrak c\cdot E_i = 2$.
+
+(3) is immediate from (2): $(K_S+\eps W)\cdot E_i = -1+\eps(W\cdot E_i)$, and $W\cdot E_i\ge0$ because $E_i$ and $W$ are distinct @{term:def:irreducible-closed-subset/irreducible} curves; the value is negative for $\eps$ small enough, so $K_S+\eps W$ is not @{term:def:nef-cone/nef} and in particular not @{term:def:ample-line-bundle}.
+
+(4) adds the two classes: $K_S+\tfrac12\mathfrak c+\eps W\equiv\eps W$ by (2). For log canonicity, the unique curve $\mathfrak c\in|-2K_S|$ is preserved by the @{term:def:endomorphism-monoid/involution} and is not fixed pointwise, since its fixed curve is $W$. Uniqueness follows from $\mathfrak c^2=-4$: any effective member must contain $\mathfrak c$ and its residual effective divisor has trivial class, hence is zero. The transversality in (1) gives simple normal crossings. The pair with coefficients in $[0,1]$ is log @{term:def:mmp-singularities/canonical} by the simple normal crossings criterion, hence slc.
 
 (5) is the definition of a KSBA pair: slc with $K+\Delta$ @{term:def:ample-line-bundle}, and $K_S+\Delta\equiv\eps W$ is @{term:def:ample-line-bundle} exactly when $W$ is.
 :::
@@ -164,7 +167,7 @@ and $(S,\Delta)$ is lc (hence slc): the two smooth curves form a simple normal c
 ::: {.proposition #prop:coble-pair-class title="The class of the fixed curve, and what Nakai--Moishezon gives for it"}
 With $S$, $h$, $\varphi_h\colon S\to D\subset\PP^4$, $W$ and $\mathfrak c$ as in @prop:coble-pair-boundary, and $\varphi_h^*\mathcal O_D(1) = 2h$:
 
-1. $W \equiv K_S + 2h$. Consequently $W^2 = 7$, $K_S\cdot W = -1$, $W\cdot\mathfrak c = 2$, and $2g(W)-2 = W^2 + K_S\cdot W = 6$, that is $g(W) = 4$, which is the genus [@DK13], §8 assigns to $W$;
+1. $W \equiv K_S + 2h$. Consequently $W^2 = 7$, $K_S\cdot W = -1$, $W\cdot\mathfrak c = 2$, and $2g(W)-2 = W^2 + K_S\cdot W = 6$, that is $g(W) = 4$ [@DK13, §8, p. 522];
 2. $W^2 = 7 > 0$ and $W\cdot\mathfrak c = 2 > 0$;
 3. the branch curve $B=\bar W\subset D$ is a Cartier divisor in $|\mathcal O_D(2)|$, and $\varphi_h^*B=2W+\mathfrak c$. For every @{term:def:irreducible-closed-subset/irreducible} curve $C\neq\mathfrak c$, the projection formula therefore gives
 $$
@@ -174,23 +177,29 @@ $$
 :::
 
 ::: {.proof}
-(1) Hurwitz's formula for the double cover $\varphi_h$, away from its contracted curve, reads $K_S = \varphi_h^*K_D + R$ with $R$ the ramification divisor, and $R = W$ by @prop:coble-pair-boundary(1). Since $D$ is an anticanonically embedded @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of @{term:def:degree-of-del-pezzo-surface/degree} $4$ in $\PP^4$, one has $K_D = -\mathcal O_D(1)$, so
+
+(1) On $S\smallsetminus\mathfrak c$, Hurwitz in codimension one gives $K_S\sim\varphi_h^*K_D+W$ by @prop:coble-pair-boundary(1). The @{term:def:complete-intersection-variety} of two quadrics in $\PP^4$ has $\omega_D=\mathcal O_D(-1)$. Thus $W-K_S-2h$ is trivial away from $\mathfrak c$, so
 $$
-W = R = K_S - \varphi_h^*K_D = K_S + \varphi_h^*\mathcal O_D(1) = K_S + 2h .
+W\sim K_S+2h+m\mathfrak c
 $$
-The formula is applied on $S\smallsetminus\mathfrak c$, where $\varphi_h$ is finite; on $S$ itself the difference $W - K_S - 2h$ is a line bundle trivial off $\mathfrak c$, hence of the form $m\mathfrak c$ for an integer $m$. The cited intersection $W\cdot\mathfrak c = 2$ ([@DK13], §8, p. 522: $W$ meets $\mathfrak c$ in two points) and $h\cdot\mathfrak c = 0$, $K_S\cdot\mathfrak c = 2$ give $2 = 2 + m\,(\mathfrak c^2) = 2 - 4m$, so $m = 0$.
+for some integer $m$. Intersect with $\mathfrak c$. By @prop:coble-pair-boundary(1)--(2), $W\cdot\mathfrak c=K_S\cdot\mathfrak c=2$. Since $h\cdot\mathfrak c=0$ and $\mathfrak c^2=-4$, this gives $2=2-4m$, hence $m=0$.
 
-The numbers follow in $K_S^{\perp}$: $h\cdot K_S = 0$ because $h$ is a @{term:def:numerical-polarization/polarization} of $S$ lying in $K_S^{\perp}\cong E$ ([@DK13], §8, p. 522), so $W^2 = K_S^2 + 4h^2 = -1 + 8 = 7$ and $K_S\cdot W = K_S^2 = -1$; and $\mathfrak c = -2K_S$ gives $W\cdot\mathfrak c = -2K_S\cdot W = 2$. Then $2g(W)-2 = W\cdot(W+K_S) = 7 - 1 = 6$, which agrees with the genus $4$ of [@DK13], §8, p. 522.
+Now $h\cdot K_S=0$ and $h^2=2$ by @def:coble-polarization-classes. Consequently
+$$
+W^2=-1+4\cdot2=7,\qquad K_S\cdot W=-1,\qquad
+\mathfrak c\cdot W=-2K_S\cdot W=2.
+$$
+By @{term:not:divisor-adjunction/adjunction}, $2g(W)-2=7-1=6$, as in @prop:coble-pair-boundary(1).
 
-(2) is the first two displays.
+(2) Both @{term:def:intersection-number-divisor-curve/intersection-numbers} are positive by (1).
 
-(3) In [@DK13, §8, p. 522], $D$ is a @{term:def:complete-intersection-variety} of two quadrics, and $B$ is cut out on $D$ by the additional quadric of the net. Thus $B\sim 2\mathcal O_D(1)$ is Cartier and @{term:def:ample-line-bundle}. Away from $\mathfrak c$ the finite map is ramified to order two along $W$, so its Cartier @{term:def:pullback-of-divisor/pullback} is $2W+m\mathfrak c$ for an integer $m$. Intersect with $\mathfrak c$: the projection formula gives zero because $\mathfrak c$ is contracted, while $(2W+m\mathfrak c)\cdot\mathfrak c=4-4m$ by (1). Hence $m=1$. Intersecting the @{term:def:pullback-square} with any noncontracted $C$ gives the stated equality; the other expression follows from (1).
+(3) The description of $\bar W$ in @prop:coble-pair-boundary(1) gives $B\in|\mathcal O_D(2)|$. Away from $\mathfrak c$ the finite map is ramified to order two along $W$, so its Cartier @{term:def:pullback-of-divisor/pullback} is $2W+m\mathfrak c$ for an integer $m$. Intersect with $\mathfrak c$: the projection formula gives zero because $\mathfrak c$ is contracted, while $(2W+m\mathfrak c)\cdot\mathfrak c=4-4m$ by (1). Hence $m=1$. Intersecting the @{term:def:pullback-of-divisor/pullback} with any noncontracted $C$ gives the stated equality; the other expression follows from (1).
 :::
 
 The [strict]{.other-sense} positivity of $W\cdot C$ on the resolution is proved in @thm:coble-pair-ksba.
 
 ::: {.proposition #prop:coble-negative-curves title="The curves of negative square on an unnodal Coble surface, and $W$ on each"}
-Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} @{term:def:coble-surface}, so that $\Pic(S) = E\perp\ZZ K_S$ with $E = K_S^{\perp}\cong\II_{1,9}$ @{term:def:even-bilinear-form/even} unimodular, and let $C$ be an @{term:def:irreducible-closed-subset/irreducible} curve with $C^2<0$. Write $C = x + mK_S$ with $x\in E$ and $m = -K_S\cdot C$, so that $\mathfrak c\cdot C = 2m$ and $W\cdot C = 2\,(h\cdot x) - m$. Then:
+Keep $S,h,\mathfrak c,W$ as in @prop:coble-pair-class. Then $\Pic(S) = E\perp\ZZ K_S$ with $E = K_S^{\perp}\cong\II_{1,9}$ @{term:def:even-bilinear-form/even} unimodular. Let $C$ be an @{term:def:irreducible-closed-subset/irreducible} curve with $C^2<0$. Write $C = x + mK_S$ with $x\in E$ and $m = -K_S\cdot C$, so that $\mathfrak c\cdot C = 2m$ and $W\cdot C = 2\,(h\cdot x) - m$. Then:
 
 1. @{term:not:divisor-adjunction/adjunction} gives $p_a(C) = 1 + \tfrac12(C^2 - m)$, so $C^2 \ge m-2$; with $C^2<0$ this forces $m\le1$;
 2. $m\le-1$: then $W\cdot C = 2(h\cdot x) + \abs{m} \ge 1$;
@@ -203,15 +212,15 @@ Consequently $W\cdot C>0$ for every @{term:def:irreducible-closed-subset/irreduc
 ::: {.proof}
 (1) @{term:not:divisor-adjunction/initial-adjunction} on the smooth surface $S$ gives $2p_a(C)-2 = C^2 + K_S\cdot C = C^2 - m$, so $p_a(C) = 1 + \tfrac12(C^2-m)$, which is a non-negative integer; hence $C^2 \ge m-2$, and $C^2<0$ gives $m < 2$.
 
-(2) is the formula $W\cdot C = 2(h\cdot x) - m$ with $m\le-1$ and $h\cdot x = h\cdot C \ge 0$, the latter because $h$ is a @{term:def:numerical-polarization/polarization} and $C$ is effective.
+(2) is the formula $W\cdot C = 2(h\cdot x) - m$ with $m\le-1$ and $h\cdot x = h\cdot C \ge 0$, the latter because $h$ is @{term:def:nef-cone/nef} and $C$ is effective.
 
-(3) With $m = 0$ the integrality in (1) forces $C^2$ [even]{.other-sense}, and $C^2<0$ with $C^2\ge-2$ leaves $C^2 = -2$, so $p_a(C) = 0$ and $C$ is a smooth rational curve of self-intersection $-2$. The surface is @{term:def:unnodal-coble-point-set/unnodal}, so there is none ([@DK13], §8).
+(3) With $m = 0$ the integrality in (1) forces $C^2$ [even]{.other-sense}, and $C^2<0$ with $C^2\ge-2$ leaves $C^2 = -2$, so $p_a(C) = 0$ and $C$ is a smooth rational curve of self-intersection $-2$. This contradicts the @{term:def:unnodal-coble-point-set/unnodal} hypothesis.
 
 (4) With $m = 1$ the integrality forces $C^2$ [odd]{.other-sense}, and $C^2<0$ with $C^2\ge-1$ leaves $C^2 = -1$, $p_a(C) = 0$. Then $x^2 = C^2 - K_S^2m^2 = -1+1 = 0$, $x\perp K_S$, and $h\cdot C = h\cdot x$. If $h\cdot x = 0$ then $x$ lies in $h^{\perp}\cap E$, which is @{term:def:definiteness/negative-definite} because $E$ has @{term:def:signature} $(1,9)$ and $h^2 = 2>0$; a vector of square $0$ in a @{term:def:definiteness/negative-definite} @{term:def:lattice/lattice} is $0$, so $x = 0$ and $C = K_S$, which is not effective since $\abs{K_S} = \varnothing$. Hence $h\cdot x\ge1$.
 :::
 
 ::: {.theorem #thm:coble-pair-ksba title="The fixed curve is ample, and the Coble pair is a KSBA stable pair"}
-Let $S$ be an @{term:def:unnodal-coble-point-set/unnodal} @{term:def:coble-surface}, $h$ a degree-$2$ @{term:def:numerical-polarization/polarization}, $W$ the fixed curve of the deck transformation of $\varphi_h$ and $\mathfrak c\in\abs{-2K_S}$. Then $W$ is @{term:def:ample-line-bundle}, and for $0<\eps\le\tfrac12$ the pair $\qty{S,\;\tfrac12\mathfrak c+\eps W}$ is a KSBA @{term:def:ksba-compactification/stable-pair}.
+Let $S,h,W,\mathfrak c$ be as in @prop:coble-pair-boundary. Then $W$ is @{term:def:ample-line-bundle}, and for $0<\eps\le\tfrac12$ the pair $\qty{S,\;\tfrac12\mathfrak c+\eps W}$ is a KSBA @{term:def:ksba-compactification/stable-pair}.
 :::
 
 ::: {.proof}
