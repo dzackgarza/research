@@ -18,12 +18,17 @@ Let $S=\Bl_{p_1,\dots,p_{10}}\PP^2$ be a classical @{term:def:coble-surface}, $f
 (4) Put $M\definedas H^2(X)^{\iota'}=f^*H^2(S)$, of @{term:def:rank-of-free-module/rank} $11$. The class $[R]$ of the ramification curve $R\subset X$ of $f$ is $f^*(-K_S)$: indeed $f^*C_b=2R$ with $C_b=-2K_{S_b}$ (@lem:d2-unpolarised-family(1)), so $R=f^*(-K_S)$, $R^2=2(-K_S)^2=-2$, and $R\cdot f^*(K_S^{\perp})=2(-K_S)\cdot K_S^{\perp}=0$. Since $K_S^2=-1$, the integral @{term:def:lattice-split} $\Pic(S)=\ZZ K_S\perp K_S^\perp$ pulls back to $M=\ZZ[R]\perp f^*(K_S^\perp)$. An automorphism $g$ with $g\circ\iota'=\iota'\circ g$ @{term:def:group-orbit/preserves} $M=H^2(X)^{\iota'}$, and $H^2(X)^g=f^*(K_S^{\perp})$ forces $g^*=-1$ on the @{term:def:orthogonal-complement/orthogonal-complement} of $f^*(K_S^{\perp})$ in $M$, that is $g^*[R]=-[R]$. Since $g^*[R]=-[R]$, also $(g^*)^{-1}[R]=-[R]$. Preservation of the intersection pairing therefore gives, for the @{term:def:nef-cone/nef} and big class $e_0=f^*H$, $(g^*e_0)\cdot R=e_0\cdot((g^*)^{-1}R)=e_0\cdot(-R)=-2\,H\cdot(-K_S)=-6<0$, while $R$ is an effective curve; so $g^*e_0$ is not @{term:def:nef-cone/nef}, and $g^*$ cannot be induced by an automorphism, which carries the @{term:def:nef-cone} to itself.
 :::
 
+::: {.convention #conv:degenerate-degree-two title="Degeneracy of a degree-two class" defines="degenerate degree-two class; degenerate"}
+
+In the degree-two decomposition $h=2F+R$ with $F^2=0$ and $R$ a $(-2)$-curve we call $h$ @{term:conv:degenerate-degree-two/degenerate}, following the terminology of [@DK13, §7].
+:::
+
 ::: {.lemma #lem:d2b-polarization-is-a-class title="Degree-two classes and isotropic decompositions"}
 
-1. Let $X$ be an @{term:def:enriques-surface} and $h\in E\definedas K_X^{\perp}\isoto U\oplus E_8$ a @{term:def:nef-cone/nef-class} with $h^2=2$. Then $h=F_1+F_2$ with $F_1,F_2$ @{term:def:nef-cone/nef}, $F_i^2=0$, $F_1\cdot F_2=1$, or $h=2F_1+R$ with $F_1^2=0$ and $R$ a $(-2)$-curve [@CD89, Cor. 4.5.1], quoted in [@DK13, §7], where $h$ is called *non-degenerate* in the first case and @{term:def:definiteness} otherwise.
-2. In the @{term:def:definiteness} case $F_1\cdot R=1$ and $h\cdot R=0$. In particular $h$ is not @{term:def:ample-line-bundle}, and $X$ carries a $(-2)$-curve.
-3. The dichotomy is stated for @{term:def:enriques-surface/enriques-surfaces}, and for @{term:def:coble-surface/coble-surfaces} the [source]{.other-sense} treats only the @{term:def:unnodal-coble-point-set/unnodal} case, where by (2) the @{term:def:definiteness} alternative cannot occur [@DK13, §8]. The degree-$2$ quasi-polarized Coble datum is a @{term:def:nef-cone/nef-class} $h_\Co\in K_S^{\perp}$ with $h_\Co^2=2$ (@def:coble-polarization-classes, and @def:coble-family-degree-two).
-4. The @{term:def:definiteness} locus of the @{term:def:base-scheme/base} of @def:coble-family-unpolarized is not empty: at a point whose sextic has three collinear nodes, the @{term:def:strict-transform/proper-transform} of the line through them is a $(-2)$-curve with class $R=H-E_1-E_2-E_3\in K_S^{\perp}$ (@lem:d2-s10-not-free).
+1. Let $X$ be an @{term:def:enriques-surface} and $h\in E\definedas\Num(X)\isoto U\oplus E_8$ a @{term:def:nef-cone/nef-class} with $h^2=2$. Then $h=F_1+F_2$ with $F_1,F_2$ @{term:def:nef-cone/nef}, $F_i^2=0$, $F_1\cdot F_2=1$, or $h=2F_1+R$ with $F_1^2=0$ and $R$ a $(-2)$-curve [@CD89, Cor. 4.5.1], quoted in [@DK13, §7], where $h$ is called *non-degenerate* in the first case and @{term:conv:degenerate-degree-two/degenerate} otherwise.
+2. In the @{term:conv:degenerate-degree-two/degenerate} case $F_1\cdot R=1$ and $h\cdot R=0$. In particular $h$ is not @{term:def:ample-line-bundle}, and $X$ carries a $(-2)$-curve.
+3. The dichotomy is stated for @{term:def:enriques-surface/enriques-surfaces}, and for @{term:def:coble-surface/coble-surfaces} the [source]{.other-sense} treats only the @{term:def:unnodal-coble-point-set/unnodal} case, where by (2) the @{term:conv:degenerate-degree-two/degenerate} alternative cannot occur [@DK13, §8]. The degree-$2$ quasi-polarized Coble datum is a @{term:def:nef-cone/nef-class} $h_\Co\in K_S^{\perp}$ with $h_\Co^2=2$ (@def:coble-polarization-classes, and @def:coble-family-degree-two).
+4. The @{term:conv:degenerate-degree-two/degenerate} locus of the @{term:def:base-scheme/base} of @def:coble-family-unpolarized is not empty: at a point whose sextic has three collinear nodes, the @{term:def:strict-transform/proper-transform} of the line through them is a $(-2)$-curve with class $R=H-E_1-E_2-E_3\in K_S^{\perp}$ (@lem:d2-s10-not-free).
 :::
 
 ::: {.proof}
@@ -34,10 +39,12 @@ Let $S=\Bl_{p_1,\dots,p_{10}}\PP^2$ be a classical @{term:def:coble-surface}, $f
 $$h^2=4F_1\cdot R+R^2=4F_1\cdot R-2=2,\qquad h\cdot R=2F_1\cdot R+R^2=2F_1\cdot R-2,$$
 hence $F_1\cdot R=1$ and $h\cdot R=0$. Since $R$ is effective and @{term:def:orthogonal-complement/orthogonal} to $h$, the class $h$ is not @{term:def:ample-line-bundle}.
 
-The dichotomy in (1) is [@CD89, Corollary 4.5.1] for @{term:def:enriques-surface/enriques-surfaces}. The Coble construction of [@DK13, §8] assumes that $S$ has no $(-2)$-curve, which excludes the @{term:def:definiteness} alternative by (2). Does this dichotomy extend to [nodal]{.other-sense} @{term:def:coble-surface/coble-surfaces}?
+(3) The dichotomy in (1) is [@CD89, Corollary 4.5.1] for @{term:def:enriques-surface/enriques-surfaces}. The Coble construction of [@DK13, §8] assumes that $S$ has no $(-2)$-curve, which excludes the @{term:conv:degenerate-degree-two/degenerate} alternative by (2).
 
-(4) Let $p_1,p_2,p_3$ be collinear nodes and $L$ the line they span. The sextic $Z$ is @{term:def:irreducible-closed-subset/irreducible} of @{term:def:degree-of-plane-pencil/degree} six, so $L$ is not a component of $Z$. Its @{term:def:strict-transform/proper-transform} is a curve $R\subset S$ with class $H-E_1-E_2-E_3$; then $R^2=1-3=-2$ and $R\cdot K_S=-3+3=0$. The sextic of @lem:d2-s10-not-free has exactly three nodes on the line $z=0$. Choose $i\in\{1,2,3\}$ and put $F_i=3H-\sum_{j\ne i}E_j$. By @lem:d2b-family-over-the-labelled-base(1), $F_i$ is @{term:def:nef-cone/nef}, $F_i^2=0$, and $F_i\cdot K_S=0$. Since $F_i\cdot R=3-2=1$, the class $h=2F_i+R$ lies in $K_S^\perp$ and satisfies $h^2=2$ and $h\cdot R=0$. For every @{term:def:irreducible-closed-subset/irreducible} curve $C\ne R$, both $F_i\cdot C$ and $R\cdot C$ are nonnegative, so $h$ is @{term:def:nef-cone/nef}. It is @{term:def:saturation/primitive} because its square is $2$. Thus $(S,h)$ is a @{term:def:definiteness} degree-two quasi-polarized @{term:def:coble-surface}.
+(4) Let $p_1,p_2,p_3$ be collinear nodes and $L$ the line they span. The sextic $Z$ is @{term:def:irreducible-closed-subset/irreducible} of @{term:def:degree-of-plane-pencil/degree} six, so $L$ is not a component of $Z$. Its @{term:def:strict-transform/proper-transform} is a curve $R\subset S$ with class $H-E_1-E_2-E_3$; then $R^2=1-3=-2$ and $R\cdot K_S=-3+3=0$. The sextic of @lem:d2-s10-not-free has exactly three nodes on the line $z=0$. Choose $i\in\{1,2,3\}$ and put $F_i=3H-\sum_{j\ne i}E_j$. By @lem:d2b-family-over-the-labelled-base(1), $F_i$ is @{term:def:nef-cone/nef}, $F_i^2=0$, and $F_i\cdot K_S=0$. Since $F_i\cdot R=3-2=1$, the class $h=2F_i+R$ lies in $K_S^\perp$ and satisfies $h^2=2$ and $h\cdot R=0$. For every @{term:def:irreducible-closed-subset/irreducible} curve $C\ne R$, both $F_i\cdot C$ and $R\cdot C$ are nonnegative, so $h$ is @{term:def:nef-cone/nef}. It is @{term:def:saturation/primitive} because its square is $2$. Thus $(S,h)$ is a @{term:conv:degenerate-degree-two/degenerate} degree-two quasi-polarized @{term:def:coble-surface}.
 :::
+
+Does this dichotomy extend to [nodal]{.other-sense} @{term:def:coble-surface/coble-surfaces}?
 
 ::: {.remark #rmk:d2b-decomposition-locus title="Where the degree-$2$ class decomposes"}
 
@@ -215,18 +222,22 @@ The actual polarized stack forgets to the cover-retaining classical stack. In co
 
 ::: {.lemma #lem:d2b-family-over-the-labelled-base title="A family of degree-$2$ quasi-polarized Coble surfaces over the base $B=V/\PGL_3$"}
 
-Let $b=(Z;p_1,\dots,p_{10})\in V$ and, for each label $i$, let $C_i\subset\PP^2$ be the cubic through the nine nodes other than $p_i$, with class $F_i=3\varepsilon_0-\sum_{k\neq i}\varepsilon_k$ in the local system $\bM$ of @lem:d2-local-system(2).
+Let $b=(Z;p_1,\dots,p_{10})\in V$ and, for each label $i$, let $C_i\subset\PP^2$ be a cubic through the nine nodes other than $p_i$. Write $H,E_k$ for the line and exceptional classes on $S_b$ and $\pi:X_b\to S_b$ for the K3 cover. Set
+$$
+F_i=3H-\sum_{k\ne i}E_k\in\Pic(S_b),
+\qquad
+\pi^*F_i=3\varepsilon_0-\sum_{k\ne i}\varepsilon_k\in\bM_b
+$$
+in the notation of @lem:d2-local-system(2).
 
 1. $F_i^2=0$ and $F_i\cdot K_S=0$; $F_i$ is @{term:def:nef-cone/nef}.
-2. For $i\neq j$ the class $h_{ij}\definedas F_i+F_j$ is @{term:def:saturation/primitive}, @{term:def:nef-cone/nef}, of square $2$, and lies in $K_S^{\perp}$; hence $(S_b,h_{ij})$ is a degree-$2$ quasi-polarized @{term:def:coble-surface} in the sense of @def:coble-polarization-classes and @lem:d2b-polarization-is-a-class.
-3. The classes $F_i$ are values of global sections of $\bM$, so the $\tilde h_{ij}\definedas f^*h_{ij}$ are @{term:def:transport-and-monodromy/flat-sections} of the local system $f^*(K^{\perp})$ and $(\mcs_V\to V,\ \mcx_V\to\mcs_V,\ \iota_V,\ \tilde h_{ij})$ is an object of @def:coble-family-degree-two over $V$, descending to the @{term:def:base-scheme/base} $B=V/\PGL_3$.
-4. Its @{term:def:transport-and-monodromy/monodromy-group} is $\Gamma_\Co(B)$ and is contained in $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\Co,2}$.
-5. The @{term:def:period-map/period-map} of this family @{term:def:landing-factorization/lands-in} $D^+/\Gamma_{\Co,2}$ by (4), and its composite with $D^+/H$ (where $H=R_{\gent}\cap\Orth^+(T_\Co)=\Gamma_{\Co,2}$) has open @{term:def:codomain-of-a-map/image}.
+2. For $i\neq j$ the class $h_{ij}\definedas F_i+F_j$ is @{term:def:saturation/primitive}, @{term:def:nef-cone/nef}, of square $2$, and lies in $K_S^{\perp}$; hence $(S_b,h_{ij})$ is a degree-$2$ quasi-polarized @{term:def:coble-surface} in the sense of @def:coble-polarization-classes.
+3. The $F_i$ define relative Picard sections. The classes $\tilde h_{ij}=\pi^*h_{ij}$ are @{term:def:transport-and-monodromy/flat-sections} of $\bM$ of square four. Adjoining $h_{ij}$ to the cover family of @lem:d2-unpolarised-family gives an object of @def:coble-family-degree-two over $V$ descending to $B=V/\PGL_3$.
 :::
 
 ::: {.proof}
 
-(1) Cantat--Dolgachev [@CD12, Prop. 3.1 and proof, pp. 875–876] prove that blowing down a $(-1)$-curve on a @{term:def:coble-surface} with @{term:def:irreducible-closed-subset/irreducible} anti-bicanonical curve gives an index-two Halphen surface, using the disjoint-divisor argument; see @lem:coble_halphen_blowdown. We apply their argument in the labelled plane model. Blow up only the nine nodes other than $p_i$, writing
+(1) A cubic through the nine given points exists since the vector space of ternary cubics has dimension ten. Cantat--Dolgachev [@CD12, Prop. 3.1 and proof, pp. 875–876] prove that blowing down a $(-1)$-curve on a @{term:def:coble-surface} with @{term:def:irreducible-closed-subset/irreducible} anti-bicanonical curve gives an index-two Halphen surface, using the disjoint-divisor argument; see @lem:coble_halphen_blowdown. We apply their argument in the labelled plane model. Blow up only the nine nodes other than $p_i$, writing
 $$
 Y_i=\Bl_{\{p_j:j\neq i\}}\PP^2,\qquad f_i=3H-\sum_{j\neq i}E_j=-K_{Y_i},\qquad f_i^2=0 .
 $$
@@ -238,13 +249,24 @@ $$
 $$
 Equality holds throughout. Thus $C_i$ is smooth at each of the nine nodes, $p_i\notin C_i$, and there are no further plane intersections or residual tangencies. Consequently $Z'_i$ and $2C'_i$ are distinct effective members of $|2f_i|$ with disjoint supports: their intersection product is $Z'_i\cdot(2C'_i)=4f_i^2=0$, whereas effective divisors without a common component have nonnegative local intersection multiplicities. Their defining sections therefore generate a @{term:def:base-point-free-linear-system/base-point-free} pencil on $Y_i$. This is the index-two Halphen pencil identified for the classical Coble sextic in [@DZ99, §5.1]. Pulling it back to $S=\Bl_{p_i}Y_i$ gives a @{term:def:base-point-free-linear-system/base-point-free} pencil on $S$, so $f_i$, and hence its @{term:def:pullback-of-divisor/pullback} $F_i$, is @{term:def:nef-cone/nef} on every @{term:def:base-scheme/fibre}, without assuming $C_i$ @{term:def:irreducible-closed-subset/irreducible}. Finally $F_i^2=0$ and $F_i\cdot K_S=0$.
 
-(2) $F_i\cdot F_j=9-8=1$ for $i\neq j$, so $h_{ij}^2=0+2\cdot1+0=2$, and $h_{ij}\cdot K_S=0+0=0$. The coefficient vector has a coordinate $1$ at $E_i$ and at $E_j$, so it is @{term:def:saturation/primitive}. @{term:def:nef-cone/initial-nef} is the sum of two @{term:def:nef-cone/nef-classes}. The identification of $(S_b,h_{ij})$ with a degree-$2$ quasi-polarized @{term:def:coble-surface} is @def:coble-polarization-classes together with the class reading of @lem:d2b-polarization-is-a-class(3).
+(2) $F_i\cdot F_j=9-8=1$ for $i\neq j$, so $h_{ij}^2=0+2\cdot1+0=2$, and $h_{ij}\cdot K_S=0+0=0$. The coefficients at $E_i$ and $E_j$ are both $-1$, so it is @{term:def:saturation/primitive}. The sum of two @{term:def:nef-cone/nef-classes} is @{term:def:nef-cone/nef}. This is the condition in @def:coble-polarization-classes.
 
-(3) The eleven classes $\varepsilon_0,\dots,\varepsilon_{10}$ are values of global sections of $\bV$ (@lem:d2-local-system(2)), so $F_i$ is a global section of $\bM$ and $\tilde h_{ij}$ one of $f^*(K^{\perp})$; the family is @lem:d2-unpolarised-family(2) with the section added, and it descends to $B$ by @lem:d2-unpolarised-family(3).
+(3) The line and exceptional classes on the blow-up are invariant under the coordinate changes, so they descend as relative Picard sections on $B$ by @lem:d2-unpolarised-family(3). The eleven classes in @lem:d2-local-system(2) are their @{term:def:pullback-of-divisor/pullbacks}. Their displayed integral combinations give the asserted @{term:def:transport-and-monodromy/flat-sections}, with $(\pi^*h_{ij})^2=2h_{ij}^2=4$.
+:::
 
-(4) The @{term:def:numerical-polarization} does not change the anti-invariant local system. The family defines a @{term:def:cells/morphism} to the actual polarized stack, so the @{term:def:codomain-of-a-map/image} inclusion also follows by @{term:def:pullback-of-local-system/pullback} of that local system. The @{term:conv:stable-subgroup/stable} containment is @thm:gamma-co-is-stable(1), and the second containment is @thm:gamma-co-is-the-stack-monodromy.
+::: {.corollary #cor:d2b-labelled-period-image title="Transport and periods of the labelled degree-two family"}
 
-(5) The marked @{term:def:period-map/period} of this family is that of its underlying unpolarized family. Its local lifts have open @{term:def:codomain-of-a-map/image} by @lem:d2a-period-map(3), and its transport lies in $H$ by (4). Quotienting these local @{term:def:codomain-of-a-map/images} by $H$ therefore gives an open @{term:def:codomain-of-a-map/image} in $D^+/H$. The smooth classical locus in this @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization is $D_{\mathrm{cl}}/H$ by @lem:d2-degree-two-base.
+For the family of @lem:d2b-family-over-the-labelled-base write $H=R_{\gent}\cap\Orth^+(T_\Co)$.
+
+1. Its @{term:def:transport-and-monodromy/monodromy-group} is $\Gamma_\Co(B)$ and is contained in $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\Co,2}$.
+2. The @{term:def:period-map/period-map} of this family @{term:def:landing-factorization/lands-in} $D^+/\Gamma_{\Co,2}$ with $\Gamma_{\Co,2}=H$ and has open @{term:def:codomain-of-a-map/image}.
+:::
+
+::: {.proof}
+
+(1) The @{term:def:numerical-polarization} does not change the anti-invariant local system. The family defines a @{term:def:cells/morphism} to the actual polarized stack, so the @{term:def:codomain-of-a-map/image} inclusion also follows by @{term:def:pullback-of-local-system/pullback} of that local system. The @{term:conv:stable-subgroup/stable} containment is @thm:gamma-co-is-stable(1), and the second containment is @thm:gamma-co-is-the-stack-monodromy.
+
+(2) The marked @{term:def:period-map/period} of this family is that of its underlying unpolarized family. Its local lifts have open @{term:def:codomain-of-a-map/image} by @lem:d2a-period-map(3), and its transport lies in $H$ by (1). Quotienting these local @{term:def:codomain-of-a-map/images} by $H$ therefore gives an open @{term:def:codomain-of-a-map/image} in $D^+/H$. The smooth classical locus in this @{term:def:hsd-arithmetic-subgroup/arithmetic} normalization is $D_{\mathrm{cl}}/H$ by @lem:d2-degree-two-base.
 :::
 
 ::: {.lemma #lem:d2b-degree-two-family-carries-the-sign title="An equation-marked degree-two family realizes the sign"}

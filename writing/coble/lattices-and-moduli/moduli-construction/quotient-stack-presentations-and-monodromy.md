@@ -422,17 +422,19 @@ of @{term:def:period-map/periods} whose @{term:def:group-orbit/stabilizer} excee
 :::
 
 ::: {.proof}
-The fixed locus of each nonscalar element is proper analytic: the @{term:def:irreducible-closed-subset/irreducible} @{term:def:hsd-period-domain/period} quadric spans $T_\CC$, and cannot be contained in a finite union of proper eigenspaces. The integral @{term:def:lattice-isometries} acts properly discontinuously, since the [domain]{.other-sense} is the homogeneous space of oriented positive two-planes with compact @{term:def:group-orbit/stabilizers}; compact subsets meet only finitely many fixed loci. The union is locally finite, hence @{term:def:closed-subset/closed} analytic and proper. This statement concerns the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/stabilizer}, not the @{term:def:endomorphism-monoid/automorphism-group} of an actual cover. The latter is determined by strong Torelli with its Kähler chamber and can have a @{term:def:kernel-cokernel} on $T$ (@thm:coble-chamber-stack-presentations).
+The fixed locus of each nonscalar element is proper analytic: the @{term:def:irreducible-closed-subset/irreducible} @{term:def:hsd-period-domain/period} quadric spans $T_\CC$, and cannot be contained in a finite union of proper eigenspaces. The integral @{term:def:lattice-isometries} acts properly discontinuously, since the [domain]{.other-sense} is the homogeneous space of oriented positive two-planes with compact @{term:def:group-orbit/stabilizers}; compact subsets meet only finitely many fixed loci. The union is locally finite, hence @{term:def:closed-subset/closed} analytic and proper.
 :::
+
+This statement concerns the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/stabilizer}, not the @{term:def:endomorphism-monoid/automorphism-group} of an actual cover. The latter is determined by strong Torelli with its Kähler chamber and can have a @{term:def:kernel-cokernel} on $T$ (@thm:coble-chamber-stack-presentations).
 
 ::: {.theorem #thm:gamma-co-is-the-stack-monodromy title="Universal monodromy of the K3 cover stacks"}
 
-Let $\mathcal K^{\mathrm{an}}=\mcM_\Co$ be the K3 cover stack of @def:coble-moduli-functor and $\mathcal K_2^{\mathrm{an},\mathrm{cl}}=\mcM_{\Co,2}$ its classical degree-two version of @def:coble-family-degree-two. The latter retains a relative Picard section $h$ and its @{term:def:pullback-of-divisor/pullback} $\tilde h$, equivalently the cohomology section by @prop:coble-relative-picard-cohomology(1). Use the universal anti-invariant integral local system $\bT$ and its @{term:def:geometric-monodromy/geometric-monodromy-groups} of @def:gamma-co-groups. Then, in compatible markings,
+Let $\mathcal K^{\mathrm{an}}=\mcM_\Co$ be the K3 cover stack of @def:coble-moduli-functor and $\mathcal K_2^{\mathrm{an},\mathrm{cl}}=\mcM_{\Co,2}$ its classical degree-two version of @def:coble-family-degree-two. The latter retains a relative Picard section $h$ and its @{term:def:pullback-of-divisor/pullback} $\tilde h$, equivalently the cohomology section by @prop:coble-relative-picard-cohomology(1). Use the universal anti-invariant integral local system $\bT$ and its @{term:def:transport-and-monodromy/monodromy-groups} of @def:gamma-co-groups. Then, in compatible markings,
 $$
 \Gamma_\Co=\Orth^+(T_\Co),\qquad
 \Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co).
 $$
-The first equality also holds on the classical open substack. The chosen plane-model presentation has its smaller @{term:def:transport-and-monodromy/monodromy-group} described in @thm:gamma-co-is-stable.
+The first equality also holds on the classical open substack.
 :::
 
 ::: {.proof}
@@ -479,6 +481,8 @@ A special polarized object in the given classical moduli problem can be joined t
 
 
 :::
+
+The chosen plane-model presentation has its smaller @{term:def:transport-and-monodromy/monodromy-group} described in @thm:gamma-co-is-stable.
 
 Together with @thm:gamma-co-sextic-group(3), this establishes the [strict]{.other-sense} containments of the two presentation @{term:def:transport-and-monodromy/monodromy-groups} in the universal @{term:def:transport-and-monodromy/monodromy-group}.
 
