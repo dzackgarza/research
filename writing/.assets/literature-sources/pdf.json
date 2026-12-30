@@ -1,0 +1,4665 @@
+{
+  "ABB+23": {
+    "passages": {
+      "Def. 2.1": {
+        "fragment": "nameddest=Item.11",
+        "location": {
+          "page": 9,
+          "rect": [
+            0.1176471,
+            0.1551518,
+            0.1274513,
+            0.0124656
+          ]
+        }
+      }
+    },
+    "sha256": "d5fc23ae9725bcb9ec455356b6a7b987e08644331f17cba3bcd635179e328219",
+    "uri": "https://arxiv.org/pdf/2307.06522v1",
+    "version": "2307.06522v1"
+  },
+  "ABE22": {
+    "passages": {
+      "Cor. 4.3": {
+        "fragment": "nameddest=theorem.4.3",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.206982,
+            0.642048,
+            0.1135167,
+            0.012579
+          ]
+        }
+      },
+      "Fig. 1": {
+        "fragment": "page=12&zoom=100,213,689",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.3490686,
+            0.8701518,
+            0.0761732,
+            0.0108683
+          ]
+        }
+      },
+      "Fig. 2": {
+        "fragment": "page=14&zoom=100,176,558",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.2891503,
+            0.705345,
+            0.0761732,
+            0.0108683
+          ]
+        }
+      },
+      "Thm. 1.1": {
+        "fragment": "nameddest=theorem.1.1",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.2069804,
+            0.5646175,
+            0.1086086,
+            0.012579
+          ]
+        }
+      },
+      "Thm. 1.2": {
+        "fragment": "nameddest=theorem.1.2",
+        "location": {
+          "page": 4,
+          "rect": [
+            0.2069804,
+            0.1496718,
+            0.1072086,
+            0.012579
+          ]
+        }
+      },
+      "Thm. 7.58": {
+        "fragment": "nameddest=theorem.7.58",
+        "location": {
+          "page": 45,
+          "rect": [
+            0.2069804,
+            0.2150228,
+            0.120427,
+            0.012579
+          ]
+        }
+      }
+    },
+    "sha256": "0e02f4b69749ffc0360ace2b65be147a26b545a72e0887927282c36bae11ac33",
+    "uri": "https://arxiv.org/pdf/2002.07127v5",
+    "version": "2002.07127v5"
+  },
+  "AD15": {
+    "passages": {
+      "§3.2": {
+        "fragment": "page=12&zoom=100,126,317",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.207059,
+            0.4002629,
+            0.0254891,
+            0.0125791
+          ]
+        }
+      },
+      "§3.7": {
+        "fragment": "page=17&zoom=100,126,530",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.207058,
+            0.6699599,
+            0.0254891,
+            0.0125791
+          ]
+        }
+      }
+    },
+    "sha256": "724fccc5a0a192585420e484f56da4c6238b32d0dc506bc4e39606526779d70f",
+    "uri": "https://arxiv.org/pdf/1406.1491v2",
+    "version": "1406.1491v2"
+  },
+  "AE22": {
+    "passages": {
+      "Def. 2.3": {
+        "fragment": "nameddest=theorem.2.3",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.206982,
+            0.3497234,
+            0.1171826,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 3.5": {
+        "fragment": "page=10&zoom=100,126,667",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.2069804,
+            0.8422272,
+            0.117378,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 5.6": {
+        "fragment": "nameddest=theorem.5.6",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.2069804,
+            0.2409242,
+            0.1144087,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 9.1": {
+        "fragment": "page=53&zoom=100,126,411",
+        "location": {
+          "page": 53,
+          "rect": [
+            0.206982,
+            0.5194381,
+            0.1164989,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 9.3": {
+        "fragment": "page=53&zoom=100,126,544",
+        "location": {
+          "page": 53,
+          "rect": [
+            0.206982,
+            0.6870732,
+            0.1178826,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 9.5": {
+        "fragment": "page=54&zoom=100,126,119",
+        "location": {
+          "page": 54,
+          "rect": [
+            0.2069804,
+            0.1503762,
+            0.1168896,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 9.8": {
+        "fragment": "nameddest=theorem.9.8",
+        "location": {
+          "page": 54,
+          "rect": [
+            0.2069804,
+            0.8573219,
+            0.1191035,
+            0.0111702
+          ]
+        }
+      },
+      "Fig. 4": {
+        "fragment": "page=13&zoom=100,162,707",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.2656046,
+            0.8929738,
+            0.0761732,
+            0.0108683
+          ]
+        }
+      },
+      "Lem. 5.9": {
+        "fragment": "nameddest=theorem.5.9",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.2069804,
+            0.608082,
+            0.0937526,
+            0.0111702
+          ]
+        }
+      },
+      "Lem. 6.3": {
+        "fragment": "page=28&zoom=100,126,560",
+        "location": {
+          "page": 28,
+          "rect": [
+            0.2069804,
+            0.7072701,
+            0.090295,
+            0.0111702
+          ]
+        }
+      },
+      "Prop. 5.5": {
+        "fragment": "page=22&zoom=100,126,287",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.2069804,
+            0.3628169,
+            0.1326377,
+            0.0111702
+          ]
+        }
+      },
+      "Prop. 8.1": {
+        "fragment": "page=41&zoom=100,126,314",
+        "location": {
+          "page": 41,
+          "rect": [
+            0.2069804,
+            0.3966237,
+            0.1309447,
+            0.0111702
+          ]
+        }
+      },
+      "Rem. 9.11": {
+        "fragment": "page=57&zoom=100,126,119",
+        "location": {
+          "page": 57,
+          "rect": [
+            0.2069804,
+            0.1503762,
+            0.1110732,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 5.10": {
+        "fragment": "nameddest=theorem.5.10",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.2069804,
+            0.8724166,
+            0.1176108,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 5.8": {
+        "fragment": "page=23&zoom=100,126,368",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.2069804,
+            0.4647247,
+            0.1101714,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 9.10": {
+        "fragment": "nameddest=theorem.9.10",
+        "location": {
+          "page": 56,
+          "rect": [
+            0.2069804,
+            0.5247802,
+            0.1159178,
+            0.0111702
+          ]
+        }
+      }
+    },
+    "sha256": "324c244fdb6f9c0da6a9fe3b5088bc9576bda8ef55feb3b6cad1268dbc0a1915",
+    "uri": "https://arxiv.org/pdf/2208.10383v2",
+    "version": "2208.10383v2"
+  },
+  "AE23": {
+    "passages": {
+      "Cor. 2.9": {
+        "fragment": "nameddest=theorem.2.9",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.1529412,
+            0.849332,
+            0.1126539,
+            0.0111702
+          ]
+        }
+      },
+      "Cor. 8.13": {
+        "fragment": "page=29&zoom=100,93,82",
+        "location": {
+          "page": 29,
+          "rect": [
+            0.1529412,
+            0.1038497,
+            0.1226002,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 10.6": {
+        "fragment": "nameddest=theorem.10.6",
+        "location": {
+          "page": 35,
+          "rect": [
+            0.1529412,
+            0.5222828,
+            0.1247034,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 10.9": {
+        "fragment": "page=36&zoom=100,93,219",
+        "location": {
+          "page": 36,
+          "rect": [
+            0.1529412,
+            0.2771729,
+            0.1254523,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 2.6": {
+        "fragment": "nameddest=theorem.2.6",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.1529412,
+            0.5804343,
+            0.1159129,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 5.11": {
+        "fragment": "nameddest=theorem.5.11",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1529412,
+            0.478481,
+            0.1206761,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 5.8": {
+        "fragment": "nameddest=theorem.5.8",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1529412,
+            0.7545631,
+            0.1164664,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 5.9": {
+        "fragment": "nameddest=theorem.5.9",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1529412,
+            0.8075025,
+            0.115571,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 6.1": {
+        "fragment": "nameddest=theorem.6.1",
+        "location": {
+          "page": 16,
+          "rect": [
+            0.1529412,
+            0.2396729,
+            0.1169547,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 6.11": {
+        "fragment": "page=17&zoom=100,93,505",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.1529412,
+            0.6377386,
+            0.1258918,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 8.12": {
+        "fragment": "nameddest=theorem.8.12",
+        "location": {
+          "page": 28,
+          "rect": [
+            0.1529412,
+            0.8268118,
+            0.1272429,
+            0.0111702
+          ]
+        }
+      },
+      "Ex. 5.12": {
+        "fragment": "nameddest=theorem.5.12",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1529412,
+            0.5766451,
+            0.1148466,
+            0.0111702
+          ]
+        }
+      },
+      "Ex. 9.20": {
+        "fragment": "page=33&zoom=100,93,644",
+        "location": {
+          "page": 33,
+          "rect": [
+            0.1529412,
+            0.8132095,
+            0.1106077,
+            0.0111702
+          ]
+        }
+      },
+      "Prop. 10.10": {
+        "fragment": "page=36&zoom=100,93,279",
+        "location": {
+          "page": 36,
+          "rect": [
+            0.1529412,
+            0.3523787,
+            0.1490467,
+            0.0111702
+          ]
+        }
+      },
+      "Prop. 3.3": {
+        "fragment": "nameddest=theorem.3.3",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1529412,
+            0.6260416,
+            0.1300819,
+            0.0111702
+          ]
+        }
+      },
+      "Prop. 4.13": {
+        "fragment": "nameddest=theorem.4.13",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.1529412,
+            0.6712083,
+            0.1420957,
+            0.0111702
+          ]
+        }
+      },
+      "Prop. 6.12": {
+        "fragment": "page=17&zoom=100,93,525",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.1529412,
+            0.6633131,
+            0.1396864,
+            0.0111702
+          ]
+        }
+      },
+      "Prop. 9.4": {
+        "fragment": "nameddest=theorem.9.4",
+        "location": {
+          "page": 30,
+          "rect": [
+            0.1529412,
+            0.8609406,
+            0.1316121,
+            0.0111702
+          ]
+        }
+      },
+      "Rem. 6.10": {
+        "fragment": "nameddest=theorem.6.10",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.1529412,
+            0.5668775,
+            0.1126685,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 10.11": {
+        "fragment": "page=36&zoom=100,93,377",
+        "location": {
+          "page": 36,
+          "rect": [
+            0.1529412,
+            0.4762638,
+            0.1273292,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 10.16": {
+        "fragment": "page=38&zoom=100,93,273",
+        "location": {
+          "page": 38,
+          "rect": [
+            0.1529412,
+            0.3448068,
+            0.1279315,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 2.11": {
+        "fragment": "page=6&zoom=100,93,154",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1529412,
+            0.1947159,
+            0.1169596,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 2.3": {
+        "fragment": "nameddest=theorem.2.3",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.1529412,
+            0.1717007,
+            0.1044673,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 3.13": {
+        "fragment": "page=8&zoom=100,93,265",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1529412,
+            0.3346224,
+            0.1127695,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 5.13": {
+        "fragment": "nameddest=theorem.5.13",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1529412,
+            0.6586792,
+            0.1189619,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 5.14": {
+        "fragment": "page=15&zoom=100,93,100",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.1529412,
+            0.1268661,
+            0.1184084,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 6.13": {
+        "fragment": "nameddest=theorem.6.13",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.1529412,
+            0.7456969,
+            0.1127695,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 9.1": {
+        "fragment": "page=29&zoom=100,93,315",
+        "location": {
+          "page": 29,
+          "rect": [
+            0.1529412,
+            0.3984065,
+            0.1080226,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 9.3": {
+        "fragment": "nameddest=theorem.9.3",
+        "location": {
+          "page": 30,
+          "rect": [
+            0.1529412,
+            0.5727588,
+            0.1078924,
+            0.0111702
+          ]
+        }
+      }
+    },
+    "sha256": "7671979583d075be1f96fa148cdb31b6bbcb2185835dd6e0dbf3a6624a2300e6",
+    "uri": "https://arxiv.org/pdf/2101.12186v3",
+    "version": "2101.12186v3"
+  },
+  "AEGS25": {
+    "passages": {
+      "Cor. 3.12": {
+        "fragment": "nameddest=corollary1",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.1578282,
+            0.8852907,
+            0.1500342,
+            0.0073677
+          ]
+        }
+      },
+      "Cor. 4.9": {
+        "fragment": "nameddest=corollary2",
+        "location": {
+          "page": 25,
+          "rect": [
+            0.1578282,
+            0.3169901,
+            0.1393143,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 2.3": {
+        "fragment": "page=6&zoom=100,94,216",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1585225,
+            0.2730964,
+            0.1343383,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 2.5": {
+        "fragment": "nameddest=definition2",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1578282,
+            0.1117268,
+            0.1394646,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 2.6": {
+        "fragment": "nameddest=definition3",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1578276,
+            0.2653283,
+            0.1357001,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 2.7": {
+        "fragment": "nameddest=definition4",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1578286,
+            0.4107201,
+            0.1357001,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 2.9": {
+        "fragment": "page=8&zoom=100,94,90",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1585236,
+            0.1144937,
+            0.1375438,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 3.5": {
+        "fragment": "nameddest=definition8",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1578282,
+            0.3884726,
+            0.134188,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 3.6": {
+        "fragment": "nameddest=definition9",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1578284,
+            0.5171165,
+            0.135427,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 3.7": {
+        "fragment": "nameddest=definition10",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1578283,
+            0.6809006,
+            0.1343842,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 4.7": {
+        "fragment": "nameddest=definition12",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.1578282,
+            0.6664429,
+            0.1358357,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 5.1": {
+        "fragment": "nameddest=definition13",
+        "location": {
+          "page": 29,
+          "rect": [
+            0.1578276,
+            0.7168912,
+            0.1391475,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 5.3": {
+        "fragment": "page=30&zoom=100,94,688",
+        "location": {
+          "page": 30,
+          "rect": [
+            0.1585223,
+            0.867885,
+            0.1362902,
+            0.0073677
+          ]
+        }
+      },
+      "Def. 5.4": {
+        "fragment": "nameddest=definition15",
+        "location": {
+          "page": 31,
+          "rect": [
+            0.1578282,
+            0.1117268,
+            0.135383,
+            0.0073677
+          ]
+        }
+      },
+      "Ex. 4.13": {
+        "fragment": "page=26&zoom=100,94,444",
+        "location": {
+          "page": 26,
+          "rect": [
+            0.158523,
+            0.5605352,
+            0.1323351,
+            0.0073677
+          ]
+        }
+      },
+      "Ex. 4.14": {
+        "fragment": "page=28&zoom=100,94,404",
+        "location": {
+          "page": 28,
+          "rect": [
+            0.1585239,
+            0.5092365,
+            0.1325166,
+            0.0073677
+          ]
+        }
+      },
+      "Ex. 4.15": {
+        "fragment": "page=28&zoom=100,94,619",
+        "location": {
+          "page": 28,
+          "rect": [
+            0.1585236,
+            0.7800179,
+            0.1267415,
+            0.0073677
+          ]
+        }
+      },
+      "Ex. 4.16": {
+        "fragment": "nameddest=example4",
+        "location": {
+          "page": 29,
+          "rect": [
+            0.157828,
+            0.2256522,
+            0.1283745,
+            0.0073677
+          ]
+        }
+      },
+      "Fig. 13": {
+        "fragment": "page=27&zoom=100,276,237",
+        "location": {
+          "page": 27,
+          "rect": [
+            0.4650783,
+            0.2995664,
+            0.0691737,
+            0.0103254
+          ]
+        }
+      },
+      "Fig. 14": {
+        "fragment": "page=28&zoom=100,277,189",
+        "location": {
+          "page": 28,
+          "rect": [
+            0.4657586,
+            0.2390827,
+            0.0691722,
+            0.0103254
+          ]
+        }
+      },
+      "Fig. 15": {
+        "fragment": "page=28&zoom=100,277,322",
+        "location": {
+          "page": 28,
+          "rect": [
+            0.4657586,
+            0.4061667,
+            0.0691722,
+            0.0103254
+          ]
+        }
+      },
+      "Fig. 4": {
+        "fragment": "page=10&zoom=100,279,701",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.4697047,
+            0.8832318,
+            0.0612688,
+            0.0103254
+          ]
+        }
+      },
+      "Fig. 5": {
+        "fragment": "page=12&zoom=100,279,226",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.4697047,
+            0.2856985,
+            0.0612688,
+            0.0103254
+          ]
+        }
+      },
+      "Fig. 7": {
+        "fragment": "page=14&zoom=100,279,194",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.4697047,
+            0.2453874,
+            0.0612688,
+            0.0103254
+          ]
+        }
+      },
+      "Fig. 8": {
+        "fragment": "page=15&zoom=100,279,272",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.4690243,
+            0.3436647,
+            0.0612673,
+            0.0103254
+          ]
+        }
+      },
+      "Lem. 2.4": {
+        "fragment": "page=6&zoom=100,94,584",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.158523,
+            0.7357941,
+            0.1069934,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 2.8": {
+        "fragment": "nameddest=lemma2",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1578267,
+            0.7049165,
+            0.1002507,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 3.10": {
+        "fragment": "nameddest=lemma7",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1585236,
+            0.5479253,
+            0.1103602,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 3.11": {
+        "fragment": "nameddest=lemma8",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.1578282,
+            0.4762158,
+            0.1107231,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 3.2": {
+        "fragment": "page=10&zoom=100,94,368",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1585245,
+            0.4643087,
+            0.0988742,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 3.4": {
+        "fragment": "page=12&zoom=100,94,609",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.1585231,
+            0.7673063,
+            0.1006887,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 3.8": {
+        "fragment": "nameddest=theorem.20.0.3.8",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1578274,
+            0.7568169,
+            0.0992371,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 3.9": {
+        "fragment": "nameddest=lemma6",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1585208,
+            0.4212875,
+            0.1040592,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 5.2": {
+        "fragment": "page=30&zoom=100,94,244",
+        "location": {
+          "page": 30,
+          "rect": [
+            0.158523,
+            0.3076243,
+            0.1000234,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 5.5": {
+        "fragment": "page=31&zoom=100,93,136",
+        "location": {
+          "page": 31,
+          "rect": [
+            0.1578282,
+            0.1719164,
+            0.0989805,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 5.6": {
+        "fragment": "page=31&zoom=100,93,245",
+        "location": {
+          "page": 31,
+          "rect": [
+            0.1578282,
+            0.3098802,
+            0.1002507,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 5.7": {
+        "fragment": "nameddest=lemma13",
+        "location": {
+          "page": 31,
+          "rect": [
+            0.1578282,
+            0.3951288,
+            0.103546,
+            0.0073677
+          ]
+        }
+      },
+      "Lem. 5.8": {
+        "fragment": "nameddest=lemma14",
+        "location": {
+          "page": 31,
+          "rect": [
+            0.1578282,
+            0.5858098,
+            0.0994791,
+            0.0073677
+          ]
+        }
+      },
+      "Prop. 4.5": {
+        "fragment": "nameddest=proposition1",
+        "location": {
+          "page": 21,
+          "rect": [
+            0.1578265,
+            0.8677147,
+            0.1497116,
+            0.0073677
+          ]
+        }
+      },
+      "Prop. 4.8": {
+        "fragment": "nameddest=proposition2",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.1578266,
+            0.771875,
+            0.1486688,
+            0.0073677
+          ]
+        }
+      },
+      "Prop. 6.1": {
+        "fragment": "nameddest=proposition3",
+        "location": {
+          "page": 35,
+          "rect": [
+            0.1578272,
+            0.8854488,
+            0.1524021,
+            0.0073677
+          ]
+        }
+      },
+      "Rem. 2.2": {
+        "fragment": "nameddest=remark2",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.1578234,
+            0.8039183,
+            0.1127996,
+            0.0073677
+          ]
+        }
+      },
+      "Rem. 4.12": {
+        "fragment": "page=26&zoom=100,94,128",
+        "location": {
+          "page": 26,
+          "rect": [
+            0.1585235,
+            0.1614848,
+            0.1252661,
+            0.0073677
+          ]
+        }
+      },
+      "Thm. 1.1": {
+        "fragment": "page=2&zoom=100,94,542",
+        "location": {
+          "page": 2,
+          "rect": [
+            0.1585231,
+            0.6831682,
+            0.123919,
+            0.0073677
+          ]
+        }
+      },
+      "Thm. 4.4": {
+        "fragment": "nameddest=theorem.25.0.4.4",
+        "location": {
+          "page": 21,
+          "rect": [
+            0.1578243,
+            0.5463608,
+            0.1223172,
+            0.0073677
+          ]
+        }
+      },
+      "Thm. 5.9": {
+        "fragment": "nameddest=theorem.32.0.5.9",
+        "location": {
+          "page": 31,
+          "rect": [
+            0.1578267,
+            0.7901091,
+            0.1197953,
+            0.0073677
+          ]
+        }
+      },
+      "proof of Lem. 3.10": {
+        "fragment": "page=14&zoom=100,94,568",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1585216,
+            0.7157929,
+            0.0482587,
+            0.0125498
+          ]
+        }
+      },
+      "proof of Lem. 3.9": {
+        "fragment": "page=14&zoom=100,94,384",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1585213,
+            0.4841434,
+            0.0482587,
+            0.0125498
+          ]
+        }
+      }
+    },
+    "sha256": "a54193fd4981e2e79bf45d052b152b4814285e771edd2c68e6daafb6cdf50009",
+    "uri": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BFE699F491BB75D1D4DFC61B1556780B/S0027763025000108a.pdf/div-class-title-compact-moduli-of-enriques-surfaces-of-degree-2-div.pdf"
+  },
+  "AEH24": {
+    "passages": {
+      "Def. 2.2": {
+        "fragment": "nameddest=theorem.2.2",
+        "location": {
+          "page": 4,
+          "rect": [
+            0.2069804,
+            0.3517058,
+            0.1169385,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 2.3": {
+        "fragment": "nameddest=theorem.2.3",
+        "location": {
+          "page": 4,
+          "rect": [
+            0.206982,
+            0.3923042,
+            0.1192012,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 3.3": {
+        "fragment": "nameddest=theorem.3.3",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.2069804,
+            0.7132373,
+            0.1155385,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 3.4": {
+        "fragment": "nameddest=theorem.3.4",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.2069804,
+            0.2181186,
+            0.1163687,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 2.1": {
+        "fragment": "page=3&zoom=100,126,412",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.206982,
+            0.5208004,
+            0.1070882,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 3.24": {
+        "fragment": "nameddest=theorem.3.24",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.2069804,
+            0.6564103,
+            0.1188968,
+            0.0111702
+          ]
+        }
+      }
+    },
+    "sha256": "e6c150469e7050f0eecd4af1f845728e72212c96dd98bd15a5f357fd02dfe1aa",
+    "uri": "https://arxiv.org/pdf/2110.13834v1",
+    "version": "2110.13834v1"
+  },
+  "AET23": {
+    "passages": {
+      "Cor. 4.18": {
+        "fragment": "nameddest=theorem.4.18",
+        "location": {
+          "page": 27,
+          "rect": [
+            0.2069804,
+            0.4734482,
+            0.1225839,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 2.2": {
+        "fragment": "nameddest=theorem.2.2",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.2069804,
+            0.1867638,
+            0.1166292,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 3.5": {
+        "fragment": "page=17&zoom=100,126,541",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.206982,
+            0.6833547,
+            0.1164175,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 4.1": {
+        "fragment": "page=21&zoom=100,126,484",
+        "location": {
+          "page": 21,
+          "rect": [
+            0.206982,
+            0.6116477,
+            0.1166292,
+            0.0111702
+          ]
+        }
+      },
+      "Def. 4.2": {
+        "fragment": "page=22&zoom=100,126,342",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.2069804,
+            0.4322866,
+            0.1154571,
+            0.0111702
+          ]
+        }
+      },
+      "Lem. 4.4": {
+        "fragment": "nameddest=theorem.4.4",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.206982,
+            0.742082,
+            0.0948433,
+            0.0111702
+          ]
+        }
+      },
+      "Lem. 4.5": {
+        "fragment": "nameddest=theorem.4.5",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.206982,
+            0.8573219,
+            0.0968619,
+            0.0111702
+          ]
+        }
+      },
+      "Prop. 4.17": {
+        "fragment": "nameddest=Item.29",
+        "location": {
+          "page": 26,
+          "rect": [
+            0.206982,
+            0.655808,
+            0.1396864,
+            0.0111702
+          ]
+        }
+      },
+      "Rem. 4.19": {
+        "fragment": "page=27&zoom=100,126,417",
+        "location": {
+          "page": 27,
+          "rect": [
+            0.2069804,
+            0.5271338,
+            0.1112523,
+            0.0111702
+          ]
+        }
+      },
+      "Rem. 6.4": {
+        "fragment": "page=33&zoom=100,126,225",
+        "location": {
+          "page": 33,
+          "rect": [
+            0.2069804,
+            0.2843813,
+            0.1004269,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 1.2": {
+        "fragment": "nameddest=theorem.1.2",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.206982,
+            0.3231186,
+            0.1082668,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 3.17": {
+        "fragment": "nameddest=theorem.3.17",
+        "location": {
+          "page": 20,
+          "rect": [
+            0.206982,
+            0.8383484,
+            0.1178224,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 4.3": {
+        "fragment": "nameddest=theorem.4.3",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.206982,
+            0.5690429,
+            0.1086086,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 8.2": {
+        "fragment": "nameddest=theorem.8.2",
+        "location": {
+          "page": 50,
+          "rect": [
+            0.206982,
+            0.4745214,
+            0.1092109,
+            0.0111702
+          ]
+        }
+      }
+    },
+    "sha256": "57fa4a9b898da5f3de9a984405c71b4d19f21035851988ce3af792cbefcc781f",
+    "uri": "https://arxiv.org/pdf/1903.09742v3",
+    "version": "1903.09742v3"
+  },
+  "AT17": {
+    "passages": {
+      "Def. 3.1": {
+        "fragment": "nameddest=theorem.3.1",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1470588,
+            0.7407614,
+            0.118778,
+            0.012579
+          ]
+        }
+      },
+      "Def. 3.13": {
+        "fragment": "nameddest=theorem.3.13",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.1470588,
+            0.767317,
+            0.1288871,
+            0.012579
+          ]
+        }
+      },
+      "Def. 3.15": {
+        "fragment": "nameddest=theorem.3.15",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.1470588,
+            0.3696086,
+            0.1259732,
+            0.012579
+          ]
+        }
+      },
+      "Def. 3.5": {
+        "fragment": "nameddest=theorem.3.5",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1470588,
+            0.6633688,
+            0.1168571,
+            0.012579
+          ]
+        }
+      },
+      "Lem. 2.3": {
+        "fragment": "nameddest=theorem.2.3",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1470588,
+            0.2529735,
+            0.0974479,
+            0.012579
+          ]
+        }
+      },
+      "Lem. 2.5": {
+        "fragment": "nameddest=theorem.2.5",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1470588,
+            0.3240607,
+            0.0957549,
+            0.012579
+          ]
+        }
+      },
+      "Table 1": {
+        "fragment": "page=9&zoom=100,217,265",
+        "location": {
+          "page": 9,
+          "rect": [
+            0.3557582,
+            0.3355824,
+            0.0685775,
+            0.0108683
+          ]
+        }
+      }
+    },
+    "sha256": "a93c089f927c4c49a653b5ec2ea3b48ddf360e9bfdf406e11d7556c516496cc2",
+    "uri": "https://arxiv.org/pdf/1712.07932v3",
+    "version": "1712.07932v3"
+  },
+  "Ale22": {
+    "passages": {
+      "Lem. 4.1": {
+        "fragment": "nameddest=theorem.4.1",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.206982,
+            0.8216313,
+            0.0966828,
+            0.0111702
+          ]
+        }
+      },
+      "Table 1": {
+        "fragment": "page=15&zoom=100,203,232",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.3317026,
+            0.2930773,
+            0.0685775,
+            0.0108683
+          ]
+        }
+      },
+      "Thm. 1.1": {
+        "fragment": "nameddest=theorem.1.1",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.206982,
+            0.2170176,
+            0.1086086,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 1.4": {
+        "fragment": "page=3&zoom=100,126,347",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.2069804,
+            0.4387727,
+            0.1084784,
+            0.0111702
+          ]
+        }
+      },
+      "Thm. 1.5": {
+        "fragment": "page=3&zoom=100,126,612",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.206982,
+            0.7729444,
+            0.1086086,
+            0.0111702
+          ]
+        }
+      }
+    },
+    "sha256": "f8610d8a9dba68c4069d53cb6c989db7e20aac0dce5e7e42d25afb6f74f55795",
+    "uri": "https://arxiv.org/pdf/2209.09110v4",
+    "version": "2209.09110v4"
+  },
+  "BHO+12": {
+    "passages": {
+      "Thm. 2": {
+        "fragment": "nameddest=theorem.2",
+        "location": {
+          "page": 2,
+          "rect": [
+            0.1605883,
+            0.4244332,
+            0.1106047,
+            0.0136005
+          ]
+        }
+      }
+    },
+    "sha256": "d2052d36b950daf665fa1ca511f74464d4d205977f33b760779a485c9f107a2a",
+    "uri": "https://arxiv.org/pdf/1107.1846v1",
+    "version": "1107.1846v1"
+  },
+  "BMS67": {
+    "passages": {
+      "Thm. 14.1": {
+        "fragment": "page=72&zoom=100,112,588",
+        "location": {
+          "page": 72,
+          "rect": [
+            0.1840262,
+            0.6900089,
+            0.1058417,
+            0.010085
+          ]
+        }
+      }
+    },
+    "sha256": "5cdf4886239ac4b51e2e51e2238cd37b09cc7fc52b93121465119862320d40f7",
+    "uri": "https://pmihes.centre-mersenne.org/item/10.1007/BF02684586.pdf"
+  },
+  "BS07": {
+    "passages": {
+      "Fact 3": {
+        "fragment": "nameddest=thm.3",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.2070583,
+            0.8228384,
+            0.0565658,
+            0.0125665
+          ]
+        }
+      }
+    },
+    "sha256": "c354c55d0867c3088d2e815a667140b330b8acb64495ef2e0ca632cecfdbd905",
+    "uri": "https://arxiv.org/pdf/math/0608420v2",
+    "version": "math/0608420v2"
+  },
+  "Bor00a": {
+    "passages": {
+      "Ex. 0.1.1": {
+        "fragment": "page=3&zoom=100,72,97",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.1176472,
+            0.1233759,
+            0.1277425,
+            0.0150949
+          ]
+        }
+      }
+    },
+    "sha256": "422eb5375c5885ad6d5d1056e9ee7345667cd41f4a253ea1c965b3f47be4c451",
+    "uri": "https://arxiv.org/pdf/math/0006141v1",
+    "version": "math/0006141v1"
+  },
+  "CD12": {
+    "passages": {
+      "Lem. 3.10": {
+        "fragment": "nameddest=theorem.3.10",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.1917642,
+            0.4057442,
+            0.0989664,
+            0.0123967
+          ]
+        }
+      },
+      "Lem. 3.7": {
+        "fragment": "nameddest=theorem.3.7",
+        "location": {
+          "page": 21,
+          "rect": [
+            0.1917647,
+            0.1405923,
+            0.0901428,
+            0.0123967
+          ]
+        }
+      },
+      "Lem. 3.9": {
+        "fragment": "nameddest=theorem.3.9",
+        "location": {
+          "page": 21,
+          "rect": [
+            0.1917589,
+            0.6640776,
+            0.0895543,
+            0.0123967
+          ]
+        }
+      },
+      "Prop. 3.1": {
+        "fragment": "nameddest=theorem.3.1",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.1917648,
+            0.3869561,
+            0.1189664,
+            0.0123967
+          ]
+        }
+      },
+      "Rem. 3.11": {
+        "fragment": "nameddest=theorem.3.11",
+        "location": {
+          "page": 24,
+          "rect": [
+            0.1917642,
+            0.1878649,
+            0.0975936,
+            0.0123967
+          ]
+        }
+      },
+      "Rem. 3.6": {
+        "fragment": "nameddest=theorem.3.6",
+        "location": {
+          "page": 20,
+          "rect": [
+            0.1917629,
+            0.6011989,
+            0.0891627,
+            0.0123967
+          ]
+        }
+      },
+      "Rem. 3.8": {
+        "fragment": "nameddest=theorem.3.8",
+        "location": {
+          "page": 21,
+          "rect": [
+            0.1917631,
+            0.1868044,
+            0.0881823,
+            0.0123967
+          ]
+        }
+      },
+      "Thm. 3.5": {
+        "fragment": "nameddest=theorem.3.5",
+        "location": {
+          "page": 20,
+          "rect": [
+            0.1917641,
+            0.502714,
+            0.1007312,
+            0.0123967
+          ]
+        }
+      },
+      "§1.1": {
+        "fragment": "page=2&zoom=100,117,111",
+        "location": {
+          "page": 2,
+          "rect": [
+            0.1917647,
+            0.1405923,
+            0.0266132,
+            0.0123967
+          ]
+        }
+      },
+      "§1.3": {
+        "fragment": "page=3&zoom=100,117,111",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.1917647,
+            0.1405923,
+            0.0266132,
+            0.0123967
+          ]
+        }
+      },
+      "§1.4": {
+        "fragment": "page=3&zoom=100,117,530",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.1917607,
+            0.6702896,
+            0.0266132,
+            0.0123967
+          ]
+        }
+      },
+      "§3.1": {
+        "fragment": "page=15&zoom=100,117,218",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.1917642,
+            0.2765014,
+            0.0266132,
+            0.0123967
+          ]
+        }
+      },
+      "§3.2": {
+        "fragment": "page=16&zoom=100,117,220",
+        "location": {
+          "page": 16,
+          "rect": [
+            0.1917643,
+            0.2786227,
+            0.0266132,
+            0.0123967
+          ]
+        }
+      }
+    },
+    "sha256": "0f006471e6d31437c6a372f834a3dc3288cbde5617aa0e2bc8562575e149b323",
+    "uri": "https://arxiv.org/pdf/1106.0930v2",
+    "version": "1106.0930v2"
+  },
+  "Col09": {
+    "passages": {
+      "Def. 3.2": {
+        "fragment": "nameddest=theorem.3.2",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.2070589,
+            0.7080854,
+            0.1268629,
+            0.0124105
+          ]
+        }
+      },
+      "Def. 3.3": {
+        "fragment": "nameddest=theorem.3.3",
+        "location": {
+          "page": 18,
+          "rect": [
+            0.2070589,
+            0.2133884,
+            0.1278432,
+            0.0124105
+          ]
+        }
+      }
+    },
+    "sha256": "e58cb6fe5ec5e37ce7f19a8bd3bd58b3b31cd629d0ca45e5b488d77c8983d739",
+    "uri": "https://arxiv.org/pdf/math/0612257v2",
+    "version": "math/0612257v2"
+  },
+  "DK13": {
+    "passages": {
+      "Prop. 3.1": {
+        "fragment": "nameddest=theorem.3.1",
+        "location": {
+          "page": 4,
+          "rect": [
+            0.2070543,
+            0.6480452,
+            0.1183783,
+            0.0123554
+          ]
+        }
+      },
+      "Prop. 3.2": {
+        "fragment": "nameddest=theorem.3.2",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.2070567,
+            0.4628929,
+            0.1209269,
+            0.0123554
+          ]
+        }
+      },
+      "Thm. 4.1": {
+        "fragment": "nameddest=theorem.4.1",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.2070595,
+            0.8150146,
+            0.0999468,
+            0.0123554
+          ]
+        }
+      },
+      "Thm. 5.2": {
+        "fragment": "nameddest=theorem.5.2",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.2070585,
+            0.2081956,
+            0.0997508,
+            0.0123554
+          ]
+        }
+      },
+      "Thm. 6.3": {
+        "fragment": "nameddest=theorem.6.3",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.2070592,
+            0.1495593,
+            0.0999468,
+            0.0123554
+          ]
+        }
+      },
+      "Thm. 6.4": {
+        "fragment": "nameddest=theorem.6.4",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.2070589,
+            0.2753164,
+            0.0999468,
+            0.0123554
+          ]
+        }
+      }
+    },
+    "sha256": "96aaeb9239be24f223f6b510f29055caf3ed192957c6f80b91380bf2b1336112",
+    "uri": "https://arxiv.org/pdf/1201.6093v1",
+    "version": "1201.6093v1"
+  },
+  "DM20": {
+    "passages": {
+      "§5.1": {
+        "fragment": "page=33&zoom=100,126,371",
+        "location": {
+          "page": 33,
+          "rect": [
+            0.2069804,
+            0.4687779,
+            0.0277291,
+            0.0122314
+          ]
+        }
+      }
+    },
+    "sha256": "85f1e51d6a568cffdd69e4ebea5d47b546485ebc0343aa52fc6e15ea952e5a03",
+    "uri": "https://arxiv.org/pdf/1906.01445v3",
+    "version": "1906.01445v3"
+  },
+  "DZ99": {
+    "passages": {
+      "Rem. 2.9": {
+        "fragment": "page=10&zoom=100,71,413",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1176444,
+            0.521861,
+            0.1040388,
+            0.0150949
+          ]
+        }
+      },
+      "Thm. 6.3": {
+        "fragment": "page=22&zoom=100,71,504",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.1176468,
+            0.6376178,
+            0.1130583,
+            0.0150949
+          ]
+        }
+      }
+    },
+    "sha256": "6718e6a3dec8199267419d62fdde980dd9cc8cdec35b264db20fdd72fbe81336",
+    "uri": "https://arxiv.org/pdf/math/9909135v1",
+    "version": "math/9909135v1"
+  },
+  "Daw22": {
+    "passages": {
+      "Alg. 2.1": {
+        "fragment": "nameddest=algo.2.1",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.0857143,
+            0.7629115,
+            0.1440172,
+            0.0127929
+          ]
+        }
+      },
+      "Alg. 2.2": {
+        "fragment": "nameddest=algo.2.2",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.0857143,
+            0.5016762,
+            0.1468408,
+            0.0127929
+          ]
+        }
+      },
+      "Alg. 2.3": {
+        "fragment": "nameddest=algo.2.3",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.0857143,
+            0.0930774,
+            0.1424035,
+            0.0127929
+          ]
+        }
+      },
+      "Alg. 3.1": {
+        "fragment": "nameddest=algo.3.1",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.0857124,
+            0.1563554,
+            0.1446225,
+            0.0127929
+          ]
+        }
+      },
+      "Alg. 3.2": {
+        "fragment": "nameddest=algo.3.2",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.0857141,
+            0.6882318,
+            0.1446225,
+            0.0127929
+          ]
+        }
+      },
+      "Ex. 2.2": {
+        "fragment": "nameddest=theorem.2.2",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.0857151,
+            0.47075,
+            0.128488,
+            0.0127929
+          ]
+        }
+      }
+    },
+    "sha256": "d344620c9a9e33122c31edde2cf0ea854209b4c8c500fcdb1fec35eca3adc047",
+    "uri": "https://arxiv.org/pdf/2205.10601v1",
+    "version": "2205.10601v1"
+  },
+  "Dol07": {
+    "passages": {
+      "Ex. 2.7": {
+        "fragment": "nameddest=theorem.2.7",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.2070622,
+            0.4687704,
+            0.1071422,
+            0.0113338
+          ]
+        }
+      },
+      "Ex. 4.3": {
+        "fragment": "nameddest=theorem.4.3",
+        "location": {
+          "page": 20,
+          "rect": [
+            0.2070612,
+            0.4537703,
+            0.1073388,
+            0.0113338
+          ]
+        }
+      },
+      "§5.4": {
+        "fragment": "page=34&zoom=100,126,297",
+        "location": {
+          "page": 34,
+          "rect": [
+            0.2070598,
+            0.3751115,
+            0.0255095,
+            0.0125791
+          ]
+        }
+      }
+    },
+    "sha256": "9f29e1e87eee55f1d66433ccbabb5be0833d3c691f9e67a1643e63f7bf44fc26",
+    "uri": "https://arxiv.org/pdf/math/0610938v3",
+    "version": "math/0610938v3"
+  },
+  "EFS25": {
+    "passages": {
+      "Def. 2.13": {
+        "fragment": "nameddest=theorem.2.13",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.1371814,
+            0.4348267,
+            0.1385313,
+            0.0121763
+          ]
+        }
+      }
+    },
+    "sha256": "a341ca773e7f20a607fece5e01f7e7d00c614b09632209202617b141919aa3a4",
+    "uri": "https://arxiv.org/pdf/2507.15695v3",
+    "version": "2507.15695v3"
+  },
+  "Eng18": {
+    "passages": {
+      "Def. 3.8": {
+        "fragment": "page=10&zoom=100,148,629",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.2430637,
+            0.7950304,
+            0.1270144,
+            0.0122314
+          ]
+        }
+      }
+    },
+    "sha256": "ff1645b9c0610224553c900a2ff987d9e700e889240332d0103c0aedccb0c745",
+    "uri": "https://arxiv.org/pdf/1409.7676v2",
+    "version": "1409.7676v2"
+  },
+  "Eng23": {
+    "passages": {
+      "Def. 2.13": {
+        "fragment": "page=18&zoom=100,126,500",
+        "location": {
+          "page": 18,
+          "rect": [
+            0.2069804,
+            0.6316905,
+            0.1464375,
+            0.0133439
+          ]
+        }
+      },
+      "Rem. 2.14": {
+        "fragment": "page=19&zoom=100,126,117",
+        "location": {
+          "page": 19,
+          "rect": [
+            0.2069804,
+            0.1486905,
+            0.1262348,
+            0.0133439
+          ]
+        }
+      },
+      "Thm. 2.12": {
+        "fragment": "page=18&zoom=100,126,335",
+        "location": {
+          "page": 18,
+          "rect": [
+            0.2069804,
+            0.4238724,
+            0.1341659,
+            0.0133439
+          ]
+        }
+      },
+      "§2.4": {
+        "fragment": "nameddest=subsection.2.4",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.2069804,
+            0.2058647,
+            0.0297474,
+            0.0133288
+          ]
+        }
+      }
+    },
+    "sha256": "891a77eeba0e25ad5df0c4aab691ff8fab653b2e53dd6407e43b3e01db756f60",
+    "uri": "https://chngr.github.io/assets/NotesForK3Lectures.pdf"
+  },
+  "Fri15": {
+    "passages": {
+      "Def. 1.1": {
+        "fragment": "nameddest=theorem.1.1",
+        "location": {
+          "page": 4,
+          "rect": [
+            0.2054898,
+            0.8153593,
+            0.1305885,
+            0.0124105
+          ]
+        }
+      },
+      "Lem. 2.7": {
+        "fragment": "nameddest=theorem.2.7",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.2054905,
+            0.299146,
+            0.1076469,
+            0.0124105
+          ]
+        }
+      }
+    },
+    "sha256": "6e21e896c33c3397b316763493c8994c1773dc0787496fcc3af0a0b682dd2d92",
+    "uri": "https://arxiv.org/pdf/1502.02560v2",
+    "version": "1502.02560v2"
+  },
+  "FulPan97": {
+    "passages": {
+      "Thm. 1": {
+        "fragment": "page=11&zoom=100,144,594",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.2430246,
+            0.7054824,
+            0.0954923,
+            0.0112997
+          ]
+        }
+      },
+      "Thm. 2": {
+        "fragment": "page=12&zoom=100,144,307",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.2430249,
+            0.3647224,
+            0.0954923,
+            0.0112997
+          ]
+        }
+      }
+    },
+    "sha256": "e725b9f5a6b5078829727e5e5f932b4e7e36522a630f00a0e9f3cb9b9efd1502",
+    "uri": "https://people.math.ethz.ch/~rahul/sm.pdf"
+  },
+  "GHK15": {
+    "passages": {
+      "Prop. 1.3": {
+        "fragment": "page=12&zoom=100,114,278",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.1924905,
+            0.3777989,
+            0.1141435,
+            0.0144239
+          ]
+        }
+      }
+    },
+    "sha256": "286b1864a93ddae0c00868ce5ec51fc26a72483d6d01adf638d4ffeedbfef1a2",
+    "uri": "https://www.numdam.org/item/10.1007/s10240-015-0073-1.pdf"
+  },
+  "GHS08": {
+    "passages": {
+      "Thm. 1.1": {
+        "fragment": "page=4&zoom=100,117,130",
+        "location": {
+          "page": 4,
+          "rect": [
+            0.1980504,
+            0.1546858,
+            0.116425,
+            0.0116346
+          ]
+        }
+      }
+    },
+    "sha256": "c4f8746902674ea88c53cd4d50e855dacdd924df6a606c8a170356c8529479fd",
+    "uri": "https://arxiv.org/pdf/0810.1614v1",
+    "version": "0810.1614v1"
+  },
+  "GK20": {
+    "passages": {
+      "Thm. 1.1": {
+        "fragment": "page=1&zoom=100,85,643",
+        "location": {
+          "page": 1,
+          "rect": [
+            0.1428564,
+            0.7641736,
+            0.1297693,
+            0.01261
+          ]
+        }
+      },
+      "Thm. 3.1": {
+        "fragment": "page=9&zoom=100,85,734",
+        "location": {
+          "page": 9,
+          "rect": [
+            0.1428564,
+            0.8725678,
+            0.1292471,
+            0.01261
+          ]
+        }
+      }
+    },
+    "sha256": "4e408d02ad4f849359dcfdbe13bec0830bb17aa84eeb52df78f020a4778b778f",
+    "uri": "https://arxiv.org/pdf/2008.10923v2",
+    "version": "2008.10923v2"
+  },
+  "Gri18": {
+    "passages": {
+      "Prop. 3.1": {
+        "fragment": "page=11&zoom=100,60,674",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.1019057,
+            0.8012311,
+            0.1346997,
+            0.0125532
+          ]
+        }
+      }
+    },
+    "sha256": "927ed437cae31d456726b565e706f630b309bab32f07396480a3761dc37e053f",
+    "uri": "https://arxiv.org/pdf/1210.7163v4",
+    "version": "1210.7163v4"
+  },
+  "Hen02": {
+    "passages": {
+      "Thm. 1.3": {
+        "fragment": "page=2&zoom=100,118,258",
+        "location": {
+          "page": 2,
+          "rect": [
+            0.1941201,
+            0.3267221,
+            0.113191,
+            0.0123967
+          ]
+        }
+      }
+    },
+    "sha256": "403d8f400cfd8a823260466713ef90bc7425c5be0677b986388b43da78608b60",
+    "uri": "https://arxiv.org/pdf/math/0204158v1",
+    "version": "math/0204158v1"
+  },
+  "Huy16": {
+    "passages": {
+      "Prop. 1.3.5": {
+        "fragment": "page=285&zoom=100,66,369",
+        "location": {
+          "page": 285,
+          "rect": [
+            0.1109099,
+            0.438697,
+            0.1419389,
+            0.0114418
+          ]
+        }
+      },
+      "Prop. 2.8": {
+        "fragment": "page=107&zoom=100,75,434",
+        "location": {
+          "page": 107,
+          "rect": [
+            0.1276467,
+            0.5160065,
+            0.1414538,
+            0.0114548
+          ]
+        }
+      },
+      "Thm. 8.5.2": {
+        "fragment": "page=133&zoom=100,66,148",
+        "location": {
+          "page": 133,
+          "rect": [
+            0.1109099,
+            0.1758242,
+            0.1208227,
+            0.0114418
+          ]
+        }
+      }
+    },
+    "sha256": "59da72d5807fd05d08ce28ceaf30a030cfc7e52b92e27778d824ac86cb1dd287",
+    "uri": "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+  },
+  "IK15": {
+    "passages": {
+      "Prop. 3.8": {
+        "fragment": "page=8&zoom=100,57,579",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.0945113,
+            0.7315699,
+            0.1425491,
+            0.0124105
+          ]
+        }
+      },
+      "Thm. 4.3": {
+        "fragment": "page=10&zoom=100,57,407",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.0945128,
+            0.5142981,
+            0.1170589,
+            0.0124105
+          ]
+        }
+      }
+    },
+    "sha256": "4acb48457a4dcd496e53255b1a2fc4ae7ef4b76117f05a8ca7d9fcaeed52d380",
+    "uri": "https://arxiv.org/pdf/1012.3530v1",
+    "version": "1012.3530v1"
+  },
+  "KK21": {
+    "passages": {
+      "Cor. 3.18": {
+        "fragment": "nameddest=theorem.3.18",
+        "location": {
+          "page": 19,
+          "rect": [
+            0.1200042,
+            0.6569779,
+            0.1252763,
+            0.0135553
+          ]
+        }
+      },
+      "Prop. 3.17": {
+        "fragment": "nameddest=theorem.3.17",
+        "location": {
+          "page": 18,
+          "rect": [
+            0.1799961,
+            0.6948572,
+            0.1403745,
+            0.0135553
+          ]
+        }
+      },
+      "Thm. 1.1": {
+        "fragment": "page=2&zoom=100,110,254",
+        "location": {
+          "page": 2,
+          "rect": [
+            0.1800008,
+            0.3218267,
+            0.1097859,
+            0.0135553
+          ]
+        }
+      },
+      "Thm. 3.1": {
+        "fragment": "nameddest=theorem.3.1",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1799952,
+            0.6733414,
+            0.1121386,
+            0.0135553
+          ]
+        }
+      },
+      "Thm. 3.6": {
+        "fragment": "nameddest=theorem.3.6",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1199987,
+            0.8095534,
+            0.1097859,
+            0.0135553
+          ]
+        }
+      }
+    },
+    "sha256": "22739645b7102035c6dd235194a42eeffbfe8f277f0bdf5d5933902bab8be200",
+    "uri": "https://arxiv.org/pdf/2107.14537v1",
+    "version": "2107.14537v1"
+  },
+  "Kon21": {
+    "passages": {
+      "Ex. 4.1": {
+        "fragment": "nameddest=theorem.4.1",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.12,
+            0.5160393,
+            0.1080212,
+            0.0135855
+          ]
+        }
+      },
+      "Ex. 4.12": {
+        "fragment": "nameddest=theorem.4.12",
+        "location": {
+          "page": 18,
+          "rect": [
+            0.1799958,
+            0.4295239,
+            0.1207662,
+            0.0135855
+          ]
+        }
+      },
+      "Ex. 4.15": {
+        "fragment": "nameddest=theorem.4.15",
+        "location": {
+          "page": 19,
+          "rect": [
+            0.12,
+            0.1221,
+            0.1201783,
+            0.0135855
+          ]
+        }
+      },
+      "Ex. 4.17": {
+        "fragment": "nameddest=theorem.4.17",
+        "location": {
+          "page": 20,
+          "rect": [
+            0.1799997,
+            0.1837664,
+            0.1182175,
+            0.0135855
+          ]
+        }
+      },
+      "Ex. 4.20": {
+        "fragment": "nameddest=theorem.4.20",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.1200022,
+            0.7214927,
+            0.1176291,
+            0.0135855
+          ]
+        }
+      },
+      "Ex. 4.3": {
+        "fragment": "nameddest=theorem.4.3",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1800006,
+            0.5343725,
+            0.1080212,
+            0.0135855
+          ]
+        }
+      },
+      "Ex. 4.5": {
+        "fragment": "nameddest=theorem.4.5",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1799988,
+            0.7122511,
+            0.1080212,
+            0.0135855
+          ]
+        }
+      },
+      "Ex. 4.7": {
+        "fragment": "nameddest=theorem.4.7",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.1200019,
+            0.5548268,
+            0.1084136,
+            0.0135855
+          ]
+        }
+      },
+      "Ex. 4.9": {
+        "fragment": "nameddest=theorem.4.9",
+        "location": {
+          "page": 16,
+          "rect": [
+            0.180001,
+            0.6936146,
+            0.1080212,
+            0.0135855
+          ]
+        }
+      },
+      "Fig. 2": {
+        "fragment": "page=14&zoom=100,110,152",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.179999,
+            0.1926451,
+            0.0731188,
+            0.013676
+          ]
+        }
+      },
+      "Lem. 3.11": {
+        "fragment": "nameddest=theorem.3.11",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1800003,
+            0.3711908,
+            0.1078251,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 3.13": {
+        "fragment": "nameddest=theorem.3.13",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1800005,
+            0.7919478,
+            0.1086095,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 3.2": {
+        "fragment": "nameddest=theorem.3.2",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1200028,
+            0.7566448,
+            0.0990015,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 3.3": {
+        "fragment": "page=8&zoom=100,110,130",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1800003,
+            0.1652818,
+            0.0982172,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 3.9": {
+        "fragment": "nameddest=theorem.3.9",
+        "location": {
+          "page": 9,
+          "rect": [
+            0.1200045,
+            0.4731598,
+            0.0990015,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 4.18": {
+        "fragment": "nameddest=theorem.4.18",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.1799976,
+            0.6084634,
+            0.109394,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 4.21": {
+        "fragment": "nameddest=theorem.4.21",
+        "location": {
+          "page": 26,
+          "rect": [
+            0.1799998,
+            0.4760391,
+            0.1090014,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 5.3": {
+        "fragment": "nameddest=theorem.5.3",
+        "location": {
+          "page": 27,
+          "rect": [
+            0.12,
+            0.6322507,
+            0.0988056,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 5.4": {
+        "fragment": "nameddest=theorem.5.4",
+        "location": {
+          "page": 27,
+          "rect": [
+            0.1199995,
+            0.7919476,
+            0.099786,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 5.5": {
+        "fragment": "nameddest=theorem.5.5",
+        "location": {
+          "page": 28,
+          "rect": [
+            0.1799991,
+            0.2199787,
+            0.1003738,
+            0.0135855
+          ]
+        }
+      },
+      "Lem. 6.1": {
+        "fragment": "nameddest=theorem.6.1",
+        "location": {
+          "page": 37,
+          "rect": [
+            0.1199999,
+            0.2298271,
+            0.0988056,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 3.1": {
+        "fragment": "nameddest=theorem.3.1",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1199996,
+            0.5314935,
+            0.1313546,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 3.10": {
+        "fragment": "nameddest=theorem.3.10",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1799995,
+            0.2816449,
+            0.1411585,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 3.12": {
+        "fragment": "nameddest=theorem.3.12",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1800004,
+            0.7199781,
+            0.1423355,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 3.16": {
+        "fragment": "nameddest=theorem.3.16",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.1799986,
+            0.3192208,
+            0.1405707,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 3.4": {
+        "fragment": "nameddest=theorem.3.4",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1800011,
+            0.5104336,
+            0.1339039,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 3.5": {
+        "fragment": "nameddest=theorem.3.5",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1800008,
+            0.5748274,
+            0.1319431,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 3.7": {
+        "fragment": "nameddest=theorem.3.7",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.180001,
+            0.7566454,
+            0.1337079,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 3.8": {
+        "fragment": "nameddest=theorem.3.8",
+        "location": {
+          "page": 9,
+          "rect": [
+            0.1200009,
+            0.3095237,
+            0.1325316,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 4.11": {
+        "fragment": "nameddest=theorem.4.11",
+        "location": {
+          "page": 18,
+          "rect": [
+            0.1799971,
+            0.3675542,
+            0.1393943,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 4.19": {
+        "fragment": "nameddest=theorem.4.19",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.1199996,
+            0.6242202,
+            0.1399822,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 4.2": {
+        "fragment": "nameddest=theorem.4.2",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1800002,
+            0.4716452,
+            0.1313546,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 4.4": {
+        "fragment": "nameddest=theorem.4.4",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1800011,
+            0.6498266,
+            0.1297863,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 4.6": {
+        "fragment": "nameddest=theorem.4.6",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.1200013,
+            0.4936147,
+            0.1313546,
+            0.0135855
+          ]
+        }
+      },
+      "Prop. 4.8": {
+        "fragment": "nameddest=theorem.4.8",
+        "location": {
+          "page": 16,
+          "rect": [
+            0.1800004,
+            0.6317968,
+            0.1311586,
+            0.0135855
+          ]
+        }
+      },
+      "Rem. 3.14": {
+        "fragment": "nameddest=theorem.3.14",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.1199997,
+            0.6299932,
+            0.1066485,
+            0.0136006
+          ]
+        }
+      },
+      "Rem. 3.6": {
+        "fragment": "nameddest=theorem.3.6",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1800014,
+            0.6180234,
+            0.0950797,
+            0.0136006
+          ]
+        }
+      },
+      "Rem. 4.10": {
+        "fragment": "nameddest=theorem.4.10",
+        "location": {
+          "page": 18,
+          "rect": [
+            0.1799987,
+            0.2019627,
+            0.1070404,
+            0.0136006
+          ]
+        }
+      },
+      "Thm. 1.1": {
+        "fragment": "nameddest=theorem.1.1",
+        "location": {
+          "page": 3,
+          "rect": [
+            0.1200009,
+            0.2714933,
+            0.1099818,
+            0.0135855
+          ]
+        }
+      },
+      "Thm. 2.3": {
+        "fragment": "nameddest=theorem.2.3",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1200003,
+            0.2211909,
+            0.1105697,
+            0.0135855
+          ]
+        }
+      },
+      "Thm. 5.1": {
+        "fragment": "nameddest=theorem.5.1",
+        "location": {
+          "page": 27,
+          "rect": [
+            0.1200029,
+            0.3761905,
+            0.1103738,
+            0.0135855
+          ]
+        }
+      }
+    },
+    "sha256": "9925e47f6074a8cce574c9eb7a6b6eb59a708df8db386d95a02a6f5b988ef5b1",
+    "uri": "https://arxiv.org/pdf/2102.00591v2",
+    "version": "2102.00591v2"
+  },
+  "LM16b": {
+    "passages": {
+      "§2.3": {
+        "fragment": "page=7&zoom=100,64,325",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1088554,
+            0.3862021,
+            0.0274892,
+            0.0114548
+          ]
+        }
+      }
+    },
+    "sha256": "113ba857597a3ee7797b011158058daa3cdff75570f65dc4f82ea96ae3d8661b",
+    "uri": "https://li-han.weebly.com/uploads/5/1/3/3/51338781/equivalence.pdf"
+  },
+  "LM22": {
+    "passages": {
+      "§3.4": {
+        "fragment": "nameddest=subsection.3.4",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1157941,
+            0.5768438,
+            0.0303025,
+            0.0130835
+          ]
+        }
+      }
+    },
+    "sha256": "f7ff6f612c9dd7261059ff09c4051c2007a5934566722f5f976a6325de2fdc22",
+    "uri": "https://arxiv.org/pdf/2109.06758v2",
+    "version": "2109.06758v2"
+  },
+  "Loo02": {
+    "passages": {
+      "Cor. 7.5": {
+        "fragment": "page=34&zoom=100,126,116",
+        "location": {
+          "page": 34,
+          "rect": [
+            0.2070588,
+            0.1464978,
+            0.1128399,
+            0.0113338
+          ]
+        }
+      },
+      "Def. 6.1": {
+        "fragment": "page=28&zoom=100,126,410",
+        "location": {
+          "page": 28,
+          "rect": [
+            0.2070551,
+            0.5187705,
+            0.1165655,
+            0.0113338
+          ]
+        }
+      },
+      "Ex. 6.4": {
+        "fragment": "page=29&zoom=100,126,333",
+        "location": {
+          "page": 29,
+          "rect": [
+            0.2070588,
+            0.4207403,
+            0.1013213,
+            0.0113338
+          ]
+        }
+      },
+      "Lem. 6.6": {
+        "fragment": "page=30&zoom=100,126,412",
+        "location": {
+          "page": 30,
+          "rect": [
+            0.2070583,
+            0.5205887,
+            0.0955854,
+            0.0113338
+          ]
+        }
+      },
+      "Thm. 2.4": {
+        "fragment": "page=11&zoom=100,126,377",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.2070596,
+            0.4766494,
+            0.103478,
+            0.0113338
+          ]
+        }
+      },
+      "Thm. 7.4": {
+        "fragment": "page=33&zoom=100,126,559",
+        "location": {
+          "page": 33,
+          "rect": [
+            0.207062,
+            0.7068007,
+            0.1087224,
+            0.0113338
+          ]
+        }
+      }
+    },
+    "sha256": "f76cd722ca0891f6c6d11a0e0c4d9c7ccf6a6654d7f5b17d701f5793a39874f9",
+    "uri": "https://arxiv.org/pdf/math/0201218v2",
+    "version": "math/0201218v2"
+  },
+  "Lur09": {
+    "passages": {
+      "Cor. 15.6": {
+        "fragment": "page=64&zoom=100,71,573",
+        "location": {
+          "page": 64,
+          "rect": [
+            0.1176467,
+            0.7240733,
+            0.1208787,
+            0.0113338
+          ]
+        }
+      },
+      "Def. 2.9": {
+        "fragment": "page=5&zoom=100,71,231",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.1176455,
+            0.2921036,
+            0.1167417,
+            0.0113338
+          ]
+        }
+      },
+      "Def. 6.11": {
+        "fragment": "page=19&zoom=100,72,371",
+        "location": {
+          "page": 19,
+          "rect": [
+            0.1176471,
+            0.4686189,
+            0.126546,
+            0.0113338
+          ]
+        }
+      },
+      "Def. 8.1": {
+        "fragment": "page=25&zoom=100,71,189",
+        "location": {
+          "page": 25,
+          "rect": [
+            0.1176458,
+            0.2392247,
+            0.1175261,
+            0.0113338
+          ]
+        }
+      },
+      "Def. 8.4": {
+        "fragment": "page=25&zoom=100,72,468",
+        "location": {
+          "page": 25,
+          "rect": [
+            0.1176472,
+            0.5921039,
+            0.1169376,
+            0.0113338
+          ]
+        }
+      },
+      "Def. 9.1": {
+        "fragment": "page=34&zoom=100,72,605",
+        "location": {
+          "page": 34,
+          "rect": [
+            0.1176474,
+            0.7646794,
+            0.1183106,
+            0.0113338
+          ]
+        }
+      },
+      "Prop. 10.12": {
+        "fragment": "page=41&zoom=100,71,256",
+        "location": {
+          "page": 41,
+          "rect": [
+            0.1176459,
+            0.3243766,
+            0.1483203,
+            0.0113338
+          ]
+        }
+      },
+      "Prop. 13.10": {
+        "fragment": "page=55&zoom=100,72,691",
+        "location": {
+          "page": 55,
+          "rect": [
+            0.1176471,
+            0.8734671,
+            0.1493009,
+            0.0113338
+          ]
+        }
+      },
+      "Prop. 4.4": {
+        "fragment": "page=13&zoom=100,72,214",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1176471,
+            0.2713462,
+            0.1312612,
+            0.0113338
+          ]
+        }
+      },
+      "Rem. 3.12": {
+        "fragment": "page=10&zoom=100,72,379",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1176479,
+            0.4793761,
+            0.1120572,
+            0.0113338
+          ]
+        }
+      },
+      "Rem. 3.3": {
+        "fragment": "page=7&zoom=100,72,613",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1176484,
+            0.7746795,
+            0.1010765,
+            0.0113338
+          ]
+        }
+      },
+      "Rem. 6.12": {
+        "fragment": "page=19&zoom=100,71,415",
+        "location": {
+          "page": 19,
+          "rect": [
+            0.1176457,
+            0.5243767,
+            0.1083316,
+            0.0113338
+          ]
+        }
+      },
+      "Rem. 8.3": {
+        "fragment": "page=25&zoom=100,71,312",
+        "location": {
+          "page": 25,
+          "rect": [
+            0.1176446,
+            0.3951339,
+            0.1010765,
+            0.0113338
+          ]
+        }
+      },
+      "Rem. 8.5": {
+        "fragment": "page=25&zoom=100,71,572",
+        "location": {
+          "page": 25,
+          "rect": [
+            0.117647,
+            0.7230131,
+            0.1006846,
+            0.0113338
+          ]
+        }
+      },
+      "Thm. 3.11": {
+        "fragment": "page=10&zoom=100,72,336",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1176471,
+            0.4251339,
+            0.1196961,
+            0.0113338
+          ]
+        }
+      }
+    },
+    "sha256": "fa117d89fcdc3251931b78ba40d0d7e6b0d46c9280ad1fa33726fd96c5279cb9",
+    "uri": "https://arxiv.org/pdf/math/0608228v5",
+    "version": "math/0608228v5"
+  },
+  "Lur09b": {
+    "passages": {
+      "Rem. 1.5.16": {
+        "fragment": "page=33&zoom=100,72,571",
+        "location": {
+          "page": 33,
+          "rect": [
+            0.1176475,
+            0.7214978,
+            0.1245991,
+            0.0113338
+          ]
+        }
+      },
+      "Thm. 1.5.14": {
+        "fragment": "page=33&zoom=100,71,493",
+        "location": {
+          "page": 33,
+          "rect": [
+            0.117647,
+            0.6233158,
+            0.1334144,
+            0.0113338
+          ]
+        }
+      }
+    },
+    "sha256": "542e7dc9cc937a12d898f4832601be5df5c6b88f3a21f0e5e2ab32c3f9113dff",
+    "uri": "https://arxiv.org/pdf/0709.3091v2",
+    "version": "0709.3091v2"
+  },
+  "MM09": {
+    "passages": {
+      "Cor. 3.2": {
+        "fragment": "page=210&zoom=100,144,537",
+        "location": {
+          "page": 210,
+          "rect": [
+            0.2429213,
+            0.6386568,
+            0.1465558,
+            0.0100539
+          ]
+        }
+      },
+      "Thm. 2.3": {
+        "fragment": "page=208&zoom=100,144,579",
+        "location": {
+          "page": 208,
+          "rect": [
+            0.2429216,
+            0.6883348,
+            0.1297697,
+            0.0100539
+          ]
+        }
+      }
+    },
+    "sha256": "1e7490bac649819429ffb494616491c3df96c5ccc71f3856d6d3a9fc0ef43df5",
+    "uri": "https://web.math.ucsb.edu/~drm/manuscripts/eiqf.pdf"
+  },
+  "MMV24": {
+    "passages": {
+      "Def. 3.1": {
+        "fragment": "page=6&zoom=100,96,242",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.157451,
+            0.3065288,
+            0.1068094,
+            0.0123692
+          ]
+        }
+      },
+      "Thm. 1.1": {
+        "fragment": "page=1&zoom=100,95,520",
+        "location": {
+          "page": 1,
+          "rect": [
+            0.1568625,
+            0.6571352,
+            0.1001427,
+            0.0123692
+          ]
+        }
+      }
+    },
+    "sha256": "17339048d20d8366497aaf051269c307df35a6a4e5abe2f6c0968eeb7d0fff05",
+    "uri": "https://arxiv.org/pdf/2306.11661v1",
+    "version": "2306.11661v1"
+  },
+  "MO15Mathieu": {
+    "passages": {
+      "Rem. 1.4": {
+        "fragment": "nameddest=thm.1.4",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.2070589,
+            0.7890634,
+            0.1115685,
+            0.0137603
+          ]
+        }
+      },
+      "§1.2": {
+        "fragment": "page=6&zoom=100,126,311",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.207061,
+            0.3933062,
+            0.0274867,
+            0.0137741
+          ]
+        }
+      }
+    },
+    "sha256": "44079dddc8383774dcd1d698c25560cb2fd4813fc54a8b4dd4bf3a62a87efc65",
+    "uri": "https://arxiv.org/pdf/1410.7535v2",
+    "version": "1410.7535v2"
+  },
+  "MS24": {
+    "passages": {
+      "Thm. 2.3": {
+        "fragment": "page=5&zoom=100,42,200",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.0694125,
+            0.2532233,
+            0.114093,
+            0.0124105
+          ]
+        }
+      },
+      "§2.2": {
+        "fragment": "page=4&zoom=100,42,640",
+        "location": {
+          "page": 4,
+          "rect": [
+            0.0694114,
+            0.8085951,
+            0.0274568,
+            0.0137879
+          ]
+        }
+      }
+    },
+    "sha256": "56793c326108bf12933603f93edaee4e053f09fc73a154345ffe43e1814e42a0",
+    "uri": "https://arxiv.org/pdf/2303.16638v3",
+    "version": "2303.16638v3"
+  },
+  "MZ21": {
+    "passages": {
+      "Thm. 1.1": {
+        "fragment": "nameddest=thm.1.1",
+        "location": {
+          "page": 2,
+          "rect": [
+            0.1176471,
+            0.6154938,
+            0.1309972,
+            0.0135855
+          ]
+        }
+      }
+    },
+    "sha256": "26710c1e005ba33e0cd1c9ccc59d47ce0f59596a7e7b0a6beb6fd50b73196da9",
+    "uri": "https://arxiv.org/pdf/2111.07294v1",
+    "version": "2111.07294v1"
+  },
+  "Mez21": {
+    "passages": {
+      "Rem. 4.3.9": {
+        "fragment": "page=88&zoom=100,72,277",
+        "location": {
+          "page": 88,
+          "rect": [
+            0.1176471,
+            0.350884,
+            0.1202362,
+            0.0134043
+          ]
+        }
+      }
+    },
+    "sha256": "72feb024bdde43e5207249b09849b42df102f57e458849386c1dbaaaf160edf3",
+    "uri": "https://repo.uni-hannover.de/bitstreams/9c23e3b6-89ba-4256-a5e8-09a87d324e4e/download"
+  },
+  "Noo05": {
+    "passages": {
+      "Cor. 18.20": {
+        "fragment": "page=67&zoom=100,126,434",
+        "location": {
+          "page": 67,
+          "rect": [
+            0.207051,
+            0.5485961,
+            0.134408,
+            0.0125665
+          ]
+        }
+      },
+      "Cor. 7.6": {
+        "fragment": "page=26&zoom=100,126,224",
+        "location": {
+          "page": 26,
+          "rect": [
+            0.2070584,
+            0.2837476,
+            0.1132318,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 13.8": {
+        "fragment": "page=42&zoom=100,126,529",
+        "location": {
+          "page": 42,
+          "rect": [
+            0.2070614,
+            0.6682923,
+            0.1279182,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 17.1": {
+        "fragment": "page=58&zoom=100,126,274",
+        "location": {
+          "page": 58,
+          "rect": [
+            0.2070558,
+            0.3469293,
+            0.1279182,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 17.2": {
+        "fragment": "page=58&zoom=100,126,626",
+        "location": {
+          "page": 58,
+          "rect": [
+            0.2070599,
+            0.7907172,
+            0.1277223,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 17.5": {
+        "fragment": "page=59&zoom=100,126,397",
+        "location": {
+          "page": 59,
+          "rect": [
+            0.2070568,
+            0.5014745,
+            0.1259575,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 18.10": {
+        "fragment": "page=63&zoom=100,126,403",
+        "location": {
+          "page": 63,
+          "rect": [
+            0.2070621,
+            0.5093541,
+            0.1359577,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 18.13": {
+        "fragment": "page=64&zoom=100,126,345",
+        "location": {
+          "page": 64,
+          "rect": [
+            0.2070598,
+            0.4361719,
+            0.1353692,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 18.2": {
+        "fragment": "page=61&zoom=100,126,382",
+        "location": {
+          "page": 61,
+          "rect": [
+            0.2070574,
+            0.4829902,
+            0.1247811,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 3.1": {
+        "fragment": "page=13&zoom=100,126,466",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.2070604,
+            0.5887476,
+            0.1165457,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 3.3": {
+        "fragment": "page=13&zoom=100,126,666",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.20706,
+            0.8414745,
+            0.1155653,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 4.5": {
+        "fragment": "page=19&zoom=100,126,403",
+        "location": {
+          "page": 19,
+          "rect": [
+            0.207058,
+            0.5099601,
+            0.117918,
+            0.0125665
+          ]
+        }
+      },
+      "Def. 7.1": {
+        "fragment": "page=25&zoom=100,126,380",
+        "location": {
+          "page": 25,
+          "rect": [
+            0.2070613,
+            0.4805662,
+            0.1188984,
+            0.0125665
+          ]
+        }
+      },
+      "Ex. 13.1": {
+        "fragment": "page=39&zoom=100,126,690",
+        "location": {
+          "page": 39,
+          "rect": [
+            0.2070584,
+            0.8717782,
+            0.1014687,
+            0.0125791
+          ]
+        }
+      },
+      "Lem. 18.12": {
+        "fragment": "page=63&zoom=100,126,666",
+        "location": {
+          "page": 63,
+          "rect": [
+            0.2070584,
+            0.841475,
+            0.1155711,
+            0.0125665
+          ]
+        }
+      },
+      "Lem. 18.14": {
+        "fragment": "page=65&zoom=100,126,256",
+        "location": {
+          "page": 65,
+          "rect": [
+            0.2070604,
+            0.324354,
+            0.1165515,
+            0.0125665
+          ]
+        }
+      },
+      "Lem. 18.8": {
+        "fragment": "page=63&zoom=100,126,167",
+        "location": {
+          "page": 63,
+          "rect": [
+            0.2070588,
+            0.2110204,
+            0.1041986,
+            0.0125665
+          ]
+        }
+      },
+      "Lem. 6.3": {
+        "fragment": "page=24&zoom=100,126,583",
+        "location": {
+          "page": 24,
+          "rect": [
+            0.2070607,
+            0.7366269,
+            0.0955712,
+            0.0125665
+          ]
+        }
+      },
+      "Prop. 16.1": {
+        "fragment": "page=50&zoom=100,126,605",
+        "location": {
+          "page": 50,
+          "rect": [
+            0.2070622,
+            0.7643535,
+            0.1398891,
+            0.0125665
+          ]
+        }
+      },
+      "Prop. 18.15": {
+        "fragment": "page=65&zoom=100,126,480",
+        "location": {
+          "page": 65,
+          "rect": [
+            0.2070601,
+            0.6067779,
+            0.1500847,
+            0.0125665
+          ]
+        }
+      },
+      "Prop. 3.4": {
+        "fragment": "page=14&zoom=100,126,175",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.2070579,
+            0.2211716,
+            0.1320456,
+            0.0125665
+          ]
+        }
+      },
+      "Prop. 3.6": {
+        "fragment": "page=14&zoom=100,126,300",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.2070575,
+            0.3793534,
+            0.1294968,
+            0.0125665
+          ]
+        }
+      },
+      "Prop. 3.7": {
+        "fragment": "page=14&zoom=100,126,328",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.207058,
+            0.4151109,
+            0.1300849,
+            0.0125665
+          ]
+        }
+      },
+      "Rem. 17.3": {
+        "fragment": "page=59&zoom=100,126,159",
+        "location": {
+          "page": 59,
+          "rect": [
+            0.2070586,
+            0.2013233,
+            0.09637,
+            0.0125791
+          ]
+        }
+      },
+      "Thm. 16.2": {
+        "fragment": "page=51&zoom=100,126,361",
+        "location": {
+          "page": 51,
+          "rect": [
+            0.2070583,
+            0.45602,
+            0.1198921,
+            0.0125665
+          ]
+        }
+      },
+      "Thm. 18.19": {
+        "fragment": "page=67&zoom=100,126,350",
+        "location": {
+          "page": 67,
+          "rect": [
+            0.2070534,
+            0.4419294,
+            0.1287153,
+            0.0125665
+          ]
+        }
+      }
+    },
+    "sha256": "7a6ee613499ef0455631aae985471c43b344f4c0a4e0092afe271f4df5bbadce",
+    "uri": "https://arxiv.org/pdf/math/0503247v1",
+    "version": "math/0503247v1"
+  },
+  "OR23": {
+    "passages": {
+      "Def. 1.1.8": {
+        "fragment": "page=6&zoom=100,99,526",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.162156,
+            0.6643646,
+            0.1264187,
+            0.0113338
+          ]
+        }
+      },
+      "Def. 1.4.3": {
+        "fragment": "page=20&zoom=100,99,399",
+        "location": {
+          "page": 20,
+          "rect": [
+            0.1621561,
+            0.5043638,
+            0.128968,
+            0.0113338
+          ]
+        }
+      },
+      "Def. 1.5.1": {
+        "fragment": "page=23&zoom=100,85,177",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.13902,
+            0.2246669,
+            0.1268113,
+            0.0113338
+          ]
+        }
+      }
+    },
+    "sha256": "dc250afa912094f09b0f968183fdb34326a3bd70a9f8c20c48a386f33fdded99",
+    "uri": "https://arxiv.org/pdf/2303.00567v1",
+    "version": "2303.00567v1"
+  },
+  "PS14": {
+    "passages": {
+      "Def. 2.1": {
+        "fragment": "nameddest=defn.2.1",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.2070578,
+            0.5169525,
+            0.1177419,
+            0.0113338
+          ]
+        }
+      }
+    },
+    "sha256": "3f72bf30c502a9750efd8fc242c313dacd2386001e29770e762344c9b33dcb1e",
+    "uri": "https://arxiv.org/pdf/1107.6032v2",
+    "version": "1107.6032v2"
+  },
+  "Rie16": {
+    "passages": {
+      "Cor. 2.2.8": {
+        "fragment": "nameddest=cor.2.2.8",
+        "location": {
+          "page": 84,
+          "rect": [
+            0.2069804,
+            0.3609626,
+            0.1161181,
+            0.0168057
+          ]
+        }
+      },
+      "Def. 1.1.1": {
+        "fragment": "nameddest=defn.1.1.1",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.2069804,
+            0.45182,
+            0.1143921,
+            0.0168057
+          ]
+        }
+      },
+      "Def. 3.1.1": {
+        "fragment": "nameddest=defn.3.1.1",
+        "location": {
+          "page": 102,
+          "rect": [
+            0.2069804,
+            0.4446786,
+            0.116567,
+            0.0168057
+          ]
+        }
+      },
+      "Def. 3.1.15": {
+        "fragment": "nameddest=defn.3.1.15",
+        "location": {
+          "page": 106,
+          "rect": [
+            0.2069804,
+            0.8225902,
+            0.124732,
+            0.0168057
+          ]
+        }
+      },
+      "Def. 3.1.2": {
+        "fragment": "nameddest=defn.3.1.2",
+        "location": {
+          "page": 102,
+          "rect": [
+            0.2069804,
+            0.5239273,
+            0.1132336,
+            0.0168057
+          ]
+        }
+      },
+      "Def. 3.1.5": {
+        "fragment": "nameddest=defn.3.1.5",
+        "location": {
+          "page": 103,
+          "rect": [
+            0.2069804,
+            0.5475977,
+            0.1113322,
+            0.0168057
+          ]
+        }
+      },
+      "Def. 3.1.6": {
+        "fragment": "nameddest=defn.3.1.6",
+        "location": {
+          "page": 104,
+          "rect": [
+            0.2069804,
+            0.1797998,
+            0.1113518,
+            0.0168057
+          ]
+        }
+      },
+      "Ex. 1.2.8": {
+        "fragment": "nameddest=ex.1.2.8",
+        "location": {
+          "page": 32,
+          "rect": [
+            0.2069804,
+            0.453474,
+            0.1019918,
+            0.0168057
+          ]
+        }
+      },
+      "Ex. 2.3.6": {
+        "fragment": "nameddest=ex.2.3.6",
+        "location": {
+          "page": 88,
+          "rect": [
+            0.2069804,
+            0.6868806,
+            0.1015049,
+            0.0168057
+          ]
+        }
+      },
+      "Ex. 3.1.12": {
+        "fragment": "nameddest=ex.3.1.12",
+        "location": {
+          "page": 106,
+          "rect": [
+            0.2069804,
+            0.2906861,
+            0.1115735,
+            0.0168057
+          ]
+        }
+      },
+      "Thm. 2.2.4": {
+        "fragment": "nameddest=thm.2.2.4",
+        "location": {
+          "page": 81,
+          "rect": [
+            0.2069804,
+            0.3086899,
+            0.1008273,
+            0.0168057
+          ]
+        }
+      },
+      "§2.4": {
+        "fragment": "page=92&zoom=100,243,114",
+        "location": {
+          "page": 92,
+          "rect": [
+            0.3971503,
+            0.1450426,
+            0.0244182,
+            0.0183529
+          ]
+        }
+      }
+    },
+    "sha256": "05b6af27d6bf24fab78f40b41d7728c8c83d9941af12835e24b3a66cd7558d69",
+    "uri": "https://emilyriehl.github.io/files/context.pdf"
+  },
+  "Ser05": {
+    "passages": {
+      "Def. 5.1": {
+        "fragment": "page=93&zoom=100,110,344",
+        "location": {
+          "page": 93,
+          "rect": [
+            0.181134,
+            0.4354875,
+            0.136051,
+            0.0134043
+          ]
+        }
+      }
+    },
+    "sha256": "d43feaa968e47e442a8ea2ee59eb256620637cd5a227c25a54813480278ed498",
+    "uri": "https://warwick.ac.uk/fac/sci/maths/people/staff/caroline_series/hyperbolic_geometry_ma448_lecture_notes.pdf"
+  },
+  "Viv14": {
+    "passages": {
+      "Def. 2.15": {
+        "fragment": "nameddest=thm.2.15",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1210041,
+            0.7229319,
+            0.1315934,
+            0.0118203
+          ]
+        }
+      },
+      "Def. 2.4": {
+        "fragment": "nameddest=thm.2.4",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.1210087,
+            0.3046414,
+            0.1200975,
+            0.0118203
+          ]
+        }
+      },
+      "Def. 2.7": {
+        "fragment": "nameddest=thm.2.7",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1210066,
+            0.234237,
+            0.1200975,
+            0.0118203
+          ]
+        }
+      },
+      "Rem. 2.5": {
+        "fragment": "nameddest=Item.13",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.1210079,
+            0.4126696,
+            0.0906356,
+            0.0118321
+          ]
+        }
+      },
+      "Table 7": {
+        "fragment": "page=20&zoom=100,234,389",
+        "location": {
+          "page": 20,
+          "rect": [
+            0.3932773,
+            0.4631212,
+            0.0704846,
+            0.0118321
+          ]
+        }
+      },
+      "Thm. 2.16": {
+        "fragment": "nameddest=thm.2.16",
+        "location": {
+          "page": 9,
+          "rect": [
+            0.1210084,
+            0.0885843,
+            0.1215094,
+            0.0118203
+          ]
+        }
+      },
+      "Thm. 2.25": {
+        "fragment": "nameddest=thm.2.25",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1210061,
+            0.4240712,
+            0.1149051,
+            0.0118203
+          ]
+        }
+      },
+      "Thm. 2.27": {
+        "fragment": "nameddest=thm.2.27",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.121008,
+            0.5604611,
+            0.1198957,
+            0.0118203
+          ]
+        }
+      },
+      "Thm. 2.9": {
+        "fragment": "nameddest=thm.2.9",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1210072,
+            0.5375154,
+            0.1058292,
+            0.0118203
+          ]
+        }
+      },
+      "Thm. 4.5": {
+        "fragment": "nameddest=thm.4.5",
+        "location": {
+          "page": 37,
+          "rect": [
+            0.1210081,
+            0.2514821,
+            0.1126356,
+            0.0118203
+          ]
+        }
+      },
+      "§2.4": {
+        "fragment": "page=12&zoom=100,71,104",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.1210073,
+            0.1243562,
+            0.0262173,
+            0.0118321
+          ]
+        }
+      },
+      "§3.1": {
+        "fragment": "page=20&zoom=100,72,534",
+        "location": {
+          "page": 20,
+          "rect": [
+            0.1210085,
+            0.6349976,
+            0.0262173,
+            0.0118321
+          ]
+        }
+      },
+      "§3.2": {
+        "fragment": "page=23&zoom=100,71,569",
+        "location": {
+          "page": 23,
+          "rect": [
+            0.1210079,
+            0.6761851,
+            0.0262173,
+            0.0118321
+          ]
+        }
+      },
+      "§3.3": {
+        "fragment": "page=27&zoom=100,71,196",
+        "location": {
+          "page": 27,
+          "rect": [
+            0.1210079,
+            0.2336675,
+            0.0262173,
+            0.0118321
+          ]
+        }
+      },
+      "§3.5": {
+        "fragment": "page=34&zoom=100,72,74",
+        "location": {
+          "page": 34,
+          "rect": [
+            0.1210084,
+            0.0885843,
+            0.0262173,
+            0.0118321
+          ]
+        }
+      },
+      "§4.1": {
+        "fragment": "page=37&zoom=100,72,128",
+        "location": {
+          "page": 37,
+          "rect": [
+            0.1210086,
+            0.1531448,
+            0.0262173,
+            0.0118321
+          ]
+        }
+      }
+    },
+    "sha256": "23e69e4bb6a35674c43a346abb3d0bb038668d8ba1e245b5e7dc73536a02b890",
+    "uri": "https://arxiv.org/pdf/1310.3665v3",
+    "version": "1310.3665v3"
+  },
+  "YZ23": {
+    "passages": {
+      "Prop. 3.7": {
+        "fragment": "page=10&zoom=100,71,717",
+        "location": {
+          "page": 10,
+          "rect": [
+            0.1176468,
+            0.9054789,
+            0.1515174,
+            0.0136005
+          ]
+        }
+      },
+      "Rem. 2.2": {
+        "fragment": "page=5&zoom=100,71,559",
+        "location": {
+          "page": 5,
+          "rect": [
+            0.1176465,
+            0.7069945,
+            0.1196005,
+            0.0136005
+          ]
+        }
+      },
+      "§3.1": {
+        "fragment": "page=6&zoom=100,71,152",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1176462,
+            0.1924516,
+            0.0298068,
+            0.01511
+          ]
+        }
+      }
+    },
+    "sha256": "9c9134663f8812303706d414ec14247d89649db2820050988f3f983bddfd611b",
+    "uri": "https://arxiv.org/pdf/1809.06589v2",
+    "version": "1809.06589v2"
+  },
+  "YZZ25": {
+    "passages": {
+      "Lem. 4.5": {
+        "fragment": "page=13&zoom=100,72,471",
+        "location": {
+          "page": 13,
+          "rect": [
+            0.1209523,
+            0.5602786,
+            0.1151766,
+            0.0125532
+          ]
+        }
+      },
+      "Lem. 4.8": {
+        "fragment": "page=14&zoom=100,72,137",
+        "location": {
+          "page": 14,
+          "rect": [
+            0.1209523,
+            0.1634844,
+            0.1151766,
+            0.0125532
+          ]
+        }
+      },
+      "Lem. 6.7": {
+        "fragment": "page=25&zoom=100,72,73",
+        "location": {
+          "page": 25,
+          "rect": [
+            0.1209523,
+            0.0875577,
+            0.1151766,
+            0.0125532
+          ]
+        }
+      },
+      "Prop. 3.2": {
+        "fragment": "page=7&zoom=100,72,341",
+        "location": {
+          "page": 7,
+          "rect": [
+            0.1209523,
+            0.4059247,
+            0.1597016,
+            0.0125532
+          ]
+        }
+      },
+      "Prop. 6.5": {
+        "fragment": "nameddest=Item.1",
+        "location": {
+          "page": 24,
+          "rect": [
+            0.1209523,
+            0.3807408,
+            0.1571711,
+            0.0125532
+          ]
+        }
+      },
+      "Prop. 6.6": {
+        "fragment": "page=24&zoom=100,72,702",
+        "location": {
+          "page": 24,
+          "rect": [
+            0.1209523,
+            0.8341778,
+            0.1571711,
+            0.0125532
+          ]
+        }
+      },
+      "Rem. 3.10": {
+        "fragment": "page=11&zoom=100,72,223",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.1209523,
+            0.2649727,
+            0.1157892,
+            0.012539
+          ]
+        }
+      },
+      "Thm. 1.1": {
+        "fragment": "page=2&zoom=100,72,558",
+        "location": {
+          "page": 2,
+          "rect": [
+            0.1209523,
+            0.6628205,
+            0.1325528,
+            0.0125532
+          ]
+        }
+      },
+      "Thm. 3.3": {
+        "fragment": "page=8&zoom=100,72,127",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1209523,
+            0.1512596,
+            0.1308859,
+            0.0125532
+          ]
+        }
+      },
+      "Thm. 3.4": {
+        "fragment": "page=8&zoom=100,72,634",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1209523,
+            0.7534119,
+            0.1292993,
+            0.0125532
+          ]
+        }
+      },
+      "Thm. 4.1": {
+        "fragment": "page=12&zoom=100,72,267",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.1209523,
+            0.3173062,
+            0.1240294,
+            0.0125532
+          ]
+        }
+      },
+      "Thm. 4.11": {
+        "fragment": "page=15&zoom=100,72,178",
+        "location": {
+          "page": 15,
+          "rect": [
+            0.1209523,
+            0.2126096,
+            0.1435264,
+            0.0125532
+          ]
+        }
+      },
+      "§2.1": {
+        "fragment": "page=4&zoom=100,72,350",
+        "location": {
+          "page": 4,
+          "rect": [
+            0.1209523,
+            0.4167467,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§2.3": {
+        "fragment": "page=6&zoom=100,72,138",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1209523,
+            0.1649988,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§3.1": {
+        "fragment": "page=6&zoom=100,72,717",
+        "location": {
+          "page": 6,
+          "rect": [
+            0.1209523,
+            0.852034,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§3.2": {
+        "fragment": "nameddest=subsection.3.2",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1209523,
+            0.0875719,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§3.3": {
+        "fragment": "page=8&zoom=100,72,515",
+        "location": {
+          "page": 8,
+          "rect": [
+            0.1209523,
+            0.6125098,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§4.1": {
+        "fragment": "page=11&zoom=100,72,443",
+        "location": {
+          "page": 11,
+          "rect": [
+            0.1209523,
+            0.5262931,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§4.2": {
+        "fragment": "page=12&zoom=100,72,333",
+        "location": {
+          "page": 12,
+          "rect": [
+            0.1209523,
+            0.3960943,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§5.2": {
+        "fragment": "page=16&zoom=100,72,546",
+        "location": {
+          "page": 16,
+          "rect": [
+            0.1209523,
+            0.6491868,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§5.3": {
+        "fragment": "page=17&zoom=100,72,171",
+        "location": {
+          "page": 17,
+          "rect": [
+            0.1209523,
+            0.2042783,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§6.1": {
+        "fragment": "page=22&zoom=100,72,627",
+        "location": {
+          "page": 22,
+          "rect": [
+            0.1209523,
+            0.7458027,
+            0.0305831,
+            0.012539
+          ]
+        }
+      },
+      "§6.2": {
+        "fragment": "page=24&zoom=100,72,663",
+        "location": {
+          "page": 24,
+          "rect": [
+            0.1209523,
+            0.7876491,
+            0.0305831,
+            0.012539
+          ]
+        }
+      }
+    },
+    "sha256": "e55d48333941127843898af231fcf219949cea24e13a78880b428f2b26c247b7",
+    "uri": "https://arxiv.org/pdf/2505.16727v2",
+    "version": "2505.16727v2"
+  }
+}
