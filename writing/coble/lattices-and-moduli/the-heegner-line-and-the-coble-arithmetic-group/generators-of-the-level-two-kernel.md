@@ -222,7 +222,7 @@ $$
 $$
 where $E(2)$ is the normal closure in the explicitly 18-generated Eichler @{term:def:group/group} $E$ of the 19 displayed relations.
 
-These are normal generators relative to $E$. A [minimal]{.other-sense} $56$-element [ordinary]{.other-sense} generating set of $\Gamma(2)$ is given in @thm:coble-fifty-six-ordinary-full-kernel-generation.
+These are normal generators relative to $E$.
 :::
 
 ::: {.proof}
@@ -249,7 +249,7 @@ There is a 56-element [ordinary]{.other-sense} generating set $S\subset\Gamma(2)
 $$
 \generators{S}\,\Gamma(16)=\Gamma(2).
 $$
-The family $S$ consists of the $26$ generators of the level-two plane @{term:def:group-orbit/stabilizer} $K_P$ in @prop:coble-level-two-plane-parabolic and $30$ conjugates $g_i k_j g_i^{-1}$ with $10\le i\le15$ and $k_j\in K_P$, where $g_i$ are the ambient Eichler generators. The quotient $\Gamma(2)/\Gamma(4)\cong(\ZZ/2)^{56}$ requires at least $56$ generators. The [ordinary]{.other-sense} generation proved in @thm:coble-fifty-six-ordinary-full-kernel-generation therefore attains the [minimum]{.other-sense}.
+The family $S$ consists of the $26$ generators of the level-two plane @{term:def:group-orbit/stabilizer} $K_P$ in @prop:coble-level-two-plane-parabolic and $30$ conjugates $g_i k_j g_i^{-1}$ with $10\le i\le15$ and $k_j\in K_P$, where $g_i$ are the ambient Eichler generators. The quotient $\Gamma(2)/\Gamma(4)\cong(\ZZ/2)^{56}$ requires at least $56$ generators.
 :::
 
 ::: {.proof}
@@ -384,6 +384,8 @@ Finally, the congruence subgroup property with trivial congruence @{term:def:ker
 
 By @cor:coble-level-two-kernel-split-extension, $\Gamma(2)=E_2\rtimes\generators{r_{d_1},-\id_{U_1}}$. Both character @{term:def:endomorphism-monoid/involutions} occur among the 26 plane-parabolic generators contained in $S$. Hence $K$ contains $E_2$ and the two complementary generators, proving $K=\Gamma(2)$. The minimality assertion follows from the [exact]{.other-sense} 56-dimensional level-four quotient.
 :::
+
+The normal generators of @thm:coble-eichler-full-normal-generation are relative to $E$. By @thm:coble-fifty-six-ordinary-full-kernel-generation, the [ordinary]{.other-sense} generating set $S$ attains the lower bound of $56$ in @prop:coble-ordinary-fifty-six-congruence-generators.
 
 ## Generators of the positive kernel
 
