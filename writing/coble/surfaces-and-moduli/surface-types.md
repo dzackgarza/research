@@ -710,7 +710,7 @@ theorem for @{term:def:closed-subset/closed} smooth spin four-manifolds does not
 
 ::: {.definition #def:coble-surface title="Coble surface" defines="Coble surface; coble-surfaces|Coble surfaces"}
 
-A @{term:def:coble-surface} is a @{term:def:smooth-projective-surface} $S$ that is rational and whose @{term:def:complete-linear-system/complete-linear-systems} satisfy $\abs{-K_S} = \varnothing$ and $\abs{-2K_S} \neq \varnothing$ [@DM20, Sec. 5.1; @DK25, Sec. 9.1].
+A @{term:def:coble-surface} is a @{term:def:smooth-projective-surface} $S$ that is rational and whose @{term:def:complete-linear-system/complete-linear-systems} satisfy $\abs{-K_S} = \varnothing$ and $\abs{-2K_S} \neq \varnothing$ [@DZ99, Introduction, opening paragraph; @DM20, Sec. 5.1; @DK25, Sec. 9.1].
 :::
 
 ::: {#def:terminal-coble-surface .definition title="Terminal" defines="terminal Coble surface; terminal|terminal; terminal-coble-surfaces|terminal Coble surfaces; initial-terminal|Terminal"}

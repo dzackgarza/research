@@ -45,7 +45,7 @@ It is a one-boundary @{term:def:coble-surface} in the specified wider sense. A p
 ::: {.proof}
 The local quotient has the single $(-4)$ exceptional curve by @prop:coble-quarter-singularity. Its [canonical]{.other-sense} @{term:def:rational-log-enriques/index} is two. The nonsymplectic quotient has $2K_Z\sim0$, and its @{term:def:discrepancy} formula is
 $K_S=\mu^*K_Z-\tfrac12C$; consequently $2K_S+C\sim0$.
-The K3 central surface has $H^1(\mathcal O)=0$, and the trace splitting for the finite quotient gives $H^1(Z,\mathcal O_Z)=0$. The quotient singularity is rational, so $H^1(S,\mathcal O_S)=0$. Since $2K_S\sim-C$ and $C\ne0$ is effective, $K_S$ has negative intersection with an @{term:def:ample-line-bundle/ample-class} and no positive multiple has a section. The classification of @{term:def:smooth-projective-surface/smooth-projective-surfaces} of Kodaira dimension $-\infty$ with irregularity zero gives that $S$ is rational [@Bea96, Chapter III].
+The K3 central surface has $H^1(\mathcal O)=0$, and the trace splitting for the finite quotient gives $H^1(Z,\mathcal O_Z)=0$. The quotient singularity is rational, so $H^1(S,\mathcal O_S)=0$. Since $2K_S\sim-C$ and $C\ne0$ is effective, $K_S$ has negative intersection with an @{term:def:ample-line-bundle/ample-class} and no positive multiple has a section. Thus $q(S)=P_2(S)=0$, so $S$ is rational by the Castelnuovo criterion [@Bea96, Theorem V.1].
 
 Any effective divisor linearly equivalent to $C$ must contain $C$, since its intersection with $C$ is $-4$; the residual effective divisor is linearly trivial and hence zero. Thus $|-2K_S|=\{C\}$. If $-K_S$ were effective, doubling it would give the reduced divisor $C$, which is impossible.
 :::
