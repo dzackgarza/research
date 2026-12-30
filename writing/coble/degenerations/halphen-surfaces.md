@@ -194,7 +194,7 @@ Then
 
 - $Y$ is a Halphen surface of @{term:def:index} 2;
 
-- $C$ is the @{term:def:strict-transform/proper-transform} of the @{term:def:fiber-cofiber} $F$ containing $y_{0}=\pi_{E}(E)$;
+- $C$ is the @{term:def:strict-transform/proper-transform} of the @{term:def:base-scheme/fiber} $F$ containing $y_{0}=\pi_{E}(E)$;
 
 - the @{term:def:base-scheme/fiber} $F$ is @{term:def:irreducible-closed-subset/irreducible}, and $y_{0}$ is its unique singular point.
 

@@ -88,7 +88,7 @@ Let $\ell$ be prime, $c=v_\ell(\det A)+v_\ell(2)$ and $N=2c+1$. The form $x^TAx$
 
 ::: {.proof}
 
-A nonzero $\ell$-adic zero scales to a @{term:def:primitive-embedding/primitive} integral one. Conversely let $x$ be a @{term:def:saturation/primitive} residue solution. Some coordinate of $Ax$ has valuation at most $v_\ell(\det A)$: otherwise $\operatorname{adj}(A)Ax=(\det A)x$ contradicts primitivity. The corresponding derivative $2(Ax)_j$ has valuation $s\le c$. Since the value of the one-variable polynomial obtained by varying $x_j$ has valuation at least $N>2s$, the strong Hensel criterion gives a root congruent to $x_j$ modulo $\ell$. The vector stays @{term:def:saturation/primitive} [Conrad, *Hensel's Lemma*, §4](https://kconrad.math.uconn.edu/blurbs/gradnumthy/hensel.pdf).
+A nonzero $\ell$-adic zero scales to a @{term:def:saturation/primitive} integral one. Conversely let $x$ be a @{term:def:saturation/primitive} residue solution. Some coordinate of $Ax$ has valuation at most $v_\ell(\det A)$: otherwise $\operatorname{adj}(A)Ax=(\det A)x$ contradicts primitivity. The corresponding derivative $2(Ax)_j$ has valuation $s\le c$. Since the value of the one-variable polynomial obtained by varying $x_j$ has valuation at least $N>2s$, the strong Hensel criterion gives a root congruent to $x_j$ modulo $\ell$. The vector stays @{term:def:saturation/primitive} [Conrad, *Hensel's Lemma*, §4](https://kconrad.math.uconn.edu/blurbs/gradnumthy/hensel.pdf).
 :::
 
 Each residue search is finite. After a positive decision, enumerate nonzero integral vectors by increasing maximum coordinate size; clearing denominators of a rational @{term:def:isotropic-subspace/isotropic-vector} ensures this search eventually returns one.

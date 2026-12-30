@@ -103,7 +103,7 @@ Because $S$ generates $G$, $\varrho(X)$ generates $F_0$, so the traversal reache
 
 ::: {.notation #not:primitive-vector-stabilizer-data title="Data of a primitive isotropic vector" defines="$d$; m-v|$M_v$; k-v|$K_v$; rho-v|$\rho_v$; u-v|$U_v$; overline-g-v|$\overline G_v$"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} (@def:metric-dual) @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} (@def:even-lattice) of @{term:def:rank-of-free-module/rank} $n$, and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, $v^2=0$.
+Let $L$ be a @{term:def:polarization/nondegenerate} (@def:metric-dual) @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} (@def:even-lattice) of @{term:def:rank-of-free-module/rank} $n$, and let $v\in L$ be @{term:def:saturation/primitive} and @{term:def:orthogonal-complement/isotropic}, $v^2=0$.
 Put
 $$
 d\definedas\divisibility_L(v),\qquad M_v\definedas v^{\perp L},\qquad K_v\definedas M_v/\ZZ v .
@@ -589,7 +589,7 @@ is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\O
 
 *Injectivity.* An isometry fixing $v$ and $M_v$ pointwise fixes the spanning set $\QQ v\perp M_{v,\QQ}=L_\QQ$ pointwise.
 
-@{term:def:codomain-of-a-map/initial-image}. Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:primitive-embedding/primitive} @{term:def:subobject-relation/subobjects} of $L$ that are @{term:def:orthogonal-complement/orthogonal-complements}, and the gluing @{term:def:subobject-relation} is $H_v$ by @def:gluing-datum-of-a-pair.
+@{term:def:codomain-of-a-map/initial-image}. Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:saturation/primitive} @{term:def:subobject-relation/subobjects} of $L$ that are @{term:def:orthogonal-complement/orthogonal-complements}, and the gluing @{term:def:subobject-relation} is $H_v$ by @def:gluing-datum-of-a-pair.
 That theorem states that $\id_{\ZZ v}\perp\psi$ extends to an isometry of $L$ if and only if the induced discriminant automorphism $\id_{A_{\ZZ v}}\oplus\bar\psi$ @{term:def:group-orbit/preserves} the @{term:def:subobject-relation} $H_v$, which is the defining condition of $G_{v,\mathrm{glue}}$; the extension is then unique, and it is $\id_{\QQ v}\perp\psi$.
 This is Nikulin's criterion [@Nik80, Cor. 1.5.2] in the form used by @thm:automorphism-lifting-criterion.
 

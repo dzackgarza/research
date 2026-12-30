@@ -56,7 +56,7 @@ Let $S$ be @{term:def:picard-general-coble}.
 
 ::: {.proof}
 
-(1) The class is $aK_S$ by @thm:coble-invariant-classes, and $K_S$ is @{term:def:primitive-embedding/primitive} in $\Pic(S)$.
+(1) The class is $aK_S$ by @thm:coble-invariant-classes, and $K_S$ is @{term:def:saturation/primitive} in $\Pic(S)$.
 For $a>0$, $h^0(aK_S)=0$ on the rational surface $S$.
 Let $a=-m<0$ and $D\in\abs{-mK_S}$. Then $D\cdot C = 2mK_S^2 = -2m<0$, so $C$ is a component of $D$ and $D-C\in\abs{-(m-2)K_S}$.
 By induction, $\abs{-mK_S}=\theset{\tfrac m2C}$ for [even]{.other-sense} $m$, and $\abs{-mK_S}$ is empty for [odd]{.other-sense} $m$ because $\abs{-K_S}$ is empty.
@@ -390,7 +390,7 @@ where, in the same divisible Veronese indexing,
 $$D_i=K_{M/T}+V+H+c_iC_M+\eps W_M.$$
 Here $V$ is the reduced special @{term:def:base-scheme/fibre}, $H$ is the reduced sum of all @{term:def:base-scheme/horizontal} primes exceptional over $S_\eta$, and $C_M,W_M$ are the closures of the generic divisors. The output and its divisor are independent of the common log resolution and of the generic modification. In the second model the first marked divisor is zero, so it is the contracted @{term:def:ksba-compactification/stable} reduction.
 
-If $V_j$ maps birationally onto a component $F_{ij}$ of $F_i$, write $g:V_j\to B_{ij}$ for the induced map to its normalization, $G_{ij}$ for its reduced preimage of the conductor, and $\Delta_{ij}^{\nu}$ for the pulled-back @{term:conv:stable-subgroup/stable} boundary. Thus $K_{B_{ij}}+G_{ij}+\Delta_{ij}^{\nu}$ is the different of $(X_i,\Delta_i+F_i)$ along $F_{ij}$; the total space $X_i$ is normal, so no total-space double locus contributes along $F_{ij}$. Write $\Phi=f_M^*(0)=\sum_km_kV_k$ for the full special @{term:def:base-scheme/fibre}. Then $m_j=1$, and the [exact]{.other-sense} normalization-conductor [comparison]{.other-sense} is
+If $V_j$ maps birationally onto a component $F_{ij}$ of $F_i$, write $g:V_j\to B_{ij}$ for the induced map to its normalization, $G_{ij}$ for its reduced preimage of the conductor, and $\Delta_{ij}^{\nu}$ for the pulled-back @{term:def:ksba-compactification/stable} boundary. Thus $K_{B_{ij}}+G_{ij}+\Delta_{ij}^{\nu}$ is the different of $(X_i,\Delta_i+F_i)$ along $F_{ij}$; the total space $X_i$ is normal, so no total-space double locus contributes along $F_{ij}$. Write $\Phi=f_M^*(0)=\sum_km_kV_k$ for the full special @{term:def:base-scheme/fibre}. Then $m_j=1$, and the [exact]{.other-sense} normalization-conductor [comparison]{.other-sense} is
 $$K_{V_j}+\sum_{k\ne j}V_k|_{V_j}+H|_{V_j}+c_iC_M|_{V_j}+\eps W_M|_{V_j}
 \sim_{\QQ}g^*(K_{B_{ij}}+G_{ij}+\Delta_{ij}^{\nu})+E_i|_{V_j},$$
 with $E_i|_{V_j}\ge0$.
@@ -516,7 +516,7 @@ Each gluing @{term:def:isomorphism-of-objects/isomorphism} between two marked co
 :::
 
 ::: {.proposition #prop:coble-typeii-stable-four-point-conductor title="Stable positive-degree single-rectangle conductors"}
-Let $V$ be a smooth anticanonical surface with an integral smooth [elliptic]{.other-sense} curve $E\in|-K_V|$, a big @{term:def:nef-cone/nef} $\QQ$-Cartier divisor $H$, and an @{term:def:endomorphism-monoid/involution} preserving both with finite fixed locus and four fixed points on $E$. Contract the $H$-null curves, and then form the Enriques quotient, or perform these operations in the opposite order. If $H\cdot E>0$, the contraction is an @{term:def:isomorphism-of-objects/isomorphism} around each of the four points: their $A_1$ singularities on the normalized @{term:conv:stable-subgroup/stable} quotient, the rational conductor, its four branch points, and its [elliptic]{.other-sense} double-cover modulus survive unchanged. In a two-end single rectangle the two $H\!\mid_E$ [degrees]{.other-sense} have the same sign, so exactly one end cannot collapse while the other survives.
+Let $V$ be a smooth anticanonical surface with an integral smooth [elliptic]{.other-sense} curve $E\in|-K_V|$, a big @{term:def:nef-cone/nef} $\QQ$-Cartier divisor $H$, and an @{term:def:endomorphism-monoid/involution} preserving both with finite fixed locus and four fixed points on $E$. Contract the $H$-null curves, and then form the Enriques quotient, or perform these operations in the opposite order. If $H\cdot E>0$, the contraction is an @{term:def:isomorphism-of-objects/isomorphism} around each of the four points: their $A_1$ singularities on the normalized @{term:def:ksba-compactification/stable} quotient, the rational conductor, its four branch points, and its [elliptic]{.other-sense} double-cover modulus survive unchanged. In a two-end single rectangle the two $H\!\mid_E$ [degrees]{.other-sense} have the same sign, so exactly one end cannot collapse while the other survives.
 :::
 
 ::: {.proof}

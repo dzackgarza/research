@@ -72,7 +72,7 @@ $$
 T_\Co = \generators{2}\oplus E_{10}(2) = B(2) \cong \latI_{2,9}(2)
 .
 $$
-Consequently $\Orth(T_\Co) = \Orth(B)$ as subgroups of $\GL(B)$, and a vector of $T_\Co$ is @{term:def:orthogonal-complement/isotropic}, respectively @{term:def:primitive-embedding/primitive}, exactly when it is @{term:def:isotropic-subspace/isotropic}, respectively @{term:def:saturation/primitive}, as a vector of $B$.
+Consequently $\Orth(T_\Co) = \Orth(B)$ as subgroups of $\GL(B)$, and a vector of $T_\Co$ is @{term:def:orthogonal-complement/isotropic}, respectively @{term:def:saturation/primitive}, exactly when it is @{term:def:isotropic-subspace/isotropic}, respectively @{term:def:saturation/primitive}, as a vector of $B$.
 :::
 
 ::: {.proof}
@@ -326,7 +326,7 @@ Write $T_\Co = \generators{2}\perp U(2)\perp E_8(2)$ and let
 $$
 P = \Orth(A_{U(2)},q)\times\Orth(A_{E_8(2)},q)
 $$
-be the block-preserving subgroup of the @{term:def:orthogonal-complement/orthogonal-complement} of the @{term:def:characteristic-vector/characteristic} class, as in `computations/reports/coble_860-binary-models.py` (part E).
+be the block-preserving subgroup of the @{term:def:orthogonal-complement/orthogonal-complement} of the @{term:def:two-elementary-isotropic-types/characteristic} class, as in `computations/reports/coble_860-binary-models.py` (part E).
 Every $P$-class $C$ of [odd]{.other-sense} order $n$ contains $\bar g\in C$ having a representative $\widehat g\in \Orth(T_\Co)$ such that $\widehat g^n = 1$ and $\rho_{T_\Co}(\widehat g) = \bar g$.
 For $G = \Orth(A^0,q)$, each of the twelve odd-order $G$-conjugacy classes meeting $P$ likewise contains an element of $P$ having a same-order integral lift.
 :::

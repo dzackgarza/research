@@ -21,15 +21,25 @@ r_L\colon
 $$
 be the restriction of the [canonical]{.other-sense} quotient $\bQ/2\bZ\to\bQ/\bZ$.
 
-For $v$ with $\divisibility_L(v)=2$, its @{term:def:lattice-discriminant-class/discriminant-class} $[v^*]\in A_L^\sharp$ from @def:lattice-discriminant-class is @{term:def:two-elementary-isotropic-types/characteristic} when
+A class $c\in A_L^\sharp$ is @{term:def:two-elementary-isotropic-types/characteristic} if
 $$
 r_L\qty{q_L(x)}
 =
-j_L\qty{\bar{\beta}_L([v^*],x)}
+j_L\qty{\bar{\beta}_L(c,x)}
 \qquad
 \text{for every }x\in A_L^\sharp.
 $$
-Otherwise $v^*$ is @{term:def:two-elementary-isotropic-types/ordinary}.
+There is exactly one such $c$. Indeed, the left side is additive in $x$
+because its cross term $2\bar{\beta}_L(x,y)$ vanishes modulo $\bZ$
+by @prop:discriminant-nondegenerate. The pairing of
+@thm:metric-discriminant-perfect-linking identifies $A_L^\sharp$ with
+$\Hom(A_L^\sharp,\bQ/\bZ)$, and every such homomorphism takes values in
+$\tfrac12\bZ/\bZ$.
+
+For $v$ with $\divisibility_L(v)=2$, compare its
+@{term:def:lattice-discriminant-class/discriminant-class} $[v^*]$ with $c$.
+We call $v^*$ @{term:def:two-elementary-isotropic-types/characteristic}
+when $[v^*]=c$ and @{term:def:two-elementary-isotropic-types/ordinary} otherwise.
 
 For $e\in L^{\mathrm{prim}}[0]$, define its type by
 
@@ -127,7 +137,7 @@ Then exactly one of the following holds [@AE22, Prop. 5.5]:
 
 3. If $v$ is @{term:def:two-elementary-isotropic-types/even-characteristic}, $S\isoto\latI_{1,1}(2)\perp\qty{v^{\perp_S}}^{\mathrm{nd}}$, necessarily $\delta=1$, and $\qty{v^{\perp_S}}^{\mathrm{nd}}$ has invariants $(r-2,a-2,0)$.
 
-Conversely, a @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic-vector} of a given one of the three types exists in $S$ if and only if an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with the corresponding invariants and @{term:def:signature} $(n_+-1,n_--1)$ exists [@AE22, Prop. 5.5].
+Conversely, a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} of a given one of the three types exists in $S$ if and only if an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with the corresponding invariants and @{term:def:signature} $(n_+-1,n_--1)$ exists [@AE22, Prop. 5.5].
 Two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} $v_1,v_2$ of the same type lie in one $\Orth(S)$-orbit if and only if $\qty{v_1^{\perp_S}}^{\mathrm{nd}}\cong\qty{v_2^{\perp_S}}^{\mathrm{nd}}$.
 If $n_+\geq2$ and $n_-\geq2$, the vectors of each type form a single $\Orth(S)$-orbit.
 

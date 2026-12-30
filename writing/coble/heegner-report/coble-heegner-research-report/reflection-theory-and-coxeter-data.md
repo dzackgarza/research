@@ -142,7 +142,7 @@ So there is an isometry $g$ of $T_\Co$ with $g(e)=e_0$ for the representative $e
 :::
 
 ::: {.remark #rmk:what-this-fixes-in-prob-coxeter-completeness-and-what-it-leaves title="The lattice, parabolic image and chamber are different inputs"}
-All four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps have the @{term:def:lattice/lattice} $K_v=v^\perp/\bZ v\cong I_{1,8}(2)$ by @thm:one-cusp-lattice. Their @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} need not coincide. The finite datum to reduce is the entire decomposition $A_{T_\Co}=\langle c\rangle\perp H\perp V$ preserved by $P=O(H)\times O(V)$, where $c=[h/2]$, $H=A_{U(2)}$ and $V=A_{E_8(-2)}$. The [characteristic]{.other-sense} class $c$ alone cannot distinguish the four @{term:def:codomain-of-a-map/images}: every discriminant isometry fixes it.
+All four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps have the @{term:def:lattice/lattice} $K_v=v^\perp/\bZ v\cong I_{1,8}(2)$ by @thm:one-cusp-lattice. Their @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} need not coincide. The finite datum to reduce is the entire decomposition $A_{T_\Co}=\langle c\rangle\perp H\perp V$ preserved by $P=O(H)\times O(V)$, where $c=[h/2]$, $H=A_{U(2)}$ and $V=A_{E_8(-2)}$. The @{term:def:two-elementary-isotropic-types/characteristic} class $c$ alone cannot distinguish the four @{term:def:codomain-of-a-map/images}: every discriminant isometry fixes it.
 
 Let $R=\rho_{T_\Co}^{-1}(P)$ be the full @{term:def:congruence-group/congruence-group}. For the connected type-IV @{term:def:hsd-period-domain/domain} the fixed @{term:def:group/group} is $\Gamma^{\mathrm{lab}}_{\Co,2}=R\cap O^+(T_\Co)$ of @thm:B25; this concerns that theorem's cover-tuple stack, with the [comparison]{.other-sense} to other surface functors stated separately. It is not the member-dependent chamber @{term:def:group/group} $\Gamma^{\mathrm{dir}}_{\Co,2,b}$.
 :::
@@ -199,7 +199,7 @@ This single-class formula is special to this representative; it is not the formu
 :::
 
 ::: {.proof}
-Here $x=[e/2]\in H$ is nonzero singular and $x^\perp/\langle x\rangle=\langle c\rangle\perp V$. Reduction of $P_x$ gives all of $O(V)$. Every isometry of $A_K$ fixes its [characteristic]{.other-sense} class $c=[h/2]$ and restricts to an arbitrary isometry of $V=c^\perp$, so this is all of $O(A_K)$. Apply @lem:cusp-image-is-finite.
+Here $x=[e/2]\in H$ is nonzero singular and $x^\perp/\langle x\rangle=\langle c\rangle\perp V$. Reduction of $P_x$ gives all of $O(V)$. Every isometry of $A_K$ fixes its @{term:def:two-elementary-isotropic-types/characteristic} class $c=[h/2]$ and restricts to an arbitrary isometry of $V=c^\perp$, so this is all of $O(A_K)$. Apply @lem:cusp-image-is-finite.
 :::
 
 ::: {.theorem #thm:labelled-chamber-is-the-unpolarized-chamber title="The cusp-2 chamber is the full nine-wall chamber"}
@@ -309,7 +309,7 @@ Their sizes are $1,28,35,2\cdot28$. The sizes in the other rows are obtained fro
 :::
 
 ::: {.remark #rmk:what-this-withdraws-and-why-the-earlier-census-differed title="The coordinate class and the characteristic class"}
-The coordinate classes $[H_0/2]$ and $[h/2]$ in $I_{1,8}(2)$ are different: the former has perpendicular @{term:def:lattice/lattice} $\langle-2\rangle^8$, the latter $E_8(-2)$. At cusp $2$ the @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:codomain-of-a-map/image} is $O(K)$. At the other cusps it is the @{term:def:codomain-of-a-map/inverse-image} of the action of $P_x$ from @lem:cusp-image-is-finite. Conjugation of the whole subgroup $P$ transports these @{term:def:codomain-of-a-map/images}; the [characteristic]{.other-sense} class alone does not distinguish them.
+The coordinate classes $[H_0/2]$ and $[h/2]$ in $I_{1,8}(2)$ are different: the former has perpendicular @{term:def:lattice/lattice} $\langle-2\rangle^8$, the latter $E_8(-2)$. At cusp $2$ the @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:codomain-of-a-map/image} is $O(K)$. At the other cusps it is the @{term:def:codomain-of-a-map/inverse-image} of the action of $P_x$ from @lem:cusp-image-is-finite. Conjugation of the whole subgroup $P$ transports these @{term:def:codomain-of-a-map/images}; the @{term:def:two-elementary-isotropic-types/characteristic} class alone does not distinguish them.
 :::
 
 ::: {.remark #rmk:the-lifting-theory-the-earlier-form-of-this-section-said-was-needed title="Parabolic images and root orbits"}

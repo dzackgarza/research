@@ -352,7 +352,7 @@ Then:
 
 ::: {.proof}
 
-The integral calculations for (1), (2) and (4) are in `computations/reports/coble_672-zero-cusp-sterk-two-run.txt`, in the @{term:def:base-scheme/bases}
+The integral calculations for (1), (2) and (4) are in `computations/reports/coble_672-zero-cusp-sterk-two-run.txt`, in the @{term:def:based-module/bases}
 $$
 T_\Co=\langle2\rangle\oplus U(2)\oplus E_8(2),\qquad
 T_\En=U\oplus U(2)\oplus E_8(2),\qquad

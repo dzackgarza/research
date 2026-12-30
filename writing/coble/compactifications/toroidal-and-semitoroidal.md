@@ -324,7 +324,7 @@ The ramification and rational-curve divisors give the following compactification
 
 Here $\Gamma = O^+(\latII_{1,17})$.
 The Baily--Borel boundary of $F_{\mathrm{ell}}$ consists of a unique $0$-cusp and two $1$-cusps [@ABE22, Sec. 2C].
-For the two $1$-cusps, with @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic} planes $J\subset\latII_{2,18}$, the @{term:def:lattice/lattices} $J^\perp/J$ are $E_8^{2}$ and $D_{16}^{+} = \latII_{0,16}$ [@ABE22, Sec. 7I, proof of Thm. 7.58].
+For the two $1$-cusps, with @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes $J\subset\latII_{2,18}$, the @{term:def:lattice/lattices} $J^\perp/J$ are $E_8^{2}$ and $D_{16}^{+} = \latII_{0,16}$ [@ABE22, Sec. 7I, proof of Thm. 7.58].
 :::
 
 ::: {.proof}

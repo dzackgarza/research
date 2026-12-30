@@ -691,7 +691,7 @@ The calculation in `computations/reports/coble_834_835_orbit_fibres.py` partitio
 :::
 
 ::: {.lemma #lem:o2-marking-immaterial title="Which $U(2)$ block is marked, and what does not depend on it"}
-Let $A\definedas A_{T_\Co}=B/2B$ with the discriminant form $q$, and let $k\definedas[h/2]$ be the @{term:def:characteristic-vector/characteristic} class, so that $A=\generators{k}\perp A^0$ with $A^0=A_{U(2)}\perp A_{E_8(2)}$ and every isometry of $q$ fixes $k$ (@lem:coble-discriminant-blocks(3), @prop:gamma-co-images proof Step 1). Call a two-dimensional subspace $W\leq A^0$ a block when it is spanned by classes $x,y$ with $q(x)=q(y)=0$ and $b(x,y)=\tfrac12$ — that is $W\iso q_{U(2)}$ — and when $V_W\definedas W^{\perp}\intersect A^0$ is isometric to $q_{E_8(2)}$. Put $P_W\definedas\Stab_Q(W)$ and $R_W\definedas\rho^{-1}(P_W)$. Then
+Let $A\definedas A_{T_\Co}=B/2B$ with the discriminant form $q$, and let $k\definedas[h/2]$ be the @{term:def:two-elementary-isotropic-types/characteristic} class, so that $A=\generators{k}\perp A^0$ with $A^0=A_{U(2)}\perp A_{E_8(2)}$ and every isometry of $q$ fixes $k$ (@lem:coble-discriminant-blocks(3), @prop:gamma-co-images proof Step 1). Call a two-dimensional subspace $W\leq A^0$ a block when it is spanned by classes $x,y$ with $q(x)=q(y)=0$ and $b(x,y)=\tfrac12$ — that is $W\iso q_{U(2)}$ — and when $V_W\definedas W^{\perp}\intersect A^0$ is isometric to $q_{E_8(2)}$. Put $P_W\definedas\Stab_Q(W)$ and $R_W\definedas\rho^{-1}(P_W)$. Then
 
 1. $P_W=\Stab_Q(W)\intersect\Stab_Q(V_W)$ is the @{term:def:group-orbit/stabilizer} of the decomposition $A^0=W\perp V_W$, and
 $$P_W=\Orth(q|_W)\times\Orth(q|_{V_W}),\qquad

@@ -45,7 +45,7 @@ $S_\Co\cong\generators{-2}\oplus E_{10}(2)$, whose @{term:def:orthogonal-complem
 
 ::: {.proof}
 
-First work over $\bZ_{(101)}$. The following [exact]{.other-sense} computations, reproduced by [the [arithmetic]{.other-sense} verification script](../scripts/certificates/rational_sextic_example.py), use only polynomial substitution, polynomial gcd, linear algebra and Gröbner @{term:def:base-scheme/bases}.
+First work over $\bZ_{(101)}$. The following [exact]{.other-sense} computations, reproduced by [the [arithmetic]{.other-sense} verification script](../scripts/certificates/rational_sextic_example.py), use only polynomial substitution, polynomial gcd, linear algebra and Gröbner [bases]{.other-sense}.
 
 1. Substitution gives $F(f_0,f_1,f_2)=0$ in $\bZ[s,t]$.
 2. Over $\bF_{101}$, the gcd of $f_i(u,1)$ is $1$, and the forms do not vanish simultaneously at $[1:0]$. Thus the common-zero subscheme in the @{term:def:projective-morphism-of-schemes/projective} line has empty special @{term:def:base-scheme/fibre}. By properness over $\bZ_{(101)}$, its generic @{term:def:base-scheme/fibre} is empty as well: the @{term:def:closed-subset/closed} [image]{.other-sense} of a nonempty generic @{term:def:base-scheme/fibre} would contain the @{term:def:closed-subset/closed} point. The characteristic-zero forms are base-point [free]{.other-sense}.

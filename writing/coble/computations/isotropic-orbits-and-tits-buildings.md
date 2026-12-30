@@ -41,7 +41,7 @@ By @lem:signature-two-isotropic-dimension these are all the nonzero @{term:def:s
 
 ::: {.proposition #prop:orbit-necessary-conditions title="Conditions necessary for equivalence"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}, $\Gamma\leq\Orth(L)$, and $v_1, v_2\in L$ @{term:def:primitive-embedding/primitive} with $\phi(v_1) = v_2$ for some $\phi\in\Gamma$.
+Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}, $\Gamma\leq\Orth(L)$, and $v_1, v_2\in L$ @{term:def:saturation/primitive} with $\phi(v_1) = v_2$ for some $\phi\in\Gamma$.
 Then
 
 1. $v_1^2 = v_2^2$;
@@ -64,7 +64,7 @@ The restriction is an isometry onto, hence an isometry of @{term:def:lattice/lat
 
 ::: {.lemma #lem:complement-determinant title="The determinant of a complement is fixed by the square and the divisibility"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} and $v\in L$ @{term:def:primitive-embedding/primitive} with $q(v)\neq0$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} and $v\in L$ @{term:def:saturation/primitive} with $q(v)\neq0$.
 Then
 $$
 \abs{\det\qty{v^{\perp L}}}
@@ -147,7 +147,7 @@ Then $g(v_1) = v_2$ for some $g\in\wh{\Orth}^+(L)$.
 ::: {.proof}
 
 *The complements.*
-Both vectors are @{term:def:primitive-embedding/primitive}, with $v^2 = 20$ and $\divisibility_L(v) = 4$, so by @lem:complement-determinant both complements $N_i = v_i^{\perp L}$ have determinant $4\cdot 20/4^{2} = 5$.
+Both vectors are @{term:def:saturation/primitive}, with $v^2 = 20$ and $\divisibility_L(v) = 4$, so by @lem:complement-determinant both complements $N_i = v_i^{\perp L}$ have determinant $4\cdot 20/4^{2} = 5$.
 In $\ZZ$-bases of $N_1$ and $N_2$ their Gram matrices are
 $$
 G_1 = \begin{pmatrix} -2&-1&1&-1\\ -1&-2&1&-1\\ 1&1&-2&1\\ -1&-1&1&-2\end{pmatrix},

@@ -20,7 +20,7 @@ L_G=\ker(\nu_G)=\Sat_L(I_G L),
 \qquad
 nL_G\subseteq I_G L\subseteq L_G.
 $$
-Both $L^G$ and $L_G$ are @{term:def:primitive-embedding/primitive} and @{term:def:polarization/nondegenerate}. Writing $\kappa_G\colon I_G L\injects L_G$, the @{term:not:lattice-basic-invariants} induces the [complete]{.other-sense} @{term:def:exact-complex/exact} sequence in $\bZ\text{-}\mathbf{Mod}$
+Both $L^G$ and $L_G$ are @{term:def:saturation/primitive} and @{term:def:polarization/nondegenerate}. Writing $\kappa_G\colon I_G L\injects L_G$, the @{term:not:lattice-basic-invariants} induces the [complete]{.other-sense} @{term:def:exact-complex/exact} sequence in $\bZ\text{-}\mathbf{Mod}$
 $$
 0\too\coker(\kappa_G)\too L_G^{\mathrm{mod}}
 \xrightarrow{\bar\nu_G}L^G
@@ -108,7 +108,7 @@ $$
 :::
 
 ::: {.theorem #thm:integral-isotypic-decomposition title="Integral isotypic decomposition and its conductor"}
-Every nonzero $L_{\mathfrak p}$ is @{term:def:primitive-embedding/primitive}, @{term:def:polarization/nondegenerate}, and [stable]{.other-sense} under $\bZ[G]$, and distinct components are @{term:def:orthogonal-complement/orthogonal}. Their orthogonal-sum map $j_\rho\colon\mathop{\perp}_{\mathfrak p\in\mathcal P_G}L_{\mathfrak p}\injects L$ has finite module-component @{term:def:kernel-cokernel/cokernel}, with
+Every nonzero $L_{\mathfrak p}$ is @{term:def:saturation/primitive}, @{term:def:polarization/nondegenerate}, and [stable]{.other-sense} under $\bZ[G]$, and distinct components are @{term:def:orthogonal-complement/orthogonal}. Their orthogonal-sum map $j_\rho\colon\mathop{\perp}_{\mathfrak p\in\mathcal P_G}L_{\mathfrak p}\injects L$ has finite module-component @{term:def:kernel-cokernel/cokernel}, with
 $$
 \operatorname{Ann}_{\bZ}(\coker\Delta_G)
 \subseteq\operatorname{Ann}_{\bZ}\qty{\coker(U_{\mathrm{mod}}(j_\rho))}.
@@ -164,7 +164,7 @@ $$
 :::
 
 ::: {.proof}
-Put $S=L^G$, $T=L_G$. By @thm:invariants-coinvariants-integral both sublattices are @{term:def:primitive-embedding/primitive}. Each module @{term:def:kernel-cokernel/cokernel} $L/M$, for $M=S,T$, is therefore @{term:def:free-module/free}, so restriction of integral functionals is epic. With the form-induced identifications this says that every $x\in M^\#$ is the projection $P_M(w)$ of some $w\in L^\#$, where $P_S=N_G/n$ and $P_T=\id-N_G/n$.
+Put $S=L^G$, $T=L_G$. By @thm:invariants-coinvariants-integral both sublattices are @{term:def:saturation/primitive}. Each module @{term:def:kernel-cokernel/cokernel} $L/M$, for $M=S,T$, is therefore @{term:def:free-module/free}, so restriction of integral functionals is epic. With the form-induced identifications this says that every $x\in M^\#$ is the projection $P_M(w)$ of some $w\in L^\#$, where $P_S=N_G/n$ and $P_T=\id-N_G/n$.
 
 The hypotheses give $nw\in L$ and $gw-w\in L$ for every $g\in G$. Thus
 $$
@@ -175,7 +175,7 @@ Each left-hand side lies in $M_\bQ$; primitivity gives $L\cap M_\bQ=M$, hence $n
 :::
 
 ::: {.theorem #thm:unimodular-finite-group-gluing title="Discriminant gluing of a finite isometry group"}
-Let $L$ be an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} and let $\rho\colon G\too\Orth(L)$ be an action of a finite @{term:def:group/group} of order $n$. Put $S=L^G$ and $T=L_G$. The @{term:def:primitive-embedding/primitive}-complement gluing correspondence of @thm:nikulin-gluing supplies a quadratic anti-isometry
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} and let $\rho\colon G\too\Orth(L)$ be an action of a finite @{term:def:group/group} of order $n$. Put $S=L^G$ and $T=L_G$. The @{term:def:saturation/primitive}-complement gluing correspondence of @thm:nikulin-gluing supplies a quadratic anti-isometry
 $$
 \gamma_G\colon A_{S,q}\xrightarrow{\sim}A_{T,q}(-1),
 $$

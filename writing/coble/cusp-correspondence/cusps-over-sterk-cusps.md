@@ -66,7 +66,7 @@ For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-v
 ## Primitivity
 
 ::: {.lemma #lem:primitivity-tco-in-ten title="A vector primitive in $T_\Co$ is primitive in $\ten$"}
-If $v\in T_\Co$ is @{term:def:primitive-embedding/primitive} in $T_\Co$, it is @{term:def:saturation/primitive} in $\ten$.
+If $v\in T_\Co$ is @{term:def:saturation/primitive} in $T_\Co$, it is @{term:def:saturation/primitive} in $\ten$.
 :::
 
 ::: {.proof}

@@ -123,7 +123,7 @@ In this subsection $E_8(-1)$ denotes the @{term:def:definiteness/negative-defini
 
 ::: {.proof}
 
-Write $P=\Pic(S)$, $b_i=[C_i]$, $d_i=b_i/2$, $Q=P+\sum_i\ZZ d_i$, and $M=Q\cap\langle b_i\rangle_{\QQ}^{\perp}$. A [minimal]{.other-sense} rational surface has unimodular Picard intersection form, and blowing up a point adds an @{term:def:orthogonal-complement/orthogonal} $\langle-1\rangle$. Thus $P$ is unimodular and $\operatorname{rk}P+K_S^2=10$. Riemann--Roch gives $y^2\equiv(y,K_S)\pmod2$ for every $y\in P$, so $K_S$ is @{term:def:characteristic-of-field/characteristic}. The boundary relation gives $K_S^2=-n$.
+Write $P=\Pic(S)$, $b_i=[C_i]$, $d_i=b_i/2$, $Q=P+\sum_i\ZZ d_i$, and $M=Q\cap\langle b_i\rangle_{\QQ}^{\perp}$. A [minimal]{.other-sense} rational surface has unimodular Picard intersection form, and blowing up a point adds an @{term:def:orthogonal-complement/orthogonal} $\langle-1\rangle$. Thus $P$ is unimodular and $\operatorname{rk}P+K_S^2=10$. Riemann--Roch gives $y^2\equiv(y,K_S)\pmod2$ for every $y\in P$, so $K_S$ is @{term:def:characteristic-vector/characteristic}. The boundary relation gives $K_S^2=-n$.
 
 For $x=y+\sum r_i d_i\in M$, orthogonality gives $(y,b_i)=2r_i$. Consequently, for $x'=y'+\sum r_i'd_i\in M$,
 $$
@@ -416,7 +416,7 @@ of order $1152$ and @{term:def:index} $35$. The invariant K3 @{term:def:lattice/
 
 ::: {.proof}
 
-Changes of the representatives in $P/J$ alter $r_w$ by elements of $J$, and $J$ pairs integrally with $P$. This proves independence; $2P\subset R$ makes the displayed expression integral. Expanding the pairings of $Av_w,Av_{w'}$ and $p_w,p_{w'}$ proves symmetry. The vector $k=K_S=-\sum d_i$ is @{term:def:characteristic-of-field/characteristic} on both $P$ and $R$ and is fixed by $A$. Hence
+Changes of the representatives in $P/J$ alter $r_w$ by elements of $J$, and $J$ pairs integrally with $P$. This proves independence; $2P\subset R$ makes the displayed expression integral. Expanding the pairings of $Av_w,Av_{w'}$ and $p_w,p_{w'}$ proves symmetry. The vector $k=K_S=-\sum d_i$ is @{term:def:characteristic-vector/characteristic} on both $P$ and $R$ and is fixed by $A$. Hence
 $$
 2(r_w,p_w)=(Av_w)^2-p_w^2-r_w^2
 \equiv(r_w,k)-r_w^2=0\pmod2.

@@ -46,7 +46,7 @@ Suppose $e_1,f_1,\ldots,e_r,f_r\in L$ satisfy
 $$b(e_i,e_j)=b(f_i,f_j)=0,\qquad b(e_i,f_j)=\delta_{ij}.$$
 Let $S$ be their span. Then addition gives an isometry $S\perp S^\perp\xrightarrow{\sim}L$, with complementary projection
 $$\pi_{S^\perp}(x)=x-\sum_{i=1}^r\qty{b(x,f_i)e_i+b(x,e_i)f_i}. \tag{2}$$
-In particular an isometric integral embedding $U_{\bZ}^{\perp r}\to L$ has @{term:def:primitive-embedding/primitive} @{term:def:codomain-of-a-map/image}.
+In particular an isometric integral embedding $U_{\bZ}^{\perp r}\to L$ has @{term:def:saturation/primitive} @{term:def:codomain-of-a-map/image}.
 :::
 
 ::: {.proof}

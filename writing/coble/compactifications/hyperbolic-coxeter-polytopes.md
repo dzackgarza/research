@@ -210,7 +210,7 @@ Vinberg's algorithm constructs a fundamental chamber (@def:weyl-chamber) $P\isco
 1. **Control vector.** Choose a generic positive-norm vector $v_0\in C_L^+$.
    Its @{term:def:group-orbit/stabilizer} in $\Gamma$ is the @{term:def:reflection-group} (@def:group) of the finite @{term:def:coxeter-subdiagram} of roots @{term:def:orthogonal-complement/orthogonal} to $v_0$, which are used as the first @{term:not:coxeter-polytope-faces/walls}.
 
-2. **Enumeration by height.** Seek @{term:def:primitive-embedding/primitive} vectors $v\in L$ with $v^2 < 0$, $s_v\in\Gamma$, and @{term:not:hyperbolic-polytope-setting/mirror} $H_v$ meeting the current @{term:def:closed-cone/cone} $\tilde P$.
+2. **Enumeration by height.** Seek @{term:def:saturation/primitive} vectors $v\in L$ with $v^2 < 0$, $s_v\in\Gamma$, and @{term:not:hyperbolic-polytope-setting/mirror} $H_v$ meeting the current @{term:def:closed-cone/cone} $\tilde P$.
    Order the candidate roots by increasing height
    $$
    h(v) \definedas \frac{-2\,(v_0\cdot v)}{v^2}
@@ -288,7 +288,7 @@ Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} with finitely man
 
 1. Sending an ideal vertex of $P$ to the set of @{term:not:coxeter-polytope-faces/walls} of $P$ through it is a bijection from the ideal vertices of $P$ onto the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $\Sigma$ (@def:parabolic-subdiagram), and every @{term:def:parabolic-subdiagram} of $\Sigma$ has @{term:def:coxeter-subdiagram/rank} $n-1$.
 
-2. If every $\alpha_s$ lies in $L$, then every ideal vertex of $P$ is $[\eta]$ for a unique @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} vector $\eta\in L$ in the closure of $C_L^+$.
+2. If every $\alpha_s$ lies in $L$, then every ideal vertex of $P$ is $[\eta]$ for a unique @{term:def:saturation/primitive} @{term:def:orthogonal-complement/isotropic} vector $\eta\in L$ in the closure of $C_L^+$.
 
 3. Let $M$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(2,n+1)$, let $I\iscontainedin M$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} sublattice of @{term:def:coxeter-group/rank} $1$, and let $L = I^{\perp M}/I$.
    Then $J\mapsto J/I$ is a bijection from the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} sublattices $J\iscontainedin M$ of @{term:def:coxeter-group/rank} $2$ that contain $I$ onto the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} sublattices of $L$ of @{term:def:coxeter-group/rank} $1$.

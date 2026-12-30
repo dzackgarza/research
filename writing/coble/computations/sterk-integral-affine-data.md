@@ -53,7 +53,7 @@ Determine these maps and their integral @{term:def:saturation} for all five case
 
 ::: {#cons:polygon-from-boundary-directions .construction title="From directions to a polygon with symmetry" defines="$\ell_i$; p-i|$p_i$; aut-p|$\operatorname{Aut}(P)$"}
 
-1. Fix the ordered @{term:def:primitive-embedding/primitive} boundary directions $v_i \in \ZZ^2$.
+1. Fix the ordered @{term:def:saturation/primitive} boundary directions $v_i \in \ZZ^2$.
 
 2. For the @{term:def:facet-maximal-face/edge} [lengths]{.other-sense} @{term:cons:polygon-from-boundary-directions} solve $\Sum \ell_i v_i = 0$ by `A.right_kernel()`, then rescale for evenness and @{term:def:lattice-divisibility/divisibility}.
 

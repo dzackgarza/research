@@ -108,7 +108,7 @@ The set $R(L)$ is finite, because the vectors of one @{term:not:lattice-basic-in
 The @{term:def:root-lattice/simply-laced-root-lattices} $A_n$, $D_n$, $E_n$ have a single root [length]{.other-sense}.
 
 ::: {.definition #def:lattice-An title="The root lattice $A_n$" defines="negative standard diagonal lattice; v-n-plus-1|$v_{n+1}$; root-lattice-a-n|root lattice $A_n$; alpha-i|$\alpha_i$"}
-For $n\ge1$ let $\ZZ^{n+1}\isoto\generators{-1}^{\perp(n+1)}$ denote the @{term:def:lattice-An} with @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} $e_1,\ldots,e_{n+1}$ of square $-1$, and put $v_{n+1}\definedas\sum_{i=1}^{n+1}e_i$. The root @{term:def:lattice/lattice} $A_n$ is the @{term:def:primitive-embedding/primitive} orthogonal-complement sublattice
+For $n\ge1$ let $\ZZ^{n+1}\isoto\generators{-1}^{\perp(n+1)}$ denote the @{term:def:lattice-An} with @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} $e_1,\ldots,e_{n+1}$ of square $-1$, and put $v_{n+1}\definedas\sum_{i=1}^{n+1}e_i$. The root @{term:def:lattice/lattice} $A_n$ is the @{term:def:saturation/primitive} orthogonal-complement sublattice
 $$
 A_n\definedas v_{n+1}^{\perp\,\ZZ^{n+1}}
 =\theset{x\in\ZZ^{n+1}\st \sum_{i=1}^{n+1}x_i=0}.

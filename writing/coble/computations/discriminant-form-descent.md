@@ -67,7 +67,7 @@ An isometry $g$ @{term:def:group-orbit/preserves} $L^\sharp$ and carries $X_\QQ$
 :::
 
 ::: {.theorem #thm:descent-double-coset title="The orbit fibre over one discriminant datum: the actual double cosets"}
-Let $L$ be @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate}, and let $Q=\rho_{L,q}(\Orth(L))$. Fix an actual integral object $x$ of one of the kinds above—@{term:def:primitive-embedding/primitive} vector, unoriented line, plane, or flag—and let $D(x)$ be its matching finite datum: a class for a vector, a @{term:def:group/cyclic} subgroup for a line, an @{term:def:orthogonal-complement/isotropic} subgroup for a plane, or a chain of @{term:def:discriminant/isotropic-subgroups} for a flag. Choose the full integral @{term:def:group-orbit/orbit} $\mathcal X=\Orth(L)\cdot x$, and put $D=D(x)$. Put
+Let $L$ be @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate}, and let $Q=\rho_{L,q}(\Orth(L))$. Fix an actual integral object $x$ of one of the kinds above—@{term:def:saturation/primitive} vector, unoriented line, plane, or flag—and let $D(x)$ be its matching finite datum: a class for a vector, a @{term:def:group/cyclic} subgroup for a line, an @{term:def:orthogonal-complement/isotropic} subgroup for a plane, or a chain of @{term:def:discriminant/isotropic-subgroups} for a flag. Choose the full integral @{term:def:group-orbit/orbit} $\mathcal X=\Orth(L)\cdot x$, and put $D=D(x)$. Put
 $$ F=\Stab_Q(D),\qquad \mathcal G_D=\rho_{L,q}^{-1}(F). $$
 If the orbit-fibre $\mathcal F_{\mathcal X}(D)=\{y\in\mathcal X:D(y)=D\}$ is nonempty, then $\mathcal G_D$ acts transitively on it. Thus $\mathcal F_{\mathcal X}(D)$ is the single @{term:def:group-orbit/orbit} $\mathcal G_D\cdot x$, [even]{.other-sense} when several integral objects of this fixed type have the same finite datum.
 
@@ -767,7 +767,7 @@ Finally the @{term:def:discriminant-rep/quadratic-discriminant-representation} o
 
 ::: {.theorem #thm:smith-parabolic-block-decision title="Smith-coordinate lifting and the integral radical lattice"}
 
-Let $P$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane in a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} $L$. [Complete]{.other-sense} @{term:def:base-scheme/bases} in the @{term:def:saturation/saturated} inclusions $P\subset P^\perp\cap L\subset L$, in the order complement, plane, reduction. Write the Gram matrix as
+Let $P$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane in a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} $L$. [Complete]{.other-sense} @{term:def:based-module/bases} in the @{term:def:saturation/saturated} inclusions $P\subset P^\perp\cap L\subset L$, in the order complement, plane, reduction. Write the Gram matrix as
 $$
 G=\begin{pmatrix}H&J&K\\J^t&0&0\\K^t&0&A\end{pmatrix}.
 $$

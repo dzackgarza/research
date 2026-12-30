@@ -242,7 +242,7 @@ Reflectivity gives a finite-volume chamber for $W_r(S)$, and two-reflectivity gi
 
 Let $S$ be a @{term:def:reflective-lattice/reflective} @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary @{term:def:lattice/lattice}, let @{term:not:reflective-fundamental-polytope} be the component of its @{term:not:reflection-groups-sign-convention/positive-cone} preserved by $\Orth^+(S)$, and let $P_r\iscontainedin\HH^{r-1}_S$ be a fundamental @{term:def:coxeter-polytope} of $W_r(S)$, with @{term:not:coxeter-polytope-faces/walls} indexed by the vertex set $I$ of $\Gamma_r$.
 For $s\in I$ let $\alpha_s\in S$ be the root @{term:def:orthogonal-complement/orthogonal} to the @{term:not:coxeter-polytope-faces} $H_s$, with sign chosen so that $x\cdot\alpha_s\geq 0$ on $P_r$ [@Ale22, §2].
-A root of $S$ is @{term:def:primitive-embedding/primitive}: if $\alpha = m\beta$ with $m\geq 2$, then $\alpha^2\in\theset{-2,-4}$ forces $m = 2$ and $\beta^2 = -1$, which is impossible in an @{term:def:even-lattice}.
+A root of $S$ is @{term:def:saturation/primitive}: if $\alpha = m\beta$ with $m\geq 2$, then $\alpha^2\in\theset{-2,-4}$ forces $m = 2$ and $\beta^2 = -1$, which is impossible in an @{term:def:even-lattice}.
 Write
 $$
 K \definedas \theset{\, x\in\overline{C_S^+} \mid x\cdot\alpha_s\geq 0 \text{ for all } s\in I \,}
@@ -266,7 +266,7 @@ The set of @{term:def:reflection-in-a-vector/reflections} in roots of $S$ is [st
 So $\Orth^+(S) = W_r(S)\rtimes\Sym(P_r)$, and $P_r$ has finite volume because $W_r(S)$ has finite @{term:def:index} in $\Orth^+(S)$ [@Vin83, §1.1].
 
 (2) An element $h\in\Sym(P_r)$ permutes the @{term:not:coxeter-polytope-faces/walls} of $P_r$, say $h(H_s) = H_{\bar h(s)}$.
-Then $h\alpha_s$ is a root @{term:def:orthogonal-complement/orthogonal} to $H_{\bar h(s)}$ and nonnegative on $P_r$, and roots are @{term:def:primitive-embedding/primitive}, so $h\alpha_s = \alpha_{\bar h(s)}$.
+Then $h\alpha_s$ is a root @{term:def:orthogonal-complement/orthogonal} to $H_{\bar h(s)}$ and nonnegative on $P_r$, and roots are @{term:def:saturation/primitive}, so $h\alpha_s = \alpha_{\bar h(s)}$.
 Hence $\bar h$ @{term:def:group-orbit/preserves} the @{term:not:lattice-basic-invariants/norms} $\alpha_s^2$ and the products $\alpha_s\cdot\alpha_t$, which determine the colours and @{term:def:coxeter-diagram-edge/edges} of $\Gamma_r$ (@def:coxeter-vinberg-diagram), so $\bar h\in\Aut\Gamma_r$.
 Since $P_r$ has finite volume, it is @{term:def:polarization/nondegenerate}, so no nonzero vector of $S_\RR$ is @{term:def:orthogonal-complement/orthogonal} to every $\alpha_s$ [@Vin85, Ch. I, §1.1]; that is, the $\alpha_s$ span $S_\RR$.
 An $h$ with $\bar h = \id$ fixes every $\alpha_s$, so $h = \id$.

@@ -1290,7 +1290,7 @@ Use the @{term:def:hsd-arithmetic-subgroup/arithmetic} and geometric @{term:def:
 
 Finally, the degree-$2$ marking gives an @{term:def:orthogonal-sum/orthogonal} decomposition $A_{T_{\mathrm{En}}} \cong A_{U(2)}\perp A_{E_8(2)}$, and hence the finite subgroup $P:=O(q_{U(2)})\cross O(q_{E_8(2)})$.
 
-Using the [characteristic]{.other-sense} class $\eta/2$ to identify the remaining finite quadratic space with the Enriques discriminant space, discriminant gluing suggests the congruence subgroup
+Using the @{term:def:two-elementary-isotropic-types/characteristic} class $\eta/2$ to identify the remaining finite quadratic space with the Enriques discriminant space, discriminant gluing suggests the congruence subgroup
 
 $$
 \Gamma_{\Co,2}^{\mathrm{cong}}
@@ -1328,7 +1328,7 @@ $$
 \qty{\frac\alpha2,\frac\eta2}.
 $$
 
-The class $\eta/2$ is the @{term:def:characteristic-of-field/characteristic} element of the discriminant form of $T_{\Co}\cong I_{2,9}(2)$ and is fixed by every isometry.
+The class $\eta/2$ is the @{term:def:two-elementary-isotropic-types/characteristic} element of the discriminant form of $T_{\Co}\cong I_{2,9}(2)$ and is fixed by every isometry.
 
 ::: {.lemma #lem:full-stabilizer title="full orthogonal stabilizer"}
 Restriction gives an @{term:def:exact-pair}

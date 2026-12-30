@@ -73,7 +73,7 @@ For an @{term:def:definiteness/indefinite} form of @{term:def:rank-of-free-modul
 
 The independent vectors generate a sublattice of @{term:def:index} $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new @{term:def:index} is $|c_j|d\le d/2$, and the largest [length]{.other-sense} grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a @{term:def:based-module}. Since $n\le2^n$, their [lengths]{.other-sense} are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that @{term:def:group-orbit/orbit} point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
 
-For an @{term:def:definiteness/indefinite} binary @{term:def:orthogonal-complement/isotropic} form, [complete]{.other-sense} a @{term:def:primitive-embedding/primitive} zero to a @{term:def:based-module} and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a @{term:def:saturation/primitive} $v$ minimizing $|q(v)|=|a|>0$, [complete]{.other-sense} it to a @{term:def:based-module} and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. @{term:def:rank-of-free-module/initial-rank} one has coefficient of absolute value $D$.
+For an @{term:def:definiteness/indefinite} binary @{term:def:orthogonal-complement/isotropic} form, [complete]{.other-sense} a @{term:def:saturation/primitive} zero to a @{term:def:based-module} and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a @{term:def:saturation/primitive} $v$ minimizing $|q(v)|=|a|>0$, [complete]{.other-sense} it to a @{term:def:based-module} and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. @{term:def:rank-of-free-module/initial-rank} one has coefficient of absolute value $D$.
 :::
 
 The bound of @prop:integral-representative-bound controls the equivalent Gram matrix, rather than the change-of-basis matrix.
@@ -89,7 +89,7 @@ $$
 \le C:=K(k)a^kD+(m+1)^2\|A\|_\infty.
 \tag{2}
 $$
-It is unimodular exactly when $\tau(\bZ^m)$ is @{term:def:primitive-embedding/primitive}.
+It is unimodular exactly when $\tau(\bZ^m)$ is @{term:def:saturation/primitive}.
 :::
 
 ::: {.proof}
@@ -160,7 +160,7 @@ Let $0<m\le n$, $n\ge3$, $a=|\det A|$, $h=\|G\|_\infty$, and let $C$ be (2) when
 $$
 \|gX\|_\infty\le n a(n-1)!F_n(h,n^2C). \tag{5}
 $$
-The @{term:def:codomain-of-a-map/image} of $X$ need not be @{term:def:primitive-embedding/primitive}.
+The @{term:def:codomain-of-a-map/image} of $X$ need not be @{term:def:saturation/primitive}.
 :::
 
 ::: {.proof}

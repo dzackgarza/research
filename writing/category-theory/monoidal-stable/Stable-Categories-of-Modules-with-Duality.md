@@ -339,7 +339,7 @@ The corresponding $\infty$-categorical constructions are @def:loops-suspension, 
 
 ## Stabilization {#sec-stabilization-of-modules}
 
-::: {.definition #def:stable-infinity-category title="Stable $\infty$-categories" defines="stable $\infty$-category; fiber; cofiber; exact triangle; coexact triangle; stable|stable; exact; coexact"}
+::: {.definition #def:stable-infinity-category title="Stable $\infty$-categories" defines="stable $\infty$-category; fiber; cofiber; exact triangle; coexact triangle; stable|stable; exact; coexact; initial-stable|Stable"}
 
 Here all universal properties are homotopy coherent. A @{term:def:preadditive/zero-object} $0$ is both initial and @{term:def:initial-terminal/terminal}, so every mapping space to or from it is @{term:def:initial-terminal/contractible}. For $f:X\to Y$, its @{term:def:stable-infinity-category/fiber} is the @{term:def:pullback-square} $X\times_Y0$, and its @{term:def:fiber-cofiber/cofiber} is the @{term:def:pullback-square/pushout} $Y\amalg_X0$. In particular the @{term:def:stable-infinity-category/fiber} represents
 $$
@@ -610,7 +610,7 @@ The [canonical]{.other-sense} replacement is the entire characteristic-refinemen
 $$
 C(L)=\{w\in L^\#:(w,z)\equiv z^2\pmod{2\ZZ}\ \text{for all }z\in L\},
 $$
-put $Q_w([x])=(x^2-(w,x))/2\bmod\ZZ$. The [characteristic]{.other-sense} condition makes this independent of the representative of $[x]$; its polar form is $b_L$. The difference for $w$ and $w+2v$ is $-b_L([v],-)$. Since the pairing is @{term:def:polarization/perfect},
+put $Q_w([x])=(x^2-(w,x))/2\bmod\ZZ$. The @{term:def:characteristic-vector/characteristic} condition makes this independent of the representative of $[x]$; its polar form is $b_L$. The difference for $w$ and $w+2v$ is $-b_L([v],-)$. Since the pairing is @{term:def:polarization/perfect},
 $C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [@DM05, Theorem 2.10 and Corollary 2.11]. A chosen @{term:def:characteristic-vector/characteristic} class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
 :::
 

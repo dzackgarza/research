@@ -65,7 +65,7 @@ For (1), let $b_1,\dots,b_n$ be a @{term:def:based-module} of $L$ and let $c = \
 An isometry $g$ maps each $b_i$ to a vector of the same square, so $g(b_i)$ lies in the finite set of @prop:vectors-of-given-square(1).
 An isometry is determined by $g(b_1),\dots,g(b_n)$, so $\Orth(L)$ is finite.
 
-For (2), the @{term:def:primitive-embedding/primitive} vectors of square $0$ in $U$ are $\pm e$ and $\pm f$, by @prop:vectors-of-given-square(2).
+For (2), the @{term:def:saturation/primitive} vectors of square $0$ in $U$ are $\pm e$ and $\pm f$, by @prop:vectors-of-given-square(2).
 An isometry permutes them and @{term:def:form-categories/preserves} $\beta_U(e,f) = 1$.
 So $(g(e),g(f))$ is one of $(e,f)$, $(f,e)$, $(-e,-f)$, $(-f,-e)$, and each of these four assignments is an isometry.
 :::

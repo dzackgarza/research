@@ -68,7 +68,7 @@ For $n=1$ the @{term:def:lattice/lattice} $\CM(S)$ is $K_S^{\perp}$ inside $\Pic
 ::: {.proof}
 For one @{term:def:coble-boundary-component/boundary-component} $B$ we have $B/2=-K_S$ in $\Pic(S)_{\QQ}$.
 Adjoining this half-class does not enlarge $\Pic(S)$, so the orthogonality condition in @def:coble-mukai-lattice gives $K_S^\perp$.
-Here $K_S^2=-1$ and $K_S$ is @{term:def:characteristic-of-field/characteristic}, so its complement is @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$.
+Here $K_S^2=-1$ and $K_S$ is @{term:def:characteristic-vector/characteristic}, so its complement is @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$.
 For any $(-2)$-curve $D$, @{term:not:divisor-adjunction/adjunction} gives $K_S\cdot D=0$, hence $B\cdot D=0$ and $D$ is disjoint from $B$.
 For two components use [@Kon21, Proposition 3.1(1)], which allows both half-classes in the construction.
 Over $\CC$ the [comparison]{.other-sense} for arbitrary $n$ is [@Kon21, Proposition 3.1(2)].

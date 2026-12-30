@@ -127,7 +127,7 @@ Then $I(u, \alpha_1, \alpha_2) = -\Ien(u, \alpha_1, \alpha_2) = (u, -\alpha_2, -
 By @prop:k3-cover-eigenlattices both $\tdp$ and $\ten$ are @{term:def:even-lattice/even} and $2$-elementary, so their roots are the two types of @def:2elementary-roots.
 
 Suppose $I(v) = v$, so $\beta_{[v]} = v\in\ten$.
-If $v = m y$ with $y\in\ten$ then $y\in\tdp$, so $v$ is @{term:def:primitive-embedding/primitive} in $\ten$ because it is @{term:def:saturation/primitive} in $\tdp$.
+If $v = m y$ with $y\in\ten$ then $y\in\tdp$, so $v$ is @{term:def:saturation/primitive} in $\ten$ because it is @{term:def:saturation/primitive} in $\tdp$.
 If $v^2 = -2$, then $v\in\Phi^2(\ten)$.
 If $v^2 = -4$, then $v\cdot\ten\iscontainedin v\cdot\tdp\iscontainedin 2\ZZ$, so $v$ satisfies the integrality condition of @def:k-root in $\ten$, and $v\in\Phi^4(\ten)$ by @prop:root-integrality.
 So in this case $\beta_{[v]}\in\Phi(\ten)$, and (1) or (2) holds according to $v^2$.
@@ -185,7 +185,7 @@ A @{term:def:mirror-move} is a lattice-theoretic operation governed by the exist
 - @{term:def:two-elementary-isotropic-types/initial-even-ordinary}: $\divisibility_T(\eta) = 2$ and $\eta^*$ is [ordinary]{.other-sense}, splitting as $T \cong U(2) \oplus K$.
   The new invariants are $(r-2, a-2, \delta)$: the @{term:def:two-elementary-isotropic-types/even-ordinary} move @{term:def:group-orbit/preserves} the @{term:def:lattice-coparity} and lowers the @{term:def:coble-discriminant-forms/discriminant-generator-length} by two.
 
-- [Even]{.other-sense}, @{term:def:characteristic-of-field/characteristic}: $\divisibility_T(\eta) = 2$ and $\eta^*$ is @{term:def:characteristic-of-field/characteristic}, splitting as $T \cong I_{1,1}(2) \oplus K$.
+- [Even]{.other-sense}, @{term:def:two-elementary-isotropic-types/characteristic}: $\divisibility_T(\eta) = 2$ and $\eta^*$ is @{term:def:two-elementary-isotropic-types/characteristic}, splitting as $T \cong I_{1,1}(2) \oplus K$.
   The move is possible only from a @{term:def:lattice/lattice} of @{term:def:lattice-coparity} $\delta = 1$, and the new invariants are $(r-2, a-2, 0)$.
 
 The move replaces $T$ with $\overline{T}_\eta = \eta^{\perp T}/\eta$.

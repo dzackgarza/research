@@ -50,7 +50,7 @@ Let
 $$
 \lkt=U^3\oplus E_8^2=\latII_{3,19}
 $$
-and let $h=e+df$ be a @{term:def:primitive-embedding/primitive} vector in one @{term:def:hyperbolic-plane/hyperbolic} summand $U=\generators{e,f}$, so $h^2=2d$.
+and let $h=e+df$ be a @{term:def:saturation/primitive} vector in one @{term:def:hyperbolic-plane/hyperbolic} summand $U=\generators{e,f}$, so $h^2=2d$.
 Then
 $$
 h^{\perp\lkt}\cong \generators{-2d}\oplus U^2\oplus E_8^2=L_{\Kthree,2d}.

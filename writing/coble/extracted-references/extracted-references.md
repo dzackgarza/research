@@ -20,7 +20,7 @@ Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. “Compact moduli o
 Valery Alexeev, Philip Engel, Alan Thompson. “@{term:def:ksba-compactification/stable-pair-2} compactification of moduli of @{term:def:k3-surface/k3-surfaces} of @{term:def:numerical-polarization/initial-degree} 2” (2023). [@AET23] [PDF](../papers/AET23/1903.09742v3.pdf).
 
 - For degree-two @{term:def:k3-surface/k3-surfaces} polarized by their ramification divisor, constructs the @{term:def:semitoroidal-compactification/semifan} coarsened from the Coxeter fan whose compactification normalizes KSBA moduli. Thm. 1.2.
-- Builds the @{term:conv:stable-subgroup/stable} boundary surfaces from @{term:def:dlt-involution-pair/involution-pairs} specified by [elliptic]{.other-sense} or [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} Coxeter @{term:def:coxeter-subdiagram/subdiagrams}. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
+- Builds the @{term:def:ksba-compactification/stable} boundary surfaces from @{term:def:dlt-involution-pair/involution-pairs} specified by [elliptic]{.other-sense} or [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} Coxeter @{term:def:coxeter-subdiagram/subdiagrams}. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
 
 ## AN06 {#sec-coble-extracted-an06}
 

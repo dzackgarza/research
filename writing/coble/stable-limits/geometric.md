@@ -93,7 +93,7 @@ The deck transformation of $\phi_{ij}$ is a biregular automorphism of $S$ [@Dol1
 :::
 
 ::: {.proof}
-The vector $K_S=-3e_0+\sum e_i$ is @{term:def:characteristic-of-field/characteristic} of square $-1$ in the @{term:def:odd-lattice/odd} unimodular plane blowup @{term:def:lattice/lattice}.
+The vector $K_S=-3e_0+\sum e_i$ is @{term:def:characteristic-vector/characteristic} of square $-1$ in the @{term:def:odd-lattice/odd} unimodular plane blowup @{term:def:lattice/lattice}.
 Its @{term:def:orthogonal-complement/orthogonal-complement} is therefore @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$, hence isometric to $E_{10}$.
 The displayed classes are $f_i=-K_S+e_i$.
 They satisfy $f_i^2=f_i\cdot K_S=0$ and $f_i\cdot f_j=1$ for $i\neq j$.

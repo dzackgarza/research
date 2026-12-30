@@ -148,7 +148,7 @@ A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotrop
 
 ::: {.notation #not:isotropic-reduction-setup title="The data of an isotropic reduction" defines="data of an isotropic reduction; v|$V$; w|$W$; m|$M$; q|$Q$; n|$N$; n-v|$N_V$; d-p|$D(P)$; h|$H$"}
 
-Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $P\leq L$ be a @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} sublattice of @{term:def:rank-of-free-module/rank} $r\geq1$.
+Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $P\leq L$ be a @{term:def:saturation/primitive} totally @{term:def:orthogonal-complement/isotropic} sublattice of @{term:def:rank-of-free-module/rank} $r\geq1$.
 Use the following @{term:not:isotropic-reduction-setup}.
 $$
 V\definedas P_{\bQ},
@@ -309,7 +309,7 @@ $$
 
 ::: {.theorem #thm:isotropic-reduction-discriminant title="The discriminant form of an isotropic reduction: $A_Q\isoto D(P)^{\perp}/D(P)$"}
 
-Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral, let $P\leq L$ be @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} of @{term:def:rank-of-free-module/rank} $r\geq1$, and adopt @not:isotropic-reduction-setup.
+Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral, let $P\leq L$ be @{term:def:saturation/primitive} totally @{term:def:orthogonal-complement/isotropic} of @{term:def:rank-of-free-module/rank} $r\geq1$, and adopt @not:isotropic-reduction-setup.
 By @lem:isotropic-reduction-extension the prescription
 $$
 \varphi_P\colon
@@ -423,7 +423,7 @@ So the action in item 2 is @{term:def:permutation-representation/faithful} exact
 
 ::: {.corollary #cor:isotropic-reduction-rank-one title="Isotropic reduction along a primitive isotropic vector"}
 
-Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, with @{term:def:lattice-divisibility/divisibility} $\divisibility_L(v)$ of @def:lattice-divisibility.
+Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $v\in L$ be @{term:def:saturation/primitive} and @{term:def:orthogonal-complement/isotropic}, with @{term:def:lattice-divisibility/divisibility} $\divisibility_L(v)$ of @def:lattice-divisibility.
 Put $P=\generators{v}_{\bZ}$ and $c\definedas[v/\divisibility_L(v)]\in A_L$.
 Then $N_V=\bZ\,v/\divisibility_L(v)$, $[N_V:P]=\divisibility_L(v)$, $D(P)=\generators{c}$, and $\varphi_P$ of @thm:isotropic-reduction-discriminant is an isometry
 $$

@@ -103,8 +103,16 @@ The defining @{term:def:based-module} $e,f$ of the @{term:def:lattice/lattice} $
 
 ::: {.definition #def:characteristic-vector title="Characteristic vectors" defines="characteristic vector; characteristic; characteristic vectors"}
 
-A vector $c$ of a @{term:def:unimodular/unimodular-lattice} $L$ is @{term:def:characteristic-vector/characteristic} if $c\cdot x\equiv x^2\pmod 2$ for every
-$x\in L$.
+Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice}.
+A covector $c$ in the @{term:def:metric-dual/dual-lattice} $L^\#$ is
+@{term:def:characteristic-vector/characteristic} if
+$$
+c\cdot x\equiv x^2\pmod 2
+\qquad\text{for every }x\in L.
+$$
+A vector in $L$ is @{term:def:characteristic-vector/characteristic}
+when it satisfies the same congruences. For a
+@{term:def:unimodular/unimodular-lattice} the two notions agree since $L=L^\#$.
 :::
 
 ## Orthogonal splittings and positive cones

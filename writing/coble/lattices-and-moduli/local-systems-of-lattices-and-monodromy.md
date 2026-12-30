@@ -337,7 +337,7 @@ Statement (1) is @cor:vhs-monodromy-stabilizes-component for the variation of @p
 
 For (2), put $\kappa\definedas\omega|_{X_s}$.
 Then $Q(\kappa,\kappa)=\int_{X_s}\omega^2>0$, the class $\kappa$ is fixed by $\rho$, and $\bV^2_{\mathrm{prim},s}=\kappa^\perp$.
-Each $\rho(\gamma)$ is therefore $\id_{\RR\kappa}\oplus g$ on $\RR\kappa\perp\qty{\kappa^\perp}_\RR$, with $g$ the monodromy of the @{term:def:primitive-embedding/primitive} part.
+Each $\rho(\gamma)$ is therefore $\id_{\RR\kappa}\oplus g$ on $\RR\kappa\perp\qty{\kappa^\perp}_\RR$, with $g$ the monodromy of the @{term:def:primitive-cohomology/primitive} part.
 By (1) with $m=1$ and $\epsilon=+1$, the real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) of $g$ is $+1$, and so is that of $\id_{\RR\kappa}$.
 By @prop:spinor-norm-orientation-classes (3), the real spinor @{term:def:spinor-norm/norm} of $\rho(\gamma)$ is $+1$, so $\rho(\gamma)\in\Orth^+\qty{H^2(X_s,\ZZ)/\text{torsion}}$ by @def:lattice-spinor-kernels.
 :::

@@ -43,7 +43,7 @@ Let $p\colon G\to H$ be a homomorphism of fppf sheaves of @{term:def:group/group
 $$
 1\longrightarrow K\longrightarrow G\longrightarrow I\longrightarrow1
 $$
-is @{term:def:exact-complex/exact}. For $g\in I(S)$, the @{term:def:fiber-cofiber} $P_g=p^{-1}(g)$ is a right $K$-torsor. There is an @{term:def:exact-pair} of @{term:def:exact-pair/pointed-sets}
+is @{term:def:exact-complex/exact}. For $g\in I(S)$, the @{term:def:injective-map/fiber} $P_g=p^{-1}(g)$ is a right $K$-torsor. There is an @{term:def:exact-pair} of @{term:def:exact-pair/pointed-sets}
 $$
 1\longrightarrow K(S)\longrightarrow G(S)\longrightarrow I(S)
 \xrightarrow{\delta}H^1_{\mathrm{fppf}}(S,K),\qquad

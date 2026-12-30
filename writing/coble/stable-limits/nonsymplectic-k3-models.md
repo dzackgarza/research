@@ -40,7 +40,7 @@ the entire [domain]{.other-sense}.
 A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} cusp vector $e\in T$ is *[odd]{.other-sense}* when
 $\operatorname{div}_T(e)=1$ and *[even]{.other-sense}* when
 $\operatorname{div}_T(e)=2$. In the @{term:def:two-elementary-isotropic-types/even} case the class
-$e/2\in T^*/T$ can be @{term:def:characteristic-of-field/characteristic} or noncharacteristic; this
+$e/2\in T^*/T$ can be @{term:def:two-elementary-isotropic-types/characteristic} or noncharacteristic; this
 distinction gives the two @{term:def:two-elementary-isotropic-types/even} @{term:def:mirror-move/mirror-moves} of [@AE22, §5A]. The
 @{term:def:definiteness/hyperbolic} quotient $\bar T=e^\perp/\ZZ e$ determines the @{term:def:reflection-in-a-vector/reflection}
 chamber used to construct the degeneration.

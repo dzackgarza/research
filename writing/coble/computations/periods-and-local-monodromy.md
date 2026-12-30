@@ -122,7 +122,7 @@ The Jordan type of the monodromy in any @{term:def:based-module} of $H^1(X_t,\CC
 
 ::: {.proof}
 
-The monodromy is induced by @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) along a @{term:def:based-loop} in the [base]{.other-sense}, which is a homeomorphism of the @{term:def:fiber-cofiber}.
+The monodromy is induced by @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) along a @{term:def:based-loop} in the [base]{.other-sense}, which is a homeomorphism of the @{term:def:fiber-over-point/fiber}.
 It therefore @{term:def:group-orbit/preserves} $H_1(X_t,\ZZ)\cong\ZZ^2$ and $H^1(X_t,\ZZ)$, and its matrix in a $\ZZ$-basis of either lies in $\GL_2(\ZZ)$.
 The matrix $T$ of @ex:legendre-monodromy has the entry $2\pi i\notin\ZZ$.
 The second statement is @cor:pf-unipotent-monodromy(3) applied to the single Jordan block of $T$.
@@ -186,7 +186,7 @@ The [Sage RiemannSurface implementation](https://doc.sagemath.org/html/en/refere
 ::: {.construction #cons:lefschetz-periods title="Periods from a Lefschetz pencil" defines="vanishing cycle; delta-i|$\delta_i$; thimble; delta-i-2|$\Delta_i$; thimbles; vanishing cycles"}
 
 For a smooth [projective]{.other-sense} hypersurface $X$, an iterated Lefschetz pencil $X\dashrightarrow\PP^1$ has critical values the roots of the discriminant of the pencil.
-At each critical value there is a @{term:cons:lefschetz-periods} $\delta_i\in H_{n-1}(X_b)$ in the @{term:def:homology/homology} of a nearby @{term:def:fiber-cofiber}, and a @{term:cons:lefschetz-periods/thimble} $\Delta_i\in H_n(Y,Y_b)$ with $\partial\Delta_i = \delta_i$.
+At each critical value there is a @{term:cons:lefschetz-periods} $\delta_i\in H_{n-1}(X_b)$ in the @{term:def:homology/homology} of a nearby @{term:def:fiber-over-point/fiber}, and a @{term:cons:lefschetz-periods/thimble} $\Delta_i\in H_n(Y,Y_b)$ with $\partial\Delta_i = \delta_i$.
 Integrating a @{term:def:based-module} of rational differential forms over the @{term:cons:lefschetz-periods/thimbles} gives the @{term:def:period-map}; a @{term:def:homology/homology} modification corrects $H_n(Y)$ to $H_n(X)$ across the blow-up.
 The monodromy around a critical value is the Picard--Lefschetz transformation along the corresponding @{term:cons:lefschetz-periods}, and continuing the [periods]{.other-sense} numerically around each critical value returns the monodromy matrices on $H_{n-1}(X_b)$ in an explicit @{term:def:homology/homology} @{term:def:based-module}.
 :::

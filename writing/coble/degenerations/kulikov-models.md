@@ -8,7 +8,7 @@ A @{term:def:kulikov-model} is a degeneration $\mcx \to \Delta$ of @{term:def:k3
 
 1. The total space $\mcx$ is [regular]{.other-sense} (smooth as a threefold).
 
-2. The central @{term:def:fiber-cofiber} $\mcx_0$ is a reduced simple normal crossings (snc) divisor.
+2. The central @{term:def:base-scheme/fiber} $\mcx_0$ is a reduced simple normal crossings (snc) divisor.
 
 3. The relative dualizing sheaf is trivial: $\omega_{\mcx/\Delta} \cong \OO_{\mcx}$.
 
@@ -147,7 +147,7 @@ This is Friedman's smoothing theorem as stated in [@AET23, §2A]. The condition 
 
 ::: {.proposition #prop:type-iii-monodromy-triple-points title="Monodromy and triple points"}
 
-For a Type III Kulikov degeneration, there are classes $\delta,\lambda\in H^2(X_t,\ZZ)$ with $\delta$ @{term:def:primitive-embedding/primitive}, $\delta^2=\delta\cdot\lambda=0$, such that
+For a Type III Kulikov degeneration, there are classes $\delta,\lambda\in H^2(X_t,\ZZ)$ with $\delta$ @{term:def:saturation/primitive}, $\delta^2=\delta\cdot\lambda=0$, such that
 $$
 Nx=(x\cdot\delta)\lambda-(x\cdot\lambda)\delta,
 \qquad \lambda^2=\#\{\text{triple points of }X_0\}.
@@ -215,7 +215,7 @@ The @{term:def:hsd-boundary-component/boundary-components} of $\bbcpt{\ftd}$ are
 
 The limiting mixed Hodge structure is constructed by the [nilpotent]{.other-sense} @{term:def:group-orbit/orbit} theorem [@Sch73, Thm. 4.9], and the @{term:def:nilpotency-index} of $N$ determines the type of the degeneration by Kulikov's classification [@Kul77, Thm. II].
 
-For a degeneration of type II the monodromy is unipotent with $N\neq0$, $N^2=0$, so the weight filtration has the three steps $0\subset W_1\subset W_2\subset W_3$ with $\Gr^W_i=0$ otherwise; the @{term:def:primitive-embedding/primitive} part of $H^2$ contributing to $\Gr^W_2$ is annihilated by $N$ and by its transpose, hence is the @{term:def:orthogonal-complement/orthogonal-complement} of the @{term:def:isotropic-subspace} $I$ of the special @{term:def:base-scheme/fibre}, quotiented by $I$ itself, which is $\overline{T}_I$ of the boundary @{term:def:lattice/lattice}.
+For a degeneration of type II the monodromy is unipotent with $N\neq0$, $N^2=0$, so the weight filtration has the three steps $0\subset W_1\subset W_2\subset W_3$ with $\Gr^W_i=0$ otherwise; the @{term:def:primitive-cohomology/primitive} part of $H^2$ contributing to $\Gr^W_2$ is annihilated by $N$ and by its transpose, hence is the @{term:def:orthogonal-complement/orthogonal-complement} of the @{term:def:isotropic-subspace} $I$ of the special @{term:def:base-scheme/fibre}, quotiented by $I$ itself, which is $\overline{T}_I$ of the boundary @{term:def:lattice/lattice}.
 So the pure Hodge structure of weight $2$ on $\Gr^W_2$ is the one on $\overline{T}_I$, and by @def:signature its @{term:def:signature} is $(2-k,n-k)$ for $\rank I=k$.
 For type III the @{term:def:nilpotency-index/index} is $3$ and the weight filtration has the [maximal]{.other-sense} [length]{.other-sense} (@prop:weight-filtration-by-type).
 The @{term:def:dual-complex} of the central @{term:def:base-scheme/fibre} is a triangulation of $S^2$ [@Kul77, Thm. II].
