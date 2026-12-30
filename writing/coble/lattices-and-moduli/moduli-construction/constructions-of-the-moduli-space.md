@@ -287,8 +287,10 @@ Let $D_{\mathrm{cl}}^{\mathrm{un}}\subset D_{T_\Co}^+$ be the @{term:def:period-
 $$
 M_\Co=\mcm_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co).
 $$
-This is the classical Coble moduli variety of [@DK13, Proposition 3.2], with its identification of geometric points with surface @{term:def:isomorphism-of-objects/isomorphism} classes supplied by @lem:d2a-coble-moduli-quotient. A plane presentation and a labelling of its exceptional curves are not retained.
+This is the classical Coble moduli variety of [@DK13, Proposition 3.2]. A plane presentation and a labelling of its exceptional curves are not retained.
 :::
+
+The identification of geometric points with surface @{term:def:isomorphism-of-objects/isomorphism} classes is proved in @lem:d2a-coble-moduli-quotient.
 
 ::: {.lemma #lem:d2a-coble-moduli-quotient title="The classical Coble moduli space as a period quotient"}
 

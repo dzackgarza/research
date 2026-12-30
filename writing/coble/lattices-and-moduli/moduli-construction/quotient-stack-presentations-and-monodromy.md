@@ -99,7 +99,7 @@ Let $p\colon X\to S$ be the Coble double cover, with $X$ a $\mathrm{K3}$ surface
      \xrightarrow{\partial}H^1(C,N_{C/S})\to0.
    $$
    In particular the quotient by the @{term:def:codomain-of-a-map/image} of the invariant cover deformations is exactly the three-dimensional normal obstruction space $H^1(C,N_{C/S})$. The pair-deformation interpretation of these @{term:def:group/groups} is [@CvS06, equation (2.1) and Proposition 2.2(a)--(b)].
-3. $H^2(S,\Theta_S)=0$, so the versal deformation functor of $S$ is smooth with tangent $H^1(S,\Theta_S)$, and $h^1(S,\Theta_S)=12$. The local smooth-branch pair germ embedded by (2) consequently has dimension nine and codimension three; its precise scheme-theoretic description is @prop:coble-one-boundary-deformation-germ.
+3. $H^2(S,\Theta_S)=0$, so the versal deformation functor of $S$ is smooth with tangent $H^1(S,\Theta_S)$, and $h^1(S,\Theta_S)=12$. Thus the tangent space of the smooth-branch pair has codimension three in the tangent space to the versal deformation of $S$.
 :::
 
 ::: {.proof}
@@ -117,8 +117,10 @@ Let $p\colon X\to S$ be the Coble double cover, with $X$ a $\mathrm{K3}$ surface
    N_{C/S}\cong\OO_{\PP^1}(-4),\qquad h^0(N_{C/S})=0,
    \quad h^1(N_{C/S})=3,\quad h^2(N_{C/S})=0.
    $$
-   The long @{term:def:exact-pair} therefore has the displayed short @{term:def:exact-pair/exact} segment. Its map is the deformation map of [@CvS06, Proposition 2.2(a)--(b)], not a map obtained from a cotangent @{term:def:pullback-square}. It also gives $H^2(S,\Theta_S)=0$ and $h^1(S,\Theta_S)=9+3=12$; the unobstructed versal statement then follows. @prop:coble-one-boundary-deformation-germ proves the embedded-germ statement independently of the numerical dimensions.
+   The long @{term:def:exact-pair} therefore has the displayed short @{term:def:exact-pair/exact} segment. Its map is the deformation map of [@CvS06, Proposition 2.2(a)--(b)], not a map obtained from a cotangent @{term:def:pullback-square}. It also gives $H^2(S,\Theta_S)=0$ and $h^1(S,\Theta_S)=9+3=12$; the unobstructed versal statement then follows.
 :::
+
+The dimension-nine smooth germ and its scheme-theoretic embedding require the lifting argument of @prop:coble-one-boundary-deformation-germ.
 
 ::: {.proposition #prop:coble-one-boundary-deformation-germ title="The one-smooth-boundary germ is a smooth codimension-three subgerm of the surface deformation germ"}
 Let $(S,C)$ be as in @lem:coble-deformations-are-not-all-of-Def-S, and let $f:\mathcal S\to B$ be a miniversal algebraic deformation chart of $S$ at a point $b$: it is versal and its Kodaira--Spencer map $T_bB\to H^1(S,\Theta_S)$ is an @{term:def:isomorphism-of-objects/isomorphism}. Put $L=\omega_{f}^{-2}$ and let $c_b\in H^0(S,L_b)$ be the anti-bicanonical section defining $C$. After shrinking $B$ about $b$:
@@ -282,8 +284,10 @@ Then:
 1. *Local finiteness.* Let $K\subset\bD$ be compact. A @{term:def:period-map/period} in $K$ is a positive $2$-plane, and the family of these is bounded; choose $\pi_0\in\bD$ and let $\beta$ be the @{term:def:definiteness/positive-definite} form $\beta(x)=-(x,x)_{\pi_0^{\perp}}+(x,x)_{\pi_0}$ on $T_\Co\otimes\RR$. On the compact $K$ the forms $\beta_\pi$ obtained by replacing $\pi_0$ by $\pi$ are uniformly equivalent to $\beta$: there is $c>0$ with $c^{-1}\beta\le\beta_\pi\le c\beta$ for all $\pi\in K$. If $\delta\perp\pi$ then $\delta\in\pi^{\perp}$, so $\beta_\pi(\delta)=-|\delta|^2$ and the uniform [equivalence]{.other-sense} gives $\beta(\delta)\le c\,\beta_\pi(\delta)=c\abs{\delta}^2$. Since $\Delta(T_\Co)$ is discrete in $T_\Co\otimes\RR$ and $\beta$ is @{term:def:definiteness/positive-definite}, the set of $\delta$ with $\beta(\delta)$ bounded is finite. So only finitely many hyperplanes meet $K$, and $Z$ is @{term:def:closed-subset/closed} and analytic.
 2. This is @thm:coble-period-surjectivity: for $\pi\notin Z$ a marking with @{term:def:period-map/period} $\pi$ exists for which $\sigma$ is induced by an @{term:def:endomorphism-monoid/involution}, its fixed locus is one smooth rational curve, and the quotient is a @{term:def:coble-surface} whose anti-bicanonical system is a single smooth curve, with $X$ as its double cover. The marking is one whose Kähler chamber meets $M\tensor\RR$ (@thm:coble-period-surjectivity(4)); a $(-2)$-class of $\pi^{\perp}$ need not lie in $M$, and the proof does not use that. Here *labelled* means that the surface carries the isometry $\restrictionof{\varphi^{-1}}{M}$ of $M$ onto its @{term:def:invariant_coinvariant_lattices/invariant-lattice}; the theorem does not show that the ten classes $e_1,\dots,e_{10}$ are the classes of exceptional curves of a plane model (@rmk:coble-period-surjectivity-sources).
 3. If $\pi\in H_\delta$ then $\delta\in(\pi^{\perp}\intersect T_\Co)$ is of type $(1,1)$, hence algebraic on $X_\pi$; $\sigma$ acts on it as $-1$. An automorphism of a $\mathrm{K3}$ surface @{term:def:group-orbit/preserves} the effective @{term:def:closed-cone/cone}, but $\delta$ and $-\delta$ cannot both be effective for $\delta^2=-2$, so a $\sigma$ realising the isometry would send an effective class to an anti-effective one, which no automorphism does. So $\sigma$ is not an automorphism and $X_\pi$ is not a Coble cover.
-4. is 2 and 3 together. Connectedness is the argument of @thm:gamma-co-is-full: $Z$ is a proper @{term:def:closed-analytic-subset}, a ball minus a proper @{term:def:closed-analytic-subset/analytic-subset} is connected, and a @{term:def:path-connectedness} meeting $Z$ can be diverted inside such a ball.
+4. The locus follows from (2) and (3). For connectedness, cover a @{term:def:path-connectedness} between two of its points in $\bD$ by a finite chain of coordinate balls, choosing transition points outside $Z$ in the successive overlaps. In each ball the complex line through two consecutive points meets the proper @{term:def:closed-analytic-subset/analytic-subset} $Z$ in a discrete set, since the line contains a point outside $Z$. A segment with small detours around these points lies in the complement. Concatenation gives a @{term:def:path-connectedness} in $\bD\setminus Z$.
 :::
+
+This connectedness argument also applies in @thm:gamma-co-is-full.
 
 The arrangement is countable and locally finite, hence @{term:def:closed-subset/closed} analytic. Its complement is therefore open. The arrangement $\calH_T$ in [@YZZ25, Theorem 3.4] is compared with $Z$ in @rmk:two-arrangements-two-bases.
 

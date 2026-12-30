@@ -50,7 +50,7 @@ For $f:S\to B$ in $\mathcal C(B)$, a relative degree-two class is a section
 $$
 h\in\operatorname{Pic}_{S/B}(B)
 $$
-of the relative Picard fppf sheaf [@stacks-0D24] such that every geometric-fibre class satisfies
+of the relative Picard fppf sheaf [@stacks-0D24] such that every geometric-fibre class is as in @def:coble-polarization-classes, so
 $$
 h_b\text{ is nef},\qquad h_b^2=2,\qquad h_b\cdot K_{S_b}=0.
 $$
@@ -64,8 +64,10 @@ q_2:\mathcal K_2^{\mathrm{an},\mathrm{cl}}
 \longrightarrow\mathcal C_2^{\mathrm{an},\mathrm{cl}},
 \qquad (f,\pi,\iota,h)\longmapsto(f,h).
 $$
-The K3 relative Picard class used in the @{term:def:period-map/period} calculation is $\tilde h=\pi^*h$. Write @{term:def:coble-family-degree-two/delta-2} for the @{term:def:hsd-arithmetic-subgroup/arithmetic} Heegner divisor of @lem:d2-degree-two-base(1), with its full @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} locus.
+The K3 relative Picard class used in the @{term:def:period-map/period} calculation is $\tilde h=\pi^*h$. Write @{term:def:coble-family-degree-two/delta-2} for the @{term:def:hsd-arithmetic-subgroup/arithmetic} Heegner divisor $\mch_{-2}/\gent\subseteq\fentwo$, including all its @{term:def:hsd-period-domain/period} points.
 :::
+
+The normalization of this divisor is described in @lem:d2-degree-two-base(1).
 
 ::: {.definition #def:coble-ample-family title="Ample polarized Coble families" defines="ample polarized Coble family; c-d-amp|$\mathcal C_d^{\mathrm{amp}}$; ample polarized Coble families"}
 
@@ -114,13 +116,15 @@ $\chi(S_b,mh_b)=1+m^2$; hence $h^0(S_b,mh_b)\geq1+m^2$.
 The condition $h_b\cdot K_{S_b}=0$ is the one used by the degree-two construction of [@DK13, §8]; it is also necessary for a class pulled back from a contraction of $C_b$, by the projection formula. Finally fixing $h$ changes neither the covers of $f$ nor their deck automorphisms, so the root-gerbe description of @lem:coble-moduli-functor-stack applies to $q_2$.
 :::
 
+In particular the splitting of @thm:coble-branch-normalized-picard annihilates the obstruction map of @prop:coble-relative-picard-cohomology(2).
+
 ::: {.theorem #thm:coble-branch-normalized-picard title="The intrinsic branch canonically rigidifies every relative Picard class"}
 Let $f:S\to B$ be an object of $\mathcal C(B)$, with intrinsic branch $i:C\hookrightarrow S$ and $p=f\circ i$. For every $a\in\operatorname{Pic}_{S/B}(B)$ there is a representative $L_a$ equipped with
 $$
 i^*L_a\xrightarrow{\sim}\omega_{C/B}^{\otimes k},
 \qquad k_b=K_{S_b}\cdot a_b.
 $$
-The [exponent]{.other-sense} is locally constant; interpret it on each connected component. The pair is unique up to a unique @{term:def:isomorphism-of-objects/isomorphism} preserving this rigidification, @{term:def:relative-evaluation/commutes} with arbitrary @{term:def:base-scheme/base-change} and @{term:def:isomorphism-of-objects/isomorphisms} of families, and is multiplicative in $a$. Thus every relative Picard obstruction in @prop:coble-relative-picard-cohomology(2) is zero, and
+The [exponent]{.other-sense} is locally constant; interpret it on each connected component. The pair is unique up to a unique @{term:def:isomorphism-of-objects/isomorphism} preserving this rigidification, @{term:def:relative-evaluation/commutes} with arbitrary @{term:def:base-scheme/base-change} and @{term:def:isomorphism-of-objects/isomorphisms} of families, and is multiplicative in $a$. Thus every obstruction to lifting a relative Picard section to a line bundle on $S$ is zero, and
 $$
 \Pic(S)\simeq\Pic(B)\oplus\operatorname{Pic}_{S/B}(B)
 $$

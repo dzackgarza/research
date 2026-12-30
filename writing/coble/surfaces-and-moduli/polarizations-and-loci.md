@@ -193,10 +193,10 @@ $$
 h_\Co\ \text{nef},\qquad h_\Co^2=2,\qquad h_\Co\cdot K_S=0.
 $$
 Write $\tilde h_\Co=f^*h_\Co$ when a @{term:not:coble-ten-point-blowup/k3-double-cover} $f:X\to S$
-has been chosen. In a family the datum is the relative Picard section
-of @def:coble-family-degree-two; a line bundle representing that
-section is additional data.
+has been chosen.
 :::
+
+In a family the datum is the relative Picard section of @def:coble-family-degree-two. Choosing a line bundle representing that section requires additional data.
 
 The orthogonality condition is the degree-two Coble construction of
 [@DK13, §8, p. 522], where on an @{term:def:unnodal-coble-point-set/unnodal} surface

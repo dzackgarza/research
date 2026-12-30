@@ -682,9 +682,9 @@ $$
 \mathcal C_2\longleftarrow\mathfrak{Res}_2\longrightarrow\mathcal V_2.
 $$
 Here $\mu$ contracts the entire noncrepant anti-bicanonical boundary; any other contracted configurations are crepant ADE configurations, retained separately by @thm:coble-log-enriques-resolution. The global relation $\omega_{Z_b}^{[2]}\simeq\mathcal O_{Z_b}$ remains essential [even]{.other-sense} after the local singularity types are imposed.
+:::
 
 @thm:coble-relative-degree-two-contraction proves that the projection to $\mathcal C_2$ is an @{term:def:equivalence-of-objects} and that the projection to $\mathcal V_2$ is an @{term:def:equivalence-of-objects} on geometric-point groupoids. The relative simultaneous-resolution question for the latter remains @qst:coble-relative-degree-two-polarization and @prob:cover-singular-equivalence.
-:::
 
 ::: {.theorem #thm:coble-relative-degree-two-contraction title="The degree-two contraction and the resolution correspondence"}
 Over locally Noetherian @{term:def:calculus-integrable/complex-schemes} the left projection
