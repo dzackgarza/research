@@ -271,13 +271,7 @@ Let $S$ be @{term:def:picard-general-coble}. Then the @{term:def:group/group} $G
 
 ::: {.proof}
 
-Let $g\in G_X$ and let $\omega$ span $H^{2,0}(X)$.
-The isometry $g$ @{term:def:group-orbit/preserves} the real plane $(H^{2,0}\oplus H^{0,2})\intersect(T_X\tensor\RR)$, on which the form is @{term:def:definiteness/positive-definite}, and its @{term:def:orthogonal-complement/orthogonal-complement} in $T_X\tensor\RR$, on which the form is @{term:def:definiteness/negative-definite}. So $g$ lies in a compact @{term:def:group/group} and in the discrete @{term:def:group/group} $\Orth(T_X)$, and has finite order.
-Let $g\omega = \zeta\omega$, with $\zeta$ a @{term:def:primitive-root-of-unity/primitive} $m$-th root of unity, and let $K\iscontainedin T_X\tensor\QQ$ be the @{term:def:kernel-cokernel} of $\Phi_m(g)$, for $\Phi_m$ the $m$-th cyclotomic polynomial.
-Eigenvectors of an isometry for the eigenvalues $\mu,\mu'$ are @{term:def:orthogonal-complement/orthogonal} unless $\mu\mu'=1$, so the sum $K'$ of the @{term:def:kernel-cokernel/kernels} of the other cyclotomic factors is @{term:def:orthogonal-complement/orthogonal} to $K$ and to $\omega$.
-The integral classes of $K'$ are then of type $(1,1)$, so they lie in $\Pic(X)\intersect T_X = 0$.
-Hence $K = T_X\tensor\QQ$, the [characteristic]{.other-sense} polynomial of $g$ is a power of $\Phi_m$, and $\varphi(m)$ divides $\rank T_X = 11$.
-Since $\varphi(m)$ is [even]{.other-sense} for $m>2$, this gives $m\in\theset{1,2}$ and $g=\pm\id$.
+By @prop:k3-ns-transcendental(5) the equality $G_X=\{\pm\id\}$ follows from $\rank T_X=11$.
 
 The @{term:def:endomorphism-monoid/involution} $\sigma_*$ has @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S_\Co$ (@prop:coble-invariant-lattice), which meets $T_X$ in $0$. So $\sigma_*$ has no nonzero fixed vector in $T_X$, and it is $-\id$ there.
 :::

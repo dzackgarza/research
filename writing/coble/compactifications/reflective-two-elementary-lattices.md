@@ -63,18 +63,27 @@ For $x = x_1 + x_2$ in an @{term:def:orthogonal-sum/orthogonal} direct sum, $x^2
 
 If $S$ is @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary and @{term:def:coeven-coodd/coeven} with invariants $(r, a, 0)$, then $S^{\dagger} = \dualof{S}(2)$ is again @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} and @{term:def:coeven-coodd/coeven}, with invariants $(r, r - a, 0)$.
 The @{term:def:coxeter-diagram/coxeter-diagrams} $\Gamma_r(S)$ and $\Gamma_r(S^{\dagger})$ correspond to each other with the short and @{term:def:2elementary-long-root/long-roots} interchanged, and there is a bijection between the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the two.
+
+This is the @{term:def:coeven-coodd/coeven} duality used to compare the last cases of the diagram list [@Ale22, §3, Other coeven lattices, p. 14].
+
 :::
 
 ::: {.proof}
 
-This is [@Ale22, §3, paragraph "Other coeven lattices"].
+Put $D=S^\#$ with its original pairing. The metric @{term:def:metric-dual/dual} of $D(2)$ is $\tfrac12 S$, so its @{term:def:metric-dual/discriminant-group} is
+$$
+(\tfrac12 S)/D\cong S/2D.
+$$
+Since $D/S\cong(\ZZ/2)^a$, this quotient has order $2^{r-a}$ and @{term:def:exponent-of-abelian-group/exponent} dividing two. The form on $D(2)$ is @{term:def:even-bilinear-form/even} by @def:coeven-coodd, and taking the @{term:def:coeven-coodd} again recovers $S$ via $x\mapsto x/2$. This proves the assertions about the invariants.
+
+A @{term:def:2elementary-roots} $u$ of $S$ has square $-4$ in $D(2)$. Its pairings there generate $2\ZZ$ since $u$ is @{term:def:saturation/primitive} in $S$. It stays @{term:def:saturation/primitive} in $D$ because a vector of square $-4$ in an @{term:def:even-lattice} cannot be a proper multiple. Conversely, if $v$ is a @{term:def:2elementary-long-root} of $S$, then $v/2\in D$ has square $-2$ in $D(2)$. Applying the same argument to $D(2)$ gives the inverse correspondence. The @{term:not:hyperbolic-polytope-setting/mirrors} and angles stay fixed under the common scaling, so the chambers have the same faces and the same @{term:def:elliptic-subdiagram/parabolic-subdiagrams}, with the two root [lengths]{.other-sense} exchanged.
 :::
 
 ## The decomposition of even hyperbolic two-elementary lattices
 
 ::: {.theorem #thm:two-elementary-hyperbolic-decomposition title="Elementary summands"}
 
-Every @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary @{term:def:lattice/lattice} is an @{term:def:orthogonal-sum/orthogonal} direct sum of exactly one of the elementary @{term:def:hyperbolic-plane/hyperbolic} summands
+Every @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $2$-elementary @{term:def:lattice/lattice} admits an @{term:def:orthogonal-sum/orthogonal} decomposition with one summand from
 $$
 \generators{2} = (1,1,1),
 \qquad
@@ -102,7 +111,7 @@ E_8(2) = (8,8,0)
 ,
 $$
 each listed with its invariants $(r, a, \delta)$.
-Here the non-simply-laced names refer to the @{term:def:reflection} of the summand; as $(-2)$-root @{term:def:lattice/lattices} in the sense of @def:root-lattice one has
+Here the non-simply-laced names record the root [lengths]{.other-sense} in the summand. As $(-2)$-root @{term:def:lattice/lattices} in the sense of @def:root-lattice one has
 $$
 B_n(2) = A_1^{\oplus n},
 \qquad
@@ -115,7 +124,21 @@ $$
 
 ::: {.proof}
 
-This is [@Ale22, §2].
+The listed invariants are those of the elementary summands [@Ale22, §2, list of root lattices on p. 5 preceding Figure 2]. It suffices to realize each admissible triple by such a sum, by @thm:two-elementary-classification. @{term:def:rank-of-free-module/initial-ranks} and discriminant @{term:def:coble-discriminant-forms/lengths} add, and @prop:coeven-direct-sum determines the last invariant. In @{term:def:rank-of-free-module/rank} one the positive generator has square two because the @{term:def:metric-dual/discriminant-group} is $2$-elementary. Assume $r\ge2$.
+
+If $\delta=1$, then $a\ge1$. Write $r-a=8q+j$, $j\in\{0,2,4,6\}$. Take $q$ copies of $E_8$ together with the indicated sum, omitting any zero power:
+$$
+\begin{array}{c|l}
+ j & \text{remaining summands}\\ \hline
+ 0&\langle2\rangle\oplus A_1^{\oplus(a-1)}\\
+ 2&U\oplus A_1^{\oplus a}\\
+ 4&U\oplus D_4\oplus A_1^{\oplus(a-2)}\\
+ 6&\langle2\rangle\oplus E_7\oplus A_1^{\oplus(a-2)} .
+\end{array}
+$$
+For $j=4,6$ the congruence $2-r\equiv\pm1\bmod8$ for $a=1$ excludes that case. For $j=4$ the case $a=2$ would force $\delta=0$, so the third row has at least one $A_1$.
+
+If $\delta=0$, write $r=2+8q+4e$ with $e\in\{0,1\}$. The possible $a$ are multiples of two and lie between $2e$ and $8q+2+2e$ by the same classification. Use $e$ copies of $D_4$ and choose $U$ or $U(2)$. Each of the remaining $q$ summands of @{term:def:rank-of-free-module/rank} eight can contribute $0,2,4,8$ to $a$, by taking respectively $E_8,D_8,D_4^{\oplus2},E_8(2)$. Starting with $0,2$ and adding one such choice at a time gives every multiple of two from $0$ through $8q+2$. The $D_4$ contribution shifts this interval by $2e$, as required.
 :::
 
 ::: {.example #ex:coble-picard-decomposition title="The decomposition of $S_\Co$"}
@@ -297,7 +320,7 @@ In @not:reflective-fundamental-polytope, let $\mathcal I$ be the set of @{term:d
    For the @{term:def:lattice/lattices} of @thm:coxeter-built-on-complete-graphs they correspond bijectively to the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} modulo $\Aut\Gamma_r$.
 
 4. Let $\Gamma\iscontainedin\Gamma_r$ be a @{term:def:parabolic-subdiagram} with vector $v\in\mathcal I$, and let $\Gamma'$ be a connected component of $\Gamma$ of type $\wA_n$, $\wD_n$ or $\wE_n$.
-   Then all vertices of $\Gamma'$ are @{term:def:2elementary-roots/short-roots} or all are @{term:def:2elementary-long-root/long-roots}, and the @{term:def:codomain-of-a-map/images} in $v^{\perp}/v$ of the roots of $\Gamma'$ span a @{term:def:root-system-base/root-system} of type $A_n$, $D_n$, $E_n$ in the first case and of type $A_n(2)$, $D_n(2)$, $E_n(2)$ in the second [@Ale22, §2].
+   Then all vertices of $\Gamma'$ are @{term:def:2elementary-roots/short-roots} or all are @{term:def:2elementary-long-root/long-roots}, and the @{term:def:codomain-of-a-map/images} in $v^{\perp}/v$ of the roots of $\Gamma'$ span a @{term:def:root-system-base/root-system} of type $A_n$, $D_n$, $E_n$ in the first case and of type $A_n(2)$, $D_n(2)$, $E_n(2)$ in the second [@Ale22, §2, paragraph on the simply laced types before Figure 2].
 :::
 
 ::: {.proof}
@@ -328,12 +351,12 @@ Finally $-1\in\Orth(S)$ exchanges the two components of the @{term:not:reflectio
 For the @{term:def:lattice/lattices} of @thm:coxeter-built-on-complete-graphs, $\Orth^+(S) = \Aut G\ltimes W_r(S)$ and $\Aut\Gamma_r\cong\Aut G$ with $G$ finite, so by @prop:reflective-semidirect(1) $\Sym(P_r)\cong\Orth^+(S)/W_r(S)\cong\Aut G$ has the order of $\Aut\Gamma_r$; the injection of @prop:reflective-semidirect(2) is therefore a bijection.
 Both assertions follow from (2).
 
-(4) This is [@Ale22, §2].
+(4) For an @{term:def:coxeter-diagram/edge} of a simply laced affine diagram the absolute inner product of the two roots is half the product of their [lengths]{.other-sense}. With different [lengths]{.other-sense} it would be $\sqrt2$, impossible for integral pairings. For $\wA_1$ the normals become proportional in $(v^\perp\tensor\QQ)/\QQ v$, so their [length]{.other-sense} ratio is rational, again excluding the mixed case. Thus the [lengths]{.other-sense} agree throughout the component. The affine Gram matrix has a one-dimensional @{term:def:polarization/radical}, which maps to zero in the @{term:def:definiteness/definite} quotient. Deleting an affine vertex leaves the finite Dynkin matrix, with all pairings doubled in the long case. The deleted root is the negative of the highest root there, by the affine relation. This gives the stated types [@Ale22, §2, discussion of simply laced components before Figure 2].
 :::
 
 ::: {.theorem #thm:maximal-parabolic-counts title="Counts of maximal parabolic subdiagrams"}
 
-For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} with $r + a\geq 22$ the numbers of @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $\Gamma_r$, in total and modulo $\Aut\Gamma_r$, are the following.
+For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} with $r + a\geq 22$ listed below, the numbers of @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $\Gamma_r$, in total and modulo $\Aut\Gamma_r$, are the following.
 
 | @{term:def:lattice/initial-lattice} | Total | Modulo $\Aut\Gamma_r$ |
 | --- | ---: | ---: |
@@ -354,6 +377,7 @@ For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/
 | $(14,12,1)$ | 16 | 9 |
 | $(15,11,1)$ | 522 | 16 |
 | $(15,13,1)$ | 46 | 10 |
+| $(16,12,1)$ | 8917 | 28 |
 | $(16,14,1)$ | 115 | 14 |
 
 : @{term:def:parabolic-subdiagram/initial-maximal-parabolic-subdiagram} counts {#tbl-maximal-parabolic-counts}
@@ -361,7 +385,7 @@ For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/
 
 ::: {.proof}
 
-This is [@Ale22, §3].
+Read each triple in the case list for the diagrams of [@Ale22, Figure 1, §3, cases from $(11,11,1)$ to $(16,14,1)$, pp. 7--14]. The first count is the size of the list before quotienting, the second the number of @{term:def:group-orbit/orbits} under the root-length-preserving diagram symmetries. For $(16,12,1)$ the correspondence with $(16,6,1)$ exchanges the two [lengths]{.other-sense} and respects the $S_6$ action [@Ale22, §3, case $(16,12,1)$, p. 14, and Figure 5]. Thus both counts agree for these two rows.
 :::
 
 ::: {.theorem #thm:coble-picard-parabolics title="The Coxeter diagram of $S_\Co$"}
@@ -379,7 +403,7 @@ both of @{term:def:two-elementary-isotropic-types/even-ordinary} type, so the @{
 
 ::: {.proof}
 
-This is [@Ale22, §3, paragraph "(11,11,1)"], the case $(11,11,1)$ of @thm:maximal-parabolic-counts.
+The diagram has twelve vertices and trivial symmetry [@Ale22, Figure 3, case $(11,11,1)$, p. 7]. The two indicated types occur there and are both @{term:def:two-elementary-isotropic-types/even-ordinary}. They exhaust the list by @thm:maximal-parabolic-counts. Now apply @thm:parabolic-isotropic-correspondence(3).
 :::
 
 ::: {.corollary #cor:coble-picard-cusp-quotients title="The two quotient lattices of $S_\Co$"}
@@ -476,21 +500,25 @@ This is [@Ale22, proof of Lem. 4.1].
 
 ::: {.theorem #thm:k3-automorphism-sequence title="The automorphism group of a two-elementary K3 surface"}
 
-Let $S\neq\EnriquesInvariants$ be an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention} admitting a @{term:def:primitive-embedding/primitive-embedding} into $\lkt$, let $X$ be a @{term:def:k3-surface/k3-surface} with $S_X = S$, let $\iota$ be the [canonical]{.other-sense} nonsymplectic @{term:def:endomorphism-monoid/involution} of $X$, let $Y = X/\iota$ with branch divisor $B$, and let $\Aut'(Y, B)$ be the subgroup of automorphisms of the pair $(Y, B)$ acting trivially on $\Pic Y$.
-Then there is an @{term:def:exact-complex/exact} sequence
+Let $X$ be a complex @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surface} with @{term:not:k3-automorphism-data/neron-severi-lattice} $S$ an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention}. Use $P_S,G_X,a,b$ as in @not:k3-automorphism-data. There is an @{term:def:exact-pair}
 $$
-0 \to \generators{\iota}\times\Aut'(Y, B) \to \Aut(X) \to
-\Sym(P_r) \ltimes W(\Gamma_4) \to 0
-,
+1\longrightarrow \ker(b|_{G_X})\longrightarrow\Aut(X)
+\xrightarrow{\ f\mapsto f_*|_S\ } a^{-1}\bigl(b(G_X)\bigr)\longrightarrow 1.
 $$
-where $\Gamma_4\iscontainedin\Gamma_r$ is the @{term:def:coxeter-subdiagram} of @{term:def:2elementary-long-root/long-roots} and $\Sym(P_r)\leq\Orth^+(S)$ is the @{term:def:group-orbit/stabilizer} of a fundamental polytope $P_r$ of $W_r(S)$.
-In particular $\Aut(X)$ is finite if and only if $S_X$ is @{term:def:reflective-lattice/two-reflective}.
+The first term after $1$ is finite. The last subgroup has finite @{term:def:index} in
+$P_S\cong\Orth^+(S)/W_2(S)$.
+When $S$ is @{term:def:reflective-lattice/reflective}, this ambient quotient identifies with
+$\Sym(P_r)\ltimes W(\Gamma_4)$, where $\Gamma_4$ is the @{term:def:coxeter-subdiagram} on the @{term:def:2elementary-long-root/long-roots}.
+In particular $\Aut(X)$ is finite if and only if $S$ is @{term:def:reflective-lattice/two-reflective}.
 :::
 
 ::: {.proof}
 
-This is [@Ale22, Lem. 4.1], and the last assertion is [@Ale22, §1].
-The proof of [@Ale22, Lem. 4.1] uses the Torelli theorem, by which $\Aut(X)\to\Orth^+(S)/W_2(S)$ has finite @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} and the @{term:def:kernel-cokernel} consists of the automorphisms descending to $(Y, B)$; the surjectivity of $\Orth(H)\to\Orth(A_H, q_H)$ for @{term:def:definiteness/indefinite} $2$-elementary $H$ (@thm:two-elementary-surjectivity), which lifts an isometry of $S$ to one of $\lkt$; and @thm:reflection-group-quotient together with $\Orth^+(S) = \Sym(P_r)\ltimes W_r(S)$ [@Vin83, §1.1], which give $\Orth^+(S)/W_2(S)\cong\Sym(P_r)\ltimes W(\Gamma_4)$.
+Project the @{term:def:pullback-square} of @thm:k3-aut-fibre-product onto $P_S$. A given $s$ lifts precisely when there is a $t\in G_X$ with $a(s)=b(t)$, and @cor:k3-aut-projection-kernels(2) identifies the @{term:def:kernel-cokernel}. The @{term:def:group/group} $G_X$ is finite by @prop:k3-ns-transcendental(5), and $a^{-1}(b(G_X))$ contains $\ker a$ of finite @{term:def:index} since $Q$ is finite.
+
+The @{term:def:group/group} $W(S)=W_2(S)$ acts simply transitively on chambers in $\mathcal C_S$ [@Huy16, Chapter 8, Proposition 2.6]. The @{term:def:ample-cone} is one of these chambers [@PS24, Proposition 19.1.3]. Hence its @{term:def:group-orbit/stabilizer} $P_S$ maps isomorphically to $\Orth^+(S)/W_2(S)$. In the @{term:def:reflective-lattice/reflective} case, @prop:reflective-semidirect(1) and @thm:reflection-group-quotient give the indicated semidirect product. Finally $\Orth^+(S)$ has @{term:def:index} two in $\Orth(S)$, so finiteness of this quotient is precisely two-reflectivity.
+
+The discriminant condition matters in the lifting argument [@Ale22, proof of Lemma 4.1]. The surjectivity of @thm:two-elementary-surjectivity when $T$ is @{term:def:definiteness/indefinite} produces a @{term:def:lattice/lattice} isometry of $T$ with the prescribed action, but the extension must also preserve $H^{2,0}(X)$. This is the condition $a(s)\in b(G_X)$.
 :::
 
 ::: {.corollary #cor:coble-table-reflectivity title="Reflectivity of the Coble lattices"}
@@ -510,7 +538,7 @@ Each @{term:def:lattice/lattice} $M$ of the table is an @{term:def:even-lattice/
 
 ::: {.theorem #thm:long-root-subdiagrams title="Long-root subdiagrams on the line $r + a = 22$"}
 
-For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} on the line $r + a = 22$, the diagram @{term:def:endomorphism-monoid/automorphism-group} and the long-root @{term:def:coxeter-subdiagram} $\Gamma_4$ of @thm:k3-automorphism-sequence are the following, where $T_{p,q,r}$ denotes a tree with three [legs]{.other-sense} of [lengths]{.other-sense} $p$, $q$, $r$.
+For the following @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/even} $2$-elementary @{term:def:lattice/lattices} on the line $r + a = 22$, the diagram @{term:def:endomorphism-monoid/automorphism-group} and the long-root @{term:def:coxeter-subdiagram} $\Gamma_4$ of @thm:k3-automorphism-sequence are the following, where $T_{p,q,r}$ denotes a tree with three [legs]{.other-sense} of [lengths]{.other-sense} $p$, $q$, $r$.
 
 | @{term:def:lattice/initial-lattice} | $\Aut\Gamma_r$ | $\Gamma_4$ |
 | --- | --- | --- |
@@ -528,27 +556,27 @@ For the @{term:def:reflective-lattice/reflective} @{term:def:even-bilinear-form/
 
 ::: {.proof}
 
-This is [@Ale22 Table 1].
+Restricting the diagrams to their $(-4)$-vertices gives the displayed graphs with their ambient diagram symmetries [@Ale22, Table 1, p. 15].
 :::
 
 ::: {.corollary #cor:coble-picard-automorphisms title="Automorphisms of a K3 surface with Picard lattice $S_\Co$"}
 
-The @{term:def:lattice/lattice} $S_\Co = (11,11,1)$ is @{term:def:reflective-lattice/reflective} and not @{term:def:reflective-lattice/two-reflective}.
-For a @{term:def:k3-surface/k3-surface} $X$ with $S_X = S_\Co$, in the notation of @thm:k3-automorphism-sequence, there is an @{term:def:exact-pair}
+The @{term:def:lattice/lattice} $S_\Co=(11,11,1)$ is @{term:def:reflective-lattice/reflective} and not @{term:def:reflective-lattice/two-reflective}. For a complex @{term:def:k3-surface/k3-surface} $X$ with $S_X=S_\Co$, identify $P_{S_\Co}$ with $W(T_{2,3,7})$ by @thm:k3-automorphism-sequence. Let $W_0$ be the subgroup acting trivially on $S_\Co/2S_\Co$. There is an @{term:def:exact-pair}
 $$
-0 \to \generators{\iota}\times\Aut'(Y, B) \to \Aut(X) \to W(T_{2,3,7}) \to 0
-,
+1\longrightarrow\generators{\iota}\longrightarrow\Aut(X)
+\longrightarrow W_0\longrightarrow1,\qquad
+\Aut(X)\cong\generators{\iota}\times W_0,
 $$
-and $\Aut(X)$ is infinite.
+where $\iota$ acts by $-\id$ on $T_X$ and fixes $S_X$ pointwise. The subgroup $W_0$ is proper and has finite @{term:def:index}. Both $W_0$ and $\Aut(X)$ are infinite.
 :::
 
 ::: {.proof}
 
-$S_\Co$ is @{term:def:reflective-lattice/reflective} by @thm:nonreflective-r-plus-a-22.
-The @{term:def:lattice/lattice} $S_\Co$ is not $\EnriquesInvariants$, and it embeds primitively in $\lkt$ with the @{term:def:orthogonal-complement/orthogonal-complement} $N$ of @tbl-coble-lattices (@prop:coble-table-invariants), so @thm:k3-automorphism-sequence applies.
-By @thm:long-root-subdiagrams, $\Aut\Gamma_r = 1$ and $\Gamma_4 = T_{2,3,7}$, so $\Sym(P_r) = 1$ by @prop:reflective-semidirect(2), which gives the @{term:def:exact-pair}.
-The connected diagram $T_{2,3,7}$ has a vertex of valence $3$ and is none of $D_n$, $E_6$, $E_7$, $E_8$, the diagrams of @thm:spherical-classification with such a vertex; so $W(T_{2,3,7})$ is infinite by @thm:coxeter-type-and-geometry (1), and so is $\Aut(X)$.
-By @thm:reflection-group-quotient, $W_r(S_\Co)/W_2(S_\Co)\cong W(T_{2,3,7})$ is infinite, so $W_2(S_\Co)$ has infinite @{term:def:index} in $\Orth(S_\Co)$.
+Reflectivity follows from @thm:nonreflective-r-plus-a-22. By @thm:long-root-subdiagrams, $\Aut\Gamma_r=1$ and $\Gamma_4=T_{2,3,7}$, so $\Sym(P_r)=1$ by @prop:reflective-semidirect(2). This gives the indicated identification of $P_{S_\Co}$. The connected diagram $T_{2,3,7}$ has a trivalent vertex and is none of the finite diagrams of this form in @thm:spherical-classification. Thus $W(T_{2,3,7})$ is infinite by @thm:coxeter-type-and-geometry(1), and $S_\Co$ is not @{term:def:reflective-lattice/two-reflective}.
+
+The @{term:not:k3-automorphism-data/transcendental-lattice} has @{term:def:rank-of-free-module/rank} $22-11=11$, so $G_X=\{\pm\id\}$ by @prop:k3-ns-transcendental(5). Both signs act trivially on the $2$-elementary @{term:def:metric-dual/discriminant-group}. As $S_\Co^\#=\tfrac12 S_\Co$, multiplication by two identifies $A_{S_\Co}$ with $S_\Co/2S_\Co$. Thus $\ker a=W_0$, and @thm:k3-aut-fibre-product gives $W_0\times\{\pm\id\}$, with $\iota=(\id,-\id)$.
+
+For properness, take a @{term:def:2elementary-long-root} $r$ of the diagram. Its @{term:def:lattice-divisibility/divisibility} is two, so some $x$ satisfies $(x,r)=2$. The @{term:def:reflection-in-a-vector/reflection} sends $x$ to $x+r$, a different class modulo $2S_\Co$ since $r$ is @{term:def:saturation/primitive}. Multiplication by elements of $W_2(S_\Co)$ leaves this action unchanged by @lem:k3-ample-discriminant-image. Hence the corresponding element of $P_{S_\Co}$ lies outside $W_0$. Finiteness of the quotient action gives the finite @{term:def:index}, and infinitude follows.
 :::
 
 ::: {.theorem #thm:elliptic-fibrations-isotropic title="Elliptic fibrations and isotropic vectors"}

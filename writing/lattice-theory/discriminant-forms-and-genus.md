@@ -6,7 +6,7 @@ Throughout, $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 Write @{term:conv:discriminant-lattice-notation} and $A_{L,q}$ for the bilinear and quadratic discriminant objects of @def:discriminant.
 :::
 
-::: {.definition #def:coble-discriminant-forms title="Discriminant generator length" defines="generator length; minimal number of generators of a finite abelian group; ell-a|$\ell(A)$; discriminant generator length; ell-l|$\ell(L)$; generator-lengths|generator lengths; length"}
+::: {.definition #def:coble-discriminant-forms title="Discriminant generator length" defines="generator length; minimal number of generators of a finite abelian group; ell-a|$\ell(A)$; discriminant generator length; ell-l|$\ell(L)$; generator-lengths|generator lengths; length; lengths"}
 
 For a finite $\bZ$-module $A$, its @{term:def:coble-discriminant-forms} $\ell(A)$ is the [minimal]{.other-sense} cardinality of a set of module generators of $A$ [@Nik80, §1.9].
 The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a @{term:def:lattice/lattice} $L$ is $\ell(L)\definedas\ell(A_L)$. It is not the composition @{term:def:module-of-finite-length/length} of $A_L$ (@def:module-of-finite-length): for example, $\bZ/4\bZ$ has @{term:def:coble-discriminant-forms} $1$ and composition @{term:def:module-of-finite-length/length} $2$.

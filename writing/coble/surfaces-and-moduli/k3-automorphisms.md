@@ -79,6 +79,7 @@ In @not:k3-automorphism-data:
 2. $S$ is @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,\rho-1)$.
 3. $H^{2,0}(X)\iscontainedin T\tensor\CC$.
 4. An isometry of $L$ is a @{term:not:k3-automorphism-data/hodge-isometry} if and only if its complex extension @{term:def:group-orbit/preserves} each of $H^{2,0}(X)$, $H^{1,1}(X)$ and $H^{0,2}(X)$.
+5. The @{term:def:group/group} $G_X$ is finite. If $T$ has [odd]{.other-sense} @{term:def:rank-of-free-module/rank}, then $G_X=\{\pm\id\}$.
 :::
 
 ::: {.proof}
@@ -101,6 +102,14 @@ By type, $H^{1,1}(X)$ is @{term:def:orthogonal-complement/orthogonal} to that su
 Hence $H^{1,1}(X)=(H^{2,0}(X)\oplus H^{0,2}(X))^\perp$.
 An isometry $g$ of $L$ @{term:def:commutative-diagram/commutes} with complex conjugation on $L\tensor\CC$.
 So if $g_\CC$ @{term:def:group-orbit/preserves} $H^{2,0}(X)$, it @{term:def:group-orbit/preserves} $H^{0,2}(X)=\overline{H^{2,0}(X)}$ and the @{term:def:orthogonal-complement/orthogonal-complement} $H^{1,1}(X)$.
+
+(5) Let $g\in G_X$ and let $\omega$ span $H^{2,0}(X)$.
+The isometry $g$ @{term:def:group-orbit/preserves} the real plane $(H^{2,0}\oplus H^{0,2})\intersect(T\tensor\RR)$, on which the form is @{term:def:definiteness/positive-definite}, and its @{term:def:orthogonal-complement/orthogonal-complement} in $T\tensor\RR$, on which the form is @{term:def:definiteness/negative-definite}. Thus $G_X$ lies in a compact subgroup of $\Orth(T\tensor\RR)$ and in the discrete @{term:def:group/group} $\Orth(T)$. Their intersection is finite, so $g$ has finite order.
+Let $g\omega = \zeta\omega$, with $\zeta$ a @{term:def:primitive-root-of-unity/primitive} $m$-th root of unity, and let $K\iscontainedin T\tensor\QQ$ be the @{term:def:kernel-cokernel} of $\Phi_m(g)$, for $\Phi_m$ the $m$-th cyclotomic polynomial.
+Eigenvectors of an isometry for the eigenvalues $\mu,\mu'$ are @{term:def:orthogonal-complement/orthogonal} unless $\mu\mu'=1$, so the sum $K'$ of the @{term:def:kernel-cokernel/kernels} of the other cyclotomic factors is @{term:def:orthogonal-complement/orthogonal} to $K$ and to $\omega$.
+The integral classes of $K'$ are then of type $(1,1)$, so they lie in $\Pic(X)\intersect T = 0$.
+Hence $K = T\tensor\QQ$, the [characteristic]{.other-sense} polynomial of $g$ is a power of $\Phi_m$, and $\varphi(m)$ divides $\rank T$.
+Since $\varphi(m)$ is [even]{.other-sense} for $m>2$, an [odd]{.other-sense} @{term:def:rank-of-free-module/rank} forces $m\in\theset{1,2}$ and $g=\pm\id$.
 :::
 
 ::: {.lemma #lem:k3-positive-cone-component title="The positive cone of the Néron–Severi lattice"}
