@@ -9,7 +9,6 @@
 - $\pi\colon X_{\mathbb C}\to X$ the natural projection,
 - $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ the automorphism induced by complex conjugation $\tau\colon\operatorname{Spec}\mathbb C\to\operatorname{Spec}\mathbb C$ where $i\mapsto-i$,
 - $\mathcal O_{X_{\mathbb C}}:=\pi^*\mathcal O_X\cong C^\infty(X,\mathbb C)$ is the sheaf of smooth $\mathbb C$-valued functions on $X$,
-- $\mathcal O^h_{X_{\mathbb C}}$ is the sheaf of holomorphic functions on $X$ (@rmk:calculus-types),
 - $E$ is an $\mathcal O_X$-module, and $s\in E$ denotes a smooth (real) section of $E$.
 :::
 
@@ -46,10 +45,10 @@ For a smooth real manifold with $\mathcal O_X=C^\infty_X$, this specializes to a
 
 For a complex module $(E,J)$ as in @def:calculus-module-complex-structure, we write $s\in E_J$ for a smooth complex section. More generally, $s\in E$ denotes a smooth complex section of an $\mathcal O_{X_{\mathbb C}}$-module $E$. For a holomorphic module, $s\in E^h$ denotes a section of the sheaf of @{term:def:calculus-holomorphic-module/holomorphic-sections}.
 
-::: {.remark #rmk:calculus-real-structures title="Real structures and descent" defines="real structure on a $\mathbb C$-scheme; real-structure-on-an-o-x-c-module|real structure on an $\mathcal O_{X_{\mathbb C}}$-module; re-e|$\operatorname{Re}(E)$; e-c|$E_{\mathbb C}$; e-r|$E_{\mathbb R}$"}
-Let $\sigma\colon\operatorname{Spec}\mathbb C\to\operatorname{Spec}\mathbb C$ be induced by complex conjugation. Given a $\mathbb C$-scheme $f\colon V\to\operatorname{Spec}\mathbb C$, a *real structure* on $V$ is an involutive @{term:def:isomorphism-of-objects/isomorphism} $\tau\colon V\to V$ of $\mathbb R$-schemes such that $f\circ\tau=\sigma\circ f$. This is a descent datum for $\mathbb C/\mathbb R$.
+::: {.definition #def:calculus-real-structure title="Real structures on schemes and on smooth modules" defines="real structure on a $\mathbb C$-scheme; real-structure-on-an-o-x-c-module|real structure on an $\mathcal O_{X_{\mathbb C}}$-module; re-e|$\operatorname{Re}(E)$; e-c|$E_{\mathbb C}$; real structure; real structures"}
+Let $\sigma\colon\operatorname{Spec}\mathbb C\to\operatorname{Spec}\mathbb C$ be induced by complex conjugation. Given a $\mathbb C$-scheme $f\colon V\to\operatorname{Spec}\mathbb C$, a @{term:def:calculus-real-structure/real-structure} on $V$ is an involutive @{term:def:isomorphism-of-objects/isomorphism} $\tau\colon V\to V$ of $\mathbb R$-schemes such that $f\circ\tau=\sigma\circ f$. This is a descent datum for $\mathbb C/\mathbb R$.
 
-In the smooth coefficient-sheaf setting of @conv:calculus-complex-setting, $X_{\mathbb C}$ has the same underlying space as $X$ and conjugation $\tau_X$ acts on the coefficients. A *real structure* on an $\mathcal O_{X_{\mathbb C}}$-module $E$ in this setting is an additive @{term:def:endomorphism-monoid/involution} $\tau\colon E\to E$ of sheaves on $X$ such that $\tau(f.s)=\bar f.\tau(s)$ for all local sections $f$ and $s$. We define
+In the smooth coefficient-sheaf setting of @conv:calculus-complex-setting, $X_{\mathbb C}$ has the same underlying space as $X$ and conjugation $\tau_X$ acts on the coefficients. A @{term:def:calculus-real-structure/real-structure} on an $\mathcal O_{X_{\mathbb C}}$-module $E$ in this setting is an additive @{term:def:endomorphism-monoid/involution} $\tau\colon E\to E$ of sheaves on $X$ such that $\tau(f.s)=\bar f.\tau(s)$ for all local sections $f$ and $s$. We define
 $$
 \operatorname{Re}(E):=E^{\tau=1}=\{s\in E\mid\tau(s)=s\}
 $$
@@ -62,35 +61,42 @@ s\otimes\lambda&\mapsto\lambda.s,
 
 with inverse $s\mapsto\tfrac12(s+\tau(s))\otimes1+\tfrac1{2i}(s-\tau(s))\otimes i$.
 
-Note that if $E$ is an $\mathcal O_X$-module, then $E_{\mathbb C}:=E\otimes_{\mathcal O_X}\mathcal O_{X_{\mathbb C}}$ has a [canonical]{.other-sense} real structure given by $\tau(s\otimes\lambda):=s\otimes\bar\lambda$. Similarly, $X_{\mathbb C}:=X\times_{\operatorname{Spec}\mathbb R}\operatorname{Spec}\mathbb C$ has a natural real structure given by $\tau_X:=\operatorname{id}_X\times\sigma$.
+If $E$ is an $\mathcal O_X$-module, then $E_{\mathbb C}:=E\otimes_{\mathcal O_X}\mathcal O_{X_{\mathbb C}}$ has a [canonical]{.other-sense} @{term:def:calculus-real-structure/real-structure} given by $\tau(s\otimes\lambda):=s\otimes\bar\lambda$. For an algebraic real @{term:def:scheme-as-lrs/scheme} $X$, the @{term:def:base-scheme/base-change} $X_{\mathbb C}:=X\times_{\operatorname{Spec}\mathbb R}\operatorname{Spec}\mathbb C$ has a natural @{term:def:calculus-real-structure/real-structure} given by $\tau_X:=\operatorname{id}_X\times\sigma$.
+:::
 
-For an algebraic $\mathbb C$-scheme $V$ with real structure $\tau$, the descent datum is effective in @{term:def:scheme-as-lrs/schemes} if and only if $V$ has a cover by $\tau$-invariant affine open subschemes. Indeed, if $V\cong Y_{\mathbb C}$ compatibly with the descent datum, the @{term:def:codomain-of-a-map/inverse-images} of affine opens of $Y$ give such a cover. Conversely, each invariant affine open $\operatorname{Spec}A$ descends to $\operatorname{Spec}(A^\tau)$ by affine faithfully @{term:def:flat-morphism/flat} descent [@stacks-0245], and the descended opens glue by [@stacks-0AP4]. Here $A^\tau\otimes_{\mathbb R}\mathbb C\cong A$ by the fixed-section decomposition above applied to the conjugate-linear ring @{term:def:endomorphism-monoid/involution}. In particular, quasi-projective $\mathbb C$-schemes with real structures descend to @{term:def:scheme-as-lrs/schemes} (see [@stacks-0CCJ]).
+::: {.remark #rmk:calculus-real-structures title="Real structures and descent"}
+In the notation of @def:calculus-real-structure, for an algebraic $\mathbb C$-scheme $V$ with @{term:def:calculus-real-structure/real-structure} $\tau$, the descent datum is effective in @{term:def:scheme-as-lrs/schemes} if and only if $V$ has a cover by $\tau$-invariant affine open subschemes. Indeed, if $V\cong Y_{\mathbb C}$ compatibly with the descent datum, the @{term:def:codomain-of-a-map/inverse-images} of affine opens of $Y$ give such a cover. Conversely, each invariant affine open $\operatorname{Spec}A$ descends to $\operatorname{Spec}(A^\tau)$ by affine faithfully @{term:def:flat-morphism/flat} descent [@stacks-0245], and the descended opens glue by [@stacks-0AP4]. Here $A^\tau\otimes_{\mathbb R}\mathbb C\cong A$ by the fixed-section decomposition above applied to the conjugate-linear ring @{term:def:endomorphism-monoid/involution}. In particular, quasi-projective $\mathbb C$-schemes with @{term:def:calculus-real-structure/real-structures} descend to @{term:def:scheme-as-lrs/schemes} (see [@stacks-0CCJ]).
 
-In general, the quotient of $V$ as an fppf sheaf over $\mathbb R$ by the descent relation has complex @{term:def:base-scheme/base-change} $V$, since $\mathbb C\otimes_{\mathbb R}\mathbb C\cong\mathbb C\times\mathbb C$ [splits]{.other-sense} the descent cover. Thus the quotient is a real algebraic space [@stacks-04SK], but it need not be a @{term:def:scheme-as-lrs/scheme}. For example, let $V$ be the affine line over $\mathbb C$ with doubled origin, glued along the two punctured affine lines. Exchange the two copies and conjugate coefficients. This is a real structure, but its descended algebraic space is not a @{term:def:scheme-as-lrs/scheme} (see [@stacks-03FN]). Indeed, any invariant open containing one origin contains both; an open containing both is not separated over $\mathbb C$, as the two inclusions of $\operatorname{Spec}\mathbb C[t]_{(t)}$ agree on the generic point and differ at the @{term:def:closed-subset/closed} point. Such an open cannot be affine. The invariant affine cover criterion therefore fails.
+In general, the quotient of $V$ as an fppf sheaf over $\mathbb R$ by the descent relation has complex @{term:def:base-scheme/base-change} $V$, since $\mathbb C\otimes_{\mathbb R}\mathbb C\cong\mathbb C\times\mathbb C$ [splits]{.other-sense} the descent cover. Thus the quotient is a real algebraic space [@stacks-04SK], but it need not be a @{term:def:scheme-as-lrs/scheme}. For example, let $V$ be the affine line over $\mathbb C$ with doubled origin, glued along the two punctured affine lines. Exchange the two copies and conjugate coefficients. This is a @{term:def:calculus-real-structure/real-structure}, but its descended algebraic space is not a @{term:def:scheme-as-lrs/scheme} (see [@stacks-03FN]). Indeed, any invariant open containing one origin contains both; an open containing both is not separated over $\mathbb C$, as the two inclusions of $\operatorname{Spec}\mathbb C[t]_{(t)}$ agree on the generic point and differ at the @{term:def:closed-subset/closed} point. Such an open cannot be affine. The invariant affine cover criterion therefore fails.
 
 In contrast, for $X_{\mathbb C}$ in @conv:calculus-complex-setting, the real locally ringed space recovered by coefficient invariants is $(X,\mathcal O_{X_{\mathbb C}}^{\tau_X})=(X,\mathcal O_X)$ (@prop:calculus-complexification-space).
 
-For an algebraic $\mathbb R$-scheme $Y$, let $p\colon Y_{\mathbb C}\to Y$ be the projection and $\tau_Y=\operatorname{id}_Y\times\sigma$. Galois descent gives an @{term:def:equivalence-of-objects} between quasi-coherent $\mathcal O_Y$-modules and quasi-coherent $\mathcal O_{Y_{\mathbb C}}$-modules $E$ with a real structure, namely an @{term:def:isomorphism-of-objects/isomorphism} $\eta\colon E\to\tau_Y^*E$ satisfying $(\tau_Y^*\eta)\circ\eta=\operatorname{id}_E$ under the [canonical]{.other-sense} identification $(\tau_Y^*)^2E\cong E$ [@stacks-0CDR]. The corresponding semilinear operation sends sections over $U$ to sections over $\tau_Y^{-1}(U)$, with scalars transported by $\tau_Y^\#$. The descended module is the invariant subsheaf of $p_*E$; its inverse construction is [pullback]{.other-sense} along $p$. In particular the fixed-section decomposition is a same-open formula on invariant opens, not an identification of the Zariski spaces of $Y$ and $Y_{\mathbb C}$.
+For an algebraic $\mathbb R$-scheme $Y$, let $p\colon Y_{\mathbb C}\to Y$ be the projection and $\tau_Y=\operatorname{id}_Y\times\sigma$. Galois descent gives an @{term:def:equivalence-of-objects} between quasi-coherent $\mathcal O_Y$-modules and quasi-coherent $\mathcal O_{Y_{\mathbb C}}$-modules $E$ with a @{term:def:calculus-real-structure/real-structure}, namely an @{term:def:isomorphism-of-objects/isomorphism} $\eta\colon E\to\tau_Y^*E$ satisfying $(\tau_Y^*\eta)\circ\eta=\operatorname{id}_E$ under the [canonical]{.other-sense} identification $(\tau_Y^*)^2E\cong E$ [@stacks-0CDR]. The corresponding semilinear operation sends sections over $U$ to sections over $\tau_Y^{-1}(U)$, with scalars transported by $\tau_Y^\#$. The descended module is the invariant subsheaf of $p_*E$; its inverse construction is [pullback]{.other-sense} along $p$. In particular the fixed-section decomposition is a same-open formula on invariant opens, not an identification of the Zariski spaces of $Y$ and $Y_{\mathbb C}$.
 
 In the smooth setting of @conv:calculus-complex-setting the same cocycle condition on an arbitrary $\mathcal O_{X_{\mathbb C}}$-module identifies with the additive semilinear @{term:def:endomorphism-monoid/involution} on the common underlying space: $\tau_X^*E$ is identified with the sections of $E$ with scalar action $f.s:=\bar f.s$. The fixed-section decomposition gives the @{term:def:equivalence-of-objects} with $\mathcal O_X$-modules, by $E\mapsto\operatorname{Re}(E)$ and complexification as inverse. Indeed, the displayed decomposition and its inverse commute with restriction; for a real module the invariants of its complexification identify with the original module.
-
-In this smooth setting, given an $\mathcal O_{X_{\mathbb C}}$-module $E$, set $F:=E\oplus\tau_X^*E$ and let $\eta\colon F\to\tau_X^*F$ be the @{term:def:isomorphism-of-objects/isomorphism}
-$$
-E\oplus\tau_X^*E\to\tau_X^*E\oplus\tau_X^*(\tau_X^*E)\cong\tau_X^*E\oplus E
-$$
-that swaps the two factors. This satisfies $(\tau_X^*\eta)\circ\eta=\operatorname{id}_F$, so we let $E_{\mathbb R}$ be the corresponding $\mathcal O_X$-module. The same exchange descent datum gives a quasi-coherent module on an algebraic real @{term:def:scheme-as-lrs/scheme} $Y$ when $E$ is quasi-coherent on $Y_{\mathbb C}$.
 
 For an algebraic real @{term:def:scheme-as-lrs/scheme} $Y$, one has the natural bijection $Y(\mathbb R)\cong Y_{\mathbb C}(\mathbb C)^{\tau_Y}$, where the action on complex points is $x\mapsto\tau_Y\circ x\circ\sigma$. A real @{term:def:cells/morphism} from $\operatorname{Spec}\mathbb R$ @{term:def:base-scheme/base-changes} to a complex point satisfying the descent condition, and conversely @{term:def:cells/morphisms} descend uniquely by faithfully @{term:def:flat-morphism/flat} descent. The fixed locus of complex points is not the descended @{term:def:scheme-as-lrs/scheme}.
 :::
 
+::: {.construction #cons:calculus-realification title="The real module underlying a complex module" defines="e-r|$E_{\mathbb R}$"}
+In the smooth setting of @conv:calculus-complex-setting, given an $\mathcal O_{X_{\mathbb C}}$-module $E$, set $F:=E\oplus\tau_X^*E$ and let $\eta\colon F\to\tau_X^*F$ be the @{term:def:isomorphism-of-objects/isomorphism}
+$$
+E\oplus\tau_X^*E\to\tau_X^*E\oplus\tau_X^*(\tau_X^*E)\cong\tau_X^*E\oplus E
+$$
+that swaps the two factors. This satisfies $(\tau_X^*\eta)\circ\eta=\operatorname{id}_F$, so we let $E_{\mathbb R}$ be the corresponding $\mathcal O_X$-module, the sheaf of fixed sections of $F$ under the exchange (@def:calculus-real-structure). The same exchange descent datum gives a quasi-coherent module on an algebraic real @{term:def:scheme-as-lrs/scheme} $Y$ when $E$ is quasi-coherent on $Y_{\mathbb C}$.
+:::
+
 ## The splitting into types {#sec-calculus-types}
 
-::: {.remark #rmk:calculus-eigensheaves title="The splitting of $\pi^*E$" defines="$E^{1,0}$; e-0-1|$E^{0,1}$"}
-Concretely, let $(E,J)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). Letting $\pi\colon X_{\mathbb C}\to X$, we have a "complexified" $\mathcal O_{X_{\mathbb C}}$-module $\pi^*E$ where $J$ extends to $\pi^*J\in\operatorname{End}_{\mathcal O_{X_{\mathbb C}}}(\pi^*E)$, which yields an eigensheaf decomposition $\pi^*E=E^{1,0}\oplus E^{0,1}$ where
+::: {.notation #not:calculus-eigensheaves title="The two eigensheaves of a complex structure" defines="$E^{1,0}$; e-0-1|$E^{0,1}$"}
+Let $(E,J)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). Letting $\pi\colon X_{\mathbb C}\to X$, we have a complexified $\mathcal O_{X_{\mathbb C}}$-module $\pi^*E$ where $J$ extends to $\pi^*J\in\operatorname{End}_{\mathcal O_{X_{\mathbb C}}}(\pi^*E)$, which yields an eigensheaf decomposition $\pi^*E=E^{1,0}\oplus E^{0,1}$ where
 $$
 E^{1,0}=\{s\in\pi^*E\mid\pi^*J(s)=i.s\},\qquad E^{0,1}=\{s\in\pi^*E\mid\pi^*J(s)=-i.s\}.
 $$
-We can thus decompose any section $s\in\pi^*E$ as $s=s^{1,0}+s^{0,1}$, with $s^{1,0}=\tfrac12(s-i.\pi^*J(s))$ and $s^{0,1}=\tfrac12(s+i.\pi^*J(s))$.
+:::
+
+::: {.remark #rmk:calculus-eigensheaves title="The splitting of $\pi^*E$"}
+The two projections in @not:calculus-eigensheaves decompose any section $s\in\pi^*E$ as $s=s^{1,0}+s^{0,1}$, with $s^{1,0}=\tfrac12(s-i.\pi^*J(s))$ and $s^{0,1}=\tfrac12(s+i.\pi^*J(s))$.
 
 There are then @{term:def:isomorphism-of-objects/isomorphisms} of $\mathcal O_{X_{\mathbb C}}$-modules
 
@@ -111,13 +117,13 @@ The second map is complex-linear because $\bar\eta(-J(s))=i.\bar\eta(s)$; both @
 Moreover, $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ induces an $\mathcal O_X$-linear endomorphism $\tau^*\colon\pi^*E\to\pi^*E$, "conjugation", which restricts to an $\mathcal O_X$-linear @{term:def:isomorphism-of-objects/isomorphism} $\tau^*\colon E^{1,0}\to E^{0,1}$.
 :::
 
-::: {.remark #rmk:calculus-types title="Types on the tangent and cotangent sheaves" defines="$J_{\mathbb C}$; holomorphic tangent sheaf; holomorphic cotangent sheaf; t-p-q-x-c|$\mathcal T^{p,q}_{X_{\mathbb C}}$; omega-p-q-x-c|$\Omega^{p,q}_{X_{\mathbb C}}$; partial|$\partial$; bar-partial|$\bar\partial$; o-h-x-c|$\mathcal O^h_{X_{\mathbb C}}$; holomorphic function on an almost complex scheme; almost complex manifold"}
-An @{term:def:calculus-module-complex-structure/almost-complex-structure} $J$ on $X$ (@def:calculus-module-complex-structure) induces a complexified endomorphism $J_{\mathbb C}\in\operatorname{End}_{\mathcal O_{X_{\mathbb C}}}(\mathcal T_{X_{\mathbb C}})$ by defining $J_{\mathbb C}(s\otimes z):=J(s)\otimes z$. Since $J_{\mathbb C}$ has eigenvalues $i,-i$, it induces eigensheaf decompositions (@rmk:calculus-eigensheaves) on the complexifications of the tangent and cotangent sheaves:
+::: {.definition #def:calculus-types title="Differential forms by type" defines="$J_{\mathbb C}$; t-p-q-x-c|$\mathcal T^{p,q}_{X_{\mathbb C}}$; omega-p-q-x-c|$\Omega^{p,q}_{X_{\mathbb C}}$; partial|$\partial$; bar-partial|$\bar\partial$; o-h-x-c|$\mathcal O^h_{X_{\mathbb C}}$; holomorphic function on an almost complex scheme; almost complex manifold; holomorphic-functions-on-x|holomorphic functions on $X$"}
+An @{term:def:calculus-module-complex-structure/almost-complex-structure} $J$ on $X$ (@def:calculus-module-complex-structure) induces a complexified endomorphism $J_{\mathbb C}\in\operatorname{End}_{\mathcal O_{X_{\mathbb C}}}(\mathcal T_{X_{\mathbb C}})$ by defining $J_{\mathbb C}(s\otimes z):=J(s)\otimes z$. Since $J_{\mathbb C}^2=-1$, it induces eigensheaf decompositions (@rmk:calculus-eigensheaves) on the complexifications of the tangent and cotangent sheaves:
 $$
 \mathcal T_{X_{\mathbb C}}:=\pi^*\mathcal T_X\cong\mathcal T^{1,0}_{X_{\mathbb C}}\oplus\mathcal T^{0,1}_{X_{\mathbb C}},\qquad
 \Omega_{X_{\mathbb C}}:=\pi^*\Omega_X\cong\Omega^{1,0}_{X_{\mathbb C}}\oplus\Omega^{0,1}_{X_{\mathbb C}}.
 $$
-On the cotangent sheaf the endomorphism is $\alpha\mapsto\alpha\circ J_{\mathbb C}$, so $\Omega^{1,0}_{X_{\mathbb C}}$ is the annihilator of $\mathcal T^{0,1}_{X_{\mathbb C}}$. We refer to $\mathcal T^{1,0}_{X_{\mathbb C}}$ as the @rmk:calculus-types and to $\Omega^{1,0}_{X_{\mathbb C}}$ as the @rmk:calculus-types. In the setting of @conv:calculus-complex-setting, these are sheaves of smooth sections of the type-$(1,0)$ bundles [@Huy05, Definitions 2.6.5 and 2.6.7]. Moreover, $\mathcal T_{X_{\mathbb C}}$ inherits a conjugation defined by $\overline{s\otimes z}:=s\otimes\bar z$, yielding equalities
+On the cotangent sheaf the endomorphism is $\alpha\mapsto\alpha\circ J_{\mathbb C}$, so $\Omega^{1,0}_{X_{\mathbb C}}$ is the annihilator of $\mathcal T^{0,1}_{X_{\mathbb C}}$. In the setting of @conv:calculus-complex-setting, $\mathcal T^{1,0}_{X_{\mathbb C}}$ and $\Omega^{1,0}_{X_{\mathbb C}}$ are the sheaves of smooth sections of the tangent and cotangent bundles of type $(1,0)$ [@Huy05, Definitions 2.6.5 and 2.6.7]. Moreover, $\mathcal T_{X_{\mathbb C}}$ inherits a conjugation defined by $\overline{s\otimes z}:=s\otimes\bar z$, yielding equalities
 $$
 \mathcal T^{1,0}_{X_{\mathbb C}}=\overline{\mathcal T^{0,1}_{X_{\mathbb C}}},\qquad
 \Omega^{1,0}_{X_{\mathbb C}}=\overline{\Omega^{0,1}_{X_{\mathbb C}}}.
@@ -137,21 +143,21 @@ On $\Omega^{p,q}_{X_{\mathbb C}}$, the complexified @{term:def:calculus-de-rham/
 $$
 d\colon\Omega^{p,q}_{X_{\mathbb C}}\to\textstyle\bigwedge^{p+q+1}\Omega_{X_{\mathbb C}}
 $$
-has projections to $\Omega^{p+1,q}_{X_{\mathbb C}}$ and $\Omega^{p,q+1}_{X_{\mathbb C}}$, which we call $\partial$ and $\bar\partial$ respectively [@Huy05, Definition 2.6.9]. When $J$ is @{term:def:calculus-integrable/integrable}, $d$ has no other component (@prop:calculus-integrable-criteria).
+has projections to $\Omega^{p+1,q}_{X_{\mathbb C}}$ and $\Omega^{p,q+1}_{X_{\mathbb C}}$, which we call $\partial$ and $\bar\partial$ respectively [@Huy05, Definition 2.6.9].
 
-We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a complex $\mathcal O_X$-module $(E,J_E)$, the splitting into types induces the @{term:def:codomain-of-a-map/target} decomposition $\nabla=\nabla^{1,0}+\nabla^{0,1}$ of any real @{term:def:calculus-connection}. Its two components are complex-linear @{term:def:calculus-connection} operators when $\nabla$ [preserves]{.other-sense} $J_E$ (@rmk:calculus-compatible-holomorphic); the decomposition does not imply this preservation.
+We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of @{term:def:calculus-types/holomorphic-functions-on-x}. In the smooth setting of @conv:calculus-complex-setting the pair $(X,J)$ is called an @{term:def:calculus-types/almost-complex-manifold}.
+:::
 
-For $X$ as in @conv:calculus-complex-setting and $J$ @{term:def:calculus-integrable/integrable}, a smooth section $\sum_j a_j\partial/\partial z_j$ of $\mathcal T^{1,0}_{X_{\mathbb C}}$ is a @def:calculus-holomorphic-module exactly when every $a_j$ is holomorphic in local holomorphic coordinates $z_1,\ldots,z_n$ [@Huy05, Definition 2.2.14, Example 2.2.20 and Proposition 2.6.4]. The sheaf of holomorphic $1$-forms is
-$$
-\ker\qty{\bar\partial\colon\Omega^{1,0}_{X_{\mathbb C}}\to\Omega^{1,1}_{X_{\mathbb C}}}.
-$$
-Indeed, $\bar\partial(\sum_j b_j\,dz_j)=\sum_j\bar\partial(b_j)\wedge dz_j$, which is zero exactly when every $b_j$ is holomorphic [@Huy05, Proposition 2.6.11].
+::: {.remark #rmk:calculus-types title="Types of the exterior derivative and of a connection"}
+In @def:calculus-types the projections $\partial$ and $\bar\partial$ give the components of $d$ of bidegrees $(1,0)$ and $(0,1)$. When $J$ is @{term:def:calculus-integrable/integrable}, $d$ has no other component (@prop:calculus-integrable-criteria).
+
+For a complex $\mathcal O_X$-module $(E,J_E)$, the splitting into types induces the @{term:def:codomain-of-a-map/target} decomposition $\nabla=\nabla^{1,0}+\nabla^{0,1}$ of any real @{term:def:calculus-connection}. Its two components are complex-linear @{term:def:calculus-connection} operators when $\nabla$ [preserves]{.other-sense} $J_E$ (@rmk:calculus-compatible-holomorphic); the decomposition does not imply this preservation.
 :::
 
 ## Integrability {#sec-calculus-integrability}
 
 ::: {.definition #def:calculus-integrable title="Integrable almost complex structures and complex schemes" defines="integrable almost complex structure; integrable|integrable; complex scheme; complex schemes"}
-Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. We say $J$ is @def:calculus-integrable if the @{term:def:calculus-bracket/bracket} of local sections of $\mathcal T^{0,1}_{X_{\mathbb C}}$ is again of type $(0,1)$ [@Huy05, Proposition 2.6.17]. In the smooth setting of @conv:calculus-complex-setting these are smooth sections. Equivalently,
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. We say $J$ is @{term:def:calculus-integrable/integrable} if the @{term:def:calculus-bracket/bracket} of local sections of $\mathcal T^{0,1}_{X_{\mathbb C}}$ is again of type $(0,1)$ [@Huy05, Proposition 2.6.17]. In the smooth setting of @conv:calculus-complex-setting these are smooth sections. Equivalently,
 $$
 [\mathcal T^{1,0}_{X_{\mathbb C}},\mathcal T^{1,0}_{X_{\mathbb C}}]_{\mathcal T_{X_{\mathbb C}}}\subseteq\mathcal T^{1,0}_{X_{\mathbb C}}.
 $$
@@ -161,7 +167,7 @@ We say that $(X,J)$ is a @{term:def:calculus-integrable/complex-scheme} if $J$ i
 :::
 
 ::: {.proposition #prop:calculus-holomorphic-functions-local title="The holomorphic functions form a locally ringed space"}
-Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is @{term:def:calculus-integrable/integrable}, it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@def:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is @{term:def:calculus-integrable/integrable}, it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
 :::
 
 ::: {.proof}
@@ -189,12 +195,20 @@ $$
 and the left side is $(\bar\partial\bar\partial f)(u,v)$ because $u,v$ are of type $(0,1)$. $\square$
 :::
 
-::: {.lemma #lem:calculus-nijenhuis title="Integrability in terms of the bracket on $\mathcal T_X$" defines="$N_J$"}
+::: {.notation #not:calculus-nijenhuis title="The Nijenhuis tensor" defines="$N_J$"}
 Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme}. For sections $v,w\in\mathcal T_X$ put
 $$
 N_J(v,w):=[J(v),J(w)]-J([J(v),w])-J([v,J(w)])-[v,w],
 $$
-with the @{term:def:calculus-bracket/bracket} of @def:calculus-bracket. Then $J$ is @{term:def:calculus-integrable/integrable} if and only if $N_J(v,w)=0$ for all $v,w\in\mathcal T_X$.
+with the @{term:def:calculus-bracket/bracket} of @def:calculus-bracket. In $N_J(v,fw)$ the terms that differentiate $f$ sum to
+$$
+(Jv)(f)Jw-(Jv)(f)Jw-v(f)J^2w-v(f)w=0.
+$$
+Thus $N_J$ is $\mathcal O_X$-linear in its second variable, and skew-symmetry gives linearity in its first.
+:::
+
+::: {.lemma #lem:calculus-nijenhuis title="Integrability in terms of the bracket on $\mathcal T_X$"}
+For an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$, the tensor of @not:calculus-nijenhuis vanishes if and only if $J$ is @{term:def:calculus-integrable/integrable}.
 :::
 
 ::: {.proof}
@@ -247,14 +261,14 @@ Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-sc
 f&\mapsto\qty{df\circ J-i\circ df\colon\mathcal T_{X_{\mathbb C}}\to\mathcal O_{X_{\mathbb C}}},
 \end{align*}
 
-where $i$ is the natural complex structure on $\mathbb A^1_{\mathbb C}$ and $J$ acts on $\mathcal T_{X_{\mathbb C}}$ as $J_{\mathbb C}$ (@rmk:calculus-types). A function $f\in\mathcal O_{X_{\mathbb C}}$ is @{term:def:calculus-holomorphic-function/j-holomorphic} if $\bar\partial_J(f)=0$. The @{term:def:calculus-holomorphic-function/sheaf-of-j-holomorphic-holomorphic-functions-on-x} is defined as
+where $i$ is the natural complex structure on $\mathbb A^1_{\mathbb C}$ and $J$ acts on $\mathcal T_{X_{\mathbb C}}$ as $J_{\mathbb C}$ (@def:calculus-types). A function $f\in\mathcal O_{X_{\mathbb C}}$ is @{term:def:calculus-holomorphic-function/j-holomorphic} if $\bar\partial_J(f)=0$. The @{term:def:calculus-holomorphic-function/sheaf-of-j-holomorphic-holomorphic-functions-on-x} is defined as
 $$
 \mathcal O^J_{X_{\mathbb C}}:=\ker(\bar\partial_J).
 $$
 :::
 
 ::: {.proposition #prop:calculus-j-holomorphic-functions title="The two sheaves of holomorphic functions agree"}
-For an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$, the operator of @def:calculus-holomorphic-function is $\bar\partial_J=-2i\,\bar\partial$, with $\bar\partial$ as in @rmk:calculus-types. Hence $\mathcal O^J_{X_{\mathbb C}}=\mathcal O^h_{X_{\mathbb C}}$.
+For an @{term:def:calculus-module-complex-structure/almost-complex-scheme} $(X,J)$, the operator of @def:calculus-holomorphic-function is $\bar\partial_J=-2i\,\bar\partial$, with $\bar\partial$ as in @def:calculus-types. Hence $\mathcal O^J_{X_{\mathbb C}}=\mathcal O^h_{X_{\mathbb C}}$.
 :::
 
 ::: {.proof}

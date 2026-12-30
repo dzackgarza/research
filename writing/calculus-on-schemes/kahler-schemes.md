@@ -35,11 +35,11 @@ and $g_1\colon E\to E^\vee$ is @{term:def:injective-map/injective} (@prop:calcul
 ## Kähler schemes {#sec-calculus-kahler-definition}
 
 ::: {.definition #def:calculus-kahler title="Kähler schemes" defines="almost Kähler scheme; kahler-scheme|Kähler scheme"}
-An @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} $(X,h,J)$ (@def:calculus-almost-hermitian) is an @{term:def:calculus-kahler} if the associated Kähler form $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is @{term:def:closed-subset/closed}, i.e. $d\omega=0$, and thus $\omega$ is a @{term:def:calculus-symplectic/symplectic-form} on $X$ (@def:calculus-symplectic, @rmk:calculus-symplectic-classical).
+An @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} $(X,h,J)$ (@def:calculus-almost-hermitian) is an @{term:def:calculus-kahler} if the associated @{term:def:calculus-kahler-form} $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is @{term:def:calculus-symplectic/closed}, i.e. $d\omega=0$, and thus $\omega$ is a @{term:def:calculus-symplectic/symplectic-form} on $X$ (@def:calculus-symplectic, @rmk:calculus-symplectic-classical).
 
 An @{term:def:calculus-almost-hermitian/almost-hermitian-scheme} is a @{term:def:calculus-kahler/kahler-scheme} if any of the following equivalent conditions hold:
 
-1. $X$ is @{term:def:calculus-hermitian-module/hermitian} and almost Kähler, i.e. $J$ is @{term:def:calculus-integrable/integrable} and $d\omega=0$,
+1. $X$ is both a @{term:def:calculus-almost-hermitian/hermitian-scheme} and an @{term:def:calculus-kahler}, i.e. $J$ is @{term:def:calculus-integrable/integrable} and $d\omega=0$,
 2. $(\mathcal T_X,\nabla_{LC})$ admits a @{term:def:calculus-kahler-structure/kahler-structure}, i.e. $\tilde\nabla_{LC}(J)=0$,
 3. $\tilde\nabla_{LC}(\omega)=0$,
 4. $\nabla_{LC}\circ J=J\circ\nabla_{LC}$.
@@ -104,7 +104,7 @@ The proof of @thm:calculus-kahler-equivalences does not use that $g$ is @{term:d
 ## Primitive cohomology
 
 ::: {.definition #def:primitive-cohomology title="Primitive cohomology" defines="primitive cohomology; primitive-cohomology-of-a-kahler-manifold|primitive cohomology of a Kähler manifold; primitive"}
-Let $X$ be a compact Kähler manifold (@def:calculus-kahler) of complex dimension $n$, and let $L\colon H^k(X,\mathbb R)\to H^{k+2}(X,\mathbb R)$ be the Lefschetz operator, cup product with the class of the Kähler form. For $k\le n$ the @{term:def:primitive-cohomology} is
+Let $X$ be a compact Kähler manifold (@def:calculus-kahler) of complex dimension $n$, and let $L\colon H^k(X,\mathbb R)\to H^{k+2}(X,\mathbb R)$ be the Lefschetz operator, cup product with the class of the @{term:def:calculus-kahler-form}. For $k\le n$ the @{term:def:primitive-cohomology} is
 $$H^k(X,\mathbb R)_{\mathrm{prim}}=\operatorname{Ker}\qty{L^{n-k+1}\colon H^k(X,\mathbb R)\to H^{2n-k+2}(X,\mathbb R)}$$
 [@Voi07a, §6.2.3]. For a smooth complex @{term:def:projective-variety} with a chosen embedding $j:X\hookrightarrow\PP^N$, one may take the Kähler class to be the hyperplane class $h=c_1(j^*\mathcal O_{\PP^N}(1))$. With this choice, for $n=2$ and $k=2$, @{term:def:primitive-cohomology} is the @{term:def:orthogonal-complement/orthogonal-complement} of $h$ for the intersection form.
 :::

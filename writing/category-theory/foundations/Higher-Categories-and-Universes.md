@@ -427,7 +427,7 @@ be the union of components containing @{term:def:equivalence-of-objects/equivale
 Write $X\simeq Y$ for the claim that $\operatorname{Equiv}_C(X,Y)$ is nonempty.
 :::
 
-::: {.remark #rmk:equivalence-of-higher-categories title="Equivalences of higher categories" defines="equivalence of higher categories; c-simeq-d|$C\simeq D$"}
+::: {.remark #rmk:equivalence-of-higher-categories title="Equivalences of higher categories"}
 
 An @{term:def:equivalence-of-objects} of @{term:def:higher-category/higher-categories} $C$ and $D$ is an @{term:def:equivalence-of-objects} in $\mathbf{Cat}_{\infty,\infty}$ (@def:cat-infty): an @{term:def:equivalence-of-categories/invertible} point
 $$
@@ -436,7 +436,10 @@ F\colon
 \too
 [C,D]_{\mathbf{Cat}_{\infty,\infty}}.
 $$
-Write $C\simeq D$ when such an @{term:def:equivalence-of-objects} has been chosen.
+:::
+
+::: {.notation #not:higher-equivalence title="Notation for an equivalence of higher categories" defines="equivalence of higher categories; c-simeq-d|$C\simeq D$"}
+For @{term:def:higher-category/higher-categories} $C$ and $D$, write $C\simeq D$ for a chosen @{term:not:higher-equivalence} as in @rmk:equivalence-of-higher-categories.
 :::
 
 ::: {.definition #def:isomorphism-of-objects title="Isomorphisms and $n$-equivalences" defines="$0$-equivalence; isomorphism; equiv-c-n-x-y|$\operatorname{Equiv}_{C,n}(X,Y)$; isom-c-x-y|$\operatorname{Isom}_C(X,Y)$; x-simeq-n-y|$X\simeq_n Y$; x-cong-y|$X\cong Y$; n--equivalence|$n$-equivalence; isomorphisms|isomorphisms; initial-isomorphisms|Isomorphisms"}

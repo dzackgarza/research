@@ -386,7 +386,7 @@ For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard @{term:def:orthogona
 
 ::: {.example #ex:witt-index-over-Q title="Witt index and signature"}
 
-Over a real @{term:def:closed-subset/closed} field every positive element is a square, so by @thm:sylvester a @{term:def:polarization/perfect} @{term:def:form-axioms} of @{term:def:signature} $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
+Over a real [closed]{.other-sense} field every positive element is a square, so by @thm:sylvester a @{term:def:polarization/perfect} @{term:def:form-axioms} of @{term:def:signature} $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
 Each summand $\langle1\rangle\perp\langle-1\rangle$ is @{term:def:split-form/split} (see [@MH73, I §6.1]), so the @{term:def:witt-index} is $\min(p,q)$.
 
 Over $\bQ$ the @{term:def:witt-index} can be strictly smaller.
