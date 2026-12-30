@@ -245,7 +245,6 @@ book:
     - index-of-results.md
     - index-of-definitions.md
     - dependency-graph.md
-live-library-snapshot: .assets/references.bib
 bibliography:
   - .assets/references.bib
   - .assets/refs-web.bib

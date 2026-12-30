@@ -34,7 +34,10 @@ linked in. Edit the real file under `writing/`; the symlink is only how Quarto r
 
 A push of `main` that changes `writing/` triggers `docs.yml` and redeploys Pages; local edits do not appear on the published site until pushed.
 
-The two gates read different bibliographies. `just docs-check` copies `~/.pandoc/bib/references.bib`, the working copy of the `pandoc-config` clone; `docs.yml` clones that repository's `main`. While the working copy holds an uncommitted bib edit, the local gate and the CI gate disagree on which citation keys are undefined.
+Zotero writes `~/.pandoc/bib/references.bib` through Better BibTeX.
+`writing/.assets/references.bib` links directly to that file. The source
+check and Quarto see changes on their next read. CI sets up the same link
+in its checkout of `pandoc-config`. Correct bibliographic records in Zotero.
 
 ## Annotation feedback loop
 

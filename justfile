@@ -21,10 +21,12 @@ serre-preview port="4193":
 build: _lock
     uv build
 
-[doc("Refresh the docs bibliography and MathJax macro include from the shared ~/.pandoc sources (never frozen in-repo; CI fetches them from the pandoc-config repo). The macros are the generated corpus: the book defines none of its own.")]
+[doc("Link the book to Zotero’s bibliography and prepare MathJax and figures")]
+[private]
 docs-assets:
-    cp --remove-destination ~/.pandoc/bib/references.bib writing/.assets/references.bib
-    cp --remove-destination ~/.pandoc/templates/css/mathjax-macros.html writing/.assets/mathjax-macros.html
+    test -r "$HOME/.pandoc/bib/references.bib"
+    ln -sfnT "$HOME/.pandoc/bib/references.bib" writing/.assets/references.bib
+    cp --remove-destination "$HOME/.pandoc/templates/css/mathjax-macros.html" writing/.assets/mathjax-macros.html
     python3 scripts/docs_figures.py
 
 [doc("Rebuild the Outstanding Work page from the book's numbered questions and conjectures")]

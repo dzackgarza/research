@@ -21,33 +21,9 @@ It also enforces the AST and dependency-based writing rules. No document is
 rendered and no URL is fetched. The render itself, links to generated
 ids, and external links belong to the full gate, which CI runs on every push.
 
-The citation check reads `writing/.assets/references.bib`, which `just docs-assets`
-copies from the ~/.pandoc working tree; CI copies the same file from pandoc-config's
-main branch. A key that exists only in uncommitted ~/.pandoc changes passes here and
-fails in CI, and a key those changes renamed fails here and passes in CI. Compare
-against `git -C ~/.pandoc show origin/main:bib/references.bib` when the two disagree.
-
-That comparison has to be made before any count in a report is believed. Measured on
-2026-11-19, the same commit of this repository gives two different answers:
-
-  local ~/.pandoc at 190e730 (25 findings, `--source`)
-      the 13 keys BMS67 Bor00a Cal23 Cas78 Dia26 Dre26 Hen02 LLL82 MS26 Mil05
-      Ser70 Tur37 Zha26 are in no bibliography, plus their per-line reports and one
-      inline citation URL — 26 findings from the full gate;
-  pandoc-config origin/main at cf39453 (1 finding, `--source`)
-      every one of those 13 keys is present, and only the inline citation URL on
-      `the-heegner-line-and-the-coble-arithmetic-group.md` remains.
-
-So that local baseline was an artefact of a stale checkout, not a property of the
-book, and reports quoting "the 25 pre-existing findings" were quoting this machine.
-Reproduce with:
-
-    git -C ~/.pandoc fetch origin main
-    git -C ~/.pandoc show origin/main:bib/references.bib > /tmp/refs-main.bib
-    cp /tmp/refs-main.bib writing/.assets/references.bib && python3 scripts/docs_check.py --source
-
-`just docs-assets` restores the local copy, so the two counts alternate on one
-checkout without anything in this repository changing.
+The book and the source check read the same bibliography list. The shared
+entry, `writing/.assets/references.bib`, links to the file Zotero writes at
+`~/.pandoc/bib/references.bib`. CI uses the same path in its Pandoc checkout.
 """
 import argparse
 import os
@@ -168,7 +144,7 @@ if not BIBS:
     sys.exit("docs-check: read no bibliography list out of _quarto.yml")
 for b in BIBS:
     if not b.is_file():
-        sys.exit(f"docs-check: bibliography {b} is missing (`just docs-assets` copies the shared one)")
+        sys.exit(f"docs-check: missing bibliography {b} (expected at {b.resolve()})")
 BIB_KEYS = {k for b in BIBS
             for k in re.findall(r"^@\w+\s*\{\s*([^,\s]+)\s*,",
                                 b.read_text(encoding="utf-8", errors="replace"), re.M)}
@@ -198,8 +174,8 @@ for md, text in checked_prose.items():
             key, kind = m.group(1), key_kind(m.group(1))
             if kind == "citation" and key not in BIB_KEYS:
                 failures.append(f"{md.relative_to(DOCS.resolve())}:{i}: citation @{key} is in no bibliography — "
-                                "find the intended work in Zotero, add it there if missing, export the "
-                                "bibliography with just docs-assets, and cite its actual Better BibTeX key")
+                                "find the intended work in Zotero, add it there if missing, and cite "
+                                "its Better BibTeX key from ~/.pandoc/bib/references.bib")
             elif kind == "crossref" and key not in EXPLICIT_IDS:
                 failures.append(f"{md.relative_to(DOCS.resolve())}:{i}: @{key} names no {{#{key}}} in the book — "
                                 "cite the actual target's stable ID or declare the missing anchor on that target")

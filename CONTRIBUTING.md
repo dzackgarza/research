@@ -1238,9 +1238,9 @@ in Zotero, never in a local bib file.
   for the credit owed to the source of the result or argument. Whether a
   work is already in Zotero has zero weight in this choice, even as a
   tie-breaker.
-- Zotero owns the bibliographic record. The global bibliography is exported to
-  `~/.pandoc/bib/references.bib` and copied into `writing/.book/references.bib`
-  by the build. Cite with a Better BibTeX key: `[@OR23, Definition 1.5.1]`.
+- Zotero owns the bibliographic record. Better BibTeX writes
+  `~/.pandoc/bib/references.bib`. The book links to that file through
+  `writing/.assets/references.bib`. Cite with a Better BibTeX key, e.g. `[@OR23, Definition 1.5.1]`.
   Add a missing work to Zotero first, by DOI or arXiv identifier, through the
   `zotero` skill. Cite the selected work through its exported key even when
   its author is named in the sentence. An author name, title, year, or URL
