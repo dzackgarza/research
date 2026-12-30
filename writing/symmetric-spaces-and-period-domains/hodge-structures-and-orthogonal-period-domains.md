@@ -127,7 +127,7 @@ Choose real @{term:def:isotropic-subspace/isotropic} vectors $e,f$ with $(e,f)=1
 w(z)&=f+z-\tfrac12(z,z)e.
 \end{align*}
 
-Then $(w,w)=0$, $(w,e)=1$, and $(w,\bar w)=2(\operatorname{Im}z,\operatorname{Im}z)$. Every @{term:def:period-map/period} has nonzero pairing with $e$: otherwise its positive real plane would lie in $e^\perp$, whose quotient by $\mathbb Re$ has only one positive direction. Normalize $(w,e)=1$ and solve the isotropy equation to recover the displayed formula. Thus
+Then $(w,w)=0$, $(w,e)=1$, and $(w,\bar w)=2(\operatorname{Im}z,\operatorname{Im}z)$. Every @{term:def:hsd-period-domain/period} has nonzero pairing with $e$: otherwise its positive real plane would lie in $e^\perp$, whose quotient by $\mathbb Re$ has only one positive direction. Normalize $(w,e)=1$ and solve the isotropy equation to recover the displayed formula. Thus
 
 \begin{align*}
 \Omega_L^+&\cong V+iC^+,\qquad
@@ -146,11 +146,6 @@ z&\longmapsto[z:-z^2/2:1].
 \end{align*}
 
 The @{term:def:ring-with-involution/hermitian} square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the @{term:def:isotropic-subspace/isotropic} point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive @{term:def:period-map/period}: the conic equation would then force $a=0$, leaving that @{term:def:isotropic-subspace/isotropic} point, whose @{term:def:ring-with-involution/hermitian} square is zero.
-:::
-
-::: {.definition #def:noether-lefschetz-k3 title="Noether–Lefschetz loci for polarized K3 surfaces" defines="Noether–Lefschetz locus"}
-
-Fix a polarized @{term:def:k3-surface/k3-surface} moduli space with @{term:def:numerical-polarization/polarization} class $h$. A @{term:def:noether-lefschetz-k3} imposes that an additional integral class independent of $h$ become algebraic. Its members have $\rho(X)\geq2$. The inequality $\rho(X)\geq1$ already follows from the presence of $h$.
 :::
 
 :::{.remark #rmk:hsd-discriminant-arrangements title="Discriminant arrangements"}

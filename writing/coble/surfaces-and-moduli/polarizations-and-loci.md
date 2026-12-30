@@ -10,6 +10,11 @@ The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is i
 A @{term:def:numerical-polarization/polarizing} divisor represents the prescribed @{term:def:numerical-polarization/polarization} class. In a quasi-polarized problem we use the prescribed big and @{term:def:nef-cone/nef-class} instead.
 :::
 
+::: {.definition #def:noether-lefschetz-k3 title="Noether–Lefschetz loci for polarized K3 surfaces" defines="Noether–Lefschetz locus"}
+
+Fix a polarized @{term:def:k3-surface/k3-surface} moduli space with @{term:def:numerical-polarization/polarization} class $h$. A @{term:def:noether-lefschetz-k3} imposes that an additional integral class independent of $h$ become algebraic. Its members have $\rho(X)\geq2$. The inequality $\rho(X)\geq1$ already follows from the presence of $h$.
+:::
+
 ::: {.definition #def:lattice-polarization-k3 title="Lattice polarization of a K3 surface" defines="lattice polarization of a K3 surface; lattice polarization; m--polarized-k3-surface|$M$-polarized K3 surface; ample"}
 
 Let $M$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(1,t)$ and $X$ a @{term:def:k3-surface/k3-surface}.

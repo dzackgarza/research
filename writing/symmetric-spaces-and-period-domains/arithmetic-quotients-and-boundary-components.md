@@ -5,6 +5,13 @@
 Two subgroups of a @{term:def:group/group} are @{term:def:commensurability} when their intersection has finite @{term:def:index} in both [@BH62, §6.1; @Vin67, §5].
 :::
 
+::: {.definition #def:faithful-rational-representation title="Faithful rational representation" defines="faithful rational representation of an algebraic group; rational representation; faithful; representation"}
+
+Let $G$ be an algebraic @{term:def:group/group} defined over $\mathbb Q$.
+A @{term:def:faithful-rational-representation/rational-representation} of $G$ is a @{term:def:cells/morphism} of algebraic @{term:def:group-object/groups} $\alpha\colon G\to\operatorname{GL}_V$, and it is defined over $\mathbb Q$ when it is a $\mathbb Q$-morphism [@Bor91, §1.6].
+It is @{term:def:faithful-rational-representation/faithful} when it is @{term:def:injective-map/injective}, so that $G$ is identified with its @{term:def:codomain-of-a-map/image} in $\operatorname{GL}_n$ by a rational @{term:def:injective-map/injective} homomorphism defined over $\mathbb Q$ [@BH62, §6.1].
+:::
+
 :::{.definition #def:hsd-arithmetic-subgroup title="Arithmetic subgroups" defines="$G(\mathbb Z)$; arithmetic subgroup; arithmetic subgroups; arithmetic; initial-arithmetic|Arithmetic; initial-arithmetic-subgroups|Arithmetic subgroups; initial-arithmetic-subgroup|Arithmetic subgroup"}
 Let $G$ be a linear algebraic @{term:def:group-object/group} over $\mathbb Q$ with a fixed @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation} $G\hookrightarrow\operatorname{GL}_m$. Put $G(\mathbb Z)=G(\mathbb Q)\cap\operatorname{GL}_m(\mathbb Z)$. A subgroup $\Gamma\subset G(\mathbb Q)$ is @{term:def:hsd-arithmetic-subgroup/arithmetic} if it is @{term:def:commensurability} with $G(\mathbb Z)$. This condition is independent of the chosen @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation} (see [@BB66, 3.1]).
 :::

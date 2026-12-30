@@ -148,14 +148,6 @@ $$
 Indeed, $\bar\partial(\sum_j b_j\,dz_j)=\sum_j\bar\partial(b_j)\wedge dz_j$, which is zero exactly when every $b_j$ is holomorphic [@Huy05, Proposition 2.6.11].
 :::
 
-::: {.proposition #prop:calculus-holomorphic-functions-local title="The holomorphic functions form a locally ringed space"}
-Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is @{term:def:calculus-integrable/integrable}, it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
-:::
-
-::: {.proof}
-The map $\bar\partial$ is a $\mathbb C$-linear @{term:def:calculus-derivation}, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique [maximal]{.other-sense} ideal of the @{term:def:stalk/stalk}. If $J$ is @{term:def:calculus-integrable/integrable}, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
-:::
-
 ## Integrability {#sec-calculus-integrability}
 
 ::: {.definition #def:calculus-integrable title="Integrable almost complex structures and complex schemes" defines="integrable almost complex structure; integrable|integrable; complex scheme; complex schemes"}
@@ -166,6 +158,14 @@ $$
 The @{term:def:calculus-bracket/bracket} on $\mathcal T_{X_{\mathbb C}}=\mathcal T_X\otimes_{\mathbb R}\mathbb C$ is the $\mathbb C$-bilinear extension. It @{term:def:commutative-diagram/commutes} with conjugation, and conjugation exchanges $\mathcal T^{1,0}_{X_{\mathbb C}}$ and $\mathcal T^{0,1}_{X_{\mathbb C}}$, so the two conditions are the same.
 
 We say that $(X,J)$ is a @{term:def:calculus-integrable/complex-scheme} if $J$ is @{term:def:calculus-integrable/integrable}, and write it as a pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$.
+:::
+
+::: {.proposition #prop:calculus-holomorphic-functions-local title="The holomorphic functions form a locally ringed space"}
+Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is @{term:def:calculus-integrable/integrable}, it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
+:::
+
+::: {.proof}
+The map $\bar\partial$ is a $\mathbb C$-linear @{term:def:calculus-derivation}, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique [maximal]{.other-sense} ideal of the @{term:def:stalk/stalk}. If $J$ is @{term:def:calculus-integrable/integrable}, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
 :::
 
 ::: {.proposition #prop:calculus-integrable-criteria title="Integrability and the exterior derivative"}

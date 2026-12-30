@@ -347,25 +347,7 @@ The $0$-cusps and $1$-cusps of $\bbcpt{D/\Gamma}$ are the $\Gamma$-orbits of tho
 Since $\gamma I\iscontainedin\gamma' E$ implies $\delta\gamma I\iscontainedin\delta\gamma' E$ for every $\delta\in\Gamma$, this holds if and only if $I\iscontainedin\gamma E$ for some $\gamma\in\Gamma$, that is, if and only if the $\Gamma$-orbit of $E$ contains a sublattice $J\containing I$.
 :::
 
-## Notions from Lie theory, linear algebra, graph theory and lattices
-
-::: {.definition #def:real-lie-group title="Real Lie group" defines="real Lie group; groups; group; initial-groups|Groups"}
-
-A @{term:def:real-lie-group} is a @{term:def:group/group} $G$ that is a @{term:def:smooth-manifold/smooth-manifold} over $\RR$ such that the map $(\sigma,\tau)\mapsto\sigma\tau^{-1}$ from $G\times G$ to $G$ is smooth; then multiplication and inversion are smooth [@War11, §3.1].
-:::
-
-::: {.definition #def:complex-representation-of-lie-group title="Complex representation of a real Lie group" defines="complex representation of SL(n,H); complex representation of a real Lie group; complex-representation|complex representation"}
-
-Let $G$ be a @{term:def:real-lie-group}, for instance $\operatorname{SL}(n,\mathbb H)$.
-A @{term:def:complex-representation-of-lie-group/complex-representation} of $G$ is a Lie @{term:def:real-lie-group/group} homomorphism $\rho\colon G\to\operatorname{GL}(V)$ into the general linear @{term:def:group/group} of a finite-dimensional complex vector space $V$ [@FH91, §7.2].
-:::
-
-::: {.definition #def:faithful-rational-representation title="Faithful rational representation" defines="faithful rational representation of an algebraic group; rational representation; faithful; representation"}
-
-Let $G$ be an algebraic @{term:def:group/group} defined over $\mathbb Q$.
-A @{term:def:faithful-rational-representation/rational-representation} of $G$ is a @{term:def:cells/morphism} of algebraic @{term:def:group-object/groups} $\alpha\colon G\to\operatorname{GL}_V$, and it is defined over $\mathbb Q$ when it is a $\mathbb Q$-morphism [@Bor91, §1.6].
-It is @{term:def:faithful-rational-representation/faithful} when it is @{term:def:injective-map/injective}, so that $G$ is identified with its @{term:def:codomain-of-a-map/image} in $\operatorname{GL}_n$ by a rational @{term:def:injective-map/injective} homomorphism defined over $\mathbb Q$ [@BH62, §6.1].
-:::
+## Matrices, graphs and signs
 
 ::: {.definition #def:block-diagonal-matrix title="Block diagonal matrix" defines="block diagonal matrix"}
 

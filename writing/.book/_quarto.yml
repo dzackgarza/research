@@ -56,6 +56,26 @@ book:
         - category-theory/forms-quadratic/Hyperbolic-Forms-and-Witt-Classes.md
         - category-theory/monoidal-stable/Stable-Categories-of-Modules-with-Duality.md
         - category-theory/forms-quadratic/Morphisms-of-Form-Modules.md
+    - part: Reference
+      chapters:
+        - category-theory/references/Mathematical-Sources.md
+    - preliminary-notions.md
+    - part: calculus-on-schemes/index.md
+      chapters:
+        - calculus-on-schemes/differentials-and-connections.md
+        - calculus-on-schemes/metrics.md
+        - calculus-on-schemes/complex-schemes.md
+        - calculus-on-schemes/holomorphic-modules.md
+        - calculus-on-schemes/hermitian-schemes.md
+        - calculus-on-schemes/kahler-schemes.md
+        - calculus-on-schemes/manifolds.md
+    - part: symmetric-spaces-and-period-domains/index.md
+      chapters:
+        - symmetric-spaces-and-period-domains/classical-groups-and-symmetric-spaces.md
+        - symmetric-spaces-and-period-domains/hermitian-symmetric-domains.md
+        - symmetric-spaces-and-period-domains/hodge-structures-and-orthogonal-period-domains.md
+        - symmetric-spaces-and-period-domains/arithmetic-quotients-and-boundary-components.md
+    - modular-forms-and-hecke-operators.md
     - part: Arithmetic of lattices
       chapters:
         - lattice-theory/embeddings-and-overlattices.md
@@ -87,26 +107,6 @@ book:
         - lattice-theory/arithmetic/indefinite-binary-class-numbers.md
         - lattice-theory/arithmetic/kneser-neighbors-and-orthogonal-modular-forms.md
         - lattice-theory/arithmetic/finite-automorphism-groups-and-polynomial-certificates.md
-    - part: Reference
-      chapters:
-        - category-theory/references/Mathematical-Sources.md
-    - preliminary-notions.md
-    - part: calculus-on-schemes/index.md
-      chapters:
-        - calculus-on-schemes/differentials-and-connections.md
-        - calculus-on-schemes/metrics.md
-        - calculus-on-schemes/complex-schemes.md
-        - calculus-on-schemes/holomorphic-modules.md
-        - calculus-on-schemes/hermitian-schemes.md
-        - calculus-on-schemes/kahler-schemes.md
-        - calculus-on-schemes/manifolds.md
-    - part: symmetric-spaces-and-period-domains/index.md
-      chapters:
-        - symmetric-spaces-and-period-domains/classical-groups-and-symmetric-spaces.md
-        - symmetric-spaces-and-period-domains/hermitian-symmetric-domains.md
-        - symmetric-spaces-and-period-domains/hodge-structures-and-orthogonal-period-domains.md
-        - symmetric-spaces-and-period-domains/arithmetic-quotients-and-boundary-components.md
-    - modular-forms-and-hecke-operators.md
     - part: coble/index.md
       chapters:
         - coble/annotated-bibliography.md

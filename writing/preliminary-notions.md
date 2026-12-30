@@ -321,26 +321,71 @@ Let $F$ be a subfield of the @{term:def:algebraically-closed-field} $k$. An $F$-
 Let $M$ be a manifold and let $\Gamma$ be a @{term:def:group/group} acting properly discontinuously on $M$. The @{term:def:orbifold-quotient-structure/quotient-orbifold-structure} on $M/\Gamma$ has the following charts. For $x\in M/\Gamma$, choose $\tilde x\in M$ over $x$, let $I_x$ be the isotropy @{term:def:group/group} of $\tilde x$, and choose a neighbourhood $\widetilde U_x$ of $\tilde x$ invariant by $I_x$ and disjoint from its translates by the elements of $\Gamma$ not in $I_x$. The projection of $U_x=\widetilde U_x/I_x$ to $M/\Gamma$ is a homeomorphism onto its @{term:def:codomain-of-a-map/image}. The cover $\{U_x\}$, augmented by its finite intersections, gives $M/\Gamma$ the structure of an orbifold [@Thu79, Prop. 13.2.1].
 :::
 
-::: {.definition #def:projective-action title="The projective action of a linear group" defines="projective action; projective image; projective kernel; projective monodromy; projective"}
-A linear @{term:def:permutation-representation/representation} $\rho\colon G\to\GL(V)$ on a nonzero finite-dimensional vector space induces a @{term:def:projective-action} on $\PP(V)$ by $g[v]=[\rho(g)v]$. Its @{term:def:projective-action/projective-image} and @{term:def:projective-action/projective-kernel} are the @{term:def:codomain-of-a-map/image} and @{term:def:kernel-cokernel} of the composite $G\to\GL(V)\to\PGL(V)$. The @{term:def:kernel-cokernel} consists of those $g$ for which $\rho(g)$ is scalar. For a @{term:def:transport-and-monodromy/monodromy-representation} the induced action is its @{term:def:projective-action/projective-monodromy}.
-:::
-
 ::: {.definition #def:regular-singular-point title="Linear ordinary differential equation and regular singular point" defines="ordinary differential equation; linear ordinary differential equation; regular singular point; regular singularity"}
 Let $U$ be an open neighbourhood of $0$ in $\mathbf C$. A @{term:def:regular-singular-point/linear-ordinary-differential-equation} of order $n$ with coefficients holomorphic on $U-\{0\}$ is an equation
 $$y^{(n)}+\sum_{i=0}^{n-1}a_i(x)\,y^{(i)}=0,$$
 with each $a_i$ holomorphic on $U-\{0\}$. The point $0$ is a @{term:def:regular-singular-point/regular-singular-point} of the equation if the functions $x^{n-i}a_i(x)$ are holomorphic at $0$. Equivalently, after multiplication by $x^n$ the equation takes the form $(x\tfrac{d}{dx})^ny+\sum_{i=0}^{n-1}b_i(x)(x\tfrac{d}{dx})^iy=0$ with every $b_i$ holomorphic at $0$ [@Del70, Chapter II, §1, 1.1].
 :::
 
-::: {.definition #def:algebraic-monodromy-group title="Algebraic monodromy group" defines="algebraic monodromy group"}
-For a family of polarized @{term:def:k3-surface/k3-surfaces} over $S$ with @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(S,t)\to\mathrm O(H^2(X_t,\mathbb Q))$, the @{term:def:algebraic-monodromy-group} is the Zariski closure $\overline{\mathrm{Im}(\rho)}\subset\mathrm O(H^2(X_t,\mathbb Q))$ [@Huy16, Chapter 4, §4.3].
-:::
+## Local systems and transport
+
+Let $B$ be an arcwise connected, locally simply connected topological space. A *local system* on $B$ is a sheaf of abelian @{term:def:group/groups} that is locally isomorphic to a constant sheaf [@Voi07a, Definition 9.8].
 
 ::: {.definition #def:pullback-of-local-system title="Inverse image of a sheaf and pullback of a local system" defines="inverse image sheaf; pullback of a sheaf; pullback of a local system; inverse image; pullback; initial-pullback|Pullback; initial-pullback-of-a-local-system|Pullback of a local system"}
-Let $\pi\colon X\to Y$ be a continuous map and $\mathcal F$ a sheaf on $Y$. The @{term:def:pullback-of-local-system/inverse-image} (@{term:def:pullback-square}) $\pi^{-1}\mathcal F$ is the sheaf associated to the presheaf $U\mapsto\varinjlim_{\pi(U)\subset V}\mathcal F(V)$, with the @{term:def:limit/colimit} taken over open $V\subset Y$ containing $\pi(U)$ [@Voi07a, §5.3.2]. Its @{term:def:stalk/stalk} at $x\in X$ is the @{term:def:stalk/stalk} $\mathcal F_{\pi(x)}$. For a local system $\mathcal F$ on $Y$, locally isomorphic to a constant sheaf of @{term:def:stalk/stalk} $G$ [@Voi07a, Definition 9.8], the @{term:def:pullback-of-local-system/pullback} $\pi^{-1}\mathcal F$ is again a local system of @{term:def:stalk/stalk} $G$: if $\mathcal F|_V\cong\underline G_V$, then $\pi^{-1}\mathcal F|_{\pi^{-1}V}\cong\underline G_{\pi^{-1}V}$, since $\pi^{-1}$ takes the constant sheaf to the constant sheaf.
+Let $\pi\colon X\to Y$ be a continuous map and $\mathcal F$ a sheaf on $Y$. The @{term:def:pullback-of-local-system/inverse-image} (@{term:def:pullback-of-local-system/pullback}) $\pi^{-1}\mathcal F$ is the sheaf associated to the presheaf $U\mapsto\varinjlim_{\pi(U)\subset V}\mathcal F(V)$, with the @{term:def:limit/colimit} taken over open $V\subset Y$ containing $\pi(U)$ [@Voi07a, §5.3.2]. Its @{term:def:stalk/stalk} at $x\in X$ is the @{term:def:stalk/stalk} $\mathcal F_{\pi(x)}$. For a local system $\mathcal F$ on $Y$, locally isomorphic to a constant sheaf of @{term:def:stalk/stalk} $G$ [@Voi07a, Definition 9.8], the @{term:def:pullback-of-local-system/pullback} $\pi^{-1}\mathcal F$ is again a local system of @{term:def:stalk/stalk} $G$: if $\mathcal F|_V\cong\underline G_V$, then $\pi^{-1}\mathcal F|_{\pi^{-1}V}\cong\underline G_{\pi^{-1}V}$, since $\pi^{-1}$ takes the constant sheaf to the constant sheaf.
 :::
 
-::: {.definition #def:primitive-cohomology title="Primitive cohomology" defines="primitive cohomology; primitive-cohomology-of-a-kahler-manifold|primitive cohomology of a Kähler manifold; primitive"}
-Let $X$ be a compact Kähler manifold (@def:calculus-kahler) of complex dimension $n$, and let $L\colon H^k(X,\mathbb R)\to H^{k+2}(X,\mathbb R)$ be the Lefschetz operator, cup product with the class of the Kähler form. For $k\le n$ the @{term:def:primitive-cohomology} is
-$$H^k(X,\mathbb R)_{\mathrm{prim}}=\operatorname{Ker}\qty{L^{n-k+1}\colon H^k(X,\mathbb R)\to H^{2n-k+2}(X,\mathbb R)}$$
-[@Voi07a, §6.2.3]. For a smooth complex @{term:def:projective-variety} with a chosen embedding $j:X\hookrightarrow\PP^N$, one may take the Kähler class to be the hyperplane class $h=c_1(j^*\mathcal O_{\PP^N}(1))$. With this choice, for $n=2$ and $k=2$, @{term:def:primitive-cohomology} is the @{term:def:orthogonal-complement/orthogonal-complement} of $h$ for the intersection form.
+::: {.lemma #lem:local-system-on-interval title="A local system on an interval is constant"}
+
+For a local system $\bL$ and a @{term:def:path-connectedness} $\gamma\colon[0,1]\to B$, the sheaf $\gamma^{-1}\bL$ is constant [@Voi07, Lemma 3.6], and both restriction maps
+$$
+\bL_{\gamma(0)}
+\longleftarrow
+\Gamma\qty{[0,1],\gamma^{-1}\bL}
+\too
+\bL_{\gamma(1)}
+$$
+are @{term:def:isomorphism-of-objects/isomorphisms}.
+:::
+
+::: {.proof}
+
+The @{term:def:pullback-of-local-system/inverse-image} local system is locally constant on $[0,1]$. Choose a finite chain of overlapping open intervals on each of which it is constant, refining so that consecutive intersections are connected and no nonconsecutive intervals intersect. A section on the first interval extends uniquely across each consecutive overlap because restriction of sections of a constant sheaf to a nonempty connected subinterval is an @{term:def:isomorphism-of-objects/isomorphism}. Starting at either endpoint gives mutually inverse identifications of the global sections with the endpoint @{term:def:stalk/stalk}. The same construction starting at any point identifies the local system with the constant sheaf of its global sections.
+:::
+
+::: {.definition #def:transport-and-monodromy title="Transport and the monodromy representation" defines="transport along $\gamma$; gamma-star|$\gamma^*$; monodromy representation; rho|$\rho$; monodromy group; monodromy-groups|monodromy groups; monodromy-representations|monodromy representations; parallel transport; initial-parallel-transport|Parallel transport; flat section; flat sections"}
+
+The @{term:def:transport-and-monodromy} is the composite
+$$
+\gamma^*\colon\bL_{\gamma(0)}\iso\bL_{\gamma(1)}
+$$
+of the inverse of the first @{term:def:isomorphism-of-objects/isomorphism} of @lem:local-system-on-interval with the second.
+For $s\in B$, the @{term:def:transport-and-monodromy/monodromy-representation}
+$$
+\rho\colon\pi_1(B,s)\too\Aut(\bL_s)
+$$
+of $\bL$ sends the class of a @{term:def:based-loop} $\gamma$ @{term:def:based-loop/based} at $s$ to $\gamma^*$ [@Voi07, Corollary 3.10, Definition 3.13].
+Its @{term:def:codomain-of-a-map/image} $\rho\qty{\pi_1(B,s)}\leq\Aut(\bL_s)$ is the @{term:def:transport-and-monodromy/monodromy-group} of $\bL$ at $s$ [@Voi07, §3.1.3].
+The product on $\pi_1(B,s)$ is the one in which $\gamma\delta$ is the @{term:def:based-loop} $\delta$ followed by the @{term:def:based-loop} $\gamma$.
+
+A @{term:def:transport-and-monodromy/flat-section} over $U$ is a section of $\bL|_U$. In any local trivialization its values are locally constant, so the value at the end of a @{term:def:path-connectedness} in $U$ is obtained by transporting the value at its beginning.
+:::
+
+::: {.proposition #prop:transport-homotopy-invariant title="Transport depends only on the homotopy class"}
+
+1. The transport $\gamma^*$ depends only on the homotopy class of $\gamma$ relative to its endpoints [@Voi07, proof of Proposition 3.9].
+2. If the @{term:def:path-connectedness} $\delta$ ends where the @{term:def:path-connectedness} $\gamma$ begins, the transport along $\delta$ followed by $\gamma$ is $\gamma^*\circ\delta^*$.
+3. The @{term:def:transport-and-monodromy/monodromy-representation} $\rho$ is a well-defined @{term:def:group/group} @{term:def:cells/morphism}.
+:::
+
+::: {.proof}
+
+Statement (1) is cited.
+For (2), let $\epsilon$ be the @{term:def:path-connectedness} $\delta$ followed by $\gamma$.
+A section of $\epsilon^{-1}\bL$ over $[0,1]$ restricts to sections of $\delta^{-1}\bL$ and of $\gamma^{-1}\bL$ over $[0,1]$ under the two reparametrizations, with the same value at the common point, so $\epsilon^*=\gamma^*\circ\delta^*$.
+Statement (3) follows from (1) and (2).
+:::
+
+::: {.definition #def:projective-action title="The projective action of a linear group" defines="projective action; projective image; projective kernel; projective monodromy; projective"}
+A linear @{term:def:permutation-representation/representation} $\rho\colon G\to\GL(V)$ on a nonzero finite-dimensional vector space induces a @{term:def:projective-action} on $\PP(V)$ by $g[v]=[\rho(g)v]$. Its @{term:def:projective-action/projective-image} and @{term:def:projective-action/projective-kernel} are the @{term:def:codomain-of-a-map/image} and @{term:def:kernel-cokernel} of the composite $G\to\GL(V)\to\PGL(V)$. The @{term:def:kernel-cokernel} consists of those $g$ for which $\rho(g)$ is scalar. For a @{term:def:transport-and-monodromy/monodromy-representation} the induced action is its @{term:def:projective-action/projective-monodromy}.
 :::

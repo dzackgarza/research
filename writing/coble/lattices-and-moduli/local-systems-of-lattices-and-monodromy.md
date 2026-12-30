@@ -1,57 +1,6 @@
 # Local systems of lattices and monodromy {#sec-local-systems-of-lattices}
 
-Let $B$ be an arcwise connected, locally simply connected topological space. A *local system* on $B$ is a sheaf of abelian @{term:def:group/groups} that is locally isomorphic to a constant sheaf [@Voi07a, Definition 9.8].
-
-::: {.lemma #lem:local-system-on-interval title="A local system on an interval is constant"}
-
-For a local system $\bL$ and a @{term:def:path-connectedness} $\gamma\colon[0,1]\to B$, the sheaf $\gamma^{-1}\bL$ is constant [@Voi07, Lemma 3.6], and both restriction maps
-$$
-\bL_{\gamma(0)}
-\longleftarrow
-\Gamma\qty{[0,1],\gamma^{-1}\bL}
-\too
-\bL_{\gamma(1)}
-$$
-are @{term:def:isomorphism-of-objects/isomorphisms}.
-:::
-
-::: {.proof}
-
-The @{term:def:pullback-of-local-system/inverse-image} local system is locally constant on $[0,1]$. Choose a finite chain of overlapping open intervals on each of which it is constant, refining so that consecutive intersections are connected and no nonconsecutive intervals intersect. A section on the first interval extends uniquely across each consecutive overlap because restriction of sections of a constant sheaf to a nonempty connected subinterval is an @{term:def:isomorphism-of-objects/isomorphism}. Starting at either endpoint gives mutually inverse identifications of the global sections with the endpoint @{term:def:stalk/stalk}. The same construction starting at any point identifies the local system with the constant sheaf of its global sections.
-:::
-
-::: {.definition #def:transport-and-monodromy title="Transport and the monodromy representation" defines="transport along $\gamma$; gamma-star|$\gamma^*$; monodromy representation; rho|$\rho$; monodromy group; monodromy-groups|monodromy groups; monodromy-representations|monodromy representations; parallel transport; initial-parallel-transport|Parallel transport; flat section; flat sections"}
-
-The @{term:def:transport-and-monodromy} is the composite
-$$
-\gamma^*\colon\bL_{\gamma(0)}\iso\bL_{\gamma(1)}
-$$
-of the inverse of the first @{term:def:isomorphism-of-objects/isomorphism} of @lem:local-system-on-interval with the second.
-For $s\in B$, the @{term:def:transport-and-monodromy/monodromy-representation}
-$$
-\rho\colon\pi_1(B,s)\too\Aut(\bL_s)
-$$
-of $\bL$ sends the class of a @{term:def:based-loop} $\gamma$ @{term:def:based-loop/based} at $s$ to $\gamma^*$ [@Voi07, Corollary 3.10, Definition 3.13].
-Its @{term:def:codomain-of-a-map/image} $\rho\qty{\pi_1(B,s)}\leq\Aut(\bL_s)$ is the @{term:def:transport-and-monodromy/monodromy-group} of $\bL$ at $s$ [@Voi07, §3.1.3].
-The product on $\pi_1(B,s)$ is the one in which $\gamma\delta$ is the @{term:def:based-loop} $\delta$ followed by the @{term:def:based-loop} $\gamma$.
-
-A @{term:def:transport-and-monodromy/flat-section} over $U$ is a section of $\bL|_U$. In any local trivialization its values are locally constant, so the value at the end of a @{term:def:path-connectedness} in $U$ is obtained by transporting the value at its beginning.
-:::
-
-::: {.proposition #prop:transport-homotopy-invariant title="Transport depends only on the homotopy class"}
-
-1. The transport $\gamma^*$ depends only on the homotopy class of $\gamma$ relative to its endpoints [@Voi07, proof of Proposition 3.9].
-2. If the @{term:def:path-connectedness} $\delta$ ends where the @{term:def:path-connectedness} $\gamma$ begins, the transport along $\delta$ followed by $\gamma$ is $\gamma^*\circ\delta^*$.
-3. The @{term:def:transport-and-monodromy/monodromy-representation} $\rho$ is a well-defined @{term:def:group/group} @{term:def:cells/morphism}.
-:::
-
-::: {.proof}
-
-Statement (1) is cited.
-For (2), let $\epsilon$ be the @{term:def:path-connectedness} $\delta$ followed by $\gamma$.
-A section of $\epsilon^{-1}\bL$ over $[0,1]$ restricts to sections of $\delta^{-1}\bL$ and of $\gamma^{-1}\bL$ over $[0,1]$ under the two reparametrizations, with the same value at the common point, so $\epsilon^*=\gamma^*\circ\delta^*$.
-Statement (3) follows from (1) and (2).
-:::
+Let $B$ be an arcwise connected, locally simply connected topological space. We use the transport maps of @def:transport-and-monodromy.
 
 ## Local systems of lattices {#sec-local-systems-of-lattices-definition}
 
@@ -911,7 +860,10 @@ If it contains the @{term:def:codomain-of-a-map/image} of $h$ on real points, it
 The converse follows from $h(\CC^\times)\subseteq\MT(V)(\RR)$.
 :::
 
-For a family of polarized @{term:def:k3-surface/k3-surfaces} $f\colon\mcx\to S$ over a smooth connected complex algebraic variety $S$, with @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(S,t)\to\Orth\qty{H^2(X_t,\QQ)}$, the @{term:def:algebraic-monodromy-group} is the Zariski closure of $\rho\qty{\pi_1(S,t)}$ in $\Orth\qty{H^2(X_t,\QQ)}$ [@Huy16, Ch. 6, §4.3].
+::: {.definition #def:algebraic-monodromy-group title="Algebraic monodromy group" defines="algebraic monodromy group"}
+
+For a family of polarized @{term:def:k3-surface/k3-surfaces} $f\colon\mcx\to S$ over a smooth connected complex algebraic variety $S$, with @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(S,t)\to\Orth\qty{H^2(X_t,\QQ)}$, the @{term:def:algebraic-monodromy-group} is the Zariski closure of $\rho\qty{\pi_1(S,t)}$ in $\Orth\qty{H^2(X_t,\QQ)}$ [@Huy16, Ch. 6, §4.3, before Corollary 4.7].
+:::
 
 ::: {.theorem #thm:mumford-tate-contains-monodromy title="The Mumford--Tate group contains the algebraic monodromy group up to finite index"}
 
@@ -952,3 +904,40 @@ It is the value of a @{term:def:transport-and-monodromy/flat-section}, so every 
 An isometry $g$ of $H^2(X_t,\ZZ)$ with $g_\CC H^{2,0}(X_t)=H^{2,0}(X_t)$ @{term:def:group-orbit/preserves} $H^{0,2}(X_t)=\overline{H^{2,0}(X_t)}$ and $H^{1,1}(X_t)=\qty{H^{2,0}(X_t)\oplus H^{0,2}(X_t)}^\perp$.
 The restrictions to $h^\perp$ of the elements $g$ in (3) therefore lie in the @{term:def:group/group} $G_\ZZ\cap V_F$ for the polarized Hodge structure $F$ on $h^\perp$, which is finite by @prop:monodromy-hodge-automorphism (1).
 :::
+
+## Period groups and monodromy applications
+
+::: {.definition #def:vhs-monodromy title="Monodromy of a lattice-valued variation" defines="monodromy of a lattice-valued variation; m-v|$m_{\mathbb V}$; gamma-mathbb-v|$\Gamma_{\mathbb V}$"}
+
+Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a @{term:def:based-loop/base-point} $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) defines the @{term:def:transport-and-monodromy/monodromy-representation} @{term:def:vhs-monodromy/m-v} and its @{term:def:codomain-of-a-map/image} @{term:def:vhs-monodromy/gamma-mathbb-v} by
+$$
+m_{\mathbb V}\colon\pi_1(B,b)\longrightarrow O(L),\qquad
+\Gamma_{\mathbb V}=\operatorname{im}m_{\mathbb V}.
+$$
+For a moduli stack, use its orbifold fundamental @{term:def:group/group}. A different isometry of the @{term:def:stalk/stalk} at $b$ conjugates $\Gamma_{\mathbb V}$ in $O(L)$.
+:::
+
+For a weight-two variation of K3 type, with @{term:def:polarized-integral-vhs/hodge-numbers} $(1,n,1)$ and the type-IV sign convention, the @{term:def:period-map/period-map} from the connected universal cover of $B$ @{term:def:landing-factorization/lands-in} one component of $\Omega_L$. Equivariance implies $\Gamma_{\mathbb V}\subseteq O_{\mathrm{sp}}^+(L)$. If the induced discriminant local system is constant, then $\rho_L\circ m_{\mathbb V}=1$, and consequently
+$$
+\Gamma_{\mathbb V}\subseteq\widetilde O_{\mathrm{sp}}^+(L).
+$$
+
+### Lattice-polarized K3 periods
+
+Fix a @{term:def:primitive-embedding} $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of @{term:def:signature} $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(3,19)$. Put $T=P^\perp$. The @{term:def:group/group} of changes of marking fixing the @{term:def:numerical-polarization/polarization} pointwise is
+$$
+\Gamma(P)=\{\gamma\in O(\Lambda_{\mathrm{K3}}):\gamma|_P=1\}.
+$$
+Restriction to $T$ is @{term:def:injective-map/injective}. Its @{term:def:codomain-of-a-map/image} $\Gamma_P$ is
+$$
+\Gamma_P=\ker\qty{O(T)\to O(A_T,q_{A_T})}=\widetilde O(T),
+\qquad
+\operatorname{Stab}_{\Gamma_P}(\Omega_T^+)=\widetilde O_{\mathrm{sp}}^+(T).
+$$
+The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component @{term:def:group-orbit/stabilizer}. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the @{term:def:period-map/period} @{term:def:injective-map/fibres} is false for the original @{term:def:ample-line-bundle} and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the @{term:def:ample-line-bundle} condition of @def:lattice-polarization-k3, namely that the chosen @{term:def:weyl-chamber} contain some @{term:def:ample-line-bundle/ample-class}, does not in general determine a unique [marked surface]{.other-sense} from its @{term:def:period-map/period}, [even]{.other-sense} after excluding the root hyperplanes of $T$.
+
+For the corrected analytic moduli problem over $\mathbb C$, keep the @{term:def:primitive-embedding} fixed and choose a fixed very irrational positive vector $h\in P_{\mathbb R}$ (one lying in no proper rational subspace). Alexeev and Engel [@AE25, Definitions 4.1–4.2, Theorem 4.7 and Corollary 4.8] prove that the marked locus where the @{term:def:codomain-of-a-map/image} of $h$ is @{term:def:ample-line-bundle} maps isomorphically to
+$$
+\Omega_T^\circ=\Omega_T\setminus\bigcup_{\substack{r\in T\\r^2=-2}}r^\perp.
+$$
+Their Theorem 4.22 identifies the change-of-marking stack with the quotient of the corrected marked quasipolarized space by $\Gamma(P)$; restricting to the @{term:def:ample-line-bundle} locus gives $[\Omega_T^\circ/\Gamma_P]$, with coarse space $\Omega_T^\circ/\Gamma_P$. If one fixes a @{term:def:hsd-period-domain/period} component, use its @{term:def:group-orbit/stabilizer} as above. See @prop:quotient-stack-of-periods. The original @{term:def:ample-line-bundle} predicate is a different moduli problem and must retain the possible additional chamber choices; the displayed quotient is not a general identification for that predicate.

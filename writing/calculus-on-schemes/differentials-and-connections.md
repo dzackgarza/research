@@ -9,7 +9,7 @@ $$
 $$
 the @{term:conv:calculus-setting/sheaf-of-relative-differentials}. For an $\mathcal O_X$-module $F$, we let $F_x$ denote its @{term:def:stalk/stalk} at $x$, and $F(x):=F\otimes_{\mathcal O_{X,x}}\kappa(x)$ its @{term:def:finite-locally-free-module/fiber} over $x$, where $\kappa(x):=\mathcal O_{X,x}/\mathfrak m_x$ is the residue field at $x$.
 
-Between sheaves, $\operatorname{Hom}$, $\operatorname{End}$ and $\operatorname{Der}$ denote the sheaves of homomorphisms, of endomorphisms and of @{term:def:calculus-derivation/derivations}, and $F^\vee:=\operatorname{Hom}_{\mathcal O_X}(F,\mathcal O_X)$. A formula in sections $f\in\mathcal O_X$, $s\in E$, $v\in\mathcal T_{X/k}$ is a formula for sections over a common open subset of $X$.
+Between sheaves, $\operatorname{Hom}$ and $\operatorname{End}$ denote the sheaves of homomorphisms and endomorphisms, and $F^\vee:=\operatorname{Hom}_{\mathcal O_X}(F,\mathcal O_X)$. A formula in sections $f\in\mathcal O_X$, $s\in E$, $v\in\mathcal T_{X/k}$ is a formula for sections over a common open subset of $X$.
 :::
 
 ::: {.convention #conv:calculus-manifold-as-scheme title="Schemes and their local models" defines="smooth manifold regarded as a scheme"}
@@ -160,7 +160,7 @@ The map $\lambda\otimes t\mapsto(s\mapsto\lambda(s)t)$ gives the first identific
 
 ## Connections {#sec-calculus-connections}
 
-::: {.definition #def:calculus-connection title="Connections on quasicoherent sheaves" defines="connection; connection-on-e|connection on $E$; connections"}
+::: {.definition #def:calculus-connection title="Connections on quasicoherent sheaves" defines="connection; connection-on-e|connection on $E$; connections; parallel transport"}
 Let $X/k$ be a @{term:def:scheme-as-lrs/scheme} and let $E$ be an $\mathcal O_X$-module. Let $d\colon\Omega^p_{X/k}\to\Omega^{p+1}_{X/k}$ be the @{term:def:calculus-de-rham/exterior-derivative}, so in particular $d\colon\mathcal O_X\to\Omega_{X/k}$. A @{term:def:calculus-connection/connection-on-e} (relative to $k$) is a @{term:def:cells/morphism}
 $$
 \nabla\in\operatorname{Hom}_{\pi^{-1}\mathcal O_k}(\Omega^0_{X/k}(E),\Omega^1_{X/k}(E)),
@@ -174,6 +174,8 @@ $$
 \nabla(f.s)=(df\otimes s)+(f.\nabla(s))\qquad\forall f\in\mathcal O_X,\ s\in E.
 $$
 [@Kat70; @Ram04, Ch. 5, 1.4; @Huy05, Definition 4.2.1].
+
+For a smooth vector bundle, the @{term:def:calculus-connection/parallel-transport} along a smooth @{term:def:path-connectedness} $\gamma$ sends $v$ to $s(1)$, where $s$ solves $\nabla_{\dot\gamma}s=0$ along $\gamma$ with $s(0)=v$. In a local frame this is a linear [ordinary]{.other-sense} differential equation.
 :::
 
 ::: {.definition #def:calculus-covariant-derivative title="Covariant derivatives on schemes" defines="covariant derivative; nabla-v|$\nabla_v$; covariant-derivative-of-s-along-v|covariant derivative of $s$ along $v$; covariant derivatives"}

@@ -1,5 +1,18 @@
 # Classical groups and their symmetric spaces {#sec-hsd-classical-symmetric-spaces}
 
+## Lie groups and representations
+
+::: {.definition #def:real-lie-group title="Real Lie group" defines="real Lie group; groups; group; initial-groups|Groups"}
+
+A @{term:def:real-lie-group} is a @{term:def:group/group} $G$ that is a @{term:def:smooth-manifold/smooth-manifold} over $\RR$ such that the map $(\sigma,\tau)\mapsto\sigma\tau^{-1}$ from $G\times G$ to $G$ is smooth; then multiplication and inversion are smooth [@War11, §3.1].
+:::
+
+::: {.definition #def:complex-representation-of-lie-group title="Complex representation of a real Lie group" defines="complex representation of SL(n,H); complex representation of a real Lie group; complex-representation|complex representation"}
+
+Let $G$ be a @{term:def:real-lie-group}, for instance $\operatorname{SL}(n,\mathbb H)$.
+A @{term:def:complex-representation-of-lie-group/complex-representation} of $G$ is a Lie @{term:def:real-lie-group/group} homomorphism $\rho\colon G\to\operatorname{GL}(V)$ into the general linear @{term:def:group/group} of a finite-dimensional complex vector space $V$ [@FH91, §7.2].
+:::
+
 ## Classical groups {#sec-hsd-groups}
 
 Write $A^*=\overline A^{\mathsf t}$, and set

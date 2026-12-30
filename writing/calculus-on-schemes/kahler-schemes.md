@@ -13,9 +13,9 @@ The @{term:def:scheme-as-lrs/scheme} $X$ and its complexification are as in @con
 ::: {.definition #def:calculus-kahler-structure title="Kähler structures" defines="Kähler structure on an $\mathcal O_X$-module with connection; almost complex Riemannian scheme; kahler-structure|Kähler structure"}
 Let $(X,J,g)$ be an @{term:def:calculus-kahler-structure/almost-complex-riemannian-scheme}, an @{term:def:calculus-module-complex-structure/almost-complex-scheme} with a Riemannian metric $g$ (@def:calculus-metric-module), and let $(E,\nabla^E,J^E)$ be an $\mathcal O_X$-module with @{term:def:calculus-connection} and a complex structure. We say $E$ admits a @{term:def:calculus-kahler-structure/kahler-structure} if
 $$
-\tilde\nabla^E(J^E)=0,\qquad\text{that is,}\qquad\nabla^E\circ J^E=(1\otimes J^E)\circ\nabla^E,
+\tilde\nabla^E(J^E)=0,\qquad\text{that is,}\qquad\nabla^E\circ J^E=(1\otimes J^E)\circ\nabla^E.
 $$
-i.e. $J^E$ is invariant under @{term:def:transport-and-monodromy/parallel-transport}.
+For a smooth vector bundle this is equivalent to invariance of $J^E$ under @{term:def:calculus-connection/parallel-transport}. Indeed $\nabla_{\dot\gamma}(J^Es)=(\tilde\nabla_{\dot\gamma}^EJ^E)s$ along a parallel section $s$, and initial values of $s$ and velocities of $\gamma$ can be prescribed freely.
 :::
 
 ::: {.remark #rmk:calculus-kahler-skew-form title="Kähler structures and skew-symmetric forms"}
@@ -99,4 +99,12 @@ If (2) holds, then $A=0$, so $d\omega=0$ and $N_J=0$; then $J$ is @{term:def:cal
 
 ::: {.remark #rmk:calculus-kahler-scope title="The setting of the equivalence"}
 The proof of @thm:calculus-kahler-equivalences does not use that $g$ is @{term:def:calculus-real-positivity/positive-definite}. For a Kähler manifold, the [equivalence]{.other-sense} of (1), (2) and (3) is [@Huy05, Proposition 4.A.8 and the four conditions after Proposition 4.A.9].
+:::
+
+## Primitive cohomology
+
+::: {.definition #def:primitive-cohomology title="Primitive cohomology" defines="primitive cohomology; primitive-cohomology-of-a-kahler-manifold|primitive cohomology of a Kähler manifold; primitive"}
+Let $X$ be a compact Kähler manifold (@def:calculus-kahler) of complex dimension $n$, and let $L\colon H^k(X,\mathbb R)\to H^{k+2}(X,\mathbb R)$ be the Lefschetz operator, cup product with the class of the Kähler form. For $k\le n$ the @{term:def:primitive-cohomology} is
+$$H^k(X,\mathbb R)_{\mathrm{prim}}=\operatorname{Ker}\qty{L^{n-k+1}\colon H^k(X,\mathbb R)\to H^{2n-k+2}(X,\mathbb R)}$$
+[@Voi07a, §6.2.3]. For a smooth complex @{term:def:projective-variety} with a chosen embedding $j:X\hookrightarrow\PP^N$, one may take the Kähler class to be the hyperplane class $h=c_1(j^*\mathcal O_{\PP^N}(1))$. With this choice, for $n=2$ and $k=2$, @{term:def:primitive-cohomology} is the @{term:def:orthogonal-complement/orthogonal-complement} of $h$ for the intersection form.
 :::

@@ -9,7 +9,7 @@ Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-sc
 $$
 h\in\operatorname{Hom}_{\mathcal O_X}(H\otimes_{\mathcal O_X}\overline H,\mathcal O_X).
 $$
-Here $\overline H$ is the conjugate of @def:calculus-conjugate, for $H$ a complex $\mathcal O_X$-module or an $\mathcal O_{X_{\mathbb C}}$-module. The @{term:def:calculus-hermitian-metric/hermitian} metrics of @def:calculus-hermitian-metric are the pairings of this form on an $\mathcal O_{X_{\mathbb C}}$-module that are linear over $\mathcal O_{X_{\mathbb C}}$ with values in $\mathcal O_{X_{\mathbb C}}$.
+Here $\overline H$ is the conjugate of @def:calculus-conjugate, for $H$ a complex $\mathcal O_X$-module or an $\mathcal O_{X_{\mathbb C}}$-module.
 :::
 
 ::: {.definition #def:calculus-flat-sesquilinear title="Flat sesquilinear pairings" defines="flat sesquilinear pairing; flat"}
@@ -42,7 +42,7 @@ We call the tuple $(E,J^E,h)$ a @{term:def:calculus-hermitian-module/hermitian-o
 :::
 
 ::: {.definition #def:calculus-hermitian-metric title="Hermitian metrics" defines="Hermitian metric on an $\mathcal O_{X_{\mathbb C}}$-module; hermitian-o-x-c-module|Hermitian $\mathcal O_{X_{\mathbb C}}$-module; Hermitian; positive definite; hermitian-metric-on-e|Hermitian metric on $E$"}
-Let $E$ be an $\mathcal O_{X_{\mathbb C}}$-module. A pairing
+Let $E$ be an $\mathcal O_{X_{\mathbb C}}$-module. A @{term:def:calculus-sesquilinear} with values in $\mathcal O_{X_{\mathbb C}}$
 $$
 h\in\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline E,\mathcal O_{X_{\mathbb C}})
 $$
