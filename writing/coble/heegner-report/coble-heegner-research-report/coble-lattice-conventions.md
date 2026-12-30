@@ -340,7 +340,7 @@ Then $T\intersect\Pic(X)$ contains no class of square $-2$.
 Consequently at every member $b$ of the direct one-node construction (@prop:one-node-family), with its Coble @{term:def:endomorphism-monoid/involution} $\widehat\iota_{\Co,b}$, its @{term:def:invariant_coinvariant_lattices/invariant-lattice} $S_{\Co,b}$, its anti-invariant @{term:def:lattice/lattice} $T_{\Co,b}=S_{\Co,b}^{\perp}$ and $A_b=2H_b-\alpha_b$, the @{term:def:lattice/lattice} $T_{\Co,b}\intersect\Pic(\widehat X_b)$ contains no class of square $-2$.
 Equivalently, the @{term:def:period-map/period} of $\widehat X_b$ is @{term:def:orthogonal-complement/orthogonal} to no $(-2)$-vector of $T_{\Co,b}$: the @{term:def:codomain-of-a-map/image} of the direct @{term:def:period-map/period-map} is disjoint from the $(-2)$-Heegner divisor of $T_\Co$.
 
-This is the obstruction to ampleness on the $(-2)$-Heegner divisor [@DK13, §3, paragraph following equation (3.3), arXiv v1]. The same necessary condition occurs for real polarized K3 $1 (see $2).
+This is the obstruction to ampleness on the $(-2)$-Heegner divisor [@DK13, §3, paragraph following equation (3.3), arXiv v1]. The same necessary condition occurs for real polarized K3 @{term:def:period-map/periods} (see [@Nik80, §3.10, discussion preceding Definition 3.10.2]).
 
 :::
 

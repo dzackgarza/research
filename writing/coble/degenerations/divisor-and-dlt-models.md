@@ -129,7 +129,7 @@ consequences of recognizability stated in [@AEGS25, §4.1], using
 from these loci by [@AE23, Theorem 9.3]. Its moduli strata retain
 @{term:def:period-map/period} parameters: [@AE23, Theorem 9.12] describes the polarized ADE
 component triples, and the component and [gluing data]{.other-sense} are recorded separately [@AE23, Remark 9.15].
-The Enriques @{term:def:semitoroidal-compactification} is the normalization of the corresponding $1 (see $2).
+The Enriques @{term:def:semitoroidal-compactification} is the normalization of the corresponding @{term:def:ksba-compactification/ksba-compactification} (see [@AEGS25, Theorem 5.9]).
 
 For nonuniqueness, fix a one-dimensional Baily--Borel @{term:def:hsd-boundary-component}. Its [elliptic]{.other-sense} parameter has uncountably many $j$-values:
 the component is a modular curve, and its map to the $j$-line is

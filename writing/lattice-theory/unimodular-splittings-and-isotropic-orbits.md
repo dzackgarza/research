@@ -190,7 +190,7 @@ not @{term:def:characteristic-vector/characteristic} when $p-q\not\equiv0\pmod 8
 
 $\Orth(\latI_{2,9})$ acts transitively on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vectors of $\latI_{2,9}$.
 
-This is the rank-one case of the extension theorem for $1 (see $2). The numerical hypothesis holds with equality, since $11-|2-9|=4=2(1+1)$. The following argument gives the extension directly.
+This is the rank-one case of the extension theorem for @{term:def:unimodular/unimodular-lattices} (see [@Jam68, Theorem, p. 303]). The numerical hypothesis holds with equality, since $11-|2-9|=4=2(1+1)$. The following argument gives the extension directly.
 
 :::
 

@@ -326,7 +326,7 @@ Let $\overline{\fentwo}$ be the @{term:def:ksba-compactification/ksba-compactifi
 
 At a @{term:def:picard-general-coble} point of $\Delta_2$ in the non-unigonal degree-$2$ model, write $S$ for the smooth @{term:def:coble-surface}, $C$ for its anti-bicanonical curve, and $W$ for the divisorial fixed locus of the degree-$2$ deck transformation. Let $\mu\colon S\to Z$ contract $C$, and let $\bar W=\mu_*W$. For the rational coefficient $0<\eps\ll1$ of [@AEGS25, Def. 2.10], the pair assigned to this @{term:def:period-map/period} by the normalization map $\overline{\fentwo}^{\mcf}\to\overline{\fentwo}$ is $(Z,\eps\bar W)$.
 
-On the smooth surface the corresponding bielliptic map contracts $C$ to a node of a quartic $1 (see $2).
+On the smooth surface the corresponding bielliptic map contracts $C$ to a node of a quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} (see [@DK13, §8, p. 522; @DK25, §9.6, discussion following Theorem 9.6.1]).
 
 :::
 
