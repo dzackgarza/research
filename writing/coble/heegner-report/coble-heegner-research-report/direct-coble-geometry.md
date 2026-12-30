@@ -193,7 +193,7 @@ The automorphism assertion follows from @prop:second-involution-fibre, and the f
 
 ::: {.proposition #prop:second-involution-fibre title="Uniqueness of the one-node auxiliary involution and contraction"}
 
-Let $Y=(X\xrightarrow q S,\iota,h_S)$ be a complex object of $\mathcal K_2^{\mathrm{an}}$ with @{term:def:period-map/period} in $O$. Let $T(Y)$ be the set of pairs $(j,c)$ making $Y$ a one-node invariant $(4,4)$ tuple, with contraction @{term:def:codomain-of-a-map/targets} identified by their unique compatible @{term:def:isomorphism-of-objects/isomorphisms}. Write $h=q^*h_S$ and $\alpha=[\Fix(\iota)]$. Then:
+Let $Y=(X\xrightarrow q S,\iota,h_S)$ be a complex object of $\mathcal K_2^{\mathrm{an}}$ with @{term:def:period-map/period} in $O$ of @thm:B24. Let $T(Y)$ be the set of pairs $(j,c)$ making $Y$ a one-node invariant $(4,4)$ tuple, with contraction @{term:def:codomain-of-a-map/targets} identified by their unique compatible @{term:def:isomorphism-of-objects/isomorphisms}. Write $h=q^*h_S$ and $\alpha=[\Fix(\iota)]$. Then:
 
 1. Every $\sigma=(\sigma_S,\sigma_X)\in\Aut(Y)$ induces a unique automorphism $\sigma^\sharp$ of the contraction @{term:def:codomain-of-a-map/target} with $c\sigma_X=\sigma^\sharp c$. The formula
 $$
@@ -206,8 +206,6 @@ $$
 \abs{T(Y)}=[\Aut(Y):\im(\Aut(b)\to\Aut(Y))]=1.
 $$
 4. For the one-node invariant $(4,4)$ enhancements defining $T(Y)$, the cover @{term:def:endomorphism-monoid/involution} and the labels $h,\alpha$ determine the auxiliary @{term:def:endomorphism-monoid/involution} cohomologically.
-
-5. This notation is not the set of all enrichments of $Y$ admitted by @def:resolved-coble-cover-tuple: it is the set of those one-node invariant $(4,4)$ enhancements whose labelled type is the presented one. @thm:presentation-fails-on-complex-points supplies a valid enhancement with a different $j$-quotient, so that wider set is strictly larger than $T(Y)$ and cannot be used as if it counted all possible enrichments.
 :::
 
 ::: {.proof}
@@ -216,7 +214,9 @@ $$
 H^0(X,L^m)=H^0(X^\sharp,\mathfrak a^m),\qquad
 X^\sharp=\Proj_{\bC}\bigoplus_{m\ge0}H^0(X,L^m).
 $$
-An @{term:def:isomorphism-of-objects/isomorphism} $\sigma_X^*L\simeq L$ induces a graded automorphism of this section ring and hence $\sigma^\sharp$. Changing that @{term:def:isomorphism-of-objects/isomorphism} by a scalar rescales @{term:def:degree-of-finite-morphism/degree} $m$ by its $m$-th power and acts trivially on $\Proj$. The construction is therefore independent of that choice, @{term:def:commutative-diagram/commutes} with composition and satisfies $c\sigma_X=\sigma^\sharp c$. Conjugation transports both @{term:def:endomorphism-monoid/involutions}, their fixed divisors and the @{term:def:ample-line-bundle} @{term:def:pullback-of-divisor/pullback} relation, giving the action. Nonemptiness and transitivity in (2) follow from the geometric @{term:def:replete-subcategory/essential-image} and the injectivity on @{term:def:isomorphism-of-objects/isomorphism} classes in @thm:direct-projective-essential-image(1)--(2).
+An @{term:def:isomorphism-of-objects/isomorphism} $\sigma_X^*L\simeq L$ induces a graded automorphism of this section ring and hence $\sigma^\sharp$. Changing that @{term:def:isomorphism-of-objects/isomorphism} by a scalar rescales @{term:def:degree-of-finite-morphism/degree} $m$ by its $m$-th power and acts trivially on $\Proj$. The construction is therefore independent of that choice, @{term:def:commutative-diagram/commutes} with composition and satisfies $c\sigma_X=\sigma^\sharp c$. Conjugation transports both @{term:def:endomorphism-monoid/involutions}, their fixed divisors and the @{term:def:ample-line-bundle} @{term:def:pullback-of-divisor/pullback} relation, giving the action.
+
+For (2), @thm:B24 supplies a marked tuple at the given @{term:def:period-map/period}. Its underlying polarized cover is isomorphic to $Y$ by @thm:coble-degree-two-torelli, so $T(Y)$ is nonempty. Any two such tuples have @{term:def:period-map/periods} in the same $\Gamma_{\Co,2}$-orbit. By @thm:B25 and @thm:gamma-co-is-the-stack-monodromy the element relating the @{term:def:period-map/periods} lifts to an ambient isometry preserving the four labels. Change one marking by that isometry. The two marked tuples now have the same @{term:def:period-map/period} and the same @{term:def:ample-line-bundle/ample-class} $2h-\alpha$, so @lem:chamber-from-marked-period identifies them. On the common underlying object this is an automorphism carrying one enhancement to the other.
 
 Use the integral model of @thm:reflected-pair-integral-gluing. Its @{term:def:invariant_coinvariant_lattices/invariant-lattice} and labels are
 $$
@@ -231,6 +231,8 @@ Here $xy=x(1-x)\le0$ for $x\in\ZZ$, and $r^2\le0$ with equality only at $r=0$. H
 
 The action of $\sigma\in\Aut(Y)$ on $H^2(X,\ZZ)$ has precisely these properties: it @{term:def:group-orbit/preserves} the cover @{term:def:endomorphism-monoid/involution}, $h$, and the intrinsic ramification class $\alpha$. Therefore $\sigma_Xj\sigma_X^{-1}$ and $j$ have the same cohomological action. K3 automorphisms act faithfully on $H^2$ [@Huy16, Chapter 15, Proposition 2.1], so $\sigma_Xj\sigma_X^{-1}=j$. Part (1) supplies the compatible automorphism of the contraction. The @{term:def:group-orbit/stabilizer} of $(j,c)$ is therefore all of $\Aut(Y)$, which proves (3) and (4).
 :::
+
+Here $T(Y)$ counts only the presented one-node enhancements. In the larger groupoid of @def:resolved-coble-cover-tuple there can be a second enhancement of the same $Y$ with a different quotient, as in @thm:presentation-fails-on-complex-points.
 
 ::: {.corollary #cor:direct-classical-coverage-fails title="The classical periods omitted by the one-node presentation"}
 
@@ -506,7 +508,7 @@ $$Z_k:=X^\sharp/\langle k\rangle\simeq\Spec_Q\qty{\OO_Q\oplus\OO_Q(-1,-2)},$$
 where the associated section is $\ell=u+y^2+u^2+y^4+u^2y^4$, whose zero locus is smooth. Consequently $K_{Z_k}=\pi^*\OO_Q(-1,0)$ for $\pi:Z_k\to Q$, and
 $$K_{Z_k}^2=0.$$
 4. *No presentation exists, on any nonempty fppf cover either.* Every presented del Pezzo quotient is $\PP^1\times\PP^1$, with $K_Y=-B/2$ and $K_Y^2=8$. An @{term:def:isomorphism-of-objects/isomorphism} of [complete]{.other-sense} tuples would identify this quotient @{term:def:canonical-bundle/canonical} square, hence $(Y,k,c)$ cannot be isomorphic to any presented tuple. The obstruction persists after every nonempty fppf @{term:def:base-scheme/base-change}, since its computation @{term:def:relative-evaluation/commutes} with @{term:def:base-scheme/base-change}.
-5. *Essential surjectivity is therefore false already on complex points.* By (2)--(4), $\mathcal P\to\mathfrak F_{\mathrm{all}}$ is not essentially surjective. @thm:larger-fppf-comparison identifies its @{term:def:codomain-of-a-map/image} on the presented locus with the [canonical]{.other-sense} clopen component, but this can never be an atlas of $\mathfrak F_{\mathrm{all}}$. This does not contradict @thm:B24 or @prop:second-involution-fibre: $T(Y)$ there denotes only the presented one-node enhancement, not every enhancement admitted by @def:resolved-coble-cover-tuple, and the marked transfer chooses or compares presented objects rather than arbitrary enrichments.
+5. *Essential surjectivity is therefore false already on complex points.* By (2)--(4), $\mathcal P\to\mathfrak F_{\mathrm{all}}$ is not essentially surjective.
 
 :::
 
@@ -533,8 +535,10 @@ and $\OO_Q(-1,0)$ has zero self-intersection, hence $K_{Z_k}^2=0$.
 *4. Why that is a counterexample.* In the presented model the del Pezzo quotient is $\PP^1\times\PP^1$, with $K_Y=-B/2$ a degree-eight del Pezzo, hence $K_Y^2=8$. Complete-tuple @{term:def:isomorphism-of-objects/isomorphisms} preserve $X^\sharp$, $c$ and the retained @{term:def:endomorphism-monoid/involution}, so they induce @{term:def:isomorphism-of-objects/isomorphisms} of the quotient by that @{term:def:endomorphism-monoid/involution} and preserve $K^2$; here $0\ne8$. The fourth power in the algebra and the normalization computations above are unchanged by any @{term:def:base-scheme/base-change}, so no fppf cover repairs it.
  Over one and the same underlying polarized cover $Y$ there are therefore at least two nonisomorphic [complete]{.other-sense} enhancements -- the presented del Pezzo enhancement and this $k$-enhancement -- with different retained-involution quotients. So the full @{term:def:base-scheme/fibre} $F^{-1}(Y)$ is not necessarily connected, [even]{.other-sense} before one uses nonisomorphism to fail essential surjectivity.
 
-*5. Scope.* The accepted transfer produces a presented tuple and its descent but does not assert every enhancement carries it; @thm:B24 reconstructs the labelled one-node presentation on the @{term:def:period-map/period} open $O$, not arbitrary tuples with a second @{term:def:endomorphism-monoid/involution}. $T(Y)$ of @prop:second-involution-fibre is consequently that presented enhancement, while $(Y,k,c)$ is an additional enrichment admitted by @def:resolved-coble-cover-tuple without entering the presented @{term:def:codomain-of-a-map/image}.
+*5.* The two enhancements in (4) have nonisomorphic quotients by the second @{term:def:endomorphism-monoid/involution}. An @{term:def:isomorphism-of-objects/isomorphism} of tuples would descend to an @{term:def:isomorphism-of-objects/isomorphism} of those quotients. Thus the additional enhancement is outside the @{term:def:replete-subcategory/essential-image}.
 :::
+
+The clopen component described by @thm:larger-fppf-comparison is the presented locus. The reconstruction in @thm:B24 and uniqueness in @prop:second-involution-fibre concern that locus. The additional enhancement therefore prevents the presentation from being an atlas for $\mathfrak F_{\mathrm{all}}$.
 
 ::: {.remark #rmk:direct-coverage-scope title="The direct image and relative comparisons"}
 

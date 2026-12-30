@@ -148,7 +148,12 @@ Let $L_0=I_{1,10}$ denote the same underlying @{term:def:group/group} with half 
 $$
 \mathcal B=\{\gamma([a/2]):a\in K,\ a^2_{L_0}=-2\}\subset A_T.
 $$
-Then $\mathcal B$ consists of exactly $121$ distinct classes of value $q_T=1$, among the $496$ classes at that value. The fine analytic space of fully marked one-node cover tuples is exactly
+The two unions below describe the excluded hyperplanes.
+
+1. No marked one-node @{term:def:period-map/period} lies on $t^\perp$ for $t\in T$ with $t^2=-2$.
+2. The additional excluded hyperplanes are exactly $v^\perp$ for $v\in T$ with $v^2=-4$ and $[v/2]\in\mathcal B$. The set $\mathcal B$ consists of exactly $121$ distinct classes of value $q_T=1$, among the $496$ classes at that value.
+
+The fine analytic space of fully marked one-node cover tuples is exactly
 $$
 O=D\setminus\qty{
 \bigcup_{\substack{t\in T\\t^2=-2}}t^\perp
@@ -156,9 +161,7 @@ O=D\setminus\qty{
 \bigcup_{\substack{v\in T\\v^2=-4\\[v/2]\in\mathcal B}}v^\perp
 }.
 $$
-Every class in $\mathcal B$ has a vector $v$ occurring in the second union. This arrangement is nonempty and locally finite, and $O$ is connected and dense. The unmarked @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} is $O/\Gamma_{\mathrm{lab}}$, with the chamber-free positive-component @{term:def:group/group} of @thm:B25. A quotient presentation of the unmarked stack must retain the @{term:def:kernel-cokernel} of the ambient label action, rather than replacing that ambient @{term:def:group/group} by its @{term:def:codomain-of-a-map/image} on $T$ without checking inertia.
-
-The [comparison]{.other-sense} with the intrinsic degree-two Coble functor identifies its @{term:def:codomain-of-a-map/image} on complex geometric points (@thm:direct-projective-essential-image) and recovers the one-node auxiliary data and automorphisms (@prop:second-involution-fibre). The family [comparison]{.other-sense} is @thm:unmarked-essential-image-and-two-fibres under its marking-cover hypotheses. The contracted-pair and broader ADE [comparisons]{.other-sense} are @prob:cover-singular-equivalence and @prob:B21.
+Every class in $\mathcal B$ has a vector $v$ occurring in the second union. This arrangement is nonempty and locally finite, and $O$ is connected and dense. The unmarked @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} is $O/\Gamma_{\mathrm{lab}}$, where $\Gamma_{\mathrm{lab}}$ is the restriction to $T$ of the isometries of $L$ preserving the four labels and $D$. A quotient presentation of the unmarked stack must retain the @{term:def:kernel-cokernel} of the ambient label action, rather than replacing that ambient @{term:def:group/group} by its @{term:def:codomain-of-a-map/image} on $T$ without checking inertia.
 :::
 
 ::: {.proof}
@@ -200,7 +203,7 @@ classes of value one. Each has a representative $v\in I_{2,9}$ of @{term:not:lat
 
 The finite set of $s$ above bounds $t^2$ to $-1$ or $-2$. The corresponding hyperplanes are locally finite: at a @{term:def:period-map/period} in a compact subset, an @{term:def:orthogonal-complement/orthogonal} vector of either fixed negative @{term:not:lattice-basic-invariants} lies in a uniformly bounded subset for any auxiliary @{term:def:euclidean-structure/euclidean} [norm]{.other-sense}, and $T^\vee$ is discrete. The complement of a locally finite union of complex hypersurfaces in the connected complex manifold $D$ is connected and dense; a @{term:def:path-connectedness} can be perturbed locally to avoid real-codimension-two hypersurfaces. Thus $O$ is connected.
 
-**Geometric reconstruction on the whole complement.** On each marked $A$-ample @{term:def:k3-surface/k3-surface} over $O$, both fixed integral @{term:def:endomorphism-monoid/involutions} are Hodge isometries preserving $A$. Strong Torelli realizes them by unique automorphisms. They commute because their cohomological actions commute and the action of K3 automorphisms on $H^2$ is @{term:def:permutation-representation/faithful}. They act in the fine local families by the finite-group marked-moduli theorem [@AEH24, Theorem 5.5(1)] used in @thm:B25.
+**Geometric reconstruction on the whole complement.** On each marked $A$-ample @{term:def:k3-surface/k3-surface} over $O$, both fixed integral @{term:def:endomorphism-monoid/involutions} are Hodge isometries preserving $A$. Strong Torelli realizes them by unique automorphisms. They commute because their cohomological actions commute and the action of K3 automorphisms on $H^2$ is @{term:def:permutation-representation/faithful}. They act in the fine local families by the finite-group marked-moduli theorem [@AEH24, Theorem 5.5(1)].
 
 The fixed loci of each @{term:def:endomorphism-monoid/involution} in these smooth local families are smooth and proper over the @{term:def:base-scheme/base}: in @{term:def:characteristic-of-field/characteristic} zero a finite-order action is locally linearizable, and the fixed tangent space is the invariant direct summand. Hence their curve classes are locally constant in the full marking. The fixed-locus formula @prop:nikulin-fixed-locus says that $I_\Co$ has one rational fixed curve and $I_{\mathrm{dP}}$ has one genus-eight fixed curve. Since $O$ is connected and contains an actual one-node member, their classes everywhere are respectively $\alpha$ and $A$, as on that member.
 
@@ -214,6 +217,8 @@ Finally $I_\Co$ induces an @{term:def:endomorphism-monoid/involution} $\tau$ of 
 
 Every @{term:def:period-map/period} of $O$ is therefore realized, and every member has $A$ @{term:def:ample-line-bundle} and hence belongs to $O$. Marked Torelli makes the reconstruction unique as a fully marked tuple, and the local @{term:def:hsd-period-domain/period} charts identify the fine marked space with $O$. Forgetting markings gives the asserted @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} and retains, on the stack, the actual label-action inertia.
 :::
+
+The marked-family argument for monodromy is given in @thm:B25. The [comparison]{.other-sense} with the intrinsic degree-two Coble functor identifies its @{term:def:codomain-of-a-map/image} on complex geometric points (@thm:direct-projective-essential-image) and recovers the one-node auxiliary data and automorphisms (@prop:second-involution-fibre). The family [comparison]{.other-sense} is @thm:unmarked-essential-image-and-two-fibres under its marking-cover hypotheses. The contracted-pair and broader ADE [comparisons]{.other-sense} are @prob:cover-singular-equivalence and @prob:B21.
 
 ::: {.lemma #lem:chamber-from-marked-period title="The chamber is a function of the marked period"}
 
@@ -330,13 +335,15 @@ Every one-node cover tuple has the automorphisms
 $$
 \{\id,I_\Co,I_{\mathrm{dP}},I_\Co I_{\mathrm{dP}}\}\cong(\ZZ/2)^2.
 $$
-Its deck element $I_\Co$ acts by $-\id_T$ on the universal anti-invariant integral local system. The @{term:def:transport-and-monodromy/monodromy-representation} therefore contains that sign. The full @{term:def:codomain-of-a-map/image} is $\Gamma_{\mathrm{lab}}$ by the marked-family argument in @thm:B25.
+Its deck element $I_\Co$ acts by $-\id_T$ on the universal anti-invariant integral local system. The @{term:def:transport-and-monodromy/monodromy-representation} therefore contains that sign.
 :::
 
 ::: {.proof}
 
-The two @{term:def:endomorphism-monoid/involutions} are the commuting automorphisms of @prop:tuple-of-the-construction. They preserve the class, the exceptional curve, the prescribed contraction, and each other's labels. Their distinct cohomological actions make the four displayed automorphisms distinct. By the definition of the anti-invariant @{term:def:lattice/lattice}, $I_\Co$ restricts to $-\id_T$. A local system on the analytic stack assigns an automorphism of its @{term:def:base-scheme/fibre} to each isotropy arrow, so this action is in its fundamental-group monodromy. The full-image statement is @thm:B25.
+The two @{term:def:endomorphism-monoid/involutions} are the commuting automorphisms of @prop:tuple-of-the-construction. They preserve the class, the exceptional curve, the prescribed contraction, and each other's labels. Their distinct cohomological actions make the four displayed automorphisms distinct. By the definition of the anti-invariant @{term:def:lattice/lattice}, $I_\Co$ restricts to $-\id_T$. A local system on the analytic stack assigns an automorphism of its @{term:def:base-scheme/fibre} to each isotropy arrow, so this action is in its fundamental-group monodromy.
 :::
+
+The marked-family argument of @thm:B25 determines the full @{term:def:codomain-of-a-map/image} $\Gamma_{\mathrm{lab}}$.
 
 ::: {.remark #rmk:the-dichotomy-of-prob-b25-is-the-coarse-versus-stacky-distinction-and-both-branches-are-compute title="Integral and projective monodromy have different coefficient objects"}
 
