@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import json
 import os
+import shlex
 import shutil
 import subprocess
 from pathlib import Path
@@ -29,6 +31,7 @@ def book(tmp_path):
     (project / "_quarto.yml").write_text(config + """
 book:
   title: Lint fixture
+  site-url: https://example.test/book/
   chapters:
     - index.md
     - category-theory/index.md
@@ -73,6 +76,7 @@ custom-numbered-blocks:
     (pandoc / "bib/references.bib").touch()
     (pandoc / "templates/css/mathjax-macros.html").touch()
     env = dict(os.environ, HOME=str(home), PANDOC_DIR=str(pandoc))
+    env.setdefault("QUARTO", "quarto" if shutil.which("quarto") else "uvx --from quarto-cli quarto")
     env["UV_CACHE_DIR"] = subprocess.check_output(["uv", "cache", "dir"], text=True).strip()
 
     site = project / "_site"
@@ -132,20 +136,42 @@ def test_one_page_render_failure_keeps_site_and_cleans_scratch(book):
 
 def test_full_render_still_runs_publication_hooks(book):
     project, env = book
-    (project / "._htmlbook_xref.json").write_text("{}")
+    (project / "category-theory/index.md").write_text(
+        '# Chapter\n\n::: {.theorem #thm:sample title="Sample"}\nStatement.\n:::\n'
+    )
+    (project / "coble/index.md").write_text(
+        '# Other chapter\n\n::: {.proof proves="thm:sample"}\nSee [@TestBook, Theorem 1].\n:::\n'
+    )
+    (Path(env["HOME"]) / ".pandoc/bib/references.bib").write_text(
+        "@book{TestBook, title={A Test Book}, author={Smith, Jane}, year={2020}}\n"
+    )
+    (project / "._htmlbook_xref.json").write_text(json.dumps({
+        "thm:sample": {"file": "category-theory/index", "src": "category-theory/index.md",
+                       "reflabel": "Theorem", "refnumber": "1"}
+    }))
     subprocess.run(
         ["just", "--justfile", str(REPO / "justfile"), "--working-directory",
          str(project.parent.parent), "docs-assets"],
         env=env, check=True, timeout=60,
     )
     result = subprocess.run(
-        ["uvx", "--from", "quarto-cli", "quarto", "render", "--to", "html"],
+        [*shlex.split(env["QUARTO"]), "render", "--to", "html"],
         cwd=project, env=env, capture_output=True, text=True, timeout=180, check=False,
     )
     assert result.returncode == 0, result.stdout + result.stderr
     site = project / "_site"
     assert (site / "category-theory/category-graph.dot").read_text() == "digraph {}"
     assert (site / "dependency-graph/dependency-graph.json").is_file()
+    assert 'data-proves="thm:sample"' in (site / "coble/index.html").read_text()
+    records = (site / "dependency-graph/book.lit.jsonl").read_text().splitlines()
+    annotation, = [json.loads(line) for line in records]
+    assert annotation["id"] == "thm:sample"
+    assert annotation["subject"][0]["uri"].endswith("/category-theory/index.html")
+    evidence, = annotation["extensions"].values()
+    assert evidence["proof"] and not evidence["statement"]
+    assert evidence["occurrences"][0]["work"] == "TestBook"
+    findings = json.loads((site / "dependency-graph/source-findings.json").read_text())
+    assert not any("missing rendered citation" in str(row) for row in findings)
 
 
 def test_full_gate_checks_balanced_parens_in_url(book, monkeypatch, capsys):

@@ -186,7 +186,8 @@ docs-render-page FILE: docs-assets
     mkdir -p .tmp
     out=$(mktemp -d .tmp/docs-lint.XXXXXXXX)
     trap 'rm -rf -- "$out"' EXIT
-    DOCS_LINT=1 uvx --from quarto-cli quarto render "{{FILE}}" --to html --output-dir "$out"
+    read -r -a quarto_cmd <<< "${QUARTO:-uvx --from quarto-cli quarto}"
+    DOCS_LINT=1 "${quarto_cmd[@]}" render {{quote(FILE)}} --to html --output-dir "$out"
 
 [doc("Rename a docs cross-reference/anchor slug everywhere, then prove every reference still resolves. Rewrites {#slug} anchors, @slug crossrefs, and ](…#slug) link fragments in one hyphen-boundary-safe pass (a longer slug is never partially hit) and runs the docs gate. e.g. `just docs-rename-ref def-old-name def-new-name`")]
 [private]
