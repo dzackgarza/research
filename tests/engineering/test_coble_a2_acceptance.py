@@ -36,9 +36,11 @@ import itertools
 import re
 from pathlib import Path
 
+from book_pages import page_text
+
 ROOT = Path(__file__).resolve().parents[2]
-PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md"
-LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
+LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices"
 CONVENTIONS = ROOT / "writing/coble/reference-tables/lattice-and-diagram-conventions.md"
 
 
@@ -60,9 +62,6 @@ def _nums(text: str) -> list[int]:
     return [int(t.replace("\\,", "").replace(",", "")) for t in re.findall(r"\d[\d\\,]*", text)]
 
 
-# ---------------------------------------------------------------------------
-# A1: the counted objects, from the discriminant module itself.
-# ---------------------------------------------------------------------------
 
 def test_a1_counted_objects_of_the_discriminant_module():
     """B = I_{2,9}, T_Co = B(2), A = B/2B, q([x/2]) = (x,x)_B/2.
@@ -95,30 +94,28 @@ def test_a1_counted_objects_of_the_discriminant_module():
     c = isotropic[0]
     through = sum(1 for plane in planes if c in plane)
     assert through == 135, through
-    # the decorated count the page uses: eight stars over each isotropic plane
     assert 8 * len(planes) == 189720
-    assert 3 * len(planes) == 71145  # flags over undecorated planes, for contrast
+    assert 3 * len(planes) == 71145
 
 
 def test_a1_fibre_identity_and_the_plane_cusps():
     """The four orders the page divides, and the identities that reconcile them."""
-    order_q = 46998591897600  # |Orth(q_{T_Co})|
-    stab_plane = 1981808640  # |Stab_{Orth(q)}(J)|
-    image_s = 247726080  # |rho(Stab_{Orth(B)}(P))|
+    order_q = 46998591897600
+    stab_plane = 1981808640
+    image_s = 247726080
     assert order_q // stab_plane == 23715
     assert order_q // image_s == 189720
     assert stab_plane // image_s == 8
-    assert 30240 * 2 ** 13 == image_s  # thm:coble-plane-stabilizer-image(3)
+    assert 30240 * 2 ** 13 == image_s
     assert 8 * 23715 == 189720
-    # 1-cusps: full group 1, stable 189 720, Gamma_{Co,2} 7 (the row's)
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     assert "has one $1$-cusp" in page and "189\\,720$ $1$-cusps" in page
     assert "seven $1$-cusps" in page
 
 
 def test_a1_the_plane_rows_report_the_two_kernel_groups():
     """The paragraph that identifies the row's groups names both and their count."""
-    text = PAGE.read_text()
+    text = page_text(PAGE)
     para = next(p for p in text.split("\n\n") if p.startswith("*The two plane rows.*"))
     assert "isotropic_orbit_representatives(2)" in para
     assert "Tco.stable_orthogonal_group()" in para and "Tco.O_plus()" in para
@@ -142,14 +139,11 @@ def test_a1_the_plane_rows_record_is_archived():
     assert rec.count("189720") >= 2
     assert "4013.4" in rec and "1821.2" in rec
     assert "double-coset count" in rec
-    para = next(p for p in PAGE.read_text().split("\n\n") if p.startswith("*The two plane rows.*"))
+    para = next(p for p in page_text(PAGE).split("\n\n") if p.startswith("*The two plane rows.*"))
     assert "coble_kernel_plane_rows-issue390-run-record.txt" in para
     assert "4013.4" in para and "1821.2" in para
 
 
-# ---------------------------------------------------------------------------
-# A2: the group bookkeeping the issue fixes.
-# ---------------------------------------------------------------------------
 
 def test_a2_every_gamma_co_equality_is_named_with_its_base():
     """The equality Gamma_Co = Otilde^+(T_Co) holds on the labelled base and is proved there;
@@ -160,7 +154,6 @@ def test_a2_every_gamma_co_equality_is_named_with_its_base():
         text = path.read_text(errors="replace")
         if not re.search(r"\\Gamma_\\Co\s*=\s*\\widetilde\\Orth", text):
             continue
-        # allow the display inside the theorem div or the conjecture div, and lines naming them
         inside = False
         for lineno, line in enumerate(text.splitlines(), 1):
             if re.search(r"#(conj:gamma-co-stable|thm:gamma-co-is-stable)", line):
@@ -171,46 +164,32 @@ def test_a2_every_gamma_co_equality_is_named_with_its_base():
                 if ("conj:gamma-co-stable" in line or "thm:gamma-co-is-stable" in line
                         or "gamma-co-status" in line or inside):
                     continue
-                # An occurrence that is the CONDITION of an equivalence is not an assertion of
-                # the equality: "Ext(Gamma) = Ext(Otilde) holds exactly when Gamma = Otilde"
-                # states the equivalence, not the equality.
                 if re.search(r"exactly when|holds if and only if|if and only if", line):
                     continue
                 offenders.append(f"{path.relative_to(ROOT)}:{lineno}")
     assert offenders == [], offenders
-    # the equality is proved on the labelled base, and the page says so
-    lattices = LATTICES.read_text()
+    lattices = page_text(LATTICES)
     assert "#thm:gamma-co-is-stable" in lattices
     assert "\\Gamma_\\Co=\\widetilde\\Orth^+(T_\\Co)" in lattices
-    # no inclusion between Gamma_{Co,2} and Gamma_Co is asserted
-    assert "no inclusion between it and $\\Gamma_\\Co$ is asserted" in PAGE.read_text()
+    assert "no inclusion between it and $\\Gamma_\\Co$ is asserted" in page_text(PAGE)
 
 
 def test_a2_the_four_groups_are_named_with_their_rows():
-    text = PAGE.read_text()
-    # F^un_Co is the Orth(T_Co) row; F_{Co,2} the Gamma_{Co,2} row; F_Co the stable row
+    text = page_text(PAGE)
     assert "F^{\\mathrm{un}}_\\Co = \\bD(T_\\Co)/\\Orth(T_\\Co)" in text
     assert "$189\\,720$ is the number of $1$-cusps of $\\fco$" in text
     for key in ("def:gamma-co-groups", "rmk:gamma-co-status", "conj:gamma-co-stable"):
         assert key in text, key
 
 
-# ---------------------------------------------------------------------------
-# A3: the subgroup and fibre hypotheses, connected to the two rows.
-# ---------------------------------------------------------------------------
 
 def test_a3_subgroup_hypothesis_is_the_row_s_group():
-    text = parens_normalised(PAGE.read_text())
+    text = parens_normalised(page_text(PAGE))
     section = text[text.index("{#sec-plane-flag-rows}"):]
-    # the subgroup hypothesis: rho^{-1}(P) = Gamma^{cong}_{Co,2} = R_{gent}, the entry point's
-    # group.  The row builds this arithmetic group; the monodromy group Gamma_{Co,2} is related
-    # to it by the containment of thm:coble-monodromy-versus-enriques(4) and by
-    # qst:coble-monodromy-equality, never by an unconditional equality, which item (3) refutes.
     assert "\\rho_{T_\\Co}^{-1}\\pqty{\\Stab_{\\Orth(q_{T_\\Co})}\\bigl(A_{U(2)}\\bigr)} = \\rho_{T_\\Co}^{-1}(P) = \\Gamma^{\\mathrm{cong}}_{\\Co,2} = R_{\\gent}" in text
     assert "discriminant_point_stabilizer(point)" in section
     assert "\\Gamma_{\\Co,2} = R_{\\gent}\\intersect\\Orth^+(T_\\Co)" in section
     assert "@qst:coble-monodromy-equality" in section
-    # the fibre hypothesis: [F:S] = 8, the index the plane count is built from
     assert "[F:S] = 8" in section or "[F:S]=8" in section or "index is $8$" in section
 
 
@@ -222,7 +201,7 @@ def test_a3_no_unconditional_identity_of_the_monodromy_and_arithmetic_groups():
     group; the one place the string may occur is inside the conditional of
     qst:coble-monodromy-equality, which names R_{gent} cap O^+, not R_{gent}.
     """
-    text = PAGE.read_text()
+    text = page_text(PAGE)
     unconditional = re.compile(r"\\Gamma_\{\\Co,2\}\s*=\s*R_\{\\gent\}(?!\\intersect)")
     hits = [f"{n}: {line.strip()[:120]}"
             for n, line in enumerate(text.splitlines(), 1)
@@ -239,10 +218,10 @@ def test_a3_no_integral_orbit_count_from_a_finite_containment():
     three-element set, and the class-orbit reduction, whose integral step is
     thm:cusp-lifting(1), (4).  Both must be present with their integral support.
     """
-    text = PAGE.read_text()
+    text = page_text(PAGE)
     section = text[text.index("{#sec-plane-flag-rows}"):]
-    assert "GL(J_0)\\cong S_3" in section  # the finite part
-    assert "@thm:cusp-lifting(1), (4)" in section  # the integral step that licenses it
+    assert "GL(J_0)\\cong S_3" in section
+    assert "@thm:cusp-lifting(1), (4)" in section
     assert "proves the existence of its subgroup transporter" in section
 
 
@@ -254,7 +233,7 @@ def test_a3_the_fibre_hypothesis_is_the_row_s_double_coset_count():
     ``Orth(T_Co)``-class of planes.  The page must display that quotient and its
     value, or the two hypotheses are not connected to the row.
     """
-    text = parens_normalised(PAGE.read_text())
+    text = parens_normalised(page_text(PAGE))
     section = text[text.index("{#sec-plane-flag-rows}"):]
     assert "\\frac{\\abs{\\rho(\\Orth(T_\\Co))}}{\\abs{\\rho\\pqty{\\Stab_{\\Orth(B)}(P)}}}" in section
     assert "\\frac{46\\,998\\,591\\,897\\,600}{247\\,726\\,080} = 189\\,720 = 8\\cdot 23\\,715" in section
@@ -262,9 +241,6 @@ def test_a3_the_fibre_hypothesis_is_the_row_s_double_coset_count():
     assert "with $F = \\Stab_{\\Orth(q)}(J)$ and $S = \\rho\\pqty{\\Stab_{\\Orth(B)}(P)}$ of @thm:plane-fibre(1)" in section
 
 
-# ---------------------------------------------------------------------------
-# A4: no stale "uncomputed plane row" survives.
-# ---------------------------------------------------------------------------
 
 def test_a4_no_plane_row_is_described_as_uncomputed():
     pattern = re.compile(
@@ -279,9 +255,6 @@ def test_a4_no_plane_row_is_described_as_uncomputed():
     assert hits == [], hits
 
 
-# ---------------------------------------------------------------------------
-# A5: endpoint incidence versus flag-orbit multiplicity.
-# ---------------------------------------------------------------------------
 
 def _gamma_co_2_edges_from_log() -> dict[tuple[str, str], int]:
     edges = {}
@@ -295,7 +268,7 @@ def _gamma_co_2_edges_from_log() -> dict[tuple[str, str], int]:
 
 def _prose_edge_table() -> dict[tuple[str, str], int]:
     table = {}
-    for line in PAGE.read_text().splitlines():
+    for line in page_text(PAGE).splitlines():
         for m in re.finditer(r"\$(L_?\d)<(P_?\d)\$\s*\|\s*\$(\d+)\$", line):
             table[(m.group(1).replace("_", ""), m.group(2).replace("_", ""))] = int(m.group(3))
     return table
@@ -330,7 +303,6 @@ def test_a5_the_two_number_sets_are_the_parameter_and_the_measure():
     sizes = _nums(re.search(r"star-decorated flag orbits: 13 \[(.*?)\]", run).group(1))
     assert len(sizes) == 13 and sum(sizes) == 569160
     assert sorted(table.values()) == sorted(sizes)
-    # the general inequality, on the smallest input that decides it
     j0 = [1, 2, 3]
     ident = lambda x: x
     trans = lambda x: x if x == 3 else {1: 2, 2: 1}[x]
@@ -354,9 +326,9 @@ def test_a5_the_two_number_sets_are_the_parameter_and_the_measure():
             seen |= orbit(p, group)
         return out
     s2, s3 = [ident, trans], [ident, trans, cyc]
-    assert orbits([ident]) == 3  # H_0 trivial: three flag orbits over one edge
-    assert orbits(s2) == 2  # H_0 = S_2: the two-element summand
-    assert orbits(s3) == 1  # H_0 = H = S_3: equality, one flag orbit and one edge
+    assert orbits([ident]) == 3
+    assert orbits(s2) == 2
+    assert orbits(s3) == 1
 
 
 def test_a5_the_seven_and_thirteen_are_reproduced_from_the_module():
@@ -376,17 +348,13 @@ def test_a5_the_seven_and_thirteen_are_reproduced_from_the_module():
     assert "151200" in run and "2160" in run
 
 
-# ---------------------------------------------------------------------------
-# A6: the proved stable flag theorem, and the kernel computation kept apart.
-# ---------------------------------------------------------------------------
 
 def test_a6_stable_flag_count_is_a_page_proof():
-    text = PAGE.read_text()
+    text = page_text(PAGE)
     cor = text[text.index("#cor:coble-flag-counts-per-group"):]
     cor = cor[: cor.index(":::")]
     assert "3\\cdot 23\\,715\\cdot 8 = 569\\,160" in cor
     assert "for the stable group it is both the flag count and the edge count" in cor
-    # the kernel incidence is a theorem-derived count, not a returned row
     eight = text[text.index("#cor:coble-eight-standard-line-counts"):]
     eight = eight[: eight.index("::: {.proposition")]
     assert "569\\,160" in eight and "189\\,720" in eight and "527" in eight
@@ -394,16 +362,11 @@ def test_a6_stable_flag_count_is_a_page_proof():
 
 
 def test_a6_kernel_incidence_row_is_not_claimed_returned():
-    text = PAGE.read_text()
+    text = page_text(PAGE)
     assert "sage-extensions#381" in text
     para = next(p for p in text.split("\n\n") if p.startswith("*What the rows do not establish.*"))
     assert "without printing either incidence row" in para
     assert "did not return either public kernel incidence row" in para
-    # The sentence that stood here said the pending public computation had not returned.  It
-    # has: the endpoint relation returned both kernel rows with these counts (job 44392429173),
-    # and the paragraph now says so while keeping the edge certificates separate.  The guard is
-    # that the theorem-derived values are not read off a returned edge list, and that the
-    # row's own failure is still recorded.
     assert ("theorem-derived values are not a claim that the pending public computation has returned" in para
             or "The theorem-derived values are not read off a returned edge list" in para)
     forbidden = re.compile(r"kernel[- ]incidence (row|relation) (has )?returned", re.IGNORECASE)
@@ -411,16 +374,12 @@ def test_a6_kernel_incidence_row_is_not_claimed_returned():
         assert not forbidden.search(path.read_text(errors="replace")), path
 
 
-# ---------------------------------------------------------------------------
-# A7: records are not cards; the card has an owner.
-# ---------------------------------------------------------------------------
 
 def test_a7_rows_are_records_and_the_card_is_owned():
-    text = PAGE.read_text()
+    text = page_text(PAGE)
     assert "These plane and incidence rows are computation records in sage-extensions, not lattice-database card fields." in text
     assert "lattice-database#7" in text
     assert "#7 therefore remains open against its original acceptance" in text
-    # the two rows' numbers are not attributed to a card
     para = next(p for p in text.split("\n\n") if p.startswith("*The cusp rows and the incidence row.*"))
     assert "they enter no card" in para or "No count in this remark is read off a card" in para
 

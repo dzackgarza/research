@@ -363,7 +363,7 @@ def test_publication_gate_rejects_source_defects_before_render(tmp_path):
     writing = tmp_path / "writing"
     project = writing / ".book"
     project.mkdir(parents=True)
-    for part in ("category-theory", "coble", "data", "lattice-theory", ".assets"):
+    for part in ("calculus-on-schemes", "category-theory", "coble", "data", "lattice-theory", ".assets"):
         (writing / part).mkdir()
         (project / part).symlink_to(writing / part, target_is_directory=True)
     (writing / "index.md").write_text("# Terms\n")
@@ -429,3 +429,29 @@ A @term:def:earlier is specified here.
     assert whole.returncode == 1, whole.stdout + whole.stderr
     assert "undue-emphasis" in whole.stdout and "Fix:" in whole.stdout
     assert not sentinel.exists()
+
+    # The source gate must check the catalog's work against this book's
+    # actual bibliography. Change only the mapping in an isolated home.
+    installed = Path.home() / ".pandoc/filters"
+    filters = tmp_path / ".pandoc/filters"
+    filters.mkdir(parents=True)
+    for name in ("authoring.py", "authoring.json"):
+        (filters / name).write_bytes((installed / name).read_bytes())
+    forms = json.loads((installed / "citation-forms.json").read_text())
+    stacks = next(form for form in forms if form["name"] == "stacks")
+    stacks["key"] = "Alternate"
+    (filters / "citation-forms.json").write_text(json.dumps(forms))
+    env.update(HOME=str(tmp_path), UV_CACHE_DIR=os.environ.get("UV_CACHE_DIR", str(Path.home() / ".cache/uv")))
+    (writing / "index.md").write_text("# Introduction\n\nSee [@stacks-04WM; @stacks-02LS].\n")
+    chapter.write_text(chapter.read_text().replace("type of @term:def:earlier.", "specified type."))
+    bibliography = writing / ".assets/references.bib"
+    bibliography.write_text("@book{The25, title={Old}}\n")
+    missing = subprocess.run(["python3", str(gate), "--source"], cwd=tmp_path, env=env,
+                             capture_output=True, text=True, timeout=120)
+    assert missing.returncode == 1, missing.stdout + missing.stderr
+    for key in ("stacks-04WM", "stacks-02LS"):
+        assert f"@{key} resolves to missing bibliography key @Alternate" in missing.stdout
+    bibliography.write_text("@book{Alternate, title={New}}\n")
+    current = subprocess.run(["python3", str(gate), "--source"], cwd=tmp_path, env=env,
+                             capture_output=True, text=True, timeout=120)
+    assert current.returncode == 0, current.stdout + current.stderr

@@ -123,6 +123,8 @@ def test_semantic_uses_supply_graph_edges_without_manual_refs(tmp_path):
     "[@term:def:odd-lattice]",
     "**@term:def:odd-lattice**",
     "$@term:def:odd-lattice$",
+    "$@{term:def:odd-lattice/plural}$",
+    "*phrase with @{term:def:odd-lattice}*",
     "[@term:def:odd-lattice](https://example.com)",
 ])
 def test_invalid_tags_fail_preflight_and_graph(tmp_path, bad):

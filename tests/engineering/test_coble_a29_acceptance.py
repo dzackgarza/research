@@ -26,6 +26,8 @@ import pathlib
 import re
 from fractions import Fraction as F
 
+from book_pages import chapters, page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGE = ROOT / "writing/coble/coble-moduli/cusp-correspondence-morphism-chain.md"
 DIAGRAM_PAGE = ROOT / "writing/coble/cusp-correspondence/cusp-diagrams-by-moduli-space.md"
@@ -48,7 +50,6 @@ def script() -> str:
     return SCRIPT.read_text(encoding="utf-8")
 
 
-# ------------------------------------------------------------------ item 1: the settlement
 
 def test_a1_the_conjecture_is_gone_and_a_theorem_stands_in_its_place():
     text = page()
@@ -68,7 +69,6 @@ def test_a1_the_cusp_map_lemma_the_argument_rests_on_is_stated_and_proved():
     assert re.search(r"::: \{\.lemma #lem:cusp-map-of-a-period-lattice-embedding", page())
 
 
-# ------------------------------------- item 1b: library construction, no typed matrices
 
 FORBIDDEN = ("det_bareiss", "smith_normal_form", "quotient_gram", "reduce_row", "inverse_unimodular",
              "white-root-facets", "pair-semifan-cusps",
@@ -86,7 +86,6 @@ def test_a1b_the_record_writes_no_linear_algebra_and_types_no_gram_matrix():
     text = script()
     for token in FORBIDDEN:
         assert token not in text, f"{token} is hand-written linear algebra in the record"
-    # no three-line nested list literal, which is how a typed Gram matrix would appear
     assert not re.search(r"\[\s*\[[^\]]*\d[^\]]*\]\s*,", text), "a matrix literal is typed"
 
 
@@ -100,13 +99,10 @@ def test_a1b_the_record_uses_the_library_operations_the_page_names():
 
 def test_a1b_the_transcript_is_the_library_speaking():
     text = record()
-    # every cusp 2..5 reduces to <2> + E8(2) by the library's own isometry verdict
     assert text.count("is <2> + E8(2) = (9,9,1)_1: True") == 4
-    # the period lattices and the two 2-elementary boundary types, as the library prints them
     assert "T_Co = NamedLattices.Tco rank 11  det -2048  signature (2, 9)  even True" in text
     assert "delta^perp is T_Co                : True" in text
     assert "invariants (18, 0, 0)" in text and "invariants (18, 2, 0)" in text
-    # the cusp-1 exclusion is the library's pairing, not a transcription
     assert "not a vector of T_Co = delta^perp" in text
 
 
@@ -117,7 +113,6 @@ def test_a1b_no_line_of_the_transcript_reports_a_contradictory_rank():
             assert "rank 11" in line, line
 
 
-# ----------------------- item 1b: the chamber half, recomputed from the committed figure data
 
 def wall_gram(cusp: int) -> list[list[int]]:
     lines = WHITE.read_text(encoding="utf-8").splitlines()
@@ -168,7 +163,6 @@ def restricted_chamber(cusp: int):
     pd = {i: 0 for i in range(1, len(G) + 1)}
     pd.update(pairs)
     keep = [i for i in range(1, len(G) + 1) if i != white]
-    # alpha_bar^2 = alpha^2 + (alpha,delta)^2 / 2, because delta^2 = -2
     square = {a: F(G[a - 1][a - 1]) + F(pd[a] * pd[a], 2) for a in keep}
     pg = {(a, b): F(2 * G[a - 1][b - 1] + pd[a] * pd[b], 2) for a in keep for b in keep}
     edges, labels = [], {}
@@ -226,12 +220,8 @@ def arm_signature(keep, square, edges, labels):
     return tuple(sorted(arms))
 
 
-# The chamber's data, from the source: [@AN06, Table 1, entry N = 10, printed p. 52] prints a chain
-# 1-...-8 with one further node 9, every bond of label 3 except 8-9 of 4.  That bond list is the only
-# chamber input in this file; the arms and the counts below are computed from it.
 AN06_BONDS = {(1, 3): 3, (2, 4): 3, (3, 4): 3, (4, 5): 3, (5, 6): 3, (6, 7): 3, (7, 8): 3, (8, 9): 4}
-AN06_ARMS = ((1, 3, -4), (2, 3, -4), (5, 4, -2))   # read off that table: arms 1, 2, 5 at the branch,
-                                                    # skins 8 walls of square -4 and the -2 at the end
+AN06_ARMS = ((1, 3, -4), (2, 3, -4), (5, 4, -2))
 
 
 def test_a1b_the_chamber_half_recomputed():
@@ -286,7 +276,6 @@ def test_a1b_the_two_implementations_agree_on_the_four_counts():
     printed = record_counts()
     assert {cusp: printed[cusp][0] for cusp in printed} == counts
     assert all(walls == facets for walls, facets in printed.values())
-    # the pairs whose span is degenerate exist, and none of them was subtracted
     assert degenerate == {2: 0, 3: 1, 4: 0, 5: 2}
 
 
@@ -314,7 +303,6 @@ def test_a1b_the_record_compares_the_two_diagrams_in_the_library():
     assert "hence cusp 2's facet, as the library computes it, IS the Coble chamber" in text
 
 
-# ------------------------------------------------------------------ item 2: the other pages
 
 def test_a2_the_open_question_register_no_longer_asks_it():
     text = OPEN_QUESTIONS.read_text(encoding="utf-8")
@@ -344,7 +332,6 @@ FORBIDDEN_CLAIMS = (
 
 
 def test_a2_no_page_anywhere_still_asserts_the_unique_correspondence():
-    # every authored page, in either markup: `pages()` is the markdown, `authored_tex()` the decks
     hits = []
     for path in list(pages()) + authored_tex():
         text = path.read_text(encoding="utf-8")
@@ -363,13 +350,13 @@ def test_a2_the_bibliography_note_on_sterk_cites_the_theorem():
 
 
 def test_a2_the_restricted_semifan_page_says_cusp_2_is_where_the_chamber_occurs():
-    text = (ROOT / "writing/coble/heegner-report/coble-heegner-research-report.md").read_text(encoding="utf-8")
+    text = page_text(ROOT / "writing/coble/heegner-report")
     assert "Cusp $2$ is the one cusp of $\\fentwo$ at which this chamber occurs" in text
     assert "carry Coble $0$-cusps with boundary lattice $(9,9,1)_1$" in text
 
 
 def test_a2_the_research_statement_no_longer_asserts_the_unique_correspondence():
-    text = (ROOT / "writing/research-statement/ResearchStatement.md").read_text(encoding="utf-8")
+    text = "\n".join(path.read_text(encoding="utf-8") for path in (ROOT / "writing/research-statement/sections").glob("*.md"))
     assert "I have computed that the Coble 0-cusp corresponds with cusp 2" not in text
     assert "does not sit over a single one of Sterk's cusps" in text
 
@@ -377,8 +364,6 @@ def test_a2_the_research_statement_no_longer_asserts_the_unique_correspondence()
 def test_a2_every_computed_number_names_its_record():
     text = page()
     assert "computations/reports/coble_672-zero-cusp-sterk-two-run.txt" in text
-    # the chamber counts are now the library's, so the page must not send a reader to the older
-    # hand-built record for them
     assert "coble_pair-semifan-cusps-run.txt" not in text
 
 
@@ -398,12 +383,6 @@ def test_a2_the_cusp_vectors_printed_on_the_diagram_page_are_the_library_ones():
 
 
 
-# ------------------------------------ item 2, render layer: no undefined macro on these pages
-#
-# The book defines no macros of its own (justfile `docs-assets`): the corpus is
-# ~/.pandoc/templates/css/mathjax-macros.html, copied to writing/.assets.  An undefined macro is
-# left raw in the html and renders as a MathJax error box, so a markdown parse and the source
-# layer both pass while the page is broken.  This is the check the render layer would make.
 
 MACRO_CORPUS = ROOT / "writing/.assets/mathjax-macros.html"
 
@@ -456,16 +435,18 @@ PAGES_THIS_ISSUE_OWNS = (
     "writing/coble/cusp-correspondence/cusp-diagrams-by-moduli-space.md",
     "writing/coble/extracted-references/extracted-references.md",
     "writing/research-statement/ResearchStatement.md",
+    *(str(path.relative_to(ROOT)) for path in (ROOT / "writing/research-statement/sections").glob("*.md")),
     "writing/open-questions.md",
 )
 
 
 def test_a2_the_pages_this_issue_owns_and_the_research_report_use_only_defined_macros():
     if not MACRO_CORPUS.exists():
-        return  # a bare checkout has no generated corpus; `just docs-assets` writes it
+        return
     offenders = {rel: sorted(undefined_macros(ROOT / rel))
-                 for rel in PAGES_THIS_ISSUE_OWNS + (
-                     "writing/coble/heegner-report/coble-heegner-research-report.md",)}
+                 for rel in PAGES_THIS_ISSUE_OWNS + tuple(
+                     path.relative_to(ROOT).as_posix()
+                     for path in chapters(ROOT / "writing/coble/heegner-report"))}
     offenders = {k: v for k, v in offenders.items() if v}
     assert not offenders, offenders
 
@@ -546,7 +527,6 @@ def test_a2_the_pcrm_slide_states_the_cusp_correspondence_as_proved():
     blocks = settled_slide_blocks(talk)
     assert blocks, "the four-0-cusp slide is gone from the PCRM deck"
     assert blocks[0][0] == "theorem", "the PCRM deck still marks the Coble cusp correspondence pending"
-    # the "Pending computation!" marker belonged to that slide and to no other
     assert "Pending computation!" not in talk.read_text(encoding="utf-8")
 
 
@@ -558,7 +538,7 @@ def test_a2_the_research_report_carries_the_corrected_wall_counts():
     """
     counts, _ = recomputed_counts()
     assert counts == {2: 9, 3: 11, 4: 10, 5: 13}, counts
-    text = (ROOT / "writing/coble/heegner-report/coble-heegner-research-report.md").read_text(encoding="utf-8")
+    text = page_text(ROOT / "writing/coble/heegner-report")
     assert "$10$, $10$ and $11$ distinct walls" not in text, "the withdrawn counts are still in the report"
     sentence = ("at cusps $3$, $4$ and $5$ the facet of a white node has "
                 "$%d$, $%d$ and $%d$ distinct walls" % (counts[3], counts[4], counts[5]))

@@ -14,10 +14,10 @@ from __future__ import annotations
 
 import pathlib
 
-from book_pages import proof_text
+from book_pages import page_text, proof_text
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LA = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LA = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
 LEMMA = "lem:d2-monodromy-is-enriques-stabilizer"
 
@@ -30,13 +30,13 @@ def _block(text: str, label: str) -> str:
 
 
 def test_the_lemma_states_both_inclusions():
-    body = _block(LA.read_text(encoding="utf-8"), LEMMA)
+    body = _block(page_text(LA), LEMMA)
     assert "Stab" in body
     assert "@prop:gamma-co-images" in body
 
 
 def test_the_reverse_inclusion_uses_the_complement_of_the_other_divisors():
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     assert "#" + LEMMA in text, "the lemma is not on the page"
     proof = proof_text(text, LEMMA)
     assert "closed analytic" in proof or "proper closed" in proof
@@ -44,7 +44,7 @@ def test_the_reverse_inclusion_uses_the_complement_of_the_other_divisors():
 
 
 def test_the_coble_locus_is_cited_by_number():
-    body = _block(LA.read_text(encoding="utf-8"), LEMMA)
+    body = _block(page_text(LA), LEMMA)
     assert "@DK13, Prop. 3.2" in body
     assert "@def:gamma-co-groups" in body
 

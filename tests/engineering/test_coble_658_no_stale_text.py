@@ -24,6 +24,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 WRITING = ROOT / "writing"
 
@@ -35,11 +37,11 @@ WITHDRAWN = [
 ]
 
 REPLACEMENTS = {
-    "prop:gamma-co-reflective-set": "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md",
+    "prop:gamma-co-reflective-set": "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group",
     "prop:cusp-map-onto-criterion": "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md",
     "prop:ten-no-second-plane": "writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md",
     "prop:tco-no-hyperbolic-plane": "writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md",
-    "rmk:gamma-co-nodal-pair-proposal": "writing/coble/lattices-and-moduli/lattices.md",
+    "rmk:gamma-co-nodal-pair-proposal": "writing/coble/lattices-and-moduli/lattices",
 }
 
 
@@ -56,7 +58,7 @@ def test_no_withdrawn_phrasing_survives():
 def test_the_replacements_are_present():
     missing = []
     for label, rel in REPLACEMENTS.items():
-        text = (ROOT / rel).read_text(encoding="utf-8")
+        text = page_text(ROOT / rel)
         if "#" + label not in text:
             missing.append("%s in %s" % (label, rel))
     assert not missing, missing
@@ -71,13 +73,13 @@ def test_the_record_keeps_the_dated_correction():
 def test_the_pages_point_at_the_divisor_form():
     """A page that calls the discriminant half open must say what that now reduces to."""
     sites = [
-        "writing/coble/lattices-and-moduli/lattices.md",
-        "writing/coble/lattices-and-moduli/moduli-construction.md",
+        "writing/coble/lattices-and-moduli/lattices",
+        "writing/coble/lattices-and-moduli/moduli-construction",
         "writing/coble/reference-tables/lattice-and-diagram-conventions.md",
     ]
     missing = []
     for rel in sites:
-        text = (ROOT / rel).read_text(encoding="utf-8")
+        text = page_text(ROOT / rel)
         if "rmk:gamma-co-nodal-pair-proposal" not in text:
             missing.append(rel)
     assert not missing, missing

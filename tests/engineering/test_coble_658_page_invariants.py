@@ -23,23 +23,25 @@ import re
 import shutil
 import subprocess
 
+from book_pages import chapters
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
-PAGES = [
+PAGES = [path.relative_to(ROOT).as_posix() for page in [
     "writing/coble/coble-moduli/coble-families-research-program.md",
     "writing/coble/compactifications/reflection-data-and-replacements.md",
     "writing/coble/computations/discriminant-form-descent.md",
     "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md",
-    "writing/coble/heegner-report/coble-heegner-research-report.md",
+    "writing/coble/heegner-report",
     "writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md",
-    "writing/coble/lattices-and-moduli/lattices.md",
-    "writing/coble/lattices-and-moduli/moduli-construction.md",
-    "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md",
+    "writing/coble/lattices-and-moduli/lattices",
+    "writing/coble/lattices-and-moduli/moduli-construction",
+    "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group",
     "writing/coble/reference-tables/lattice-and-diagram-conventions.md",
     "writing/coble/stable-limits/ksba.md",
     "writing/dissertation/GAPS.md",
     "writing/open-questions.md",
-]
+] for path in chapters(ROOT / page)]
 
 BANNED_MACROS = ["\\Gent", "\\Fcox", "\\Fgen", "\\Fco", "\\Fen", "\\Fram", "\\TEn", "\\rk",
                  "\\bqty", "\\pqty"]
@@ -50,7 +52,6 @@ def test_no_undefined_macro():
     for page in PAGES:
         text = (ROOT / page).read_text(encoding="utf-8", errors="replace")
         for macro in BANNED_MACROS:
-            # \Fco must not fire on \fco, \Co or \Fcox; the others are literal.
             pattern = re.escape(macro) + (r"(?![A-Za-z])" if macro == "\\Fco" else "")
             for m in re.finditer(pattern, text):
                 line = text.count("\n", 0, m.start()) + 1
@@ -77,7 +78,7 @@ def test_every_reference_resolves():
 def test_every_page_parses():
     pandoc = shutil.which("pandoc") or "/opt/math/bin/pandoc"
     if not pathlib.Path(pandoc).exists():
-        return                                    # nothing to check without pandoc
+        return
     offenders = []
     for page in PAGES:
         r = subprocess.run([pandoc, "-f", "markdown", "-t", "native", str(ROOT / page)],

@@ -14,8 +14,10 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LA = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LA = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
 LEMMA = "lem:d2-arrangement-classes"
 
@@ -28,7 +30,7 @@ def _block(text: str, label: str) -> str:
 
 
 def test_the_classes_are_classified():
-    body = _block(LA.read_text(encoding="utf-8"), LEMMA)
+    body = _block(page_text(LA), LEMMA)
     assert "\\sum_i n_i^2" in body or "\\Sigma" in body
     assert "-8" in body
 
@@ -37,14 +39,14 @@ def test_the_ample_hypothesis_is_not_misused():
     """The lemma once excluded the components with gamma^2 >= 0 by the Hodge index
     theorem for an ample class.  H is nef and not ample (H.l_i = 0), so that step is
     withdrawn and the guard pins the correction."""
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     body = _block(text, LEMMA)
     assert "not** ample" in body or "nef and" in body
     assert "not* excluded" in body or "not excluded" in body
 
 
 def test_the_generated_subgroup_stays_in_the_stable_group():
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     body = _block(text, LEMMA)
     assert "W(T_\\Co)" in body
     assert "\\widetilde\\Orth^+(T_\\Co)" in body

@@ -38,6 +38,8 @@ and [run it](#dev-58-run-it).
 | Family | Governs |
 | --- | --- |
 | `DEV-*` | development, verification, migrations, and policy promotion |
+| `STMT-01`–`STMT-04` | [annotation provenance](#comments-annotations-and-working-notes), [lattice notation](#diagonal-lattice-factors), [public text and proof links](#research-statement-audience-pr-18), [working and public PDFs](#research-statement-pdf) |
+| `TALK-01` | [talk slides and author-owned manuscripts](#talk-slides-and-author-owned-manuscripts-talk-01) |
 
 ### 12. Development Discipline & Verification (`DEV-*`)
 
@@ -1145,6 +1147,108 @@ The shared policy governs mathematical judgment. The source linter is the
 authority on mechanically checkable requirements; its diagnostics supply the
 necessary instructions at the point of failure.
 
+When the author explains why a passage violates a convention, that
+explanation teaches the rule, even on its first occurrence. When recording
+it, keep the author's name for the pattern, its telltale signs, its effect
+on the reader, and the example that distinguishes it from a nearby rule.
+Extend the rule at its existing heading. When judging a later passage,
+apply it to the words on the page. A general appeal to clarity would lose
+the distinction between redundancy, disclaiming, and projection.
+
+### Agent-written mathematical prose
+
+Throughout this project, agents state the mathematics directly. Give the
+hypotheses, conclusion, and argument the reader needs. Keep the steps of a
+proof in logical order. Omit accounts of how the agent reached them.
+Remove ornamental analogies, dramatic transitions, claims of elegance or
+importance, and conclusions that merely restate the display. These rules
+govern agent contributions. The author chooses and writes any narrative
+framing. Preserve it when editing the author's text.
+
+An account of successive readings can be short and still meander. In a
+note about the Halphen result, the choice of bisection matters because it
+changes the moduli problem. Start with that difference. Retracing each
+forgetful map in the order the agent encountered it makes the recipient
+do the work of discovering the point a second time.
+
+### Structured citations
+
+In all agent-written text, including comments, state the mathematical fact
+and cite the source parenthetically. Put every reference to another work
+inside the literal citation syntax. This includes author names, titles,
+editions, chapters, sections, pages, numbered results, tables, figures,
+and relative locators such as “the paragraph following Proposition 5.4.6.”
+Use the bibliography key and put the entire locator in the citation's
+postnote. Use `[@key, locator]` in Markdown and `\autocite[locator]{key}`
+in raw LaTeX. Narrative citations such as `\textcite` also violate this
+rule: they insert bibliographic information into the sentence. On review,
+read the sentence with the citation removed. It must still state the
+mathematical claim, with no bibliographic information left in the prose.
+When repairing a bare result number, recover the work it belongs to and
+keep both the key and the locator in one citation. Deleting the locator
+loses the evidence. Spelling out the authors merely moves the attribution
+into prose.
+
+### Comments, annotations, and working notes
+
+In margin comments, review findings, collaborator notes, and issue or
+handoff notes, lead with the fact, discrepancy, or open question. Attach
+it to the relevant passage. Include a hypothesis, source locator, or
+pending decision when the recipient needs it. Stop there.
+
+Beside the claim about toricity of the unmarked Halphen space, write
+“Toricity is proved for pairs $(Y,\theta)$ with a chosen bisection
+[@MZ21, Thm. 1.1]. Toricity of the unmarked space does not follow.”
+Beside the cusp map, write “The displayed source $F_{\mathrm{Co}}$ omits
+the degree-two polarization required by the calculation on $F_{\mathrm{Co},2}$.”
+Cut background already on the page, the sequence of sources consulted,
+and explanations of results the recipient proved.
+
+**`STMT-01`.** When asked why wording or notation appeared, use Git blame to
+locate the change. Follow moved lines and later edits to the introducing
+diff. Read the author's sentence, its replacement, and the commit's reason.
+If the record gives no reason for a symbol, say so.
+
+When moving an edit into a comment, preserve what it challenged, the
+evidence, and what it left open. Compare the finished comment with that
+diff. If the sentence makes a false claim, state the error directly and
+give the reason. If the cited result supports the sentence and only the
+locator needs refinement, supply the precise citation. Give the author
+the finding and leave the editorial decision to them.
+
+A collaborator can use a reminder that a computation is finished or a
+comparison is still open. Write it as a note to self. Calling it a review
+finding turns a status update into a judgment on the author's work.
+Likewise, “cite the next paragraph” issues an instruction where the
+author needs the precise result and its structured citation. A note that
+only paraphrases its anchor gives the author no new information.
+
+### Moduli functors and coarse spaces
+
+Use $\mathcal{M}$ for a moduli problem defined as a functor. For example,
+$\mathcal{M}_{\mathrm{En}}$ denotes the Enriques moduli problem itself.
+Use $\mathcal{F}$, with the appropriate subscript, for a moduli functor
+associated to K3 surfaces. Reserve ordinary $F$, as in $F_{2d}$, for the
+coarse moduli space, identified up to isomorphism with its period quotient.
+
+For a lattice $T$ with period domain $\mathcal{D}_T$ and a subgroup
+$\Gamma \leq \mathrm{O}(T)$, write
+
+$$
+F_T := \mathrm{O}(T) \backslash \mathcal{D}_T,
+\qquad
+F_{\Gamma_T} := \Gamma \backslash \mathcal{D}_T.
+$$
+
+### Diagonal lattice factors
+
+**`STMT-02`.** In lattice decompositions in the research statement, group
+orthogonal rank-one factors of the same sign and scale. For $d>0$, write
+$k$ copies of $\langle d\rangle$ as $\mathrm{I}_{k,0}(d)$ and $k$ copies
+of $\langle-d\rangle$ as $\mathrm{I}_{0,k}(d)$. This includes the
+negative root lattice $A_1=\mathrm{I}_{0,1}(2)$ and factors of norm
+$4$ or $-4$. Apply the convention in the text as well as in tables.
+
 ### The book
 
 The book is the Quarto site in `writing/.book`, which links in
@@ -1164,7 +1268,9 @@ often settles its part: `unit:` separates a reusable `method` from the
 `status: conjectural` marks what is not proved. The Computations part and the
 open-problems part are grouped on these fields.
 
-The book builds from the repository root:
+When the owner asks for a render or a check
+([writing work is writing only](AGENTS.md#writing-work-is-writing-only-always-on)),
+the book builds from the repository root:
 
 ```bash
 just docs-preview                # serve the site locally with live reload
@@ -1245,11 +1351,50 @@ in Zotero, never in a local bib file.
   `zotero` skill. Cite the selected work through its exported key even when
   its author is named in the sentence. An author name, title, year, or URL
   in prose cannot stand in for that citation.
+- Add a work to Zotero from a canonical identifier (`ZOT-1`): an arXiv
+  identifier, a DOI, an ISBN or a PMID, through `import_by_identifier` in the
+  `zotero` skill. Zotero then takes the record from the registry that owns
+  the identifier. Take the identifier from the source itself: the paper, its
+  arXiv page, or the publisher's page. Do not import BibTeX or type fields
+  that an agent wrote or recalled. Such a record can be wrong in ways that
+  nobody sees until it is printed, and the Zotero record is what the
+  bibliography of a paper and of the online book prints. When no identifier
+  resolves, stop and report the work and what failed. Raw BibTeX goes into
+  Zotero only when the author approves it for that work.
+- Cite related literature freely (`LIT-1`). When a definition, construction,
+  statement or argument in the book is clearly related to published work,
+  cite that work at its locator. This holds even when the book does not
+  depend on it: the citation records where the reader can find more detail,
+  a full treatment, or a version that differs in a subtle way. When you are
+  not sure that a citation is relevant, add it. The author removes the
+  citations that are not wanted.
 - `writing/coble/coble_supplement.bib` holds only entries with no global
   counterpart yet; the work still belongs in Zotero.
-- Cite the Stacks Project as `[@stacks-02LS]` (`CITE-3`). The `stacks-tags`
-  filter rewrites the key to the one global Stacks entry and appends a linked
-  `[Tag 02LS]`.
+- Cite the Stacks Project as `[@stacks-02LS]` (`CITE-3`). The book loads
+  `~/.pandoc/filters/citation-forms.lua` through its `stacks-tags` extension.
+  The shared catalog maps the citation to the global Stacks entry and
+  supplies the linked `[Tag 02LS]`. Do not add per-tag bibliography entries.
+
+### Definitions take the modern general form (`GEN-1`)
+
+When a notion has a clear direction of generalization in current
+mathematics, the definition in the book is the general form. Such a
+direction comes from derived geometry, $\infty$-categories, modern homotopy
+theory, higher topos theory, synthetic geometry, the nLab, or a recent
+paper with wide effect. Do not define the classical special case and
+mention the generalization afterwards. Where the classical notion is well
+known, add a remark that shows how the definition recovers it, and cite a
+source for each of the two. This extends `DEF-38` of the mathematical
+writing policy from the largest generality that an older treatment gives
+to the form that current work uses.
+
+Read the source of the general form before you write it (`CITE-1`).
+Specimen:
+`def:calculus-symplectic` defines a closed $2$-form on a scheme $X$ as a
+class in $H^2(X,\sigma_{\geq2}\Omega^\bullet_X)$, which is the form
+that [@PTVV11] generalizes to shifted symplectic structures on derived
+stacks, and `rmk:calculus-symplectic-classical` shows that this is a
+$2$-form with $d\omega=0$.
 
 ### Source-grounded mathematics and original work
 
@@ -1292,6 +1437,76 @@ exposition, check each added statement for a verified source or a derivation of 
 remove additions that satisfy neither condition. Record unresolved source
 questions under the house rule for open problems.
 
+### Diagrams (`DIA-8`)
+
+Every diagram in the book compiles through the user's figure template in
+pandoc-config. `writing/.book/_quarto.yml` loads the `pandoc-tikzcd` filter.
+That filter runs `~/.pandoc/filters/tikzcd.lua`, which puts each diagram into
+`~/.pandoc/templates/standalone-tikz.tex`. The template loads `dzg-tikz.sty`,
+and that style file loads the TikZ libraries, the styles, and the macro tiers
+in `~/.pandoc/styles/macros/`. The book's MathJax macros come from the same
+tiers (`mathjax-sources.txt`). Thus `\QQ`, `\Orth` and `\Sat` have the same
+meaning in a diagram and in the prose.
+
+The book's filter reads only a raw TeX block, so `DIA-8` has one accepted
+form here:
+
+- a block that starts with `\begin{tikzcd}` or `\begin{tikzpicture}` at
+  column 0 and ends with the matching `\end{…}`;
+- or a block that is one `\input{…}` of a `.tikz` or `.tikzcd` file;
+- with a blank line before and after it, and with no code fence around it.
+
+The figure holds only the diagram. A figure never loads a package, a TikZ
+library or a style, and never defines a macro. If a diagram needs a macro or a
+style that `dzg-tikz.sty` does not supply, add it to pandoc-config, at the
+tier that the macro README names. Then every document, and MathJax for a
+MathJax-safe macro, gets the same definition.
+
+Bad, three forms seen in this book:
+
+````markdown
+```{.tikz}
+%%| filename: finite-adelic-ring-pullback
+%%| additionalPackages: \usepackage{amsmath,amssymb,tikz-cd}
+\begin{tikzcd} R \arrow[r] & \widehat R \end{tikzcd}
+```
+
+```tikzcd
+R \arrow[r] & \widehat R
+```
+
+$$\begin{tikzcd} R \arrow[r] & \widehat R \end{tikzcd}$$
+````
+
+- The `{.tikz}` fence goes to the separate `tikz` Quarto extension. That
+  extension compiles the figure with its own preamble, not the template, so
+  the figure needs bespoke packages and its macros can differ from the book's.
+- The ```` ```tikzcd ```` fence is an ordinary code block. No filter compiles
+  it, so the page shows the TikZ source. 24 fences of this form were in the
+  book until `f5ce30a98f`.
+- The `$$` form is display math. MathJax receives the diagram source.
+
+Good:
+
+```markdown
+The square of inclusions
+
+\begin{tikzcd}
+R \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & \widehat R \arrow[d] \\
+K \arrow[r] & \mathbb A_{K,f}
+\end{tikzcd}
+
+is a pullback of commutative rings.
+```
+
+When the owner asks for a render check of a diagram, render its page and look
+at it. A correct diagram is
+an inline SVG in a `span.tikzcd` or `span.tikzpic` element. A
+`pre.tikzcd` element, or TikZ source in a `code` element, is a failed
+diagram. A diagram that the filter does not recognise can also disappear and
+leave only its caption (`writing/.book/TRAPS.md`). On a compile failure, read
+the first `[tikzcd-figure-error]` line of the render log.
+
 ### House parameters
 
 - **Audience (`PR-18`).** The book's reader is the audience of `DEF-12` and
@@ -1318,6 +1533,175 @@ questions under the house rule for open problems.
 - **Source annotations (`STANCE-*`, `RESOURCE-*`).** The rules apply to
   the bibliography pages, such as
   `writing/category-theory/framework/Mathematical-Sources.md`.
+
+### Research statement audience (`PR-18`)
+
+Write for a hiring committee of mathematicians meeting the author's work for
+the first time. Introduce each result or question through the mathematics.
+For example, “For each family, I want to determine the image of its period
+map” gives the reader a research aim. Calling it “the family comparison
+question” assumes the reader knows the author's name for a problem in the
+online book.
+
+Link to a specific argument where a specialist might want the proof. A link
+on “stabilizer calculation” after the degree of a map lets the reader pursue
+that calculation. Read the paragraph with every link left unopened. A
+committee member should still be able to say what the author proved or
+proposes and why it matters.
+
+The research statement also has a working audience: the author and the
+agent collaborating on the draft. Keep notes to self as structured source
+comments that the author can show while working and hide when producing
+the committee's copy. For example, a note beside a degree formula can
+point the author to the book argument and identify which case still needs
+checking. Keep that note attached to the formula as its status changes.
+
+Adding a collaborator note authorizes no change to the surrounding prose.
+Preserve the author's voice, emphasis, and judgment about what matters.
+With comments hidden, the passage should read as the author wrote it,
+including any revisions the author requested.
+
+Read the first-person verbs before editing. Replacing an author's claim
+to have constructed an embedding with a suggestion to study a
+correspondence changes both the result and who gets credit for it.
+Preserving the topic and the pronoun would still lose that contribution.
+Put the specific mathematical objection beside the sentence for the
+author to decide how to present.
+
+**`STMT-03`.** Changes to results in the book can occasion a note on the
+statement. The author decides whether to revise a first-person claim, a
+conjecture, or the account of future work. For a cross-document proof
+link, use the published book page and its result anchor. Keep a reference
+within the statement local. Check the destination from the link embedded
+in the PDF, including the fragment.
+
+### Research statement PDF
+
+**`STMT-04`.** A statement edit includes rebuilding the working
+`ResearchStatement.pdf` with `just build` in
+`writing/research-statement/`. Use `just public` when the author asks
+for the committee copy. Both recipes write the same file. The recipe
+runs Pandoc and latexmk together in the Sage container. Repair a broken
+build at the recipe so the next edit uses the same command.
+
+Place the template's `\todoinline` macro at the exact sentence or
+formula. Its placement identifies the subject and its formatting identifies
+the comment. The shared Pandoc research template owns note placement and
+margin geometry. Check the changed passage in the built PDF. For a
+layout change, check the outer gutters on both left- and right-hand pages
+and the public view with notes hidden. Deliver the requested view on
+`origin/main` with its source.
+
+### Sentence-by-sentence audience review (`PR-18`)
+
+For every sentence under review, including a source comment, answer these
+questions silently in words:
+
+1. Who will read this sentence, and what do they already know from their
+   role, their own work, and the passage so far?
+2. What does that reader need to understand or decide at this point?
+3. What does this sentence contribute to that need? Is its point already
+   obvious to this reader? Is it irrelevant to their purpose here?
+
+Count either an obvious point or an irrelevant one as a policy violation.
+Judge the sentence in context: a familiar fact can have a new consequence
+that the reader needs. In that case, state the consequence. Keep the
+reviewer's answers out of the prose.
+
+**Projection** occurs when an agent attributes its own misunderstanding to
+the reader. Signs include rebutting an inference the reader never made,
+warning the author about a distinction on which their own proof depends,
+and explaining an abandoned approach that only someone who saw the drafts
+would recognize. Read the author's argument before inferring what they need
+explained. Correcting the author for an agent's mistake insults the author's
+intelligence even when the correction is mathematically true.
+
+For example, the author used the choice of subgroup to distinguish cusp
+orbits and computed their images. A warning about identifying them on a larger
+quotient casts the person who made the distinction as someone who
+overlooked it. Moving the warning into a private note preserves that
+presumption. The committee needs to learn which cusps the author
+distinguished. The author needs to know if the displayed domain
+disagrees with the computation. In that case link the calculation that
+gives the cusps different images.
+
+### Disclaiming
+
+Disclaiming is the habit of interrupting an exposition to rebut a claim
+that nobody made. Look for a negation with no premise in the passage, a
+warning against confusing two objects whose definitions already distinguish
+them, or a qualification whose only purpose is to show that the writer
+knows the difference. These moves set up a straw man. They patronize the
+reader by assigning them an error and then correcting them for it.
+
+Read the passage as someone who has never seen the drafts. Can the reader
+point to a question, argument, or cited claim that makes the distinction
+matter here? If the only reason for the correction is that the writer or
+an agent once made the mistake, remove it. Reassuring oneself that a revision
+is correct serves the writer. Give the reader the objects, the map, and the
+result.
+
+For example, after introducing the plane models and the Coble surfaces, write
+“Forgetting the unlabelled plane model gives a map of generic degree
+$12{,}951{,}552$.” Appending “and is not a birational presentation” makes
+the reader look for a birationality claim the passage never made.
+
+In a note attached to a formula that *does* claim a birational
+presentation, that same objection has a premise. State which map fails
+to be birational and give its degree. Listing two dimensions and a degree
+leaves the author to guess whether the objection concerns the three
+nodal conditions they already supplied or the subsequent step of
+forgetting the plane model. The attached claim determines whether a
+denial is a necessary correction or a straw man.
+
+One recurring form has two clauses. The first reports what the preceding
+sentence accomplished. The second disowns a stronger claim. In the research
+statement, “This specifies the arithmetic target” looks back at a displayed
+map whose codomain the reader can already see. “Without asserting that the
+Heegner image is embedded or normal” then asks the reader to consider two
+properties whose truth the passage has no occasion to decide. The subject
+has shifted from the map to the writer's conduct in describing it.
+
+This pattern can extend across a paragraph. A formula states the result,
+the next sentence explains why the writer stopped there, and the next
+distinguishes the result from an interpretation discarded in an earlier
+draft. Read those sentences together. What would a reader learn about the
+object by keeping them? If their only contribution is a record of the
+writer's caution, delete them and let the argument proceed from the formula.
+Preserve any live question about the proof in a working comment for the
+collaborator who will return to it.
+
+Judge a qualification by its role in the argument. If a later deduction
+requires normality, identify that deduction and state the hypothesis where
+it is used. If the passage only identifies a codomain, the displayed map
+already does that work. Apply this test to each recurrence, including ones
+phrased affirmatively or spread over several sentences.
+
+### Talk slides and author-owned manuscripts (`TALK-01`)
+
+**`TALK-01`.** Author-owned talks (`writing/talks/`) and standalone
+manuscripts are not targets for prose rewrites during book reconciliation,
+proof-update, or hygiene sweeps unless the assignment explicitly asks to
+rewrite that document's prose. When a book change affects a slide or
+manuscript claim, record the mathematical objection separately—a Beamer
+`\note{...}`, a `\todoinline` on the research statement (`STMT-03`), or a
+direct report to the author—rather than displacing the author's text.
+
+Beamer slides are projected talking points, not formal textbook prose.
+Keep slide statements concise and scannable, and preserve the author's
+concrete examples, footnotes, and informal `Idea:`/`Why:` proof sketches.
+Do not replace a concise slide statement with multi-sentence prose caveats,
+defensive qualifications about unstated hypotheses, or meta-commentary
+pointing back to the book.
+
+Specimen: commits `87713c6a49` and `1a65387f3a` replaced a one-sentence
+period-domain slide and footnote in
+`writing/talks/2026-07 PCRM/pcrm_pres.tex` with a five-line caveat
+paragraph ("For a specified moduli stack retaining the required lattice
+data… a Torelli and period-image theorem is required… Extra markings and
+removal of root hyperplanes change that statement") and deleted concrete
+proof sketches and singularity examples across the deck; restored in
+`51dd1d6f27`.
 
 ## Detailed Documentation References
 

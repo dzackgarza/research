@@ -23,6 +23,12 @@ Every $a$ is $b$ ([@AEGS25], Definition 3.6).
 ::: {.proof proves="lem:a"}
 The reduction is [@Ale22, §3]. By [@AEGS25, Lem. 3.9] it ends.
 :::
+
+See @thm:x, @prp:y, @fig-z, @term:def:a and [@stacks-04WM].
+
+Compare [@{ordinary:work}] with [@stacks-04Wm].
+
+See @{term:def:a/other} and @{stacks-02LS}.
 """
 
 
@@ -42,3 +48,6 @@ def test_report_lists_each_loose_citation_with_its_place(tmp_path):
     assert "- `one.md:1` prose: `[@Nik80]`" in report
     # A citation that names a result is not listed.
     assert "Lem. 3.9" not in report
+    assert "[@ordinary:work]" in report and "[@stacks-04Wm]" in report
+    assert "stacks-02LS" not in report
+    assert not any(key in report for key in ("thm:x", "prp:y", "fig-z", "term:def:a", "stacks-04WM"))

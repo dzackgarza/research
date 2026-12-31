@@ -10,7 +10,7 @@ the task integrates with the automorphism/orthogonal-complement workflow and pro
 reusable test.
 
 The four theorems that decide it are on
-writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md, and the
+writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group, and the
 decisions are the four records
 
     computations/reports/coble_a13-theta-coordinates-run.txt        theta_Co, the matrix
@@ -57,10 +57,12 @@ from pathlib import Path
 
 import pytest
 
+from book_pages import chapters, page_text
+
 ROOT = Path(__file__).resolve().parents[2]
 REPORTS = ROOT / "computations/reports"
 
-PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md"
+PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
 OPEN_PROBLEMS = ROOT / "writing/coble/open-problems/open-problems.md"
 OWNER_RECORD = REPORTS / "coble_a21-ambient-extension-run.txt"
 
@@ -91,7 +93,6 @@ def _line(record, marker):
     return hits[0]
 
 
-# --- 0. the records are there, and say what they are -----------------------------------
 
 
 def test_the_four_records_exist_with_their_scripts():
@@ -114,7 +115,6 @@ def test_no_record_calls_the_provider():
         assert "sage_extensions" not in text and "from sage" not in text
 
 
-# --- 1. #81, criterion one: a construction, not a stored matrix -------------------------
 
 
 def test_theta_Co_is_integral_and_preserves_the_form():
@@ -135,16 +135,13 @@ def test_L_is_the_K3_lattice_in_the_chosen_basis():
 
 def test_the_involution_is_built_from_named_objects_not_stored():
     script = THETA[0].read_text()
-    # the Enriques involution, the reflection in alpha, and the product
     assert "IEn[2, 4] = 1" in script
     assert "w = eye(N) - Rational(2, 1) / q_alpha * alpha * (G * alpha).T" in script
     assert "J = w * IEn" in script and "th = -J" in script
-    # and the page states the same three objects
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     assert "\\theta_\\Co = -J_\\Co = -w\\,I_\\En" in page
 
 
-# --- 2. #81, criterion two: the eigenspaces are the two Coble lattices ------------------
 
 
 def test_the_two_eigenspaces_carry_the_Coble_invariants():
@@ -183,7 +180,6 @@ def test_the_sign_assignment_is_not_a_choice_of_marking():
     assert "pert - rank 11, det -2048" in text
 
 
-# --- 3. A13, the gluing anti-isometry --------------------------------------------------
 
 
 def test_the_gluing_is_decided_class_by_class():
@@ -223,7 +219,6 @@ def test_no_other_assignment_is_a_gluing():
     assert _line(GLUING[1], "the sum x + y is integral: False")
 
 
-# --- 4. A13, the comparison with the Enriques group at delta ---------------------------
 
 
 def test_the_comparison_is_one_group_and_one_coset():
@@ -243,7 +238,6 @@ def test_the_heegner_pair_and_the_reflection_are_in_place():
     assert _line(COMPARISON[1], "s_zeta acts trivially on A_{T_Co}")
 
 
-# --- 5. the register row: the polarization classes and the diagram's roots --------------
 
 
 def test_the_two_polarization_classes_are_one_and_theta_negates_it():
@@ -281,18 +275,17 @@ def test_the_polarization_meets_exactly_two_roots():
     assert _line(ROOTS[1], "delta.w_k = 0 for every root of Phi: True")
 
 
-# --- 6. the pages state what the records decide ----------------------------------------
 
 
 def test_the_page_carries_the_four_theorems():
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     for anchor in ("#thm:theta-co-coordinates", "#thm:gamma-co-coordinates",
                    "#thm:gamma-co-2-comparison", "#thm:diagram-roots-coordinates"):
         assert anchor in page, anchor
 
 
 def test_the_page_carries_the_displays_the_records_decide():
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     for display in ("\\Theta =" , "e_0+e_1,\\; e_2-e_4", "e_0-e_1,\\; e_2+e_4",
                     "= 67\\,456", "(-4^{\\times 8},-2,-4)",
                     "w_{10} = \\tilde\\omega_8+e_2"):
@@ -301,21 +294,16 @@ def test_the_page_carries_the_displays_the_records_decide():
 
 def test_the_register_item_is_closed_and_the_conjecture_is_replaced():
     text = OPEN_PROBLEMS.read_text()
-    # the A13 register question is now a remark pointing at the two theorems
     assert "The embedding matrices of the chain" in text
     assert "The folding conjecture for $\\theta_\\Co$, resolved" in text
-    # the ids the question and the conjecture had are gone
     for gone in ("qst:coble-embedding-matrices", "qst:coble-explicit-equations",
                  "conj:horizontal-folding"):
         assert gone not in text, gone
-    # and the two questions they asked are theorems
     assert "#thm:chain-matrices" in text or "thm:chain-matrices" in text
     assert "#thm:coble-explicit-sextic" in text
-    # the falsified clause is recorded as falsified, with its reason
     assert "theta_\\Co(H) = H$, and that is false" in text
 
 
-# --- 7. the reusable part: the records reproduce ---------------------------------------
 
 
 STAMP = re.compile(r"^\s*\[\s*\d+\.\ds\]")
@@ -419,7 +407,7 @@ def test_the_eigenspaces_are_matched_by_exhibited_isometries():
 
 def test_the_page_states_the_E8_2_block_by_its_own_Gram_matrix():
     """The block is 2 . (-Cartan(E8)) of determinant 2^8, not the diagonal lattice <-4>^8."""
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     assert "\\mathrm{diag}(-4^{\\times8})" not in page
     assert "$-2\\,\\mathrm{Cartan}(E_8)$, of diagonal entries $-4$ and off-diagonal entries $0$ or $2$" in page
     assert "the two cross terms vanish because $E_{8,1}$ and $E_{8,2}$ are orthogonal" in page
@@ -428,7 +416,7 @@ def test_the_page_states_the_E8_2_block_by_its_own_Gram_matrix():
 
 def test_the_conjugacy_proof_composes_maps_of_matching_domains():
     """The composite must be an isometry of q_{T'}, and the corrected isometry must enter it."""
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     assert "\\eta_0\\definedas\\bar\\varphi^{-1}\\gamma\\bar\\psi\\gamma'^{-1}" in page
     assert "\\bar\\varphi_1\\gamma' = \\bar\\varphi\\,\\bar\\varphi^{-1}\\gamma\\bar\\psi = \\gamma\\bar\\psi" in page
     assert "The composite $\\gamma\\,\\bar\\psi^{-1}\\,\\gamma'^{-1}$ is an isometry of $q_{T'}$" not in page
@@ -437,7 +425,7 @@ def test_the_conjugacy_proof_composes_maps_of_matching_domains():
 def test_the_AEGS25_lemma_is_cited_at_its_printed_page():
     """Lemma 3.9 is printed on p. 594; its neighbours, Def. 3.7 and Lemma 3.8, are on p. 593."""
     for path in (PAGE, OPEN_PROBLEMS):
-        text = path.read_text()
+        text = page_text(path)
         assert "Lemma 3.9, printed p. 593" not in text, path.name
         assert "Lemma 3.9, printed p. 594" in text, path.name
 
@@ -454,21 +442,14 @@ def test_every_citation_of_the_folding_lemma_carries_its_printed_page():
         if ".book" in path.parts:
             continue
         if path.name == "annotated-bibliography.md":
-            # An index of the deposited PDF: its "p. N" is the PDF's own page, matched by the
-            # #page=N of its link, and it states nothing.  Its AEGS25 entries are consistent
-            # with that convention -- "Definition 2.3, p. 6" is PDF p. 6, printed p. 586.
             continue
         for number, line in enumerate(path.read_text(errors="ignore").splitlines(), 1):
             if "AEGS25" not in line:
                 continue
-            # "Lemma 3.9", and the plural spellings a bare citation hides behind.
             if not re.search(r"Lemmas? 3\.9|Lems\. 3\.9", line):
                 continue
             if "printed p" not in line or "594" not in line:
                 missing.append("%s:%d" % (path.relative_to(ROOT), number))
-    # The records cite the source too, and a transcript is what a reader checks a page against:
-    # the diagram-roots record carried the refuted page in its script and in its committed
-    # transcript while every Markdown page was right, so the scan reads the records as well.
     for path in sorted(REPORTS.glob("*")):
         if path.suffix not in (".py", ".txt"):
             continue
@@ -526,7 +507,6 @@ def test_the_image_of_b_under_theta_is_b_minus_H_and_not_H_minus_b():
     H_minus_b = shift(H, b)
     assert theta_b == b_minus_H, (theta_b, b_minus_H)
     assert theta_b != H_minus_b, (theta_b, H_minus_b)
-    # the hypotheses the lemma uses: H^2 = 4, b^2 = 0, H.b = 2 in the form of lkt
     E8_EDGES = {(0, 2), (1, 3), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7)}
 
     def pairing(x, y):
@@ -550,7 +530,7 @@ def test_the_image_of_b_under_theta_is_b_minus_H_and_not_H_minus_b():
 
     assert pairing(H, H) == 4 and pairing(b, b) == 0 and pairing(H, b) == 2
 
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     assert r"\theta_\Co(b) = -H/2+t = b-H" in page
     assert r"\theta_\Co(b) = -H/2+t = H-b" not in page
 
@@ -564,14 +544,14 @@ def test_every_Gritsenko_Hulek_Sankaran_statement_cited_carries_its_printed_page
     equation (15) on printed p. 12.
     """
     pages = [PAGE,
-             ROOT / "writing/coble/lattices-and-moduli/lattices.md",
-             ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md",
+             ROOT / "writing/coble/lattices-and-moduli/lattices",
+             ROOT / "writing/coble/lattices-and-moduli/moduli-construction",
              OPEN_PROBLEMS,
              ROOT / "writing/coble/coble-moduli/cusp-correspondence-morphism-chain.md",
              ROOT / "writing/coble/computations/sterk-root-counts-and-computed-chambers.md"]
     statement = re.compile(r"(Def\.|Definition|Lem\.|Lemmas?|Lems\.|Thm\.|Theorem|Props?\.|Propositions?|Cor\.|Corollary|Rem\.|Remark)")
     bad = []
-    for path in pages:
+    for path in [chapter for page in pages for chapter in chapters(page)]:
         for number, line in enumerate(path.read_text().splitlines(), 1):
             for match in re.finditer(r"@GHS08[^\]]*", line):
                 citation = match.group(0)
@@ -591,14 +571,14 @@ def test_every_Nikulin_and_Dolgachev_Kondo_statement_cited_carries_its_printed_p
     Proposition 3.2 on printed p. 513, Theorems 6.3 and 6.4 on printed p. 518.
     """
     pages = [PAGE,
-             ROOT / "writing/coble/lattices-and-moduli/lattices.md",
-             ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md",
+             ROOT / "writing/coble/lattices-and-moduli/lattices",
+             ROOT / "writing/coble/lattices-and-moduli/moduli-construction",
              OPEN_PROBLEMS,
              ROOT / "writing/coble/coble-moduli/cusp-correspondence-morphism-chain.md",
              ROOT / "writing/coble/computations/sterk-root-counts-and-computed-chambers.md"]
     statement = re.compile(r"(Def\.|Definition|Lem\.|Lemmas?|Lems\.|Thm\.|Theorem|Props?\.|Propositions?|Cor\.|Corollary|Rem\.|Remark)")
     bad = []
-    for path in pages:
+    for path in [chapter for page in pages for chapter in chapters(page)]:
         for number, line in enumerate(path.read_text().splitlines(), 1):
             for source in ("Nik80", "DK13"):
                 for match in re.finditer(r"@" + source + r"[^\]]*", line):
@@ -618,17 +598,15 @@ def test_every_Sterk_statement_cited_on_these_pages_carries_its_printed_page():
     Propositions 4.6 and 4.7 on p. 29.
     """
     pages = [PAGE,
-             ROOT / "writing/coble/lattices-and-moduli/lattices.md",
-             ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md",
+             ROOT / "writing/coble/lattices-and-moduli/lattices",
+             ROOT / "writing/coble/lattices-and-moduli/moduli-construction",
              OPEN_PROBLEMS,
              ROOT / "writing/coble/coble-moduli/cusp-correspondence-morphism-chain.md",
              ROOT / "writing/coble/computations/sterk-root-counts-and-computed-chambers.md"]
     statement = re.compile(r"(Def\.|Definition|Lem\.|Lemmas?|Lems\.|Thm\.|Theorem|Props?\.|Propositions?|Cor\.|Corollary|Rem\.|Remark)")
     bad = []
-    for path in pages:
+    for path in [chapter for page in pages for chapter in chapters(page)]:
         for number, line in enumerate(path.read_text().splitlines(), 1):
-            # the segment from @Ste91 to the end of its bracket, so that a second source in
-            # the same bracket ("[@AEGS25, ...; @Ste91, Prop. 2.7]") is read too
             for match in re.finditer(r"@Ste91[^\]]*", line):
                 citation = match.group(0)
                 if statement.search(citation) and "printed p" not in citation:
@@ -644,14 +622,14 @@ def test_every_AEGS25_statement_cited_on_these_pages_carries_its_printed_page():
     the id form ``[@AEGS25, def:involutions]``, which names nothing the source prints.
     """
     pages = [PAGE,
-             ROOT / "writing/coble/lattices-and-moduli/lattices.md",
-             ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md",
+             ROOT / "writing/coble/lattices-and-moduli/lattices",
+             ROOT / "writing/coble/lattices-and-moduli/moduli-construction",
              OPEN_PROBLEMS,
              ROOT / "writing/coble/coble-moduli/cusp-correspondence-morphism-chain.md",
              ROOT / "writing/coble/computations/sterk-root-counts-and-computed-chambers.md"]
     statement = re.compile(r"(Def\.|Definition|Lem\.|Lemmas?|Lems\.|Thm\.|Theorem|Props?\.|Propositions?|Cor\.|Corollary)")
     bad = []
-    for path in pages:
+    for path in [chapter for page in pages for chapter in chapters(page)]:
         for number, line in enumerate(path.read_text().splitlines(), 1):
             for match in re.finditer(r"\[@AEGS25[^\]]*\]", line):
                 citation = match.group(0)
@@ -699,9 +677,7 @@ def test_the_group_the_question_names_is_the_one_the_theorem_computes():
     refutes that equality, and (4) proves only the containment, so the chain asserted here is
     the three descriptions of the arithmetic group.
     """
-    # The symbol and the comparison both live on the page that carries
-    # thm:gamma-co-2-comparison; lattices.md no longer names it, so the check is on the page.
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     assert r"\Gamma^{\En}_\Co(\delta)" in page
     assert (r"R_{\gent} = \Gamma^{\En}_\Co(\delta) = "
             r"\Gamma^{\mathrm{cong}}_{\Co,2}") in page
@@ -709,13 +685,13 @@ def test_the_group_the_question_names_is_the_one_the_theorem_computes():
 
 def test_no_page_still_carries_the_open_form_of_the_question():
     """#656's acceptance: every page that cites the open form is updated."""
-    moduli = (ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md").read_text()
+    moduli = page_text(ROOT / "writing/coble/lattices-and-moduli/moduli-construction")
     assert "What is an explicit description of $\\Gamma_{\\Co, 2}$?" not in moduli
     assert '\\arrow[d, "?"\']' not in moduli
     assert "The map $F_{\\Co,2}\\to \\fco$" not in moduli
     assert "The vertical map is $F_{\\Co}\\to F_{\\Co,2}$" in moduli
     assert "The group $\\Gamma_{\\Co,2}$, explicitly" in moduli
-    lattices = (ROOT / "writing/coble/lattices-and-moduli/lattices.md").read_text()
+    lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
     assert "The proof does not evaluate that index" not in lattices
-    page = PAGE.read_text()
+    page = page_text(PAGE)
     assert "states but leaves unevaluated" not in page

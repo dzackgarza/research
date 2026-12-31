@@ -40,7 +40,7 @@ def test_the_invariants_are_computed_as_stated():
 
 def test_the_shortcut_needs_unimodularity():
     """Both splitting results the transitivity proofs use require unimodularity of the lattice."""
-    page = (ROOT / "writing/lattice-theory/embeddings-and-overlattices.md").read_text(encoding="utf-8")
+    page = (ROOT / "writing/lattice-theory/unimodular-splittings-and-isotropic-orbits.md").read_text(encoding="utf-8")
     cor = page[page.index("#cor:hyperbolic-splitting"):]
     cor = cor[:cor.index("\n:::")]
     assert "unimodular" in cor

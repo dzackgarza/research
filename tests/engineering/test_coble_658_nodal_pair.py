@@ -25,6 +25,8 @@ import contextlib
 import io
 import pathlib
 
+from book_pages import page_text
+
 try:
     import pytest
 except ImportError:                         # pragma: no cover
@@ -84,7 +86,7 @@ def test_the_nodal_pair_monodromy_is_on_a_page():
 
 def test_the_argument_is_a_proposal_that_names_its_missing_inputs():
     """The reviewer's condition on main: the (-4)-reflection stays, as a proposal with named gaps."""
-    lattices = (ROOT / "writing/coble/lattices-and-moduli/lattices.md").read_text(encoding="utf-8")
+    lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
 
     def block(label):
         start = lattices.index("#" + label)
@@ -105,7 +107,7 @@ def test_the_argument_is_a_proposal_that_names_its_missing_inputs():
 
 def test_the_classical_model_cannot_host_the_witness():
     """The proposal's gap 2 has a reason: in DK13's model the node classes lie in M_X, orthogonal to T_Co."""
-    lattices = (ROOT / "writing/coble/lattices-and-moduli/lattices.md").read_text(encoding="utf-8")
+    lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
     start = lattices.index("#rmk:gamma-co-nodal-pair-proposal")
     body = lattices[start:lattices.index("\n:::", lattices.index("\n", start))]
     assert "M_X\\cong\\generators{2}\\oplus\\generators{-2}" in body
@@ -143,7 +145,7 @@ def test_the_cusp_correspondence_from_f_co_descends_under_the_lifting():
 
 def test_the_upstairs_theorem_and_its_consequences():
     """The generation is a theorem; which inclusion it proves, which it refutes, is stated."""
-    lattices = (ROOT / "writing/coble/lattices-and-moduli/lattices.md").read_text(encoding="utf-8")
+    lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
 
     def block(label):
         start = lattices.index("#" + label)

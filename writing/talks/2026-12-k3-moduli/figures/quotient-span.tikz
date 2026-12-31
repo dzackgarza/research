@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+\node[inner sep=0pt] {$\displaystyle
+[X/G](T)=
+\left\{
+\begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=large]
+\&P\arrow[dl,"\operatorname{Tors}_G(T)\ni"']
+   \arrow[dr,"{\in\operatorname{Map}_{G\text{-}\mathrm{St}}(P,X)}"]\&\\
+T\&\&X
+\end{tikzcd}
+\right\}^{\simeq}.
+$};
+\end{tikzpicture}

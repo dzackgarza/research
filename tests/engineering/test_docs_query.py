@@ -111,6 +111,13 @@ def test_tree_nests_blocks_under_headings(tmp_path):
     ]
 
 
+def test_where_resolves_braced_terms_and_shorthand_definitions(tmp_path):
+    one = ONE.replace(".definition", ".def")
+    two = TWO.replace("trees bear apples.", "use @{term:def:a/round-fruit} and @term:def:a.")
+    rows = json.loads(query(tmp_path, "where", "def:a", "--json", one=one, two=two))
+    assert [r["location"] for r in rows if r["block"] == "thm:c"] == ["two.md:4", "two.md:4"]
+
+
 def test_where_names_the_enclosing_block_and_part(tmp_path):
     rows = json.loads(query(tmp_path, "where", "def:a", "--json"))
     assert [(r["location"], r["block"], r["part"]) for r in rows] == [
