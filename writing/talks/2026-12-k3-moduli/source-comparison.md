@@ -14,7 +14,7 @@ The rule for preserving definitions and their data is `SOURCE001–002` and `SOU
 
 ### 1. Typed functors became formulas for their values
 
-The sources repeatedly give a domain, codomain and aligned assignment as one definition. The destination repeatedly substitutes `F(T)=...` and leaves some of the categorical data in prose or implicit.
+The sources repeatedly give a domain, codomain and aligned assignment as one definition. The destination repeatedly substitutes $F(T) = \dots$ and leaves some of the categorical data in prose or implicit.
 
 | Source | Explicit source construction | Destination |
 | --- | --- | --- |
@@ -28,20 +28,18 @@ For example, N2 explicitly places the following ingredients in a two-row functor
 
 $$
 \begin{aligned}
-F_{K3}^{\mathrm{an}}:\operatorname{An}_{\mathbb C}
-&\longrightarrow \operatorname{Grpd}_{\infty},\\
-T&\longmapsto
-\left\{
-\left.
-\begin{matrix}
-X\\ \downarrow\\ T
-\end{matrix}
-\ \right|\
-\begin{matrix}
-\text{proper, holomorphic, smooth}\\
-X_s\text{ diffeomorphic to a K3}
-\end{matrix}
-\right\}.
+F_{\Kthree}^\an\colon \operatorname{An}_\CC
+    &\too \inftyGrpd,\\
+T   &\longmapsto \theset{
+    \begin{matrix}
+        X \\ \downarrow \\ T
+    \end{matrix}
+    \st
+    \begin{matrix}
+        \text{proper, holomorphic, smooth} \\
+        X_s \text{ diffeomorphic to a K3}
+    \end{matrix}
+}.
 \end{aligned}
 $$
 
@@ -78,7 +76,7 @@ These are different severities: rotating the opening projection preserves its so
 N3 displays the period map on complex structures and its assignment to the Hodge line. U6 displays the descended map on Teichmüller space, with the aligned row
 
 $$
-[J]\longmapsto H^{2,0}(M,J).
+\bqty{J} \longmapsto H^{2,0}(M,J).
 $$
 
 The destination instead gives a family-level cohomology morphism at lines 505–510 and describes descent to Teichmüller space in prose at lines 716–725. It does not retain those two complete defining displays. N3's inclusion of the identity component of the diffeomorphism group into a period fibre is not displayed either.
@@ -86,7 +84,7 @@ The destination instead gives a family-level cohomology morphism at lines 505–
 U9 similarly writes the stalk pairing with its full assignment
 
 $$
-\alpha\otimes\beta\longmapsto\int_X\alpha\smile\beta.
+\alpha \tensor \beta \longmapsto \int_X \alpha \cupprod \beta.
 $$
 
 The destination has the integral pairing inline at line 479 and a cup–trace construction at lines 590–597. It does not retain the source's typed stalk map and aligned assignment.
@@ -97,22 +95,18 @@ The problem is not absence of all period or pairing mathematics. The specificall
 
 ### 5. Total constructions were replaced by values at a test object
 
-U4 and U11 assemble the universal family using relative representables indexed over the classifying object/category of elements. U12 assembles relative Cartier divisors over `El(BF_C)`, beside the universal family over the same base.
+U4 and U11 assemble the universal family using relative representables indexed over the classifying object/category of elements. U12 assembles relative Cartier divisors over $\operatorname{El}(BF_\mcc)$, beside the universal family over the same base.
 
 The destination uses
 
 $$
-\mathcal E(T)
-=\int_{x\in F(T)}
-\operatorname{Map}_{/T}(T,X_x)
+\mce(T) = \int_{x \in F(T)} \operatorname{Map}\slice{T}(T,X_x)
 $$
 
 at lines 89–96 and
 
 $$
-\operatorname{CDiv}_{\pi}(T)
-=\int_{u\in\mathcal M_{\mathcal V}(T)}
-\operatorname{CDiv}(X_u/T)
+\CDiv_\pi(T) = \int_{u \in \mcm_\mcv(T)} \CDiv(X_u/T)
 $$
 
 at lines 1034–1045.
@@ -128,17 +122,14 @@ The relative section and divisor data remain. What disappears is the source's de
 N3 writes
 
 $$
-\operatorname{Hodge}:
-\operatorname{Lat}_{\mathbb Z}
-\times\mathbb N\times\mathbb N^\infty
-\longrightarrow\operatorname{Grpd}_\infty
+\Hodge\colon \Lat_\ZZ \times \NN \times \NN^\infty \too \inftyGrpd
 $$
 
 and specifies its assigned object through the decomposition and four numbered conditions.
 
 Lines 339–370 instead fix a lattice, weight and vector, define a decomposition space, and add that transport by isometries makes the construction functorial. This does not retain the declared functor with all its varying inputs and codomain.
 
-There is a distinction between the two sources that the synthesis also fails to preserve explicitly: U4 calls Hodge a Griffiths period domain and defines its arithmetic quotient. The quotient `B Hodge` is therefore **not an invention**. The failure is to adopt that parameter-space presentation while dropping N3's full functor declaration and treating the result as a preservation of both formulations.
+There is a distinction between the two sources that the synthesis also fails to preserve explicitly: U4 calls Hodge a Griffiths period domain and defines its arithmetic quotient. The quotient $B\Hodge$ is therefore **not an invention**. The failure is to adopt that parameter-space presentation while dropping N3's full functor declaration and treating the result as a preservation of both formulations.
 
 **Rules:** `SOURCE001` on synthesis, `SOURCE002`, `SOURCE007`.
 
@@ -147,16 +138,15 @@ There is a distinction between the two sources that the synthesis also fails to 
 U2 writes the filtration as an actual chain of partial direct sums, with underbraces naming the successive terms. It states the orthogonal-complement equality
 
 $$
-F_p^\perp=F_{n-p-1}
+F_p^\perp = F_{n-p-1}
 $$
 
 and presents the real orbit of a chosen reference flag inside the compact dual and then inside the flag variety:
 
 $$
-D_L
-=G(\mathbb R)\cdot F_\bullet^\circ
-\subseteq G(\mathbb C)/P
-\subseteq \operatorname{Flag}_{\mathbf a}(L_{\mathbb C}).
+\halfpd{L} = G(\RR) \cdot F_\bullet^\circ
+    \subseteq G(\CC)/P
+    \subseteq \operatorname{Flag}_{\vector{a}}(L_\CC).
 $$
 
 Lines 375–406 replace the chain by a formula for a partial sum, replace the equality of subspaces by the pairing-vanishing condition
@@ -168,9 +158,9 @@ U4's period comparison also has a vertical arrow from the Hodge object to that f
 
 ### 8. The Kähler-cone definition was deleted
 
-U7 defines $\mathcal K_J^{(X)}$ in an almost-complex setting using a stacked comprehension: closedness, $J$-invariance, and positivity on $(u,Ju)$ for every nonzero $u$. It then writes its inclusion in the relevant $(1,1)$ space.
+U7 defines $\mck_J^{(X)}$ in an almost-complex setting using a stacked comprehension: closedness, $J$-invariance, and positivity on $(u,Ju)$ for every nonzero $u$. It then writes its inclusion in the relevant $(1,1)$ space.
 
-At line 657 the destination merely names $\mathcal K_X$ as the Kähler cone. The defining comprehension, its explicit dependence on $J$, and the almost-complex setting are absent.
+At line 657 the destination merely names $\mck_X$ as the Kähler cone. The defining comprehension, its explicit dependence on $J$, and the almost-complex setting are absent.
 
 This is a deleted definition, not a shorter rendering of the same definition.
 
@@ -180,19 +170,19 @@ This is a deleted definition, not a shorter rendering of the same definition.
 
 U7 defines the algebraic complex-structure locus by intersection of the cone with rational cohomology; N5 defines the algebraic Teichmüller locus directly by intersection with integral cohomology.
 
-Lines 747–758 instead define $\mathcal J_{K3}^{\mathrm{alg}}$ by “is projective” and then define its Teichmüller quotient. The cone-intersection characterization appears later at lines 770–779.
+Lines 747–758 instead define $\mcj_{\Kthree}^\alg$ by “is projective” and then define its Teichmüller quotient. The cone-intersection characterization appears later at lines 770–779.
 
 The two source definitions and their chosen integral/rational formulations are not preserved as the definitions. A later equivalence does not restore their defining role.
 
-The nonalgebraic family functor from U10 survives with its every-fibre predicate at lines 812–820, but is renamed “everywhere-nonprojective” and its symbol is changed. The named $\Omega_L^{\mathrm{nonalg}}$ from U8 is replaced by a set-difference expression.
+The nonalgebraic family functor from U10 survives with its every-fibre predicate at lines 812–820, but is renamed “everywhere-nonprojective” and its symbol is changed. The named $\fullpd{L}^{\mathrm{nonalg}}$ from U8 is replaced by a set-difference expression.
 
 **Rules:** `SOURCE001–002`, `SOURCE007`.
 
 ### 10. The complex-structure definition changes its ambient object
 
-U6 places $J$ in $\operatorname{End}(H^0(T_M))$ and gives stacked conditions, including a displayed complex-manifold isomorphism condition. Lines 700–705 place it in $\Gamma(\operatorname{End}TM)$ and replace that condition by “is a K3 surface with the chosen orientation.”
+U6 places $J$ in $\Endo\qty{H^0(T_M)}$ and gives stacked conditions, including a displayed complex-manifold isomorphism condition. Lines 700–705 place it in $\globsec{\Endo TM}$ and replace that condition by “is a K3 surface with the chosen orientation.”
 
-This changes the written ambient expression and the predicate, in addition to flattening the display and renaming $\mathcal J(M)$ to $\mathcal J_{K3}(M)$. The handwriting alone does not justify deciding whether its reference K3 notation fixes one complex structure or names the K3 type. The comparison therefore records the change without assigning the source a further interpretation.
+This changes the written ambient expression and the predicate, in addition to flattening the display and renaming $\mcj(M)$ to $\mcj_{\Kthree}(M)$. The handwriting alone does not justify deciding whether its reference K3 notation fixes one complex structure or names the K3 type. The comparison therefore records the change without assigning the source a further interpretation.
 
 **Rule:** `SOURCE007`.
 
@@ -201,14 +191,10 @@ This changes the written ambient expression and the predicate, in addition to fl
 N4 and U5 define primitive cohomology through cup product:
 
 $$
-\operatorname{Prim}_hH^2
-:=
-\ker\!\left(
-h\smile-:H^2\longrightarrow H^4
-\right).
+\operatorname{Prim}_h H^2 \definedas \ker\qty{h \cupprod - \colon H^2 \too H^4}.
 $$
 
-Lines 844–850 begin instead with $T_{2d}=h^\perp$, under the assumption that $h$ is primitive and ample. The original kernel map is absent. The named lattice $L_{2d}$ becomes $T_{2d}$, and $L_{K3}$ becomes $\Lambda$.
+Lines 844–850 begin instead with $T_{2d}=h^\perp$, under the assumption that $h$ is primitive and ample. The original kernel map is absent. The named lattice $L_{2d}$ becomes $T_{2d}$, and $\lkt$ becomes $\Lambda$.
 
 The subsequent integral-gluing proposition addresses a separate statement. It does not recover the missing definition through the cup-product map.
 
@@ -216,7 +202,7 @@ The subsequent integral-gluing proposition addresses a separate statement. It do
 
 ### 12. The lattice-decoration definition lost its internal diagram
 
-N6 puts the family and a lattice diagram inside the assigned object of $F_{\mathcal C,S}$. The diagram contains $S_T$, a reference-lattice vertex $L_T$, its vertical identification with the cohomology sheaf, and the Picard/$c_1$ comparison with a question attached to the proposed lift.
+N6 puts the family and a lattice diagram inside the assigned object of $F_{\mcc,S}$. The diagram contains $S_T$, a reference-lattice vertex $L_T$, its vertical identification with the cohomology sheaf, and the Picard/$c_1$ comparison with a question attached to the proposed lift.
 
 Lines 565–585 replace that diagram by an integral of primitive bilinear embeddings. They then introduce a separate full-marking functor. Lines 601–608 give a separate triangular Picard-lift question.
 
@@ -226,9 +212,9 @@ The reference-lattice vertex and its displayed relation to cohomology are no lon
 
 ### 13. Recovery by the identity of the full lattice was replaced by the zero lattice
 
-N6 writes the recovery of $F_{\mathcal C}$ from the full-lattice construction, with the annotation “by id on $L_X$.”
+N6 writes the recovery of $F_\mcc$ from the full-lattice construction, with the annotation “by $\id$ on $L_X$.”
 
-Lines 575–585 instead state that $S=0$ recovers $F_{\mathcal V}$ and treat the full reference lattice through a separately named marking functor.
+Lines 575–585 instead state that $S=0$ recovers $F_\mcv$ and treat the full reference lattice through a separately named marking functor.
 
 The source's identity specialization has no counterpart. The zero-lattice specialization answers a different question. Calling it a conventional or equivalent reconstruction does not preserve the stated construction.
 
@@ -239,15 +225,15 @@ The source's identity specialization has no counterpart. The zero-lattice specia
 U9 explicitly gives
 
 $$
-\mu\in H^0\!\left(
-\underline{\operatorname{Isom}}_{\mathrm{Bil}}
-(R^2f_*\underline{\mathbb Z}_X,\underline L_S)
-\right)
+\mu \in H^0\qty{
+    \underline{\Isom}_{\Bil}
+    \qty{R^2 f_* \constantsheaf{\ZZ}_X, \constantsheaf{L}_S}
+}
 $$
 
-and labels it a section of the marking sheaf. It also defines the base-dependent group sheaf $O(L)_S=\underline{\operatorname{Aut}}(L_S)$.
+and labels it a section of the marking sheaf. It also defines the base-dependent group sheaf $\Orth(L)_S = \underline{\Aut}(L_S)$.
 
-Lines 578–585 use an $\operatorname{Isom}_{\mathrm{Bil}}$ integrand. Lines 613–629 discuss the marking sheaf and its torsor, but the defining display no longer distinguishes that sheaf from its global sections. The explicit base-dependent automorphism-sheaf definition is also absent.
+Lines 578–585 use an $\Isom_{\Bil}$ integrand. Lines 613–629 discuss the marking sheaf and its torsor, but the defining display no longer distinguishes that sheaf from its global sections. The explicit base-dependent automorphism-sheaf definition is also absent.
 
 The current marking-torsor square is present. The missing unit is the sheaf/global-section construction that precedes it.
 
@@ -255,26 +241,26 @@ The current marking-torsor square is present. The missing unit is the sheaf/glob
 
 ### 15. The polarized functor and its forgetful fibre were replaced and separated
 
-N5 defines $F_{K3,2d}^{\mathrm{alg}}$ using the family together with a relative Picard datum $\lambda$, then places the fibrewise ampleness, primitivity and degree conditions beside it. It displays the forgetful map from the degree coproduct and identifies its fibre with the ample primitive Picard choices.
+N5 defines $F_{\Kthree,2d}^\alg$ using the family together with a relative Picard datum $\lambda$, then places the fibrewise ampleness, primitivity and degree conditions beside it. It displays the forgetful map from the degree coproduct and identifies its fibre with the ample primitive Picard choices.
 
-Lines 875–905 instead introduce $F_{K3,2d}^{\mathrm{line}}$, an integral of actual line-bundle-stack objects, followed by scalar rigidification and a $\mathbb G_m$-gerbe. The fibre is discussed for a fixed-degree object; the coproduct later has a statement about its image on complex points. The source's named coproduct map and displayed fibre are not retained as one construction.
+Lines 875–905 instead introduce $F_{\Kthree,2d}^{\mathrm{line}}$, an integral of actual line-bundle-stack objects, followed by scalar rigidification and a $\Gm$-gerbe. The fibre is discussed for a fixed-degree object; the coproduct later has a statement about its image on complex points. The source's named coproduct map and displayed fibre are not retained as one construction.
 
-U3 already uses a Picard mapping stack. Thus the claim is not that line bundles or the Picard stack were invented, nor that the meaning of N5's $\operatorname{Pic}$ can be settled from typography alone. The definite changes are the missing source functor, replacement defining display, added rigidification, and separation of the map–fibre relationship.
+U3 already uses a Picard mapping stack. Thus the claim is not that line bundles or the Picard stack were invented, nor that the meaning of N5's $\Pic$ can be settled from typography alone. The definite changes are the missing source functor, replacement defining display, added rigidification, and separation of the map–fibre relationship.
 
 **Rules:** `SOURCE001–002`, `SOURCE007`, `SOURCE011`.
 
-### 16. The group-action functors disappeared, and rho acquired a different target
+### 16. The group-action functors disappeared, and $\rho$ acquired a different target
 
-N7 names $F_{K3,\chi}$ and then develops the “Better” construction $F_{K3,\rho}$ with
+N7 names $F_{\Kthree,\chi}$ and then develops the “Better” construction $F_{\Kthree,\rho}$ with
 
 $$
-\rho:G\longrightarrow\operatorname{Aut}(X).
+\rho\colon G \too \Aut(X).
 $$
 
 Neither functor name survives. Lines 969–1003 rename the geometric action $a$ and use $\rho$ for
 
 $$
-\rho:G\longrightarrow O(\Lambda),
+\rho\colon G \too \Orth(\Lambda),
 $$
 
 with a full marking and a conjugacy equation.
@@ -289,7 +275,7 @@ An action on the surface and a prescribed representation on its cohomology are d
 
 N5's “Upshot” puts the analytic, algebraic, and polarized problems in three vertically related rows. Its comparison column contains the Teichmüller and arithmetic descriptions; the dimensions and unresolved quotient questions are attached to those rows.
 
-U7–8 likewise put complex structures, Teichmüller quotients, periods, arithmetic quotients and algebraic inclusions into combined diagrams. They name the quotient targets $F_L$ and $F_L^{\mathrm{alg}}$.
+U7–8 likewise put complex structures, Teichmüller quotients, periods, arithmetic quotients and algebraic inclusions into combined diagrams. They name the quotient targets $F_L$ and $F_L^\alg$.
 
 The destination distributes this material across lines 687–810 and 875–946. None of the seven figure files reproduces these diagrams. The quotient targets under the source names are absent. The marking-torsor square is a different square.
 
@@ -299,10 +285,10 @@ This removes the simultaneous comparison that organized the argument. Listing re
 
 ### 18. The fibre–moduli–Hodge–cofiber diagram and the annotated analytification sequence were dismantled
 
-U4 displays a single general period comparison from the fibre, through $BF_{\mathcal C}$ and its Hodge target, to the cofiber, with the vertical flag arrow. Lines 326–332 instead define a generic fibre and cofiber; the K3 period map appears later at lines 505–510. The source diagram is absent.
+U4 displays a single general period comparison from the fibre, through $BF_\mcc$ and its Hodge target, to the cofiber, with the vertical flag arrow. Lines 326–332 instead define a generic fibre and cofiber; the K3 period map appears later at lines 505–510. The source diagram is absent.
 
 U10 gives a separate analytification sequence at the complex point, with the GAGA fibre, the complex-structure quotient descriptions under the middle terms, and the explicit cofiber expression involving the nonalgebraic locus. The current family-level analytification sequence at lines 759–765 remains, and the GAGA fibre appears at lines 309–321. But the assembled annotations and the expression
-$*\sqcup F_{K3}^{\mathrm{nonalg}}(*)$ are absent.
+$*\sqcup F_{\Kthree}^{\mathrm{nonalg}}(*)$ are absent.
 
 The two source comparisons concern different maps. Their generic fibre/cofiber formulas do not replace either source display.
 
@@ -320,7 +306,7 @@ The destination's hyperplane-incidence figure illustrates one surviving formula.
 
 ### 20. The general stable-pair construction was replaced by a specialized construction and a later question
 
-U12 starts with the general $\mathcal M_{\mathcal C}$, defines a stable-pair quotient $\overline{\mathcal M}_{\mathcal C}^{R_{\mathcal C}}$, draws the forgetful map and its section, and states the resulting rigid embedding. This motivates the universal divisor construction and then the K3 example on U13.
+U12 starts with the general $\mcm_\mcc$, defines a stable-pair quotient $\mbar_\mcc^{R_\mcc}$, draws the forgetful map and its section, and states the resulting rigid embedding. This motivates the universal divisor construction and then the K3 example on U13.
 
 The destination instead defines a fixed-degree K3 closure at lines 1342–1353. At lines 1462–1475 the general problem appears as an existence question. The general stable-pair quotient, its forgetful section, and the rigidity construction are not retained under their definitions.
 
@@ -330,10 +316,10 @@ The general effective ample divisor section itself is present at lines 1086–10
 
 ### 21. The general moduli object's definition and the weighted divisor's defining order changed
 
-U12 writes $\mathcal M_{\mathcal C}$ as a quotient of objects in a class of schemes. The destination's setup at lines 59–95 uses a family stack of separated, flat, finitely presented derived algebraic spaces. The original general quotient is not retained as such. Derived families come from U3, but their presence there does not silently replace U12's definition or N4's ordinary family construction.
+U12 writes $\mcm_\mcc$ as a quotient of objects in a class of schemes. The destination's setup at lines 59–95 uses a family stack of separated, flat, finitely presented derived algebraic spaces. The original general quotient is not retained as such. Derived families come from U3, but their presence there does not silently replace U12's definition or N4's ordinary family construction.
 
 U13 starts the K3 example with the weighted divisor
-$\sum n_C[C]$. Lines 1180–1189 first define an unweighted sum on a suitable dense open. The weighted definition returns at lines 1277–1289 as a specialization theorem, with rational image cycles as its index.
+$\sum n_C \bqty{C}$. Lines 1180–1189 first define an unweighted sum on a suitable dense open. The weighted definition returns at lines 1277–1289 as a specialization theorem, with rational image cycles as its index.
 
 The weighted sum was not omitted. Its foundational role and indexing were changed: generic construction first, weighted extension later. Together with moving the general factorization questions to the end, this gives the source's general-to-example argument a different direction.
 
@@ -356,10 +342,10 @@ These are direct changes visible in the source comparison. They are separate fro
 | Source unit | What the destination changes | Location |
 | --- | --- | --- |
 | N3 and U2, Hodge positivity | The two source formulas are different; the destination chooses a formula with $(-1)^{w(w-1)/2}i^{p-q}$ and a Weil-operator formulation, without retaining both source conventions | 339–363 |
-| N4, relaxed-Hodge comparison | A displayed equivalence involving $BF_{K3}^{\mathrm{an}}$ and $\operatorname{Hodge}'$ becomes a period morphism to $B\operatorname{Hodge}'$ | 433–460, 505–510 |
+| N4, relaxed-Hodge comparison | A displayed equivalence involving $BF_{\Kthree}^\an$ and $\Hodge'$ becomes a period morphism to $B\Hodge'$ | 433–460, 505–510 |
 | N2, mapping-class construction | The displayed cofiber construction becomes a slash quotient | 711–714 |
-| U7, arithmetic quotient | The source's $O^+(L_{K3})$ in the analytic-K3 comparison becomes $O(\Lambda)$ | 691–698 |
-| U3, Picard mapping object | $\operatorname{Map}_{\mathrm{dSt}}(X_T,B\mathbb G_m)$ becomes a relative mapping object in $\mathrm{dSt}/T$ with $B\mathbb G_{m,T}$ | 260–273 |
+| U7, arithmetic quotient | The source's $\Orth^+(\lkt)$ in the analytic-K3 comparison becomes $\Orth(\Lambda)$ | 691–698 |
+| U3, Picard mapping object | $\operatorname{Map}_{\mathrm{dSt}}(X_T,B\Gm)$ becomes a relative mapping object in $\mathrm{dSt}/T$ with $B\GG_{m,T}$ | 260–273 |
 | U2, cubic-moduli comparison | The displayed cubic quotient/elliptic identification is replaced by a smooth-cubic locus and a distinct stabilizer comparison | 244–256 |
 | U5, integral primitive splitting | The printed integral direct sum becomes a rational direct sum and an integral index formula | 856–870 |
 | U6, primitive lattice | The printed rank-one $+2d$ summand becomes $-2d$; N4 already has the negative sign, so the sources themselves differ here | 847–854 |
@@ -391,133 +377,167 @@ The recurring fault was unauthorized expansion under `SOURCE001` and replacement
 
 ## A. General framework, families, and elliptic example
 
-1. **18–26 — replacement of the defining Grothendieck construction.** The manuscript defines it by `C ×_D D_{y/}` and states a left-fibration classification theorem. N1 and U4 define it by the objects `(x,p:y→F(x))` and their vertical projection. The pullback realization and left-fibration theorem are added. Restore the pair construction, vertical projection/assignment, fibre display, and N1's motivating family/map equation. An equivalent realization cannot replace the source definition.
+1. **18–26 — replacement of the defining Grothendieck construction.** The manuscript defines it by $\fiberprod{\mcc}{\mcd}{\mcd\coslice{y}}$ and states a left-fibration classification theorem. N1 and U4 define it by the objects $(x,p\colon y \to F(x))$ and their vertical projection. The pullback realization and left-fibration theorem are added. Restore the pair construction, vertical projection/assignment, fibre display, and N1's motivating family/map equation. An equivalent realization cannot replace the source definition.
 
-2. **36–55 — expanded/collapsed Yoneda identification.** N2 explicitly has the `RFib(C)`/presheaf mapping qualification, so that is source material. The manuscript additionally declares that `BF` will denote both the right fibration and its corresponding presheaf and folds the source's earlier representability condition into this convention. Keep N1's conditional `BF∈C` statement and N2's qualification as their two linked constructions; do not use a new overloading convention to erase that distinction. The full displayed equivalence of categories can be a concise clarification, but the source's actual typed map and projection must still define the objects.
+2. **36–55 — expanded/collapsed Yoneda identification.** N2 explicitly has the $\operatorname{RFib}(\mcc)$/presheaf mapping qualification, so that is source material. The manuscript additionally declares that $BF$ will denote both the right fibration and its corresponding presheaf and folds the source's earlier representability condition into this convention. Keep N1's conditional $BF \in \mcc$ statement and N2's qualification as their two linked constructions; do not use a new overloading convention to erase that distinction. The full displayed equivalence of categories can be a concise clarification, but the source's actual typed map and projection must still define the objects.
 
-3. **59–60 — added invariance hypothesis.** Invariance of the fibre class under algebraically closed field extension is introduced to support the invented descent argument. U3 gives the class `C`, the proper and separated/flat/finitely-presented family problems, and the typed derived-scheme assignment; it does not introduce or discuss this extra hypothesis. Restore those typed assignments and their stacked predicates, keeping the source's generality visible.
+3. **59–60 — added invariance hypothesis.** Invariance of the fibre class under algebraically closed field extension is introduced to support the invented descent argument. U3 gives the class $\mcc$, the proper and separated/flat/finitely-presented family problems, and the typed derived-scheme assignment; it does not introduce or discuss this extra hypothesis. Restore those typed assignments and their stacked predicates, keeping the source's generality visible.
 
-4. **75–87 — entire fppf descent development.** The Čech limit formula, covers, Cartesian descent, locality of geometricity, descended derived algebraic spaces, and descent of each property are all absent. U3 ends by asking/showing `F_C∈St_∞`; it gives no descent formula or proof. Keep the source's stack assertion/task with its source-scoped citation, not a new descent lesson.
+4. **75–87 — entire fppf descent development.** The Čech limit formula, covers, Cartesian descent, locality of geometricity, descended derived algebraic spaces, and descent of each property are all absent. U3 ends by asking/showing $F_\mcc \in \Stacks_\infty$; it gives no descent formula or proof. Keep the source's stack assertion/task with its source-scoped citation, not a new descent lesson.
 
-5. **89–105 — new universal-family definition and proof.** The mapping-space integrand `∫_{x∈F(T)} Map_{/T}(T,X_x)` replaces U4/U11's total construction through representables `∫_{p∈BF}h_{X_p}`. U11 also puts the section arrow inside the defining family object. The pointwise-Yoneda proof at 104–105 is added. Restore the representable/category-of-elements construction and internal section diagram. The Cartesian pullback identity at 100–102 is in U11 and should remain.
+5. **89–105 — new universal-family definition and proof.** The mapping-space integrand $\int_{x \in F(T)} \operatorname{Map}\slice{T}(T,X_x)$ replaces U4/U11's total construction through representables $\int_{p \in BF} h_{X_p}$. U11 also puts the section arrow inside the defining family object. The pointwise-Yoneda proof at 104–105 is added. Restore the representable/category-of-elements construction and internal section diagram. The Cartesian pullback identity at 100–102 is in U11 and should remain.
 
-6. **111–122 — extra restrictions and new names.** Fixed orientation, fixed differentiable model wording, and the special proper algebraic family choice are implementation decisions added to the family definition. N2 gives a full analytic-family signature with smooth/proper/holomorphic and K3-diffeomorphic predicates; N4's general algebraic-family display has flat/fp/AlgSp and fibre conditions. Preserve these definitions at their original generalities and report any necessary change. The manuscript's `mathcal F_V` naming is new and is later used to displace source `BF_C` names.
+6. **111–122 — extra restrictions and new names.** Fixed orientation, fixed differentiable model wording, and the special proper algebraic family choice are implementation decisions added to the family definition. N2 gives a full analytic-family signature with smooth/proper/holomorphic and K3-diffeomorphic predicates; N4's general algebraic-family display has flat/fp/AlgSp and fibre conditions. Preserve these definitions at their original generalities and report any necessary change. The manuscript's $\mcf_\mcv$ naming is new and is later used to displace source $BF_\mcc$ names.
 
-7. **143–149 — generic descent exposition and generalization of the marking result.** U10 gives the quotient-stack objects as a span and the concrete `O(L)_S` marking-torsor square. The manuscript inserts action-groupoid transition-function prose and a theorem for any moduli problem with markings. Keep the source span with its types, and the concrete square/quotient. No abstract descent interlude is needed.
+7. **143–149 — generic descent exposition and generalization of the marking result.** U10 gives the quotient-stack objects as a span and the concrete $\Orth(L)_S$ marking-torsor square. The manuscript inserts action-groupoid transition-function prose and a theorem for any moduli problem with markings. Keep the source span with its types, and the concrete square/quotient. No abstract descent interlude is needed.
 
-8. **153–171 — new unpointed genus-one family problem and universal curve.** Neither notebook develops a separate `M_1^{an}`, adds a section through an indexed integral, or identifies the forgetting map as a universal genus-one curve. This is the beginning of the author's correction programme for N2/U2's genus-one identifications, not a transcription. Make the necessary distinction in the correction record and present the source's short Teichmüller/MCG/elliptic quotient comparison at the requested level.
+8. **153–171 — new unpointed genus-one family problem and universal curve.** Neither notebook develops a separate $\mcm_1^\an$, adds a section through an indexed integral, or identifies the forgetting map as a universal genus-one curve. This is the beginning of the author's correction programme for N2/U2's genus-one identifications, not a transcription. Make the necessary distinction in the correction record and present the source's short Teichmüller/MCG/elliptic quotient comparison at the requested level.
 
-9. **173–190 and 196 — uniformization detour.** `E_τ=C/(Z+τZ)`, the fractional-linear `(z,τ)` action, lifting torus isomorphisms, and integrating relative one-forms/sections are wholly absent. Only the quotient comparison at 191–194 is source material (N2/U2). Remove the derivation.
+9. **173–190 and 196 — uniformization detour.** $E_\tau = \CC/\qty{\ZZ + \tau\ZZ}$, the fractional-linear $(z,\tau)$ action, lifting torus isomorphisms, and integrating relative one-forms/sections are wholly absent. Only the quotient comparison at 191–194 is source material (N2/U2). Remove the derivation.
 
-10. **198–217 — Jacobian, relative classifying stack, translations, semidirect automorphisms.** All of this is absent: `J:M_1≃B_{M_1,1}E_1,1→M_1,1`, relative Jacobian torsors, origin-dependent splitting of automorphisms, and translations acting trivially on `H¹`. None is needed to retain the source's genus-one example.
+10. **198–217 — Jacobian, relative classifying stack, translations, semidirect automorphisms.** All of this is absent: $J\colon \mcm_1 \simeq B_{\mcm_{1,1}}\mce_{1,1} \too \mcm_{1,1}$, relative Jacobian torsors, origin-dependent splitting of automorphisms, and translations acting trivially on $H^1$. None is needed to retain the source's genus-one example.
 
-11. **232–242 — new proofs/calculations for the genus-one comparisons.** The `H_1` derivation of the mapping-class group, transitive real-group action/stabilizer calculation, chosen basis `e,f`, line `C(τe+f)`, and `iB=2 Im τ` computation are added. U2 already supplies a symplectic lattice, its displayed period-line positivity condition, the rank-two form matrix, and the comparison to the upper half-plane. Preserve that source display; do not substitute a coordinate computation.
+11. **232–242 — new proofs/calculations for the genus-one comparisons.** The $H_1$ derivation of the mapping-class group, transitive real-group action/stabilizer calculation, chosen basis $e,f$, line $\CC\qty{\tau e + f}$, and $iB = 2\operatorname{Im}\tau$ computation are added. U2 already supplies a symplectic lattice, its displayed period-line positivity condition, the rank-two form matrix, and the comparison to the upper half-plane. Preserve that source display; do not substitute a coordinate computation.
 
-12. **244–256 — plane-cubic stabilizer excursion.** The smooth-cubic quotient itself is in U2, but the classification by degree-three Picard class, `E[3]` split extension, translation calculation `−3p`, nonquadratic-τ stabilizer equation, and orders `18` versus `2` are all added. The source's asserted equivalence between plane-cubic and elliptic quotients requires a concise explicit correction record; these extra calculations are not licensed by the synthesis.
+12. **244–256 — plane-cubic stabilizer excursion.** The smooth-cubic quotient itself is in U2, but the classification by degree-three Picard class, $E[3]$ split extension, translation calculation $-3p$, nonquadratic-$\tau$ stabilizer equation, and orders $18$ versus $2$ are all added. The source's asserted equivalence between plane-cubic and elliptic quotients requires a concise explicit correction record; these extra calculations are not licensed by the synthesis.
 
 13. **276–280 — changed polarized-family definition.** U3 gives Picard mapping-stack and ample predicates; N5 gives the family-and-Picard tuple with a stacked fibre condition. The new indexed-sum definition is a replacement construction. Restore the tuple, complete signature/assignment, and vertical family; do not retain the integral merely because it can encode related data.
 
-14. **282–291 — scalar rigidification and Picard gerbe.** Universal `f_*O=O`, Picard sheafification, band, scalar automorphisms, and ampleness-detection discussion are absent. Retain U3's mapping-stack/ample formulas and `τ_0` convention, which are present in the source.
+14. **282–291 — scalar rigidification and Picard gerbe.** Universal $f_* \OO = \OO$, Picard sheafification, band, scalar automorphisms, and ampleness-detection discussion are absent. Retain U3's mapping-stack/ample formulas and $\tau_0$ convention, which are present in the source.
 
-15. **304–307 and 321–324 — GAGA proof and counterexample.** U10 says the comparison fibre is `*` or empty “by GAGA.” The graph-ideal argument, finite-algebra proof, unique-arrow explanation, and `e^t` relative automorphism example are additions. Retain the actual source comparison diagram and its annotation. The pointwise-versus-family scope discrepancy may require a short reported correction, not this excursion.
+15. **304–307 and 321–324 — GAGA proof and counterexample.** U10 says the comparison fibre is $*$ or empty “by GAGA.” The graph-ideal argument, finite-algebra proof, unique-arrow explanation, and $e^t$ relative automorphism example are additions. Retain the actual source comparison diagram and its annotation. The pointwise-versus-family scope discrepancy may require a short reported correction, not this excursion.
 
-16. **326–335 — generic topos fibre/cofibre replacement.** U4 has a single diagram `fib(f)→BF_C→BHodge→cof(f)` with a downward flag-space arrow; U10 has a different algebraization diagram. The manuscript instead chooses an infinity-topos, defines generic pullback/pushout objects, and delays the actual comparisons. Restore both source diagrams and their roles; generic formulas do not substitute for them.
+16. **326–335 — generic topos fibre/cofibre replacement.** U4 has a single diagram $\fib(f) \too BF_\mcc \too B\Hodge \too \cof(f)$ with a downward flag-space arrow; U10 has a different algebraization diagram. The manuscript instead chooses an infinity-topos, defines generic pullback/pushout objects, and delays the actual comparisons. Restore both source diagrams and their roles; generic formulas do not substitute for them.
 
 ## B. Hodge data, quadric geometry, and decorations
 
-17. **339–371 — new Hodge convention and lost defining functor.** N3 defines the full functor `Lat_Z × N × N^∞ → Grpd_∞`, with `(L,w,a)↦{decomposition | four numbered rows}`. The manuscript fixes the parameters and adds a normalized finite Hodge-number convention. The standard sign `(-1)^{w(w−1)/2}i^{p−q}` and Weil-operator reformulation at 363 are not in either source. U2 uses `i^{2p−n}`, while N3 leaves `(-1)^ε(p,n)` undeveloped. Preserve the typed functor and source convention distinction; any sign correction must be recorded. The arithmetic `BHodge` quotient itself at 368–371 is **not invented**: U4 explicitly defines it.
+17. **339–371 — new Hodge convention and lost defining functor.** N3 defines the full functor
 
-18. **385–394 — opposed-filtration reconstruction proof.** The intersection formula and its projection/dimension proof are added. U2 gives the filtration, dimensions, opposedness, orthogonal-complement equality and positivity as one definition. Restore those equations, including the explicit `F_p^⊥=F_{n−p−1}` condition, without this new converse proof.
+    $$
+    \begin{aligned}
+    \Hodge\colon \Lat_\ZZ \times \NN \times \NN^\infty
+        &\too \inftyGrpd,\\
+    (L,w,a)
+        &\longmapsto \theset{\text{decomposition} \st \text{four numbered rows}}.
+    \end{aligned}
+    $$
 
-19. **396–406 — changed group and compact-dual elaboration.** U2 uses `G(C)=O(L_C)^°`, a stabilizer of a chosen reference flag, and `D_L=G(R)·F°⊂G(C)/P⊂Flag_a(L_C)`. The manuscript replaces the group by `Aut(L_Q,B)`, then adds basis-extension transitivity, component formula, compact stabilizer, and positive-Hermitian-form proof. Retain the source's orbit/inclusion chain and reference flag. The change of connected group needs explicit justification/reporting if made.
+    The manuscript fixes the parameters and adds a normalized finite Hodge-number convention. The standard sign $(-1)^{w(w-1)/2} i^{p-q}$ and Weil-operator reformulation at 363 are not in either source. U2 uses $i^{2p-n}$, while N3 leaves $(-1)^{\varepsilon(p,n)}$ undeveloped. Preserve the typed functor and source convention distinction; any sign correction must be recorded. The arithmetic $B\Hodge$ quotient itself at 368–371 is **not invented**: U4 explicitly defines it.
 
-20. **408–431 — generalized matrix derivation.** U2 does display symmetric positive-imaginary-part matrices, and U5 mentions the symplectic group, so neither the matrix domain nor `Sp` is wholly new. The quotient `Sp_{2g}(R)/U(g)`, graph-of-a-matrix proof, explicit `v(a)` pairing equations, and stabilizer calculation are new developments. Preserve the source's displayed domain and comparison instead.
+18. **385–394 — opposed-filtration reconstruction proof.** The intersection formula and its projection/dimension proof are added. U2 gives the filtration, dimensions, opposedness, orthogonal-complement equality and positivity as one definition. Restore those equations, including the explicit $F_p^\perp = F_{n-p-1}$ condition, without this new converse proof.
 
-21. **435–460 — added conventions and reconstruction.** Relaxing middle positivity is explicitly N4. The odd-weight convention and a separate quotient definition are added, and the `ω=u+iv` calculation plus reconstruction of all three Hodge pieces at 447–457 is not developed in the notebooks. Keep N4's relaxation of condition (4) **only** on the middle part, and connect it directly to U8's source-defined period domain. The signature contrast is in N3–4/U5 and may remain concisely.
+19. **396–406 — changed group and compact-dual elaboration.** U2 uses $G(\CC) = \Orth(L_\CC)^\circ$, a stabilizer of a chosen reference flag, and $\halfpd{L} = G(\RR) \cdot F^\circ \subset G(\CC)/P \subset \operatorname{Flag}_a(L_\CC)$. The manuscript replaces the group by $\Aut(L_\QQ,B)$, then adds basis-extension transitivity, component formula, compact stabilizer, and positive-Hermitian-form proof. Retain the source's orbit/inclusion chain and reference flag. The change of connected group needs explicit justification/reporting if made.
 
-22. **466–479 — textbook K3 introduction.** The chosen analytic definition, “every such surface is Kähler,” full `U³⊕E₈(−1)²` model, notation explanation for U/E8, and a differentiable-type review are not introduced this way in the source. The notebooks use `L_K3`/`II_{3,19}`, signature and Hodge numbers, and later explicitly define the pairing on sheaves/stalks. Keep those existing objects and needed identifications; do not interpose a separate textbook introduction or flatten U9's typed stalk pairing into the inline formula at 479.
+20. **408–431 — generalized matrix derivation.** U2 does display symmetric positive-imaginary-part matrices, and U5 mentions the symplectic group, so neither the matrix domain nor $\Sp$ is wholly new. The quotient $\Sp_{2g}(\RR)/\U(g)$, graph-of-a-matrix proof, explicit $v(a)$ pairing equations, and stabilizer calculation are new developments. Preserve the source's displayed domain and comparison instead.
+
+21. **435–460 — added conventions and reconstruction.** Relaxing middle positivity is explicitly N4. The odd-weight convention and a separate quotient definition are added, and the $\omega = u + iv$ calculation plus reconstruction of all three Hodge pieces at 447–457 is not developed in the notebooks. Keep N4's relaxation of condition (4) **only** on the middle part, and connect it directly to U8's source-defined period domain. The signature contrast is in N3–4/U5 and may remain concisely.
+
+22. **466–479 — textbook K3 introduction.** The chosen analytic definition, “every such surface is Kähler,” full $U^3 \oplus E_8(-1)^2$ model, notation explanation for $U$ and $E_8$, and a differentiable-type review are not introduced this way in the source. The notebooks use $\lkt$/$\II_{3,19}$, signature and Hodge numbers, and later explicitly define the pairing on sheaves/stalks. Keep those existing objects and needed identifications; do not interpose a separate textbook introduction or flatten U9's typed stalk pairing into the inline formula at 479.
 
 23. **498–503 — new proof of the full-period proposition.** The source has the quadric, dimension comparison, and positivity/signature obstruction. The proof by positive two-plane, projective smoothness, and dimension count is added. Source conclusions can be cited and organized without a new theorem/proof block.
 
-24. **505–511 — substituted period-map input/output.** The manuscript's `F_K3^{an}→BHodge′`, `X↦H²(X,Z)` does not retain N3/U6's typed period map from `J(K3)` or Teich to the period domain, with `X`/`[J]↦[H^{2,0}(X,J)]`. U4 also has the general period diagram. Restore all their source roles instead of making one cohomology assignment stand in for them.
+24. **505–511 — substituted period-map input/output.** The manuscript's $F_{\Kthree}^\an \too B\Hodge'$, $X \longmapsto H^2(X,\ZZ)$ does not retain N3/U6's typed period map from $\mcj(\Kthree)$ or Teich to the period domain, with $X$/$\bqty{J} \longmapsto \bqty{H^{2,0}(X,J)}$. U4 also has the general period diagram. Restore all their source roles instead of making one cohomology assignment stand in for them.
 
-25. **513–521 — tangent-space correction expanded into new formalism.** U8 writes `T_[v]Q=P(v^⊥)`. The manuscript silently assigns that expression the role of embedded projective tangent hyperplane and adds the Hom-space tangent construction and differentiation argument. Record the correction to the original expression if needed; the requested exposition does not need the Hom-space detour.
+25. **513–521 — tangent-space correction expanded into new formalism.** U8 writes $T_{[v]}Q = \PP(v^\perp)$. The manuscript silently assigns that expression the role of embedded projective tangent hyperplane and adds the Hom-space tangent construction and differentiation argument. Record the correction to the original expression if needed; the requested exposition does not need the Hom-space detour.
 
-26. **523–539 — real-null-cone calculation.** U9 has the short annotation “cone on S²×S¹⁸, every point a saddle”; U8 has the corresponding curved/tangent-plane sketch. The `r,a,b` parametrization, antipodal projectivization, null-vector complement, Hessian signature, radical, second fundamental form, and singular-origin analysis are additional derivations. Restore the sketch and its annotations, preserving the source's geometric purpose. If “every point” needs excluding the vertex, record that bounded correction instead of developing differential geometry.
+26. **523–539 — real-null-cone calculation.** U9 has the short annotation “cone on $S^2 \times S^{18}$, every point a saddle”; U8 has the corresponding curved/tangent-plane sketch. The $r,a,b$ parametrization, antipodal projectivization, null-vector complement, Hessian signature, radical, second fundamental form, and singular-origin analysis are additional derivations. Restore the sketch and its annotations, preserving the source's geometric purpose. If “every point” needs excluding the vertex, record that bounded correction instead of developing differential geometry.
 
-27. **541–550 — rational-conic proof and twistor-family identification.** N3 explicitly notes “Not HSD”; the `C_W≃P¹` construction, bounded-domain argument and twistor interpretation are new. Keep the source claim/problem in its comparison diagram, with an appropriate citation if asserted, without this proof.
+27. **541–550 — rational-conic proof and twistor-family identification.** N3 explicitly notes “Not HSD”; the $C_W \simeq \PP^1$ construction, bounded-domain argument and twistor interpretation are new. Keep the source claim/problem in its comparison diagram, with an appropriate citation if asserted, without this proof.
 
-28. **554–611 — replacement/generalization of the decoration construction.** The new `F_{V,S}^{coh}` plus arbitrary sheaf data, finite-free/local-constant hypotheses, torsion quotient, integral of primitive embeddings, zero-lattice recovery, inverse full marking, and separate monoidal Picard lift are not N6's defining construction. N6 starts with common oriented homeomorphism type, middle lattice, primitive `S↪L_X`, and a full typed functor whose objects contain the family and internal square. It recovers `F_C` **by the identity on L_X**. Restore that unit and its question annotations. U9 separately supplies the sheaf pairing and typed stalk assignment; preserve it as a complete construction rather than using it to justify the replacement. Poincaré-duality/Ehresmann discussion at 598–599 and the Lefschetz statement at 611 are added theory.
+28. **554–611 — replacement/generalization of the decoration construction.** The new $F_{\mcv,S}^{\coh}$ plus arbitrary sheaf data, finite-free/local-constant hypotheses, torsion quotient, integral of primitive embeddings, zero-lattice recovery, inverse full marking, and separate monoidal Picard lift are not N6's defining construction. N6 starts with common oriented homeomorphism type, middle lattice, primitive $S \injects L_X$, and a full typed functor whose objects contain the family and internal square. It recovers $F_\mcc$ **by the identity on $L_X$**. Restore that unit and its question annotations. U9 separately supplies the sheaf pairing and typed stalk assignment; preserve it as a complete construction rather than using it to justify the replacement. Poincaré-duality/Ehresmann discussion at 598–599 and the Lefschetz statement at 611 are added theory.
 
 29. **627–629 — marking-torsor proof and monodromy criterion.** The concrete torsor square and quotient are explicitly U9–10 and should remain. Local-marking descent prose and especially “a global marking exists exactly when monodromy is trivial” are added. Retain the source square, definition of the marking sheaf, and its group sheaf.
 
-30. **639–641 — answers inserted into source specialization questions.** N6 asks to understand the two cases `S=c₁(L)^⊥=L_{2d}` and `S=L_K3^ι`. The manuscript adds a signature obstruction to a Picard lift and promises a later invariant-lattice proof. Restore the source's two cases/questions; a synthesis is not permission to solve selected questions via newly introduced constructions.
+30. **639–641 — answers inserted into source specialization questions.** N6 asks to understand the two cases $S = c_1(L)^\perp = L_{2d}$ and $S = \lkt^\iota$. The manuscript adds a signature obstruction to a Picard lift and promises a later invariant-lattice proof. Restore the source's two cases/questions; a synthesis is not permission to solve selected questions via newly introduced constructions.
 
 31. **643–653 — symplectic-basis induction.** U5 says to choose a symplectic basis and records the resulting symplectic group. The primitive-vector/unimodularity/orthogonal-splitting induction and all its pairing equations are new.
 
 ## C. Torelli, projectivity, lattice polarization, actions
 
-32. **657–689 — Torelli and Weyl-chamber chapter.** U7 labels a comparison “Torelli” and shows Hausdorff reduction. It does not develop the strong Torelli criterion, uniqueness, faithful action on H², elimination of stabilizers, representability/universal marked-space theorem, algebraic roots, reflection formula, Weyl groups/chambers, the `−1` counterexample, quartic-with-line counterexample, `±1×W_x` fibre torsor, or two-component marked-space description. Restore the actual U6–8 diagrams/claims, with source-scoped citations. The entire `kaehler-chambers.tikz` illustration serves this invented excursion, not an original diagram.
+32. **657–689 — Torelli and Weyl-chamber chapter.** U7 labels a comparison “Torelli” and shows Hausdorff reduction. It does not develop the strong Torelli criterion, uniqueness, faithful action on $H^2$, elimination of stabilizers, representability/universal marked-space theorem, algebraic roots, reflection formula, Weyl groups/chambers, the $-1$ counterexample, quartic-with-line counterexample, $\pm 1 \times W_x$ fibre torsor, or two-component marked-space description. Restore the actual U6–8 diagrams/claims, with source-scoped citations. The entire `kaehler-chambers.tikz` illustration serves this invented excursion, not an original diagram.
 
-33. **698 — sign/Weyl adjustment proof.** The quotient comparison itself has source counterparts. The proof adjusting by a sign and Weyl element is new. U7 uses `O⁺(L_K3)`, N3/N5 use `O(L_K3)` in related comparisons; the manuscript's single choice needs a correction/source-distinction record rather than silent unification.
+33. **698 — sign/Weyl adjustment proof.** The quotient comparison itself has source counterparts. The proof adjusting by a sign and Weyl element is new. U7 uses $\Orth^+(\lkt)$, N3/N5 use $\Orth(\lkt)$ in related comparisons; the manuscript's single choice needs a correction/source-distinction record rather than silent unification.
 
-34. **700–705 and 710–714 — changed complex-structure and MCG definitions.** U6 gives `J(M)={J∈End(H⁰(TM)) | J²=−id; N_J=0; (M,J)≅(K3,J_K3)}` with vertically stacked conditions. The manuscript substitutes `Γ(End TM)`, “is a K3 surface with the chosen orientation,” and the name `J_K3(M)`. N2 defines `MCG` through `cof(Diff⁰→Diff)`; the manuscript changes it to `Diff⁺/Diff₀`. These may involve interpretation/correction, but must not be silent. Preserve the source's declared objects and report any actual correction.
+34. **700–705 and 710–714 — changed complex-structure and MCG definitions.** U6 gives
+
+    $$
+    \mcj(M) = \theset{
+        J \in \Endo\qty{H^0(TM)} \st
+        \begin{gathered}
+            J^2 = -\id \\
+            N_J = 0 \\
+            (M,J) \cong (\Kthree,J_{\Kthree})
+        \end{gathered}
+    }
+    $$
+
+    with vertically stacked conditions. The manuscript substitutes $\globsec{\Endo TM}$, “is a K3 surface with the chosen orientation,” and the name $\mcj_{\Kthree}(M)$. N2 defines $\MCG$ through $\cof\qty{\Diff^0 \too \Diff}$; the manuscript changes it to $\Diff^+/\Diff_0$. These may involve interpretation/correction, but must not be silent. Preserve the source's declared objects and report any actual correction.
 
 35. **716–718 and 727–731 — differentiable-marking elaboration.** The source has “marked” diffeomorphism notation, Teich/MCG quotients and a Hausdorff reduction. The isotopy/cohomology argument, uniqueness via Torelli, almost-universal representability theorem, and marking-torsor descent proof are added. Keep the source definitions/diagrams. Do not turn each source arrow into a textbook proof obligation.
 
-36. **747–766 — changed projective-locus definition and shifted comparison.** The source defines the locus by the Kähler cone intersecting integral cohomology, not first by “is projective.” It displays analytic/algebraic comparison diagrams with their original names and pointwise scope. The manuscript replaces the defining predicate, renames it, then supplies a more general `fib_Y(A_T)` family sequence. Restore the actual defining predicate and both U7–8/U10 comparisons; handle any family-versus-pointwise correction explicitly.
+36. **747–766 — changed projective-locus definition and shifted comparison.** The source defines the locus by the Kähler cone intersecting integral cohomology, not first by “is projective.” It displays analytic/algebraic comparison diagrams with their original names and pointwise scope. The manuscript replaces the defining predicate, renames it, then supplies a more general $\fib_Y(A_T)$ family sequence. Restore the actual defining predicate and both U7–8/U10 comparisons; handle any family-versus-pointwise correction explicitly.
 
-37. **799–810 — Baire and algebraic deformation theory.** The countable-union/Baire assertion and the entire Artinian deformation functor, formal power-series ring, tangent/obstruction groups, and polarized hypersurface deformation argument are absent. The source's dimensions `20,20,19` occur in N5's combined comparison; they must not be “explained” by inserting an unrelated deformation-theory section.
+37. **799–810 — Baire and algebraic deformation theory.** The countable-union/Baire assertion and the entire Artinian deformation functor, formal power-series ring, tangent/obstruction groups, and polarized hypersurface deformation argument are absent. The source's dimensions $20,20,19$ occur in N5's combined comparison; they must not be “explained” by inserting an unrelated deformation-theory section.
 
-38. **822–842 — Picard-rank strata.** Definitions of `ρ`, the rank-zero locus, exact rank-one hyperplane locus, additional-class hyperplane proof, very-general conclusions and rank-one projectivity are all added. The source has the algebraic and nonalgebraic period loci; preserve those loci and their geometric sketch, not a new stratification theory.
+38. **822–842 — Picard-rank strata.** Definitions of $\rho$, the rank-zero locus, exact rank-one hyperplane locus, additional-class hyperplane proof, very-general conclusions and rank-one projectivity are all added. The source has the algebraic and nonalgebraic period loci; preserve those loci and their geometric sketch, not a new stratification theory.
 
-39. **844–871 — new primitive-lattice derivations and gluing theorem.** The source defines primitive cohomology by the cup-product kernel and gives its orthogonal/lattice model. The manuscript instead defines it by the orthogonal, adds the explicit `e±df` model and isometry-orbit theorem, then proves the integral gluing index `2d`. The gluing theorem is absent and serves an unreported correction of U5's displayed integral direct sum. Restore the defining cup-product map and report the source split/sign issues concisely. Do not make the corrective gluing lemma the new exposition.
+39. **844–871 — new primitive-lattice derivations and gluing theorem.** The source defines primitive cohomology by the cup-product kernel and gives its orthogonal/lattice model. The manuscript instead defines it by the orthogonal, adds the explicit $e \pm df$ model and isometry-orbit theorem, then proves the integral gluing index $2d$. The gluing theorem is absent and serves an unreported correction of U5's displayed integral direct sum. Restore the defining cup-product map and report the source split/sign issues concisely. Do not make the corrective gluing lemma the new exposition.
 
-40. **875–905 — line-stack/rigidification replacement.** N5's polarized family is a tuple with a Picard datum and a named coproduct map whose fibre is displayed immediately. The manuscript replaces it by `F^{line}`, indexed sums, fixed-degree fibres, a proof of primitive ample existence, image-on-points language, a new smooth rigidified moduli object and a gerbe. Restore the source tuple/map/fibre as one unit. U3 uses a Picard mapping stack, so line bundles themselves are not invented; the redefinition and scalar-rigidification programme are.
+40. **875–905 — line-stack/rigidification replacement.** N5's polarized family is a tuple with a Picard datum and a named coproduct map whose fibre is displayed immediately. The manuscript replaces it by $F^{\mathrm{line}}$, indexed sums, fixed-degree fibres, a proof of primitive ample existence, image-on-points language, a new smooth rigidified moduli object and a gerbe. Restore the source tuple/map/fibre as one unit. U3 uses a Picard mapping stack, so line bundles themselves are not invented; the redefinition and scalar-rigidification programme are.
 
-41. **907–946 — arithmetic polarized-period refinements.** Component choice, root-hyperplane complement, `Γ_h`, discriminant-kernel extension criterion, polarized-stack equivalence proof, Riemann–Roch root argument, ADE contractions and stabilizer quotient are all undeveloped in the notebooks. N5 leaves arithmetic quotient identifications/unknown quotients in the simultaneous diagram. U6 gives the polarized period map. Preserve these questions and maps rather than resolving them through an imported arithmetic-moduli chapter.
+41. **907–946 — arithmetic polarized-period refinements.** Component choice, root-hyperplane complement, $\Gamma_h$, discriminant-kernel extension criterion, polarized-stack equivalence proof, Riemann–Roch root argument, ADE contractions and stabilizer quotient are all undeveloped in the notebooks. N5 leaves arithmetic quotient identifications/unknown quotients in the simultaneous diagram. U6 gives the polarized period map. Preserve these questions and maps rather than resolving them through an imported arithmetic-moduli chapter.
 
-42. **948–967 — a new standard lattice-polarization problem.** A fixed hyperbolic lattice of signature `(1,r−1)`, a reference embedding J, Picard embedding j, domain dimension `20−r`, very-irrational positive vector, quasipolarized positivity and étale/nonseparated moduli theorem are absent. They also narrow N6's general decoration problem, whose first named example has signature `(2,19)`. Restore N6's problem instead of treating this standard alternative as the author's construction.
+42. **948–967 — a new standard lattice-polarization problem.** A fixed hyperbolic lattice of signature $(1,r-1)$, a reference embedding $J$, Picard embedding $j$, domain dimension $20-r$, very-irrational positive vector, quasipolarized positivity and étale/nonseparated moduli theorem are absent. They also narrow N6's general decoration problem, whose first named example has signature $(2,19)$. Restore N6's problem instead of treating this standard alternative as the author's construction.
 
-43. **971–976 and 991–992 — new action convention.** The inverse-pullback left representation is an author-introduced convention; the resulting character inversion and the “purely nonsymplectic” definition are extra. N6–7 starts from `σ:G→Aut(X)`, its character on `H^{2,0}`, the symplectic kernel, and the two displayed action alternatives. Preserve those maps and names. Any correction to kernel notation or composition convention must be bounded and reported.
+43. **971–976 and 991–992 — new action convention.** The inverse-pullback left representation is an author-introduced convention; the resulting character inversion and the “purely nonsymplectic” definition are extra. N6–7 starts from $\sigma\colon G \too \Aut(X)$, its character on $H^{2,0}$, the symplectic kernel, and the two displayed action alternatives. Preserve those maps and names. Any correction to kernel notation or composition convention must be bounded and reported.
 
-44. **986–990 — finite-image justification and Siegel-disk counterexample.** The notes write a sequence with `μ_n` without stating all needed hypotheses. The manuscript adds an explicit infinite-image example via multiplicatively independent eigenvalues and McMullen. This is not source content. A necessary finite-image hypothesis belongs in the correction record and a concise corrected sentence, not a Siegel-disk excursion.
+44. **986–990 — finite-image justification and Siegel-disk counterexample.** The notes write a sequence with $\mu_n$ without stating all needed hypotheses. The manuscript adds an explicit infinite-image example via multiplicatively independent eigenvalues and McMullen. This is not source content. A necessary finite-image hypothesis belongs in the correction record and a concise corrected sentence, not a Siegel-disk excursion.
 
-45. **994–1003 — source action replaced by lattice representation.** N7 has `F_{K3,χ}` and “Better: `F_{K3,ρ}`” with `ρ:G→Aut(X)`. The manuscript first supplies its own detailed action-based interpretation of the character functor, then changes `ρ` to `G→O(Λ)`, adds a marking, equivariance equation, eigenspace period condition and centralizer. The last four items are entirely new; they replace the source's stronger geometric datum. Restore the actual two source constructions and their progression.
+45. **994–1003 — source action replaced by lattice representation.** N7 has $F_{\Kthree,\chi}$ and “Better: $F_{\Kthree,\rho}$” with $\rho\colon G \too \Aut(X)$. The manuscript first supplies its own detailed action-based interpretation of the character functor, then changes $\rho$ to $G \too \Orth(\Lambda)$, adds a marking, equivariance equation, eigenspace period condition and centralizer. The last four items are entirely new; they replace the source's stronger geometric datum. Restore the actual two source constructions and their progression.
 
 46. **1005–1028 — nonsymplectic-involution theorem/proof.** Primitivity, the Néron–Severi containment, signature, projectivity, invariant Kähler averaging, rational-positive-density argument and period conclusion are not proved or asserted as this theorem in the source. N6 identifies the invariant lattice as a case to understand. Remove the new theorem/proof from a source-only synthesis.
 
 ## D. Divisors and compactifications
 
-47. **1034–1050 — changed total divisor construction plus added foundational details.** U12 defines the relative divisor object by an integral over elements/generalized points, arranged over the same moduli base as the universal family. The manuscript redefines it as a pointwise integral over `M_V(T)` and inserts the group/sheaf generated by differences, flat-relative-Cartier condition and base-change theorem. Restore U12's complete construction and common-base vertical diagram. Do not add a Cartier-divisor foundations interlude.
+47. **1034–1050 — changed total divisor construction plus added foundational details.** U12 defines the relative divisor object by an integral over elements/generalized points, arranged over the same moduli base as the universal family. The manuscript redefines it as a pointwise integral over $\mcm_\mcv(T)$ and inserts the group/sheaf generated by differences, flat-relative-Cartier condition and base-change theorem. Restore U12's complete construction and common-base vertical diagram. Do not add a Cartier-divisor foundations interlude.
 
-48. **1054–1091 — fibre-product redesign.** U13 gives the effective-divisor/Picard square and a section `R_C` of effective ample divisors. The manuscript introduces another total Picard object, an `O(D)` pullback/addition proof and a new fibre-product definition of `CDiv^{+,amp}`. Preserve the actual source square and section; its displayed labels and chosen construction matter. A brief name for `O(D)` is sufficient if needed, but a different defining fibre product is not the source definition.
+48. **1054–1091 — fibre-product redesign.** U13 gives the effective-divisor/Picard square and a section $R_\mcc$ of effective ample divisors. The manuscript introduces another total Picard object, an $\OO(D)$ pullback/addition proof and a new fibre-product definition of $\CDiv^{+,\amp}$. Preserve the actual source square and section; its displayed labels and chosen construction matter. A brief name for $\OO(D)$ is sufficient if needed, but a different defining fibre product is not the source definition.
 
-49. **1095–1136 — KSBA moduli foundations inserted.** Demi-normality, generic points of the nonnormal locus, rank-one reflexive dualizing sheaves, Kollár base-change condition with all multiples r, an auxiliary m, normalization/conductor definition of slc, and tensor-power invariance are absent. U13 has `ε=p/q`, the map `R↦ω^{⊗q}⊗O(pR)`, a square, and the note “need slc substack.” Preserve that source unit and annotation at its level. The manuscript's new admissible-family category and Cartesian-square claim do not merely fill prose gaps.
+49. **1095–1136 — KSBA moduli foundations inserted.** Demi-normality, generic points of the nonnormal locus, rank-one reflexive dualizing sheaves, Kollár base-change condition with all multiples $r$, an auxiliary $m$, normalization/conductor definition of slc, and tensor-power invariance are absent. U13 has $\varepsilon = p/q$, the map $R \longmapsto \omega^{\tensor q} \tensor \OO(pR)$, a square, and the note “need slc substack.” Preserve that source unit and annotation at its level. The manuscript's new admissible-family category and Cartesian-square claim do not merely fill prose gaps.
 
 50. **1140–1145 — new ADE/quasipolarized moduli taxonomy.** Distinguishing smooth ample, ample ADE and smooth quasipolarized stacks, roman coarse spaces, nonseparatedness and ADE contraction is not in the notebooks. It sets up the later imported compactification theory. Remove it from this synthesis.
 
-51. **1149–1160 — new linear-system calculation.** The parameter N, square `2dN²`, `h⁰=dN²+2`, projective-space dimension, locally free pushforward and gerbe descent argument are all added. U12–13 asks for a canonical divisor section, then gives the rational-curve weighted sum. It does not divert to relative linear-system dimensions.
+51. **1149–1160 — new linear-system calculation.** The parameter $N$, square $2dN^2$, $h^0 = dN^2 + 2$, projective-space dimension, locally free pushforward and gerbe descent argument are all added. U12–13 asks for a canonical divisor section, then gives the rational-curve weighted sum. It does not divert to relative linear-system dimensions.
 
 52. **1162–1176 — changed section requirement and additional stable-pair framework.** U12 wants a section of the stable-pair forgetful map so that the original moduli embeds into the compactification. The manuscript defines a “canonical choice” as a **rational section on a dense open**, changes the relevant moduli objects and introduces a degree-dependent epsilon bound, Gorenstein K-trivial surfaces and fixed-square stable pairs. This both adds theory and weakens/changes the source's stated construction. Restore the source's general section/compactification question and the specific divisor candidate without silently substituting a generic section.
 
-53. **1180–1197 — unweighted generic divisor replaces weighted definition.** U13 begins with `R^rc=Σ_{C∈|L|, p_g(C)=0}n_C[C]` and defines the weights by stable maps. The manuscript begins instead with a generic unweighted sum, irreducibility/nodality/finiteness, automorphism-permutation proof, then adjunction and node count. These are added, and the source's defining role/order changes. Define the weighted divisor first, with exactly its source indexing and virtual multiplicity formula; do not make it an extension of a new generic definition.
+53. **1180–1197 — unweighted generic divisor replaces weighted definition.** U13 begins with
 
-54. **1214–1232 — coefficient examples and genus-index reconciliation.** The coefficient of `Δ^{-1}` is in U13. The numerical expansion, `n₁=324`, `n₂=3200`, the extra `F_g(q)` convention, and explanations of square `−2` and `0` terms are added. U13's inconsistent product/eta reciprocals need a narrow correction record (see below), not a new curve-counting-conventions subsection.
+    $$
+    R^{\mathrm{rc}} =
+    \sum_{\substack{
+        C \in \linearsystem{L} \\
+        p_g(C) = 0
+    }} n_C \bqty{C}
+    $$
 
-55. **1236–1248 — stable-map/obstruction-theory tutorial.** The notes label Kontsevich stable maps and a virtual multiplicity integral. They do not develop proper DM stacks of nodal trees, nonreduced image cycles, expected dimension `−1`, or reduced-obstruction removal. If the virtual-class notation needs “reduced” for correctness, record that correction and use the right cited class in the source formula. It does not license an obstruction-theory lesson.
+    and defines the weights by stable maps. The manuscript begins instead with a generic unweighted sum, irreducibility/nodality/finiteness, automorphism-permutation proof, then adjunction and node count. These are added, and the source's defining role/order changes. Define the weighted divisor first, with exactly its source indexing and virtual multiplicity formula; do not make it an extension of a new generic definition.
+
+54. **1214–1232 — coefficient examples and genus-index reconciliation.** The coefficient of $\inverseof{\Delta}$ is in U13. The numerical expansion, $n_1 = 324$, $n_2 = 3200$, the extra $F_g(q)$ convention, and explanations of square $-2$ and $0$ terms are added. U13's inconsistent product/eta reciprocals need a narrow correction record (see below), not a new curve-counting-conventions subsection.
+
+55. **1236–1248 — stable-map/obstruction-theory tutorial.** The notes label Kontsevich stable maps and a virtual multiplicity integral. They do not develop proper DM stacks of nodal trees, nonreduced image cycles, expected dimension $-1$, or reduced-obstruction removal. If the virtual-class notation needs “reduced” for correctness, record that correction and use the right cited class in the source formula. It does not license an obstruction-theory lesson.
 
 56. **1250–1265 — image-cycle rigidity lemma and ruled-surface proof.** Entirely absent. It is imported to justify the author's subsequent extension, not to transcribe U13.
 
-57. **1267–1294 — new support, specialization theorem and proof.** Replacing the source's curve index C by unions of connected components indexed by general rational image cycles G changes the sum's stated support. Nonnegative integral weights, zero-weight cycles, generic nodal weights-one, extension to every smooth quasipolarized surface, and relative virtual specialization explanation are all new. Keep the actual weighted definition and coefficient identity; report any support/virtual-class correction separately.
+57. **1267–1294 — new support, specialization theorem and proof.** Replacing the source's curve index $C$ by unions of connected components indexed by general rational image cycles $G$ changes the sum's stated support. Nonnegative integral weights, zero-weight cycles, generic nodal weights-one, extension to every smooth quasipolarized surface, and relative virtual specialization explanation are all new. Keep the actual weighted definition and coefficient identity; report any support/virtual-class correction separately.
 
-58. **1296–1338 — entire recognizability/Kulikov development.** Neither notebook mentions Kulikov models, Type I/II/III, recognizability, `Aut⁰(X₀)`-orbits of limits, extending rational sections by normality, predeformable maps, equal contact orders, fixed combinatorial type or the recognizability theorem. Remove the section in full.
+58. **1296–1338 — entire recognizability/Kulikov development.** Neither notebook mentions Kulikov models, Type I/II/III, recognizability, $\Aut^0(X_0)$-orbits of limits, extending rational sections by normality, predeformable maps, equal contact orders, fixed combinatorial type or the recognizability theorem. Remove the section in full.
 
-59. **1340–1359 — imported stable-pair closure theorem.** The closures `P̄_{N,2d}`, `F̄_{2d}^R`, ADE domain choices, recognizability hypothesis and projectivity theorem are absent. U12 has a general requested moduli/stable-pair section construction, not this resolved theorem. Restore the general problem in its original position, before the K3 divisor example.
+59. **1340–1359 — imported stable-pair closure theorem.** The closures $\oP_{N,2d}$, $\oF_{2d}^R$, ADE domain choices, recognizability hypothesis and projectivity theorem are absent. U12 has a general requested moduli/stable-pair section construction, not this resolved theorem. Restore the general problem in its original position, before the K3 divisor example.
 
-60. **1361–1440 — entire semitoroidal theory and figure.** Isotropic cusp ranks, Baily–Borel, K_delta/cones, fans/semifans, horospheres/tilings/H_J, toroidal refinements, torus charts, Mumford degenerations, boundary strata, contractions, normal compactifications and the unique-semifan normalization theorem are all absent. `compactification.tikz` displays this invented conclusion. Remove all of it.
+60. **1361–1440 — entire semitoroidal theory and figure.** Isotropic cusp ranks, Baily–Borel, $K_\delta$/cones, fans/semifans, horospheres/tilings/$H_J$, toroidal refinements, torus charts, Mumford degenerations, boundary strata, contractions, normal compactifications and the unique-semifan normalization theorem are all absent. `compactification.tikz` displays this invented conclusion. Remove all of it.
 
-61. **1444–1479 — source questions displaced and answered using new theory.** U12 places the general factorization and canonical-divisor questions **before** the specific weighted K3 example. The manuscript moves them to the end, changes the candidate targets to its invented `F^{line}`/`F^{coh}`, adds a separate Picard-lift question at 1460, then supplies the unrequested recognizability/semifan answer at 1477–1479. Restore the original target functors, position, questions, and following candidate construction. The final normalization assertion is not licensed.
+61. **1444–1479 — source questions displaced and answered using new theory.** U12 places the general factorization and canonical-divisor questions **before** the specific weighted K3 example. The manuscript moves them to the end, changes the candidate targets to its invented $F^{\mathrm{line}}$/$F^{\coh}$, adds a separate Picard-lift question at 1460, then supplies the unrequested recognizability/semifan answer at 1477–1479. Restore the original target functors, position, questions, and following candidate construction. The final normalization assertion is not licensed.
 
 
 ## Revision: source discrepancies and changes
@@ -526,35 +546,35 @@ The replacement manuscript removes the additional developments identified above 
 
 | Source | Disposition in the replacement | Evidence or remaining question |
 |---|---|---|
-| N1 bound variable; U3 family/base variables | Use one bound variable in each display; distinguish the family from its base. | No change to the object `(x,p:y→F(x))` or the vertical family. |
+| N1 bound variable; U3 family/base variables | Use one bound variable in each display; distinguish the family from its base. | No change to the object $(x,p\colon y \to F(x))$ or the vertical family. |
 | N1 covariant construction; N2 presheaf qualification; later family signatures | Preserve the first construction and the right-fibration formula separately; write the later family signatures on opposite categories. | Pullback gives the presheaf variance. No iterated-pullback or pseudofunctor development is introduced. |
-| N2 genus-one comparison; U2 cubic quotient | Keep the Teichmüller/MCG/elliptic quotient and the cubic/Hodge example, with the smooth locus made explicit. Do not identify the two quotient stacks. | A singular cubic does not have the stated pure Hodge decomposition. For the smooth quotient, [@Ber16, arXiv:1409.5404v2, Propositions 6.1 and 6.4] identifies the degree-three polarized genus-one stack with $B_{\mathcal M_{1,1}}\mathcal E[3]$. Maps from this gerbe to algebraic spaces descend to its base, giving the same coarse space. Its generic inertia has order $9\cdot2=18$, whereas that of $\mathcal M_{1,1}$ has order $2$ [@Ber16, §7 opening and proof of Proposition 7.3]; the stacks therefore differ. This supplies the brief corrective assertion's evidence without reinstating the removed elliptic exposition. |
-| N3 `(-1)^ε(p,n)`; U2 `i^{2p−n}` | Preserve both sign expressions and all four numbered Hodge conditions, including N3’s question mark after (4). Mark the flag sign as unresolved too; normalize the repeated weight variable to `w`. | The notebooks do not define ε or reconcile these conventions. For $w=2$ and $p=2$, the U2 factor is $i^2=-1$, while N4/U5 require a positive sign on $H^{2,0}$. No third convention is silently substituted. |
-| U2 flag underbraces versus its dimension formula | Index the first nonzero term by `F_0` and the next by `F_1`, through `F_w`. | This agrees with the written formula `dim F_p=Σ_{j=0}^p a_j` and its opposedness index. |
-| U2 positivity quantified over the flag term $F_p$ | Restrict the quantified vector to the Hodge summand $L_{\CC}^{p,w-p}$. | In the weight-one rank-two example, $F_1=L_{\CC}$ contains a nonzero real vector $v$. Alternation gives $\beta(v,\bar v)=\beta(v,v)=0$, contradicting strict positivity over all of $F_1$. This is a correction of the quantified domain; the independent disagreement between the two sign conventions remains explicitly unresolved. |
-| U2 connected orthogonal group | Restore `G(C)=O(L_C)^∘` and the reference-flag orbit/inclusion chain. | The previous replacement by a full general automorphism group is removed. |
-| U5 “H² does not carry a ZHS” | State that the full intersection form does not polarize the indicated Hodge decomposition. | The displayed signature obstruction is `(2,20)≠(3,19)`; it does not say that H² has no integral Hodge structure. |
-| N3 orbit inclusion and period surjectivity | Restore `Diff⁰(K3)↪fib_Per(J)(Per)` and the two-headed Teichmüller period arrow. | An isotopy acts trivially on cohomology; a K3 automorphism acting trivially on H² is the identity [@Huy16, Chapter 15, Proposition 2.1]. The marked period surjectivity and diffeomorphism image are [@Huy16, Chapter 7, Theorems 4.1 and 5.7]. No orbit, chamber, or twistor exposition is added. |
+| N2 genus-one comparison; U2 cubic quotient | Keep the Teichmüller/MCG/elliptic quotient and the cubic/Hodge example, with the smooth locus made explicit. Do not identify the two quotient stacks. | A singular cubic does not have the stated pure Hodge decomposition. For the smooth quotient, [@Ber16, arXiv:1409.5404v2, Propositions 6.1 and 6.4] identifies the degree-three polarized genus-one stack with $B_{\mcm_{1,1}}\mce[3]$. Maps from this gerbe to algebraic spaces descend to its base, giving the same coarse space. Its generic inertia has order $9\cdot2=18$, whereas that of $\mcm_{1,1}$ has order $2$ [@Ber16, §7 opening and proof of Proposition 7.3]; the stacks therefore differ. This supplies the brief corrective assertion's evidence without reinstating the removed elliptic exposition. |
+| N3 $(-1)^{\varepsilon(p,n)}$; U2 $i^{2p-n}$ | Preserve both sign expressions and all four numbered Hodge conditions, including N3’s question mark after (4). Mark the flag sign as unresolved too; normalize the repeated weight variable to $w$. | The notebooks do not define $\varepsilon$ or reconcile these conventions. For $w=2$ and $p=2$, the U2 factor is $i^2=-1$, while N4/U5 require a positive sign on $H^{2,0}$. No third convention is silently substituted. |
+| U2 flag underbraces versus its dimension formula | Index the first nonzero term by $F_0$ and the next by $F_1$, through $F_w$. | This agrees with the written formula $\dim F_p = \sum_{j=0}^p a_j$ and its opposedness index. |
+| U2 positivity quantified over the flag term $F_p$ | Restrict the quantified vector to the Hodge summand $L_\CC^{p,w-p}$. | In the weight-one rank-two example, $F_1=L_\CC$ contains a nonzero real vector $v$. Alternation gives $\beta(v,\bar v)=\beta(v,v)=0$, contradicting strict positivity over all of $F_1$. This is a correction of the quantified domain; the independent disagreement between the two sign conventions remains explicitly unresolved. |
+| U2 connected orthogonal group | Restore $G(\CC) = \Orth(L_\CC)^\circ$ and the reference-flag orbit/inclusion chain. | The previous replacement by a full general automorphism group is removed. |
+| U5 “$H^2$ does not carry a ZHS” | State that the full intersection form does not polarize the indicated Hodge decomposition. | The displayed signature obstruction is $(2,20) \ne (3,19)$; it does not say that $H^2$ has no integral Hodge structure. |
+| N3 orbit inclusion and period surjectivity | Restore $\Diff^0(\Kthree) \injects \fib_{\operatorname{Per}(J)}(\operatorname{Per})$ and the two-headed Teichmüller period arrow. | An isotopy acts trivially on cohomology; a K3 automorphism acting trivially on $H^2$ is the identity [@Huy16, Chapter 15, Proposition 2.1]. The marked period surjectivity and diffeomorphism image are [@Huy16, Chapter 7, Theorems 4.1 and 5.7]. No orbit, chamber, or twistor exposition is added. |
 | U6–7 Hausdorff reduction and coarse Torelli identifications | Preserve the equivalence from the Hausdorff reduction of a connected Teichmüller component to the period domain, and the coarse Torelli bijections in the combined diagram. | These are source claims, not unresolved additions: [@Loo20, Theorem 3.1] gives the first; [@Huy16, Chapter 7, Theorems 5.3 and 5.7] gives the coarse comparison. The author's provisional dashed arrows weakened these valid source identifications and have been corrected. No Torelli or chamber exposition is added. |
 | N3/N4 analytic-moduli/Hodge stack equivalences | Keep the proposed comparisons with the analytic family stack separate from the coarse Torelli bijections. Do not assert an unqualified stack equivalence with the period quotient. | A period stabilizer need not preserve the Kähler cone, whereas an isomorphism of K3 surfaces does [@Huy16, Chapter 7, Theorem 5.3]. Thus the coarse bijection does not identify the full isomorphism data of these moduli problems. The notes' marking and quotient questions remain; the long chamber replacement is removed. |
-| U6 `End(H⁰(T_M))` and `(M,J)≅(K3,J_K3)` | Preserve the construction and explicitly quantify over complex K3 surfaces $(K3,J_{K3})$. | N2 varies the complex structure, and U6 asserts a period map onto the full domain. A fixed complex surface would give only the countable $O(L_{K3})$-orbit of its period, not that positive-dimensional complex domain. The explicit existential quantifier reconciles the defining occurrence with those source claims and [@Loo20, Theorem 3.1]. The endomorphism construction is retained. |
+| U6 $\Endo\qty{H^0(T_M)}$ and $(M,J) \cong (\Kthree,J_{\Kthree})$ | Preserve the construction and explicitly quantify over complex K3 surfaces $(\Kthree,J_{\Kthree})$. | N2 varies the complex structure, and U6 asserts a period map onto the full domain. A fixed complex surface would give only the countable $\Orth(\lkt)$-orbit of its period, not that positive-dimensional complex domain. The explicit existential quantifier reconciles the defining occurrence with those source claims and [@Loo20, Theorem 3.1]. The endomorphism construction is retained. |
 | U7 projectivity coefficient glyph | Use the integral cone-intersection predicate, as explicitly written in N4–5 and U10. | The U7 coefficient glyph is ambiguous on magnification; it is not reliable evidence for a different projectivity criterion. |
-| U7 Kähler cone written in cohomology but tested on forms | Write a class `[ω]` with the conditions imposed on a representative. | This preserves the source's defining closedness, J-invariance, and strict positivity conditions. |
-| U8 `T_[v]Q=P(v^⊥)` | Call `P(v^⊥)` the embedded projective tangent hyperplane. | Differentiating `β(v,v)=0` gives `β(v,δv)=0`. The added Hom-space tangent formula is removed. |
-| U8–9 curved quadric sketch and “every point saddle” | Restore the curved sketch and its tangent plane, rational points, hatching, and question annotation; exclude the cone vertex from the saddle statement. | For real signature `(3,19)`, the null equation is `||x||²=||y||²`; away from zero its sections are `S²×S¹⁸`. No Hessian or twistor development remains. |
-| N4 primitive cup-product kernel | Keep the cup-product kernel as the definition and then identify `h^⊥`. | With h fixed, the typed map is `h∪−:H²→H⁴`. |
-| U5 integral direct sum | Use the rational splitting. | Projection onto `Qh` is `x↦β(x,h)h/(2d)`, which need not be integral. The prior integral-gluing theorem is removed. |
-| U6 `+2d` versus N4 `−2d` | Use the negative rank-one factor and spell the E8 sign as `E8(−1)`. | In a hyperbolic plane, `(e+df)²=2d` and its orthogonal vector `e−df` has square `−2d`; see also [@Huy16, Chapter 6, §1, Example 1.3(iii)]. |
-| U5 coproduct included in unpolarized moduli | Keep the coproduct and its forgetful map together with N5's fibre `Pic^{amp,prim}(X)`. | Different polarizations can have the same underlying K3, so the coproduct map is not an inclusion. The fixed-polarization period hyperplanes and the union over all degrees remain in the comparison. |
-| N6 Picard/middle-cohomology square | Restore the original internal square with both vertical question marks. | The degree-n Chern-class target remains part of the proposed general construction; the ordinary line-bundle first Chern class has degree two. The revision does not invent a resolved embedding functor in its place. |
-| N6 recovery by the full lattice | Retain the identity-specialization equation as the required recovery problem alongside the original square; remove its presentation as an established equality. | If the right vertical comparison is the identity, the Picard lift would split $c_1:\operatorname{Pic}(X)\to H^2(X;\ZZ)$. For a complex K3 surface this is impossible: its image has rank at most $20$, while $H^2$ has rank $22$ [@Huy16, Chapter 1, §§3.2–3.3, (3.1)–(3.3)]. This exhibits the obstruction to that interpretation; it does not substitute a zero-lattice, orthogonal-complement, or standard lattice-polarization functor for the source's proposed construction. |
-| N6–7 character kernel and μ_n | Take the kernel of the induced character and state the finite-image condition. | A finite subgroup of `C*` is cyclic. No finiteness assertion is imposed on arbitrary geometric actions, and no Siegel-disk example is added. |
-| N7 geometric action | Restore `ρ:G→Aut(X)`. | The prior `G→O(L)` representation, marking-equivariance equation, eigenspace domain, and centralizer are different data and are removed. |
+| U7 Kähler cone written in cohomology but tested on forms | Write a class $\bqty{\omega}$ with the conditions imposed on a representative. | This preserves the source's defining closedness, $J$-invariance, and strict positivity conditions. |
+| U8 $T_{[v]}Q = \PP(v^\perp)$ | Call $\PP(v^\perp)$ the embedded projective tangent hyperplane. | Differentiating $\beta(v,v) = 0$ gives $\beta(v,\delta v) = 0$. The added Hom-space tangent formula is removed. |
+| U8–9 curved quadric sketch and “every point saddle” | Restore the curved sketch and its tangent plane, rational points, hatching, and question annotation; exclude the cone vertex from the saddle statement. | For real signature $(3,19)$, the null equation is $\norm{x}^2 = \norm{y}^2$; away from zero its sections are $S^2 \times S^{18}$. No Hessian or twistor development remains. |
+| N4 primitive cup-product kernel | Keep the cup-product kernel as the definition and then identify $h^\perp$. | With $h$ fixed, the typed map is $h \cupprod - \colon H^2 \too H^4$. |
+| U5 integral direct sum | Use the rational splitting. | Projection onto $\QQ h$ is $x \longmapsto \beta(x,h)h/(2d)$, which need not be integral. The prior integral-gluing theorem is removed. |
+| U6 $+2d$ versus N4 $-2d$ | Use the negative rank-one factor and spell the $E_8$ sign as $E_8(-1)$. | In a hyperbolic plane, $(e+df)^2 = 2d$ and its orthogonal vector $e-df$ has square $-2d$; see also [@Huy16, Chapter 6, §1, Example 1.3(iii)]. |
+| U5 coproduct included in unpolarized moduli | Keep the coproduct and its forgetful map together with N5's fibre $\Pic^{\amp,\prim}(X)$. | Different polarizations can have the same underlying K3, so the coproduct map is not an inclusion. The fixed-polarization period hyperplanes and the union over all degrees remain in the comparison. |
+| N6 Picard/middle-cohomology square | Restore the original internal square with both vertical question marks. | The degree-$n$ Chern-class target remains part of the proposed general construction; the ordinary line-bundle first Chern class has degree two. The revision does not invent a resolved embedding functor in its place. |
+| N6 recovery by the full lattice | Retain the identity-specialization equation as the required recovery problem alongside the original square; remove its presentation as an established equality. | If the right vertical comparison is the identity, the Picard lift would split $c_1\colon \Pic(X) \to H^2(X;\ZZ)$. For a complex K3 surface this is impossible: its image has rank at most $20$, while $H^2$ has rank $22$ [@Huy16, Chapter 1, §§3.2–3.3, (3.1)–(3.3)]. This exhibits the obstruction to that interpretation; it does not substitute a zero-lattice, orthogonal-complement, or standard lattice-polarization functor for the source's proposed construction. |
+| N6–7 character kernel and $\mu_n$ | Take the kernel of the induced character and state the finite-image condition. | A finite subgroup of $\CCstar$ is cyclic. No finiteness assertion is imposed on arbitrary geometric actions, and no Siegel-disk example is added. |
+| N7 geometric action | Restore $\rho\colon G \too \Aut(X)$. | The prior $G \too \Orth(L)$ representation, marking-equivariance equation, eigenspace domain, and centralizer are different data and are removed. |
 | U10 GAGA fibre/cofibre | Keep the annotated sequence at the complex point and the vertical family analytification assignment. | The pointwise proper-object statement is supported by [@Huy16, Chapter 1, §3.1]; the prior family counterexample and graph-ideal proof are removed. |
 | U12–13 section and stable-pair construction | Restore the general section, forgetful map, factorization questions, common-base divisor diagram, and log-line assignment before the K3 example. | These remain the requested constructions/questions, including the SLC refinement. A rational section on an unspecified dense open does not replace the source's section problem. |
-| U13 weighted rational curves | Define the weighted sum first, with its original stacked index. Interpret `p_g(C)=0` componentwise on the normalization. | The cited rational-curve convention allows reducible divisors whose components normalize to `P¹` [@AE23b, §10A, Definition 10.1]. No generic unweighted definition replaces it. |
+| U13 weighted rational curves | Define the weighted sum first, with its original stacked index. Interpret $p_g(C) = 0$ componentwise on the normalization. | The cited rational-curve convention allows reducible divisors whose components normalize to $\PP^1$ [@AE23b, §10A, Definition 10.1]. No generic unweighted definition replaces it. |
 | U13 abbreviated virtual class | Use the reduced virtual class in the same multiplicity formula. | [@AE23b, §10A, Definition 10.6 and Proposition 10.7]. No obstruction-theory or specialization exposition is added. |
-| U13 reciprocal/product/eta inconsistency | Retain `[q^d]Δ(q)^{-1}`, correct the product and eta exponents to reciprocals, and retain `Δ=Στ(m)q^m`. | [@AE23b, §10A, Theorem 10.2]. The prior numerical coefficient examples and extra genus-index convention are removed. |
+| U13 reciprocal/product/eta inconsistency | Retain $\bqty{q^d}\inverseof{\Delta(q)}$, correct the product and eta exponents to reciprocals, and retain $\Delta = \sum \tau(m)q^m$. | [@AE23b, §10A, Theorem 10.2]. The prior numerical coefficient examples and extra genus-index convention are removed. |
 
 The local justfile continues to invoke the shared article recipe, template, bibliography, macros, and TikZ vocabulary. The two figures devoted only to added chamber and semifan theory are removed. The handwritten quadric sketch is reconstructed with its original annotations. Additional `.tikz` inputs hold complete defining displays when their internal diagrams must stay inside a comprehension; they do not redefine the underlying functors.
 
@@ -568,10 +588,10 @@ The first independent reading found five source units that the replacement still
 
 | Source | Restored unit |
 |---|---|
-| N4 | The named $\mathcal M_{K3}^{\mathrm{alg}}$ locus, with its three displayed characterizations by algebraicity, an integral Kähler class, and a positive integral $(1,1)$-class. |
-| U8 | The definition $F_L^{\mathrm{alg}}:=O(L)\backslash\Omega_L^{\mathrm{alg}}$, used in the algebraic period square. |
-| U10 | The nonalgebraic-family comprehension's fibrewise condition $\mathcal K_{X_t}\cap H^2(X_t;\ZZ)=\varnothing$. The adjective “nonalgebraic” had replaced the defining occurrence. |
-| U2 | The diagram connecting the rank-two period domain both to $\mathfrak H^1$ and to $B\operatorname{Hodge}(T,1,(1,1))$. |
-| U6 | The proposed fixed-degree comparison $F_{K3,2d}^{\mathrm{alg}}\dashrightarrow D_{L_{2d}}$, with its marking issue. After analytification, a primitive marking of the family's local system gives the displayed period map on the base. A change of marking changes each period by an element of $O(L_{2d})$, so the unmarked period determines its orbit. The original comparison is retained as the marking problem, rather than silently replaced by the later coproduct of arithmetic quotients. |
+| N4 | The named $\mcm_{\Kthree}^\alg$ locus, with its three displayed characterizations by algebraicity, an integral Kähler class, and a positive integral $(1,1)$-class. |
+| U8 | The definition $F_L^\alg \definedas \leftquotient{\Orth(L)}{\fullpd{L}^\alg}$, used in the algebraic period square. |
+| U10 | The nonalgebraic-family comprehension's fibrewise condition $\mck_{X_t} \intersect H^2(X_t;\ZZ) = \varnothing$. The adjective “nonalgebraic” had replaced the defining occurrence. |
+| U2 | The diagram connecting the rank-two period domain both to $\mfH^1$ and to $B\Hodge(T,1,(1,1))$. |
+| U6 | The proposed fixed-degree comparison $F_{\Kthree,2d}^\alg \rationalmap \halfpd{L_{2d}}$, with its marking issue. After analytification, a primitive marking of the family's local system gives the displayed period map on the base. A change of marking changes each period by an element of $\Orth(L_{2d})$, so the unmarked period determines its orbit. The original comparison is retained as the marking problem, rather than silently replaced by the later coproduct of arithmetic quotients. |
 
 The same reading exposed the two inconsistent assertions addressed in the U6 and N6 rows above, and the previously unreported change of positivity domain in U2. The correction record now distinguishes these from omissions introduced by the author.

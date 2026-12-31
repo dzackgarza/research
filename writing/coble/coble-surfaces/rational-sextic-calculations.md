@@ -79,7 +79,7 @@ S_\Co \definedas \generators{2}\oplus \generators{-2}^{10} = \latI_{1, 10}(2) = 
 .
 $$
 The @{term:def:lattice/lattice} $S_\Co$ is $2$-elementary of @{term:def:signature} $(1, 10)$ with $A_{S_\Co}\cong(\bZ/2\bZ)^{11}$ [@DK13, §3].
-2. The @{term:def:orthogonal-complement/orthogonal-complement} of this sublattice in $H^2(X,\ZZ)\cong\lkt$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2, 9)$ with discriminant form $-q_{S_\Co}$ [@DK13, §3; @Nik80, Cor. 1.6.2]. Its @{term:def:isomorphism-of-objects/isomorphism} class is determined by $-q_{S_\Co}$ [@DK13, §3; @Nik80, Thm. 3.6.2], so
+2. The @{term:def:orthogonal-complement/orthogonal-complement} of this sublattice in $H^2(X,\ZZ)\cong\lkt$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2, 9)$ with discriminant form $-q_{S_\Co}$ [@DK13, §3; @Nik80, Cor. 1.6.2, printed p. 112]. Its @{term:def:isomorphism-of-objects/isomorphism} class is determined by $-q_{S_\Co}$ [@DK13, §3; @Nik80, Thm. 3.6.2, printed p. 144], so
 $$
 T_\Co \definedas S_\Co^{\perp \lkt} = (11, 11, 1)_2 \cong \generators{2} \oplus E_{10}(2)
 .

@@ -347,7 +347,7 @@ $$
 
 ## Discriminant pairings
 
-::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; iota-l|$\boldsymbol\iota_L$; bilinear discriminant form; a-l|$A_L$; bar-beta-l|$\bar{\beta}_L$; j-l|$J_L$; q-l|$q_L$; quadratic discriminant form; a-l-q|$A_{L,q}$; quadratic-discriminant-forms|quadratic discriminant forms; isotropic subgroup; isotropic; isotropic class; isotropic subgroups; totally isotropic; bilinear discriminant forms"}
+::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; iota-l|$\boldsymbol\iota_L$; bilinear discriminant form; a-l|$A_L$; bar-beta-l|$\bar{\beta}_L$; j-l|$J_L$; q-l|$q_L$; quadratic discriminant form; a-l-q|$A_{L,q}$; quadratic-discriminant-forms|quadratic discriminant forms; isotropic subgroup; isotropic; isotropic class; isotropic subgroups; totally isotropic; bilinear discriminant forms; isotropic-classes|isotropic classes"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and @{term:def:form-axioms/symmetric}. This is the classical [domain]{.other-sense} of [@Huy16, Chapter 14, §0.1]; the general bilinear [domain]{.other-sense} uses @prop:metric-mixed-biduality.
 Let $N_b(L)=\exp\qty{A_L^\sharp}$ be the @{term:def:lattice-level/bilinear-denominator} of @def:lattice-level.

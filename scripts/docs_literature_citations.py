@@ -5,12 +5,15 @@ from dataclasses import dataclass
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
-from pandoc_authoring import resolve as resolve_form
 import re
 from urllib.parse import unquote
 
+from pandoc_authoring import resolve as resolve_form
+
 
 VOID = frozenset("area base br col embed hr img input link meta param source track wbr".split())
+FOOTNOTE = re.compile(r'<li id="(fn\d+)">(.*?)(?=<li id="fn\d+">|</section>)', re.DOTALL)
+CITES = re.compile(r'<span class="citation" data-cites="([^"]*)"')
 PASSAGES = re.compile(r'<span class="literature-passage-links">.*?</span>', re.DOTALL)
 
 
@@ -21,6 +24,7 @@ class Element:
     works: list[str] | None = None
     biblioref: str | None = None
     enclosing_links: list[str] | None = None
+    title: bool = False
 
 
 class Chapter(HTMLParser):
@@ -37,6 +41,13 @@ class Chapter(HTMLParser):
         self.stack = [Element("", None)]
         self.anchors = []
         self.edits = []
+        self.title_scope = None
+        # A footnote prints at the chapter's end, but the source cites it where it is marked.
+        self.footnotes = {
+            note: sum(len(works.split()) for works in CITES.findall(text))
+            for note, text in FOOTNOTE.findall(html)
+        }
+        self.unmatched = {}
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -49,10 +60,24 @@ class Chapter(HTMLParser):
             scope = (target, "proof") if target in self.blocks else None
         elif block in self.blocks:
             scope = block, "statement"
+        elif "footnote-ref" in classes and scope in self.pending:
+            note = attrs["href"].partition("#")[2]
+            queue = self.pending[scope]
+            taken = min(self.footnotes.pop(note, 0), len(queue))
+            if taken:
+                self.pending[note, scope].extend(queue.popleft() for _ in range(taken))
+        elif (note := next((key for key in self.pending if key[0] == block), None)) is not None:
+            scope = note
         if tag in VOID:
             return
-        element = Element(tag, scope)
-        if scope in self.pending:
+        # A numbered block opens with its printed number and title in <strong>.
+        opens_block = self.title_scope is not None and tag == "strong"
+        if block in self.blocks:
+            self.title_scope = scope
+        elif tag != "p":
+            self.title_scope = None
+        element = Element(tag, scope, title=opens_block or parent.title)
+        if scope in self.pending and not element.title:
             if tag == "span" and "citation" in classes:
                 element.works = attrs["data-cites"].split()
                 self.anchors = []
@@ -80,7 +105,7 @@ class Chapter(HTMLParser):
                 if element.enclosing_links:
                     line, column = self.getpos()
                     end = self.html.index(">", self.lines[line - 1] + column) + 1
-                    self.insert(end, element.enclosing_links)
+                    self.insert(element.scope, end, element.enclosing_links)
                 break
 
     def citation(self, element, end):
@@ -93,10 +118,11 @@ class Chapter(HTMLParser):
             works = [self.anchors[0][0]]
         for work in works:
             source_work = queue[0]["work"] if queue else None
-            rendered_work = resolve_form(source_work).work if source_work else source_work
+            rendered_work = resolve_form(source_work).work if source_work else None
             if rendered_work != work:
                 expected = (queue[0]["work"], queue[0]["locator"]) if queue else None
-                raise ValueError(f"{element.scope}: rendered @{work}, expected {expected}")
+                self.unmatched.setdefault(element.scope, f"rendered @{work}, expected {expected}")
+                return
             row = queue.popleft()
             links = [
                 f'<a href="{escape(link["href"], quote=True)}">{escape(link["label"])}</a>'
@@ -109,12 +135,12 @@ class Chapter(HTMLParser):
                 outer.enclosing_links.extend(links)
             else:
                 offset = positions[work].popleft() if positions[work] else end
-                self.insert(end if len(element.works) == 1 else offset, links)
+                self.insert(element.scope, end if len(element.works) == 1 else offset, links)
 
-    def insert(self, offset, links):
+    def insert(self, scope, offset, links):
         markup = '<span class="literature-passage-links"> [' + ", ".join(links) + "]</span>" if links else ""
         previous = PASSAGES.match(self.html, offset)
-        self.edits.append((offset, previous.end() if previous else offset, markup))
+        self.edits.append((scope, offset, previous.end() if previous else offset, markup))
 
     def render(self):
         self.feed(self.html)
@@ -122,23 +148,30 @@ class Chapter(HTMLParser):
         for scope, queue in self.pending.items():
             if queue:
                 row = queue[0]
-                raise ValueError(f"{scope}: missing rendered citation @{row['work']}, {row['locator']}")
+                self.unmatched.setdefault(
+                    scope, f"missing rendered citation @{row['work']}, {row['locator']}")
         pieces = []
         start = 0
-        for offset, end, markup in sorted(self.edits):
+        for offset, end, markup in sorted(
+            edit for scope, *edit in self.edits if scope not in self.unmatched
+        ):
             pieces.extend((self.html[start:offset], markup))
             start = end
         pieces.append(self.html[start:])
         return "".join(pieces)
 
 
-def link_citations(site: Path, by_chapter: dict) -> None:
+def link_citations(site: Path, by_chapter: dict) -> list[dict]:
+    unlinked = []
     for chapter, occurrences in by_chapter.items():
         path = site / chapter
         original = path.read_bytes().decode("utf-8")
-        try:
-            updated = Chapter(original, occurrences).render()
-        except ValueError as exc:
-            raise ValueError(f"{chapter}: {exc}") from exc
+        rendered = Chapter(original, occurrences)
+        updated = rendered.render()
+        # A block whose citations cannot be paired in order keeps them unlinked.
+        for (block, part), reason in rendered.unmatched.items():
+            unlinked.append({"chapter": occurrences[0]["chapter"], "block": block, "part": part,
+                             "reason": f"Citations not linked in place: {reason}"})
         if updated != original:
             path.write_bytes(updated.encode("utf-8"))
+    return unlinked

@@ -1,4 +1,4 @@
-"""Exercise the real lint recipe on a small, symlinked Quarto book."""
+"""Exercise source lint, one-page rendering and publication on a small Quarto book."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ def book(tmp_path):
     writing = tmp_path / "writing"
     project = writing / ".book"
     project.mkdir(parents=True)
-    for name in ("category-theory", "coble", "data", "lattice-theory", ".assets"):
+    for name in ("calculus-on-schemes", "category-theory", "coble", "data", "lattice-theory", ".assets"):
         (writing / name).mkdir()
         (project / name).symlink_to(Path("..") / name)
     (writing / "index.md").write_text("# Preface\n\nPreface text.\n")
@@ -46,10 +46,17 @@ custom-numbered-blocks:
                     lua / "amsthm-refs.lua")
     for name in ("term-registry.sh", "copy-resources.sh", "dependency-graph.sh"):
         shutil.copy2(REPO / "writing/.assets" / name, writing / ".assets" / name)
-    for name in ("docs_check.py", "docs_figures.py", "docs_dependency_graph.py", "docs_terms.py"):
+    for name in ("docs_check.py", "docs_render.py", "docs_figures.py", "docs_dependency_graph.py",
+                 "docs_terms.py", "pandoc_authoring.py", "docs_book_targets.py",
+                 "docs_literature_citations.py", "docs_literature_sources.py", "docs_literature_links.py"):
         (tmp_path / "scripts").mkdir(exist_ok=True)
         shutil.copyfile(REPO / "scripts" / name, tmp_path / "scripts" / name)
     (writing / ".assets/refs-web.bib").touch()
+    (writing / ".assets/book-evidence").mkdir()
+    (writing / ".assets/book-evidence/reviewed.jsonl").touch()
+    (writing / ".assets/literature-sources").mkdir()
+    for name in ("pdf.json", "web.json"):
+        (writing / ".assets/literature-sources" / name).write_text("{}")
     diagram = writing / "category-theory/lean"
     diagram.mkdir()
     (diagram / "category-graph.html").write_text("<html>Diagram</html>")
@@ -59,8 +66,10 @@ custom-numbered-blocks:
 
     home = tmp_path / "home"
     pandoc = home / ".pandoc"
-    for name in ("bib", "templates/css", "figures/rendered"):
+    for name in ("bib", "templates/css", "figures/rendered", "filters"):
         (pandoc / name).mkdir(parents=True)
+    for name in ("authoring.py", "authoring.json", "citation-forms.json", "authoring.lua", "citation-forms.lua"):
+        shutil.copyfile(Path.home() / ".pandoc/filters" / name, pandoc / "filters" / name)
     (pandoc / "bib/references.bib").touch()
     (pandoc / "templates/css/mathjax-macros.html").touch()
     env = dict(os.environ, HOME=str(home), PANDOC_DIR=str(pandoc))
@@ -77,29 +86,45 @@ def snapshot(site):
     return {p.relative_to(site): p.read_bytes() for p in site.rglob("*") if p.is_file()}
 
 
-def lint(project, env, page):
+def run_book(project, env, recipe, *args):
     return subprocess.run(
         ["just", "--justfile", str(REPO / "justfile"), "--working-directory",
-         str(project.parent.parent), "docs-lint", page],
+         str(project.parent.parent), recipe, *args],
         env=env, capture_output=True, text=True, timeout=180, check=False,
     )
 
 
-def test_docs_lint_does_not_touch_site_or_require_other_pages(book):
+def test_docs_lint_reads_the_shared_bibliography_without_rendering(book):
+    project, env = book
+    before = snapshot(project / "_site")
+    source = Path(env["HOME"]) / ".pandoc/bib/references.bib"
+    (project / "index.md").write_text("# Preface\n\nSee [@TestBook].\n")
+    missing = run_book(project, env, "docs-lint")
+    assert missing.returncode != 0 and "TestBook" in missing.stdout, missing.stdout + missing.stderr
+    link = project / ".assets/references.bib"
+    assert link.is_symlink() and link.resolve() == source
+    source.write_text("@book{TestBook, title={A Test Book}}\n")
+    result = run_book(project, env, "docs-lint", "index.md")
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert snapshot(project / "_site") == before
+    assert not (project / "._term_registry.json").exists()
+
+
+def test_one_page_render_does_not_touch_site_or_require_other_pages(book):
     project, env = book
     site = project / "_site"
     before = snapshot(site)
-    result = lint(project, env, "coble/index.md")
+    result = run_book(project, env, "docs-render-page", "coble/index.md")
     assert result.returncode == 0, result.stdout + result.stderr
     assert snapshot(site) == before
     assert not list((project / ".tmp").glob("docs-lint.*"))
 
 
-def test_docs_lint_failure_keeps_site_and_cleans_scratch(book):
+def test_one_page_render_failure_keeps_site_and_cleans_scratch(book):
     project, env = book
     site = project / "_site"
     before = snapshot(site)
-    result = lint(project, env, "coble/missing.md")
+    result = run_book(project, env, "docs-render-page", "coble/missing.md")
     assert result.returncode != 0
     assert snapshot(site) == before
     assert not list((project / ".tmp").glob("docs-lint.*"))
@@ -126,13 +151,13 @@ def test_full_render_still_runs_publication_hooks(book):
 def test_full_gate_checks_balanced_parens_in_url(book, monkeypatch, capsys):
     import runpy
     import sys
+    import types
     import urllib.error
     import urllib.request
 
     project, _ = book
-    (project.parent / "calculus-on-schemes").mkdir()
-    (project / "calculus-on-schemes").symlink_to("../calculus-on-schemes")
     (project / ".assets/references.bib").touch()
+    (project / ".assets/mathjax-macros.html").touch()
     valid = "https://example.test/paper/(a(b))/full"
     missing = "https://example.test/missing/(2026)/full"
     simple = "https://example.test/simple"
@@ -146,7 +171,11 @@ def test_full_gate_checks_balanced_parens_in_url(book, monkeypatch, capsys):
 
     root = project.parent.parent
     monkeypatch.chdir(root)
+    monkeypatch.syspath_prepend(str(root / "scripts"))
     monkeypatch.setattr(sys, "argv", ["docs_check.py"])
+    render = types.ModuleType("docs_render")
+    render.render_book = lambda: ""  # the pages of `project` are the finished render
+    monkeypatch.setitem(sys.modules, "docs_render", render)
     monkeypatch.setattr(
         subprocess, "run",
         lambda cmd, **kwargs: subprocess.CompletedProcess(cmd, int(cmd[0] == "pgrep"), "", ""),

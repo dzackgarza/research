@@ -9,10 +9,8 @@ that defines ``log``, so every ``--source`` run raised
 before any check ran: the gate was dark, not red, and a page could quote "docs_check
 --source passes" without the script ever reaching its checks.
 
-The test does not require the gate to pass.  The shared bibliography baseline makes
-``--source`` exit nonzero on a clean checkout, and a checkout without the copied
-``.book/.assets/references.bib`` exits earlier still.  It requires only that the script
-reach one of those outcomes instead of raising.
+This regression check requires the script to report its result, including
+source errors or a missing bibliography link, without raising an exception.
 
 Run: python3 tests/engineering/test_docs_check_source_runs.py
 """

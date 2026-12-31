@@ -9,7 +9,7 @@ Renders the book and fails (nonzero exit) on any data-integrity defect:
   3. broken links            — `[t](#id)` whose id no page has, or a link that names
                                 a page by its path or a numbered block by its id
 
-Quarto command from $QUARTO (default `uvx --from quarto-cli quarto`).
+The publication gate renders in parallel parts or joins the parts from CI.
 Run: `just docs-check`.
 
 `--source` runs only the checks that read the markdown sources: the chapter list,
@@ -27,9 +27,7 @@ entry, `writing/.assets/references.bib`, links to the file Zotero writes at
 """
 
 import argparse
-import os
 import re
-import shlex
 import subprocess
 import sys
 from pathlib import Path
@@ -40,14 +38,16 @@ BOOK = DOCS / ".book"
 ASSETS = DOCS / ".assets"
 SITE = BOOK / "_site"
 REFS_WEB = ASSETS / "refs-web.bib"
-QUARTO = shlex.split(os.environ.get("QUARTO", "uvx --from quarto-cli quarto"))
 
 parser = argparse.ArgumentParser(description="integrity gate for the docs book")
 parser.add_argument("--source", action="store_true",
                     help="source checks only: no render, no network")
 parser.add_argument("--chapter", help="source-only findings for one configured chapter")
+parser.add_argument("--parts", help="join second-pass render directories matching this pattern")
 args = parser.parse_args()
 SOURCE_ONLY = args.source
+if args.parts and SOURCE_ONLY:
+    parser.error("--parts is a publication check and cannot be used with --source")
 if args.chapter and not SOURCE_ONLY:
     parser.error("--chapter requires --source; publication checks every chapter")
 
@@ -298,29 +298,13 @@ if not SOURCE_ONLY:
             stray.unlink()
             print(f"docs-check: cleared {stray}, left by an interrupted render")
 
-EXPLICIT_IDS = {
-    m.group(1)
-    for name in CHAPTERS
-    for m in re.finditer(
-        r"\{#([\w:.-]+)",
-        (BOOK / name).resolve().read_text(encoding="utf-8", errors="replace"),
-    )
-}
+    import docs_render
 
-if not SOURCE_ONLY:
-    for _pass in (1, 2):
-        proc = subprocess.run(
-            [*QUARTO, "render", str(BOOK)],
-            check=False,
-            capture_output=True,
-            text=True,
-        )
-        log = proc.stdout + proc.stderr
-        if proc.returncode != 0:
-            print(log)
-            sys.exit(
-                f"docs-check: `quarto render` failed on pass {_pass} (exit {proc.returncode})"
-            )
+    log = docs_render.join_parts(args.parts) if args.parts else docs_render.render_book()
+    missing = sorted({key for key in re.findall(r"citation (\S+) not found", log)
+                      if book_key_kind(key) == "citation"})
+    if missing:
+        failures.append("undefined citations in render: " + ", ".join(missing))
 
     for html in sorted(SITE.rglob("*.html")):
         hits = html.read_text(encoding="utf-8", errors="replace").count(

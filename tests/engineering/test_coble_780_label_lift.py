@@ -51,6 +51,7 @@ def test_the_lift_uses_connectivity_and_not_a_constant_path():
 def test_no_constant_path_represents_a_nontrivial_label():
     text = page_text(MC)
     assert "the constant path at $s$ representing" not in text
+    assert "::: {.lemma #lem:d2-labelling-cover" in text
     cover_proof = proof_text(text, "lem:d2-labelling-cover")
     assert "@" + LEMMA in cover_proof, "the labelling cover must cite the lift lemma"
 

@@ -7,13 +7,28 @@
 Fix a polarized @{term:def:k3-surface/k3-surface} moduli space with @{term:def:numerical-polarization/polarization} class $h$. A @{term:def:noether-lefschetz-k3} imposes that an additional integral class independent of $h$ become algebraic. Its members have $\rho(X)\geq2$. The inequality $\rho(X)\geq1$ already follows from the presence of $h$.
 :::
 
-::: {.definition #def:lattice-polarization-k3 title="Lattice polarization of a K3 surface" defines="lattice polarization of a K3 surface; lattice polarization; m--polarized-k3-surface|$M$-polarized K3 surface; ample"}
+::: {.definition #def:lattice-polarization-k3 title="Lattice polarization of a K3 surface" defines="lattice polarization of a K3 surface; lattice polarization; m--polarized-k3-surface|$M$-polarized K3 surface; ample; polarization|polarization; polarization-vectors|polarization vectors"}
 
 Let $M$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(1,t)$ and $X$ a @{term:def:k3-surface/k3-surface}.
 A @{term:def:lattice-polarization-k3/lattice-polarization} of $X$ by $M$ is a @{term:def:primitive-embedding} $j\colon M\hookrightarrow\operatorname{Pic}(X)$ (@def:primitive-embedding); the pair $(X,j)$ is an @{term:def:lattice-polarization-k3/m--polarized-k3-surface}.
-Let $C(M)^{+}$ be the set of vectors of $M$ in the @{term:not:reflection-groups-sign-convention/positive-cone} of $M$ that pair positively with a fixed set $\Delta(M)^{+}$ of positive roots, the vectors of @{term:not:lattice-basic-invariants} $-2$.
-The @{term:def:numerical-polarization/polarization} is @{term:def:lattice-polarization-k3/ample} when $j(C(M)^{+})$ contains an @{term:def:ample-line-bundle/ample-class} (see [@Dol96, §1, Definition]).
+Fix a component of the @{term:not:reflection-groups-sign-convention/positive-cone} in $M_{\bR}$ and a set $\Delta(M)^{+}$ of positive roots, the vectors of @{term:not:lattice-basic-invariants} $-2$. Write $C(M)^{+}$ for the open real @{term:def:weyl-chamber} of that component defined by positive pairings with $\Delta(M)^{+}$; its integral points $C(M)^{+}\cap M$ are Dolgachev’s original set of @{term:def:lattice-polarization-k3/polarization-vectors}.
+The @{term:def:numerical-polarization/polarization} is @{term:def:lattice-polarization-k3/ample} when $j(C(M)^{+}\cap M)$ contains an @{term:def:ample-line-bundle/ample-class} (see [@Dol96, §1, Definition]).
 :::
+
+::: {.definition #def:small-cone-k3 title="Small cones" defines="small cone; plural|small cones"}
+
+Fix a @{term:def:primitive-embedding} of $M$ into the K3 @{term:def:lattice/lattice} $\Lambda_{\mathrm{K3}}$. The @term:def:small-cone-k3/plural are the connected components of the @{term:not:reflection-groups-sign-convention/positive-cone} in $M_{\bR}$ after removing the restrictions of the hyperplanes $\beta^\perp$ for roots $\beta\in\Lambda_{\mathrm{K3}}\setminus M^\perp$ for which $\langle M,\beta\rangle$ is @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,s)$ for some $s\geq0$ [@AE25, Definition 4.9].
+:::
+
+::: {.definition #def:very-irrational-vector title="Very irrational vector" defines="very irrational vector"}
+A @term:def:very-irrational-vector is a vector $h\in M_{\bR}$ that lies in no proper rational hyperplane of $M_{\bR}$ [@AE25, Definition 4.1].
+:::
+
+::: {.definition #def:fixed-vector-k3-polarization title="Fixed-vector K3 polarization" defines="fixed-vector K3 polarization; ample fixed-vector K3 polarization; quasipolarized fixed-vector K3 polarization"}
+Fix a @term:def:small-cone-k3 $\sigma\subset C(M)^{+}$ and a @term:def:very-irrational-vector $h\in\sigma$. For the chosen @{term:def:primitive-embedding} type, a @term:def:fixed-vector-k3-polarization (an $(M,h)$-polarization) is the @{term:def:lattice-polarization-k3/lattice-polarization} $j$ of @def:lattice-polarization-k3 with this fixed choice of $h$. It is an @term:def:fixed-vector-k3-polarization/ample-fixed-vector-k3-polarization if $j_{\bR}(h)$ is @{term:def:ample-line-bundle} and a @term:def:fixed-vector-k3-polarization/quasipolarized-fixed-vector-k3-polarization if $j_{\bR}(h)$ is big and @{term:def:nef-cone/nef}, with the conditions on real classes as in [@AE25, Definitions 4.1–4.2].
+:::
+
+For a @term:def:fixed-vector-k3-polarization, the @{term:def:lattice-polarization-k3/ample} condition depends only on $\sigma$ [@AE25, Proposition 4.17; @BBV25, Proposition 3.8]. The @{term:def:lattice-polarization-k3/ample} predicate of @def:lattice-polarization-k3 instead allows the choice of an @{term:def:ample-line-bundle/ample-class} to vary over the entire chamber $C(M)^{+}$. The @{term:def:hsd-period-domain/period} presentations of the two functors are given in @thm:k3-ample-period-chamber-gluing.
 
 ::: {.definition #def:polarization-vector title="Polarization vector" defines="polarization vector"}
 

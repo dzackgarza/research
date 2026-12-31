@@ -282,6 +282,136 @@ A @{term:def:model-category} is a category together with three classes of maps i
 Its @{term:def:model-category/homotopy-category} is the localization at the @{term:def:model-category/weak-equivalences} (see [@Qui67, Ch. I §1, Def. 6]).
 :::
 
+::: {.proposition #prop:strict-hocolimit-model title="Strict models of homotopy colimits"}
+Let $J$ be a small [ordinary]{.other-sense} category and $\mathcal M$ a cofibrantly generated @{term:def:model-category}. Equip $\mathcal M^J$ with the [projective]{.other-sense} model structure (objectwise @{term:def:model-category/weak-equivalences} and fibrations), and choose a functorial cofibrant replacement $q\colon Q\Rightarrow\mathrm{id}_{\mathcal M^J}$, meaning that $QD$ is projectively cofibrant and $q_D$ is an objectwise @{term:def:model-category/weak-equivalence} for every $D$. Then
+$$
+\begin{aligned}
+H_Q\colon\mathcal M^J&\to\mathcal M,\\
+D&\mapsto\operatorname{colim}_J QD,\\
+(u\colon D\to E)&\mapsto\qty{\operatorname{colim}_J Q(u)\colon H_Q(D)\to H_Q(E)}
+\end{aligned}
+$$
+is a [strict]{.other-sense} functor preserving @{term:def:model-category/weak-equivalences} and computing the left-derived @{term:def:limit/colimit}. For any other functorial [projective]{.other-sense} cofibrant replacement $q'\colon Q'\Rightarrow\mathrm{id}$, there is a zigzag of natural objectwise @{term:def:model-category/weak-equivalences}
+$$
+H_Q
+\xleftarrow{\operatorname{colim}_J Qq'}
+\operatorname{colim}_J QQ'
+\xrightarrow{\operatorname{colim}_J qQ'}
+H_{Q'}
+$$
+over $\operatorname{colim}_J$.
+:::
+
+::: {.proof proves="prop:strict-hocolimit-model"}
+For $i\in J$, [evaluation]{.other-sense} at $i$ has a @{term:def:adjunction/left-adjoint} $F_i$ given by $(F_i K)(j)=\coprod_{J(i,j)}K$. If $I$ and $A$ generate the cofibrations and trivial cofibrations of $\mathcal M$, use the sets $\{F_i f:i\in J,\ f\in I\}$ and $\{F_i f:i\in J,\ f\in A\}$ in the small object argument. The required smallness follows from the [evaluation]{.other-sense} @{term:def:adjunction} and pointwise @{term:def:limit/colimits}: [evaluation]{.other-sense} sends a relative cell complex for either set to a relative cell complex for the corresponding generating set in $\mathcal M$ (coproducts of cells may be attached simultaneously). The right lifting classes are precisely the objectwise trivial fibrations and objectwise fibrations, respectively. Relative cell complexes for the second set are objectwise trivial cofibrations. In particular the two factorizations, the retract argument, and two-out-of-three give the [projective]{.other-sense} model structure: a [projective]{.other-sense} cofibration that is an objectwise @{term:def:model-category/weak-equivalence} is a retract of a cell complex for the second set, by factoring it through such a complex followed by an objectwise fibration, necessarily trivial. Conversely, a map with the left lifting property against all objectwise fibrations is a retract of a cell complex for the second set and hence a [projective]{.other-sense} cofibration and an objectwise @{term:def:model-category/weak-equivalence}. The small object argument also gives functorial cofibrant replacement. In the simplicial case this is the [projective]{.other-sense} model structure of [@GJ09, §II.6, Example 6.9].
+
+The chosen [ordinary]{.other-sense} @{term:def:limit/colimit} functor and $Q$ preserve identities and composition, so
+$$
+H_Q(\mathrm{id}_D)=\mathrm{id}_{H_Q(D)},\qquad
+H_Q(v\circ u)=H_Q(v)\circ H_Q(u).
+$$
+For a @{term:def:model-category/weak-equivalence} $u\colon D\to E$, naturality gives the @{term:def:commutative-diagram/commutative} square
+\begin{tikzcd}
+QD \arrow[r,"Q(u)"] \arrow[d,"q_D"'] & QE \arrow[d,"q_E"]\\
+D \arrow[r,"u"'] & E
+\end{tikzcd}
+so $Q(u)$ is a @{term:def:model-category/weak-equivalence} by two-out-of-three. The @{term:def:adjunction}
+$
+\adj{\mathcal M^J_{\mathrm{proj}}}{\mathcal M}{\operatorname{colim}_J}{\Delta}
+$
+is Quillen since $\Delta$ [preserves]{.other-sense} fibrations and trivial fibrations objectwise.
+A left Quillen functor $L$ [preserves]{.other-sense} @{term:def:model-category/weak-equivalences} $f\colon X\to Y$ between cofibrant objects: factor $(f,\mathrm{id}_Y)\colon X\amalg Y\to Y$ as a cofibration $i\colon X\amalg Y\to T$ followed by a trivial fibration $p\colon T\to Y$. The restrictions $i_X,i_Y$ of $i$ to the summands are cofibrations and are @{term:def:model-category/weak-equivalences} by $pi_X=f$, $pi_Y=\mathrm{id}_Y$ and two-out-of-three. Hence $L(i_X)$ and $L(i_Y)$ are @{term:def:model-category/weak-equivalences}; $L(p)L(i_Y)=\mathrm{id}_{L(Y)}$ implies that $L(p)$ is a @{term:def:model-category/weak-equivalence}, and $L(f)=L(p)L(i_X)$ is one as well (Ken Brown's lemma). Thus $H_Q$ [preserves]{.other-sense} @{term:def:model-category/weak-equivalences} and computes the left-derived @{term:def:limit/colimit}.
+
+For the @{term:def:functor-comparison/comparison}, $Q(q'_D)$ and $q_{Q'D}$ are @{term:def:model-category/weak-equivalences} between projectively cofibrant diagrams. Applying $\operatorname{colim}_J$ yields the stated zigzag; naturality in $D$ follows from the natural transformations $Qq'$ and $qQ'$. Naturality of $q$ at $q'_D$ gives the @{term:def:commutative-diagram/commutative} square
+\begin{tikzcd}
+QQ'D \arrow[r,"Q(q'_D)"] \arrow[d,"q_{Q'D}"'] & QD \arrow[d,"q_D"]\\
+Q'D \arrow[r,"q'_D"'] & D
+\end{tikzcd}
+so the zigzag is over $\operatorname{colim}_J$.
+:::
+
+Objectwise @{term:def:equivalence-of-objects} alone does not imply natural @{term:def:equivalence-of-objects}. For example, the functors $B(\mathbb Z/2)\to\mathbf{Set}$ given by the trivial and transitive actions on a two-element set take isomorphic values at the unique object, but no bijection intertwines the two actions (their fixed-point sets have different cardinalities).
+
+::: {.proposition #prop:bar-hocolimit-model title="The simplicial replacement"}
+For $\mathcal M=\mathbf{sSet}$ with the Kan--Quillen model structure, define the bisimplicial set
+$$
+B_{p,q}(D)=\coprod_{j_0\to\cdots\to j_p}D(j_0)_q
+$$
+and put $H_{\mathrm{bar}}(D)=\operatorname{diag}B(D)$. There is a [strict]{.other-sense} functor $H_{\mathrm{bar}}\colon\mathbf{sSet}^J\to\mathbf{sSet}$ whose action on a natural transformation $u\colon D\to E$ in [degree]{.other-sense} $n$ is
+$$
+(j_0\to\cdots\to j_n,x)\longmapsto
+(j_0\to\cdots\to j_n,u_{j_0}(x)).
+$$
+It computes the left-derived @{term:def:limit/colimit} and is naturally weakly equivalent by a zigzag to every model $H_Q$ in @prop:strict-hocolimit-model.
+:::
+
+::: {.proof proves="prop:bar-hocolimit-model"}
+In the [horizontal]{.other-sense} simplicial direction, the first face applies $D(j_0\to j_1)$ to the simplex, the interior faces compose adjacent arrows, and the last face drops $j_p$; degeneracies insert identities. In the vertical direction, the operators act on the simplices of $D(j_0)$. The [horizontal]{.other-sense} simplicial identities follow from associativity, identities and functoriality of $D$, and the two directions commute because the diagram maps are simplicial. The diagonal is the simplicial set with $n$-simplices $B_{n,n}(D)$ and with each operator the composite of its [horizontal]{.other-sense} and vertical versions. Naturality of $u$ gives compatibility with the first [horizontal]{.other-sense} face, and all other operators commute with the displayed map by its definition and the simpliciality of $u_{j_0}$. Identities and composition are preserved on each summand. This is the simplicial replacement construction [@GJ09, §IV.1, Example 1.8].
+
+Define a bisimplicial diagram by
+$$
+C_{p,q}(D)(j)=\coprod_{j_0\to\cdots\to j_p\to j}D(j_0)_q,\qquad
+(Q_{\mathrm{bar}}D)(j)=\operatorname{diag} C(D)(j).
+$$
+The operators are those of the simplicial replacement, except that the last [horizontal]{.other-sense} face composes the last two arrows. For a @{term:def:cells/morphism} $j\to k$ of $J$, postcompose the final arrow $j_p\to j$ with $j\to k$. The augmentation $\epsilon_D\colon Q_{\mathrm{bar}}D\to D$ is induced by applying $D$ to the composite $j_0\to j$ on each simplex. This defines a natural transformation of functors on $\mathbf{sSet}^J$.
+
+For fixed $j$ and $q$, the augmented [horizontal]{.other-sense} simplicial set over the discrete set $D(j)_q$ has a section using the chains of identities at $j$. Each @{term:def:injective-map/fiber} over $y\in D(j)_q$ is the nerve of the category of pairs $(i\to j,x\in D(i)_q)$ with $D(i\to j)(x)=y$, whose @{term:def:cells/morphisms} $i\to i'$ commute with the maps to $j$ and send $x$ to $x'$. The object $(j\xrightarrow{\mathrm{id}}j,y)$ is @{term:def:initial-terminal/terminal}. Equivalently, appending this @{term:def:initial-terminal} gives an extra last degeneracy of the augmented nerve, contracting the @{term:def:injective-map/fiber}. Hence the augmentation is a @{term:def:model-category/weak-equivalence} in the [horizontal]{.other-sense} direction for each $q$, and the diagonal lemma [@GJ09, §IV.1, Proposition 1.7] implies that $\epsilon_D(j)$ is a @{term:def:model-category/weak-equivalence}.
+
+It remains to show that $Q_{\mathrm{bar}}D$ is projectively cofibrant. Write $C_p(D)$ for the [horizontal]{.other-sense} degree-$p$ simplicial diagram, a coproduct of $F_{j_p}(D(j_0))$ over chains $\sigma=(j_0\to\cdots\to j_p)$. The free-diagram functor $F_i$ is left Quillen, since [evaluation]{.other-sense} is right Quillen for the [projective]{.other-sense} structure. The [horizontal]{.other-sense} latching object and its map are
+$$
+L_pC(D)\cong
+\coprod_{\substack{\sigma=(j_0\to\cdots\to j_p)\\\sigma\ \mathrm{degenerate}}}
+F_{j_p}(D(j_0))
+\hookrightarrow
+C_p(D).
+$$
+Here the chains in the indexing coproduct contain an identity among their first $p$ arrows. [Horizontal]{.other-sense} degeneracies insert identities and are the identity on the corresponding free-diagram summands. Each [degenerate]{.other-sense} chain is uniquely a degeneracy of the chain obtained by deleting all identity arrows; all degeneracy presentations of it are identified by the simplicial degeneracy identities in the latching @{term:def:limit/colimit}. Thus the latching map is the inclusion of precisely these summands. The complementary summands are projectively cofibrant because every simplicial set is cofibrant and $F_i$ is left Quillen. The inclusion is a [projective]{.other-sense} cofibration, so $C_\bullet(D)$ is Reedy cofibrant.
+
+The diagonal is the [horizontal]{.other-sense} realization: in [degree]{.other-sense} $n$ the coend identification is
+$$
+\int^{[p]\in\boldsymbol\Delta}\Delta[p]_n\times C_{p,n}(D)(j)
+\cong C_{n,n}(D)(j)
+$$
+given by $[\alpha,x]\mapsto\alpha^*x$, where $\alpha\colon[n]\to[p]$ and $x\in C_{p,n}(D)(j)$; its inverse is $y\mapsto[\mathrm{id}_{[n]},y]$ by the coend relations. Filter this realization by [horizontal]{.other-sense} skeleta $R_p$, with $R_{-1}=\varnothing$. [Degenerate]{.other-sense} chain summands are already [represented]{.other-sense} in lower [degrees]{.other-sense}, by the latching-object description. For [nondegenerate]{.other-sense} $\sigma$, the coend relations for the faces identify the boundaries with the lower skeleton. Thus the following square is a @{term:def:pullback-square/pushout}, with the upper [horizontal]{.other-sense} map induced by those face identifications (each coproduct runs over the [nondegenerate]{.other-sense} chains of [length]{.other-sense} $p$):
+\begin{tikzcd}
+\displaystyle\coprod_\sigma F_{j_p}\qty{D(j_0)\times\partial\Delta[p]}
+  \arrow[r] \arrow[d] & R_{p-1} \arrow[d]\\
+\displaystyle\coprod_\sigma F_{j_p}\qty{D(j_0)\times\Delta[p]}
+  \arrow[r] & R_p
+  \arrow[ul,phantom,very near end,"\ulcorner"]
+\end{tikzcd}
+The left map is a [projective]{.other-sense} cofibration, since each boundary inclusion times a simplicial set is a monomorphism and $F_{j_p}$ is left Quillen. Starting with the initial diagram and taking the sequential @{term:def:limit/colimit} proves [projective]{.other-sense} cofibrancy.
+
+Finally, $\operatorname{colim}_J F_i K\cong K$ naturally, by the @{term:def:adjunction/adjunctions} with [evaluation]{.other-sense} and with $\Delta$. @{term:def:limit/initial-colimits} of simplicial sets are degreewise, so this identification applied to every chain gives the natural @{term:def:isomorphism-of-objects/isomorphism} $\operatorname{colim}_J Q_{\mathrm{bar}}D\cong H_{\mathrm{bar}}(D)$, including the stated action on transformations. Apply @prop:strict-hocolimit-model to the functorial replacement $\epsilon$ to obtain both the derived @{term:def:limit/colimit} and the @{term:def:functor-comparison/comparison} zigzag.
+:::
+
+::: {.proposition #prop:hocolimit-localization title="Localization of a strict homotopy-colimit model"}
+Suppose $\mathcal M$ is a combinatorial simplicial @{term:def:model-category} and $\mcc=\mathcal M[W^{-1}]$ is its $\infty$-categorical localization at the @{term:def:model-category/weak-equivalences}. Write $NJ$ for the nerve of $J$. Under the @{term:def:equivalence-of-objects}
+$$
+(\mathcal M^J_{\mathrm{proj}})[W_J^{-1}]
+\simeq\operatorname{Fun}(NJ,\mcc),
+$$
+where $W_J$ consists of the objectwise @{term:def:model-category/weak-equivalences}, the localization of $H_Q$ is the @{term:def:adjunction/left-adjoint} $\operatorname{colim}_{NJ}$ to the constant diagram functor. In particular its @{term:def:equivalence-of-objects} to this @{term:def:adjunction/left-adjoint} is natural in the diagram, not merely objectwise.
+:::
+
+::: {.proof proves="prop:hocolimit-localization"}
+The diagram-localization @{term:def:equivalence-of-objects} is the rectification theorem [@Lur09a, Proposition 4.2.4.4 and Remark 4.2.4.5], applied to the simplicial category $J$ with discrete mapping spaces (equivalently use the counit $\mathfrak C[NJ]\to J$ of simplicial categorification and coherent nerve, with a universe enlargement as required). It identifies the localization of the constant diagram functor with the constant $NJ$-diagram functor. The [projective]{.other-sense} model structure is simplicial, with pointwise tensors and cotensors: the pushout-product axiom follows by checking the free-diagram generating maps using the corresponding axiom in $\mathcal M$ and the preservation of @{term:def:limit/colimits} by $F_i$.
+
+For $D\in\mathcal M^J$ and fibrant $Z\in\mathcal M$, the simplicial @{term:def:adjunction} gives
+$$
+\operatorname{Map}_{\mathcal M}(\operatorname{colim}_J QD,Z)
+\cong
+\operatorname{Map}_{\mathcal M^J}(QD,\Delta Z).
+$$
+Both sides compute derived mapping spaces: $QD$ and its @{term:def:limit/colimit} are cofibrant, while $Z$ and $\Delta Z$ are fibrant. The derived @{term:def:adjunction} of this simplicial Quillen @{term:def:adjunction} is an @{term:def:adjunction} of $\infty$-categories [@Lur09a, Proposition 5.2.4.6]; its left functor is the localization of $H_Q$ since $QD\to D$ is a natural @{term:def:model-category/weak-equivalence}, and its right functor is the localization of $\Delta$, which [preserves]{.other-sense} all @{term:def:model-category/weak-equivalences}. Thus, after rectification, there is a natural @{term:def:equivalence-of-objects}
+$$
+\operatorname{Map}_{\mcc}(H_Q(D),Z)
+\simeq
+\operatorname{Map}_{\operatorname{Fun}(NJ,\mcc)}(D,\Delta Z),
+$$
+where the arguments now denote the localized objects. This is the @{term:def:limit/colimit} @{term:def:adjunction}, so uniqueness of @{term:def:adjunction/left-adjoints} identifies the localized functor with $\operatorname{colim}_{NJ}$, compatibly with the @{term:def:adjunction}.
+:::
+
 ::: {.theorem #thm:projective-model-structure title="The projective model structure on complexes"}
 
 Let $\mca$ be an @{term:def:abelian-category} with enough @{term:def:projective-module/projectives} (@def:module-subcategories) and let $C_{+}(\mca)$ be the category of @{term:def:chain-complexes/chain-complexes} in $\mca$ that are bounded below.

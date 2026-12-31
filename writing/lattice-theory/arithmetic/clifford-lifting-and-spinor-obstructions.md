@@ -251,12 +251,12 @@ This is the @{term:def:group/group} denoted $O^+(L)$ in [@Daw22, §1.3]. The sub
 
 ::: {.definition #def:period-component-character title="Period-component character" defines="period-component character; type-IV period domain; omega-l|$\Omega_L$; chi-per|$\chi_{\mathrm{per}}$"}
 
-Let $L$ have @{term:def:signature} $(2,n)$, with $n\geq1$, and let $b$ be its bilinear form. Its @{term:def:period-component-character/type-iv-period-domain} is
+Let $L$ have @{term:def:signature} $(2,n)$, with $n\geq0$, and let $b$ be its bilinear form. Its @{term:def:period-component-character/type-iv-period-domain} is
 $$
 \Omega_L=\{[\omega]\in\mathbb P(L\otimes\mathbb C):
 b(\omega,\omega)=0,\ b(\omega,\bar\omega)>0\}.
 $$
-The map $[\omega]\mapsto\langle\operatorname{Re}\omega,\operatorname{Im}\omega\rangle$, with this ordered @{term:def:free-module-orientation/orientation}, identifies it with the space of oriented positive-definite real two-planes. It has two connected components. The action on them defines
+The map $[\omega]\mapsto\langle\operatorname{Re}\omega,\operatorname{Im}\omega\rangle$, with this ordered @{term:def:free-module-orientation/orientation}, identifies it with the space of oriented positive-definite real two-planes. It has two connected components (two points when $n=0$). The action on them defines
 $\chi_{\mathrm{per}}\colon O(L)\to\{+1,-1\}$, where $+1$ means that each component is preserved.
 :::
 

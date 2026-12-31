@@ -24,12 +24,15 @@ serre-preview port="4193":
 build: _lock
     uv build
 
+[private]
+docs-inputs:
+    test -r "$HOME/.pandoc/bib/references.bib"
+    test writing/.assets/references.bib -ef "$HOME/.pandoc/bib/references.bib" || ln -sfnT "$HOME/.pandoc/bib/references.bib" writing/.assets/references.bib
+    cp --remove-destination "$HOME/.pandoc/templates/css/mathjax-macros.html" writing/.assets/mathjax-macros.html
+
 [doc("Link the book to Zotero’s bibliography and prepare MathJax and figures")]
 [private]
-docs-assets:
-    test -r "$HOME/.pandoc/bib/references.bib"
-    ln -sfnT "$HOME/.pandoc/bib/references.bib" writing/.assets/references.bib
-    cp --remove-destination "$HOME/.pandoc/templates/css/mathjax-macros.html" writing/.assets/mathjax-macros.html
+docs-assets: docs-inputs
     python3 scripts/docs_figures.py
 
 [doc("Rebuild the Outstanding Work page from the book's numbered questions and conjectures")]
@@ -50,19 +53,20 @@ docs-publish:
     set -euo pipefail
     site="$(pwd)/writing/.book/_site"
     releases="$(pwd)/writing/.book/.releases"
-    link=/var/www/static-sites/lattice-research
+    link="${DOCS_SERVED_LINK:-/var/www/static-sites/lattice-research}"
+    url="${DOCS_SERVED_URL:-http://127.0.0.1/}"
     [ -f "$site/index.html" ] || { echo "docs-publish: $site has no index.html" >&2; exit 1; }
     mkdir -p "$releases"
     new="$releases/$(date +%Y%m%dT%H%M%S)-$(git rev-parse --short HEAD)"
     cp -a "$site" "$new"
     ln -sfn "$new" "$link.next"
     mv -T "$link.next" "$link"
-    code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: lattice-research.localhost' http://127.0.0.1/)
+    code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: lattice-research.localhost' "$url")
     [ "$code" = 200 ] || { echo "docs-publish: nginx answered $code for lattice-research.localhost" >&2; exit 1; }
     ls -1d "$releases"/*/ | head -n -2 | while read -r old; do trash "$old"; done
     echo "docs-publish: http://lattice-research.localhost/ is serving $(find "$new" -name '*.html' | wc -l) pages from $new"
 
-[doc("Full gate, the build CI runs on every push: render the docs book twice and fail on undefined citations, unresolved cross-refs, broken anchor links, or dead external links")]
+[doc("Full gate, with the checks CI runs on every push: render the docs book twice, in parallel parts, and fail on undefined citations, unresolved cross-refs, broken anchor links, or dead external links")]
 [private]
 docs-check: docs-assets
     python3 scripts/docs_check.py
@@ -142,7 +146,7 @@ book-graph ID DEPTH="2":
     just book graph '{{ID}}' --depth {{DEPTH}} --both | dot -Tsvg -o "$out"
     echo "$out"
 
-[doc("List theorems, lemmas, propositions, corollaries, observations and claims without a proof linked by proves=ID")]
+[doc("List theorem-like blocks without a proof linked by proves=ID")]
 [private]
 book-unproved:
     @just book list --unproved
@@ -168,9 +172,21 @@ book-catalogue *ARGS:
 docs-citation-audit:
     cd writing/.book && uv run --script ../../scripts/docs_citation_audit.py --project . --out ../../.tmp/citation-audit.md
 
-[doc("Enforce the book's writing policy and source integrity. Never render or deploy; writes policy-coded AST findings to .tmp/docs-lint/dependency-findings.json")]
-docs-lint CHAPTER="":
+[doc("Check the book sources and proof links. Pass a chapter to limit the findings. The report goes to .tmp/docs-lint/dependency-findings.json")]
+docs-lint CHAPTER="": docs-inputs
     python3 scripts/docs_check.py --source {{ if CHAPTER == "" { "" } else { "--chapter " + quote(CHAPTER) } }}
+
+[doc("Check the sources and render one chapter in isolation for TikZ and Markdown errors")]
+[private]
+docs-render-page FILE: docs-assets
+    #!/usr/bin/env bash
+    set -euo pipefail
+    python3 scripts/docs_check.py --source
+    cd writing/.book
+    mkdir -p .tmp
+    out=$(mktemp -d .tmp/docs-lint.XXXXXXXX)
+    trap 'rm -rf -- "$out"' EXIT
+    DOCS_LINT=1 uvx --from quarto-cli quarto render "{{FILE}}" --to html --output-dir "$out"
 
 [doc("Rename a docs cross-reference/anchor slug everywhere, then prove every reference still resolves. Rewrites {#slug} anchors, @slug crossrefs, and ](…#slug) link fragments in one hyphen-boundary-safe pass (a longer slug is never partially hit) and runs the docs gate. e.g. `just docs-rename-ref def-old-name def-new-name`")]
 [private]
@@ -422,6 +438,21 @@ test-push:
 [private]
 test-ci:
     @just -f ~/ai-review-ci/justfiles/sage.just -d . test-ci
+
+[doc("Setup step of the push checks: leave the expectation subtrees and the hard computations to expectation-suite.yml (specs/000-feedback-loop).")]
+[private]
+_ci-tooling-suite:
+    @echo "PYTEST_ADDOPTS=--deselect tests/constructions --deselect tests/user_simulations -m 'not hard_computation'" >> "$GITHUB_ENV"
+
+[doc("Setup step of expectation-suite.yml: run the tests marked hard_computation alone.")]
+[private]
+_ci-hard-computations:
+    @echo "PYTEST_ADDOPTS=--deselect tests/constructions --deselect tests/user_simulations -m hard_computation" >> "$GITHUB_ENV"
+
+[doc("Setup step of expectation-suite.yml: run the expectation subtrees alone.")]
+[private]
+_ci-expectation-suite:
+    @echo "PYTEST_ADDOPTS=--deselect tests/engineering --deselect tests/utilities" >> "$GITHUB_ENV"
 
 [doc("The scheduled whole-tree audit.")]
 [private]

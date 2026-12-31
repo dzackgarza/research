@@ -191,12 +191,12 @@ M_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co)
 \subset D_{T_\Co}^+/\Orth^+(T_\Co)
 \cong\Omega_{T_\Co}/\Orth(T_\Co).
 $$
-This is the intrinsic period-space assertion of [@DK13, Proposition 3.2].
+This is the intrinsic period-space assertion of [@DK13, Proposition 3.2, printed p. 513].
 :::
 
 ::: {.proof proves="lem:d2a-coble-moduli-quotient"}
 
-Apply [@DK13, Proposition 3.2] to $N=\generators{2}\oplus E(2)=T_\Co$, with the [source]{.other-sense}'s classical restriction immediately preceding the proposition. The passage from its full type-IV @{term:def:hsd-period-domain/domain} to a chosen component is @lem:period-quotient-full-domain. Openness also follows from the openness of the classical substack (@thm:coble-classical-substack-is-open-dense-and-proper(2)) and the local @{term:def:hsd-period-domain/period} charts of @thm:coble-atlas.
+Apply [@DK13, Proposition 3.2, printed p. 513] to $N=\generators{2}\oplus E(2)=T_\Co$, with the [source]{.other-sense}'s classical restriction immediately preceding the proposition. The passage from its full type-IV @{term:def:hsd-period-domain/domain} to a chosen component is @lem:period-quotient-full-domain. Openness also follows from the openness of the classical substack (@thm:coble-classical-substack-is-open-dense-and-proper(2)) and the local @{term:def:hsd-period-domain/period} charts of @thm:coble-atlas.
 
 The fixed @{term:def:lattice/lattice} in this statement is the @{term:def:orthogonal-complement/orthogonal-complement} $N=M^\perp$ of the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M$ in K3 cohomology. The Hodge space $H^{2,0}(X)$ is a complex line in $N_\CC$; its real and imaginary parts span the oriented positive real two-plane defining the @{term:def:period-map/period}. The actual @{term:not:k3-automorphism-data/transcendental-lattice} is $\Pic(X)^\perp\subseteq N$, with equality on the locus $\Pic(X)=M$. Extra algebraic classes can make this inclusion [strict]{.other-sense}. The period-space statement concerns the fixed @{term:def:lattice/lattice} $N$ throughout.
 

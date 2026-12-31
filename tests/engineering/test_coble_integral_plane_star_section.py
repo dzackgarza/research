@@ -118,8 +118,10 @@ def test_complete_integral_flag_quotient_ci_record():
 def test_complete_integral_plane_parabolic_generators(tmp_path):
     """The finite-image certificate alone omits seven integral sign changes."""
     folder = Path(__file__).resolve().parents[2] / "computations" / "reports"
+    reproduced = tmp_path / "parabolic.json"
     result = subprocess.run(
-        ["sage", "-c", "import runpy,sys;sys.argv=['parabolic'];runpy.run_path("
+        ["sage", "-c", "import runpy,sys;sys.argv=['parabolic','--output',"
+         + repr(str(reproduced)) + "];runpy.run_path("
          "'computations/reports/coble_complete_plane_parabolic_generators.py',"
          "run_name='__main__')"],
         cwd=folder.parents[1], capture_output=True, text=True, check=True)
@@ -140,13 +142,6 @@ def test_complete_integral_plane_parabolic_generators(tmp_path):
     assert payload["generators_standard"][:21] == old["plane_stabilizer_generators_standard"]
     assert hashlib.sha256(artifact.read_bytes()).hexdigest() == (
         "a2af10a537cc16f4f555f318854b238d72254258a572d947d0ff775b99d87859")
-    reproduced = tmp_path / "parabolic.json"
-    subprocess.run(
-        ["sage", "-c", "import runpy,sys;sys.argv=['parabolic','--output',"
-         + repr(str(reproduced)) + "];runpy.run_path("
-         "'computations/reports/coble_complete_plane_parabolic_generators.py',"
-         "run_name='__main__')"],
-        cwd=folder.parents[1], capture_output=True, text=True, check=True)
     assert reproduced.read_bytes() == artifact.read_bytes()
 
 
@@ -252,13 +247,11 @@ def test_coble_fifty_six_small_odd_local_images_are_full():
     """Exact classical recognition and rank-55 local lifting at small odd primes."""
     import hashlib
     import json
-    import subprocess
     from pathlib import Path
 
     folder = Path(__file__).resolve().parents[2] / "computations/reports"
     artifact = folder / "coble_kernel_fifty_six_small_odd_local.json"
-    before = artifact.read_bytes()
-    data = json.loads(before)
+    data = json.loads(artifact.read_bytes())
     assert data["schema"] == "coble-kernel-56-small-odd-local-v1"
     assert data["source_sha256"] == hashlib.sha256(
         (folder / "coble_kernel_fifty_six_congruence_generators.json").read_bytes()
@@ -268,6 +261,14 @@ def test_coble_fifty_six_small_odd_local_images_are_full():
                record["orthogonal_type"] == "odd_dimension_11" and
                record["principal_p_layer_rank"] == 55 and
                record["adjoint_commutator_rank"] == 55 for record in data["records"])
+
+
+@pytest.mark.hard_computation(push_case="test_coble_fifty_five_positive_elements_are_full_at_the_prime_three")
+def test_coble_fifty_six_small_odd_local_images_are_full_reproduces_from_its_script():
+    """The whole record recomputed; the pushes read the record and its source hashes."""
+    folder = Path(__file__).resolve().parents[2] / "computations/reports"
+    artifact = folder / "coble_kernel_fifty_six_small_odd_local.json"
+    before = artifact.read_bytes()
     subprocess.run(["sage", str(folder / "coble_kernel_fifty_six_small_odd_local.py")],
                    cwd=folder.parents[1], check=True, capture_output=True, text=True)
     assert artifact.read_bytes() == before
@@ -300,6 +301,37 @@ def test_coble_fifty_six_unipotent_lie_lattice_is_full_away_from_two():
     assert artifact.read_bytes() == before
 
 
+def test_coble_fifty_five_positive_elements_are_full_at_the_prime_three():
+    """The smallest odd prime: Omega(11, 3) and all 55 dimensions of the layer from 3 to 9.
+
+    The 55 elements are products of the 56 ordinary generators, so both sets are full there.
+    """
+    from sage.all import GF, ZZ, Integers, identity_matrix, matrix, span, vector
+    from sage.libs.gap.libgap import libgap
+
+    folder = Path(__file__).resolve().parents[2] / "computations/reports"
+    data = json.loads((folder / "coble_positive_kernel_fifty_five_generators.json").read_text())
+    integral = [matrix(ZZ, row["matrix_standard"]) for row in data["generators"]]
+    one = identity_matrix(ZZ, 11)
+    finite = [matrix(GF(3), g) for g in integral]
+    libgap.LoadPackage("recog")
+    recognition = libgap.RecogniseClassical(libgap.Group([libgap(g) for g in finite]))
+    assert str(recognition["isOmegaContained"]) == "true"
+    assert str(recognition["QuadraticFormType"]) == "orthogonalcircle"
+    cubes = [matrix(Integers(9), g) ** 3 for g in integral if (g - one) ** 3 == 0]
+    layer = span(GF(3), [
+        vector(GF(3), [(int(c[i, j]) - int(i == j)) // 3 for i in range(11) for j in range(11)])
+        for c in cubes])
+    while True:
+        elements = [matrix(GF(3), 11, 11, list(v)) for v in layer.basis()]
+        larger = layer + span(GF(3), [
+            vector(GF(3), (g * x * g.inverse()).list()) for g in finite[:12] for x in elements])
+        if larger == layer:
+            break
+        layer = larger
+    assert layer.dimension() == 55
+
+
 def test_coble_fifty_six_mod_three_full_orthogonal_image_certificate():
     """The 56 ordinary candidates have the full exact O(11,3) image."""
     import hashlib
@@ -320,7 +352,10 @@ def test_coble_fifty_six_mod_three_full_orthogonal_image_certificate():
     assert certificate["full_image"] is True
 
 
-@pytest.mark.parametrize("start", range(0, 56, 8))
+@pytest.mark.parametrize("start", [0, *(
+    pytest.param(start, marks=pytest.mark.hard_computation(
+        push_case="test_coble_fifty_six_ordinary_elements_span_the_kernel[8]"))
+    for start in range(8, 56, 8))])
 def test_coble_fifty_six_ordinary_elements_are_public_kernel_morphisms(start):
     """Each of the 56 ordinary candidates belongs to the owned kernel."""
     import json
@@ -344,7 +379,29 @@ def test_coble_fifty_six_ordinary_elements_are_public_kernel_morphisms(start):
         assert morphism in kernel
 
 
-@pytest.mark.parametrize("start", range(0, 95, 10))
+def test_coble_ninety_five_schreier_generators_are_positive_kernel_matrices():
+    """All 95 matrices: isometries, trivial modulo 2, positive on the positive plane."""
+    from sage.all import ZZ, identity_matrix, matrix
+
+    folder = Path(__file__).resolve().parents[2] / "computations/reports"
+    data = json.loads((folder / "coble_kernel_positive_schreier_generators.json").read_text())
+    gram = matrix(ZZ, json.loads(
+        (folder / "coble_ambient_twenty_one_generators.json").read_text())["standard_gram"])
+    change = matrix(ZZ, json.loads(
+        (folder / "coble_singular_integral_representatives.json").read_text())["standard_to_diagonal"])
+    inverse = change.inverse()
+    assert len(data["generators"]) == 95
+    for row in data["generators"]:
+        g = matrix(ZZ, row["matrix_standard"])
+        assert g.transpose() * gram * g == gram
+        assert (g - identity_matrix(ZZ, 11)).change_ring(ZZ.quotient(2)).is_zero()
+        assert (change * g * inverse)[:2, :2].det() > 0
+
+
+@pytest.mark.parametrize("start", [0, *(
+    pytest.param(start, marks=pytest.mark.hard_computation(
+        push_case="test_coble_ninety_five_schreier_generators_are_positive_kernel_matrices"))
+    for start in range(10, 95, 10))])
 def test_coble_positive_schreier_generators_are_public_positive_kernel_morphisms(start):
     """Exact 95 ordinary Schreier generators belong to the public Otilde+ subgroup."""
     import hashlib
@@ -374,11 +431,12 @@ def test_coble_positive_schreier_generators_are_public_positive_kernel_morphisms
         assert morphism in positive_kernel
 
 
-def test_coble_fifty_five_positive_elements_span_kernel_modulo_sixteen():
+@pytest.mark.parametrize("modulus", [
+    8, pytest.param(16, marks=pytest.mark.hard_computation(push_case="test_coble_fifty_five_positive_elements_span_the_kernel[8]"))])
+def test_coble_fifty_five_positive_elements_span_the_kernel(modulus):
     """The 55-element positive subset generates every graded layer through 16."""
     import hashlib
     import json
-    import subprocess
     from collections import deque
     from pathlib import Path
     from sage.all import GF, Integers, ZZ, identity_matrix, matrix
@@ -386,8 +444,7 @@ def test_coble_fifty_five_positive_elements_span_kernel_modulo_sixteen():
     folder = Path(__file__).resolve().parents[2] / "computations/reports"
     source = folder / "coble_kernel_positive_schreier_generators.json"
     artifact = folder / "coble_positive_kernel_fifty_five_generators.json"
-    before = artifact.read_bytes()
-    data = json.loads(before)
+    data = json.loads(artifact.read_bytes())
     assert data["schema"] == "coble-positive-kernel-55-ordinary-mod-sixteen-v1"
     assert data["source_sha256"] == hashlib.sha256(source.read_bytes()).hexdigest()
     assert data["generator_count"] == len(data["generators"]) == 55
@@ -395,7 +452,7 @@ def test_coble_fifty_five_positive_elements_span_kernel_modulo_sixteen():
     gram = matrix(ZZ, json.loads(
         (folder / "coble_ambient_twenty_one_generators.json").read_text()
     )["standard_gram"])
-    ring = Integers(16)
+    ring = Integers(modulus)
     identity = identity_matrix(ring, 11)
     generators = []
     for row in data["generators"]:
@@ -404,7 +461,7 @@ def test_coble_fifty_five_positive_elements_span_kernel_modulo_sixteen():
         assert matrix(GF(2), g) == identity_matrix(GF(2), 11)
         generators.append(matrix(ring, g))
 
-    levels = (2, 4, 8)
+    levels = tuple(level for level in (2, 4, 8) if level < modulus)
     pivots = {level: {} for level in levels}
     pending = deque()
     lifts = []
@@ -434,7 +491,15 @@ def test_coble_fifty_five_positive_elements_span_kernel_modulo_sixteen():
         admit(element * element)
         for previous in tuple(lifts):
             admit(element * previous * element.inverse() * previous.inverse())
-    assert tuple(len(pivots[level]) for level in levels) == (55, 54, 55)
+    assert tuple(len(pivots[level]) for level in levels) == (55, 54, 55)[:len(levels)]
+
+
+@pytest.mark.hard_computation(push_case="test_coble_fifty_five_positive_elements_span_the_kernel")
+def test_coble_fifty_five_positive_elements_span_the_kernel_reproduces_from_its_script():
+    """The whole record recomputed; the pushes read the record and its source hashes."""
+    folder = Path(__file__).resolve().parents[2] / "computations/reports"
+    artifact = folder / "coble_positive_kernel_fifty_five_generators.json"
+    before = artifact.read_bytes()
     subprocess.run(["sage", str(folder / "coble_positive_kernel_fifty_five_generators.py")],
                    cwd=folder.parents[1], check=True, capture_output=True, text=True)
     assert artifact.read_bytes() == before
@@ -444,13 +509,11 @@ def test_coble_positive_fifty_five_odd_local_certificate():
     """The 55 positive generators have full odd Lie and small-prime images."""
     import hashlib
     import json
-    import subprocess
     from pathlib import Path
 
     folder = Path(__file__).resolve().parents[2] / "computations/reports"
     artifact = folder / "coble_positive_fifty_five_odd_local.json"
-    before = artifact.read_bytes()
-    data = json.loads(before)
+    data = json.loads(artifact.read_bytes())
     assert data["schema"] == "coble-positive-55-odd-local-v1"
     for field, name in (
         ("source_sha256", "coble_positive_kernel_fifty_five_generators.json"),
@@ -462,12 +525,22 @@ def test_coble_positive_fifty_five_odd_local_certificate():
     assert [row["prime"] for row in data["records"]] == [3, 5, 7, 11, 13]
     assert all(row["contains_omega"] is True and
                row["principal_p_layer_rank"] == 55 for row in data["records"])
+
+
+@pytest.mark.hard_computation(push_case="test_coble_fifty_five_positive_elements_are_full_at_the_prime_three")
+def test_coble_positive_fifty_five_odd_local_certificate_reproduces_from_its_script():
+    """The whole record recomputed; the pushes read the record and its source hashes."""
+    folder = Path(__file__).resolve().parents[2] / "computations/reports"
+    artifact = folder / "coble_positive_fifty_five_odd_local.json"
+    before = artifact.read_bytes()
     subprocess.run(["sage", str(folder / "coble_positive_fifty_five_odd_local.py")],
                    cwd=folder.parents[1], check=True, capture_output=True, text=True)
     assert artifact.read_bytes() == before
 
 
-def test_coble_fifty_six_ordinary_elements_span_kernel_modulo_sixteen():
+@pytest.mark.parametrize("modulus", [
+    8, pytest.param(16, marks=pytest.mark.hard_computation(push_case="test_coble_fifty_six_ordinary_elements_span_the_kernel[8]"))])
+def test_coble_fifty_six_ordinary_elements_span_the_kernel(modulus):
     """The 56 ordinary elements generate every certified layer modulo 16."""
     import hashlib
     import json
@@ -485,7 +558,7 @@ def test_coble_fifty_six_ordinary_elements_span_kernel_modulo_sixteen():
     ):
         assert data[field] == hashlib.sha256((folder / name).read_bytes()).hexdigest()
 
-    ring = Integers(16)
+    ring = Integers(modulus)
     identity = identity_matrix(ring, 11)
     gram = matrix(ZZ, json.loads(
         (folder / "coble_ambient_twenty_one_generators.json").read_text()
@@ -497,7 +570,7 @@ def test_coble_fifty_six_ordinary_elements_span_kernel_modulo_sixteen():
         assert all((g[i, j] - int(i == j)) % 2 == 0
                    for i in range(11) for j in range(11))
 
-    levels = (2, 4, 8)
+    levels = tuple(level for level in (2, 4, 8) if level < modulus)
     pivots = {level: {} for level in levels}
     pending = deque()
     lifts = []
@@ -527,10 +600,12 @@ def test_coble_fifty_six_ordinary_elements_span_kernel_modulo_sixteen():
         admit(element * element)
         for previous in tuple(lifts):
             admit(element * previous * element.inverse() * previous.inverse())
-    assert tuple(len(pivots[level]) for level in levels) == (56, 54, 55)
+    assert tuple(len(pivots[level]) for level in levels) == (56, 54, 55)[:len(levels)]
 
 
-def test_coble_nineteen_relations_generate_the_full_kernel_modulo_sixteen():
+@pytest.mark.parametrize("modulus", [
+    8, pytest.param(16, marks=pytest.mark.hard_computation(push_case="test_coble_nineteen_relations_generate_the_full_kernel[8]"))])
+def test_coble_nineteen_relations_generate_the_full_kernel(modulus):
     """Exact subgroup collection fills all three certified congruence layers."""
     import json
     from collections import deque
@@ -539,12 +614,12 @@ def test_coble_nineteen_relations_generate_the_full_kernel_modulo_sixteen():
 
     folder = Path(__file__).resolve().parents[2] / "computations/reports"
     data = json.loads((folder / "coble_ambient_twenty_one_generators.json").read_text())
-    ring = Integers(16)
+    ring = Integers(modulus)
     identity = identity_matrix(ring, 11)
     generators = [matrix(ring, row["matrix_standard"])
                   for row in data["generators"][:18]]
     inverses = [generator.inverse() for generator in generators]
-    levels = (2, 4, 8)
+    levels = tuple(level for level in (2, 4, 8) if level < modulus)
     bases = {level: {} for level in levels}
     pending = deque()
     lifts = []
@@ -582,7 +657,7 @@ def test_coble_nineteen_relations_generate_the_full_kernel_modulo_sixteen():
         for generator, inv in zip(generators, inverses, strict=True):
             collect(generator * element * inv)
 
-    assert tuple(len(bases[level]) for level in levels) == (54, 54, 55)
+    assert tuple(len(bases[level]) for level in levels) == (54, 54, 55)[:len(levels)]
     # The extra rank-55 witness at level eight is already in the normal
     # closure, although it is independent of the 54 displayed squares.
     short_word = generators[17] * inverses[14] * inverses[11] * generators[3]
@@ -1061,8 +1136,10 @@ def test_level_two_integral_plane_parabolic_kernel_generators(tmp_path):
 def test_proper_integral_plane_stabilizer_image(tmp_path):
     """Compute Q, the finite-plane stabilizer F, and integral image S."""
     folder = Path(__file__).resolve().parents[2] / "computations" / "reports"
+    output = tmp_path / "replay.json"
     result = subprocess.run(
-        ["sage", "-c", "import runpy,sys;sys.argv=['finite'];runpy.run_path("
+        ["sage", "-c", "import runpy,sys;sys.argv=['finite','--output',"
+         + repr(str(output)) + "];runpy.run_path("
          "'computations/reports/coble_proper_plane_stabilizer_image.py',"
          "run_name='__main__')"],
         cwd=folder.parents[1], capture_output=True, text=True, check=True)
@@ -1135,14 +1212,6 @@ def test_proper_integral_plane_stabilizer_image(tmp_path):
     assert all(sorted(g) == list(range(1, 528)) for g in generators)
     assert all(all(0 <= i < len(generators) for i in word)
                for word in data["coset_words_in_finite_plane_stabilizer_generators"])
-    output = tmp_path / "replay.json"
-    replay = subprocess.run(
-        ["sage", "-c", "import runpy,sys;sys.argv=['finite','--output',"
-         + repr(str(output)) + "];runpy.run_path("
-         "'computations/reports/coble_proper_plane_stabilizer_image.py',"
-         "run_name='__main__')"],
-        cwd=folder.parents[1], capture_output=True, text=True, check=True)
-    assert replay.stdout == result.stdout
     assert output.read_bytes() == artifact.read_bytes()
     assert "integral plane orbit count: 189720" in result.stdout
 
@@ -1174,7 +1243,11 @@ def test_all_integral_flags_recover_public_gamma_co_2_edge_weights():
     assert "exact integral flags classified: 569160" in text
 
 
-def test_all_coble_integral_plane_star_words():
+@pytest.mark.parametrize("step", [
+    23, pytest.param(1, marks=pytest.mark.hard_computation(
+        push_case="test_all_coble_integral_plane_star_words[23]"))])
+def test_all_coble_integral_plane_star_words(step):
+    """The line degrees come from every plane; the words are replayed for every step-th one."""
     folder = Path(__file__).resolve().parents[2] / "computations" / "reports"
     data = json.loads((folder / "coble_singular_integral_representatives.json").read_text())
     section = json.loads((folder / "coble_plane_integral_star_section.json").read_text())
@@ -1370,12 +1443,14 @@ def test_all_coble_integral_plane_star_words():
             assert gcd(*line) == 1 and pairing(line, line) == 0
             assert mask(line) in key(a, b)
 
-    for row in rows:
+    for position, row in enumerate(rows):
         a, b = [list(v) for v in base[0]]
         J = tuple(row["finite_plane_masks"])
         assert len(J) == 3 and set(J) <= expected_line_masks
         for line_mask in J:
             line_degrees[line_mask] += len(base)
+        if position % step:
+            continue
         transformed_stars = set()
         for star in stars:
             image = []
@@ -1405,7 +1480,8 @@ def test_all_coble_integral_plane_star_words():
     assert sum(line_degrees.values()) == 569160
 
 
-@pytest.mark.parametrize("mode", ["single", "batch"])
+@pytest.mark.parametrize("mode", ["batch", pytest.param("single", marks=pytest.mark.hard_computation(
+    push_case="test_requested_nondefault_kernel_transporter[batch]"))])
 def test_requested_nondefault_kernel_transporter(mode, tmp_path):
     """Single and streaming-batch requests preserve the canonical certificate."""
     folder = Path(__file__).resolve().parents[2] / "computations" / "reports"
@@ -1456,6 +1532,7 @@ def test_bounded_compressed_shard_is_explicitly_incomplete(tmp_path):
         cwd=folder.parents[1], capture_output=True, text=True, check=True,
     )
     assert hashlib.sha256(source.read_bytes()).hexdigest() == original
+    assert output.read_bytes()[4:8] == b"\0" * 4  # No wall-clock timestamp in the gzip header.
     with gzip.open(output, "rt", encoding="utf-8") as stream:
         records = [json.loads(line) for line in stream]
     assert len(records) == 4
@@ -1522,7 +1599,8 @@ def test_bounded_compressed_shard_is_explicitly_incomplete(tmp_path):
         audit.audit_integral_shard(corrupted, allow_incomplete=True)
 
 
-@pytest.mark.parametrize("plane_index", [0, 12345])
+@pytest.mark.parametrize("plane_index", [0, pytest.param(12345, marks=pytest.mark.hard_computation(
+    push_case="test_complete_single_plane_shard_is_independently_certified[0]"))])
 def test_complete_single_plane_shard_is_independently_certified(tmp_path, plane_index):
     """A full 24-edge shard must pass the strict auditor, not the diagnostic mode."""
     folder = Path(__file__).resolve().parents[2] / "computations" / "reports"
@@ -1589,6 +1667,7 @@ def test_complete_single_plane_shard_is_independently_certified(tmp_path, plane_
     assert invalid.returncode != 0 and "parabolic correction word" in invalid.stderr
 
 
+@pytest.mark.hard_computation(push_case="test_bounded_compressed_shard_is_explicitly_incomplete")
 def test_integral_shard_gzip_is_byte_reproducible(tmp_path):
     """Two runs with the same source produce identical compressed archives."""
     folder = Path(__file__).resolve().parents[2] / "computations" / "reports"

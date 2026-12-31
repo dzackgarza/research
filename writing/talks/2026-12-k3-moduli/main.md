@@ -12,16 +12,13 @@ colorlinks: true
 
 ## Classifying objects
 
-Let $F\in\operatorname{Fun}(\mathcal B,\mathcal D)$ and $y\in\mathcal D$. The construction
+Let $F\in\operatorname{Fun}(\mathcal B,\mathcal D)$ and $y\in\mathcal D$.
+The construction
 \[
 \int_{\mathcal B}^{y}F
 :=
 \left\{
-(x,p)\ \middle|\
-\begin{aligned}
-x&\in\mathcal B,\\
-p&:y\longrightarrow F(x)
-\end{aligned}
+(x \in \mcb,p: y\to F(x))
 \right\}
 \]
 has projection
@@ -42,7 +39,7 @@ Its fibres are
 \qquad(\mathcal D=\operatorname{Cat}_\infty).
 \end{aligned}
 \]
-Usually $y=*$ is terminal; write $BF:=\int_{\mathcal B}F$.
+Usually $y=*$ is terminal; write $BF:=\int^*_{\mathcal B}F$.
 
 For a presheaf $F:\mathcal B^{\mathrm{op}}\to\operatorname{Grpd}_\infty$, the classifying formula is
 \[
@@ -75,17 +72,15 @@ For a group scheme $G$, the torsor functor is
 F_G:\operatorname{Sch}_{/\ZZ}^{\mathrm{op}}
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 T&\longmapsto
-\left\{
-\left.
+\ts{
 \begin{matrix}P\\\downarrow\\T\end{matrix}
-\in\operatorname{AlgSp}_{/T}
-\ \right|\ P\to T\text{ a }G\text{-torsor}
-\right\}^{\simeq},
+\in\operatorname{AlgSp}_{/T} \intersect \mathrm{Tors}_G(T)
+}
+^{\simeq}
 \end{aligned}
-\qquad
-BF_G=\operatorname{Bun}_G.
 \]
-Thus $\operatorname{Map}_{\mathrm{St}_\infty}(T,\operatorname{Bun}_G)\simeq F_G(T)$.
+
+Then $BF_G=\operatorname{Bun}_G$ and $\operatorname{Map}_{\mathrm{St}_\infty}(T,\operatorname{Bun}_G)\simeq F_G(T)$.
 
 For a $G$-space $X$, the quotient is defined by the span [@stacks-04WM]
 
@@ -93,7 +88,8 @@ For a $G$-space $X$, the quotient is defined by the span [@stacks-04WM]
 
 ## Families and Picard data
 
-Let $\mathcal C$ be a class of varieties. The ordinary algebraic-family construction is
+Let $\mathcal C$ be a class of varieties.
+The ordinary algebraic-family construction is
 \[
 \begin{aligned}
 F_{\mathcal C}^{\mathrm{alg}}:
@@ -107,7 +103,7 @@ T&\longmapsto
 \ \right|\
 \begin{array}{l}
 X\to T\text{ flat and finitely presented},\\
-X\times_T k\in\mathcal C
+X\times_T \Spec(k) \in\mathcal C
 \quad\forall\,\operatorname{Spec}k\to T,\quad k=\bar k
 \end{array}
 \right\}^{\simeq}.
@@ -127,13 +123,14 @@ T&\longmapsto
 \ \right|\
 \begin{array}{l}
 \widetilde T\to T\text{ proper, flat, finitely presented},\\
-\widetilde T\times_T k\in\mathcal C
+\widetilde T\times_T \Spec(k) \in\mathcal C
 \quad\forall\,\operatorname{Spec}k\to T,\quad k=\bar k
 \end{array}
 \right\}^{\simeq}.
 \end{aligned}
 \]
-Write $F_{\mathcal C}:\mathrm d\operatorname{Sch}_{/\ZZ}^{\mathrm{op}}\to\operatorname{Grpd}_\infty$ for the derived variant with separated, flat, finitely presented families. Here $(-)^\simeq:\operatorname{Cat}_\infty\to\operatorname{Grpd}_\infty$ is the core.
+Write $F_{\mathcal C}:\mathrm d\operatorname{Sch}_{/\ZZ}^{\mathrm{op}}\to\operatorname{Grpd}_\infty$ for the derived variant with separated, flat, finitely presented families.
+Here $(-)^\simeq:\operatorname{Cat}_\infty\to\operatorname{Grpd}_\infty$ is the core.
 
 For $X\to S$ and $T\in\mathrm d\operatorname{Sch}_{/S}$, set
 \[
@@ -250,12 +247,16 @@ P&=\operatorname{Stab}_{G(\CC)}(F_\bullet^\circ),\\
 \subseteq\operatorname{Flag}_{\vec a}(L_{\CC}).
 \end{aligned}
 \]
-The value $\operatorname{Hodge}(L,w,\vec a)$ is the Griffiths period domain $\Omega_L$. Write $O(L):=\{g\in\operatorname{Aut}_{\ZZ}(L):g^*\beta=\beta\}$.
-For the middle cohomology of an oriented $2n$-manifold, $\beta$ is $(-1)^n$-symmetric. A unimodular alternating lattice of rank $m$ has $O(L)\simeq\operatorname{Sp}_{m}(\ZZ)$ after choosing a symplectic basis.
+The value $\operatorname{Hodge}(L,w,\vec a)$ is the Griffiths period domain $\Omega_L$.
+Write $O(L):=\{g\in\operatorname{Aut}_{\ZZ}(L):g^*\beta=\beta\}$.
+For the middle cohomology of an oriented $2n$-manifold, $\beta$ is $(-1)^n$-symmetric.
+A unimodular alternating lattice of rank $m$ has $O(L)\simeq\operatorname{Sp}_{m}(\ZZ)$ after choosing a symplectic basis.
 
 ## Families of Hodge structures
 
-The construction for one lattice extends to a local system of lattices. For $T\in\operatorname{An}_{\CC}$, let $\operatorname{Loc}_L(T)$ be the groupoid of local systems of lattices on $T$ with fibres isometric to $L$. The family problem is
+The construction for one lattice extends to a local system of lattices.
+For $T\in\operatorname{An}_{\CC}$, let $\operatorname{Loc}_L(T)$ be the groupoid of local systems of lattices on $T$ with fibres isometric to $L$.
+The family problem is
 \[
 \begin{aligned}
 \underline{\operatorname{Hodge}}(L,w,\vec a):
@@ -275,13 +276,15 @@ F_\bullet\subseteq\mathbb L\otimes_{\ZZ}\OO_T
 \right\}^{\simeq},
 \end{aligned}
 \]
-with $F_\bullet$ a flag of holomorphic subbundles. Its classifying object is
+with $F_\bullet$ a flag of holomorphic subbundles.
+Its classifying object is
 \[
 B\operatorname{Hodge}(L,w,\vec a):=B\underline{\operatorname{Hodge}}(L,w,\vec a),
 \]
 and it carries the tautological local system $\mathbb L^{\mathrm{univ}}$.
 
-A marking is a trivialization $m:\mathbb L\xrightarrow{\sim}\underline L_T$. The marked problem is represented by $\Omega_L$, and forgetting the marking is a torsor under $O(L)\simeq\operatorname{Aut}(\mathbb L^{\mathrm{univ}}_x)$:
+A marking is a trivialization $m:\mathbb L\xrightarrow{\sim}\underline L_T$.
+The marked problem is represented by $\Omega_L$, and forgetting the marking is a torsor under $O(L)\simeq\operatorname{Aut}(\mathbb L^{\mathrm{univ}}_x)$:
 \[
 \Omega_L\longrightarrow B\operatorname{Hodge}(L,w,\vec a),
 \qquad
@@ -311,7 +314,8 @@ For the family problem, construct the period comparison
 \&\&\operatorname{Flag}_{\vec a}(L_{\CC})\&
 \end{tikzcd}
 
-and a compactification $BF_{\mathcal C}\hookrightarrow\overline{BF}_{\mathcal C}$ by a proper stack. The displayed flag comparison requires the marking data to be specified.
+and a compactification $BF_{\mathcal C}\hookrightarrow\overline{BF}_{\mathcal C}$ by a proper stack.
+The displayed flag comparison requires the marking data to be specified.
 :::
 
 ## Complex structures and the elliptic example
@@ -485,7 +489,8 @@ Q_L&:=
 \right\}.
 \end{aligned}
 \]
-For $L=L_{K3}$, this has complex dimension $20$. It is the full K3 period domain, rather than a polarized Hodge classifying space or a Hermitian symmetric domain [@Huy16, Chapter 6, Proposition 1.2 and the following paragraph; @AE23b, proof of Proposition 4.13].
+For $L=L_{K3}$, this has complex dimension $20$.
+It is the full K3 period domain, rather than a polarized Hodge classifying space or a Hermitian symmetric domain [@Huy16, Chapter 6, Proposition 1.2 and the following paragraph; @AE23b, proof of Proposition 4.13].
 
 The period diagram is [@Loo20, Theorem 3.1; @Huy16, Chapter 7, Theorems 5.3 and 5.7]
 
@@ -505,7 +510,8 @@ The period diagram is [@Loo20, Theorem 3.1; @Huy16, Chapter 7, Theorems 5.3 and 
  \arrow[u,hook]
 \end{tikzcd}
 
-The horizontal Torelli arrows are bijections on isomorphism classes. The further quotient comparison is
+The horizontal Torelli arrows are bijections on isomorphism classes.
+The further quotient comparison is
 
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=huge]
 O(L_{K3})\backslash\Omega_{L_{K3}}\\
@@ -515,10 +521,8 @@ O^+(L_{K3})\backslash \Omega_{L_{K3}}
 \&BF_{K3}^{\mathrm{an}}
 \end{tikzcd}
 
-
 ::: {.question #q:k3-period-comparison}
-What marking and quotient data make the comparison with
-$\operatorname{Hodge}'(L_{K3},2,(1,20,1))$ recover the analytic K3 family problem?
+What marking and quotient data make the comparison with $\operatorname{Hodge}'(L_{K3},2,(1,20,1))$ recover the analytic K3 family problem?
 :::
 
 ## The Kähler cone and projectivity
@@ -538,7 +542,8 @@ d\omega=0,\\
 \right\}
 \subseteq H^{1,1}(X;\RR).
 \]
-The conditions are imposed on a representative $\omega$ of the class. Writing $\mathcal K_X=\mathcal K_J$, the algebraic moduli locus on complex points is [@Huy16, Chapter 8, Remark 1.3(i) and §5.1]
+The conditions are imposed on a representative $\omega$ of the class.
+Writing $\mathcal K_X=\mathcal K_J$, the algebraic moduli locus on complex points is [@Huy16, Chapter 8, Remark 1.3(i) and §5.1]
 \[
 \begin{aligned}
 \mathcal M_{K3}^{\mathrm{alg}}
@@ -613,9 +618,9 @@ The analytic and algebraic period squares are
 
 \input{figures/period-squares.tikz}
 
-
-The embedded projective tangent hyperplane to $Q_L$ at $[v]$ is
-$\PP(v^\perp_{\CC})$. For the real form of signature $(3,19)$, the null cone is a cone on $S^2\times S^{18}$; its nonvertex points have saddle geometry. The sketch asks whether the indicated tangent-plane interior can avoid rational points.
+The embedded projective tangent hyperplane to $Q_L$ at $[v]$ is $\PP(v^\perp_{\CC})$.
+For the real form of signature $(3,19)$, the null cone is a cone on $S^2\times S^{18}$; its nonvertex points have saddle geometry.
+The sketch asks whether the indicated tangent-plane interior can avoid rational points.
 
 \begin{center}
 \input{figures/projective-locus.tikz}
@@ -754,7 +759,26 @@ T&\longrightarrow \Omega_{L_{2d}},\\
 t&\longmapsto[m_{t,\CC}(H^{2,0}(X_t))].
 \end{aligned}
 \]
-Changing $m$ acts on the period by $O(L_{2d})$; the unmarked period therefore lies in $O(L_{2d})\backslash \Omega_{L_{2d}}$.
+Changing $m$ acts on the period by $O(L_{2d})$; the unmarked primitive Hodge structure therefore lies in $O(L_{2d})\backslash \Omega_{L_{2d}}$.
+For the polarized surface, fix a primitive $h\in L_{K3}$ of square $2d$ and identify $L_{2d}=h^\perp$.
+Nikulin's integral gluing criterion (Corollary 1.5.2), as applied by Gritsenko–Hulek–Sankaran ([§2.5, Theorem 2.9 and proof](https://arxiv.org/pdf/1012.4155v2#page=11)), gives
+\[
+\begin{aligned}
+\Gamma_h&=\operatorname{im}\bigl(\operatorname{Stab}_{O(L_{K3})}(h)\to O(L_{2d})\bigr)
+=\ker\bigl(O(L_{2d})\to O(A_{L_{2d}},q_{L_{2d}})\bigr),\\
+\Omega_{L_{2d}}^\circ&=\Omega_{L_{2d}}\setminus
+\bigcup_{\substack{\delta\in L_{2d}\\\delta^2=-2}}
+\PP(\delta^\perp_{\CC}),
+\end{aligned}
+\]
+where $A_{L_{2d}}=L_{2d}^\vee/L_{2d}$ and $q_{L_{2d}}$ is its discriminant quadratic form.
+Their polarized Torelli theorem identifies the complex coarse moduli points of smooth primitively ample polarized K3 surfaces with $\Gamma_h\backslash\Omega_{L_{2d}}^\circ$.
+
+The inclusion $h^\perp\hookrightarrow L_{K3}$ gives the upward forgetful comparison on period orbits for $\Gamma_h$, not for the full orthogonal denominator.
+Stellari ([Theorem 2.2, Lemmas 2.3 and 2.6, proof in §2.3](https://arxiv.org/pdf/math/0505535v2#page=3)), using Mukai's duality and Orlov's derived Torelli theorem, proves that the effective residual group acts freely and transitively on the polarized Fourier–Mukai partners in Picard rank one.
+In degree $12$ it has order two; both surfaces have a unique primitive ample generator, so the two polarized partners are also distinct unpolarized surfaces.
+Their periods coincide in the full primitive quotient but not in $O(L_{K3})\backslash\Omega_{L_{K3}}$ by weak Torelli.
+Consequently the original full-quotient upward arrow does not descend even on complex isomorphism classes.
 
 The forgetful map and its assignment are
 
@@ -792,11 +816,11 @@ O(L_{K3})\backslash\Omega_{L_{K3}}\\
 \&
 O(L_{K3})\backslash\Omega_{L_{K3}}^{\mathrm{alg}}\arrow[u,hook]\\
 \underbrace{\displaystyle
-\coprod_{d>0}BF_{K3,2d}^{\mathrm{alg}}}_{\dim 19}
+\coprod_{d>0}BF_{K3,2d}^{\mathrm{alg}}}_{\text{coarse dim }19}
 \arrow[u]\arrow[rr,dashed]
 \&\&
 \displaystyle
-\coprod_{d>0}O(L_{2d})\backslash \Omega_{L_{2d}}
+\coprod_{d>0}\Gamma_h\backslash \Omega_{L_{2d}}^\circ
 \arrow[u]
 \end{tikzcd}
 
@@ -806,11 +830,13 @@ The fixed-degree period locus is a divisor in the full period domain; the union 
 
 ## The general decoration problem
 
-Let $\mathcal C$ be a class of varieties whose analytifications have a common oriented homeomorphism type of real dimension $2n$. For $X\in\mathcal C$, write
+Let $\mathcal C$ be a class of varieties whose analytifications have a common oriented homeomorphism type of real dimension $2n$.
+For $X\in\mathcal C$, write
 \[
 L_X:=\bigl(H^n(X;\ZZ),\cup\bigr).
 \]
-Fix a lattice $L\simeq L_X$ and a primitive embedding $S\hookrightarrow L$. The proposed decorated-family construction is
+Fix a lattice $L\simeq L_X$ and a primitive embedding $S\hookrightarrow L$.
+The proposed decorated-family construction is
 
 \input{figures/decorated-family.tikz}
 
@@ -830,7 +856,9 @@ How should the displayed square be interpreted so that the full-lattice identity
 \left.F_{\mathcal C,L}\right|_{\operatorname{id}_{L}}
 =F_{\mathcal C}?
 \]
-For a complex K3 surface, taking the right-hand comparison to be the identity would force $c_1:\operatorname{Pic}(X)\to H^2(X;\ZZ)$ to be surjective. But its image lies in $H^{1,1}(X)\cap H^2(X;\ZZ)$, of rank at most $20$, whereas $H^2(X;\ZZ)$ has rank $22$ [@Huy16, Chapter 1, §§3.2–3.3, (3.1)–(3.3)]. That identity comparison is therefore incompatible with the Picard lift.
+For a complex K3 surface, taking the right-hand comparison to be the identity would force $c_1:\operatorname{Pic}(X)\to H^2(X;\ZZ)$ to be surjective.
+But its image lies in $H^{1,1}(X)\cap H^2(X;\ZZ)$, of rank at most $20$, whereas $H^2(X;\ZZ)$ has rank $22$ [@Huy16, Chapter 1, §§3.2–3.3, (3.1)–(3.3)].
+That identity comparison is therefore incompatible with the Picard lift.
 :::
 
 ::: {.question #q:lattice-specializations}
@@ -918,7 +946,8 @@ G\longrightarrow
 \operatorname{Aut}\bigl(H^{2,0}(X)\bigr)
 \simeq\CC^*.
 \]
-When its image is finite, write $\operatorname{im}\chi=\mu_n$. Then
+When its image is finite, write $\operatorname{im}\chi=\mu_n$.
+Then
 \[
 1\longrightarrow
 \underbrace{\ker\chi}_{\text{symplectic subgroup}}
@@ -927,7 +956,8 @@ When its image is finite, write $\operatorname{im}\chi=\mu_n$. Then
 \mu_n
 \longrightarrow1.
 \]
-An action is symplectic when $\chi=1$; a nontrivial character is the nonsymplectic case. The two proposed family problems retain respectively
+An action is symplectic when $\chi=1$; a nontrivial character is the nonsymplectic case.
+The two proposed family problems retain respectively
 \[
 \begin{aligned}
 F_{K3,\chi}:\operatorname{An}_{\CC}^{\mathrm{op}}
@@ -984,9 +1014,7 @@ Find a canonical divisor assignment $X\mapsto R_X$ giving a section of the forge
 \hookrightarrow
 \overline{\mathcal M}_{\mathcal C}^{R_{\mathcal C}}.
 \]
-For a class mapping to K3 moduli, does
-$\mathcal M_{\mathcal C}\to BF_{K3}$ factor through
-$BF_{K3,2d}$ or $BF_{K3,S}$?
+For a class mapping to K3 moduli, does $\mathcal M_{\mathcal C}\to BF_{K3}$ factor through $BF_{K3,2d}$ or $BF_{K3,S}$?
 
 \begin{tikzcd}[ampersand replacement=\&, column sep=huge, row sep=large]
 \&BF_{K3,2d}\arrow[d]\\
@@ -1015,7 +1043,8 @@ The desired universal family and relative divisor object lie over the same modul
 
 ## The KSBA divisor problem
 
-A KSBA construction asks for a global effective ample divisor section $R_{\mathcal C}$. For $\varepsilon=p/q$, the log-polarization assignment is
+A KSBA construction asks for a global effective ample divisor section $R_{\mathcal C}$.
+For $\varepsilon=p/q$, the log-polarization assignment is
 \[
 \begin{aligned}
 \underline{\operatorname{CDiv}}^{+}_{EF_{\mathcal C}/BF_{\mathcal C}}
@@ -1032,15 +1061,15 @@ The divisor and Picard objects fit into the following proposed diagram; the semi
 
 ## The rational-curve divisor
 
-For a primitively polarized K3 surface $(X,\mathcal L)$ with
-$c_1(\mathcal L)^2=2d$, the candidate is the weighted divisor
+For a primitively polarized K3 surface $(X,\mathcal L)$ with $c_1(\mathcal L)^2=2d$, the candidate is the weighted divisor
 \[
 R^{\mathrm{rc}}_X
 :=
 \sum_{\substack{C\in|\mathcal L|\\p_g(C)=0}}
 n_C[C].
 \]
-Here the rational-curve condition means that every irreducible component has rational normalization. If $\mathcal M(X;C)$ denotes the part of the genus-zero Kontsevich stable-map space with image cycle $C$, the multiplicity is
+Here the rational-curve condition means that every irreducible component has rational normalization.
+If $\mathcal M(X;C)$ denotes the part of the genus-zero Kontsevich stable-map space with image cycle $C$, the multiplicity is
 \[
 n_C
 :=

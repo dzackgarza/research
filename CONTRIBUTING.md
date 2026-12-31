@@ -1143,9 +1143,8 @@ and [run it](#dev-58-run-it).
 Mathematical prose in this repository (the book under `writing/`, papers,
 talks, docstrings, issue bodies, and plan cards) follows the
 [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md).
-The shared policy governs mathematical judgment. The source linter is the
-authority on mechanically checkable requirements; its diagnostics supply the
-necessary instructions at the point of failure.
+Cite its codes (`PR-30`, `DEF-26`, `SYM-1`, …) in commits and review. This
+section fixes the mechanisms that the policy leaves to the house.
 
 When the author explains why a passage violates a convention, that
 explanation teaches the rule, even on its first occurrence. When recording
@@ -1268,18 +1267,20 @@ often settles its part: `unit:` separates a reusable `method` from the
 `status: conjectural` marks what is not proved. The Computations part and the
 open-problems part are grouped on these fields.
 
+Each page has one level-1 heading; later headings are `##` sections. Do not
+number headings by hand: sections number automatically.
+
 When the owner asks for a render or a check
 ([writing work is writing only](AGENTS.md#writing-work-is-writing-only-always-on)),
 the book builds from the repository root:
 
 ```bash
 just docs-preview                # serve the site locally with live reload
-just docs-lint [CHAPTER]         # actionable source diagnostics (all chapters if omitted)
-just docs-check                  # source gate, then full publication build and verification
+just docs-lint                   # check the entire book without rendering
+just docs-lint coble/<page>.md   # report findings for one chapter
+just docs-render-page FILE       # check the book and render one page in isolation
+just docs-check                  # the full build CI runs: render, then fail on any citation, cross-ref, or link defect
 ```
-
-The publication gate runs full source lint before rendering. Mathematical
-review establishes proof validity and the intended meaning of terminology.
 
 ### The Coble part
 
@@ -1315,8 +1316,12 @@ of Georgia, 2025), and its build.
 
 - `main.md` holds the front matter (title page, committee, abstract, index
   words) and the ordered `include` list of section files.
-- `sections/` contains the manuscript's parts, chapters and sections.
-  The standalone Pandoc pipeline is documented in `~/.pandoc/AUTHORING_STYLE.md`.
+- `sections/` has one directory per part, one per chapter, and numbered files
+  per section. `#` is a part, `##` a chapter, `###` a section.
+  Theorem-like environments are fenced divs (`:::{.theorem title="..."}`);
+  cross-references use typed Pandoc-crossref ids and `@...` references;
+  citations use Better BibTeX keys (`@key`, `[@key]`). The full conventions
+  are `~/.pandoc/AUTHORING_STYLE.md`.
 - `figures` is a symlink to `~/.pandoc/figures`, the single owner of every
   figure and its editable source.
 - `submitted-2025-08-12.pdf` is the dissertation as submitted to the UGA
@@ -1335,8 +1340,116 @@ Everything the build needs lives in `~/.pandoc`: the page template
 `styles/dzg-dissertation.sty` (shared tiers plus
 `styles/macros/dissertation-overrides.tex`), the TikZ sources under
 `figures/tikz/dissertation/`, and the bibliography `bib/references.bib`, which
-is the live Zotero export. A citation key that does not resolve there is fixed
+Zotero maintains. A citation key that does not resolve there is fixed
 in Zotero, never in a local bib file.
+
+### Numbered blocks (`DEF-4`)
+
+A numbered block is a fenced div whose class is the full lowercase
+environment name and whose id is a family prefix, a colon, and a key:
+
+```markdown
+::: {.theorem #thm:coble-cusps title="Cusps of the Coble moduli space"}
+...
+:::
+```
+
+The registry of block classes and prefixes is `~/.pandoc/filters/authoring.json`.
+The colon keeps these
+ids apart from Quarto's reserved hyphen prefixes (`def-`, `thm-`, `fig-`,
+`sec-`, …), which Quarto takes for its own cross-references. The declared
+block classes are listed at the bottom of `writing/.book/_quarto.yml`; add a
+class there before using it.
+
+Give each result a stable semantic ID and keep it when the result moves.
+State a claim that needs proof as a lemma, theorem, proposition, corollary
+or observation. Give each proof the exact ID of its statement, even when
+the proof immediately follows it.
+
+```markdown
+::: {.proof proves="thm:coble-cusps"}
+...
+:::
+```
+
+Multiple proofs may name the same statement. The statement and its proofs
+may be in different chapters. `just book-unproved` lists statements without
+a linked proof. `just book-show thm:coble-cusps` retrieves the current text
+and linked proofs. Use the same ID in issue comments and follow-ups.
+The source check verifies these links. Mathematical review decides whether
+an argument establishes its conclusion and whether prose contains a result
+that needs its own block.
+
+### References (`XREF-1`, `XREF-4`, `XREF-5`)
+
+- Reference a block as `@thm:coble-cusps` ("Theorem 2.9") or
+  `[-@thm:coble-cusps]` ("2.9"). A bracketed cluster keeps its text:
+  `[see @thm:a, (ii); @lem:b]`. An ordinary block reference names the block
+  as a result; use a semantic term citation for its vocabulary.
+- The `amsthm-refs` filter rewrites each theorem-family citation into the
+  `\ref` and `\longref` commands that `custom-numbered-blocks` resolves
+  (`writing/.book/_extensions/dzackgarza/custom-numbered-blocks/cnb-3-crossref.lua`).
+  A cluster that holds any other key goes to citeproc unchanged.
+- A reference to an id that no block declares renders as nothing, and the
+  sentence around it is left dangling. Raw LaTeX such as `\cref{x}`
+  disappears the same way. `just docs-check` scans the sources for both,
+  because the rendered HTML has nothing to find.
+- A reference reaches any numbered block in the book, in any chapter, in
+  either direction. The forked resolver keeps one registry for the whole
+  book, and the gate renders twice, which lets a reference reach a later
+  block. `writing/.book/TRAPS.md` records what breaks without either. Ids are
+  therefore unique across the whole book.
+- A section is anchored `{#sec-x}` and referenced `@sec-x`, or linked as
+  `[text](#sec-x)`. Quarto finds the page that holds the id, so a link does
+  not change when either page moves. A link to a page links the id of its
+  `#` heading. A link by path, `[text](../dir/Page.md)`, fails
+  `just docs-check`. A table carries no number; link to the section that
+  holds it.
+- A numbered block is referenced `@thm:key`, never linked as
+  `[text](#thm:key)`. Quarto finds the page only for a heading id, so a
+  link to a block in another chapter is a dead anchor. Write
+  `the gluing theorem (@thm:key)`; `just docs-check` fails the link form.
+- A figure is anchored `{#fig-x}`, with a hyphen, and referenced `@fig-x`;
+  Quarto numbers it within its chapter. The image lives in the shared
+  pandoc-config repository and `scripts/docs_figures.py` stages it into the
+  book. A reference to a figure that is not there fails the build.
+
+#### Semantic term references
+
+The defining block owns the displayed vocabulary in its `defines=` attribute.
+Use a bare semantic citation at both the defining occurrence and subsequent
+uses, rather than manually styling a word and appending a block reference:
+
+```markdown
+::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice"}
+An integral lattice $L$ is an @term:def:odd-lattice if ...
+:::
+
+An @term:def:odd-lattice can be compared with other @term:def:odd-lattice/plural.
+```
+
+The first declared form is the canonical display. A semicolon separates forms.
+A named form `name|display` is selected with `/name`; a plain ASCII phrase also
+has a selector formed by lowercasing it and replacing spaces with hyphens.
+For instance, `defines="classical group; group"` permits
+`@term:def:group/group`. Declare plurals, sentence-initial spellings and named
+mathematical forms explicitly. Forms are unstyled text or inline mathematics,
+not independently authored formatting, links or citations. Notation,
+construction and convention identifiers use the same `@term:` prefix.
+
+The pre-render catalogue reads the defining blocks of the configured chapters.
+The renderer supplies both the italicized display and the hyperlink from one
+record. Missing or ambiguous forms, missing blocks, citation clusters and
+hand-wrapped styling or links are errors. The dependency graph records the
+owning block as the prerequisite in the statement or proof containing the tag.
+`just docs-deps` reports raw uses of declared lexical terms even when an ordinary
+block reference follows them. Use `[word]{.other-sense}` only for a genuine
+homonym. The checker does not infer which mathematical sense is intended.
+
+`@def:key` remains a numbered reference to a definition as a block, not a
+term. The spelling and hyperlink of a semantic citation cannot be authored
+independently. This renderer is part of the Quarto book; standalone Pandoc
+documents need the corresponding registry-aware filter before adopting the tags.
 
 ### Citations (`CITE-*`)
 
@@ -1344,9 +1457,9 @@ in Zotero, never in a local bib file.
   for the credit owed to the source of the result or argument. Whether a
   work is already in Zotero has zero weight in this choice, even as a
   tie-breaker.
-- Zotero owns the bibliographic record. Better BibTeX writes
-  `~/.pandoc/bib/references.bib`. The book links to that file through
-  `writing/.assets/references.bib`. Cite with a Better BibTeX key, e.g. `[@OR23, Definition 1.5.1]`.
+- Zotero maintains `~/.pandoc/bib/references.bib`. The book links to it
+  through `writing/.assets/references.bib`. Use a Better BibTeX key such
+  as `[@OR23, Definition 1.5.1]`.
   Add a missing work to Zotero first, by DOI or arXiv identifier, through the
   `zotero` skill. Cite the selected work through its exported key even when
   its author is named in the sentence. An author name, title, year, or URL
@@ -1370,10 +1483,10 @@ in Zotero, never in a local bib file.
   citations that are not wanted.
 - `writing/coble/coble_supplement.bib` holds only entries with no global
   counterpart yet; the work still belongs in Zotero.
-- Cite the Stacks Project as `[@stacks-02LS]` (`CITE-3`). The book loads
-  `~/.pandoc/filters/citation-forms.lua` through its `stacks-tags` extension.
-  The shared catalog maps the citation to the global Stacks entry and
-  supplies the linked `[Tag 02LS]`. Do not add per-tag bibliography entries.
+- The docs gate rejects an inline URL to arXiv, a DOI, or nLab (`CITE-2`).
+- Cite the Stacks Project as `[@stacks-02LS]` (`CITE-3`). The shared citation
+  filter resolves the key to the global Stacks entry and appends a linked
+  `[Tag 02LS]`.
 
 ### Definitions take the modern general form (`GEN-1`)
 
@@ -1509,15 +1622,17 @@ the first `[tikzcd-figure-error]` line of the render log.
 
 ### House parameters
 
+- **Definiendum (`DEF-26`, `PR-10`).** In the book, the semantic term citation
+  renders the declared form in *italics* and links to its owner, including at the
+  defining occurrence. Outside that pipeline, italicize the definiendum.
 - **Audience (`PR-18`).** The book's reader is the audience of `DEF-12` and
   `DEF-13`: comfortable with $\infty$-categories, $\mathbb{E}_1$- and
   $\mathbb{E}_\infty$-ring spectra, $\mathbf{LMod}_R$ versus
   $\mathbf{RMod}_R$, derived stacks, and homotopy types.
 - **Ontology.** The book adopts the derived and homotopical ontology of
   `DEF-8` to `DEF-14`.
-- **Proof obligation (`SEC-6`, `EX-2`).** Every mathematical claim in
-  a statement block requires a valid proof in the book under its stated
-  hypotheses.
+- **Proof obligation (`SEC-6`, `EX-2`).** Every claim in a statement block
+  is proved in the book, and every lemma a proof uses is proved earlier.
 - **One notion per block (`DEF-15`).** A definition block defines one
   notion. An enumerated family of notions gets one block per notion.
 - **Pullbacks (`MA-8`, `DIA-*`).** A pullback is drawn in place as a

@@ -393,6 +393,8 @@ def _descendants(e: pf.Element) -> list[pf.Element]:
 
 
 def children(e: pf.Element) -> list[pf.Element]:
+    if isinstance(e, pf.Image) and isinstance(getattr(e.parent, "parent", None), pf.Figure):
+        return []  # A figure repeats its caption in the image's alt text.
     out: list[pf.Element] = []
     content = getattr(e, "content", None)
     if isinstance(e, pf.Table):

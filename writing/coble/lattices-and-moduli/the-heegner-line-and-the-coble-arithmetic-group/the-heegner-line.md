@@ -76,7 +76,7 @@ The double coset set controlling the [split]{.other-sense} of the full $\Orth(\t
 ::: {.question #qst:coble_root_orbit_uniqueness title="Are the $(-2)$ vectors of $\ten$ with Coble complement one $\gent$-orbit?"}
 
 A Coble root is a $(-2)$ vector $\alpha\in\ten$ with $\alpha^{\perp\ten}\cong T_\Co$, and $\delta$ is one, with $\delta^{\perp\ten} = T_\Co$ itself (@lem:coble-heegner-vector).
-The question is whether the Coble roots are one @{term:def:group-orbit/orbit} under $\gent$, the @{term:def:group/group} of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the @{term:def:discriminant-rep/discriminant-representation} and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7] define it as the @{term:def:codomain-of-a-map/image} of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the degree-$2$ @{term:def:numerical-polarization/polarization}.
+The question is whether the Coble roots are one @{term:def:group-orbit/orbit} under $\gent$, the @{term:def:group/group} of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the @{term:def:discriminant-rep/discriminant-representation} and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7, printed p. 587] define it as the @{term:def:codomain-of-a-map/image} of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the degree-$2$ @{term:def:numerical-polarization/polarization}.
 Sterk writes this @{term:def:group/group} $\Gamma$, and it is $\gent$ and not $\Orth(\ten)$ by @prop:sterk-group-identification(1); the full @{term:def:group/group} contains it with @{term:def:index} $2^7\cdot17\cdot31 = 67\,456$ (@prop:gamma-en-two-index).
 That difference is the whole content of the question, since a single $\Orth(\ten)$-orbit can [split]{.other-sense} into several $\gent$-orbits, so the single $\Orth(\ten)$-orbit of $(-2)$ vectors [@Nam85, Thm. 2.13] is not an answer.
 
@@ -139,13 +139,13 @@ g_T\in\Orth(\ten)
 \,}
 ,
 $$
-where $h = e + f\in U(2) = \sdp\iscontainedin \sen$ is the degree-$2$ @{term:def:polarization-vector}, with $e^2 = f^2 = 0$ and $e\cdot f = 2$, so that $h^2 = 4$ [@AEGS25 Def. 2.5 and Def. 2.6].
+where $h = e + f\in U(2) = \sdp\iscontainedin \sen$ is the degree-$2$ @{term:def:polarization-vector}, with $e^2 = f^2 = 0$ and $e\cdot f = 2$, so that $h^2 = 4$ [@AEGS25 Def. 2.5 and Def. 2.6, printed pp. 586--587].
 Equivalently, the @{term:def:codomain-of-a-map/image} of $\gent$ in $\Orth(q_{\ten})$ is the $\gamma$-transport of the @{term:def:codomain-of-a-map/image} of $\Stab_{\Orth(\sen)}(h)$ in $\Orth(q_{\sen})$.
 :::
 
 ::: {.proof proves="prop:gamma-en-two-gluing"}
 
-By definition $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the isometries of $\lkt$ that commute with $\Ien$ and fix $h$ [@AEGS25 Def. 2.6].
+By definition $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the isometries of $\lkt$ that commute with $\Ien$ and fix $h$ [@AEGS25 Def. 2.6, printed p. 587].
 An isometry of $\lkt$ commuting with $\Ien$ is the same as a pair $(g_S, g_T)\in\Orth(\sen)\times\Orth(\ten)$ preserving the two eigenlattices, and by Nikulin's gluing theorem (@thm:nikulin-gluing) such a pair extends over the @{term:def:overlattice} $\lkt$ of $\sen\oplus \ten$ exactly when it @{term:def:group-orbit/preserves} the graph of $\gamma$, that is when $\bar g_T\circ\gamma = \gamma\circ\bar g_S$.
 The @{term:def:numerical-polarization/polarization} $h$ lies in $\sen$, so the condition $g(h) = h$ on $\lkt$ is the condition $g_S(h) = h$.
 :::

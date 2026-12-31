@@ -11,6 +11,7 @@ from urllib.parse import quote, urljoin
 
 import yaml
 
+from docs_book_targets import book_target_annotations
 from docs_literature_citations import link_citations
 from docs_literature_sources import SourceResolver
 
@@ -75,7 +76,7 @@ def book_endpoints(graph, registry, site, config, revision):
                 "location": {"fragment": anchor}, "version": revision,
                 **({"title": title} if title else {}),
             }
-            paths[chapter] = page
+            paths[ident] = page
     if set(registry) != {end["location"]["fragment"] for end in endpoints.values()}:
         raise ValueError("The Quarto registry contains blocks absent from the dependency graph")
     return endpoints, paths
@@ -103,6 +104,8 @@ def publish(graph, citations, project, registry_file, out, cited_results, logica
     ).strip()
     registry = json.loads(registry_file.read_text(encoding="utf-8"))
     subjects, paths = book_endpoints(graph, registry, out.parent, config, revision)
+    # A proof can be in a different chapter from the statement it proves.
+    pages = {graph.nodes[key]["chapter"]: path for key, path in paths.items()}
     resolver = SourceResolver(project, config)
     annotations = {}
     covered = set()
@@ -143,8 +146,8 @@ def publish(graph, citations, project, registry_file, out, cited_results, logica
                       "part": part, "occurrence": ordinal[source, part]}
         location = {"chapter": citation.chapter, "block": anchor, **occurrence}
         links = []
-        by_chapter[paths.get(citation.chapter, str(Path(citation.chapter).with_suffix(".html")))].append(
-            {**location, "links": links})
+        page = pages.get(citation.chapter, str(Path(citation.chapter).with_suffix(".html")))
+        by_chapter[page].append({**location, "links": links})
         targets = targets_for(citation, cited_results)
         if not targets:
             findings.append({**location, "reason": "Citation supplies no identifiable result"})
@@ -169,8 +172,11 @@ def publish(graph, citations, project, registry_file, out, cited_results, logica
                 "id": subject["location"]["fragment"], "kind": graph.nodes[source]["kind"],
                 "subject": [subject], "object": [],
             }
-    link_citations(out.parent, dict(by_chapter))
+    findings.extend(link_citations(out.parent, dict(by_chapter)))
     with (out / "book.lit.jsonl").open("w", encoding="utf-8", newline="\n") as output:
         for key in sorted(annotations):
             output.write(encode(annotations[key]) + "\n")
+        # Reviewed links from book blocks to Lean declarations and computations.
+        for annotation in book_target_annotations(subjects, paths):
+            output.write(encode(annotation) + "\n")
     (out / "source-findings.json").write_text(encode(findings) + "\n", encoding="utf-8")

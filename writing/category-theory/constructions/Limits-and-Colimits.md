@@ -35,7 +35,7 @@ The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @d
 
 ## Limits {#sec-limits}
 
-::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones; initial-colimit|Colimit"}
+::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones; initial-colimit|Colimit; initial-colimits|Colimits"}
 
 A @{term:def:limit} is a @{term:def:representable-presheaf} of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a @{term:def:cone/cone} $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural @{term:def:isomorphism-of-objects/isomorphism}
 $$

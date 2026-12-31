@@ -295,13 +295,14 @@ def test_the_page_carries_the_displays_the_records_decide():
 def test_the_register_item_is_closed_and_the_conjecture_is_replaced():
     text = OPEN_PROBLEMS.read_text()
     assert "The embedding matrices of the chain" in text
-    assert "The folding conjecture for $\\theta_\\Co$, resolved" in text
+    assert "#rmk:the-folding-conjecture-for-theta-co-resolved" in text
     for gone in ("qst:coble-embedding-matrices", "qst:coble-explicit-equations",
                  "conj:horizontal-folding"):
         assert gone not in text, gone
     assert "#thm:chain-matrices" in text or "thm:chain-matrices" in text
     assert "#thm:coble-explicit-sextic" in text
-    assert "theta_\\Co(H) = H$, and that is false" in text
+    assert "\\theta_\\Co(H)=-H,\\qquad I_\\Co(H)=H." in text
+    assert "\\theta_\\Co(H)=H" not in text
 
 
 
@@ -323,15 +324,21 @@ def _body(text):
     raise AssertionError("the record has no numbered section '1.'")
 
 
-def test_the_six_records_reproduce_from_their_scripts():
-    for script, record in RECORDS:
-        run = subprocess.run([sys.executable, str(script)], capture_output=True,
-                             text=True, timeout=900, cwd=str(ROOT))
-        assert run.returncode == 0, (script.name, run.stderr[-2000:])
-        fresh, committed = _body(run.stdout), _body(record.read_text())
-        assert fresh == committed, "%s does not reproduce its transcript" % script.name
+def _record_reproduces(script, record):
+    run = subprocess.run([sys.executable, str(script)], capture_output=True,
+                         text=True, timeout=900, cwd=str(ROOT))
+    assert run.returncode == 0, (script.name, run.stderr[-2000:])
+    fresh, committed = _body(run.stdout), _body(record.read_text())
+    assert fresh == committed, "%s does not reproduce its transcript" % script.name
 
 
+@pytest.mark.parametrize("script, record", RECORDS,
+                         ids=("theta", "gluing", "comparison", "roots", "chain", "sextic"))
+def test_the_six_records_reproduce_from_their_scripts(script, record):
+    _record_reproduces(script, record)
+
+
+@pytest.mark.hard_computation(push_case="test_the_six_records_reproduce_from_their_scripts")
 def test_the_library_construction_record_reproduces_under_sage():
     """The #81 construction, re-run in the interpreter that has the library.
 
@@ -667,20 +674,18 @@ def test_the_records_cite_the_pages_verified_against_the_deposited_sources():
 
 
 def test_the_group_the_question_names_is_the_one_the_theorem_computes():
-    """A13 asks for the comparison to $\\Gamma^\\En_\\Co(\\delta)$; the book must name it.
+    """A13 asks for the image of the Heegner stabilizer in the degree-two Enriques group.
 
-    The symbol stands for the image of the stabilizer of the Heegner vector in the degree-two
-    Enriques group, which is the arithmetic group the book writes $R_{\\gent}$.  Unless the
-    definition gives the symbol and the comparison states the identity, a reader sent to
-    @thm:gamma-co-2-comparison cannot recognise the object A13 names.  The equation used to
-    begin with $\\Gamma_{\\Co,2}$, which is the monodromy group: thm:coble-monodromy-versus-enriques(3)
-    refutes that equality, and (4) proves only the containment, so the chain asserted here is
-    the three descriptions of the arithmetic group.
+    The comparison theorem defines $R_{\\gent}$ as that image and proves that it equals the
+    congruence group.  $R_{\\gent}$ is the arithmetic group and not the monodromy group: the
+    monodromy group is its positive subgroup, of index 2, so the theorem must state the index
+    beside the equality.
     """
     page = page_text(PAGE)
-    assert r"\Gamma^{\En}_\Co(\delta)" in page
-    assert (r"R_{\gent} = \Gamma^{\En}_\Co(\delta) = "
-            r"\Gamma^{\mathrm{cong}}_{\Co,2}") in page
+    assert (r"$R_{\gent}$ the image of $\Stab_{\gent}(\ZZ\delta)$ in "
+            r"$\Orth(\delta^{\perp\ten}) = \Orth(T_\Co)$") in page
+    assert r"$R_{\gent} = \Gamma^{\mathrm{cong}}_{\Co,2}$" in page
+    assert r"$[R_{\gent}:\Gamma^\theta_\Co] = 2$" in page
 
 
 def test_no_page_still_carries_the_open_form_of_the_question():
@@ -689,7 +694,9 @@ def test_no_page_still_carries_the_open_form_of_the_question():
     assert "What is an explicit description of $\\Gamma_{\\Co, 2}$?" not in moduli
     assert '\\arrow[d, "?"\']' not in moduli
     assert "The map $F_{\\Co,2}\\to \\fco$" not in moduli
-    assert "The vertical map is $F_{\\Co}\\to F_{\\Co,2}$" in moduli
+    assert ("The Coble forgetful arithmetic map is $F_{\\Co,2}\\to F_\\Co$, in this direction: "
+            "the actual group inclusion is "
+            "$R_{\\gent}\\cap\\Orth^+(T_\\Co)\\subset\\Orth^+(T_\\Co)$") in moduli
     assert "The group $\\Gamma_{\\Co,2}$, explicitly" in moduli
     lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
     assert "The proof does not evaluate that index" not in lattices

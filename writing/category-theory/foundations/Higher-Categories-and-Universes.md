@@ -460,7 +460,7 @@ The cell $f$ is an @{term:def:isomorphism-of-objects/isomorphism} if there is a 
 For objects $X,Y$, $\operatorname{Equiv}_{C,n}(X,Y)$ denotes the specified data $(f,g,\eta,\epsilon,\ldots)$ satisfying this finite recursive condition in the chosen presentation; $\operatorname{Isom}_C(X,Y)$ denotes [strict]{.other-sense} inverse data. Their forgetful maps to $\operatorname{Map}_C(X,Y)$ are not asserted to be inclusions of unions of components. Write $X\simeq_nY$ or $X\cong Y$ when the respective data exist.
 :::
 
-::: {.definition #def:adjunction title="Adjoint functors" defines="adjunction; left adjoint; right adjoint; adjoint; adjunctions; right adjoints; adjoints"}
+::: {.definition #def:adjunction title="Adjoint functors" defines="adjunction; left adjoint; right adjoint; adjoint; adjunctions; right adjoints; adjoints; left-adjoints|left adjoints"}
 
 For functors $F\colon C\to D$ and $G\colon D\to C$, an @{term:def:adjunction} $F\dashv G$ is a natural @{term:def:equivalence-of-objects}
 $$

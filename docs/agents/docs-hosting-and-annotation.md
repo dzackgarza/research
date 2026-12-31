@@ -13,16 +13,17 @@ membership is what `ls writing/.book` shows, and the writing that is not site co
 linked in. Edit the real file under `writing/`; the symlink is only how Quarto reaches it.
 
 - **Local site** — http://lattice-research.localhost/, served by nginx from
-  `/var/www/static-sites/lattice-research`, a finished to a completed release.
-  `just docs-deploy` runs the publication gate and
-  switches
-  the served release.
-  Use `just docs-lint` for source-only checks. The push gate does not render
+  `/var/www/static-sites/lattice-research`, which points to a finished release
+  copied from `writing/.book/_site`. `just docs-deploy` rebuilds it: the gate runs
+  first, so a book with a broken citation or a dangling reference never reaches
+  the served copy. Local site updates use an explicit docs-deploy; the push gate does not render
   or deploy. GitHub Pages has a separate push-triggered docs workflow. The dashboard picks
   the site up on its own — it lists every directory under `/var/www/static-sites` that
   has an `index.html`, and takes the card's name from that page's `<title>`.
 
-  `just docs-lint FILE` checks the book's sources and renders one page into a
+  `just docs-lint` checks the sources, references and proof links across
+  the book. Pass a chapter path to limit the report to that chapter.
+  `just docs-render-page FILE` checks the book's sources and renders one page into a
   per-invocation scratch directory under `writing/.book/.tmp/`, removed on exit.
   It does not change `_site` or run the whole-site resource and dependency-graph
   publication steps.
@@ -41,10 +42,8 @@ linked in. Edit the real file under `writing/`; the symlink is only how Quarto r
 
 A push of `main` that changes `writing/` triggers `docs.yml` and redeploys Pages; local edits do not appear on the published site until pushed.
 
-Zotero writes `~/.pandoc/bib/references.bib` through Better BibTeX.
-`writing/.assets/references.bib` links directly to that file. The source
-check and Quarto see changes on their next read. CI sets up the same link
-in its checkout of `pandoc-config`. Correct bibliographic records in Zotero.
+Zotero maintains `~/.pandoc/bib/references.bib`. The book links to that file
+through `writing/.assets/references.bib` both locally and in CI.
 
 ## Docs feedback
 

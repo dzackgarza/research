@@ -44,7 +44,7 @@ $$
 $$
 Indeed, average any preimage of a fixed vector by $(1+P)/2$. Therefore
 $\dim V^\sigma=\dim(\QQ^I)^P-\dim(\ker c)^P$.
-The five actual fixed cusp @{term:def:lattice/lattices} in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have @{term:def:rank-of-free-module/rank} $10$. An @{term:def:codomain-of-a-map/image} in one of those rational spaces cannot have @{term:def:rank-of-free-module/rank} $11$. The archived figures $12,12,12,14$ and the reported @{term:def:rank-of-free-module/rank} $11$ must therefore be reconciled with the [exact]{.other-sense} coefficient spaces, relation subspaces, @{term:def:endomorphism-monoid/involutions} and maps used.
+The five actual fixed cusp @{term:def:lattice/lattices} in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12, printed pp. 594--595] have @{term:def:rank-of-free-module/rank} $10$. An @{term:def:codomain-of-a-map/image} in one of those rational spaces cannot have @{term:def:rank-of-free-module/rank} $11$. The archived figures $12,12,12,14$ and the reported @{term:def:rank-of-free-module/rank} $11$ must therefore be reconciled with the [exact]{.other-sense} coefficient spaces, relation subspaces, @{term:def:endomorphism-monoid/involutions} and maps used.
 
 Determine these maps and their integral @{term:def:saturation} for all five cases, and prove the correspondence between the admissible polygon/surgery @{term:def:closed-cone/cone} and the invariant monodromy @{term:def:closed-cone/cone}, including its dimensions, @{term:def:lattice/lattice}, boundary faces and nonnegativity conditions.
 :::

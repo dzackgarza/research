@@ -84,7 +84,7 @@ Its @{term:def:kernel-cokernel/cokernel} is $U/\bZ(\tilde e+\tilde f)\oplus(E_8\
 The first summand is $\bZ$ by @lem:primitive_embedding_eta, and $(a,b)\mapsto a-b$ identifies the second with $E_8$.
 The @{term:def:kernel-cokernel/cokernel} is @{term:def:torsion-free-module/torsion-free}, so the map is @{term:def:saturation/primitive} by @prop:primitive-characterization.
 
-For uniqueness, by [@AEGS25 Lem. 2.4] it suffices to show uniqueness of $\sen \injects S_{\Co}$, i.e.
+For uniqueness, by [@AEGS25 Lem. 2.4, printed p. 586] it suffices to show uniqueness of $\sen \injects S_{\Co}$, i.e.
 
 $$
 E_{10}(2) \injects \generators{-2}\oplus E_{10}(2)
@@ -101,7 +101,7 @@ $$
 This embedding is unique because $E_{10} = U \oplus E_8$ is unimodular.
 For a @{term:def:primitive-embedding} $\iota\colon E_{10}\injects L$, @prop:unimodular-splits gives $L\isoto E_{10}\perp E_{10}^{\perp L}$.
 By @cons:embedding-gluing-data, its @{term:def:gluing-datum-of-a-pair} is the graph of an isometry between a subgroup of $A_{E_{10}}$ and a subgroup of $A_{E_{10}^{\perp L}}$; since $A_{E_{10}}=0$, the datum is trivial and the embedding is determined by the isometry class of the complement.
-Similarly, by [@Nik80 Cor. 1.5.2, Thm. 3.6.3], the homomorphism $\Orth(\lkt)\to \Orth(T_\Co)$ is surjective.
+Similarly, by [@Nik80, Cor. 1.5.2, printed p. 111, and Thm. 3.6.3, printed p. 144], the homomorphism $\Orth(\lkt)\to \Orth(T_\Co)$ is surjective.
 :::
 
 In the standard @{term:def:based-module} of the marking of @thm:theta-co-coordinates, the three inclusions have the matrices of @thm:chain-matrices(2). The isometry in part (3) of that theorem relates the two sign conventions on the second $E_8$ summand.
@@ -164,7 +164,7 @@ Let $D_{\mathrm{cl}}^{\mathrm{un}}\subset D_{T_\Co}^+$ be the @{term:def:period-
 $$
 M_\Co=\mcm_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co).
 $$
-This is the classical Coble moduli variety of [@DK13, Proposition 3.2]. A plane presentation and a labelling of its exceptional curves are not retained.
+This is the classical Coble moduli variety of [@DK13, Proposition 3.2, printed p. 513]. A plane presentation and a labelling of its exceptional curves are not retained.
 :::
 
 ::: {.notation #not:d2-plane-sextic-base title="The plane-sextic base and its quotients" defines="$V$; b|$B$; bar-b|$\bar B$; unlabelled base; u|$U$; b-pts|$B_{\mathrm{pts}}$; unlabelled bases"}
@@ -191,7 +191,7 @@ A @{term:def:coble-surface} is rational, so $h^{2,0}=0$ on every @{term:def:base
 
 The spaces and their maps. The construction gives the same cover family over the labelled space $B\cong B_{\mathrm{pts}}$ and the unlabelled stack $\bar B$. Their maps to $M_\Co$ forget the plane presentation. The universal cover family on $\mathcal K^{\mathrm{an}}$ does not descend to $M_\Co$, because its deck inertia acts nontrivially on the cover and its integral cohomology, acting as $-1$ on the anti-invariant summand.
 
-1. The intrinsic classical @{term:def:hsd-period-domain/period} space. $M_\Co$ is the variety of @not:coble-classical-moduli-space and [@DK13, Proposition 3.2]. It has no retained marking, plane model or cover. A monodromy calculation on a presentation family is a calculation on its specified @{term:def:base-scheme/base} and classifying map.
+1. The intrinsic classical @{term:def:hsd-period-domain/period} space. $M_\Co$ is the variety of @not:coble-classical-moduli-space and [@DK13, Proposition 3.2, printed p. 513]. It has no retained marking, plane model or cover. A monodromy calculation on a presentation family is a calculation on its specified @{term:def:base-scheme/base} and classifying map.
 2. The @{term:not:d2-plane-sextic-base/unlabelled-base}. the quotient stack $\bar B=[B/S_{10}]=[V/(\PGL_3\times S_{10})]$ of @not:d2-plane-sextic-base, whose coarse space is the space $V/(\SL_3\times S_{10})$ and whose points are @{term:def:irreducible-closed-subset/irreducible} ten-nodal sextics without names for the nodes, with @{term:def:transport-and-monodromy/monodromy-group} $\Gamma_\Co(\bar B)\supseteq\Gamma_\Co(B)$ (@lem:d2-local-system(4)).
 3. The @{term:def:base-scheme/base} $B=V/\PGL_3$. the space $B=V/\PGL_3$ of @not:d2-plane-sextic-base, whose points are sextics with the ten nodes named, up to projectivity. This is the @{term:def:base-scheme/base} whose @{term:def:transport-and-monodromy/monodromy-group} is $\Gamma_\Co(B)=\rho(\pi_1(B,s))$.
 
@@ -252,7 +252,7 @@ $$
 \Gamma^K_\En=\Orth(T_\En),\qquad
 \gent=\rho_{T_\En}^{-1}\qty{\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})},
 $$
-where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the @{term:def:group/group} denoted @{term:def:gamma-co-groups/gamma-en} in [@AEGS25, Definition 2.6]; the third is that [source]{.other-sense}'s degree-two @{term:def:group/group}, with its description in [@Ste91, Proposition 2.7]. On a single @{term:def:hsd-period-domain/period} component their acting @{term:def:group/groups} are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
+where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the @{term:def:group/group} denoted @{term:def:gamma-co-groups/gamma-en} in [@AEGS25, Definition 2.6, printed p. 587]; the third is that [source]{.other-sense}'s degree-two @{term:def:group/group}, with its description in [@Ste91, Proposition 2.7, printed p. 6]. On a single @{term:def:hsd-period-domain/period} component their acting @{term:def:group/groups} are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
 
 1. Let $p:\mathcal X\to\mathcal K^{\mathrm{an}}$ be the universal K3 family of @def:coble-moduli-functor, with its universal deck @{term:def:endomorphism-monoid/involution} $\iota$. Set
    $$
@@ -301,15 +301,15 @@ The @{term:def:codomain-of-a-map/image}, rather than the integral @{term:def:gro
 Let $\rho\colon\Orth(\ten)\to\Orth(A_{\ten}, q_{\ten})$ be the @{term:def:discriminant-rep/discriminant-representation} and $K = \ker\rho$.
 Identify $\ten = U\oplus U(2)\oplus E_8(2)$ with the @{term:def:lattice/lattice} $L_- = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)$ of [@Ste91, 1.3] summand by summand, and let $e', f'$ be the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of $U(2)$, with $(e', f') = 2$.
 
-1. $\gent$ is the @{term:def:group/group} $\Gamma$ of [@Ste91, §2, Prop. 2.7], and $\gent = \theset{g\in\Orth(\ten) \st \rho(g)\text{ preserves the summands } A_{U(2)} \text{ and } A_{E_8(2)} \text{ of } A_{\ten}}$.
+1. $\gent$ is the @{term:def:group/group} $\Gamma$ of [@Ste91, §2, Prop. 2.7, printed p. 6], and $\gent = \theset{g\in\Orth(\ten) \st \rho(g)\text{ preserves the summands } A_{U(2)} \text{ and } A_{E_8(2)} \text{ of } A_{\ten}}$.
 2. $\rho(\gent) = M\definedas\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$, and $\gent = \rho^{-1}(M)$; in particular $K\subseteq\gent$.
 3. $\gent$ is a proper subgroup of $\Stab_{\Orth(\ten)}\qty{[(e'+f')/2]}$.
 :::
 
 ::: {.proof proves="prop:sterk-group-identification"}
 
-(1) The @{term:def:group/group} $\Gamma$ of [@Ste91, Prop. 2.7] is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the @{term:def:polarization-vector}, and $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the same @{term:def:group/group} (see [@AEGS25 Def. 2.6]).
-The description by the two summands is [@Ste91, Prop. 2.7].
+(1) The @{term:def:group/group} $\Gamma$ of [@Ste91, Prop. 2.7, printed p. 6] is the @{term:def:codomain-of-a-map/image} in $\Orth(L_-)$ of the isometries of the K3 @{term:def:lattice/lattice} that commute with the @{term:def:enriques-surface/enriques-involution} and fix the @{term:def:polarization-vector}, and $\gent$ is the @{term:def:codomain-of-a-map/image} in $\Orth(\ten)$ of the same @{term:def:group/group} (see [@AEGS25 Def. 2.6, printed p. 587]).
+The description by the two summands is [@Ste91, Prop. 2.7, printed p. 6].
 
 (2) Because $U$ is unimodular, $A_{\ten} = A_{U(2)}\perp A_{E_8(2)}$, and an isometry of $q_{\ten}$ @{term:def:group-orbit/preserves} both summands exactly when it is a pair of isometries of the summands.
 So (1) says $\gent = \rho^{-1}(M)$.
@@ -318,7 +318,7 @@ The @{term:def:lattice/lattice} $\ten$ is @{term:def:even-bilinear-form/even}, @
 (3) The three nonzero classes of $A_{U(2)}$ are $[e'/2]$, $[f'/2]$ and $[(e'+f')/2]$, with $q$-values $0$, $0$ and $(e'+f')^2/4 = 1$.
 So every element of $\Orth(q_{U(2)})$ fixes $[(e'+f')/2]$, and $\gent$ stabilizes it by (2).
 Since $f'\in\ten$, the classes $[(e'+f')/2]$ and $[(e'-f')/2]$ are equal.
-The isometry $\psi\in\Orth(L_-)$ of [@Ste91, Rem. 2.8] stabilizes $\tfrac12(e'-f')+L_-$ and is not in $\Gamma$.
+The isometry $\psi\in\Orth(L_-)$ of [@Ste91, Rem. 2.8, printed p. 7] stabilizes $\tfrac12(e'-f')+L_-$ and is not in $\Gamma$.
 :::
 
 ::: {.definition #def:coble-marking-change-group title="Changes of a K3 involution marking" defines="Coble marking-change group; gamma-rho|$\Gamma_\rho$; gamma-rho-plus|$\Gamma_\rho^+$"}
@@ -353,7 +353,7 @@ The universal anti-invariant local system on the cover stack has monodromy $\Gam
 
 If a two-node degeneration has commuting Picard--Lefschetz @{term:def:reflection-in-a-vector/reflections} $w_\delta,w_{\delta'}$ whose product restricts to $s_e$ for $e=\delta-\delta'$ of square $-4$, then its transport on $T_\Co$ is an integral component-preserving @{term:def:reflection-in-a-vector/reflection} with nontrivial discriminant action (@prop:gamma-co-reflective-set(3); `computations/reports/smwo_direct-period.md`, Theorem E). It therefore cannot be monodromy of the labelled plane family, whose @{term:def:codomain-of-a-map/image} acts trivially on the discriminant (@thm:gamma-co-is-stable).
 
-The identification of this @{term:def:lattice/lattice} isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a [comparison]{.other-sense} of its integral transport with the product of @{term:def:reflection-in-a-vector/reflections}. A singular one-node quotient and its resolved smooth @{term:def:coble-surface} are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse @{term:def:period-map/period} assignment of [@DK13, Proposition 3.2] alone supplies neither the family nor its local transport. Once a @{term:def:cells/morphism} from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
+The identification of this @{term:def:lattice/lattice} isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a [comparison]{.other-sense} of its integral transport with the product of @{term:def:reflection-in-a-vector/reflections}. A singular one-node quotient and its resolved smooth @{term:def:coble-surface} are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse @{term:def:period-map/period} assignment of [@DK13, Proposition 3.2, printed p. 513] alone supplies neither the family nor its local transport. Once a @{term:def:cells/morphism} from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
 
 In the classical model the algebraic classes $e_0,\dots,e_{10}$ span the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M_X$, and their @{term:def:reflection-in-a-vector/reflections} restrict to the identity on $T_\Co=M_X^\perp$ (@prop:coble-transcendental). @{term:def:coble-marked-root/vanishing-classes} in a degeneration preserving these labels are perpendicular to $M_X$ and lie in $T_\Co$; they are not the persistent classes $e_i$.
 
