@@ -38,7 +38,7 @@ def test_the_cover_index_is_a_lemma():
     body = _block(text, "lem:gamma-co-labelled-index")
     assert "\\Gamma_\\Co(\\bar B)" in body and "\\Gamma_\\Co(B)" in body
     assert "10!" in body
-    proof = proof_text(text, "lem:gamma-co-labelled-index")
+    proof = proof_text("lem:gamma-co-labelled-index")
     assert "@lem:d2-labelling-cover" in proof
     assert "@lem:d2-local-system(4)" in proof
     assert "YZZ25, Lemma 6.7" in proof
@@ -53,7 +53,7 @@ def test_the_labeled_identification_is_projective_with_index_at_most_two():
     assert "projective images are exactly $K^+/Z$ and $\\Gamma_{10A_1}/Z$" in body
     assert "the index of $\\Gamma_\\Co(B)$ in $K^+$ is either one or two" in body
     assert "if and only if $-\\id\\in\\Gamma_\\Co(B)$" in body
-    proof = proof_text(text, "thm:gamma-co-is-stable")
+    proof = proof_text("thm:gamma-co-is-stable")
     assert "means $LZ=G$, so $[G:L]=[Z:L\\cap Z]$, either one or two" in proof
 
 

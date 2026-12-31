@@ -26,6 +26,7 @@ Subcommands (each takes --json for machine output where it prints records):
             (--issues includes live GitHub issue and comment links by block ID)
   catalogue candidate Lean formalization material, with statements and dependencies
   show      the source of blocks, with their proofs
+  sources   chapter files, block and proof spans by ID, and declared term displays in JSON
   tree      the heading structure of the book, with the blocks under each heading
   search    hybrid (BM25 and sentence-embedding) search over block text, via txtai
   term      the same search, restricted to definitions, constructions, notations, conventions
@@ -66,7 +67,7 @@ import pandoc_authoring
 if TYPE_CHECKING:
     from txtai import Embeddings
 
-INDEX_VERSION = 7
+INDEX_VERSION = 8
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 Row = dict[str, str | bool | int | list[str]]
 PROVABLE = ddg.PROVABLE
@@ -111,6 +112,7 @@ class Index:
     proofs: dict[str, list[Span]] = field(default_factory=dict)
     headings: list[Heading] = field(default_factory=list)
     lines: dict[str, list[str]] = field(default_factory=dict)
+    terms: dict[str, str] = field(default_factory=dict)
     key: str = ""
 
 
@@ -186,9 +188,11 @@ def load(project: Path, cache: Path | None) -> Index:
         stored_key, index = pickle.loads(cache.read_bytes())
         if stored_key == key:
             return index
-    graph, findings = ddg.build(project)
+    registry = docs_terms.Registry()
+    graph, findings = ddg.build(project, registry=registry)
     files = {c: display_path(project / c) for c in chapters}
     index = Index(graph, findings, chapters, files, key=key)
+    index.terms = {key: term["display"] for key, term in registry.export().items()}
     unnamed = defaultdict(lambda: defaultdict(deque))
     for finding in findings:
         if finding.kind == ddg.Kind.MISSING_ID:
@@ -325,6 +329,19 @@ def cmd_list(index: Index, args: argparse.Namespace) -> None:
             row["issues"] = urls if args.json else " ".join(urls)
         columns = ("kind", "id", "proved", "issues")
     emit(rows, args.json, columns)
+
+
+def cmd_sources(index: Index, args: argparse.Namespace) -> None:
+    """Expose the same locations and term declarations used by the book queries."""
+    for finding in index.findings:
+        if finding.kind == ddg.Kind.DUPLICATE_ID:
+            raise SystemExit(f"Ambiguous block ID: {finding.blocks[0]}")
+    print(json.dumps({
+        "chapters": list(index.files.values()),
+        "blocks": {key: asdict(span) for key, span in index.spans.items()},
+        "proofs": {key: list(map(asdict, spans)) for key, spans in index.proofs.items()},
+        "terms": index.terms,
+    }, ensure_ascii=False))
 
 
 def cmd_show(index: Index, args: argparse.Namespace) -> None:
@@ -809,6 +826,7 @@ def main() -> None:
     p.add_argument("--book-tasks", action="store_true", help="list source edits for unresolved prerequisites")
     p.add_argument("targets", metavar="BLOCK_ID", nargs="*",
                    help="include these targets, their prerequisites, statements and proofs")
+    command("sources", cmd_sources, "Print chapter paths, block and proof spans, and term displays as JSON.")
     p = command("show", cmd_show, "Print the source of blocks, with their proofs.")
     p.add_argument("ids", nargs="+")
     p.add_argument("--no-proof", action="store_true")

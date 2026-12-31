@@ -1,49 +1,75 @@
-"""Read a page of the book that is a file or a directory of chapter files."""
+"""Read the book through the same chapter, statement and proof index as the CLI."""
 
+import json
 import pathlib
 import re
+import subprocess
+from functools import cache
+from runpy import run_path
 from types import ModuleType
 
-WRITING = pathlib.Path(__file__).resolve().parents[2] / "writing"
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+WRITING = ROOT / "writing"
+TERM_LITERAL = run_path(str(ROOT / "scripts/pandoc_authoring.py"))["TERM_LITERAL"]
+
+
+@cache
+def _sources(writing: pathlib.Path) -> dict:
+    """Build the index once per test process, using the book query's source fingerprint."""
+    output = subprocess.check_output(
+        ["uv", "run", "--quiet", "--script", str(ROOT / "scripts/docs_query.py"),
+         "--project", str(writing / ".book"), "--cache", ".tmp/docs-query/index.pickle", "sources"],
+        cwd=writing.parent,
+    )
+    return json.loads(output)
 
 
 def chapters(page: pathlib.Path) -> list[pathlib.Path]:
-    """The files of a page: the page itself, or the files the book lists under its directory, in book order."""
+    """List the chapters under a directory in book order."""
     if page.is_file():
         return [page]
-    prefix = "" if page == WRITING else re.escape(page.relative_to(WRITING).as_posix()) + "/"
-    listing = (WRITING / ".book/_quarto.yml").read_text(encoding="utf-8")
-    names = re.findall(rf"^ +- (?:part: )?({prefix}\S+\.md)$", listing, re.M)
-    assert names, f"the book lists no chapter under {page}"
-    return [WRITING / name for name in names]
+    paths = (WRITING.parent / name for name in _sources(WRITING)["chapters"])
+    files = [path for path in paths if path.is_relative_to(page)]
+    assert files, f"the book lists no chapter under {page}"
+    return files
+
+
+def _display(text: str) -> str:
+    """Read inline terms with their declared spelling, keeping formulas and citations intact."""
+    def display(match: re.Match) -> str:
+        return _sources(WRITING)["terms"][match[1] or match[2]]
+
+    text = TERM_LITERAL.sub(display, text)
+    return re.sub(r"\[([^]\n]+)\]\{\.other-sense\}", r"\1", text)
 
 
 def page_text(page: pathlib.Path) -> str:
-    """The text of a page, with the chapter files joined in book order."""
-    return "\n".join(path.read_text(encoding="utf-8") for path in chapters(page))
+    """Read the chapters of a page with the same term displays as the published book."""
+    return _display("\n".join(path.read_text(encoding="utf-8") for path in chapters(page)))
 
 
-def proof_text(text: str, label: str, *, required: bool = True) -> str:
-    """Follow the statement ID into the rest of the book if its proof moved off the page."""
-    header = re.compile(
-        r"^:{3,}[ \t]+\{(?=[^\n]*\.proof(?=[\s}]))"
-        rf'(?=[^\n]*\sproves="{re.escape(label)}")',
-        re.M,
-    )
-    if not header.search(text):
-        text = page_text(WRITING)
-    proofs = []
-    for match in header.finditer(text):
-        end = text.index("\n:::", match.start())
-        proofs.append(text[match.start():end])
-    if required and not proofs:
+def _span_text(span: dict) -> str:
+    """Include the opening fence and exclude the closing fence."""
+    lines = (WRITING.parent / span["file"]).read_text(encoding="utf-8").splitlines()
+    return _display("\n".join(lines[span["start"] - 1:span["end"] - 1]))
+
+
+def statement_text(label: str, *, body: bool = False) -> str:
+    """Read the exact labelled block, independently of which chapter contains it."""
+    text = _span_text(_sources(WRITING)["blocks"][label])
+    return text.partition("\n")[2] if body else text
+
+
+def proof_text(label: str, *, required: bool = True) -> str:
+    """Read all and only the proofs explicitly linked to a statement."""
+    spans = _sources(WRITING)["proofs"].get(label, [])
+    if required and not spans:
         raise ValueError(f"No proof links to {label}")
-    return "\n".join(proofs)
+    return "\n".join(map(_span_text, spans))
 
 
 def replay_historical_coble_probe(stem: str, revision: str) -> str:
     """Replay a source-reading report against the committed manuscript it inspected."""
-    import subprocess
     import sys
     import tempfile
 
@@ -71,7 +97,6 @@ def replay_historical_coble_probe(stem: str, revision: str) -> str:
 
 def replay_coble_probe(probe: pathlib.Path) -> str:
     """Run the committed report through its executable entry point."""
-    import subprocess
     import sys
 
     return subprocess.check_output([sys.executable, str(probe)], cwd=WRITING.parent).decode("utf-8")

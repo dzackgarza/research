@@ -37,7 +37,7 @@ import sys
 
 import pytest
 
-from book_pages import proof_text
+from book_pages import page_text as read_page, proof_text
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
 PAGE = REPO / "writing/coble/compactifications/toroidal-and-semitoroidal.md"
@@ -48,7 +48,7 @@ REPORTS = REPO / "computations/reports"
 
 
 def page_text():
-    return PAGE.read_text(encoding="utf-8") + "\n" + DIVISORS.read_text(encoding="utf-8")
+    return read_page(PAGE) + "\n" + read_page(DIVISORS)
 
 
 def writing_texts():
@@ -98,13 +98,13 @@ def labelled_block(label):
     assert text.count("#" + label) == 1, label
     start = text.index("#" + label)
     block = text[start:text.index("\n:::", start)]
-    return block + "\n" + proof_text(text, label, required=False)
+    return block + "\n" + proof_text(label, required=False)
 
 
 def register_row():
     rows = [
         line
-        for line in REGISTER.read_text(encoding="utf-8").splitlines()
+        for line in read_page(REGISTER).splitlines()
         if "qst:recognizable-semifan" in line
     ]
     assert len(rows) == 1

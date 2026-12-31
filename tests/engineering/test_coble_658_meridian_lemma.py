@@ -15,7 +15,7 @@ def test_the_meridian_lemma_is_on_a_page():
     text = page.read_text(encoding="utf-8")
     assert "#lem:meridian-kernel" in text
     start = text.index("#lem:meridian-kernel")
-    block = text[start : text.index("\n:::", start)] + "\n" + proof_text(text, "lem:meridian-kernel")
+    block = text[start : text.index("\n:::", start)] + "\n" + proof_text("lem:meridian-kernel")
     assert "Eichler transvection" in block
     assert "Then $\\Gamma\\subseteq\\ker\\rho$" in block
     assert "s_\\delta(x) - x" in block

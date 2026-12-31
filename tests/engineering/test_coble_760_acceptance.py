@@ -27,7 +27,7 @@ from __future__ import annotations
 import pathlib
 import re
 
-from book_pages import proof_text
+from book_pages import page_text, proof_text, statement_text
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGE = ROOT / "writing/coble/stable-limits/ksba.md"
@@ -38,21 +38,12 @@ OPEN_QUESTIONS = ROOT / "writing/open-questions.md"
 
 
 def page() -> str:
-    return PAGE.read_text(encoding="utf-8")
-
-
-def block(identifier: str) -> str:
-    """The fenced div whose id is `identifier`, without its neighbours."""
-    text = page()
-    start = text.index("#" + identifier)
-    start = text.rindex("::: {", 0, start)
-    end = text.index("\n:::", start)
-    return text[start:end]
+    return page_text(PAGE)
 
 
 def test_item_1_the_page_states_the_verdict() -> None:
     """Item 1: the smallest input is the theorem's own statement."""
-    theorem = block("thm:face-irrelevant-marking")
+    theorem = statement_text("thm:face-irrelevant-marking")
     assert ".theorem" in theorem
     assert "cuts the same cone of the restricted semifan" in theorem
     assert "does not depend on which irrelevant root $r$ is" in theorem
@@ -82,18 +73,18 @@ def test_item_3_the_conjecture_is_corrected_not_proved() -> None:
 
     thm:no-moduli-loss now states only the partition of the admissible roots into orbits and
     the map that forgets the root.  Whether the stable pair recovers the orbit is
-    conj:no_moduli_loss, which keeps both directions of the original equivalence, and its
+    qst:no_moduli_loss, which keeps both directions of the original equivalence, and its
     cusp-five case is qst:cusp-five-stable-pairs.
     """
-    statement = block("thm:no-moduli-loss")
+    statement = statement_text("thm:no-moduli-loss")
     assert ".theorem" in statement
     assert "exactly two orbit classes $\\{12\\}$ and $\\{13,14\\}$" in statement
     assert "to the same unmarked Baily--Borel zero-cusp" in statement
-    question = block("conj:no_moduli_loss")
+    question = statement_text("qst:no_moduli_loss")
     assert ".question" in question
     assert "\\Longleftrightarrow" in question and "includes both directions" in question
     assert "whether root transport induces an isomorphism of the stable pairs" in question
-    cusp_five = block("qst:cusp-five-stable-pairs")
+    cusp_five = statement_text("qst:cusp-five-stable-pairs")
     assert "whether different root orbits can give isomorphic stable pairs" in cusp_five
     assert "The additional-root realization and the required component-stratum intersection remain unproved." in cusp_five
 
@@ -189,12 +180,12 @@ def test_item_3_the_two_markings_are_defined_and_the_chamber_dictionary_is_open(
     monodromy condition (def:coble-additional-root-marking); and a dictionary between the nine
     chamber roots and curve classes is what warn:coble-marking still asks for.
     """
-    branch = block("prop:coble-marking-class-is-heegner")
+    branch = statement_text("prop:coble-marking-class-is-heegner")
     assert "The nearby vanishing class is primitive, has square $-2$" in branch
     assert "$\\nu_\\xi=\\pm\\delta$" in branch
-    extra = block("def:coble-additional-root-marking")
+    extra = statement_text("def:coble-additional-root-marking")
     assert "(\\exp N-1)w\\in I" in extra and "w^2=-2" in extra
-    assert "The monodromy condition is a lattice condition; realization requires" in block("conj:no_moduli_loss")
+    assert "The monodromy condition is a lattice condition; realization requires" in statement_text("qst:no_moduli_loss")
     marking = (ROOT / "writing/coble/cusp-correspondence/cusp-diagram-calculations.md").read_text(encoding="utf-8")
     warning = marking[marking.index("#warn:coble-marking"):]
     warning = warning[:warning.index("\n:::")]
@@ -300,7 +291,7 @@ def test_item_3_the_vacuity_claim_is_withdrawn_and_the_pair_named() -> None:
     text = page()
     assert "#thm:no-moduli-loss-vacuous}" not in text, "the withdrawn theorem is still declared"
     assert "holds vacuously" not in text
-    warning = block("warn:no-moduli-loss-vacuity")
+    warning = statement_text("warn:no-moduli-loss-vacuity")
     for step in ("need not lie in $\\gent$", "coble_760-gent-membership-run.txt",
                  "@AEGS25, Def. 2.6", "@Ste91, Prop. 2.7", "fails this condition",
                  "excludes every $\\Gamma_{\\Co,2}$-transporter between $12$ and $13$",
@@ -341,7 +332,7 @@ def test_item_5_the_record_exists_and_exits_zero() -> None:
 
 def test_item_6_the_object_is_defined() -> None:
     """Item 6: the definition of the cone cut by r^perp, and the rejected alternative."""
-    theorem = block("thm:face-irrelevant-marking")
+    theorem = statement_text("thm:face-irrelevant-marking")
     assert "relative interior of $r^{\\perp}\\intersect\\mathfrak{C}_I$" in theorem
     assert "it is unique, and one exists" in theorem
     assert "This cone differs from the restricted fan" in theorem
@@ -350,7 +341,7 @@ def test_item_6_the_object_is_defined() -> None:
 
 def _orbit_proof() -> str:
     """The proof of the cusp-five orbit partition."""
-    return proof_text(page(), "prop:coble-root-orbits-cusp-five")
+    return proof_text("prop:coble-root-orbits-cusp-five")
 
 
 def test_item_7_the_inequivalence_leg_and_its_bound() -> None:
@@ -363,7 +354,7 @@ def test_item_7_the_inequivalence_leg_and_its_bound() -> None:
     assert "div_{K_5}(r) = 1" in text
     assert "not reached within depth 12 over 20484 classes" in text
     assert "the subgroup generated by the twelve certified reflections does not carry" in text
-    statement = block("prop:coble-root-orbits-cusp-five")
+    statement = statement_text("prop:coble-root-orbits-cusp-five")
     assert "the orbits for $R_{\\gent}$ are $\\{12\\}$ and $\\{13,14\\}$" in statement
     assert "hence for the actual $\\Gamma_{\\Co,2}$ by @thm:gamma-co-is-the-stack-monodromy" in statement
     proof = _orbit_proof()
@@ -698,7 +689,7 @@ def test_item_3_the_conjecture_is_still_a_conjecture() -> None:
     assert "#thm:no-moduli-loss" in text, "the statement the issue names is not a theorem"
     assert "#thm:coble-no-moduli-loss" not in text
     assert ".theorem" in text  # the theorem of item 1 is there, the conjecture is not restated as one
-    statement = block("thm:no-moduli-loss")
+    statement = statement_text("thm:no-moduli-loss")
     assert ".theorem" in statement
 
 
@@ -716,9 +707,9 @@ def test_the_body_letter_of_route_b_and_the_comment_that_tightens_it() -> None:
     """Route (B) as the body words it: a pair whose faces agree, a record, the statement
     corrected.  Comment 1 adds inequivalence, which item 7 settles by the invariant; the older
     bounded search remains a bound."""
-    assert ("\\mathfrak{f}(r_{12}) = \\mathfrak{f}(r_{13})") in block("thm:face-irrelevant-marking")
+    assert ("\\mathfrak{f}(r_{12}) = \\mathfrak{f}(r_{13})") in statement_text("thm:face-irrelevant-marking")
     assert FACE_RUN.exists()
-    assert "Forgetting the root maps these two **decorated** cusp classes" in block("thm:no-moduli-loss")
+    assert "Forgetting the root maps these two **decorated** cusp classes" in statement_text("thm:no-moduli-loss")
     assert "not reached within depth 12 over 20484 classes" in ORBIT_RUN.read_text(encoding="utf-8")
 
 
@@ -729,7 +720,7 @@ def test_item_7_the_records_agree_on_what_is_open() -> None:
     construction and reports the obstruction it met.  The proposition explains it: no transporter
     exists.  The row must ask only what is left, which is the geometry of the stable pairs.
     """
-    row = [l for l in OPEN_QUESTIONS.read_text(encoding="utf-8").splitlines()
+    row = [l for l in page_text(OPEN_QUESTIONS).splitlines()
            if "@qst:cusp-five-stable-pairs" in l]
     assert len(row) == 1, row
     assert "Decorated stable-pair separation at cusp five" in row[0]
@@ -938,7 +929,7 @@ def test_item_7_the_orbit_class_of_v0_is_counted_and_the_caveat_stands() -> None
 
 def test_open_questions_row_names_the_open_step() -> None:
     """The row names what is open: whether common-cusp equivalence holds, and in which variant."""
-    text = OPEN_QUESTIONS.read_text(encoding="utf-8")
+    text = page_text(OPEN_QUESTIONS)
     row = [l for l in text.splitlines() if "no-moduli-loss" in l or "no_moduli_loss" in l]
     assert len(row) == 1, row
     assert "Does common-cusp equivalence hold without restrictions" in row[0]

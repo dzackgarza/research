@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pathlib
 
-from book_pages import proof_text, replay_coble_probe
+from book_pages import page_text, proof_text, replay_coble_probe
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
@@ -12,10 +12,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 def test_the_class_surjectivity_is_on_a_page():
     """The page carries prop:cusp-map-surjective-on-classes, with its current scope."""
     page = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
-    text = page.read_text(encoding="utf-8")
+    text = page_text(page)
     assert "#prop:cusp-map-surjective-on-classes" in text
     start = text.index("#prop:cusp-map-surjective-on-classes")
-    block = text[start : text.index("\n:::", start)] + "\n" + proof_text(text, "prop:cusp-map-surjective-on-classes")
+    block = text[start : text.index("\n:::", start)] + "\n" + proof_text("prop:cusp-map-surjective-on-classes")
     assert "exactly the $527$ nonzero isotropic classes" in block
     assert "v\\mapsto[\\eta(v)/2]" in block
     assert "is a bijection" in block

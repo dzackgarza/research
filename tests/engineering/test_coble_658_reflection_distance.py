@@ -13,7 +13,7 @@ import sys
 import types
 
 import pytest
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROBE = ROOT / "computations/reports/coble_658-two-step-transporter-probe.py"
@@ -54,7 +54,7 @@ def test_the_verdict_claims_nothing_beyond_the_bound():
 
 
 def test_the_bounded_search_and_its_limits_are_recorded():
-    text = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    text = page_text(ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md")
     block = text.split("The earlier bounded reflection search", 1)[1].split("\n\n", 1)[0]
     assert "614 roots" in block
     assert "306 first-layer images only the first 150 are expanded at depth two" in block

@@ -42,7 +42,7 @@ def test_the_stabilizer_and_the_monodromy_are_separate_statements():
 
 
 def test_the_realization_uses_the_complement_of_the_hyperplanes():
-    proof = proof_text(page_text(LA), "thm:gamma-co-is-the-stack-monodromy")
+    proof = proof_text("thm:gamma-co-is-the-stack-monodromy")
     assert "countable union of proper complex analytic hyperplanes" in proof
     assert "dense and path connected" in proof
     assert "Since $g$ was arbitrary, the image contains $\\Orth^+(T)$" in proof

@@ -19,7 +19,7 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, proof_text, replay_coble_probe, run_standalone_checks, statement_text
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROBE = ROOT / "computations/reports/coble_658-ten-transitivity-probe.py"
@@ -37,20 +37,19 @@ def test_the_invariants_are_computed_as_stated():
 
 def test_the_shortcut_needs_unimodularity():
     """Both splitting results the transitivity proofs use require unimodularity of the lattice."""
-    page = (ROOT / "writing/lattice-theory/unimodular-splittings-and-isotropic-orbits.md").read_text(encoding="utf-8")
+    page = page_text(ROOT / "writing/lattice-theory/unimodular-splittings-and-isotropic-orbits.md")
     cor = page[page.index("#cor:hyperbolic-splitting") :]
     cor = cor[: cor.index("\n:::")]
     assert "unimodular" in cor
     odd = page[page.index("#lem:odd-unimodular-isotropic-splitting") :]
     odd = odd[: odd.index("\n:::")]
     assert "odd unimodular" in odd
-    tail = page[page.index("#lem:I29-plus-line-transitivity") :]
-    assert "odd-unimodular-isotropic-splitting" in tail[: tail.index("#thm:plane-transitivity-tco")]
+    assert "odd-unimodular-isotropic-splitting" in proof_text("lem:I29-plus-line-transitivity")
 
 
 def test_the_page_states_one_f_at_the_strength_of_its_proof():
     """The class bijection has the precise stable source and discriminant target."""
-    page = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    page = page_text(ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md")
     start = page.index("#prop:cusp-map-surjective-on-classes")
     block = page[start : page.index("\n:::", page.index("\n", start))]
     assert "The divisibility-$2$ classes are exactly the classes of the image" in block
@@ -61,13 +60,12 @@ def test_the_page_states_one_f_at_the_strength_of_its_proof():
 
 def test_one_f_is_reduced_to_an_orbit_count_per_class():
     """The class-level bijection and the Enriques fibre theorem give the orbit-level bijection."""
-    page = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    page = page_text(ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md")
     start = page.index("#prop:cusp-map-onto-criterion")
     block = page[start : page.index("\n:::", page.index("\n", start))]
     assert r"bijection onto the divisibility-$2$ cusps of $\bD(\ten)/\Gamma_\En$" in block
     assert "full Enriques quotient has a single image point" in block
-    proof = page[page.index("#prop:cusp-map-onto-criterion") :]
-    proof = proof[: proof.index("#prop:cusp-map-surjective-on-classes")]
+    proof = proof_text("prop:cusp-map-onto-criterion")
     assert "@thm:sterk-line-fibres" in proof
     assert "@thm:enriques-spinor-orbit-agreement" in proof
     assert "@prop:cusp-map-surjective-on-classes" in proof
@@ -75,13 +73,10 @@ def test_one_f_is_reduced_to_an_orbit_count_per_class():
 
 def test_the_eichler_criterion_is_unavailable_for_t_en():
     """The Gram matrix has mod-two rank two, not the rank at least four of a U-perp-U summand."""
-    page = (ROOT / "writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md").read_text(encoding="utf-8")
-    start = page.index("#prop:ten-no-second-plane")
-    block = page[start : page.index("\n:::", page.index("\n", start))]
+    block = statement_text("prop:ten-no-second-plane")
     assert "no orthogonal splitting" in block
     assert "@thm:eichler-criterion does not apply" in block
-    proof = page[start:]
-    proof = proof[: proof.index("## The two $0$-cusp lattices")]
+    proof = proof_text("prop:ten-no-second-plane")
     assert "U^{\\perp\\ten} = B_0(2)" in proof
     ns = {}
     exec(compile(PROBE.read_text(encoding="utf-8"), str(PROBE), "exec"), ns)
@@ -91,7 +86,7 @@ def test_the_eichler_criterion_is_unavailable_for_t_en():
 
 
 def test_the_register_states_the_resolved_orbit_bijection():
-    row = [line for line in (ROOT / "writing/open-questions.md").read_text(encoding="utf-8").splitlines() if "research#658" in line]
+    row = [line for line in page_text(ROOT / "writing/open-questions.md").splitlines() if "research#658" in line]
     assert len(row) == 1
     assert "bijection onto the divisibility-two Enriques cusps" in row[0]
     assert "$527$" in row[0]

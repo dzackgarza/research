@@ -5,14 +5,14 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_consequence_is_on_a_page():
     page = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
-    proof = page.read_text(encoding="utf-8").split("#cor:coble-lifting-under-conjecture", 1)[1].split("#prop:cusp-correspondence-descends", 1)[0]
+    proof = page_text(page).split("#cor:coble-lifting-under-conjecture", 1)[1].split("#prop:cusp-correspondence-descends", 1)[0]
     assert r"\Gamma_{\Co,2}\leq\Gamma_\Co" in proof
     assert "Neither group lies in the discriminant kernel" in proof
 

@@ -5,7 +5,7 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROBE = ROOT / "computations/reports/coble_658-polarized-not-kernel-probe.py"
@@ -34,7 +34,7 @@ def test_the_conclusion_is_stated_without_overclaiming():
 
 def test_the_polarized_contrast_is_recorded():
     page = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
-    text = page.read_text(encoding="utf-8")
+    text = page_text(page)
     proof = text.split("#cor:coble-lifting-under-conjecture", 1)[1].split("#prop:cusp-correspondence-descends", 1)[0]
     assert r"s\in R_{\gent}\cap\Orth^+(T_\Co)" in proof
     assert "@prop:gamma-co-images(3)" in proof

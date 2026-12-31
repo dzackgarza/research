@@ -29,6 +29,8 @@ from __future__ import annotations
 import pathlib
 import re
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 WRITING = ROOT / "writing"
 QUARTO = WRITING / ".book" / "_quarto.yml"
@@ -66,7 +68,7 @@ def test_item1_the_morphism_chain_page_cites_the_theorem_at_the_count():
     The page used the count in a sentence on the cusps of the stable quotient; it now uses
     it for the stable line classes and their image in the unpolarized quotient.
     """
-    text = MORPHISM_CHAIN.read_text(encoding="utf-8")
+    text = page_text(MORPHISM_CHAIN)
     hits = [sentence for _, sentence in sentences(text)
             if "527" in sentence and "stable line classes" in sentence]
     assert hits, "the 527-class sentence of the morphism chain is gone; re-anchor this test"
@@ -77,7 +79,7 @@ def test_item1_the_morphism_chain_page_cites_the_theorem_at_the_count():
 
 def test_item1_the_comparison_page_cites_the_theorem_at_its_count():
     """The same shape on the Enriques--Coble comparison page."""
-    text = COMPARISON.read_text(encoding="utf-8")
+    text = page_text(COMPARISON)
     hits = [
         line
         for line in text.splitlines()

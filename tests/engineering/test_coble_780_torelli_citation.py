@@ -52,7 +52,7 @@ def test_the_lemma_is_a_proved_statement_with_a_numbered_source():
 def test_the_lemma_checks_the_hypotheses_of_the_citation():
     text = page_text(MC)
     assert "#" + LEMMA in text, "the lemma is not on the page"
-    proof = proof_text(text, LEMMA)
+    proof = proof_text(LEMMA)
     assert "Apply [@DK13, Proposition 3.2, printed p. 513] to $N=\\generators{2}\\oplus E(2)=T_\\Co$" in proof
     assert "the orthogonal complement $N=M^\\perp$ of the invariant lattice $M$ in K3 cohomology" in proof
     assert "@lem:period-quotient-full-domain" in proof

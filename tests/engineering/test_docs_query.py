@@ -12,15 +12,25 @@ SCRIPT = Path(__file__).resolve().parents[2] / "scripts" / "docs_query.py"
 def test_page_reader_follows_the_proof_link_across_chapters(tmp_path, monkeypatch):
     import book_pages
 
-    monkeypatch.setattr(book_pages, "WRITING", tmp_path)
-    (tmp_path / ".book").mkdir()
-    (tmp_path / ".book/_quarto.yml").write_text("book:\n  chapters:\n    - one.md\n    - two.md\n")
-    statement = '::: {.lemma #lem:a}\nFirst.\n:::\n\n::: {.proof proves="lem:b"}\nOther.\n:::\n'
-    (tmp_path / "one.md").write_text(statement)
-    (tmp_path / "two.md").write_text('::: {.proof proves="lem:a"}\nMoved.\n:::\n')
-    (tmp_path / "draft.md").write_text('::: {.proof proves="lem:a"}\nDraft.\n:::\n')
-    assert book_pages.proof_text(statement, "lem:a") == '::: {.proof proves="lem:a"}\nMoved.'
-    assert book_pages.proof_text(statement, "lem:c", required=False) == ""
+    writing = tmp_path / "writing"
+    project = writing / ".book"
+    project.mkdir(parents=True)
+    monkeypatch.setattr(book_pages, "WRITING", writing)
+    (project / "_quarto.yml").write_text(CONFIG)
+    (project / "one.md").write_text(
+        '::: {.definition #def:fruit defines="apple; plural|apples"}\nAn @term:def:fruit.\n:::\n\n'
+        '::: {.lemma #lem:a}\nTwo @{term:def:fruit/plural}.\n:::\n\n'
+        '::: {.proof proves="lem:b"}\nOther.\n:::\n'
+    )
+    (project / "two.md").write_text(
+        '::: {.proof proves="lem:a"}\nMoved.\n:::\n\n::: {.proof proves="lem:a"}\nAlternative.\n:::\n'
+    )
+    (project / "draft.md").write_text('::: {.proof proves="lem:a"}\nDraft.\n:::\n')
+    assert book_pages.statement_text("lem:a") == '::: {.lemma #lem:a}\nTwo apples.'
+    assert book_pages.proof_text("lem:a") == (
+        '::: {.proof proves="lem:a"}\nMoved.\n::: {.proof proves="lem:a"}\nAlternative.'
+    )
+    assert book_pages.proof_text("lem:c", required=False) == ""
 
 
 CONFIG = """\

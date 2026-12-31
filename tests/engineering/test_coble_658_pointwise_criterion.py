@@ -10,26 +10,27 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import proof_text, replay_coble_probe, run_standalone_checks, statement_text
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_ingredients_are_on_the_pages():
-    lifting = (ROOT / "writing/lattice-theory/automorphism-lifting-through-a-gluing.md").read_text(encoding="utf-8")
+    lifting = statement_text("cor:lifting-unimodular")
     assert "bar{\\varphi}_N\\circ\\gamma=\\gamma\\circ\\bar{\\varphi}_M" in lifting
-    cusp = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    cusp = statement_text("lem:coble-discriminant-actions-conjugate")
     assert "\\bar\\varphi = \\gamma\\,\\bar\\psi\\,\\gamma^{-1}" in cusp
 
 
 def test_the_pointwise_criterion_is_on_a_page():
-    theorem = (ROOT / "writing/coble/lattices-and-moduli/local-systems-of-lattices-and-monodromy.md").read_text(encoding="utf-8")
-    block = theorem.split("#thm:pointwise-stabilizer-is-discriminant-kernel", 1)[1].split("\n:::\n\n::: {.", 2)
+    theorem = "thm:pointwise-stabilizer-is-discriminant-kernel"
+    block = statement_text(theorem), proof_text(theorem)
     assert r"\Fix_{\Orth(\Lambda)}(S)\iso\widetilde\Orth(T)" in block[0]
     assert r"g(x)-x\in\Lambda\cap T_\QQ=T" in block[1]
     assert r"\rho_T\qty{\operatorname{res}_T(g)}=\id_{A_T}" in block[1]
-    stacks = (ROOT / "writing/coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.md").read_text(encoding="utf-8")
-    marked = stacks.split("#cor:coble-invariant-marking-monodromy", 1)[1].split("#thm:coble-chamber-stack-presentations", 1)[0]
+    stacks = statement_text("thm:gamma-co-is-full")
+    corollary = "cor:coble-invariant-marking-monodromy"
+    marked = statement_text(corollary) + "\n" + proof_text(corollary)
     assert "acts identically on $M_0$" in marked
     assert "its discriminant action on $T_\\Co$ is trivial by the unimodular gluing criterion" in marked
     assert r"precisely $\widetilde\Orth^+(T_\Co)$" in marked

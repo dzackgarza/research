@@ -49,7 +49,7 @@ def test_the_ample_hypothesis_is_not_misused():
     body = _block(text, LEMMA)
     assert "A nonempty intersection with the type IV domain requires $\\gamma^2<0$" in body
     assert "ample" not in body
-    proof = proof_text(text, LEMMA)
+    proof = proof_text(LEMMA)
     assert "can be perpendicular to a positive-definite two-plane if and only if its square is negative" in proof
     assert "An isotropic projected vector therefore has no perpendicular period in the domain" in proof
     assert "Hodge index" not in proof and "ample" not in proof

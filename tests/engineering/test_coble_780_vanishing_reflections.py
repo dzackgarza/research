@@ -60,8 +60,7 @@ def test_the_withdrawn_equality_cannot_return():
 def test_the_meridian_step_is_not_overstated():
     """Picard--Lefschetz is used only for a family that extends across the node as a
     transverse smoothing, and the general case is projective."""
-    text = page_text(LA)
-    proof = proof_text(text, LEMMA)
+    proof = proof_text(LEMMA)
     assert "Its projective image is realized by @thm:gamma-co-is-stable" in proof
     assert "For a double-cover family extending across the origin as a transverse smoothing of a single ordinary double point" in proof
     assert "@Huy16, Chapter 7, §5.4, proof of Proposition 5.5" in proof
@@ -74,7 +73,7 @@ def test_the_arrangement_is_strictly_larger_with_an_explicit_root():
     text = page_text(LA)
     body = _block(text, "lem:d2-arrangement-classes")
     assert "contains, but is strictly larger than, the short-root arrangement of $Q$" in body
-    proof = proof_text(text, "lem:d2-arrangement-classes")
+    proof = proof_text("lem:d2-arrangement-classes")
     assert "take $\\lambda=\\ell_1+\\ell_2$, of square $-4$" in proof
     assert "An isotropic projected vector therefore has no perpendicular period in the domain" in proof
     assert "Its mirror meets the domain and is not a short-root mirror" in proof

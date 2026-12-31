@@ -46,7 +46,7 @@ def test_the_sign_half_is_stated_in_the_spinor_kernel_and_not_in_SO():
     lemma = block(text, "lem:monodromy-is-spinor-positive")
     assert r"\Orth^+(T_\Co)=\Theta_\bR(T_\Co)" in lemma
     assert "SO^+" not in lemma
-    proof = proof_text(text, "lem:monodromy-is-spinor-positive")
+    proof = proof_text("lem:monodromy-is-spinor-positive")
     assert "determinant $-1$" in proof
     assert "$[-\\delta^2/2]=[1]$" in proof
 

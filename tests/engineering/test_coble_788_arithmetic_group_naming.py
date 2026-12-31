@@ -82,7 +82,7 @@ def test_no_prose_says_the_monodromy_group_is_the_restricted_stabilizer():
         text = path.read_text()
         assert "$\\Gamma_{\\Co,2}$ is the restricted stabilizer" not in text, path.name
         assert "\\Gamma_{\\Co,2} is the restricted stabilizer" not in text, path.name
-    ksba = KSBA.read_text()
+    ksba = page_text(KSBA)
     assert "The group $\\Gamma_{\\Co,2}$ is not this full stabilizer" in ksba
     assert "The full two-component stabilizer is not the monodromy group." in ksba
 
@@ -95,7 +95,7 @@ def test_no_page_infers_membership_in_the_monodromy_group():
     Gamma_{Co,2} = R_gent cap O^+ only because it also fixes an oriented positive plane, and
     the page has to give that second step.
     """
-    text = KSBA.read_text()
+    text = page_text(KSBA)
     for phrase in ("form-preserving, in $\\Gamma_{\\Co,2}$",
                    "places in $\\Gamma_{\\Co,2}$",
                    "returns an element of $\\Gamma_{\\Co,2}$",
@@ -114,7 +114,7 @@ def test_the_cusp_five_orbits_are_the_arithmetic_groups():
     roots 13 and 14 is orientation-preserving, so the relation holds in Gamma_{Co,2}.  The
     negative relation (12,13) is decided in the larger group and hence in the smaller.
     """
-    text = KSBA.read_text()
+    text = page_text(KSBA)
     statement = text[text.index("#prop:coble-root-orbits-cusp-five"):]
     statement = statement[:statement.index("\n:::")]
     assert "the orbits for $R_{\\gent}$ are $\\{12\\}$ and $\\{13,14\\}$" in statement
@@ -125,7 +125,7 @@ def test_the_cusp_five_orbits_are_the_arithmetic_groups():
 
 def test_the_cusp_five_transporter_has_the_stated_properties():
     """The matrix printed on the page, multiplied out."""
-    text = KSBA.read_text()
+    text = page_text(KSBA)
     block = text[text.index("**An orientation-preserving transporter.**"):]
     rows = re.search(r"\\begin\{pmatrix\}\n(.*?)\n\\end\{pmatrix\}", block, re.S).group(1)
     a = [[int(x) for x in row.removesuffix("\\\\").split("&")] for row in rows.splitlines()]
@@ -160,7 +160,7 @@ def test_no_page_infers_r_gent_from_the_full_stabilizer():
     criteria remain: membership in Gent, and membership in ker(rho_{T_En}), the second
     because a reflection in a vector of the lattice is discriminant-trivial.
     """
-    text = KSBA.read_text()
+    text = page_text(KSBA)
     for phrase in ("so its restriction to $T_\\Co$ lies in $R_{\\gent}$ (@prop:gamma-co-images(3))",
                    "that is in $R_{\\gent}$",
                    "and preserving both summands, so its restriction"):
@@ -178,7 +178,7 @@ def test_no_page_reads_discriminant_triviality_as_monodromy_membership():
     period components.  So a page may pass from trivial discriminant action to
     Gamma_{Co,2} only together with preservation of the period component.
     """
-    text = KSBA.read_text()
+    text = page_text(KSBA)
     assert "so $s_m\\in\\Gamma_{\\Co,2}$" not in text
     assert ("so it preserves the period component. Thus it belongs to the stable positive "
             "subgroup, hence to $\\Gamma_{\\Co,2}$") in text
@@ -211,7 +211,7 @@ def test_root_reflections_are_split_by_the_square():
     lift-dependence of the (-4)-roots is a separate criterion, and the page must say which
     is which.
     """
-    text = KSBA.read_text()
+    text = page_text(KSBA)
     assert "moves every dual vector by an integral multiple of that vector" not in text
     assert "a $(-2)$ vector $\\alpha$ of $\\ten$ has $s_\\alpha(x) = x + (x, \\alpha)\\alpha$" in text
     assert ("the lift-dependence that @lem:sterk-reflection-lift-criterion(3) records for the "
@@ -219,7 +219,7 @@ def test_root_reflections_are_split_by_the_square():
 
 
 def test_the_former_question_is_answered_the_same_way_on_every_page():
-    text = KSBA.read_text()
+    text = page_text(KSBA)
     assert "and not in $\\Gamma_{\\Co,2}$" not in text
     assert "is not asserted either way" not in text
     assert ("$\\Gamma_{\\Co,2}=R_{\\gent}\\cap\\Orth^+(T)\\subset\\Gamma_\\Co=\\Orth^+(T)$ by "
@@ -233,7 +233,7 @@ RS_SECTIONS = WRITING / "research-statement/sections"
 def test_the_register_keeps_only_the_stable_pair_half_of_the_cusp_five_question():
     """The root orbits at cusp 5 are decided (prop:coble-root-orbits-cusp-five), so the register
     may list only the comparison of the stable pairs, and may not call the orbits open."""
-    rows = [l for l in REGISTER.read_text(encoding="utf-8").splitlines()
+    rows = [l for l in page_text(REGISTER).splitlines()
             if "no-moduli-loss" in l or "no_moduli_loss" in l]
     assert len(rows) == 1, rows
     assert "Decorated stable-pair separation at cusp five" in rows[0]

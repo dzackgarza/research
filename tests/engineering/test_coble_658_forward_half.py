@@ -4,13 +4,13 @@ from __future__ import annotations
 
 import pathlib
 
-from book_pages import replay_historical_coble_probe
+from book_pages import page_text, replay_historical_coble_probe
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_forward_half_is_on_a_page():
-    text = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    text = page_text(ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md")
     assert "On the component of the invariant-marked Coble stack" in text
     assert r"proper subgroup $\widetilde\Orth^+(T_\Co)$ of $\Gamma_\Co$" in text
     assert "Neither group lies in the discriminant kernel" in text

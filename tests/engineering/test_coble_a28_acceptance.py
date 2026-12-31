@@ -67,7 +67,7 @@ def test_a1_the_image_is_stated_as_the_stabilizer_of_one_class() -> None:
     assert "$K=\\langle h\\rangle\\perp E_8(-2)$" in body
     assert "corresponding to cusp $2$" in body
     assert "it is not the formula for the other three cusps" in body
-    assert "Every isometry of $A_K$ fixes its characteristic class $c=[h/2]$" in proof_text(text, LEMMA)
+    assert "Every isometry of $A_K$ fixes its characteristic class $c=[h/2]$" in proof_text(LEMMA)
 
 
 def test_a1_the_theorem_stands_with_its_proof() -> None:
@@ -76,14 +76,14 @@ def test_a1_the_theorem_stands_with_its_proof() -> None:
     body = block(text, THEOREM)
     assert "Its chamber is the nine-wall chamber of @thm:unpolarized-coxeter." in body
     assert "The other three degree-two cusps have the different groups and chambers of @thm:coble-four-arithmetic-cusp-groups." in body
-    assert "The equality of groups is the preceding lemma." in proof_text(text, THEOREM)
+    assert "The equality of groups is the preceding lemma." in proof_text(THEOREM)
 
 
 def test_a1_the_page_no_longer_needs_the_lifting_theory_it_named() -> None:
     """The proof of the lemma uses the finite computation on A_K and one cited lemma, and no lift."""
     text = page()
     assert "A shortcut for the first is not available either" not in text
-    proof = proof_text(text, LEMMA)
+    proof = proof_text(LEMMA)
     assert "lift" not in proof
     assert re.findall(r"@([a-z]+:[\w-]+)", proof) == ["lem:cusp-image-is-finite"]
 
@@ -203,7 +203,7 @@ def test_a3_the_status_ledger_carries_the_new_state() -> None:
 
 def test_a3_the_open_question_register_names_it() -> None:
     """The register lists the settled chambers as established, with the issue that settled them."""
-    text = OPEN_QUESTIONS.read_text(encoding="utf-8")
+    text = page_text(OPEN_QUESTIONS)
     line = [l for l in text.split("\n") if "completeness of the four arithmetic chambers" in l]
     assert len(line) == 1
     assert "research#781" in line[0]

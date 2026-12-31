@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pathlib
 
-from book_pages import page_text, replay_coble_probe
+from book_pages import page_text, replay_coble_probe, statement_text
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROBE = ROOT / "computations/reports/coble_658-nodal-pair-refutation-probe.py"
@@ -71,7 +71,7 @@ def test_the_gap_ledger_states_what_the_conditionality_reduces_to():
 
 
 def test_the_cusp_correspondence_from_f_co_descends_under_the_lifting():
-    page = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    page = page_text(ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md")
     start = page.index("#prop:cusp-correspondence-descends")
     block = page[start : page.index("\n:::", start)]
     assert r"$G\le R_\Gamma$" in block
@@ -82,14 +82,11 @@ def test_the_cusp_correspondence_from_f_co_descends_under_the_lifting():
 
 
 def test_the_upstairs_theorem_and_its_consequences():
-    lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
-    start = lattices.index("#thm:gamma-co-is-full")
-    theorem = lattices[start : lattices.index("\n:::", start)]
+    theorem = statement_text("thm:gamma-co-is-full")
     assert r"\Gamma_\Co=\Orth^+(T_\Co)" in theorem
     assert r"H=R_{\gent}\cap\Orth^+(T_\Co)" in theorem
     assert "actual stack morphisms are not equivalences" in theorem
-    start = lattices.index("#cor:gamma-co-inclusions")
-    cor = lattices[start : lattices.index("\n:::", start)]
+    cor = statement_text("cor:gamma-co-inclusions")
     assert r"\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)" in cor
     assert "@cor:coble-invariant-marking-monodromy" in cor
     assert "@thm:gamma-co-is-the-stack-monodromy" in cor

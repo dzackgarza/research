@@ -10,7 +10,7 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGE = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
@@ -53,7 +53,7 @@ def test_the_reduction_and_its_printed_source_are_stated():
 
 
 def test_the_witness_class_is_recorded():
-    text = PAGE.read_text(encoding="utf-8")
+    text = page_text(PAGE)
     witness = next(line for line in text.splitlines() if r"\tilde w=2\tilde e+\tilde e'" in line)
     assert r"\eta(e')=\tilde e'" in witness
     assert r"the stable orbit of $\tilde w$ is in the image of $\Phi$" in witness

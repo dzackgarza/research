@@ -10,13 +10,13 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_refutation_is_on_a_page():
-    text = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    text = page_text(ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md")
     block = text.split("#lem:meridian-kernel", 1)[1].split("\n:::", 1)[0]
     assert r"\Gamma\subseteq\ker\rho" in block
     assert "these two kinds alone cannot generate its monodromy" in block

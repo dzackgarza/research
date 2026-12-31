@@ -10,7 +10,7 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import proof_text, replay_coble_probe, run_standalone_checks
+from book_pages import page_text, proof_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGE = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
@@ -20,7 +20,7 @@ TRANSCRIPT = ROOT / "computations/reports/coble_658-image-witness-probe-run.txt"
 
 
 def test_the_criterion_is_on_the_page():
-    text = PAGE.read_text(encoding="utf-8")
+    text = page_text(PAGE)
     assert "\\beta_\\ten\\bigl(\\tilde w,\\ \\gamma^{-1}k\\bigr) = 0" in text
     assert "orthogonal to a $(-2)$-vector in the $\\Gamma_\\En$-orbit of $k$" in text
 
@@ -49,20 +49,20 @@ def test_the_printed_statement_is_cited_where_the_residue_is_stated():
 
 
 def test_the_register_records_the_completed_integral_correspondence():
-    text = REGISTER.read_text(encoding="utf-8")
+    text = page_text(REGISTER)
     row = next(l for l in text.splitlines() if "The integral cusp correspondence" in l)
     assert "research#658" in row
     assert "are established inputs" in row
-    assert "#prop:cusp-map-injective" in PAGE.read_text(encoding="utf-8")
-    assert "#thm:coble-strong-lifting" in PAGE.read_text(encoding="utf-8")
+    assert "#prop:cusp-map-injective" in page_text(PAGE)
+    assert "#thm:coble-strong-lifting" in page_text(PAGE)
 
 
 def test_the_image_of_phi_is_recorded():
-    text = PAGE.read_text(encoding="utf-8")
+    text = page_text(PAGE)
     statement = text.split("#prop:cusp-map-onto-criterion", 1)[1].split("\n:::", 1)[0]
     assert r"The stable cusp map $\Phi$ is a bijection onto the divisibility-$2$ cusps of $\bD(\ten)/\Gamma_\En$." in statement
     assert "Its composite with passage to the full Enriques quotient has a single image point." in statement
-    proof = proof_text(text, "prop:cusp-map-onto-criterion")
+    proof = proof_text("prop:cusp-map-onto-criterion")
     for label in ("@prop:cusp-map-surjective-on-classes", "@thm:sterk-line-fibres", "@thm:enriques-spinor-orbit-agreement"):
         assert label in proof
 

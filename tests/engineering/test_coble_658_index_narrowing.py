@@ -9,14 +9,14 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_index_form_is_on_a_page():
     page = ROOT / "writing/dissertation/GAPS.md"
-    text = page.read_text(encoding="utf-8")
+    text = page_text(page)
     block = text.split("### Existing stable-cusp action and index statements", 1)[1].split("### Scope", 1)[0]
     assert r"$\Gamma_\Co$ and the actual degree-two group $\Gamma_{\Co,2}$" in block
     assert r"$46\,998\,591\,897\,600$ and $696\,729\,600$" in block
@@ -27,8 +27,8 @@ def test_the_index_form_is_on_a_page():
     assert "@rmk:gamma-co-stable" in block
     assert "@prop:d2b-index-exact" in block
     lattices = ROOT / "writing/coble/lattices-and-moduli"
-    unmarked = (lattices / "lattices/period-domain-embeddings.md").read_text(encoding="utf-8").split("#rmk:gamma-co-stable ", 1)[1].split("\n:::", 1)[0]
-    polarized_text = (lattices / "moduli-construction/the-family-of-degree-two-polarized-coble-surfaces.md").read_text(encoding="utf-8")
+    unmarked = page_text(lattices / "lattices/period-domain-embeddings.md").split("#rmk:gamma-co-stable ", 1)[1].split("\n:::", 1)[0]
+    polarized_text = page_text(lattices / "moduli-construction/the-family-of-degree-two-polarized-coble-surfaces.md")
     polarized = polarized_text.split("#prop:d2b-index-exact", 1)[1].split("\n:::", 1)[0]
     assert r"its stable subgroup has index $46\,998\,591\,897\,600$" in unmarked
     assert r"[\Gamma_{\Co,2}:\widetilde\Orth^+(T_\Co)]=696\,729\,600" in polarized

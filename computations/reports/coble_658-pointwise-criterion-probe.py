@@ -27,19 +27,23 @@ Usage: python3 computations/reports/coble_658-pointwise-criterion-probe.py
 from __future__ import annotations
 
 import pathlib
+import subprocess
 
 try:
     ROOT = pathlib.Path(__file__).resolve().parents[2]
 except NameError:                           # exec'd without __file__ (the test re-derives this output)
     ROOT = pathlib.Path.cwd()
 
-LIFTING = ROOT / "writing/lattice-theory/automorphism-lifting-through-a-gluing.md"
-CUSP = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
+
+def statement(identifier: str) -> str:
+    return subprocess.check_output(
+        ["just", "book", "show", "--no-proof", identifier], cwd=ROOT, text=True
+    )
 
 
 def main():
-    lifting = LIFTING.read_text(encoding="utf-8")
-    cusp = CUSP.read_text(encoding="utf-8")
+    lifting = statement("cor:lifting-unimodular")
+    cusp = statement("lem:coble-discriminant-actions-conjugate")
     has_cor = "bar{\\varphi}_N\\circ\\gamma=\\gamma\\circ\\bar{\\varphi}_M" in lifting
     has_conj = "\\bar\\varphi = \\gamma\\,\\bar\\psi\\,\\gamma^{-1}" in cusp
     print("cor:lifting-unimodular: bar-phi o gamma = gamma o bar-psi     %s" % has_cor)

@@ -149,6 +149,12 @@ def test_full_render_still_runs_publication_hooks(book):
         "thm:sample": {"file": "category-theory/index", "src": "category-theory/index.md",
                        "reflabel": "Theorem", "refnumber": "1"}
     }))
+    # Publication identifies the source revision of the miniature book itself.
+    git = ["git", "-C", str(project.parent.parent), "-c", "user.name=Test", "-c", "user.email=test@example.test"]
+    subprocess.run([*git, "init", "--quiet"], env=env, check=True)
+    subprocess.run([*git, "add", "writing"], env=env, check=True)
+    subprocess.run([*git, "commit", "--quiet", "--message", "Sample book"], env=env, check=True)
+    revision = subprocess.check_output([*git, "rev-parse", "HEAD"], env=env, text=True).strip()
     subprocess.run(
         ["just", "--justfile", str(REPO / "justfile"), "--working-directory",
          str(project.parent.parent), "docs-assets"],
@@ -166,6 +172,7 @@ def test_full_render_still_runs_publication_hooks(book):
     records = (site / "dependency-graph/book.lit.jsonl").read_text().splitlines()
     annotation, = [json.loads(line) for line in records]
     assert annotation["id"] == "thm:sample"
+    assert annotation["subject"][0]["version"] == revision
     assert annotation["subject"][0]["uri"].endswith("/category-theory/index.html")
     evidence, = annotation["extensions"].values()
     assert evidence["proof"] and not evidence["statement"]

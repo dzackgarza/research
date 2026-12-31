@@ -13,7 +13,7 @@ import sys
 from itertools import product
 
 import pytest
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
@@ -64,7 +64,7 @@ def test_the_census_is_total_and_the_bound_is_stated():
 
 
 def test_the_census_is_recorded_on_a_page():
-    text = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    text = page_text(ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md")
     assert "#prop:cusp-map-surjective-on-classes" in text
     assert "computations/reports/coble_658-image-census-probe-run.txt" in text
     assert r"every one of the $527$ nonzero isotropic classes of $A_{\ten}$" in text

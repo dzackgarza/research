@@ -4,13 +4,13 @@ from __future__ import annotations
 
 import pathlib
 
-from book_pages import replay_coble_probe
+from book_pages import page_text, replay_coble_probe
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_pushoff_failure_is_on_a_page():
-    text = (ROOT / "writing/coble/lattices-and-moduli/lattices/monodromy-groups.md").read_text(encoding="utf-8")
+    text = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices/monodromy-groups.md")
     assert "complement of the locally finite root arrangement is path connected" in text
     assert "marked paths of @thm:gamma-co-is-the-stack-monodromy prove surjectivity" in text
     ledger = (ROOT / "writing/dissertation/GAPS.md").read_text(encoding="utf-8")

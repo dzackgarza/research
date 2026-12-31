@@ -4,14 +4,14 @@ from __future__ import annotations
 
 import pathlib
 
-from book_pages import replay_historical_coble_probe
+from book_pages import page_text, replay_historical_coble_probe
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_enriques_monodromy_gap_is_on_a_page():
     page = ROOT / "writing/coble/lattices-and-moduli/lattices/period-domain-embeddings.md"
-    text = page.read_text(encoding="utf-8")
+    text = page_text(page)
     assert r"\Gamma_\En=\widetilde\Orth^+(T_\En)" in text
     assert r"\Gamma^K_\En=\Orth(T_\En)" in text
     assert "The first notation is the book's stable-group convention" in text

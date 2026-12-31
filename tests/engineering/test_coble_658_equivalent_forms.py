@@ -9,14 +9,14 @@ from __future__ import annotations
 import pathlib
 import sys
 
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_four_forms_are_on_a_page():
     page = ROOT / "writing/dissertation/GAPS.md"
-    text = page.read_text(encoding="utf-8")
+    text = page_text(page)
     block = text.split("### Existing stable-cusp action and index statements", 1)[1].split("### Scope", 1)[0]
     assert r"\rho(H)=\{\id\}" in block
     assert "527$ nonzero isotropic classes" in block
@@ -25,7 +25,7 @@ def test_the_four_forms_are_on_a_page():
     assert "@lem:coble-full-finite-image-root-lifts" in block
     assert "@thm:coble-zero-cusp-count(2)" in block
     assert "@thm:coble-integral-line-lifting(1)" in block
-    source = (ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md").read_text(encoding="utf-8")
+    source = page_text(ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md")
     lifting = source.split("#thm:coble-integral-line-lifting", 1)[1].split("\n:::", 1)[0]
     assert r"\rho(g)[v/2]=[gv/2]" in lifting
     assert r"single $\widetilde\Orth^+(T_\Co)$-orbit" in lifting

@@ -590,7 +590,8 @@ class WorkCitation:
     targets: tuple[str, ...]
 
 
-def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] | None = None) -> tuple[nx.DiGraph, list[Finding]]:
+def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] | None = None,
+          registry: Registry | None = None) -> tuple[nx.DiGraph, list[Finding]]:
     config = yaml.safe_load((project / "_quarto.yml").read_text())
     block_classes = set(BLOCK_PREFIX) | set(LANGUAGE["numberedOnly"])
     unclassified = block_classes - LOGICAL - COMMENTARY
@@ -605,7 +606,8 @@ def build(project: Path, *, lint: bool = False, literature: list[WorkCitation] |
     proofs: list[tuple[str, str, Contents]] = []
     duplicates: set[str] = set()
     definers: dict[str, set[str]] = {}
-    registry = Registry()
+    if registry is None:
+        registry = Registry()
 
     position = 0
     for chapter in chapter_list(config["book"]):

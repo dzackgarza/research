@@ -39,7 +39,7 @@ PAIR = ROOT / "computations/reports/coble_pair-semifan-cusps-run.txt"
 
 
 def page() -> str:
-    return PAGE.read_text(encoding="utf-8")
+    return page_text(PAGE)
 
 
 def record() -> str:
@@ -55,7 +55,7 @@ def test_a1_the_conjecture_is_gone_and_a_theorem_stands_in_its_place():
     text = page()
     assert "conj:coble-zero-cusp-sterk-two" not in text, "the open form is still on the page"
     assert re.search(r"::: \{\.theorem #thm:coble-zero-cusp-sterk-two", text)
-    assert proof_text(text, "thm:coble-zero-cusp-sterk-two")
+    assert proof_text("thm:coble-zero-cusp-sterk-two")
 
 
 def test_a1_the_page_states_both_halves_of_the_settlement():
@@ -310,7 +310,7 @@ def test_a1b_the_record_compares_the_two_diagrams_in_the_library():
 
 
 def test_a2_the_open_question_register_no_longer_asks_it():
-    text = OPEN_QUESTIONS.read_text(encoding="utf-8")
+    text = page_text(OPEN_QUESTIONS)
     assert "The Coble cusps in the morphism chain" not in text
     assert "@sec-cusp-correspondence-morphism-chain" not in text
 
@@ -410,7 +410,7 @@ def test_a2_the_source_citations_carry_printed_pages():
 
 
 def test_a2_the_cusp_vectors_printed_on_the_diagram_page_are_the_library_ones():
-    text = DIAGRAM_PAGE.read_text(encoding="utf-8")
+    text = page_text(DIAGRAM_PAGE)
     assert "\\overline{\\alpha}_8$ | 2 | 1" not in text
     assert "y_3 = -(2\\alpha_1+3\\alpha_2+4\\alpha_3+6\\alpha_4" in text
     assert "| 2 | $e'$ | 2 | 2 |" in text

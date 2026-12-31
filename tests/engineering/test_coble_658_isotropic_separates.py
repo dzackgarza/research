@@ -11,7 +11,7 @@ import sys
 from itertools import product
 
 import pytest
-from book_pages import replay_coble_probe, run_standalone_checks
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
@@ -26,7 +26,7 @@ def _e8(u, v):
 
 def test_the_isotropic_reduction_is_on_a_page():
     page = ROOT / "writing/coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.md"
-    text = page.read_text(encoding="utf-8")
+    text = page_text(page)
     block = text.split("#lem:coble-full-finite-image-root-lifts", 1)[1].split("::: {.lemma", 1)[0]
     assert "Their action on the $527$ nonzero isotropic classes" in block
     assert "is faithful" in block

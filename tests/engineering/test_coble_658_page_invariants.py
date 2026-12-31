@@ -1,11 +1,8 @@
 """Source-level invariants of the pages #658 touched.
 
-`scripts/docs_check.py --source` needs `writing/.book/.assets/references.bib`, which `just
-docs-assets` copies from a shared `~/.pandoc` checkout; that checkout is absent from this VM, so
-the fast gate cannot run here and these are the parts of it that can be checked without the
-bibliography:
+The checks below use the shared Pandoc macro definitions and the current manuscript.
 
-  1. none of the ten macro spellings the corpus does not define (docs_check check 8);
+  1. each historically undefined spelling in use is defined in the shared corpus (docs_check check 8);
   2. every `@ref` resolves to an id defined in `writing/`;
   3. every page parses under `pandoc -f markdown -t native`, which is what catches fence and div
      defects that `docs_check` reports as structural findings.
@@ -48,18 +45,19 @@ PAGES = [
     for path in chapters(ROOT / page)
 ]
 
-BANNED_MACROS = ["\\Gent", "\\Fcox", "\\Fgen", "\\Fco", "\\Fen", "\\Fram", "\\TEn", "\\rk", "\\bqty", "\\pqty"]
+HISTORICAL_SPELLINGS = {"Gent", "Fcox", "Fgen", "Fco", "Fen", "Fram", "TEn", "rk", "bqty", "pqty"}
 
 
 def test_no_undefined_macro():
+    corpus = (pathlib.Path.home() / ".pandoc/templates/css/mathjax-macros.html").read_text(encoding="utf-8")
+    defined = set(re.findall(r"\\(?:newcommand|renewcommand|DeclareMathOperator)\s*\{?\\?([A-Za-z]+)", corpus))
     offenders = []
     for page in PAGES:
         text = (ROOT / page).read_text(encoding="utf-8", errors="replace")
-        for macro in BANNED_MACROS:
-            pattern = re.escape(macro) + (r"(?![A-Za-z])" if macro == "\\Fco" else "")
-            for m in re.finditer(pattern, text):
+        for macro in sorted(HISTORICAL_SPELLINGS - defined):
+            for m in re.finditer(r"\\" + macro + r"(?![A-Za-z])", text):
                 line = text.count("\n", 0, m.start()) + 1
-                offenders.append(f"{page}:{line} {macro}")
+                offenders.append(f"{page}:{line} \\{macro}")
     assert not offenders, offenders
 
 

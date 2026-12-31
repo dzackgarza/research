@@ -13,7 +13,7 @@ def test_the_two_ingredients_are_on_the_pages():
     lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
     assert r"Its image is the Heegner divisor $(\mch_{-2}\cap D_{T_\En}^+)/\Gamma^+$" in lattices
     assert "Hence $F_\\Co^\\Gamma$ is the normalization of that divisor" in lattices
-    comparison = (ROOT / "writing/coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.md").read_text(encoding="utf-8")
+    comparison = page_text(ROOT / "writing/coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.md")
     assert "not a restriction of the universal smooth Enriques family" in comparison
     assert "@thm:coble-boundary-integral-vhs" in comparison
 

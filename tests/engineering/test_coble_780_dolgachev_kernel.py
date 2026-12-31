@@ -32,7 +32,7 @@ def test_the_lemma_proves_the_containment_by_gluing():
     assert "#" + LEMMA in text, "the forward inclusion is not on the page"
     body = _block(text, LEMMA)
     assert "the monodromy is contained in $K^+=\\widetilde\\Orth^+(T_\\Co)$" in body
-    proof = proof_text(text, LEMMA)
+    proof = proof_text(LEMMA)
     assert "The eleven classes in @lem:d2-local-system(2) are global flat sections" in proof
     assert "span the primitive invariant lattice" in proof
     assert "agree through their anti-isometry, so the action on $A_{T_\\Co}$ is trivial" in proof
@@ -50,9 +50,9 @@ def test_the_forward_inclusion_and_the_lemma_agree():
     text = page_text(LA)
     theorem = _block(text, "thm:gamma-co-is-stable")
     assert "1. $\\Gamma_\\Co(B)\\leq K^+$" in theorem
-    proof = proof_text(text, "thm:gamma-co-is-stable")
+    proof = proof_text("thm:gamma-co-is-stable")
     assert "follow from the actual labelled lattice classes and unimodular gluing" in proof
-    assert "@thm:gamma-co-is-stable" in proof_text(text, LEMMA)
+    assert "@thm:gamma-co-is-stable" in proof_text(LEMMA)
 
 
 def _run_all() -> int:

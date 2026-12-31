@@ -41,7 +41,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from book_pages import chapters, page_text, proof_text
+from book_pages import chapters, page_text, proof_text, statement_text
 
 ROOT = Path(__file__).resolve().parents[2]
 REPORTS = ROOT / "computations/reports"
@@ -71,12 +71,6 @@ def _block(text: str, start: str) -> str:
     i = text.index(start)
     j = text.index("\n:::\n", i)
     return text[i:j]
-
-
-def _statement(text: str, label: str) -> str:
-    """The labelled block, without its proof."""
-    assert len(re.findall(rf"#{re.escape(label)}[ }}]", text)) == 1, label
-    return _block(text, re.search(rf"#{re.escape(label)}[ }}]", text).group())
 
 
 # These labels were withdrawn when the statement they named was decided or replaced.
@@ -187,7 +181,7 @@ def test_item1b_page_quotes_the_witness_the_transcript_prints():
     xs = x.group(1).replace(" ", "")
     ys = y.group(1).replace(" ", "")
     assert x.group(2) == y.group(2) == "1"
-    remark = _statement(page_text(PAGE), "rmk:block-condition-satisfiability")
+    remark = statement_text("rmk:block-condition-satisfiability")
     assert (f"the classes ${xs}$ and ${ys}$ lie respectively inside and outside the block,"
             " but both have value $1$ and belong to the orbit of size $496$") in remark
 
@@ -203,7 +197,7 @@ def test_item1b_block_compatibility_is_neither_vacuous_nor_automatic():
     lemma = _block(page, '{.lemma #lem:coble-discriminant-blocks')
     assert "if $A'$ is a second form of the shapes above with the same two summands" in lemma
     assert "then there is an anti-isometry $A\\too A'$ with $\\gamma(A_{U(2)}) = A_{U(2)}$, and one without that property." in lemma
-    proof = proof_text(page, "lem:coble-discriminant-blocks")
+    proof = proof_text("lem:coble-discriminant-blocks")
     assert "Write $H = A_{U(2)}$" in proof
     assert "(5) The map that is the identity on each of the two summands" in proof
     assert "where $q = -q$" in proof
@@ -267,13 +261,13 @@ def test_item1_pages_citing_the_open_form_are_updated():
     remark_at = page.index("#rmk:block-condition-satisfiability ")
     next_header = page.index("\n## ", prop_at)
     assert prop_at < remark_at < next_header, "the remark is not attached to the proposition"
-    remark = _statement(page, "rmk:block-condition-satisfiability")
+    remark = statement_text("rmk:block-condition-satisfiability")
     assert "coble_a20-enriques-gluing-block.py" in remark
     assert "@prob:coble-rigidity" in remark
     assert "@prop:coble-block-compatibility" in remark
     assert "@prop:coble-enriques-ambient-isometry" in remark
 
-    generators = _statement(_text(OPEN_PROBLEMS), "qst:gamma-co-generators")
+    generators = statement_text("qst:gamma-co-generators")
     items = re.findall(r"^(\d)\. (.{12})", generators, re.M)
     assert items == [("1", "Give a finit"), ("2", "Let $W(T_\\Co")], items
     assert ("Both marked gluings $\\gamma$ and $\\gamma_\\Co$ are block-compatible by"
@@ -284,7 +278,7 @@ def test_item1_pages_citing_the_open_form_are_updated():
     assert ("The four arithmetic group comparisons and reflected-label compatibility are"
             " @cor:four-groups-decided and @thm:reflected-pair-integral-gluing.") in register
     assert "The memberwise chamber condition is @thm:chamber-subscript-image." in register
-    groups = _statement(page_text(REPORT), "prob:group-identification")
+    groups = statement_text("prob:group-identification")
     for label in ("@thm:B25", "@thm:reflected-pair-integral-gluing", "@cor:gamma-hdg-is-congruence",
                   "@prop:direct-eq-heegner", "@thm:chamber-subscript-image"):
         assert label in groups, label
@@ -297,16 +291,15 @@ def test_item1c_the_block_test_is_in_the_record_and_the_transcript_decides_it():
     both gluings, that the search over each target block is exhaustive (4 and
     256 candidates, one image per class), and that both answers are affirmative.
     """
-    page = page_text(PAGE)
-    prop = _statement(page, "prop:coble-block-compatibility")
-    proof = proof_text(page, "prop:coble-block-compatibility")
+    prop = statement_text("prop:coble-block-compatibility")
+    proof = proof_text("prop:coble-block-compatibility")
     assert "are block-compatible in the sense of @def:congruence-group" in prop
     assert "not block-compatible" not in prop
     assert "computed in `computations/reports/coble_a21-ambient-extension.py`, part 6" in proof
     assert "\\gamma_\\Co(A_{U(2)}) = A_{U(2)}" in proof
     assert "\\gamma(A_{U(2)}) = A_{U(2)}" in proof
 
-    cor = _statement(page, "cor:gamma-hdg-is-congruence")
+    cor = statement_text("cor:gamma-hdg-is-congruence")
     assert "\\Gamma^{\\mathrm{Hdg}}_\\Co = \\Gamma^\\theta_\\Co" in cor
 
     run = _text(REPORTS / "coble_a21-ambient-extension-run.txt")
@@ -374,8 +367,7 @@ def test_item2b_the_direct_group_equals_the_heegner_one():
     it rests on block-compatibility and on the surjectivity facts already on record, and that
     the record's part 7 prints both inputs as checked.
     """
-    page = page_text(PAGE)
-    prop = _statement(page, "prop:direct-eq-heegner")
+    prop = statement_text("prop:direct-eq-heegner")
     assert ("\\Gamma_{\\mathrm{lab}} = \\Gamma^{\\mathrm{Hdg}}_{\\Co,2}"
             " = \\Gamma^{\\mathrm{cong}}_{\\Co,2}\\intersect\\Orth^+(T_\\Co)") in prop
     assert "\\Gamma^{\\mathrm{dir}}_{\\Co,2}(b)\\subseteq\\Gamma_{\\mathrm{lab}}" in prop
@@ -384,7 +376,7 @@ def test_item2b_the_direct_group_equals_the_heegner_one():
     assert ("At the split-fibre member of @thm:chamber-subscript-image the inclusion is strict."
             ) in prop
 
-    proof = proof_text(page, "prop:direct-eq-heegner")
+    proof = proof_text("prop:direct-eq-heegner")
     assert "@prop:coble-enriques-ambient-isometry" in proof
     assert "\\alpha^{\\perp}\\cap S_\\Co = S_\\En" in proof
     assert "by $+1$ on the slot $\\Delta(U_2,U_3)$, by $-1$ on $\\Delta(E_{8,1},E_{8,2})$" in proof
@@ -411,9 +403,9 @@ def test_item2_direct_group_is_defined_and_its_comparison_handed_on():
     group, and separates the memberwise group from it.
     """
     report = page_text(REPORT)
-    direct = _statement(report, "def:labeled-centralizer-image")
+    direct = statement_text("def:labeled-centralizer-image")
     assert "Z_{O(L_{K3})}(I_{\\Co},I_{\\mathrm{dP}})_{H,\\alpha,\\mcc}" in direct
-    groups = _statement(report, "prob:group-identification")
+    groups = statement_text("prob:group-identification")
     assert ("\\Gamma_{\\Co,2}^{\\mathrm{geom}}\n =\\Gamma_{\\mathrm{lab}}\n"
             " =\\Gamma_{\\Co,2}^{\\mathrm{Hdg}}\n"
             " =\\Gamma_{\\Co,2}^{\\mathrm{cong}}\\cap\\Orth^+(T_{\\Co})") in groups
@@ -439,7 +431,7 @@ def test_item2b_the_chamber_subscript_stands_and_is_preserved():
     """
     page = page_text(PAGE)
     report = page_text(REPORT)
-    proof = proof_text(page, "prop:direct-eq-heegner")
+    proof = proof_text("prop:direct-eq-heegner")
     chamber = proof[proof.index("*The chamber.*"):]
     assert ("the chamber is determined by $H_b$ and $\\alpha_b$"
             " (@thm:chamber-pinned-by-labels)") in chamber
@@ -447,7 +439,7 @@ def test_item2b_the_chamber_subscript_stands_and_is_preserved():
             " = Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha}") in chamber
     assert "its strictness at the split-fibre member is @thm:chamber-subscript-image" in chamber
     assert "@lem:chamber-preserved-on-period" in chamber
-    remark = _statement(report, "rmk:labeled-centralizer-chamber")
+    remark = statement_text("rmk:labeled-centralizer-chamber")
     assert "The chamber $\\mcc$ is part of the datum of @def:labeled-centralizer-image" in remark
     assert "every element of the centralizer" in remark and "preserves it" in remark
     assert "this group depends on the member" in remark
@@ -464,17 +456,16 @@ def test_item2b_the_theorem_has_its_three_parts_and_its_scope():
     member whose Picard lattice is the invariant lattice, is stated together with the mechanism
     that makes it a scope rather than an ornament.
     """
-    page = page_text(PAGE)
-    thm = _statement(page, "thm:chamber-pinned-by-labels")
+    thm = statement_text("thm:chamber-pinned-by-labels")
     assert "\\Delta_b = \\set{\\delta\\in S_{\\Co,b} : \\delta^2 = -2,\\ H_b\\cdot\\delta>0}\\cup\\set{\\alpha_b}" in thm
     assert "x\\cdot\\delta>0 \\ \\text{for every}\\ \\delta\\in\\Delta_b" in thm
     assert "\\psi(\\Delta_b) = \\Delta_b" in thm and "\\psi(\\mcc_b) = \\mcc_b" in thm
     assert "Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha,\\mcc} = Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha}" in thm
-    proof = proof_text(page, "thm:chamber-pinned-by-labels")
+    proof = proof_text("thm:chamber-pinned-by-labels")
     assert "Riemann" in proof
     assert "h^0(\\delta)+h^0(-\\delta) = 1+h^1(\\delta)\\ge1" in proof
     assert "@lem:face-at-H, part 2" in proof
-    scope = _statement(page, "rmk:chamber-pinned-scope")
+    scope = statement_text("rmk:chamber-pinned-scope")
     assert "When $\\Pic(\\widehat X_b)=S_{\\Co,b}$, the effective root set is determined by the labels" in scope
     assert "s_\\delta$ fixes $H_b$ and $\\alpha_b$" in scope
     assert "@thm:automorphism-lifting-criterion" in scope
@@ -491,8 +482,7 @@ def test_item3_geometric_entry_is_decided_by_the_direct_period_theorems():
     The count is recomputed: the roots of A-perp are those of E_8 and of the rank-two form
     diag-block (-2,1;1,-4), and opposite roots give one class.
     """
-    report = page_text(REPORT)
-    geom = _statement(report, "def:geometric-monodromy")
+    geom = statement_text("def:geometric-monodromy")
     assert ("image of the fundamental group of this analytic stack on the universal"
             " anti-invariant integral local system") in geom
 
@@ -500,27 +490,27 @@ def test_item3_geometric_entry_is_decided_by_the_direct_period_theorems():
     plane = [(m, n) for m in range(-3, 4) for n in range(-3, 4) if -2*m*m + 2*m*n - 4*n*n == -2]
     assert e8 == 240 and sorted(plane) == [(-1, 0), (1, 0)]
     classes = (e8 + len(plane)) // 2
-    b24 = _statement(report, "thm:B24")
+    b24 = statement_text("thm:B24")
     assert f"consists of exactly ${classes}$ distinct classes of value $q_T=1$, among the $496$" in b24
     assert "O=D\\setminus\\left(" in b24
     assert "This arrangement is nonempty and locally finite, and $O$ is connected and dense." in b24
-    b24_proof = proof_text(report, "thm:B24")
+    b24_proof = proof_text("thm:B24")
     assert "**Geometric reconstruction on the whole complement.**" in b24_proof
     assert "|\\mathcal B|=242/2=121" in b24_proof
     assert "Every period of $O$ is therefore realized" in b24_proof
 
-    b25 = _statement(report, "thm:B25")
+    b25 = statement_text("thm:B25")
     assert ("\\Gamma^{\\mathrm{geom}}_{\\Co,2}\n=\\Gamma_{\\mathrm{lab}}\n"
             "=\\Gamma^{\\mathrm{Hdg}}_{\\Co,2}\n"
             "=\\Gamma^{\\mathrm{cong}}_{\\Co,2}\\cap\\Orth^+(T_\\Co).") in b25
     assert "the memberwise equality fails at the special member of @thm:chamber-subscript-image" in b25
-    b25_proof = proof_text(report, "thm:B25")
+    b25_proof = proof_text("thm:B25")
     assert "is injective by @lem:chamber-from-marked-period" in b25_proof
     assert "exactly the open set $O$ proved in @thm:B24" in b25_proof
     assert "@lem:b25-O-connected" in b25_proof
     assert "This proves the reverse inclusion." in b25_proof
 
-    cor = _statement(report, "cor:four-groups-decided")
+    cor = statement_text("cor:four-groups-decided")
     assert ("The Heegner group equals $\\Gamma^\\theta_\\Co=\\Gamma^{\\mathrm{cong}}_{\\Co,2}"
             "\\intersect\\Orth^+(T_\\Co)$") in cor
     assert "the congruence group is the union of this half with its $s_\\zeta$-coset" in cor
@@ -536,13 +526,12 @@ def test_absorbed_d1_monodromy_maximality_is_b25_proved():
     projectivizing; the *unpolarized* statement, which is a different moduli problem, is the
     separate theorem @thm:gamma-co-is-the-stack-monodromy.
     """
-    report = page_text(REPORT)
-    b25 = _statement(report, "thm:B25")
+    b25 = statement_text("thm:B25")
     assert "\\Gamma^{\\mathrm{geom}}_{\\Co,2}\n=\\Gamma_{\\mathrm{lab}}" in b25
     assert "P\\Gamma_{\\mathrm{lab}}=\\Gamma_{\\mathrm{lab}}/\\{\\pm\\id_T\\}" in b25
-    b25_proof = proof_text(report, "thm:B25")
+    b25_proof = proof_text("thm:B25")
     assert "the deck involution realizes $-\\id_T$ (@thm:sign-is-isotropy)" in b25_proof
-    unpolarized = _statement(report, "def:unpolarized-centralizer-image")
+    unpolarized = statement_text("def:unpolarized-centralizer-image")
     assert ("it equals $\\Orth^+(T_\\Co)$ by @thm:gamma-co-is-the-stack-monodromy"
             ) in unpolarized
     assert "The chamber in this displayed group belongs to a specified marked member." in unpolarized
@@ -565,8 +554,7 @@ def test_absorbed_ri_names_the_input_that_would_settle_it():
     codimension is recomputed from the signature: a period domain of signature (2,n) has real
     dimension 2n.
     """
-    page = page_text(PAGE)
-    qst = _statement(page, "qst:gamma-co-reflection-index")
+    qst = statement_text("qst:gamma-co-reflection-index")
     assert "Its index is finite by @thm:coble-block-sign-in-w." in qst
     assert ("Determine the finite group $\\Gamma/W$, its order, and integral representatives of"
             " its cosets.") in qst
@@ -591,7 +579,7 @@ def test_absorbed_inv_is_answered_by_the_theorem():
     orthogonal to it.
     """
     page = page_text(PAGE)
-    rmk = _statement(page, "rmk:root-arrangement-answered")
+    rmk = statement_text("rmk:root-arrangement-answered")
     assert "Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha}" in rmk
     assert "preserves the $(-2)$-root arrangement $\\Delta_b$ of the tuple and its chamber" in rmk
     assert "For an algebraic class of square $-2$, exactly one sign is effective." in rmk
@@ -602,12 +590,12 @@ def test_absorbed_inv_is_answered_by_the_theorem():
 
 def test_absorbed_rel_is_the_splitting_question():
     """(REL): a section of rho_T normalizing W(T_Co) and a homomorphism modulo it, proved to exist."""
-    cor = _statement(page_text(PAGE), "cor:coble-rel-section")
+    cor = statement_text("cor:coble-rel-section")
     assert "\\sigma(p)w\\sigma(p)^{-1}\\in W(T_\\Co)" in cor
     assert ("\\sigma(p)\\sigma(q)\\sigma(pq)^{-1}\\in H_0\\cap\\ker\\rho_{T_\\Co}"
             "\\subseteq W(T_\\Co)") in cor
     assert "$\\sigma$ is a homomorphism modulo $W(T_\\Co)$ whose image normalizes $W(T_\\Co)$" in cor
-    generators = _statement(_text(OPEN_PROBLEMS), "qst:gamma-co-generators")
+    generators = statement_text("qst:gamma-co-generators")
     assert ("The congruence map has a set-theoretic section"
             " $\\sigma:P\\to\\Gamma^{\\mathrm{cong}}_{\\Co,2}$ that is a homomorphism modulo"
             " $W(T_\\Co)$.") in generators
@@ -623,8 +611,7 @@ def test_absorbed_inv_names_the_member_where_it_holds():
     isometry that moves the chamber, and the period-preserving subgroup is named as the one that
     preserves the chamber at every member.
     """
-    page = page_text(PAGE)
-    rmk = _statement(page, "rmk:root-arrangement-answered")
+    rmk = statement_text("rmk:root-arrangement-answered")
     assert "at a member whose Picard lattice is the invariant lattice" in rmk
     assert ("When the Picard lattice is larger, its additional algebraic roots can cut the"
             " chamber more finely.") in rmk
@@ -632,7 +619,7 @@ def test_absorbed_inv_names_the_member_where_it_holds():
             " the chamber") in rmk
     assert "@thm:chamber-subscript-image computes the resulting proper restriction image" in rmk
     assert "still preserves the chamber at every member (@lem:chamber-preserved-on-period)" in rmk
-    scope = _statement(page, "rmk:chamber-pinned-scope")
+    scope = statement_text("rmk:chamber-pinned-scope")
     assert "negates the effective class $\\delta$" in scope
 
 
@@ -643,15 +630,14 @@ def test_absorbed_pair_is_formulated_now_and_decided():
     the invariant lattice, G_2 strictly smaller at the split-fibre member, and G_3 of index two in
     G_4, each from the theorem that decides it.
     """
-    report = page_text(REPORT)
-    cor = _statement(report, "cor:g3-g4-decided")
+    cor = statement_text("cor:g3-g4-decided")
     assert ("$G_1=\\Gamma^{\\mathrm{geom}}_{\\Co,2}$, $G_2=\\Gamma^{\\mathrm{dir}}_{\\Co,2}$,"
             " $G_3=\\Gamma^{\\mathrm{Hdg}}_{\\Co,2}$, $G_4=\\Gamma^{\\mathrm{cong}}_{\\Co,2}$") in cor
     assert ("$G_2=G_3$ at a member with $\\Pic=S_\\Co$ and $G_2\\subsetneq G_3$ at"
             " $b_\\star$") in cor
     assert "The inclusion $G_3\\subsetneq G_4$ holds, of index two" in cor
     assert "there is no identification $G_1=G_2=G_3$ uniform over all one-node members" in cor
-    proof = proof_text(report, "cor:g3-g4-decided")
+    proof = proof_text("cor:g3-g4-decided")
     assert "@thm:reflected-pair-integral-gluing" in proof
     assert "@thm:chamber-subscript-image" in proof
     assert "@cor:gamma-hdg-is-congruence" in proof
@@ -671,19 +657,19 @@ def test_items_a20_2_and_rel_are_decided_and_what_stays_open_is_named():
     page = page_text(PAGE)
     q = _text(OPEN_PROBLEMS)
 
-    image = _statement(page, "thm:chamber-subscript-image")
+    image = statement_text("thm:chamber-subscript-image")
     assert ("\\Gamma^{\\mathrm{dir}}_{\\Co,2}(b)=\n\\Gamma^{\\mathrm{Hdg}}_{\\Co,2}\\intersect\n"
             "\\Stab_{\\Orth^+(T_\\Co)}(\\Pic(\\widehat X_b)\\intersect T_\\Co).") in image
     assert "is a proper subgroup of the Heegner image" in image
-    assert "\\delta_{E_8}" in _statement(page, "thm:coble-block-sign-in-w")
-    assert "by @thm:coble-block-sign-in-w" in proof_text(page, "cor:coble-rel-section")
+    assert "\\delta_{E_8}" in statement_text("thm:coble-block-sign-in-w")
+    assert "by @thm:coble-block-sign-in-w" in proof_text("cor:coble-rel-section")
     for label in ("qst:chamber-subscript-image", "qst:kernel-and-root-arrangement"):
         assert label not in page and label not in q, label
 
-    rank = _statement(page, "rmk:dichotomy-not-decided-by-the-root-exclusion")
+    rank = statement_text("rmk:dichotomy-not-decided-by-the-root-exclusion")
     assert "It gives $\\rho\\ge12$; the precise Picard number of this member remains to be determined." in rank
     assert "What is open is $\\rho=12$ against $\\rho=13$." in rank
-    index = _statement(page, "qst:gamma-co-reflection-index")
+    index = statement_text("qst:gamma-co-reflection-index")
     assert "Determine the finite group $\\Gamma/W$, its order" in index
     assert "What is the index $[\\widetilde\\Orth^+(T_\\Co) : W(T_\\Co)]$?" in q
     assert "\\Gamma^{\\mathrm{cong}}_{\\Co,2} = \\Gamma^{\\mathrm{dir}}_{\\Co,2}" not in page
@@ -784,14 +770,12 @@ def test_item2_the_higher_degree_wall_exists_so_the_count_does_not_suffice():
     assert sorted(ones) == [(0, 1), (1, 0)], ones
     assert (2, 1) in [(a, b) for a in range(-3, 4) for b in range(-3, 4) if sq_deg(a, b) == (-2, 3)]
     assert (2, 1) not in ((1, 0), (0, 1))
-    page = page_text(PAGE)
-    assert "$C_+-C_-$ of square $-8$" in _statement(page, "rmk:chamber-pinned-scope")
-    lem = _statement(page, "lem:chamber-condition-is-period-condition")
+    assert "$C_+-C_-$ of square $-8$" in statement_text("rmk:chamber-pinned-scope")
+    lem = statement_text("lem:chamber-condition-is-period-condition")
     assert ("g\\mathfrak c_b=\\mathfrak c_b\n\\quad\\Longleftrightarrow\\quad gN_b=N_b\n"
             "\\quad\\Longleftrightarrow\\quad g^{-1}\\omega_b\\perp N_b.") in lem
     assert ("Orthogonality to the span of effective roots alone would suffice only if it forced"
-            " preservation of the Picard space.") in proof_text(
-                page, "lem:chamber-condition-is-period-condition")
+            " preservation of the Picard space.") in proof_text("lem:chamber-condition-is-period-condition")
 
 
 def test_rel_block_sign_reduces_to_an_explicit_element_of_gamma_four():
@@ -856,15 +840,13 @@ def test_the_decided_items_name_the_input_that_decided_them():
     lemma that reduces the block sign to an element of Gamma(4) now cites the theorem that puts it
     in W(T_Co).
     """
-    page = page_text(PAGE)
-    proof = proof_text(page, "thm:chamber-subscript-image")
+    proof = proof_text("thm:chamber-subscript-image")
     assert "@cor:chamber-preserved-by-picard-stabilizer" in proof
     assert "$v=D_{1,+}-\\widehat\\iota_{\\Co,b_\\star}D_{1,+}$" in proof
     assert "@lem:known-part-of-the-picard-lattice-at-the-test-member" in proof
-    assert "@lem:chamber-condition-is-period-condition" in _statement(
-        page, "cor:chamber-preserved-by-picard-stabilizer")
+    assert "@lem:chamber-condition-is-period-condition" in statement_text("cor:chamber-preserved-by-picard-stabilizer")
 
-    lem = _statement(page, "lem:block-sign-reduces-to-gamma-four")
+    lem = statement_text("lem:block-sign-reduces-to-gamma-four")
     assert "\\delta_{E_8}\\in W(T_\\Co)\\iff k\\in W(T_\\Co)" in lem
     assert "the remaining factor belongs to $W(T_\\Co)$ by @thm:coble-block-sign-in-w" in lem
 
@@ -1028,8 +1010,7 @@ def test_item2_the_known_part_of_the_picard_lattice_at_the_test_member():
     assert abs(L.det()) / 2 ** 2 == 2 ** 11
     divisibility = 2
     assert 2 ** 11 * abs(v2) / divisibility ** 2 == 2 ** 11
-    page = page_text(PAGE)
-    lem = _statement(page, "lem:known-part-of-the-picard-lattice-at-the-test-member")
+    lem = statement_text("lem:known-part-of-the-picard-lattice-at-the-test-member")
     assert "$v\\in T_\\Co$ has $v^2=-4$, is primitive, and has divisibility $2$ in $T_\\Co$" in lem
     assert "of rank $12$, signature $(1,11)$ and $\\abs{\\det M}=2^{11}$" in lem
     assert "a lattice of rank $10$, signature $(2,8)$ and $\\abs{\\det}=2^{11}$" in lem
@@ -1126,17 +1107,16 @@ def test_the_chamber_theorem_is_about_the_group_the_proposition_computes():
     the theorem to name the same chamber-refined centralizer image and the same ambient Heegner
     group.
     """
-    page = page_text(PAGE)
-    prop = _statement(page, "prop:direct-eq-heegner")
+    prop = statement_text("prop:direct-eq-heegner")
     assert "The memberwise chamber-preserving group of @def:labeled-centralizer-image" in prop
     assert "\\Gamma^{\\mathrm{Hdg}}_{\\Co,2} = \\Gamma^{\\mathrm{cong}}_{\\Co,2}\\intersect\\Orth^+(T_\\Co)" in prop
-    thm = _statement(page, "thm:chamber-subscript-image")
+    thm = statement_text("thm:chamber-subscript-image")
     assert "Use the actual chamber of @def:labeled-centralizer-image" in thm
     assert "\\Gamma^{\\mathrm{dir}}_{\\Co,2}(b)=\n\\Gamma^{\\mathrm{Hdg}}_{\\Co,2}\\intersect" in thm
-    definition = _statement(page_text(REPORT), "def:labeled-centralizer-image")
+    definition = statement_text("def:labeled-centralizer-image")
     assert "_{H,\\alpha,\\mcc}" in definition and "\\cap O^+(T_{\\Co})" in definition
-    generators = _statement(_text(OPEN_PROBLEMS), "qst:gamma-co-generators")
-    section = _statement(page, "cor:coble-rel-section")
+    generators = statement_text("qst:gamma-co-generators")
+    section = statement_text("cor:coble-rel-section")
     assert "H_0=\\langle\\tau\\rangle\\times W(E_8)\\subset O(T_\\Co)" in generators
     assert "H_0=\\langle\\tau\\rangle\\times W(E_8)\\subseteq\\Orth(T_\\Co)" in section
 
@@ -1159,10 +1139,10 @@ def test_item2_the_difference_class_leaves_exactly_one_case():
             if det_perp * k * k == det_known / (j * j)]
     assert sols == [(1, 1)], sols
     page = page_text(PAGE)
-    thm = _statement(page, "thm:divisibility-of-the-difference-class")
+    thm = statement_text("thm:divisibility-of-the-difference-class")
     assert ("if $\\rho(\\widehat X_{b_\\star})=12$ then $\\Pic(\\widehat X_{b_\\star})=M$ and"
             " $T_{\\Co,b_\\star}=v^{\\perp T_\\Co}$") in thm
-    proof = proof_text(page, "thm:divisibility-of-the-difference-class")
+    proof = proof_text("thm:divisibility-of-the-difference-class")
     assert "$2^{11}/j^2 = 2^{11}k^2$, and $j=k=1$" in proof
     assert "rmk:divisibility-of-the-difference-class" not in page
 
@@ -1179,7 +1159,7 @@ def test_item2_the_root_exclusion_does_not_decide_the_dichotomy():
     assert "classes admitting one: 6 of 6" in text
     assert "The dichotomy stands open" in text
     page = page_text(PAGE)
-    rmk = _statement(page, "rmk:dichotomy-not-decided-by-the-root-exclusion")
+    rmk = statement_text("rmk:dichotomy-not-decided-by-the-root-exclusion")
     assert "so $C_+-C_-$ is not the anti-invariant difference class" in rmk
     assert "They give $\\rho\\le13$, not $\\rho=12$." in rmk
     assert "What is open is $\\rho=12$ against $\\rho=13$." in rmk
@@ -1199,12 +1179,10 @@ def test_item2_the_indices_are_finite_exactly_at_rank_twelve():
     total, known, perp = 22, 12, 10
     finite = [rho for rho in range(known, 21) if rho == known and total - rho == perp]
     assert finite == [12]
-    page = page_text(PAGE)
-    lem = _statement(page, "lem:known-part-of-the-picard-lattice-at-the-test-member")
+    lem = statement_text("lem:known-part-of-the-picard-lattice-at-the-test-member")
     assert f"of rank ${known}$" in lem and f"a lattice of rank ${perp}$" in lem
-    assert "if $\\rho(\\widehat X_{b_\\star})=12$" in _statement(
-        page, "thm:divisibility-of-the-difference-class")
-    proof = proof_text(page, "thm:divisibility-of-the-difference-class")
+    assert "if $\\rho(\\widehat X_{b_\\star})=12$" in statement_text("thm:divisibility-of-the-difference-class")
+    proof = proof_text("thm:divisibility-of-the-difference-class")
     assert "With $\\rho=12$ both inclusions" in proof and "are of finite index" in proof
 
 
@@ -1233,18 +1211,17 @@ def test_absorbed_ri_unrestricted_form_is_false():
     tilde-O^+(T_Co).  The lattice facts are the arithmetic of the page's proof: the Gram matrix
     of <2> + U(2) + E8(2) has determinant -2048, signature (2,9) and all entries even.
     """
-    page = page_text(PAGE)
-    prop = _statement(page, "prop:kernel-exceeds-short-roots")
+    prop = statement_text("prop:kernel-exceeds-short-roots")
     assert "\\langle 2\\rangle\\oplus U(2)\\oplus E_8(2)" in prop
     assert "s_g\\in\\ker\\rho_{T_\\Co}" in prop
     assert "s_g\\notin\\Orth^+(T_\\Co)" in prop
     assert "\\ker\\rho_{T_\\Co}\\neq W(T_\\Co)" in prop
-    proof = proof_text(page, "prop:kernel-exceeds-short-roots")
+    proof = proof_text("prop:kernel-exceeds-short-roots")
     assert "2T_\\Co" in proof
     assert "\\rho_{T_\\Co}(h) = \\id$ means $h\\equiv\\id\\bmod 2" in proof
     assert "maximal positive definite $2$-plane" in proof
 
-    qst = _statement(page, "qst:gamma-co-reflection-index")
+    qst = statement_text("qst:gamma-co-reflection-index")
     assert ("The unrestricted equality $\\ker\\rho_{T_\\Co}=W$ is false:"
             " @prop:kernel-exceeds-short-roots") in qst
     assert "Put $\\Gamma=\\widetilde\\Orth^+(T_\\Co)$" in qst
@@ -1305,11 +1282,10 @@ def test_absorbed_rel_is_proved_without_the_missing_operation():
     assert "subgroup(generators, *, cardinality_decision=None)" in run2
     assert "predicate_subgroup(predicate, description" in run2
 
-    page = page_text(PAGE)
-    thm = _statement(page, "thm:coble-block-sign-in-w")
+    thm = statement_text("thm:coble-block-sign-in-w")
     assert "(-\\id_{E_8(2)})\\in W(T_\\Co)" in thm
     assert "$W(T_\\Co)$ has finite index in $\\Orth(B)$" in thm
-    proof = proof_text(page, "thm:coble-block-sign-in-w")
+    proof = proof_text("thm:coble-block-sign-in-w")
     for name in ("coble_663-rel-spin-lifts.py", "coble_663-rel-spin-lifts-run.txt"):
         assert name in proof and (REPORTS / name).is_file(), name
     assert "Projecting to $\\SO(B)$ gives $\\delta_{E_8}\\in W(T_\\Co)$." in proof
@@ -1327,14 +1303,13 @@ def test_absorbed_rel_block_diagonal_section_leaves_one_query():
     assert "image = O(q_{E8(2)}): True" in run
     assert "kernel order                       = 2" in run
     assert "= |P|: True" in run
-    page = page_text(PAGE)
-    cor = _statement(page, "cor:coble-rel-section")
+    cor = statement_text("cor:coble-rel-section")
     assert ("$\\rho_{T_\\Co}(H_0)=P$ and $H_0\\cap\\ker\\rho_{T_\\Co}=\\langle\\delta_{E_8}\\rangle"
             "\\subseteq W(T_\\Co)$") in cor
-    proof = proof_text(page, "cor:coble-rel-section")
+    proof = proof_text("cor:coble-rel-section")
     assert "coble_rel_block_diagonal_section-run.txt" in proof
     assert "which lies in $W(T_\\Co)$ by @thm:coble-block-sign-in-w" in proof
-    generators = _statement(_text(OPEN_PROBLEMS), "qst:gamma-co-generators")
+    generators = statement_text("qst:gamma-co-generators")
     assert "Its discriminant image is $P$, of order $2\\cdot348\\,364\\,800$" in generators
 
 
@@ -1346,16 +1321,15 @@ def test_item3_the_chamber_step_is_proved_against_its_counterexample():
     labels need not determine the chamber; and B25's proof cites it instead of the label-only
     proposition.
     """
-    report = page_text(REPORT)
-    lem = _statement(report, "lem:chamber-from-marked-period")
+    lem = statement_text("lem:chamber-from-marked-period")
     assert "whose periods agree as points of $\\bD(T_\\Co)$" in lem
     assert "their chambers" in lem
-    lem_proof = proof_text(report, "lem:chamber-from-marked-period")
+    lem_proof = proof_text("lem:chamber-from-marked-period")
     assert "strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1]" in lem_proof
     assert "2H_b-" in lem_proof
     assert ("The chamber can differ at two periods with the same labels, as in"
             " @thm:chamber-clause-fails.") in lem_proof
-    b25_proof = proof_text(report, "thm:B25")
+    b25_proof = proof_text("thm:B25")
     assert ("The period map from $N_{\\mathrm{lab}}$ is injective by"
             " @lem:chamber-from-marked-period") in b25_proof
     assert "@thm:chamber-pinned-by-labels" not in b25_proof
