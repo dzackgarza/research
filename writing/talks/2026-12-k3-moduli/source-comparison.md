@@ -514,7 +514,7 @@ The recurring fault was unauthorized expansion under `SOURCE001` and replacement
 53. **1180–1197 — unweighted generic divisor replaces weighted definition.** U13 begins with
 
     $$
-    R^{\mathrm{rc}} =
+    R^{\rcop} =
     \sum_{\substack{
         C \in \linearsystem{L} \\
         p_g(C) = 0
