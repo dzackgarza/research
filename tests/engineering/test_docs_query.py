@@ -1,8 +1,4 @@
-"""Structural queries of scripts/docs_query.py, run as `just book` runs them, on a small book.
-
-The fixture is a two-chapter Quarto project. Each test runs one subcommand through
-`uv run --script` and reads its output.
-"""
+"""Check the page reader and the commands behind `just book` on a two-chapter book."""
 
 from __future__ import annotations
 
@@ -11,6 +7,21 @@ import subprocess
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parents[2] / "scripts" / "docs_query.py"
+
+
+def test_page_reader_follows_the_proof_link_across_chapters(tmp_path, monkeypatch):
+    import book_pages
+
+    monkeypatch.setattr(book_pages, "WRITING", tmp_path)
+    (tmp_path / ".book").mkdir()
+    (tmp_path / ".book/_quarto.yml").write_text("book:\n  chapters:\n    - one.md\n    - two.md\n")
+    statement = '::: {.lemma #lem:a}\nFirst.\n:::\n\n::: {.proof proves="lem:b"}\nOther.\n:::\n'
+    (tmp_path / "one.md").write_text(statement)
+    (tmp_path / "two.md").write_text('::: {.proof proves="lem:a"}\nMoved.\n:::\n')
+    (tmp_path / "draft.md").write_text('::: {.proof proves="lem:a"}\nDraft.\n:::\n')
+    assert book_pages.proof_text(statement, "lem:a") == '::: {.proof proves="lem:a"}\nMoved.'
+    assert book_pages.proof_text(statement, "lem:c", required=False) == ""
+
 
 CONFIG = """\
 book:

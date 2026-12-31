@@ -11,9 +11,9 @@ def chapters(page: pathlib.Path) -> list[pathlib.Path]:
     """The files of a page: the page itself, or the files the book lists under its directory, in book order."""
     if page.is_file():
         return [page]
-    prefix = re.escape(page.relative_to(WRITING).as_posix())
+    prefix = "" if page == WRITING else re.escape(page.relative_to(WRITING).as_posix()) + "/"
     listing = (WRITING / ".book/_quarto.yml").read_text(encoding="utf-8")
-    names = re.findall(rf"^ +- (?:part: )?({prefix}/\S+\.md)$", listing, re.M)
+    names = re.findall(rf"^ +- (?:part: )?({prefix}\S+\.md)$", listing, re.M)
     assert names, f"the book lists no chapter under {page}"
     return [WRITING / name for name in names]
 
@@ -24,10 +24,16 @@ def page_text(page: pathlib.Path) -> str:
 
 
 def proof_text(text: str, label: str, *, required: bool = True) -> str:
-    """Read the proofs linked to this ID, including alternatives elsewhere in the text."""
-    header = rf'^:{{3,}}[ \t]+\{{(?=[^\n]*\.proof\b)(?=[^\n]*\sproves="{re.escape(label)}")'
+    """Follow the statement ID into the rest of the book if its proof moved off the page."""
+    header = re.compile(
+        r"^:{3,}[ \t]+\{(?=[^\n]*\.proof(?=[\s}]))"
+        rf'(?=[^\n]*\sproves="{re.escape(label)}")',
+        re.M,
+    )
+    if not header.search(text):
+        text = page_text(WRITING)
     proofs = []
-    for match in re.finditer(header, text, re.M):
+    for match in header.finditer(text):
         end = text.index("\n:::", match.start())
         proofs.append(text[match.start():end])
     if required and not proofs:
