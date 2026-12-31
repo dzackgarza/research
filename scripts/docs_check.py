@@ -69,16 +69,18 @@ if (
         "first. Nothing is wrong with the book."
     )
 
-LINKED_PARTS = (
-    "index.md",
-    "calculus-on-schemes",
-    "category-theory",
-    "coble",
-    "data",
-    "lattice-theory",
-    ".assets",
+CHAPTERS = re.findall(
+    r"^\s+-\s+(?:part:\s+)?([A-Za-z0-9._/-]+\.md)\s*$",
+    (BOOK / "_quarto.yml").read_text(),
+    re.MULTILINE,
 )
-for name in LINKED_PARTS:
+if len(CHAPTERS) < 2:
+    sys.exit("docs-check: read no chapter list out of _quarto.yml")
+
+# Each part directory and each standalone chapter links to its source in writing/.
+# The data and assets directories supply resources outside the chapter list.
+linked_parts = {name.partition("/")[0] for name in CHAPTERS}
+for name in sorted(linked_parts | {"index.md", "data", ".assets"}):
     entry, source = BOOK / name, DOCS / name
     if not entry.is_symlink():
         sys.exit(
@@ -88,13 +90,6 @@ for name in LINKED_PARTS:
     if entry.resolve() != source.resolve():
         sys.exit(f"docs-check: {entry} links to {entry.resolve()}, not to {source}")
 
-CHAPTERS = re.findall(
-    r"^\s+-\s+(?:part:\s+)?([A-Za-z0-9._/-]+\.md)\s*$",
-    (BOOK / "_quarto.yml").read_text(),
-    re.MULTILINE,
-)
-if len(CHAPTERS) < 2:
-    sys.exit("docs-check: read no chapter list out of _quarto.yml")
 for name in CHAPTERS:
     entry = BOOK / name
     if not entry.resolve().is_file():

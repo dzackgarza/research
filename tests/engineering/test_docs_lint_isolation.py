@@ -98,6 +98,31 @@ def run_book(project, env, recipe, *args):
     )
 
 
+def test_docs_lint_checks_the_sources_of_new_parts_and_standalone_chapters(book):
+    project, env = book
+    config = project / "_quarto.yml"
+    part = "symmetric-spaces-and-period-domains"
+    config.write_text(config.read_text().replace(
+        "    - coble/index.md\n",
+        f"    - coble/index.md\n    - part: {part}/index.md\n    - extra.md\n",
+    ))
+    (project.parent / part).mkdir()
+    (project.parent / part / "index.md").write_text("# New part\n")
+    (project.parent / "extra.md").write_text("# Extra chapter\n")
+    (project / "extra.md").symlink_to("../index.md")
+    shutil.copytree(project.parent / part, project / part)
+    wrong = run_book(project, env, "docs-lint")
+    assert wrong.returncode != 0 and "extra.md links to" in wrong.stderr
+    (project / "extra.md").unlink()
+    (project / "extra.md").symlink_to("../extra.md")
+    copied = run_book(project, env, "docs-lint")
+    assert copied.returncode != 0 and f"{part} is a copy" in copied.stderr
+    (project / part).rename(project / "old-copy")
+    (project / part).symlink_to(Path("..") / part)
+    fixed = run_book(project, env, "docs-lint")
+    assert fixed.returncode == 0, fixed.stdout + fixed.stderr
+
+
 def test_docs_lint_reads_the_shared_bibliography_without_rendering(book):
     project, env = book
     before = snapshot(project / "_site")

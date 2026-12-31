@@ -162,17 +162,22 @@ After adding a figure in another form, look at the rendered page.
 
 `/usr/local/bin/coxiter` (in the Sage image at that path) takes the Coxeter graph from *standard input*: passing a file path, `-f path`, or an option such as `--help` all give `Error while reading graph: EMPTY_FILE`, even when the file is present inside the proot. The format is one header line `<vertices> <dimension>` and then one line `<i> <j> <m>` per edge, 1-indexed, `m` the Coxeter weight (`0` for infinity, `1` for a dotted edge); unlisted pairs are orthogonal. Worked inputs and full outputs: `computations/reports/coble_TEn-chambers_K1.coxiter`, `_K2.coxiter`, and the run file beside them.
 
-## A one-page render replaces the whole served site
+## A one-page render replaces the staging output
 
-`quarto render <page> --to html` in a book project first empties `output-dir`, then writes the one page. `just docs-lint <page>` therefore leaves `writing/.book/_site`, which nginx serves as the local site, with that page alone, and its post-render copy step then fails:
+Running `quarto render <page> --to html` in the book project empties the configured
+output directory before writing that page. On 2026-11-10 this left only the Coble
+page, its supporting files and the site index in `writing/.book/_site`. The
+post-render copy then failed because the other chapter directories were absent.
+A link to an anchor on another page can also look unresolved in a single-page render.
 
-```
-cp: cannot create regular file '.../writing/.book/_site/category-theory/': Not a directory
-```
+Use `just docs-lint` for a source check. An optional chapter path limits the
+reported findings. It leaves `_site` untouched. For a visual check,
+`just docs-render-page FILE` renders the chapter in a temporary directory under
+`writing/.book/.tmp` and removes it on exit.
 
-Observed on 2026-11-10 with `just docs-lint coble/lattices-and-moduli/local-systems-of-lattices-and-monodromy.md`: `_site` held only `coble/`, `index.html`, `search.json` and `site_libs/` afterwards. A cross-reference to an anchor on a page that was not rendered in the same run (`@sec-orientation-characters`) is also reported as unresolved, although the source check passes.
-
-`just docs-deploy` rebuilds the full site. To check a page's source, run `python3 scripts/docs_check.py --source` alone; it does not touch `_site`.
+The local web server reads a complete release under `writing/.book/.releases/`.
+After the full build passes, `just docs-deploy` publishes a new release by
+switching the server's symlink. Interrupted renders leave the last release available.
 
 ## The post-render copy dereferences symlinks, so one broken one fails a good render
 

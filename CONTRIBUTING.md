@@ -1282,6 +1282,30 @@ just docs-render-page FILE       # check the book and render one page in isolati
 just docs-check                  # the full build CI runs: render, then fail on any citation, cross-ref, or link defect
 ```
 
+### Whole-book validation
+
+The [source audit](https://github.com/dzackgarza/research/issues/857) and
+[statement and proof review](https://github.com/dzackgarza/research/issues/970)
+record the defects and their scope. To check the current manuscript, run
+`just docs-lint` without a chapter filter. It must exit successfully and
+`.tmp/docs-lint/dependency-findings.json` must be an empty array. The check
+follows the chapter list in `writing/.book/_quarto.yml`, verifies the links
+to the source files, resolves terms and citations, and reports circular
+prerequisites and missing proof links.
+
+Use `just book sources` to read the current chapter paths, term displays and
+source spans by block ID. A proof names its target with `proves="…"`. Several
+proofs can name the same statement, even across chapters. When every result
+has a linked proof, `just book list --unproved --ids` prints nothing. Use
+`just book list --issues --json --id ID` for the discussion of a result.
+
+The published HTML must retain each block ID and each proof's `data-proves`
+target. The dependency report is published at
+[`dependency-findings.json`](https://dzackgarza.github.io/research/dependency-graph/dependency-findings.json).
+Record questions about the arguments on their issues. The separate
+[literature review](https://github.com/dzackgarza/research/issues/929)
+tracks which passages have been checked against sources.
+
 ### The Coble part
 
 `writing/coble` holds the Coble surfaces work, one topic per page. The
