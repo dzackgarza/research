@@ -1,0 +1,5 @@
+PASS: both blow-up charts; strict-square factors; tau*s=-s;
+PASS: deck and Co exchange components; their product preserves them;
+PASS: the split central cover is reduced; Co fixes the double root algebra.
+Root Euler characteristic: chi(O_P1)+chi(O_P1(-1))=1+0=1.
+Divisor classes: [s0]=(2,2)-e, [fbar0]=(4,4)-2e.

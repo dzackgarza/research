@@ -1,0 +1,37 @@
+set shell := ["bash", "-euo", "pipefail", "-c"]
+
+scratch := `git rev-parse --show-toplevel` / ".tmp"
+
+[doc("List widget development and acceptance commands.")]
+[private]
+default:
+    @just --list
+
+[doc("Prepare locked dependencies explicitly, using repository-owned scratch.")]
+[private]
+test-prepare:
+    mkdir -p {{quote(scratch / "tmp")}} {{quote(scratch / "bun")}}
+    TMPDIR={{quote(scratch / "tmp")}} BUN_INSTALL_CACHE_DIR={{quote(scratch / "bun")}} bun install --frozen-lockfile
+
+[doc("Install Chromium explicitly when an existing CHROMIUM_PATH is unavailable.")]
+[private]
+browser-prepare:
+    PLAYWRIGHT_BROWSERS_PATH={{quote(scratch / "browsers")}} bun run --no-install playwright install chromium
+
+[doc("Run one browser test file or exact full native case name against current source, bounded to 60 seconds.")]
+test-file file case="":
+    SPECTRAL_SEQUENCE_SOURCE_TEST=1 TMPDIR={{quote(scratch / "tmp")}} PLAYWRIGHT_BROWSERS_PATH={{quote(scratch / "browsers")}} ai-test-focus --runner playwright --file {{quote(file)}} {{if case == "" { "" } else { "--case " + quote(case) }}}
+
+[doc("Build the distributable assets and check TypeScript.")]
+[private]
+build:
+    bun run --no-install build
+
+[doc("Build and run full browser acceptance against the distributable assets.")]
+[private]
+test: build
+    TMPDIR={{quote(scratch / "tmp")}} PLAYWRIGHT_BROWSERS_PATH={{quote(scratch / "browsers")}} bun run --no-install test:browser
+
+[doc("Run the complete distributable browser acceptance suite.")]
+[private]
+test-ci: test

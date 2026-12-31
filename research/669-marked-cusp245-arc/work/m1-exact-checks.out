@@ -1,0 +1,24 @@
+COMMAND: python3 compatible_marking_check.py (exit 0)
+PASS actual involution I_Co = s_R I_En; H^2=4, R^2=-2, H.R=0
+PASS psi is an isometry W -> U1+E8^2 inside T_dP; beta_10=R=e0-e1
+lambda = 2(e0+e1) + sum c_k(e_{6+k}-e_{14+k}), c=(-4,-5,-7,-10,-8,-6,-4,-2)
+PASS ell = [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+delta = e2-e4; delta,lambda in T_Co; primitive isotropic plane SNF minors gcd=1
+PASS lambda primitive in delta^perp_B/delta (non-delta coefficient gcd=1)
+PASS delta^2=lambda^2=delta.lambda=0; I(delta)=-delta, I(lambda)=-lambda, I(R)=R, I(H)=H
+PASS N integral, rank 2, skew, N^2=0, NR=NH=0, [N,I]=0; N|S_Co=0
+PASS GB det=-1; |A|=2^11; delta class lies in the U(2) block (S1/label 2)
+PASS exp(N) is trivial on every basis class of A=B/2B
+FAIL-P preservation for exp(N/2), explicit odd E8-to-U(2) leaks (basis index,pairing): [(3, 1)]
+Thus exp(N/2) not in R_gent (P requires block preservation), exp(N) in ker rho.
+
+COMMAND: python3 sterk_radical_check.py (exit 0)
+Cusp-2 Sterk roots: alpha_10=delta=e-f; parabolic nodes 2..10 rank 8.
+Radical lambda = [2,2,0,0,-4,-5,-7,-10,-8,-6,-4,-2] in T_En basis.
+PASS lambda^2=eta^2=eta.lambda=delta.lambda=0; lambda,delta orthogonal.
+The three nonzero plane lines have Enriques labels [2, 5, 4] (sorted {2,4,5}); plane maximal minors gcd 1.
+N0 has rank 2, is skew, N0^2=0; N0(zeta)=4eta, N0(fp)=-2lambda, N0(a1)=2eta, all others zero.
+PASS nonzero N0 matrix entries have gcd 2: a smaller integral scalar can only be N0/2.
+PASS N0(T_Co) subset 2T_Co, so exp(N0) acts trivially on T_Co^#/T_Co.
+FAIL-P exp(N0/2): on [a1/2] it adds nonzero [eta/2], moving E8 into U(2).
+ALL STERK RADICAL AND NORMAL-GENERATOR CHECKS PASSED

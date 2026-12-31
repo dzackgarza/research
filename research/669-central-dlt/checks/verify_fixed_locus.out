@@ -1,0 +1,8 @@
+PASS both actual charts: f0=s^2 and pq=u^2-f0=tH on the cover
+PASS Co: (p,q)->(q,p); deck: (p,q)->(-q,-p); product: (-p,-q)
+PASS exceptional root: s=0, p=q=u, and tH|E=u^2 exactly
+FIXED-LOCUS ('preserve ++', -1, 'fixed surface z=0', 't=ab', 'isolated point on D')
+FIXED-LOCUS ('preserve --', -1, 'isolated fixed point', 'none', 'isolated fixed point on D')
+FIXED-LOCUS ('swap', 1, 'fixed surface', 't=a^2', 'whole double curve')
+PASS nonsymplectic semistable signature/adaptedness table
+ALL EXACT FIXED-LOCUS CHECKS PASSED

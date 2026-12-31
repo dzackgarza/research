@@ -1,0 +1,60 @@
+PASS psi preserves all pairings on old U2+E8^2
+PASS transported alpha_10 is the actual fixed Heegner root
+PASS transported displayed radical is the lambda used below
+PASS ell=(0,1,0^7,0,0^7,1,0)
+== corrected vectors and actual geometric labels ==
+PASS Theta and I_Co agree with w_(e0-e1) I_En
+PASS actual reflected del-Pezzo operator is J_dP
+PASS alpha^2=-2 and alpha is the degree-two Heegner root
+PASS I_Co(alpha)=alpha and J_dP(alpha)=alpha
+PASS I_Co(H)=H and J_dP(H)=H
+PASS H^2=4 and H.alpha=0
+PASS u^2=lambda^2=u.lambda=0
+PASS delta=u=lambda orthogonality
+PASS u,lambda are anti-invariant under BOTH actual involutions
+PASS T_Co basis is orthogonal to alpha and H
+u = [0, 0, 1, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+lambda = [2, 2, 0, 0, 0, 0, -4, -5, -7, -10, -8, -6, -4, -2, 4, 5, 7, 10, 8, 6, 4, 2]
+
+== full K3 Type-II operator ==
+PASS N is not zero
+PASS N^2=0
+PASS N is skew: N^T G+G N=0
+PASS [N,I_Co]=0
+PASS [N,J_dP]=0
+PASS N(alpha)=0
+PASS N(H)=0 (flat actual polarization)
+PASS N(lambda)=N(u)=0
+PASS cusp plane is saturated: gcd of 2x2 minors is 1
+PASS radical is primitive in u^perp/u
+PASS exp(N) preserves G
+
+== explicit Hodge Type-II nilpotent orbit ==
+PASS N(Omega) = -4 i u - 2 lambda
+PASS Omega^2=0
+PASS Omega.v=v^2=0
+PASS Omega.bar(Omega)=4
+PASS v.bar(Omega)=-16i
+PASS nilpotent orbit positivity formula = 4+32 Im(z)
+
+== restricted discriminant and normal-generator checks ==
+PASS N has even entries on the unscaled B basis
+PASS N/2 is integral on B
+PASS exp(N) is trivial on A_T=B/2B: N(B) subset 2B
+N on B =
+  [0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0]
+  [4, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 14, 0, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 16, 0, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0]
+  [0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+exp(N/2)(f'/2)-f'/2 = -lambda/2; modulo B its E8(2)-part is (D2+D3)/2, up to sign and integral vectors.
+The correction has nonzero E8(2)-block component, mixed into a U(2) dual class.
+So exp(N/2) moves the U(2) dual class out of the U(2) block and is NOT in P; exp(N) is in ker(rho).
+PASS the direct mixed-block correction is nonzero
+All exact checks passed.

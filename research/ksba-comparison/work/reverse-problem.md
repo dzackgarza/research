@@ -1,0 +1,13 @@
+# Original common-cusp converse and the explicit fixed-data variant
+
+Use the actual classical Coble cover and stable-extension data of **def:coble-additional-root-marking**, and the geometrically realized subcategory required by **conj:no_moduli_loss**, in [ksba.md](../../../writing/coble/stable-limits/ksba.md).
+
+**Original research#760 converse.** For two such degenerations at the same marked cusp, if their geometric additional roots are transported by the specified cusp stabilizer in $\Gamma_{\mathrm{Co},2}$, does this transport induce an isomorphism of the actual stable pairs? The original statement does not fix the monodromy cone or ray, polarized integral affine model, limiting mixed Hodge structure and extension data, or component/conductor gluing. It is the reverse direction of the broader original equivalence, not a conclusion about isomorphism of the whole degeneration families.
+
+**Separate original research#759 assertion.** The stable pair should distinguish inequivalent additional roots for degenerations that "differ only in their marked root". The geometric construction must specify that comparison condition. Its presence in #759 does not add hypotheses to #760.
+
+**Explicit constrained variant.** Ask the converse after fixing the monodromy cone or ray, polarized integral affine model, limiting mixed Hodge structure and extension data, and component/conductor gluing. This variant is not the whole original problem. Neither its equivalence with #759's "differ only" condition nor its equivalence with the broader #760 converse is established.
+
+**prop:coble-type-ii-root-does-not-determine-pair** proves that the contracted root $\delta$ alone cannot classify all Type II stable limits, because their elliptic $j$-invariant varies. It does not supply a geometric additional $T_{\mathrm{Co}}$-root. Variation of $j$ is allowed in the original #760 converse; the missing additional root is what keeps that result separate.
+
+The two arithmetic Type II candidates in **ex:coble-cusp-five-type-ii-rays** have different monodromy rays. Their common orthogonality to $r_{12}$ does not identify a geometric additional root, and their Coble Heegner intersections with the asserted component-type loci remain to be analyzed. A construction supplying the same geometric additional-root orbit and nonisomorphic stable limits would refute the broader #760 converse even with different rays; it would not refute the explicit fixed-data variant. See **qst:cusp-five-stable-pairs** and [reverse-proof.md](reverse-proof.md). No persistent extra $r_{12}$-Heegner condition on smooth Coble covers is assumed.

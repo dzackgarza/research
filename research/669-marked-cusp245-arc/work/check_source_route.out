@@ -1,0 +1,9 @@
+N = [[0, 0, 0, 2], [0, 0, 0, 0], [0, -2, 0, 0], [0, 0, 0, 0]] ; N^2 = 0
+exp(N) = [[1, 0, 0, 2], [0, 1, 0, 0], [0, -2, 1, 0], [0, 0, 0, 1]] ; exp(N)^T (2G) exp(N) = 2G
+exp(N)(e1/2)-e1/2 = [0, 0, 0, 0] , integral
+exp(N)(f1/2)-f1/2 = [0, 0, -1, 0] , integral
+exp(N)(e2/2)-e2/2 = [0, 0, 0, 0] , integral
+exp(N)(f2/2)-f2/2 = [1, 0, 0, 0] , integral
+C={y=x}: q|C = t (order one); (y-x^2)|C = -t**2 + t
+C_bad={y=x^2}: q|C_bad = t**2 (order two); C_bad is contained in W
+all small exact checks passed

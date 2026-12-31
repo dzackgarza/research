@@ -1,0 +1,5 @@
+A1: the only common zero of ac-b^2 and its three derivatives is (0,0,0).
+The substitutions a=x^2, b=xy, c=y^2 satisfy ac-b^2 identically.
+Conductor: locally (a,b) is parametrized by c and div(a)=2D; D is not Cartier because (a,b) is not principal at the vertex.
+Riemann-Hurwitz for the elliptic involution: g(D)=0 with four simple branch points.
+Lemma 6.5(3) at n=4: 2n+2=10 (index-two and index-one cover types read separately in the source proof).

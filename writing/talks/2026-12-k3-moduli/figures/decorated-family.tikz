@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\node[inner sep=0pt] {$\displaystyle
+\begin{aligned}
+F_{\mathcal C,S}:
+\operatorname{An}_{\CC}^{\mathrm{op}}
+&\longrightarrow\operatorname{Grpd}_\infty,\\
+T&\longmapsto
+\left\{
+\left(
+\begin{matrix}X\\\downarrow f\\T\end{matrix}
+\in F_{\mathcal C}(T),
+\quad
+\begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=large]
+\underline S_T\arrow[r,hook]\arrow[d,"\wr"']
+\&\underline L_T\arrow[d,"\wr"]\\
+\operatorname{Pic}_{X/T}
+ \arrow[r,hook,"c_1"']
+\&R^nf_*\underline\ZZ_X
+\end{tikzcd}
+\right)
+\right\}^{\simeq}.
+\end{aligned}
+$};
+\end{tikzpicture}

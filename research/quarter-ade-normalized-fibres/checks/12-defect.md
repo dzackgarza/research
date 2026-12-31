@@ -1,0 +1,5 @@
+# Defect requiring repair
+
+The accepted quarter–ADE proof invoked ample Serre vanishing for a Veronese that also included the increased-coefficient class. On the special fibre that class is the pullback of the contracted ample class and has degree zero on the retained $(-4)$-curve, so it is not ample. The same unsupported sentence was used in both orientations.
+
+The repair must instead use fibrewise rational contractions and Serre vanishing after pushforward to ample targets. It must prove the higher-direct-image vanishing at the quarter germ by the exact exceptional-thickening sequence and theorem on formal functions, construct the high-weight relative Proj before identifying the stable reductions, and correct the integral-class and trait-flat cover formulations. After the two finite-fibre conclusions, it must prove the common open-isomorphism consequence using normality, rather than disclaiming it. The scoped goal, all Type II/III and global limitations, and full #650 acceptance remain unchanged.

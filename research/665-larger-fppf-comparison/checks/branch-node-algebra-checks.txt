@@ -1,0 +1,7 @@
+common-zero identity q-(a+b*v+v*(b+c*v)) = 0
+common-zero matrix determinant = a*c - b**2 = -(b^2-a*c): True
+blowup expansion correct: True ; F_x = v**4*x**6 + v**4*x**2 + v**2 + x**2 + 1
+involution defect = -2*t*x*y
+v -> -v permutes the two roots: True
+v -> 1/v permutes the two roots: True
+w^2-u + u*(1-u*v^2) = 0

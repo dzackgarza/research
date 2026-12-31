@@ -20,44 +20,108 @@ book:
       chapters:
         - category-theory/foundations/Higher-Categories-and-Universes.md
         - category-theory/foundations/Categorical-Foundations.md
-        - category-theory/foundations/Truncation-and-Classifiers.md
         - category-theory/constructions/Limits-and-Colimits.md
-        - category-theory/constructions/Loops-and-Suspension.md
+        - category-theory/foundations/Mathematical-Framework.md
+        - category-theory/foundations/Elements-and-Containment.md
+        - category-theory/foundations/Truncation-and-Classifiers.md
         - category-theory/foundations/Identification.md
         - category-theory/foundations/Equality.md
     - part: Algebraic structure
       chapters:
-        - category-theory/foundations/Mathematical-Framework.md
         - category-theory/monoidal-stable/Monoidal-Categories.md
         - category-theory/forms-quadratic/Modules-and-Forms.md
-        - category-theory/constructions/Generators-and-Presentations.md
+        - category-theory/constructions/Loops-and-Suspension.md
+        - category-theory/foundations/Generic-Elements.md
         - category-theory/constructions/Joins-Meets-and-Closure.md
         - category-theory/foundations/Distinguished-Functors.md
-        - category-theory/foundations/Elements-and-Containment.md
-        - category-theory/foundations/Generic-Elements.md
-    - part: Forms and Witt theory
+        - category-theory/constructions/Generators-and-Presentations.md
+    - part: Forms, pairings and complexes
       chapters:
-        - category-theory/forms-quadratic/Bilinear-and-Quadratic-Forms.md
         - category-theory/forms-quadratic/Pairings-and-Perfect-Duality.md
+        - category-theory/forms-quadratic/Bilinear-and-Quadratic-Forms.md
         - category-theory/forms-quadratic/Torsion-Pairings-and-Linking-Forms.md
         - category-theory/forms-quadratic/Quadratic-Maps-and-Divided-Powers.md
         - category-theory/forms-quadratic/Bilinear-Forms-on-Algebra-Modules.md
+        - category-theory/algebraic-structures/Chain-Complexes.md
+    - part: lattice-theory/index.md
+      chapters:
+        - lattice-theory/Lattices-and-Discriminant-Forms.md
+        - lattice-theory/basic-invariants.md
+        - lattice-theory/local/two-adic-lattices.md
+        - lattice-theory/arithmetic/levels-and-characters.md
+        - lattice-theory/Isometries-and-Arithmetic-Invariants.md
+        - lattice-theory/reflections.md
+    - part: Witt classes and stable categories
+      chapters:
         - category-theory/forms-quadratic/Hyperbolic-Forms-and-Witt-Classes.md
         - category-theory/monoidal-stable/Stable-Categories-of-Modules-with-Duality.md
         - category-theory/forms-quadratic/Morphisms-of-Form-Modules.md
-        - category-theory/algebraic-structures/Chain-Complexes.md
     - part: Reference
       chapters:
         - category-theory/references/Mathematical-Sources.md
-    - calculus-on-schemes.md
-    - symmetric-spaces-and-period-domains.md
+    - preliminary-notions.md
+    - part: calculus-on-schemes/index.md
+      chapters:
+        - calculus-on-schemes/differentials-and-connections.md
+        - calculus-on-schemes/metrics.md
+        - calculus-on-schemes/complex-schemes.md
+        - calculus-on-schemes/holomorphic-modules.md
+        - calculus-on-schemes/hermitian-schemes.md
+        - calculus-on-schemes/kahler-schemes.md
+        - calculus-on-schemes/manifolds.md
+    - part: symmetric-spaces-and-period-domains/index.md
+      chapters:
+        - symmetric-spaces-and-period-domains/classical-groups-and-symmetric-spaces.md
+        - symmetric-spaces-and-period-domains/hermitian-symmetric-domains.md
+        - symmetric-spaces-and-period-domains/hodge-structures-and-orthogonal-period-domains.md
+        - symmetric-spaces-and-period-domains/arithmetic-quotients-and-boundary-components.md
     - modular-forms-and-hecke-operators.md
+    - part: Arithmetic of lattices
+      chapters:
+        - lattice-theory/arithmetic/spinor-norm.md
+        - lattice-theory/discriminant-forms-and-genus.md
+        - lattice-theory/embeddings-and-overlattices.md
+        - lattice-theory/comparison-hypotheses.md
+        - lattice-theory/arithmetic/eichler-transvections.md
+        - lattice-theory/arithmetic/clifford-lifting-and-spinor-obstructions.md
+        - lattice-theory/automorphism-lifting-through-a-gluing.md
+        - lattice-theory/arithmetic/miranda-morrison.md
+        - lattice-theory/embeddings/orthogonal-complements.md
+        - lattice-theory/invariant-and-coinvariant-lattices.md
+    - part: Roots and reflection groups
+      chapters:
+        - coble/compactifications/reflection-groups-and-vinberg.md
+        - lattice-theory/root-systems.md
+        - coble/compactifications/coxeter-systems-and-classification.md
+        - lattice-theory/Coxeter-Systems-and-Lattices.md
+        - coble/compactifications/hyperbolic-coxeter-polytopes.md
+    - part: Classification and embeddings
+      chapters:
+        - lattice-theory/examples/standard-lattices.md
+        - lattice-theory/classification/unimodular-lattices.md
+        - lattice-theory/classification/two-elementary-discriminant-forms.md
+        - lattice-theory/classification/two-elementary-lattices.md
+        - lattice-theory/unimodular-splittings-and-isotropic-orbits.md
+        - lattice-theory/definite/minima-and-regularity.md
+        - lattice-theory/hyperbolic/effective-integral-embedding-bounds.md
+        - lattice-theory/arithmetic/primitive-vector-stabilizer-generators.md
+        - lattice-theory/hyperbolic/integral-hyperbolic-index.md
+        - lattice-theory/hyperbolic/constructive-real-rational-splitting.md
+        - lattice-theory/hyperbolic/norm-fibres-and-embedding-loci.md
+        - lattice-theory/examples/k3-enriques-lattices.md
+        - lattice-theory/arithmetic/integral-lattice-algorithms.md
+        - lattice-theory/arithmetic/integral-trace-lattices.md
+        - lattice-theory/arithmetic/indefinite-binary-class-numbers.md
+        - lattice-theory/arithmetic/kneser-neighbors-and-orthogonal-modular-forms.md
+        - lattice-theory/arithmetic/finite-automorphism-groups-and-polynomial-certificates.md
     - part: coble/index.md
       chapters:
         - coble/annotated-bibliography.md
         - coble/introduction/000-introduction.md
+        - coble/open-problems/open-problems.md
         - coble/surfaces-and-moduli/surface-types.md
         - coble/surfaces-and-moduli/k3-covers-and-involutions.md
+        - coble/compactifications/dynkin-foldings.md
         - coble/surfaces-and-moduli/k3-automorphisms.md
         - coble/surfaces-and-moduli/polarizations-and-loci.md
         - coble/coble-surfaces/coble-surface-basics.md
@@ -65,46 +129,18 @@ book:
         - coble/coble-moduli/coble-surface-structure-and-classification.md
         - coble/coble-moduli/coble-surfaces-with-finite-automorphism-group.md
         - coble/coble-surfaces/rational-sextic-calculations.md
-    - part: lattice-theory/index.md
-      chapters:
-        - lattice-theory/Lattices-and-Discriminant-Forms.md
-        - lattice-theory/basic-invariants.md
-        - lattice-theory/local/two-adic-lattices.md
-        - lattice-theory/arithmetic/levels-and-characters.md
-        - lattice-theory/embeddings-and-overlattices.md
-        - lattice-theory/embeddings/orthogonal-complements.md
-        - lattice-theory/Isometries-and-Arithmetic-Invariants.md
-        - lattice-theory/reflections.md
-        - lattice-theory/arithmetic/spinor-norm.md
-        - lattice-theory/arithmetic/eichler-transvections.md
-        - lattice-theory/arithmetic/clifford-lifting-and-spinor-obstructions.md
-        - lattice-theory/automorphism-lifting-through-a-gluing.md
-        - lattice-theory/arithmetic/primitive-vector-stabilizer-generators.md
-        - lattice-theory/root-systems.md
-        - lattice-theory/discriminant-forms-and-genus.md
-        - lattice-theory/examples/standard-lattices.md
-        - lattice-theory/classification/unimodular-lattices.md
-        - lattice-theory/classification/two-elementary-discriminant-forms.md
-        - lattice-theory/arithmetic/miranda-morrison.md
-        - lattice-theory/classification/two-elementary-lattices.md
-        - lattice-theory/definite/minima-and-regularity.md
-        - lattice-theory/hyperbolic/constructive-real-rational-splitting.md
-        - lattice-theory/hyperbolic/integral-hyperbolic-index.md
-        - lattice-theory/hyperbolic/effective-integral-embedding-bounds.md
-        - lattice-theory/hyperbolic/norm-fibres-and-embedding-loci.md
-        - lattice-theory/Coxeter-Systems-and-Lattices.md
-        - lattice-theory/invariant-and-coinvariant-lattices.md
-        - lattice-theory/examples/k3-enriques-lattices.md
-        - lattice-theory/arithmetic/integral-lattice-algorithms.md
-        - lattice-theory/arithmetic/integral-trace-lattices.md
-        - lattice-theory/arithmetic/indefinite-binary-class-numbers.md
-        - lattice-theory/arithmetic/kneser-neighbors-and-orthogonal-modular-forms.md
-        - lattice-theory/arithmetic/finite-automorphism-groups-and-polynomial-certificates.md
     - part: The Coble lattice
       chapters:
         - coble/lattices-and-moduli/special-lattices.md
         - coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md
-        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-heegner-line.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-sign-involution.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-one-node-direct-projective-construction.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/comparison-of-the-arithmetic-groups.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/generators-of-the-level-two-kernel.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/cusps-and-flag-incidence-of-the-stable-quotient.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-reflective-set-of-the-stable-group.md
         - coble/lattices-and-moduli/integral-line-and-plane-lifting.md
         - coble/lattices-and-moduli/coble-lattice-table.md
         - coble/lattices-and-moduli/nodal-enriques-lattices.md
@@ -113,17 +149,24 @@ book:
         - coble/lattices-and-moduli/local-systems-of-lattices-and-monodromy.md
         - coble/lattices-and-moduli/k3-periods-and-monodromy.md
         - coble/lattices-and-moduli/coble-moduli-basics.md
-        - coble/lattices-and-moduli/moduli-construction.md
-        - coble/lattices-and-moduli/lattices.md
+        - coble/lattices-and-moduli/moduli-construction/constructions-of-the-moduli-space.md
+        - coble/lattices-and-moduli/moduli-construction/the-two-coble-families.md
+        - coble/lattices-and-moduli/moduli-construction/the-moduli-functor.md
+        - coble/lattices-and-moduli/moduli-construction/the-classical-substack.md
+        - coble/lattices-and-moduli/moduli-construction/the-family-of-unpolarized-coble-surfaces.md
+        - coble/lattices-and-moduli/moduli-construction/the-family-of-degree-two-polarized-coble-surfaces.md
+        - coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.md
+        - coble/lattices-and-moduli/lattices/period-domain-embeddings.md
+        - coble/lattices-and-moduli/lattices/local-systems-on-quotient-stacks.md
+        - coble/lattices-and-moduli/lattices/monodromy-groups.md
+        - coble/lattices-and-moduli/lattices/restricted-stabilizers-and-normalization.md
+        - coble/lattices-and-moduli/lattices/cusps-of-the-degree-two-enriques-quotient.md
         - coble/lattices-and-moduli/marked-coble-covers-and-the-period-map.md
-    - part: Reflection groups and compactifications
+    - part: Reflective lattices and compactifications
       chapters:
-        - coble/compactifications/reflection-groups-and-vinberg.md
-        - coble/compactifications/coxeter-systems-and-classification.md
-        - coble/compactifications/dynkin-foldings.md
-        - coble/compactifications/hyperbolic-coxeter-polytopes.md
         - coble/compactifications/reflective-two-elementary-lattices.md
         - coble/compactifications/toroidal-and-semitoroidal.md
+        - coble/compactifications/recognizable-divisors.md
         - coble/compactifications/scattone-cusp-method.md
         - coble/compactifications/reflection-data-and-replacements.md
     - part: Degenerations
@@ -171,12 +214,24 @@ book:
         - coble/computations/coble-lattice-isotropic-candidates.md
     - part: Open problems and research programs
       chapters:
-        - coble/open-problems/open-problems.md
         - coble/coble-moduli/coble-families-research-program.md
         - coble/coble-moduli/cusp-correspondence-morphism-chain.md
         - coble/adjacent-programs/nodal-enriques-moduli-program.md
         - coble/adjacent-programs/halphen-index-2-moduli-program.md
         - coble/heegner-report/coble-heegner-research-report.md
+        - coble/heegner-report/coble-heegner-research-report/terminology-notation-and-standard-background.md
+        - coble/heegner-report/coble-heegner-research-report/the-aegs-framework.md
+        - coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md
+        - coble/heegner-report/coble-heegner-research-report/coble-lattice-conventions.md
+        - coble/heegner-report/coble-heegner-research-report/the-resolved-surface-and-the-stable-divisor.md
+        - coble/heegner-report/coble-heegner-research-report/direct-moduli-functors-arithmetic-groups-and-period-spaces.md
+        - coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.md
+        - coble/heegner-report/coble-heegner-research-report/reflection-theory-and-coxeter-data.md
+        - coble/heegner-report/coble-heegner-research-report/integral-affine-structures-dlt-quotients-and-stable-models.md
+        - coble/heegner-report/coble-heegner-research-report/fans-semifans-and-semitoroidal-compactifications.md
+        - coble/heegner-report/coble-heegner-research-report/the-ksba-moduli-space-and-the-two-target-theorems.md
+        - coble/heegner-report/coble-heegner-research-report/proof-strategies-and-research-programs.md
+        - coble/heegner-report/coble-heegner-research-report/restriction-of-a-generalized-coxeter-semifan.md
     - part: Reference
       chapters:
         - coble/appendix-reference/adjunction-and-ramification-formulae.md
@@ -188,6 +243,7 @@ book:
     - index-of-results.md
     - index-of-definitions.md
     - dependency-graph.md
+live-library-snapshot: .assets/references.bib
 bibliography:
   - .assets/references.bib
   - .assets/refs-web.bib
@@ -230,80 +286,33 @@ custom-numbered-blocks:
       appearance: thmlike
   classes:
     theorem:
-      group: blocks
-      label: Theorem
       listin:
         - results
     lemma:
-      group: blocks
-      label: Lemma
       listin:
         - results
     corollary:
-      group: blocks
-      label: Corollary
       listin:
         - results
     proposition:
-      group: blocks
-      label: Proposition
       listin:
         - results
     conjecture:
-      group: blocks
-      label: Conjecture
       listin:
         - results
         - outstanding-work
     definition:
-      group: blocks
-      label: Definition
       listin:
         - definitions
-    example:
-      group: blocks
-      label: Example
     construction:
-      group: blocks
-      label: Construction
       listin:
         - definitions
     notation:
-      group: blocks
-      label: Notation
       listin:
         - definitions
     convention:
-      group: blocks
-      label: Convention
       listin:
         - definitions
-    exercise:
-      group: blocks
-      label: Exercise
-    problem:
-      group: blocks
-      label: Problem
     question:
-      group: blocks
-      label: Question
       listin:
         - outstanding-work
-    remark:
-      group: blocks
-      label: Remark
-    warning:
-      group: blocks
-      label: Warning
-    observation:
-      group: blocks
-      label: Observation
-    note:
-      group: blocks
-      label: Note
-    claim:
-      group: blocks
-      label: Claim
-    assumption:
-      group: blocks
-      label: Assumption

@@ -1,0 +1,28 @@
+research(#650): prove finiteness on the quarter-ADE locus
+
+Extend the normalized resolved/contracted finite-fibre conclusion from the
+explicit specimen to every geometrically integral normal endpoint with exactly
+one 1/4(1,1) singularity and otherwise only Du Val singularities. Both forward
+and reverse projections have finite normalized graph fibres on this stratum.
+Type II/III, other singular configurations, unibranching and global A7 remain
+outside the claim.
+
+Use Artin's simultaneous RDP resolution and the accepted Wahl extraction to
+construct actual normalized stable families. Then specialize the generic
+integral degree-two polarization and transfer it only numerically to the
+ordinary minimal resolution by the projection formula on Q-Cartier classes;
+no sheaf descent and no minimality from Artin are assumed. Independent crepant
+canonical computation supplies K=-C/2. For D=2H_0-C/2, explicit ADE/null cases,
+adjunction and Hodge-index projection prove big-nefness and then descent to an
+ample class. The iterated corrections remove the false D-positive-on-ADE claim
+and the wrong-direction transfer. Forward and reverse stable specializations
+are identified separately, including markings and log canonical rings, using
+the common log resolution and high-Veronese base change.
+
+Independent numerical and family reviews are recorded in the proof ledger,
+with all named repairs incorporated. The exact intersection script exits 0
+with ALL CHECKS PASSED. docs_check --source returns 1 only on its pre-existing
+inline-URL finding on the canonical page; no new declaration or citation is
+missing. No general render, engineering suite, Lean build or CI has been run.
+
+policy c2291c7ab917bf86978a564337f00d5f

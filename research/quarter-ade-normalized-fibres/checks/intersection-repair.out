@@ -1,0 +1,21 @@
+PASS H0^2: 2 (want 2)
+PASS H0.C: 0 (want 0)
+PASS H0.E: 0 (want 0)
+PASS C^2: -4 (want -4)
+PASS C.E: 0 (want 0)
+PASS E^2: -2 (want -2)
+PASS D = 2H0-C/2 -> D^2: 7 (want 7)
+PASS D.C: 2 (want 2)
+PASS D.H0: 4 (want 4)
+PASS D.E  (ADE curve): 0 (want 0)
+PASS adjunction on E: E^2+K.E: -2 (want -2)
+PASS adjunction on C: C^2+K.C: -2 (want -2)
+N=C: H0.N=0 C.N=-4 C.N/2=-2 D.N=2
+N=E_ADE: H0.N=0 C.N=0 C.N/2=0 D.N=0
+PASS curves with H0.N>=0, N^2>=0, D.N<=0: 0 (want 0)
+PASS (D.N)^2 >= D^2 N^2 for (N^2,D.N)=(1,-3): True (want True)
+PASS N'^2 = N^2 - (D.N)^2/D^2: -2/7 (want -2/7)
+PASS N'^2 <= 0 (so Hodge index is satisfied): True (want True)
+PASS no p>=1,q>=0 with D.N<=0 and Hodge bound N^2>=0: None (want None)
+
+ALL CHECKS PASSED

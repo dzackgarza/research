@@ -22,6 +22,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 try:
     import pytest
 except ImportError:                         # pragma: no cover
@@ -45,7 +47,7 @@ def _red(fn):
 
 
 def test_the_two_ingredients_are_on_the_pages():
-    lattices = (ROOT / "writing/coble/lattices-and-moduli/lattices.md").read_text(encoding="utf-8")
+    lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
     assert "its image is the Heegner divisor $\\mch_{-2}/\\Gamma$" in lattices
     cusp = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(
         encoding="utf-8")

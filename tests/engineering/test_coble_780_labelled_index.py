@@ -16,8 +16,10 @@ from __future__ import annotations
 import pathlib
 import re
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
 
 def test_ten_factorial():
@@ -38,12 +40,11 @@ def _proof_after(text: str, label: str) -> str:
 
 
 def test_the_cover_index_is_a_lemma():
-    text = LATTICES.read_text(encoding="utf-8")
+    text = page_text(LATTICES)
     assert "#lem:gamma-co-labelled-index" in text
     body = _block(text, "lem:gamma-co-labelled-index")
     assert "\\Gamma_\\Co(\\bar B)" in body and "\\Gamma_\\Co(B)" in body
     assert "10!" in body
-    # the two inputs: the principal S_10-bundle and the monodromy action on the labels
     proof = _proof_after(text, "lem:gamma-co-labelled-index")
     assert "@lem:d2-labelling-cover" in proof
     assert "@lem:d2-local-system(5)" in proof
@@ -53,7 +54,7 @@ def test_the_cover_index_is_a_lemma():
 def test_the_labeled_identification_is_the_inclusion_and_the_open_equality():
     """The equality was claimed twice and withdrawn twice.  The theorem now states the
     inclusion, the exact statement a proof must supply, and the three failed routes."""
-    text = LATTICES.read_text(encoding="utf-8")
+    text = page_text(LATTICES)
     body = _block(text, "thm:gamma-co-is-stable")
     assert "is a subgroup of $\\widetilde\\Orth^+(T_\\Co)$" in body
     assert "explicit" in body and "surjective" in body.replace("onto", "surjective")
@@ -63,7 +64,7 @@ def test_the_labeled_identification_is_the_inclusion_and_the_open_equality():
 
 def test_the_withdrawn_enriques_route_cannot_return():
     """Guard: the Enriques-stabilizer lemma was withdrawn; it must not reappear."""
-    text = LATTICES.read_text(encoding="utf-8")
+    text = page_text(LATTICES)
     assert "lem:d2-monodromy-is-enriques-stabilizer" not in text
     routes = _block(text, "rmk:d2-routes-for-the-equality")
     assert "withdrawn" in routes
@@ -77,20 +78,18 @@ def test_the_refuted_orbifold_identification_cannot_come_back():
     Q-local system does not descend.  This guard bites on an injected bad line, which
     is checked here rather than asserted.
     """
-    text = LATTICES.read_text(encoding="utf-8")
+    text = page_text(LATTICES)
     for bad in ("is the same orbifold as",
                 "which is the same orbifold"):
         assert bad not in text, bad
-    # the guard bites: an injected line is caught
     injected = text + "\nThis is the same orbifold as the other one.\n"
     assert any(b in injected for b in ("is the same orbifold as",)), "guard does not bite"
 
 
 def test_the_sextic_theorem_uses_the_cover_index_not_the_labelled_theorem():
-    text = LATTICES.read_text(encoding="utf-8")
+    text = page_text(LATTICES)
     body = _block(text, "thm:gamma-co-sextic-group")
     assert "@lem:gamma-co-labelled-index" in body
-    # the index clause may not rest on the theorem it is used to prove
     clause = body[body.index("on the family of @def:coble-family-unpolarized"):]
     assert "@thm:gamma-co-is-stable" not in clause
 

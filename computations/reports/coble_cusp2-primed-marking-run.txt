@@ -1,0 +1,31 @@
+data: AEGS25 Figure 5, cusp (18,0,0)_1; relation (3.3) is the kernel; rank 18
+
+1. the primed Type III point
+   ell_2 = ell_3 = ell_17 = ell_18 = 1: lambda^2 = 8, G = [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19]
+
+2. the path, its middle vertex, and the neighbours of alpha_10
+   path order [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19]
+   alpha_10 is the 8th of 15; its only G-neighbours are alpha_9, alpha_11, with
+   (alpha_10,alpha_9) = (alpha_10,alpha_11) = 1 and (alpha_10,alpha_i) = 0 otherwise in G
+
+3. the folding J
+   J: alpha_k -> alpha_(20-k) fixes alpha_10 and swaps the two halves of the path
+
+4. charge bookkeeping (AE22 Table 'Types of ADE surfaces')
+   Example 4.15: 2 + 2 + 10 + 10 = 24, with the two D_8 components of charge 8 + 2 = 10
+   primed point: the A'_15 component has charge 15 + 3 = 18 (table); the corner split is
+   not an independent input, and no step of the marking uses either count
+
+5. the charged ends: total monodromy at the I(2,2,6) singularity
+   AET23 Definition 2.13: I(n1 v1,...,nk vk) is the collision of n1+...+nk I1's with
+   monodromy directions along the vi, and M = M(v1)^n1 ... M(vk)^nk; Table 2 lists D_n
+   as I(2,2,n-2), so the charge-10 D_8 component is I(2,2,6).
+   M_u = [[1, 1], [0, 1]], M_v = [[1, 0], [-1, 1]], M_w = [[0, 1], [-1, 2]]
+   M_u^2 M_v^2 M_w^6 = [[3, -4], [4, -5]], det(M - id) = 4, no nonzero invariant vector
+   so no constant field along the edge meets Con. 2.39's boundary condition at these ends
+
+conclusion: the combinatorial identification is exact, and at the charged ends the sources
+give only the class-level statement alpha_10^2 = -2, [omega].alpha_10 = ell_10 -> 0; the
+generic visible-surface construction does not apply there (section 5).  The curve-level
+dictionary of AE22 is the remaining bridge from the class to the curve, and the pointwise
+fixation by iota_Co is not asserted here.

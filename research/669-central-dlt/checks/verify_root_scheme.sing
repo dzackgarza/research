@@ -1,0 +1,72 @@
+LIB "elim.lib";
+LIB "primdec.lib";
+LIB "general.lib";
+
+// P3 has coordinates (x:y:z:w), base parameter t.
+ring R=0,(u,v,t,x,y,z,w),dp;
+ideal J=x-u*v2+u3,y-v3+u2*v,z-u3,w-t*u2*v;
+ideal I=eliminate(J,u*v);
+print("PROJECTIVE ROOT IDEAL"); print(I);
+
+// Independent realizations of the eliminated ideal.
+ideal G=t*y*z-x*w,
+       x3+x2z-y2z,
+       t*x*(x+z)-y*w,
+       t2*z*(x+z)-w2;
+print("IDEAL DIFFERENCE I/G"); print(reduce(I,std(G)));
+print("IDEAL DIFFERENCE G/I"); print(reduce(G,std(I)));
+
+// t-torsion-free is equivalent to I:t=I, hence flatness over A^1_t.
+ideal It=quotient(I,t);
+print("TORSION TEST reduce(I:t,I)"); print(reduce(It,std(I)));
+
+// Fixed quartic multipliers: X_t contains the root ideal by construction.
+poly F=x3+x2z-y2z;
+poly L=2*x+3*z-w;
+poly U=2*x2+2*x*z+2*x*w+y2+y*z+2*y*w-z2-z*w-w2;
+poly V=-x*y+2*x*z+2*x*w+y*w+z2+z*w+w2;
+poly W=2*x2-x*z+2*x*w+2*y2+2*y*z+2*y*w+2*z2-z*w+2*w2;
+poly Q=L*F+U*(t*y*z-x*w)+V*(t*x*(x+z)-y*w)+W*(t2*z*(x+z)-w2);
+print("QUARTIC MEMBERSHIP"); print(reduce(Q,std(I)));
+
+// Save specializations before changing rings.
+poly X1=subst(Q,t,1);
+poly Qcentral=subst(Q,t,0);
+
+// Central root primary decomposition: plane nodal cubic + embedded node.
+poly I0x=xw;
+poly I0F=x3+x2z-y2z;
+poly I0y=yw;
+poly I0w=w2;
+ring C=0,(x,y,z,w),dp;
+ideal J0=imap(R,I0x),imap(R,I0F),imap(R,I0y),imap(R,I0w);
+print("CENTRAL ROOT IDEAL"); print(std(J0));
+list PC=primdecGTZ(J0);
+for(int i=1;i<=size(PC);i++){
+ print("PRIMARY COMPONENT"); print(PC[i][1]);
+ print("ASSOCIATED PRIME"); print(PC[i][2]);
+}
+ideal P=(w,x3+x2z-y2z);
+// P/J0=(w)+J0/J0; the nonzero class w+J0 generates the torsion.
+print("EMBEDDED TORSION ANNIHILATOR CHECK (all must vanish mod J0)");
+ideal ann=x*w,y*w,w2;
+print(reduce(ann,std(J0)));
+print("NONZERO EMBEDDED CLASS w modulo J0:");
+print(reduce(w,std(J0)));
+
+// Smooth K3 fibre at t=1: vertex-only affine Jacobian zero locus.
+poly Xone=imap(R,X1);
+print("SMOOTH t=1: jacobian dimension (0 means vertex only)");
+print(dim(std(jacob(Xone))));
+
+// Central surface, its irreducibility and isolated singular locus.
+poly Q0=imap(R,Qcentral);
+print("CENTRAL QUARTIC"); print(Q0);
+print("CENTRAL QUARTIC FACTORIZATION"); print(factorize(Q0));
+print("CENTRAL JACOBIAN DIMENSION (1 means isolated projective points)");
+print(dim(std(jacob(Q0))));
+list SC=minAssGTZ(jacob(Q0));
+for(int j=1;j<=size(SC);j++){print("SINGULAR POINT"); print(SC[j]);}
+print("NODE z=1 LOCAL EQUATION"); print(subst(Q0,z,1));
+print("OTHER POINT y=1 LOCAL EQUATION"); print(subst(Q0,y,1));
+print("SINGULAR ALGEBRA CHECKS COMPLETE");

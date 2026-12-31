@@ -290,8 +290,13 @@ folded = [vecs[k] + vecs[17 - k] for k in range(8)] + [vecs[8], vecs[17] + vecs[
 print("   norms of w_k + w_{18-k} (k = 1..8), w_9, w_18 + w_19: %s" % [sq(v) for v in folded])
 print("   the cusp-2 diagram of the page's root table has norms (-4^8, -2, -4): %s"
       % ([sq(v) for v in folded] == [-4] * 8 + [-2, -4]))
-print("   the folded vectors lie in the sublattice fixed by the pairing: %s"
-      % all(vecs[k] + vecs[sigma[k]] == vecs[sigma[k]] + vecs[k] for k in range(19)))
+w9_image = -th * vecs[8]
+print("   I_Co(w_9) = w'_9 = e_5-e_4, not w_9: %s"
+      % (w9_image == Php[8][1] and w9_image != vecs[8]))
+print("   (w_9 +- I_Co(w_9))^2 = %s; no symmetrization is a (-2)-root: %s"
+      % ([sq(vecs[8] + w9_image), sq(vecs[8] - w9_image)],
+         sq(vecs[8] + w9_image) == -4 and sq(vecs[8] - w9_image) == -4))
+print("   fixed node label 9 is not a fixed-vector assertion; the former self-comparison is removed")
 print("")
 
 print("8. the polarization classes and the Heegner vector against the roots")

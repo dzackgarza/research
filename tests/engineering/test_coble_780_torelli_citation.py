@@ -23,9 +23,11 @@ from __future__ import annotations
 import pathlib
 import re
 
+from book_pages import chapters, page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-MC = ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md"
-LA = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+MC = ROOT / "writing/coble/lattices-and-moduli/moduli-construction"
+LA = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
 LEMMA = "lem:d2a-coble-moduli-quotient"
 
@@ -37,36 +39,33 @@ def _block(text: str, label: str) -> str:
 
 
 def test_no_bare_eponymous_torelli_citation():
-    for path in (MC, LA):
+    for path in (*chapters(MC), *chapters(LA)):
         text = path.read_text(encoding="utf-8")
         assert "[@PS71]" not in text, f"{path.name} cites [@PS71] with no numbered statement"
 
 
 def test_the_lemma_is_a_proved_statement_with_a_numbered_source():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     assert "#" + LEMMA in text, sorted(re.findall(r"#(lem:[a-z0-9-]*quotient)", text))
     body = _block(text, LEMMA)
-    # the source is numbered, and it is the statement that carries the claim
     assert "@DK13, Prop. 3.2" in body
-    # the lattice is the published one of (3.6), not one introduced here
     assert "@DK13, (3.6)" in body or "@DK13, §3" in body
     assert "E_{10}(2)" in body or "E(2)" in body
 
 
 def test_the_lemma_checks_the_hypotheses_of_the_citation():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     assert "#" + LEMMA in text, "the lemma is not on the page"
     start = text.index("#" + LEMMA)
     proof = text[start:]
     proof = proof[proof.index("::: {.proof}"):]
     proof = proof[:proof.index("\n:::", proof.index("::: {.proof}") + 10)]
-    # exactly the hypotheses the book already establishes for the fibres
     assert "@lem:d2-unpolarised-family(1)" in proof
     assert "K3" in proof
 
 
 def test_item_three_cites_the_lemma():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     body = _block(text, "prop:coble-period-domain")
     item = body[body.index("3. The quotient"):]
     assert "@" + LEMMA in item, item[:400]

@@ -43,7 +43,9 @@ from __future__ import annotations
 import pathlib
 import re
 
-try:                                        # pytest marks the red item; standalone runs it as red
+from book_pages import page_text
+
+try:
     import pytest
 except ImportError:                         # pragma: no cover
     pytest = None
@@ -62,7 +64,7 @@ def _red(fn):
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGE = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
-LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices"
 REGISTER = ROOT / "writing/open-questions.md"
 TRANSCRIPT = ROOT / "computations/reports/coble_658-gamma-co-discriminant-probe-run.txt"
 PROBE = ROOT / "computations/reports/coble_658-gamma-co-discriminant-probe.py"
@@ -126,8 +128,7 @@ def test_no_page_asserts_the_equality_outside_the_conjecture():
                 continue
             offenders.append("%s:%d" % (path.relative_to(ROOT), text.count("\n", 0, m.start()) + 1))
     assert not offenders, "equality asserted as fact at: %s" % offenders
-    # the equality is now a theorem on the labelled base, and the page must say so
-    lattices = (ROOT / "writing/coble/lattices-and-moduli/lattices.md").read_text(encoding="utf-8")
+    lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
     assert "#thm:gamma-co-is-stable" in lattices
     assert "\\Gamma_\\Co=\\widetilde\\Orth^+(T_\\Co)" in lattices
 

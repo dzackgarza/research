@@ -1,0 +1,71 @@
+== 1. theta_Co: matrix identities ==
+PASS Theta^2 = id
+PASS Theta^T G Theta = G
+PASS trace Theta = 0
+det Theta = -1 (claim: -1)
+PASS det Theta = -1
+I_Co := -Theta
+== 2. I_Co = w_alpha o I_En with alpha = e0-e1 ==
+PASS w_alpha o I_En = -Theta
+PASS I_En^2 = id and I_En^T G I_En = G
+PASS w_alpha^2 = id
+== 3. alpha_ex = e0-e1, w_9 = e3-e2 ==
+PASS alpha_ex^2 = -2
+PASS w_9^2 = -2
+PASS H^2 = 4
+PASS H.alpha_ex = 0
+PASS H.w_9 = 0
+PASS I_Co(alpha_ex) = alpha_ex
+  I_Co(w_9) = [0, 0, 0, 0, -1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  (w_9' = e5-e4 = [0, 0, 0, 0, -1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] )
+PASS I_Co(w_9) = w_9'
+PASS I_Co(w_9') = w_9
+PASS I_Co(w_9) != w_9  (so not I_Co-fixed)
+PASS I_Co(w_9) != -w_9 (not anti-fixed)
+PASS w_9 . w_9' = 0
+(w_9 + w_9')^2 = -4   (w_9 - w_9')^2 = -4
+PASS (w_9+w_9')^2 = -4
+PASS (w_9-w_9')^2 = -4
+  I_Co-fixed integral combos a*w_9+b*w_9' in |a|,|b|<=6: [(-6, -6), (-5, -5), (-4, -4), (-3, -3), (-2, -2), (-1, -1), (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6)]  squares: {(-6, -6): -144, (-5, -5): -100, (-4, -4): -64, (-3, -3): -36, (-2, -2): -16, (-1, -1): -4, (1, 1): -4, (2, 2): -16, (3, 3): -36, (4, 4): -64, (5, 5): -100, (6, 6): -144}
+PASS none of them has square -2
+== 4. eigenspaces T_Co (theta=+1, I_Co=-1) and S_Co (theta=-1, I_Co=+1) ==
+PASS all T basis vectors have theta=+1 (I_Co=-1)
+PASS all S basis vectors have theta=-1 (I_Co=+1)
+  Gram T_Co (basis beta, e2-e4, e3-e5, e_{6+k}-e_{14+k}):
+    [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, -4, 2, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 2, -4, 2, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2, 0, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 2, -4, 0]
+    [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, -4]
+  Gram S_Co (basis alpha, e2+e4, e3+e5, e_{6+k}+e_{14+k}):
+    [-2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, -4, 2, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 2, -4, 2, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2, 0, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 2, -4, 0]
+    [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, -4]
+PASS S_Co is orthogonal to T_Co
+PASS rank T_Co = 11
+PASS rank S_Co = 11
+== 5. where w_9 sits relative to S_Co, T_Co, S_Co+T_Co ==
+  w_9 . (e_0+e_1) = 0
+  w_9 . (e_2-e_4) = 1
+  w_9 . (e_3-e_5) = -1
+  w_9 . (e_{6+k}-e_{14+k}) for k=0..7 = [0, 0, 0, 0, 0, 0, 0, 0]
+PASS w_9 is NOT orthogonal to T_Co
+PASS w_9 not in T_Co (w_9 not in the theta=+1 eigenspace)
+PASS w_9 not in S_Co (w_9 not in the theta=-1 eigenspace)
+  (w_9+w_9')/2 = [Fraction(0, 1), Fraction(0, 1), Fraction(-1, 2), Fraction(1, 2), Fraction(-1, 2), Fraction(1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]  integral? False
+  (w_9-w_9')/2 = [Fraction(0, 1), Fraction(0, 1), Fraction(-1, 2), Fraction(1, 2), Fraction(1, 2), Fraction(-1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]  integral? False
+PASS w_9 is not in S_Co + T_Co (its S- and T-projections are half-integral)
+  index [Lambda : S_Co + T_Co] = 2^11 = 2048 by construction of the two primitive rank-11 pieces

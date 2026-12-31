@@ -1,0 +1,49 @@
+provenance
+  AEGS25 Figure 5 right panel (cusp (18,0,0)_1); adjacency as in sterk_figure5_adjacency.py
+  AEGS25 (3.3): 3a1+2a2+4a3+6a4+5a5+4a6+3a7+2a8+a9 = 3a19+2a18+4a17+6a16+5a15+4a14+3a13+2a12+a11
+
+1. the printed relation is the kernel, with coefficient 0 at alpha_10
+   rank A = 18; support of the relation = all alpha_i except alpha_10
+
+2. AEGS Example 4.15 at ell_10 = 2
+   lambda^2 = 8; zero set = 2D_8; zero-set rank 16; leading minors = [-2, 4, -4, 4, -4, 4, -4, 4, -8, 12, -16, 20, -24, 28, -32, 16]
+
+3. the named specialization ell_10 = 0
+   delta = a1+a3+2(a4+...+a16)+a17+a19; (delta,alpha_i) = ell_i; delta^2 = 0
+   zero set = the 17-node two-forked affine diagram, rank 16, positive null vector delta;
+   maximal parabolic: G + alpha_2 and G + alpha_18 both have rank 18
+
+4. the family ell_10 = t
+   lambda^2 = 4t
+
+5. Type III points of the wall whose zero set is a single 15-node path
+   equatorial lambda^2 = 6, G = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+   primed     lambda^2 = 8, G = [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19]
+
+6. regression: a third Type III point carries a 15-node primed subdiagram
+   ell_3 = ell_17 = 1: lambda^2 = 4, G = [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19]
+   = {alpha_2} + {alpha_18} + the primed 15-chain; leading minors -2,3,...,-16,32,-64
+   so 'exactly two Type III points carry a 15-node path' is false; only the
+   'zero set is exactly a 15-node path' count below is asserted.
+
+7. exhaustive 15-node path subdiagrams
+   15-node paths: 6; J-stable: 2; sets = [(1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19), (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17)]
+
+8. ranks asserted above: wall 17 nodes rank 16 (enlargements 18 nodes rank 18);
+   the two single-path Type III zero sets 15 nodes rank 15; regression 17 nodes rank 17.
+
+9. the quotient index of the root lattice in the unimodular cusp lattice
+   dropping alpha_2 (or alpha_18) gives an 18x18 Gram of determinant -4, so the 19-root
+   span V has index sqrt(4) = 2 in the unimodular lattice U + E_8^2
+   lambda has coordinates [1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0, 1] in that basis, gcd 1: primitive in V
+   primitivity in the unimodular lattice therefore reduces to the single mod-2 test
+   lambda in 2(U + E_8^2), which needs an explicit unimodular realization; the
+   quotient imprimitivity at the null point is 1 or 2 accordingly, and is not decided here
+
+conclusion: the named point is Type II (lambda = delta, delta^2 = 0).  The named Type III
+A'15 component does not exist there; the fixed-curve and quotient data at that point remain
+undetermined.  Two Type III points of the wall have zero sets consisting solely of a 15-node
+path (unprimed alpha_3..alpha_17 at lambda^2=6, primed alpha_1,alpha_4..alpha_16,alpha_19 at
+lambda^2=8); a further Type III point, ell_3=ell_17=1, carries the primed 15-node path inside
+the larger zero set 2A_1 + A'15.  Nullity rules out the asserted Type III component, not the
+existence of double curves: Type II dual complexes carry them too (AEGS25 Example 4.16).

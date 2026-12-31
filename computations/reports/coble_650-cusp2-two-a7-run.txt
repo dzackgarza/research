@@ -1,0 +1,9 @@
+subsets tested: 32768/32768
+valid: 1
+S position indices (1-based): [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15]
+F coefficients: ['1/8', '1/4', '3/8', '1/2', '5/8', '3/4', '7/8', '7/8', '3/4', '5/8', '1/2', '3/8', '1/4', '1/8']
+P intersections outside: ['1/4']
+P^2-A^2 = -1/4
+E_after^2 = -1/4
+A=P+(E+F) verifies A=P+E_after and P.E_after+(E_after)^2=0
+ALL ASSERTIONS PASSED

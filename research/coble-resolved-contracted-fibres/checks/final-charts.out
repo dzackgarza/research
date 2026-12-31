@@ -1,0 +1,33 @@
+f0=FG #singular = 9
+     (-1, 1/4 - sqrt(7)*I/4)
+     (-1, 1/4 + sqrt(7)*I/4)
+     ((0,), (0,))
+     (1, -1/4 - sqrt(7)*I/4)
+     (1, -1/4 + sqrt(7)*I/4)
+     (-I, I)
+     (I, -I)
+     (('inf',), -I)
+     (('inf',), I)
+f1=FG+H #singular = 1
+     ((0,), (0,))
+f2=FG+2H #singular = 1
+     ((0,), (0,))
+f_{1/2} #singular = 1
+     ((0,), (0,))
+---- F cap G ----
+6 [(-I, I), (I, -I), (1, -1/4 - sqrt(7)*I/4), (1, -1/4 + sqrt(7)*I/4), (-1, 1/4 - sqrt(7)*I/4), (-1, 1/4 + sqrt(7)*I/4)]
+   pt (-I, I) tau-> (I, -I) is tau-fixed? False
+   pt (I, -I) tau-> (-I, I) is tau-fixed? False
+   pt (1, -1/4 - sqrt(7)*I/4) tau-> (-1, 1/4 + sqrt(7)*I/4) is tau-fixed? False
+   pt (1, -1/4 + sqrt(7)*I/4) tau-> (-1, 1/4 - sqrt(7)*I/4) is tau-fixed? False
+   pt (-1, 1/4 - sqrt(7)*I/4) tau-> (1, -1/4 + sqrt(7)*I/4) is tau-fixed? False
+   pt (-1, 1/4 + sqrt(7)*I/4) tau-> (1, -1/4 - sqrt(7)*I/4) is tau-fixed? False
+---- F,G at tau-fixed points (0,0),(0,inf),(inf,0),(inf,inf) ----
+F(0,0)= 0  G(0,0)= 1
+F(x=0,y=inf)= 1   G= 3
+F(x=inf,y=0)= 1   G= 1
+F(inf,inf)= 1   G= 1
+---- tangent cone of f1 at p, and of f0 ----
+f0 ord at p = 2 tangent cone = x**2 + x*y + y**2  nondegenerate? True
+f1 ord at p = 2 tangent cone = 2*x**2 + 2*x*y + 3*y**2  nondegenerate? True
+f2 ord at p = 2 tangent cone = 3*x**2 + 3*x*y + 5*y**2  nondegenerate? True

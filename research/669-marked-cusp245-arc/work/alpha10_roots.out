@@ -1,0 +1,47 @@
+== 1. the writing's root table, from coble_a13-diagram-roots-run.txt ==
+PASS (alpha_1,alpha_3) = 1
+PASS (alpha_2,alpha_4) = 1
+PASS (alpha_1,alpha_2) = 0
+PASS (alpha_5,alpha_8) = 0 in the writing's Bourbaki convention
+PASS all 19 squares are -2
+PASS (w_8, alpha_j) = delta_{8j}
+PASS (w_8)^2 = -2 (so w_8 = e_2 + omega_8 with omega_8^2 = -2)
+  edges: [(1, 2), (2, 3), (3, 4), (3, 18), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11), (11, 12), (12, 13), (13, 14), (14, 15), (15, 16), (15, 19), (16, 17)]
+PASS 18 edges (a tree on 19 nodes)
+PASS all nonzero off-diagonal pairings are +1
+PASS w_9 is adjacent exactly to w_8 and w_10
+PASS (w_8, w_10) = 0 (so {w_8,w_9,w_10} is an A_3 path)
+PASS the 19 roots span W = U_2+E8^2 (rank 18)
+  rank of the 19x19 Gram = 18 ; integer kernel relation K on (w_1..w_19): [-2, -4, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 4, 2, -3, 3]
+PASS the kernel relation maps to the zero lattice vector (table consistent)
+== 2. I_Co on the roots: node 9 is fixed as a label, not as a vector ==
+  I_Co(w_k) = w'_{sigma(k)} with sigma = {1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9, 10: 10, 11: 11, 12: 12, 13: 13, 14: 14, 15: 15, 16: 16, 17: 17, 18: 18, 19: 19}
+PASS sigma(9) = 9: the node label is preserved
+PASS sigma is the identity in the same-formula labelling of the W' copy
+  (with the writing's reversed orientation of the second E8 branch, w'_k |-> w'_{18-k}, the
+   same statement reads k -> 18-k for k<=8 and 18<->19, as thm:diagram-roots-coordinates(4) prints)
+PASS I_Co(w_9) = w'_9 = e_5-e_4 (node label fixed, vector moved)
+PASS I_Co(w_9) != w_9
+PASS I_Co(w_9) != -w_9
+PASS w'_9 != w_9 and w'_9 != -w_9
+PASS delta = e_0-e_1 is orthogonal to all 19 roots of W and of W'
+  norms of the folded roots: [-4, -4, -4, -4, -4, -4, -4, -4, -2, -4]
+PASS folded norms are (-4^8, -2, -4)
+PASS no folded vector is I_Co-fixed: I_Co(w_k+w_{18-k}) = w'_{18-k}+w'_k
+PASS I_Co(w_9) is not w_9, so the folded (-2) node is not an I_Co-invariant vector of Lambda
+== 3. the AEGS-Fig.-5 numbering of claim.md, and the cusp data ell, lambda ==
+  phi (claim.md node -> writing w-label): {1: 18, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5, 7: 6, 8: 7, 9: 8, 10: 9, 11: 10, 12: 11, 13: 12, 14: 13, 15: 14, 16: 15, 17: 16, 18: 17, 19: 19}
+PASS phi is a tree isomorphism (edges map to edges, non-edges to non-edges)
+PASS phi(10) = 9, so claim.md's alpha_10 is the writing's w_9
+  claim.md lambda, transported, =  [(2, 2), (3, 2), (6, -4), (7, -5), (8, -7), (9, -10), (10, -8), (11, -6), (12, -4), (13, -2), (14, -4), (15, -5), (16, -7), (17, -10), (18, -8), (19, -6), (20, -4), (21, -2)]
+  lambda^2 = 0
+  lambda in W? True
+  (lambda, alpha_i) in the claim.md numbering: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+  claimed ell:                               [Fraction(0, 1), 1, Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), 1, Fraction(0, 1)]
+PASS claim.md's lambda reproduces its own printed ell = (0,1,0^7,0,0^7,1,0)
+  lambda . alpha_10 = ell_10 = 0   (so N alpha_10 = 0 for N x = (x.lambda)delta - (x.delta)lambda)
+  lambda . alpha_9 = 0   lambda . alpha_11 = 0
+  lambda = [(2, 2), (3, 2), (6, -4), (7, -5), (8, -7), (9, -10), (10, -8), (11, -6), (12, -4), (13, -2), (14, -4), (15, -5), (16, -7), (17, -10), (18, -8), (19, -6), (20, -4), (21, -2)]
+  lambda . e_2 = 2   lambda . e_3 = 2
+  (e_2, e_3 are the two isotropic rays of U_2; lambda pairs 2 with each, so lambda is not
+   orthogonal to either, and a Type-II N built from e_2 or e_3 would not have N^2 = 0)

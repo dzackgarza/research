@@ -5,7 +5,7 @@ with the stable group O~+(T_En) is established by the sources the book cites.
 
 REFUTATION.  Two texts are quoted side by side and compared by the probe.
 
-  The book, writing/coble/lattices-and-moduli/lattices.md, def:gamma-co-groups (item 1):
+  The book, writing/coble/lattices-and-moduli/lattices/period-domain-embeddings.md, def:gamma-co-groups (item 1):
     "The family of unpolarized Enriques surfaces, whose local system of lattices has fibre T_En and
      monodromy group Gamma_En, induces this family and its local system."
   -- the clause "monodromy group Gamma_En" carries no citation, and Gamma_En was just defined, one
@@ -38,9 +38,9 @@ import re
 
 try:
     ROOT = pathlib.Path(__file__).resolve().parents[2]
-except NameError:                           # exec'd without __file__ (the test re-derives this output)
+except NameError:
     ROOT = pathlib.Path.cwd()
-PAGE = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+PAGE = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
 SOURCE_QUOTATION = ("Additionally, define \\Gamma_\\mathrm{En} = O(T_\\mathrm{En}) and "
                     "\\Gamma_\\mathrm{dP} = O(T_\\mathrm{dP})")
@@ -48,7 +48,7 @@ SOURCE_CITATION = "[@AEGS25, Def. 2.6], printed p. 587"
 
 
 def main():
-    text = PAGE.read_text(encoding="utf-8")
+    text = "\n".join(path.read_text(encoding="utf-8") for path in sorted(PAGE.glob("*.md")))
     match = re.search(r"The family of unpolarized Enriques surfaces[^.]*\.[^.]*\.", text)
     assert match, "the clause is not on the page"
     clause = match.group(0)

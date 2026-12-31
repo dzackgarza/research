@@ -1,0 +1,35 @@
+research(#650): decide the extra-node normalized graph fibres
+
+Construct the missing reverse normalized stable family on every generic-U
+contracted stable trait through the explicit extra-node endpoint. Integrality
+of the special fibre makes 2K Cartier; persistence of the generic Wahl point
+and Hacking's versal Q-Gorenstein family give a completed product germ. Its
+section blowup is a simultaneous Wahl extraction with the correct special
+surface. The projection formula recovers the coefficient 1/2 in the marking,
+and stability plus the common-resolution section-ring comparison identifies
+the actual resolved reduction.
+
+Both normalized graph-projection fibres over the explicit resolved and
+contracted endpoints are therefore finite. The finiteness argument uses only
+unnormalized opposite coarse classes and finite normalization preimages, not
+unibranching or injectivity of normalization. No endpoint-to-endpoint
+neighbourhood comparison, global projection, other boundary stratum, or full
+A7 conclusion is claimed.
+
+Repair the former forward argument by replacing the empty negative-power
+Proj with the increased-weight relative log canonical ring. Fibrewise Fujino
+vanishing and generation, Stacks 0B91, and the common-resolution comparison
+prove arbitrary base change and exact central contraction.
+
+Independent checks: three earlier reviewers identified the neighbourhood
+overreach and the marking derivation defect. After correction, three readers
+of all 62 lines of checks/18-proof.md found no gap in the scoped finite-fibre
+statement; checks/19-read.md and checks/20-model.md record the checks.
+
+Verification: both exact fixed-pencil singularity scripts exited 0 and their
+diffs against the committed transcripts were empty. docs_check --source
+returned 1 on pre-existing findings; the only finding on the canonical page
+is its older inline URL at line 672, with no missing new block or citation.
+No render, general engineering suite, or CI gate has been run.
+
+policy c2291c7ab917bf86978a564337f00d5f

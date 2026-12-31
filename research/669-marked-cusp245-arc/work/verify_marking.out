@@ -1,0 +1,7 @@
+theta^2 = 1 and theta preserves U^3: PASS
+alpha_ex = e0-e1 is I_Co-fixed: PASS
+alpha10 = w9 = e3-e2 maps to w9prime = e5-e4, not itself: PASS
+alpha_ex and alpha10 are distinct orthogonal (-2)-classes: PASS
+(w9 +/- w9prime)^2 = -4, so symmetrization gives no (-2)-root: PASS
+Old-order empty-fibre model: U=A^2, P=D(x), C=V(x), P_eta=empty.
+Postselection model: choose eta_C in D(x), then P_eta is nonempty.

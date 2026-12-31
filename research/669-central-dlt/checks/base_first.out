@@ -1,0 +1,9 @@
+m=2: (b^*f/x^2)|_(T=0) = U*x**2
+m=3: (b^*f/x^2)|_(T=0) = U*x**4
+m=2: regular transformed chart t = -x*(U*x**2 - v**2)/H
+m=2 central-factor Jacobian: Matrix([[1, 0, 0], [-c, 0, 1], [c, 0, 1]]) rank 2
+m=3: regular transformed chart t = -x*(U*x**4 - v**2)/H
+m=3: (V_+)+(V_-)=(v,c*x^2), a nonreduced intersection along x=v=0
+blow-up of D: t=x^2*b in chart 1; t=a*T^2 in chart 2 (multiplicity 2)
+f=x^4*y^4+t*x*y: t=x*y^3*(w-x)*(w+x), factor rank=2 along x=w=0
+ALL EXACT CHECKS PASSED: regular base-first charts are not reduced SNC

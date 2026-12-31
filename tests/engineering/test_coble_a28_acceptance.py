@@ -29,8 +29,10 @@ import re
 from fractions import Fraction as F
 from itertools import product
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-PAGE = ROOT / "writing/coble/heegner-report/coble-heegner-research-report.md"
+PAGE = ROOT / "writing/coble/heegner-report"
 OPEN_QUESTIONS = ROOT / "writing/open-questions.md"
 SCRIPT = ROOT / "computations/reports/coble_671-cusp-image-and-the-labelled-chamber.py"
 RECORD = ROOT / "computations/reports/coble_671-cusp-image-and-the-labelled-chamber-run.txt"
@@ -44,7 +46,7 @@ N = 9
 
 
 def page() -> str:
-    return PAGE.read_text(encoding="utf-8")
+    return page_text(PAGE)
 
 
 def record() -> str:
@@ -56,7 +58,6 @@ def block(text: str, ident: str) -> str:
     return text[start:text.index("\n:::", start)]
 
 
-# --------------------------------------------------- item 1: the settlement on the page
 
 def test_a1_the_image_is_stated_as_the_stabilizer_of_one_class() -> None:
     body = block(page(), LEMMA)
@@ -80,7 +81,6 @@ def test_a1_the_page_no_longer_needs_the_lifting_theory_it_named() -> None:
     assert "only *some* action on the $U(2)$ block" in text
 
 
-# --------------------------------------------------- item 2: the withdrawals
 
 def test_a2_the_withdrawn_statements_are_named_as_withdrawn() -> None:
     text = page()
@@ -93,12 +93,11 @@ def test_a2_the_withdrawn_statements_are_named_as_withdrawn() -> None:
 
 def test_a2_no_page_still_asserts_the_old_census() -> None:
     for path in [PAGE, OPEN_QUESTIONS]:
-        text = path.read_text(encoding="utf-8")
+        text = page_text(path)
         assert "exactly one lies outside" not in text, path
         assert "loses exactly the node" not in text, path
 
 
-# --------------------------------------------------- item 1b/1c: the record and its arithmetic
 
 def test_a2_the_record_prints_what_the_page_cites() -> None:
     text = record()
@@ -117,7 +116,7 @@ def test_a2_the_record_says_what_it_does_not_use() -> None:
 
 def test_b_the_arithmetic_is_re_derived() -> None:
     """A_K, the candidate class, the complement forms and the nine verdicts, from scratch."""
-    def q(m):  # 2q in Z/4
+    def q(m):
         return (m[0] - sum(m[1:])) % 4
 
     def b(m, k):
@@ -149,15 +148,12 @@ def test_b_the_arithmetic_is_re_derived() -> None:
             prof[q(v)] = prof.get(q(v), 0) + 1
         return prof
 
-    # e_0: square 1/2 (q = 1 in the Z/4 scale) and complement of the E_8(-2) type {0:136, 2:120}
     cands = [f for f in classes if q(f) == 1 and sub(f) == {0: 136, 2: 120}]
     assert cands == [tuple([1] * N)], cands
     e0 = cands[0]
 
-    # the two complements really are different: H_0's fails the test
     assert sub(tuple(1 if i == 0 else 0 for i in range(N))) != {0: 136, 2: 120}
 
-    # every (-4)-root of the chamber fixes e_0; r_8 (square -2) acts trivially on A_K
     r = {"r_0": tuple(1 if i in (0, 1, 2, 3) else 0 for i in range(N))}
     for i in range(1, 8):
         v = [0] * N
@@ -165,11 +161,9 @@ def test_b_the_arithmetic_is_re_derived() -> None:
         r[f"r_{i}"] = tuple(v)
     for name, cl in r.items():
         assert b(e0, cl) == 0, f"{name} does not fix e_0"
-    # and the class the withdrawn census used would give r_0 the other verdict
     eH = tuple(1 if i == 0 else 0 for i in range(N))
     assert b(eH, r["r_0"]) == 1, "the withdrawn criterion should differ exactly on r_0"
 
-    # every (-4)-root pattern has an even number of odd coordinates, hence (r,h) divisible by 4
     def patterns(target, parts, biggest):
         if target < 0:
             return
@@ -189,7 +183,6 @@ def test_b_the_arithmetic_is_re_derived() -> None:
     assert seen > 10, seen
 
 
-# --------------------------------------------------- item 3: every page that carried the form
 
 def test_a3_the_status_ledger_carries_the_new_state() -> None:
     text = page()

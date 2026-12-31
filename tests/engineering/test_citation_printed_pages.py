@@ -7,7 +7,7 @@ and the gap it names is open at exactly one place.
 
 The open one, decided blocked rather than repaired:
 
-    writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md
+    writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/generators-of-the-level-two-kernel.md
     cites [@Gur99, Theorem D] -- Guralnick, *Small representations are completely reducible*,
     J. Algebra 220 (1999) 531--541, doi 10.1006/jabr.1999.7963 -- with no printed page.
 
@@ -31,17 +31,15 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md"
+PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/generators-of-the-level-two-kernel.md"
 SUPPLEMENT = ROOT / "writing/coble/coble_supplement.bib"
 
-# The one citation whose printed page is owed, and the source that would supply it.
 MISSING_SOURCE = (
     "Guralnick, R. M., Small Representations Are Completely Reducible, "
     "Journal of Algebra 220 (1999) 531-541, doi 10.1006/jabr.1999.7963"
 )
 OWED = "Gur99"
 
-# Any `@key, ...Theorem D...` citation, with whatever follows it, up to the closing bracket.
 CITATION = re.compile(r"@([A-Za-z0-9]{2,}),([^\]]{0,200})")
 
 
@@ -76,7 +74,6 @@ def test_the_owed_page_is_still_owed_at_exactly_one_place():
     ]
     path, number, citation = sites[0]
     assert path == PAGE, path.relative_to(ROOT).as_posix()
-    # no printed page in the citation: that is precisely the gap
     assert "printed p" not in citation and not re.search(r"\bp\.\s?\d", citation), citation
 
 

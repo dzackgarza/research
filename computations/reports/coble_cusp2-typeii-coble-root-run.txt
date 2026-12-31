@@ -1,0 +1,36 @@
+1. the null point
+   delta null and J-invariant; G is the 17-node affine D~_16; alpha_10 the unique J-fixed vertex
+
+2. the Coble root: alpha_10 = e - f is a U-root
+   v^2 = 0, (v,a_10) = 1, J(v)-v = -K; e^2 = f^2 = 0, e.f = 1, a_10 = e-f
+
+3. the sign: I_En = -J (AEGS25 Lemma 3.4, Definition 3.5)
+   I_En(a_10) = -a_10; I_Co = w_{a_10} I_En fixes a_10 and commutes with I_Nik
+
+4. the fixed (-2)-classes of I_Co
+   (+1)-eigenspace = <a_10> perp <a_{20-k}-a_k>, dimensions 10 and 9
+   the differences have square -4 and radical (3.3), and are orthogonal to a_10
+   so a fixed vector is x = a a_10 + y with y in the difference lattice; x^2 = -2a^2 + y^2
+   with y^2 <= 0 and y^2 = 0 only for y in <K>; hence x = +-a_10 modulo (3.3)
+
+5. the no-go
+   w(a_9) = a_9+a_10 with (a_9+a_10).a_9 = -1; other convention: +-(a_9+a_10+a_11), same -1
+   I_En = -J: I_Co(a_9) = -(a_10+a_11), a (-2)-class of negative degree against any ample
+   class, so the composite is obstructed by effectivity of -(a_10+a_11)
+
+6. the forced contraction
+   w(a_9) = a_9+a_10, w(a_10) = -a_10, w(a_11) = a_11+a_10, w fixes the other configuration roots
+   Gram on (a_9,a_10,a_11) is the A_3 Cartan matrix; w negates a_10, so contracting C_10
+   alone is not w-stable; the minimal w- and J-stable span is <a_9,a_10,a_11>
+
+7. the del Pezzo involution on T_dP
+   I_En = -I with T_dP^{I=1} = T_En, and I_dP := I o I_En; on T_En, I_dP = (+1)(-1) = -1,
+   on the (-1)-eigenspace of I, I_dP = (-1)(+1) = -1: so I_dP = -id on T_dP
+   hence I_dP negates every root class, and by the effectivity argument of thm:cusp2-no-regular-
+   coble-involution the del Pezzo involution is not regular where those classes are effective
+
+conclusion: alpha_10 is the Coble root as a U-root e-f; the Enriques involution acts by -J and
+negates it, so I_Co fixes it and +-alpha_10 are the only (-2)-classes it fixes; no automorphism
+of a smooth model carrying the configuration acts as w_{alpha_10} or as w_{alpha_10}I_En; the
+del Pezzo involution negates every root class as well; the minimal w-stable contractible set of
+*classes* is the interior A_3, whose curves the involutions do not preserve.

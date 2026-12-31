@@ -1,0 +1,11 @@
+# Equivariant contractions preserve the single-rectangle conductor
+
+Let V be a smooth projective surface, E a smooth integral elliptic member of |-K_V|, and sigma an involution with finite fixed locus and exactly four fixed points on E. Let pi:V->B be a projective birational morphism to a normal projective surface which does not contract E and for which sigma descends to B.
+
+First consider an irreducible pi-exceptional G through one of the four fixed points. G differs from E, G^2<0 and E.G>=1. Adjunction G^2-E.G=2pa(G)-2 forces G to be smooth rational, G^2=-1 and E.G=1. If sigma(G) differs from G, their Gram determinant 1-a^2 is nonnegative because both contain the fixed point; this contradicts negative definiteness of the full exceptional configuration. Thus G is invariant. Factor pi through the smooth blowdown of G. The tangent action at the resulting isolated fixed point is -Id, so the blowup exceptional curve G is fixed pointwise in V, contrary to finite fixed locus. Hence pi is an isomorphism near each of the four points.
+
+Now let G be any exceptional curve meeting E. The same adjunction forces a smooth transverse (-1) case. Blow down G, factor pi through it, and repeat on the strict transform of E. Each image of E stays smooth, and each step removes a curve of the original negative-definite exceptional set. The remaining exceptional set is disjoint from E, so the birational normal-target map is locally an isomorphism beside E. Thus E maps isomorphically to a smooth curve without contraction at any of its points.
+
+Consequently the quotient has the original smooth rational conductor E/sigma, four branch points, and their original A1 quotient germs. If the original two-end gluing is equivariant, the same marked P1 gluing survives. For actual AEGS single-rectangle half-divisor families, Corollary 4.9 supplies the required null contraction and descent whenever the double curve has positive polarization degree. Another component collapsing remains outside the claim.
+
+If H0 is big nef, Xi is an integral (-2)-curve, H1=H0+Xi is big nef and H1.Xi=0, then H0.Xi=-Xi^2=2. For every integral G different from Xi, H1.G=0 iff H0.G=Xi.G=0: H0.G and Xi.G cannot cancel, because both are nonnegative. Extra H0-null curves meeting Xi positively therefore remain possible. If Xi is interior to the anticanonical component, E.Xi=0, so H1.E=H0.E.
