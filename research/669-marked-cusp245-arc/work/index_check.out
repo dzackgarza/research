@@ -1,0 +1,15 @@
+N = [[0, 0, 0, 2], [0, 0, 0, 0], [0, -2, 0, 0], [0, 0, 0, 0]]
+N/2 = [[0, 0, 0, 1], [0, 0, 0, 0], [0, -1, 0, 0], [0, 0, 0, 0]]
+N/2 is an integral endomorphism of T_Co
+exp(N/2) = [[1, 0, 0, 1], [0, 1, 0, 0], [0, -1, 1, 0], [0, 0, 0, 1]]
+exp(N/2) is an integral isometry of T_Co
+(N/2)(f1/2) = [0, 0, -1/2, 0]  -> in T_Co? False
+hence exp(N/2) acts nontrivially on A_T, so exp(N/2) is NOT in the discriminant kernel O~(T_Co)
+N(B) subset 2B: exp N acts trivially on A_T (agrees with m1's script)
+lambda/2 is in T^v \ T_Co: an integral N/2 has invariant in the dual, not the lattice
+
+Conclusion: in the report's own T_Co = B(2) model the displayed N is even as an
+endomorphism; exp(N/2) is an integral isometry of T_Co, connected to 1, and is not
+in the discriminant kernel.  The report's primitivity sentence does not exclude it
+from Gamma_Co,2 = R_gent cap O^+(T_Co); it only shows lambda/2 is not in T_Co.
+all index checks passed

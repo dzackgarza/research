@@ -1,0 +1,19 @@
+[ok] B = I_{2,9}: even-free, unimodular, signature (2,9);  T_Co = B(2), |det| = 2^11
+[ok] |A| = 2048 ; nonzero isotropic classes: 527 (repo 527, lem:isotropic-classes-lift(2))
+[ok] A = Z (+) W (+) E orthogonal;  q(Z) = [0, 1]  q(W) = [0, 0, 0, 2]  #(q=0 in E) = 136  #(q=1 in E) = 120
+[ok] P-stable strata of isotropic classes: 2 135 270 120 sum = 527 (repo: 2,135,270,120)
+
+== exact result: |N_c cap P| where N_c = rho(U_delta) ≅ K_ev/2K ==
+S1  c in W        (size 2): |N_c cap P| = 1 for 2 classes
+      representative c = 2 , q(c) = 0 , N_c cap P = (0,)
+S2  c in E        (size 135): |N_c cap P| = 64 for 135 classes
+      representative c = 40 , q(c) = 0 , N_c cap P = (0, 8, 16, 24, 160, 168, 176, 184, 256, 264, 272, 280, 416, 424, 432, 440, 512, 520, 528, 536, 672, 680, 688, 696, 768, 776, 784, 792, 928, 936, 944, 952, 1088, 1096, 1104, 1112, 1248, 1256, 1264, 1272, 1344, 1352, 1360, 1368, 1504, 1512, 1520, 1528, 1600, 1608, 1616, 1624, 1760, 1768, 1776, 1784, 1856, 1864, 1872, 1880, 2016, 2024, 2032, 2040)
+S3  c = w_s + e_s (size 270): |N_c cap P| = 1 for 270 classes
+      representative c = 42 , q(c) = 0 , N_c cap P = (0,)
+S4  c = w_n + e_n (size 120): |N_c cap P| = 1 for 120 classes
+      representative c = 14 , q(c) = 0 , N_c cap P = (0,)
+
+S1: index [N_c : N_c cap P] = 256   (so [U_delta : U_delta cap R_gent] = 256)
+S2: index [N_c : N_c cap P] = 4   (so [U_delta : U_delta cap R_gent] = 4)
+S3: index [N_c : N_c cap P] = 256   (so [U_delta : U_delta cap R_gent] = 256)
+S4: index [N_c : N_c cap P] = 256   (so [U_delta : U_delta cap R_gent] = 256)

@@ -1,0 +1,15 @@
+B^2 = -2*k**2 + 4*k + 14
+B.E = 2 - 2*k
+A.E = 2 and (B-A).E = -2*k
+Generic branch coefficient identity: 2*((1+eps*k)/2)-1 = eps*k
+sigma-character Hilbert series H(t,s) = -1/(1 - t) + 2/((1 - t)*(-s*t + 1))
+(H(t,1)+H(t,-1))/2 = (t**2 + 1)/((t - 1)**2*(t + 1))
+H_(Q[u,v,z]/(uv)) = (t**2 + 1)/((t - 1)**2*(t + 1))
+series through degree 8: 1 + t + 3*t**2 + 3*t**3 + 5*t**4 + 5*t**5 + 7*t**6 + 7*t**7 + O(t**8)
+Invariant Hilbert-series equality: PASS
+Monomial/invariant dimensions, degrees 0..12: PASS
+Elimination relations not containing x,y,z: [Poly(u*v, x, y, z, u, v, domain='ZZ')]
+Elimination ideal in Q[u,v] = (uv): PASS
+Normalized conductor check: q^*D_Y=2D_X; K_X=q^*K_Y+D_X;
+hence q^*(K_Y+D_Y)=K_X+D_X: PASS
+ALL EXACT CHECKS PASS

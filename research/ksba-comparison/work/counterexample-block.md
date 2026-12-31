@@ -1,0 +1,7 @@
+# Replacement for the withdrawn ambient-remarking proof block
+
+The former block ex:coble-no-moduli-loss-counterexample is withdrawn. Its current mathematical replacement is **prop:coble-ambient-marking-comparison** in [ksba.md](../../../writing/coble/stable-limits/ksba.md). Use that canonical proposition and its proof rather than copying the old example into the book.
+
+The allowed ambient transporter simultaneously changes the period, normal line, perpendicular lattice and stabilizer. The two resulting period/normal pairs are isomorphic in the ambient quotient; after transport to the fixed $\delta$-branch they coincide. The orbit inequality for $r_{12},r_{13}$ under the original fixed $R_{\mathrm{gent}}$ remains **prop:coble-root-orbits-cusp-five**, but concerns a different action.
+
+The zero folded lengths and the inverse-coordinate identity do not construct an additional geometric root on the AEGS stable fibre. The actual-family definition and unresolved realization/recovery are **def:coble-additional-root-marking**, **conj:no_moduli_loss** and **qst:cusp-five-stable-pairs**. They retain the broader original #760 common-cusp equivalence, including its converse without fixing the other degeneration data, and #759's separate "differ only in their marked root" recovery assertion. The explicit fixed monodromy/IAS/limiting-Hodge/gluing formulation is a constrained variant and does not replace those goals.

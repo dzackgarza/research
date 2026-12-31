@@ -12,7 +12,7 @@ Enriques surfaces were initially studied by Federigo Enriques at the beginning o
 The modern viewpoint that an Enriques surface arises as a quotient of a K3 surface by a fixed-point-free involution was developed much later in the work of @Hor78a and @Nam85. The study of the moduli of Enriques surfaces advanced through the work of @CD89, who developed a classification theory for linear systems on Enriques surfaces, laying the groundwork for the study of moduli of polarized Enriques surfaces.
 @Ste91 constructed the first complete (Baily–Borel) compactification of the moduli space $\fentwo$ by exploiting the lattice-theoretic structure inherited from the universal K3 cover.
 
-The modern approach to compactifying moduli spaces of surfaces has been dominated by the theory of stable pairs established by @KS88 and @Ale96a. This machinery produces projective compactifications by allowing degenerations to semi-log-canonical pairs, and we refer to @Kol23 for details.
+The modern approach to compactifying moduli spaces of surfaces has been dominated by the theory of stable pairs established by @KS88 and @Ale96a. This machinery produces projective compactifications by allowing degenerations to semi-log-canonical pairs, and we refer to @Kol23a for details.
 KSBA theory has been especially effective for surfaces of general type and for Calabi–Yau surfaces.
 
 For Enriques surfaces, whose canonical class is numerically trivial, there is not always a canonical choice of polarization or divisor.

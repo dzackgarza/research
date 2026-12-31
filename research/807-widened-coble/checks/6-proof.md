@@ -1,6 +1,6 @@
 # Clean proof for independent check
 
-**Statement checked.** For every complex Coble surface S with |-2K_S|={C}, C one connected smooth curve, non-classical objects exist but no additional connected or irreducible component of the cover-retaining moduli stack exists. The classical ten-distinct-node substack is open, dense, connected and strict. No universal-stack anti-invariant monodromy identity is asserted. The unconditional invariant-lattice transport-and-isomorphism aggregate is W(E_10), not automatically the universal stack monodromy.
+**Statement checked.** For every complex Coble surface S with |-2K_S|={C}, C one connected smooth curve, non-classical objects exist but no additional connected or irreducible component of the cover-retaining moduli stack exists. The classical ten-distinct-node substack is open, dense, connected and strict. The current definition, stack, and monodromy inputs are given by the owning book statements cited below. The numerical examples, E_8 obstruction, and component argument retain their stated scope.
 
 The following are the exact proof blocks to be checked. Page-internal labels name statements in `writing/coble/lattices-and-moduli/moduli-construction.md`; the external source statements are Dolgachev–Zhang Introduction, Lemma 1.2, Lemma 1.5, Corollary 1.6, Lemma 1.10, Theorem 4.3, Definition 6.1, Lemma 6.2, Theorem 6.3, Proposition 6.4, Theorems 6.5–6.7 and Example 6.10; Grivaux Proposition 3.1; Huybrechts Chapter 6 Remark 2.6, Corollary 2.7, Proposition 2.8 and §2.4; Harris–Morrison §6.E Initial reductions and (6.45) and Theorem (1.49)(1); Alexeev–Engel–Han Definition 2.2 and Lemma 2.7; Huybrechts Chapter 1 (2.5).
 
@@ -63,61 +63,16 @@ each of the $10!$ sets on the right is open in $q^{-1}(\Sigma\intersect N)$, bei
 
 Let $\varphi\colon\bar B=[B/S_{10}]\to\mcM_\Co$ be the classifying morphism of the family of @def:coble-family-unpolarized(2), $\bar B$ the unlabelled base, and let $\psi\colon B\to\mcM_\Co$ be the classifying morphism of the same family over the labelled base $B$ of @def:coble-family-unpolarized(3), so that $\psi$ is the composite of $B\to\bar B$ with $\varphi$.
 
-A family over a base is *universal over an open substack* $W$ when its classifying morphism is an equivalence onto $W$; this is the notion of a moduli stack and a universal family used throughout this page (@def:coble-moduli-functor, and @lem:d2a-moduli-stack, where $[V/\SL_3]$ is the moduli stack of @def:coble-family-unpolarized with universal family that of @lem:d2-unpolarised-family(3)).
+A family over a base is *universal over an open substack* $W$ when its classifying morphism is an equivalence onto $W$, as in @prop:d2a-family-is-universal-nowhere. The effective plane-presentation quotient uses $\PGL_3$; the corresponding $\SL_3$ quotient is a distinct central $\mu_3$-gerbe (@lem:d2-labelling-cover). The actual cover stack is owned by @def:coble-moduli-functor.
 
 Then:
 
 
 ## Objects and classification
 
-::: {.definition #def:coble-moduli-functor title="The moduli functor of Coble surfaces"}
+Use the intrinsic surface functor $\mathcal C$ of @def:coble-surface-family and the actual cover functor $\mathcal K$ of @def:coble-moduli-functor, with their stated relative base-change conditions and arrows. In the analytic calculations below, $\mcM_\Co$ denotes $\mathcal K^{\mathrm{an}}$. The smooth connected anti-bicanonical curve is part of the defining condition. The relative branch reconstruction and the cover's square-root datum are specified by @prop:coble-relative-branch-equivalence and @prop:coble-cover-root-gerbe; a cover is additional family data.
 
-Let $\mathfrak{C}$ be the category of complex spaces. The functor
-$$
-\mcM_\Co\colon\mathfrak{C}^{\mathrm{op}}\too\mathfrak{Grpd}
-$$
-assigns to $Y$ the groupoid whose **objects** are triples $\qty{\mcs\xrightarrow{f}Y,\ \mcx\xrightarrow{\pi}\mcs,\ \iota}$ with:
-
-1. $f$ flat, proper and of finite presentation (@def:finite-presentation), whose geometric fibres are Coble surfaces $S$ in the sense of [@DZ99, Introduction] — nonsingular projective rational with $\abs{-K_S}=\emptyset$ and $\abs{-2K_S}\neq\emptyset$ — **with $\abs{-2K_S}$ consisting of one connected smooth curve $C$**. Both halves of that condition are forced
-by the owner's object, and neither implies the other: a disjoint union of two smooth curves is smooth and disconnected, and smoothness alone therefore does not give a single curve. Smoothness: the cover branched along a non-reduced member is neither normal nor a $\mathrm{K3}$ surface, so a non-reduced member is not admissible. Connectedness: the volume's Coble moduli is $F_{\Co}=F_{\Co,1}$, the $n=1$ case of $F_{\Co,n}$, where $\abs{-2K_S}=C_1+\cdots+C_n$ (@prop:coble-k3-cover); a smooth divisor with $n>1$ components has $\chi(\operatorname{Fix}\iota)=2n$ and invariant lattice (@def:invariant_coinvariant_lattices) of rank $10+n$. Indeed, $C^2=-4n=4K_S^2$, so $K_S^2=-n$, and the rank is $b_2(S)=10-K_S^2$; the $n=1$ type is $(11,11,1)$ [@DZ99, §6, Proposition 6.4(2); @DK13, §3];
-2. $\pi$ the relative double cover branched along $\mcC$, that single smooth member; since $\mcC=2\mcD$ for $\mcD=-\K_{\mcs/Y}$, the cover exists, is smooth because $\mcC$ is, its canonical class is $\pi^*(K_{\mcs/Y}+\mcD)=0$, so its fibres are $\mathrm{K3}$ surfaces [@DK13, §3], and their invariant lattice is $M$ of type $(11,11,1)$ because the fixed curve is a single smooth rational curve (@prop:coble-period-domain(1)--(2));
-3. $\iota$ the covering involution of $\pi$;
-
-and whose **morphisms** $\qty{f,\pi,\iota}\to\qty{f',\pi',\iota'}$ over $Y$ are Cartesian squares over $Y$ commuting with $\pi$ and $\iota$. The **pullback** along $g\colon Y'\to Y$ is the fibre product $(-\times_Y Y')$, with the induced $\pi$ and $\iota$.
-:::
-
-::: {.lemma #lem:coble-moduli-functor-stack title="$\mcM_\Co$ is a stack"}
-
-$\mcM_\Co$ is a stack for the étale topology on $\mathfrak{C}$, hence also for the analytic topology.
-
-1. *Isomorphisms are a sheaf.* For two objects over $Y$ the isomorphisms form a subsheaf of the sheaf of isomorphisms of the underlying families of spaces, cut out by the equations expressing the commutativity with $\pi$ and $\iota$; a map of complex spaces is determined by its restrictions to an open cover.
-2. *Objects descend.* Let $Y'\to Y$ be étale and surjective with its two projections, and let an object over $Y'$ with a descent datum be given. Étale morphisms of complex spaces are local analytic isomorphisms. Choose an open cover $\{Y_i\}$ of $Y$ with local analytic isomorphisms $U_i\iso Y_i$ from open $U_i\subseteq Y'$. Restrict $\mcs'$ and $\mcx'$ to the $U_i$. The descent datum provides isomorphisms of these objects on $U_i\cap U_j$, satisfying the triple-overlap cocycle. Glue the underlying complex spaces and their structure sheaves along these isomorphisms, and glue $f'$, $\pi'$ and $\iota'$ as holomorphic maps. Flatness, properness and finite presentation are local for this cover, and every geometric fibre of the glued family is a geometric fibre of the original one.
-3. *The fibre condition and the branch divisor descend.* The condition of @def:coble-moduli-functor(1), that a geometric fibre is a Coble surface whose anti-bicanonical system consists of one connected smooth curve, is a condition on each geometric fibre, hence checked after the étale cover; it does not refer to a plane model. The divisor $-2K_{\mcs/Y}$ is defined by the relative canonical sheaf, so it descends with $f$; and the double cover of (2) is $\Spec_{\OO_\mcs}\qty(\OO_\mcs\oplus\OO_\mcs(-\mcD))$ for any $\mcD$ with $\OO(2\mcD)=\OO(-2K_{\mcs/Y})$, which is canonical in $\mcD$ up to the sign of the summand, so it and its involution are determined by the descended family.
-:::
-
-::: {.proof}
-
-(1) is the sheaf property of the presheaf of isomorphisms of two spaces over $Y$, restricted by closed conditions.
-
-(2) Each $U_i\iso Y_i$ is a local section of the étale cover, so its inverse is an open immersion to $Y'$. On $Y_i\cap Y_j$ the two sections need not agree, but the descent datum identifies the two restricted objects; on triple overlaps these identifications satisfy the cocycle. Consequently the topological spaces and the rings of holomorphic functions glue compatibly, and the resulting ringed spaces are complex spaces because this holds on every $Y_i$. This is direct analytic gluing, not an application of SGA 1, Exposé VIII, which is a statement about schemes. The properties of the descended morphism are checked on the same cover; no global projectivity of $f$ is required by @def:coble-moduli-functor, only projectivity of its geometric fibres.
-
-(3) A geometric fibre of $f$ is a geometric fibre of $f'$ with the same base change, so the first condition is unaffected; the argument uses the fibre condition only as a property of the fibre. For the second, $K_{\mcs/Y}$ is $\det\Omega^1_{\mcs/Y}$ in the smooth case and is computed from the descended $f$; the cyclic cover is the construction used in the proof of @lem:d2-unpolarised-family(2) [@EV92, §3, Chapter I], whose input is the branch divisor and a line bundle $\OO(\mcD)$ with $\OO(2\mcD)=\OO(-2K_{\mcs/Y})$, and which uses no plane model. The morphisms $\pi$ and $\iota$ are part of the object and descend with it by (2).
-:::
-
-::: {.definition #def:coble-moduli-functor-z title="The Coble functor over $\ZZ[1/2]$"}
-
-Let $S_0=\Spec\ZZ[1/2]$. On the category of $S_0$-schemes of finite presentation (@def:finite-presentation) the functor
-$$
-\mcM_\Co\colon\qty(\mathbf{Sch}_{/S_0})^{\mathrm{op}}\too\mathfrak{Grpd}
-$$
-assigns to $Y$ the groupoid of triples $\qty{\mcs\xrightarrow{f}Y,\ \mcx\xrightarrow{\pi}\mcs,\ \iota}$ in which
-
-1. $f$ is flat and projective of finite presentation, and each geometric fibre is a Coble surface in the sense of [@DZ99, Introduction] — nonsingular, projective, rational, $\abs{-K}=\emptyset$, $\abs{-2K}\neq\emptyset$ — **with $\abs{-2K}$ a single smooth curve** $\mcC$; the classical members $\Bl_{p_1,\dots,p_{10}}\PP^2$ of @lem:d2-unpolarised-family(1), where $\abs{-2K}$ is a single smooth rational curve, are the subfamily D2a uses;
-2. $\pi$ is the cyclic double cover branched along $-2K_{\mcs/Y}$, that is the $\mu_2$-torsor $\Spec_{\OO_\mcs}\qty(\OO_\mcs\oplus\OO_\mcs(-\mcD))$ for $\mcD$ with $\OO(2\mcD)=\OO(-2K_{\mcs/Y})$, which exists because $2$ is invertible on $S_0$ and the class $-K_{\mcs/Y}$ is integral (@lem:d2-unpolarised-family(2));
-3. $\iota$ is the involution of $\pi$;
-
-with morphisms the Cartesian squares over $Y$ commuting with $\pi$ and $\iota$, and pullback the fibre product. The number $N=2$ is the only one needed: the node condition is defined over $\ZZ$, the ordinary-double-point condition is the nonvanishing of the Hessian determinant, the divisor $-2K_{\mcs/Y}$ is defined by the relative canonical sheaf, and the cover of (2) is a $\mu_2$-torsor precisely because $2\in\OO_{S_0}^{\times}$.
-:::
+For the construction over $\ZZ[1/2]$, use @def:coble-moduli-functor-z and its intrinsic fppf stackification in @prop:coble-cover-fppf-stackification. The algebraicity and Deligne--Mumford assertions are @prop:coble-cover-stackification-dm, and smoothness of relative dimension nine and finite type are @thm:coble-stackification-smooth-finite-type. For analytic families the fine marked presentation is @thm:coble-chamber-stack-presentations(1). These canonical statements replace the earlier copied setup.
 
 ::: {.remark #rmk:coble-class-smooth-antinbicanonical title="Which Coble surfaces the functor admits, and the question whether this is the classical class"}
 
@@ -286,7 +241,7 @@ The source hypotheses, the answer to research#807, and the remaining monodromy q
    $$R_1+R_2+R_3+R_4+2R_5,$$
    which is non-reduced, although the anti-bicanonical system is nonempty. Its $I_0^*$ fibre also places it on the non-$\mathrm{K3}$-type side of [@DZ99, Theorem 6.5]. Thus its infinitely many automorphism-orbits of $(-1)$-curves do not produce an object of @def:coble-moduli-functor. The distinctions matter: an empty system is already excluded by the definition of a Coble surface; a reduced but non-smooth member can be of $\mathrm{K3}$-type but fails the smoothness hypothesis here; and a system whose only member is non-reduced fails both that hypothesis and, by [@DZ99, Definition 6.1], the $\mathrm{K3}$-type hypothesis.
 4. *The decision.* @thm:coble-smooth-antibicanonical-is-a-plane-blowup and @prop:coble-plane-models-are-double-point-sextics describe every admitted surface by ten double-point blow-ups, infinitely near centres included. @ex:coble-sextics-with-an-a15-point and @prop:coble-e8-configuration-excludes-ten-distinct-centres then prove that $S_{Z_8}$ and $S_{Z_{64}}$ are admitted but have no presentation as the blow-up of $\PP^2$ at ten distinct ordinary nodes of an irreducible sextic. On the other hand @thm:coble-classical-substack-is-open-dense-and-proper proves that the classical objects form an open, dense, connected substack strictly smaller than $\mcM_\Co$: openness uses the stabilizer-freeness of @lem:d2-plane-sextic-freeness(2) and the complete deformation of [@Gri18, Proposition 3.1], density uses the fixed-involution deformation and the Noether--Lefschetz hypersurfaces, and connectedness and irreducibility of the classical locus use smoothness of $U_{6,0}$ and the full symmetric monodromy on its nodes [@HM98, Theorem (1.49)(1); @HM98, §6.E, *Initial reductions*; @HM98, (6.45)]. So **non-classical objects exist, but they form no further connected or irreducible component**. The issue's all-classical-or-new-component dichotomy is therefore false; $\mcM_\Co$ is not identified with its classical quotient.
-5. *Monodromy.* Since there is no additional component, there is no additional component whose monodromy remains to be determined. Independently, @cor:coble-monodromy-on-m-of-the-whole-stack(1) computes the aggregate generated by transports in families and isomorphisms of objects on the **invariant** lattice to be $W(E_{10})$ without identifying it with universal-stack monodromy. Its stack-local-system conclusion is explicitly conditional on its chart hypothesis (A). Nothing here determines $\Gamma_\Co$ on the **anti-invariant** lattice or substitutes a plane-model automorphism group for the monodromy of the cover-retaining stack.
+5. *Monodromy.* Since there is no additional component, there is no additional component whose monodromy remains to be determined. The analytic chart property (A) is established, and @cor:coble-monodromy-on-m-of-the-whole-stack identifies the invariant transport aggregate with the actual universal invariant-lattice monodromy $W(E_{10})$. The distinct universal anti-invariant group is $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, with its definition in @def:gamma-co-groups(1). The integral sign of the specified resultant-square-root family on $B$ remains @qst:gamma-co-sign-is-realised.
 :::
 
 ::: {.lemma #lem:coble-canonical-class-and-ample-component-in-families title="Transport in a family of Coble covers carries the canonical class to the canonical class and the ample component to the ample component"}
@@ -298,13 +253,12 @@ For an object $(S,\ \pi\colon X\to S,\ \iota)$ of $\mcM_\Co$ over $\CC$ put
 
 *What this would give for (iii), and what it does not.* With 1--4 and pseudo-ampleness --- the step clause 3 records as open --- [@Dol96, Thm. 3.1] would give that the period map of *marked pseudo-ample* $M$-polarized $\mathrm{K3}$ surfaces is **surjective** onto $\bD(T_\Co)$, with fibre over $\pi$ in bijection with $W_\pi(N)$; the theorem is recorded as false as stated at @rmk:coble-period-surjectivity-sources, and the replacement used below is @thm:coble-period-surjectivity. That would be a statement about the ambient moduli, and it is exactly what would make the passage to an open set unnecessary *there*: the image would be everything. It would **not** give the same for the Coble subfamily: the D2a family is a subfamily, so what would follow is that $\bD(T_\Co)$ is exhausted by pseudo-ample $M$-polarized $\mathrm{K3}$ surfaces and that the complement of the Coble period image is the image of the pseudo-ample points that are not Coble covers. Whether that complement is a proper closed *analytic* subset -- what finding (iii) needs for connectedness -- is therefore the same reconstruction question as before, not a consequence of the theorem. What the theorem would remove is the *openness* half of (iii): since the ambient image would be all of $\bD(T_\Co)$, the Coble image would be the complement of a subset of the discriminant, and its openness is [@DK13, Prop. 3.2] read on the quotient.
 
-::: {.remark #rmk:where-the-sign-is-a-loop title="Reconciling `thm:no-loop-carries-the-sign` with $-\id\in\Gamma_\Co(B)$: they are two moduli problems"}
-Two theorems of the volume, both proved, appear to disagree about the sign, and the reconciliation is that they concern different moduli problems -- which is finding (iv) again.
+::: {.remark #rmk:where-the-sign-is-a-loop title="Actual cover-stack signs and the chosen presentation family"}
 
-- @thm:coble-block-sign-in-w proves $-\id_{T_\Co}\in W(T_\Co)$, the reflection group generated by the $(-2)$-vectors; @lem:d2-vanishing-reflections(4) proves $W(T_\Co)\subseteq\Gamma_\Co(B)$, the meridians of the nodal degenerations being the reflections (Picard--Lefschetz, [@Voi07, Thm. 3.16]). Composing the two, $-\id\in\Gamma_\Co(B)$ for the labelled presentation of @def:coble-family-unpolarized, and its monodromy is carried by *loops*: the meridian about a nodal divisor is a loop of the base.
-- @thm:no-loop-carries-the-sign says that over the coarse moduli space of *labelled direct, polarized* Coble data the monodromy is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$: no loop carries $\iota$.
+For the actual one-node cover-tuple stack of @def:geometric-monodromy, @thm:no-loop-carries-the-sign constructs a family over $\CC^*$ whose monodromy on the universal anti-invariant integral local system is $-\id_T$, while the underlying surface family is constant. The theorem proves that this integral system does not descend through forgetting deck inertia or to the coarse moduli space. Its projective frame system descends through deck rigidification; descent past the remaining inertia is not asserted. The universal image is the group of @thm:B25, and its comparison with the memberwise direct group retains the Picard-general hypothesis.
 
-These are consistent only because the objects differ: the first is the unpolarized family over the base $B=V/\PGL_3$, the second the degree-$2$ polarized construction, and the map between them is not an isomorphism of local systems. The consequence for this page is that the phrase "the loop monodromy is an index-two subgroup" is *not* available for the unpolarized family: there the sign is a reflection word, hence a loop, and no index-two gap is asserted. The stabilizer comparison @qst:coble-monodromy-equality is false (@prop:coble-monodromy-equality-false); that negative answer does not settle the sign question for the two moduli problems.
+The nonzero-equation family of @prop:sign-is-a-loop-of-the-labelled-base also realizes the scalar sign. These statements do not determine the integral image of the specified resultant lift on the effective labelled presentation $B$. @lem:d2-vanishing-reflections distinguishes the projective reflection action from its integral lift on that family, and @qst:gamma-co-sign-is-realised leaves its index in $\widetilde\Orth^+(T_\Co)$ equal to one or two. The lattice identity $-\id_T\in W(T_\Co)$ does not establish the missing integral reflection containment on $B$.
+
 :::
 
 ::: {.proposition #prop:the-coble-locus-in-the-period-domain title="Which pseudo-ample $M$-polarized $\mathrm{K3}$ surfaces are Coble covers, and why the bad locus is a closed analytic subset"}
@@ -328,7 +282,7 @@ Then:
 
 ## Monodromy boundary
 
-::: {.corollary #cor:coble-monodromy-on-m-of-the-whole-stack title="On $\mcM_\Co$ the transports of the invariant lattice generate $W(E_{10})$; this is the monodromy group of the stack conditional on a chart"}
+::: {.corollary #cor:coble-monodromy-on-m-of-the-whole-stack title="The universal invariant-lattice monodromy on the actual Coble cover stack"}
 
 Use the notation of @lem:coble-canonical-class-and-ample-component-in-families. Let $x$ be a classical object over $\CC$, the fibre over a point $s\in B$ of the family of @lem:d2-unpolarised-family(3), and identify $M_x$ with $M=\generators{e_0,\dots,e_{10}}$ by the plane frame at $s$, as in @thm:coble-monodromy-on-m-classical; put $K=-3e_0+\tsum_ie_i$. Let $\mathcal T_x\subseteq\Orth(M_x)$ be the set of the composites
 $$M_x=M_{x_0}\too M_{x_1}\too\cdots\too M_{x_n}=M_x$$
@@ -338,18 +292,18 @@ of isometries of the following two kinds, between the invariant lattices of obje
 $$\Stab_{\Orth(M)}(K)\intersect\Orth^+(M)\cong\Orth^+\qty(K^{\perp M})=W(E_{10}) .$$
 The transports of the family over $B$ and the isomorphisms between its fibres already generate this group. In particular the monodromy group on the invariant lattice of every family of objects of $\mcM_\Co$ over an arcwise connected, locally simply connected complex space, classical or not, is contained in $W(E_{10})$. This clause uses no local system on a stack and no descent.
 
-For the stack $\mcM_\Co$ assume the chart hypothesis (A); the descent formerly listed beside it as (D) is proved below.
+For the actual analytic cover stack $\mcM_\Co=\mathcal K^{\mathrm{an}}$, the following chart property (A) is supplied by the fine marked presentation; the descent formerly listed as (D) is proved below.
 
-(A) The stack $\mcM_\Co$ has a chart $p\colon X\to\mcM_\Co$ by a locally simply connected complex space $X$, the map $p$ being a family of objects over $X$, for which the hypotheses of @not:paths-of-a-groupoid-quotient hold; so $\pi_1(\mcM_\Co,x)$ is defined and @lem:g-paths-exhaust-the-fundamental-groupoid applies to $p$.
+(A) Take $X$ to be a disjoint union of small simply connected period-chart neighborhoods in the fine space $N_\Co$ of @thm:coble-atlas. Their maps to $[N_\Co/\Gamma_\rho]$ give a surjective étale chart by @thm:coble-chamber-stack-presentations(1), with locally biholomorphic arrow maps. Thus @not:paths-of-a-groupoid-quotient and @lem:g-paths-exhaust-the-fundamental-groupoid apply, and $\pi_1(\mcM_\Co,x)$ is defined.
 
 The descent formerly called hypothesis (D) is supplied by @thm:quotient-local-system-descent(1). Indeed, with $R=X\times_{\mcM_\Co}X$, the system $\bM_p$ on $X$ and the isometries induced by isomorphisms of families form an $R$-equivariant local system: the comparison along a $2$-morphism is the isometry induced by the underlying isomorphism, and its cocycle condition is functoriality on invariant lattices. Descent gives one local system of lattices $\bM$ on $\mcM_\Co$. For $f\colon Y\to\mcM_\Co$, the pullback groupoid $R_f=Y\times_{\mcM_\Co}R$ has one system obtained by pulling back $\bM_p$ from $X$, and base naturality in @thm:quotient-local-system-descent(1) identifies the descent of that system with $f^*\bM$; that system is exactly $\bM_f$, so $f^*\bM=\bM_f$ by the canonical comparison. So, in the notation of @not:paths-of-a-groupoid-quotient, the transport of $\bM$ along $[f\alpha]$, for a path $\alpha$ of $Y$, is the transport of $\bM_f$ along $\alpha$, because both are the transport of the same system on $Y$ after pullback along $\alpha$; and the transport of $\bM$ along $[\rho]$ is the isometry induced by $\rho$, because $\rho$ is already an arrow of $R$, and the action of its image under the groupoid comparison is the $R$-action of $\bM_p$.
 
-Hypothesis (A) belongs to research#797, item 1: the volume constructs a chart for $\mcM^{\mathrm{cl}}_\Co$ only (@prop:coble-stack-as-quotient), and the algebraicity of $\mcM_\Co$ is open (@rmk:stacks-line-by-line(6)). Clause 2 is conditional on (A), and clause 3 on (A).
+This analytic chart property is established for the whole cover stack and does not require identifying it with an arithmetic period quotient. The algebraic stack construction is separately proved in @prop:coble-cover-stackification-dm and @thm:coble-stackification-smooth-finite-type. Clauses 2 and 3 have no remaining chart or algebraicity hypothesis.
 
-2. *The stack.* Under (A), the monodromy group of $\bM$ on $\mcM_\Co$ at $x$ is $\mathcal T_x$:
+2. *The stack.* The monodromy group of $\bM$ on $\mcM_\Co$ at $x$ is $\mathcal T_x$:
 $$\operatorname{Mon}_{\mcM_\Co}(\bM)=W(E_{10}) .$$
 This is the group that @thm:coble-monodromy-on-m-classical computes on the classical substack.
-3. $\mcM_\Co\sm\mcH$ is an open substack contained in $\mcM^{\mathrm{cl}}_\Co$ whose complement is, in the period coordinates of @thm:coble-classical-substack-is-open-dense-and-proper(3), a locally finite union of proper closed analytic hypersurfaces. So @prop:the-generic-locus-sees-the-whole-group applies to it, and under (A) and the hypotheses of that proposition $\pi_1\qty(\mcM^{\mathrm{cl}}_\Co)\to\pi_1\qty(\mcM_\Co)$ is onto.
+3. $\mcM_\Co\sm\mcH$ is an open substack contained in $\mcM^{\mathrm{cl}}_\Co$ whose complement is, in the period coordinates of @thm:coble-classical-substack-is-open-dense-and-proper(3), a locally finite union of proper closed analytic hypersurfaces. So @prop:the-generic-locus-sees-the-whole-group applies to it, and $\pi_1\qty(\mcM^{\mathrm{cl}}_\Co)\to\pi_1\qty(\mcM_\Co)$ is onto for this analytic cover stack.
 :::
 
 ::: {.proof}
@@ -360,3 +314,5 @@ This is the group that @thm:coble-monodromy-on-m-classical computes on the class
 
 *3.* The inclusion is @thm:coble-classical-substack-is-open-dense-and-proper(1) and the description of the complement is (3) there; a loop of $\mcM_\Co$ that is moved into $\mcM_\Co\sm\mcH$ lies in $\mcM^{\mathrm{cl}}_\Co$.
 :::
+
+The current owning statement is @cor:coble-monodromy-on-m-of-the-whole-stack. The distinct universal **anti-invariant** group of @def:gamma-co-groups(1) is $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, including on the classical open substack. The integral sign for the specified resultant-square-root family on the effective labelled presentation $B$ remains @qst:gamma-co-sign-is-realised.

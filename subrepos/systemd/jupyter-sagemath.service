@@ -1,6 +1,5 @@
 [Unit]
 Description=JupyterLab dynamic dashboard
-After=default.target
 
 [Service]
 Type=simple

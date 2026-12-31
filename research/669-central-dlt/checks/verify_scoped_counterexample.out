@@ -1,0 +1,17 @@
+PASS reciprocity a
+PASS reciprocity c_t
+PASS sigma fixed finite-chart obstruction x=1 : 24*t
+PASS sigma fixed finite-chart obstruction x=-1 : 24
+PASS t=1/10 hand check : (12/5, 24)
+PASS boundary sigma fixed values
+PASS sigma is an involution
+PASS delta and sigma commute
+PASS tau=delta.sigma fixed finite-chart values are nonzero : tau=(1/x,-w/x^4,z/x^6), so x=+-1,w=0,z=z
+PASS tau has no fixed point on E : fixedness would force s=0 but s^2=a(+-1)=2
+PASS central node gcd : x - 1
+PASS central node nondegeneracy : (2, 12)
+PASS delta fixed ramification curve has genus 7 : R.(R+K_S)=12
+PASS branch genus and component Euler : (7, -12, 20)
+PASS A1 central resolution Euler : (19, 20)
+PASS glued central and nearby Euler are 24
+TOTAL 16 PASS

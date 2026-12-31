@@ -1,0 +1,5 @@
+cp --remove-destination ~/.pandoc/bib/references.bib writing/.assets/references.bib
+cp --remove-destination ~/.pandoc/templates/css/mathjax-macros.html writing/.assets/mathjax-macros.html
+python3 scripts/docs_figures.py
+docs-figures: /workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.pandoc/figures/rendered is missing — is the pandoc-config clone in place?
+error: Recipe `docs-assets` failed on line 28 with exit code 1

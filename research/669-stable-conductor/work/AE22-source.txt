@@ -1,0 +1,2 @@
+324c244fdb6f9c0da6a9fe3b5088bc9576bda8ef55feb3b6cad1268dbc0a1915  research/669-stable-conductor/work/AE22.pdf
+Retrieved by curl -fsSL https://arxiv.org/pdf/2208.10383 -o research/669-stable-conductor/work/AE22.pdf; read Section 8H and Theorem 8.3 only. Download deleted after reading.

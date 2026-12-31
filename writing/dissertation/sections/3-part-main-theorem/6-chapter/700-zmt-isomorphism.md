@@ -36,7 +36,7 @@ The morphism $\phi: \normalize{B} \to \cpt{\fentwo}$ constructed above satisfies
 
 The three items verify the hypotheses of @thm:zariski-main-theorem: birational, quasi-finite, and normal target, which give that $\phi$ is an isomorphism onto an open subset, and finiteness, which gives properness and hence the isomorphism.
 $\normalize{B}$ is normal by construction, which the theorem does not require.
-Properness of the KSBA moduli stack [@Kol23] enters through $\phi$ being a map of proper spaces, not as a hypothesis of the theorem.
+Properness of the KSBA moduli stack [@Kol23a] enters through $\phi$ being a map of proper spaces, not as a hypothesis of the theorem.
 :::
 
 We are thus led to the following:

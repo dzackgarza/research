@@ -41,13 +41,13 @@ between two of its points crosses facets transversally and never leaves the regi
 Part D, which crosses one wall at a time and descends only into chambers satisfying every wall
 inequality of `P_j`, meets every chamber of `P_j` and no other.
 
-That `P_j` is a Coxeter polytope, which @def:covolume needs, is *checked* and not assumed: every pair
-of its walls is joined by a bond of @def:bond-invariant's label `2`, `3`, `4`, `6` or `infinity`,
-that is the dihedral angle is `pi/2`, `pi/3`, `pi/4`, `pi/6` or `0`.  The walls of these lattices pair *positively*
-in the library's normalisation --- the Gram matrix of the ten walls of the chamber of `U + E8(2)`, for
-instance, has `+2` in every nonzero off-diagonal place and `-4` (or `-2`) on the diagonal --- so the
-label is read off `t = 4 b^2/(q q')`, the invariant of @def:bond-invariant, and never off the sign of
-the pairing.  Part C prints the labels.
+Part C checks the pairwise Coxeter conditions on the complete root-wall set returned in Part A.
+The wall pairings are nonnegative in the library's normalisation. For two roots of squares
+q, q' and pairing b, the invariant t = 4 b^2/(q q') of @def:bond-invariant is integral.
+By @prop:two-elementary-bond-values the possible finite orders are 2, 3 and 4, giving dihedral
+angles pi/2, pi/3 and pi/4. A pair with t >= 4 has infinite order; t = 4 is asymptotically
+parallel and t > 4 is ultraparallel. Part C prints the orders and, for ultraparallel pairs,
+their exact bond invariants, which determine the dotted-edge weights.
 
 Two membership tests are run on every chamber the walk meets and are required to agree: the vertex test
 (every extreme ray of the chamber satisfies every wall inequality of `P_j`) and the polar test (the
@@ -60,6 +60,29 @@ of `P_j`, how many constituent chambers
 have it as a vertex, and for each ideal vertex of a constituent chamber that is not a vertex of `P_j`,
 the dimension of the face of `P_j` whose relative interior contains it, which is `9` minus the *rank* of
 the walls of `P_j` through it and not minus their number.
+
+Computational conventions
+-------------------------
+The published constants are Sterk's wall and ideal-vertex counts, and CoxIter's f-vectors
+of the five folded diagrams (sec-coxiter-results-for-cusp-lattices).
+A detached library HEAD names its commit directly. At cusp 4 the two representatives in
+(4.2.3) and 4.3.8 give isometric reductions, but only the latter makes all eleven walls
+of Fig. 10 classes of the boundary lattice.
+
+The library's fundamental_chamber and cusp_chamber use b(r, x) >= 0. The walk uses
+b(r, x) <= 0, so both sets of normals are negated once. Otherwise it would compare the
+antipodal chamber, which has the same count and mirrors, rather than the returned chamber.
+
+The rows of the matrix of linear forms in chamber_rays are w G, not w. In facet_rays
+the ray itself is kept with the sign computed from the inequalities; only the key
+is sign-normalized for deduplication. Flipping the ray would leave its half-spaces.
+The face through a ray is the intersection with the walls through it: its cone has
+dimension n minus the rank of those walls, and its polytope has dimension one less.
+
+The adjacency dictionary records the facet for each wall crossing during the walk.
+Closure is checked by dictionary comparison rather than a second walk over all facets.
+The reverse link must be the pair (chamber, mirror), since a return to the same chamber
+across a different mirror does not check the original facet.
 
 Sources used, with the statement and the printed page
 -----------------------------------------------------
@@ -138,7 +161,7 @@ def loaded_pin():
                          "checkout; put a clone of its main branch first on PYTHONPATH" % source)
     head = (git / "HEAD").read_text().strip()
     if not head.startswith("ref: "):
-        return "%s (commit %s)" % (source, head)  # a detached HEAD names its commit directly
+        return "%s (commit %s)" % (source, head)
     reference = head.split(" ", 1)[1]
     loose = git / reference
     if loose.is_file():
@@ -150,8 +173,6 @@ def loaded_pin():
                 return "%s (commit %s)" % (source, line.split()[0])
     raise SystemExit("PROVENANCE: %s has no commit for %s, so the library it loaded cannot be pinned"
                      % (source, reference))
-# Sterk's printed wall counts, his published ideal-vertex counts, and CoxIter's f-vectors of the same
-# five folded diagrams (`sec-coxiter-results-for-cusp-lattices`).
 PUBLISHED = {1: (12, 9, 23), 2: (10, 2, 10), 3: (12, 4, 33), 4: (11, 5, 26), 5: (14, 13, 115)}
 F_VECTOR = {1: (23, 114, 288, 462, 504, 378, 192, 63, 12, 1),
             2: (10, 45, 120, 210, 252, 210, 120, 45, 10, 1),
@@ -165,7 +186,6 @@ def stamp(message):
     print("%7.1f s  %s" % (time.time() - T0, message))
 
 
-# ----------------------------------------------------------------- exact arithmetic on one lattice
 def red(x):
     """Divide by the positive gcd of the coordinates; the sign is kept."""
     x = vector(ZZ, x)
@@ -223,7 +243,6 @@ def chamber_rays(chamber, gram):
     inverse orthogonal to every wall but the `j`-th, and the sign is the one the `j`-th inequality picks.
     """
     walls = matrix(ZZ, [list(w) for w in chamber])
-    # the rows of the matrix of linear forms are x |-> b(x, w), that is w G, not w.
     forms = walls * matrix(ZZ, gram)
     assert forms.rank() == forms.nrows(), "the chamber's walls are dependent"
     inverse = forms.change_ring(QQ).inverse()
@@ -268,9 +287,6 @@ def facet_rays(walls, gram):
         x = inverse * vector(QQ, list(ray))
         scale = lcm([c.denominator() for c in x])
         x = red(vector(ZZ, [int(c * scale) for c in x]))
-        # the *ray as computed*, not its sign-normalisation: `key_ray` flips a vector so that its first
-        # nonzero coordinate is positive, and a flipped ray no longer satisfies the wall inequalities it
-        # was computed from.  The key is still the normalised one, so the dict deduplicates.
         found[key_ray(x)] = (form(gram, x, x), x)
     return [(square, ray) for _key, (square, ray) in sorted(found.items())]
 
@@ -396,8 +412,6 @@ def face_dimension_of_a_ray(ray, facets, gram):
     """The dimension of the smallest face of P whose relative interior contains the ray."""
     through = [wall for wall in facets if form(gram, ray, wall) == 0]
     assert through, "the ray is not on the boundary of P"
-    # the face is P cut by the walls through the ray: its cone has dimension n - rank, and the
-    # polytope one less, n being the number of coordinates of the lattice.
     return len(facets[0]) - 1 - matrix(QQ, [list(w) for w in through]).rank()
 
 
@@ -414,7 +428,6 @@ def gram_of(labels, lattice):
             for a in range(len(labels))]
 
 
-# ----------------------------------------------------------------- the run
 if len(sys.argv) != 2 or not sys.argv[1].isdigit() or int(sys.argv[1]) not in PUBLISHED:
     sys.exit("usage: %s <cusp>, with <cusp> in %s" % (sys.argv[0], sorted(PUBLISHED)))
 j = int(sys.argv[1])
@@ -440,9 +453,6 @@ stamp("Gamma_En,2 built: AEGS 2025 Definition 2.6 with Sterk Proposition 2.7")
 name = "Sterk_%d" % j
 selected = Sterk.selected_isotropic_vectors()
 if j == 4:
-    # (4.2.3) lists one vector of this cusp and 4.3.8 draws the chamber at the other; the eleven
-    # walls of Fig. 10 are classes of the boundary lattice at the second and three of them are not
-    # at the first.  The reductions are isometric, so the cusp is either and the chamber is one.
     cusp_vector = Sterk.sterk4_cusp_vector()
     assert cusp_vector != selected[name], "4.3.8's vector is (4.2.3)'s at cusp 4"
     where = "4.3.8's vector 2e' + f' + alpha-bar-1, where his Fig. 10 is drawn"
@@ -467,11 +477,6 @@ assert chamber_of_the_subgroup.is_complete_wall_set() is True, (
     "cusp_chamber did not reach its own stop at cusp %d, so the wall set is a prefix" % j)
 subgroup_vectors = tuple(chamber_of_the_subgroup.wall_roots())
 subgroup_walls = tuple(coordinates(labels, reduction, w) for w in subgroup_vectors)
-# `fundamental_chamber` and `cusp_chamber` state their chamber as `{x : b(r, x) >= 0 for every wall r}`
-# and the walk below is written for the opposite inequality, so the normals are negated once, here, and
-# everywhere.  Without this the polyhedron would be the antipode of the one the library returns: the
-# same count, since `x |-> -x` preserves every mirror, but not the same chamber, and the transcript
-# would be comparing Sterk's figure with a congruent copy rather than with the object the library built.
 subgroup_walls = tuple(tuple(-c for c in wall) for wall in subgroup_walls)
 stamp("cusp_chamber at Sterk_%d returned %d walls" % (j, len(subgroup_walls)))
 
@@ -480,7 +485,7 @@ assert full.is_complete_wall_set() is True, (
     "fundamental_chamber did not reach its own stop, so the wall set is a prefix")
 full_vectors = tuple(full.wall_roots())
 full_walls = tuple(coordinates(labels, reduction, w) for w in full_vectors)
-full_walls = tuple(tuple(-c for c in wall) for wall in full_walls)  # the same one negation, see above
+full_walls = tuple(tuple(-c for c in wall) for wall in full_walls)
 stamp("fundamental_chamber of W(K_j) returned %d walls" % len(full_walls))
 
 print("")
@@ -501,32 +506,36 @@ print("  the coordinates read off the lattice vectors reproduce the pairings: ch
 print("")
 
 print("Part C. P_j is a Coxeter polytope, and its polytope data against the published data")
-# @def:bond-invariant reads a bond off the squares alone: t = 4 b^2/(q q') is 4 cos^2 of the dihedral
-# angle, so t = 0, 1, 2, 3, 4 is the label 2, 3, 4, 6 or infinity.  The walls of a chamber of one of these
-# lattices pair positively in the library's normalisation, so the label is taken from b^2.
 bonds = {}
+ultraparallel_bonds = {}
 for a in range(len(subgroup_walls)):
     for b in range(a + 1, len(subgroup_walls)):
         entry = form(gram, subgroup_walls[a], subgroup_walls[b])
-        product = (form(gram, subgroup_walls[a], subgroup_walls[a])
-                   * form(gram, subgroup_walls[b], subgroup_walls[b]))
-        square = entry * entry
-        if entry == 0:
+        q = form(gram, subgroup_walls[a], subgroup_walls[a])
+        q_prime = form(gram, subgroup_walls[b], subgroup_walls[b])
+        product = q * q_prime
+        assert entry >= 0, ("negative pairing of distinct chamber walls", a, b, entry)
+        if -4 in (q, q_prime):
+            assert entry % 2 == 0, ("long root has odd pairing", a, b, entry)
+        t, remainder = divmod(4 * entry * entry, product)
+        assert remainder == 0, ("nonintegral root bond invariant", a, b, entry, product)
+        if t == 0:
             label = 2
-        elif 4 * square == product:
+        elif t == 1 and q == q_prime:
             label = 3
-        elif 2 * square == product:
+        elif t == 2 and q != q_prime:
             label = 4
-        elif 4 * square == 3 * product:
-            label = 6
-        elif square == product:
+        elif t >= 4 and not (t == 4 and q != q_prime):
             label = "infinity"
+            if t > 4:
+                ultraparallel_bonds[(a, b)] = t
         else:
-            raise AssertionError(("two walls of the chamber are joined by no Coxeter bond",
-                                  a, b, entry, product))
+            raise AssertionError(("invalid two-elementary root bond", a, b, t))
         bonds[label] = bonds.get(label, 0) + 1
 print("  bonds: %s;  the diagram is Coxeter's, so @def:covolume applies"
       % sorted(bonds.items(), key=lambda item: str(item[0])))
+if ultraparallel_bonds:
+    print("  ultraparallel pairs and bond invariants: %s" % sorted(ultraparallel_bonds.items()))
 polytope = facet_rays(subgroup_walls, gram)
 assert polytope, "the walls bound no polytope: their cone has no extreme ray"
 print("  the cone of P_j: dimension %d, pointed, of trivial lineality --- the assertions of "
@@ -585,8 +594,6 @@ while stack:
         continue
     here = key_mirrors(chamber)
     chambers_in_p[here] = (chamber, rays)
-    # the facet across each wall of the chamber, keyed now: the closure below is then a dictionary
-    # comparison and not a second walk over every facet of every chamber.
     links = []
     for index in range(len(chamber)):
         neighbour = across(chamber, index, gram)
@@ -612,9 +619,6 @@ interior, boundary, per_mirror = 0, 0, {}
 for key, links in adjacency.items():
     for neighbour_key, mirror in links:
         if neighbour_key in chambers_in_p:
-            # the reverse link is checked as a pair and not by the chamber alone: the claim is about a
-            # mirror, so a link back into this chamber across another of the neighbour's walls does
-            # not test it.
             assert (key, mirror) in adjacency[neighbour_key], (
                 "crossing a mirror twice does not return the chamber across that mirror",
                 key, neighbour_key, mirror)

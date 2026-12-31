@@ -1,0 +1,17 @@
+# Research #650: zero-degree Type II input-gap disposition
+
+Scope: only `qst:coble-resolved-contracted-ksba-comparison` in its whole-component/zero-degree Type II case. Base source revision `61434bc9dd3b9034eb26f576eb7e12cf67744023`; new evidence `research/zero-degree-typeii-conductor/checks/2-proof.md`. The original full acceptance is unchanged.
+
+## Item-by-item result
+
+1. **Normalized conductor pushout: NOT MET.** Evidence: `research/zero-degree-typeii-conductor/checks/2-proof.md:15-46,54-60`. The current construction proves a flat projective invariant quotient and its corresponding base change, central geometric quotient, relative log ampleness, and nonzero effective fixed-root one-cycle. It does not establish demi-normality of the actual zero-degree central quotient or identify the complete central ramification, old-branch schematic specialization, normalized conductor/different, or gluing involutions. Nonreduced corrections cannot be discarded.
+2. **Retained normalized components and markings in both coefficient reductions: NOT MET.** Evidence: `research/zero-degree-typeii-conductor/checks/2-proof.md:26-57`. The generic coefficient identity is exact, but the two zero-degree normalized contractions are not identified. ABIP Definition 2.7 implies that a newly supported central branch outside the old marked closures obstructs the unchanged marked family; raw slc/log-ampleness after complete boundary descent is a different conclusion.
+3. **Forward normalized graph projection at this locus: NOT MET.** Evidence: `research/zero-degree-typeii-conductor/checks/2-proof.md:62-66`. No actual normalized comparison family proving finiteness, and no curve in a weighted fibre on which the reverse reduction is nonconstant, has been supplied.
+4. **Reverse normalized graph projection at this locus: NOT MET.** Evidence: `research/zero-degree-typeii-conductor/checks/2-proof.md:62-66`; for the same reason with the two reductions interchanged. Arithmetic modulus or central-pair data do not satisfy `prop:coble-normalized-graph-fibre-criterion`.
+5. **Strongest valid current conclusion:** the invariant-Proj statement in `research/zero-degree-typeii-conductor/checks/2-proof.md:15`, plus the conditional normalized slc/gluing statement in `research/zero-degree-typeii-conductor/checks/2-proof.md:30`. The absent geometric inputs, beginning with demi-normality, are listed in `research/zero-degree-typeii-conductor/checks/2-proof.md:54-60`. This is not the requested replacement result.
+
+Wholly Type III, reducible/nonnormal comparisons, all other graph fibres, the positive-degree and quarter+Du Val scopes, and the original unpolarized comparison are untouched. No graph projection or full-#650 completion is claimed.
+
+## Review status
+
+The first targeted swarm `smx73f55j` ended exhausted with no submitted solution and no accepted report. In replacement review `smx73w1jz`, m1 (internal proof logic) and m3 (adversarial graph scope) were independently read and accepted. The separate demi-normality omission identified by m3 has been repaired at `research/zero-degree-typeii-conductor/checks/2-proof.md:56`. Hypothesis reviewer m2 was also independently read and accepted; see `research/zero-degree-typeii-conductor/checks/3-model.md`. All three directions are complete. The result is accepted only as an input-gap disposition, not as the requested zero-degree construction or a graph-fibre decision.

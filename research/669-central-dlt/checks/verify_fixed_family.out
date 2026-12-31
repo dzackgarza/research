@@ -1,0 +1,11 @@
+PASS reciprocity of a
+PASS reciprocity of c_t
+PASS fixed finite chart, x=1: 24*t
+PASS fixed finite chart, x=-1: 24
+PASS noncentral witness t=1/10 has no finite fixed point: (12/5, 24)
+PASS central c_0: (x - 1)**2*(x**2 + 1)*(x**2 - x + 1)*(x**2 + x + 1)*(x**4 - x**2 + 1)
+PASS central node gcd: x - 1
+PASS node nondegeneracy data: (2, 12)
+PASS boundary fixed-point values: (2, 2)
+PASS del Pezzo fixed curve has genus seven: R.(R+K_S)=12, g=7
+TOTAL 10 PASS

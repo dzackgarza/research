@@ -1,0 +1,26 @@
+Gram determinant T_En: 1024
+cusp-2 white root alpha_10 = delta = [1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+radical lambda (Sterk basis) = [2, 2, 0, 0, -4, -5, -7, -10, -8, -6, -4, -2]
+norms/pairings delta,eta,lambda: -2 0 0 0 0 0
+parabolic rank: 8
+three plane lines eta,lambda,eta+lambda have cusp labels: [2, 5, 4]
+gcd of plane maximal minors: 1
+eta in T_Co coordinates: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+lambda in T_Co coordinates: [2, 0, 0, -4, -5, -7, -10, -8, -6, -4, -2]
+N: rank 2 N^2=0, skew on T_Co: PASS
+N =
+Matrix([[0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0], [4, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 14, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 16, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0]])
+N(delta)=0 because T_Co=delta^perp: PASS
+exp(N/4) is not integral on T_Co, so exp(N/2) is primitive here: PASS
+exp(N/2)^2=exp(N) and lambda is primitive: PASS
+(exp(N)-1)(T^*) subset T: True ; (exp(N/2)-1)(T^*) subset T: False
+hence exp(N) is discriminant-trivial and exp(N/2) is not: PASS
+first nontrivial half-generator dual verify: 2 -> [-1, 0, 0, 2, 5/2, 7/2, 5, 4, 3, 2, 1]
+half-generator sends U(2) discriminant class(es) with E8 component: ['fp/2']
+therefore exp(N/2) does not preserve the two discriminant blocks: PASS
+exp(N) matrix:
+Matrix([[1, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0], [4, 1, 0, 2, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 8, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 10, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 14, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 20, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 16, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 12, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 8, 0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1]])
+Omega and v are linearly independent: PASS
+Omega = fprime + eta/2 - i*zeta; N Omega = -4i eta - 2 lambda
+nilpotent orbit: Omega(z)^2=0, Omega(z).conjugate(Omega(z))=4+32 Im(z): PASS
+ALL EXACT ASSERTIONS PASSED

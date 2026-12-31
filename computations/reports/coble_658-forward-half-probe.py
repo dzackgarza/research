@@ -29,14 +29,14 @@ import pathlib
 
 try:
     ROOT = pathlib.Path(__file__).resolve().parents[2]
-except NameError:                           # exec'd without __file__ (the test re-derives this output)
+except NameError:
     ROOT = pathlib.Path.cwd()
 
-PAGE = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+PAGE = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
 
 def main():
-    text = PAGE.read_text(encoding="utf-8")
+    text = "\n".join(path.read_text(encoding="utf-8") for path in sorted(PAGE.glob("*.md")))
     stable = ("\\widetilde\\Orth^+(T_\\Co) = \\Orth^+(T_\\Co)\\intersect\\ker\\bar\\rho"
               in text)
     conj = ("\\Gamma_\\Co = \\widetilde\\Orth^+(T_\\Co)." in text)

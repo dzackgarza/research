@@ -1,0 +1,9 @@
+PASS weight-two critical face is exactly t^2 H(Y)
+PASS m=2: exact A/B substitutions, action lifts, singular L
+PASS m=3: exact A/B substitutions, action lifts, singular L
+PASS omega=3: vertical branch coefficient 1
+PASS omega=3: vertical branch coefficient 1
+PASS omega=1: corrected branch has a P-pole
+PASS root: q=2 nonzero reduced cover; q>2 v^2=0; Co fixes v
+PASS weighted discrepancy, centrality, and point-blowup formulas
+ALL EXACT CHECKS PASSED (scoped certificate; no SNC model asserted)

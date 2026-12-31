@@ -1,0 +1,4 @@
+GREEN: 245 is single-rectangled in all three affected statements.
+GREEN: the candidate set is {34, 35, 45, 55, 245}.
+GREEN: the local quotient uses preserved components and a rational conductor.
+Source oracle: AEGS25 Figure 4 and Proposition 4.8 (inspected separately).

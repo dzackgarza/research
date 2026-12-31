@@ -1,0 +1,3 @@
+20 exact divisor/monodromy identities: PASS
+Half-transvection leakage into E8(2): PASS
+Adapted reduction numerical checks complete; no model construction asserted.

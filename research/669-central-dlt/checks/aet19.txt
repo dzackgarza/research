@@ -1,0 +1,2887 @@
+                                                        STABLE PAIR COMPACTIFICATION OF
+                                                       MODULI OF K3 SURFACES OF DEGREE 2
+
+
+                                                     VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+
+
+arXiv:1903.09742v3 [math.AG] 14 Feb 2023
+                                                 Abstract. We prove that the universal family of polarized K3 surfaces of
+                                                 degree 2 can be extended to a flat family of stable KSBA pairs (X, R) over
+                                                 the toroidal compactification associated to the Coxeter fan. One-parameter
+                                                 degenerations of K3 surfaces in this family are described by integral-affine
+                                                 structures on a sphere with 24 singularities.
+
+
+
+
+                                                                                Contents
+                                           1.   Introduction                                                                    2
+                                                                           2
+                                           2. Kulikov models and IAS                                                             5
+                                           2A. Kulikov models and anticanonical pairs                                            5
+                                           2B. Integral-affine structures: general definitions                                   7
+                                           2C. Pseudo-fans and Kulikov models                                                    9
+                                           2D. Birational modifications and base change                                         10
+                                           2E. Integral-affine divisors                                                         11
+                                           2F. Integral-affine structures from Lagrangian torus fibrations                      12
+                                           2G. The Monodromy Theorem                                                            14
+                                           3. Compactifications of F2                                                           15
+                                           3A. Period domain and moduli space                                                   15
+                                           3B. Baily-Borel compactification                                                     15
+                                           3C. Toroidal compactifications                                                       16
+                                           3D. Stable pair compactification                                                     17
+                                           4. The Coxeter fan and compactifications of F2                                       21
+                                           4A. The Coxeter fan                                                                  21
+                                           4B. Connected Dynkin subdiagrams of Gcox                                             23
+                                           4C. A toroidal compactification                                                      24
+                                           4D. Generalized Coxeter semifan                                                      26
+                                           5. The mirror surfaces                                                               28
+                                           5A. A toric model                                                                    28
+                                           5B. A rational elliptic surface                                                      29
+                                           5C. An elliptic K3 double cover                                                      29
+                                           5D. The nef cones of the rational and K3 surfaces                                    29
+                                           5E. A second toric model                                                             30
+                                           6. Family of IAS2 over the Coxeter fan                                               30
+                                           6A. Construction of IAS2                                                             31
+
+                                           Date: December 1, 2021.
+                                                                                      1
+2                VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+    6B.    Collisions of singularities in IAS2                                   34
+    6C.    Polarization of the IAS2                                              35
+    6D.    Kulikov degenerations and their monodromy                             37
+    6E.    An example: the A018 ray                                              40
+    6F.    Type II Kulikov models                                                42
+    6G.    Deformations of Kulikov models with involution                        42
+    7. Determination of stable models                                            46
+    7A. ADE and A  eDeEe surfaces                                                46
+    7B. All degenerations of K3 surfaces of degree 2                             47
+    7C. Moduli of stable strata                                                  48
+    8.    Proof of main theorems                                                 49
+    References                                                                   51
+
+
+
+
+                                    1. Introduction
+   By the Torelli theorem [PSS71], the coarse moduli space F2d of primitively po-
+larized K3 surfaces (X, L) of degree L2 = 2d is the quotient F2d = Γ\D of a
+19-dimensional Hermitian symmetric domain by an arithmetic group. In its capac-
+                                                           BB
+ity as an arithmetic quotient, there are the Baily-Borel F 2d [BB66] and infinitely
+                   tor
+many toroidal F 2d [AMRT75] compactifications of F2d . These were unified by the
+                                             semi
+more general semitoric compactifications F 2d [Loo03] of Looijenga.
+   The geometry of these Hodge-theoretic compactifications can be described ex-
+plicitly. For instance, the incidence structure of the boundary strata is encoded
+by combinatorial information, called a semifan Fsemi . But a priori, semitoric com-
+pactifications are not modular—the boundary points need not parameterize some
+geometric generalization of a K3 surface.
+   On the other hand, if we canonically choose for every polarized K3 surface (X, L)
+an effective divisor R ∈ |N L| in a fixed multiple of the polarization, we get a
+                                                     slc
+geometrically meaningful compactification F2d ,→ F 2d by taking the closure of the
+space of pairs (X, R) in the moduli space of all KSBA stable pairs. These are pairs
+with semi log canonical (slc) singularities and ample log canonical class KX + R,
+see e.g. [KSB88, Kol22], [Ale96, Ale06]. Generally, it is very hard to describe the
+                slc
+boundary of F 2d and the surfaces appearing over it.
+   Thus, finding compactifications of K3 moduli which are both Hodge-theoretic
+and algebro-geometric has been a central, and largely open, motivating question:
+                       slc         tor
+Question 1.1. Do F 2d and F 2d coincide for appropriate choices of divisor R and
+fan F? If so, what are the fibers over the toroidal boundary strata?
+   For the moduli space Ag of principally polarized abelian varieties (ppavs), these
+questions were answered affirmatively in [Ale02]: On a ppav (X, L), we choose the
+unique theta divisor R = Θ ∈ |L| in the principal polarization. Then the closure of
+the pairs (X, Θ) in the space of KSBA stable pairs coincides (up to normalization)
+with the toroidal compactification associated to the second Voronoi fan.
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                          3
+
+
+   In this paper, we answer Question 1.1 affirmatively for the moduli space F2 . A
+K3 surface (X, L) of degree 2 is canonically equipped with an involution ι, switching
+the sheets of φ|L| . So its ramification divisor R = Fix(ι) ∈ |3L| is uniquely deter-
+mined by (X, L). Thus, the closure of the space of pairs (X, R) gives a geometric
+compactification of F2 .
+   On the other hand, there is a natural choice of toroidal compactification. A fan
+is given by an O(N )-invariant polyhedral decomposition of the rational closure of
+the positive cone in N := H ⊕ E82 ⊕ A1 which is a hyperbolic lattice of signature
+(1, 18). Then N is a hyperbolic root lattice and we define the Coxeter fan Fcox to
+have walls equal to the perpendiculars of the roots, i.e. vectors r ∈ N of norm −2.
+Our main result is:
+                                                    semi      slc
+Theorem 1.2. There is a semifan for which ν : F 2 → F 2 is the normalization
+of the KSBA compactification associated to the ramification divisor R. The Cox-
+eter fan refines this semifan, and hence there is a family of stable pairs over the
+                                       tor
+associated toroidal compactification F 2 .
+                                                      tor
+   The KSBA-stable surfaces over the boundary of F 2 admit completely explicit
+descriptions, in terms of sub-Dynkin diagrams of the Coxeter diagram for N .
+    For a generic K3 surface of degree 2, the quotient Y = X/ι is isomorphic to
+P2 , and the double cover is branched in a sextic curve B. The pair (X, R) is
+stable iff the pair (Y, 1+
+                         2 B) is. Hacking [Hac04a] defined and studied the stable
+pair compactification M (P2 , d) for the pairs (P2 , 3+
+                                                      d Cd ), where Cd is a curve of
+                               slc
+degree d. Then the space F 2 is the special case d = 6. Hacking provides a
+complete description of M (P2 , d) for d = 4, 5 and a fairly complete one for 3 - d.
+Some examples of degenerate surfaces for d = 6 are given in [Hac04b], but the
+problem of giving a complete description of M (P2 , 6) remained open. Theorem 1.2
+provides such a description.
+                                slc
+   A moduli space related to F 2d is the compactified space P 2d of K3 pairs (X, D)
+where D ∈ |L| is an arbitrary divisor in the polarization class. This space has di-
+mension 20+d versus 19 for F 2d . Laza [Laz16], building on the work of Shah [Sha80]
+and Looijenga [Loo03], described P 2 and the degenerate pairs at the boundary. Our
+constructions are unrelated, since the ramification divisor R lies in |3L|.
+   Our compactifications of the universal family over F2 provide toroidal, semitoric,
+and stable pair compactifications for any subfamily. Among them is the Heegner
+divisor Fell ⊂ F2 of elliptic K3 surfaces. Theorem 1.2 directly generalizes to these
+subfamilies. In particular it leads to three compactifications of Fell which are dis-
+cussed further in [ABE20].
+                             slc              slc
+   The compactification F ell induced by F 2 is for the polarizing divisor equal
+to the trisection of nontrivial 2-torsion. Stable pair compactifications of Fell for
+different choices of polarizing divisors, weighted sums of the section and fibers,
+were investigated by Brunyate [Bru15], Ascher-Bejleri [AB19] and [ABE20], with a
+description of the surfaces appearing on the boundary.
+   We now briefly explain our approach and features that parallel or contrast the
+case of principally polarized abelian varieties.
+   One-parameter degenerations of ppavs admit a toric description, due to Mumford
+[Mum72]. Let M ≃ Zg be a fixed lattice, and N = M ∗ be its dual. The Voronoi fan
+Fvor is supported on the rational closure C of the cone of positive definite symmetric
+4              VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+forms C = {Q : M × M → R, Q > 0}, equivalently of positive symmetric maps
+fQ : M → NR . Classically, a positive semi-definite quadratic form Q defines two
+dual polyhedral decompositions of MR , periodic with respect to translation by M :
+Voronoi and Delaunay, cf. [Vor08, Vor08] or [AN99]. As Q varies continuously, so
+does Vor Q, but the set of possible Delaunay decompositions is discrete. Locally
+closed cones of the fan Fvor are precisely the subsets of C where the combinatorial
+type of Vor Q stays constant, or equivalently where Del Q stays constant.
+   A one-parameter degeneration (Xt , Θt ) of ppavs with an integral monodromy
+vector Q ∈ C can be written as a Zg -quotient of an infinite toric variety whose
+                                                                               fan
+in R ⊕ NR is the cone over a shifted Voronoi decomposition 1, ` + fQ (Vor Q) , see
+[AN99, 1.8]. Mikhalkin-Zharkov [MZ08] called the quotient
+                                                         
+                   (Xtrop , Θtrop ) = NR , ` + fQ (Vor Q) /fQ (M )
+
+a tropical principally polarized abelian variety. It is an integral-affine torus Xtrop =
+NR /fQ (M ) ≃ (S 1 )g with a tropical divisor Θtrop on it. Then Θtrop induces a cell
+decomposition of Xtrop which is the dual complex of the singular central fiber
+(X0 , Θ0 ). The normalization of each component of X0 is a toric variety, whose fan
+is modeled by the corresponding vertex of Θtrop .
+   Kontsevich and Soibelman proposed in [KS06] that for K3 surfaces, the real torus
+Xtrop should be replaced by an integral-affine structure with 24 singular points on
+a sphere S 2 (let us call it an IAS2 for short). This fits into the general framework
+of the Gross-Siebert program [GS03], which seeks to understand mirror symmetry
+near a maximally unipotent degeneration of Calabi-Yau varieties via tropical and
+integral-affine geometry.
+   By work of Kulikov [Kul77], Persson-Pinkham [PP81], and Friedman-Miranda
+[FM83] it is understood that a triangulated two-sphere is the combinatorial model
+for a Type III Kulikov degeneration: A K-trivial, semistable, maximally unipotent,
+one-parameter family X → (C, 0) of degenerating K3 surfaces. In fact, the dual
+complex Γ(X0 ) of the central fiber admits the structure of a triangulated IAS2 , cf.
+[Eng18] and [GHK15a], which encodes the combinatorial information of X0 . As for
+ppavs, one uses toric geometry and the triangulation to build the central fiber X0 .
+The main complication for K3s is that an integral-affine structure on S 2 necessarily
+has singularities, whereas an integral-affine structure on (S 1 )g is nonsingular.
+   Conversely, from a triangulated IAS2 B one can reconstruct a surface X0 sat-
+isfying Γ(X0 ) = B, which smooths to a Type III degeneration by [Fri83b]. This
+“reconstruction” procedure was used in [Eng18, EF21] to study deformations and
+smoothings of cusp singularities via a crepant resolution of the smoothing. The
+key innovation in this paper is to introduce a integral-affine divisor on an IAS2 : A
+weighted 1-dimensional subcomplex RIA ⊂ B which is balanced at its vertices. The
+Kulikov degenerations in [Eng18, EF21] used to study cusp singularities were only
+analytic—in fact non-algebraizable because the central fiber contains a Type VII
+surface, so there was no integral-affine divisor.
+   For each vector in a connected component C ⊂ {~a ∈ N ⊗ R | ~a2 > 0}, we
+construct an IAS2 B(~a) with up to 24 singularities, together with an integral-affine
+                                                                         
+divisor RIA . As ~a ∈ C varies continuously, so does the pair B(~a), RIA . Dual to
+the polyhedral decomposition of B(~a) induced by RIA is a discrete subdivision of
+S 2 with 24 singularities. The set of the dual subdivisions is discrete. Thus, the
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                            5
+
+
+family of (B(~a), RIA ) varying continuously over C are analogues of Vor Q, and the
+dual subdivisions are the analogues of Del Q.
+   This family of IAS2 with integral-affine divisors extends over the rational clo-
+sure C of the positive cone. As ~a approaches a cusp of C, the sphere B collapses to
+a segment, which are dual complexes of Type II degenerations of K3 surfaces. The
+cones of the Coxeter fan are exactly the subsets of C where the combinatorial type
+of the pair (IAS2 (~a), RIA ) is constant, resp. where the dual subdivision is constant,
+in complete analogy with the second Voronoi fan for ppavs.
+   When the vector ~a is integral and satisfies a certain parity condition, a trian-
+gulation of B(~a) into elementary lattice triangles defines a combinatorial type of
+Kulikov model. By surjectivity of an appropriate period map, cf. [FS86], these Ku-
+likov models describe all one-parameter degenerations of K3 surfaces which a given
+Picard-Lefschetz transformation, encoded in the vector ~a. The canonical models
+of these Kulikov models are the stable pairs at the boundary of KSBA moduli.
+We describe explicitly what curves and components get contracted on the Kulikov
+model to produce the stable model.
+   Our IAS2 are quite different from those appearing in [OO21]. The main difference
+is that our pairs (B(~a), RIA ) vary in a PL manner, and so define a polyhedral
+decomposition of C.
+
+    The plan of the paper is as follows. In Section 2, we recall the definition of
+Kulikov models and discuss their connection to integral-affine structures on S 2 .
+Using symplectic geometry, we state and prove the Monodromy Theorem, allowing
+one to concretely compute the monodromy invariant of a Kulikov degeneration.
+    In Section 3 we recall various compactifications of moduli spaces as they apply
+to K3 surfaces of degree 2, and prove some auxiliary results about them. Sec-
+tion 4 lays out the combinatorics of the Coxeter fan and the corresponding toroidal
+                     tor                                                    semi
+compactification F 2 in detail, along with a semitoric compactification F 2 .
+    In Section 5 we discuss a one-dimensional family of K3 surfaces with Picard rank
+19 that is mirror-symmetric to F2 . For a general surface in this family its nef cone
+is isomorphic to a fundamental chamber of the Coxeter fan.
+    In Section 6 we apply the general theory of polarized IAS2 to the case at hand,
+building the family of pairs (B(~a), RIA ) over the Coxeter fan Fcox . We interpret
+an integral vector ~a in this fan as a combinatorial type of Kulikov model of K3
+surfaces with the monodromy vector ~a. In Section 7 we describe explicitly the
+resulting stable models, in terms of the ADE and A   eDeEe surfaces of [AT21].
+    Finally, in Section 8, we prove Theorem 1.2. Throughout, we work over C.
+
+
+                          2. Kulikov models and IAS2
+2A. Kulikov models and anticanonical pairs. One of the first results about
+degenerations of K3 surfaces is the well-known theorem of Kulikov and Persson-
+Pinkham [Kul77, PP81].
+
+Theorem 2.1. Let X → (C, 0) be a flat proper family over a germ of a curve such
+that the fibers of X ∗ → C ∗ = C \ 0 are projective K3 surfaces. Then there is a finite
+ramified base change (C 0 , 0) → (C, 0) and a birational modification X 0 → X ×C C 0
+such that π : X 0 → C 0 is semistable (a smooth threefold with X00 a reduced normal
+crossing divisor) with ωX 0 /C 0 ≃ OX 0 .
+6               VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+  Moreover, by Shepherd-Barron [SB83], for a relatively nef line bundle L∗ on
+X → C ∗ there is a model as above to which L∗ extends as a nef line bundle L.
+    ∗
+
+Definition 2.2. A degeneration X → (C, 0) satisfying the conclusion of the theo-
+rem is a Kulikov degeneration and we call the central fiber a Kulikov surface.
+   Let log T be the nilpotent logarithm of the unipotent Picard-Lefschetz transfor-
+mation T : H 2 (Xt , Z) → H 2 (Xt , Z). There are three possible cases for the order of
+log T , called Types I, II, III:
+     (I) If log T = 0, then X0 is a smooth K3 surface.
+                                                       Sn
+    (II) If (log T )2 = 0 but log T 6= 0, then X0 = i=1 Vi is a chain of surfaces
+         with dual complex a segment. The ends V1 and Vn are rational and Vi for
+         i 6= 1, n are birational to E × P1 for a fixed elliptic curve E. The double
+         curves Di,i+1 := Vi ∩ Vi+1 are isomorphic to E, the union of the double
+         curves lying on Vi is an anticanonical divisor, and
+                                    2           2
+                             Di,i+1 V + Di,i+1 V       = 0.
+                                        i           i+1
+                                                         Sn
+    (III) If (log T )3 = 0 but (log T )2 6= 0, then X0 = i=1 Vi is a union of rational
+          surfaces whose dual complex is a triangulation of the sphere. The union of
+          all double curves Dij := Vi ∩ Vj lying on (the normalization of) Vi form an
+          anticanonical cycle of rational curves. Declaring Dij ⊂ Vi and Dji ⊂ Vj
+                                       2
+          and dij := −2pa (Dij ) − Dij   , we have
+                                    dij + dji = −2.
+   Note that pa (Dij ) = 0 unless Dij ⊂ Vi is an anticanonical cycle of length 1, i.e.
+an irreducible nodal anticanonical divisor Dij ∈ | − KVi |.
+   Every natural compactification of the moduli space of K3 surfaces has strata of
+Types I, II, III, with Types II, III on the boundary. The three cases are distin-
+guished by the property that for Type I, the central fiber is smooth, for Type II,
+the central fiber has double curves but no triple points, and for Type III the central
+fiber has triple points.
+Definition 2.3. An anticanonical pair (V, D) is a smooth rational surface V to-
+gether with a cycle of smooth rational curves D ∈ | − KV |.
+Definition 2.4. Let (V, D)
+                         Pbe an anticanonical pair, with D = D1 + · · · + Dn . The
+charge is Q(V, D) := 12 − (Di2 + 3).
+Definition 2.5. A corner blow-up of (V, D) is the blow-up at a node of the cycle
+D and an internal blow-up is a blow-up at a smooth point of D. In both cases, the
+blow-up has an anticanonical cycle mapping to D. The corner blow-up leaves the
+charge invariant, while the internal blow-up increases the charge by 1.
+   For the internal blow-up, the resulting anticanonical cycle is the strict transform
+of D, whereas for the corner blow-up, it is the reduced inverse image of D.
+Remark 2.6. By [Fri15, 2.7] the pair (V, D) is toric, in the sense that V is toric
+and D is the toric boundary, if and only if Q(V, D) = 0. Otherwise, Q(V, D) > 0.
+    We have the following proposition:
+Proposition 2.7 (Conservation
+                    Pn       Pof Charge). Let X → (C, 0) be a Type III Kulikov
+degeneration. Then i=1 Q(Vi , j Dij ) = 24. In particular, at most 24 components
+of X0 are non-toric.
+                 COMPACTIFICATION OF MODULI OF K3 SURFACES                         7
+
+
+Proof. See Proposition 3.7 of Friedman-Miranda [FM83].                            
+   As we will see in Section 2C, this proposition presaged the existence of an
+integral-affine structure on the dual complex Γ(X0 ) of the central fiber.
+   The combinatorial type of a Kulikov degeneration is the combinatorial informa-
+tion of the simplicial
+                 P     complex Γ(X0 ), together with the deformation type of each
+component (Vi , j Dij ), which, in particular, determines (but is not always deter-
+mined by) the collection of integers dij .
+   The remaining data is continuous: One must choose a point in the deformation
+space of anticanonical pairs for each component, and choose how to glue double
+curves Dij . These moduli are parametrized by a torus (C∗ )N of some large dimen-
+sion, but for X0 to be smoothable we must choose the gluings and moduli of Vi
+carefully. A theorem of Friedman [Fri83b] states that d-semistability
+               Ext1 (Ω1X0 , OX0 ) = 1 ∈ Pic0 ((X0 )sing ) ≃ (C∗ )#{Vi }−1
+is a necessary and sufficient condition for smoothability.
+   By [FS86], the logarithm of monodromy in Types II and III is given by
+                           log T : x 7→ (x · δ)λ − (x · λ)δ
+for elements δ, λ ∈ H 2 (Xt , Z) satisfying δ 2 = δ · λ = 0, δ primitive, and λ2 =
+#{triple points of X0 }. Thus λ2 = 0 if the degeneration is Type II.
+Definition 2.8. Let X → C be a Type III degeneration. We call δ ∈ H 2 (Xt , Z) the
+vanishing cycle and the vector λ ∈ δ ⊥ /δ the monodromy invariant. If the family
+X → C is polarized by L, the vanishing cycle and monodromy invariant are defined
+similarly, but with reference to the ambient lattice c1 (L)⊥ ⊂ H 2 (Xt , Z).
+   Any degeneration of K3 surfaces determines a primitive isotropic sublattice of
+H 2 (Xt , Z) by taking a Kulikov model and setting
+               I = Zδ                            if X → C is Type III,
+                              sat
+              J = (Zδ ⊕ Zλ)                      if X → C is Type II.
+2B. Integral-affine structures: general definitions.
+Definition 2.9. An integral-affine structure on a real surface S is a collection of
+charts from S to R2 such that the transition functions lie in SL2 (Z) n R2 .
+Definition 2.10. The monodromy representation ρ : π1 (S, ∗) → SL2 (Z) n R2 is
+constructed by patching together charts along a loop γ ∈ π1 (S, ∗) in the unique way
+such that they glue on overlaps, then comparing the chart at the end of the loop
+with the one at the beginning. This process of patching charts together defines the
+developing map from the universal cover Se → R2 which is equivariant with respect
+to ρ. Usually, we further project the monodromy to the group SL2 (Z).
+  As defined, the two-sphere admits no integral-affine structures. One must intro-
+duce a reasonable class of singularities of such structures.
+Definition 2.11. An I1 singularity is the germ of a singular integral-affine surface
+isomorphic to the following basic example:
+    Cut from R2 = Re1 ⊕Re2 the convex cone with the sides R≥0 e2 and R≥0 (e2 −e1 ),
+as on the left in Fig. 1, and glue one boundary ray to another by a shear in the
+e1 -direction, i.e. by the rule e1 7→ e1 , e2 7→ −e1 + e2 .
+8               VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+
+
+    e2                               e2                              e2
+         e1                               e1                              e1
+
+               Figure 1. Three representations of the I1 singularity.
+
+   Three straight lines in the affine structure are shown in bold blue. The second
+and third figures in Fig. 1 also represent the I1 singularity, with a dashed ray in
+the monodromy-invariant direction removed. The image of the developing map is
+R2 minus the ray. We can visualize this presentation as taking the standard affine
+structure on R2 minus the ray, then gluing across the ray by a shear.
+Remark 2.12. The I1 singularity can be presented by removing any ray emanating
+from the singularity. When this ray is not in a monodromy-invariant direction, the
+two sides of the ray separate to produce a gap as in the left-hand figure.
+Definition 2.13. Let ~v1 , . . . , ~vk be a sequence of primitive integral vectors, ordered
+cyclically counterclockwise around the origin. Define an integral-affine singularity
+(S, p) = I(n1~v1 , . . . , nk~vk ) to be the result of shearing the affine structure of R2 a
+total of ni times along R≥0~vi .
+    Let M (~v ) be the unique matrix conjugate in SL2 (Z) to (e1 , e2 ) 7→ (e1 , e1 + e2 )
+such that ~v M (~v ) = ~v , i.e. M (~v ) is the unit shear along ~v . Then, the SL2 (Z)
+monodromy of a counterclockwise loop around the singularity (S, p) is the product
+M (S, p) = M (~v1 )n1 · · · M (~vk )nk .
+    We can view I(n1~v1 , . . . , nk~vk ) as the collision of n1 + · · · + nk I1 singularities,
+with monodromy invariant directions along the ~vi .
+                                                                              Pk
+Definition 2.14. The charge of a singularity (S, p) is the number i=1 ni of rays
+sheared to produce it, counted with multiplicity. For instance, the I1 singularity
+I(~v ) has charge one.
+Definition 2.15. An integral-affine sphere B, or IAS2 for short, is a sphere B = S 2
+and a finite set {p1 , . . . , pn } ∈ B such that B \ {p1 , . . . , pn } has a non-singular
+integral-affine structure, and a neighborhood of each pi is modeled by some integral-
+affine singularity I(n1~v1 , . . . , nk~vk ).
+Proposition 2.16. Let B be an integral-affine structure with singularities on a
+compact oriented surface of genus g. Then, the sum of the charges is 12(2 − 2g).
+Proof. See [KS06] or [EF18].                                                                
+Remark 2.17. The shearing directions ~vi used to construct each singularity form
+part of the definition of B. Thus, two IAS2 be may not be isomorphic even if there
+is a homeomorphism B1 → B2 which is an integral-affine isomorphism away from
+the singular sets. We discuss the appropriate equivalence relation below.
+                              ~ ∈ Z2 be three vectors so that (~u, ~v ) form an oriented
+Definition 2.18. Let ~u, ~v , w
+basis and ~u + ~v + w
+                    ~ = 0. As a further shortcut, we define I(p) = I(p~u), called
+                   COMPACTIFICATION OF MODULI OF K3 SURFACES                             9
+
+
+an Ip singularity. Let I(p, q) = I(p~u, q~v ), and I(p, q, r) = I(p~u, q~v , r ~
+                                                                              w). Up to the
+action of SL2 (Z), this notation is symmetric under cyclic rotations. Finally, we set
+I(p, q, r, s) = I(p~u, q~v , r(−~u), s(−~v )), also symmetric up to cyclic rotation.
+2C. Pseudo-fans and Kulikov models. In this section we describe how to en-
+code a deformation type of anticanonical pairs as an integral-affine surface singu-
+larity, and in turn how to encode a Type III Kulikov model as an IAS2 .
+Definition 2.19. The pseudo-fan of an anticanonical pair F(V, D), see [GHK15a,
+Sec.1.2] or [Eng18, Def.3.8], is a triangulated integral-affine surface with boundary
+constructed as follows:
+   As a PL surface, F(V, D) is the cone over the dual complex of D. The affine
+structure on each triangle in this cone is declared integral-affine equivalent to a
+lattice triangle of lattice volume 1. Two adjacent triangles are glued by the following
+rule: Let ~ej be the directed edge of F(V, D) emanating from the cone point and
+pointing towards the vertex corresponding to Dj . In a chart containing the union
+of the two adjacent triangles containing ~ej we have ~ej−1 + ~ej+1 = dj ~ej , where
+dj = −Dj2 if Dj is smooth and dj = −Dj2 + 2 if Dj is a rational nodal curve.
+Remark 2.20. When (V, D) is a toric pair, the pseudo-fan F(V, D) is a non-
+singular integral-affine surface with a single chart to a polygon in R2 . The vertices
+of this polygon are the endpoints of the primitive integral vectors pointing along
+the 1-dimensional rays of the fan of (V, D).
+Remark 2.21. A toric model π : (V, D) → (V , D) is a blow-down to a toric pair.
+After some corner blow-ups, every anticanonical pair admits a toric model, see
+[GHK15b, Prop. 1.3]. Assume that π consists only of internal blow-ups, as corner
+blow-ups don’t affect toricity. Then [Eng18, Prop. 3.13] implies F(V, D) is the result
+of shearing along the rays of the fan of (V , D) corresponding to components which
+get blown up. Hence, by Definition 2.13, every integral-affine surface singularity
+is the cone point of the pseudo-fan of some anticanonical pair, and by subdividing
+the singularity into standard affine cones, the converse is also true.
+   Furthermore, the charge Q(V, D) coincides with the charge of the corresponding
+singularity F(V, D). It is the number of internal blow-ups of the toric model.
+   Let X → C be a Type III degeneration. We label the vertices of the dual complex
+Γ(X0 ) by vi , the edges by eij , and the triangles by tijk , corresponding respectively
+to the components, double curves, and triple points of X0 . Let Star(vi ) be the
+union of the triangles containing vi .
+Proposition 2.22. The dual complex Γ(X0 ) of a Type III degeneration of K3
+surfaces admits a natural integral-affine structure such that
+                                               P
+                             Star(vi ) = F(Vi , j Dij ).
+Conversely, given an integral-affine structure B on the two-sphere with a triangula-
+tion into lattice triangles of lattice volume 1 and singularities at the vertices, there
+is a Type III degeneration X → C such that Γ(X0 ) = B.
+   Here lattice volume means twice the Euclidean area.
+Proof. See [Eng18] or [GHK15a, Rem1.11v1]. The key point is that the pseudo-fans
+of the components compatibly glue to form a well-defined integral affine structure
+on any quadrilateral formed from two adjacent triangles of Γ(X0 ). This follows
+from the formula dij + dji = 2 in (III), below Definition 2.2.                  
+10              VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Definition 2.23. Two anticanonical pairs (V1 , D1 ) and (V2 , D2 ) lie in the same
+corner blow-up equivalence class (c.b.e.c.) if they are related by a sequence corner
+blow-ups and blow-downs, and a topologically trivial deformation. A toric model
+of a c.b.e.c. is a representative (V, D) of the equivalence class, and a toric model
+
+                                         (V, D) → (V , D).
+
+   Note that all topologically trivial deformations of (V, D) are the result of de-
+forming the points on D which are blown up.
+   By Remark 2.21, a toric model of an anticanonical pair (V, D) determines an
+integral-affine singularity at the cone point of F(V, D). Corner blow-ups subdi-
+vide the pseudo-fan, which do not affect the singularity. Neither do topologically
+trivial deformations. We conclude that there is a bijection between presenta-
+tions I(n1~v1 , . . . , nk~vk ) of integral-affine singularities by shears and toric models
+of c.b.e.c.s. We now forget the dependence on the toric model:
+
+Definition 2.24. Two integral-affine singularities are equivalent
+
+            (S1 , p1 ) = I(n1~v1 , . . . , nk~vk ) ∼ I(m1 w
+                                                          ~ 1 , . . . , m` w
+                                                                           ~ ` ) = (S2 , p2 )
+
+if the corresponding c.b.e.c.s are equal [(V1 , D1 )] = [(V2 , D2 )].
+
+   By choosing a single anticanonical pair (V, D) which admits both toric models
+corresponding to ~vi and to w
+                            ~ j , and building F(V, D) by the recipe in Definition 2.19
+(which does not use a toric model), an equivalence of integral-affine singularities
+provides a homeomorphism (S1 , p1 ) → (S2 , p2 ) which is an integral-affine isomor-
+phism away from the pi . But the converse is false, see Example 4.13 of [EF21].
+Such examples explain why it does not suffice to define an integral-affine singu-
+larity as purely a geometric structure—the presentation via shears (at least up to
+equivalence) is part of the definition.
+
+Remark 2.25. Each toric model of the c.b.e.c. of (V, D) defines a Zariski open
+subset of the open Calabi-Yau (C∗ )2 ,→ V \D. One may choose a different toric
+model by changing exactly one exceptional curve E blown down in the toric model—
+to a curve F such that E +F is the fiber of a toric ruling. The change-of-coordinates
+to the new inclusion (C∗ )2 ,→ V \D is a birational map called a cluster mutation.
+It is almost always the case that there are infinitely many such cluster charts. Any
+two toric models of a c.b.e.c. are connected by a series of cluster mutations, by a
+theorem of Blanc [Bla13].
+
+Example 2.26. Start with the toric pair (P2 , L1 + L2 + L3 ) and make a corner
+blowup to get (F1 , s0 + f + s∞ + f ), with s20 = 1, s2∞ = −1. Blow up one point
+on s0 then contract one exceptional curve intersecting s∞ to obtain P1 × P1 . This
+corresponds to a single cluster mutation as in Remark 2.25. We may also blow up p
+points on the first copy of f , q points on the second copy of f , and one more point
+on s0 . In this way, we see the equivalences
+
+                    I(2, p, q) ∼ I(1, p, 1, q) ∼ I(p, 1, q, 1) ∼ I(2, q, p).
+
+2D. Birational modifications and base change. All Kulikov models X →
+(C, 0) completing a punctured family X ∗ → C ∗ are related by flops along smooth
+rational curves. The modifications which change the isomorphism type of X0 are:
+                     COMPACTIFICATION OF MODULI OF K3 SURFACES                                   11
+
+
+    (1) M1 modifications are Atiyah flops along an exceptional curve E ⊂ Vi meet-
+        ing a double curve Dij at a single point p. The effect on X0 is to blow down
+        E on Vi and blow up Vj at p.
+    (2) M2 modifications are Atiyah flops along an exceptional double curve E =
+        Dij = Vi ∩ Vj . The effect on X0 is to blow down E on both Vi and Vj , blow
+        up the two triple points Tijk and Tij` contained in E, on the components
+        Vk and Vl , and then glue the resulting exceptional curves.
+Definition 2.27. Let (S, p) = I(n1~v1 , . . . , nk~vk ) be an integral-affine singularity.
+A nodal slide along v~i of length t, cf. [Sym03, Def. 6.1], is a surgery on the integral
+affine structure (S, p) which translates by t~vi the originating point of one shearing
+ray in the direction ~vi .
+    Note that nodal slides are called moving worms in the mirror symmetry litera-
+ture, see e.g. [KS06] or [GHK15a].
+    Starting with the single singularity (S, p), the nodal slide results in an integral-
+affine surface with two singularities I(n1~v1 , . . . , (ni − 1)~vi , . . . , nk~vk ) and an I1 sin-
+gularity at the endpoint of t~vi . The result is an integral-affine surface which is
+isomorphic to the original one on the complement of the segment t~vi . Thus, the
+operation is purely local and can be done independently of the rest of the inte-
+gral affine surface. For appropriately large t, a nodal slide may result in the I1
+singularity sent off colliding into another singularity.
+    In fact, any integral-affine singularity can be defined as the result of colliding a
+collection of I1 singularities moving along nodal slides.
+Proposition 2.28. [EF21, Prop. 4.5, 4.6] An M2 modification does not change the
+IAS2 structure on B = Γ(X0 ), but retriangulates B by cutting along the opposite
+diagonal of an integral-affine unit square.
+   An M1 modification preserves the triangulation of Γ(X0 ) but changes the IAS2
+B by a unit length nodal slide, moving an I1 singularity along ~eij from vi to vj .
+   Thus, a sequence of M1 and M2 modifications connecting two Kulikov surfaces
+X0 99K X00 are modeled as a sequence of retriangulations and integer length nodal
+slides Γ(X0 ) 99K Γ(X00 ) on the corresponding dual complexes.
+Proposition 2.29. [Fri83a] Let X → (C, 0) be a Kulikov model, and consider the
+base change X 0 → (C 0 , 0) ramified over 0 to order N . There is a standard resolution
+X [N ] → X 0 , producing a new Kulikov model whose central fiber X0 [N ] is the result
+of inserting “special bands of hexagons” of width N between all the components of
+X0 . The effect on the dual complex Γ(X0 ) is to take the standard refinement every
+triangle into N 2 triangles (see also 3.15 below).
+   In fact, the integral-affine structure on the dual complex B[N ] := Γ(X0 (N )) is
+the result of post-composing the integral-affine charts U → R2 on B = Γ(X0 ) with
+multiplication by N , cf. [EF21, Prop. 4.3]. We call this the order N refinement of
+B. Note that the base change multiplies the monodromy invariant λ 7→ N λ.
+
+2E. Integral-affine divisors. In this section, we define an integral-affine divisor
+on an IAS2 . For motivation, consider a line bundle L → X on a Kulikov model.
+Let Li := L Vi ∈ Pic(Vi ). These line bundles automatically satisfy a compatibility
+condition Li · Dij = Lj · Dji . Thus, we define:
+12             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Definition 2.30. Let B be an IAS2 . An integral-affine divisor RIA on B consists
+of two pieces of data:
+    (1) A weighted graph RIA ⊂ B with vertices vi , straight line segments as edges
+        eij , and integer labels nij on each edge.
+    (2) Let vi ∈ RIA be a vertex and (Vi , Di ) be an anticanonical pair such that
+        F(Vi , Di ) models vi and contains all edges of eij coming into vi . We require
+        the data of a line bundle Li ∈ Pic(Vi ) such that deg Li · Dij = nij for the
+        components Dij of Di corresponding to edges eij and Li has degree zero
+        on all other components of Di .
+Definition 2.31. Given a line bundle L → X on a Kulikov degeneration, the
+intersection numbers nij = Li ·Dij define an integral-affine divisor RIA ⊂ B = Γ(X0 )
+supported on the 1-skeleton. If L is nef then RIA is effective i.e. nij ≥ 0.
+Remark 2.32. When vi ∈ RIA is non-singular, the pair (Vi , Di ) is toric, and the
+labels nij uniquely determine Li . They must satisfy a balancing condition.  P If vij are
+the primitive integral vectors in the directions eij then one must have         nij vij = 0
+for such a line bundle Li → Vi to exist.
+   Similarly, if I1 = F(Vi , Di ) = I(~v ) i.e. (Vi , Di ) is the result of a single inter-
+P blow-up of a toric pair, the nij determine a unique line bundle Li so long as
+nal
+   nij vij ∈ Z~v . This condition is well-defined as the vij are well-defined up to
+shears in the ~v direction.
+Definition 2.33. We say that a divisor on B is polarizing if each line bundle Li is
+nef andPat least one Li is big. The self-intersection of an integral-affine divisor is
+ 2
+RIA  := i L2i ∈ Z.
+Definition 2.34. An IAS2 is generic if it has 24 distinct I1 singularities.
+Remark 2.35. Let B be a lattice triangulated IAS2 or equivalently, B = Γ(X0 )
+is the dual complex of a Type III degeneration. Then B is generic if and only if
+Q(Vi , Di ) ∈ {0, 1} for all components Vi ⊂ X0 . When B is generic, an integral-affine
+divisor RIA ⊂ B is uniquely specified by a weighted graph satisfying the balancing
+conditions of Remark 2.32, so the extra data (2) of Definition 2.30 is unnecessary.
+Definition 2.36. An integral-affine divisor RIA ⊂ B is compatible with a triangu-
+lation if every edge of RIA is formed from edges of the triangulation.
+  If B comes with a triangulation, we require the integral-affine divisor to be
+compatible with it.
+2F. Integral-affine structures from Lagrangian torus fibrations. The ref-
+erence for this section is Symington [Sym03]. Let (S, ω) be a smooth symplectic
+4-manifold. Given a Lagrangian torus fibration µ : (S, ω) → B with only nodal
+singularities, the base B inherits a natural integral-affine structure with an In sin-
+gularity under a necklace of n two-spheres:
+Definition 2.37. Let Cα and Cβ be cylinders in S fibering over a path from a
+fixed base point ∗ ∈ B to a point p ∈ B, such that the ends of the cylinders over
+∗ are homologous to α and β, an oriented basis of H1 (S∗ , Z). The induced integral
+affine structure on B is the collection of charts of the form
+                                          R             
+                     p 7→ (x(p), y(p)) = Cα ω, Cβ ω ∈ R2 .
+                                                   R
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                           13
+
+
+   These charts are only defined up to monodromy in SL(2, Z) n R2 , by choosing a
+path in a different homotopy class and moving the base point ∗.
+   Let T be a complex toric surface, L ∈ Pic(T ) ⊗ R an ample class, and ω a sym-
+plectic form with [ω] = L. The moment map µT : (T , ω) → P is a Lagrangian
+torus fibration which induces the integral-affine structure on the moment poly-
+tope P coming from its embedding into R2 . It degenerates over the toric boundary
+D ⊂ T , and sends the components of D to the boundary components of P .
+   Now let φ : T → T be a blowup at a smooth point of the boundary D, with
+exceptional divisor E. Symington [Sym03] constructed a Lagrangian torus fibration
+µT : (T, ω) → P satisfying [ω] = φ∗ [ω] − aE over a singular integral-affine disk P
+(a “Symington polytope”) obtained as follows:
+Definition 2.38. A Symington surgery is the result of cutting a triangle of lattice
+size a (and lattice volume a2 ) from the side of the moment polytope P corresponding
+to the component blown up, then gluing the two remaining edges, introducing an
+I1 singularity p ∈ P at the interior corner of the triangle.
+   The fiber over p is an irreducible nodal I1 fiber of the torus fibration. In sym-
+plectic geometry, this procedure is called an almost toric blowup. The monodromy
+axis of the singularity is parallel to the side of P on which the surgery triangle rests
+and the location of the cut on the side of P is essentially arbitrary.
+Construction 2.39. Let B be aPgeneric IAS2 and let B o = B \ {p1 , . . . , p24 } be
+its nonsingular locus. Let γ =         i (γi , αi ) ⊂ B be a 1-chain with values in the
+constructible sheaf TZ := i∗ (TZ B o ), where i : B o ,→ B is the inclusion. This sheaf
+is a Z-local system of rank 2 on B o and has rank 1 at the I1 singularities.
+   Concretely, γ is a collection of oriented paths γi → B and a (constant) integral
+vector field αi on each path. There is a boundary map ∂ to 0-chains with values in
+TZ gotten by taking an oriented sum of the tangent vectors αi at the endpoints of γi .
+We say that γ is a 1-cycle if ∂γ = 0. Some care must be taken at the singularities,
+wherePthe rank of TZ drops. Here the condition that the boundary is zero means
+that     αi is parallel to the monodromy-invariant direction of the singularity.
+   From such a 1-cycle γ, we may construct a PL surface Σγ ⊂ S inside the sym-
+plectic 4-manifold with a Lagrangian torus fibration µ : (S, ω) → B. We take a
+cylinder in S which maps to γi whose fibers are the circles in the torus fiber that
+correspond to αi via the symplectic form. The condition that ∂γ = 0 is exactly
+the condition that the ends of these cylinders over the points in ∪i ∂γi are null-
+homologous in the fiber. Thus, we may glue in a (Lagrangian) 2-chain contained
+in the fiber over ∪i ∂γi and produce a closed PL surface Σγ .
+Definition 2.40. The surfaces Σγ constructed as above are the visible surfaces.
+Example 2.41. Given a path γ connecting two I1 singularities p and q, such that
+the monodromy-invariant directions at both p and q are parallel to α, the 1-cycle
+                                                                         2
+(γ, α) defines a visible surface, which we denote E(γ,α) . It satisfies E(γ,α) = −2
+because E(γ,α) is attached to each nodal fiber Sp , Sq by a (−1)-framed 2-handle.
+  Note that Σγ is non-canonical even on the level of its homology class: There are
+many choices of Lagrangian 2-chains in the fibers over ∪i ∂γi . But, they all differ
+by some multiple of the fiber class f = [µ−1 (p)]. Note that also [Σγ ] · f = 0. We
+do have a well-defined class [Σγ ] ∈ f ⊥ /f .
+  We note an important special case of the above construction.
+14             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Definition 2.42. Suppose that all γi ’s are straight line segments eij forming a
+graph in the integral-affine structure on B, and that the tangent vector field is
+an integer multiple nij of the primitive integral tangent vector along γi . Then
+the cylinder lying over eij can be made Lagrangian and the surface Σγ is a PL
+Lagrangian surface in (S, ω). We call the result a Lagrangian visible surface.
+   In particular, the class of a Lagrangian visible surface satisfies [Σγ ] · [ω] = 0.
+Observe that the condition that γ is a 1-cycle is exactly the balancing condition of
+Remark 2.32. Thus an integral-affine divisor R on B in the sense of Definition 2.30
+corresponds to a Lagrangian visible surface ΣR .
+2G. The Monodromy Theorem. Our goal now is to understand the vanishing
+cycle δ, monodromy invariant λ, and polarization of a Kulikov degeneration X → C,
+see Definition 2.8, in terms of IAS2 and symplectic geometry. We now prove a
+version of Proposition 3.14 of [EF21], the key new ingredient being the presence of
+a polarizing divisor R.
+Theorem 2.43. Let B be a generic IAS2 , together with a triangulation into lattice
+triangles of lattice volume 1.
+    (1) Let X → C be a type III Kulikov degeneration such that Γ(X0 ) = B.
+    (2) Let µ : (S, ω) → B be a Lagrangian torus fibration over the same B.
+Then there exists a diffeomorphism φ : S → Xt to a nearby fiber t 6= 0 such that
+    (a) φ∗ f = δ,
+    (b) φ∗ [ω] = λ in δ ⊥ /δ ⊗ R.
+Moreover, suppose that L → X is a line bundle, which defines the integral-affine
+divisor RIA on B. Let ΣRIA be the corresponding Lagrangian visible surface in S.
+Then, we have
+    (c) φ∗ [ΣRIA ] = c1 (Lt ) in δ ⊥ /δ.
+Proof. We first prove (a) and (b) following Proposition 3.14 of [EF21] closely. There,
+an almost exactly analogous statement is proved for Type III degenerations of
+anticanonical pairs, so we only describe the minor modifications necessary. We
+ignore the parts of the proof in [EF21] which refer to D, and similarly the special
+component of X0 equal to the hyperbolic Inoue surface, instead treating all surfaces
+Vi ⊂ X0 on equal footing. Then, the construction of φ proceeds the same way,
+by using the Clemens collapse to show that (S, ω) and Xt can be written as the
+same fiber connect-sum of 2-torus fibrations over the intersection complex Γ(X0 )∨ .
+Statement (a) follows immediately.
+   Again following [EF21], we consider the collection of Lagrangian visible surfaces
+Σγ which fiber over the 1-skeleton Γ(X0 )[1] . The images under φ∗ of the classes
+[Σγ ] generate a 19-dimensional lattice in δ ⊥ /δ invariant under the Picard-Lefschetz
+transformation H 2 (Xt ; Z) → H 2 (Xt , Z). Since [ω] · [Σγ ] = 0, we conclude that the
+monodromy invariant λ and φ∗ [ω] are proportional in δ ⊥ /δ. By [FS86],
+                 λ2 = #{triple points of X0 } = vol(Γ(X0 )) = [ω]2 .
+We conclude that λ = φ∗ [ω] mod Zδ, i.e. (b).
+   Now suppose that X admits a line bundle L. There is an integral-affine divisor R
+on Γ(X0 ) whose defining line bundles Li ∈ Pic(Vi ) are L Vi . Since Γ(X0 ) is generic,
+these line bundles are uniquely determined by the integer weights nij = Li · Dij on
+the edges of Γ(X0 )[1] . By construction, the Lagrangian visible surface ΣRIA ⊂ S
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                         15
+
+
+fibering over the weighted balanced graph RIA is sent by φ to a surface whose
+Clemens collapse is a union of surfaces Σi ⊂ Vi satisfying
+    (1) Σi ∩ Dij = Σj ∩ Dji
+    (2) Σi · Dij = Li · Dij .
+These conditions uniquely determine the class φ∗ [ΣRIA ]. We conclude (c). 
+Remark 2.44. Statements similar to Theorem 2.43 (a) and (b) have appeared in
+the mirror symmetry literature. For instance, Theorem 5.1 of [GS10] computes the
+monodromy of the Picard-Lefschetz transform of a toric degeneration of Calabi-Yau
+varieties in terms of cup product with the radiance obstruction
+                               cB ∈ H 1 (B, i∗ (TZ B o )),
+a cohomology class canonically associated to an integral-affine structure, first stud-
+ied in [GH84]. The class cB is identified with [ω] via the Leray spectral sequence
+of the map µ : (S, ω) → B. These monodromy formulas verify the prediction of
+topological SYZ mirror symmetry that the Picard-Lefschetz transformation is cup
+product with a section of the SYZ fibration. See also [OO21, Cor. 4.24].
+
+
+                          3. Compactifications of F2
+   We first recall the basics about the moduli spaces of K3 surfaces as they apply to
+the degree 2 case. For the Baily-Borel and toroidal compactifications, a convenient
+reference is [Sca87]. Then we describe a compactification via stable pairs and prove
+some auxiliary results about it.
+
+3A. Period domain and moduli space. Let ΛK3 ≃ H 3 ⊕ E82 be a fixed lattice
+of signature (3, 19) isomorphic to H 2 (S, Z) for a K3 surface S. Here, H is the hy-
+perbolic plane, and the lattice E8 for convenience is negative definite. All primitive
+vectors of square h2 = 2d lie in the same orbit of the isometry group of ΛK3 . The
+lattice h⊥ is isometric to H 2 ⊕ E82 ⊕ h−2di. The period domain for the polarized
+K3 surfaces of degree 2d is a connected component of
+                  D = D2d := P x ∈ h⊥ ⊗ C x · x = 0, x · x > 0 ,
+                                
+
+a Hermitian symmetric domain associated to the group O+ (2, 19). On it, we have
+the action of the group Γ = Γ2d which is the spinor norm 1 subgroup of the
+stabilizer of h in the isometry group O(ΛK3 ). By the Torelli theorem, the quotient
+space F2d = Γ\D is the coarse moduli space of polarized K3 surfaces (X, L), where
+X is a K3 surface with ADE (Du Val) singularities, and L is an ample line bundle
+with L2 = 2d. One has dim F2d = dim D2d = 19.
+   The moduli stack F2d of polarized K3 surfaces of degree 2d is a smooth DM
+stack. This stack and its coarse moduli space F2d are incomplete, and F2d is
+quasiprojective.
+
+3B. Baily-Borel compactification. Let D∨ denote the compact dual of D—it
+is the quadric defined by dropping the condition x · x > 0. Let D ⊂ D∨ be the
+topological closure. Let I be a primitive isotropic sub-lattice of h⊥ . Then I has
+rank one or two. One calls the former Type III and the latter Type II. The boundary
+component associated to I is by definition
+               FI := P{x ∈ D span{Re(x), Im(x)} = I ⊗ R} ⊂ D∨
+16              VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+which is either a 0-cusp, a point for Type III or a 1-cusp, a copy of H for Type II
+(H is the upper-half plane).
+Notation 3.1. To distinguish the ranks, we henceforth use I or J for rank 1 or 2
+primitive isotropic lattices, respectively.
+     Then, the Baily-Borel compactification is, topologically,
+                                BB
+                              F 2d := Γ\(D ∪J FJ ∪I FI ).
+      BB
+In F 2 , the boundary consists of four curves, meeting at a single point, see [Sca87].
+The point is the Type III boundary while the curves (minus the point) are the
+Type II boundary. The curves correspond to four distinct orbits of rank 2 primitive
+isotropic sublattices J ⊂ h⊥ . For each of them, J ⊥ /J contains a finite index root
+sublattice, which can be used as a label for this 1-cusp:
+                       A17 , D10 ⊕ E7 , E82 ⊕ A1 , and D16 ⊕ A1 .
+   The stabilizer StabΓ (J) ⊂ Γ acts on J ≃ Z2 by a finite index subgroup ΓJ ⊂
+SL2 (Z) and the boundary component ΓJ \FJ is a modular curve corresponding to a
+Type II boundary curve. One has a natural finite morphism ΓJ \FJ → SL(2, Z)\H =
+A1j to the j-line. Thus, the boundary of the Baily-Borel compactification has codi-
+mension 18.
+                                                                               F
+3C. Toroidal compactifications. Toroidal compactifications F2d ,→ F 2d have
+divisorial boundary, but depend on a Γ-admissible collection of fans. This is a
+choice of a fan F = {FI } for each cusp of the Baily-Borel compactification, satisfying
+conditions described below. For the 1-cusps, the fans are 1-dimensional and no
+choice is involved; they are automatically compatible with the fans for the 0-cusps.
+   Each 0-cusp corresponds to a primitive isotropic line I ⊂ h⊥ . Consider the lattice
+ΛI := I ⊥ /I whose intersection form has signature (1, 18). Let ΓI := StabΓ (I)/UI
+where UI ⊂ StabΓ (I) is the unipotent subgroup, isomorphic to a translation sub-
+group of I ⊥ /I. Let CI denote the positive cone of ΛI ⊗ R and let C I denote its
+rational closure—the union of the positive cone and the rational null rays on its
+boundary. Then the fan FI = {τi } is a collection of closed, convex, rational poly-
+hedral cones in C I , closed under taking intersections and faces, such that:
+    (1) Supp FI = C I and FI is locally finite in the positive cone CI .
+    (2) FI is invariant under the action of ΓI with only finitely many orbits.
+Then for each 0-cusp I, the infinite type toric variety X(FI ) contains an analytic
+open subset VI satisfying the following conditions:
+    (1) VI contains all toric boundary strata of X(FI ) which correspond to cones
+         of FI that intersect CI (the only strata it does not fully contain are those
+         corresponding to null rays and the origin).
+    (2) VI is ΓI -invariant and the action of ΓI is properly discontinuous.
+    (3) The open stratum of VI modulo ΓI is the intersection of a neighborhood of
+                                     BB
+         the Type III point PI of F 2d with F2d .
+   Taking the union of F2d with the open sets from (3), for all I, we get a map
+                                                     BB
+                                F2d ∪I (ΓI \VI ) → F 2d
+with complete fibers. It surjects onto the union of F2d with an open neighborhood
+of the Type III boundary point. This map extends over the Type II boundary as
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                             17
+
+
+a fibration in finite quotients of abelian varieties. More explicitly, the preimage of
+                                                 BB
+the Type II boundary component ΓJ \FJ ⊂ F 2d in the toroidal compactification is
+the quotient by a subgroup of O(J ⊥ /J) of a family of abelian varieties isogenous
+to J ⊥ /J ⊗ E, the self product of the universal elliptic curve over ΓJ \FJ .
+                                    F
+   The toroidal compactification F 2d associated to the Γ-admissible collection of fans
+F is then the result of extending these abelian variety families from F2d ∪I (ΓI \VI ),
+along all orbits of rank 2 isotropic lattices J. The toroidal compactification admits
+                           F       BB
+a birational morphism F 2d → F 2d which is an isomorphism on F2d .
+   For degree 2 K3 surfaces, there is only one 0-cusp, and the fan for this unique
+0-cusp has the support on C = C I in the vector space N ⊗ R, where N = I ⊥ /I =
+H ⊕E82 ⊕A1 is a lattice of signature (1, 18). The fan must be ΓI = O+ (N )-invariant,
+where O+ (N ) is the index 2 subgroup of the isometry group O(N ) preserving the
+positive cone C. For us, the critical fact is:
+Proposition 3.2. The unipotent UI \D embeds into I ⊥ /I ⊗ C∗ and the period map
+C ∗ → UI \D of a Kulikov model X → (C, 0) with monodromy invariant λ is well-
+approximated by a translate of the cocharacter λ ⊗ C∗ near 0 ∈ C.
+Proof. This is a direct consequence of Schmid’s nilpotent orbit theorem.                
+3D. Stable pair compactification. First, we recall the definitions:
+                                   P
+Definition 3.3. A pair (X, B =         bi Bi ) consisting of a normal variety and a
+Q-divisor with 0 ≤ bi ≤ 1, bi ∈ Q is log canonical (lc) if the divisor KX + B
+is Q-Cartier and for a resolution f : Y → X with a divisorial exceptional locus
+Exc(f ) = ∪Ej and normal crossing ∪f∗−1 Bi ∪ Exc(f ), in the natural formula
+                                X                X
+          f ∗ (KX + B) = KY +      bi f∗−1 Bi +      bj Ej one has bj ≤ 1.
+                                   i              j
+                                       P
+Definition 3.4. A pair (X, B =         bi Bi ) consisting of a reduced variety and a
+Q-divisor is semi log canonical (slc) if X is S2 , has at worst double crossings in
+codimension 1, and for the normalization ν : X ν → X writing
+                             ν ∗ (KX + B) = KX ν + B ν ,
+the pair (X ν , B ν ) is log canonical. Here, B ν = D +        bi ν −1 (Bi ), and D is the
+                                                           P
+double locus.
+Definition 3.5. A pair (X, B) consisting of a connected projective variety X and
+a Q-divisor is stable if
+   (1) (X, B) has semi log canonical singularities, in particular KX + B is Q-
+        Cartier.
+   (2) The Q-divisor KX + B is ample.
+  Next, we introduce the objects that we are interested in here:
+Definition 3.6. For a fixed degree e ∈ N and fixed rational number 0 <  ≤ 1, a
+stable K-trivial pair of type (e, ) is a pair (X, R) such that
+    (1) X is a Gorenstein surface with ωX ≃ OX ,
+    (2) The divisor R is an ample Cartier divisor of degree R2 = e.
+    (3) The surface X and the pair (X, R) are slc. In particular, the pair (X, R)
+        is stable in the sense of Definition 3.5.
+18             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Definition 3.7. A family of stable K-trivial pairs of type (e, ) is a flat morphism
+f : (X , R) → S such that ωX /S ≃ OX locally on S, the divisor R is a relative
+Cartier divisor, such that every fiber is a stable K-trivial pair of type (e, ).
+Lemma 3.8. For a fixed degree e there exists an 0 (e) > 0 such that for any
+0 <  ≤ 0 the moduli stacks Mslc (e, 0 ) and Mslc (e, ) coincide.
+Proof. For a fixed surface X, there exists an 0 < 0  1 such that the pair (X, 0 R)
+is slc iff R does not contain any centers of log canonical singularities: images of the
+divisors with codiscrepancy bi = 1 on a log resolution of singularities Y → X ν → X
+as in Definitions 3.3, 3.4. There are finitely many of such centers. Then for any
+ < 0 , the pair (X, 0 R) is slc iff (X, R) is.
+    Now since ωX ≃ OX and R is ample Cartier of a fixed degree, the family of
+the pairs (X, R) is bounded, and the number 0 with this property can be chosen
+universally.                                                                         
+
+   We will be interested in the moduli space Meslc of such pairs, and more precisely
+in the closure of F2d in Meslc for a chosen intrinsic polarizing divisor R ∈ |N L|.
+   We refer to [KSB88, Kol22], P   [Ale06] for the existence and projectivity of the
+moduli space of stable pairs (X, bi Bi ). In general, when some coefficients bi are
+≤ 21 , there are delicate problems with the definition of a family since a flat limit of
+divisors may happen to be a nonreduced scheme with embedded components. In
+our case the situation is much easier since R is Cartier.
+Definition 3.9. A family of stable K-trivial pairs of degree e is a family of type
+(e, 0 ), where 0 (e) is chosen as in Lemma 3.8. We denote the corresponding moduli
+functor by Meslc . For a scheme S, Meslc (S) = {families of type (e, 0 (e)) over S}.
+Proposition 3.10. There is a Deligne-Mumford stack Mslc
+                                                    e and a coarse moduli
+space Meslc of stable K-trivial pairs.
+                                  slc
+Proof. The spaces Mslc e and Me       are constructed by standard methods, as quo-
+tients of appropriate Hilbert schemes by a PGL group action. Again, for general
+                                                                ⊗n         ∗∗
+stable pairs there are delicate questions of the formation of (ωX /S (nR))    commut-
+ing with base changes. But in our case both ωX /S and OX (R) are invertible, so
+these questions disappear.                                                         
+
+   We do not prove that the moduli space Meslc is proper but we do prove below
+that it provides a compactification for the moduli spaces of ordinary K3 surfaces.
+(The components of Meslc where X is generically non-normal require additional
+arguments.) A related moduli space is:
+Definition 3.11. Let N ∈ N. The moduli stack PN,2d parameterizes proper flat
+families of pairs (X, R) such that (X, L) is a polarized K3 surface with ADE singu-
+larities and a primitive ample line bundle L, L2 = 2d, and R ∈ |N L| is an arbitrary
+divisor. One has R2 = 2dN 2 . In particular, one defines P2d := P1,2d .
+   If we take 0 (e) as in Lemma 3.8, then the pair (X, 0 R) is stable. Obviously,
+                                                                           2
+the stack PN,e is fibered over the stack F2d with fibers isomorphic to PdN +1 . The
+automorphism groups of stable pairs are finite, and it is easy to see that the stack
+PN,2d is coarsely represented by a scheme, denoted PN,2d .
+                     COMPACTIFICATION OF MODULI OF K3 SURFACES                           19
+
+
+Definition 3.12. One defines P N,2d to be the closure of the coarse moduli space
+PN,2d in Meslc for e = 2dN 2 . A canonical choice of a divisor R ∈ |N L| for each
+(X, L) ∈ F2d gives an embedding F2d ⊂ PN,2d . Its closure in P N,2d is denoted by
+  slc
+F 2d .
+                                            slc
+Theorem 3.13. P N,2d and thus also F 2d are proper and projective.
+
+Proof. Properness follows from the following theorem. Projectivity follows from it
+by results of Fujino and Kovács-Patakfalvi [KP17].                             
+
+Theorem 3.14. For a fixed degree e, every family f ∗ : X ∗ → C ∗ = C \ 0 over a
+smooth curve of K3 surfaces with ADE singularities and ample R, R2 = e, can be
+extended to a family of stable K3 pairs (X 0 , 0 (e)R0 ) → C 0 of type (e, 0 (e)) possibly
+after a ramified base change C 0 → C.
+
+Proof. (Cf. [Laz16, Thm.2.11, Rem.2.12]) The proof is achieved by modifying that
+of a theorem of Shepherd-Barron [SB83, Thm.1]. His theorem says that if X → C
+is a semistable model with KX = 0 and L∗ is a relatively nef line bundle on X ∗
+of positive degree then there exists another semistable model to which L∗ extends
+as a relatively nef line bundle L. This is done over C, without a base change.
+Then [SB83, Thm.2] says that Ln for n ≥ 4 gives a contraction π : X → X so that
+ωX ≃ OX , with L an ample line bundle on X and L = π ∗ (L).
+   Now let f : (X ∗ , R∗ ) → C ∗ be a family of K3 surfaces with ADE singularities
+and a relatively ample Cartier divisor R. After shrinking the base, we can simulta-
+neously resolve the singularities to obtain a family of smooth K3s (X1∗ , R∗1 ) with a
+relatively big and nef effective divisor. By Theorem 2.1, after a further base change
+we get a semistable model X2 → C with KX2 = 0. We are now in a situation where
+Shepherd-Barron’s theorem applies. However, first we make another base change
+that exists by Claim 3.15 to obtain a Kulikov model X3 satisfying condition (*):
+        (*) The closure of R∗ in X does not contain any strata (double curves or triple
+            points) of the central fiber X0 .
+   The proof of [SB83, Thm.1] proceeds by starting with a divisor R3 which does not
+contain an entire component of the central fiber. One then makes it nef using flops
+along curves E with R3 ·E < 0. The flops are called elementary modifications. They
+are of three types: (0) along an interior (−2)-curve, (I) along a curve intersecting
+a double curve, and (II) along a double curve.
+   But with condition (*) achieved, the divisor R3 already intersects the double
+curves non-negatively, and the flops of type II are not needed. The flops of types
+0 and I preserve (*). Thus, the end result is a model X4 → C 0 with an effective,
+relatively nef divisor R4 satisfying (*).
+   Since the central fiber (X4 )0 is normal crossing, for 0 <   1 the pair (X4 , R)
+is slc. Then the contraction X4 → X 4 provided by [SB83, Thm.2] gives a family
+(X 4 , R4 ) of stable pairs extending the original family (X ∗ , R∗ ) → C ∗ after a base
+change C 0 → C.                                                                         
+
+Claim 3.15. For any Kulikov model X → C there exists a finite base change
+C 0 → C and birational modification to a Kulikov model X 0 → C 0 of X ×C C 0
+satisfying (*).
+20              VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Proof. This is a local toric computation. We give an argument for a triple point
+which by simplification also applies to double curves. An obvious modification of
+this proof works for a semistable degeneration in any dimension.
+    Let the triple point be the origin with a local equation xyz = t. A local toric
+model of it is A3x,y,z . Its fan is the cone σ that is the first octant in R3 with the
+lattice N = Z3 . In the lattice of monomials M = N ∗ ≃ Z3 the dual cone σ ∨ is the
+first octant as well. A ramified base change t = sd means choosing the new lattices
+                            (1, 1, 1)                                  (1, 1, 1)
+         M0 = M + Z                   , N ⊃ N 0 = {n = (a, b, c) | n ·           ∈ Z}.
+                                d                                          d
+Choosing a Kulikov model locally at this 0-stratum is equivalent to choosing a
+triangulation T of the triangle σ ∩ {a + b + c = d} with the vertices (d, 0, 0),
+(0, d, 0), (0, 0, d) into elementary triangles of lattice volume 1. Then the new fan is
+obtained by subdividing σ into the cones over these elementary triangles.
+   We note that an arbitrary triangulation T will not achieve the condition (*).
+Instead, it has to be chosen carefully. Using x, y, z as local parameters, the equation
+of the divisor is a power series f ∈ k[[x, y, z]]. Let {mj } be the set of the monomials
+appearing in f . Let P be the convex hull of ∪j mj + σ ∨ . This is an infinite
+polyhedron but it has only finitely many vertices, say mj for 1 ≤ j ≤ r.
+   Let NFan(P ) be the normal fan of P ; it is a refinement of the cone σ. Let X 0 be
+the toric variety, possibly singular, for this fan. We have a toric blowup X 0 → A3
+modeling a blowup f : X 0 → X . The strict preimage of the divisor R has the
+same equation f which still makes sense for each of the standard open sets A3
+that cover X 0 . The reason for taking the convex hull was this: The vertices of P
+correspond to the 0-dimensional strata x0j of X 0 and the fact that for each of them
+the corresponding monomial has a nonzero coefficient means that the divisor does
+not pass through x0j . These points are in a bijection with the maximal-dimensional
+cones σj0 of NFan(P ). Subdividing these cones further means blowing up at the
+points x0j further. The preimage of the divisor under these blowups will not contain
+any strata on the blowup.
+   So the final recipe is this: From the equation of f obtain the polyhedron P and
+its normal fan NFan(P ). It has finitely many rays R≥0 (ai , bi , ci ), (ai , bi , ci ) ∈ Z3≥0 .
+Let di = ai + bi + ci and let d be the gcd(di ) so that these rays are cones over
+some integral points of the triangle σ ∩ {a + b + c = d}. The fan NFan(P ) gives a
+subdivision of this triangle. Refine it arbitrarily to a triangulation T into volume 1
+triangles. This defines a Kulikov model locally. Then repeat this procedure at all
+the 0-strata of X . The resulting Kulikov model satisfies the condition (*).                 
+                                                                                       P
+Remark 3.16. Difficulties with the moduli spaces of stable pairs (X, B = bi Bi )
+arise when KX + B is Q- or R-Cartier but KX and B by themselves are not.
+One solution was proposed in [Ale15, Sec. 1.5]: choose the coefficients bi so that
+(1, b1 , . . . , bn ) are Q-linearly independent. In the situation at hand this means
+picking  to be irrational. We do not need this trick for the K3 surfaces, however,
+since by the above the divisor R remains Cartier in the interesting part of the
+compactified moduli space.
+                                                            BB
+Theorem 3.17. The rational maps (P N,2d )ν 99K F 2d and, for a canonical choice
+                           slc ν    BB                                        slc
+of a polarizing divisor, F 2d 99K F 2d from the normalizations of P N,2d and F 2d
+to the Baily-Borel compactification are regular.
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                           21
+
+                                                                 slc ν            BB
+Proof. We apply Lemma 3.18 with X = (P N,2d )ν resp. X = F 2d , and Y = F 2 .
+We claim that the condition of (3.18) is satisfied. Namely, for a one-parameter
+family of stable K3 surfaces over (C, 0), the central fiber uniquely determines if the
+limit in the Baily-Borel compactification is of Type II or Type III, and if it is of
+Type II then the j-invariant of the elliptic curve is uniquely determined.
+   As in the proof of Theorem 3.14, we get a Kulikov model X to which a big
+and nef line bundle L = OX (R) extends and then a contraction X → X to the
+canonical model. If X is of Type III then X is a union of rational surfaces with
+rational singularities, glued along rational curves. If X is of Type II then either
+some components of X are glued along an elliptic curve E or, if all the elliptic
+curves that constitute the double locus of X are contracted, a component of X has
+an elliptic singularity, resolved by inserting E. So the Type, and for Type II the
+j-invariant of E, can be recovered from the central fiber X 0 .                     
+Lemma 3.18. Let X and Y be proper varieties, with X normal. Let ϕ : X                 Y
+be a rational map, regular on an open dense subset U ⊂ X. Let (C, 0) be a regular
+curve and f : C → X a morphism whose image meets U . Let g : C → Y be the
+unique extension of f ◦ ϕ which exists by the properness of Y .
+   Assume that for all f with the same f (0), there are only finitely many possibilities
+for g(0). Then ϕ can be extended uniquely to a regular morphism X → Y .
+Proof. Let Z ⊂ X ×Y be the closure of the graph of U → Y . The projection Z → Y
+is a morphism extending ϕ. The morphism Z → X is birational, and the condition
+is that it is finite. By Zariski’s Main Theorem Z → X is an isomorphism.      
+
+             4. The Coxeter fan and compactifications of F2
+4A. The Coxeter fan. For F2 , a toroidal compactification depends on a single
+fan, supported on the rational closure C of the positive cone in the space NR for
+the hyperbolic lattice N = H ⊕ E82 ⊕ A1 . We now describe a particularly nice fan
+on N , cf. [Sca87, 6.2].
+Definition 4.1. The Coxeter fan Fcox is obtained by cutting C by the mirrors r⊥
+to the roots of N , i.e. the vectors r ∈ N with r2 = −2.
+   The Weyl group W (N ) generated by reflections in the roots has finite index in
+the isometry group O+ (N ), with the quotient O+ (N )/W (N ) = S3 . Here O+ (N )
+is the index 2 subgroup of O(N ) fixing the positive cone. Reflection groups acting
+on hyperbolic spaces we studied by Vinberg, see e.g. [Vin85, Vin75]. Note that in
+those papers a hyperbolic space has signature (r − 1, 1) vs. our (1, 18).
+   A fundamental chamber K of W (N ) is described by a Coxeter diagram given in
+Fig. 1. The nodes represent 24 roots ri that generate N , with the index i given by
+the label in Fig. 1. We have (ri , rj ) = 0, 1, 2, 6 depending on whether there is no
+line, a single line, a doubled line, or a dashed line connecting i to j, respectively.
+The fundamental chamber is
+                       K = {λ ∈ C : λ · ri ≥ 0 for 0 ≤ i ≤ 23}.
+The group S3 acts on the fundamental chamber by symmetries of the diagram.
+The projectivization P = P(K) is a hyperbolic polytope with cusps: it has infinite
+vertices corresponding to null rays v ∈ K with v 2 = 0. However, it has finite
+hyperbolic volume.
+22                            VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+                                       12
+
+
+                                  13             11
+
+
+                         14                 20            10
+
+
+                   15                                           9
+                                  22             21
+
+          16                                                            8
+
+
+     17                                     23                              7
+                        18                                 19
+
+
+ 0             1              2        3              4             5           6
+
+
+               Figure 1. Coxeter diagram Gcox and its maximal parabolic sub-
+               diagrams A
+                        e17 , D
+                              e 10 E    e2 A
+                                   e7 , E
+                                         8 1 , D16 A1
+                                           e e e
+
+
+Definition 4.2. A subdiagram of Gcox is a subgraph G ⊂ Gcox induced by a subset
+V ⊂ V (Gcox ) of the vertices, i.e. a subset of the 24 roots ri . It defines a vector
+subspace RV = hri , i ∈ V i ⊂ NR .
+   A subdiagram is called elliptic if the restriction of the quadratic form of N to
+RV is negative definite. It is called parabolic if it negative semi-definite. Maximal
+parabolic means maximal by inclusion among the parabolic diagrams.
+   Vinberg described the faces of the fundamental polytope P , see [Vin75, Thm.3.3].
+In our situation this gives:
+Theorem 4.3. The correspondence
+                   F 7→ G(F ) = {i | F ⊂ ri⊥ },                             G = {ri , i ∈ G} 7→ F (G) = ∩i∈I ri⊥
+defines an order reversing bijection between the faces of the fundamental chamber K
+and the elliptic and maximal parabolic subdiagrams G ⊂ Gcox . The chamber itself
+corresponds to G = ∅.
+   Type III cones (meeting the interior C) of dimension d > 0 correspond to elliptic
+subdiagrams of rankP r = 19 − d. These are disjoint unions of Dynkin diagrams Gi
+of ADE type with      |Gi | = r.
+   Type II rays R≥0 v with v 2 = 0 correspond to maximal parabolic subdiagrams of
+Gcox . These are disjoint unions of affine Dynkin diagrams G   e i with P |Gi | = 17.
+
+Lemma 4.4. The cones of the Coxeter fan Fcox mod W (N ) are in a bijection with
+the faces of the fundamental chamber. The cones of Fcox mod O+ (N ) are in a
+bijection with elliptic and maximal parabolic subdiagrams of Gcox mod S3 .
+Proof. This follows since K is a fundamental domain for the W (N )-action and
+O+ (N ) = S3 n W (N ).                                                      
+     The following two lemmas are proved by direct enumeration.
+Lemma 4.5. Mod S3 , there are 4 maximal parabolic subdiagrams of Gcox , illus-
+trated on the right in Fig. 1.
+                     COMPACTIFICATION OF MODULI OF K3 SURFACES                          23
+
+
+    (1) A
+        e17 = [i, 0 ≤ i < 18],
+    (2) D
+        e 10 E
+             e7 = [18, 17, 0, . . . , 6, 7, 19] t [9, . . . , 15, 20],
+          2 e
+    (3) E8 A1 = [13, . . . , 2, 18] t [4, . . . , 11, 19] t [20, 23].
+        e
+    (4) D
+        e 16 A
+             e1 = [19, 5, 6, . . . , 0, 1, 18] t [3, 23].
+
+Lemma 4.6. Mod S3 , the numbers of elliptic subdiagrams of Gcox that have ranks
+r = 1, . . . , 18 are 6, 51, 328, 1518, 5406, 14979, 33132, 59339, 87077, 105236,
+105078, 86505, 58223, 31564, 13371, 4209, 883, 99. In particular, in Fcox mod
+O+ (N ) there are 4 + 99 = 103 rays.
+   For each of the extended Dynkin diagrams A  ek , D
+                                                    ek, E
+                                                        ek , there is a unique primitive
+positive integer combination of the roots which is null in the affine root lattice. The
+coefficients for the first k nodes are the fundamental weights of the corresponding
+Lie algebra and the coefficient of the extended node is 1. Alternatively, these are
+labels of the extended Dynkin diagram such that each label is half the sum of its
+neighbors. For example, for the first E e8 diagram in case (3) above this vector is
+            e (1) = r13 + 2r14 + 3r15 + 4r16 + 5r17 + 6r0 + 4r1 + 2r2 + 3r18 .
+                 
+         n E 8
+
+Lemma 4.7. For each maximal parabolic subdiagram of Gcox the square-zero vec-
+tors of its connected components coincide:
+                             e (1) = n Ee (2) = n A
+                                                              
+        n De 10 = n Ee7 , n E
+                              8           8
+                                                  e1 , n D
+                                                         e 16 = n A
+                                                                  e1 .
+
+The six Ee2 A
+          8 1 equations generate all the relations between the 24 roots ri . The
+            e
+                                                        e 2 differences is zero.
+unique syzygy between them is that the sum of the three E8
+
+Proof. An easy direct check.                                                            
+4B. Connected Dynkin subdiagrams of Gcox . We adopt the notation of [AT21]
+for the connected subdiagrams of Gcox using decorated Dynkin diagrams.
+Definition 4.8. The subdiagrams of Gcox with the vertices entirely contained in
+the subset {18, 19, 20, 21, 22, 23} are called irrelevant. A diagram is relevant if it
+has no irrelevant connected components. For each G ⊂ Gcox its relevant content
+Grel is the subdiagram obtained by dropping all irrelevant connected components.
+    We list the connected subdiagrams of Gcox in Table 2. The indices 0 ≤ i < 18 are
+taken in Z18 . We first give the elliptic subdiagrams, then parabolic, then irrelevant
+elliptic and finally irrelevant parabolic. The diagrams are considered up to the
+S3 -symmetry if they do not lie in the outside 18-cycle. The ones that are contained
+in the 18-cycle are considered up to the dihedral symmetry group D9 .
+    The parabolic subdiagrams of Gcox are shown in Fig. 1.
+Definition 4.9. The skeleton of a diagram its intersection with the cycle 0, 1, . . . , 17.
+   In the shortcut notation of Table 2, a minus or prime on the left (resp. right)
+implies that the clockwise (resp. counterclockwise) vertex adjacent to the skele-
+ton is odd. The absence of a marking implies the vertex is even. The prime
+indicates that an extra leaf of the subdiagram has entered the interior vertices
+{18, 19, 20, 21, 22, 23} of Fig. 1.
+Definition 4.10. The stable type of an elliptic or maximal parabolic subdiagram
+G = t Gk ⊂ Gcox is its relevant content Grel , with diagrams notated as in Table
+2, listed in cyclic order around the 18-cycle. We introduce symbols A−    −
+                                                                     0 or A0 to
+24                           VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+          Type                   Vertices                                               Type                  Vertices
+          A2n+1                  2i + 1, . . . , 2i + 2n + 1, n ≤ 8                     A
+                                                                                        e17                   i, 0 ≤ i < 18
+          A− 2n                  2i + 1, . . . , 2i + 2n,      n≤8                      D10
+                                                                                        e                     18, 17, 0, . . . , 6, 7, 19
+          − −
+            A2n+1                2i, . . . , 2i + 2n,          n≤8                      E
+                                                                                        e7                    9, . . . , 15, 20
+          0
+          A 2n+1                 18, 0, 1, . . . , 2n − 1,     n≤8                      e−
+                                                                                        E                     13, . . . , 2, 18
+                                                                                         8
+          0 −
+          A 2n                   18, 0, 1, . . . , 2n − 2,     n≤8                      D
+                                                                                        e 16                  19, 5, 6, . . . , 0, 1, 18
+          0 0                                                                           e∗
+          A 9                    18, 0, . . . , 6, 19                                   A       1             3, 23
+          0 0
+          A 15                   18, 0, . . . , 12, 20
+          D2n                    18, 17, 0, 1, . . . , 2n − 3, n ≤ 8                    Airr
+                                                                                          1                   18
+             −                                                                          − − irr
+          D2n+1                  18, 17, 0, 1 . . . , 2n − 2,  n≤8                       A1                   21
+             0
+          D10                    18, 17, 0, . . . , 6, 19
+             0                                                                          eirr
+          D16                    18, 17, 0, . . . , 12, 20                              A 1                   20, 23
+          − −
+            E6                   18, 16, 17, 0, 1, 2
+          −
+            E7                   18, 16, 17, 0, 1, 2, 3
+          − −
+            E8                   18, 16, 17, 0, 1, 2, 3, 4
+
+                   Table 2. Connected elliptic and parabolic subdiagrams of Gcox
+
+indicate, respectively, that both 2i, 2i + 1 or both 2i + 1, 2i + 2 (mod 18) do not lie
+in the skeleton of G.
+   The insertion of the symbols A−       −
+                                   0 or A0 is necessary to determine the spacing
+between the relevant connected components. Two examples are shown in Fig. 3.
+Note that the S3 or D9 action cyclically rotates and/or flips the diagram labels in
+the stable type, and orientation reversing symmetries flip which sides of a symbol
+are decorated with a − sign.
+
+                                      12                                                                             12
+
+
+                                 13         11                                                                13           11
+
+
+                        14                           10                                              14                             10
+                                                                                                                     20
+
+                   15                                     9                                     15                                       9
+
+
+          16                                                      8                    16                                                        8
+
+                                                                                                    18                               19
+     17                                                               7           17                                                                 7
+
+
+ 0             1             2         3         4            5           6   0             1             2          3          4            5           6
+
+                                                                   −0 −−
+                        Figure 3. Stable types (A− −   9     −−
+                                                 0 A0 ) and D5 A0 A0 A4 E7 .
+
+
+
+4C. A toroidal compactification.
+                                                                                                    tor            Fcox
+Definition 4.11. The toroidal compactification F 2 = F 2                                                                  we consider in this
+paper is the one corresponding to the Coxeter fan Fcox .
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                            25
+
+                                 tor
+  We describe the strata of F 2 which by (4.3), (4.4) correspond to elliptic and
+maximal parabolic subdiagrams of Gcox mod S3 .
+Notation 4.12. An elliptic subdiagram G = t Gk is a union of ADE Dynkin
+diagrams. We denote by RG the corresponding root system and W (G) its Weyl
+group. Let SG n W (G) ⊂ O(RG ) be the extension by the symmetries SG ⊂ S3
+of the subdiagram. A parabolic subdiagram Ge = tG e k is a union of affine ADE
+Dynkin diagrams. In this case, let G = t Gk be the union of the corresponding
+ordinary (not extended) Dynkin diagrams.
+                                                       tor
+Proposition 4.13. The type III and II strata in F 2          are as follows:
+    (1) For an elliptic diagram G, Str(G) is the quotient by SG nW (G) of the torus
+        Hom(MG , C∗ ) where MG is the saturation of the root torus RG in M = N ∗ .
+    (2) For a maximal parabolic diagram G,  e Str(G)
+                                                   e is the quotient by SG n W (G)
+        of Hom(MG , E) ≃ E 17 , where E 17 → A1j is the self fiber product of the
+        universal family of elliptic curves E → M1,1 over the moduli stack.
+                                                                    tor        BB
+Proof. The strata of Type III are contained in the fiber of F 2 → F      over the
+unique Type III point and can be described purely in terms of toric geometry. We
+have two lattices N = I ⊥ /I = H ⊕ E82 ⊕ A1 and M = N ∗ . Using the quadratic
+form on N , we can present N ∗ as an overlattice with N ∗ /N = Z2 . The lattice N
+is generated by the 24 roots ri in Coxeter diagram. Thus,
+                  M = N ∗ = v ∈ 21 N | (v, ri ) ∈ Z = N + 12 r21 .
+                              
+
+For each Type III cone σ = σ(G) of Fcox , we have a cone σ ⊂ NR and a toric
+variety Uσ with a unique closed orbit Oσ , which is a torus itself. It is standard in
+toric geometry that Oσ = Hom(σ ⊥ ∩ M, C∗ ), and we have σ ⊥ = MG = RG           sat
+                                                                                    , the
+saturation of the root lattice RG in M . In the toroidal compactification we divide
+an infinite toric variety by Γ = O+ (N ). The orbit TG is divided by its stabilizer in
+O+ (N ), which is SG n W (G). The description in Type III follows.
+   The exact structure of a Type II boundary divisor is determined by the parabolic
+group StabΓ (J) stabilizing the corresponding rank 2 isotropic lattice J. This para-
+bolic group acts on the period domain H × C17 of Type II mixed Hodge structures,
+and the quotient is the boundary divisor. The unipotent subgroup UJ is the kernel
+                         q
+of the map StabΓ (J) −  → SL(J)×O(J ⊥ /J) and induces the full group of translations
+J /J ⊗ (Z ⊕ Zτ ) ≃ (Z ⊕ Zτ )17 on the second factor C17 . Quotienting by UJ first
+  ⊥
+
+gives J ⊥ /J ⊗ (C/Z ⊕ Zτ ) → H on which the image of q further acts.
+   We claim that q is surjective. First we show that for any isotropic J, there is a
+complementary isotropic subspace J 0 , i.e. a lift of h⊥ /J ⊥ to an isotropic plane in
+h⊥ such that the pairing between J and J 0 realizes J 0 = Hom(J, Z). For instance,
+let e1 , e2 be a basis of J. There is an isotropic f1 such that e1 · f1 = 1. Taking the
+perpendicular of {e1 , f1 } we get a sublattice of h⊥ isometric to N because there is
+a unique 0-cusp. We claim that there is an isotropic f2 ∈ N such that e2 · f2 = 1.
+Observe that e2 is primitive in N ∗ —it is primitive in N and is not of the form
+r21 + 2n for any n ∈ N because the norm of any such element is nonzero. Hence
+there is an f2 such that e2 · f2 = 1. Since N is even, we can modify f2 by a multiple
+of e2 to ensure it too is isotropic. Then we choose J 0 = {f1 , f2 }.
+   We can now realize any element (γ, g) ∈ GL(J)×O(J ⊥ /J) by an isometry of h⊥ :
+We declare the action on J to be γ, on J 0 = Hom(J, Z) to be the transpose action
+26             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+γ T , and the action on the lattice summand (J ⊕ J 0 )⊥ ≃ J ⊥ /J to be g. Thus, the
+type II boundary divisor is the quotient of E 17 → H by all of SL2 (Z)×O(J ⊥ /J)—we
+only get SL2 (Z) because the isometry must have spinor norm 1.                    
+Lemma 4.14. For the connected elliptic subdiagrams G one has MG = RG except
+for the following diagrams given up to S3 , where the quotient MG /RG is
+    (1) Z2 for Airr
+                 1 = [23];
+                                  0 0 0 0
+                                  A               0     0
+                                    9 , A15 , D10 , D16 ;
+                              − −
+         A17 = [3, . . . , 1], A17 = [4, . . . , 2], and D18 = [18, 17, 0, . . . , 15].
+    (2) Z6 for A17 = [1, . . . , 17].
+Proof. For a vector u ∈ MQ , one has u ∈ M ⇐⇒ (u, v) ∈ Z for all v ∈ N , i.e.
+iff (u, ri ) ∈ Z for the 24 roots ri . Now, for each of the lattices Λ = RG we check
+the finitely many vectors in Λ∗ /Λ and see for which of them all the intersection
+numbers with the 24 roots ri are integral. As usual, A∗n /An = Zn+1 , Dn∗ /Dn = Z22
+or Z4 for n even or odd, and En∗ /En = Z9−n .                                     
+                                 0 0                  1
+Example 4.15. For the lattice A    9 the vector u = 2 (r18 +r1 +r3 +r5 +r19 ) ∈ RG ⊗Q
+in fact lies in M because (u, rj ) ∈ Z for all roots rj . Note that u ≡ $5 mod A9 ,
+the fundamental weight of the A9P    lattice for the middle node. Similarly for the A17
+                                       17
+diagram in (2), the vector u = 16 i=1 iri is in (RG ⊗ Q) ∩ M .
+4D. Generalized Coxeter semifan. We start with a more general situation and
+then specialize to our case. Let N be a hyperbolic lattice of signature (1, r − 1),
+C ⊂ NR the positive cone and C its rational closure. Let W ⊂ O(N ) be a discrete
+group generated by reflections in vectors {rk ∈ N | k ∈ K} such that rk2 < 0 and
+rk · rk0 ≥ 0 for k 6= k 0 . Let
+                        K = {v | v · rk ≥ 0} ∩ C = ∩k Hr+k ∩ C.
+be the fundamental domain of W . Then P = P(K) is a polytope in a hyperbolic
+space whose faces by Vinberg [Vin85] admit a description similar to (4.3).
+Definition 4.16. We split the set K = I tJ into two subsets of active and inactive
+mirrors. We call a face K ∩j∈V rj⊥ of K irrelevant if V ⊂ J. Let WJ = hwj , j ∈ Ji.
+We define a bigger chamber L = ∪h∈WJ h(K) and a generalized Coxeter semifan
+Fsemi as the one whose maximal cones are g(L) for g ∈ W .
+Proposition 4.17.
+                                  +
+   (1) One has L = ∩i∈I, h∈WJ Hh(r  i)
+                                       . In particular, L is convex and locally finite.
+   (2) The stabilizer group of L in W is WJ .
+   (3) The support of Fsemi is C.
+   (4) The cones in Fsemi are g(F ) for g ∈ W and the relevant faces F of K.
+Proof. Consider a single reflection wj in a vector rj , j ∈ J and a neighboring
+chamber wj (K) = ∩i Hr+0 , where r0 = wj (rk ). Then for i 6= j and v ∈ K one has
+                        k
+
+                                       2ri · rj 
+              ri · wj (v) = ri · v −           rj ≥ ri · v = wj (ri ) · wj (v).
+                                         rj2
+   A product of two generators of WJ is wj wj 0 = (wj wj 0 wj−1 )wj which is the same
+as the reflection in the inactive mirror rj⊥ followed by the reflection in an inactive
+mirror of the neighboring chamber wj (K). In the same way, any element h ∈ WJ is
+a product of reflections in inactive mirrors in a sequence of neighboring chambers.
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                             27
+
+
+   By induction we get ri · h(v) ≥ h(ri ) · h(v) = ri · v ≥ 0 for any i ∈ I and h ∈ WJ .
+              +
+Thus, L ⊂ Hh(r  i)
+                   .
+   Vice versa, suppose v ∈ C is such that h(ri ) · v ≥ 0 for all i ∈ I and h ∈ WJ . Let
+ρ ∈ N be a vector in the interior of K. Then ρ · rk ∈ Z>0 for all k ∈ K. If there
+exists j ∈ J such that v · rj < 0 then
+                                              2v · rj 
+                       ρ · wj (v) = ρ · v −          rj < ρ · v.
+                                                rj2
+Both ρ · v and ρ · wj (v) are positive integers and the set of vectors v with 0 <
+ρ · v ≤ const is finite. Therefore, after finitely many reflections in h0 (rj ), h0 ∈ WJ ,
+we arrive at an element h(v), h ∈ WJ , such that rj · h(v) ≥ 0 for j ∈ J. For all
+i ∈ I we already have ri · h(v) = h−1 (ri ) · v ≥ 0. Thus, h(v) ∈ K and v ∈ h−1 (K).
+This proves (1). Parts (2,3) are immediate.
+    For (4), clearly each face of L is of the form g(F ) for some face F of K. A face
+F = K ∩i∈V ri⊥ is not a face of L if the images g(K) for g ∈ WJ cover its open
+neighborhood. This happens when WV ⊂ WJ , i.e. V ⊂ J and F is irrelevant. 
+   We now apply this to our lattice N = H ⊕ E82 ⊕ A1 , the 24 roots rk , and the sets
+I = {0, . . . , 17} and J = {18, . . . , 23}. In this situation the cone L has infinitely
+many faces and an infinite stabilizer group in O(N ) = S3 n W (N ). This explains
+the name semifan that we use for the generalized Coxeter semifan Fsemi .
+Corollary 4.18. The semifan Fsemi is a coarsening of the Coxeter fan Fcox . For
+two elliptic or maximal parabolic subdiagrams G1 , G2 ⊂ Gcox the corresponding
+cones of Fcox map to the same cone in Fcox iff Grel   rel
+                                                1 = G2 .
+
+Remark 4.19. The same construction applies to an elliptic lattice or parabolic
+ambient diagram Gcox . When the subdiagram J is elliptic, the Weyl group WJ is
+finite. In this case the resulting semifan is a fan and it can be alternatively defined
+as the normal fan of a permutahedron.
+   The fan Fcox itself is the normal fan of the permutahedron, an infinite poly-
+hedron Conv(W.p) for a point p in the interior of K. If q is chosen to be on a
+lower-dimensional face of K for an elliptic subdiagram J, with a finite Weyl group
+WJ , then Fsemi is again the normal fan of the permutahedron Conv(W.q). This is
+basically the “Wythoff construction” for the uniform polytopes in Coxeter [Cox35].
+   Looijenga [Loo85, Loo03] has constructed a generalization of both the Baily-
+Borel and toroidal compactifications of an arithmetic quotients Γ\D of a symmetric
+Hermitian domain. The starting data is a semifan supported on C in which the
+cones are not assumed to be finitely generated or to have finite stabilizers. For
+example, the Baily-Borel compactification corresponds to the semifan consisting
+only of the cone C itself and its null rays.
+                          semi
+Definition 4.20. Let F 2          be the semi-toric compactification for the generalized
+Coxeter semifan Fsemi .
+                                               tor      semi
+Theorem 4.21. There is a morphism F 2 → F 2 , an isomorphism on Γ\D,
+whose induced map on strata is isogenous to the natural map of tori
+       Hom(MG , C∗ ) → Hom(MGrel , C∗ ),         Hom(MG , E) → Hom(MGrel , E)
+in Types III, II, respectively.
+28                          VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Proof. This follows directly from Proposition 4.17, Corollary 4.18, and the functo-
+riality of the semi-toric construction under refinement of semifans.             
+
+   Note that |G| − |Grel | ≤ 3, with the maximum achieved when there are three Airr
+                                                                                1
+diagrams in G. So the largest fiber dimension of the morphism in Theorem 4.21 is
+3. For the Type II boundary strata, G = Grel except when G = E     e2 A
+                                                                     8 1 in which
+                                                                      e
+case, the morphism of Theorem 4.21 loses 1 dimension.
+
+
+                                                   5. The mirror surfaces
+    In Dolgachev-Nikulin-Voisin mirror symmetry for K3 surfaces [Dol96], the 19-
+dimensional moduli space F2 of polarized K3 surfaces with a rank-1 Picard lattice
+Zh, h2 = 2, is mirror-symmetric to the 1-dimensional moduli space of lattice-
+polarized K3 surfaces with a primitive rank 19 sublattice H ⊕ E82 ⊕ A1 ⊂ Pic S. We
+describe the latter explicitly, and show that for a general surface S its nef cone can
+be identified with the fundamental chamber K of the Coxeter fan Fcox .
+    The K3 surfaces in this family admit several elliptic fibrations, one of which
+contains an I18 Kodaira fiber. It turns out that they also come with an involution
+that fixes this I18 fiber, and the quotient surface T = S/ι is a non-minimal rational
+elliptic surface with an I9 Kodaira fiber in its minimal form.
+
+
+                                                                                                             12
+
+
+                            13                11
+                                                                                                        13             11
+                                     12
+                                                                                               14                 20            10
+
+              15            14                10           9                             15                                           9
+                                                                                                        22             21
+
+                       16                          8                            16                                                            8
+
+     17                                                            7       17                                     23                              7
+                   0             2        4            6
+                                                                                              18                                 19
+
+          1                          3                         5       0             1              2        3              4             5           6
+
+
+              Figure 1. Fan of the toric surface T and the dual graph of nega-
+              tive curves on the surface T = Blp0 ,p6 ,p12 (T )
+
+
+
+
+5A. A toric model. We begin with a toric surface T whose fan is depicted in
+Fig. 1 on the left. It is easy to see that T is smooth and projective. For each ray
+                                            2                       2
+we have a boundary curve F i . One has F i = −3 for i = 0, 6, 12, F i = −4 for other
+               2
+even i, and F i = −1 for odd i. The Picard rank is ρ(T ) = 16. There are three
+toric rulings T → P1 corresponding to the opposite pairs of rays numbered 0, 9,
+resp. 6, 15 and 12, 3.
+                    COMPACTIFICATION OF MODULI OF K3 SURFACES                               29
+
+
+5B. A rational elliptic surface. We define T as the blowup of T at three points
+Pi ∈ F i , i = 0, 6, 12, each corresponding to the identity 1 ∈ P1 under the torus
+action. Let the exceptional divisors of this blowup be F18 , F19 , F20 , and let Fi for
+0 ≤ i < 18 be the strict transforms of the divisors F i on T .
+    The fiber over P0 in the first ruling defined above is, after pullback, F18 + F21 ,
+where F21 is a (−1)-curve intersecting F9 . Similarly, the pulled back fiber of the
+second fibration over P6 is F19 + F22 , and the pulled back fiber of the third fibration
+over P12 is F20 + F23 . One has Fi2 = −4 for the even 0 ≤ i < 18, and −1 for all
+other i. The intersection graph of Fi ’s is given in Fig. 1 on the right. The black
+vertices correspond to the (−4)-curves and white vertices to the (−1)-curves. For
+the solid edges one has Fi · Fj = 1, and for the dashed edges Fi · Fj = 3.
+                      P17
+    The divisor F = i=0 Fi satisfies OF (F ) ≃ OF and defines an elliptic fibration
+T → P1 . Contracting the nine (−1)-curves F1 , F3 , . . . , F17 gives a relatively minimal
+elliptic fibration with an I9 Kodaira fiber and three I1 fibers. This is the extremal
+elliptic surface X9111 in the terminology of [MP86, Thm.4.1]; it has three sections
+and three bisections, given by Fi for 18 ≤ i < 24. The exceptional curves not lying
+in the fibers are precisely the sections. Thus, Fi for 0 ≤ i < 24 are all the negative
+curves on T .
+5C. An elliptic K3 double cover. Let π : S → T be the double cover ramified
+in the nine (−4)-curves F0 , F2 , . . . , F16 and another fiber F 0 of the elliptic fibration.
+Since there are three special I1 fibers, one gets a 1-parameter family of such surfaces,
+with three members of the family having a rational double point. For a very general
+choice of F 0 one has ρ(S) = 19. A more detailed discussion of the moduli space of
+these mirror K3s may be found in [DHNT15, Sec.5].
+    For the preimages Ei of the exceptional curves one has π ∗ (Fi ) = 2Ei for the even
+0 ≤ i < 18 and π ∗ (Fi ) = Ei for all other i. Then Ei2 = −2 for all 0 ≤ i < 24 and
+the intersection graph of Ei ’s is the Coxeter graph of Fig. 1. Thus, Ei generate a
+19-dimensional lattice N = H ⊕ E82 ⊕ A1 . Since det N = 2 is square-free, it follows
+that Pic S = N . Thus, S is a 2-elementary K3 surface described by Nikulin and
+Kondo. Note that the graph of the (−2)-curves in [Kon89, Fig.1] is exactly our
+Coxeter graph.
+    The elliptic fibration on T induces an elliptic fibration on S with an I18 fiber,
+which is Ae17 in Dynkin notation. The preimage of a ruling on T for the rays 0, 9 (or
+6, 15 or 12, 3) gives an elliptic fibration on S with E    e8 E
+                                                              e8 A
+                                                                 e1 fibers). The preimage
+of a ruling for the rays 2, 10 (or 4, 14 or 8, 16) gives an elliptic fibration with D   e 10 E
+                                                                                             e7
+fibers. The three subdiagrams D16 A1 give yet three more elliptic fibrations on S
+                                     e     e
+which also double cover rulings on T , see section 5E.
+5D. The nef cones of the rational and K3 surfaces.
+Lemma 5.1. For a surface S as above with ρ = 19 the nef cone is a finite, poly-
+hedral cone equal to
+                        Nef(S) = {λ | λ · Ei ≥ 0 | 24 curves Ei }
+Under the identification Pic(S) = N , it maps isomorphically to a fundamental
+chamber K of the Coxeter fan Fcox . The double cover defines identifications
+                                ∼                                 ∼
+                π ∗ : Pic(T )Q −
+                               → Pic(S)Q ,         π ∗ : Nef(T ) −
+                                                                 → Nef(S).
+However the lattice structures on Pic(T ) and Pic(S) are different.
+30             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Proof. The nef cone of an algebraic surface is the intersection of the closure of the
+positive cone C = {λ | λ2 > 0, λ · h > 0} ⊂ Pic(S)R with the half spaces λ · E ≥ 0
+for the irreducible curves E with E 2 < 0. By [Kon89] the 24 curves Ei are the only
+negative curves on S. We thus get the same inequalities that define a fundamental
+chamber K of Fcox .
+   The pullback of a negative curve is a sum of negative curves. Thus, Fi for
+                                                                 ∼
+0 ≤ i < 24 are the only negative curves on T , and π ∗ : Nef(T ) −
+                                                                 → Nef(S).         
+
+
+          17           15         13             11         9           7
+
+                            16     14    12    10     8
+                 1      0                                   6     5
+
+                                   2             4
+
+                                        3
+
+                        Figure 2. Fan of the toric surface T
+
+
+5E. A second toric model. Let T → T be the contraction of the disjoint (−1)-
+curves F19 , F20 , F21 . Just as T , the surface T is also a smooth projective toric
+surface with ρ(T ) = 16. Its fan is shown in Fig. 2.
+
+                     6. Family of IAS2 over the Coxeter fan
+   We now define a family of polarized IAS2 over the Coxeter fan (our “Voronoi”
+decompositions). We motivate the construction with mirror symmetry.
+   As we saw in Section 4, a compactification of F2 is governed by a fan decomposi-
+tion F of the rational closure of the positive cone of N = H ⊕E8⊕2 ⊕A1 . Each λ ∈ N ,
+λ2 ≥ 0 determines a Picard-Lefschetz transformation of a one-parameter degenera-
+tion of complex structure, whose logarithm is given by (log T )·x = (x·δ)λ−(x·λ)δ.
+Mirror symmetry dictates that the complex moduli of F2 is interchanged with the
+Kähler moduli of the Dolgachev-Nikulin-Voisin mirror K3 surface S from Section
+5. This is instantiated in the isomorphisms Pic(S) = N , Nef(S) = K.
+   To make the mirror correspondence more precise, consider some λ ∈ N , λ2 > 0.
+The symplectic geometry of (S, ω) in Kähler class [ω] = λ should be interchanged
+with the complex geometry of a degenerating family of degree 2 surfaces, whose
+monodromy vector is λ. We have a mechanism for this interchange—the Mon-
+odromy Theorem of Section 2G. It states that the IAS2 on the base of a Lagrangian
+torus fibration µ : (S, ω) → B should be identified with the dual complex B = Γ(X0 )
+of a Kulikov degeneration X → (C, 0) whose monodromy vector is λ.
+   Finally, we recall the construction S → T as a double cover of a rational surface.
+This motivates a construction of B for any monodromy vector λ, and thus any
+Type III degeneration: We should produce a Symington polytope P for the rational
+surface T , then glue two copies B = P ∪ P op together to form an IAS2 which is the
+base of a Lagrangian torus fibration µ : (S, ω) → B satisfying [ω] = λ.
+   We also give an explicit description of the Type II degenerations corresponding
+to the cusps of K, when λ2 = 0.
+                   COMPACTIFICATION OF MODULI OF K3 SURFACES                                 31
+
+
+6A. Construction of IAS2 . Let π : S → T be the double cover of a special K3
+rational by a special K3 surface as defined in Section 5. Let L ∈ Pic(T ) ⊗ R be a
+nef class. Let ai = π ∗ (L) · Ei for the (−2)-curves Ei ⊂ S and let bi = L · Fi for the
+(−1)- and (−4)-curves on T . Thus, ai = bi for the even 0 ≤ i < 18, and ai = 2bi
+for all other i.
+   Let φ : T → T be the blowup of the first toric model, which contracts exceptional
+curves F18 , F19 , F20 meeting F0 , F6 , F12 . Set b̄i = L · F i . Then
+          L = φ∗ (L) − b18 E18 − b19 E19 − b20 E20 ,
+          b0 = b̄0 − b18 ,   b6 = b̄6 − b19 ,   b12 = b̄12 − b20 ,   bi = b̄i for other i.
+
+Construction 6.1. In Lemma 5.1 we identified the nef cones of S and T with a
+fundamental chamber K of the Coxeter fan Fcox . So let L = ~b ∈ Nef(T ) = K be a
+nef R-divisor.
+   First assume that all bi > 0; a fortiori all b̄i > 0. Let P be the Symington
+polytope obtained from the moment polytope P for L by three almost toric blow-
+ups of size b18 , b19 , b20 on sides 0, 6, 12 as shown in Figure 1. This introduces three
+I1 singularities in the interior of P whose monodromy-invariant lines parallel the
+side from which the surgery triangle was removed. So P is an integral-affine disc
+with 18 boundary components. The location of the cut on the sides 0, 6, 12 can
+be chosen arbitrarily; ultimately choices will produce Kulikov models differing by
+“nodal slides” defined below, which do not affect anything. We make the symmetric
+choice: with the cut centered around the midpoint of the side.
+   By [EF21, Thm.5.3] the class L on T is nef iff it is possible to fit surgery triangles
+of the appropriate size inside the polytope for a toric model without overlapping.
+In our case, this is also easy to see directly.
+   Define an integral-affine sphere B := P ∪ P op by gluing together two copies of P .
+This requires introducing an I1 singularity at each corner of P , whose monodromy-
+invariant lines are shown dashed in Fig. 1. More precisely, we can take top figure
+for P in Fig. 1, and take its isometric reflection along the edge 3 (with edges 9 or
+15, it is similar). This produces a copy of P op attached to P along 3, but there is
+a gap between edge 4 and its reflection. This gap is closed exactly by gluing edge
+4 and its reflection with a unit shear in the dotted direction. Once this gluing is
+made, we must introduce another singularity to glue edge 5 and its reflection. And
+so on for edges 0, 1, 2, 3, 4, 5, 6 (and similarly for the other edges).
+   The general case is obtained as a limit of the above construction by sending some
+of the bi ’s to zero.
+Definition 6.2. For any real vector ~a = (λ · ri )i∈{0,...,23} with λ ∈ K, λ2 > 0,
+this construction defines an integral affine structure B(~a) on a sphere with 24
+singularities, some of which may coalesce, an IAS2 for short. We sometimes suppress
+the dependence on ~a.
+    When all ai > 0, we define an integral-affine divisor RIA whose supporting graph
+is the equator, that is, the common boundary of P and P op . The multiplicities are
+2 for the even sides and 1 for the odd sides. The assumption ai > 0 implies that the
+IAS2 has 18 isolated I1 singularities on the equator. By Remark 2.32, this suffices
+to define RIA uniquely.
+    When some ai = 0, the definition of RIA is quite subtle. It is delayed until
+Section 6C, but the supporting graph is still the equator, and the multiplicities are
+the same values, 1 and 2, for the odd and even sides i ∈ {0, . . . , 17} with ai 6= 0.
+32             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+
+
+                                      13             12                               11
+                        14                                                                         10
+                   15
+                                                                                                        9
+
+               16                                                                                           8
+
+
+
+                   17                                                                                   7
+
+
+                                                                                                    6
+
+
+
+
+                                  0
+
+
+                                           1                                      5
+
+                                                     2                   4
+                                                               3
+
+
+
+
+                                                               12
+                                                          13        11
+                                                14                           10
+
+                                           15                                     9
+
+
+                                  16                                                       8
+
+
+
+
+                             17                                                                7
+
+
+
+
+               0                                                                                            6
+
+
+           1                                                                                                    5
+
+
+       2                                                                                                            4
+           3
+
+
+     Figure 1. An example of the same IAS2 glued in two different
+     ways
+                   COMPACTIFICATION OF MODULI OF K3 SURFACES                             33
+
+
+  The pair (B, RIA ) is an analogue of a Voronoi decomposition in the case of
+abelian varieties. As ~a varies continuously, so do they.
+Lemma 6.3. One has (π ∗ L)2 = 2L2 = vol(B), where the latter is the lattice
+volume, twice of the Euclidean one.
+Proof. By definition, vol(B) = 2 vol(P ) and vol(P ) = vol(P ) − b218 − b219 − b220 . It is
+                        2
+easy to see that L2 = L − b218 − b219 − b220 . For any toric variety with a nef class, its
+                                                                        2
+volume is the lattice volume of the moment polytope; this gives L = vol P .              
+Remark 6.4. By definition, b18 is the lattice
+                                             distance from the singularity to the
+side 0. The linear relation n Ee8 = n A  e1 of (4.7) implies that b21 is the lattice
+distance to the opposite side 9. Similarly for b19 , b22 and b20 , b23 .
+Example 6.5. Fig. 1 shows a concrete example with
+      b̄0 = b̄6 = b̄12 = 3,   b2 = b4 = · · · = b16 = 2,   b1 = b3 = · · · = b17 = 1,
+      b18 = b19 = b20 = 1,      b0 = b6 = b12 = 2,    b21 = b22 = b23 = 29.
+The green interior region is an open chart for the integral-affine structure on the
+disc P . In the a-coordinates, ai = 2 · 1 for 0 ≤ i < 21 and a21 = a22 = a23 = 2 · 29.
+   The second picture gives an alternative way of presenting the same IAS2 , using
+the second toric model T . It is obtained by cutting a different ray emanating
+from the I1 singularity, which, instead of hitting the edge 12, goes in the opposite
+direction, towards edge 3.
+  Recall that in (4.7) we defined the vectors n(Λ)   e for the affine Dynkin diagrams
+             irr                        ∗
+A
+e17 , E
+      e8 , A
+           e ,D
+             1
+                 e 10 , E
+                        e7 , D
+                             e 16 and A
+                                      e , using notations of Table 2.
+                                        1
+
+Lemma 6.6. The circumference in the vertical direction, that is twice the lattice
+distance in P and in P between the sides 3 and 12 is ev(n3,12 ), where
+                       e (1) = n E
+                                 e (2) = n Aeirr
+                                               
+             n3,12 = n E8          8         1     and ev(ri ) = ai
+is the evaluation map. Similarly, the circumference in the 8-16 direction is ev(n8,16 )
+                            
+for n8,16 = n D e 10 = n E e7 ; the circumference in the 2-4 direction in the second
+presentation (i.e. around a singularity, close to the side 12) is ev(n2,4 ) with n2,4 =
+               e∗ ; and the circumference along the equator is ev n(A
+                                                                          
+n D e 16 = n A
+                1
+                                                                       e17 ) .
+
+Proof. This follows by observation using Lemma 4.7.                                       
+Example 6.7. In the example of Fig. 1 all the ai = 2 for i 6= 21, 22, 23. It follows
+and is indeed very amusing to observe that the projections of sides 13, 14, 15, 16,
+17, 0, 1, 2 and 18 to a vertical line have lattice lengths 1, 2, 3, 4, 5, 6, 4, 2 and 3,
+which are the multiplicities of the simple roots in n(E     e8 ). Similarly, the projections
+of the sides 18, 17, 0, . . . , 6, 7, 19 to a horizontal line have lattice lengths 1, 1, 2,
+. . . , 2, 1, 1, which are the multiplicities for D
+                                                  e 10 , and similarly for Ee7 .
+
+Corollary 6.8. Near the rays L2 = 0 of K = Nef(S) the sphere B with its integral-
+affine structure degenerates to an interval as follows:
+     (1) A
+         e17 . The Symington polytope P degenerates to a segment from the boundary
+         of P to the north pole, and B degenerates to a longitude.
+     (2) D
+         e 10 E
+              e7 . Both P and B degenerate to the side 8, identified with the side 16.
+           2 e
+     (3) E8 A1 . Both P and B degenerate to the side 3, identified with the side 12.
+         e
+34              VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+     (4) D
+         e 16 A
+              e1 . Both P and B degenerate to the side 2, identified with the side 4.
+In the cases (2,3,4) the interval lies in the equator.
+Definition 6.9. We define the family of IAS2 over the fundamental chamber K by
+Construction 6.1. By Lemma 6.3, this gives a family outside of the boundary rays
+with L2 = 0, where IAS2 degenerates to an interval.
+   We then extend it to a family over C by reflections in the Weyl group W (N ).
+This is well defined because K is a fundamental domain of the reflection group and
+because on the boundary of K where some ai = 0 the limits of the structures from
+both sides coincide.
+Remark 6.10. As we mentioned, the locations of the cuts on the sides 0, 6, 12 are
+quite arbitrary and may be moved by a “nodal slide”. Instead of the symmetric
+choice for the cuts, one could also make a “vertex-preferred” choice: For this choice,
+if bi are integral then the coordinates of the three internal singularities are also
+integral. For the symmetric choice they are only half-integral.
+   This is quite similar to the case of abelian varieties where, given an integral
+positive-definite symmetric bilinear form B : M × M → Z on M ≃ Zg , the Voronoi
+decomposition fB (Vor B) in NR = MR∗ has only half-integral coordinates but in low
+dimensions there is a “vertex-preferred” linear shift ` so that ` + fB (Vor B) has
+vertices in the lattice N = M ∗ .
+6B. Collisions of singularities in IAS2 . We now describe how the 24 singulari-
+ties collide and the resulting singularities of the integral-affine structures.
+Theorem 6.11. For a big and nef class L ∈ Nef(S), the possibilities for the col-
+lisions of the 24 singular points are in bijection with the elliptic subdiagrams G of
+the Coxeter diagram Gcox , excepting (6.12). Each collision point, excepting (6.12),
+is in bijection with a connected component Gk of G.
+Proof. In (5.1) we made an identification of Nef(S) with the fundamental cham-
+ber K. Now we simply apply Theorem 4.3. With the noted insignificant exceptions,
+the collisions correspond to the collections of indices {i | ai = 0} ⊂ {0, . . . , 23}, i.e.
+to the faces of K, by virtue of Construction 6.1.                                         
+
+6.12. The exceptions, which play no role in the end, occur as artifacts of the
+“symmetric choice” of cuts for the Symington polytope P . A collision is insignificant
+if a different choice of cut would get rid of the collision, for instance, when two cuts
+are made that have the same apex in the interior of P .
+Lemma 6.13. The singularities appearing B(~a) as some collection of ai → 0 for
+i ∈ Gk (such subdiagrams are listed in Table 2) are exactly those listed in Table 2
+with the same Dynkin label.
+   Decorations − from Table 2 are dropped in Table 2 as they do not affect the
+resulting integral-affine singularity.
+
+Proof. A singularity resulting from a collision as ai → 0 is determined by (and in
+fact, is defined by, see Definition 2.13) tracking the monodromy directions of the I1
+singularities as they coalesce. This presents the coalesced singular point in the form
+I(n1~v1 , . . . , nk~vk ). The results are determined by direct geometric examination of
+Fig. 1, and tabulated in Table 2.
+                   COMPACTIFICATION OF MODULI OF K3 SURFACES                            35
+
+
+   For example, the E8 diagram formed from nodes i ∈ {18, 16, 17, 0, 1, 2, 3, 4} of
+Gcox corresponds to the coalescence where these lengths ai all approach zero. This
+results in the collision of 10 total I1 singularities. Choosing monodromy-invariant
+cut directions for each singularity in a counterclockwise fashion about the center
+of edge 0 (like a windmill) and letting ai → 0, we see that this collision can be
+presented as I(5, 1, 3, 1) ∼ I(2, 3, 5), which is the “E8 ” integral affine singularity. 
+
+                            Definition       Name     Charge
+                            I(n + 1)         An       n+1
+                            I(2, 2, n − 2)   Dn       n+2
+                            I(2, 3, 3)       E6       8
+                            I(2, 3, 4)       E7       9
+                            I(2, 3, 5)       E8       10
+                                                0
+                            I(2, 3, n − 3)   Dn−1     n+2
+                                             0
+                            I(n + 1, 1)      An       n+2
+                                             0 0
+                            I(n, n, 2)       A 2n−1   2n + 2
+
+         Table 2. Possible integral-affine singularities on B(~a) for some
+        ~a ∈ K
+
+6C. Polarization of the IAS2 . We now define the polarizing divisor RIA on B,
+when some singularities have collided. By Definition 2.30 and Remark 2.35, the data
+of RIA is specified by a nef line bundle Li on an anticanonical pair (Vi , Di ) for which
+F(Vi , Di ) models each integral-affine singularity. This line bundle is furthermore
+required to have intersection numbers nij = Li · Dij agreeing with the weighted
+balanced graph in B.
+   The graph underlying RIA is supported on the equator and has exactly two
+nonzero weights nij ∈ {1, 2} emanating from an equatorial vertex vi ∈ F(Vi , Di ).
+These weights are notationally incorporated into the decorations of the correspond-
+ing Dynkin subdiagram Gk by the − and 0 decorations, see the discussion following
+Table 2. For each singularity, we must give an anticanonical pair (Vi , Di ) in the
+c.b.e.c. describing the singularity, and the appropriate line bundle Li → Vi .
+Theorem 6.14. Let ιIA be the involution of B switching the hemispheres P, P op
+and fixing the equator pointwise. For each singularity vi on the equator of B,
+consider the deformation class of “involution pairs” (V i , Di + Ri ), see [AT21] and
+Section 7A, notated in loc. cit. by exactly the same decorated Dynkin symbol of the
+corresponding subdiagram, listed in Table 2.
+   Let ιi be the involution, so Ri = Fix(ιi ), and let ιi be the induced involution on the
+minimal resolution πi : (Vi , Di ) → (V i , Di ). Then, vi = F(Vi , Di ) as integral-affine
+singularities, and ιi induces the same the action as ιIA . Furthermore, denoting
+Ri = πi∗ (Ri ), the nef line bundle Li := OVi (Ri ) has intersection numbers nij =
+Li · Dij which give the weighted graph on the equator described in Definition 6.2.
+Proof. Essentially, the proof is by direct calculation of all the cases. We simply
+check that F(Vi , Di ) is the correct integral-affine singularity, and Li · Dij are the
+correct values. We perform this check below for some representative examples. 
+Remark 6.15. The proposition should not come as a surprise—the notation for
+subdiagrams of Gcox was reverse-engineered so that Theorem 6.14 becomes true.
+36              VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+     For notational convenience, we drop the index i.
+Example 6.16 (−A0 and A−                      2
+                              0 ). (V, D) = (P , D1 + D2 ) is a projective plane with
+a line D1 plus conic D2 as anticanonical divisor. The singularity of F(V, D) is an
+I1 singularity, and the degrees for RIA must be 1, 2 on the components D1 , D2
+corresponding to equatorial edges, respectively.
+   The pair (V, D) admits an involution ι fixing another line R, and an isolated
+point on D1 . The line bundle L = OV (R) = OP2 (1), which gives the correct
+multiplicities 1, 2 on the two equatorial edges of RIA . The two cases −A0 and A−     0
+are, respectively, distinguished by whether the line is on the left (clockwise) or right
+(counterclockwise) side of the equator.
+Example 6.17 (A2n−1 ). As the singularity is I(2n) = I(n, 0, n, 0), see Remark
+2.21, we can model the c.b.e.c. as the blow-up
+          (V, D) = (V, D1 + D2 + D3 + D4 ) → (P1 × P1 , s1 + f1 + s2 + f2 ),
+at n points on s1 then n points on s2 . The edges corresponding to the equator of
+B correspond to the two fibers f1 , f2 and are required to intersect the polarization
+with degree 2. There is an involution ι : (V, D) → (V, D) preserving
+                                                                  Pnf and switching
+the strict transforms of s1 and s2 , which have classes D1 = s − i=1 ei and D3 =
+     P2n
+s − i=n+1 ei . Here ei are the exceptional divisors.
+   Assuming the points blown up are chosen generically, the ramification divisor of
+ι is the strict transform of the divisor on P1 × P1 in the linear system |2s + nf |
+                                                                        P2n
+which passes through all the 2n points. It has the class R = 2s + nf − i=1 ei with
+R2 = 2n. The line bundle L = OV (R) has intersection numbers L · D2 = L · D4 = 2
+and L · D1 = L · D3 = 0 with the boundary. Thus, it gives the correct intersection
+numbers for RIA as it passes through an I(2n) singularity on the equator.
+   Finally, the stable model V is the result of contracting D1 and D3 which are
+the only curves on which L has degree 0. The involution descends and defines the
+A2n−1 involution pair from [AT21].
+                   0 0
+Example 6.18 (A      2n−1 ). As the singularity is I(n, n, 2) = I(n, 1, n, 1), the c.b.e.c.
+is represented by blowing up an A2n−1 pair at one point on each of f1 , f2 with the
+exceptional classes g1 , g2 . We blow up at a point in R ∩ f1 and R ∩ f2 respectively.
+So the resulting pair (V, D1 + D2 + D3 + D4 ) still admits an involution ι lifting the
+involution of the A2n−1 pair.
+                                                      Pn                       P2n
+    The boundary curves have classes D1 = s − i=1 ei , D3 = s − i=n+1 ei ,
+                                                 P2n
+D2 = f − g1 , D4 = f − g2 and R = 2s + nf − i=1 ei − (g1 + g2 ). The polarization
+is defined to be L = OV (R) and note that L·D2 = L·D4 = 1 and L·D1 = L·D3 = 0
+as desired. The stable model is again the result of contracting D1 and D3 and gives
+     0 0
+the A  2n−1 involution pair.
+
+Example 6.19 (D2n ). The easiest model for D2n is a pair (V, D1 + D2 ), whose
+components are a fiber f and the 2n-fold blow-up of a bisection in class 2s + f , on
+P1 × P1 . Taking some corner blow ups and a toric model, one finds the pseudo-fan
+is F(V, D) = I(2, 2, 2n − 2) as desired, and that D1 and D2 correspond to the edges
+emanating from v along the equator.
+   There is an involution ι preserving f and switching
+                                                    P2nthe two sheets of the bisection.
+Its ramification divisor has class R = 2s + nf − i=1 ei , R2 = 2n. Setting L =
+OV (R), one has L · D1 = L · D2 = 2 as desired. In this case, L is already ample, so
+the stable model is the same surface and it is the D2n involution pair.
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                          37
+
+                     0           0
+Example 6.20 (D2n      ). The D2n   surface is obtained from the D2n surface by an
+additional blowup at one of the two points D1 ∩ R. This gives the singularity
+I(2, 3, 2n − 2), which is the same as for En , but in these two cases, the equator sits
+differently with respect to the shearing rays. The involution on the D2n pair lifts
+to give an involution.
+Example 6.21 (En ). For E8 , the singularity is I(2, 3, 5) = I(5, 1, 3, 1), which can
+be represented by blowing up 5, 1, 3, 1 points respectively on the four sides of an
+anticanonical square in P1 × P1 . Contracting the two boundary exceptional curves
+gives the blow-up of a nodal cubic in P2 at 8 smooth points, and at the node.
+Then R is the fixed locus of the Bertini involution, which intersects each boundary
+component with degree 1, as desired. Here L = O(R) is already ample.
+   For −E7 there are 7 blowups on the cubic and an additional blowup at the node,
+and for −E6− there are two more blowups at the node. The involution is the Geiser
+involution. See [AT21, §4.5] for more details.
+Remark 6.22. In Examples 6.17, 6.18, 6.19, 6.20, 6.21, the description of R as
+Fix(ι) is valid only when the blow-ups are chosen generically. This is because as
+we vary the blow-up points on a smooth anticanonical pair, the fixed loci Fix(ι) do
+not vary in a flat manner. The resolution of this issue is to work with the ADE
+surfaces of [AT21], on which Ri = Fix(ιi ) does vary in a flat manner. Then, the
+pullback Ri to the minimal resolutions also varies in a flat manner.
+   The same phenomenon occurs even for smooth degree 2 K3 surfaces acquiring
+a (−2)-curve, such as the minimal resolution of a double cover of P2 ramified over
+a nodal sextic. The divisor R on such a smooth K3 is not Fix(ι) but rather the
+pullback of Fix(ι) for the involution ι of the ADE K3 surface.
+Proposition 6.23 (Reconstructing the polarization). The line bundles Li defining
+the polarization RIA at a singularity vi = F(Vi , Di ) are uniquely characterized by:
+    (1) the intersection numbers nij = Li · Dij ∈ {0, 1, 2},
+    (2) the ιi -invariance of the class of Li ,
+    (3) L2i = the number of equatorial I1 singularities involved in the collision.
+Proof. As for Theorem 6.14, this simply requires a direct check in all cases.        
+   This completes the construction of a family (B(~a), RIA ) of polarized IAS2 , vary-
+ing over C, which is combinatorially constant exactly along the cones of Fcox .
+6D. Kulikov degenerations and their monodromy. The goal of this section
+is to verify that the monodromy invariant of a Kulikov model X → (C, 0) whose
+central fiber satisfies Γ(X0 ) = B(~a) is in fact ~a ∈ K.
+Definition 6.24 (The parity condition). We say that ~a ∈ Z24 satisfies the parity
+condition if ai ≡ 0 mod 2 for i odd, and all i ≥ 18. Equivalently that all bi ∈ Z.
+   Let N = H ⊕ E82 ⊕ A1 be our standard lattice of signature (1, 18) as in Section 4.
+For each vector ~a ∈ Z24
+                      ≥0 coming from an integral point in K and satisfying the parity
+condition, we define a combinatorial type of polarized Kulikov surface. Then we
+prove that a Kulikov degeneration with this central fiber has the monodromy λ.
+Construction 6.25. Suppose that ~a ∈ K satisfies the parity condition, so that
+B(~a) has singularities only at integral points. Let ιIA be the orientation-reversing
+involution of B(~a) which switches P and P op , fixing the equator pointwise. Choose
+38             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+an ιIA -invariant triangulation T of B(~a) into triangles of lattice volume 1 which
+contains the equator RIA as a set of edges.                                   S
+   We now apply Proposition 2.22 to produce a Kulikov surface X0 = i (Vi , Di )
+for which F(Vi , Di ) = Star(vi ) as an integral-affine surface, and Γ(X0 ) = B(~a). This
+specifies a unique deformation type of X0 but not its continuous moduli.
+   To choose from the continuous moduli, first, we pick an anticanonical pair
+(Vi , Di ) on the equator admitting an involution ιi which induces ιIA on F(Vi , Di ).
+This is possible by Theorem 6.14. Then, we glue the equatorial edges of X0 by
+ensuring that Ri glue into a Cartier divisor, i.e. Ri ∩ Dij = Rj ∩ Dji as multisets.
+Finally we glue the northern and southern hemispheres of X0 onto this equatorial
+band of surfaces, in an arbitrary involution-invariant manner.
+   The resulting Kulikov surface X0 admits an involution which we denote ι0 and
+which acts on Γ(X0 ) by ιIA . Furthermore, by construction there is a Cartier divisor
+R ⊂ X0 given by R = ∪i Ri . We show in Section 6G that it is possible to glue
+so that this involutive surface X0 is also d-semistable (see Section 2A), but for the
+moment, assume this. In particular, X0 is smoothable by [Fri83b].
+Definition 6.26. We write X0 (~a) for the Kulikov surface defined in Construction
+6.25 and X (~a) for a smoothing of it.
+Theorem 6.27. Let ~a satisfy the parity condition and suppose B(~a) is generic.
+    (1) Let X (~a) → (C, 0) be a Kulikov degeneration defined above.
+    (2) Let µ : (S, ω) → B(~a) be a Lagrangian torus fibration over B(~a).
+    (3) Let φ : S → Xt be the diffeomorphism of Theorem 2.43.
+Define v := φ∗ [ΣIA ] ∈ δ ⊥ /δ where ΣIA := ΣRIA . Then {v, δ}⊥ /δ is isometric to N
+and the monodromy invariant is λ = ~a mod O+ (N ).
+Proof. By construction of φ, we have that φ∗ [ΣIA ] ∈ δ ⊥ /δ is invariant under the
+Picard-Lefschetz transformation, hence perpendicular to the monodromy invariant
+λ. So λ ∈ {v, δ}⊥ /δ.
+   We describe a collection of 24 spheres {Ei } of self-intersection −2 in (S, ω),
+which intersect according to the Coxeter diagram Gcox . They are all presented as
+non-Lagrangian visible surfaces. Let γi for i = 0, . . . , 17 be the i-th edge of P .
+Then, the monodromy-invariant vectors αi at the two endpoints of γi are parallel.
+By Construction 2.39 and Example 2.41, there is a visible surface
+                                     Ei := Σ(γi ,αi )
+fibering over γi . Now, let i = 18 (resp. 19, 20). Define γi as a path which connects
+the singularity of P over the edge 0 (resp. 6, 12), to the mirror singularity in P op ,
+crossing the edge 0 (resp. 6, 12). As before, let Ei := Σ(γi ,αi ) where αi is the
+(common) vanishing cycle at the two endpoints of γi . Finally, we define Ei for
+i = 21, 22, 23 similarly, but this time connecting the singularity in P to the mirror
+one in P op via a path γi which crosses the edge 9 (resp. 15, 3). It is an easy check
+that if the Ei are properly oriented, the intersection numbers Ei · Ej give exactly a
+system of roots as in Gcox .
+   We directly compute by perturbing and counting signed intersection points that
+[ΣIA ] · [Ei ] = 0. Since the classes [Ei ] generate a lattice of determinant 2 and rank
+19, we conclude that φ∗ [Ei ] generate the rank 19 lattice {δ, v}⊥ /δ over Z and that
+this lattice is isometric to N , with the isometry identifying φ∗ [Ei ] and ri .
+                   COMPACTIFICATION OF MODULI OF K3 SURFACES                            39
+
+
+  Finally, we wish to show λ and ~a define the same element of N modulo O+ (N ).
+We have the following formula for the symplectic area of a visible surface:
+                                   Z 1
+                        [ω] · Ei =     det(αi , γi0 (t)) dt = ai
+                                          0
+for all i. Hence λ · φ∗ [Ei ] = ai for all i. This shows that λ and ~a represent the same
+lattice point in K, i.e. λ = ~a mod O+ (N ).                                            
+Corollary 6.28. The vector v ∈ δ ⊥ /δ is imprimitive with v = 3w and w2 = 2.
+Proof. By taking a generic perturbation of ΣIA off itself and counting signed in-
+tersections, we see that v 2 = 18. Also, v lies in span{φ∗ [Ei ]}⊥ ⊂ δ ⊥ /δ, a one-
+dimensional lattice of determinant 2, which is necessarily generated by a vector w
+with w2 = 2. Hence v = 3w.                                                       
+Theorem 6.29. Theorem 6.27 holds, even when B(~a) is not generic.
+Proof. The primary issue with the proof of Theorem 6.27 in the non-generic case
+is that there is no smooth Lagrangian torus fibration µ : (S, ω) → B(~a) when B(~a)
+                                                  0 0
+has more complicated singularities such as A        2n−1 . So we cannot directly apply
+Theorem 2.43.
+    Let ~a(t) be a one-parameter family over t ∈ [0, 1] such that ai (t) > 0 for all t > 0
+and ai (0) results in a collision of I1 singularities. Let N > 0 be a large integer.
+For all t, let B 0 (~a(t)) be the result of performing nodal slides (Def. 2.27) of fixed
+length lying in N −1 Z, to every singularity involved in a collision. Then, as t → 0,
+the singularities no longer collide, and rather the collection of singularities of B(~a)
+are factored into I1 singularities by the nodal slides. Let
+                           µ(t) : (S(t), ω(t)) → B(~a(t)) for t ∈ (0, 1]
+                     µ (t) : (S 0 (t), ω 0 (t)) → B 0 (~a(t)) for t ∈ [0, 1]
+                       0
+
+
+be the corresponding families of almost toric fibrations. The fibration µ(0) doesn’t
+exist unless B(~a) has all unprimed singularities, but µ0 (0) does. Define
+                                 σ(t) = [ΣIA ] ∈ H 2 (S(t), Z).
+The σ(t) are identified under the Gauss-Manin connection on the fiber bundle
+S(t) → (0, 1]. Define σ 0 (t) by parallel transport of σ(t) along the nodal slide
+connecting B(~a(t)) to B 0 (~a(t)). It is easy to see that σ 0 (t) is also represented by a
+visible surface Σ0IA (t) which fibers over RIA (t) and the segments along which the
+nodal slides were made. Since µ0 (0) exists (as the I1 singularities no longer collide)
+we have that σ 0 (0) = [Σ0IA (0)] is the parallel transport of σ 0 (t).
+    As the slide parameters lie in N −1 Z, these parameters are integral on the or-
+der N refinement. So B 0 (a(0))[N ] admits a triangulation into lattice triangles.
+By Proposition 2.22, we get a Kulikov degeneration X 0 [N ] → (C, 0) such that
+Γ(X00 [N ]) = B 0 (a(0))[N ].
+    The nodal slides destroy the involution symmetry of B(a(0))[N ] and any chance
+of X having an involution. But we may apply the first half of Theorem 2.43 to
+B 0 (a(0))[N ] to conclude that the vanishing cycle is identified with [µ0 (0)−1 (p)] and
+the monodromy invariant λ0 [N ] is identified with N [ω]0 (0). Furthermore, the class
+φ∗ σ 0 (0) is invariant under Picard-Lefschetz, and the conclusion of Theorem 6.27
+                                 λ0 [N ] = N~a(0) mod O+ (N )
+40              VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+holds by continuity: We have [ω(t)] = [ω 0 (t)] because nodal slides leave the class of
+the symplectic form invariant. Hence
+                  [ω 0 (0)] = lim [ω 0 (t)] = lim [ω(t)] = lim a(t) = a(0).
+                             t→0           t→0           t→0
+
+    Integral length nodal slides correspond to M1 modifications of X 0 [N ] by Propo-
+sition 2.28. Thus there is a sequence of such modifications after which we have a
+Kulikov degeneration X 00 [N ] → C satisfying Γ(X000 [N ]) = B(a(0))[N ]. After a se-
+ries of M2 modifications corresponding to retriangulation (again Proposition 2.28),
+we can produce a Type III degeneration X [N ] → C such that the dual complex is
+the standard order N refinement of a triangulated IAS2 B(a(0)). We conclude by
+Proposition 2.29 that X [N ] → C is in fact an order N base change of a Kulikov
+degeneration X → C such that Γ(X0 ) = B(~a(0)), whose vanishing cycle is the same,
+and whose monodromy-invariant λ is ~a(0).
+    Furthermore, we have produced not just a class φ∗ σ 0 (0), but an actual surface
+φ(Σ0IA (0)) on the general fiber Xt (note the M1 and M2 modifications act trivially
+on the punctured family). Under the Clemens collapsing map Xt → X0 the surface
+φ(Σ0IA (0)) is pinched at the double curves to produce a union of surfaces Ri ⊂ Vi
+on the equator such that Ri ∩ Dij = Rj ∩ Dij .
+    We note that the involution is restored in the limit ai → 0 when undoing the
+nodal slides. The class [Ri ] is invariant under the involution on an anticanonical
+pair of deformation type (Vi , Di ). We also know the values of [Ri ]2 and [Ri ] · Dij
+by continuity, so we can apply the Reconstruction Proposition 6.23 to determine
+Ri uniquely as the class of the ramification locus.                                 
+6E. An example: the A018 ray. Consider the A018 subdiagram of Gcox where ai =
+0 for i ∈ [18, 0, 1, . . . , 16]. The corresponding cone in Fcox is a ray. Take ~a to be twice
+the integral generator, so that it satisfies the parity condition 6.24. Then a17 = 6.
+Relations in N determine (a19 , a20 , a21 , a22 , a23 ) = (10, 8, 30, 14, 22). Recall from
+Section 6 that ~a corresponds to line bundle M in the nef cone Pic S of the mirror
+K3 satisfying M · Ei = ai . Letting π : S → T be the double cover of the rational
+elliptic surface, M = π ∗ L where L · Fi = bi with ~b = (0, . . . , 0, 3, 0, 5, 4, 15, 7, 11).
+Then, we may further blowdown φ : T → T to the first “6-6-6” toric model. The
+values bi = (φ∗ L) · F i are b6 = 5, b12 = 4, b17 = 3 with all other bi = 0.
+    Take a moment polygon of T with polarization L = φ∗ L and apply two Syming-
+ton surgeries of size 5 and 4 on the edges associated to b6 and b12 respectively,
+producing the green integral-affine disc P (~a) with blue boundary depicted in the
+upper part of Figure 3. We double the disc, so that the blue edge becomes the
+equator of the IAS2 B(~a).
+    We triangulate B(~a) into lattice triangles in an involution-invariant manner,
+respecting the blue edge. The singular red stars and non-singular black points        P form
+the vertices vi . Finally, we interpret each vertex as the pseudo-fan F(Vi , j Dij )
+an anticanonical pair and glue according to the combinatorics of the triangulation.
+The resulting Kulikov surface X0 is shown in the lower part of Figure 3, with double
+curves in gray, self-intersections in purple, and triple points in yellow.
+    The line bundles Ri are trivial on all but three components, those along the blue
+line. On the outer component, Ri is the fixed locus on involution on a resolution
+of the type A018 involution pair. On the two other equatorial components, Ri is
+the fiber of a ruling along the equator. These glue to form the Cartier divisor
+R. Taking the image of a multiple of OX0 (R), we get the stable model: This
+                   COMPACTIFICATION OF MODULI OF K3 SURFACES                                                  41
+
+
+
+
+  Figure 3. Above: P (~a) for the ~a ∈ K generating the A018 ray.
+  Below: A Kulikov surface X0 (~a) with Γ(X0 (~a)) = B(~a).
+
+
+
+
+                                                             0
+                                                            -2
+                                            0            -2 0 -1 -1
+                                              -2 0-2 -1                -1
+                                                        -1     1 -1 -1 -1
+                                                                    -1    -1 -1
+                                           -1 -1 1           -3
+                                         -1     -1 -3            -1
+                                                                    -1    -1-1 -1
+                                                                       -1
+                                           -1 -1                       -1 -1             5 -7   5 -7   6 -8   8 -10
+                                                  -1 -1                           2
+                                       -1 -1                       -2 0 -1          -4
+                                            -1 -1      -2                 -1
+                                      -1 -1 -1 0                        0 -1
+                                       -1                              -2
+                                              -1 -1                -2 0 -1-1
+                                                   -1 0-2 -2 -1
+                                         2        -1       0            1 -1
+                                       -4                        -1         -1
+                                                    -1 -1             -3
+                                  5                         1 -3
+                             -7                          -1                 -1
+                                                                          -1
+                                                        -1
+                         5                                 -1 -1
+                    -7                                                     -2 0
+                                                                -2
+               6                                               0
+          -8
+                                                                      -2     -2 0
+                                                                  0
+                                                                           -1
+      8                                                                     -1
+-10
+42              VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+contracts the northern and southern hemispheres to a point, contracts a ruling on
+two equatorial components, and is a birational morphism of the outer component
+to the polarized A018 involution pair.
+    The resulting stable model is irreducible, and is the contraction of an anticanon-
+ical pair with cycle of self-intersections (−10, −2, −1, −2, −10, −1) to a singular
+surface with two boundary components glued. It has two cyclic quotient singular-
+ities at the north and south poles whose resolutions are a chain of rational curves
+of self-intersections (−10, −2) and the images of the (−1)-curves which are glued.
+6F. Type II Kulikov models. It remains to determine the Kulikov models cor-
+responding to the rational cusps of K.
+Construction 6.30. To a vector ~a 6= 0 ∈ K with ~a2 = 0 we associate a Type II
+Kulikov surface X0 (~a) with an involution ι0 and a stable surface (X 0 (~a), R).
+    For the relevant connected parabolic diagrams we have the Type II A             eD
+                                                                                     eEe in-
+volution pairs (Xk , Dk ) of [AT21] which glue to a stable surface X 0 (~a) with an
+involution ι0 and fixed locus R. For the diagrams E           e2 A
+                                                               8 1 , D10 E7 , D16 A1 where
+                                                                 e e e e e
+there are two components, the elliptic curves Dk must be isomorphic to a fixed E.
+    Now we describe the Kulikov models. If ~a = m~a0 with primitive ~a0 then the
+dual complex Γ(X0 (~a)) will be an interval [0, m]. A triangulation in this case is the
+subdivision into intervals of length 1.
+    For De 10 E
+              e7 and D e 17 A
+                            e1 , the surface X0 (~a) is constructed by taking the minimal
+resolution of each component of X 0 (~a) and gluing these components, with a chain
+of m − 1 P1 -bundles over E inserted between them, like an accordion.
+    In the Ee2 A
+              8 1 case we assume after an order 2 base change that m is even. At the
+                e
+ends we put the minimal resolutions of two E         e8 involution pairs. We build a chain
+of surfaces as in the previous case, but on the middle component, we blow up a pair
+of points on the boundary of P1 × E switched by the involution. This corresponds
+to the A e1 = A eirr diagram.
+                  1
+    In the A17 case, resolve the two simple elliptic singularities of the A
+            e                                                                 e17 involution
+pair X 0 (~a) = (V , p1 , p2 ) to obtain a surface (V, D1 + D2 ) which is ruled over an
+elliptic curve with 18 broken fibers, and whose anticanonical divisor D1 t D2 is the
+disjoint union of two elliptic curves E of self-intersection −9. We again assume m
+is even, and put the anticanonical pair (V, D1 + D2 ) at the m/2 vertex. We add
+ruled surfaces over the same elliptic curve E for the integral points l 6= 0, m/2, m
+and cap both ends of the segment by the rational anticanonical pair (P2 , E).
+Remark 6.31. The Type II Kulikov models can also be constructed directly from
+the segment, together with the data of how it degenerated from an IAS2 ; an ana-
+logue of the Monodromy Theorem 2.43 likely holds. This requires first generalizing
+pseudo-fans to allow blow-ups of E × P1 , corresponding to the surfaces in the in-
+terior of the interval. The ends of the interval are anticanonical pairs (V, D) with
+D smooth. These obviously have no toric models, but can be constructed via node
+smoothing surgeries, cf. [Eng18, Prop. 3.12]. For example, in the A    e17 case, the
+three surgery triangles consume all of P . At the north pole, this dictates three
+node smoothing surgeries on the anticanonical pair (P2 , L1 + L2 + L3 ), giving the
+pair (P2 , E), as in Construction 6.30.
+6G. Deformations of Kulikov models with involution. We now prove that
+the Kulikov surfaces X0 (~a) constructed:
+                 COMPACTIFICATION OF MODULI OF K3 SURFACES                         43
+
+
+    (1) can be made d-semistable and admit a smoothing into F2 , and
+    (2) the union R ⊂ X0 (~a) of the curves Ri ⊂ (Vi , Di ) from Theorem 6.14 is the
+        flat limit of the ramification divisor.
+  Once these are demonstrated, we show:
+    (3) Every degeneration C ∗ → F2 admits a Kulikov limit of the form X0 (~a) with
+        R the flat limit of the ramification divisor.
+   We first recall the basic statements about d-semistable Kulikov surfaces from
+[Fri83b, FS86, Laz08, GHK15b]. Let X0 be a Type III Kulikov surface with v
+irreducible components Vi , e double curves Dij = Vi ∩ Vj , and f triple points
+Tijk = Vi ∩Vj ∩Vk . One defines an important lattice of “numerical Cartier divisors”
+
+                        Λ
+                        e = ker ⊕i Pic Vi → ⊕i<j Pic Dij )
+
+with the homomorphism given by restricting line bundle and applying ±1 signs.
+The map is surjective over Q by [FS86, Prop. 7.2]. The set of isomorphism classes
+of not necessarily d-semistable Type III surfaces of the combinatorial type X0 is
+isogenous to Hom( eΛ, C∗ ).
+   For a given ψ ∈ Hom(Λ,   e C∗ ) the Picard group of the corresponding surface is
+ker(ψ). The surface is d-semistable iff the following v divisors are Cartier: ξi =
+P                             P
+   j Dij −Dji ∈ Λ. Note that     i ξi = 0. Thus, the d-semistable surfaces correspond
+                e
+to the points of multiplicative group Hom(Λ, C∗ ), where
+                           ⊕i Zξi
+                       Ξ= P        ,     Λ = coker(Ξ → e
+                                                       Λ).
+                          ( i ξi )
+   By [FS86, Fri84], the Clemens-Schmid exact sequence identifies Λ as isometric
+to {δ, λ}⊥ /δ = λ⊥ ⊂ I ⊥ /I or J ⊥ /J in Types III or II, respectively.
+   The dimension of the space of the d-semistable surfaces is
+     P
+        i ρ(Vi ) − e − (v − 1) = (2e − 2v + 24) − e − (v − 1) = e − 3v + 25 = 19
+
+because e − 3v = −6 for a triangulation of a sphere.
+Lemma 6.32. For all ~a, there is at least one d-semistable Kulikov surface X0 (~a)
+which admits an involution acting by switching the hemispheres of B(~a), and acts
+in the prescribed way on the equatorial components (cf. Theorem 6.14).
+Proof. Within any deformation type, the Kulikov surface X0 for which ψ = 1 is the
+one for which all moduli of components and gluing data is trivial: only −1 (in toric
+coordinates) is blown up on a toric model of a component (Vi , Di ), and all double
+curves Dij and Dji are identified by gluing (in toric coordinates) by −1.
+   For this surface, it is automatic that the equatorial edges Dij are glued in such
+a way that Ri ∩ Dij = Rj ∩ Dji . Thus, the union of the equatorial components
+admits an involution, and by uniqueness of this Kulikov surface, the involution
+extends across the two hemispheres.
+   Finally, since ψ = 1, the d-semistability condition is automatic.              
+
+Lemma 6.33. Any d-semistable equisingular deformation of the Kulikov surface
+X0 (~a) from Lemma 6.32 keeping [R] Cartier smooths to a degree 2 K3 surface.
+The space of such deformations is isogenous to Hom(Λ/ 31 Z[R], C∗ ) in Type III and
+Hom(Λ/ 13 Z[R], E) in Type II.
+44             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Proof. To prove the second part, observe that Corollary 6.28 implies [ΣIA ] is 3-
+divisible in {f, [ω]}⊥ /f and therefore [R] is 3-divisible in {δ, λ}⊥ /δ = Λ. Since,
+1
+3 [R] is Cartier on the surface with ψ = 1, any deformation keeping [R] Cartier,
+also keeps 31 [R] Cartier. Thus, any deformation keeping [R] Cartier admits a line
+bundle L, with L2 = 2.
+   By [Fri83b], the analytic smoothing component S of X0 is 20-dimensional and
+analytically-locally isomorphic to an extension of vector spaces
+
+                 0 → Hom(Λ, C) → S → H 0 (Ext1 (Ω1X0 , OX0 )) → 0.
+
+The first space forms the tangent space to equisingular d-semistable deformations
+and by d-semistability, the third space has dimension one. The hyperplane S[R] ⊂ S
+keeping [R] Cartier fits into an exact subsequence
+
+                     0 → Hom(Λ/ 31 Z[R], C) → S[R] → C → 0.
+
+and a deformation is first-order smoothing iff it has nonzero image in C. So, there
+are smoothings keeping [R] Cartier and admitting a line bundle L, L2 = 2. The
+first part of the lemma follows.                                                 
+
+Lemma 6.34. Any equisingular deformation as in Lemma 6.33 admits an involu-
+tion ι0 and a Cartier divisor R representing the deformation of [R], realizing it as
+a Kulikov surface X0 (~a) coming from Constructions 6.25, 6.30.
+
+Proof. It suffices to prove that the deformations which keep the class [R] Cartier
+also admit an involution ι0 acting in the desired way on X0 and are, therefore,
+instances of Construction 6.25 (caveat lector: R and Fix(ι0 ) need not be equal, see
+Remark 6.22).
+    First, we suppose B(~a) is generic. In this case, we prove that a deformation keeps
+[R] Cartier iff it deforms the involution ι0 . The reverse implication is easy, as the
+Cartier divisor R can be reconstructed from ι0 —it is the pullback of Ri = Fix(ιi )
+from the stable models of the equatorial components.
+    Next we show that the first-order d-semistable equisingular deformations of X0
+keeping [R] Cartier preserve the involution. The tangent space to the d-semistable
+equisingular deformations is Hom(Λ, C). Here, the target vector space C depends
+on the orientation of Γ(X0 ), so the involution ι0 acts on it as (−1). Thus, the
+tangent space to deformations preserving the involution is Hom(Λ/Λ+ , C), where
+Λ+ is the (+1)-eigenspace of ι0 on Λ. Obviously, [R] ∈ Λ+ . So all we have to show
+is that (n+ , n− ) := (rank Λ+ , rank Λ− ) = (1, 18). We now compute the ranks of the
+(+1) and (−1)-eigenspaces for all the lattices involved.
+    Let us denote by eE , eN the edges of the triangulation of the sphere that appear
+on the equator and in the northern hemisphere. One has e = eE + 2eN . Similarly,
+we have v = vE + 2vN for the vertices and q = qE + 2qN = 18 + 6 for the charges.
+    For an irreducible component the Picard rank is ρ(Vi ) = ei + q i − 2, where we
+only count the edges and charges belonging to Vi . For a symmetric pair of surfaces
+in the northern and southern hemispheres this gives (eiN + qN     i
+                                                                    − 2, eiN + qN
+                                                                                i
+                                                                                  − 2).
+                                    i    i      i        i     i    i
+For a surface in the equator: (eE + eN + qN − 1, eN + qE + qN − 1). Adding up
+the eigenspaces for ⊕ Pic Vi gives:
+
+           (2eE + 2eN − vE − 2vN + qN ,      2eN − vE − 2vN + qE + qN ).
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                         45
+
+
+For the lattice ⊕ Pic Dij the answer is of course (eE + eN , eN ), and for Ξ it is
+(vE + vN − 1, vN ). Putting this together, the ranks (n+ , n− ) are
+     1            1                        1            1
+                                                                              
+     2 (e − 3v) + 2 (eE − vE ) + qN + 1,   2 (e − 3v) − 2 (eE − vE ) + qE + qN .
+Using e − 3v = −6 and eE = vE , (n+ , n− ) = (qN − 2, qE + qN − 3) = (1, 18).
+   When Γ(X0 ) is non-generic, the computation has an additional subtlety: The
+action of the involution on Pic(Vi ) for an equatorial component varies (see Remark
+6.22) as one varies the involution pair (V i , Di + Ri ). But choosing a generic
+member of the space of (Vi , Di ) admitting an involution ιi gives a specified action
+on Pic(Vi ), and for this generic choice, (n+ , n− ) = (1, 18).
+   We now lift to higher order deformations, noting that these higher order lifts form
+a torsor over the first-order deformation space Hom(Λ, C). Thus, the involution ι0
+acts on higher order deformations by an affine-linear transformation, whose linear
+part fixes an 18 dimensional subspace. It follows that the involution fixes an 18-
+dimensional affine-linear subspace. So the involution can be lifted to higher order.
+Furthermore, these lifts are exactly those preserving the line bundle, since the fixed
+locus of the involution is Cartier. We conclude that deformations over an analytic
+open subset of Hom(Λ, C∗ ) have an involution. This open subset is Zariski dense,
+since the condition of having such an involution is algebraic.
+   We now specialize from this sublocus of Hom(Λ, C∗ ) of Kulikov surfaces with
+involution, observing that a limiting Kulikov surface X0 still admits an involu-
+tion, and the limiting class [R] is still Cartier. Alternatively, we can cite [AT21,
+Thm. B]—the spaces of ADE surfaces are parameterized by tori (C∗ )n , so by vary-
+ing the moduli of the equatorial components and the edge gluings, the space of
+X0 (~a) fills out all of (C∗ )18 , as opposed to some Zariski open subset.
+   In the Type II case, a dimension count shows that varying moduli of the ADE
+surfaces and gluings from Construction 6.30, with a fixed elliptic curve E, produces
+an abelian variety isogenous to E 17 . Thus, additionally varying j(E) fills out the
+entire abelian variety fibration Hom(Λ/ 31 Z[R], E) over the modular curve.          
+Theorem 6.35. Let X0 (~a) be a d-semistable Kulikov surface from Constructions
+6.25, 6.30. The Cartier divisor R ⊂ X0 (~a) is the flat limit of the ramification
+divisors R∗ ⊂ X ∗ on any smoothing X → (C, 0) keeping [R] Cartier.
+   Furthermore, every degenerating family (X ∗ , R∗ ) → C ∗ of degree 2 K3 surfaces
+with ramification divisor admits, after some finite base change, a Kulikov model
+X → (C, 0) of this form.
+Proof. Let X0 (~a) be a generic element of Hom(Λ/ 13 Z[R], C∗ ). Then, each anti-
+canonical pair (Vi , Di ) with involution ιi is generic, and the involution ι0 acts on
+Λ with eigenspaces of dimension (1, 18). The argument of Lemma 6.34 shows that
+any smoothing keeping [R] Cartier preserves the involution, because ι0 acts on
+H 0 (Ext1 (Ω1X0 , OX0 )) by negation.
+   So there is an involution ι on any Kulikov model X smoothing X0 which keeps
+[R] Cartier. This implies limt→0 Fix(ιt ) = Fix(ι0 ) because X is smooth, so Fix(ι)
+consists of only 0- and 2-dimensional components. In particular, each 2-dimensional
+component is irreducible and forms a flat family of divisors. Furthermore since we
+are in the generic case, Fix(ιt ) = Rt for all t including 0.
+   For X0 (~a) non-generic, i.e. having (−2)-curves in equatorial components, and
+a general smoothing X → (C, 0), the involution ι0 does not extend to a regular
+involution ι of X . Instead, X ∗ admits an involution ι∗ which only extends as a
+46             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+birational involution ι : X 99K X whose locus of indeterminacy is the (−2)-curves
+in the equatorial components, and the restriction ι X0 (~a) extends to ι0 .
+   We conclude that the flat limit of R∗ differs from Fix(ι0 ) at most along       P the
+equatorial (−2)-curves, as does R, by construction. So limt→0 Rt = R + ai Ci
+for Ci these (−2)-curves. On the other hand R2t = R2 by construction, R · Ci = 0,
+and Ci span a negative-definite lattice, so we conclude that ai = 0 for all i. This
+completes the proof of the first paragraph in the theorem.
+   To prove the second paragraph, we observe that after a finite base change, any
+degeneration X ∗ → C ∗ has unipotent monodromy, and thus has some monodromy
+invariant λ ∈ K. After a further order 2 base change, we can ensure vector ~a ∈ Z24     ≥0
+defined by (λ · ri )i∈{0,...,23} satisfies the parity condition. Let X0 (~a) be one of the
+corresponding Kulikov surfaces. By Theorem 6.29, the monodromy invariant of a
+smoothing X (~a) → (C, 0) is, in fact, equal to λ.
+   It remains to show that we can vary the continuous moduli of X (~a) until our
+given family X ∗ → C ∗ agrees with X ∗ (~a). By Lemmas 6.33, 6.34 the d-semistable
+surfaces X0 (~a) keeping [R] Cartier form a family X0 (~a) over (a variety isogenous
+to) (C∗ )18 or E ×17 in Types III and II, respectively.
+   A result of Friedman-Scattone [FS86, 5.5, 5.6] shows that the smoothing com-
+ponents of the fibers of X0 (~a) keeping [R] Cartier can be glued together, to form
+a family X(~a) of smooth and Kulikov K3 surfaces with line bundle. The base of
+X(~a) is 19-dimensional, and up to the action of a finite group, is identified with the
+toroidal extension F2 ,→ F2λ whose only cones are the Γ-orbits of the ray R≥0 λ.
+The boundary divisor is exactly the base of X0 (~a), parameterizing the d-stable
+equisingular deformations of X0 (~a) keeping [R] Cartier. Proposition 3.2 implies
+that X ∗ → C ∗ is a subfamily of X(~a), because the period map approximates a
+co-character λ ⊗ C∗ which is completed at 0 in F2λ . The theorem follows.               
+
+                      7. Determination of stable models
+   The goal of this section is to determine the KSBA stable limit of any one param-
+eter degeneration (X ∗ , R∗ ) → C ∗ in F2 ,. We describe the components which will
+appear on any stable limit of degree 2 K3 pairs (X, R), and how they are glued.
+7A. ADE and A     eDeEe surfaces. In this section, we describe the classification of
+involution pairs of [AT21] in more detail.
+Definition 7.1. Let X be a normal projective surface with a reduced boundary
+divisor D and an involution ι : X → X, ι(D) = D such that
+    (1) KX + D ∼ 0 is a Cartier divisor linearly equivalent to 0,
+    (2) the ramification divisor R is Cartier and ample, and
+    (3) the pair (X, D + R) has log canonical singularities for 0 <   1.
+Such pairs were called (K + D)-trivial polarized involution pairs in [AT21], where
+they are classified in terms of the decorated ADE diagrams in Type III and ex-
+tended AeDeEe diagrams in Type II.
+    The classification in [AT21] is done in terms of the quotients (Y, C) = (X, D)/ι
+and the branch divisors B ⊂ Y . The surface X is recovered as a double cover
+π : X → Y branched in B. Then R = π −1 (B) and D = π −1 (C).
+    In toric geometry a lattice polytope P corresponds to a toric variety YP with
+an ample line bundle LP . For many Dynkin diagrams there exists a polytope P
+                    COMPACTIFICATION OF MODULI OF K3 SURFACES                               47
+
+
+corresponding to it in an obvious way. Then Y is defined to be YP and the branch
+divisor B to be a divisor in the linear system |LP |.
+   For example, there are polytopes of shapes associated to A−          0 , D5 , E7 in Fig. 3.
+In general, the polytope P has the following vertices:
+     (1) An , A−   n for n odd, resp. even: (2, 2), (0, 0), (n + 1, 0).
+     (2) −A−      −
+             n , An for n odd, resp. even: (2, 2), (1, 0), (n + 2, 0).
+     (3) Dn and Dn− : (2, 2), (0, 2), (0, 0), (n − 2, 0).
+     (4) En (−E6− , −E7 , −E8− ): (2, 2), (0, 3), (0, 0), (n − 3, 0).
+     (5) De 2n : (0, 2), (0, 0), (2n − 4, 0), (4, 2).
+     (6) Ee7 : (0, 4), (0, 0), (4, 0).
+     (7) E8 : (0, 3), (0, 0), (6, 0).
+          e
+   In the ADE cases, the boundary D has two components. In the A               eDeEe cases D
+is an irreducible smooth elliptic curve.
+   The only nontoric initial cases are A      e2n−1 and two small exotic A   e shapes:
+     (8) A e2n−1 . The surface is cone ProjE (O ⊕ F) over an elliptic curve E, where F
+         is a line bundle of degree n. The boundary C = 0 is empty and B ∈ |−2KY |.
+     (9) A e∗ . Here, Y = P2 , the boundary C is a smooth conic, and the branch curve
+            1
+         B is a possibly singular conic. If B is smooth then X = P1 × P1 ; if B is two
+         lines then X = P(1, 1, 2) with R passing through the apex. Also included
+         is a degenerate subcase when P2 degenerates to Y = P(1, 1, 4) with R not
+         passing through the apex.
+   (10) A  e− . Here, Y = P(1, 1, 2) = F0 . The curve C is the image of C         e ∈ |s + 3f |
+            0                                2
+         on F2 . The branch curve is a conic section disjoint from the apex.
+   All other pairs are obtained from these by a process called “priming”: making
+up to 4 weighted (1, 2)-blowups Y 0 → Y at the points of intersection of the branch
+divisor B with the boundary C, and then contracting parts of the boundary C 0 on
+which −KY 0 is no longer ample. On the double cover π : X → Y this corresponds
+to an ordinary smooth blowup at a point of R ∩ D and then contracting parts of
+the boundary D0 on which R0 is no longer ample.
+   These “primed” surfaces Y 0 are usually not toric. But they are toric in the
+ 0        0 − 0 0                0
+ A2n−1 , A  2n , A2n−1 and D2n cases for which there are also lattice polytopes. The
+                 0
+polytope for An is obtained from that for An by cutting a corner, a triangle with
+                                                                                        0 0
+lattice sides 1, 1, 2, which corresponds to the weighted (1, 2) blowup. For the A         2n+1
+                                                             0
+diagram the corners on both sides are cut. For the D2n diagram, the corner on the
+                                                                             0
+“right” side is cut. See a concrete example of a polytope of shape A           4 in Fig. 3.
+   Examples 6.16, 6.17, 6.18, 6.19, 6.20, 6.21 describe explicitly the minimal reso-
+lutions of involution pairs (X, D) of shapes A−                   0 0               0
+                                                      0 , A2n−1 , A2n−1 , D2n , D2n , En to
+smooth anticanonical pairs admitting an involution.
+Notation 7.2. In general, the involution pairs with elliptic diagram have two
+boundary components, each isomorphic to P1 , and meeting at two points to form
+a banana curve. We call the two nodes the north and south poles, and the two
+components the left and right components.
+7B. All degenerations of K3 surfaces of degree 2. Recall that the stable
+type (Definition 4.10) of an elliptic or maximal parabolic subdiagram of Gcox was a
+cyclically ordered list of its equatorial diagrams, with −A0 and A−
+                                                                  0 diagrams inserted
+in the space between diagrams.
+48             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+Definition 7.3. Associated to every Type III stable type, we build a stable surface
+as follows: For each diagram, we take an involution pair (Xk , Dk , ιk ) with the
+corresponding label by [AT21] (see 7A). Then, we successively glue the surfaces
+together (X, ι) = ∪k (Xk , Dk , ιk ) along their boundary components, identifying the
+right component of Dk to the left component of Dk+1 and identifying the two north
+poles and the two south poles. The intersection complex of the resulting surface is
+a sphere, decomposed like the slices of an orange. We glue in such a way that the
+ramification divisors Rk glue to a Cartier, ample divisor R.
+   In Type II, we do something similar for stable types E e2 , D
+                                                               e 10 E
+                                                                    e7 , D
+                                                                         e 16 A
+                                                                              e1 by gluing
+                                                           8
+the two components along elliptic curves. Finally, the stable surface associated to
+Ae17 is simply the A
+                   e17 involution pair.
+   The scheme-theoretic structure of the surface (X, ι) is uniquely determined by
+the requirement that the gluing be seminormal with SNC double locus, see [Kol13,
+Prop. 5.3, Cor. 5.33].
+Example 7.4. Consider the empty subdiagram of Gcox , corresponding to the open
+cell of K. Its stable type is (A−  −     9
+                                  0 A0 ) , see Fig. 3, and the corresponding stable
+surface is the result of taking 18 copies of (P2 , L + C) with a line and conic, and
+successively gluing conics to conics, and lines to lines, in such a way that the fixed
+divisors, which are lines in each P2 , glue into a Cartier divisor.
+                                                         slc
+   This will be the unique maximal degeneration of F 2 .
+Theorem 7.5. The stable limits of K3 pairs (X, R) of degree 2, polarized by the
+ramification divisor, are exactly the stable surfaces of Definition (7.3), formed from
+the union of involution pairs associated to a stable type of an elliptic or maximal
+parabolic subdiagram of Gcox .
+   More precisely, if the monodromy-invariant λ of a one-parameter degeneration
+X ∗ → C ∗ lies in the relative interior λ ∈ σ o of a cone σ ∈ Fcox , the stable limit is
+a stable surface associated to the stable type of the subdiagram defining σ.
+Proof. Let X ∗ → C ∗ be a degeneration of degree 2 K3 surfaces with monodromy
+invariant λ. By Theorem 6.35, there is some finite base change and an extension
+to a Kulikov model X → (C, 0) for which the central fiber X0 = X0 (~a) arises from
+Constructions 6.25, 6.30. Here ~a ∈ Z24  ≥0 is the vector corresponding to λ ∈ K via
+λ · ri = ai . The flat limit of R is then a Cartier divisor on X0 (~a) which is empty
+in the hemispheres of X0 (~a) and is the pullback of Rk = Fix(ιk ) on the involution
+pair (Xk , Dk ) which is the contraction of an equatorial component (see Theorem
+6.14, but note that the involution pair is notated there as (V i , Di )).
+   In particular, R ⊂ X is a relatively big and nef Cartier divisor not containing any
+strata Lof X0 . By the proof of 3.14, the stable limit of X ∗ → C ∗ can be computed as
+ProjC n≥0 π∗ OX (nR) which contracts each hemisphere of X0 to a single point,
+contracts the edges along the equator by rulings, and contracts each equatorial
+vertex to the involution pair (Xk , Dk ). The resulting stable surface is exactly that
+described in Definition 7.3.
+   It is worth remarking that when a subdiagram of Gcox has an Airr         eirr
+                                                                      1 or A1 compo-
+nent, there is an equatorial surface in X0 receiving two internal blow-ups switched
+by the involution, but the information of the location of these blow-ups is lost on
+the stable model, because they are contracted to points on a double curve.           
+7C. Moduli of stable strata. The following proposition should be compared with
+(4.13).
+                  COMPACTIFICATION OF MODULI OF K3 SURFACES                             49
+
+                                      slc
+Proposition 7.6. The strata in F 2 are as follows:
+   (1) For a Type III stable type Grel , Str(Grel ) is, up to an isogeny and a W (Grel )
+       action, the root torus Hom(RGrel , C∗ ).
+   (2) For a Type II stable type Ge rel , Str(G
+                                              e rel ) is, up to an isogeny and a W (Grel )
+       action, Hom(RGrel , E) ≃ E , where E 17 → M1 is the self fiber product of
+                                   17
+
+       the universal family of elliptic curves E → M1 over its moduli stack.
+Proof. The parameter space for a Type III stratum is, up to a finite group, the
+product of the parameter spaces for the irreducible components (Xk , Dk + Rk ),
+because the gluings of double curves which make ∪k Rk Cartier is, up to a finite
+group, unique. By [AT21] each of these is a quotient of torus isogenous to the root
+torus Hom(RGk , C∗ ) by the Weyl group W (Gk ). Without the additional data of
+an involution, this result is essentially due to Gross-Hacking-Keel [GHK15b].
+   The same works for Type II strata. Such a stratum is a finite quotient of the
+fiber product over M1 of the period domains of involution pairs with smooth el-
+liptic anticanonical divisor. The period point of an anticanonical pair (Vk , Dk ) is
+the element of Hom(D⊥ , D) which sends L 7→ L D ∈ Pic0 (Dk ) = Dk . The ι-
+                                                           k
+invariant period points form an abelian subvariety isogenous to Hom(RGk , Dk ) and
+the moduli space for each component is the quotient by the ι-invariant “admissible
+isometries” of H 2 (Vk , Dk ), c.f. [Fri15], which in our case is the Weyl group W (Gk ).
+   Fixing an elliptic curve D = Dk and taking the product of moduli of components
+produces the quotient by W (Grel ) of an abelian variety isogenous to Hom(RGrel , D).
+Finally, we may vary the moduli of D over M1 , giving the fiber product.              
+
+                           8. Proof of main theorems
+   We now assemble the ingredients from the above sections to prove the main
+theorems. In the proof of Theorem 6.35, we defined the toroidal extension F2 ,→ F2λ
+whose fan consists of the Γ-orbit of a ray R≥0 λ, and a family X(~a) → U(~a) of Kulikov
+and smooth K3 surfaces, with U(~a) a finite cover of F2λ and ~a = (λ · ri )i∈{0,...,23}
+assumed to satisfy the parity condition. Recall that the boundary divisor of U(~a)
+was isogenous to Hom(Λ/ 31 Z[R], C∗ ) ≃ (C∗ )18 or Hom(Λ/ 13 Z[R], E) ≃ E ×17 , where
+Λ (see Section 6G) is the lattice λ⊥ ⊂ I ⊥ /I or J ⊥ /J.
+Theorem 8.1. Let λ ∈ σG   o
+                            ∩ N lie in the relative interior of a cone of Fcox for a
+subdiagram G ⊂ Gcox . Assume ~a = (λ · ri )i∈{0,...,23} satisfies the parity condition.
+Then, the classifying map
+                                                slc
+                                    U(~a) 99K F 2
+is a morphism, and the induced morphism on the boundary divisor is (isogenous to)
+the restriction map Hom(Λ/ 31 Z[R], C∗ or E) → Hom(RGrel , C∗ or E) for the natural
+inclusion RGrel ,→ RG ,→ Λ/ 31 Z[R], followed by the quotienting by a finite group.
+Proof. The proof is essentially the same as Theorem 7.5, except we don’t restrict
+to a one-parameter subfamily. Let R ⊂ X(~a) be the universal ramification divisor
+and let L = OX(~a) (R) be the corresponding line bundle, which is relatively big and
+nef. The family of divisors R exists because the flat limit of the ramification divisor
+on any Kulikov model is R ⊂ X0 (~a) by Theorem 6.35.
+   By Shepherd-Barron [SB83] the higher cohomology groups of Ln are zero on
+every fiber, so for n ≥ 4, Ln defines a contraction to a model with an ample line
+50             VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+bundle. Since the divisors R do not contain strata on any fiber by construction,
+the fibers in the contracted family are stable pairs
+                                 (X(~a), R) → U(~a)
+and the fibers over the boundary divisor have stable type determined by Grel , by
+Theorem 7.5. This proves that the classifying map is a morphism.
+   So the classifying map induces a morphism from Hom(Λ, C∗ or E) to the slc
+stratum Str(Grel ) of Proposition 7.6. We claim that this morphism factors through
+the natural map of tori induced by the inclusions RGrel ,→ RG ,→ Λ—note that
+RG ,→ Λ because λ ∈ σ =⇒ σ ⊥ ⊂ λ⊥ ⊂ I ⊥ /I =⇒ RG ⊂ Λ.
+   Let (Vi , Di ) be an equatorial component of X0 , and define
+                          Λi := span{Dij }⊥ ⊂ H 2 (Vi , Z).
+The period domain [GHK15b, Fri15] for anticanonical pairs (Vi , Di ) is Hom(Λi , C∗ )
+while the corresponding period domain for involution pairs [AT21] is a torus with
+character lattice isogenous to RGi ⊂ Λi (more canonically a quotient), consisting of
+periods of anticanonical pairs
+                          L (Vi , Di ) accepting an involution ιi . Finally, observe
+that there is an inclusion i Λi ,→ Λ as every class in Λi can be extended by 0 to a
+numerically Cartier class on X0 . This map induces the inclusion RG ,→ Λ/ 31 Z[R].
+We conclude that the map on moduli Hom(Λ/ 13 Z[R], C∗ or E) → Str(Grel ) is in-
+duced by the claimed map of lattices.                                             
+                                         semi          slc
+Theorem 8.2. The rational map ϕ : F 2                 F 2 is regular, and is the normal-
+ization map.
+                                                         tor        slc
+Proof. We first prove that the rational map ϕ0 : F 2          F 2 is regular. For any
+ray R≥0 λ of the fan the map extends over the interior of the corresponding divisor
+      tor
+of F 2 by Theorem 8.1. So, if there is any indeterminacy locus of ϕ0 then it is
+contained in the Type III locus.
+                                             tor   p        q     slc
+   Suppose that ϕ0 is not regular. Let F 2 ←−− Z −−→ F 2 be a resolution of
+                                                                     tor
+singularities of ϕ0 . The preimage Zx = p−1 (x) of a point x ∈ F 2 is projective. By
+                                                                                   slc
+(7.5), (7.6) one has q(Zx ) ⊂ Str(Grel ). But by (7.6) every Type III stratum in F 2
+                               slc
+is affine. So the map Zx → F 2 is constant. We conclude by Lemma 3.18.
+                                              semi      tor
+   The morphism ϕ0 factors through ϕ : F 2         → F 2 : In fact, by Theorems 8.1
+                                             semi               slc
+and 4.21, the curves contracted by F2λ → F 2 and F2λ → F 2 are the same, giving
+the claim. Then ϕ is a birational morphism with finite fibers, so by Zariski’s main
+theorem, it is the normalization.                                                   
+                                                tor           slc   tor       semi      slc
+Corollary 8.3. The Stein factorization of F 2 → F 2 is F 2 → F 2                     → F2 .
+                                                             tor    semi
+Proof. This follows from the fact that the fibers of F 2 → F 2             are connected. 
+                                            semi             slc
+Corollary 8.4. There is a regular map F 2       → F 2 of Deligne-Mumford stacks,
+                                                  semi
+for an appropriate choice of stack structure on F 2 .
+Remark 8.5. Corollary 8.4 is essentially a tautology by pulling back the stack
+structure, but it is subtle from the perspective of arithmetic quotients:
+    (1) Even the interior is not the stack quotient [D : Γ]. The Heegner divisors
+        associated to roots β ∈ h⊥ have inertia in [D : Γ] but not in F2 .
+                    COMPACTIFICATION OF MODULI OF K3 SURFACES                                 51
+
+
+    (2) Due to the presence of generic automorphisms on slc strata, we need a stacky
+        fan: For each cone σ ∈ Fcox we must choose a sublattice of span(σ) ∩ N ,
+        which introduces inertia at the toric boundary components.
+                                                         tor
+   Similar to the enumeration of the strata of F 2 in (4.5) and (4.6), by looking at
+the subdiagrams of Gcox without irrelevant connected components only, mod S3 or
+                                       semi      slc
+D9 , one can enumerate the strata of F 2    or F 2 . In particular, we have:
+                            semi            slc
+Lemma 8.6. Both in F 2       and in F 2 there are 38 boundary divisors, of which 3
+are of Type II and 35 are of Type III.
+                                                  semi         slc
+Remark 8.7. The normalization map F 2             → F 2 is not the identity map. For
+instance, when a diagram Grel is entirely contained in the 18-cycle 0, . . . , 17, the
+resulting stable pair stratum is the same for all diagrams in the D9 dihedral group
+orbit of Grel . For semi-toric strata, only diagrams related by D3 ≃ S3 are identified.
+
+
+                                        References
+[AB19]   Kenneth Ascher and Dori Bejleri, Compact moduli of elliptic K3 surfaces, Preprint
+         (2019), arXiv:1902.10686.
+[ABE20] Valery Alexeev, Adrian Brunyate, and Philip Engel, Compactifications of moduli of
+         elliptic K3 surfaces: stable pair and toroidal, Geom. and Topology, to appear (2020),
+         arXiv:2002.07127.
+[Ale96]  Valery Alexeev, Moduli spaces Mg,n (W ) for surfaces, Higher-dimensional complex
+         varieties (Trento, 1994), de Gruyter, Berlin, 1996, pp. 1–22.
+[Ale02]           , Complete moduli in the presence of semiabelian group action, Ann. of Math.
+         (2) 155 (2002), no. 3, 611–708.
+[Ale06]           , Higher-dimensional analogues of stable curves, International Congress of
+         Mathematicians. Vol. II, Eur. Math. Soc., Zürich, 2006, pp. 515–536.
+[Ale15]           , Moduli of weighted hyperplane arrangements, Advanced Courses in Mathe-
+         matics. CRM Barcelona, Birkhäuser/Springer, Basel, 2015, Edited by Gilberto Bini,
+         Martı́ Lahoz, Emanuele Macrı̀and Paolo Stellari.
+[AMRT75] A. Ash, D. Mumford, M. Rapoport, and Y. Tai, Smooth compactification of locally
+         symmetric varieties, Math. Sci. Press, Brookline, Mass., 1975, Lie Groups: History,
+         Frontiers and Applications, Vol. IV.
+[AN99]   Valery Alexeev and Iku Nakamura, On Mumford’s construction of degenerating abelian
+         varieties, Tohoku Math. J. (2) 51 (1999), no. 3, 399–420.
+[AT21]   Valery Alexeev and Alan Thompson, ADE surfaces and their moduli, J. Algebraic
+         Geometry 30 (2021), 331–405, arXiv:1712.07932.
+[BB66]   W. L. Baily, Jr. and A. Borel, Compactification of arithmetic quotients of bounded
+         symmetric domains, Ann. of Math. (2) 84 (1966), 442–528.
+[Bla13]  Jérémy Blanc, Symplectic birational transformations of the plane, Osaka Journal of
+         Mathematics 50 (2013), no. 2, 573–590.
+[Bru15]  Adrian Brunyate,        A modular compactification of the space of ellip-
+         tic K3 surfaces, Ph.D. thesis, University of Georgia, 2015, Available at
+         https://getd.libs.uga.edu/pdfs/brunyate adrian 201508 phd.pdf.
+[Cox35]  H. S. M. Coxeter, Wythoff ’s Construction for Uniform Polytopes, Proc. London Math.
+         Soc. (2) 38 (1935), 327–339.
+[DHNT15] Charles F. Doran, Andrew Harder, Andrey Y. Novoseltsev, and Alan Thompson,
+         Families of lattice polarized K3 surfaces with monodromy, Int. Math. Res. Not. IMRN
+         (2015), no. 23, 12265–12318.
+[Dol96]  I. V. Dolgachev, Mirror symmetry for lattice polarized K3 surfaces, J. Math. Sci. 81
+         (1996), no. 3, 2599–2630, Algebraic geometry, 4.
+[EF18]   Philip Engel and Simion Filip, Moduli space of integral-affine structures on the sphere,
+         Unpublished (2018).
+52               VALERY ALEXEEV, PHILIP ENGEL, AND ALAN THOMPSON
+
+
+[EF21]   Philip Engel and Robert Friedman, Smoothings and rational double point adjacencies
+         for cusp singularities, J. Differential Geom. 118 (2021), no. 1.
+[Eng18]  Philip Engel, Looijenga’s conjecture via integral-affine geometry, J. Differential Geom.
+         109 (2018), no. 3, 467–495.
+[FM83]   Robert Friedman and Rick Miranda, Smoothing cusp singularities of small length,
+         Math. Ann. 263 (1983), no. 2, 185–212.
+[Fri83a] Robert Friedman, Base change, automorphisms, and stable reduction for type III K3
+         surfaces, The birational geometry of degenerations (Cambridge, Mass., 1981), Progr.
+         Math., vol. 29, Birkhäuser, Boston, Mass., 1983, pp. 277–298.
+[Fri83b]         , Global smoothings of varieties with normal crossings, Ann. of Math. (2) 118
+         (1983), no. 1, 75–114.
+[Fri84]          , A new proof of the global Torelli theorem for K3 surfaces, Ann. of Math. (2)
+         120 (1984), no. 2, 237–269.
+[Fri15]          , On the geometry of anticanonical pairs, Preprint (2015), arXiv:1502.02560.
+[FS86]   Robert Friedman and Francesco Scattone, Type III degenerations of K3 surfaces,
+         Invent. Math. 83 (1986), no. 1, 1–39.
+[GH84]   William Goldman and Morris W. Hirsch, The radiance obstruction and parallel forms
+         on affine manifolds, Trans. Amer. Math. Soc. 286 (1984), no. 2, 629–649.
+[GHK15a] Mark Gross, Paul Hacking, and Sean Keel, Mirror symmetry for log Calabi-Yau sur-
+         faces I, Publ. Math. Inst. Hautes Études Sci. 122 (2015), 65–168.
+[GHK15b]         , Moduli of surfaces with an anti-canonical cycle, Compos. Math. 151 (2015),
+         no. 2, 265–291.
+[GS03]   Mark Gross and Bernd Siebert, Affine manifolds, log structures, and mirror symmetry,
+         Turkish J. Math. 27 (2003), no. 1, 33–60.
+[GS10]           , Mirror symmetry via logarithmic degeneration data, II, J. Algebraic Geom.
+         19 (2010), no. 4, 679–780.
+[Hac04a] P. Hacking, Compact moduli of plane curves, Duke Math. J. 124 (2004), no. 2, 213–
+         257.
+[Hac04b] Paul Hacking, A compactification of the space of plane curves, Preprint (2004),
+         arXiv:math/0104193.
+[Kol13]  János Kollár, Singularities of the minimal model program, Cambridge Tracts in Math-
+         ematics, vol. 200, Cambridge University Press, Cambridge, 2013, With a collaboration
+         of Sándor Kovács.
+[Kol22]          ,        Families      of     varieties    of      general     type,        2022,
+         https://web.math.princeton.edu/˜kollar.
+[Kon89]  Shigeyuki Kondō, Algebraic K3 surfaces with finite automorphism groups, Nagoya
+         Math. J. 116 (1989), 1–15.
+[KP17]   Sándor J. Kovács and Zsolt Patakfalvi, Projectivity of the moduli space of stable log-
+         varieties and subadditivity of log-Kodaira dimension, J. Amer. Math. Soc. 30 (2017),
+         no. 4, 959–1021.
+[KS06]   Maxim Kontsevich and Yan Soibelman, Affine structures and non-Archimedean an-
+         alytic spaces, The unity of mathematics, Progr. Math., vol. 244, Birkhäuser Boston,
+         Boston, MA, 2006, arXiv: math.AG/0406564, pp. 321–385.
+[KSB88]  J. Kollár and N. I. Shepherd-Barron, Threefolds and deformations of surface singu-
+         larities, Invent. Math. 91 (1988), no. 2, 299–338.
+[Kul77]  Vik. S. Kulikov, Degenerations of K3 surfaces and Enriques surfaces, Izv. Akad. Nauk
+         SSSR Ser. Mat. 41 (1977), no. 5, 1008–1042, 1199.
+[Laz08]  Radu Laza, Triangulations of the sphere and degenerations of K3 surfaces, Preprint
+         (2008), arXiv:0809.0937.
+[Laz16]          , The KSBA compactification for the moduli space of degree two K3 pairs, J.
+         Eur. Math. Soc. (JEMS) 18 (2016), no. 2, 225–279.
+[Loo85]  Eduard Looijenga, Semi-toric partial compactifications I, Nijmegen preprint series
+         (1985), 1–76.
+[Loo03]          , Compactifications defined by arrangements. II. Locally symmetric varieties
+         of type IV, Duke Math. J. 119 (2003), no. 3, 527–588.
+[MP86]   Rick Miranda and Ulf Persson, On extremal rational elliptic surfaces, Math. Z. 193
+         (1986), no. 4, 537–558.
+                     COMPACTIFICATION OF MODULI OF K3 SURFACES                                    53
+
+
+[Mum72]   David Mumford, An analytic construction of degenerating abelian varieties over com-
+          plete rings, Compositio Math. 24 (1972), 239–272.
+[MZ08]    G. Mikhalkin and I. Zharkov, Tropical curves, their Jacobians and Theta functions,
+          Curves and Abelian Varieties, Contemporary Mathematics, vol. 465, American Math-
+          ematical Society, 2008, arXiv: math/0612267.
+[OO21]    Yuji Odaka and Yoshiki Oshima, Collapsing K3 surfaces, tropical geometry and moduli
+          compactifications of Satake, Morgan-Shalen type, MSJ Memoirs, vol. 40, Mathematical
+          Society of Japan, Tokyo, 2021.
+[PP81]    Ulf Persson and Henry Pinkham, Degeneration of surfaces with trivial canonical bun-
+          dle, Ann. of Math. (2) 113 (1981), no. 1, 45–66.
+[PSS71]   I. I. Pjateckiı̆-Shapiro and I. R. Shafarevič, Torelli’s theorem for algebraic surfaces of
+          type K3, Izv. Akad. Nauk SSSR Ser. Mat. 35 (1971), 530–572.
+[SB83]    N. I. Shepherd-Barron, Extending polarizations on families of K3 surfaces, The bi-
+          rational geometry of degenerations (Cambridge, Mass., 1981), Progr. Math., vol. 29,
+          Birkhäuser, Boston, Mass., 1983, pp. 135–171.
+[Sca87]   Francesco Scattone, On the compactification of moduli spaces for algebraic K3 sur-
+          faces, Mem. Amer. Math. Soc. 70 (1987), no. 374, x+86.
+[Sha80]   Jayant Shah, A complete moduli space for K3 surfaces of degree 2, Ann. of Math. (2)
+          112 (1980), no. 3, 485–510.
+[Sym03]   Margaret Symington, Four dimensions from two in symplectic topology, Topology and
+          geometry of manifolds (Athens, GA, 2001), Proc. Sympos. Pure Math., vol. 71, Amer.
+          Math. Soc., Providence, RI, 2003, pp. 153–208.
+[Vin75]   È. B. Vinberg, Some arithmetical discrete groups in Lobačevskiı̆ spaces, Discrete sub-
+          groups of Lie groups and applications to moduli (Internat. Colloq., Bombay, 1973),
+          Oxford Univ. Press, Bombay, 1975, pp. 323–348.
+[Vin85]   È. B. Vinberg, Hyperbolic groups of reflections, Uspekhi Mat. Nauk 40 (1985),
+          no. 1(241), 29–66, 255.
+[Vor08]   G. Voronoi, Nouvelles applications des paramètres continus à la théorie des formes
+          quadratique, I, J. Reine Angew. Math. 133 (1908), 97–178; 134 (1908), 198–287.
+   Email address: valery@uga.edu
+
+   Department of Mathematics, University of Georgia, Athens GA 30602, USA
+
+   Email address: philip.engel@uga.edu
+
+   Department of Mathematics, University of Georgia, Athens GA 30602, USA
+
+   Email address: a.m.thompson@lboro.ac.uk
+
+   Department of Mathematical Sciences, Loughborough University, Loughborough,
+Leicestershire, LE11 3TU, UK
+

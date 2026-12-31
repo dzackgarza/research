@@ -1,94 +1,46 @@
 ## Integral Affine Geometry and Comparing Compactifications {#sec:chapter-5}
 
-Sources for this chapter include [@FS86; @Kul77; @PP81; @Sca87; @MM83; @Fri84; @FM83] Let $T$ be an even lattice of signature $(2, n)$, and let $\Gamma \subset \Orth(T)$ be an arithmetic subgroup.
-The period domain $\halfpd{T}$ parametrizes weight-two Hodge structures on $T$, and the modular varieties $\FG = \dmodgamma{ \halfpd{T} }{ \Gamma }$ serve as coarse moduli spaces for (marked) polarized K3 surfaces.
-Given a one-parameter degeneration of K3 or Enriques surfaces, a **Kulikov model** arises after a ramified base change, and the possible types for $\mcx_0$ are:
+This chapter uses the Kulikov, integral-affine, and stable-pair constructions in [@AE23, §§3–4; @AE22, §§6–9; @AEGS25, §4]. The relevant literature and version-specific theorem numbering are recorded in the [backward literature tree](#sec-coble-annotated-bibliography). The construction requires both the combinatorial data and the periods and line bundles described below.
 
-- **Type** $\I$: $\mcx_0$ is a smooth K3 surface.
+### Kulikov surfaces and their affine structures
 
-- **Type $\II$**: $\mcx_0 = V_0 \union \ldots \union V_k$ is a chain of surfaces, where
+After finite base change, a projective degeneration of complex K3 surfaces has a Kulikov model. Its central fibre is smooth in Type I, a chain with rational ends and elliptic ruled intermediate components in Type II, and a union of rational surfaces with dual complex a triangulated sphere in Type III. On each component the double locus is anticanonical. The Type II dual complex is an interval, not a sphere [@AE23, Theorem 3.2 and Proposition 3.3]. For Enriques degenerations these statements apply to the K3 cover; the quotient model has to be constructed separately.
 
-  - $V_0$ and $V_k$ are rational and $V_1,\cdots, V_{k-1}$ are birational to $E\times \PP^1$ and thus elliptically ruled,
-
-  - The chain consists of components $V_0,\ldots,V_k$ glued along elliptic curves $E_i = V_{i-1} \intersect V_i$ $(1 \leq i \leq k)$, all isomorphic to the same elliptic curve $E$, satisfying a compatibility condition on normal bundles, $\mcn_{E/V_i} \tensor_{\OO_E} \mcn_{E/V_{i+1}} \cong \OO_E$
-
-  - The dual complex $\Gamma(\mcx_0)$ is a simplicial$\DD^1$, corresponding to a partition of the closed unit interval $[0, 1]$.
-
-- **Type $\III$**: $\mcx_0 = \bigcup_{i=0}^r V_i$ is a union of rational surfaces glued along rational curves such the dual intersection complex $\Gamma(\mcx_0)$ is a simplicial $S^2$.
-  The union of the double curves on each component $V_i$ forms an anticanonical divisor – that is, a (possibly reducible) cycle of smooth rational curves in $|-K_{V_i}|$
-
-The dual intersection complex $\Delta$ of a Type $\III$ model is a triangulation of $S^2$ admitting the structure of a 2-dimensional **integral affine sphere with singularities** ($\IAS^2$) which correspond to a distinguished subset of vertices in $\Delta$, after passing to a suitably complete triangulation.
-Away from this singular locus, the charts are locally modeled on open subsets of $\RR^2$ with transition functions in the orientation-preserving affine linear group $\SL_2(\ZZ) \ltimes \RR^2$.
-The possible singularities are modeled on the local structure of the quotient of $\RR^2$ by the shearing matrices $\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$ for some integer $n \geq 0$; these are called $I_n$ singularities, where $\I_1$ are generic and $I_0$ is the trivial (toric) case.
-More general singularities arise as products of such shears, corresponding to collisions of the corresponding $\I_n$ singularities, see [@AE22; @Sym03]
-
-By taking the star to obtain a fan, each vertex $v$ in $\Delta$ yields an **anticanonical pair** $(V, D)$, where $V$ is a rational surface and $D = \sum_{j} D_j \in |-K_V|$ is a cycle of rational curves in the anticanonical linear system.
-The dual polytope of this fan encodes a *semitoric* variety: varieties which arise from toric varieties via sequences of blowups and blowdowns.
-The data of these blowups is encoded in the following way: the **charge** at a vertex $v$, for the anticanonical pair $(V, D)$, is defined by $Q(V, D) \definedas  {1\over 2}\sum_j D_j^2 + 3$, where $D = \sum_j D_j$ is the (possibly reducible) anticanonical cycle, and $D_j^2$ is the self-intersection of component $D_j$ in $V$.
-The charge is precisely designed to measures the defect from being toric: $Q(V, D) = 0$ precisely when $(V, D)$ is toric.
-More fundamentally, [@FS86, Prop. 2.11] asserts that $\sum_{v \in \Delta} Q(V_v, D_v) = 24$ for any Type $\III$ Kulikov model of a K3 surface, see [@FM83; @FS86].
-
-**Symington surgeries** are local modifications of $\IAS^2$ structures that manipulate the placement and type of singularities, and there are two main types: performing a *toric blowup* corresponds to the standard blowup in toric geometry attained by inserting rays into a fan or deleting triangles from its dual polytope.
-It increases the number of vertices in $\Delta$, but preserves the total charge.
-A *non-toric* (interior) blowup is a surgery that increases the charge at an interior vertex and modifies the integral-affine structure locally by adding the data of a distinguished *monodromy ray*, where the transition functions across the ray are generically described by monodromy matrices as described above.
-A toric blowup is thus a blowup at a node of the cycle, corresponding to a torus-invariant point in a toric model, while a nontoric/interior blowup is a blowup at a smooth point of the surface, either on or off the anticanonical cycle.
-Such moves are necessary to build arbitrary $\IAS^2$ with prescribed collections of $I_n$ singularities and total charge 24 from a standard simplicial sphere.
-
-Symington’s theory explicitly produces $\IAS^2$ by sequences of such surgeries, along with *cuts* and *nodal slides*. Thus, the charge, and the combinatorial data of surgeries, encode all allowable dual complexes for Type $\III$ degenerations.
-Arbitrary $\IAS^2$s with prescribed ($I_{n_1},\ldots,I_{n_k}$) of total charge 24 are built by sequences of toric and nontoric starting from a convex polygon.
-This defines the base of a Lagrangian torus fibration, and we refer to the total space as a *semitoric variety* – a variety that is birationally equivalent to a toric variety, differing by only finitely many nontoric blowups.
-Whenever the data $(B(\lambda), Q )$ arise from such construction, there exists a corresponding Kulikov model $\mcx_0$ with $\Gamma(\mcx_0) = B(\lambda)$.
-
-Any such $\IAS^2$ satisfying a $d$-semistability condition $\mathsf{Ext}^1_{\OO_{\mcx_0 }}(\Omega_{\mcx_0}, \OO_{\mcx_0} ) \cong \OO_{\mcx_0^{\sing } }$ admits a smoothing $\mcx \to \Delta$ to a (possibly singular) K3 surface.
-The $d$-semistability condition is necessary and sufficient for (local) smoothability; for global smoothings to K3 surfaces, the central fiber must also satisfy the additional conditions of being a Kulikov model.
-@GHK15, for example, relate this to the existence of Lagrangian torus fibrations on the nearby fibers, mirroring the affine geometry of $B(\lambda)$.
-
-Every Type $\III$ Kulikov degeneration carries a *projective monodromy invariant* $[\lambda]$ in (projectivized) boundary lattice $\PP( \bdlattice{T}{\eta}) =\PP( \eta^{\perp}/\eta)$.
-This invariant records the monodromy around $\mcx_0$ and, crucially, determines the gluing data for reconstructing the degeneration from the $\IAS^2$ and its singularities.
-A Eichler transvection relates $[\lambda]$, the vanishing cycle.
-The local system $H^2$ carries a monodromy operator$T$, computed via a primitive isotropic vector $\delta$, the *vanishing cycle*, and the monodromy invariant $\lambda$:
+For a Type III component pair $(V,D)$ with a nodal rational anticanonical cycle of $r$ components, its **charge** is
 $$
-T(x) = x + (x, \delta) \lambda - (\lambda, x) \delta, \qquad x\in H^2(\mcx_t; \ZZ)
+Q(V,D)=\chi_{\mathrm{top}}(V\setminus D)=12-D^2-r.
 $$
-where $\lambda^2$ counts the number of triple points (see [@PP81; @Sca87]).
+Equivalently, for $r\ge2$ it is $12+\sum_j(-3-D_j^2)$, and for an irreducible nodal boundary it is $11-D^2$. Here $D^2=K_V^2$, $\chi_{\mathrm{top}}(V)=12-K_V^2$, and $\chi_{\mathrm{top}}(D)=r$, giving the displayed formula. A corner blowup at a node preserves the charge; an internal blowup at a smooth point **of $D$** increases it by one. The resulting anticanonical boundary is respectively the reduced total transform and the strict transform. In Type III, charge zero characterizes toric pairs, and the component charges sum to $24$ [@AE23, Definition 3.7, Proposition 3.8 and Definition 3.9; @AE22, Definitions 6.2–6.4].
 
-Recall that a divisor $R$ is **recognizable** [@AE23a; @AEH24] for $\FG$ if, for any K3 surface $X = \mcx_0$ and any smooth $\mcx$ to a Kulikov model, the flat limit $R_0$ on $\mcx_0$ is uniquely determined up to automorphism.
-Given a recognizable divisor $R$, the KSBA compactification $\cpt{F}_\Gamma^R$ can be formed, as well as a the corresponding normalizing semitoroidal compactification $\semifancpt{\FG}{\semifan{F}_R}$.
-By way of the strata functions $\SS(\lambda)$ from [[000-ksba|Chapter 4]] for decorated intersection complexes $B(\lambda)$ constructed from monodromy invariants $\lambda$, boundary strata on both sides correspond to possible $\IAS^2$ with singularities.
+The integral-affine sphere consists of an oriented integral-affine atlas away from its singularities, with transition functions in $\mathrm{SL}_2(\ZZ)\ltimes\RR^2$, and local pseudofan data specifying the corner-blowup-equivalence class of each anticanonical pair. The unit lattice triangles encode the triple points. A shear matrix alone does not specify all the local data at a collision. The precise definitions used here are @def:singular_ias and @def:integral-affine-divisor; the latter retains the component line bundles as well as the weighted graph [@AE22, Definitions 6.11–6.14 and Construction 6.15; @ABE22, Definitions 5.17–5.21].
 
-Mirror symmetry supplies a *Lagrangian torus fibration* over $B(\lambda)$, and the intersection complex $\Gamma(\mcx_0)$ of a Kulikov model coincides with the $\IAS^2$ $B(\lambda)$ constructed from the monodromy data.
-The smoothability of the singularities then produces a family $\mcx \to \Delta$, whose general fiber is smooth, and an explicit contraction algorithm (mirroring the MMP) yields the KSBA stable model.
-For K3 surfaces with a nonsymplectic involution, the construction of $\IAS^2$s is mirrored by gluing a polygon $P$ to its *opposite* $P^{\opop}$, forming an $\IAS^2$, $B(\lambda)$, with an induced involution.
+The condition of $d$-semistability is imposed on the **glued normal-crossing surface** $X_0$, as the isomorphism $\mathcal Ext^1(\Omega_{X_0},\OO_{X_0})\simeq\OO_{\operatorname{Sing}X_0}$. For a Kulikov surface satisfying the component, double-curve and dual-complex conditions of [@AE23, Definition 3.4], it is equivalent to smoothability to a K3 surface [@AE23, Theorem 3.5]. Thus an affine sphere is first realized by component pairs and gluing maps; it is not itself a scheme to which this Ext condition can be applied.
 
-Given a degeneration at a 0-cusp $\eta$, the cusp is classified by the boundary lattice $\bdlattice{T}{\eta}$ and the group$\Gamma_\eta$.
-The associated Coxeter polytope $P(\Gamma_\eta)$ specifies a Coxeter-Vinberg diagram $G(\Gamma_\eta)$.
-To build the intersection complex $\Gamma(\mcx_0)$(for a degeneration with monodromy invariant$[\lambda]$),
+### Symington surgery, periods and the monodromy invariant
 
-- Compute $[\lambda] \in \thecone{C}_\eta$,
+A Symington polytope is constructed from an actual anticanonical pair, a toric model and a big and nef line bundle. The coefficients of exceptional curves give the sizes of the surgery triangles, whose remaining sides are identified by integral shears. The toric model must admit the required nonintersecting triangles. This is the construction of [@Sym03, §6; @AE22, Construction 6.16], used with its existence input and the nodal-slide and collision operations of [@AE22, §§6E and 8G]. See @def:symington_polytope for the data and maps.
 
-- Write barycentric coordinates $\ell_i = (\lambda,\alpha_i)$,
+In the mirror construction, the equality $\lambda=L$ is an identification with a **mirror** line bundle under a specified lattice isometry. It is not an identification of the original family's polarization with its monodromy invariant. Likewise, $\ell_i=(\lambda,\alpha_i)$ are intersection coordinates; the polygon and its surgery data come from the chosen mirror pair and toric model, not from treating these coordinates as unspecified barycentric coefficients [@AE22, Theorems 7.4 and 8.3].
 
-- Form the convex (planar) polygon $B_1(\lambda) = \ConvOp {v_i} \subset \RR^2$ where $v_i$ are specified by the Coxeter diagram and$\ell_i$ govern their lengths,
+Write $N=\log T$ for the monodromy logarithm. In Type III, for a primitive isotropic vanishing cycle $\delta$ and a lift of $\lambda\in\delta^\perp/\ZZ\delta$, the convention
+$$
+N(x)=(x,\delta)\lambda-(x,\lambda)\delta
+$$
+gives $N^2(x)=-\lambda^2(x,\delta)\delta$ and $N^3=0$. Consequently
+$$
+T(x)=x+(x,\delta)\lambda-(x,\lambda)\delta
+-\tfrac12\lambda^2(x,\delta)\delta.
+$$
+The last term is required: $T=\exp(N)=1+N+N^2/2$. The monodromy invariant and its integral-affine interpretation are described in [@AE23, §3C; @AET23, Theorem 2.43] and @sec-ias-monodromy-volume. Its square counts normalized affine area, equivalently triple points in the chosen model; it is distinct from the total singularity charge $24$.
 
-- Obtain the full $\IAS^2$ by gluing $B_1(\lambda)$ to its opposite:$B(\lambda) = B_1(\lambda) \union -B_1(\lambda)$, yielding an $\IAS^2$.
+Even after fixing the triangulated affine sphere and the component deformation types, gluing periods remain. In the Type III construction they vary in $\operatorname{Hom}(\Lambda,\CC^*)$, subject to the appropriate period and polarization conditions [@AE22, §6A and Construction 6.15]. Hence $\lambda$ does not determine the individual surface, its gluing maps, or its stable-pair isomorphism class. The lattice $\Lambda$ of the glued surface, the full K3 lattice, the cusp quotient and each component's Picard group have different definitions; any use of one to identify a class in another requires the specified specialization or mirror map.
 
-We summarize this process in the following algorithm to construct Type $\III$ degenerations for $\FG$, which we in turn specialize to $\fttz$ and $\fentwo$ to construct dlt models for KSBA stable limits:
+### The equivariant realization and stable-pair theorem
 
-1. **Build the Coxeter polygon $P(\Gamma_\eta)$** from the Coxeter–Vinberg diagram, using the configuration of simple roots $\alpha_i$.
+Theorem 8.3 of [@AE22] starts with a mirror move $S\rightsquigarrow T\simeq\widehat S$, an ample mirror line bundle, its quotient's Symington polytope $P$, the prescribed gluing $B=P\cup P^{\mathrm{op}}$, and an involution-invariant unit triangulation containing the equator. It produces a Type III Kulikov surface with involution and, after the required choice of period, an equivariant smoothing with monodromy invariant $\lambda$. The anticanonical periods are part of the proof; symmetry of the diagram alone is not its hypothesis. Boundary faces, collisions and Type II models use the additional constructions of [@AE22, §§8D–8H].
 
-2. **Compute barycentric coordinates** $\ell_i = (\lambda, \alpha_i)$ from the monodromy invariant $[\lambda]$.
+A **recognizable** divisor is a canonical generic polarizing divisor whose limit on each quasipolarized Kulikov surface is independent of the chosen smoothing, up to the action of $\Aut^0(X_0)$, with the exact quantifiers of [@AE23, Definition 6.2]. For the fixed component of genus at least two of a nonsymplectic automorphism, use [@AEH24, Theorem 3.24]; the whole fixed locus need not be big and nef. Divisor models and their stable contractions are defined in [@AE22, Definitions 6.7–6.9]. Recognizability gives constancy of the **slc combinatorial type** for fixed projective monodromy invariant and a semitoroidal normalization of the stable-pair compactification [@AE23, Corollary 8.13 and Theorems 9.1–9.3]. It does not assert constancy of all moduli or gluing parameters.
 
-3. **Construct the monodromy polytope** $B_1(\lambda)$ in $\RR^2$ using vertices $v_i$ and these lengths.
+For degree-two Enriques surfaces, [@AEGS25, Theorems 4.4 and 4.6, Proposition 4.8 and Corollary 4.9] constructs the two commuting involutions, the equivariant divisor models and the dlt quotient. The quotient affine surface may be a disk or $\RP^2$; generic freeness of the Enriques involution does not imply freeness on every central affine sphere. A regular involution of a total family restricts regularly to an invariant central fibre. The birational models discussed in [@AEGS25, Remark 4.11] must be distinguished from such a regular action.
 
-4. **Form the $\IAS^2$** $B(\lambda) = B_1(\lambda) \union -B_1(\lambda)$, with $I_n$ singularities at prescribed locations, with total charge 24.
-
-5. **Produce the corresponding Kulikov model** $\mcx_0$ where $\Gamma(\mcx_0)$ matches $B(\lambda)$, and smooth $\mcx_0$ to a family $\mcx\to\Delta$.
-
-6. **Contract** $\mcx$ to the KSBA stable model $\bar\mcx$.
-
-For Enriques surfaces, the above theory must be quotiented by a fixed-point-free involution on $\IAS^2$, reflecting the covering $K3$ surface structure.
-This mandates working with "half-divisor" models ([[400-ksba-functor|definition]]) and searching for $\IAS^2$s invariant under a group generated by two commuting involutions, one corresponding to $\idp$, corresponding to K3 surfaces $X$ in $\fttz$, and another fixed-point-free involution corresponding to $\ien$, coming from the embedded locus $\fentwo$, those $X$ arising as K3 covers $X\to Z$ of Enriques surfaces.
-We impose the condition that the periods and dual complex of $(X_0, R_0)$ are involution invariant – then the Torelli theorem for anticanonical pairs shows that $(V_i, D_i, R_i)$ admits an involution $\iota_{\En, i}$ and the quotient $(V_i, D_i, R_i)/\iota_{\En,i}$ is a log Calabi–Yau pair.
-We note that $\ien$ is only a birational involution in general, and so we obtain half-divisor models for generic degenerations with a given monodromy invariant $\lambda$.
-
-<!--  [@Ale02], [@MZ08], [@AMRT10] -->
+The Coble construction must supply the corresponding decorated affine models, equivariant triangulations, algebraic involutions, component periods, dlt quotients, and stable contractions on its actual moduli problem. These are the precise goals of research#785, #655, #669 and #740, and of @qst:coble-monodromy-stable-models. The published Enriques and K3 constructions provide the inputs and method; each Coble realization and its compatibility with the chosen divisor remains to be established in those statements.

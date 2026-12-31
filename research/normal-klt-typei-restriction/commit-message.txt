@@ -1,0 +1,13 @@
+research(#650): prove the normal-klt Type I restriction
+
+Incorporate the supplied normal-klt restriction only: an actual generic-U geometrically integral normal klt contracted endpoint has potential good reduction after finite extension and Type I integral monodromy. A genuine normal Type II/III endpoint is strictly lc somewhere off the effective branch support; no endpoint existence is asserted.
+
+Prove this using the repaired trait-flat generic-degree-two index cover, CKM 6.7-6.12, and Wahl simultaneous MINIMAL RDP resolutions. The earlier Artin-minimality defect is repaired: Wahl's definition makes every fibre a minimal resolution, so each resolved fibre is K3 and integral H^2 has trivial monodromy. thm:coble-boundary-integral-vhs identifies the actual generic anti-invariant Coble subsystem; AE Theorem 3.13 then distinguishes Type I from II/III. Off-support discrepancy is checked using positive Cartier branch multiplicity and log canonicity. No zero-degree construction or normal-klt corollary beyond the supplied consequence is added.
+
+Independent review smx76ixa0 accepted all directions after reports and my source checks; the first review's two defects and their repairs are preserved in checks/3-defect.md. Gate #3 passed model and self checks. docs source-check has only the pre-existing line-672 URL on the touched page; git diff --check passed. No broad suite, render, Lean build or CI was run.
+
+Full A7, Type II/III endpoint construction, zero-degree, global graph and unpolarized objectives remain open.
+
+Duplicate extracted-text copies at the research root are excluded; identical copies and all PDFs/review evidence remain in work/sources/.
+
+policy c2291c7ab917bf86978a564337f00d5f

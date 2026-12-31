@@ -1,0 +1,30 @@
+PASS m=1: first weighted chart and central multiplicity 2
+PASS m=1: second weighted chart and central multiplicity 2
+PASS m=1: K_Y=pi^*K_X+(1)F
+PASS m=1: pi^*X_0 has exceptional multiplicity 2
+PASS m=1: pair log discrepancy is 0
+PASS ordinary chart node m=1 is log-canonical (boundary case)
+PASS m=2: first weighted chart and central multiplicity 4
+PASS m=2: second weighted chart and central multiplicity 4
+PASS m=2: K_Y=pi^*K_X+(2)F
+PASS m=2: pi^*X_0 has exceptional multiplicity 4
+PASS m=2: pair log discrepancy is -1
+PASS m=2: central pair is not log canonical
+PASS m=3: first weighted chart and central multiplicity 6
+PASS m=3: second weighted chart and central multiplicity 6
+PASS m=3: K_Y=pi^*K_X+(3)F
+PASS m=3: pi^*X_0 has exceptional multiplicity 6
+PASS m=3: pair log discrepancy is -2
+PASS m=3: central pair is not log canonical
+PASS chart y=xY: b^*f_0/epsilon^2=x^6Y^4
+PASS chart x=Xy: b^*f_0/epsilon^2=X^4y^6
+PASS u^2-x^6Y^4 splits into the two graph factors
+PASS u^2-X^4y^6 splits into the two graph factors
+PASS deck sign preserves strict equation and weight of u
+PASS covering sign preserves strict equation and weight of x
+PASS A' and B' are disjoint after the base blowup
+PASS normalization conductor has the required anticanonical class -K_S
+PASS nonreduced fixed-root algebra has chi=1
+PASS B_kappa degree on the effective root remains 2(1-kappa)
+PASS root degree is positive throughout the open interval 0<kappa<1
+ALL 29 EXACT CHECKS PASSED

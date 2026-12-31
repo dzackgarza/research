@@ -1,4 +1,6 @@
 # LaTeX build artifacts
+.build/
+svg-inkscape/
 *.aux
 *.log
 *.nav
@@ -10,8 +12,10 @@
 *.fdb_latexmk
 *.synctex.gz
 *.dvi
+*.xdv
 *.bbl
 *.blg
+.pcrm_pres.tex.log
 
 # Editor swap files
 *.swp

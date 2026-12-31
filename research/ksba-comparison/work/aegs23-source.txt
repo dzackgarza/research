@@ -1,0 +1,2227 @@
+                                                COMPACT MODULI OF ENRIQUES SURFACES WITH A
+                                                    NUMERICAL POLARIZATION OF DEGREE 2
+
+
+
+
+arXiv:2312.03638v2 [math.AG] 28 Dec 2023
+                                              VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+                                                   Abstract. We describe a geometric, stable pair compactification of the mod-
+                                                   uli space of Enriques surfaces with a numerical polarization of degree 2, and
+                                                   identify it with a semitoroidal compactification of the period space.
+
+
+
+
+                                                                                   Contents
+                                             1. Introduction                                                                        1
+                                             2. General setup                                                                       3
+                                             3. Cusps and Coxeter diagrams                                                          8
+                                             4. Dlt models via integral-affine structures on the disk and RP2                      16
+                                             5. Toroidal, semitoroidal, and KSBA compactifications                                 28
+                                             6. ABCDE surfaces                                                                     31
+                                             7. KSBA stable degenerations of Enriques surfaces                                     38
+                                             References                                                                            41
+
+
+
+                                                                              1. Introduction
+                                              Enriques surfaces are quotients of K3 surfaces by basepoint free involutions.
+                                           They satisfy 2K ∼ 0 and q = 0 and occupy a place somewhere in between rational
+                                           and K3 surfaces. Unlike K3 surfaces, there are only finitely many moduli spaces
+                                           of polarized Enriques surfaces, see [GH16]. Each of them parameterizes the same
+                                           surfaces, with some finite data attached.
+                                              In this paper we consider the moduli space FEn,2 of pairs (Z, [LZ ]), where Z is an
+                                           Enriques surface with ADE singularities and [LZ ] ∈ Pic Z/Z2 is an ample numerical
+                                           polarization of degree 2. Equivalently, this is the moduli space of ADE Enriques
+                                           surfaces (Z, M) with a 2-divisible polarization M = L⊗2 Z ∈ Pic Z of degree 8. The
+                                                                             BB
+                                           Baily-Borel compactification F En,2 of this space was described by Sterk [Ste91].
+                                              By the classification of big and nef linear system on Enriques surfaces [Cos83],
+                                           see also [CD89, CDL24], the linear system |M| is basepoint free and defines a double
+                                           cover ρ : Z → W to a quartic del Pezzo surface with 4A1 or A3 + 2A1 singularities.
+                                           The ramification divisor RZ ∈ |M| of ρ is ample and the pair (Z, ϵRZ ) is log
+                                           canonical for any 0 < ϵ ≪ 1. Thus, the moduli space FEn,2 admits a geometric,
+                                           modular compactification F En,2 in the KSBA moduli space of pairs (Z, ϵRZ ) with
+                                           semi log canonical singularities, KZ ≡ 0 and ample Q-Cartier divisor RZ . See
+                                           [Kol23] for their general theory. Our main result, in Section 5.2, is
+
+                                             Date: December 27, 2023.
+                                                                                        1
+2     VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+                                                                                     F
+Theorem 1.1. The normalization of F En,2 is a semitoroidal compactification F En,2
+corresponding to a collection F = {Fk }k=1,2,3,4,5 of explicit semifans, one for each
+                                                                           cox
+0-cusp of FEn,2 , and it is dominated by a toroidal compactification F En,2 for a
+collection Fcox = {Fkcox }k=1,2,3,4,5 of Coxeter fans.
+    In Sections 6, 7 we describe all stable pairs parametrized by the boundary of
+F En,2 . The irreducible components of these pairs turn out to be surfaces that
+naturally correspond to the ABCDE Dynkin diagrams. They generalize the ADE
+surfaces of [AT21] that appear on the boundary of K3 moduli spaces.
+    In Section 4 we also provide a detailed description of some nice models of En-
+riques degenerations, which are slightly more singular than simple normal crossing.
+Instead, they are dlt (divisorially log terminal, see [KM98, Def. 2.37]).
+    Just as weighted graphs encode semistable degenerations of curves, K-trivial
+semistable (i.e. Kulikov) degenerations of K3 surfaces X → (C, 0) are encoded by
+integral-affine structures on the 2-sphere, or IAS2 [GHK15a, Eng18, EF21]. An
+IAS2 is a collection of local embeddings of S 2 minus a finite set into the flat plane,
+which differ on overlaps by SL2 (Z)⋉Z2 . Complete triangulations of IAS2 which take
+their vertices in Z2 , under the local embedding, describe the dual complexes Γ(X0 )
+of Kulikov degenerations. In this paper, we realize Diagram (1) on the integral-
+affine level, by constructing Γ(X0 ) together with two commuting involutions ιEn, IA
+and ιdP,IA of the IAS2 .
+    The quotient of Γ(X0 ) by ιEn, IA is either an integral-affine structure on a disk
+D2 or a real-projective plane RP2 . These IAD2 and IARP2 are the dual complexes
+Γ(Z0 ) of particularly nice dlt models of Enriques surface degenerations Z → (C, 0).
+From these dlt models, one can extract a completely explicit description of the
+stable limit of any degeneration in F En,2 from Hodge-theoretic data.
+    The validity of our description of these Kulikov, dlt, and stable models relies on
+the general theory of compactifications of moduli spaces of K3 surfaces developed by
+the first two authors [AE23, AE22]. Most relevant to the situation at hand, [AE22]
+considers the 75 moduli spaces of K3 surfaces with a non-symplectic involution. For
+50 of them, the ramification divisor R contains a component C of genus g(C) ≥ 2
+providing a polarization. For these, [AE22] describes the Kulikov models and KSBA
+compactification for the pairs (X, ϵC).
+    Crucial for us here is the compactified moduli space F (2,2,0) of K3 surfaces of
+degree 4 with a del Pezzo involution ιdP corresponding, generically, to double covers
+of P1 × P1 branched over a curve of bidegree (4, 4). By immersing the moduli space
+F En,2 → F (2,2,0) and understanding the Enriques involution on the fibers, we give
+a description of F En,2 and its universal family.
+   The plan of the paper is as follows. In Section 2 we discuss the model of Enriques
+surfaces which we use in this paper. We also recall the description of the moduli
+space FEn,2 after Sterk [Ste91]. Then we describe morphisms between FEn,2 , F(2,2,0)
+and the moduli F(10,10,0) of unpolarized Enriques surfaces. Finally, we briefly recall
+the theory of KSBA stable pairs and their compact moduli.
+   In Section 3 we recall the cusp diagrams of F(2,2,0) , F(10,10,0) , FEn,2 and determine
+how they map to each other. Next, we describe Coxeter diagrams associated to each
+of the five 0-cusps and the 9 1-cusps of FEn,2 . The diagrams are the same as in Sterk
+[Ste91] but we find them in a different way, “folding by involutions” the Coxeter
+diagrams of the lattices U ⊕ E82 and U (2) ⊕ E82 corresponding to the two 0-cusps of
+                         COMPACT MODULI OF ENRIQUES SURFACES                                          3
+
+
+F(2,2,0) . This is the combinatorial heart of the paper. An idea from [AET23, AE22]
+employed here is that one can read off degenerations of K3 surfaces directly from
+Coxeter diagrams. Consequently, we are able to read off degenerations of Enriques
+surfaces from the Coxeter diagrams of FEn,2 .
+   Using the above description, in Section 4 we find integral-affine spheres with two
+commuting involutions ιEn, IA and ιdP,IA and the corresponding Kulikov models of
+K3 surfaces with involutions. We then describe how to construct the dlt models for
+degenerations of Enriques surfaces, and give some detailed examples.
+   In Section 5, as an application of general theory and in a similar way to [ABE22,
+AE22] we describe the KSBA compactification F En,2 and the stable pairs appearing
+on the boundary. For K3 surfaces, the irreducible components of degenerations are
+ADE surfaces of [AT21]. In the case of Enriques surfaces, additional B and C
+surfaces appear, corresponding to B and C Dynkin diagrams resulting from folding
+ADE diagrams. We describe them in Sections 6 and 7.
+   We work over the complex numbers, although most of the results can be gener-
+alized to any field of characteristic ̸= 2.
+Acknowledgements. The first author was partially supported by the NSF under
+DMS-2201222. The second author was partially supported by the NSF under DMS-
+2201221. The fourth author is a member of the INdAM group GNSAGA and was
+partially supported by the projects “Programma per Giovani Ricercatori Rita Levi
+Montalcini”, PRIN2020KKWT53 and PRIN 2022 – CUP E53D23005790006.
+  We thank Igor Dolgachev for helpful comments.
+
+                                         2. General setup
+2.1. The main diagram, general case. Consider a surface Y = P1 × P1 with
+an involution τ : (x, y) → (−x, −y) and quotient W = Y /τ . Let B ∈ | − 2KY | be
+a τ -invariant divisor with at worst ADE singularities not passing through the four
+points with x, y ∈ {0, ∞} fixed by τ . The double cover π : X → Y branched in B
+is a K3 surface with a del Pezzo involution ιdP so that Y = X/ιdP . The involution
+τ on Y lifts to a basepoint-free Enriques involution ιEn on X commuting with ιdP
+and the quotient Z = X/ιEn is an Enriques surface. The second lift of τ is a Nikulin
+involution and the quotient Z ′ = X/ιNik is a K3 surface with eight A1 singularities
+and possibly more. This gives the following commutative diagram:
+                                                  ψ′
+
+                                      X      ψ
+                                                  Z             Z′
+(1)                                  π            ρ
+                                                           ρ′
+                                      Y     φ     W
+                          1     1
+   The surface Y = P × P is toric and the line bundle O(4, 4) has, as its polytope,
+a square Q with sides of lattice length 4, shown in the left panel of Figure 1.
+The surface W is toric as well, for the same polytope but for the even sublattice
+Z2ev = {(a, b) | a+b ∈ 2Z} shown by gray dots. It is a quartic del Pezzo surface with
+four A1 singularities. Vectors in Z2ev are in bijection with monomials xa y b invariant
+under the involution τ : (x, y) → (−x, −y). Here, we freely identify monomials
+1, x, . . . x4 with x40 , x30 x1 , . . . , x41 , and 1, y, . . . , y 4 with y04 , y03 y1 , . . . , y14 .
+   Let f (x, y) be a τ -invariant polynomial of bidegree (4, 4) in which 1, x4 , y 4 ,
+  4 4
+x y have nonzero coefficients, so that the hypersurface {f (x, y) = 0} ⊂ Y = VQ
+4     VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+
+
+       Figure 1. Polytopes Q and lattices for the toric surfaces Y and W
+
+
+does not contain any of the four torus-fixed points. Let P ⊂ R3 be the pyramid
+over Q ⊂ 0 × R2 with the vertex (2, 2, 2), to which we associate the monomial z 2 .
+Then the K3 surface X is a hypersurface defined by the equation z 2 + f (x, y) in the
+projective toric variety VP associated with P . The polynomials f (x, y) invariant
+under τ are linear combinations of 13 monomials marked by gray dots. Thus, f
+defines a point in an open subset U ⊂ P12 and in its quotient U/D4 ⋉ (C∗ )2 , of
+dimension 10. There are three commuting involutions on X:
+                       del Pezzo ιdP : (x, y, z) → (x, y, −z)
+                       Enriques    ιEn : (x, y, z) → (−x, −y, −z)
+                        Nikulin    ιNik : (x, y, z) → (−x, −y, z)
+which together with the identity form a Klein-four group. Both ιEn and ιNik are
+lifts of τ . On an affine subset of X a nonvanishing 2-form is given by
+                                         dx ∧ dy ∧ dz
+                              ω = ResX                .
+                                            z2 + f
+One has ι∗dP ω = ι∗En ω = −ω and ι∗Nik ω = ω. So ιdP and ιEn are nonsymplectic and
+ιNik is symplectic. The Enriques surface Z is then a hypersurface in the toric variety
+for the polytope P but for the even sublattice Z3ev = {(a, b, c) | a + b + c ∈ 2Z}. It
+is defined by the same polynomial z 2 + f (x, y) whose monomials lie in Z3ev .
+   Let R be the ramification divisor of π. The involution ιdP on X descends to an
+involution τdP on Z, and W = Z/τdP . Let RZ and BW be the ramification and
+branch divisors of ρ. Then R = ψ ∗ (RZ ) and RZ = 21 ψ∗ (R). Since R = 12 π ∗ (B) is
+an ample divisor, RZ is ample as well. One has O(RZ ) = L⊗2   Z ∈ Pic Z.
+   Horikawa [Hor78b] analyzed in some detail the sets of possible equations f (x, y)
+and the maps from various opens subsets of P12 to the period domain D/Γ and
+its Baily-Borel compactification, introduced in the next section. In particular, he
+showed that certain mildly singular f (x, y) vanishing at a torus-fixed point corre-
+spond to Coble surfaces, which are S2 -quotients of nodal K3 surfaces.
+   The GIT compactification P12 //D4 ⋉ (C∗ )2 was described by Shah [Sha81], who
+gave normal forms for polystable orbits. As usual for the moduli of K3 surfaces
+with a projective construction, the relation between the GIT and the Baily-Borel
+compactifications is not straightforward, cf. [Loo86] for K3 surfaces of degree 2 and
+[LO21] for degree 4 K3 surfaces which are double covers of P1 × P1 .
+
+2.2. The main diagram, special case. The previous section describes the gen-
+eral case, when the K3 cover X is non-unigonal. The special case corresponds to a
+Heegner divisor in FEn,2 for which (Y, L) = (P(1, 1, 2), O(4)) is a singular quadric.
+The toric surfaces Y and W correspond to the same polytope Q shown in the right
+                     COMPACT MODULI OF ENRIQUES SURFACES                                 5
+
+
+panel of Figure 1 but for different lattices: Z2 and Z2ev . The surface W is a quartic
+del Pezzo surface with A3 + 2A1 singularities.
+   There are still 13 even monomials giving a family over U ⊂ P12 . However, in
+this case Aut(W ), the centralizer of τ in Aut(Y ), is three-dimensional, equal to
+S2 ⋉ (C∗2 ⋉ C). So there is only a 9-dimensional family of non-isomorphic surfaces.
+Remark 2.1. To our knowledge, Diagram (1) minus Z ′ first appeared in [Cos83,
+6.3.1], see also [CD89, Cor. 4.7.2]. Horikawa model [Hor78a] is a birationally iso-
+morphic version of this diagram. Ultimately, it can be traced back to the Enriques’
+double plane model [Enr06]. We refer the reader to [CDL24] for a detailed historical
+account and many other projective models of Enriques surfaces.
+Remark 2.2. The entire Diagram (1) is intrinsic to the pair (Z, [LZ ]), in both the
+general and special cases. Indeed, W = φ|L⊗2 | (Z), Y = Spec OW ⊗ OW (A) where
+                                            Z
+A is the generator of Tors Cl(W ) = Z2 , and X = Y ×W Z. One has
+        Z ′ = Spec OW ⊕ OW (KW )          and Z = Spec OW ⊕ OW (KW + A)
+with the multiplications defined by the divisor BW ∈ | − 2KW | = | − 2(KW + A)|.
+2.3. Period domains. We follow [Ste91] for the moduli space of Enriques surfaces
+with a numerical degree 2 polarization, and [AE22] for the moduli space of K3
+surfaces of degree 4 with a nonsymplectic involution.
+   Let L = II3,19 = U 3 ⊕ E82 ≃ H 2 (X, Z) be the K3 lattice. It is even, unimodular
+and has signature (3, 19). Here, U = II1,1 and our E8 = II0,8 is a negative-definite
+unimodular lattice. Let us write L in block form:
+       L = U ⊕ U ⊕ U ⊕ E8 ⊕ E8 = {(v, u, u′ , e, e′ ) | v, u, u′ ∈ U, e, e′ ∈ E8 }
+Definition 2.3. Define three involutions IdP , IEn and INik = IdP ◦ IEn on L
+corresponding to the Enriques, del Pezzo, and Nikulin involutions on K3 surfaces
+of degree 4 as follows (cf. [PS20] for the nodal case):
+                      IdP :    (v, u, u′ , e, e′ ) → (−v, u′ , u, −e, −e′ )
+                      IEn :    (v, u, u′ , e, e′ ) → (−v, u′ , u, e′ , e)
+                      INik :   (v, u, u′ , e, e′ ) → (v, u, u′ , −e′ , −e)
+  Their (±1)-eigenspaces are
+    SdP := L+
+            dP = ∆(U )                         TdP := L−         −        2
+                                                       dP = U ⊕ ∆ (U ) ⊕ E8
+    SEn := L+
+            En = ∆(U ) ⊕ ∆(E8 )                TEn := L−         −        −
+                                                       En = U ⊕ ∆ (U ) ⊕ ∆ (E8 )
+    L+      3   −
+     Nik = U ⊕ ∆ (E8 )                         L−
+                                                Nik = ∆(E8 )
+
+Here, ∆ and ∆− denote the diagonals and anti-diagonals in U 2 and E82 . As lattices,
+they are isomorphic to
+  SdP = U (2) = (2, 2, 0)1                     TdP = U ⊕ U (2) ⊕ E82 = (20, 2, 0)2
+  SEn = U (2) ⊕ E8 (2) = (10, 10, 0)1          TEn = U ⊕ U (2) ⊕ E8 (2) = (12, 10, 0)2
+  L+      3
+   Nik = U ⊕ E8 (2) = (14, 8, 0)3              L−
+                                                Nik = E8 (2) = (8, 8, 0)0
+
+All these lattices are even and 2-elementary, i.e. with the discriminant group Λ∗ /Λ ≃
+Za2 for some a. Recall, see e.g. [Nik79], that an indefinite even 2-elementary lattice
+is uniquely determined by its signature and a triple (r, a, δ), where r = rkZ (Λ),
+a = rkZ2 (Λ∗ /Λ) and δ ∈ {0, 1} is the coparity: δ = 0 if the discriminant form
+6     VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+qΛ : Λ∗ /Λ → 12 Z/2Z, qΛ (x) = x2 mod 2Z is Z-valued and δ = 1 otherwise. In our
+notation, (r, a, δ)n+ denotes such a lattice of signature (n+ , n− ).
+Lemma 2.4. The sequence U ⊕ U (2) ⊕ E8 (2) → U ⊕ U (2) ⊕ E82 → L of primitive
+embeddings is unique up to an isometry in O(L).
+Proof. By taking the orthogonals, this is equivalent to the condition that the se-
+quence of primitive embeddings U (2) → U (2) ⊕ E8 (2) → L is unique. The second
+embedding is unique by [Nik79, 1.14.4]. The first embedding is equivalent to the em-
+bedding U → Λ = U ⊕E8 and it is well known that it is unique. Indeed, Λ = U ⊕U ⊥
+and U ⊥ ≃ E8 . The homomorphisms O(L) → O(TdP ) and O(L) → O(TEn ) are sur-
+jective by [Nik79, 1.5.2, 3.6.3].                                                 □
+
+Definition 2.5. We have type IV period domains D(TEn ) and D(TdP ), where for a
+lattice Λ of signature (2, n) the corresponding period domain D(Λ) is a connected
+component of
+                       {[x] ∈ P(Λ ⊗ C) | x · x = 0, x · x̄ > 0}.
+    Since, TEn ⊂ TdP , one has D(TEn ) ⊂ D(TdP ). The polarizations we consider in
+both cases are defined by the vector h = e + f ∈ U (2) = SdP ⊂ SEn . Here, {e, f }
+is the basis of U (2) with e2 = f 2 = 0, e · f = 2.
+Definition 2.6. Define the arithmetic group ΓEn,2 as the image in O(TEn ) of
+                   {g ∈ O(L) | g ◦ IEn = IEn ◦ g and g(h) = h}.
+Additionally, define ΓEn = O(TEn ) and ΓdP = O(TdP ). We have ΓEn,2 = ΓEn ∩ ΓdP .
+   Since O(L) → O(TEn ) and O(L) → O(TdP ) are surjective by [Nik79, 1.5.2,
+3.6.3], the homomorphisms from the centralizer groups ZO(L) (IEn ) → ΓEn and
+ZO(L) (IdP ) → ΓdP are surjective.
+Definition 2.7. Define three quotients of period domains:
+    FEn,2 = D(TEn )/ΓEn,2 ,   F(10,10,0) = D(TEn )/ΓEn ,   F(2,2,0) = D(TdP )/ΓdP .
+    By [AEH21, AE22], F(2,2,0) is the coarse moduli spaces of K3 surfaces with ADE
+singularities and a nonsymplectic involution for which the (+1)-eigenspace (Pic X)+
+is (2, 2, 0)1 .
+    By [Nam85, 2.13] there is a unique (−2)-vector α ∈ TEn modulo ΓEn . The
+discriminant divisor ∆ = α⊥ ⊂ D(TEn )/ΓEn parameterizes quotients of nodal K3
+surfaces by an involution fixing a node. These are rational Coble surfaces with a
+(1,1)
+  4 -singularity. It is well known that the points of (D(TEn ) \ ∆)/ΓEn ⊂ F(10,10,0)
+are in a bijection with the isomorphism classes of Enriques surfaces.
+    By [Nam85, 2.15] there are two ΓEn -orbits of (−4)-vectors β in TEn . The divisor
+corresponding to the vector with β ⊥ ≃ ⟨4⟩⊕U ⊕E8 (2) parameterizes nodal Enriques
+surfaces, whose desingularizations contain a (−2)-curve. The other (−4)-vector
+corresponds to the unigonal Enriques surfaces which are double covers of P(1, 1, 2).
+    By [Ste91] the complement of the discriminant divisor in FEn,2 = D(TEn )/ΓEn,2
+is the coarse moduli space of Enriques surfaces with a numerical polarization of
+degree 2.
+Lemma 2.8. FEn,2 is the normalization of a closed subvariety of F(2,2,0) .
+                      COMPACT MODULI OF ENRIQUES SURFACES                                7
+
+
+Proof. One has D(TEn ) ⊂ D(TdP ). The isometry group O(TdP ) coincides with the
+image of the group
+                        {g ∈ O(L) | g(TdP ) = TdP , g(h) = h}.
+                            ∗                ∗
+Indeed, any element of O(TdP    /TdP ) ≃ O(SdP /SdP ) can be extended to an automor-
+phism of SdP that fixes h because this group of order 2 preserves 21 h ∈ SdP
+                                                                           ∗
+                                                                              /SdP ≃
+     ∗           2
+U (2) /U (2) ≃ Z2 . Thus, the stabilizer of TEn in ΓdP is ΓEn,2 and so the stabilizer
+of D(TEn ) in D(TdP ) is ΓEn,2 . Thus the finite map D(TEn )/ΓEn,2 → D(TdP )/ΓdP is
+generically injective.                                                             □
+  Since ΓEn,2 ⊂ ΓEn is a finite index subgroup, there is also an obvious morphism
+FEn,2 → F(10,10,0) . It has degree 27 · 17 · 31, see [Ste91, Rem. 2.12].
+                                                                                       BB
+Definition 2.9. For a type IV arithmetic quotient F = D(Λ)/Γ, denote by F
+its Baily-Borel compactification [BB66].
+                                     BB
+   The boundary components of F        are points and modular curves, corresponding
+respectively to primitive isotropic lines and planes in Λ. We call these boundary
+components 0-cusps and 1-cusps respectively.
+2.4. KSBA stable pairs and their moduli spaces. The idea behind KSBA
+spaces is very simple: they are a close generalization of Deligne-Mumford-Knudsen’s
+moduli spaces M g,n of pointed stable curves. For a one-parameter degeneration of
+of K3 surfaces with a distinguished ample divisor, there are infinitely many Kulikov
+models that differ by flops, but there is aPcanonical KSBA-stable limit.
+                                                  n
+   In brief, a KSBA stable pair (X, B = i=1 bi Bi ) consists of a projective variety
+X which is deminormal: seminormal with only double crossings in codimension 1,
+Bi are effective Weil divisors not containing any components of the double locus
+of X, 0 < bi ≤ 1 are rational numbers, all satisfying two conditions:
+    (1) (on singularities) the pair (X, B) has semi log canonical (slc) singularities,
+         the generalization of the log canonical singularities appearing in the MMP
+         to the nonnormal case, and
+    (2) (numerical) the divisor KX + B is an ample Q-Cartier divisor.
+The main result is that in characteristic zero for the fixed dimension d = dim X,
+number n, coefficient vector (b1 , . . . , bn ) and degree (KX + B)d there is a (carefully
+defined) moduli functor for families of KSBA stable pairs, the moduli stack is
+Deligne-Mumford, and the coarse moduli space is projective. We refer the reader
+to [Kol23] for complete details.
+   We need a version of this definition when KX is numerically trivial, R is an ample
+Cartier divisor and the pair is (X, ϵR) with 0 < ϵ ≪ 1 allowed to be arbitrarily
+small. By [KX20, Bir23] in any dimension d for fixed degree Rd there exists ϵ0 > 0
+such that the moduli space for any 0 < ϵ < ϵ0 is the same. We only need this
+result for K3 surfaces, in which case the construction and the proof were given in
+[AET23] and [ABE22]. The Enriques case then immediately follows.
+   In [AET23, AE22] this general construction was applied to describe a geometric
+compactification for the pairs (X, ϵR) where X is a K3 surface with a non-symplectic
+involution and ADE singularities, and R is a connected component of genus g ≥ 2
+of the ramification divisor for the induced double cover.
+   In this paper we apply it to the pairs (Z, ϵRZ ), where Z is an Enriques surface
+with ADE singularities and with a numerical degree 2 polarization, an S2 -quotient
+8      VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+of a K3 surface X ∈ F(2,2,0) with ADE singularities, and RZ is the ramification
+divisor of the induced involution τdP as in the introduction. For the KSBA-stable
+limits, RZ will be the divisorial part of the ramification divisor of Z → W = Z/τdP
+that is not contained in the double locus of Z.
+Definition 2.10. The compactification FEn,2 ,→ F En,2 is the closure of the space
+of pairs {(Z, ϵRZ ) Z ∈ FEn,2 } in the moduli space of KSBA stable pairs.
+   Our main goal is to describe the normalization of F En,2 and the surfaces appear-
+ing on the boundary.
+
+                        3. Cusps and Coxeter diagrams
+                                                                                BB
+3.1. Cusp diagram of F(2,2,0) . Figure 2 reproduces the cusp diagram of F (2,2,0)
+given in the last section of [AE22]. An equivalent diagram is found in [LO21].
+
+                                                            D82
+
+                                                           E72 C2
+                         E82
+                                                          E8 D8
+     U ⊕ E82                           U (2) ⊕ E82                     (16, 2, 0)0
+                                                          D12 D4
+                          +
+                         D16
+                                                           D16
+    (18, 0, 0)1       (16, 0, 0)0      (18, 2, 0)1
+                                                         A15 A1 (2)
+
+
+            Figure 2. Cusp diagram of F(2,2,0) , for TdP = U ⊕ U (2) ⊕ E82
+
+   There are two 0-cusps which are in bijection with the primitive isotropic lines
+Ze ∈ TdP mod ΓdP , distinguished by the divisibility div(e) ∈ {1, 2} of e in the
+                 ∗
+dual lattice TdP   . For a primitive vector in a 2-elementary lattice one must have
+div(e) ∈ {1, 2}.
+   The lattices e⊥ /e are hyperbolic and 2-elementary, and here are of the form
+U ⊕ E82 = (18, 0, 0)1 and U (2) ⊕ E82 = (18, 2, 0)1 depending on whether div(e) = 2
+or 1 respectively. Similarly, the eight 1-cusps are in bijection with the primitive
+isotropic planes Π ⊂ TdP mod ΓdP . For each of them there is a negative-definite
+lattice Π⊥ /Π which is 2-elementary but is no longer uniquely determined by the
+triple (r, a, δ). The label denotes the root sublattice of Π⊥ /Π. Here, D16 is a root
+                                    +
+lattice with determinant 4 and D16    is its unique even unimodular extension.
+   The bipartite diagram in Figure 2 depicts all 0- and 1-cusps added to compactify
+F(2,2,0) . An arrow indicates that a 0-cusp lies in the closure of a 1-cusp. Equiva-
+lently, there is, up to the group action, an inclusion Ze ⊂ Π of the corresponding
+isotropic subspaces.
+                                                              BB
+3.2. Cusp diagram of F(10,10,0) . The cusp diagram for F (10,10,0) is well known.
+It can also be easily found by [AE22, Sec. 5]. We give it in Figure 3, keeping the
+same notation as above. There are two 0-cusps distinguished by the divisibility
+div(e) = 1 or 2.
+                      COMPACT MODULI OF ENRIQUES SURFACES                                  9
+
+
+          U (2) ⊕ E8 (2)           E8 (2)               U ⊕ E8 (2)        B8 (2)
+           (10, 10, 0)1           (8, 8, 0)0            (10, 8, 0)1     (8, 6, 0)0
+
+
+        Figure 3. Cusp diagram of F(10,10,0) , for TEn = U ⊕ U (2) ⊕ E8 (2)
+
+  A geometric interpretation of these cusps is as follows. Let X → (C, 0) be a
+Kulikov model and consider the completed period mapping
+                                                 BB
+                                     (C, 0) → F (10,10,0) .
+Suppose that ιEn,t on the generic fiber extends to an involution ιEn,0 on the central
+fiber. If 0 ∈ C is sent to the double-circled cusp (10, 10, 0)1 or (8, 8, 0)0 then ιEn,0
+is basepoint free. Otherwise, ιEn,0 has a nonempty finite set of fixed points.
+    Furthermore, the dual complex Γ(X0 ) is a 2-sphere and the induced action of ιEn,0
+on Γ(X0 ) in the (10, 10, 0)1 case is an antipodal involution, while in the (10, 8, 0)1
+case it is a hemispherical involution, see [AE22, Sec. 8F]. So the quotients of Γ(X0 )
+by the Enriques involution are, respectively, the real projective plane RP2 and a
+disk D2 . In Type II, Γ(X0 ) is a segment. In the (8, 8, 0)0 case, the action of ιEn,0
+flips the segment, whereas in the (8, 6, 0)0 case it fixes the segment.
+                                                                                      BB
+3.3. Cusp diagram of FEn,2 . Sterk [Ste91] computed the cusp diagram for F En,2 .
+There are five 0-cusps for which we use Sterk’s numbering 1, 2, 3, 4, 5. There are
+also 9 distinct 1-cusps.
+Notation 3.1. We denote a 1-cusp by i1 . . . ik if its closure contains the 0-cusps
+i1 , . . . , ik . Here, 1 ≤ k ≤ 5.
+Lemma 3.2. The morphisms FEn,2 → F(2,2,0) and FEn,2 → F(10,10,0) extend to the
+Baily-Borel compactifications, mapping 0-cusps to 0-cusps and 1-cusps to 1-cusps
+in the manner shown in Figure 4.
+
+
+                                                                      13 E72 C2
+
+                                                    1                 14 D82
+                            E82
+                            12                                        15 A15 A1 (2)
+                                                    3
+          2                                                           34 A15 A1 (2)
+                                                    4
+                            245                                       35 D12 D4
+                             +
+                            D16
+                                                    5                 45 D82
+
+                                                                      55 E72 C2
+       U ⊕ E82                                 U (2) ⊕ E82
+
+                                     BB                          BB         BB
+         Figure 4. Cusps of F En,2 with images in F (10,10,0) and F (2,2,0)
+10    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+                      BB                                                        BB
+   The images in F (2,2,0) are shown by labels from Figure 4, and in F (10,10,0) by
+the corresponding border shapes (oval, double oval, rectangle, double rectangle).
+
+Proof. The extension property holds by [KK72]. The maps on 0-cusps are easy to
+see by looking at the divisibilities of Sterk’s isotropic vectors e1 , . . . , e5 considered
+separately as vectors in the lattices TEn and TdP . The maps on 1-cusps are then
+recovered by considering incidences between 0- and 1-cusps and the images of the
+                                                  BB      BB
+1-cusps in the Baily-Borel compactification F 4 ⊃ F (2,2,0) of the moduli space of
+K3 surfaces of degree 4, computed at the end of [Ste91].                                   □
+
+3.4. Vinberg’s theory and Coxeter diagrams. We refer to [Vin75, Vin72] for
+Vinberg’s theory of reflection groups of hyperbolic lattices, saying just enough to
+fix the notations.
+    Let Λ be a hyperbolic lattice. Let C be the component of the set {v ∈ ΛR |
+v 2 > 0}, containing a fixed class h with h2 > 0. Let H = PC be the corresponding
+hyperbolic space. A vector v ̸= 0 with v 2 = 0 in the closure of C defines a point on
+the sphere at infinity of H. Let C denote the closure of C.
+    A reflection in a vector α ∈ Λ is the isometry
+                                                2(α · v)
+                                 wα (v) = v −            α.
+                                                 α·α
+A root is a vector α with α2 < 0 such that wα (Λ) = Λ, equivalently such that
+2 div(α) ∈ (α · α)Z. For a group of isometries Γ ⊂ O(Λ) we denote by W (Γ) its
+subgroup generated by reflections.
+   We denote by C the fundamental chamber for W (Γ). Equivalently, one can treat
+it as the (possibly infinite) polyhedron P = PC ⊂ H. One has
+
+(2)                  C = {v ∈ C | αi · v ≥ 0 for simple roots αi }
+(3)                   O(Λ) = S ⋉ W (Γ)      for some S ⊂ Sym(P ).
+
+The fundamental chamber is encoded in a Coxeter diagram. The vertices corre-
+spond to the simplep roots αi and the edges show the angles between them as follows.
+Let gij = (αi · αj )/ (αi · αi )(αj · αj ). One connects i and j by
+      • an m-tuple line if gij = cos m+2π
+                                            . The hyperplanes αi⊥ , αj⊥ intersect in H.
+                                  ⊥     ⊥
+      • a thick line if gij = 1. αi , αj are parallel, meet at an infinite point of H.
+      • a dotted line if gij > 1. αi⊥ , αj⊥ do not meet in H or its closure.
+   The lattices L±       ±
+                 En and LdP are even 2-elementary. For such lattices the roots are
+the (−2)-vectors and the (−4)-vectors with div(α) = 2. We denote the roots with
+α2 = −2 by white vertices and those with α2 = −4 by black vertices.
+
+3.5. Coxeter diagrams for the 0-cusps of F(2,2,0) . The Coxeter diagrams for
+the lattices (18, 0, 0)1 = U ⊕ E82 and (18, 2, 0)1 = U (2) ⊕ E82 , cf. [AE22], are shown
+in Figure 5. To describe Kulikov models and KSBA stable models, it is important
+to keep track of the even and odd nodes on the boundaries of these diagrams. We
+assign even numbers to the even nodes; in Figure 5 they are shown as double-circled
+nodes. For typographical reasons, in the diagrams that follow we skip these double
+circles. The corners are always even.
+                           COMPACT MODULI OF ENRIQUES SURFACES                                                   11
+
+
+                                                                            10
+          12          11    10   9        8
+                                                                       11        9
+
+          13     19                  18   7                       12                     8
+                            20
+
+          14                              6                  13                              7
+
+                            21                          14                                           6
+          15     16                  17   5
+
+                                                   15              19                    1               5
+           0          1     2    3        4
+                                              16                                                             4
+                                                             17        18            2           3
+
+
+               Figure 5. Coxeter diagrams for (18, 2, 0)1 and (18, 0, 0)1
+
+
+
+
+               Figure 6. Coxeter diagrams for (10, 10, 0)1 and (10, 8, 0)1
+
+  The lattice U ⊕ E82 is generated by 19 roots α1 , . . . , α19 with a single relation
+        v = 3α1 + 2α2 + 4α3 + 6α4 + 5α5 + 4α6 + 3α7 + 2α8 + α9
+(4)
+          = 3α19 + 2α18 + 4α17 + 6α16 + 5α15 + 4α14 + 3α13 + 2α12 + α11
+   The lattice U (2) ⊕ E82 is generated by 22 roots α0 , . . . , α21 . The relations come
+from maximal parabolic subdiagrams with more than one connected component.
+Maximal parabolic subdiagrams correspond to parabolic sublattices with a unique
+isotropic line; the generator of this line is a linear combination of roots in each
+connected component, which gives a linear relation. For example, the following
+                      e2 C
+relation results from E 7 2:
+                          e
+(5)     α16 + α20 + α18 = α1 + 2α2 + 3α3 + 4α4 + 3α5 + 2α6 + α7 + 2α17 .
+3.6. Coxeter diagrams for the 0-cusps of F(10,10,0) . The Coxeter diagrams for
+the lattices (10, 10, 0)1 = U (2) ⊕ E8 (2) and (10, 8, 0)1 = U ⊕ E8 (2) are well-known.
+They are shown in Figure 6.
+3.7. Folding Coxeter diagrams by involutions.
+Definition 3.3. Let Λ be a lattice with an involution and let α ∈ Λ be a vector.
+We call the following vector αI ∈ ΛI=1 a folded vector:
+                                (
+                                  α          if I(α) = α
+                          αI =
+                                  α + I(α) if I(α) ̸= α
+Lemma 3.4. Consider the lattice TdP with the involution I := −IEn = IdP ◦ IEn =
+                I=1
+INik , so that TdP  = TEn . Let α be a root of TdP and assume that αI2 < 0. Then
+αI is a root in TEn and one of the following holds:
+    (1) α2 = −2, α ∈ TEn , so α = αI is a root of both TdP and TEn .
+    (2) α2 = −4, α ∈ TEn , so α = αI is a root of both TdP and TEn .
+    (3) α2 = −2, α · I(α) = 0, αI2 = −4, and αI is a root of TEn but not of TdP .
+12    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+Vice versa, all roots of TEn are of these three types.
+Proof. If α ∈ TEn , the claim is clear. Now suppose that α ̸∈ TEn , so αI = α + I(α).
+Write α ∈ TdP in the block form as in Definition 2.3. Then
+                α = (v, u, −u, e, e′ )   and I(α) = (v, u, −u, −e′ , −e)
+                         I(α) = α − (0, 0, 0, e + e′ , e + e′ ),
+                  α · I(α) = α2 − (e + e′ )2 ,    αI2 = 2α2 + 2α · I(α)
+Since, α ̸= I(α), e + e′ is a nonzero vector in E8 . Therefore, α · I(α) > α2 .
+    For α2 = −2 this leaves the only possibility α · I(α) = 0 and αI2 = −4. Clearly,
+div(αI ) = 2 in TEn so αI is a root of TEn . But div(αI ) ̸= 2 in TdP . Otherwise,
+e − e′ ∈ 2E8 , which implies that (e + e′ )2 ≡ 0 (mod 4), α · I(α) ≥ 2 and αI2 ≥ 0.
+    Now let α be a (−4)-root in TdP . Since the divisibility of α is 2, one must have
+e, e′ ∈ 2E8 , so also e + e′ ∈ 2E8 . But then −(e + e′ )2 ≥ 8, α · I(α) ≥ 4 and αI2 ≥ 0,
+a contradiction. This completes the forward direction.
+    The converse follows from [Nam85, 2.13 and 2.15]: up to ΓEn = O(TEn ) acting
+on TEn there is only one type of (−2)-vector and two types of (−4)-vectors.           □
+Definition 3.5. Consider a primitive vector e ∈ TEn with e2 = 0. We get two
+hyperbolic lattices
+          T En = e⊥ (in TEn )/e,    T dP = e⊥ (in TdP )/e,     with T En ⊂ T dP .
+There are induced involutions I En and I dP on these hyperbolic lattices. We denote
+J = I En ◦I dP = −I En , which is an involution on T dP , for which the (+1)-eigenspace
+of J in T dP is T En .
+Definition 3.6. Let e ∈ TEn be primitive isotropic. The stabilizer ΓEn,2,e of e in
+ΓEn,2 fits into an exact sequence
+                        0 → Ue → StabΓEn,2 (e) → ΓEn,2,e → 0
+where Ue is the unipotent subgroup, which acts trivially on e⊥ /e = T En . We define
+ΓdP,e and ΓEn,e similarly.
+   Denote by W (ΓdP,e ) the reflection subgroup of ΓdP,e . Its Coxeter diagram
+G(T dP ) is one of the two Coxeter diagrams in Figure 5. Denote by W (ΓEn,2,e )
+the reflection subgroup of ΓEn,2,e ; it is generated by reflections in the roots α ∈ TEn
+with α · e = 0.
+Definition 3.7. Let Λ be an elliptic, parabolic, or hyperbolic lattice with an invo-
+lution J, and let G be its Coxeter diagram. We define the folded diagram GJ to be
+the diagram with the vectors αJ for the roots α in G for which the folded vectors
+αJ happen to be roots of ΛJ=1 .
+Lemma 3.8. Let C be a chamber for the action of W (ΓdP,e ) on the positive cone
+C(T dP ) whose intersection with T En has maximal dimension. Then the cone CJ :=
+C ∩ T En ⊗ R is a fundamental chamber for W (ΓEn,2,e ) and its Coxeter diagram is
+the folded diagram G(T dP )J .
+Proof. Let α be one of the simple roots in equation (2), so that α⊥ is a wall of C.
+The intersection of the positive cone C(T En ) with α⊥ is the same as with αJ⊥ . If it
+is nonempty then αJ2 < 0. But then αJ is a root in T En by Lemma 3.4. So the walls
+of CJ are αJ⊥ for the folded roots in G(T dP )J and CJ is the fundamental chamber
+for the reflection group with Coxeter diagram G(T dP )J .                           □
+                     COMPACT MODULI OF ENRIQUES SURFACES                               13
+
+
+
+
+                       Figure 7. Folded diagram for cusp 2
+
+3.8. Coxeter diagrams for the 0-cusps of FEn,2 by folding. We now find five
+involutions of the lattices U ⊕ E82 and U (2) ⊕ E82 and compute folded diagrams for
+them. We prove that they are the Coxeter diagrams for the groups ΓEn,2,e for some
+isotropic vectors e ∈ TEn . These turn out to be the same as the Coxeter diagrams
+computed in [Ste91] by Vinberg’s method [Vin75]. We keep Sterk’s numbering for
+the 0-cusps. In the order of appearance, they are 2, 1, 3, 4, 5.
+Lemma 3.9. On the Coxeter diagram for the lattice T dP = (18, 0, 0)1 , consider
+                                                              J=1
+the reflection J : αk → α20−k about the vertical line. Then T dP ≃ U ⊕ E8 (2) and
+the folded diagram is shown in Figure 7.
+                          J=1
+Proof. The sublattice T dP is generated by the vectors αk + α20−k , 1 ≤ k ≤ 8
+spanning E8 (2) and two vectors spanning an orthogonal U : α10 along with the
+vector v in the relation (4). The computation of the folded Coxeter diagram is
+immediate.                                                                  □
+Lemma 3.10. Consider the following involutions J on the lattice T dP = (18, 2, 0)1 :
+   (1) rotation of the diagram by 180 degrees.
+   (3) reflection of the diagram about the diagonal, followed by a lattice reflection
+       in the root α20 .
+   (4) reflection of the diagram about a horizontal line.
+   (5) the composition of 8 commuting reflections in the roots α1 , α3 , . . . , α15 .
+                      J=1
+The fixed sublattice T dP is isomorphic to U (2)⊕E8 (2) in case (1) and to U ⊕E8 (2)
+in cases (3,4,5). The folded diagrams are shown in Figure 8.
+
+Proof. The computation of the folded Coxeter diagrams is immediate. The fixed
+sublattices are computed as follows. In all cases the roots generate an index-2
+                  J=1
+sublattice of T dP .
+    The Coxeter diagram for cusp 1 contains a copy of E        e8 (2), cf. diagram 12 in
+Figure 10, and so contains a copy of E8 (2). Half of the isotropic vector of E     e8 (2)
+                            J=1
+is integral, i.e. lies in T dP . Together with the root disjoint from E8 (2), these two
+                                                                               J=1
+elements form an orthogonal copy of U (2), and together they span T dP . This
+        J=1
+gives T dP = U (2) ⊕ E8 (2).
+    For cusp 3 we observe from diagram 31 in Figure 10 that the Coxeter diagram
+contains a copy of (E    e7 A
+                            e1 )(2), i.e. E
+                                          e7 A
+                                             e1 with the doubled bilinear form. Inside it
+is a copy of (E7 A1 )(2) which is an index-2 sublattice of E8 (2). One checks that
+14    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+
+
+                  Figure 8. Folded diagrams for cusps 1, 3, 4, 5
+
+                                        J=1
+this E8 (2) is indeed a sublattice of T dP . Half of the isotropic vector of A e1 (2)
+together with the root disjoint from (E7 A1 )(2) form an orthogonal copy of U . The
+computations for cusps 4 and 5 are similar, starting with the subdiagrams D   e 8 (2)
+and (A7 A1 )(2), for cusps 41 and 51. We also made a check with sagemath.
+      e  e                                                                         □
+
+Lemma 3.11. The involution J on lattice T dP of Lemmas 3.9, 3.10 can be lifted
+to an involution I on TdP with the fixed sublattice TEn . Taking IEn = −I gives
+  IEn =−1
+TdP       = TEn .
+Proof. For the involution of Lemma 3.9 the statement is obvious: we simply define
+I to be the identity on the first summand of TdP = U (2) ⊕ T dP . Similarly for
+cusp (1) in Lemma 3.10 one has TdP = U ⊕ T dP and we extend I to U as the
+identity.
+   In the cases (3,4,5) we have an exact sequence of abelian groups
+                       0 → U → TdP = U ⊕ T dP → T dP → 0
+                          J=1
+with T dP = U (2) ⊕ E82 , T dP = U ⊕ E8 (2), and the trivial extension does not work.
+   Write U = ⟨e, f ⟩ using the standard basis with e2 = f 2 = 0, e · f = 1. A
+                                                                            ∗
+section s : T dP → Ze ⊕ T dP ⊂ U ⊕ T dP is the same as an element a ∈ T dP , so that
+x 7→ x + a(x). The orthogonal complement of T dP is ⟨e, f − a⟩ ≃ U if a ∈ T dP , and
+                  / T dP . One has (2f − 2a)2 = 4a2 . From this, we see that the last
+⟨e, 2f − 2a⟩ if a ∈
+lattice is isomorphic to U (2) if the discriminant form of T dP satisfies qT dP (a) ∈ Z,
+and it is isomorphic to I1,1 (2) = ⟨2⟩ ⊕ ⟨−2⟩ otherwise.
+   The discriminant form of T dP is the same as for U (2) = ⟨e′ , f ′ ⟩ ⊂ T dP . We
+choose a = 12 e′ and define the involution I on TdP to be J on s(T dP ) and the
+identity on its orthogonal complement U (2). Then
+                             I=1               J=1
+                            TdP  ≃ U (2) ⊕ T dP ≃ TEn .
+We complete the proof by Lemma 2.4.                                                   □
+                      COMPACT MODULI OF ENRIQUES SURFACES                               15
+
+
+Corollary 3.12. The above five folded diagrams G(T dP )J are precisely the Coxeter
+diagrams for the reflection groups W (ΓEn,2,e ) for the isotropic vectors e ∈ TEn
+(mod ΓEn,2 ).
+Proof. By Lemmas 3.8, 3.9, 3.10, 3.11 the five diagrams we have found are Coxeter
+diagrams for the reflection groups W (ΓEn,2,e ) for some isotropic vectors e ∈ TEn .
+By [Ste91] the space FEn,2 has exactly five 0-cusps, so we have found them all. □
+
+  Indeed, our Coxeter diagrams, obtained by folding, coincide with the ones found
+by Sterk in [Ste91] who used the Vinberg algorithm [Vin75] to compute them.
+
+Second proof, without using [Ste91]. By Lemmas 3.8 and 3.11 it is sufficient to find
+all involutions J on hyperbolic lattices T dP = U ⊕ E82 and T dP = U (2) ⊕ E82 for
+                         J=1
+which the sublattice T dP is isomorphic to U (2)⊕E8 (2) or U ⊕E8 (2) and such that
+the folded root vectors define a chamber CJ lying inside a chamber C for the Coxeter
+diagram G(T dP ). Any such involution is a product of an involution of the diagram
+G(T dP ), which may be the identity, composed with a commuting involution in the
+Weyl group. It is well known that an involution in a Coxeter group is a composition
+of commuting reflections.
+                               J=1
+   Under the condition rk T dP = 10, this reduces the check to the following pos-
+sibilities, in addition to the ones in Lemma 3.9 and cases (1,4) of Lemma 3.10:
+    (a) a composition of reflections in 8 orthogonal roots of G(U ⊕ E82 ).
+    (b) the diagonal involution of G(U (2) ⊕ E82 ) composed with a single reflection
+        in α0 , α8 , α16 , α18 , α20 or α21 .
+    (c) a composition of reflections in 8 orthogonal roots of G(U (2) ⊕ E82 ).
+                                                                             J=1
+The first case does not occur. We confirmed with sagemath that T dP is never
+isomorphic to U (2) ⊕ E8 (2), and that it is isomorphic to U ⊕ E8 (2) only in the
+second case for α20 , and in the last case for {α1 , α3 , . . . , α15 }.       □
+
+3.9. 1-cusps of FEn,2 by folding.
+Lemma 3.13. The 1-cusps of FEn,2 correspond to the maximal parabolic subdia-
+grams of the Coxeter diagrams of U ⊕ E82 and U (2) ⊕ E82 which are symmetric with
+respect to one of the five involutions of Lemma 3.10. For cusps 3 and 5 this means
+that the subdiagram has to contain the roots α20 , resp. α1 , α3 , . . . , α15 in which the
+reflections are made.
+    Indeed, both correspond to the isotropic planes contained in the sublattice of T
+fixed by the involution. We list these 1-cusps in Figures 9 and 10. They agree with
+Sterk’s computations in [Ste91], and the entire cusp diagram agrees with Figure 4.
+                                                                      BB
+    Figures 9, 10 contain the information of all cusp incidences of F En,2 . The figures
+are read as follows: the first numeral indicates one of the five folding symmetries
+1, 2, 3, 4, 5 of the relevant hyperbolic lattice T dP , and this symmetry is also de-
+picted on the Coxeter diagram for T dP , with an × indicating that we reflect in the
+corresponding root. These correspond to the five 0-cusps added to FEn,2 .
+    In blue is highlighted a maximal parabolic subdiagram invariant under the given
+folding symmetry. Necessarily, all ×-ed vertices are contained in this diagram, since
+only these diagrams can be invariant under the corresponding composition of root
+reflections. Such blue diagrams are in bijection with the 1-cusps incident upon
+16      VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+
+                          21                                        245
+
+
+
+
+                      e8 : 2 = E
+                     2E        e8                               e 16 : 2 = B
+                                                                D          e8
+
+
+               Figure 9. 1-cusps of FEn,2 passing through 0-cusp 2
+
+
+the corresponding 0-cusp. The collection of all numerals, including the first label,
+indicate the corresponding 1-cusp, see Notation 3.1.
+   Finally, adjacent to each maximal parabolic diagram for T dP is the corresponding
+maximal parabolic subdiagram of the folded lattice T En .
+Remark 3.14. The 1-cusps E8 D8 and D16 of F(2,2,0) do not appear as images
+of 1-cusps of FEn,2 . The reason is now clear: these are exactly the two of the
+eight 1-cusps of F(2,2,0) for which the parabolic subdiagrams, that can be found
+e.g. in [AE22], are not symmetric with respect to any of the four involutions in
+Lemma 3.10.
+Remark 3.15. The idea that folded diagrams may be relevant to compactifying
+FEn,2 implicitly appears in [Ste91], e.g. there is a folded A15 diagram in Fig. 16.
+We found that once the K3 case understood, the folding, when applied to the
+correct space—which is F(2,2,0) and not F4 —completely solves the Enriques case.
+Note that the moduli space F4 of quartic K3 surfaces has a unique 0-cusp with a
+non-reflective hyperbolic lattice, but the moduli space F(2,2,0) of hyperelliptic K3
+surfaces of degree 4 has two 0-cusps with reflective hyperbolic lattices; see Figure 5.
+
+     4. Dlt models via integral-affine structures on the disk and RP2
+4.1. General theory. The general theory of integral affine spheres, IAS2 for short,
+in the form that we need it here is detailed in [Eng18, EF21, ABE22, AET23, AE22].
+We refer the reader to the above papers for the necessary background, and give a
+broad summary now.
+   A Kulikov model is a K-trivial semistable model X → (C, 0) of a degeneration
+of K3 surfaces over a pointed curve [Kul77], [PP81]. For Type III degenerations,
+the dual complex Γ(X0 ) of the central fiber is the 2-sphere S 2 , and for Type II
+degenerations Γ(X0 ) is a segment. By [GHK15a, Rem. 1.1v1], [Eng18, Prop. 3.10]
+there is a natural integral-affine structure on Γ(X0 ), with singularities. The correct
+notion of singularities is detailed in [ABE22, Sec. 5].
+   Fixing one Kulikov model X → (C, 0), we get Kulikov models for all other
+degenerations with the same Picard-Lefschetz transform, of the same combinatorial
+type [FS86, Lem. 5.6], [AE23, Def. 7.14] by deforming the gluings and moduli of
+components. We can extract the KSBA stable limit of a degeneration (X ∗ , ϵR∗ ) of
+K3 pairs, if we can describe the integral-affine polarization RIA ⊂ Γ(X0 ), a certain
+weighted balanced graph [ABE22, Def. 5.17]. This weighted graph encodes the line
+bundle OX0 (R0 ) on a divisor model (X , R): a Kulikov model which admits a nef
+                        COMPACT MODULI OF ENRIQUES SURFACES                                         17
+
+
+       12                   13                    14                   15
+
+
+
+
+   e8 : 2 = E
+  2E        e8        e7 C
+                     2E  e2 : 2 = E
+                                  e7 A
+                                     e1      e8 : 2 = D
+                                            2D        e8        e15 A
+                                                                A   e1 : 2 = A
+                                                                             e7 A
+                                                                                e1
+
+
+
+
+       31                   34                    35
+
+
+
+
+ e7 C
+2E  e2 : 2 = E
+             e7 A
+                e1    e15 A
+                      A   e1 : 2 = C
+                                   e8     e 12 D
+                                          D    e4 : 2 = B
+                                                        e6 C
+                                                           e2
+
+
+
+
+       41                   425                   43                   45
+
+
+
+
+   e8 : 2 = D
+  2D        e8         e 16 : 2 = B
+                       D          e8       e15 A
+                                           A   e1 : 2 = C
+                                                        e8         e 8 : 2 = 2D
+                                                                  2D          e4
+
+
+
+
+       51                   524                   53                   54                  55
+
+
+
+
+A   e1 : 2 = A
+e15 A        e7 A
+                e1     e 16 : 2 = C
+                       D          e8      e 12 D
+                                          D    e4 : 2 = C
+                                                        e6 C
+                                                           e2      e 8 : 2 = 2C
+                                                                  2D          e4                 e3 C
+                                                                                       e2 : 2 = 2B
+                                                                                    e7 C
+                                                                                   2E               e2
+
+
+
+
+          Figure 10. 1-cusps of FEn,2 passing through 0-cusps 1, 3, 4, 5
+18    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+extension of Rt , t ∈ C \ 0, containing no singular strata of X0 [AET23, Thm. 3.12],
+[Laz16, Thm. 2.11].
+   By [AEH21, Thm. 3.24], our chosen divisor R, as the fixed locus of an automor-
+phism ιdP on a general Enriques K3 surface, is recognizable, see [AE23, Def. 6.2].
+By the main theorem on recognizable divisors [AE23, Thm. 1], there is a unique
+semifan FR whose corresponding semitoroidal compactification [Loo03], [AE23,
+Sec. 5C] normalizes the KSBA compactification of FEn,2 . By [AE23, Thm. 8.11(5)],
+(Γ(X0 ), RIA ) can be chosen to be the same for all degenerations with fixed Picard-
+Lefschetz transform.
+   In turn, the combinatorial data of (Γ(X0 ), RIA ) determines the combinatorial
+type of the KSBA stable limit of the degeneration (X 0 , ϵR0 ) by [AE23, Cor. 8.13].
+Then [AE23, Thm. 9.3] gives an algorithm to determine FR : Its cones are given by
+collections of Picard-Lefschetz transformations for which (Γ(X0 ), RIA ) determines
+a KSBA-stable pair of a fixed combinatorial type. This is the natural notion of
+combinatorial constancy of such pairs.
+   The possible Picard-Lefschetz transformations of Kulikov degenerations in F En,2
+are encoded by a vector λ ∈ CJ called the monodromy invariant. It is valued in
+the fundamental chamber CJ for one of the five folded diagrams GJ = G(T dP )J of
+Figures 7, 8 as in Lemma 3.8 because λ must be invariant under the involution J on
+T dP . An algorithm (albeit a complicated one), is provided in [AE22, Thm. 8.3] to
+build (Γ(X0 ), RIA ) for all monodromy invariants λ ∈ C in the fundamental chamber
+for the Weyl group action, for either hyperbolic lattice T dP = (18, 2, 0)1 or T dP =
+(18, 0, 0)1 corresponding to a 0-cusp of F(2,2,0) .
+                                                                             J=1
+   Restricting IAS2 for F(2,2,0) to the involution-invariant sublattice T = T dP ex-
+hibits a polarized IAS2 for any Type III degeneration in F En,2 . Then, one can hope
+(and it is indeed the case, as shown below), that on these subloci, the correspond-
+ing divisor models (X , R) admit a second involution identified with the limit of the
+Enriques involution. Thus, these polarized IAS2 will provide a method to compute
+the Kulikov and KSBA-stable models of all degenerations of both the Enriques
+surfaces and their corresponding double covers, the Enriques K3 surfaces.
+Definition 4.1. Let λ ∈ C, for the one of the two 0-cusps of F(2,2,0) . We define
+                             ℓ := (ℓi )i∈G = (λ · αi )i∈G
+where αi are the roots of either diagram in Figure 5. Thus, ℓ ∈ (Z≥0 )22 for the
+cusp (18, 2, 0)1 and ℓ ∈ (Z≥0 )19 for the cusp (18, 0, 0)1 .
+4.2. IAS2 for F(2,2,0) . We now identify the polarized IAS2 for degenerations in
+F(2,2,0) following the instructions of [AE22, Thms. 7.4, 8.3]. We treat each of the
+two 0-cusps individually.
+   Cusp (18, 2, 0)1 : We are to first take a K3 surface X  b in the mirror moduli
+                                           ⊕2
+space for this 0-cusp—these are U (2) ⊕ E8 -polarized K3 surfaces. Then we are to
+consider the anticanonical pair quotient
+                                  (Yb , b
+                                       D) := b
+                                             X/ ιbdP
+by the mirror involution and, for each L   b in the nef cone of Yb , we must build a
+Symington polytope P (ℓ) for the line bundle L    b → (Yb , D)
+                                                            b corresponding to ℓ, see
+[Sym03], [AE22, Construction 6.16]. We build a sphere B(ℓ) = P (ℓ) ∪ P (ℓ)opp by
+identifying two copies of this integral-affine disk along their common boundary, to
+                     COMPACT MODULI OF ENRIQUES SURFACES                              19
+
+
+form the equator of the sphere. Then B(ℓ) = Γ(X0 ) for a monodromy-invariant
+λ↔ℓ↔L     b and the integral-affine polarization RIA corresponding to the flat limit
+R0 ⊂ X0 is the equator of the sphere, with weights alternating 2 and 1.
+   The anticanonical pair (Yb , b
+                               D) is a rational elliptic surface with an anticanonical
+cycle of 16 curves, of alternating self-intersections −1 and −4, which result from
+blowing up the corners of an I8 Kodaira fiber. This pair admits a toric model
+                                         b → (Yb , D)
+                                   (Yb , D)        b
+
+whose fan is depicted on the left-hand side of Figure 17. The rays going to the four
+corners correspond to components of the toric model receiving an internal blow-up,
+i.e. a blow-up at a smooth point of the anticanonical boundary.
+    A moment polytope P (ℓ) for the line bundle L  b → (Yb , b
+                                                            D) is depicted on the left
+of Figure 11 and a Symington polytope P (ℓ) for the line bundle L  b → (Yb , D)
+                                                                             b corre-
+sponding to ℓ is depicted on the right of Figure 11. The right hand-side also serves as
+a visualization of each hemisphere of the integral-affine sphere B(ℓ) = Γ(X0 ), with
+the equator in blue and integral-affine singularities in red. The quantities ℓ20 and
+ℓ21 are, respectively, twice the lattice length between the singularities introduced
+by Symington surgeries on opposite sides of the figure.
+   Cusp (18, 0, 0)1 : The procedure for constructing polarized IAS2 at this cusp is
+essentially the same as the above, instead taking the mirror moduli space to be
+U ⊕ E8⊕2 -polarized. The fan of a toric model of the mirror is provided by the right
+hand side of Figure 17. The integral-affine structures are similar to those depicted
+in [ABE22, Fig. 4], with an important difference: The cusp (18, 0, 0)1 corresponds
+to a non-simple mirror of F(2,2,0) . This means that the integral-affine polarization
+RIA ⊂ B(ℓ) has no support on the bottom edge of the Symington polytope P ,
+and R0 is empty on the corresponding components of X0 . See the discussion of a
+“B-move” in [AE22, Sec. 8D] for further details.
+   The IAS2 we need is the result of taking the IAS2 of [ABE22, Fig. 4], splitting the
+I2 singularity at the bottom into two I1 singularities traveling in opposite directions,
+and colliding each one with a corner. This produces singularities in the bottom left
+and right corners of charge 2, depicted with a larger red triangle, see Figure 12.
+
+Remark 4.2. Note that in both cases, certain coordinates of ℓ must be divisible
+by 2 to build the polarized IAS2 . This does not present an issue, since we only need
+divisor models for all sufficiently divisible λ.
+Remark 4.3. For the cusp (18, 0, 0)1 , the polygon P (ℓ) in Figure 12 can be closed
+by a horizontal base exactly because of relation (4). The same holds for cusp
+(18, 2, 0)1 with relation (5) and other similar relations.
+  To summarize, by [AE22, Thm. 8.3], we have:
+Theorem 4.4. Let (B(ℓ), RIA ) be the polarized IAS2 built above, from ℓ ∈ (Z≥0 )22
+or (Z≥0 )19 . Then, upon triangulation into lattice simplices,
+                            (B(ℓ), RIA ) = (Γ(X0 ), Γ(R0 ))
+is the dual complex of the central fiber (X0 , R0 ) of a divisor model (X , R) → (C, 0),
+whose monodromy invariant λ ∈ C satisfies ℓ = (λ · αi )i∈G .
+20    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+
+
+        Figure 11. Moment and Symington polytopes for cusp (18, 2, 0)1
+
+
+
+
+               Figure 12. Symington polytope for cusp (18, 0, 0)1
+
+
+4.3. IAD2 and IARP2 for FEn,2 . Now suppose that (X , R) → (C, 0) is a Type III
+divisor model as in Theorem 4.4, whose period map C ∗ → F(2,2,0) factors through
+FEn,2 . Then, the general fiber Xt is an Enriques K3 surface with degree 4 polariza-
+tion, and (X , R) → (C, 0) is a divisor model for the degeneration. The quotient
+
+                               X ∗ /ι∗En = Z ∗ → C ∗
+
+of the general fiber by the Enriques involution is a degenerating family of Enriques
+surfaces. The monodromy invariant λ ∈ CJ then necessarily lies in the fundamental
+                      COMPACT MODULI OF ENRIQUES SURFACES                               21
+
+
+chamber for one of the five 0-cusps of F En,2 . Equivalently, ℓ must be invariant under
+one of the five folding symmetries.
+Proposition 4.5. Let λ ∈ CJ , ℓ = (λ · αi )i∈G . The folding symmetry J on T dP in-
+duces an isomorphism ιEn,IA of the polarized IAS2 (B(ℓ), RIA ) of Theorem 4.4. The
+dual complexes Γ(X0 , R0 ) of divisor models for Enriques K3 surface degenerations
+in FEn,2 are exactly those admitting the additional symmetry ιEn,IA (appropriately
+interpreted for ×-ed nodes in cusps 3, 5).
+Proof. For each 0-cusp, we directly inspect the IAS2 for the parameters ℓ corre-
+sponding to λ ∈ CJ and see that there is an additional symmetry of B(ℓ).
+   Cusp 2: We have λ ∈ CJ if and only if ℓi = ℓ20−i for all i = 1, . . . , 9. The
+IAS2 in Figure 12 then has a visible symmetry, which is to act on the both the
+hemisphere P , and its opposite hemisphere P opp , by a flip across the vertical line
+bisecting the bottom and top edges.
+   Cusp 1: We have λ ∈ CJ if and only if ℓi = ℓ8+i for all i = 0, . . . , 7, ℓ16 = ℓ18 and
+ℓ17 = ℓ19 . Then the corresponding involution ιEn,IA of the IAS2 is to rotate each
+hemisphere, shown in Figure 11, by 180 degrees, and then flip the two hemispheres
+P and P opp .
+   Cusp 3: We have λ ∈ CJ if and only if ℓi = ℓ16−i for all i = 1, . . . , 7, ℓ17 = ℓ19 ,
+and ℓ20 = 0. This is because the folding symmetry also reflects in the root α20 . So
+if wα20 (λ) = λ, then ℓ20 = λ · α20 = 0.
+   Recall that ℓ20 is the lattice distance between the singularities introduced by
+the Symington surgeries resting on the edges parallel to (1, −1) and (−1, 1), on the
+right-hand side of Figure 11. We construct B(ℓ) in such a way that the two singu-
+larities introduced by these Symington surgeries coincide. The involution ιEn,IA of
+the IAS2 acts by flipping each hemisphere P , P opp diagonally.
+   Cusp 4: Similar to Cusp 2, we have λ ∈ CJ if and only if each hemisphere
+of B(ℓ) is symmetric with respect to flipping along a horizontal line bisecting the
+edges ℓ6 (0, 1) and ℓ14 (0, −1).
+   Cusp 5: We have λ ∈ CJ if and only if ℓ2i+1 = 0 for i = 0, . . . , 7. We declare
+that ιEn,IA act in the same manner as the extension of ιdP to X0 : It flips the two
+hemispheres P and P opp . The eight ×-ed nodes correspond to eight collisions of
+pairs of I1 singularities along the equator.
+   By [AE22, Prop. 6.17], the mirror K3 surface X  b admits a symplectic form ω and
+Lagrangian torus fibration
+                                       b ω) → B(ℓ),
+                                  µ : (X,
+for generic ℓ ∈ CJ . Note that while some of the 24 I1 -singularities collide on B(ℓ)
+for Cusps 3 and 5, we only ever get, for generic ℓ, a collision of two I1 -singularities
+with parallel SL2 (Z)-monodromies. So the fibration µ still exists, but has I2 fibers
+over these collisions.
+   The involution ιEn,IA acting on B(ℓ) induces an involution of the Lagrangian
+torus fibration (X,
+                  b µ) and in turn on Pic(X)b ≃ T dP = (18, 2, 0)1 or (18, 0, 0)1 which
+is generated by classes of visible curves, cf. [AE22, Sec. 6G]. In the current setting,
+the visible curves (which correspond to the roots αi ) are all of the following simple
+form: A path connecting two I1 -singularities with parallel SL2 (Z)-monodromies.
+For Cusps 1, 2, 4, the involution ιEn,IA acts on the classes of visible curves by the
+Enriques involution on T dP and thus, by the Mirror/Monodromy Theorem [EF21,
+22    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+Prop. 3.14], [AE22, Thms. 6.19, 7.6], B(ℓ) is the dual complex of a degeneration
+                                    J=1
+with a monodromy invariant in T dP .
+   Some additional care must be taken for Cusps 3 and 5, where B(ℓ) is a limit of
+IAS2 with 24 distinct I1 -singularities. For each ×-ed node, the involution J acts on
+T dP by reflecting along αi and so the class [ω] of the symplectic form should satisfy
+[ω] · αi = 0. Equivalently, there should be a nodal slide, see [AE22, Sec. 6E], which
+collides the two I1 singularities of the visible curve corresponding to αi into an I2
+singularity. This is indeed the case for the IAS2 described above. To summarize,
+invariance under reflection of an ×-ed node αi corresponds, on the IAS2 , to colliding
+the two I1 singularities bounding the corresponding visible curve.
+   We conclude that an ιEn,IA -invariant polarized IAS2 , which has a coalescence
+to an I2 -singularity for each ×-ed node, is the dual complex of a divisor model
+(X , R) → (C, 0) for degree 4 Enriques K3 surfaces whose monodromy invariant
+λ ∈ CJ is generic. The passage from the result for generic λ ∈ CJ to all λ ∈ CJ is
+a standard trick involving a limit procedure on the corresponding IAS2 , examining
+B(ℓ) as some ℓi → 0, see [AET23, Thm. 6.29], [AE22, Sec. 6G].                       □
+
+Theorem 4.6. For all λ ∈ CJ , the general divisor model (X , R) → (C, 0) with
+monodromy invariant λ admits a second involution ιEn : X → X extending the
+Enriques involution on the general fiber, and satisfying ιEn (R) = R.
+
+Proof. The proof is essentially the same as [AE22, Thm. 8.3]. The key point is
+that the Kulikov models X0 which arise as limits of Enriques K3s are those whose
+period point φX0 ∈ Hom(λ⊥ (T dP ), C∗ ) is anti-invariant under ιEn,IA —we require
+anti-invariance because ιEn,IA acts in an orientation reversing manner on Γ(X0 ).
+   The anti-invariant periods are those φX0 for which (SdP )⊥
+                                                            SEn = E8 (2) ⊂ ker(φX0 ),
+and the smoothings keeping these classes Cartier are exactly those admitting an
+SEn -polarization (and hence admitting an Enriques involution). Finally, the Ku-
+likov surfaces X0 with an anti-invariant period are also identified with those ad-
+mitting an additional involution ιEn,0 because the C∗ -moduli of components and
+their gluings are made invariantly with respect to the action of ιEn,IA on the gluing
+complex [AE23, Def. 5.10]. Furthermore, the deformations keeping the involution
+ιEn,0 are then identified with those keeping the SEn -polarization.
+   Since the divisor model is generic, [AE22, Thm. 8.3] implies that R ⊂ X is
+the divisorial component of the fixed locus of an involution ιdP on the threefold X
+extending the del Pezzo involution on the general fiber. Then ιdP and ιEn commute
+on the general fiber and hence commute on all of X . So ιEn preserves R.           □
+
+   More generally, every degeneration of Enriques surfaces admits a divisor model
+(X , R) → (C, 0) for which ιEn defines a birational involution, and for which the
+union of the fixed locus and the locus of indeterminacy contains R.
+
+Definition 4.7. Let X → (C, 0), (X , R) → (C, 0) be a Kulikov, resp. divisor,
+model of Enriques K3 surfaces for which ιEn defines a regular involution on X ,
+resp. preserving R. We define the dlt model, resp. the half-divisor model, to be the
+quotient by the Enriques involution:
+
+                  Z := X /ιEn ,   resp.   (Z, RZ ) := (X , R)/ιEn .
+                     COMPACT MODULI OF ENRIQUES SURFACES                               23
+
+
+Proposition 4.8. Let (Z, RZ ) → (C, 0) be a half-divisor model for FEn,2 for the
+divisor models constructed in Proposition 4.5. Then, the fibers of Z have slc sin-
+gularities, KZ + ϵRZ is relatively big and nef over C, and RZ contains no log
+canonical centers. In Type III, for cusp number
+     (1) we have Γ(Z0 ) = RP2 . Each component Vi ⊂ Z0 is isomorphic, up to
+         normalization, with either of the two connected components of its inverse
+         image in X0 .
+  (2–5) we have Γ(Z0 ) = D2 . If the component Vi ⊂ Z0 is covered by two irreducible
+         components of X0 then up to normalization, Vi is isomorphic to either of
+         these components. If Vi ⊂ Z0 is covered by one irreducible component of
+         Vei ⊂ X0 then ιEn,0 acts on Vei with exactly four fixed points, two pairs of
+         points on appropriately chosen double curves D          e ik ⊂ Vei .
+                                                        e ij and D
+In Type II, Γ(Z0 ) is a segment. For cases in Fig. 4 with a double rectangle, ιEn,0
+acts by flipping Γ(X0 ) and fixing no points of X0 . Assuming that X0 contains a
+double curve E preserved by ιEn,0 , the action of the involution on E is a nontrivial
+2-torsion translation. For cases in Fig. 4 with a single rectangle, ιEn,0 preserves
+every component of X0 . On any double curve, the action is by an elliptic involution
+fixing exactly four points. There are no other fixed points on X0 .
+Proof. In Type III, the homeomorphism type of Γ(Z0 ) follows directly from the
+description of the action of ιEn,IA in Proposition 4.5. In Type II, we can construct
+divisor models (X , R) → (C, 0) by taking limits of B(ℓ) as it collapses to a segment,
+or equivalently as λ approaches a rational isotropic ray at the boundary of C.
+   The resulting central fiber X0 is a chain of surfaces and by arguments similar to
+Theorem 4.6, a general degeneration (X , R) to the given Type II boundary divisor
+admits an additional involution ιEn which acts on Γ(X0 ) by the limit of the action
+of ιEn,IA on the segment B(ℓ). This gives the claimed action on Γ(X0 ), by direct
+examination of the limiting dual segment B(ℓ) for all entries of Figures 9, 10.
+   If ιEn,0 permutes two irreducible components, it is clear that the normalization
+of the quotient agrees with the normalization of either component.
+                                              e i ) ⊂ X0 (necessarily we are at a Cusp
+   So suppose ιEn,0 preserves the pair (Vei , D
+2–5). Possibly assuming further divisibility of λ, and choosing our triangulation of
+B(ℓ) ≃ S 2 appropriately, we may assume that the fixed locus of ιEn,IA is a circle
+S 1 ⊂ B(ℓ) formed from a collection of vertices vei and edges eeij of Γ(X0 ).
+   Denote the corresponding collection of components Vei ⊂ X0 the Enriques equator.
+For Cusps 2, 3, 4 the Enriques equator is distinct from the del Pezzo equator,
+which corresponds to the common glued boundary of P or P opp and supports
+Γ(R0 ) ⊂ Γ(X0 ). For Cusp 5, the Enriques and del Pezzo equators coincide since
+ιdP,IA = ιEn,IA .
+                                                                      dx dy
+   The logarithmic 2-form on X0 is of the form dx∧dy, dx   x ∧dy, or x ∧ y depending,
+respectively, on whether (x, y) are local coordinates (in a component) at a smooth
+point, a point in a double curve, or a triple point of X0 . Since ιEn,0 has no divisorial
+fixed locus and is non-symplectic, it fixes at most a finite subset of X0 contained in
+the double locus, where (x, y) 7→ (−x, −y) is non-symplectic.
+   So in Type III, the only fixed points of ιEn,0 are points in some D   e ij ⊂ X0 along
+                                                            1
+the Enriques equator. Being an involution of Dij ≃ P , there must be exactly 2
+                                                    e
+such fixed points. We recover then a similar phenomenon as for the Kulikov models
+of Enriques degenerations which were described in [AE22, Sec. 8F].
+24    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+   In Type II, the analysis is similar: If ιEn,0 preserves a component Vei , then the
+involution on a preserved double curve D  e ij ≃ E is locally given by negation on E.
+So the induced action on this (and in turn any) double curve is an elliptic involu-
+tion. On the other hand, suppose ιEn,0 permutes the two components containing E.
+Then, since the residues ResE ωVei = −ResE ωVej from the two components of the log-
+arithmic two-form are negatives of each other, we must have by non-symplecticness
+that ιEn,0 preserves a holomorphic one-form on E. So it acts by a 2-torsion trans-
+lation, nontrivial because the fixed locus is finite.
+   Having analyzed the action of ιEn,0 on X0 , we see the quotient Z0 has SNC
+singularities at all points, except the images of the fixed points along the double
+curves of the Enriques equator. Here the local equation of the quotient is
+(6)               {(x, y, z) ∈ C3 xz = 0}/(x, y, z) 7→ (−x, −y, −z)
+which is slc, with the only log canonical center being the image of the double locus
+x = z = 0. So Z0 has slc singularities.
+   Since the fixed locus is finite, KZ is numerically trivial. Furthermore, RZ inherits
+the property of containing no log canonical centers, and being relatively big and
+nef, from R—it is important here that no log canonical center was introduced at
+(0, 0, 0) in the above quotient (6). The proposition follows.                        □
+
+Corollary 4.9. The KSBA-stable limit of a degeneration of (Z ∗ , ϵR∗Z ) → C ∗ can
+be computed from the half-divisor model (Z, RZ ) → (C, 0) of Proposition 4.7 as
+                                   M
+                             ProjC     H 0 (Z, nRZ ).
+                                        n≥0
+
+   This also furnishes a somewhat inexplicit description of the components of the
+KSBA-stable limit (Z 0 , ϵRZ,0 ): First, we take a component (Vei , D     ei ) ⊂ (X0 , R0 )
+                                                                     e i, R
+of the divisor model for the degeneration in F(2,2,0) . This is, up to corner blow-ups,
+the minimal resolution of an ADE surface of [AT21]. Then, we impose the condition
+that the periods and dual complex of (X0 , R0 ) are involution invariant. Now, the
+Torelli theorem for anticanonical pairs [GHK15b, Thm. 1.8], [Fri15, Sec. 8] implies
+that (Vei , D
+            e i, R
+                 ei ) admits an involution ιEn,i which acts in an orientation-reversing
+manner on the cycle D    e i . Then the quotient
+
+                         (Vi , Di + ϵRi ) := (Vei , D
+                                                    e i + ϵR
+                                                           ei )/ιEn,i
+
+is a log Calabi-Yau pair of index ≤ 2 with Ri big and nef. The stable component
+                              (V i , Di + ϵRi ) ⊂ (Z 0 , ϵRZ 0 )
+is (up to normalization) the result of contracting all curves which intersect Ri to
+be zero. Alternatively, we can reverse the order, taking first the stable model of
+(Vei , D
+       e i + ϵR
+              ei ) to get an ADE surface of [AT21] forming a component of (X 0 , ϵR0 )
+and then taking the quotient by the induced involution ιEn,i . These stable surfaces
+and their quotients are described further in Section 6.
+Remark 4.10. The quotient Γ(Z0 ) = Γ(X0 )/ιEn,IA of the dual complex inherits
+naturally an integral-affine structure (with boundary in the case of a D2 quotient)
+from Γ(X0 ). For the D2 case, the components forming the boundary of Γ(Z0 )
+are exactly the image of the Enriques equator, and they are the only singular
+components of Z0 , each component having 4 total A1 singularities.
+                      COMPACT MODULI OF ENRIQUES SURFACES                                25
+
+
+Remark 4.11. We have only proven that a half-divisor model (Z, RZ ) → (C, 0)
+exists for generic degenerations with a given Picard-Lefschetz transform λ, since
+ιEn will in general be a birational involution. This issue arises even for Type I
+degenerations, when X0 acquires a (−2)-curve. If one contracts the ADE config-
+urations in components of X0 ⊂ X forming the loci of indeterminacy of ιEn , this
+issue does not arise and ιEn defines a morphism. In general, the pair (Z, Z0 ) will
+only be dlt. This lends further weight to the notion that dlt models are the correct
+analogue of Kulikov models in the more general setting of K-trivial degenerations,
+see [dFKX17, KLSV18].
+Remark 4.12. In [Mor81], Morrison gave a description of semistable degenerations
+of Enriques degenerations, in the style of the Kulikov-Persson-Pinkham theorem
+[Kul77, PP81]. The description of irreducible components and how they are glued
+is quite intricate (and floral), involving flowers, pots, stalk assemblies, and corbels.
+   On the other hand, by Proposition 4.8 and Remark 4.11, we have, in all cases, a
+relatively simple dlt model, whose singularities are SNC, except for some copies of
+the singularity with equation (6) on double loci, and some klt singularities which
+are S2 -quotients of ADE singularities in the interiors of components.
+   The corbels of loc.cit. correspond to the singularity (6) while the flowers and
+stalk assemblies are the semistable resolutions of the S2 -quotients of the ADE sin-
+gularities, in the total space of the smoothing. Finally, the pots are the components
+of our dlt models along which the flower and stalk assembly are attached.
+   The cases (i a), (i b), (ii a), (ii b), (iii a), (iii b) of [Mor81, Cor. 6.2] correspond,
+respectively, to Type I degenerations, Type I degenerations with a klt singularity,
+Type II degenerations with Enriques involution flipping the segment, Type II de-
+generations with Enriques involution fixing the segment, Type III degenerations
+with Γ(Z0 ) = RP2 (Cusp 1), and finally Type III degenerations with Γ(Z0 ) = D2
+(Cusps 2–5).
+4.4. Examples. We give some examples of divisor and half-divisor models. To
+distinguish notationally between different 0-cusps, we write Bk (ℓ), k ∈ {1, . . . , 5}
+for the folding-symmetric polarized IAS2 at Cusp k, from Proposition 4.5.
+Example 4.13. B3 (2, 015 , 2, 4, 6, 4, 0, 4): Consider Cusp 3, with the diagonal fold-
+ing symmetry, and set ℓ = (2, 015 , 2, 4, 6, 4, 0, 4) ∈ (Z≥0 )22 . Then from Section 4.2,
+the moment polygon P (ℓ) for the toric model of the mirror is the sequence of vectors
+(3, −3), (2, 2), (−3, 3), (−2, −2) put successively end-to-end.
+   We perform Symington surgeries of size 1, 2, 3, 2 along the four edges (3, −3),
+(2, 2), (−3, 3), (−2, −2) respectively, because (ℓ16 , ℓ17 , ℓ18 , ℓ19 ) = (2, 4, 6, 4). The
+result is the Symington polytope P (ℓ). Glue P (ℓ) and P (ℓ)opp to produce B3 (ℓ),
+which is depicted on the left of Figure 13 (of course, only a fundamental domain
+of the sphere S 2 can be depicted on flat paper). Five red triangles depict the
+integral-affine singularities, with their charge [ABE22, Def. 5.3] shown in red.
+   The IAS2 is then admits two involutions, Enriques and del Pezzo, whose actions
+are shown in orange and blue, respectively. The corresponding Enriques and del
+Pezzo equators are shown in the respective colors. A triangulation into (green) lat-
+tice triangles is chosen, subordinate to both equators. The blue del Pezzo equator,
+with integer weight 2, forms the integral-affine polarization RIA .
+   The middle image of Figure 13 depicts the corresponding Kulikov model X0 of
+Enriques K3 degeneration. Triple points Teijk = Vei ∩ Vej ∩ Vek are depicted in yellow,
+26    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+
+
+         Figure 13. B3 (ℓ) and central fibers for ℓ = (2, 015 , 2, 4, 6, 4, 0, 4).
+
+              e ij = Vei ∩ Vej are depicted in black. The self-intersection numbers
+double curves D
+                                  e ij 2e + D
+                                  D         e ij 2e = −2
+                                       Vi        Vj
+
+are written in red (suppressed when both equal −1). The faces, including an outer
+face, represent the components Vei with their anticanonical cycles D        ei = P D e ij .
+                                                                                   j
+    The righthand of Figure 13 depicts the dlt model. It consists of eight components
+Vi , i = 1, . . . , 8. Double loci and triple points are still depicted in black and yellow.
+Successive components along the image of the Enriques equator are
+                      V1 ∪ V2 ∪ V4 ∪ V6 ∪ V8 ∪ V7 ∪ V5 ∪ V3 ∪ V1
+and the double curves between these two components contain two A1 -singularities
+of either containing surface, depicted by orange diamonds.
+    The double covers (Ve6 , De 6 ) ≃ (Ve7 , D
+                                             e 7 ) are toric, isomorphic to a two-fold cor-
+ner blowup of F6 as is (V1 , D1 ), which is the blow-up of the four corners of an
+                             e   e
+anticanonical square in P1 × P1 .
+    The double covers (Ve2 , D               e 3 ) are the internal blow-ups of P1 × P1 at
+                              e 2 ) ≃ (Ve3 , D
+two points p, q on opposite components of an anticanonical square. The Enriques
+involution acts in the corresponding toric coordinates by (x, y) 7→ (x−1 , −y), and
+thus for this involution to lift to the internal blow-up, the two blow-up points
+must be interchanged: y(p) = −y(q). This corresponds to choosing the involution
+anti-invariant periods on X0 for the unique ×-ed node at Cusp 3.
+    The double covers (Ve4 , D e 4 ) ≃ (Ve5 , De 5 ) are both isomorphic to F2 . Finally,
+(Ve8 , D
+       e 8 ) is a minimal resolution of the A15 surface of [AT21]. It is the 16-fold
+internal blowup of F8 at 16 points on a section s, s2 = 8. These 16 points are
+placed symmetrically with respect to an involution of s and F8 , giving rise to an
+Enriques involution on (Ve8 , D e 8 ).
+    The divisor RZ0 ⊂ Z0 is entirely supported on V1 ∪D18 V8 and has intersection
+number RZ0 · D18 = 1. We have that R12 = 0 and R1 ⊂ V1 is the image of two
+fibers of a toric ruling on Ve1 while R8 ⊂ V8 satisfies R82 = 8 as it is the reduced
+image of the fixed locus R  e8 ⊂ Ve8 satisfying R    e2 = 16.
+                                                      8
+    The map to the stable model (Z 0 , ϵRZ 0 ) contracts all components except V1 and
+V8 to points and contracts V1 along a ruling, leaving the image of V8 as the only
+                       COMPACT MODULI OF ENRIQUES SURFACES                                    27
+
+
+component. The normalization
+                              (V 8 , D8 + ϵR8 ) ≃ (Z 0 , ϵRZ 0 )ν
+
+has, as anticanonical boundary D8 ≃ P1 , which is self-glued in Z 0 along an involu-
+tion fixing 0, ∞ ∈ D8 . The singularities at 0, ∞ ∈ V 8 are rather complicated.
+
+
+
+
+  Figure 14. B5 (ℓ) and central fibers for ℓ = (0, 0, 2, 07 , 1, 03 , 1, 0, 0, 0, 2, 0, 2, 6).
+
+
+Example 4.14. B5 (0, 0, 2, 07 , 1, 03 , 1, 0, 0, 0, 2, 0, 2, 6): Consider Cusp 5, whose fold-
+ing symmetry is the same as ιdP . This value of ℓ dictates that we should put (2, 0),
+(−1, 1), (−1, 0), (0, −1) end-to-end, then perform a surgery of size 1 along the edge
+(−1, 1), to construct P (ℓ). The corresponding sphere B(ℓ) is shown in Figure 14,
+together with a Kulikov and dlt model, following the conventions of Example 4.13.
+   There are four components (Vei , D    e i ) ⊂ X0 of the Kulikov model, all of them
+preserved by the Enriques involution. Both (Ve3 , D       e 3 ) and (Ve4 , D
+                                                                           e 4 ) are corner blow-
+ups of D4 involution pairs. The surface (V1 , D1 ) is the internal blow-up at points
+                                                 e    e
+on two opposite fibers of an anticanonical square in F2 and the Enriques involution
+interchanges the blow-up points. Finally, (Ve2 , D        e 2 ) is a corner blow-up of a D8
+                             2          2           2     e2 = 4.
+involution pair. We have R  e = 0, R
+                             1
+                                     e = 8, R
+                                        2
+                                                  e =R
+                                                    3      4
+   The components of the stable limit of Enriques surfaces (V 3 , D3 + ϵR3 ) ≃
+(V 4 , D4 + ϵR4 ) are denoted D4 : 2 = 2′B2− and (V 2 , D2 + ϵR2 ) is denoted by
+D8 : 2 = 2′B4− in Section 6, where these surfaces are described further. Only V1 is
+contracted (along a ruling) in the stable limit Z 0 .
+
+
+
+
+          Figure 15. B2 (ℓ) and central fibers for ℓ = (0, 1, 07 , 2, 07 , 1, 0).
+28     VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+Example 4.15. B2 (0, 1, 07 , 2, 07 , 1, 0): Note here that since we are at Cusp 2,
+ℓ ∈ (Z≥0 )19 . To form P (ℓ), we put (0, 1), (−2, 0), (0, −1) end-to-end, and then
+close the base of the polygon by a horizontal line. No Symington surgeries of
+positive size are made, so P (ℓ) = P (ℓ). We glue to get B(ℓ) as in Figure 15. Even
+though the central horizontal segment is fixed by ιdP,IA it does not form part of the
+support of RIA , see Section 4.2.
+   Then Ve2 and Ve3 are each two disjoint copies of V2 and V3 . (V2 , D2 ) ≃ (F1 , L b + C)
+where L b is the strict transform of a line in P2 and C is a conic. The surface (V3 , D3 )
+is, up to two corner blow-ups, the D8 involution pair as in Example 4.14, but
+since (Ve3 , D
+             e 3 ) is two disjoint copies of such, there is no period-theoretic restriction.
+Finally, (V1 , D1 ) and (V4 , D4 ) form the image of the Enriques equator. They are
+both quotients of smooth toric surfaces by an involution (x, y) 7→ (x−1 , −y).
+   Only V3 survives as a component (V 3 , D3 + ϵR3 ). The double locus D3 ≃ P1 ∪ P1
+is a banana curve. In the stable model Z 0 , each P1 ⊂ D2 is self-glued by an
+involution fixing the two nodes in D3 . We have (R3 )2 = 8.
+Example 4.16. B4 (06 , 1, 07 , 1, 05 , 2, 2) = B1 (0, 0, 1, 07 , 1, 09 , 2, 2). This is the Type
+II ray corresponding to the 1-cusp with label 41, so it occurs as a limit of IAS2
+at either Cusp 1 or 4. The dual complex Γ(X0 ) is a segment of length one and
+the Enriques involution flips the segment (this means that, strictly speaking, the
+Enriques equator is not a sub-simplicial complex of Γ(X0 ), as we usually require).
+The surface X0 = Ve1 ∪E Ve2 is the union of two copies of the same D              e 8 involution
+pair, glued with a twist by 2-torsion along the elliptic curves E ∈ | − KVei |.
+   The quotient Z0 is then a non-normal surface with Z0ν ≃ (Ve1 , E), and the nor-
+malization map glues E to itself by the 2-torsion translation. We have Z 0 = Z0 .
+
+         5. Toroidal, semitoroidal, and KSBA compactifications
+5.1. Toroidal compactification for the Coxeter fans. In Section 3.4 we re-
+viewed the basic results of [Vin72, Vin75] on reflection groups acting on hyperbolic
+lattices. Now we recall applications of this theory to toroidal compactifications.
+   Let Λ be a hyperbolic lattice of rank r and signature (1, r − 1), and let C be the
+positive cone, one of the two halves of the set {v ∈ ΛR | v 2 > 0}. In the applications
+to (semi)toroidal compactifications, instead of the closure C one operates with the
+rational closure C Q , obtained by adding only rational vectors at infinity.
+   Let W be a group acting on Λ, generated by reflections in a set of vectors of Λ.
+Its fundamental domain is
+                                  C = {v ∈ C | αi · v ≥ 0}
+for a set of simple roots αi with αi2 < 0 which is encoded in a Coxeter diagram G.
+The chamber C can be identified with a polyhedron P in the hyperbolic space PC.
+The vectors with v 2 = 0 are treated as points at infinity of PC.
+   The subgroup O+ (Λ) of the isometry group O(Λ) is the subgroup of index 2 that
+preserves C. One has O+ (Λ) = S.W , where S is a subgroup of symmetries of P .
+Definition 5.1. The Coxeter semifan Fcox is the semifan with support C Q whose
+maximal cones are chambers of W , i.e. C and its W -images.
+   It is a fan iff P has finite volume, which is equivalent to W having finite index
+in O(Λ). If this condition is satisfied then the faces of C are of two types:
+                      COMPACT MODULI OF ENRIQUES SURFACES                                29
+
+
+    (1) Type II rays R≥0 v generated by vectors with v 2 = 0 on the boundary of
+        C Q . These are in bijection with the maximal parabolic subdiagrams of G.
+    (2) Type III cones. These are in bijection with elliptic subdiagrams of G.
+
+   By [AE22, Sec. 3B] the moduli space F(2,2,0) admits a toroidal compactification
+  cox
+F (2,2,0) defined by the collection of fans FdPcox = {Fr (18, 0, 0), Fr (18, 2, 0)}, one for
+each 0-cusp. These fans are Coxeter fans for the hyperbolic lattices (18, 0, 0)1 ,
+(18, 2, 0)1 for the full reflection groups Wr , generated by reflections in the (−2)-
+roots and in the (−4)-roots of divisibility 2. The Coxeter diagrams Gr (18, 0, 0) and
+Gr (18, 2, 0) are given in Figure 5.
+   By Lemma 2.8 there is an immersion j : FEn,2 → F(2,2,0) whose image is a
+Noether-Lefschetz locus in F(2,2,0) . The normalization of the closure of j(FEn,2 ) in
+  cox                                             cox
+F (2,2,0) is then a toroidal compactification F En,2 for the fans {Fkcox }k=1,2,3,4,5 , one
+for each of 0-cusp of FEn,2 . The fans Fkcox are the intersections of the above fans Fr in
+the lattices T dP = (18, 0, 0)1 and (18, 2, 0)1 with the sublattices T En = (10, 10, 0)1
+and (10, 8, 0)1 , as in Section 3. By Lemma 3.8 and Corollary 3.12 these five fans
+are the Coxeter fans for the folded Coxeter diagrams Gkr of Figures 7, 8. By [Ste91]
+the induced groups acting on e⊥ /e are of the form Γk = Aut(Gkr ) ⋉ W (Gkr )
+Lemma 5.2. For k = 1, 2, 3, 4, 5, the numbers of Type II + Type III rays in Fkcox /Γk
+                                                                            cox
+are 4 + 4, 2 + 8, 3 + 15, 4 + 12, 5 + 17. The toroidal compactification F En,2 has
+9 + 56 = 65 Type II + Type III divisors.
+Proof. Direct enumeration of maximal parabolic and elliptic subdiagram of rank 9
+                                                                         BB
+in the Coxeter diagrams Gkr . Type II divisors correspond to curves in F En,2 passing
+through several 0-cusps, so each of them corresponds to several rays in Fk /Γk . □
+
+5.2. Semitoroidal compactification for the generalized Coxeter fans. Looi-
+jenga’s semitoric, or semitoroidal compactifications of Type IV domains [Loo03]
+generalize toroidal compactifications in several ways. By [AE23, Thm. 7.18] these
+are the normal compactifications dominating the Baily-Borel compactification and
+dominated by some toroidal compactification. They are defined by collections of
+compatible semifans, one for each Baily-Borel 0-cusp. The data for the 1-cusps
+is then uniquely determined. The cones in semifans have rational generators but,
+unlike in fans, there could be infinitely many generators, and the stabilizer groups
+of the Type III cones may be infinite.
+   The generalized Coxeter semifans were defined in [AET23, Section 4D] using
+the Wythoff construction [Cox35], as follows. As above, let W be a reflection
+group with a fundamental chamber C and G = {αi } be the corresponding Coxeter
+diagram. Divide the vertices of G into two complementary sets I ⊔ J of relevant
+and irrelevant roots. Let Wirr be the subgroup of W generated by the irrelevant
+roots and let Cgen = ∪h∈Wirr h.C The maximal dimensional cones in the semifan
+Fgen are the chamber Cgen and its images under W . Another way to describe Fgen
+is that it is the coarsening of the Coxeter fan Fcox obtained by removing the faces
+of the form ∩αj⊥ ∩ C in which {αj , j ∈ J ′ ⊂ J} is a collection of irrelevant roots.
+   In [AE22, Sec. 9A] the authors defined a specific semitoroidal compactification of
+the moduli space F(2,2,0) by the collection Fram = {Fram (18, 0, 0), Fram (18, 2, 0)} of
+two semifans. (Here, ram stands for the ramification divisor.) These are the gener-
+alized Coxeter semifans for the Coxeter diagrams of Figure 5 in which the irrelevant
+30    VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+roots are those that do not lie on the boundary of the square, resp. the triangle,
+numbered respectively 0–15 and 2–18. The main theorem of [AE22] for the moduli
+space F(2,2,0) says that the normalization of the KSBA moduli compactification
+F (2,2,0) for the pairs (X, ϵR) is this semitoroidal compactification.
+Definition 5.3. The collection of semifans F = {Fk }k=1,2,3,4,5 , one for each 0-cusp
+of FEn,2 is defined by intersecting the semifans Fram (T dP ) for T dP = (18, 0, 0)1 ,
+(18, 2, 0)1 with the subspace T En = (10, 10, 0)1 and (10, 8, 0)1 as in Section 3.
+Definition 5.4. In each of the folded Coxeter diagrams of Figures 7, 8, call a root
+irrelevant if it is obtained by folding of an irrelevant root in Figure 5, i.e. a root
+which does not lie on the boundary of the square, resp. the triangle.
+Lemma 5.5. The semifans {Fk }k=1,2,3,4,5 are the generalized Coxeter fans for the
+folded Coxeter diagrams of Figures 7, 8 with the irrelevant roots of Definition 5.4.
+Proof. By Lemma 3.8, for a root α of T dP , if α⊥ intersects the interior of the positive
+cone C in T En then α⊥ ∩ C = αJ⊥ ∩ C for the folded root αJ . By definition, irrelevant
+roots fold to irrelevant roots. Thus, the fans Fk are obtained from the Coxeter fans
+Fkcox by removing the faces of the form ∩αj⊥ ∩ C in which {αj , j ∈ J ′ ⊂ J} is a
+collection of irrelevant folded roots. So these are the generalized Coxeter semifans
+as stated.                                                                             □
+Lemma 5.6. The semifans Fk are fans for k = 2, 4 and are not fans for k = 1, 3, 5.
+Proof. Indeed, for k = 2, resp. k = 4, the irrelevant subgroup Wirr = S2 , resp.
+S22 , is finite. For the other 0-cusps the groups Wirr are infinite, the cones Ck
+have infinitely many generators, and the corresponding polyhedra have infinite
+volumes.                                                                        □
+Lemma 5.7. The semitoroidal compactification of FEn,2 defined by the collection
+of semifans {Fk }k=1,2,3,4,5 is toroidal over the 0-cusps 2 and 4 and the 1-cusps
+which are adjacent to them, and over 1-cusp 35. It is strictly semitoroidal over the
+remaining cusps.
+Proof. By Lemma 5.6, this semitoroidal compactification is toroidal over the cusps
+2 and 4 and so also over the 1-cusps adjacent to it. In general, the definition of the
+generalized Coxeter semifan above implies that the semitoroidal compactification is
+toroidal over a 1-cusp exactly when the corresponding maximal parabolic diagram
+does not have a connected component consisting entirely of irrelevant vertices.
+Examining Figure 10 shows that in addition to the 1-cusps adjacent to the 0-cusps
+2 and 4 there is just one more, for the 1-cusp 35. This completes the proof.        □
+Lemma 5.8. For k = 1, 2, 3, 4, 5, the numbers of Type II + Type III divisors at
+                                                 F
+the cusps of the semitoroidal compactification F En,2 are 2 + 0, 2 + 7, 2 + 7, 4 + 7,
+3 + 0, for a total of 6 + 21 = 27 divisors.
+Proof. This is obtained by removing from the list of subgraphs in Lemma 5.2 the
+graphs containing a connected component consisting of irrelevant vertices.   □
+5.3. The main theorem. By Section 2.4 there exists a compact moduli space
+F En,2 whose points correspond to the pairs (Z, ϵRZ ) of Enriques surfaces with
+numerical polarization of degree 2 and their KSBA stable limits, for any 0 < ϵ ≪ 1.
+This is the closure of FEn,2 in the KSBA moduli space of stable pairs.
+                     COMPACT MODULI OF ENRIQUES SURFACES                             31
+
+
+Theorem 5.9. The normalization of F En,2 is semitoroidal for the collection of
+semifans {Fk }k=1,2,3,4,5 of Section 5.2. It is toroidal over the 0-cusps 2 and 4, the
+1-cusps which are adjacent to them, and over 1-cusp 35. It is strictly semitoroidal
+over the remaining cusps.
+Proof. The main theorem of [AE23] is that the normalization of the KSBA com-
+pactification of K3 pairs (X, ϵR) for a recognizable divisor R is semitoroidal and by
+[AEH21] the ramification divisor is recognizable. The main theorem of [AE22] for
+F(2,2,0) is that this semifan is the ramification semifan Fram of Section 5.2.
+    Consider the universal family (X , ϵR) → F (2,2,0) of KSBA-stable pairs over the
+compactified moduli stack. Denote the closure of the image of FEn,2 in F (2,2,0)
+by B. Then, the pullback of the universal family (XB , ϵRB ) → B is a family whose
+general fiber is a pair (X, ϵR) of an Enriques K3 surface with the ramification divisor
+R of the del Pezzo involution. By uniqueness of KSBA-stable limits, the Enriques
+involution on the general fiber extends to an involution on the universal family
+(XB , ϵRB ). Taking the quotient gives a family (Z, ϵRZ ) → B over a compact base,
+extending the universal family of Enriques surfaces (Z, ϵRZ ) with divisor.
+    By Lemma 2.8, the normalization B ν of B is a compactification of FEn,2 ad-
+mitting a universal family of pairs. So we have a classifying morphism B ν →
+F En,2 . Furthermore, B ν is simply the semitoroidal compactification of the Noether-
+Lefschetz locus B, induced by the semifan Fram which gives the normalization
+  ν
+F (2,2,0) . This gives a family of KSBA stable pairs over the induced compactifica-
+                                                                               F
+tion F En,2 , whose normalization by Section 5.2 is the compactification F En,2 for
+the collection of semifans F = {Fk }k=1,2,3,4,5 .
+   To prove the first statement, it remains to show that B ν → F En,2 is a finite map.
+Equivalently, we do not lose moduli when we quotient a stable K3 pair (X, ϵR) by
+ιEn . By [AE23, Thm. 7.18], the normalization of F En,2 is given by some semifan
+coarsening Fk and so it suffices to prove that the maximal cones of this semifan are
+the same as the maximal cones Fk .
+   The explicit description of Kulikov and stable models from Proposition 4.8 and
+Corollary 4.9 imply the following fact: a degeneration of (Z, ϵRZ ) has a maximal
+number of double curves if and only if (X, ϵR) does. But if the normalization of
+F En,2 were given by any strict coarsening of {Fk }, there would be some codimen-
+sion one cone of some Fk that parameterized a 1-dimensional family of non-maximal
+pairs (X, ϵR), whose Enriques quotients (Z, ϵRZ ) had the maximal number of dou-
+ble curves. This is impossible, so we conclude the first statement.
+   The last statement follows by Lemma 5.7.                                         □
+
+                               6. ABCDE surfaces
+   The paper [AT21] classified the surfaces which may appear as irreducible compo-
+nents of KSBA stable degenerations of K3 surfaces with a non-symplectic involution
+(X, ι) for the pairs (X, ϵR), where R is a component of genus g ≥ 2 of the ramifica-
+tion divisor of the double cover X → X/ι. In particular, the irreducible components
+of stable pairs (X, ϵR) in [AET23, AE22] are all of these types. The surfaces ap-
+pearing in Type III degenerations naturally correspond to Dynkin diagrams An ,
+Dn , En , and those appearing in Type II degenerations to the affine A   en , D
+                                                                              e n, E
+                                                                                   en
+diagrams. Both come with decorations addressing parity and some extra data, as
+in Section 6.2 below.
+32       VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+   On the other hand, it is well known that the non simply laced Dynkin diagrams
+of BCFGH types can be naturally described by “folding” ADE diagrams by auto-
+morphisms. After recalling the ADE surfaces relevant to this paper, we define new
+B and C type surfaces obtained from them as quotients by involutions.
+   The surfaces in [AT21] come in pairs π : (X, D + ϵR) → (Y, C + 1+ϵ     2 B), fully
+analogous to Diagram (1) in the introduction. Here:
+    (1) (Y, C) is a log del Pezzo pair of index 2 with reduced boundary C and a
+        nonempty nonklt locus. The divisor B ∈ | − 2(KY + C)| is ample Cartier,
+        and the pair (Y, C + 1+ϵ
+                              2 B) is KSBA stable; in particular it is log canonical.
+    (2) π : X → Y is the index-1 cover for KY + C. Explicitly, X = Spec A, where
+        A = OY ⊕ OY (KY + C) is an OY -algebra with the multiplication defined
+        by an equation of B. One has KX + D ∼ 0, R = 21 π ∗ (B) is ample, the pair
+        (X, D + ϵR) is KSBA stable and it has a nonempty nonklt locus.
+By the Riemann-Hurwitz formula, one has
+                       KX + D + ϵR = π ∗ KY + C + 1+ϵ
+                                                           
+(7)                                                    2 B
+
+   By [AT21, Lemma 2.3], the pairs (Y, C + 1+ϵ
+                                             2 B) and (X, D + ϵR) are in a one-
+to-one correspondence. To distinguish them we will call the former del Pezzo ADE
+surfaces and the latter anticanonical ADE surfaces.
+6.1. Type III ADE surfaces. The only ADE surfaces needed in this paper are
+the ones that appear on the boundary of the KSBA compactification F (2,2,0) . They
+are described in detail in the last section of [AE22]. Most of them are easy: they are
+hypersurfaces in projective toric varieties in a way very similar to the construction
+in Section 2.1.
+
+
+
+
+                           − −
+          A5               A1       A−
+                                     0
+                                              0 −
+                                              A 4           D5−           D80
+
+
+
+
+     −
+     E7                  e7
+                         E                          e−
+                                                    E                     e8
+                                                                          D
+                                                     8
+
+
+
+
+                         Figure 16. Some ADE surfaces
+
+   As an example, consider one of the lattice polytopes Q in Figure 16 with an ADE
+Dynkin diagrams fitted into it. The polytopes are in Z2 , and the gray dots indicate
+the sublattice 2Z2 . The Type III polytopes for the ordinary elliptic ADE diagrams
+have a distinguished vertex with two bold blue sides emanating from it. In the
+Type II polytopes for the extended D eE e diagram there is a distinguished point in
+the interior of the bold blue segment. Together with the ends of this segment, it
+makes three special vertices.
+                      COMPACT MODULI OF ENRIQUES SURFACES                               33
+
+
+    By the standard construction, one associates to Q a toric variety VQ with an
+ample line bundle LQ . Let us define a section of LQ as the following sum of
+monomials in Q ∩ Z2 . For Type III, each of the three special vertices above gets
+coefficient 1. The coefficients of the vertices in the highlighted Dynkin diagrams
+are arbitrary numbers ai ∈ C. The other coefficients are zero. Concretely:
+                                 P5
+   (A5 ) f = (1 + y 2 + x6 ) + i=1 ai xi
+   − −
+ ( A1 ) f = (x + y 2 + x3 ) + a1 x2
+  (A− 0) f =1+y +x
+                    2
+    ′ −
+  ( A4 ) f = (y + x2 y 2 + x3 ) + a1 xy + a2 + a3 x + a4 x2
+  (D5− ) f = (y 2 + x2 y 2 + x3 ) + a1 xy + a2 y + a3 + a4 x + a5 x2
+                                                     P4
+   (D8′ ) f = (y 2 + x2 y 2 + x4 y) + a1 xy + a2 y + i=0 ai+3 xi + a8 x3 y
+ ( −E7 ) f = (y 3 + x2 y 2 + x4 ) + a1 xy + a2 y 2 + a3 y + a4 + a5 x + a6 x2 + a7 x3
+   The corresponding del Pezzo ADE surface is the toric variety Y = VQ together
+with the boundary C = C1 + C2 for the two blue sides, and the divisor B is (f ).
+Combinatorially the condition B ∼ −2(KY + C) is equivalent to the condition that
+the other sides of Q have lattice distance 2 from the distinguished point.
+   We now put these polytopes in Z2 × 0 ⊂ Z3 . Let p0 be the position of the
+distinguished vertex, we then add another vertex at the point p0 + (0, 0, 2) to which
+we associate the monomial z 2 . Let P be the pyramid with the apex at the new
+vertex and with base Q. Associated to it we have a 3-dimensional polarized toric
+variety (VP , LP ) and a section z 2 + f of LP . An anticanonical ADE surface X is
+the zero set of this section, so it is a hypersurface in VP . It comes with a del Pezzo
+involution ιdP : (x, y, z) → (x, y, −z), the quotient map is π : X → X/ιdP = Y , the
+boundary is D = π −1 (C), and the ramification divisor is R = π −1 (B).
+   Varying the free coefficients ai we get a family over Cn , where n is the rank of
+the Dynkin diagram. This Cn is the quotient of the algebraic torus Hom(Λ∗ , C∗ ) ≃
+(C∗ )n by the Weyl group W (Λ) for the ADE root lattice Λ with the weight lattice
+Λ∗ . So it naturally comes from a family over a torus.
+
+
+6.2. Decorations. Because of z 2 and the double cover, the vertices in 2Z2 ⊂ Z2
+are clearly distinguished; let’s call them even. When the end of a bold blue edge is
+even, this edge is long, of lattice length 2. Then we use no decorations. When this
+end is odd, the edge is short, of lattice length 1. To indicate that it is short, we use
+a minus or a prime sign. We also use primes to distinguish shapes where the long
+leg pokes into the interior of Q.
+   The classification of del Pezzo ADE surfaces (Y, C + 1+ϵ  2 B) in [AT21] is divided
+into pure and primed shapes. The surfaces for the pure shapes are all toric. The
+surfaces for some of the primed shapes are toric, but not in general. They are
+obtained from pure shapes by making a blow up at a point x ∈ D ∩ R on X, resp. a
+weighted blowup at a point y ∈ C ∩ B in Y . For each side D1 , D2 , the set Di ∩ R is
+either a single point (if the side is short) or two points (if it is long). E.g. priming
+An on a long side once gives A′n and twice gives A′′n . Priming A−    n on a short side is
+denoted by A+  n .
+   The blow up disconnects Di from R at that point. If all points in Di ∩ R are
+blown up, for the strict preimages we have Di′ · R′ = 0. In this case the linear
+system |mR′ | for m ≫ 0 contracts Di′ and the corresponding ADE surface has
+fewer boundary components. Thus, the surfaces e.g. for the shapes A′′n and A+
+34       VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+                                                                     + +
+have only one boundary component, and for the shapes ′′A′′n , ′′A+
+                                                                 n , An have zero
+boundary components.
+
+
+6.3. Type II ADE surfaces. The construction for the Type II polytopes is sim-
+ilar. The ends of the bold blue edge have coefficients 1 in f , and the distinguished
+interior point has coefficient λ ∈ C. For clarity, in Figure 16 one has
+  (Ee7 ) f = (y 4 + λx2 y 2 + x4 ) + a1 xy + a2 y 3 + a3 y 2 + a4 y + a5 + a6 x + a7 x2 + a8 x3
+ (Ee − ) f = (y 3 + λx2 y 2 + x6 ) + a1 xy + a2 y 2 + a3 y + P5 a4+i xi
+    8                                                             i=0
+ (De − ) f = (y 2 + λx2 y 2 + x4 y 2 ) + a1 xy + a2 x3 y + a4 x4 y + P4 ai+5 xi
+     8                                                                  i=0
+
+The coefficients for the nodes of the extended Dynkin diagram are arbitrary num-
+bers ai ∈ C, not all of them zero, and they are now treated as homogeneous coor-
+dinates of weight equal to the lattice distance from the bold blue edge. Thus, for a
+fixed λ one gets a family of sections z 2 +f of LP and a family of anticanonical KSBA
+stable pairs (X, D + ϵR) parameterized by a weighted projective space. For E            e7 it is
+    2 3 2                             2   2   2                               4    2n−3
+P(1 , 2 , 3 , 4), for Ee8 it is P(1, 2 , 3 , 4 , 5, 6), and for D
+                                                                e 2n it is P(1 , 2      ). The
+restriction of z 2 + f to the divisor corresponding to the bold blue line gives a double
+cover of P1 which is an elliptic curve. Varying λ we get a family of A         eDeE e surfaces
+parameterized by a bundle of weighted projective spaces over the j-line. This is the
+same bundle of weighted projective spaces that appeared in [Loo76, Pin77, Loo78].
+   The Ae2n−1 surfaces do not directly correspond to polytopes. These surfaces are
+double covers of cones over elliptic curves branched in a bisection. The easiest
+description, closest to toric is to use the Tate curve. For each i ∈ Z2n define the
+theta function θi as the formal power series
+                                      X
+                             θi =            q k(k−1)/2 xk
+                                     k≡i (mod 2n)
+
+
+It converges for any q ∈ C∗ with |q| < 1 and defines a section of L2 , where L is an
+ample line bundle of P degree n on the elliptic curve Eq = C∗ /q Z . For any ci ∈ C
+not all zero, g(x) =      ci θi is a nonzero section of L2 and f (x, y) = y 2 + g(x) is
+a section on the square of the tautological line bundle on Ye = P(O ⊕ L). It also
+defines a section of a line bundle on the surface Y that is a cone over E, obtained
+by contracting an exceptional section of Ye . Finally, z 2 + f (x, y) defines a double
+cover X → Y and the covering involution ιdP is (x, y, z) → (x, y, −z).
+
+
+6.4. Anticanonical ADE surfaces with two commuting involutions. Let
+(X, D) be a log canonical pair with KX + D ∼ 0. Pick a generator ω of the space
+H 0 (O(KX + D)) = C. Just as for K3 surfaces, an involution ι is called symplectic
+if ι∗ ω = ω and nonsymplectic if ι∗ ω = −ω. By looking at a local equation dx ∧ dy
+                                                                                 y
+of ω near the boundary, it is easy to see that for a nonsymplectic involution the
+quotient map X → X/ι is not ramified along any irreducible component of D.
+
+Proposition 6.1. Let π : (X, D+ϵR) → (Y, C + 1+ϵ  2 B) be the anticanonical and del
+Pezzo ADE surfaces, and ιdP be the anticanonical involution such that Y = X/ιdP .
+Suppose that ιEn : X → X is another nonsymplectic involution commuting with ιdP
+such that ιdP and the induced involution τ : Y → Y both have finite fixed sets. Then
+                        COMPACT MODULI OF ENRIQUES SURFACES                              35
+
+
+there exists a diagram of log canonical pairs
+
+                                            ψ′
+
+           (X, D + ϵR)        ψ
+                                    (Z, DZ + ϵRZ )              (Z ′ , DZ ′ + ϵRZ ′ )
+(8)               π                          ρ
+                                                           ρ′
+           (Y, C + 1+ϵ
+                    2 B)     φ    (W, CW + 1+ϵ
+                                            2 BW )
+
+in which
+      (1) ψ : X → Z is the quotient by ιEn and ψ ′ : X → Z ′ is the quotient by the
+          symplectic involution ιNik = ιdP ◦ ιEn .
+      (2) RZ = 12 ρ∗ (BW ) and RZ ′ = 12 ρ′∗ (BW ) are reduced divisors and one has
+          R = ψ ∗ (RZ ) = ψ ′∗ (RZ ′ ).
+      (3) DZ = ρ∗ (CW ) and DZ ′ = ρ′∗ (CW ) are reduced divisors and one has D =
+          ψ ∗ (DZ ) = ψ ′∗ (DZ ′ ).
+      (4) (W, CW + 1+ϵ                                           ′
+                       2 BW ) is a del Pezzo ADE surface, and (Z , DZ + ϵRZ ) is an
+                                                                      ′      ′
+
+          anticanonical ADE surface which is its index-1 cover.
+      (5) For any ϵ one has
+           KX + D + ϵR = ψ ∗ (KZ + DZ + ϵRZ ) = ψ ′∗ (KZ ′ + DZ ′ + ϵRZ ′ )
+                       KZ + DZ + ϵRZ = ρ∗ (KW + CW + 1+ϵ
+                                                      2 BW )
+                      KZ ′ + DZ ′ + ϵRZ ′ = ρ′∗ (KW + CW + 1+ϵ
+                                                            2 BW )
+
+      (6) 2(KZ + DZ ) ∼ 0 but KZ + DZ ̸∼ 0.
+      (7) ρ′ is branched in CW and a finite subset of Branch(φ).
+      (8) ρ is branched in CW , a finite subset of Branch(φ), and the irreducible com-
+          ponents of CW which are part of the branch locus of Y → W .
+      (9) For any p ∈ Branch(φ) \ CW , one has p ∈ Branch(ρ) iff p ∈  / Branch(ρ′ ).
+Proof. (1)–(3) are straightforward. Since ιNik is symplectic, O(KX + D) ≃ OX ,
+and taking the ιNik -invariants gives O(KZ ′ + DZ ′ ) ≃ OZ ′ . (4) and (7) follow from
+this by [AT21, Lem. 2.3]. (5) holds by the Riemann-Hurwitz formula.
+   The following argument applies to both T = Z or Z ′ , ι = ιEn or ιNik . The
+image of KX + D under the norm map between Cartier divisors is 2(KT + DT ),
+thus 2(KT + DT ) ∼ 0. One has OX = OT ⊕ A for a divisorial sheaf A on T . The
+sheaves OT , A are the (±1)-eigenspaces for the action of ι∗ on OT . Also, A ̸≃ OT
+since X is connected. Since OX (KX + D) = OX , we get OZ ′ (KZ ′ + DZ ′ ) = OZ ′
+and OZ (KZ + DZ ) = A ̸≃ OZ . This proves (6).
+   For (8) and (9), consider p ∈ Branch(φ), p ∈          / CW and let q = φ−1 (p). Then
+               −1
+the preimage ρ (q) consists of two points r1 , r2 interchanged by ιdP . One has
+p ∈ Branch(ρ) iff ιEn (r1 ) = ιEn (r2 ) iff ιNik (r1 ) ̸= ιNik (r2 ) iff p ̸∈ Branch(ρ′ ). □
+
+   One could say that the ADE surfaces Z ′ → W are obtained by folding the ADE
+surfaces X → Y by the symplectic involution ιNik , and Z → W are obtained from
+X → Y by folding by the nonsymplectic involution ιEn . The index-1 cover ρ′ : Z ′ →
+W and the index 2 cover ρ : Z → W are dual in a similar way to Remark 2.2.
+   In the next two sections we find several examples of such foldings, naturally
+corresponding to foldings of ADE Dynkin diagrams, producing some non simply
+laced Dynkin diagrams of B and C types. The smaller versions of these examples
+36      VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+can be found in Figures 9, 10, 18, 19. The involutions appearing at Cusp 5 are
+described in Section 6.5, and those appearing at other cusps in Section 6.6 below.
+   For the parabolic diagrams, we follow Vinberg’s conventions [Vin72]: the D   en
+diagram has two forks, Ben has one, and Cen is a chain without forks.
+
+6.5. Quotients by ±1 in the torus. We first consider the Enriques involution
+on an ADE anticanonical surface X = {z 2 + f (x, y) = 0} that is given by the same
+formula ιEn : (x, y, z) → (−x, −y, −z) as in Section 2.1. The pairs (X, D) of this
+type appear very naturally in Horikawa’s construction, when P1 × P1 degenerates
+to a stable surface Y = ∪(Yi , Di ). As in Section 2.1, let Z2ev = {(a, b) | a + b ∈ 2Z}.
+We have 2Z2 ⊊ Z2ev ⊊ Z2 .
+   Let Q be one of the ADE polytopes of Sections 6.1, 6.3 above and assume that
+the monomials of f (x, y) lie in Z2ev . This means that the bold blue edges are long,
+the Dynkin diagram ends in odd vertices on the boundary, and there are no minus
+or prime decorations.
+   We then have four surfaces as in Diagram (8). Our notation for the covers will be
+α : 2 = 2 β ⊂ γ, where α is the ADE type of X → Y , γ is the ADE type of Z ′ → W ,
+and 2 β is the ABCDE type of the index-2 cover Z → W ; or simply α : 2 = 2 β if
+β = γ.
+Lemma 6.2. There exist diagrams of the following types:
+      (1) A4n−1 : 2 = 2 A2n−1 and A4n+1 : 2 = 2−A−  2n−1
+      (2) A4n+1 : 2 = 2 A−                       −
+                           2n and A4n+1 : 2 = 2 A2n
+                         −       −                       −
+      (3) D4n : 2 = 2′B2n   ⊂ ′D2n+1 and D4n+2 : 2 = 2′B2n+1 ⊂ ′D2n+2
+      (4) D            e2n ⊂ D
+          e 4n : 2 = 2 C      e 2n+2
+      (5) E7 : 2 = 2 B3 ⊂ D4
+          e          e      e
+      (6) A
+          e4n−1 : 2 = 2 A e2n−1
+
+Proof. The conditions of Proposition 6.1 are immediate to check. Let Q be the
+polytope corresponding to the toric surface Y . The surface (W, CW ) is toric for the
+same polytope Q and the lattice Z2ev , so its ADE type is easy to find. In case (1)
+we get An and −An . In case (2) it is the ′D type, as can be seen in [AT21, Fig. 9].
+The other three cases are checked similarly, with the aid of [AT21, Tables 2, 3]. □
+
+     Thus, we describe the index-2 anticanonical surface (Z, DZ ) in two ways:
+      (1) as the quotient of (X, D) by ιEn , and
+      (2) as an index-2 cover of a del Pezzo ADE surface (W, CW ).
+The first way presents Z as a hypersurface in the toric variety VP for the same
+polytope P as X but for a new lattice Z3ev = {(a, b, c) | a + b + c ∈ 2Z}.
+  The branch locus of φ : Y → W consists of:
+      (1) The torus-fixed points corresponding to the vertices of Q. Let us denote
+          the distinguished vertex of Q by c and the adjacent corners of Q by vi .
+      (2) The boundary divisors corresponding to the sides (c, vi ) of Q which are long
+          with respect to the lattice Z2ev . We number them by i with i ≡ 0 (mod 4).
+By Proposition 6.1, ρ : Z → W is branched at the point for the distinguished vertex
+c and in the boundary divisors for the sides Ci = (c, vi ) with i ≡ 0 (mod 4). There
+are two A1 singularities over each point in Ci ∩ BW . Also, ρ is unramified over the
+points for vi with i ≡ 2 (mod 4).
+                     COMPACT MODULI OF ENRIQUES SURFACES                             37
+
+
+Example 6.3. In Figure 1, consider the square Q with the vertices (0, 0), (2, 0),
+(0, 2), (2, 2). Let Y be the corresponding toric variety, and and let C1 , C2 be the
+boundary curves for the two sides passing through the central point (2, 2). Then
+Y = P1 × P1 , C = C1 + C2 are the fibers of two P1 -fibrations, and B ∈ |O(2, 2)|.
+Both Y and W = Y /τ are toric varieties corresponding to the square Q but for
+different lattices: Z2 and Z2ev , as in Section 2.1. W has four A1 singularities at the
+torus-fixed points corresponding to the corners of Q.
+   The surface (Y, C + 1+ϵ2 B) is a del Pezzo ADE surface of type D4 , and (W, CW )
+is a del Pezzo ADE surface of type ′D3− . The index-2 cover corresponds to the B2
+diagram and we denote it 2′B2− .
+   The index-2 cover Z → W is branched in BW and at the two torus-fixed points
+where KX + CW is Cartier. The corresponding index-1 is branched at BW and at
+the other two torus-fixed points.
+
+Example 6.4. In Figure 1, let Q be the triangle with vertices (0, 0), (2, 0), (2, 2)
+and C = C1 + C2 be the boundary curves passing through the sides through (2, 2).
+Then Y = P2 and B ∈ O(2). The surface W is the quadratic cone P(1, 1, 2). The
+ADE-type of (Y, C) is A1 and the ADE-type of (W, CW ) is A−    0.
+   The index-2 cover Z → W is branched in BW and the long side of C1,W of Q in
+Z2ev . It has two A1 singularities above C1,W ∩ BW and two more above the apex
+of P(1, 1, 2). The corresponding index-1 cover of W instead is branched in BW and
+at the apex of P(1, 1, 2), and is isomorphic to P2 .
+
+6.6. Quotients by polytope involutions. Now consider an ADE polytope Q
+which has an involution that in some coordinates can be written as τ : (x, y) →
+(x−1 , −y). For the anticanonical ADE surface X = {z 2 + f (x, y) = 0} we choose
+the involution ιEn : (x, y, z) → (x−1 , −y, −z).
+   In the Ae2n−1 case, the involution that is centered at 0 ∈ Z4n is ιEn : (x, y, z) →
+(qx−1 , −y, −z). This sends θi to θ4n−i , and z 2 + f is ιEn -invariant iff ci = c−i .
+Similarly, one can define involutions centered at any i with 4|i.
+
+Lemma 6.5. There exist diagrams of the following types:
+    (1) A4n−1 : 2 = 2′′B2n ⊂ ′′D2n+2 and −A−          ′′ −      ′′ −
+                                           4n−3 : 2 = 2 B2n−1 ⊂ D2n+1
+        ′ ′             ′′ ′     ′′ ′
+    (2) A4n−1 : 2 = 2 B2n ⊂ D2n+2
+    (3) D             e2n ⊂ D
+         e 4n : 2 = 2 B       e ′′
+                                2n+2
+    (4) Ae4n−1 : 2 = 2 C  e2n ⊂ De ′′′′
+                               2n+4
+
+Proof. The conditions of Proposition 6.1 are immediate to check. The ADE types
+are easily found by locating the singularities in the nonklt locus of (W, CW ) in
+[AT21, Tables 2, 3].                                                           □
+
+Example 6.6. Consider the case A4n−1 : 2 = 2′B2n . Then Y = P(1, 1, 2n) with the
+minimal resolution Ye = F2n . The induced involution on Ye has four fixed points,
+two on the (−2n)-section and two on a (+2n)-section. On the quotient of Ye by
+the induced involution this gives four A1 singularities. It follows that W has three
+singularities, one on CW whose resolution graph is a chain of curves with −Ei2
+equal (2, n + 1, 2) and two outside of CW . From [AT21, Table 2] we read off that
+the ADE type of (W, CW ) is ′′D2n+2
+                                 ′
+                                     .
+38      VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+     The simplest form of the equation of X is z 2 + f , where
+                                  2n−1
+                                   X                         2n−1
+                                                              X
+               f = y 2 + x−2n +          ai x−2n+i + a2n +          a4n−i x2n−i
+                                  i=1                        i=1
+                                            −1
+with the involution ιEn : (x, y, z) → (x , −y, −z). This equation is symmetric iff
+ai = a4n−i for√i = 1, . . . , 2n −√1, giving 2n free parameters. In alternative coordi-
+nates u = y + −1z, v = y − −1z, the equation is uv + f = 0 so that the variable
+v = −f u−1 can be eliminated, and the involution is (x, u) → (x−1 , −u). We note
+that for A4n−3 a similar involution has a curve in the fixed locus, so it is not of
+Enriques type.
+
+            7. KSBA stable degenerations of Enriques surfaces
+7.1. Type III stable models of K3 surfaces. The Type III and Type II de-
+generations of K3 surfaces in F (2,2,0) , i.e. of degree 4 K3 surfaces with a del Pezzo
+involution are described in detail in the last section of [AE22]. We briefly recall it,
+beginning with the Type III degenerations. There are two 0-cusps with the lattices
+e⊥ /e = (18, 2, 0)1 and (18, 0, 0)1 which were shown in Figure 5. At each of these
+cusps there is a unique maximal degeneration. These are shown in Figure 17. Note
+the uncanny resemblance the Coxeter diagrams, shown in Figure 5. The similar-
+ities between the two figures become even more pronounced when describing the
+non-maximal degenerations.
+
+
+
+
+          Figure 17. Maximal degenerations of K3 surfaces for (18, 2, 0)1
+          and (18, 0, 0)1 cusps of F(2,2,0)
+
+   For the (18, 2, 0)1 -cusp, the maximal degeneration is a union of 16 surfaces of A−
+                                                                                     0
+type, which is P2 with a del Pezzo involution such that the quotient is the quadratic
+                                                            −
+cone P(1, 1, 2). We may symbolically write it as (A−            8
+                                                          0 A0 ) . This degeneration
+corresponds to the empty subdiagram of Gr (18, 2, 0).
+   For an elliptic subdiagram G ⊂ Gr (18, 2, 0), each relevant component (i.e. not
+lying entirely in the interior of the square) gives an ADE surface. Then the corre-
+sponding KSBA degeneration is their union glued along double curves. The ADE
+surfaces are obtained by smoothing some of the double curves in the maximal de-
+generation; these edges correspond to the vertices in G. All of the degenerations
+are of the “pumpkin type”, see [AE22, Fig. 2].
+   There is however a caveat: the C3 diagram in the third row of Figure 19 should
+                            ′ ′
+be treated instead as an A    3 diagram. This is because the diagrams G are supposed
+to be subdiagrams of G2 , for the reflection group generated by the (−2)-roots, and
+Gr is the Coxeter diagram for the full reflection group, which includes both (−2)
+and (−4)-roots. There is a simple dictionary to translate from one to another, see
+[AE22, Fig. 15].
+                      COMPACT MODULI OF ENRIQUES SURFACES                               39
+
+
+    At the (18, 0, 0)1 -cusp, the degenerations are of the “smashed pumpkin type”,
+as in [AE22, Fig. 2]. It can be understood in the following way. Begin with a
+union of 18 surfaces of A−              18                         2
+                              0 type, ∪i (Vi , Di ), where Vi ≃ P with an involution
+(x, y, z) → (x, y, −z). The ramification divisor on Vi is a line, and the boundary
+curves D1 , D2 are a line and a conic. Consider two neighboring Vi , Vi+1 that are
+glued along a line D1 , so that R ∩ D1 = p is a point. Blow up this point in each
+of the surfaces to get Vi′ and Vi+1′
+                                      , both isomorphic to F1 . The strict preimage of
+  ′     ′                                         ′
+R ∩ Vi is now a fiber f of F1 , and same for Vi+1    . Contract by the linear system |f |.
+Then Vi ∪ Vi+1 collapses to P ∪ P and the entire surface ∪18
+                                 1   1
+                                                                 i=1 Vi which previously
+was represented by a “pumpkin” is partially collapsed, with the north and south
+poles colliding.
+    For the non-maximal degenerations we begin with a Coxeter diagram Gr (19, 1, 1)
+as in [AET23, Fig. 4.1]. An elliptic subdiagram G of this Coxeter diagram, as in
+the case above, corresponds to a union of ADE surfaces. We then perform the
+move described above to partially collapse it. The edge between Vi and Vi+1 is
+always contracted, bringing the north and south poles of the pumpkin together.
+The components Vi and Vi+1 are collapsed only if they are of the A−      0 type, i.e. the
+conic D2 in P2 was not smoothed out.
+7.2. Type II stable models of K3 surfaces. The stable models in this case
+are very similar to the Type III models described above. They correspond to
+maximal parabolic subdiagrams G ⊂ Gr . After throwing away irrelevant connected
+components of G, each of the remaining components is a A
+                                                       eDeE
+                                                          e subdiagram, giving
+an ADE surface.
+    e e e
+
+                                                                 0 0 : 2 = 00B 0
+                      A17 : 2 = 200B9                            A 15      2 8
+
+
+
+
+                    2 −E8− : 2 = −E8−                             2D8 : 2 = D8
+
+
+
+
+             Figure 18. Max connected elliptic diagrams for 0-cusp 2
+
+7.3. Type III stable models of Enriques surfaces. By Corollary 4.9 and the
+proof of Theorem 5.9, the description of the KSBA stable limit of Enriques pairs
+(Z, ϵRZ ) are now straightforward: these are simply quotients of KSBA stable limits
+of K3 pairs (X, ϵR) by an Enriques involution. The latter acts in different ways,
+depending on the 0-cusp of FEn,2 . The action is determined by the folding of the
+40        VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+
+
+ 2 −E8− : 2 = −E8−      2D80 : 2 = D80   2D8 : 2 = D8        2A7 : 2 = A7                 0 −
+                                                                                  0 − :2= A
+                                                                                 2A 8       8
+
+
+
+
+                                         0 0 : 2 = 00B 0     0 0 : 2 = 00B 0
+     A15 : 2 = 200B8   2 −E7 : 2 = −E7   A 11      2 6       A 3       2 2
+
+
+
+
+     2D8 : 2 = D8       2D80 : 2 = D80   0 0 : 2 = 00B 0
+                                         A 15      2 8       A15 : 2 = 200B8     0 0 : 2 = 00B 0
+                                                                                 A 7       2 4
+
+
+
+
+     A15 : 2 = 2 A7    D16 : 2 = 20B8                      irrelevant @ cusp 1 irrelevant @ cusp 5
+
+
+
+
+            Figure 19. Max connected elliptic diagrams for 0-cusps 1, 3, 4, 5
+                      COMPACT MODULI OF ENRIQUES SURFACES                                    41
+
+
+Coxeter diagram, as in Figures 7 and 8. Let us spell them out, representing the
+surface (X, ϵR) by a sphere S 2 .
+   (1) At the cusp 1, the action on S 2 is antipodal, with the quotient RP2 . So all
+irreducible components of X = ∪Vi are interchanged in pairs Vi ≃ Vσ(i) . Then the
+normalization of Vi ∪ Vσ(i) /ιEn is isomorphic to the normalization of Vi .
+   (2, 3, 4) At these cusps the action on S 2 is a reflection which is different from
+the equatorial reflection defined by ιdP . Some of the components Vi of X come in
+pairs, and some are fixed by ιEn . The latter ones are the Bn surfaces of Section 6.6.
+   (5) Here the action of ιEn on S 2 is the same as the action of ιdP . Each component
+Vi is fixed by ιEn and the quotients are the surfaces described in Section 6.5.
+   In Figures 18 and 19 we list the maximal connected elliptic subdiagrams in the
+Coxeter diagrams, for each of the five 0-cusps of FEn,2 . These then describe the
+largest possible irreducible components in X and Z = X/ιEn . All other irreducible
+components correspond to the subdiagrams of these maximal ones, which are pre-
+served by the folding symmetry.
+   The surfaces are glued according to the Coxeter diagram.
+Example 7.1. Consider the first surface 2 −E8− : 2 = −E8− in Figure 19. The
+degenerate Enriques surface is irreducible and its normalization is an ADE surface
+of type −E8− . It is then glued to itself by an isomorphism D1 → D2 between the
+two sides.
+   The Coxeter diagrams in Figures 7 and 8 also describe the ramification divisor
+RZ on the Type III degenerations Z. The boundary of each Coxeter diagram for
+the Cusps 1, 2, 3, 4, 5, i.e. the image of the boundary of the square or the triangle,
+represents the ramification divisor RZ . Thus, in Cusps 1 and 5, RZ is a cycle, and
+in the other three cusps it is a chain.
+7.4. Type II stable models of Enriques surfaces. Similarly, the irreducible
+components of Type II degenerations are described by the relevant components of
+the maximal parabolic subdiagrams in the Coxeter diagrams. We listed them in
+Figures 9 and 10. The folded Type II surfaces are described in Sections 6.5 (cusp
+5) and 6.6 (cusps 2, 3, 4).
+
+                                       References
+[ABE22]   Valery Alexeev, Adrian Brunyate, and Philip Engel, Compactifications of moduli of
+          elliptic K3 surfaces: Stable pair and toroidal, Geom. Topol. 26 (2022), no. 8, 3525–
+          3588.
+[AE22]    Valery Alexeev and Philip Engel, Compactifications of moduli spaces of K3 surfaces
+          with a nonsymplectic involution, arXiv:2208.10383 (2022).
+[AE23]            , Compact moduli of K3 surfaces, Ann. of Math. (2) 198 (2023), no. 2, 727–789.
+[AEH21]   Valery Alexeev, Philip Engel, and Changho Han, Complete moduli of K3 surfaces
+          with a nonsymplectic automorphism, Trans. Amer. Math. Soc., to appear (2021),
+          arXiv:2110.13834.
+[AET23]   Valery Alexeev, Philip Engel, and Alan Thompson, Stable pair compactification of
+          moduli of K3 surfaces of degree 2, J. Reine Angew. Math. 799 (2023), 1–56.
+[AT21]    Valery Alexeev and Alan Thompson, ADE surfaces and their moduli, J. Algebraic
+          Geometry 30 (2021), 331–405, arXiv:1712.07932.
+[BB66]    W. L. Baily, Jr. and A. Borel, Compactification of arithmetic quotients of bounded
+          symmetric domains, Ann. of Math. (2) 84 (1966), 442–528.
+[Bir23]   Caucher Birkar, Geometry of polarised varieties, Publ. Math. Inst. Hautes Études Sci.
+          137 (2023), 47–105.
+42       VALERY ALEXEEV, PHILIP ENGEL, D. ZACK GARZA, AND LUCA SCHAFFLER
+
+
+[CD89]   François R. Cossec and Igor V. Dolgachev, Enriques surfaces. I, Progress in Mathe-
+         matics, vol. 76, Birkhäuser Boston, Inc., Boston, MA, 1989.
+[CDL24] François R. Cossec, Igor Dolgachev, and Christian Liedtke, Enriques surfaces I,
+         Springer Nature, 2024.
+[Cos83]  François R. Cossec, Projective models of Enriques surfaces, Math. Ann. 265 (1983),
+         no. 3, 283–334.
+[Cox35]  H. S. M. Coxeter, Wythoff ’s Construction for Uniform Polytopes, Proc. London Math.
+         Soc. (2) 38 (1935), 327–339.
+[dFKX17] Tommaso de Fernex, János Kollár, and Chenyang Xu, The dual complex of singu-
+         larities, Higher dimensional algebraic geometry—in honour of Professor Yujiro Kawa-
+         mata’s sixtieth birthday, Adv. Stud. Pure Math., vol. 74, Math. Soc. Japan, Tokyo,
+         2017, pp. 103–129.
+[EF21]   Philip Engel and Robert Friedman, Smoothings and rational double point adjacencies
+         for cusp singularities, J. Differential Geom. 118 (2021), no. 1, 23–100.
+[Eng18]  Philip Engel, Looijenga’s conjecture via integral-affine geometry, J. Differential Geom.
+         109 (2018), no. 3, 467–495.
+[Enr06]  Federigo Enriques, Sopra le superficie algebriche di bigenere uno, Mem. Soc. Ital. Sci.
+         XIV (1906), no. 3a, 327–352.
+[Fri15]  Robert Friedman, On the geometry of anticanonical pairs, Preprint (2015),
+         arXiv:1502.02560.
+[FS86]   Robert Friedman and Francesco Scattone, Type III degenerations of K3 surfaces, In-
+         vent. Math. 83 (1986), no. 1, 1–39.
+[GH16]   V. Gritsenko and K. Hulek, Moduli of polarized Enriques surfaces, K3 surfaces and
+         their moduli, Progr. Math., vol. 315, Birkhäuser/Springer, [Cham], 2016, pp. 55–72.
+[GHK15a] Mark Gross, Paul Hacking, and Sean Keel, Mirror symmetry for log Calabi-Yau sur-
+         faces I, Publ. Math. Inst. Hautes Études Sci. 122 (2015), 65–168.
+[GHK15b]          , Moduli of surfaces with an anti-canonical cycle, Compos. Math. 151 (2015),
+         no. 2, 265–291.
+[Hor78a] Eiji Horikawa, On the periods of Enriques surfaces. I, Math. Ann. 234 (1978), no. 1,
+         73–88.
+[Hor78b]          , On the periods of Enriques surfaces. II, Math. Ann. 235 (1978), no. 3, 217–
+         246.
+[KK72]   Peter Kiernan and Shoshichi Kobayashi, Satake compactification and extension of holo-
+         morphic mappings, Invent. Math. 16 (1972), 237–248.
+[KLSV18] János Kollár, Radu Laza, Giulia Saccà, and Claire Voisin, Remarks on degenerations
+         of hyper-Kähler manifolds, Ann. Inst. Fourier (Grenoble) 68 (2018), no. 7, 2837–2882.
+[KM98]   János Kollár and Shigefumi Mori, Birational geometry of algebraic varieties, Cam-
+         bridge Tracts in Mathematics, vol. 134, Cambridge University Press, Cambridge, 1998,
+         With the collaboration of C. H. Clemens and A. Corti, Translated from the 1998 Japan-
+         ese original.
+[Kol23]  János Kollár, Families of varieties of general type, Cambridge Tracts in Mathematics,
+         vol. 231, Cambridge University Press, Cambridge, 2023.
+[Kul77]  Vik. S. Kulikov, Degenerations of K3 surfaces and Enriques surfaces, Izv. Akad. Nauk
+         SSSR Ser. Mat. 41 (1977), no. 5, 1008–1042, 1199.
+[KX20]   János Kollár and Chen Yang Xu, Moduli of polarized Calabi-Yau pairs, Acta Math.
+         Sin. (Engl. Ser.) 36 (2020), no. 6, 631–637.
+[Laz16]  Radu Laza, The KSBA compactification for the moduli space of degree two K3 pairs,
+         J. Eur. Math. Soc. (JEMS) 18 (2016), no. 2, 225–279.
+[LO21]   Radu Laza and Kieran O’Grady, GIT versus Baily-Borel compactification for K3’s
+         which are double covers of P1 × P1 , Adv. Math. 383 (2021), Paper No. 107680, 63.
+[Loo76]  Eduard Looijenga, Root systems and elliptic curves, Inventiones mathematicae 38
+         (1976), no. 1, 17–32.
+[Loo78]           , On the semi-universal deformation of a simple-elliptic hypersurface singular-
+         ity. II. The discriminant, Topology 17 (1978), no. 1, 23–40.
+[Loo86]           , New compactifications of locally symmetric varieties, Proceedings of the 1984
+         Vancouver conference in algebraic geometry, CMS Conf. Proc., vol. 6, Amer. Math.
+         Soc., Providence, RI, 1986, pp. 341–364.
+                      COMPACT MODULI OF ENRIQUES SURFACES                                     43
+
+
+[Loo03]           , Compactifications defined by arrangements. II. Locally symmetric varieties
+          of type IV, Duke Math. J. 119 (2003), no. 3, 527–588.
+[Mor81]   David R. Morrison, Semistable degenerations of Enriques’ and hyperelliptic surfaces,
+          Duke Math. J. 48 (1981), no. 1, 197–249.
+[Nam85]   Yukihiko Namikawa, Periods of Enriques surfaces, Math. Ann. 270 (1985), no. 2,
+          201–222.
+[Nik79]   V. V. Nikulin, Integer symmetric bilinear forms and some of their geometric applica-
+          tions, Izv. Akad. Nauk SSSR Ser. Mat. 43 (1979), no. 1, 111–177, 238.
+[Pin77]   H. C. Pinkham, Simple elliptic singularities, Del Pezzo surfaces and Cremona trans-
+          formations, Several complex variables (Proc. Sympos. Pure Math., Vol. XXX, Part
+          1, Williams Coll., Williamstown, Mass., 1975), Proc. Sympos. Pure Math., vol. Vol.
+          XXX, Part 1, Amer. Math. Soc., Providence, RI, 1977, pp. 69–71.
+[PP81]    Ulf Persson and Henry Pinkham, Degeneration of surfaces with trivial canonical bun-
+          dle, Ann. of Math. (2) 113 (1981), no. 1, 45–66.
+[PS20]    Chris Peters and Hans Sterk, On K3 double planes covering Enriques surfaces, Math.
+          Ann. 376 (2020), no. 3-4, 1599–1628.
+[Sha81]   Jayant Shah, Degenerations of K3 surfaces of degree 4, Trans. Amer. Math. Soc. 263
+          (1981), no. 2, 271–308.
+[Ste91]   Hans Sterk, Compactifications of the period space of Enriques surfaces. I, Math. Z.
+          207 (1991), no. 1, 1–36.
+[Sym03]   Margaret Symington, Four dimensions from two in symplectic topology, Topology and
+          geometry of manifolds (Athens, GA, 2001), Proc. Sympos. Pure Math., vol. 71, Amer.
+          Math. Soc., Providence, RI, 2003, pp. 153–208.
+[Vin72]   È. B. Vinberg, The groups of units of certain quadratic forms, Mat. Sb. (N.S.) 87(129)
+          (1972), 18–36.
+[Vin75]           , Some arithmetical discrete groups in Lobačevskiı̆ spaces, Discrete subgroups
+          of Lie groups and applications to moduli (Internat. Colloq., Bombay, 1973), Oxford
+          Univ. Press, Bombay, 1975, pp. 323–348.
+
+   Department of Mathematics, University of Georgia, Athens GA 30602, USA
+   Email address: valery@uga.edu
+
+  Department of Mathematics, University of Bonn, Mathematisches Institut, Bonn,
+Germany
+  Email address: engel@math.uni-bonn.de
+
+   Department of Mathematics, University of Georgia, Athens GA 30602, USA
+   Email address: zack@uga.edu
+
+  Dipartimento di Matematica e Fisica, Università degli Studi Roma Tre, Largo San
+Leonardo Murialdo 1, 00146, Roma, Italy
+  Email address: luca.schaffler@uniroma3.it
+
