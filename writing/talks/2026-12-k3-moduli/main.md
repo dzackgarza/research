@@ -66,13 +66,13 @@ _{\text{fibre type}}
 
 ## Torsors and quotients
 
-For a group scheme $G$, the torsor functor is
+For a group scheme $G$, define
 \[
 \begin{aligned}
 F_G:\operatorname{Sch}_{/\ZZ}^{\mathrm{op}}
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 T&\longmapsto
-\ts{
+\theset{
 \begin{matrix}P\\\downarrow\\T\end{matrix}
 \in\operatorname{AlgSp}_{/T} \intersect \mathrm{Tors}_G(T)
 }
@@ -80,19 +80,19 @@ T&\longmapsto
 \end{aligned}
 \]
 
-Then $BF_G=\operatorname{Bun}_G$ and $\operatorname{Map}_{\mathrm{St}_\infty}(T,\operatorname{Bun}_G)\simeq F_G(T)$.
+Then $\B F_G = \BG$ and $\operatorname{Map}_{\mathrm{St}_\infty}(T,\B F_G)\simeq F_G(T)$.
+The functor $F_G$ is more commonly written as $\Bun_G$, and there is a presentation $\B G \simeq [*/G]$ as a quotient stack
 
-For a $G$-space $X$, the quotient is defined by the span [@stacks-04WM]
+More generally for $X\in G\dash\Top \da \Fun(\B G, \Top)$, there is a quotient stack whose values are spans of the following form: [@stacks-04WM]
 
 \input{figures/quotient-span.tikz}
 
 ## Families and Picard data
 
-Let $\mathcal C$ be a class of varieties.
-The ordinary algebraic-family construction is
+Let $\mathcal C$ be a class of varieties, and define
 \[
 \begin{aligned}
-F_{\mathcal C}^{\mathrm{alg}}:
+F_{\mathcal C}:
 \operatorname{Sch}_{/\ZZ}^{\mathrm{op}}
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 T&\longmapsto
@@ -108,12 +108,14 @@ X\times_T \Spec(k) \in\mathcal C
 \end{array}
 \right\}^{\simeq}.
 \end{aligned}
-\]
-The derived proper-family construction is
+,\]
+which should be thought of as the "algebraic" moduli problem classifying families of varieties "of type" $\mcc$, i.e. those whose geometric fibres lie in $\mcc$.
+Note that really one should take the domain to be $\d \Sch^\op\slice{\ZZ}$; here we will apply the usual convention that everything is implicitly derived. 
+One can also define substacks by imposing further conditions, e.g. properness:
 \[
 \begin{aligned}
 F_{\mathcal C}^{\mathrm{prop}}:
-\mathrm d\operatorname{Sch}_{/\ZZ}^{\mathrm{op}}
+\operatorname{Sch}_{/\ZZ}^{\mathrm{op}}
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 T&\longmapsto
 \left\{
