@@ -2,14 +2,14 @@
 
 ## Quasi-polarizations and ADE models
 
-The local deformation space of a smooth K3 surface is smooth of dimension
+The local deformation space of a smooth @{term:def:k3-surface/k3-surface} is smooth of dimension
 $20$; this local assertion does not provide a separated coarse moduli
-space of all unpolarized projective K3 surfaces. For a primitive
-hyperbolic polarization lattice $M\hookrightarrow\lkt$ of rank $r$,
+space of all unpolarized @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surfaces}. For a @{term:def:saturation/primitive}
+@{term:def:definiteness/hyperbolic} @{term:def:numerical-polarization/polarization} @{term:def:lattice/lattice} $M\hookrightarrow\lkt$ of @{term:def:rank-of-free-module/rank} $r$,
 fix the positive chamber and quasi-polarization data of
 [@AE23, Definition 2.6]. The marked quasi-polarized moduli space
 $\mathcal M_M$ is a possibly non-Hausdorff complex manifold of dimension
-$20-r$. Its @{term:def:period-map/period-map} to $\Omega_{M^\perp}$ has fiber over $x$ a
+$20-r$. Its @{term:def:period-map/period-map} to $\Omega_{M^\perp}$ has @{term:def:base-scheme/fiber} over $x$ a
 torsor under
 $$
 W_x=\langle s_\delta:\delta\in M^\perp\cap x^\perp,
@@ -18,49 +18,49 @@ $$
 [@AE23, Theorem 2.8].
 
 Let $\Gamma=\{\gamma\in O(\lkt):\gamma|_M=\mathrm{id}\}$.
-The stack of unmarked quasi-polarized K3 surfaces is
-$[\mathcal M_M/\Gamma]$. Contracting the curves orthogonal to the
+The stack of unmarked quasi-polarized @{term:def:k3-surface/k3-surfaces} is
+$[\mathcal M_M/\Gamma]$. Contracting the curves @{term:def:orthogonal-complement/orthogonal} to the
 quasi-polarization gives its separated ADE moduli stack, whose coarse
 space is $\Omega_{M^\perp}/\Gamma$. The ADE stack is not the quotient
-stack $[\Omega_{M^\perp}/\Gamma]$: its stabilizer at $x$ is
+stack $[\Omega_{M^\perp}/\Gamma]$: its @{term:def:group-orbit/stabilizer} at $x$ is
 $\Gamma_x/W_x$, not $\Gamma_x$
 [@AE23, Corollary 2.9, Theorem 2.11 and Remark 2.12].
 
-For $M=\ZZ h$ with $h^2=2d$, the changes of marking are the stabilizer
-of $h$ in $O(\lkt)$, and the primitive period lattice is
+For $M=\ZZ h$ with $h^2=2d$, the changes of marking are the @{term:def:group-orbit/stabilizer}
+of $h$ in $O(\lkt)$, and the @{term:def:saturation/primitive} @{term:def:period-map/period} @{term:def:lattice/lattice} is
 $h^\perp\cong U^2\oplus E_8^2\oplus\langle-2d\rangle$.
-This gives the degree-$2d$ quasi-polarized and ADE coarse period space
+This gives the degree-$2d$ quasi-polarized and ADE coarse @{term:def:hsd-period-domain/period} space
 of dimension $19$.
 
 ## Families and their period maps
 
-::: {.definition #def:k3-moduli-functors title="K3 families, markings, periods, and monodromy" defines="$\lkt$; $F_{\Kthree}(S)$; $\bV_f$; $\beta_f$; marked K3 functor; $F_{\Kthree}^{\mathrm{marked}}(S)$; $\Omega_L$; $\per_{f,\eta}$; $\rho_{f,s_0}$; $\rho_{f,s_0}^{\eta_{s_0}}$; monodromy group of the marked base fiber; $\operatorname{Mon}(f,s_0,\eta_{s_0})$; $\operatorname{Mon}(\lkt)$"}
+::: {.definition #def:k3-moduli-functors title="K3 families, markings, periods, and monodromy" defines="$\lkt$; f-kthree-s|$F_{\Kthree}(S)$; b-v-f|$\bV_f$; beta-f|$\beta_f$; marked K3 functor; f-kthree-marked-s|$F_{\Kthree}^{\mathrm{marked}}(S)$; omega-l|$\Omega_L$; per-f-eta|$\per_{f,\eta}$; rho-f-s-0|$\rho_{f,s_0}$; rho-f-s-0-eta-s-0|$\rho_{f,s_0}^{\eta_{s_0}}$; monodromy group of the marked base fiber; mon-f-s-0-eta-s-0|$\operatorname{Mon}(f,s_0,\eta_{s_0})$; mon-lkt|$\operatorname{Mon}(\lkt)$"}
 
 Let
 $$
 \lkt\definedas U^3\oplus E_8^2
 $$
-with its integral symmetric bilinear form; this is the K3 lattice of @{term:def:signature} $(3,19)$.
+with its integral @{term:def:form-axioms/symmetric} bilinear form; this is the K3 @{term:def:lattice/lattice} of @{term:def:signature} $(3,19)$.
 
-For a connected complex manifold $S$, let $F_{\Kthree}(S)$ be the groupoid of smooth proper holomorphic maps
+For a connected complex manifold $S$, let $F_{\Kthree}(S)$ be the groupoid of smooth proper @{term:def:calculus-holomorphic-map/holomorphic-maps}
 $$
 f\colon\mcx\too S
 $$
-whose fibers $X_s$ are K3 surfaces, with morphisms the cartesian @{term:def:isomorphism-of-objects/isomorphisms} over $S$.
-No polarization, marking, or level structure is part of an object of $F_{\Kthree}$.
+whose @{term:def:base-scheme/fibers} $X_s$ are @{term:def:k3-surface/k3-surfaces}, with @{term:def:cells/morphisms} the cartesian @{term:def:isomorphism-of-objects/isomorphisms} over $S$.
+No @{term:def:numerical-polarization/polarization}, marking, or level structure is part of an object of $F_{\Kthree}$.
 
 For $f\in F_{\Kthree}(S)$, set
 $$
 \bV_f\definedas R^2f_*\underline{\ZZ}_{\mcx}.
 $$
-Cup product gives a morphism of integral local systems
+Cup product gives a @{term:def:cells/morphism} of integral local systems
 $$
 \beta_f\colon
 \bV_f\tensor_{\underline{\ZZ}_S}\bV_f
 \too
 \underline{\ZZ}_S,
 $$
-whose fiber at $s\in S$ is the K3 lattice
+whose @{term:def:base-scheme/fiber} at $s\in S$ is the K3 @{term:def:lattice/lattice}
 $$
 \qty{H^2(X_s,\ZZ),\cupprod}.
 $$
@@ -70,7 +70,7 @@ F^2\qty{\bV_f\tensor_\ZZ\OO_S}
 =
 f_*\Omega^2_{\mcx/S},
 $$
-a line bundle whose fiber is $H^{2,0}(X_s)=\CC\omega_s$.
+a line bundle whose @{term:def:base-scheme/fiber} is $H^{2,0}(X_s)=\CC\omega_s$.
 
 The @{term:def:k3-moduli-functors/marked-k3-functor} $F_{\Kthree}^{\mathrm{marked}}(S)$ has objects $(f,\eta)$ with $f\in F_{\Kthree}(S)$ and
 $$
@@ -80,16 +80,16 @@ $$
 \qty{\underline{\lkt}_S,\beta_{\lkt}}
 $$
 an isometry of local systems.
-Equivalently, $\eta$ is a compatible family of fiber markings
+Equivalently, $\eta$ is a compatible family of @{term:def:base-scheme/fiber} markings
 $$
 \eta_s\colon
 \qty{H^2(X_s,\ZZ),\cupprod}
 \iso
 \lkt.
 $$
-A global marking trivializes the integral local system; monodromy below is therefore defined first for an arbitrary object of $F_{\Kthree}$, using only a marking of one chosen fiber.
+A global marking trivializes $\bV_f$ and hence its @{term:def:transport-and-monodromy/monodromy-representation}.
 
-For any lattice $L$, write
+For any @{term:def:lattice/lattice} $L$, write
 $$
 \Omega_L
 \definedas
@@ -108,9 +108,9 @@ s\longmapsto
 [\eta_{s,\CC}(\omega_s)],
 $$
 where $0\neq\omega_s\in H^{2,0}(X_s)$.
-The notation $[\omega]$ always denotes the projective class of a nonzero holomorphic @{term:def:calculus-symplectic} after the relevant marking.
+The notation $[\omega]$ always denotes the @{term:def:projective-action/projective} class of a nonzero holomorphic @{term:def:calculus-symplectic} after the relevant marking.
 
-Now let $f\in F_{\Kthree}(S)$, choose $s_0\in S$, and choose a marking of the single fiber
+Let $f\in F_{\Kthree}(S)$, choose $s_0\in S$, and choose a marking of the single @{term:def:base-scheme/fiber}
 $$
 \eta_{s_0}\colon
 H^2(X_{s_0},\ZZ)\iso\lkt.
@@ -132,7 +132,7 @@ $$
 \too
 \Orth(\lkt).
 $$
-Define the @{term:def:k3-moduli-functors/monodromy-group-of-the-marked-base-fiber} of the family by
+Define the @{term:def:k3-moduli-functors/monodromy-group-of-the-marked-base-fiber} of the marked @{term:def:base-scheme/base} @{term:def:base-scheme/fiber} of the family by
 $$
 \operatorname{Mon}(f,s_0,\eta_{s_0})
 \definedas
@@ -140,19 +140,19 @@ $$
 \iscontainedin
 \Orth(\lkt).
 $$
-Thus monodromy is attached to the local system $\bV_f$; the marking only identifies its fiber with the fixed lattice $\lkt$.
 
-Finally, define
+
+Define
 $$
 \operatorname{Mon}(\lkt)
 $$
-to be the subgroup of $\Orth(\lkt)$ generated by the images
+to be the subgroup of $\Orth(\lkt)$ generated by the @{term:def:codomain-of-a-map/images}
 $\operatorname{Mon}(f,s_0,\eta_{s_0})$ as $f$, $S$, $s_0$, and the base-fiber marking vary.
 :::
 
 ::: {.proposition #prop:k3-monodromy-positive title="K3 monodromy preserves the positive orientation classes"}
 
-Let $f\in F_{\Kthree}(S)$ with $S$ connected, let $s_0\in S$, and choose a fiber marking
+Let $f\in F_{\Kthree}(S)$ with $S$ connected, let $s_0\in S$, and choose a @{term:def:base-scheme/fiber} marking
 $$
 \eta_{s_0}\colon H^2(X_{s_0},\ZZ)\iso\lkt.
 $$
@@ -170,7 +170,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-monodromy-positive"}
 
 For each $s\in S$, choose $0\neq\omega_s\in H^{2,0}(X_s)$ and a Kähler class
 $$
@@ -185,7 +185,7 @@ W_s
 H^2(X_s,\RR)
 $$
 is @{term:def:definiteness/positive-definite} for the cup-product form.
-The lattice $\lkt$ has signature $(3,19)$, so $W_s$ is a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee}, and the ordered @{term:def:based-module}
+The @{term:def:lattice/lattice} $\lkt$ has @{term:def:signature} $(3,19)$, so $W_s$ is a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee}, and the ordered @{term:def:based-module}
 $$
 \qty{\Re\omega_s,\Im\omega_s,H_s}
 $$
@@ -201,12 +201,12 @@ $$
 \iscontainedin
 \Orth^+(\lkt).
 $$
-Taking the subgroup generated by all such family monodromy images gives the second containment.
+Taking the subgroup generated by all such family monodromy @{term:def:codomain-of-a-map/images} gives the second containment.
 :::
 
-::: {.definition #def:degree-2d-k3-period-data title="Degree-$2d$ K3 families and the primitive period lattice" defines="degree-$2d$ primitive K3 lattice; $\lkttd$; $\ftd(S)$"}
+::: {.definition #def:degree-2d-k3-period-data title="Degree-$2d$ K3 families and the primitive period lattice" defines="degree-$2d$ primitive K3 lattice; lkttd|$\lkttd$; ftd-s|$\ftd(S)$"}
 
-Fix a @{term:def:primitive-embedding/primitive} vector
+Fix a @{term:def:saturation/primitive} vector
 $$
 h\in\lkt,
 \qquad
@@ -220,22 +220,22 @@ $$
 \cong
 \generators{-2d}\oplus U^2\oplus E_8^2.
 $$
-Thus $\lkttd$ is the @{term:def:degree-2d-k3-period-data} already used for $\ftd$.
 
-For a connected complex manifold $S$, an object of $\ftd(S)$ is a pair
+
+For a connected complex manifold $S$, an object of @{term:def:degree-2d-k3-period-data/ftd-s} is a pair
 $$
 \qty{f\colon\mcx\too S,\mcl}
 $$
-with $f\in F_{\Kthree}(S)$ and $\mcl$ a relatively ample primitive line bundle satisfying
+with $f\in F_{\Kthree}(S)$ and $\mcl$ a @{term:def:ample-line-bundle/relatively-ample} @{term:def:saturation/primitive} line bundle satisfying
 $$
 c_1(\mcl_s)^2=2d
 $$
-on every fiber.
-The classes $c_1(\mcl_s)$ form a flat section
+on every @{term:def:base-scheme/fiber}.
+The classes $c_1(\mcl_s)$ form a @{term:def:transport-and-monodromy/flat-section}
 $$
 c_1(\mcl)\in\Gamma(S,\bV_f),
 $$
-so the primitive local system
+so the @{term:def:primitive-cohomology/primitive} local system
 $$
 \bV_{f,\mcl}^{\mathrm{prim}}
 \definedas
@@ -276,14 +276,14 @@ $c_1(\mcl_{s_0})$ to $h$, in
 $$
 \Orth^+(\lkttd),
 $$
-equivalently in the subgroup preserving a connected component of the type-IV domain
+equivalently in the subgroup preserving a connected component of the type-IV @{term:def:hsd-period-domain/domain}
 $\Omega_{\lkttd}$.
-This is the polarized form of the positive-orientation statement above.
+See @prop:polarized-k3-monodromy-positive.
 :::
 
 ::: {.proposition #prop:polarized-k3-monodromy-positive title="Polarized K3 monodromy preserves the primitive period component"}
 
-Let $(f\colon\mcx\to S,\mcl)\in \ftd(S)$ with $S$ connected, choose $s_0\in S$, and choose a fiber marking
+Let $(f\colon\mcx\to S,\mcl)\in \ftd(S)$ with $S$ connected, choose $s_0\in S$, and choose a @{term:def:base-scheme/fiber} marking
 $$
 \eta_{s_0}\colon H^2(X_{s_0},\ZZ)\iso\lkt
 $$
@@ -291,7 +291,7 @@ with
 $$
 \eta_{s_0}\qty{c_1(\mcl_{s_0})}=h.
 $$
-Then the @{term:def:transport-and-monodromy/monodromy-representation} of the @{term:def:primitive-embedding/primitive} local system
+Then the @{term:def:transport-and-monodromy/monodromy-representation} of the @{term:def:primitive-cohomology/primitive} local system
 $$
 \bV_{f,\mcl}^{\mathrm{prim}}
 $$
@@ -301,9 +301,9 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:polarized-k3-monodromy-positive"}
 
-Because $c_1(\mcl)$ is a flat section of $\bV_f$, every element
+Because $c_1(\mcl)$ is a @{term:def:transport-and-monodromy/flat-section} of $\bV_f$, every element
 $$
 g\in\operatorname{Mon}(f,s_0,\eta_{s_0})
 \iscontainedin\Orth(\lkt)
@@ -321,7 +321,7 @@ $$
 $$
 is a positive three-plane.
 Orient it by the positive vector $h$ followed by an oriented @{term:def:based-module} of $P$.
-Because $g(h)=h$, preservation by $g$ of the @{term:def:free-module-orientation/orientation} of $\RR h\oplus P$ is equivalent to preservation by $g\vert_{\lkttd}$ of the orientation of $P$.
+Because $g(h)=h$, preservation by $g$ of the @{term:def:free-module-orientation/orientation} of $\RR h\oplus P$ is equivalent to preservation by $g\vert_{\lkttd}$ of the @{term:def:orientation-classes/orientation} of $P$.
 Hence
 $$
 g\vert_{\lkttd}\in\Orth^+(\lkttd),

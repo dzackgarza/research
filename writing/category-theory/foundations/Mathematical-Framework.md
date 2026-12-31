@@ -2,12 +2,12 @@
 
 ## Algebras for a signature
 
-Let $\Sigma$ be a one-sorted @{term:def:algebraic-signature}.
+Let $\Sigma$ be a @{term:def:algebraic-signature/one-sorted} @{term:def:algebraic-signature}.
 A $\Sigma$-algebra in $\mathbf{Set}$ is a set $X$ together with one function $X^n\to X$ for every $n$-ary @{term:def:algebraic-signature/operation-symbol} of $\Sigma$.
 A homomorphism is a function preserving every operation.
-Equations between $\Sigma$-terms define a full subcategory of $\Sigma$-algebras.
+Equations between $\Sigma$-terms define a @{term:def:subcategory} of $\Sigma$-algebras.
 
-::: {.definition #def:operation-categories title="Magmas" defines="magma; magma homomorphism; $\mathbf{Mag}$"}
+::: {.definition #def:operation-categories title="Magmas" defines="magma; magma homomorphism; mag|$\mathbf{Mag}$; magmas"}
 
 A @{term:def:operation-categories} is a set $X$ with a binary operation $\mu\colon X\times X\to X$.
 A @{term:def:operation-categories/magma-homomorphism} $f\colon X\to Y$ satisfies
@@ -15,10 +15,10 @@ $$
 f\circ\mu_X=\mu_Y\circ(f\times f).
 $$
 The resulting category is denoted $\mathbf{Mag}$.
-The forgetful functor $\mathbf{Mag}\to\mathbf{Set}$ is faithful and is not full.
+The forgetful functor $\mathbf{Mag}\to\mathbf{Set}$ is @{term:def:faithful-functor/faithful} and is not full.
 :::
 
-::: {.definition #def:operation-axioms title="Associativity and commutativity" defines="associative; commutative"}
+::: {.definition #def:operation-axioms title="Associativity and commutativity" defines="associative; commutative; initial-commutative|Commutative; initial-associative|Associative"}
 
 A @{term:def:operation-categories} is @{term:def:operation-axioms} if
 $$
@@ -27,35 +27,100 @@ $$
 \colon X^3\too X.
 $$
 It is @{term:def:operation-axioms/commutative} if $\mu=\mu\circ\tau$, where $\tau(x,y)=(y,x)$.
-These are isomorphism-invariant properties of magmas and define @{term:def:replete-subcategory/replete} full subcategories of $\mathbf{Mag}$.
+These are isomorphism-invariant properties of @{term:def:operation-categories/magmas} and define @{term:def:replete-subcategory/replete} @{term:def:subcategory/full-subcategories} of $\mathbf{Mag}$.
 :::
 
-::: {.definition #def:semigroup-monoid title="Semigroups and monoids" defines="semigroup; monoid; monoid homomorphism; monoids|monoids"}
+::: {.definition #def:semigroup-monoid title="Semigroups and monoids" defines="semigroup; monoid; monoid homomorphism; monoids|monoids; semigroups"}
 
 A @{term:def:semigroup-monoid} is an @{term:def:operation-axioms} @{term:def:operation-categories}.
-A @{term:def:semigroup-monoid/monoid} is a tuple $(X,\mu,e)$ consisting of a semigroup and a chosen element $e\in X$ such that
+A @{term:def:semigroup-monoid/monoid} is a tuple $(X,\mu,e)$ consisting of a @{term:def:semigroup-monoid} and a chosen element $e\in X$ such that
 $$
 \mu(e,x)=x=\mu(x,e)
 $$
 for every $x\in X$.
-A @{term:def:semigroup-monoid/monoid-homomorphism} preserves both $\mu$ and $e$.
+A @{term:def:semigroup-monoid/monoid-homomorphism} [preserves]{.other-sense} both $\mu$ and $e$.
 
-The functor $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full: a semigroup homomorphism between monoids need not preserve the unit.
-Thus the unit is a chosen datum, while the unit laws are conditions on the pointed semigroup.
+The functor $\mathbf{Mon}\to\mathbf{Semigrp}$ is @{term:def:faithful-functor/faithful} and is not full: a @{term:def:semigroup-monoid} homomorphism between @{term:def:semigroup-monoid/monoids} need not preserve the unit.
 :::
 
-::: {.definition #def:group title="Classical groups" defines="classical group; group; classical-groups|classical groups; groups|groups; initial-group|Group"}
+::: {.definition #def:group title="Classical groups" defines="classical group; group; classical-groups|classical groups; groups|groups; initial-group|Group; initial-groups|Groups; cyclic group; cyclic; torsion-free; generating family; finitely generated"}
 
-A @{term:def:group} (a @{term:def:group/group}) is a @{term:def:group-object} of $\mathbf{Set}$ for its cartesian structure: a @{term:def:semigroup-monoid/monoid} $(G,\mu,e)$ in $\mathbf{Set}$ with a map $\zeta\colon G\to G$ that satisfies the inverse axiom of @def:group-object.
+A @{term:def:group} (a @{term:def:group/group}) is a @{term:def:semigroup-monoid/monoid} $(G,\mu,e)$ in $\mathbf{Set}$ with a map $\zeta\colon G\to G$ satisfying
+$$
+\mu(g,\zeta(g))=e=\mu(\zeta(g),g)\qquad(g\in G).
+$$
 The inverse is unique and is preserved by every @{term:def:semigroup-monoid/monoid-homomorphism}.
-Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is fully faithful, with @{term:def:replete-subcategory/replete} essential image the monoids in which every element is invertible.
+Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is @{term:def:faithful-functor/fully-faithful}, with @{term:def:replete-subcategory/replete} @{term:def:replete-subcategory/essential-image} the @{term:def:semigroup-monoid/monoids} in which every element is @{term:def:equivalence-of-categories/invertible}.
+
+A @{term:def:group/cyclic-group} is a @{term:def:group/group} generated by one element. A subgroup is @{term:def:group/cyclic} if it has such a generator. A @{term:def:group/group} is @{term:def:group/torsion-free} if no element other than the identity has finite order.
+A family $(g_i)_{i\in I}$ in $G$ is a @{term:def:group/generating-family} if every element of $G$ is a finite product of the $g_i$ and their inverses. If such a family exists with $I$ finite, $G$ is @{term:def:group/finitely-generated}.
 :::
+
+::: {.definition #def:monoid-saturation title="Saturation in an abelian group" defines="saturation; saturated"}
+
+For a submonoid $P$ of an abelian @{term:def:group/group} $M$, written additively, the @{term:def:monoid-saturation} in $M$ consists of the $m\in M$ such that $nm\in P$ for some integer $n>0$. If it equals $P$, then $P$ is @{term:def:monoid-saturation/saturated} in $M$.
+:::
+
+## Actions and permutations
+
+::: {.definition #def:group-orbit title="Group actions, orbits and stabilizers" defines="group action; orbit of a group action; orbit; stabilizer; orbits|orbits; stabilizers|stabilizers; initial-orbits|Orbits; preserves; initial-stabilizer|Stabilizer; initial-orbit|Orbit"}
+
+A @{term:def:group-orbit} of a @{term:def:group/group} $G$ on a set $A$ is a map $G\times A\to A$, written $(g,a)\mapsto g\cdot a$, with $g_1\cdot(g_2\cdot a)=(g_1g_2)\cdot a$ and $1\cdot a=a$ for all $g_1,g_2\in G$ and $a\in A$ [@DF04, §1.7].
+The @{term:def:group-orbit/orbit} of $G$ containing $a$ is $\{g\cdot a\mid g\in G\}$; the @{term:def:group-orbit/orbits} partition $A$ [@DF04, §1.7].
+The @{term:def:group-orbit/stabilizer} of $a$ in $G$ is the subgroup $\{g\in G\mid g\cdot a=a\}$ [@DF04, §1.7].
+The action on the power set sends $B\subseteq A$ to $gB=\{g\cdot b\mid b\in B\}$. We say that $g$ @{term:def:group-orbit/preserves} $B$ when $gB=B$, that is, when $g$ belongs to the @{term:def:group-orbit/stabilizer} of $B$ for this action.
+:::
+
+::: {.definition #def:free-group-action title="Free actions" defines="free action of a group; free action; free|free"}
+
+An action of $G$ on $A$ (@def:group-orbit) is @{term:def:free-group-action/free} if every @{term:def:group-orbit/stabilizer} is trivial [@Rie16, Example 2.3.6], that is, if $g\cdot a=a$ for some $a\in A$ implies $g=1$.
+:::
+
+::: {.definition #def:permutation-representation title="Permutation representations" defines="permutation representation of a group; permutation representation; representation; faithful; representations"}
+
+The action of $G$ on $A$ (@def:group-orbit) defines a homomorphism from $G$ to the [symmetric]{.other-sense} @{term:def:group/group} $S_A$ of $A$, the @{term:def:permutation-representation/permutation-representation} associated to the action.
+Conversely, a homomorphism $\varphi\colon G\to S_A$ defines the action $g\cdot a=\varphi(g)(a)$, and the two constructions are inverse bijections between actions of $G$ on $A$ and homomorphisms $G\to S_A$ [@DF04, §1.7].
+
+More generally a @{term:def:permutation-representation/representation} of $G$ on an object $X$ is a homomorphism $G\to\Aut(X)$. This gives a @{term:def:permutation-representation/permutation-representation} for sets and a linear @{term:def:permutation-representation/representation} for modules. It is @{term:def:permutation-representation/faithful} when the only element acting as the identity is $1$ (see [@DF04, §4.1]).
+:::
+
+::: {.definition #def:groupoid-cardinality title="Groupoid cardinality" defines="essentially finite; groupoid cardinality"}
+
+An [ordinary]{.other-sense} groupoid $\mathcal G$ is @{term:def:groupoid-cardinality} when $\pi_0(\mathcal G)$ is finite and $\Aut_{\mathcal G}(x)$ is finite for every $x\in\mathcal G$.
+Its @{term:def:groupoid-cardinality/groupoid-cardinality} is
+$$
+\cardinality{\mathcal G}
+\definedas
+\sum_{[x]\in\pi_0(\mathcal G)}
+\frac{1}{\cardinality{\Aut_{\mathcal G}(x)}}
+\in\bQ_{\geq0}.
+$$
+:::
+
+::: {.definition #def:exponent-of-abelian-group title="Exponent of a finite abelian group" defines="exponent of a finite abelian group; exponent of a group; exponent|exponent; exponents"}
+
+Let $A$ be an abelian @{term:def:group/group}, written additively.
+A positive integer $m$ is an @{term:def:exponent-of-abelian-group/exponent} of $A$ if $mx=0$ for every $x\in A$ [@Lan05, Ch. I, §4].
+For a finite abelian @{term:def:group/group} $A$, the @{term:def:exponent-of-abelian-group/exponent} of $A$ is the least positive integer $n$ with $na=0$ for every $a\in A$.
+:::
+
+## Endomorphisms and automorphisms {#sec-endomorphisms}
+
+::: {.definition #def:endomorphism-monoid title="The endomorphism monoid and the automorphism group" defines="endomorphism monoid; automorphism group; automorphism-groups|automorphism groups; involution; involutions; initial-involution|Involution; initial-involutions|Involutions"}
+
+For an object $X$ of a category $\mcc$, composition makes $\Hom_{\mcc}(X,X)$ a @{term:def:semigroup-monoid/monoid} with unit $\id_X$.
+Its @{term:def:group/group} of @{term:def:equivalence-of-categories/invertible} elements is $\Aut_{\mcc}(X)$, the @{term:def:endomorphism-monoid/automorphism-group} of $X$, which is $\operatorname{Isom}_{\mcc}(X,X)$ in the notation of @sec-equivalence-spaces.
+An @{term:def:endomorphism-monoid/involution} of $X$ is an element $\iota\in\Aut_{\mcc}(X)$ with $\iota^2=\id_X$.
+When $\mcc$ is preadditive, $\Hom_{\mcc}(X,X)$ is a ring under composition and the @{term:def:group/group} addition, and $\Aut_{\mcc}(X)$ is its @{term:def:group/group} of units.
+:::
+
+The arity-$1$ term of the endomorphism operad of @sec-operations is this @{term:def:semigroup-monoid/monoid}; the higher arities record the operations $X^{\times n}\to X$ and are not composition.
 
 ## Commutative algebraic categories
 
-Commutative semigroups, commutative monoids, and abelian groups are obtained by imposing commutativity on semigroups, monoids, and groups.
-Their inclusions are replete and full.
-The category of abelian groups is equivalent to $\bZ\text{-}\mathbf{Mod}$.
+@{term:def:operation-axioms/initial-commutative} @{term:def:semigroup-monoid/semigroups}, @{term:def:operation-axioms/commutative} @{term:def:semigroup-monoid/monoids}, and abelian @{term:def:group/groups} are obtained by imposing commutativity on @{term:def:semigroup-monoid/semigroups}, @{term:def:semigroup-monoid/monoids}, and @{term:def:group/groups}.
+Their inclusions are @{term:def:replete-subcategory/replete} and full.
+The category of abelian @{term:def:group/groups} is equivalent to $\bZ\text{-}\mathbf{Mod}$.
 
 ::: {.example #ex:ring title="Rings"}
 
@@ -63,15 +128,46 @@ A ring is a tuple
 $$
 (R,0,1,+,-,\cdot)
 $$
-such that $(R,0,+,-)$ is an abelian group, $(R,1,\cdot)$ is a monoid, and multiplication distributes over addition.
-A ring homomorphism preserves $0$, $1$, addition, negation, and multiplication.
-A commutative ring also satisfies $xy=yx$.
+such that $(R,0,+,-)$ is an abelian @{term:def:group/group}, $(R,1,\cdot)$ is a @{term:def:semigroup-monoid/monoid}, and multiplication distributes over addition.
+A ring homomorphism [preserves]{.other-sense} $0$, $1$, addition, negation, and multiplication.
+A @{term:def:operation-axioms/commutative} ring also satisfies $xy=yx$.
+:::
+
+::: {.definition #def:norm-element title="Norm element of a group ring" defines="norm element of a group ring; norm element"}
+
+Let $G$ be a finite @{term:def:group/group}.
+The @{term:def:norm-element/norm-element} of the @{term:def:group/group} ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
+It is central in $\bZ G$ and satisfies $hN=N=Nh$ for every $h\in G$ [@Wei94, 6.1.8].
+:::
+
+::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices; nilpotent; index; initial-nilpotency-index|Nilpotency index; nilpotent elements; nilpotents"}
+
+An element $z$ of a ring is @{term:def:nilpotency-index/nilpotent} if $z^t=0$ for some $t\ge1$.
+The @{term:def:nilpotency-index/index-of-nilpotency} of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
+For an endomorphism $N$ of a module, this is the least $t$ with $N^t=0$ in the ring of endomorphisms.
+An ideal $I$ is @{term:def:nilpotency-index/nilpotent} if $I^t=0$ for some $t\ge1$.
+:::
+
+::: {.definition #def:minimal-prime-ideal title="Minimal prime ideal" defines="minimal prime ideal; minimal-prime-ideals|minimal prime ideals"}
+
+A prime ideal of a @{term:def:operation-axioms/commutative} ring $A$ is a @{term:def:minimal-prime-ideal} if it is a [minimal]{.other-sense} element, for inclusion, of the set of prime ideals of $A$.
+If $A\ne0$, this set has [minimal]{.other-sense} elements [@AM18, Ch. 1, Ex. 8].
+:::
+
+::: {.definition #def:integrally-closed-ring title="Integrally closed domain" defines="integrally closed ring; integrally closed domain; integrally-closed|integrally closed"}
+
+An element of the field of fractions $K$ of an integral [domain]{.other-sense} $A$ is integral over $A$ if it satisfies a monic polynomial with coefficients in $A$.
+The [domain]{.other-sense} $A$ is @{term:def:integrally-closed-ring/integrally-closed} if every element of $K$ integral over $A$ lies in $A$ [@AM18, Ch. 5].
+:::
+
+::: {.example #ex:ring-forgetful-functors title="Distinct functors from rings to monoids"}
+The additive and multiplicative @{term:def:semigroup-monoid/monoids} of a ring give distinct functors $\mathbf{Ring}\to\mathbf{Mon}$: for a nonzero ring the identity of the additive @{term:def:semigroup-monoid/monoid} is $0$ and that of the multiplicative @{term:def:semigroup-monoid/monoid} is $1$.
 :::
 
 ## Forgetful functors
 
-::: {.definition #def:tower title="Towers of forgetful functors" defines="tower of forgetful functors"}
-The @{term:def:tower} consists of the composable forgetful functors
+::: {.definition #def:tower title="Towers of forgetful functors" defines="tower of forgetful functors; towers of forgetful functors"}
+The standard definitions give the following @{term:def:tower/towers-of-forgetful-functors}
 $$
 \mathbf{Grp}\too\mathbf{Mon}\too
 \mathbf{Semigrp}\too\mathbf{Mag}\too\mathbf{Set}
@@ -82,7 +178,6 @@ $$
 \too\mathbf{Set}.
 $$
 The additive and multiplicative functors from rings are distinct.
-Comparisons or factorizations involving them use the named functor, as specified in @sec-distinguished-functors.
 :::
 
 Combining two categories of structures over the same underlying category uses the pseudo-pullback of their forgetful functors.
@@ -90,9 +185,9 @@ Combining two object properties uses the intersection described in @sec-join-mee
 
 ## Free algebras {#sec-free-algebras}
 
-::: {.definition #def:free-algebra title="The free algebra on a set" defines="free algebra on a set; $\Sigma\text{-}\mathbf{Alg}_E$; $U$; $F(X)$; $F$; unit $\eta_X$; sigma-text---mathbf-alg-e|$\Sigma\text{-}\mathbf{Alg}_E$"}
+::: {.definition #def:free-algebra title="The free algebra on a set" defines="free algebra on a set; u|$U$; f-x|$F(X)$; f|$F$; unit-eta-x|unit $\eta_X$; sigma-text---mathbf-alg-e|$\Sigma\text{-}\mathbf{Alg}_E$"}
 
-Let $\Sigma$ be a one-sorted @{term:def:algebraic-signature} (@def:signature), let $E$ be a set of equations between $\Sigma$-terms, and write @{term:def:free-algebra/sigma-text---mathbf-alg-e} for the @{term:def:subcategory} of $\Sigma$-algebras satisfying $E$, with forgetful functor $U\colon\Sigma\text{-}\mathbf{Alg}_E\to\mathbf{Set}$.
+Let $\Sigma$ be a @{term:def:algebraic-signature/one-sorted} @{term:def:algebraic-signature}, let $E$ be a set of equations between $\Sigma$-terms, and write @{term:def:free-algebra/sigma-text---mathbf-alg-e} for the @{term:def:subcategory} of $\Sigma$-algebras satisfying $E$, with forgetful functor $U\colon\Sigma\text{-}\mathbf{Alg}_E\to\mathbf{Set}$.
 
 For a set $X$ let $F(X)$ be the set of $\Sigma$-terms in the variables $X$ modulo the congruence generated by $E$, with each @{term:def:algebraic-signature/operation-symbol} acting on representatives.
 Sending a function $X\to Y$ to the substitution it induces on terms makes $F$ a functor, and
@@ -101,7 +196,7 @@ $$
 \qquad
 F\dashv U.
 $$
-The unit $\eta_X\colon X\to U(F(X))$ sends a variable to its class, and the adjunction states that composition with $\eta_X$ is a bijection
+The unit $\eta_X\colon X\to U(F(X))$ sends a variable to its class, and the @{term:def:adjunction} states that composition with $\eta_X$ is a bijection
 $$
 \Hom_{\Sigma\text{-}\mathbf{Alg}_E}(F(X),A)
 \xrightarrow{\ \sim\ }
@@ -110,6 +205,6 @@ $$
 so a homomorphism out of $F(X)$ is an assignment of a value in $A$ to each variable.
 :::
 
-Each category of @def:tower is a category of $\Sigma$-algebras satisfying equations, so each of its forgetful functors to $\mathbf{Set}$ has such a left adjoint: the free magma, free semigroup, free monoid, free group, free abelian group, and free ring on a set.
-The free abelian group on $X$ is $\bZ^{(X)}$ and the free commutative ring on $X$ is the polynomial ring $\bZ[X]$.
+Each category of @def:tower is a category of $\Sigma$-algebras satisfying equations, so each of its forgetful functors to $\mathbf{Set}$ has such a @{term:def:adjunction/left-adjoint}: the @{term:def:free-module/free} @{term:def:operation-categories}, @{term:def:free-module/free} @{term:def:semigroup-monoid}, [free]{.other-sense} @{term:def:semigroup-monoid/monoid}, [free]{.other-sense} @{term:def:group/group}, @{term:def:free-module/free} abelian @{term:def:group/group}, and @{term:def:free-module/free} ring on a set.
+The @{term:def:free-module/free} abelian @{term:def:group/group} on $X$ is $\bZ^{(X)}$ and the @{term:def:free-module/free} @{term:def:operation-axioms/commutative} ring on $X$ is the polynomial ring $\bZ[X]$.
 Their values on a one-element set, $\bZ$ and $\bZ[x]$, are the @{term:def:element-functor/corepresenting-objects} named in @def:element-functor.

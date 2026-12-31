@@ -32,6 +32,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import yaml
+from pandoc_authoring import CLASS_NAMES, book_key_kind
 
 _spec = importlib.util.spec_from_file_location(
     "docs_dependency_graph", Path(__file__).with_name("docs_dependency_graph.py"))
@@ -43,8 +44,8 @@ _spec.loader.exec_module(graph)
 FENCE_OPEN = re.compile(r"^(:{3,})\s*\{\.([\w-]+)([^}]*)\}")
 FENCE_CLOSE = re.compile(r"^:{3,}\s*$")
 BRACKET = re.compile(r"\[([^\[\]]*@[^\[\]]*)\]")
-CITE_ITEM = re.compile(r"^\s*-?@([\w+:.-]*[\w+])\s*,?\s*(.*?)\s*$", re.S)
-NARRATIVE = re.compile(r"(?<![\w\[@-])@([A-Za-z][\w+:.-]*[\w+])")
+CITE_ITEM = re.compile(r"^\s*-?@(\{[^{}\s]+\}|[\w+:.-]*[\w+])\s*,?\s*(.*?)\s*$", re.S)
+NARRATIVE = re.compile(r"(?<![\w\[@-])@(\{[^{}\s]+\}|[A-Za-z][\w+:.-]*[\w+])")
 LIST_ITEM = re.compile(r"^\s*(?:[-*+]|\d+\.)\s")
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z$\[(])")
 CONTEXT = 600
@@ -54,6 +55,8 @@ def sentence(paragraph: str, key: str) -> str:
     """The sentences of `paragraph` around the first citation of `key`: the one that
     holds it and the one before, which usually says what the citation is for."""
     at = paragraph.find("@" + key)
+    if at < 0:
+        at = paragraph.find("@{" + key + "}")
     sentences = SENTENCE_END.split(paragraph)
     offset = 0
     for index, text in enumerate(sentences):
@@ -76,9 +79,7 @@ class Loose:
 
 
 def is_bibliography_key(key: str) -> bool:
-    if key.startswith(graph.QUARTO_CROSSREF_PREFIXES):
-        return False
-    return ":" not in key or key.startswith(graph.RESULT_KEY_PREFIXES)
+    return book_key_kind(key) == "citation"
 
 
 # Text right after a citation that may name its result outside the brackets:
@@ -104,24 +105,25 @@ def citations(paragraph: str) -> list[tuple[str, str, str]]:
         items = [CITE_ITEM.match(item) for item in bracket.group(1).split(";")]
         for match in filter(None, items):
             after = paragraph[bracket.end():] if len(items) == 1 and not match.group(2) else ""
-            found.append((match.group(1), match.group(2), outside_locator(match.group(1), after)))
+            key = match.group(1).strip("{}")
+            found.append((key, match.group(2), outside_locator(key, after)))
     rest = BRACKET.sub(" ", paragraph)
     for match in NARRATIVE.finditer(rest):
-        found.append((match.group(1), "", outside_locator(match.group(1), rest[match.end():])))
+        key = match.group(1).strip("{}")
+        found.append((key, "", outside_locator(key, rest[match.end():])))
     return found
 
 
 def audit_chapter(path: Path, chapter: str) -> list[Loose]:
     out: list[Loose] = []
     stack: list[tuple[str, str]] = []  # (kind, id) of open divs
-    last_closed = ""  # the block a following proof proves
     paragraph: list[str] = []
     start = 0
 
     def where() -> str:
         for kind, ident in reversed(stack):
             if kind == "proof":
-                return f"proof of {last_closed}" if last_closed else "proof"
+                return f"proof of {CLASS_NAMES.get(ident.partition(':')[0], 'block')} {ident}" if ident else "proof"
             if ident:
                 return f"{kind} {ident} (statement)"
         return ""
@@ -141,13 +143,13 @@ def audit_chapter(path: Path, chapter: str) -> list[Loose]:
             flush()
         if opened:
             ident = re.search(r"#([\w:.-]+)", opened.group(3))
-            stack.append((opened.group(2), ident.group(1) if ident else ""))
+            kind = CLASS_NAMES.get(opened.group(2), opened.group(2))
+            target = graph.proof_target(opened.group(3)) if kind == "proof" else ident.group(1) if ident else ""
+            stack.append((kind, target))
             continue
         if FENCE_CLOSE.match(line):
             if stack:
-                kind, ident = stack.pop()
-                if kind != "proof" and ident:
-                    last_closed = f"{kind} {ident}"
+                stack.pop()
             continue
         if line.strip():
             if not paragraph:

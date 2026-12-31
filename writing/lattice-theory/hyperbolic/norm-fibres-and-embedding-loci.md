@@ -1,119 +1,128 @@
 # Norm fibres and spaces of embeddings {#sec-norm-fibres-embedding-loci}
 
-The splitting of @sec-integral-hyperbolic-index selects points of norm fibres and embedding spaces. Their definitions do not require that a solver exist. A point, an exhaustive enumeration and a decision that the space is empty are different data.
-
 ## The loci and their maps {#sec-hyperbolic-loci}
 
-For a formed module $(L,b)$ and $a\in R$, the *norm fibre* is the equalizer
+For a formed module $(L,b)$ and $a\in R$, the @{term:not:lattice-basic-invariants} @{term:def:injective-map/fibre} is the equalizer
 $$
 q^{-1}(a)\longrightarrow L
 \underset{a}{\overset{q}{\rightrightarrows}} R.
 $$
-It contains zero when $a=0$. The nonzero isotropic locus is $q^{-1}(0)\setminus\{0\}$. An undecided scalar equation does not destroy either locus or its inclusion. For a supplied $v$, the predicates $q(v)=0$, $b(v,w)=0$, and $q(v)=a$ are equations; the existential question whether some nonzero $v$ has a specified square is different. In particular a solver that returns a nonzero norm-zero vector has solved an isotropy problem, while the canonical zero proves the full zero fibre nonempty without solving it.
+It contains zero when $a=0$. The nonzero @{term:def:isotropic-subspace/isotropic} locus is $q^{-1}(0)\setminus\{0\}$. For a supplied $v$, the predicates $q(v)=0$, $b(v,w)=0$, and $q(v)=a$ are equations; the existential question whether some nonzero $v$ has a specified square is different. In particular, the zero @{term:def:injective-map/fibre} is always nonempty, whereas the nonzero @{term:def:isotropic-subspace/isotropic} locus may be empty.
 
-For nondegenerate finite free formed modules $T,L$ over the same ring,
+For @{term:def:polarization/nondegenerate} finite @{term:def:free-module/free} formed modules $T,L$ over the same ring,
 $$
 \operatorname{Emb}_R(T,L)=
 \{j:T\to L\mid j\text{ linear and injective},\ b_L(jx,jy)=b_T(x,y)\}.
 $$
-In selected bases the equation is $X^TG_LX=G_T$. It implies injectivity under the nondegeneracy hypothesis: $Xx=0$ implies $G_Tx=0$ after scalar extension to the fraction field. An integral embedding need not be primitive; @prop:hyperbolic-summand-splits covers the special source $U^{\perp r}$. An element of $\operatorname{Emb}_R(T,L)$ is the map with its source, target and evaluation, rather than an image sublattice or an orbit class.
+In selected @{term:def:based-module/bases} the equation is $X^TG_LX=G_T$. It implies injectivity under the nondegeneracy hypothesis: $Xx=0$ implies $G_Tx=0$ after scalar extension to the fraction field. An integral embedding need not be @{term:def:saturation/primitive}; @prop:hyperbolic-summand-splits covers the special @{term:def:codomain-of-a-map/source} $U^{\perp r}$. An element of $\operatorname{Emb}_R(T,L)$ is the map with its @{term:def:codomain-of-a-map/source}, @{term:def:codomain-of-a-map/target} and [evaluation]{.other-sense}, rather than an @{term:def:codomain-of-a-map/image} sublattice or an @{term:def:group-orbit/orbit} class.
 
-A fixed image condition is a fibre of an evaluation map. Other conditions, such as orthogonality to a specified submodule, integral image after rational extension, or primitive image, define intersections or predicate subspaces. The finite boxes of @sec-effective-integral-embedding-bounds are subspaces of this embedding space, with their inclusions into the original Hom-object. A quotient by the target orthogonal group is another construction.
+A fixed @{term:def:codomain-of-a-map/image} condition is a @{term:def:injective-map/fibre} of an [evaluation map]{.other-sense}. Other conditions, such as orthogonality to a specified submodule, integral @{term:def:codomain-of-a-map/image} after rational extension, or @{term:def:saturation/primitive} @{term:def:codomain-of-a-map/image}, define intersections or predicate subspaces. The finite boxes of @sec-effective-integral-embedding-bounds are subspaces of this embedding space, with their inclusions into the original Hom-object. A quotient by the @{term:def:codomain-of-a-map/target} @{term:def:lattice-isometries} is another construction.
 
-For a specified $S\hookrightarrow L$, the perpendicular is the kernel of
+For a specified $S\hookrightarrow L$, the perpendicular is the @{term:def:kernel-cokernel} of
 $$
 L\longrightarrow S^\vee,\qquad x\longmapsto(s\longmapsto b_L(x,s)).
 $$
-The kernel retains its inclusion into $L$. It exists even when $S$ is degenerate; an orthogonal direct sum requires a further hypothesis. Over $\bZ$, primitivity means torsion-free cokernel of the selected inclusion. For a vector $v$, test the arrow $R\to L$, $1\mapsto v$: testing only its image would incorrectly call the zero vector primitive, since the zero *submodule* is primitive.
+It exists [even]{.other-sense} when $S$ is @{term:def:definiteness}; an @{term:def:orthogonal-sum/orthogonal} direct sum requires a further hypothesis. Over $\bZ$, primitivity means @{term:def:torsion-free-module/torsion-free} @{term:def:kernel-cokernel/cokernel} of the selected inclusion. For a vector $v$, test the arrow $R\to L$, $1\mapsto v$: testing only its @{term:def:codomain-of-a-map/image} would incorrectly call the zero vector @{term:def:saturation/primitive}, since the zero *submodule* is @{term:def:saturation/primitive}.
 
 ::: {.question #qst:mixed-isotropic-lines title="What is a primitive isotropic line in a formed module with both free and torsion parts?"}
 
-Consider $U\oplus A_L$, where $U$ is the integral @{term:def:hyperbolic-plane} and $A_L=L^\vee/L$ is the discriminant group of an @{term:def:even-lattice}. What should a line mean here if it is to recover primitive rank-one sublattices in the free case and cyclic isotropic subgroups in the finite case? In the first case the source is free. In the second its order matters. Even the values of the forms need a choice: the integral pairing takes values in $\ZZ$, and the finite pairing takes values in $\QQ/\ZZ$. Reduction modulo $\ZZ$ kills the entire integral pairing. What form should test isotropy on the graph generated by $(e,a)$, with $e$ a primitive @{term:def:isotropic-subspace/isotropic-vector} of $U$ and $a\in A_L$?
+Consider $U\oplus A_L$, where $U$ is the integral @{term:def:hyperbolic-plane} and $A_L=L^\vee/L$ is the @{term:def:metric-dual/discriminant-group} of an @{term:def:even-lattice}. What should a line mean here if it is to recover @{term:def:saturation/primitive} rank-one sublattices in the @{term:def:free-module/free} case and @{term:def:group/cyclic} @{term:def:discriminant/isotropic-subgroups} in the finite case? In the first case the @{term:def:codomain-of-a-map/source} is @{term:def:free-module/free}. In the second its order matters. [Even]{.other-sense} the values of the forms need a choice: the integral pairing takes values in $\ZZ$, and the finite pairing takes values in $\QQ/\ZZ$. Reduction modulo $\ZZ$ kills the entire integral pairing. What form should test isotropy on the graph generated by $(e,a)$, with $e$ a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} of $U$ and $a\in A_L$?
 
-For a fixed target $M$, two monomorphisms $i\colon S\to M$ and $i'\colon S'\to M$ present the same subobject if there is an isomorphism $u\colon S\to S'$ in the chosen category with $i=i'u$. Quotienting further by isometries of $M$ gives orbits of subobjects. Which sources, forms and morphisms make reduction to discriminant data a map on flags? In the Coble example, @thm:o2-planes sends a plane $P$ to an isotropic subgroup $J(P)$ *together with* its star $s(P)$. Can the proposed map recover this decoration and the incidence of a line in $P$?
+For a fixed @{term:def:codomain-of-a-map/target} $M$, two monomorphisms $i\colon S\to M$ and $i'\colon S'\to M$ present the same @{term:def:subobject-relation} if there is an @{term:def:isomorphism-of-objects/isomorphism} $u\colon S\to S'$ in the chosen category with $i=i'u$. Quotienting further by isometries of $M$ gives @{term:def:group-orbit/orbits} of @{term:def:subobject-relation/subobjects}. Which @{term:def:codomain-of-a-map/sources}, forms and @{term:def:cells/morphisms} make reduction to discriminant data a map on flags? In the Coble example, @thm:o2-planes sends a plane $P$ to an @{term:def:discriminant/isotropic-subgroup} $J(P)$ *together with* its [star]{.other-sense} $s(P)$. Can the proposed map recover this decoration and the incidence of a line in $P$?
+
+Research question: [research#881](https://github.com/dzackgarza/research/issues/881).
 :::
 
 ## Local genera of primitive representations {#sec-primitive-representation-genera}
 
 ::: {.definition #def:primitive-representation-genus title="Genus of a primitive representation" defines="genus of a primitive representation"}
 
-Let $T,L$ be nondegenerate integral lattices. Write $E(T,L)$ for the primitive isometric embeddings $T\hookrightarrow L$ (@def:primitive-embedding), with $\Orth(L)$ acting by postcomposition. For a prime $p$ put $R_p=\ZZ_p$, and put $R_\infty=\RR$. Write $T_v=T\otimes R_v$, $L_v=L\otimes R_v$, and $j_v=j\otimes R_v$. The @{term:def:primitive-representation-genus} $j\in E(T,L)$, restricted to the fixed target $L$, consists of the embeddings $i\in E(T,L)$ for which, at every place $v$, there exists $g_v\in\Orth(L_v)$ with $i_v=g_v j_v$ [@Sch09, p. 290]. The source $T$ is fixed pointwise.
+Let $T,L$ be @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattices}. Write $E(T,L)$ for the @{term:def:primitive-embedding/primitive} isometric embeddings $T\hookrightarrow L$ (@def:primitive-embedding), with $\Orth(L)$ acting by postcomposition. For a prime $p$ put $R_p=\ZZ_p$, and put $R_\infty=\RR$. Write $T_v=T\otimes R_v$, $L_v=L\otimes R_v$, and $j_v=j\otimes R_v$. The @{term:def:primitive-representation-genus} $j\in E(T,L)$, restricted to the fixed @{term:def:codomain-of-a-map/target} $L$, consists of the embeddings $i\in E(T,L)$ for which, at every place $v$, there exists $g_v\in\Orth(L_v)$ with $i_v=g_v j_v$ [@Sch09, p. 290]. The @{term:def:codomain-of-a-map/source} $T$ is fixed pointwise.
 :::
 
 ::: {.question #qst:relative-embedding-class-number title="How many global embedding classes lie in one local genus?"}
 
-Take $T=\langle n\rangle$ with its specified generator, $n\ne0$, and let $L$ be indefinite. For a realizable tuple $\xi$ of local orbits in @def:primitive-representation-genus, what formula computes $h_L(\xi)$?
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
+
+Take $T=\langle n\rangle$ with its specified generator, $n\ne0$, and let $L$ be @{term:def:definiteness/indefinite}. For a realizable tuple $\xi$ of local @{term:def:group-orbit/orbits} in @def:primitive-representation-genus, what formula computes $h_L(\xi)$?
 $$
 h_L(\xi)=\#\lambda^{-1}(\xi),\qquad
 \lambda\colon\Orth(L)\backslash E(T,L)\longrightarrow
-\prod_{v}\bigl(\Orth(L_v)\backslash E(T_v,L_v)\bigr),\qquad
+\prod_{v}\qty{\Orth(L_v)\backslash E(T_v,L_v)},\qquad
 [j]\longmapsto([j_v])_v.
 $$
-Here $E(T_p,L_p)$ consists of isometric embeddings with torsion-free cokernel, and $E(T_\infty,L_\infty)$ consists of all real isometric embeddings. Which primes can distinguish local orbits for these $T$ and $L$? After imposing the conditions at those primes and at the real place, what global multiplicity remains? In a formula using complement classes, which gluings of the complement to $\langle n\rangle$ give the fixed target $L$, and which give the same embedding class?
+Here $E(T_p,L_p)$ consists of isometric embeddings with @{term:def:torsion-free-module/torsion-free} @{term:def:kernel-cokernel/cokernel}, and $E(T_\infty,L_\infty)$ consists of all real isometric embeddings. Which primes can distinguish local @{term:def:group-orbit/orbits} for these $T$ and $L$? After imposing the conditions at those primes and at the real place, what global multiplicity remains? In a formula using complement classes, which gluings of the complement to $\langle n\rangle$ give the fixed @{term:def:codomain-of-a-map/target} $L$, and which give the same embedding class?
 :::
 
-::: {.definition #def:localization-embedding-orbits title="Localization of primitive embedding orbits" defines="localization map; $\lambda_\Gamma$; $h_{L,\Gamma}(\xi)$"}
+::: {.definition #def:localization-embedding-orbits title="Localization of primitive embedding orbits" defines="localization map; lambda-gamma|$\lambda_\Gamma$; h-l-gamma-xi|$h_{L,\Gamma}(\xi)$"}
 
-Fix a subgroup $\Gamma$ of finite index in $G=\Orth(L)$. Write $\Gamma_p$ for its closure in $\Orth(L_p)$ with the $p$-adic topology. For the primitive embeddings of @def:primitive-representation-genus the @{term:def:localization-embedding-orbits} is
+Fix a subgroup $\Gamma$ of finite @{term:def:index} in $G=\Orth(L)$. Write $\Gamma_p$ for its closure in $\Orth(L_p)$ with the $p$-adic topology. For the @{term:def:primitive-embedding/primitive-embeddings} of @def:primitive-representation-genus the @{term:def:localization-embedding-orbits} is
 $$
 \lambda_\Gamma\colon\Gamma\backslash E(T,L)\longrightarrow
-\bigl(\Orth(L_\infty)\backslash E(T_\infty,L_\infty)\bigr)
-\times\prod_p\bigl(\Gamma_p\backslash E(T_p,L_p)\bigr),
+\qty{\Orth(L_\infty)\backslash E(T_\infty,L_\infty)}
+\times\prod_p\qty{\Gamma_p\backslash E(T_p,L_p)},
 \qquad [j]\longmapsto ([j_\infty],([j_p])_p).
 $$
-For a tuple $\xi$ in its image put $h_{L,\Gamma}(\xi)=\#\lambda_\Gamma^{-1}(\xi)$. The real factor here fixes the ordinary real isometry type. The finite factors retain precisely the local actions of the chosen subgroup.
+For a tuple $\xi$ in its @{term:def:codomain-of-a-map/image} put $h_{L,\Gamma}(\xi)=\#\lambda_\Gamma^{-1}(\xi)$. The real factor here fixes the [ordinary]{.other-sense} real isometry type. The finite factors retain precisely the local actions of the chosen subgroup.
 :::
 
 ::: {.question #qst:embedding-orbits-arithmetic-subgroup title="How many embedding classes have the same local orbits under the closures of the chosen group?"}
 
-For $T=\langle n\rangle$ with a specified generator and $n\ne0$, how does one compute the fibre cardinality $h_{L,\Gamma}(\xi)$ of @def:localization-embedding-orbits? Which primes and congruence conditions suffice to recognize $\xi$? Within a full-group orbit $G j$, the $\Gamma$-orbits are indexed by
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
+
+For $T=\langle n\rangle$ with a specified generator and $n\ne0$, how does one compute the @{term:def:injective-map/fibre} cardinality $h_{L,\Gamma}(\xi)$ of @def:localization-embedding-orbits? Which primes and congruence conditions suffice to recognize $\xi$? Within a full-group @{term:def:group-orbit/orbit} $G j$, the $\Gamma$-orbits are indexed by
 $$
 \Gamma\backslash G/G_j,\qquad G_j=\{g\in G:gj=j\}.
 $$
-Indeed $\Gamma g j=\Gamma g'j$ precisely when $g'\in\Gamma gG_j$. Which of these double cosets have the prescribed $\Gamma_p$-orbit at every prime? Can one construct a representative for each of them? Even for $\Gamma=G$, comparison with @qst:relative-embedding-class-number requires care. For example, an integral isometry of the @{term:def:hyperbolic-plane} $U$ permutes its two primitive isotropic lines and sends their generators to primitive generators, so $\Orth(U)$ is finite. Over $\ZZ_p$ the isometries $(e,f)\mapsto(ue,u^{-1}f)$ already range over all $u\in\ZZ_p^\times$.
+Indeed $\Gamma g j=\Gamma g'j$ precisely when $g'\in\Gamma gG_j$. Which of these double cosets have the prescribed $\Gamma_p$-orbit at every prime? Can one construct a representative for each of them? [Even]{.other-sense} for $\Gamma=G$, [comparison]{.other-sense} with @qst:relative-embedding-class-number requires care. For example, an integral isometry of the @{term:def:hyperbolic-plane} $U$ permutes its two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and sends their generators to @{term:def:saturation/primitive} generators, so $\Orth(U)$ is finite. Over $\ZZ_p$ the isometries $(e,f)\mapsto(ue,u^{-1}f)$ already range over all $u\in\ZZ_p^\times$.
 :::
 
 ## Mass and the enumeration of primitive vectors
 
 ::: {.question #qst:primitive-orbit-mass title="When does a mass formula certify that a list of primitive vectors represents every orbit?"}
 
-For $n\ne0$, let $X_n^{\rm prim}(L)$ consist of the primitive $x\in L$ with $(x,x)=n$. Suppose $\Gamma\leq\Orth(L)$ has finitely many orbits on this set and each stabilizer $\Gamma_x$ is finite. The action groupoid has cardinality (@def:groupoid-cardinality)
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
+
+For $n\ne0$, let $X_n^{\rm prim}(L)$ consist of the @{term:def:saturation/primitive} $x\in L$ with $(x,x)=n$. Suppose $\Gamma\leq\Orth(L)$ has finitely many @{term:def:group-orbit/orbits} on this set and each @{term:def:group-orbit/stabilizer} $\Gamma_x$ is finite. The action groupoid has cardinality (@def:groupoid-cardinality)
 $$
 M_\Gamma(L,n)=\sum_{[x]\in\Gamma\backslash X_n^{\rm prim}(L)}\frac1{|\Gamma_x|}.
 $$
-How can this total be computed before searching for representatives? For a local-density formula, which congruence counts at the @{term:def:lattice-bad-primes/bad-primes}, which real measure, and which normalization for $\Gamma$ give the mass for the **fixed** lattice $L$? If a formula gives a weighted average over the genus, how can the contribution from $L$ be isolated? For an infinite arithmetic stabilizer, which finite positive covolume, with what common choice of measures, replaces the reciprocal order?
+How can this total be computed before searching for representatives? For a local-density formula, which congruence counts at the @{term:def:lattice-bad-primes/bad-primes}, which real measure, and which normalization for $\Gamma$ give the @{term:def:mass/mass} for the fixed @{term:def:lattice/lattice} $L$? If a formula gives a weighted average over the genus, how can the contribution from $L$ be isolated? For an infinite @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/stabilizer}, which finite positive @{term:def:covolume}, with what common choice of measures, replaces the reciprocal order?
 
-Once the total is known independently, pairwise inequivalent candidates $x_1,\ldots,x_s$ exhaust the orbits if and only if $\sum_i|\Gamma_{x_i}|^{-1}=M_\Gamma(L,n)$. Every omitted orbit would have positive weight. The same argument applies to a finite sum of positive covolumes.
+Once the total is known independently, pairwise inequivalent candidates $x_1,\ldots,x_s$ exhaust the @{term:def:group-orbit/orbits} if and only if $\sum_i|\Gamma_{x_i}|^{-1}=M_\Gamma(L,n)$. Every omitted @{term:def:group-orbit/orbit} would have positive weight. The same argument applies to a finite sum of positive @{term:def:covolume/covolumes}.
 :::
 
 ::: {.example #ex:ternary-primitive-orbit-mass title="An independent mass for the vectors of square two"}
 
-Take $L=U\perp\langle-6\rangle$ with basis $e,f,g$, $(e,f)=1$, and $\Gamma=\Orth(L)$. The vectors of square two form the integral quadric $ab-3c^2=1$ in the coordinates $ae+bf+cg$. Every such vector is primitive. To compute the sum of reciprocal stabilizer orders, first classify the possible perpendicular lattices and their gluings.
+Take $L=U\perp\langle-6\rangle$ with @{term:def:based-module} $e,f,g$, $(e,f)=1$, and $\Gamma=\Orth(L)$. The vectors of square two form the integral quadric $ab-3c^2=1$ in the coordinates $ae+bf+cg$. Every such vector is @{term:def:saturation/primitive}. To compute the sum of reciprocal @{term:def:group-orbit/stabilizer} orders, first classify the possible perpendicular @{term:def:lattice/lattices} and their gluings.
 
-For a vector $v$ of square two, put $K=v^\perp\cap L$ and let $d$ be the positive generator of $(v,L)$. Thus $d\mid2$. Pairing with $v$ shows that $[L:\ZZ v\perp K]=2/d$, and the determinant identity gives $|\det K|=12/d^2$. The positive-definite even binary lattice $K(-1)$ has a Gram matrix $\left(\begin{smallmatrix}2a&b\\b&2c\end{smallmatrix}\right)$ with $|b|\le a\le c$. To obtain it, extend a shortest vector to a basis and subtract a multiple of it from the second vector. Thus $3a^2\le4ac-b^2$. Put $P=\left(\begin{smallmatrix}2&-1\\-1&2\end{smallmatrix}\right)$, the Gram matrix of the positive root lattice of type $A_2$. Up to changing a basis sign, determinant $3$ gives only $P$, and determinant $12$ gives $\operatorname{diag}(2,6)$ or $2P$.
+For a vector $v$ of square two, put $K=v^\perp\cap L$ and let $d$ be the positive generator of $(v,L)$. Thus $d\mid2$. Pairing with $v$ shows that $[L:\ZZ v\perp K]=2/d$, and the determinant identity gives $|\det K|=12/d^2$. The positive-definite @{term:def:even-lattice/even} binary @{term:def:lattice/lattice} $K(-1)$ has a Gram matrix $\qty{\begin{smallmatrix}2a&b\\b&2c\end{smallmatrix}}$ with $|b|\le a\le c$. To obtain it, extend a shortest vector to a @{term:def:based-module} and subtract a multiple of it from the second vector. Thus $3a^2\le4ac-b^2$. Put $P=\qty{\begin{smallmatrix}2&-1\\-1&2\end{smallmatrix}}$, the Gram matrix of the positive root @{term:def:lattice/lattice} of type $A_2$. Up to changing a @{term:def:based-module} sign, determinant $3$ gives only $P$, and determinant $12$ gives $\operatorname{diag}(2,6)$ or $2P$.
 
-* If $d=1$, the index-two gluing of @thm:nikulin-gluing pairs $v/2$ with an order-two class of $K^\vee/K$ of square $-1/2$ modulo $2\ZZ$. For $K$ of Gram matrix $-2P$ every nonzero order-two class has square $-1$ modulo $2\ZZ$. In $\langle-2\rangle\perp\langle-6\rangle$ the only eligible class is $w/2$ for a generator $w$ of the first summand. The vectors $(v+w)/2,(v-w)/2$ then span $U$, so the resulting lattice is $L$. Every isometry of $K$ preserves this gluing. It preserves the shortest line in $K(-1)$ and its perpendicular. Independent choices of sign on the two lines give four isometries.
-* If $d=2$, the gluing is trivial and $K$ has Gram matrix $-P$. To identify $\langle2\rangle\perp K$, take simple roots $r,s$ in $K$ with $(r,s)=1$. The @{term:def:isotropic-subspace/isotropic-vectors} $v+r,v-s$ pair to one, so they split off $U$ and leave a rank-one summand of square $-6$, giving $L$. The six roots of $K$ form a regular hexagon. Its twelve symmetries are exactly $\Orth(K)$.
+* If $d=1$, the index-two gluing of @thm:nikulin-gluing pairs $v/2$ with an order-two class of $K^\vee/K$ of square $-1/2$ modulo $2\ZZ$. For $K$ of Gram matrix $-2P$ every nonzero order-two class has square $-1$ modulo $2\ZZ$. In $\langle-2\rangle\perp\langle-6\rangle$ the only eligible class is $w/2$ for a generator $w$ of the first summand. The vectors $(v+w)/2,(v-w)/2$ then span $U$, so the resulting @{term:def:lattice/lattice} is $L$. Every isometry of $K$ @{term:def:group-orbit/preserves} this gluing. It @{term:def:group-orbit/preserves} the shortest line in $K(-1)$ and its perpendicular. Independent choices of sign on the two lines give four isometries.
+* If $d=2$, the gluing is trivial and $K$ has Gram matrix $-P$. To identify $\langle2\rangle\perp K$, take simple roots $r,s$ in $K$ with $(r,s)=1$. The @{term:def:isotropic-subspace/isotropic-vectors} $v+r,v-s$ pair to one, so they @{term:def:lattice-split/split-2} off $U$ and leave a rank-one summand of square $-6$, giving $L$. The six roots of $K$ form a [regular]{.other-sense} hexagon. Its twelve symmetries are exactly $\Orth(K)$.
 
-In each case an isometry of $K$ preserving the gluing extends uniquely to an isometry fixing the specified generator $v$. Hence the two gluing classes, weighted by their @{term:def:endomorphism-monoid/automorphism-groups}, give the total mass $1/4+1/12=1/3$, calculated without starting from representatives in the quadric. Now $e+f$ and $2e+2f+g$ both have square two. Their divisibilities are one and two, so they are inequivalent. Their stabilizers account for the full mass. They represent every orbit.
+In each case an isometry of $K$ preserving the gluing extends uniquely to an isometry fixing the specified generator $v$. Hence the two gluing classes, weighted by their @{term:def:endomorphism-monoid/automorphism-groups}, give the total @{term:def:mass/mass} $1/4+1/12=1/3$, calculated without starting from representatives in the quadric. Now $e+f$ and $2e+2f+g$ both have square two. Their divisibilities are one and two, so they are inequivalent. Their @{term:def:group-orbit/stabilizers} account for the full @{term:def:mass/mass}. They represent every @{term:def:group-orbit/orbit}.
 :::
 
 ::: {.example #ex:ternary-norm-local-densities title="Local densities of the same quadric"}
 
-Let $X$ be the integral scheme $ab-3c^2=1$ of @ex:ternary-primitive-orbit-mass. Write $N_{p,k}=\#X(\ZZ/p^k\ZZ)$ and $\alpha_p=\lim_{k\to\infty}p^{-2k}N_{p,k}$. For $p>3$ and fixed $c$ modulo $p$, the equation $ab=1+3c^2$ has $p-1$ solutions if its right side is nonzero and $2p-1$ otherwise. The right side vanishes for $1+\left(\frac{-3}{p}\right)$ choices of $c$. At $p=3$ the equation reduces to $ab=1$. At every odd prime the gradient $(b,a,-6c)$ has a unit entry at every solution, so each solution lifts in $p^2$ ways from $p^k$ to $p^{k+1}$. Hence
+Let $X$ be the integral @{term:def:scheme-as-lrs/scheme} $ab-3c^2=1$ of @ex:ternary-primitive-orbit-mass. Write $N_{p,k}=\#X(\ZZ/p^k\ZZ)$ and $\alpha_p=\lim_{k\to\infty}p^{-2k}N_{p,k}$. For $p>3$ and fixed $c$ modulo $p$, the equation $ab=1+3c^2$ has $p-1$ solutions if its right side is nonzero and $2p-1$ otherwise. The right side vanishes for $1+\qty{\frac{-3}{p}}$ choices of $c$. At $p=3$ the equation reduces to $ab=1$. At every [odd]{.other-sense} prime the gradient $(b,a,-6c)$ has a unit entry at every solution, so each solution lifts in $p^2$ ways from $p^k$ to $p^{k+1}$. Hence
 $$
-\alpha_p=1+\frac1p\left(\frac{-3}{p}\right)\quad(p>3),
+\alpha_p=1+\frac1p\qty{\frac{-3}{p}}\quad(p>3),
 \qquad \alpha_3=\frac23.
 $$
 
-At $2$, an even $c$ gives an odd right side and hence $2^{k-1}$ choices of $(a,b)$ modulo $2^k$. For odd $c$ the right side is $4$ modulo $8$. For $k\ge3$, the three possible valuations of $a$ are $i=0,1,2$. At valuation $i$ there are $2^{k-i-1}$ choices for $a$ and $2^i$ choices for $b$. Summing over $c$ yields $N_{2,k}=4^k$ for $k\ge3$ and $\alpha_2=1$. The first two counts are $N_{2,1}=4$ and $N_{2,2}=20$. Thus the limiting density alone does not give all the congruence counts. These finite-place factors and the independently computed mass $1/3$ give a test for the real and group normalizations in @qst:primitive-orbit-mass.
+At $2$, an [even]{.other-sense} $c$ gives an [odd]{.other-sense} right side and hence $2^{k-1}$ choices of $(a,b)$ modulo $2^k$. For [odd]{.other-sense} $c$ the right side is $4$ modulo $8$. For $k\ge3$, the three possible valuations of $a$ are $i=0,1,2$. At valuation $i$ there are $2^{k-i-1}$ choices for $a$ and $2^i$ choices for $b$. Summing over $c$ yields $N_{2,k}=4^k$ for $k\ge3$ and $\alpha_2=1$. The first two counts are $N_{2,1}=4$ and $N_{2,2}=20$. Thus the limiting density alone does not give all the congruence counts. These finite-place factors and the independently computed @{term:def:mass/mass} $1/3$ give a test for the real and @{term:def:group/group} normalizations in @qst:primitive-orbit-mass.
 :::
 
 ## Field and integral existence {#sec-embedding-existence}
 
 ::: {.proposition #prop:field-embedding-witt-test title="Embedding criterion over a field"}
 
-For @{term:def:polarization/nondegenerate} finite-dimensional spaces $T,L$ over a field of characteristic different from two,
+For @{term:def:polarization/nondegenerate} finite-dimensional @{term:def:form-axioms/symmetric} bilinear spaces $T,L$ over a field of @{term:def:characteristic-of-field/characteristic} different from two,
 $$
 \operatorname{Emb}(T,L)\ne\varnothing
 \quad\Longleftrightarrow\quad
@@ -121,18 +130,18 @@ i_W(L\perp(-T))\ge\dim T.
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:field-embedding-witt-test"}
 
-If $T$ embeds, split (@def:lattice-split) its nondegenerate image to write $L\cong T\perp M$. Then $T\perp(-T)$ is hyperbolic (@def:definiteness) of rank $2\dim T$, giving the inequality. Conversely Witt decomposition with at least $\dim T$ planes yields $L\perp(-T)\cong M\perp T\perp(-T)$. Witt cancellation of $-T$ gives $L\cong M\perp T$ [@OM00, §42E, 42:16].
+If $T$ embeds, [split]{.other-sense} (@def:lattice-split) its @{term:def:polarization/nondegenerate} @{term:def:codomain-of-a-map/image} to write $L\cong T\perp M$. Then $T\perp(-T)$ is @{term:def:definiteness/hyperbolic} of @{term:def:rank-of-free-module/rank} $2\dim T$, giving the inequality. Conversely Witt decomposition with at least $\dim T$ planes yields $L\perp(-T)\cong M\perp T\perp(-T)$. Witt cancellation of $-T$ gives $L\cong M\perp T$ [@OM00, §42E, 42:16].
 :::
 
-When source and target have equal dimension, an embedding is an isometry. The inverse map must be returned with the original endpoints. Over $\bQ$, an affirmative criterion followed by a complete rational enumeration yields a witness; over a real closed exact field, matching diagonal signs and square-root scalings gives one directly. For example $\langle1/4\rangle\cong\langle1\rangle$ over $\bQ$ by $v\mapsto e/2$, with inverse $e\mapsto2v$. The forms $\langle3\rangle$ and $\langle1\rangle$ become isometric over a real algebraic closure by $\sqrt3$, but not over $\bQ$. The rational form $\langle1,1\rangle$ represents $2$ but not $3$, whereas both are represented over a real algebraic closure.
+When @{term:def:codomain-of-a-map/source} and @{term:def:codomain-of-a-map/target} have equal dimension, an embedding is an isometry. Over $\bQ$, an affirmative criterion followed by a [complete]{.other-sense} rational enumeration yields a witness; over a real @{term:def:closed-subset/closed} [exact]{.other-sense} field, matching diagonal signs and square-root scalings gives one directly. For example $\langle1/4\rangle\cong\langle1\rangle$ over $\bQ$ by $v\mapsto e/2$, with inverse $e\mapsto2v$. The forms $\langle3\rangle$ and $\langle1\rangle$ become isometric over a real algebraic closure by $\sqrt3$, but not over $\bQ$. The rational form $\langle1,1\rangle$ represents $2$ but not $3$, whereas both are [represented]{.other-sense} over a real algebraic closure.
 
-For a concrete higher-dimensional algebraic-real embedding, $T$ with Gram matrix $\left(\begin{smallmatrix}3&1\\1&-2\end{smallmatrix}\right)$ has signature $(1,1)$ and embeds in $L=\langle1,2,-1\rangle$ of signature $(2,1)$. Diagonalize both forms, match one positive and one negative basis vector, scale by positive square roots of the ratios of their squares, and transport through the retained diagonalization maps. This specifies a map in the original source and target without enumerating algebraic-real vectors.
+For a concrete higher-dimensional algebraic-real embedding, $T$ with Gram matrix $\qty{\begin{smallmatrix}3&1\\1&-2\end{smallmatrix}}$ has @{term:def:signature} $(1,1)$ and embeds in $L=\langle1,2,-1\rangle$ of @{term:def:signature} $(2,1)$. Diagonalize both forms, match one positive and one negative @{term:def:based-module} vector, scale by positive square roots of the ratios of their squares, and transport through the retained diagonalization maps.
 
 ::: {.proposition #prop:integral-embedding-saturation title="Saturation reduction"}
 
-For @{term:def:polarization/nondegenerate} finite-rank integral lattices $T,L$,
+For @{term:def:polarization/nondegenerate} finite-rank integral @{term:def:lattice/lattices} $T,L$,
 $$
 \operatorname{Emb}_{\bZ}(T,L)\ne\varnothing
 \quad\Longleftrightarrow\quad
@@ -142,14 +151,14 @@ $$
 The family of such $T'$ is finite.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:integral-embedding-saturation"}
 
-For $j:T\to L$, put $P=j_{\bQ}(T_{\bQ})\cap L$. If a nonzero multiple of $x\in L$ lies in the rational image, then $x$ lies there, so $P$ is @{term:def:primitive-embedding/primitive}. Pull $P$ back through $j_{\bQ}$ to $T'$. Its form is integral because $P\subseteq L$, and $b(T',T)\subseteq\bZ$ gives $T'\subseteq T^\vee$. Conversely compose an @{term:def:overlattice} inclusion with a @{term:def:primitive-embedding/primitive-embedding} of $T'$. Since $T^\vee/T$ is finite, its subgroups give a finite list. Integrality is the vanishing of the discriminant bilinear pairing on the subgroup; evenness is a stronger condition and is not required here.
+For $j:T\to L$, put $P=j_{\bQ}(T_{\bQ})\cap L$. If a nonzero multiple of $x\in L$ lies in the rational @{term:def:codomain-of-a-map/image}, then $x$ lies there, so $P$ is @{term:def:saturation/primitive}. Pull $P$ back through $j_{\bQ}$ to $T'$. Its form is integral because $P\subseteq L$, and $b(T',T)\subseteq\bZ$ gives $T'\subseteq T^\vee$. Conversely compose an @{term:def:overlattice} inclusion with a @{term:def:primitive-embedding/primitive-embedding} of $T'$. Since $T^\vee/T$ is finite, its subgroups give a finite list. Each candidate $T'$ is integral exactly when its generators pair integrally with one another. For @{term:def:form-axioms/symmetric-forms} this is the vanishing of the discriminant bilinear pairing on $T'/T$; evenness is a stronger condition.
 :::
 
-For $U(4)\to U(2)$, $e\mapsto2e$ and $f\mapsto f$ gives an index-two embedding. It is neither primitive nor an isometry in equal rank, but its saturation is an integral overlattice. An odd $\langle1\rangle$ cannot embed in the @{term:def:even-lattice} $U(2)$. Classification by primitive embeddings of these finite overlattices supplies an unconstrained existence decision when its primitive-embedding decision applies. An extra condition on the original map may not survive passage to a class representative.
+For $U(4)\to U(2)$, $e\mapsto2e$ and $f\mapsto f$ gives an index-two embedding. It is neither @{term:def:saturation/primitive} nor an isometry in equal @{term:def:rank-of-free-module/rank}, but its @{term:def:saturation} is an integral @{term:def:overlattice}. An @{term:def:odd-lattice/odd} $\langle1\rangle$ cannot embed in the @{term:def:even-lattice} $U(2)$. Classification by @{term:def:primitive-embedding/primitive-embeddings} of these finite @{term:def:overlattice/overlattices} supplies an unconstrained existence decision when its primitive-embedding decision applies. An extra condition on the original map may not survive passage to a class representative.
 
-For nonzero $a\in\bZ$, an embedding $\langle a\rangle\to L$ is precisely a nonzero integral vector of square $a$. A positive decision can be evaluated on the source generator to obtain the vector. Local solvability alone does not provide it.
+For nonzero $a\in\bZ$, an embedding $\langle a\rangle\to L$ is precisely a nonzero integral vector of square $a$. The bijection evaluates the embedding on the @{term:def:codomain-of-a-map/source} generator.
 
 ::: {.example #ex:borovoi-ternary-obstruction title="A ternary integral obstruction"}
 
@@ -158,73 +167,74 @@ $$
 G=\begin{pmatrix}-9&1&0\\1&7&0\\0&0&2\end{pmatrix},
 \qquad q(x,y,z)=-9x^2+2xy+7y^2+2z^2.
 $$
-It represents $1$ over every completion but not over $\bZ$; $(0,0,1)$ has square $2$. The vector $(-1/2,1/2,1)$ is a $1$-representation at every odd prime. At $2$, $q(4,1,1)-1=-128$ and the derivative with respect to $z$ is $4$, so the strong Hensel inequality gives a $2$-adic solution.
+It represents $1$ over every completion but not over $\bZ$; $(0,0,1)$ has square $2$. The vector $(-1/2,1/2,1)$ is a $1$-representation at every [odd]{.other-sense} prime. At $2$, $q(4,1,1)-1=-128$ and the derivative with respect to $z$ is $4$, so the strong Hensel inequality gives a $2$-adic solution.
 
 For integral exclusion, suppose $q(x,y,z)=1$ and set $u=x-y$, $v=x+y$. Then
 $$2z^2-1=u(u+8v).$$
-Reduction of the original equation modulo two makes $x,y$ have opposite parity, hence $u,v$ are odd. Modulo eight the displayed equation forces $z$ odd. Modulo sixteen it gives $u^2\equiv9$, so $u\equiv\pm3\pmod8$. Some odd prime divisor $p$ of $u$ must then be $\pm3\pmod8$. But $2z^2\equiv1\pmod p$ makes $2$ a quadratic residue, which requires $p\equiv\pm1\pmod8$, a contradiction. Thus the integral norm-one fibre is empty.
+Reduction of the original equation modulo two makes $x,y$ have opposite parity, hence $u,v$ are [odd]{.other-sense}. Modulo eight the displayed equation forces $z$ [odd]{.other-sense}. Modulo sixteen it gives $u^2\equiv9$, so $u\equiv\pm3\pmod8$. Some [odd]{.other-sense} prime divisor $p$ of $u$ must then be $\pm3\pmod8$. But $2z^2\equiv1\pmod p$ makes $2$ a quadratic residue, which requires $p\equiv\pm1\pmod8$, a contradiction. Thus the integral norm-one @{term:def:injective-map/fibre} is empty.
 
 Borovoi's example pairs this form with $\operatorname{diag}(-1,64,2)$ in the same genus; the latter represents one at $(1,0,1)$. The forms are inequivalent, and Eichler's theorem gives more than one @{term:def:spinor-genus-partition/spinor-genus} in this genus [@CS10, Ch. 15, Thm. 14 and eq. (51)]. The local tests therefore cannot decide the first integral embedding problem.
 :::
 
 ## Enumeration, choice and emptiness {#sec-hyperbolic-enumeration}
 
-A complete enumeration of a countable set reaches each member after finitely many steps; countability alone does not give such an enumeration. Exhausting finite integer boxes or rational-height sets gives a complete candidate enumeration for vectors and maps. A decidable filter preserves eventual discovery of each satisfying candidate, but an empty infinite filtered search need not terminate. If a predicate is only semidecidable, fair interleaving is needed to avoid waiting forever at one candidate.
+A [complete]{.other-sense} enumeration of a countable set reaches each member after finitely many steps; countability alone does not give such an enumeration. Exhausting finite integer boxes or rational-height sets gives a [complete]{.other-sense} candidate enumeration for vectors and maps. A decidable filter @{term:def:group-orbit/preserves} eventual discovery of each satisfying candidate, but an empty infinite filtered search need not terminate. If a predicate is only semidecidable, fair interleaving is needed to avoid waiting forever at one candidate.
 
-There is no sequential enumeration of the entire real norm-zero locus in $U_{\bR}$: it contains the uncountable line $\bR e$. The equalizer and its inclusion still exist. A solver for a fibre may produce a point without enumerating the ambient space; its failure to produce a point is not an emptiness certificate. A known point immediately proves nonemptiness and can be retained for subsequent selection. The zero vector gives such a point for $q^{-1}(0)$. Over a definite integral lattice @prop:definite-coordinate-bound makes a norm fibre finite, and then exact exhaustion can decide it.
+There is no sequential enumeration of the entire real norm-zero locus in $U_{\bR}$: it contains the uncountable line $\bR e$. Over a @{term:def:definiteness/definite} integral @{term:def:lattice/lattice} @prop:definite-coordinate-bound makes a @{term:not:lattice-basic-invariants} @{term:def:injective-map/fibre} finite, and then [exact]{.other-sense} exhaustion can decide it.
 
-An infinite countable discrete set has no uniform probability measure assigning equal positive mass to every point. Continuous sampling from a real box likewise misses the norm-zero axes of $U_{\bR}$ with probability one. A finite embedding box does admit a uniform distribution, but unsuccessful samples never prove absence. Exact emptiness requires a theorem supplying a bound or a separate decision procedure.
+An infinite countable discrete set has no uniform probability measure assigning equal positive @{term:def:mass/mass} to every point. Continuous sampling from a real box likewise misses the norm-zero axes of $U_{\bR}$ with probability one. A finite embedding box does admit a uniform [distribution]{.other-sense}, but unsuccessful samples never prove absence. [Exact]{.other-sense} emptiness requires a theorem supplying a bound or a separate decision procedure.
 
-For a split integral binary plane $U$, a nonzero square equation is $2xy=a$ and has finitely many integral solutions, indexed by divisors of $a/2$ when $a$ is even. Its zero fibre contains both isotropic axes and is infinite. A rank-zero norm fibre contains its sole zero point exactly at square zero. These are finite-fibre statements, not an enumeration of the whole real locus.
+For a @{term:def:lattice-split/split-2} integral binary plane $U$, a nonzero square equation is $2xy=a$ and has finitely many integral solutions, indexed by divisors of $a/2$ when $a$ is [even]{.other-sense}. Its zero @{term:def:injective-map/fibre} contains both @{term:def:isotropic-subspace/isotropic} axes and is infinite. A rank-zero @{term:not:lattice-basic-invariants} @{term:def:injective-map/fibre} contains its sole zero point exactly at square zero.
 
 ::: {.proposition #prop:arbitrary-embedding-filter-undecidable title="Undecidability of unrestricted filtered emptiness"}
 
 There is no total emptiness algorithm for arbitrary decidable predicate subsets of $\operatorname{Emb}_{\bZ}(U,U\perp\langle2\rangle)$.
+
+This is a reduction from the halting problem. For the closely related question of whether a specified symbol is ever printed, see [@Tur37, §8, p. 248].
+
 :::
 
-::: {.proof}
+::: {.proof proves="prop:arbitrary-embedding-filter-undecidable"}
 
 Choose a @{term:def:based-module} $e,f,a$ of $L=U\perp\langle2\rangle$ with $b(e,f)=1$ and $q(a)=2$. For every $n\ge0$ define
 $$j_n(e)=e,\qquad j_n(f)=f+na-n^2e.$$
 The Gram equation makes each $j_n$ an embedding. Conversely, an embedding $j$ with $j(e)=e$ has $j(f)=xe+f+na$; its zero square forces $x=-n^2$. Restricting to nonnegative $a$-coordinate therefore selects precisely the $j_n$.
 
-For any fixed program $C$, let $P_C(j_n)$ mean that $C$ halts within $n$ steps, and set $P_C$ false outside that coordinate locus. This predicate is decidable on each input map by a finite simulation. Its locus is nonempty if and only if $C$ halts. A uniform emptiness algorithm would decide the halting problem [@Tur37].
+For any fixed program $C$, let $P_C(j_n)$ mean that $C$ halts within $n$ steps, and set $P_C$ false outside that coordinate locus. This predicate is decidable on each input map by a finite simulation. Its locus is nonempty if and only if $C$ halts. A uniform emptiness algorithm would therefore decide whether a given program halts. By taking the program that runs $P$ on its own code, it would decide whether $P(P)$ halts. Let $D(P)$ run forever if that decision is affirmative and halt otherwise. On input $D$, this gives a contradiction.
 :::
 
-This does not obstruct constructing the predicate subset, its inclusion, membership tests, or its complete countable enumeration. @prop:invariant-embedding-filter applies when the filter is invariant under target isometries. The predicates in this proof need not be invariant.
+The predicates in this proof need not be invariant under @{term:def:codomain-of-a-map/target} isometries. Invariant predicates admit the finite search of @prop:invariant-embedding-filter.
 
-## Scalar extension and retained morphisms {#sec-hyperbolic-base-change-maps}
+## Scalar extension of morphisms {#sec-hyperbolic-base-change-maps}
 
-For a unital ring map $\varphi:R\to S$, extend a finite free formed module and its Gram matrix by applying $\varphi$ to the coefficients. Then
+For a unital ring map $\varphi:R\to S$, extend a finite @{term:def:free-module/free} formed module and its Gram matrix by applying $\varphi$ to the coefficients. Then
 $$\det G_S=\varphi(\det G).$$
-A unit determinant remains a unit under every such map. If $R,S$ are domains and $\varphi$ is injective, a nonzero determinant remains nonzero. Without injectivity, nondegeneracy may fail: $\langle2\rangle$ reduces to the zero form over $\bF_2$, while $U$ remains unimodular.
+A unit determinant remains a unit under every such map. If $R,S$ are @{term:def:codomain-of-a-map/domains} and $\varphi$ is @{term:def:injective-map/injective}, a nonzero determinant remains nonzero. Without injectivity, nondegeneracy may fail: $\langle2\rangle$ reduces to the zero form over $\bF_2$, while $U$ remains unimodular.
 
-A formed morphism is a pair $(f,h)$ with $f:M\to N$, $h:R\to R$ linear, satisfying
+A formed @{term:def:cells/morphism} is a pair $(f,h)$ with $f:M\to N$, $h:R\to R$ linear, satisfying
 $$h(b_M(x,y))=b_N(fx,fy).$$
-Its scalar extension is $(f_S,h_S)$, where $f_S=1_S\otimes f$ and $h_S=1_S\otimes h$ under $S\otimes_RR\cong S$. The form equation holds on pure tensors, hence everywhere by bilinearity. Since $h(r)=rh(1)$, the extended value map is multiplication by $\varphi(h(1))$. On $\langle1\rangle$, $(x\mapsto2x,r\mapsto4r)$ extends with both components. It is not an isometry: a lattice isometry has value map the identity.
+Its scalar extension is $(f_S,h_S)$, where $f_S=1_S\otimes f$ and $h_S=1_S\otimes h$ under $S\otimes_RR\cong S$. The form equation holds on pure tensors, hence everywhere by bilinearity. Since $h(r)=rh(1)$, the extended value map is multiplication by $\varphi(h(1))$. On $\langle1\rangle$, $(x\mapsto2x,r\mapsto4r)$ extends with both components. It is not an isometry: a @{term:def:lattice/lattice} isometry has value map the identity.
 
-Scalar extension of a formed morphism does not always preserve injectivity. The embedding $\langle4\rangle\to\langle1\rangle$, $v\mapsto2e$, becomes zero over $\bF_2$. Flatness is a sufficient condition for preserving an embedding. By contrast an inverse pair extends to an inverse pair under every unital base change, so isometries retain their inverse maps.
+Scalar extension of a formed @{term:def:cells/morphism} does not always preserve injectivity. The embedding $\langle4\rangle\to\langle1\rangle$, $v\mapsto2e$, becomes zero over $\bF_2$. Flatness is a sufficient condition for preserving an embedding. By contrast an inverse pair extends to an inverse pair under every unital @{term:def:module-base-change/base-change}, so isometries retain their inverse maps.
 
-For an exact-field linear map $f:V\to W$ with matrix $A$, a target $b$ has a preimage precisely when $\operatorname{rank}[A\mid b]=\operatorname{rank}A$. In the consistent case the solver must return a point of the *original* $V$. It need not decide whether each solved coefficient is zero before storing the coordinate vector. For the row $(1,t)$, $(-t,1)$ generates the kernel for every $t$, including a real scalar whose zero status is undecided. A full kernel with its inclusion, rather than a rationalized basis or its dimension alone, is what the perpendicular and splitting constructions use.
+For an exact-field linear map $f:V\to W$ with matrix $A$, a @{term:def:codomain-of-a-map/target} $b$ has a preimage precisely when $\operatorname{rank}[A\mid b]=\operatorname{rank}A$. For the row $(1,t)$, $(-t,1)$ generates the @{term:def:kernel-cokernel} for every $t$, including a real scalar whose zero status is undecided.
 
-For the triangular map with columns $(1,0)$ and $(1,1)$, the target $(1+t,1)$ has preimage $(t,1)$. This remains a valid returned point when $t$ is represented by the regular Cauchy sequence $2^{-n}\to0$ and its zero status is undecided. The coordinate belongs to the original domain even if its storage cannot discard it as zero.
+For the triangular map with columns $(1,0)$ and $(1,1)$, the @{term:def:codomain-of-a-map/target} $(1+t,1)$ has preimage $(t,1)$. The formula holds for every real $t$, without a decision whether $t=0$.
 
-The @{term:def:orthogonal-sum} of nondegenerate forms is nondegenerate: a vector in its radical pairs to zero with each summand injection and hence has zero component in every summand. This includes the empty sum. Scaling a form by $s$ is always defined; symmetry persists. If multiplication by $s$ is injective on values, the radical stays zero. If $s$ is a unit, unimodularity also persists. Unknown zero or unit status withholds these conclusions but does not prevent constructing the scaled form.
+The @{term:def:orthogonal-sum} of @{term:def:polarization/nondegenerate} forms is @{term:def:polarization/nondegenerate}: a vector in its @{term:def:two-witnesses} pairs to zero with each summand injection and hence has zero component in every summand. This includes the empty sum. Scaling a form by $s$ is always defined; symmetry persists. If multiplication by $s$ is @{term:def:injective-map/injective} on values, the @{term:def:two-witnesses} stays zero. If $s$ is a unit, unimodularity also persists.
 
-## The output map {#sec-hyperbolic-output-map}
+## Maps of a splitting {#sec-hyperbolic-output-map}
 
-A maximal splitting returns an isometry
+A [maximal]{.other-sense} splitting is an isometry
 $$\phi:U_R^{\perp h_R(L)}\perp M\xrightarrow{\sim}L.$$
-Its composites with the two summand inclusions are the selected embeddings in $L$; the projections from $L$ are the summand projections composed with $\phi^{-1}$. A Gram matrix or a complement's isometry class alone does not determine these maps. Over a field the complement is anisotropic by Witt decomposition. Over $\bZ$ a maximal complement can remain rationally isotropic, as $2U$ and $\langle1,-1\rangle$ show.
-
-The mathematical operations in these chapters are the norm fibre, embedding space, scalar extension, kernel and orthogonal complement at their general owners. A computation may decide a particular emptiness question, find a point, or return an isometry only under its stated hypotheses. The existence of the locus does not confer any of those algorithms.
+Its composites with the two summand inclusions are the selected embeddings in $L$; the projections from $L$ are the summand projections composed with $\phi^{-1}$. A Gram matrix or a complement's isometry class alone does not determine these maps. Over a field the complement is anisotropic by Witt decomposition. Over $\bZ$ a [maximal]{.other-sense} complement can remain rationally @{term:def:isotropic-subspace/isotropic}, as $2U$ and $\langle1,-1\rangle$ show.
 
 ## Partner loci and affine equations {#sec-hyperbolic-partner-locus}
 
-For a supplied @{term:def:isotropic-subspace/isotropic-vector} $e$, the affine pairing fibre is
+For a supplied @{term:def:isotropic-subspace/isotropic-vector} $e$, the affine pairing @{term:def:injective-map/fibre} is
 $$F_e=\{v\in L:b(e,v)=1\}.$$
-Its *hyperbolic-partner locus* is the norm-zero fibre inside $F_e$,
+Its *hyperbolic-partner locus* is the norm-zero @{term:def:injective-map/fibre} inside $F_e$,
 $$\{f\in F_e:q(f)=0\}\longrightarrow F_e\longrightarrow L.$$
-The locus exists before either fibre is decided nonempty. Over an exact field of characteristic different from two, a known nonzero isotropic $e$ in a nondegenerate space has a point: solve $b(e,v)=1$, then take $f=v-q(v)e/2$. Over $\bZ$ the Bézout and parity criterion of @sec-integral-hyperbolic-pairs states exactly when the same construction is integral. A solver may be retained with this locus and invoked only when a point is requested. An unavailable solver does not change the defining subset or its emptiness proposition.
+Over an [exact]{.other-sense} field of @{term:def:characteristic-of-field/characteristic} different from two, the partner locus of a nonzero @{term:def:isotropic-subspace/isotropic} $e$ in a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} bilinear space has a point: solve $b(e,v)=1$, then take $f=v-q(v)e/2$. Over $\bZ$ the Bézout and parity criterion of @sec-integral-hyperbolic-pairs states exactly when the same construction is integral.
 
-The affine fibre of a linear map $f:V\to W$ over an exact field is nonempty exactly when its target lies in $\operatorname{im}(f)$. Once a base point $v_0$ is found, its full point set is $v_0+\ker f$, with the kernel inclusion retained in $V$. Over $\bZ$, a rational preimage is insufficient: multiplication by two on $\bZ$ has a rational preimage of one but no integral preimage.
+The affine @{term:def:injective-map/fibre} of a linear map $f:V\to W$ over an [exact]{.other-sense} field is nonempty exactly when its @{term:def:codomain-of-a-map/target} lies in $\operatorname{im}(f)$. Once a @{term:def:base-point-linear-system/base-point} $v_0$ is found, its full point set is $v_0+\ker f$, with the @{term:def:kernel-cokernel} inclusion retained in $V$. Over $\bZ$, a rational preimage is insufficient: multiplication by two on $\bZ$ has a rational preimage of one but no integral preimage.

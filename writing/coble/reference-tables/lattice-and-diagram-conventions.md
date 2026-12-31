@@ -10,11 +10,9 @@ tags:
 
 # Lattice length table and Coxeter-Vinberg diagram conventions {#sec-lattice-and-diagram-conventions}
 
-The length $\ell(L)$ is defined in [Discriminant forms and genus](#sec-discriminant-genus).
-
 ## Length table
 
-$\ell(L)$ is the minimal cardinality of a set of group generators of the discriminant group $A_L$.
+$\ell(L)$ is the [minimal]{.other-sense} cardinality of a set of @{term:def:group/group} generators of the @{term:def:metric-dual/discriminant-group} $A_L$.
 
 | $L$ | $A_L$ | $\ell(L)$ |
 | --- | --- | --- |
@@ -39,16 +37,16 @@ $\ell(L)$ is the minimal cardinality of a set of group generators of the discrim
 
 | Description | Notation | $m_{ij}$ | $\angle(H_i,H_j)$ | $w_{ij}$ |
 | --- | --- | --- | --- | --- |
-| No edge | $H_i \perp H_j$ | 2 | $\pi/2$ | $0$ |
-| Simple edge | $H_i \pitchfork H_j$ | 3 | $\pi/3$ | $1/2$ |
-| Double edge | $H_i \pitchfork H_j$ | 4 | $\pi/4$ | $\sqrt2/2$ |
-| Triple edge | $H_i \pitchfork H_j$ | 5 | $\pi/5$ | $(1+\sqrt5)/4$ |
-| 4-fold edge | $H_i \pitchfork H_j$ | 6 | $\pi/6$ | $\sqrt3/2$ |
-| Labelled simple edge | $H_i \pitchfork H_j$ | $m_{ij}\geq 7$ | $\pi/m_{ij}$ | $\cos(\pi/m_{ij})$ |
-| Thick edge | $H_i \parallel H_j$ at infinity | $\infty$ | $0$ | $1$ |
-| Dotted edge | $H_i$ ultraparallel $H_j$ | -- | undefined; distance $\rho(H_i,H_j)$ | $\cosh\rho(H_i,H_j)$ |
-| White vertex | $h_i^2 = -2$ | - | - | 2 |
-| Black vertex | $h_i^2 = -4$ | - | - | 4 |
+| No @{term:def:coxeter-diagram-edge/edge} | $H_i \perp H_j$ | 2 | $\pi/2$ | $0$ |
+| Simple @{term:def:coxeter-diagram-edge/edge} | $H_i \pitchfork H_j$ | 3 | $\pi/3$ | $1/2$ |
+| Double @{term:def:coxeter-diagram-edge/edge} | $H_i \pitchfork H_j$ | 4 | $\pi/4$ | $\sqrt2/2$ |
+| Triple @{term:def:coxeter-diagram-edge/edge} | $H_i \pitchfork H_j$ | 5 | $\pi/5$ | $(1+\sqrt5)/4$ |
+| 4-fold @{term:def:coxeter-diagram-edge/edge} | $H_i \pitchfork H_j$ | 6 | $\pi/6$ | $\sqrt3/2$ |
+| Labelled simple @{term:def:coxeter-diagram-edge/edge} | $H_i \pitchfork H_j$ | $m_{ij}\geq 7$ | $\pi/m_{ij}$ | $\cos(\pi/m_{ij})$ |
+| Thick @{term:def:coxeter-diagram-edge/edge} | $H_i \parallel H_j$ at infinity | $\infty$ | $0$ | $1$ |
+| @{term:def:coxeter-vinberg-diagram/initial-dotted} @{term:def:coxeter-diagram-edge/edge} | $H_i$ ultraparallel $H_j$ | -- | undefined; distance $\rho(H_i,H_j)$ | $\cosh\rho(H_i,H_j)$ |
+| @{term:def:coxeter-vinberg-diagram/initial-white} vertex | $h_i^2 = -2$ | - | - | 2 |
+| @{term:def:coxeter-vinberg-diagram/initial-black} vertex | $h_i^2 = -4$ | - | - | 4 |
 
 ### Valid node-edge configurations
 
@@ -56,21 +54,21 @@ $|h_1 h_2| = \sqrt{h_1^2 h_2^2}\, w_{12}$ with $w_{12}$ from the table above.
 
 | Configuration | $h_1^2$ | $h_2^2$ | $\abs{h_1 h_2}$ |
 | --- | --- | --- | --- |
-| white, white, no edge | $-2$ | $-2$ | 0 |
-| white, white, simple | $-2$ | $-2$ | 1 |
-| white, white, thick | $-2$ | $-2$ | 2 |
-| white, white, dotted | $-2$ | $-2$ | $>2$ |
-| white, black, no edge | $-2$ | $-4$ | 0 |
-| white, black, double | $-2$ | $-4$ | 2 |
-| white, black, dotted | $-2$ | $-4$ | $>2$ |
-| black, black, no edge | $-4$ | $-4$ | 0 |
-| black, black, simple | $-4$ | $-4$ | 2 |
-| black, black, thick | $-4$ | $-4$ | 4 |
-| black, black, dotted | $-4$ | $-4$ | $>4$ |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/white}, no @{term:def:coxeter-diagram-edge/edge} | $-2$ | $-2$ | 0 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/white}, simple | $-2$ | $-2$ | 1 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/white}, thick | $-2$ | $-2$ | 2 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/dotted} | $-2$ | $-2$ | $>2$ |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/black}, no @{term:def:coxeter-diagram-edge/edge} | $-2$ | $-4$ | 0 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/black}, double | $-2$ | $-4$ | 2 |
+| @{term:def:coxeter-vinberg-diagram/white}, @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/dotted} | $-2$ | $-4$ | $>2$ |
+| @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, no @{term:def:coxeter-diagram-edge/edge} | $-4$ | $-4$ | 0 |
+| @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, simple | $-4$ | $-4$ | 2 |
+| @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, thick | $-4$ | $-4$ | 4 |
+| @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/dotted} | $-4$ | $-4$ | $>4$ |
 
-The tables above give the numerical conventions for the diagrams of [Reflection groups and Vinberg](#sec-reflection-groups-and-vinberg), and the reconstruction formula
+The tables above give the numerical conventions for the diagrams of @{term:def:reflection/initial-reflection-groups} and Vinberg (@sec-reflection-groups-and-vinberg), and the reconstruction formula
 $$
-\langle v_i, v_j\rangle = \sqrt{\abs{v_i^2}\,\abs{v_j^2}}\,\cos\!\left(\frac{\pi}{m_{ij}}\right)
+\langle v_i, v_j\rangle = \sqrt{\abs{v_i^2}\,\abs{v_j^2}}\,\cos\!\qty{\frac{\pi}{m_{ij}}}
 $$
 of [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams) uses them.
 
@@ -79,8 +77,8 @@ of [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-f
 |  | Type II | Type III |
 | --- | --- | --- |
 | Boundary strata | 1-cusps, curves $C_i$ | 0-cusps, points $p_j$ |
-| Sublattice type | primitive isotropic planes in $L$ | primitive isotropic lines in $L$ |
-| Subdiagram type | maximal parabolic | maximal elliptic |
+| Sublattice type | @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes in $L$ | @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines in $L$ |
+| @{term:def:coxeter-subdiagram/initial-subdiagram} type | [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} | [maximal]{.other-sense} @{term:def:elliptic-subdiagram/elliptic} |
 
 ## $E_8$ Gram matrix
 
@@ -108,7 +106,7 @@ G_{E_8}^{-1} = \begin{pmatrix}
 -2&-3&-4&-6&-5&-4&-3&-2
 \end{pmatrix}.
 $$
-The rows of $G_{E_8}^{-1}$ are the highest-root expansions used in the folded Sterk 3 rank check.
+The rows of $G_{E_8}^{-1}$ are the highest-root expansions used in the folded Sterk 3 @{term:def:rank-of-free-module/rank} check.
 
 ## Discriminant group cardinalities and orders
 
@@ -120,7 +118,7 @@ Writing $A_L = I^0(A_L) \amalg I^1(A_L)$ with $I^i = \{x : q_L(x)\equiv i \bmod 
 | $E_8(2)$ | 256 | 136 | 120 |
 | $E_{10}(2)$ | 1024 | 528 | 496 |
 
-Orders of the relevant orthogonal groups:
+Orders of the relevant @{term:def:lattice-isometries/orthogonal-groups}:
 $$
 \#\Orth(A_{E_{10}(2)}) = 2^{21}\cdot3^5\cdot5^2\cdot7\cdot17\cdot31,
 \qquad
@@ -128,20 +126,19 @@ $$
 \qquad
 \#\Orth(A_{E_8(2)}) = 2^{13}\cdot3^5\cdot5^2\cdot7 .
 $$
-The covering $F_{\En,2}\to F_{K3,\En}$ is finite of degree $2^7\cdot17\cdot31$.
+The covering $F_{\En,2}\to F_{K3,\En}$ is finite of @{term:def:degree-of-finite-morphism/degree} $2^7\cdot17\cdot31$.
 
-Related: [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams), [CoxIter results for the Sterk cusps and the 0-cusp lattices](#sec-coxiter-results-for-cusp-lattices), [Candidate isotropic vectors in $T_{\Co}$](#sec-coble-lattice-isotropic-candidates).
 
 ## The four Coble groups
 
-Four groups act on the period domain of the Coble lattice, and every statement about a quotient of it names the one it uses (@def:gamma-co-groups, @rmk:gamma-co-stable, @prop:gamma-co-images):
+The four period-domain @{term:def:group/groups} are defined in @def:gamma-co-groups and compared in @rmk:gamma-co-stable and @prop:gamma-co-images.
 
-| group | what defines it | source |
+| @{term:def:group/group} | what defines it | [source]{.other-sense} |
 | --- | --- | --- |
-| $\Gamma^{\mathrm{un}}_\Co = \Orth(T_\Co)$ | the moduli space of Coble surfaces is an open subset of $\bD(N)/\Orth(N)$, $N = \generators{2}\oplus E(2) = T_\Co$ | [@DK13, (3.6), Prop. 3.2, p. 513] |
-| $\Gamma_\Co=\Orth^+(T_\Co)$ | monodromy of the actual unmarked cover-retaining stack; not the chosen labelled presentation's group | @thm:gamma-co-is-the-stack-monodromy |
-| $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ | monodromy of the actual degree-two numerical polarization stack | @thm:gamma-co-is-the-stack-monodromy, @prop:gamma-co-images(3) |
-| $\widetilde\Orth^+(T_\Co)$ | the stable subgroup $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the image of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
+| $\Gamma^{\mathrm{un}}_\Co = \Orth(T_\Co)$ | the moduli space of @{term:def:coble-surface/coble-surfaces} is an open subset of $\bD(N)/\Orth(N)$, $N = \generators{2}\oplus E(2) = T_\Co$ | [@DK13, (3.6), Prop. 3.2, p. 513] |
+| $\Gamma_\Co=\Orth^+(T_\Co)$ | integral anti-invariant monodromy of the universal K3 family over the unmarked cover stack $\mathcal K^{\mathrm{an}}$ | @thm:gamma-co-is-the-stack-monodromy, @def:gamma-co-groups(1) |
+| $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ | integral anti-invariant monodromy of the universal K3 family over the classical degree-two cover stack $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ | @thm:gamma-co-is-the-stack-monodromy, @def:gamma-co-groups(5), @prop:gamma-co-images(3) |
+| $\widetilde\Orth^+(T_\Co)$ | the @{term:conv:stable-subgroup} $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the @{term:def:codomain-of-a-map/image} of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
 
-The stable positive group is the monodromy image of the invariant-marked stack, by @cor:coble-invariant-marking-monodromy, and not of the unmarked stack. The chosen labelled plane presentation still has its own monodromy question (@qst:gamma-co-sign-is-realised).
-The integral orbit counts are as follows: the full group and its component-preserving subgroup (the actual unpolarized monodromy) have one line orbit, one plane orbit and one flag orbit; the @{term:def:mm-integral-spinor-data} and its positive subgroup have $527$ line orbits, $189\,720$ plane orbits and $569\,160$ flag orbits; the full restricted stabilizer and its positive subgroup (the actual degree-two monodromy) have four line orbits, seven plane orbits and thirteen flag orbits, with thirteen incidence edges. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These are statements about arithmetic Baily--Borel boundary orbits, not a replacement for the public computation or the KSBA comparison.
+The @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} is the monodromy @{term:def:codomain-of-a-map/image} of the invariant-marked cover stack, by @cor:coble-invariant-marking-monodromy, and not of the unmarked stack. The chosen labelled plane presentation still has its own monodromy question (@qst:gamma-co-sign-is-realised).
+The integral @{term:def:group-orbit/orbit} counts are as follows: the full @{term:def:group/group} and its component-preserving subgroup (the actual unpolarized monodromy) have one line @{term:def:group-orbit/orbit}, one plane @{term:def:group-orbit/orbit} and one flag @{term:def:group-orbit/orbit}; the @{term:def:discriminant-rep/discriminant-kernel} and its positive subgroup have $527$ line @{term:def:group-orbit/orbits}, $189\,720$ plane @{term:def:group-orbit/orbits} and $569\,160$ flag @{term:def:group-orbit/orbits}; the full restricted @{term:def:group-orbit/stabilizer} and its positive subgroup (the actual degree-two monodromy) have four line @{term:def:group-orbit/orbits}, seven plane @{term:def:group-orbit/orbits} and thirteen flag @{term:def:group-orbit/orbits}, with thirteen incidence @{term:def:signature-two-tits-building/edges}. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These counts describe the @{term:def:hsd-arithmetic-subgroup/arithmetic} Baily--Borel boundary.

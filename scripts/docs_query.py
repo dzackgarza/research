@@ -14,7 +14,7 @@
 The index has three parts:
   - the dependency graph that `docs_dependency_graph.build` reads from the pandoc AST
     (blocks, their kinds, titles, defined terms, and the `uses`/`mentions` edges);
-  - the source span of every fenced div with an id, and of the proof after it, read
+  - the source span of every fenced div with an id, and of each proof linked to it, read
     from the chapter files line by line, so that each block has a `file:line`;
   - the headings of each chapter, with their levels, lines and anchors.
 
@@ -22,7 +22,8 @@ Building the graph runs pandoc on every chapter. With --cache, the index is stor
 there and reused while no chapter, `_quarto.yml` or script has changed.
 
 Subcommands (each takes --json for machine output where it prints records):
-  list      the blocks, filtered by kind, chapter, title or proof status
+  list      the blocks, filtered by ID, kind, chapter, title or proof status
+            (--issues includes live GitHub issue and comment links by block ID)
   catalogue candidate Lean formalization material, with statements and dependencies
   show      the source of blocks, with their proofs
   tree      the heading structure of the book, with the blocks under each heading
@@ -46,6 +47,7 @@ import json
 import os
 import pickle
 import re
+import subprocess
 import sys
 from collections import defaultdict, deque
 from dataclasses import asdict, dataclass, field
@@ -59,13 +61,14 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import docs_dependency_graph as ddg
 import docs_terms
+import pandoc_authoring
 
 if TYPE_CHECKING:
     from txtai import Embeddings
 
-INDEX_VERSION = 6
+INDEX_VERSION = 7
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
-Row = dict[str, str | bool | int]
+Row = dict[str, str | bool | int | list[str]]
 PROVABLE = ddg.PROVABLE
 _OPEN = re.compile(r"^\s*(:{3,})\s*(\{.*\}|[\w-]+)\s*$")
 _CLOSE = re.compile(r"^\s*:{3,}\s*$")
@@ -77,14 +80,16 @@ _ATTR_CLASS = re.compile(r"(?<![\w-])\.([\w-]+)")
 
 @dataclass
 class Span:
-    """Lines (1-based, inclusive) of one fenced div with an id, and of its proof."""
+    """Lines (1-based, inclusive) of one fenced div."""
 
     file: str
     start: int
     end: int
     classes: list[str]
-    proof_start: int | None = None
-    proof_end: int | None = None
+
+    def text(self, index: Index, *, body: bool = False) -> str:
+        start, end = (self.start, self.end - 1) if body else (self.start - 1, self.end)
+        return "\n".join(index.lines[self.file][start:end])
 
 
 @dataclass
@@ -103,6 +108,7 @@ class Index:
     chapters: list[str]
     files: dict[str, str]
     spans: dict[str, Span] = field(default_factory=dict)
+    proofs: dict[str, list[Span]] = field(default_factory=dict)
     headings: list[Heading] = field(default_factory=list)
     lines: dict[str, list[str]] = field(default_factory=dict)
     key: str = ""
@@ -112,18 +118,16 @@ def display_path(path: Path) -> str:
     return os.path.relpath(path.resolve(), Path.cwd())
 
 
-def scan(file: str, lines: list[str], spans: dict[str, Span], headings: list[Heading],
+def scan(file: str, lines: list[str], index: Index,
          anonymous: dict[str, deque[str]]) -> None:
     """Record the fenced divs with ids and the headings of one chapter's lines.
 
     A fence of three or more colons with attributes opens a div; a bare fence closes the
     innermost open one, as in pandoc's fenced_divs. Lines inside code fences are skipped.
-    A `.proof` div opened right after a block with an id closes (blank lines between
-    are allowed) proves that block, as `docs_dependency_graph` reads it.
+    Resolve proofs against the whole book, including statements in later chapters.
     """
     stack: list[tuple[int, str | None, list[str], str | None]] = []
     code: str | None = None
-    last_closed: str | None = None
     for number, line in enumerate(lines, 1):
         fence = _CODE_FENCE.match(line)
         if code is not None:
@@ -132,46 +136,41 @@ def scan(file: str, lines: list[str], spans: dict[str, Span], headings: list[Hea
             continue
         if fence:
             code = fence.group(1)
-            last_closed = None
             continue
         if not stack and line.startswith("#"):
             heading = _HEADING.match(line)
             if heading:
                 attrs = heading.group(3) or ""
                 anchor = _ATTR_ID.search(attrs)
-                headings.append(Heading(file, number, len(heading.group(1)), heading.group(2),
-                                        anchor.group(1) if anchor else ""))
+                index.headings.append(Heading(file, number, len(heading.group(1)), heading.group(2),
+                                              anchor.group(1) if anchor else ""))
         opened = _OPEN.match(line)
         if opened:
             attrs = re.sub(r'"[^"]*"', '""', opened.group(2))
             classes = _ATTR_CLASS.findall(attrs) if attrs.startswith("{") else [attrs]
+            classes = [pandoc_authoring.CLASS_NAMES.get(c, c) for c in classes]
             match = _ATTR_ID.search(attrs) if attrs.startswith("{") else None
             ident = match.group(1) if match else None
             if ident is None:
                 kind = next((c for c in classes if anonymous.get(c)), None)
                 if kind is not None:
                     ident = anonymous[kind].popleft()
-            proves = last_closed if "proof" in classes else None
+            proves = ddg.proof_target(opened.group(2).strip("{}")) if "proof" in classes else None
             stack.append((number, ident, classes, proves))
-            last_closed = None
             continue
         if _CLOSE.match(line) and stack:
             start, ident, classes, proves = stack.pop()
-            if proves is not None and proves in spans:
-                proved = spans[proves]
-                if proved.proof_start is None and proved.file == file:
-                    proved.proof_start, proved.proof_end = start, number
+            span = Span(file, start, number, classes)
+            if proves and index.graph.nodes.get(proves, {}).get("proved") and span.text(index, body=True).strip():
+                index.proofs.setdefault(proves, []).append(span)
             if ident is not None:
-                spans.setdefault(ident, Span(file, start, number, classes))
-            last_closed = ident
-            continue
-        if line.strip():
-            last_closed = None
+                index.spans.setdefault(ident, span)
 
 
 def fingerprint(project: Path, chapters: list[str]) -> str:
     digest = hashlib.sha256(str(INDEX_VERSION).encode())
     paths = [project / "_quarto.yml", Path(__file__), Path(ddg.__file__), Path(docs_terms.__file__),
+             Path(pandoc_authoring.__file__), *pandoc_authoring.INPUTS,
              *(project / c for c in chapters)]
     for path in paths:
         stat = path.stat()
@@ -199,7 +198,7 @@ def load(project: Path, cache: Path | None) -> Index:
         file = files[chapter]
         lines = (project / chapter).read_text().splitlines()
         index.lines[file] = lines
-        scan(file, lines, index.spans, index.headings, unnamed[chapter])
+        scan(file, lines, index, unnamed[chapter])
     if cache is not None:
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_bytes(pickle.dumps((key, index)))
@@ -265,27 +264,41 @@ def section_of(index: Index, file: str, line: int) -> Heading | None:
     return best
 
 
-def enclosing_block(index: Index, file: str, line: int) -> str | None:
+def enclosing_block(index: Index, file: str, line: int) -> tuple[str, str]:
     """The innermost block (or its proof) whose span holds the line."""
-    best: tuple[int, str] | None = None
-    for ident, span in index.spans.items():
-        if span.file != file:
-            continue
-        ranges = [(span.start, span.end)]
-        if span.proof_start is not None and span.proof_end is not None:
-            ranges.append((span.proof_start, span.proof_end))
-        for start, end in ranges:
-            if start <= line <= end and (best is None or start > best[0]):
-                best = (start, ident)
-    return best[1] if best else None
+    matches = [(s.start, ident, "statement") for ident, s in index.spans.items()
+               if s.file == file and s.start <= line <= s.end]
+    matches.extend((s.start, ident, "proof") for ident, proofs in index.proofs.items()
+                   for s in proofs if s.file == file and s.start <= line <= s.end)
+    return max(matches, default=(0, "", ""))[1:]
 
 
+
+
+def issue_links(ids: set[str]) -> dict[str, list[str]]:
+    """Join live issue titles, bodies and comments to exact IDs, including closed issues."""
+    links: dict[str, list[str]] = defaultdict(list)
+    prefixes = "|".join(sorted({re.escape(key.partition(":")[0]) for key in ids if ":" in key}))
+    token = re.compile(rf"(?<![\w.-])(?:{prefixes}):[\w.-]+")
+    select = r'.[] | select(.pull_request == null) | [.html_url, ((.title // "") + "\n" + (.body // ""))] | @json'
+    for path in ("issues?state=all&per_page=100", "issues/comments?per_page=100"):
+        records = subprocess.check_output(
+            ["gh", "api", "--paginate", "repos/{owner}/{repo}/" + path, "--jq", select], text=True)
+        for line in records.split("\n"):
+            if not line:
+                continue
+            url, text = json.loads(line)
+            if "/issues/" in url:
+                for key in {m.rstrip(".") for m in token.findall(text)} & ids:
+                    links[key].append(url)
+    return links
 
 
 def cmd_list(index: Index, args: argparse.Namespace) -> None:
     rows = []
+    selected = {require(index, key) for key in args.id}
     for ident, data in sorted(index.graph.nodes(data=True), key=lambda n: n[1]["position"]):
-        if not is_block(data):
+        if not is_block(data) or (selected and ident not in selected):
             continue
         if args.kind and data["kind"] not in args.kind:
             continue
@@ -301,9 +314,17 @@ def cmd_list(index: Index, args: argparse.Namespace) -> None:
             continue
         rows.append(record(index, ident))
     if args.ids:
-        print("\n".join(str(r["id"]) for r in rows))
+        for row in rows:
+            print(row["id"])
         return
-    emit(rows, args.json, ("kind", "id", "location", "title"))
+    columns = ("kind", "id", "location", "title")
+    if args.issues and rows:
+        links = issue_links({str(row["id"]) for row in rows})
+        for row in rows:
+            urls = links.get(str(row["id"]), [])
+            row["issues"] = urls if args.json else " ".join(urls)
+        columns = ("kind", "id", "proved", "issues")
+    emit(rows, args.json, columns)
 
 
 def cmd_show(index: Index, args: argparse.Namespace) -> None:
@@ -313,12 +334,12 @@ def cmd_show(index: Index, args: argparse.Namespace) -> None:
         if span is None:
             print(f"== {ident} ({index.graph.nodes[ident]['kind']}): no source span")
             continue
-        lines = index.lines[span.file]
-        end = span.end
-        if span.proof_end is not None and not args.no_proof:
-            end = span.proof_end
         print(f"== {span.file}:{span.start}")
-        print("\n".join(lines[span.start - 1:end]))
+        print(span.text(index))
+        if not args.no_proof:
+            for proof in index.proofs.get(ident, []):
+                print(f"\n== {proof.file}:{proof.start}")
+                print(proof.text(index))
         print()
 
 
@@ -489,9 +510,8 @@ def cmd_catalogue(index: Index, args: argparse.Namespace) -> None:
         span = index.spans.get(ident)
         if span is None:
             sys.exit(f"docs-query: cannot locate the statement of {ident} in {data['chapter']}")
-        statement = "\n".join(index.lines[span.file][span.start:span.end - 1]).strip()
-        proof = ("\n".join(index.lines[span.file][span.proof_start:span.proof_end - 1]).strip()
-                 if span.proof_start is not None and span.proof_end is not None else None)
+        statement = span.text(index, body=True).strip()
+        proof = "\n\n".join(p.text(index, body=True).strip() for p in index.proofs.get(ident, [])) or None
         uses = {"statement": [], "proof": []}
         mentions = []
         for _, target, edge in index.graph.out_edges(ident, data=True):
@@ -576,8 +596,8 @@ def document(index: Index, ident: str) -> str:
     parts = [data.get("title", ""), data.get("defines", "")]
     span = index.spans.get(ident)
     if span is not None:
-        end = span.proof_end if span.proof_end is not None else span.end
-        parts.extend(index.lines[span.file][span.start - 1:end])
+        parts.append(span.text(index))
+        parts.extend(p.text(index) for p in index.proofs.get(ident, []))
     return "\n".join(parts)
 
 
@@ -628,19 +648,16 @@ def cmd_where(index: Index, args: argparse.Namespace) -> None:
     """Every `@key` in the chapters: its locator, the enclosing block and the heading."""
     key = re.escape(args.key)
     if index.graph.nodes.get(args.key, {}).get("kind") in ddg.DEFINING:
-        key = r"(?:term:" + key + r"(?:/[a-z0-9-]+)?|" + key + ")"
-    pattern = re.compile(r"(?<![\w@])-?@" + key + r"(?![\w:/.-]*[\w])(?:,\s*([^;\]]*))?")
+        key = r"(?:" + re.escape(ddg.TERM_PREFIX) + key + r"(?:/[a-z0-9-]+)?|" + key + ")"
+    pattern = re.compile(r"(?<![\w@])-?@(?:\{" + key + r"\}|" + key
+                         + r"(?![\w:/.-]*[\w]))(?:,\s*([^;\]]*))?")
     rows = []
     for chapter in index.chapters:
         file = index.files[chapter]
         for number, line in enumerate(index.lines[file], 1):
             for match in pattern.finditer(line):
-                block = enclosing_block(index, file, number)
+                block, part = enclosing_block(index, file, number)
                 heading = section_of(index, file, number)
-                part = ""
-                if block is not None:
-                    span = index.spans[block]
-                    part = "proof" if span.proof_start and number >= span.proof_start else "statement"
                 rows.append({"location": f"{file}:{number}",
                              "locator": (match.group(1) or "").strip(),
                              "block": block or "", "part": part,
@@ -776,14 +793,18 @@ def main() -> None:
 
     kinds = {"nargs": "*", "metavar": "KIND", "help": "block kinds (theorem, definition, ...)"}
     p = command("list", cmd_list, "List the numbered blocks in reading order.")
+    p.add_argument("--id", action="append", default=[], help="exact block ID (repeat for more blocks)")
     p.add_argument("--kind", **kinds)
     p.add_argument("--chapter", help="substring of the source path")
     p.add_argument("--title", help="substring of the title")
     p.add_argument("--unproved", action="store_true",
-                   help="only theorem-like blocks with no proof after them")
+                   help="only theorem-like blocks without a proof linked by proves=ID")
     p.add_argument("--unused", action="store_true",
                    help="only logical blocks that no logical block uses")
-    p.add_argument("--ids", action="store_true", help="print only the ids")
+    output = p.add_mutually_exclusive_group()
+    output.add_argument("--ids", action="store_true", help="print only the ids")
+    output.add_argument("--issues", action="store_true",
+                        help="read GitHub issues and comments with gh and include links mentioning each ID")
     p = command("catalogue", cmd_catalogue, "Order formalization candidates by prerequisite.")
     p.add_argument("--book-tasks", action="store_true", help="list source edits for unresolved prerequisites")
     p.add_argument("targets", metavar="BLOCK_ID", nargs="*",

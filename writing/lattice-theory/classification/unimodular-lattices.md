@@ -21,34 +21,62 @@ U^{\perp p},&p=q,\\
 U^{\perp q}\perp E_8(-1)^{\perp(p-q)/8},&p>q.
 \end{cases}
 $$
-For each signature $(p,q)$ with $p,q>0$, there is exactly one odd unimodular isometry class; there is exactly one even unimodular isometry class if $\signature{L}\equiv0\pmod8$, and none otherwise [@Ser73, Ch. V, Thm. 6; @MH73, Ch. II, Thm. 5.3].
+For each @{term:def:signature} $(p,q)$ with $p,q>0$, there is exactly one @{term:def:odd-lattice/odd} unimodular isometry class; there is exactly one @{term:def:even-lattice/even} unimodular isometry class if $\signature{L}\equiv0\pmod8$, and none otherwise [@Ser73, Ch. V, Thm. 6; @MH73, Ch. II, Thm. 5.3].
 :::
 
-::: {.proof}
-The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral lattices of the indicated signature and parity. Their uniqueness is the indefinite unimodular classification of [@Ser73, Ch. V, Thm. 6]. In the even case unimodularity gives $A_{L,q}=0$ by @def:discriminant, hence $\operatorname{Br}(A_{L,q})=0$ by @def:brown-invariant; applying @thm:milgram gives the asserted congruence. The displayed models realize every permitted signature.
+::: {.proof proves="thm:indefinite-unimodular-classification"}
+The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral @{term:def:lattice/lattices} of the indicated @{term:def:signature} and parity. Their uniqueness is the @{term:def:definiteness/indefinite} unimodular classification of [@Ser73, Ch. V, Thm. 6]. In the @{term:def:even-lattice/even} case unimodularity gives $A_{L,q}=0$ by @def:discriminant, hence $\operatorname{Br}(A_{L,q})=0$ by @def:brown-invariant; applying @thm:milgram gives the asserted congruence. The displayed models realize every permitted @{term:def:signature}.
+:::
+
+### The integral Witt ring
+
+::: {.theorem #thm:witt-group-of-z title="The Witt ring of $\mathbb Z$"}
+
+The @{term:def:signature} on @{term:def:form-axioms/symmetric} unimodular forms is a ring @{term:def:isomorphism-of-objects/isomorphism}
+$$
+\sigma\colon W(\bZ)\xrightarrow{\ \sim\ }\bZ,
+\qquad
+\sigma\bqty{\langle1\rangle}=1,
+$$
+with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
+:::
+
+::: {.proof proves="thm:witt-group-of-z"}
+
+The @{term:def:isomorphism-of-objects/isomorphism} is [@MH73, Cor. II.4.4].
+Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module/bases} is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
+Surjectivity is [represented]{.other-sense} by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
+For injectivity, a @{term:def:form-axioms/symmetric} @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has @{term:def:rank-of-free-module/rank} zero or is @{term:def:definiteness/indefinite} with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both @{term:def:lagrangian/metabolic}.
+:::
+
+::: {.example #ex:witt-classes-over-z title="Witt classes over $\mathbb Z$"}
+
+By @thm:witt-group-of-z the class $[\langle1\rangle]$ has infinite order in $W(\bZ)$, and $\sigma[\langle-1\rangle]=-1$, so $[\langle-1\rangle]=-[\langle1\rangle]$.
+The @{term:def:lattice/lattice} $H(\bZ)$ has @{term:def:signature} $(1,1)$, so $\sigma[H(\bZ)]=0$, in agreement with @prop:metabolic-witt-trivial.
+By @thm:witt-shift-by-summand, $F_{\langle1\rangle}$ translates $W(\bZ)$ by $1$ and $F_{H(\bZ)}$ acts as the identity.
 :::
 
 ## Definite unimodular lattices {#sec-definite-unimodular-classification}
 
 ::: {.theorem #thm:definite-unimodular-class-numbers title="Class numbers of definite unimodular lattices"}
-For each $n\ge1$, the isometry classes of positive-definite unimodular @term:def:odd-lattice/plural of rank $n$ form the @{term:def:genus/class-set} $\Cl(\latI_{n,0})$ of @def:genus. Positive-definite unimodular @term:def:even-lattice/plural exist exactly when $8\mid n$; in rank $n=8k$ their isometry classes form $\Cl(E_8(-1)^{\perp k})$. The @{term:def:genus/class-numbers} in ranks at most $24$ are recorded in @tbl-unimodular-definite-class-numbers. The odd, even, and total sequences are respectively [OEIS A054911](https://oeis.org/A054911), [OEIS A054909](https://oeis.org/A054909), and [OEIS A005134](https://oeis.org/A005134), in agreement with [@CS10, Table 2.2].
+For each $n\ge1$, the isometry classes of positive-definite unimodular @term:def:odd-lattice/plural of @{term:def:rank-of-free-module/rank} $n$ form the @{term:def:genus/class-set} $\Cl(\latI_{n,0})$ of @def:genus. Positive-definite unimodular @term:def:even-lattice/plural exist exactly when $8\mid n$; in @{term:def:rank-of-free-module/rank} $n=8k$ their isometry classes form $\Cl(E_8(-1)^{\perp k})$. The @{term:def:genus/class-numbers} in @{term:def:rank-of-free-module/ranks} at most $24$ are recorded in @tbl-unimodular-definite-class-numbers. The @{term:def:odd-lattice/odd}, @{term:def:even-lattice/even}, and total sequences are respectively [OEIS A054911](https://oeis.org/A054911), [OEIS A054909](https://oeis.org/A054909), and [OEIS A005134](https://oeis.org/A005134), in agreement with [@CS10, Table 2.2].
 
 
-The rank-$8$ @term:def:even-lattice is $E_8(-1)$. In rank $16$ the @term:def:even-lattice/plural are $E_8(-1)^{\perp2}$ and $D_{16}^+(-1)$. In rank $24$ the @term:def:even-lattice/plural are the $24$ Niemeier lattices, distinguished by their root lattices, including the rootless Leech lattice [@CS10, Table 2.2; @CS10, Ch. 16, Thm. 4].
+The rank-$8$ @term:def:even-lattice is $E_8(-1)$. In @{term:def:rank-of-free-module/rank} $16$ the @term:def:even-lattice/plural are $E_8(-1)^{\perp2}$ and $D_{16}^+(-1)$. In @{term:def:rank-of-free-module/rank} $24$ the @term:def:even-lattice/plural are the $24$ Niemeier @{term:def:lattice/lattices}, distinguished by their root @{term:def:lattice/lattices}, including the rootless Leech @{term:def:lattice/lattice} (see [@CS10, Table 2.2; @CS10, Ch. 16, Thm. 4]).
 
 Twisting by $(-1)$ identifies the positive- and negative-definite isometry classes, so the table gives the counts in either @{term:def:definiteness/definite} sign by the @{term:def:sign-twist-equivalence/sign-twist-equivalence} of @def:form-twist.
 :::
 
-::: {.proof}
-The class-set formulation is that of @def:genus: all positive-definite odd @{term:def:unimodular/unimodular-lattices} of rank $n$ lie in the genus of $\latI_{n,0}$, and all positive-definite even @{term:def:unimodular/unimodular-lattices} of rank $8k$ lie in the genus of $E_8(-1)^{\perp k}$ [@CS10, Ch. 15, Thms. 9–10]. The @{term:def:lattice-divisibility/divisibility} $8\mid n$ follows from @thm:milgram; the classes in the table are the classical definite enumeration [@CS10, Table 2.2]. The even rank-$24$ classification is due to Niemeier; its $24$ classes are characterized by their @{term:def:root-system-base/root-systems}&#32;[@CS10, Ch. 16, Thm. 4].
+::: {.proof proves="thm:definite-unimodular-class-numbers"}
+The class-set formulation is that of @def:genus: all positive-definite @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $n$ lie in the genus of $\latI_{n,0}$, and all positive-definite @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $8k$ lie in the genus of $E_8(-1)^{\perp k}$ [@CS10, Ch. 15, Thms. 9–10]. The @{term:def:lattice-divisibility/divisibility} $8\mid n$ follows from @thm:milgram; the classes in the table are the classical @{term:def:definiteness/definite} enumeration [@CS10, Table 2.2]. The [even]{.other-sense} rank-$24$ classification is due to Niemeier; its $24$ classes are characterized by their @{term:def:root-system-base/root-systems}&#32;[@CS10, Ch. 16, Thm. 4].
 :::
 
 ## Niemeier root systems {#sec-niemeier-root-systems}
 
-For an even positive-definite @{term:def:unimodular/unimodular-lattice} $N$ of rank $24$, let $R(N)$
+For an @{term:def:even-lattice/even} positive-definite @{term:def:unimodular/unimodular-lattice} $N$ of @{term:def:rank-of-free-module/rank} $24$, let $R(N)$
 be its norm-$2$ @{term:def:root-system-base/root-system}. The $23$ nonempty possibilities below classify
-the rooted Niemeier lattices; $R(N)=\varnothing$ characterizes the Leech
-lattice. In the negative-definite convention of @def:root-lattice, replace
+the rooted Niemeier @{term:def:lattice/lattices}; $R(N)=\varnothing$ characterizes the Leech
+@{term:def:lattice/lattice}. In the negative-definite convention of @def:root-lattice, replace
 $N$ by $N(-1)$ and read the same list as its norm-$(-2)$ @{term:def:root-system-base/root-systems}&#32;
 [@CS10, Ch. 16, Table 16.1].
 
@@ -62,12 +90,12 @@ $N$ by $N(-1)$ and read the same list as its norm-$(-2)$ @{term:def:root-system-
 | $D_{12}^2$ | $D_6A_9^2$ | $D_4A_5^4$ | — |
 
 Juxtaposition denotes an @{term:def:orthogonal-sum} of @{term:def:root-system-base/root-systems}, not a direct-sum
-decomposition of $N$: the roots generate a sublattice of finite index in
-$N$. The Leech lattice is the remaining class and has no roots.
+decomposition of $N$: the roots generate a sublattice of finite @{term:def:index} in
+$N$. The Leech @{term:def:lattice/lattice} is the remaining class and has no roots.
 
 ::: {#tbl-unimodular-definite-class-numbers}
 
-| Rank $n$ | Odd classes | Even classes | Total |
+| @{term:def:rank-of-free-module/initial-rank} $n$ | @{term:def:odd-lattice/initial-odd} classes | [Even]{.other-sense} classes | Total |
 |:--|--:|--:|--:|
 | $1\le n\le7$ | 1 | 0 | 1 |
 | $8$ | 1 | 1 | 2 |
@@ -88,4 +116,3 @@ $N$. The Leech lattice is the remaining class and has no roots.
 Isometry-class numbers of positive-definite @{term:def:unimodular/unimodular-lattices}, including the combined total [@CS10, Table 2.2].
 
 :::
-

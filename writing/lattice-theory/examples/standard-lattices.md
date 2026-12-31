@@ -2,7 +2,7 @@
 
 ## The hyperbolic plane and its orthogonal group
 
-Let $U$ be the @{term:def:hyperbolic-plane} of @def:hyperbolic-plane and fix an ordered hyperbolic basis
+Let $U$ be the @{term:def:hyperbolic-plane} of @def:hyperbolic-plane and fix an ordered @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis}
 $$
 B_U=(e,f).
 $$
@@ -45,11 +45,11 @@ $$
 Then $i_a,j_b\in\Orth(U_\QQ)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:orthogonal-group-U"}
 
 An isometry of $U$ permutes $U^{\mathrm{prim}}[0]=\theset{\pm e,\pm f}$ and is determined by its action on the ordered @{term:def:orthogonal-complement/isotropic} frame $(e,f)$.
-Preservation of $ef = 1$ forces the image frame to be one of $(e, f), (-e, -f), (f, e), (-f, -e)$, giving the four listed matrices.
-Over $\QQ$ the vectors $ae$ and $\inverseof{a} f$ are again isotropic with $(ae)(\inverseof{a} f) = ef = 1$, so $i_a\in\Orth(U_\QQ)$, and likewise $j_b(e) = \inverseof{b} f$, $j_b(f) = be$ satisfy $(\inverseof{b} f)(be) = fe = 1$, so $j_b\in\Orth(U_\QQ)$.
+Preservation of $ef = 1$ forces the @{term:def:codomain-of-a-map/image} frame to be one of $(e, f), (-e, -f), (f, e), (-f, -e)$, giving the four listed matrices.
+Over $\QQ$ the vectors $ae$ and $\inverseof{a} f$ are again @{term:def:isotropic-subspace/isotropic} with $(ae)(\inverseof{a} f) = ef = 1$, so $i_a\in\Orth(U_\QQ)$, and likewise $j_b(e) = \inverseof{b} f$, $j_b(f) = be$ satisfy $(\inverseof{b} f)(be) = fe = 1$, so $j_b\in\Orth(U_\QQ)$.
 :::
 
 ## The scaled hyperbolic plane $U(2)$
@@ -77,7 +77,7 @@ $$
 Its bilinear value module is $\tfrac12\ZZ/\ZZ$, and $A_{U(2),q}$ has value module $\ZZ/2\ZZ$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:U2-discriminant"}
 By @prop:dual-properties and unimodularity of $U$,
 $$
 U(2)^\#
@@ -94,7 +94,7 @@ Let
 $$
 \pi_{U(2)}\colon U(2)^\#\twoheadrightarrow A_{U(2)}^\sharp
 $$
-be the @{term:def:kernel-cokernel/cokernel} morphism of @def:metric-dual.
+be the @{term:def:kernel-cokernel/cokernel} @{term:def:cells/morphism} of @def:metric-dual.
 For $x=(ae+bf)/2\in U(2)^\#$,
 $$
 q_{U(2)}\qty{\pi_{U(2)}(x)}
@@ -110,7 +110,7 @@ so the quadratic value module is $\ZZ/2\ZZ$.
 
 ::: {.proposition #prop:E8-2-discriminant title="Discriminant forms of $E_8(2)$"}
 
-The scaled root lattice $E_8(2)$ satisfies
+The scaled root @{term:def:lattice/lattice} $E_8(2)$ satisfies
 $$
 \disc{E_8(2)}=2^8,
 \qquad
@@ -128,13 +128,13 @@ The bilinear value module is $\tfrac12\ZZ/\ZZ$, and
 $$
 \ell\qty{A_{E_8(2)}^\sharp}=8.
 $$
-Since $E_8$ is even (@def:even-bilinear-form), $A_{E_8(2),q}$ has value module $\ZZ/2\ZZ$.
+Since $E_8$ is @{term:def:even-bilinear-form/even}, $A_{E_8(2),q}$ has value module $\ZZ/2\ZZ$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:E8-2-discriminant"}
 
-For any lattice $L$ of rank $r$ and any positive integer $m$ one has $\disc{L(m)}=m^r\disc{L}$, since the Gram matrix of $L(m)$ is $m$ times that of $L$.
-Taking $L=E_8$, which is unimodular of rank $8$ with $\disc{E_8}=1$, gives $\disc{E_8(2)}=2^8$.
+For any @{term:def:lattice/lattice} $L$ of @{term:def:rank-of-free-module/rank} $r$ and any positive integer $m$ one has $\disc{L(m)}=m^r\disc{L}$, since the Gram matrix of $L(m)$ is $m$ times that of $L$.
+Taking $L=E_8$, which is unimodular of @{term:def:rank-of-free-module/rank} $8$ with $\disc{E_8}=1$, gives $\disc{E_8(2)}=2^8$.
 By @prop:dual-properties,
 $$
 (E_8(2))^\#\isoto\tfrac12E_8.
@@ -155,7 +155,7 @@ $$
 
 ::: {.proposition #prop:twisted-unimodular-discriminant title="Discriminant forms of $M(2)$ for $M$ unimodular"}
 
-Let $M$ be a unimodular integral lattice of rank $r$. Then
+Let $M$ be a unimodular integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $r$. Then
 $$
 (M(2))^\#\isoto\tfrac12M,
 \qquad
@@ -175,7 +175,7 @@ Let
 $$
 \pi_{M(2)}\colon(M(2))^\#\twoheadrightarrow A_{M(2)}^\sharp
 $$
-be the @{term:def:kernel-cokernel/cokernel} morphism of @def:metric-dual.
+be the @{term:def:kernel-cokernel/cokernel} @{term:def:cells/morphism} of @def:metric-dual.
 For $x\in M$,
 $$
 q_{M(2)}\qty{\pi_{M(2)}(x/2)}
@@ -195,7 +195,7 @@ $$
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:twisted-unimodular-discriminant"}
 By @prop:dual-properties,
 $$
 (M(2))^\#

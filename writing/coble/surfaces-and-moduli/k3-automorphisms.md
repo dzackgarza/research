@@ -1,44 +1,51 @@
-# K3 Automorphisms {#sec-k3-automorphisms}
+# K3 automorphisms {#sec-k3-automorphisms}
 
 ## Finite groups
 
-An automorphism of a complex K3 surface is **symplectic** if it fixes
-the line $H^{2,0}(X)$ pointwise. It is **nonsymplectic** if its action on
+An automorphism of a complex @{term:def:k3-surface/k3-surface} is symplectic if it fixes
+the line $H^{2,0}(X)$ pointwise. It is nonsymplectic if its action on
 that line is nontrivial. It is *purely nonsymplectic* if the scalar has
 the same order as the automorphism.
 
 ::: {.proposition #prop:k3-finite-automorphism-bounds title="Bounds for finite automorphism groups of complex K3 surfaces"}
 
-Let $G$ be a finite @{term:def:group/group} acting faithfully on a complex K3 surface.
+Let $G$ be a finite @{term:def:group/group} acting faithfully on a complex @{term:def:k3-surface/k3-surface}.
 If every element acts symplectically, then $|G|\leq960$; equality is
-attained by the Mathieu group $M_{20}$ [@Muk88, Thm. 0.6 and Ex. 0.4].
-Without the symplectic condition, $|G|\leq3840$, and the maximal group
-contains $M_{20}$ with @{term:def:index} $4$ [@Kon99].
-These are bounds on **finite subgroups**; $\Aut(X)$ itself can be
+attained by the Mathieu @{term:def:group/group} $M_{20}$ [@Muk88, Thm. 0.6 and Ex. 0.4].
+Without the symplectic condition, $|G|\leq3840$, and the [maximal]{.other-sense} @{term:def:group/group}
+contains $M_{20}$ with @{term:def:index} $4$ [@Kon99, §0, Theorem, p. 1245].
+These are bounds on finite subgroups; $\Aut(X)$ itself can be
 infinite.
 :::
 
+::: {.proof proves="prop:k3-finite-automorphism-bounds"}
+Take the character on $H^0(X,\omega_X)$.
+Its @{term:def:kernel-cokernel} is the symplectic subgroup, to which [@Muk88, Theorem 0.6] applies, and [@Muk88, Example 0.4] supplies the equality case.
+For the whole @{term:def:permutation-representation/faithful} action apply [@Kon99, §0, Theorem (1)–(2), p. 1245].
+In the equality case its extension has normal subgroup $M_{20}$ and quotient $\ZZ/4\ZZ$, giving the asserted @{term:def:index}.
+:::
+
 Nikulin's finite abelian symplectic classification has exactly
-$14$ isomorphism types. For each such group, its induced action on the
-K3 lattice is unique up to isomorphism [@Has12, Thm. 0.1].
-The groups are $C_n$ for $2\leq n\leq8$, together with
+$14$ @{term:def:isomorphism-of-objects/isomorphism} types. For each such @{term:def:group/group}, its induced action on the
+K3 @{term:def:lattice/lattice} is unique up to @{term:def:isomorphism-of-objects/isomorphism} (see [@Has12, Thm. 0.1]).
+The @{term:def:group/groups} are $C_n$ for $2\leq n\leq8$, together with
 $$
 C_2^2,\quad C_2^3,\quad C_2^4,\quad C_3^2,\quad C_4^2,\quad
 C_2\times C_4,\quad C_2\times C_6
 $$
 [@Huy16, Thm. 15.3.13; @GS08].
-The quotient by a finite symplectic group can have ADE singularities;
-its **minimal resolution** is a K3 surface. The singular quotient
+The quotient by a finite symplectic @{term:def:group/group} can have ADE singularities;
+its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} is a @{term:def:k3-surface/k3-surface}. The singular quotient
 itself need not be smooth [@Muk88, Prop. 8.10].
 
 ## Gluing and the automorphism group
 
-::: {.notation #not:k3-automorphism-data title="Lattice data of a K3 surface" defines="$L$; Néron–Severi lattice; $S$; $\rho$; transcendental lattice; $T$; $C_X$; $\Amp(X)$; $\mathcal C_S$; Hodge isometry; $G_X$; $P_S$; $\Orth^+(S)$; $W(S)$; $\widetilde\Orth(S)$; $\widetilde\Orth^+(S)$; $\bar u_q$; $\gamma_q$; $Q$; $a$; $b$; n-ron-severi-lattice|Néron–Severi lattice"}
+::: {.notation #not:k3-automorphism-data title="Lattice data of a K3 surface" defines="$L$; neron-severi-lattice-2|Néron–Severi lattice; s|$S$; rho|$\rho$; transcendental lattice; t|$T$; c-x|$C_X$; amp-x|$\Amp(X)$; c-s|$\mathcal C_S$; Hodge isometry; g-x|$G_X$; p-s|$P_S$; orth-plus-s|$\Orth^+(S)$; w-s|$W(S)$; widetilde-orth-s|$\widetilde\Orth(S)$; widetilde-orth-plus-s|$\widetilde\Orth^+(S)$; bar-u-q|$\bar u_q$; gamma-q|$\gamma_q$; q|$Q$; a|$a$; b|$b$; neron-severi-lattice|Néron–Severi lattice"}
 
-Let $X$ be a @{term:def:k3-surface}.
-Put $L\definedas H^2(X;\ZZ)$ with its cup-product pairing; it is even and unimodular by @prop:k3-lattice.
-Let $S\definedas\NS(X)$ be the @{term:not:k3-automorphism-data/n-ron-severi-lattice}, of rank $\rho=\rho(X)$, and let $T\definedas S^{\perp L}$ be the @{term:not:k3-automorphism-data/transcendental-lattice}.
-Let $C_X\iscontainedin H^{1,1}(X)\intersect H^2(X;\RR)$ be the positive cone and $\Amp(X)\iscontainedin S\tensor\RR$ the @{term:def:ample-cone} of [@PS24, §19.1] (@def:ample-cone).
+Let $X$ be a $K3$ surface (@def:k3-surface).
+Put $L\definedas H^2(X;\ZZ)$ with its cup-product pairing; it is @{term:def:even-lattice/even} and unimodular by @prop:k3-lattice.
+Let $S\definedas\NS(X)$ be the @{term:not:k3-automorphism-data/neron-severi-lattice}, of @{term:def:rank-of-free-module/rank} $\rho=\rho(X)$, and let $T\definedas S^{\perp L}$ be the @{term:not:k3-automorphism-data/transcendental-lattice}.
+Let $C_X\iscontainedin H^{1,1}(X)\intersect H^2(X;\RR)$ be the @{term:not:reflection-groups-sign-convention/positive-cone} and $\Amp(X)\iscontainedin S\tensor\RR$ the @{term:def:ample-cone} of [@PS24, §19.1] (@def:ample-cone).
 Put $\mathcal C_S\definedas C_X\intersect(S\tensor\RR)$.
 
 An isometry $g$ of $L$ or of $T$ is a @{term:not:k3-automorphism-data/hodge-isometry} if $g_\CC(H^{2,0}(X))=H^{2,0}(X)$.
@@ -50,10 +57,10 @@ P_S\definedas\Stab_{\Orth(S)}\qty(\Amp(X)),
 \qquad
 \Orth^+(S)\definedas\Stab_{\Orth(S)}\qty(\mathcal C_S).
 $$
-Let $W(S)\iscontainedin\Orth(S)$ be the subgroup generated by the reflections $s_r$ in the roots $r\in S$ with $r^2=-2$ (@prop:integrality-root-reflections), and put $\widetilde\Orth^+(S)\definedas\widetilde\Orth(S)\intersect\Orth^+(S)$, with $\widetilde\Orth(S)=\ker\rho_S$ as in @def:discriminant-rep.
+Let $W(S)\iscontainedin\Orth(S)$ be the subgroup generated by the @{term:def:reflection-in-a-vector/reflections} $s_r$ in the roots $r\in S$ with $r^2=-2$ (@prop:integrality-root-reflections), and put $\widetilde\Orth^+(S)\definedas\widetilde\Orth(S)\intersect\Orth^+(S)$, with $\widetilde\Orth(S)=\ker\rho_S$ as in @def:discriminant-rep.
 
 An automorphism $f$ of $X$ acts on $L$ by pushforward $f_*$.
-For an isometry $u$ of $S$ or $T$ write $\bar u_q$ for its image under the @{term:def:discriminant-rep/quadratic-discriminant-representation} of @def:discriminant-rep.
+For an isometry $u$ of $S$ or $T$ write $\bar u_q$ for its @{term:def:codomain-of-a-map/image} under the @{term:def:discriminant-rep/quadratic-discriminant-representation} of @def:discriminant-rep.
 Let $\gamma_q\colon A_{T,q}\isoto A_{S,q}(-1)$ be the gluing isometry of @cor:lifting-unimodular for the pair $(M,N)=(T,S)$.
 Put $Q\definedas\Orth(A_{S,q})$ and
 $$
@@ -68,97 +75,106 @@ $$
 
 In @not:k3-automorphism-data:
 
-1. $S=H^{1,1}(X)\intersect L$, and $S$ and $T$ are primitive sublattices of $L$ with $T=S^{\perp L}$ and $S=T^{\perp L}$.
-2. $S$ is even and @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,\rho-1)$.
+1. $S=H^{1,1}(X)\intersect L$, and $S$ and $T$ are @{term:def:saturation/primitive-sublattices} of $L$ with $T=S^{\perp L}$ and $S=T^{\perp L}$.
+2. $S$ is @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,\rho-1)$.
 3. $H^{2,0}(X)\iscontainedin T\tensor\CC$.
-4. An isometry of $L$ is a @{term:not:k3-automorphism-data/hodge-isometry} if and only if its complex extension preserves each of $H^{2,0}(X)$, $H^{1,1}(X)$ and $H^{0,2}(X)$.
+4. An isometry of $L$ is a @{term:not:k3-automorphism-data/hodge-isometry} if and only if its complex extension @{term:def:group-orbit/preserves} each of $H^{2,0}(X)$, $H^{1,1}(X)$ and $H^{0,2}(X)$.
+5. The @{term:def:group/group} $G_X$ is finite. If $T$ has [odd]{.other-sense} @{term:def:rank-of-free-module/rank}, then $G_X=\{\pm\id\}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-ns-transcendental"}
 
 (1) $S$ is the @{term:def:group/group} of classes of type $(1,1)$ [@PS24, Proposition B.2.5].
-If $nx\in S$ with $x\in L$ and $n\neq0$, then $x$ has type $(1,1)$, so $x\in S$; hence $S$ is primitive.
-An orthogonal complement is primitive.
-Since $X$ is projective, $S$ and $T$ are orthogonal complements of each other in $L$ [@PS24, Lemma B.2.7].
+If $nx\in S$ with $x\in L$ and $n\neq0$, then $x$ has type $(1,1)$, so $x\in S$; hence $S$ is @{term:def:saturation/primitive}.
+An @{term:def:orthogonal-complement/orthogonal-complement} is @{term:def:saturation/primitive}.
+Since $X$ is @{term:def:projective-variety/projective}, $S$ and $T$ are @{term:def:orthogonal-complement/orthogonal-complements} of each other in $L$ [@PS24, Lemma B.2.7].
 
-(2) $S$ is even because $L$ is even.
-It is nondegenerate [@PS24, Lemma B.2.7], so $S\perp S^{\perp L}=S\perp T$ has finite index in $L$.
-The lattice $T$ has signature $(2,20-\rho)$ [@PS24, proof of Theorem 20.1.1], and $L$ has signature $(3,19)$, so $S$ has signature $(1,\rho-1)$.
+(2) $S$ is @{term:def:even-lattice/even} because $L$ is @{term:def:even-lattice/even}.
+It is @{term:def:polarization/nondegenerate} (see [@PS24, Lemma B.2.7]), so $S\perp S^{\perp L}=S\perp T$ has finite @{term:def:index} in $L$.
+The @{term:def:lattice/lattice} $T$ has @{term:def:signature} $(2,20-\rho)$ [@PS24, proof of Theorem 20.1.1], and $L$ has @{term:def:signature} $(3,19)$, so $S$ has @{term:def:signature} $(1,\rho-1)$.
 
-(3) Classes of type $(2,0)$ and of type $(1,1)$ are orthogonal, because a $(3,1)$-form on a surface is zero.
-So $H^{2,0}(X)$ is orthogonal to $S\tensor\CC$, that is, $H^{2,0}(X)\iscontainedin(S^{\perp L})\tensor\CC=T\tensor\CC$.
+(3) Classes of type $(2,0)$ and of type $(1,1)$ are @{term:def:orthogonal-complement/orthogonal}, because a $(3,1)$-form on a surface is zero.
+So $H^{2,0}(X)$ is @{term:def:orthogonal-complement/orthogonal} to $S\tensor\CC$, that is, $H^{2,0}(X)\iscontainedin(S^{\perp L})\tensor\CC=T\tensor\CC$.
 
 (4) Let $\sigma$ span $H^{2,0}(X)$.
-Then $\sigma^2=0$ and $\sigma\cdot\bar\sigma>0$ [@MS24, §2.2], so the pairing is nondegenerate on $H^{2,0}(X)\oplus H^{0,2}(X)$.
-By type, $H^{1,1}(X)$ is orthogonal to that sum, and the dimensions are $2$ and $20$ [@PS24, Proposition 19.1.1].
+Then $\sigma^2=0$ and $\sigma\cdot\bar\sigma>0$ [@MS24, §2.2], so the pairing is @{term:def:polarization/nondegenerate} on $H^{2,0}(X)\oplus H^{0,2}(X)$.
+By type, $H^{1,1}(X)$ is @{term:def:orthogonal-complement/orthogonal} to that sum, and the dimensions are $2$ and $20$ [@PS24, Proposition 19.1.1].
 Hence $H^{1,1}(X)=(H^{2,0}(X)\oplus H^{0,2}(X))^\perp$.
 An isometry $g$ of $L$ @{term:def:commutative-diagram/commutes} with complex conjugation on $L\tensor\CC$.
-So if $g_\CC$ preserves $H^{2,0}(X)$, it preserves $H^{0,2}(X)=\overline{H^{2,0}(X)}$ and the orthogonal complement $H^{1,1}(X)$.
+So if $g_\CC$ @{term:def:group-orbit/preserves} $H^{2,0}(X)$, it @{term:def:group-orbit/preserves} $H^{0,2}(X)=\overline{H^{2,0}(X)}$ and the @{term:def:orthogonal-complement/orthogonal-complement} $H^{1,1}(X)$.
+
+(5) Let $g\in G_X$ and let $\omega$ span $H^{2,0}(X)$.
+The isometry $g$ @{term:def:group-orbit/preserves} the real plane $(H^{2,0}\oplus H^{0,2})\intersect(T\tensor\RR)$, on which the form is @{term:def:definiteness/positive-definite}, and its @{term:def:orthogonal-complement/orthogonal-complement} in $T\tensor\RR$, on which the form is @{term:def:definiteness/negative-definite}. Thus $G_X$ lies in a compact subgroup of $\Orth(T\tensor\RR)$ and in the discrete @{term:def:group/group} $\Orth(T)$. Their intersection is finite, so $g$ has finite order.
+Let $g\omega = \zeta\omega$, with $\zeta$ a @{term:def:primitive-root-of-unity/primitive} $m$-th root of unity, and let $K\iscontainedin T\tensor\QQ$ be the @{term:def:kernel-cokernel} of $\Phi_m(g)$, for $\Phi_m$ the $m$-th cyclotomic polynomial.
+Eigenvectors of an isometry for the eigenvalues $\mu,\mu'$ are @{term:def:orthogonal-complement/orthogonal} unless $\mu\mu'=1$, so the sum $K'$ of the @{term:def:kernel-cokernel/kernels} of the other cyclotomic factors is @{term:def:orthogonal-complement/orthogonal} to $K$ and to $\omega$.
+The integral classes of $K'$ are then of type $(1,1)$, so they lie in $\Pic(X)\intersect T = 0$.
+Hence $K = T\tensor\QQ$, the [characteristic]{.other-sense} polynomial of $g$ is a power of $\Phi_m$, and $\varphi(m)$ divides $\rank T$.
+Since $\varphi(m)$ is [even]{.other-sense} for $m>2$, an [odd]{.other-sense} @{term:def:rank-of-free-module/rank} forces $m\in\theset{1,2}$ and $g=\pm\id$.
 :::
 
 ::: {.lemma #lem:k3-positive-cone-component title="The positive cone of the Néron–Severi lattice"}
 
 In @not:k3-automorphism-data, $\mathcal C_S$ is the connected component of $\theset{x\in S\tensor\RR\st x^2>0}$ that contains $\Amp(X)$, and the other component is $-\mathcal C_S$.
-The @{term:def:group/group} $W(S)$ preserves $\mathcal C_S$, and $P_S\iscontainedin\Orth^+(S)$.
-If $\rho\geq2$, then $\Orth^+(S)$ is the group $\Orth^+(S)$ of @prop:spinor-plus-cone-components.
+The @{term:def:group/group} $W(S)$ @{term:def:group-orbit/preserves} $\mathcal C_S$, and $P_S\iscontainedin\Orth^+(S)$.
+If $\rho\geq2$, then $\Orth^+(S)$ is the @{term:def:group/group} $\Orth^+(S)$ of @prop:spinor-plus-cone-components.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:k3-positive-cone-component"}
 
 Put $P\definedas\theset{x\in S\tensor\RR\st x^2>0}$, and let $P_0$ be the component of $P$ that contains the connected set $\Amp(X)$ (@def:ample-cone).
 The set $P$ has exactly the two components $P_0$ and $-P_0$.
 For $\rho=1$ this holds because $S\tensor\RR$ is a line.
 For $\rho\geq2$, $S$ has @{term:def:signature} $(1,\rho-1)$ by @prop:k3-ns-transcendental, so $P$ has two components by @prop:spinor-plus-cone-components, each preserved by $\Orth^+(S)$; and $-\id_S\notin\Orth^+(S)$ by @lem:minus-identity-spinor-norm because the @{term:def:maximal-positive-definite-subspace/positive-index} of $S$ is $1$, so $-\id_S$ exchanges them.
 
-The positive cone $C_X$ is a connected component of the open set of classes of positive square in $H^{1,1}(X)\intersect H^2(X;\RR)$ [@PS24, §19.1].
-So $\mathcal C_S=C_X\intersect P$ is open and closed in $P$, and it is a union of components of $P$.
+The @{term:not:reflection-groups-sign-convention/positive-cone} $C_X$ is a connected component of the open set of classes of positive square in $H^{1,1}(X)\intersect H^2(X;\RR)$ [@PS24, §19.1].
+So $\mathcal C_S=C_X\intersect P$ is open and @{term:def:closed-subset/closed} in $P$, and it is a union of components of $P$.
 It contains $\Amp(X)$ [@PS24, §19.1], so $P_0\iscontainedin\mathcal C_S$.
 
-A reflection $s_r$ with $r^2<0$ preserves each component of $P$ (proof of @prop:spinor-plus-cone-components), so $W(S)$ preserves $P_0$ and $-P_0$.
+A @{term:def:reflection-in-a-vector/reflection} $s_r$ with $r^2<0$ @{term:def:group-orbit/preserves} each component of $P$ (proof of @prop:spinor-plus-cone-components), so $W(S)$ @{term:def:group-orbit/preserves} $P_0$ and $-P_0$.
 Suppose $-P_0\iscontainedin\mathcal C_S$, and let $x\in-P_0$.
 The closure of $\Amp(X)$ is a @{term:def:fundamental-domain} for $W(S)$ on $\mathcal C_S$ [@PS24, Proposition 19.1.3(2)], so $wx$ lies in the closure of $\Amp(X)$ for some $w\in W(S)$.
-The closure of $\Amp(X)$ meets $P$ only in $P_0$, because $P_0$ is closed in $P$.
+The closure of $\Amp(X)$ meets $P$ only in $P_0$, because $P_0$ is @{term:def:closed-subset/closed} in $P$.
 But $wx\in-P_0$, which is disjoint from $P_0$.
 This contradiction gives $\mathcal C_S=P_0$.
 
 An element of $P_S$ maps the component $P_0\supseteq\Amp(X)$ to the component containing $\Amp(X)$, so $P_S\iscontainedin\Orth^+(S)$.
-An isometry preserves $P_0$ if and only if it preserves both components of $P$, which gives the last claim.
+An isometry @{term:def:group-orbit/preserves} $P_0$ if and only if it @{term:def:group-orbit/preserves} both components of $P$, which gives the last claim.
 :::
 
 ::: {.theorem #thm:k3-aut-fibre-product title="The automorphism group is a fibre product"}
 
-In @not:k3-automorphism-data, the assignment $f\mapsto(f_*|_S,f_*|_T)$ is an isomorphism of @{term:def:group/groups}
+In @not:k3-automorphism-data, the assignment $f\mapsto(f_*|_S,f_*|_T)$ is an @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:group/groups}
 $$
 \Aut(X)\isoto P_S\times_Q G_X\definedas\theset{(s,t)\in P_S\times G_X\st a(s)=b(t)}.
 $$
-Equivalently, the following square of groups is a pullback:
+Equivalently, the following square of @{term:def:group/groups} is a @{term:def:pullback-square}:
 
 \begin{tikzcd}
 \Aut(X) \arrow[r,"f\mapsto f_*|_T"] \arrow[d,"f\mapsto f_*|_S"'] \arrow[dr, phantom, "\lrcorner", very near start] & G_X \arrow[d,"b|_{G_X}"] \\
 P_S \arrow[r,"a"'] & Q
 \end{tikzcd}
 
-For an elliptic $K3$ surface of Picard rank $2$ this is [@MS24, equation (3.15)].
+For an [elliptic]{.other-sense} $K3$ surface of Picard @{term:def:rank-of-free-module/rank} $2$ this is [@MS24, equation (3.15)].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:k3-aut-fibre-product"}
 
 By the Torelli theorem [@MS24, Theorem 2.3] with $Y=X$, every @{term:not:k3-automorphism-data/hodge-isometry} $g$ of $L$ with $g(\Amp(X))=\Amp(X)$ equals $f_*$ for a unique $f\in\Aut(X)$.
-Each $f_*$ is a @{term:not:k3-automorphism-data/hodge-isometry} that preserves $\Amp(X)$, because $f$ maps ample divisors to ample divisors.
-Since $(fg)_*=f_*g_*$, the map $f\mapsto f_*$ is an isomorphism from $\Aut(X)$ onto the group of Hodge isometries of $L$ that preserve $\Amp(X)$.
+Each $f_*$ is a @{term:not:k3-automorphism-data/hodge-isometry} that @{term:def:group-orbit/preserves} $\Amp(X)$, because $f$ maps @{term:def:ample-line-bundle} divisors to @{term:def:ample-line-bundle} divisors.
+Since $(fg)_*=f_*g_*$, the map $f\mapsto f_*$ is an @{term:def:isomorphism-of-objects/isomorphism} from $\Aut(X)$ onto the @{term:def:group/group} of Hodge isometries of $L$ that preserve $\Amp(X)$.
 
 Let $g$ be such an isometry.
-By @prop:k3-ns-transcendental (4) and (1), $g$ preserves $S=H^{1,1}(X)\intersect L$ and hence $T=S^{\perp L}$.
+By @prop:k3-ns-transcendental (4) and (1), $g$ @{term:def:group-orbit/preserves} $S=H^{1,1}(X)\intersect L$ and hence $T=S^{\perp L}$.
 Put $s\definedas g|_S$ and $t\definedas g|_T$.
 Then $s\in P_S$ because $\Amp(X)\iscontainedin S\tensor\RR$, and $t\in G_X$ because $H^{2,0}(X)\iscontainedin T\tensor\CC$ by @prop:k3-ns-transcendental (3).
-By @cor:lifting-unimodular, $\bar s\circ\gamma=\gamma\circ\bar t$ in the bilinear discriminant groups.
+By @cor:lifting-unimodular, $\bar s\circ\gamma=\gamma\circ\bar t$ in the bilinear @{term:def:metric-dual/discriminant-groups}.
 The forgetful map $\Orth(A_{S,q})\to\Orth(A_S)$ is a monomorphism and $\gamma_q$ has the same underlying map as $\gamma$ (@def:discriminant-rep, @cor:lifting-unimodular).
-So the condition is equivalent to $a(s)=b(t)$, and $(s,t)$ lies in the fibre product.
+So the condition is equivalent to $a(s)=b(t)$, and $(s,t)$ lies in the @{term:def:pullback-square/fibre-product}.
 The pair determines $g$ by the uniqueness clause of @thm:automorphism-lifting-criterion.
 
 Conversely, let $(s,t)\in P_S\times G_X$ with $a(s)=b(t)$.
 By @cor:lifting-unimodular, $s\perp t$ extends to an isometry $g$ of $L$.
-Then $g_\CC$ preserves $H^{2,0}(X)\iscontainedin T\tensor\CC$ because $t$ does, and $g$ preserves $\Amp(X)$ because $s$ does.
+Then $g_\CC$ @{term:def:group-orbit/preserves} $H^{2,0}(X)\iscontainedin T\tensor\CC$ because $t$ does, and $g$ @{term:def:group-orbit/preserves} $\Amp(X)$ because $s$ does.
 So $g=f_*$ for a unique $f\in\Aut(X)$, with $(f_*|_S,f_*|_T)=(s,t)$.
 :::
 
@@ -166,15 +182,15 @@ So $g=f_*$ for a unique $f\in\Aut(X)$, with $(f_*|_S,f_*|_T)=(s,t)$.
 
 In @not:k3-automorphism-data, put $A_1\definedas\ker a=P_S\intersect\widetilde\Orth(S)$.
 
-1. The restriction $\Aut(X)\to G_X$ has kernel isomorphic to $A_1$; it consists of the automorphisms $f$ with $f_*|_T=\id_T$, and $s\in A_1$ corresponds to the extension of $s\perp\id_T$.
-2. The restriction $\Aut(X)\to P_S$ has kernel isomorphic to $\ker\qty(G_X\to\Orth(A_T))$; $t$ in that kernel corresponds to the extension of $\id_S\perp t$.
+1. The restriction $\Aut(X)\to G_X$ has @{term:def:kernel-cokernel} isomorphic to $A_1$; it consists of the automorphisms $f$ with $f_*|_T=\id_T$, and $s\in A_1$ corresponds to the extension of $s\perp\id_T$.
+2. The restriction $\Aut(X)\to P_S$ has @{term:def:kernel-cokernel} isomorphic to $\ker\qty(G_X\to\Orth(A_T))$; $t$ in that @{term:def:kernel-cokernel} corresponds to the extension of $\id_S\perp t$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:k3-aut-projection-kernels"}
 
-In the fibre product of @thm:k3-aut-fibre-product, the pairs with second component $1$ are the pairs $(s,1)$ with $a(s)=b(1)=1$, that is, $s\in A_1$.
+In the @{term:def:pullback-square/fibre-product} of @thm:k3-aut-fibre-product, the pairs with second component $1$ are the pairs $(s,1)$ with $a(s)=b(1)=1$, that is, $s\in A_1$.
 The pairs with first component $1$ are the pairs $(1,t)$ with $b(t)=1$.
-Since $\gamma_q$ is an isomorphism and $\Orth(A_{T,q})\to\Orth(A_T)$ is a monomorphism, $b(t)=1$ if and only if $\bar t=1$ in $\Orth(A_T)$.
+Since $\gamma_q$ is an @{term:def:isomorphism-of-objects/isomorphism} and $\Orth(A_{T,q})\to\Orth(A_T)$ is a monomorphism, $b(t)=1$ if and only if $\bar t=1$ in $\Orth(A_T)$.
 :::
 
 ::: {.proposition #prop:k3-symplectic-aut title="The symplectic automorphism group"}
@@ -184,14 +200,14 @@ $$
 A_1\cong\widetilde\Orth^+(S)/W(S)
 $$
 [@PS24, Theorem 20.1.1].
-The group $\widetilde\Orth^+(S)$ is $\Orth^{-,\#}(S)$ and $W(S)$ is $\mathsf W^-(S)$ in the notation of [@PS24, §19.1 and §20.1].
+The @{term:def:group/group} $\widetilde\Orth^+(S)$ is $\Orth^{-,\#}(S)$ and $W(S)$ is $\mathsf W^-(S)$ in the notation of [@PS24, §19.1 and §20.1].
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-symplectic-aut"}
 
-[@PS24, Theorem 20.1.1] identifies the group of symplectic automorphisms with the group of extensions of $s\perp\id_T$ for $s\in\Orth^{-,\#}(S)$ that preserve the @{term:def:ample-cone}, and identifies this group with $\Orth^{-,\#}(S)/\mathsf W^-(S)$.
-An element of $P_S$ preserves $\mathcal C_S\supseteq\Amp(X)$ (@lem:k3-positive-cone-component), so these $s$ are exactly the elements of $A_1$.
-By @cor:k3-aut-projection-kernels (1), the extensions of $s\perp\id_T$ for $s\in A_1$ form the kernel of $\Aut(X)\to G_X$.
+[@PS24, Theorem 20.1.1] identifies the @{term:def:group/group} of symplectic automorphisms with the @{term:def:group/group} of extensions of $s\perp\id_T$ for $s\in\Orth^{-,\#}(S)$ that preserve the @{term:def:ample-cone}, and identifies this @{term:def:group/group} with $\Orth^{-,\#}(S)/\mathsf W^-(S)$.
+An element of $P_S$ @{term:def:group-orbit/preserves} $\mathcal C_S\supseteq\Amp(X)$ (@lem:k3-positive-cone-component), so these $s$ are exactly the elements of $A_1$.
+By @cor:k3-aut-projection-kernels (1), the extensions of $s\perp\id_T$ for $s\in A_1$ form the @{term:def:kernel-cokernel} of $\Aut(X)\to G_X$.
 :::
 
 ## The signed Miranda–Morrison obstruction
@@ -204,7 +220,7 @@ a(P_S)=\rho_{S,q}\qty(\Orth^+(S)).
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="lem:k3-ample-discriminant-image"}
 
 Let $r\in S$ with $r^2=-2$ and let $x\in S^\#$.
 By @prop:integrality-root-reflections, extended linearly to $S\tensor\QQ$, $s_r(x)=x+(x\cdot r)r$, and $x\cdot r\in\ZZ$.
@@ -214,11 +230,11 @@ With @lem:k3-positive-cone-component this gives $W(S)\iscontainedin\widetilde\Or
 Since $P_S\iscontainedin\Orth^+(S)$ by @lem:k3-positive-cone-component, $a(P_S)\iscontainedin\rho_{S,q}(\Orth^+(S))$.
 Conversely, let $g\in\Orth^+(S)$, and let $U\iscontainedin \mathcal C_S$ be the complement of the @{term:not:hyperbolic-polytope-setting/mirrors} $r^\perp$ of the roots $r\in S$ with $r^2=-2$.
 The @{term:def:ample-cone} is a connected component of $U$ (@def:ample-cone).
-The isometry $g$ permutes these roots and preserves $\mathcal C_S$, so it maps $U$ onto $U$ and $\Amp(X)$ onto a component of $U$.
+The isometry $g$ permutes these roots and @{term:def:group-orbit/preserves} $\mathcal C_S$, so it maps $U$ onto $U$ and $\Amp(X)$ onto a component of $U$.
 Let $x\in\Amp(X)$.
 By [@PS24, Proposition 19.1.3(2)] there is $w\in W(S)$ with $wgx$ in the closure of $\Amp(X)$.
-The @{term:def:group/group} $W(S)$ permutes the mirrors, so $wgx\in U$.
-A connected component of $U$ is closed in $U$, so $wgx\in\Amp(X)$.
+The @{term:def:group/group} $W(S)$ permutes the @{term:not:hyperbolic-polytope-setting/mirrors}, so $wgx\in U$.
+A connected component of $U$ is @{term:def:closed-subset/closed} in $U$, so $wgx\in\Amp(X)$.
 Then $wg(\Amp(X))$ is a component of $U$ that meets $\Amp(X)$, so $wg(\Amp(X))=\Amp(X)$ and $wg\in P_S$.
 Hence $\rho_{S,q}(g)=\rho_{S,q}(wg)=a(wg)$.
 :::
@@ -226,37 +242,46 @@ Hence $\rho_{S,q}(g)=\rho_{S,q}(wg)=a(wg)$.
 ::: {.lemma #lem:k3-sign-structure title="Positive sign structures on the Néron–Severi lattice"}
 
 In @not:k3-automorphism-data, suppose $\rho\geq2$.
-Then the subgroup of $\Orth(S)$ that preserves @{term:def:positive-sign-structure/positive-sign-structures}&#32;[@AD15, §3.7] is $\Orth^+(S)$.
+Then the subgroup of $\Orth(S)$ that @{term:def:group-orbit/preserves} @{term:def:positive-sign-structure/positive-sign-structures} (see [@AD15, §3.7]) is $\Orth^+(S)$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:k3-sign-structure"}
 
-A @{term:def:positive-sign-structure} on $S$ is an @{term:def:free-module-orientation/orientation} of a maximal positive-definite subspace of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry preserves or reverses it [@AD15, §3.7].
+A @{term:def:positive-sign-structure} on $S$ is an @{term:def:free-module-orientation/orientation} of a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry @{term:def:group-orbit/preserves} or reverses it [@AD15, §3.7].
 The same definition gives a homomorphism $\det_+\colon\Orth(S\tensor\RR)\to\theset{\pm1}$.
 Let $w\in S\tensor\RR$ with $w^2\neq0$.
 If $w^2<0$, then $w^\perp$ has @{term:def:signature} $(1,\rho-2)$, so it contains a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee}, which $s_w$ fixes; hence $\det_+(s_w)=1$.
 If $w^2>0$, then $\RR w$ is a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} and $s_w(w)=-w$; hence $\det_+(s_w)=-1$.
-The character $\chi$ of the proof of @prop:spinor-plus-cone-components takes the same values on these reflections.
-The reflections generate $\Orth(S\tensor\RR)$ by the Cartan–Dieudonné theorem, so $\det_+=\chi$ on $\Orth(S)$.
+The character $\chi$ of the proof of @prop:spinor-plus-cone-components takes the same values on these @{term:def:reflection-in-a-vector/reflections}.
+The @{term:def:reflection-in-a-vector/reflections} generate $\Orth(S\tensor\RR)$ by the Cartan–Dieudonné theorem, so $\det_+=\chi$ on $\Orth(S)$.
 So $\ker\det_+=\ker\chi$, which is $\Orth^+(S)$ by @prop:spinor-plus-cone-components and @lem:k3-positive-cone-component.
 :::
 
 ::: {.theorem #thm:signed-miranda-morrison title="The signed Miranda–Morrison sequence"}
 
-Let $N$ be a @{term:def:polarization/nondegenerate}, @{term:def:definiteness/indefinite}, @{term:def:even-lattice} of rank at least $3$.
-Let $\Orth^+(N)$ be the subgroup of $\Orth(N)$ that preserves @{term:def:positive-sign-structure/positive-sign-structures}, and let $g(N)$ be the @{term:def:mm-genus-group} of $N$.
-There is a @{term:def:group/group} $\operatorname{MM}^+(N)$ and an @{term:def:exact-complex/exact} sequence of groups
+Let $N$ be a @{term:def:polarization/nondegenerate}, @{term:def:definiteness/indefinite}, @{term:def:even-lattice} of @{term:def:rank-of-free-module/rank} at least $3$.
+Let $\Orth^+(N)$ be the subgroup of $\Orth(N)$ that @{term:def:group-orbit/preserves} @{term:def:positive-sign-structure/positive-sign-structures}, and let $g(N)$ be the @{term:def:mm-genus-group} of $N$.
+There is a @{term:def:group/group} $\operatorname{MM}^+(N)$ and an @{term:def:exact-complex/exact} sequence of @{term:def:group/groups}
 $$
 \Orth^+(N)\xrightarrow{\rho_{N,q}}\Orth(A_{N,q})\xrightarrow{e_N^+}\operatorname{MM}^+(N)\too g(N)\too1.
 $$
-The group $\operatorname{MM}^+(N)$ is $\mathrm E_+(N)$ in [@AD15, §3.7, equation (3.18)], and $\rho_{N,q}$ is the homomorphism $d$ of [@AD15, §3.2].
+The @{term:def:group/group} $\operatorname{MM}^+(N)$ is $\mathrm E_+(N)$ in [@AD15, §3.7, equation (3.18)], and $\rho_{N,q}$ is the homomorphism $d$ of [@AD15, §3.2].
 :::
 
-::: {.definition #def:k3-mm-obstruction title="The signed Miranda–Morrison obstruction of a K3 surface" defines="signed Miranda–Morrison obstruction; $\operatorname{ob}_X$; $A_2$; operatorname-ob-x|$\operatorname{ob}_X$"}
+::: {.proof proves="thm:signed-miranda-morrison"}
+Apply the signed version of the Miranda–Morrison sequence in [@AD15, §3.7, equation (3.18)].
+Its hypotheses are exactly evenness, nondegeneracy, indefiniteness and @{term:def:rank-of-free-module/rank} at least three.
+The automorphisms of the finite quadratic form in that sequence are $\Orth(A_{N,q})$.
+The map $d$ sends an integral isometry to its induced action on $N^\sharp/N$ [@AD15, §3.2], hence restricts to $\rho_{N,q}$ on $\Orth^+(N)$.
+With $\operatorname{MM}^+(N)=\mathrm E_+(N)$ the last map forgets the discriminant identification and takes values in the same @{term:def:mm-genus-group}.
+This identifies every map of the displayed sequence with the corresponding map of (3.18).
+:::
+
+::: {.definition #def:k3-mm-obstruction title="The signed Miranda–Morrison obstruction of a K3 surface" defines="signed Miranda–Morrison obstruction; a-2|$A_2$; operatorname-ob-x|$\operatorname{ob}_X$"}
 
 In @not:k3-automorphism-data, suppose $\rho\geq3$.
-Then $S$ is @{term:def:polarization/nondegenerate}, @{term:def:definiteness/indefinite}, even and of rank $\rho\geq3$ by @prop:k3-ns-transcendental, and its @{term:def:group/group} $\Orth^+(S)$ in @thm:signed-miranda-morrison is the group $\Orth^+(S)$ of @not:k3-automorphism-data by @lem:k3-sign-structure.
-Define @{term:def:k3-mm-obstruction/operatorname-ob-x} as follows:
+Then $S$ is @{term:def:polarization/nondegenerate}, @{term:def:definiteness/indefinite}, @{term:def:even-lattice/even} and of @{term:def:rank-of-free-module/rank} $\rho\geq3$ by @prop:k3-ns-transcendental, and its @{term:def:group/group} $\Orth^+(S)$ in @thm:signed-miranda-morrison is the @{term:def:group/group} $\Orth^+(S)$ of @not:k3-automorphism-data by @lem:k3-sign-structure.
+Define the @{term:def:k3-mm-obstruction} @{term:def:k3-mm-obstruction/operatorname-ob-x} by
 $$
 \operatorname{ob}_X\definedas e_S^+\circ b|_{G_X}\colon G_X\too\operatorname{MM}^+(S),
 \qquad
@@ -271,15 +296,15 @@ Then the sequence
 $$
 1\too A_1\too\Aut(X)\xrightarrow{f\mapsto f_*|_T}G_X\xrightarrow{\operatorname{ob}_X}A_2\too1
 $$
-is exact, with $A_1$ as in @cor:k3-aut-projection-kernels and $\operatorname{ob}_X$, $A_2$ as in @def:k3-mm-obstruction.
+is @{term:def:exact-pair/exact}, with $A_1$ as in @cor:k3-aut-projection-kernels and $\operatorname{ob}_X$, $A_2$ as in @def:k3-mm-obstruction.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:k3-aut-four-term"}
 
 Exactness at $A_1$ and at $\Aut(X)$ is @cor:k3-aut-projection-kernels (1).
-By @thm:k3-aut-fibre-product, the image of $\Aut(X)\to G_X$ is $\theset{t\in G_X\st b(t)\in a(P_S)}$.
+By @thm:k3-aut-fibre-product, the @{term:def:codomain-of-a-map/image} of $\Aut(X)\to G_X$ is $\theset{t\in G_X\st b(t)\in a(P_S)}$.
 By @lem:k3-ample-discriminant-image, $a(P_S)=\rho_{S,q}(\Orth^+(S))$, and by exactness of @thm:signed-miranda-morrison at $\Orth(A_{S,q})$ this is $\ker e_S^+$.
-So the image is $\ker(e_S^+\circ b|_{G_X})=\ker\operatorname{ob}_X$.
+So the @{term:def:codomain-of-a-map/image} is $\ker(e_S^+\circ b|_{G_X})=\ker\operatorname{ob}_X$.
 The map $\operatorname{ob}_X$ is onto $A_2$ by definition.
 :::
 
@@ -289,24 +314,24 @@ In @not:k3-automorphism-data, suppose $\rho\geq3$, and put
 $$
 C_S^{+}\definedas\Orth(A_{S,q})/\rho_{S,q}\qty(\Orth^+(S)).
 $$
-Then $e_S^+$ induces an isomorphism
+Then $e_S^+$ induces an @{term:def:isomorphism-of-objects/isomorphism}
 $$
 C_S^{+}\isoto\ker\qty(\operatorname{MM}^+(S)\to g(S)),
 $$
 and $A_2$ is the subgroup $e_S^+\qty(b(G_X))$ of $\ker\qty(\operatorname{MM}^+(S)\to g(S))$.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:k3-signed-mm-cokernel"}
 
 By exactness of @thm:signed-miranda-morrison, $\rho_{S,q}(\Orth^+(S))=\ker e_S^+$ is a normal subgroup and $\im e_S^+=\ker(\operatorname{MM}^+(S)\to g(S))$.
-The first isomorphism theorem gives the isomorphism.
+The first @{term:def:isomorphism-of-objects/isomorphism} theorem gives the @{term:def:isomorphism-of-objects/isomorphism}.
 By @def:k3-mm-obstruction, $A_2=e_S^+(b(G_X))\iscontainedin\im e_S^+$.
 :::
 
 ::: {.corollary #cor:k3-aut-full-orthogonal title="The fibre product with the full orthogonal group of $T$"}
 
-In @not:k3-automorphism-data, the fibre product $P_S\times_Q\Orth(T)\definedas\theset{(s,t)\in P_S\times\Orth(T)\st a(s)=b(t)}$ is isomorphic, by extension of $s\perp t$, to the @{term:def:group/group} of isometries of $L$ that preserve $S$ and $\Amp(X)$.
-The group $\Aut(X)$ is its pullback along the inclusion $G_X\injects\Orth(T)$:
+In @not:k3-automorphism-data, the @{term:def:pullback-square/fibre-product} $P_S\times_Q\Orth(T)\definedas\theset{(s,t)\in P_S\times\Orth(T)\st a(s)=b(t)}$ is isomorphic, by extension of $s\perp t$, to the @{term:def:group/group} of isometries of $L$ that preserve $S$ and $\Amp(X)$.
+The @{term:def:group/group} $\Aut(X)$ is its @{term:def:pullback-square} along the inclusion $G_X\injects\Orth(T)$:
 
 \begin{tikzcd}
 \Aut(X) \arrow[r] \arrow[d] \arrow[dr, phantom, "\lrcorner", very near start] & G_X \arrow[d,hook] \\
@@ -315,34 +340,45 @@ P_S\times_Q\Orth(T) \arrow[r] & \Orth(T)
 
 :::
 
-::: {.proof}
+::: {.proof proves="cor:k3-aut-full-orthogonal"}
 
-An isometry of $L$ that preserves $S$ preserves $T=S^{\perp L}$.
+An isometry of $L$ that @{term:def:group-orbit/preserves} $S$ @{term:def:group-orbit/preserves} $T=S^{\perp L}$.
 By @cor:lifting-unimodular and the uniqueness clause of @thm:automorphism-lifting-criterion, $g\mapsto(g|_S,g|_T)$ is a bijection from such isometries to pairs $(s,t)\in\Orth(S)\times\Orth(T)$ with $\bar s_q=b(t)$, as in the proof of @thm:k3-aut-fibre-product.
-It is a homomorphism, and $g$ preserves $\Amp(X)$ if and only if $g|_S\in P_S$.
+It is a homomorphism, and $g$ @{term:def:group-orbit/preserves} $\Amp(X)$ if and only if $g|_S\in P_S$.
 The pairs with $t\in G_X$ form $P_S\times_Q G_X$, which is $\Aut(X)$ by @thm:k3-aut-fibre-product.
 :::
 
 ::: {.proposition #prop:k3-aut-elliptic-rank-two title="Elliptic K3 surfaces of Picard rank two"}
 
-In @not:k3-automorphism-data, suppose $X$ is elliptic and $\rho=2$.
-Then $a\colon P_S\to Q$ is @{term:def:injective-map/injective}, so $A_1=1$ and $f\mapsto f_*|_T$ embeds $\Aut(X)$ in $G_X$ with image $b|_{G_X}^{-1}(a(P_S))$ [@MS24, Proposition 3.10 and its proof].
+In @not:k3-automorphism-data, suppose $X$ is [elliptic]{.other-sense} and $\rho=2$.
+Then $a\colon P_S\to Q$ is @{term:def:injective-map/injective}, so $A_1=1$ and $f\mapsto f_*|_T$ embeds $\Aut(X)$ in $G_X$ with @{term:def:codomain-of-a-map/image} $b|_{G_X}^{-1}(a(P_S))$ [@MS24, Proposition 3.10 and its proof].
+:::
+
+::: {.proof proves="prop:k3-aut-elliptic-rank-two"}
+The two boundary rays of the @{term:not:reflection-groups-sign-convention/positive-cone} of $S$ are rational because one of them is generated by a @{term:def:base-scheme/fibre} and $S$ has @{term:def:rank-of-free-module/rank} two.
+An isometry preserving the @{term:def:ample-cone} either fixes both @{term:def:saturation/primitive} generators and is the identity, or interchanges them.
+In the second case both rays are @{term:def:nef-cone/nef}.
+The calculation in [@MS24, Lemma 3.2 and proof of Proposition 3.10, equation (3.8)] shows that the two generators divided by their common @{term:def:lattice-divisibility/divisibility} give distinct @{term:def:lattice-discriminant-class/discriminant-classes} in this case.
+The interchange therefore acts nontrivially on the @{term:def:metric-dual/discriminant-group} of $S$.
+This proves $\ker a=1$.
+By @thm:k3-aut-fibre-product a given $t\in G_X$ extends exactly when $b(t)=a(s)$ for some $s\in P_S$.
+Injectivity gives uniqueness, proving both assertions about the restriction.
 :::
 
 ## Computing the pullback
 
-::: {.construction #cons:k3-aut-group-generators title="Group generators of $\Aut(X)$ from the fibre product" defines="$H$; $K$; $N$; $A_1$; $Y_N$; $r_h$; $s_i$"}
+::: {.construction #cons:k3-aut-group-generators title="Group generators of $\Aut(X)$ from the fibre product" defines="$H$; k|$K$; n|$N$; a-1|$A_1$; y-n|$Y_N$; r-h|$r_h$; s-i|$s_i$"}
 
 Take @not:k3-automorphism-data.
-Let $Y\iscontainedin P_S$ be a symmetric set of @{term:def:group/group} generators of $P_S$ and let $Z\iscontainedin G_X$ be a set of group generators of $G_X$, given as isometries of $S$ and of $T$; let $\gamma_q$ be given.
+Let $Y\iscontainedin P_S$ be a [symmetric]{.other-sense} set of @{term:def:group/group} generators of $P_S$ and let $Z\iscontainedin G_X$ be a set of @{term:def:group/group} generators of $G_X$, given as isometries of $S$ and of $T$; let $\gamma_q$ be given.
 
 1. Put $H\definedas a(P_S)=\generators{a(Y)}\le Q$. It is finite because $A_{S,q}$ is finite.
-2. Put $K\definedas b|_{G_X}^{-1}(H)\le G_X$. The group $G_X$ is finite cyclic [@MS24, §2.2], so $K$ is finite cyclic.
-3. Put $N\definedas\ker a=A_1$. Let $P_S$ act on @{term:cons:k3-aut-group-generators} by $g\cdot h=a(g)h$. For each $h\in H$ choose $r_h\in P_S$ with $a(r_h)=h$, as a word in $Y$, with $r_1=\id$. Put
+2. Let @{term:cons:k3-aut-group-generators/k} be the subgroup $b|_{G_X}^{-1}(H)\le G_X$. The @{term:def:group/group} $G_X$ is finite @{term:def:group/cyclic} (see [@MS24, §2.2]), so $K$ is finite @{term:def:group/cyclic}.
+3. Put $N\definedas\ker a=A_1$. Let $P_S$ act on $H$ by $g\cdot h=a(g)h$. For each $h\in H$ choose $r_h\in P_S$ with $a(r_h)=h$, as a word in $Y$, with $r_1=\id$. Put
    $$
    Y_N\definedas\theset{r_{a(y)h}^{-1}\,y\,r_h\st y\in Y,\ h\in H}.
    $$
-4. Choose a set $\theset{t_1,\dots,t_k}$ of group generators of $K$, and put $s_i\definedas r_{b(t_i)}$, so that $a(s_i)=b(t_i)$.
+4. Choose a set $\theset{t_1,\dots,t_k}$ of @{term:def:group/group} generators of $K$, and put $s_i\definedas r_{b(t_i)}$, so that $a(s_i)=b(t_i)$.
 5. Return the pairs $(n,1)$ for $n\in Y_N$ and the pairs $(s_i,t_i)$, as elements of $P_S\times_Q G_X$. The extension of $s\perp t$ to $L$ is $f_*$ for the automorphism $f$ of @thm:k3-aut-fibre-product.
 :::
 
@@ -350,25 +386,25 @@ Let $Y\iscontainedin P_S$ be a symmetric set of @{term:def:group/group} generato
 
 In @cons:k3-aut-group-generators:
 
-1. $N$ has index $\abs{H}$ in $P_S$, and $N=\generators{Y_N}$.
+1. $N$ has @{term:def:index} $\abs{H}$ in $P_S$, and $N=\generators{Y_N}$.
 2. The sequence
    $$
    1\too N\xrightarrow{n\mapsto(n,1)}P_S\times_Q G_X\xrightarrow{(s,t)\mapsto t}K\too1
    $$
-   is exact.
+   is @{term:def:exact-pair/exact}.
 3. The pairs returned in step 5 generate $P_S\times_Q G_X\cong\Aut(X)$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-aut-pullback-group-generators"}
 
 (1) The action of $P_S$ on $H$ is transitive, and the @{term:def:group-orbit/stabilizer} of $1$ is $\ker a=N$; so $[P_S:N]=\abs{H}$.
 @lem:schreier-stabilizer, applied to this action with the point $1$ and the elements $r_h$, gives $N=\generators{Y_N}$.
 
-(2) A pair $(s,t)$ in the fibre product has $b(t)=a(s)\in H$, so $t\in K$.
+(2) A pair $(s,t)$ in the @{term:def:pullback-square/fibre-product} has $b(t)=a(s)\in H$, so $t\in K$.
 For $t\in K$ there is $s\in P_S$ with $a(s)=b(t)$, so the projection is onto $K$.
-Its kernel is the set of pairs $(s,1)$ with $a(s)=1$, that is, $N\times\theset{1}$.
+Its @{term:def:kernel-cokernel} is the set of pairs $(s,1)$ with $a(s)=1$, that is, $N\times\theset{1}$.
 
-(3) Let $(s,t)$ be in the fibre product.
+(3) Let $(s,t)$ be in the @{term:def:pullback-square/fibre-product}.
 By (2), $t\in K$, so $t$ is a word $\omega$ in the $t_i^{\pm1}$.
 The same word $\omega$ in the pairs $(s_i,t_i)^{\pm1}$ has second component $t$.
 So $(s,t)\,\omega^{-1}$ lies in $N\times\theset{1}$, which the pairs $(n,1)$ with $n\in Y_N$ generate by (1).
@@ -393,19 +429,19 @@ $$
 If $K=1$, then $\Aut(X)\cong N$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-aut-cyclic-presentation"}
 
 $N=\ker a$ is normal in $P_S$, and $a(s^m)=b(t^m)=1$, so $s^m\in N$.
 The two identities hold in $P_S\times G_X$ because $t\,1\,t^{-1}=1$ and $t^m=1$.
 
 Let $F'$ be the presented @{term:def:group/group} and $F\definedas P_S\times_Q G_X$.
 The assignment $y\mapsto(y,1)$, $u\mapsto(s,t)$ respects the relations, so it defines a homomorphism $\pi\colon F'\to F$.
-It is onto: by @prop:k3-aut-pullback-group-generators (2), $F/(N\times\theset{1})\cong K$ is generated by the image of $u$, and by (1) of that proposition the pairs $(y,1)$ with $y\in Y_N$ generate $N\times\theset{1}$.
+It is onto: by @prop:k3-aut-pullback-group-generators (2), $F/(N\times\theset{1})\cong K$ is generated by the @{term:def:codomain-of-a-map/image} of $u$, and by (1) of that proposition the pairs $(y,1)$ with $y\in Y_N$ generate $N\times\theset{1}$.
 Let $N'\le F'$ be the subgroup generated by $Y_N$.
 Conjugation by $u$ maps $N'$ into $N'$, and so does conjugation by $u^{-1}=u^{m-1}\omega_0^{-1}$; so $N'$ is normal, and $F'=\bigcup_{0\le k<m}N'u^k$.
 The homomorphism $\pi$ maps $N'u^k$ into $N\times\theset{t^k}$, and these sets are disjoint for $0\le k<m$; so $\ker\pi\iscontainedin N'$.
-The composite of $\generators{Y_N\st R}\to N'$ with $\pi|_{N'}$ is the given isomorphism onto $N\times\theset{1}$, so $\pi|_{N'}$ is @{term:def:injective-map/injective}.
-Hence $\pi$ is an isomorphism, and $F\cong\Aut(X)$ by @thm:k3-aut-fibre-product.
+The composite of $\generators{Y_N\st R}\to N'$ with $\pi|_{N'}$ is the given @{term:def:isomorphism-of-objects/isomorphism} onto $N\times\theset{1}$, so $\pi|_{N'}$ is @{term:def:injective-map/injective}.
+Hence $\pi$ is an @{term:def:isomorphism-of-objects/isomorphism}, and $F\cong\Aut(X)$ by @thm:k3-aut-fibre-product.
 If $K=1$, then $F=N\times\theset{1}$ by @prop:k3-aut-pullback-group-generators (2).
 :::
 
@@ -413,17 +449,17 @@ If $K=1$, then $F=N\times\theset{1}$ by @prop:k3-aut-pullback-group-generators (
 
 ::: {.proposition #prop:k3-aut-marking title="The automorphism group in a marking"}
 
-In @not:k3-automorphism-data, let $(X,\varphi)$ be a @{term:def:marked-k3-surface}.
+In @not:k3-automorphism-data, let $(X,\varphi)$ be a marked $K3$ surface (@def:marked-k3-surface).
 Put $\ell\definedas\varphi_\CC(H^{2,0}(X))$ and $\mathcal A\definedas\varphi_\RR(\Amp(X))$.
-Then $f\mapsto\varphi\circ f_*\circ\varphi^{-1}$ is an isomorphism
+Then $f\mapsto\varphi\circ f_*\circ\varphi^{-1}$ is an @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \Aut(X)\isoto\theset{g\in\Orth(\lkt)\st g_\CC(\ell)=\ell,\ g_\RR(\mathcal A)=\mathcal A}.
 $$
 :::
 
-::: {.proof}
+::: {.proof proves="prop:k3-aut-marking"}
 
-Conjugation by $\varphi$ is an isomorphism $\Orth(L)\isoto\Orth(\lkt)$.
+Conjugation by $\varphi$ is an @{term:def:isomorphism-of-objects/isomorphism} $\Orth(L)\isoto\Orth(\lkt)$.
 It maps the Hodge isometries of $L$ that preserve $\Amp(X)$ onto the displayed @{term:def:group/group}.
-By the Torelli theorem [@MS24, Theorem 2.3], $f\mapsto f_*$ is an isomorphism from $\Aut(X)$ onto the Hodge isometries of $L$ that preserve $\Amp(X)$, as in the proof of @thm:k3-aut-fibre-product.
+By the Torelli theorem [@MS24, Theorem 2.3], $f\mapsto f_*$ is an @{term:def:isomorphism-of-objects/isomorphism} from $\Aut(X)$ onto the Hodge isometries of $L$ that preserve $\Amp(X)$, as in the proof of @thm:k3-aut-fibre-product.
 :::

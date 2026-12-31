@@ -15,10 +15,10 @@ notes: |-
 
 ## The half-space presentation in coordinates
 
-::: {.construction #cons:chamber-cone title="The chamber of a root set" defines="$R$; chamber of a root set; $C$"}
+::: {.construction #cons:chamber-cone title="The chamber of a root set" defines="$R$; chamber of a root set; c|$C$"}
 
-Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let $R=\theset{r_1,\dots,r_k}\subset L$ be a set of roots. The set @{term:cons:chamber-cone} is the root set used in the following chamber construction.
-The @{term:def:closed-cone/cone} they bound is
+Let $L$ be a @{term:not:reflection-groups-sign-convention} with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let $R = \theset{r_1,\dots,r_k}\subset L$ be a set of roots.
+The @{term:cons:chamber-cone/chamber-of-a-root-set} is the @{term:def:closed-cone/cone} they bound is
 $$
 C \definedas \theset{\, x\in L_\RR \;:\; \beta_L(r_i, x)\geq 0 \ \textfor i = 1,\dots,k \,}
 \iscontainedin L_\RR ,
@@ -32,10 +32,10 @@ The set $C$ of @cons:chamber-cone is a polyhedral @{term:def:closed-cone/cone} w
 When $C$ is pointed, its only vertex as a polyhedron is $0$, which is not a point of $\HH^n_L$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:chamber-cone-apex"}
 
-Every hyperplane $\beta_L(r_i,-) = 0$ passes through $0$, and $C$ is the intersection of the corresponding @{term:def:closed-half-space/closed-half-spaces}, so $C$ is a polyhedral cone with apex $0$.
-A pointed polyhedral cone has $0$ as its only vertex.
+Every hyperplane $\beta_L(r_i,-) = 0$ passes through $0$, and $C$ is the intersection of the corresponding @{term:def:closed-half-space/closed-half-spaces}, so $C$ is a polyhedral @{term:def:closed-cone/cone} with apex $0$.
+A pointed polyhedral @{term:def:closed-cone/cone} has $0$ as its only vertex.
 Every point $v$ of $\HH^n_L$ has $v^2 = 1$ (@def:hyperbolic-model), and $0^2 = 0$.
 :::
 
@@ -50,19 +50,19 @@ Then $\vol(C\intersect\HH^n_L) < \infty$ if and only if
 
 3. the lineality space of $C$ is trivial.
 
-Under these conditions $C \iscontainedin \overline{C_L^+}$ and the closure of $C\intersect\HH^n_L$ in the projective model is the convex hull of the points determined by the extremal rays, which is criterion (1) of @thm:coxeter-polytope-volume.
-The rays with $v^2 > 0$ are the ordinary vertices and the rays with $v^2 = 0$ the ideal vertices of @prop:polytope-vertex-subdiagram, so by @thm:coxeter-polytope-volume(2) the polytope is compact exactly when no extremal ray is @{term:def:orthogonal-complement/isotropic}.
+Under these conditions $C \iscontainedin \overline{C_L^+}$ and the closure of $C\intersect\HH^n_L$ in the @{term:def:projective-variety/projective} model is the convex hull of the points determined by the extremal rays, which is criterion (1) of @thm:coxeter-polytope-volume.
+The rays with $v^2 > 0$ are the [ordinary]{.other-sense} vertices and the rays with $v^2 = 0$ the ideal vertices of @prop:polytope-vertex-subdiagram, so by @thm:coxeter-polytope-volume(2) the polytope is compact exactly when no extremal ray is @{term:def:orthogonal-complement/isotropic}.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:chamber-cone-criterion"}
 
 *The three conditions are necessary.*
-If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the closed positive cone $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral @{term:def:closed-cone/cone} meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
-Condition (2) is what makes $C$ lie on one side of the hyperplane perpendicular to a timelike vector, without which the identification of $C\cap\HH^n_L$ with a polyhedron in the projective model fails.
+If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the @{term:def:closed-subset/closed} @{term:not:reflection-groups-sign-convention/positive-cone} $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral @{term:def:closed-cone/cone} meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
+Condition (2) is what makes $C$ lie on one side of the hyperplane perpendicular to a timelike vector, without which the identification of $C\cap\HH^n_L$ with a polyhedron in the @{term:def:projective-variety/projective} model fails.
 Condition (3) is needed because a nontrivial lineality space means $C$ contains a line, and a line in $\overline{C_L^+}$ is null, again giving infinite volume.
 
 *They are sufficient.*
-Under (1)--(3) the cone $C$ has finitely many extremal rays, all in $\overline{C_L^+}$ and all in one half, so its projectivization $C\cap\HH^n_L$ is the convex hull in the projective model of the finitely many points $[v]$ determined by the extremal rays — this is the standard dictionary between a pointed polyhedral cone and a polytope in the projective model of hyperbolic (@def:hyperbolic-model) space, and it makes the identification with @thm:coxeter-polytope-volume(1) explicit.
+Under (1)--(3) the @{term:def:closed-cone/cone} $C$ has finitely many extremal rays, all in $\overline{C_L^+}$ and all in one half, so its projectivization $C\cap\HH^n_L$ is the convex hull in the @{term:def:projective-variety/projective} model of the finitely many points $[v]$ determined by the extremal rays (@thm:coxeter-polytope-volume(1)).
 A convex hull of finitely many points has finite volume, so the volume is finite.
 
 *The vertex classification.*
@@ -76,51 +76,122 @@ By @thm:coxeter-polytope-volume(2) the polytope is compact exactly when it has n
 
 From the presentation of @cons:chamber-cone one reads off:
 
-- the extremal rays and the @{term:def:facet-maximal-face/facets}, with the incidence between them, the facets being the @{term:not:coxeter-polytope-faces/walls} indexed by $R$;
+- the extremal rays and the @{term:def:facet-maximal-face/facets}, with the incidence between them, the @{term:def:facet-maximal-face/facets} being the @{term:not:coxeter-polytope-faces/walls} indexed by $R$;
 
 - a @{term:cons:chamber-integral-data} of each ray, obtained by clearing denominators by their least common multiple and dividing by the greatest common divisor of the resulting entries;
 
-- the @{term:cons:chamber-integral-data/hilbert-basis} of the @{term:def:semigroup-monoid/monoid} $C\intersect L$, that is, its unique minimal generating set as a monoid, together with generators for its integral points.
+- the @{term:cons:chamber-integral-data/hilbert-basis} of the @{term:def:semigroup-monoid/monoid} $C\intersect L$, that is, its unique [minimal]{.other-sense} generating set as a @{term:def:semigroup-monoid/monoid}, together with generators for its integral points.
 
-The last two are the data of the chamber (@cons:chamber-cone) as a subset of $L$, and are what a computation inside $C\intersect L$ requires.
 :::
 
 ::: {#ex:chamber-of-phi-18-2-0 .example title="The chamber of the $22$ roots of $\Phi_{(18,2,0)}$"}
 
-Let $C$ be the cone cut out by the $22$ roots of $\Phi_{(18,2,0)}$ in $U(2)\oplus E_8^{\oplus 2}$ ([root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams)), or by their restriction to the rank-$10$ @{term:not:invariant-coinvariant-sublattices} of the block-exchange involution.
-In both cases $C$ is full-dimensional, closed and non-compact.
+Let $C$ be the @{term:def:closed-cone/cone} cut out by the $22$ roots of $\Phi_{(18,2,0)}$ in $U(2)\oplus E_8^{\oplus 2}$ ([root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams)), or by their restriction to the rank-$10$ @{term:not:invariant-coinvariant-sublattices} of the block-exchange @{term:def:endomorphism-monoid/involution}.
+In both cases $C$ is full-dimensional, @{term:def:closed-subset/closed} and non-compact.
 :::
 
 ## An exact invariant for a pair of walls
 
-::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; $t(v,w)$; t-v-w|$t(v,w)$"}
+::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; t-v-w|$t(v,w)$"}
 
-For roots $v,w$ of an integral lattice $L$ with $v^2, w^2 \neq 0$, set @{term:def:bond-invariant/t-v-w} as follows:
+For negative roots $v,w$ (@def:k-root) of a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} $L$, define the @{term:def:bond-invariant} @{term:def:bond-invariant/t-v-w} by
 $$
-t(v,w) \definedas \frac{4\,\beta_L(v,w)^2}{v^2\, w^2} = 4\,g_{vw}^2 ,
+g_{vw} \definedas \frac{\beta_L(v,w)}{\sqrt{v^2w^2}},
+\qquad
+t(v,w) \definedas \frac{4\,\beta_L(v,w)^2}{v^2w^2}=4g_{vw}^2.
 $$
-where $g_{vw}$ is the normalized pairing of @def:coxeter-vinberg-diagram.
-For a bond of @{term:def:coxeter-exponent/coxeter-exponent} (@def:coxeter-matrix) $m$ one has $t = 4\cos^2(\pi/m)$, so
-$$
-m = 2,\ 3,\ 4,\ 6,\ \infty
-\quad\longleftrightarrow\quad
-t = 0,\ 1,\ 2,\ 3,\ 4 ,
-$$
-and $t > 4$ is the ultraparallel case, with $t = 4\cosh^2 d$ for $d$ the distance between the @{term:not:hyperbolic-polytope-setting/mirrors} (@def:hyperbolic-model).
+For inward normals to @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope} (@def:coxeter-vinberg-diagram), this is the square of the normalized Gram entry multiplied by $4$.
 :::
 
-::: {.proposition #prop:bond-invariant-rational title="The bond invariant is rational"}
+::: {.proposition #prop:bond-invariant-rational title="Integral bond values and pairwise reflection orders"}
 
-Let $v,w$ be roots of an integral lattice $L$ with $v^2,w^2\neq0$.
-Then $t(v,w)\in\QQ$, and $v,w$ do not span a bond of @{term:def:coxeter-exponent/coxeter-exponent} (@def:coxeter-matrix) $5$.
-For $v^2 = -2$, $w^2 = -4$ and $\beta_L(v,w) = \pm1$ the normalized pairing $g_{vw} = \pm1/(2\sqrt2)$ is irrational.
+Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots (@def:k-root).
+Then $t=t(v,w)\in\ZZ_{\geq0}$ and the order $m=\operatorname{ord}(s_vs_w)$ is determined by $t$ as follows.
+For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a @{term:def:hyperbolic-model/hyperbolic} @{term:def:coxeter-polytope}, the last column gives the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors}.
+
+| $t$ | $m$ | Relative position |
+|:---:|:---:|:---|
+| $0$ | $2$ | Perpendicular |
+| $1$ | $3$ | Dihedral angle $\pi/3$ |
+| $2$ | $4$ | Dihedral angle $\pi/4$ |
+| $3$ | $6$ | Dihedral angle $\pi/6$ |
+| $4$ | $\infty$ | Asymptotically @{term:def:hyperbolic-model/parallel} |
+| $>4$ | $\infty$ | Ultraparallel |
+
+In the ultraparallel case $t=4\cosh^2 d$, where $d$ is the distance between the @{term:not:hyperbolic-polytope-setting/mirrors} (@def:hyperbolic-model).
 :::
 
-::: {.proof}
+::: {.proof proves="prop:bond-invariant-rational"}
 
-The numbers $\beta_L(v,w)$, $v^2$ and $w^2$ are integers, so $t(v,w)\in\QQ$ by @def:bond-invariant.
-A bond of exponent $5$ has $t = 4\cos^2(\pi/5) = (3+\sqrt5)/2$, because $\cos(\pi/5) = (1+\sqrt5)/4$, and this value is irrational.
-For the last statement, $g_{vw} = \beta_L(v,w)/\sqrt{v^2w^2} = \pm1/\sqrt8$.
+By @prop:primitive-root-integrality,
+$$
+a=\frac{2\beta_L(v,w)}{v^2}\in\ZZ,
+\qquad
+b=\frac{2\beta_L(v,w)}{w^2}\in\ZZ,
+\qquad
+t=ab\in\ZZ_{\geq0}.
+$$
+The matrices of the @{term:def:reflection-in-a-vector/reflections} and their product on the rational span of $v,w$, in the ordered @{term:def:based-module} $(v,w)$, are
+$$
+s_v=\begin{pmatrix}-1&-a\\0&1\end{pmatrix},
+\qquad
+s_w=\begin{pmatrix}1&0\\-b&-1\end{pmatrix},
+\qquad
+s_vs_w=\begin{pmatrix}t-1&a\\-b&-1\end{pmatrix}.
+$$
+The product has determinant $1$ and trace $t-2$.
+
+If $t<4$, the Gram determinant of the span is $v^2w^2(1-t/4)>0$, so the span is @{term:def:definiteness/negative-definite}. Both @{term:def:reflection-in-a-vector/reflections} fix its @{term:def:orthogonal-complement/orthogonal-complement} pointwise. For $t=0$, one has $a=b=0$ and the product on the span is $-I$, of order $2$. For $t=1,2,3$, the [characteristic]{.other-sense} polynomials of the product are respectively $X^2+X+1$, $X^2+1$, and $X^2-X+1$. Each has distinct roots of unity of [exact]{.other-sense} orders $3,4,6$, respectively, giving these orders on the span and hence on $L$.
+
+If $t=4$, the product on the span is a nonidentity unipotent matrix: its [characteristic]{.other-sense} polynomial is $(X-1)^2$ and $a,b\neq0$. Its order is infinite in @{term:def:characteristic-of-field/characteristic} zero. If $t>4$, the trace exceeds $2$ and the two real eigenvalues are reciprocal, one strictly greater than $1$, so the order is again infinite.
+
+For the @{term:def:definiteness/hyperbolic} @{term:not:coxeter-polytope-faces} pair the relative position follows from $g_{vw}\geq0$, $t=4g_{vw}^2$, and @def:coxeter-vinberg-diagram.
 :::
 
-Related: [reflection groups and Vinberg](#sec-reflection-groups-and-vinberg), [hyperbolic Coxeter polytopes](#sec-hyperbolic-coxeter-polytopes), [CoxIter results for cusp lattices](#sec-coxiter-results-for-cusp-lattices), [Sterk root counts and computed chambers](#sec-sterk-root-counts-and-computed-chambers), [lattice and diagram conventions](#sec-lattice-and-diagram-conventions).
+If two negative roots are proportional, their @{term:def:reflection-in-a-vector/reflections} coincide and their product has order $1$, although $t=4$. The independence hypothesis in @prop:bond-invariant-rational excludes this case.
+
+::: {.proposition #prop:two-elementary-bond-values title="Bond values for even two-elementary lattices"}
+
+Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots. Write $p=\beta_L(v,w)$.
+The possible numerical families for their @{term:def:bond-invariant} are
+
+| $(v^2,w^2)$ up to interchange | Pairing | $t$ |
+|:---|:---|:---|
+| $(-2,-2)$ | $p\in\ZZ$ | $p^2$ |
+| $(-2,-4)$ | $p=2k$, $k\in\ZZ$ | $2k^2$ |
+| $(-4,-4)$ | $p=2k$, $k\in\ZZ$ | $k^2$ |
+
+Consequently the only finite orders of $s_vs_w$ are $2,3,4$. Order $3$ requires roots of equal square; order $4$ requires roots of different squares.
+In the @{term:def:definiteness/hyperbolic} case a mixed-length pair of distinct @{term:not:hyperbolic-polytope-setting/mirrors} cannot be asymptotically @{term:def:coxeter-vinberg-diagram/parallel}. A nonorthogonal mixed-length @{term:not:coxeter-polytope-faces} pair meets at angle $\pi/4$ when $|k|=1$, and is ultraparallel when $|k|\geq2$.
+:::
+
+::: {.proof proves="prop:two-elementary-bond-values"}
+
+By @thm:2elementary-roots-characterization, a negative root has square $-2$ or $-4$, with @{term:def:lattice-divisibility/divisibility} $2$ in the latter case. Thus whenever one of the roots is long, $p$ is [even]{.other-sense}. Substitution into @def:bond-invariant gives the three families. In particular $t=1$ occurs only in the equal-square families, $t=2$ only in the mixed-square family, and $t=3$ in none of them. For mixed [lengths]{.other-sense}, $t=4$ would require $k^2=2$. The order and geometric assertions follow from @prop:bond-invariant-rational.
+:::
+
+These are necessary pairwise conditions on the Gram matrices of the folded and cusp @{term:not:coxeter-polytope-faces} systems; they do not assert the existence of roots with a specified pairing in a given @{term:def:lattice/lattice}, nor that such roots bound a chamber of a specified @{term:def:reflection/reflection-group}.
+
+::: {.example #ex:mixed-length-integral-bond title="An irrational normalized entry for integral roots"}
+
+Let $L=\langle2\rangle\perp\langle-2\rangle\perp\langle-2\rangle$, an @{term:def:even-lattice/even} $2$-elementary @{term:not:reflection-groups-sign-convention} with $A_L\simeq(\ZZ/2)^3$. In its diagonal @{term:def:based-module} take $v=(0,1,0)$ and $w=(0,-1,1)$. Both vectors are @{term:def:saturation/primitive}, $v^2=-2$, $w^2=-4$, and $\beta_L(v,w)=2$. Since $\divisibility_L(w)=2$, both are roots by @thm:2elementary-roots-characterization.
+Their normalized Gram entry and @{term:def:bond-invariant} are
+$$
+g_{vw}=\frac{1}{\sqrt2},
+\qquad
+t(v,w)=2.
+$$
+The inward halfspaces of the two intersecting @{term:not:hyperbolic-polytope-setting/mirrors} bound a wedge of angle $\pi/4$. An [odd]{.other-sense} pairing with the @{term:def:2elementary-long-root} is impossible, by @prop:two-elementary-bond-values.
+:::
+
+::: {.example #ex:ultraparallel-integral-bond title="Infinite reflection order with bond value greater than four"}
+
+Let $L=U\perp\langle-2\rangle$, with @{term:def:based-module} $e,f,g$ satisfying $e^2=f^2=0$, $\beta_L(e,f)=1$, $g^2=-2$, and $g$ @{term:def:orthogonal-complement/orthogonal} to $e,f$. This is an @{term:def:even-lattice} of @{term:def:signature} $(1,2)$ with $A_L\simeq\ZZ/2$.
+The @{term:def:saturation/primitive-vectors} $v=e-f$ and $w=3f+g$ have squares $-2$, hence are roots, and $\beta_L(v,w)=3$.
+On the sheet of the hyperboloid containing the positive ray of $v+w$ (whose square is $2$), the two halfspaces $\beta_L(v,x)\geq0$ and $\beta_L(w,x)\geq0$ contain that ray and bound the strip between the ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors}. Their normalized pairing is $3/2$ and $t(v,w)=9$.
+The product on the span of $v,w$ has matrix
+$$
+\begin{pmatrix}8&-3\\3&-1\end{pmatrix}
+$$
+and [characteristic]{.other-sense} polynomial $X^2-7X+1$, hence infinite order.
+:::

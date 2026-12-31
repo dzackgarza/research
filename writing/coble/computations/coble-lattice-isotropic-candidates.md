@@ -12,18 +12,18 @@ notes: >-
 
 # Candidate isotropic vectors in $T_{\Co}$ {#sec-coble-lattice-isotropic-candidates}
 
-## The lattices as constructed
+## The lattices
 
 $$
 T_{\Co} = \generators{2} \oplus E_{10}(2) = \generators{2}\oplus U(2)\oplus E_8(2),
 \qquad
 S_{\Co} = \generators{-2} \oplus E_{10}(2),
 $$
-of rank 11, with $T_{\Co} = (11,11,1)_2$ and $S_{\Co} = (11,11,1)_1$.
+of @{term:def:rank-of-free-module/rank} 11, with $T_{\Co} = (11,11,1)_2$ and $S_{\Co} = (11,11,1)_1$.
 
-## The 18 candidate vectors
+## The 17 candidate vectors
 
-In the basis $h,\, e',\, f',\, a_1,\ldots,a_8$ of $T_{\Co}$, the candidates are
+In the @{term:def:based-module} $h,\, e',\, f',\, a_1,\ldots,a_8$ of $T_{\Co}$, the candidates are
 
 $$
 \begin{aligned}
@@ -38,7 +38,7 @@ $$
 
 ::: {#cons:isotropic-transport-embedding-chain .construction title="Term-by-term transport along the embedding chain" defines="term-by-term transport along the embedding chain"}
 
-The @{term:cons:isotropic-transport-embedding-chain} maps the same 18 vectors along $T_{\Co}\injects \ten\injects \tdp$:
+Apply @{term:cons:isotropic-transport-embedding-chain} to the same 17 vectors, using $T_{\Co}\injects \ten\injects \tdp$:
 
 - into $\ten = U \oplus U(2) \oplus E_8(2)$ by $h \mapsto e+f$;
 
@@ -47,18 +47,16 @@ The @{term:cons:isotropic-transport-embedding-chain} maps the same 18 vectors al
 
 ::: {#rmk:isotropic-trichotomy .remark title="The isotropic trichotomy used as a separating invariant"}
 
-A primitive @{term:def:isotropic-subspace/isotropic-vector} is classified as **Odd**, **Even ordinary**, or **Even characteristic**, by testing $(v^\perp/v)^\perp$ against $U$, $U(2)$ and $I_{1,1}(2)$.
+A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} is classified as @{term:def:two-elementary-isotropic-types/initial-odd}, @{term:def:two-elementary-isotropic-types/initial-even-ordinary}, or @{term:def:two-elementary-isotropic-types/initial-even-characteristic}, by testing $(v^\perp/v)^\perp$ against $U$, $U(2)$ and $I_{1,1}(2)$.
 :::
 
-## Sterk's five representatives, for comparison
+## Sterk's five representatives
 
-In $\ten = U \oplus E_{10}(2)$ with $\omega = 2w_8$ (norm 4) and $\alpha = 2w_1$ (norm 8):
+In $\ten = U \oplus E_{10}(2)$ with $\omega = 2w_8$ (@{term:not:lattice-basic-invariants} 4) and $\alpha = 2w_1$ (@{term:not:lattice-basic-invariants} 8):
 $$
 \eta_1 = e,\quad \eta_2 = e',\quad \eta_3 = e'+f'+\omega,\quad \eta_4 = e'+2f'+\alpha,\quad \eta_5 = 2e+2f+\alpha,
 $$
 with the invariants $\divisibility(e)=1$ and $e^\perp/e \cong E_{10}(2) = \EnriquesInvariants$; $\divisibility(e')=2$ and $e'^\perp/e' \cong U\oplus E_8(2) = (10,8,0)$; $\generators{e,e'}^\perp/\generators{e,e'} \cong E_8(2) = (8,8,0)$; and for $v' = 2e+2f+2w_1$, $\generators{e',v'}^\perp \cong (8,6,0)$.
 
-The $(r,a,\delta)$ invariants of further lattices are $U(2)\to(2,2,0)$, $U(2)\oplus E_8(2)\to\EnriquesInvariants$, $U^3\oplus E_8(2)\to(14,8,0)$, $U\oplus U(2)\oplus E_8^{\oplus2}\to(20,2,0)$, $U\oplus U(2)\oplus E_8(2)\to(12,10,0)$, $E_8(2)\to(8,8,0)$.
-Here $\delta = 1$ when some diagonal entry of the @{term:def:discquad}, in a basis of $A_L$, is non-integral, and $\delta = 0$ otherwise [@AE22, Def. 2.3].
-
-Related: [cusp-correspondence morphism chain](#sec-cusp-correspondence-morphism-chain), [computational toolchain and recipe](#sec-computational-toolchain-and-recipe).
+The $(r,a,\delta)$ invariants of further @{term:def:lattice/lattices} are $U(2)\to(2,2,0)$, $U(2)\oplus E_8(2)\to\EnriquesInvariants$, $U^3\oplus E_8(2)\to(14,8,0)$, $U\oplus U(2)\oplus E_8^{\oplus2}\to(20,2,0)$, $U\oplus U(2)\oplus E_8(2)\to(12,10,0)$, $E_8(2)\to(8,8,0)$.
+Here $\delta = 1$ when some diagonal entry of the @{term:def:discquad}, in a @{term:def:based-module} of $A_L$, is non-integral, and $\delta = 0$ otherwise [@AE22, Def. 2.3].

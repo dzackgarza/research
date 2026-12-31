@@ -38,7 +38,7 @@ An $a$ is a **round apple**; an **apple** is a fruit; $b$ are **round apples**.
 Every $a$ (@def:a) is a $b$, so round apples are $b$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:b"}
 By [@def:a] and [-@thm:c], by [@Smith20, Theorem 2 and Lem. 4.1] and [@Smith20, Thm. 2].
 :::
 
@@ -70,7 +70,7 @@ A round apple is an apple [@Brown18].
 Every $c$ is $d$.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:g"}
 By [@Green21], [@Green21, Ch. 3], [@stacks-02LS], [@Lang02, Tag 01DQ, §III.2 and (2.9)] and [@OM00, §42E, 42:16].
 :::
 
@@ -84,12 +84,12 @@ Its closing fence is on the text line.:::
 """
 
 
-def run(tmp_path: Path) -> tuple[dict, list[dict], int]:
+def run(tmp_path: Path, *, one: str = ONE, three: str = THREE) -> tuple[dict, list[dict], int]:
     lua = tmp_path / "_extensions" / "local" / "amsthm-refs"
     lua.mkdir(parents=True)
     (lua / "amsthm-refs.lua").write_text(LUA)
     (tmp_path / "_quarto.yml").write_text(CONFIG)
-    for name, text in {"one.md": ONE, "two.md": TWO, "three.md": THREE}.items():
+    for name, text in {"one.md": one, "two.md": TWO, "three.md": three}.items():
         (tmp_path / name).write_text(text)
     out = tmp_path / "out"
     done = subprocess.run(
@@ -99,6 +99,48 @@ def run(tmp_path: Path) -> tuple[dict, list[dict], int]:
     graph = json.loads((out / "dependency-graph.json").read_text())
     findings = json.loads((out / "dependency-findings.json").read_text())
     return graph, findings, done.returncode
+
+
+def test_proofs_follow_ids_across_chapters_and_never_guess_from_position(tmp_path):
+    graph, findings, _ = run(tmp_path, one="""\
+::: {.lemma #lem:seed title="Seed"}
+An apple bears seeds.
+:::
+
+::: {.proof}
+Unassigned argument.
+:::
+
+::: {.proof proves="thm:orchard"}
+Apply @lem:seed.
+:::
+""", three="""\
+::: {.theorem #thm:orchard title="Orchard"}
+An orchard bears seeds.
+:::
+
+::: {.remark #rmk:tree title="Trees"}
+Some trees bear apples.
+:::
+
+::: {.proof proves="rmk:tree"}
+An argument presented without a theorem-like statement.
+:::
+
+::: {.proof proves="lem:unknown"}
+No such lemma.
+:::
+""")
+    assert {n["id"]: n["proved"] for n in graph["nodes"]} == {
+        "lem:seed": False, "thm:orchard": True, "rmk:tree": False,
+    }
+    assert [(e["source"], e["target"], e["proof"]) for e in graph["edges"]] == [
+        ("thm:orchard", "lem:seed", True)]
+    assert [(f["kind"], f["chapter"], f["blocks"]) for f in findings] == [
+        ("orphan-proof", "one.md", []),
+        ("proof-target-kind", "three.md", ["rmk:tree"]),
+        ("orphan-proof", "three.md", ["lem:unknown"]),
+    ]
 
 
 def test_edges_come_from_statement_and_proof_references(tmp_path):
@@ -204,7 +246,7 @@ An @term:def:a is a fruit.
 Every @term:def:a is a fruit.
 :::
 
-::: {.proof}
+::: {.proof proves="lem:b"}
 By @def:a.
 :::
 
@@ -248,7 +290,7 @@ An @term:def:a is a fruit.
 An @term:def:a is a fruit.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:later"}
 By @thm:after.
 :::
 
@@ -256,7 +298,7 @@ By @thm:after.
 An @term:def:a grows on a tree.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:after"}
 By inspection of the tree.
 :::
 
@@ -305,7 +347,7 @@ x \arrow[r] & y
                "@term:def:a" in f["remediation"] and "defines=" in f["remediation"]
                for f in findings)
     assert any(f["kind"] == "missing-proof" and
-               "::: {.proof}" in f["remediation"] for f in findings)
+               '::: {.proof proves="' in f["remediation"] for f in findings)
 
     assert expected.items() <= actual.items(), findings
     assert any(f["kind"] == "forward-dependency" and
@@ -321,7 +363,7 @@ def test_publication_gate_rejects_source_defects_before_render(tmp_path):
     writing = tmp_path / "writing"
     project = writing / ".book"
     project.mkdir(parents=True)
-    for part in ("category-theory", "coble", "data", "lattice-theory", ".assets"):
+    for part in ("calculus-on-schemes", "category-theory", "coble", "data", "lattice-theory", ".assets"):
         (writing / part).mkdir()
         (project / part).symlink_to(writing / part, target_is_directory=True)
     (writing / "index.md").write_text("# Terms\n")
@@ -387,3 +429,29 @@ A @term:def:earlier is specified here.
     assert whole.returncode == 1, whole.stdout + whole.stderr
     assert "undue-emphasis" in whole.stdout and "Fix:" in whole.stdout
     assert not sentinel.exists()
+
+    # The source gate must check the catalog's work against this book's
+    # actual bibliography. Change only the mapping in an isolated home.
+    installed = Path.home() / ".pandoc/filters"
+    filters = tmp_path / ".pandoc/filters"
+    filters.mkdir(parents=True)
+    for name in ("authoring.py", "authoring.json"):
+        (filters / name).write_bytes((installed / name).read_bytes())
+    forms = json.loads((installed / "citation-forms.json").read_text())
+    stacks = next(form for form in forms if form["name"] == "stacks")
+    stacks["key"] = "Alternate"
+    (filters / "citation-forms.json").write_text(json.dumps(forms))
+    env.update(HOME=str(tmp_path), UV_CACHE_DIR=os.environ.get("UV_CACHE_DIR", str(Path.home() / ".cache/uv")))
+    (writing / "index.md").write_text("# Introduction\n\nSee [@stacks-04WM; @stacks-02LS].\n")
+    chapter.write_text(chapter.read_text().replace("type of @term:def:earlier.", "specified type."))
+    bibliography = writing / ".assets/references.bib"
+    bibliography.write_text("@book{The25, title={Old}}\n")
+    missing = subprocess.run(["python3", str(gate), "--source"], cwd=tmp_path, env=env,
+                             capture_output=True, text=True, timeout=120)
+    assert missing.returncode == 1, missing.stdout + missing.stderr
+    for key in ("stacks-04WM", "stacks-02LS"):
+        assert f"@{key} resolves to missing bibliography key @Alternate" in missing.stdout
+    bibliography.write_text("@book{Alternate, title={New}}\n")
+    current = subprocess.run(["python3", str(gate), "--source"], cwd=tmp_path, env=env,
+                             capture_output=True, text=True, timeout=120)
+    assert current.returncode == 0, current.stdout + current.stderr

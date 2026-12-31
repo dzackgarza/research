@@ -1,106 +1,106 @@
 # Equality
 
-## What equality should encode {#sec-equality-encodes}
+## Formal equality and semantic equivalence {#sec-equality-encodes}
 
-Colloquially, $a = b$ should mean there is an *essentially unique* way to identify $a$ with $b$.
-Two objects equal in several genuinely different ways is not a notion ordinary mathematics wants.
-So equality is neither mere existence of an identification (inhabitedness of a path space) nor the demand that the whole space of identifications be contractible without regard to the symmetries of the endpoints.
-The right notion sits between, and it must be compatible with reflexivity, $a = a$.
+Judgmental equality is relative to a formal language, an identity type to a chosen universe, and @{term:def:equivalence-of-objects} to a semantic category. The canonical-identification problem @qst:equality-construction asks for a [comparison]{.other-sense} with a fixed equality notion and specified retained structure.
 
 ## The identification space {#sec-identification-space}
 
-Work in $\mathbf{Cat}_{\infty,\infty}$ (@def:infinity-category-universe), with the subcategory, quotient, and fiber constructions of @sec-loops-suspension.
-For objects $C,D$, let
+Fix a model with @{term:def:internal-hom/local-hom-objects} and the reversible-cell @{term:def:core/core} of @def:core. Write
 $$
-[C,D]_{\mathbf{Cat}_{\infty,\infty}}
-\in
-\mathbf{Cat}_{\infty,\infty}
+\mathcal E(C,D)\subset[C,D]
 $$
-be the @{term:def:closed-monoidal/internal-hom} of @def:internal-hom, and let
+for the full higher subcategory on @{term:def:equivalence-of-objects} functors, and write
 $$
-\operatorname{Equiv}(C, D)
-\hookrightarrow
-[C,D]_{\mathbf{Cat}_{\infty,\infty}}
+E(C,D)=\mathcal E(C,D)^\simeq
 $$
-be the full $\infty$-subcategory spanned by the *equivalences* $F \colon C \to D$ (@def:equivalence-of-categories).
-It retains every higher natural transformation between such functors — it is neither the core nor a truncation.
-Inside it,
-$$
-\operatorname{Way}(C, D) \hookrightarrow \operatorname{Equiv}(C, D)
-$$
-is the subcategory of equivalences that count as *literal identifications* of $C$ and $D$, stable under pre- and post-composition by the internal automorphism categories $\Aut(C) = \operatorname{Equiv}(C, C)$ and $\Aut(D) = \operatorname{Equiv}(D, D)$.
+for its @{term:def:core/core}. The first retains noninvertible higher transformations; the second is a space. These are not interchangeable in homotopy quotients. The space $E(C,C)$ is the automorphism space under composition. An action of the whole @{term:def:higher-category} $\mathcal E(C,C)$ would require a separately specified higher categorical quotient.
+
+::: {.proposition #prop:identification-aut-invariance title="Full automorphism invariance cannot select special equivalences"}
+Suppose $\operatorname{Way}(C,D)$ is a @{term:def:replete-subcategory/replete} subspace of $E(C,D)$, meaning a union of connected components, or equivalently a $(-1)$-truncated inclusion of spaces, and is invariant under all automorphisms of the endpoints. If it contains an @{term:def:equivalence-of-objects}, then it is all of $E(C,D)$.
+:::
+
+::: {.proof proves="prop:identification-aut-invariance"}
+Choose $e\in\operatorname{Way}(C,D)$ and an inverse. For any $f\in E(C,D)$, the composite $f e^{-1}$ is an automorphism of $D$ and $(f e^{-1})e\simeq f$. Invariance and repleteness therefore put $f$ in $\operatorname{Way}(C,D)$. Thus the subspace is full on every component and equals $E(C,D)$.
+:::
+
+For identifications preserving maps to a [base]{.other-sense} $W$, the endpoint automorphism spaces are taken over $W$.
 
 ## The equality predicate {#sec-equality-predicate}
 
-Form the homotopy double quotient
+For an actual space of chosen identifications with specified endpoint actions, the well-defined double homotopy quotient is
 $$
-Q(C, D) := \Aut(C) \,\backslash\, \operatorname{Way}(C, D) \,/\, \Aut(D).
-$$
-The first approximation, $Q(C, D) \simeq *$, says that modulo the automorphisms of the endpoints there is an essentially unique orbit of identifications.
-It is refined to enforce compatibility with reflexivity: composition gives endpoint maps
-$$
-\bar s \colon Q(C, D) \to Q(C, C), \qquad \bar t \colon Q(C, D) \to Q(D, D),
-$$
-and $\id_C, \id_D$ pick out distinguished points of $Q(C, C)$ and $Q(D, D)$.
-Setting
-$$
-Q^0(C, D) := * \times_{Q(C,C) \times Q(D,D)} Q(C, D)
-$$
-— the fiber over $(\id_C, \id_D)$ — the proposed construction of the proposition type $\operatorname{Eq}(C,D)$ of @def:equality-of-objects is
-$$
-\boxed{\; \widetilde{\operatorname{Eq}}(C,D) := \bigl(Q^0(C, D) \simeq *\bigr). \;}
+Q(C,D)=
+\operatorname{Way}(C,D)\mathbin{/\mkern-6mu/}
+\qty{\operatorname{Aut}(D)\times\operatorname{Aut}(C)},
+\qquad
+(b,a)\cdot f=bfa^{-1}.
 $$
 
-::: {.conjecture #conj:equality-construction title="The construction of equality"}
-$\widetilde{\operatorname{Eq}}(C,D)\simeq\operatorname{Eq}(C,D)$.
+A proposed further construction would require specified equivariant endpoint maps descending to
+$$
+(\bar s,\bar t):Q(C,D)\longrightarrow Q(C,C)\times Q(D,D)
+$$
+and specified @{term:def:base-point-linear-system/base-points} before the homotopy @{term:def:fiber-over-point/fibre}
+$$
+Q^0(C,D)=*\times_{Q(C,C)\times Q(D,D)}Q(C,D)
+$$
+can be formed. Composition by itself does not define those maps from a single $C\to D$ @{term:def:equivalence-of-objects}; inverse data, their action on @{term:def:cells/morphisms}, and coherent descent have to be supplied. [Even]{.other-sense} after supplying them, a point of $Q^0(C,C)$ does not prove that this space is @{term:def:initial-terminal/contractible}.
+
+::: {.proposition #prop:equality-double-quotient-inertia title="The double quotient retains an automorphism stabilizer"}
+For a nontrivial discrete @{term:def:group/group} $G$, acting on itself by $(b,a)\cdot f=bfa^{-1}$, the quotient $G\mathbin{/\mkern-6mu/}(G\times G)$ is equivalent to $BG$, not to a point.
 :::
 
-The proposition $\widetilde{\operatorname{Eq}}(C,D)$ says that there is an essentially unique $\Aut(C)$–$\Aut(D)$ orbit of equivalences that count as literal identifications, and it is coherently compatible with the canonical reflexive identifications $C = C$ and $D = D$.
+::: {.proof proves="prop:equality-double-quotient-inertia"}
+The action is transitive. The @{term:def:group-orbit/stabilizer} of $1$ consists exactly of $(a,a)$ with $a\in G$. The full subgroupoid on $1$ is therefore the one-object groupoid with @{term:def:endomorphism-monoid/automorphism-group} $G$, and its inclusion into the action groupoid is @{term:def:faithful-functor/fully-faithful} and essentially surjective. Its nerve is $BG$, with fundamental @{term:def:group/group} $G$, so it is not @{term:def:initial-terminal/contractible}.
+
+For a discrete two-element category $C$, the @{term:def:equivalence-of-objects} functors form $G=S_2$. In the natural choice in which both endpoint maps identify this $BG$ with itself, the remaining homotopy @{term:def:fiber-over-point/fibre} is the @{term:def:fiber-over-point/fibre} of the diagonal $BG\to BG\times BG$, namely $\Omega BG\simeq G$, also noncontractible.
+:::
+
+::: {.question #qst:equality-construction title="Can the intended canonical-identification predicate be constructed?"}
+For a fixed formal equality notion $\operatorname{Eq}$, which identification spaces, endpoint @{term:def:endomorphism-monoid/automorphism-groups}, quotient models and coherent endpoint maps make the predicate $Q^0(C,D)\simeq *$ reflexive, @{term:def:form-axioms/symmetric} and transitive, with a [comparison]{.other-sense}
+$$
+\qty{Q^0(C,D)\simeq *}\simeq\operatorname{Eq}(C,D)?
+$$
+The equality notion and retained structure are part of the question. Full endpoint automorphism invariance and the double quotient impose the obstructions of @prop:identification-aut-invariance and @prop:equality-double-quotient-inertia.
+
+Research question: [research#878](https://github.com/dzackgarza/research/issues/878).
+:::
 
 ## Presentation by the walking equivalence {#sec-walking-equivalence}
 
-Let $\mathcal E$ be the walking adjoint equivalence: the category presented (@def:presented-category) by two objects $0,1$, morphisms $u\colon 0\to 1$ and $v\colon 1\to 0$, and the relations making $(u,v)$ an adjoint equivalence.
-Evaluation at the two objects gives
-$$
-\ev_{0,1}\colon
-[\mathcal E,\mathbf{Cat}_{\infty,\infty}]_{\mathbf{Cat}_{\infty,\infty}}
-\longrightarrow
-\mathbf{Cat}_{\infty,\infty}\times\mathbf{Cat}_{\infty,\infty},
-\qquad
-F\longmapsto(F(0),F(1)),
-$$
-and the fiber of $\ev_{0,1}$ over $(C,D)$ is the @{term:def:higher-category} of adjoint-equivalence data from $C$ to $D$.
-Sending such data to its underlying functor $F(u)$ gives a map from that fiber to $\operatorname{Equiv}(C,D)$ whose fiber over a functor is the space of adjoint-equivalence structures on it, which by @sec-inverse-data is contractible for an equivalence and empty otherwise.
-The two presentations of $\operatorname{Equiv}(C,D)$ may therefore be used interchangeably, and $\operatorname{Way}$, $Q$, and $Q^0$ may be computed from either.
+In an established $(\infty,1)$ model the space of @{term:def:equivalence-of-objects} functors can be presented by @{term:def:equivalence-of-objects} data and then forgetting their inverse and coherences; the space of such coherent inverse data is @{term:def:initial-terminal/contractible} for an @{term:def:equivalence-of-objects} (@sec-inverse-data). The construction applies to the @{term:def:core/core} with fully coherent inverse data. The [comparison]{.other-sense} for an unbounded @{term:def:higher-category} retaining noninvertible transformations is @qst:unbounded-higher-family-classifier.
 
 ## Properties of the construction {#sec-equality-properties}
 
-The construction $\widetilde{\operatorname{Eq}}$ of @sec-equality-predicate inherits the following from the corresponding closure conditions on $\operatorname{Way}$.
+In a specified $(\infty,1)$ category, for objects $p_C:C\to W$ and $p_D:D\to W$ of its slice, let
+$$
+E_W(C,D)=\operatorname{Equiv}_{/W}(p_C,p_D),
+\qquad
+P_W(C,D)=\tau_{\le -1}E_W(C,D).
+$$
+The predicate $P_W$ asserts existence of an @{term:def:equivalence-of-objects} over $W$; its [comparison]{.other-sense} with the canonical-identification predicate is part of @qst:equality-construction.
 
-- $\widetilde{\operatorname{Eq}}(C,C)$ is inhabited, given that $\operatorname{Way}(C,C)$ contains $\id_C$: the identity is a point of $Q^0(C,C)$.
+::: {.proposition #prop:slice-equivalence-predicate title="The fixed-base existence predicate is an equivalence relation"}
+The proposition $P_W$ is reflexive, @{term:def:equivalence-relation/symmetric} and transitive.
+:::
 
-- $\widetilde{\operatorname{Eq}}(C,D)$ implies $\widetilde{\operatorname{Eq}}(D,C)$, given that $\operatorname{Way}$ is closed under inverses, which exchanges the two endpoint maps $\bar s$ and $\bar t$.
+::: {.proof proves="prop:slice-equivalence-predicate"}
+The identity over $W$ gives reflexivity. Taking an inverse in the slice gives symmetry, and composition in the slice gives transitivity. These operations induce maps on propositional truncations by their universal property, because the @{term:def:codomain-of-a-map/targets} are propositions. They assert existence and do not remove or trivialize automorphism spaces. For example $E_*(C,C)=S_2$ for the discrete two-element category while $P_*(C,C)$ is true.
+:::
 
-- $\widetilde{\operatorname{Eq}}(C,D)$ and $\widetilde{\operatorname{Eq}}(D,E)$ imply $\widetilde{\operatorname{Eq}}(C,E)$, given that $\operatorname{Way}$ is @{term:def:closed-under-composition/closed-under-composition}.
+Requiring $E_W(C,D)$ itself to be @{term:def:initial-terminal/contractible} expresses uniqueness with all coherences; it fails on $C=D$ whenever $C$ has nontrivial automorphisms over $W$.
 
-For the slice presentation of @sec-equality-universe all three conditions hold, since equivalences over $W$ contain the identities and are @{term:def:closed-under-composition/closed-under-composition} and inverses.
+## Objects over a fixed base {#sec-equality-universe}
 
-$\widetilde{\operatorname{Eq}}(C,D)$ implies $C\simeq D$, since a point of $Q^0(C,D)$ lies over a point of $\operatorname{Equiv}(C,D)$.
-The converse fails: an equivalence $C\to D$ whose image under $(\bar s,\bar t)$ misses the component of $(\id_C,\id_D)$ contributes no point of $Q^0$.
-If $C$ and $D$ are both @{term:def:initial-terminal/terminal-objects} of the same category of cones, or more generally both satisfy a universal property that determines them up to a unique isomorphism, then the comparison between them is the unique one and $Q^0(C,D)\simeq*$.
+A map to $W$ is retained structure. The allowed @{term:def:equivalence-of-objects/equivalences} and automorphisms must preserve it, including the specified homotopy to the [base]{.other-sense}. Forgetting $W$ can enlarge both the @{term:def:equivalence-of-objects} space and its automorphisms.
 
-## Over an equality-bearing universe {#sec-equality-universe}
+::: {.question #qst:canonical-equality-universe title="What determines the universe and the allowed identifications?"}
+Which [base]{.other-sense} $W$ and functor $C\mapsto(p_C:C\to W)$ classify the retained structure of the intended mathematical objects? Is this assignment [canonical]{.other-sense}, and under which changes of presentation is it invariant? How are its @{term:def:equivalence-of-objects} predicate $P_W$ and full identification spaces $E_W$ related to the predicate sought in @qst:equality-construction?
 
-Which identifications *count* is fixed by placing the objects over a @{term:def:higher-category} $W$, with $p_C \colon C \to W$ and $p_D \colon D \to W$, and taking $\operatorname{Way}(C, D)$ to be the equivalences in the slice $\mathbf{Cat}_{\infty,\infty}/W$.
-Such an equivalence lifts $\id_W$.
-
-::: {.question #qst:canonical-equality-universe title="What determines which equivalences count as ways to identify two objects?"}
-Is there a fully canonical choice of $W$, and hence of $\operatorname{Way}$?
-The equality predicate of @sec-equality-predicate depends on that subcategory.
+Research question: [research#878](https://github.com/dzackgarza/research/issues/878).
 :::
 
 ## Truncation to propositional equality {#sec-equality-reduction}
 
-The homotopy-type functor $\Pi_\infty \colon \mathbf{Cat}_{\infty,\infty} \to \mathcal S = \mathbf{Types}$ (@def:core) strictly loses data.
-For $1$-categories (sets, rings, modules, algebras, lattices), the equality above truncates to the @{term:def:equality-of-objects} of @def:equality-of-objects, so that $\sqrt 2 = \sqrt{1 + 1}$ holds without an infinite tower of coherence obligations.
-The truncation loses information exactly at the identification of points carrying nontrivial automorphisms — inertia or stabilizers on a stack.
+The functors $(-)^\simeq$, $\Pi_\infty$ and $\tau_{\le-1}$ perform different operations: retain only reversible cells, invert all cells, and retain only inhabitedness. A [comparison]{.other-sense} with judgmental equality is relative to a syntax, an interpretation and equality rules. In particular, two distinct singleton sets are isomorphic but are not equal as sets; an equivalence-invariant predicate on abstract objects cannot recover that presentation-sensitive equality.

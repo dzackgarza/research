@@ -1,0 +1,1934 @@
+                                                       GOOD REDUCTION OF K3 SURFACES
+
+                                                         CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+
+
+
+arXiv:1411.4797v3 [math.AG] 6 Mar 2017
+                                                 Abstract. Let K be the field of fractions of a local Henselian discrete
+                                                 valuation ring OK of characteristic zero with perfect residue field k.
+                                                 Assuming potential semi-stable reduction, we show that an unramified
+                                                 Galois action on the second ℓ-adic cohomology group of a K3 surface
+                                                 over K implies that the surface has good reduction after a finite and
+                                                 unramified extension. We give examples where this unramified extension
+                                                 is really needed. Moreover, we give applications to good reduction after
+                                                 tame extensions and Kuga–Satake Abelian varieties. On our way, we
+                                                 settle existence and termination of certain flops in mixed characteristic,
+                                                 and study group actions and their quotients on models of varieties.
+
+
+
+
+                                                                          1. Introduction
+                                            Let OK be a local Henselian discrete valuation ring of characteristic zero
+                                         with field of fractions K and perfect residue field k, whose characteristic is
+                                         p ≥ 0. For example, OK could be C[[t]] or the ring of integers in a p-adic
+                                         field. Given a variety X that is smooth and proper over K, one can ask
+                                         whether X has good reduction, that is, whether there exists an algebraic
+                                         space
+                                                                       X → Spec OK
+                                         with generic fiber X that is smooth and proper over OK .
+
+                                         1.1. Good reduction and Galois representations. Let ℓ be a prime
+                                         different from p, let GK := Gal(K/K) be the absolute Galois group of
+                                         K, and let IK be its inertia subgroup. Then, the natural ℓ-adic Galois
+                                         representation
+                                                                                  m (X , Q )
+                                                                                             
+                                                           ρm,ℓ : GK → Aut Hét       K   ℓ
+
+                                         is called unramified if it satisfies ρm,ℓ (IK ) = {id}. A necessary condition for
+                                         X to have good reduction is that for all m ≥ 1 and all primes ℓ 6= p, the
+                                         representation ρm,ℓ is unramified.
+
+                                         1.2. Curves and Abelian varieties. By a famous theorem of Serre and
+                                         Tate [ST68], which generalizes results of Néron, Ogg, and Shafarevich for
+                                         elliptic curves to Abelian varieties, the GK -representation ρ1,ℓ detects the
+                                         reduction type of Abelian varieties.
+
+                                           Date: March 6, 2017.
+                                           2010 Mathematics Subject Classification. 14J28, 11G25, 11F80, 14E30.
+                                                                                     1
+2                CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+Theorem 1.1 (Serre–Tate). An Abelian variety X over K has good reduc-
+                                               1 (X , Q ) is unramified.
+tion if and only if the GK -representation on Hét K   ℓ
+
+   On the other hand, it is not too difficult to give counterexamples to such
+a result for curves of genus ≥ 2. Nevertheless, Oda [Od95] showed that good
+reduction can be detected by the outer GK -representation on the étale fun-
+damental group. We refer the interested reader to Section 2.4 for references,
+examples, and details.
+
+1.3. Kulikov–Nakkajima–Persson–Pinkham models. Before coming
+to the results of this article, we have to make one crucial assumption.
+Assumption (⋆). A K3 surface X over K satisfies (⋆) if there exists a
+finite field extension L/K such that XL admits a model X → Spec OL that
+is a regular algebraic space with trivial canonical sheaf ωX /OL , and whose
+geometric special fiber is a normal crossing divisor.
+   In equal characteristic zero, (⋆) always holds, and the special fibers of the
+corresponding models have been classified by Kulikov [Ku77], Persson [Pe77],
+and Persson–Pinkham [PP81]. In mixed characteristic, the corresponding
+classification (assuming the existence of such models) is due to Nakkajima
+[Nakk00]. If the expected results on resolution of singularities and toroidal-
+ization of morphisms were known to hold in mixed characteristic, then (⋆)
+would follow from Kawamata’s semi-stable minimal model program (MMP)
+in mixed characteristic [Ka94] and Artin’s results [Ar74] on simultaneous
+resolutions of families of surface singularities. We refer to Proposition 3.1
+for details. Using work of Maulik [Mau14] and some strengthenings due to
+the second named author [Mat15], we have at least the following.
+Theorem 1.2. Let X be a K3 surface over K and assume that p = 0 or that
+X admits an ample invertible sheaf L with p > L2 + 4. Then, X satisfies
+(⋆).
+1.4. K3 surfaces. In this article, we establish a Néron–Ogg–Shafarevich–
+Serre–Tate type result for K3 surfaces. Important steps were already taken
+by the second named author in [Mat15]. Over the complex numbers, similar
+results are classically known, see, for example, [KK98, Chapter 5].
+   Before coming to the main result of this article, we define a K3 surface with
+at worst RDP singularities to be a proper surface over a field, which, after
+base change to an algebraically closed field, has at worst rational double
+point singularities, and whose minimal resolution of singularities is a K3
+surface.
+Theorem 1.3. Let X be a K3 surface over K that satisfies (⋆). If the
+                       2 (X , Q ) is unramified for some ℓ 6= p, then
+GK -representation on Hét K   ℓ
+    (1) there exists a model of X that is a projective scheme over OK , whose
+        special fiber is a K3 surface with at worst RDP singularities.
+                     GOOD REDUCTION OF K3 SURFACES                             3
+
+   (2) Moreover, there exists an integer N , independent of X and K, and
+       a finite unramified extension L/K of degree ≤ N , such that XL has
+       good reduction over L.
+  In [HT14, Theorem 35], a similar result is obtained for K3 surfaces over
+C((t)), but their proof uses methods different from ours. As in the case of
+Abelian varieties in [ST68], we obtain the following independence of ℓ.
+Corollary 1.4. Let X be a K3 surface over K that satisfies (⋆). Then, the
+GK -representation on Hét 2 (X , Q ) is unramified for one ℓ 6= p if and only
+                                 K  ℓ
+if it is unramified for all ℓ 6= p.
+   In [ST68], Serre and Tate showed that if an Abelian variety of dimension
+g over K with p > 2g + 1 has potential good reduction, then good reduction
+can be achieved after a tame extension. Here, we establish the following
+analog for K3 surfaces.
+Corollary 1.5. Let X be a K3 surface over K with p ≥ 23 and potential
+good reduction. Then, X has good reduction after a tame extension of K.
+   It is important to note that in part (2) of Theorem 1.3, we cannot avoid
+field extensions in general. More precisely, we construct the following explicit
+examples.
+Theorem 1.6. For every prime p ≥ 5, there exists a K3 surface X = X(p)
+over Qp , such that
+                                   2 (X , Q ) is unramified for all ℓ 6= p,
+   (1) the GQp -representation on Hét Qp   ℓ
+   (2) X has good reduction over the unramified extension Qp2 , but
+   (3) X does not have good reduction over Qp .
+1.5. Kuga–Satake Abelian varieties. Let us recall that Kuga and Satake
+[KS67] associated to a polarized K3 surface (X, L) over C a polarized Abelian
+variety KS(X, L) of dimension 219 over C. Moreover, if (X, L) is defined over
+an arbitrary field k, then Rizov [Ri10] and Madapusi Pera [Mad15], building
+on work of Deligne [De72] and André [An96], established the existence of
+KS(X, L) over some finite extension of k. As an application of Theorem 1.3,
+we can compare the reduction behavior of a polarized K3 surface to that of
+its associated Kuga–Satake Abelian variety.
+Theorem 1.7. Assume p 6= 2. Let (X, L) be a polarized K3 surface over
+K.
+   (1) If X has good reduction, then KS(X, L) can be defined over an un-
+       ramified extension L/K, and it has good reduction over L.
+   (2) Assume that X satisfies (⋆). Let L/K be a field extension such that
+       both KS(X, L) and the Kuga–Satake correspondence can be defined
+       over L. If KS(X, L) has good reduction over L, then X has good
+       reduction over an unramified extension of L.
+4                  CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+1.6. Organization. This article is organized as follows:
+   In Section 2, we recall a couple of general facts on models and unramified
+Galois representations on ℓ-adic cohomology. We also recall the classical
+Serre–Tate theorem for Abelian varieties and give explicit examples of curves
+of genus ≥ 2, where the Galois representation does not detect bad reduction.
+   In Section 3, we review potential semi-stable reduction of K3 surfaces,
+Kawamata’s semi-stable MMP, the Kulikov–Nakkajima–Pinkham–Persson
+classification list, and the the second named author’s results on potential
+good reduction of K3 surfaces. We also briefly discuss potential good and
+semi-stable reduction of Enriques surfaces.
+   In Section 4, we establish existence and termination of certain flops, which
+we need later on to equip our models with suitable invertible sheaves. More-
+over, we show that any two smooth models of a K3 surface X over K are
+related by a finite sequence of flopping contractions and their inverses.
+   Section 5 is the technical heart of this article: given a K3 surface X over
+K, a finite Galois extension L/K with group G, and a model of XL over
+OL , we study extensions of the G-action XL to this model. Then, we study
+quotients of such models by G-actions, where the most difficult case arises
+when p divides the order of G (wild action).
+   In Section 6, we establish the main results of this article: a Néron–Ogg–
+Shafarevich type theorem for K3 surfaces, good reduction over tame exten-
+sions, as well as the connection to Kuga–Satake Abelian varieties.
+   Finally, in Section 7, we give explicit examples of K3 surfaces over Qp
+with unramified Galois representations on their ℓ-adic cohomology groups
+that do not have good reduction over Qp .
+Acknowledgements. It is a pleasure for us to thank François Charles,
+Christopher Hacon, Annabelle Hartmann, Brendan Hassett, Tetsushi Ito,
+Keerthi Madapusi Pera, Davesh Maulik, as well as Yoichi Mieda for dis-
+cussions and comments. We also thank the referee for careful proofreading
+and many comments, including an idea to simplify the arguments in Section
+4.2. The second named author thanks the department of mathematics at
+the TU München for kind hospitality while visiting the first named author
+there. The first named author is supported by the ERC Consolidator Grant
+681838 “K3CRYSTAL” and the second named author is supported by JSPS
+KAKENHI Grant Number 26247002.
+
+                       Notations and Conventions
+    Throughout the whole article, we fix the following notations
+         OK         a local Henselian DVR of characteristic zero
+         K          its field of fractions
+         k          the residue field, which we assume to be perfect
+         p≥0        the characteristic of k
+         ℓ          a prime different from p
+         GK , Gk    the absolute Galois groups Gal(K/K), Gal(k/k)
+                     GOOD REDUCTION OF K3 SURFACES                             5
+
+If L/K is a field extension, and X is a scheme over K, we abbreviate the
+base-change X ×Spec K Spec L by XL .
+
+                              2. Generalities
+  In this section, we recall a couple of general facts on models of varieties,
+unramified Galois representations on ℓ-adic cohomology groups, and Néron–
+Ogg–Shafarevich type theorems.
+
+2.1. Models. We start with the definition of various types of models.
+Definition 2.1. Let X be a smooth and proper variety over K.
+   (1) A model of X over OK is an algebraic space that is flat and proper
+       over Spec OK and whose generic fiber is isomorphic to X.
+   (2) We say that X has good reduction if there exists a model of X that
+       is smooth over OK .
+   (3) We say that X has semi-stable reduction if there exists a regular
+       model of X, whose geometric special fiber is a reduced normal cross-
+       ing divisor with smooth components. (Sometimes, this notion is also
+       called strictly semi-stable reduction.)
+   (4) We say that X has potential good (resp. semi-stable) reduction if
+       there exists a finite field extension L/K such that XL has good (resp.
+       semi-stable) reduction.
+Remark 2.2. Models of curves and Abelian varieties can be treated entirely
+within the category of schemes, see, for example, [Liu02, Chapter 10] and
+[BLR90]. However, if X is a K3 surface over K with good reduction, then it
+may not be possible to find a smooth model in the category of schemes, and
+we refer to [Mat15, Section 5.2] for explicit examples. In particular, we are
+forced to work with algebraic spaces when studying models of K3 surfaces.
+2.2. Inertia and monodromy. The GK -action on K induces an action on
+OK and by reduction, an action on k. This gives rise to a continuous and
+surjective homomorphism GK → Gk of profinite groups. Thus, we obtain a
+short exact sequence
+                        1 → IK → GK → Gk → 1,
+whose kernel IK is called the inertia group. In fact, IK is the absolute Galois
+group of the maximal unramified extension of K. If p 6= 0, then the wild
+inertia group PK is the normal subgroup of GK that is the absolute Galois
+group of the maximal tame extension of K. We note that PK is the unique
+p-Sylow subgroup of IK .
+Definition 2.3. Let X be a smooth and proper variety over K. Then, the
+GK -representation on Hétm (X , Q ) is called unramified if I
+                               K    ℓ                          K acts trivially.
+It is called tame if PK acts trivially.
+6                CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+   For an Abelian variety X, it follows from results of Serre and Tate [ST68]
+that the GK -representation on Hét m (X , Q ) is unramified for one ℓ 6= p, if
+                                         K    ℓ
+and only if it is so for all ℓ 6= p. In Corollary 6.4, we will show a similar
+result for K3 surfaces. In general, it is not known whether being unramified
+depends on the choice of ℓ, but it is expected not to.
+   A relation between good reduction and unramified Galois representations
+on ℓ-adic cohomology groups is given by the following well-known result,
+which follows from the proper smooth base change theorem. For schemes, it
+is stated in [SGA4, Théorème XII.5.1], and in case the model is an algebraic
+space, we refer to [LZ14, Theorem 0.1.1] or [Ar73, Chapitre VII].
+Theorem 2.4. If X has good reduction, then the GK -representation on
+ m (X , Q ) is unramified for all m and for all ℓ 6= p.
+Hét K   ℓ
+
+   In view of this theorem, it is natural to ask for the converse direction.
+Whenever such a converse holds for some class of varieties over K, we ob-
+tain a purely representation-theoretic criterion to determine whether such a
+variety admits a model over OK with good reduction.
+2.3. Abelian varieties. A classical converse to Theorem 2.4 is the Néron–
+Ogg–Shafarevich criterion for elliptic curves. Later, Serre and Tate general-
+ized it to Abelian varieties of arbitrary dimension.
+Theorem 2.5 (Serre–Tate [ST68]). An Abelian variety A over K has good
+                                                    1 (A , Q ) is unramified
+reduction if and only if the GK -representation on Hét K   ℓ
+for one (resp. all) ℓ 6= p.
+2.4. Higher genus curves, part 1. Now, the converse to Theorem 2.4
+already fails for curves of higher genus. Let X be a smooth and proper
+curve of genus g ≥ 2 over K. Let Jac(X) be its Jacobian, which is an
+Abelian variety of dimension g over K. Then, the exact sequence of étale
+sheaves on X
+                                          ×n
+                         1 → µn → Gm −→ Gm → 1
+gives rise to GK -equivariant isomorphisms Hét  1 (X , µ ) ∼ Pic(X )[n] ∼
+                                                      K    n =         K    =
+Hét (Jac(X)K , µn ), from which we obtain Hét (XK , Qℓ ) ∼
+   1                                          1              H 1 (Jac(X) , Q )
+                                                           = ét         K  ℓ
+by passing to the limit. Moreover, if X has a K-rational point, then there
+is a natural embedding
+                              j : X → Jac(X),
+and the above isomorphism coincides with j ∗ (which is independent of the
+choice of a rational point). By the Serre–Tate theorem (Theorem 2.5), an un-
+ramified GK -representation on Hét1 (X , Q ) is equivalent to good reduction
+                                        K   ℓ
+of Jac(X). The following lemma gives a criterion that ensures the latter.
+Lemma 2.6. Let X be a smooth and proper curve over K that admits a
+semi-stable scheme model X → Spec OK such that the dual graph associated
+to the components of its special fiber X0 is a tree. Then, Jac(X) has good
+reduction and the GK -representation on Hét1 (X , Q ) is unramified.
+                                                K    ℓ
+                     GOOD REDUCTION OF K3 SURFACES                             7
+
+Proof. By [BLR90, Section 9.2, Example 8], Pic0X0 /k is an Abelian va-
+riety, which implies that Jac(X) has good reduction, and thus, the GK -
+                    1 (X , Q ) is unramified.
+representation on Hét                                              
+                        K   ℓ
+  Using this lemma, it is easy to produce counterexamples to Néron–Ogg–
+Shafarevich type results for curves of higher genus.
+Proposition 2.7. If p 6= 2, then there exists for infinitely many g ≥ 2 a
+smooth and proper curve X of genus g over K such that
+                                   m (X , Q ) is unramified for all m and
+   (1) the GK -representation on Hét   K   ℓ
+       all ℓ 6= p, and
+   (2) X does not have good reduction over K nor over any finite extension.
+Proof. We give examples for g 6≡ 1 mod p. Let X be a hyperelliptic curve
+of genus g over K that is one of the examples of [Liu02, Example 10.1.30]
+with the extra assumptions of [Liu02, Example 10.3.46] (here, we need the
+assumption g 6≡ 1 mod p). Then, X has stable reduction over K, as well
+as over every finite extension field L/K. In this example, the special fiber
+of the stable model is the union of a curve of genus 1 and a curve of genus
+(g − 1) meeting transversally in one point. In particular, neither X nor any
+base-change XL have good reduction, but since the assumptions of Lemma
+                                              m (X , Q ) is unramified for all
+2.6 are fulfilled, the GK -representation on Hét K   ℓ
+m and all ℓ 6= p.                                                           
+   We stress that these results are well-known to the experts, but since we
+were not able to find explicit references and explicit examples, we decided
+to include them here.
+2.5. Higher genus curves, part 2. If X is a smooth and proper curve of
+genus ≥ 2 over K, then one can also study the outer GK -representation on
+its étale fundamental group, which turns out to detect good reduction. More
+precisely, there exists a short exact sequence of étale fundamental groups
+                                 
+                   1 → π1ét XK → π1ét (X) → GK → 1 .
+For every prime ℓ, this exact sequence gives rise to a well-defined homomor-
+phism from GK to the the outer automorphism group of the pro-ℓ-completion
+π1ét (XK )ℓ of the geometric étale fundamental group
+                                                       
+                       ρℓ : GK −→ Out π1ét (XK )ℓ .
+In analogy to Definition 2.3, we will say that this representation is unramified
+if ρℓ (IK ) = {1}. We note that the GK -representation on Hét 1 (X , Q ) arises
+                                                                   K    ℓ
+                                                           ét
+from the residual action of ρℓ on the Abelianization of π1 (XK )ℓ . After these
+preparations, we have the following Néron–Ogg–Shafarevich type theorem
+for curves of higher genus, which is in terms of fundamental groups rather
+than cohomology groups.
+Theorem 2.8 (Oda [Od95, Theorem 3.2]). Let X be a smooth and proper
+curve of genus ≥ 2 over K. Then, X has good reduction if and only if the
+outer Galois action ρℓ is unramified for one (resp. all) ℓ 6= p.
+8                CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+                   3. K3 surfaces and their models
+   In this section, we first introduce the crucial Assumption (⋆), which en-
+sures the existence of suitable models for K3 surfaces. These models have
+been studied by Kulikov, Nakkajima, Persson, and Pinkham. Following
+ideas of Maulik, we show how (⋆) would follow from a combination of po-
+tential semi-stable reduction (which is not known in mixed characteristic,
+but expected) and the semi-stable minimal model program (MMP) in mixed
+characteristic. Then, we give some conditions under which (⋆) does hold.
+After that, we shortly review the second named author’s results on poten-
+tial good reduction of K3 surfaces. Finally, we show by example that these
+results do not carry over to Enriques surfaces. Most of the results of this
+section are probably known to the experts.
+
+3.1. Kulikov–Nakkajima–Persson–Pinkham models. We first intro-
+duce the crucial assumption that we shall make from now on.
+Assumption (⋆). A K3 surface X over K satisfies (⋆) if there exists a finite
+field extension L/K such that XL admits a semi-stable model X → Spec OL
+(in the sense of Definition 2.1) such that ωX /OL is trivial.
+
+   Here, we equip X with its standardV log structure X log and define the
+relative canonical sheaf ωX /OL to be 2 Ω1 log log using log differentials.
+                                              X   /OL
+Since X log is log smooth over OL , the sheaf ωX /OL is invertible, see also the
+discussion in [Mat15, Section 3].
+   The main reason why (⋆) is not known to hold is that potential semi-
+stable reduction is not known: using resolution of singularities in mixed
+characteristic (recently announced by Cossart–Piltant [CP14]) and embed-
+ded resolution of singularities (Cossart–Jannsen–Saito [CJS13]), we obtain
+a model X , whose special fiber X0 has simple normal crossing support, but
+whose components may have multiplicities. At the moment, it is not clear
+how to get rid of these multiplicities after base change, unless all of them
+are prime to p. In case the residue characteristic is zero, these results are
+classically known to hold, see the discussion in [KM98, Section 7.2] for de-
+tails.
+   The following result, which is inspired by Maulik’s approach and ideas
+from [Mau14, Section 4], shows that (⋆) essentially holds once we assume
+potential semi-stable reduction. More precisely, we have the following.
+Proposition 3.1. Assume p 6= 2, 3. Let X be a K3 surface over K and
+assume that there exists
+    (1) a finite field extension L′ /K, and
+    (2) a smooth surface Y over L′ that is birationally equivalent to XL′ ,
+        and
+    (3) a scheme model Y → Spec OL′ of Y with semi-stable reduction.
+Then, X satisfies (⋆).
+                      GOOD REDUCTION OF K3 SURFACES                              9
+
+Proof. Let Y → Spec OL′ be as in the statement. Since p 6= 2, 3, Kawa-
+mata’s semi-stable MMP [Ka94] (see also [KM98, Section 7.1] for p = 0)
+produces a scheme Z → Spec OL′ with nef relative canonical divisor KZ/OL′
+that is a model of a smooth proper surface birationally equivalent to XL′ ,
+and such that Z is regular outside a finite set Σ of terminal singularities.
+We refer to loc. cit. for details and the definition of KZ/OL′ , which is a Weil
+divisor. We also note that it coincides with the Weil divisor class associated
+to the relative canonical divisor ωZ/OL′ , see, for example, [Mat15, Section
+3].
+    Since XL′ is a minimal surface and KZ/OL′ is nef, the generic fiber of Z
+is actually isomorphic to XL′ , and it follows that KZ/OL′ is trivial. Outside
+Σ, this model is already a semi-stable model. From the classification of
+terminal singularities in [Ka94, Theorem 4.4] and the fact that KZ/OL′ is
+Cartier at points of Σ (since it is trivial), it follows that the geometric special
+fiber (Z0 )k is irreducible around points of Σ, and that it acquires RDP
+singularities in these points. Thus, after some finite field extension L/L′ ,
+there exists a simultaneous resolution X → Spec OL of these singularities
+by [Ar74, Theorem 2]. This X may exist only as an algebraic space, and it
+satisfies (⋆).                                                                   
+  As already mentioned above, the assumptions are fulfilled if p = 0, see
+[KKMS73, Chapter 2] or the discussion in [KM98, Section 7.2]. If p 6= 0, then
+they are fulfilled for K3 surfaces that admit a very ample invertible sheaf L
+with p > L2 + 4 by a result of Maulik [Mau14, Section 4]. With some extra
+work, the condition “very ample” can be weakened to “ample” (see [Mat15,
+argument following Lemma 3.1]) and Theorem 1.2 follows. Thus, we have
+the following result.
+Theorem 3.2. (=Theorem 1.2) Let X be a K3 surface over K and assume
+that p = 0 or that X admits an ample invertible sheaf L with p > L2 + 4.
+Then, X satisfies (⋆).
+   Over C, Kulikov [Ku77], Persson [Pe77], and Pinkham–Persson [PP81]
+classified the special fibers of the models asserted by (⋆). We refer to [Mo81,
+Section 1] and [KK98, Chapter 5] for overview, and to Nakkajima’s extension
+[Nakk00] of these results to mixed characteristic.
+3.2. Potential good reduction of K3 surfaces. Now, if X is a K3 surface
+over K that satisfies (⋆), then there exists a finite field extension L/K and a
+model X → Spec OL of XL as asserted by (⋆). If the GK -representation on
+  2 (X , Q ) is unramified, then the weight filtration on H 2 (X , Q ) that
+Hét   K   ℓ                                                     ét K   ℓ
+arises from the Steenbrink–Rapoport–Zink spectral sequence (see [St76],
+[RZ82, Satz 2.10], and [Naka00, Proposition 1.9] for details) is trivial. To-
+gether with a result of Persson [Pe77, Proposition 3.3.6], this implies that
+the special fiber of X is smooth, that is, XL has good reduction. Thus,
+we obtain the following result of the second named author and we refer to
+[Mat15] for details and a detailed proof.
+10               CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+Theorem 3.3 (Matsumoto). Let X be a K3 surface over K that satisfies
+                                   2 (X , Q ) is unramified for one ℓ 6= p,
+(⋆). If the GK -representation on Hét K   ℓ
+then X has potential good reduction.
+3.3. Enriques surfaces. The previous theorem does not generalize to other
+classes of surfaces with numerically trivial canonical sheaves. For example,
+the GK -representation on ℓ-adic cohomology of an Enriques surface can
+neither exclude nor confirm any type in the Kulikov–Nakkajima–Persson–
+Pinkham list for these surfaces. More precisely, we have the following.
+Lemma 3.4. Let Y be an Enriques surface over K. Then, there exists
+                                                            m (Y , Q ) is
+a finite extension L/K such that the GL -representation on Hét K   ℓ
+unramified for all m and all ℓ 6= p.
+Proof. We only have to show something for m = 2. But then, the first
+Chern class induces a GK -equivariant isomorphism
+                                   1  c
+                                      2
+                    NS(YK ) ⊗Z Qℓ −→ Hét (YK , Qℓ )(1).
+After passing to a finite extension L/K, we may assume that NS(YL ) =
+NS(YK ). But then, the GL -representation on NS(YL ) is trivial, hence it is
+                 2 , and in particular, unramified.
+also trivial on Hét                                                      
+   Moreover, the next example shows that also the GK -representation on
+the ℓ-adic cohomology of the K3 double cover X of an Enriques surface Y
+does not detect potential good reduction of Y . This phenomenon is related
+to flower pot degenerations of Enriques surfaces, see [Pe77, Section 3.3] and
+[Pe77, Appendix 2].
+Example 3.5. Fix a prime p ≥ 5. Consider P5Zp with coordinates xi , yi ,
+i = 0, 1, 2, and inside it the complete intersection of 3 quadrics
+                   
+                                x21 −x22 +y02           −y22 = 0
+             X :=      x2            −x22       +y12     −y22 = 0
+                    02        2
+                       x0 −e x1 +x22    2              −p2 y22 = 0
+where e ∈ Z×              2
+             p satisfies e 6≡ 0, 1, 2 mod p (for example, we could take e = 2).
+Then, ı : xi 7→ xi , yi 7→ −yi defines an involution on P5Zp , which induces an
+involution on X . We denote by X the generic fiber of X , and by Y := X/ı
+the quotient by the involution.
+Theorem 3.6. Let p ≥ 5 and let X → Y be as in Example 3.5. Then, Y is
+an Enriques surface over Qp , such that
+   (1) the K3 double cover X of Y has good reduction,
+                            2 (X , Q ) is unramified for all ℓ 6= p,
+   (2) the GQp -action on Hét   Qp   ℓ
+   (3) Y has semi-stable reduction of flower pot type, but
+   (4) Y does not have potential good reduction.
+Proof. A straightforward computation shows that X is smooth over Qp ,
+and that ı acts without fixed points on X. Thus, X is a K3 surface and Y
+                      GOOD REDUCTION OF K3 SURFACES                            11
+
+is an Enriques surface over Qp . The special fiber of X is a non-smooth K3
+surface with 4 RDP singularities of type A1 located at [0 : 0 : 0 : ±1 : ±1 : 1].
+Then, the blow-up X1′ → X of the Weil divisor {x0 − ex1 = x2 − py2 = 0}
+defines a simultaneous resolution of the singularities of X → SpecZp , and we
+obtain a smooth model of X over Zp . In particular, X has good reduction
+over Qp and the GQp -representation on Hét    2 (X , Q ) is unramified for all
+                                                    Qp    ℓ
+ℓ 6= p.
+    Next, let X2′ → X be the blow-up of the 4 singular points of the special
+fiber. Then, ı extends to X2′ , and the special fiber is the union of 4 divisors
+Ei with the minimal desingularization Xp′ of the special fiber of X . The
+fixed locus of ı on Xp′ is the union of the four (−2)-curves of the resolution.
+Moreover, there exist isomorphisms Ei ∼     = P1 × P1 such that ı acts by in-
+terchanging the two factors. Thus, the quotient X2′ /ı is a model of Y over
+Zp , whose special fiber is a rational surface Xp′ /ı (a so-called Coble surface)
+meeting transversally four P2 ’s, that is, a semi-stable degeneration of flower
+pot type (see, [Pe77, Section 3.3]).
+    Seeking a contradiction, we assume that Y has potential good reduction.
+Then, there exists a finite extension L/Qp and a smooth model Y → SpecOL
+of YL . Let X3 → Y → Spec OL be its K3 double cover, which is a family of
+smooth K3 surfaces with generic fiber XL , whose fixed point free involution
+specializes to a fixed point free involution in the special fiber of X3 .
+    Now, X3 and the base-change of X1′ to OL both are smooth models of XL .
+The isomorphism of generic fibers extends to a birational map of special
+fibers. The involution on generic fibers extends to rational involutions of
+the two special fibers, compatible with the just established birational map.
+Since both special fibers are K3 surfaces, the birational maps and rational
+involutions extend to isomorphisms and involutions. However, in one special
+fiber the involution acts without fixed points, whereas it has four fixed curves
+in the other, a contradiction.                                                 
+
+
+
+                4. Existence and termination of flops
+   Let X be a smooth and proper surface over K with numerically trivial
+canonical sheaf and assume that we have a smooth model X → Spec OK .
+Now, if L is an ample invertible sheaf on X, then its specialization L0 to
+the special fiber may not be ample, and not even be nef. In this section, we
+show that there exists a finite sequence of birational modifications (flops) of
+X , such that we eventually arrive at a smooth model X + → Spec OK of X,
+such that the restriction of L to the special fiber of X + is big and nef. We
+end this section by showing that any two smooth models of X over OK are
+related by a finite sequence of flopping contractions and their inverses.
+   We start by adjusting [KM98, Definition 3.33] and [KM98, Definition 6.10]
+to our situation.
+12               CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+Definition 4.1. Let X be a smooth and proper surface over K with nu-
+merically trivial ωX/K that admits a smooth model X → Spec OK . Then,
+   (1) a proper and birational morphism f : X → Y over OK is called a
+        flopping contraction if Y is normal and if the exceptional locus of f
+        is of codimension at least two.
+   (2) If D is a Cartier divisor on X , then a birational map X 99K X +
+        over OK is called a D-flop if it decomposes into a flopping contrac-
+        tion f : X → Y followed by (the inverse of) a flopping contraction
+        f + : X + → Y such that −D is f -ample and D + is f + -ample, where
+        D + denotes the strict transform of D on X + . If L is an invertible
+        sheaf on X , we similarly define an L-flop.
+   (3) A morphism f + as in (2) is also called a flop of f .
+  In general, one also has to assume that ωX /OK is numerically f -trivial in
+the definition of a flopping contraction. However, in our situation this is
+automatic. Also, a flop of f , if exists, does not depend on the choice of D
+by [KM98, Corollary 6.4] and [KM98, Definition 6.10]. This justifies talking
+about flops without referring to the divisor D.
+4.1. Existence of flops. The following is an adaptation of Kollár’s proof
+[Kol89, Proposition 2.2] of the existence of 3-fold flops over C to our situa-
+tion, which deals with special flops in mixed characteristic.
+Proposition 4.2 (Existence of flops). Let X be a smooth and proper sur-
+face over K with numerically trivial ωX/K that has a smooth model X →
+Spec OK . If L is an ample invertible sheaf on X and C is an integral
+(but not necessarily geometrically integral) curve on the special fiber X0 with
+L0 ·C < 0, then there exists a flopping contraction f : X → X ′ and its L-flop
+f + : X + → X ′ with the following properties
+     (1) f contracts C and no other curves,
+     (2) X + → Spec OK is a smooth model of X,
+     (3) f and f + induce isomorphisms of generic fibers,
+     (4) L+   +               +                                  +
+          0 ·C > 0, where L denotes the extension of L on X , and where
+         C denotes the flopped curve (that is, the exceptional locus of f + ).
+           +
+
+Proof. Since L is ample, L⊗n is effective for n ≫ 0, and thus, also its
+specialization L⊗n
+                 0 to the special fiber X0 is effective. In particular, L0 has
+positive intersection with every ample divisor on X0 , that is, L0 is pseudo-
+effective. Thus, there exists a Zariski–Fujita decomposition on (X0 )k
+                              (L0 )k = P + N,
+where P is nef, and where N is a sum of effective divisors, whose inter-
+section matrix is negative definite, see for example, [Ba01, Theorem 14.14].
+Since ωX0 /k is numerically trivial, the adjunction formula shows that every
+reduced and irreducible curve in N is a P1 with self-intersection −2, that
+is, a (−2)-curve. Moreover, negative definiteness and the classification of
+Cartan matrices implies that N is a disjoint union of ADE curves. Next, k
+                      GOOD REDUCTION OF K3 SURFACES                             13
+
+is perfect and since the Zariski–Fujita decomposition is unique, it is stable
+under Gk , and thus, descends to X0 .
+   After these preparations, let C be as in the statement, that is, L0 · C < 0.
+First, we want to show that there exists a morphism f : X → X ′ of algebraic
+spaces that contracts C. Being contained in the support of N , the base-
+change Ck ⊂ (X0 )k is a disjoint union of ADE curves. Since C 2 < 0, Artin
+showed that there exists a morphism of projective surfaces over k
+                                 f0 : X0 → X0′
+that contracts C and nothing else (see [Ba01, Theorem 3.9], for example).
+Since Ck is a union of ADE-curves, it follows that (X0′ )k has RDP sin-
+gularities, which are rational and Gorenstein. Thus, also X0′ has rational
+Gorenstein singularities.
+  For all n ≥ 0, we define
+                    Xn := X ×Spec OK Spec (OK /mn+1 ) .
+Since f0 is a contraction with R1 f0∗ OX0 = 0, there exists a blow-down
+fn : Xn → Xn′ that extends f0 , see [CS09, Theorem 3.1]. Passing to limits,
+we obtain a contraction of formal schemes
+                                 fb : Xb → Xb′ .
+By [Ar70, Theorem 3.1], there exists a contraction of algebraic spaces
+                                 f : X → X ′,
+whose completion along their special fibers coincides with fb. In particular,
+f is an isomorphism outside C and contracts C to a singular point w ∈ X ′ .
+       b be the formal completion of X ′ along w, and let
+   Let w
+                                    Zb → w
+                                         b
+be the formal fiber over fb. Then, w      b is a formal affine scheme, say Spf R,
+          ′
+and let k be the residue field, which is a finite extension of k. Let OK ′ be
+the unramified extension of OK corresponding to the field extension k ⊆ k′ .
+Since k ⊆ k′ is separable, k′ arises by adjoining a root α of some monic
+polynomial f with values k. After lifting f to a polynomial with values in
+OK , and using that R is Henselian, we can lift α to R, which shows that
+OK ′ is contained in R. In particular, we can view R as a local OK ′ -algebra
+without residue field extension - we denote by R̃ the ring R considered as
+OK ′ -algebra.
+   Then, the special fiber of Spf R̃ is a rational singularity of multiplicity 2,
+and thus, by [Lip69, Lemma 23.4], the completion of the local ring of the
+special fiber is of the form
+                                                        
+(1)                         k′ [[x, y, z]]/ h′ (x, y, z) .
+Using Hensel’s lemma, we may assume after a change of coordinates that
+the power series h′ (x, y, z) is of the form z 2 − h1 (x, y)z − h0 (x, y) for some
+14                   CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+polynomials h0 (x, y), h1 (x, y). Using Hensel’s lemma again, the completion
+of R̃ is of the form
+                                                                 
+(2)                bK ′ [[x, y, z]]/ z 2 − H1 (x, y)z − H0 (x, y)
+                   O
+where Hi (x, y) is congruent to hi (x, y) modulo the maximal ideal of O   bK ′
+for i = 1, 2, see also [Ka94, Theorem 4.4]. (If p 6= 2, we may even assume
+h1 = 0 and H1 = 0.) We denote by t′ : Spf R̃ → Spf R̃ the involution
+induced by z 7→ H1 (x, y) − z. It is not difficult to see that t′ induces −id
+on local Picard groups, see, for example, [Kol89, Example 2.3]. Since R is
+equal to R̃ considered as rings, we have established an involution t : w
+                                                                       b→w  b
+that induces −id on local Picard groups. We denote by
+                                        Zb+ → w
+                                              b
+the composition t ◦ fb. By [Kol89, Proposition 2.2], this gives the desired flop
+formally.
+   By [Ar70, Theorem 3.2], there exists a dilatation f + : X + → X ′ of alge-
+braic spaces, such that the formal completion of X + along the exceptional
+locus of f + is given by the just-constructed Zb+ → b  w. Thus, there exists a
+birational and rational map
+                                    ϕ : X 99K X + ,
+which is an isomorphism outside C. From the glueing construction it is clear
+that X + is a smooth model of X over OK . Finally, from the formal picture
+above, it is clear that the restriction of L+ to X0+ has positive intersection
+with the flopped curve C + .                                                 
+
+4.2. Termination of flops. Having established the existence of certain
+flops in mixed characteristic, we now show that there is no infinite sequence
+of them. To do so, one can adjust the proof of termination of flops from
+[KM98, Theorem 6.17 and Corollary 6.19] over C to our situation. Instead,
+we give another argument that was kindly suggested to us by the referee.
+   We keep the notations and assumptions of Proposition 4.2. Then, there
+are two isomorphisms between the ℓ-adic cohomology groups of the special
+fibers X0 and X0+ .
+    (1) The first is by composing the comparison isomorphisms relating the
+         cohomology groups of special and generic fibers of X and X +
+                                                                  
+     α : H 2 (X + ) , Qℓ (1) ∼
+           ét   0    k       = H 2 X , Qℓ (1) ∼
+                                        ét   K  = H 2 (X0 ) , Qℓ (1).
+                                                            ét    k
+
+     (2) Next, the composition ϕ := (f + )−1 ◦ f : X        99K X + induces a bi-
+        rational and rational map of special fibers ϕ0 : X0 99K X0+ , which
+        extends to an isomorphism, since X0 and X0+ are minimal surfaces
+        of Kodaira dimension ≥ 0. Thus, we obtain a second isomorphism
+        via pullback
+                                                        
+              ϕ∗ : H 2 (X + ) , Qℓ (1) ∼
+                 0        ét   0   k  = H 2 (X0 ) , Qℓ (1).
+                                                  ét   k
+                             GOOD REDUCTION OF K3 SURFACES                               15
+
+We note that both isomorphisms respect the intersection product coming
+from Poincaré duality, that is, they are isometries. For a (−2)-curve C ′ ⊂
+(X0 )k , we let [C ′ ] be the associated cycle class in Hét
+                                                         2 ((X ) , Q )(1) and we
+                                                               0 k      ℓ
+define the reflection in C ′ to be the isometry
+                                        
+                           2 (X ) , Q (1) → H 2 (X ) , Q (1)
+                                                                  
+              rC ′ : Hét       0 k   ℓ             ét   0 k   ℓ
+                                 x           7→ x + (x · [C ′ ]) [C ′ ] .
+The following lemma compares the isometries α and ϕ∗0 in terms of reflections
+in (−2)-curves.
+Lemma 4.3. We keep the notations and assumptions as in Proposition 4.2
+and denote by C1 , . . . , Cm the connected components of Ck . Then,
+                                   α ◦ (ϕ∗0 )−1 = r1 · · · rm ,
+where
+   (1) either the Ci ’s are disjoint (−2)-curves and ri = rCi ,
+   (2) or each Ci is the union of two (−2)-curves Ci,1 and Ci,2 intersecting
+       in one point and ri = rCi,1 rCi,2 rCi,1 = rCi,2 rCi,1 rCi,2 .
+Proof. First, we consider the case, where C is geometrically integral. Let
+Z ⊂ X ×OK X + be the closure of the diagonal ∆(X) ⊂ X ×K X. Then, it is
+not difficult to see that the isomorphism α is given by x 7→ pr1,∗ ([Z0 ]·pr∗2 (x))
+(see also Lemma 5.6 below). We set U := X \ C and U + := X + \ C + . Then,
+we have a commutative diagram with exact rows
+                                                                                 
+ 0       / H 2 + (X + ) , Qℓ (1)     / H 2 (X + ) , Qℓ (1)     / H 2 (U + ) , Qℓ (1)          /0
+            C      0 k                  ét  0 k                   ét    0 k
+
+                        α′                                   α                     α′′
+                                                                                     
+0        / H 2 (X0 ) , Qℓ (1)                / H 2 (X0 ) , Qℓ (1)    / H 2 (U0 ) , Qℓ (1)     / 0,
+            C       k                           ét     k               ét     k
+
+where α′′ is also defined by x 7→ pr1,∗ ([Z0 ] · pr∗2 (x)) and where α′ is the map
+induced by α. By purity, the left terms are 1-dimensional and generated
+by the classes [C] and [C + ], respectively. Moreover, the right terms are
+canonically isomorphic to the orthogonal complements of the left terms.
+Since Z|U ×U + is the graph of the isomorphism ϕ|U : U → U + , it follows that
+α′′ coincides with the pullback by the isomorphism ϕ0 |U0 = ϕ|U0 : U0 → U0+ .
+Since α is an isometry, so is α′ , and it maps [C + ] either to [C] or to −[C].
+From α(L+            +        +
+            0 ) · α(C ) = L0 · C
+                                    + > 0 and α(L+ ) · C = L · C < 0, we
+                                                        0          0
+                  +
+conclude α([C ]) = −[C]. Putting these observations together, we find
+α ◦ (ϕ∗0 )−1 = rC .
+   Now, we consider the general case. Since the absolute Galois group Gk
+acts transitively on the m connected components, they are mutually isomor-
+phic. Since the flops in the disjoint Ci commute, we may assume m = 1.
+As shown in the proof of Proposition 4.2, C1 = Ck is an ADE configuration
+of (−2)-curves. Since Gk acts on the irreducible components of Ci transi-
+tively, it is not difficult to see from the classification of Dynkin diagrams
+that only configurations of type A1 and A2 can occur. We already treated
+16               CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+the A1 case above and thus, we may assume an A2 -configuration, that is,
+Ck = C1 = C1,1 ∪ C1,2 . Passing to a finite unramified extension K ′ /K corre-
+sponding to an extension k ′ /k over which C splits, we consider the following
+diagram of flops and models over OK ′
+                           ϕ1               ϕ2          ϕ1
+                      X ❅❴ ❴ ❴/ X 1 ❴ ❴ ❴/ X 12 ❴ ❴ ❴/ X 121
+                          ❅
+                              ❅
+                         ϕ2       ❅
+                                            ϕ1          ϕ2
+                                      X 2 ❴ ❴ ❴/ X 21 ❴ ❴ ❴/ X 212 ,
+where ϕj denotes the flop at C1,j or at the corresponding curve on other
+models (note that our flops induce isomorphisms between the special fibers).
+A straightforward computation shows that rC1,1 rC1,2 rC1,1 and rC1,2 rC1,1 rC1,2
+both act as −id on the one-dimensional subspace spanned by [C1,1 ] + [C1,2 ]
+inside Hét2 ((X ) , Q )(1) and as id on its orthogonal complement. Thus,
+                0 k   ℓ
+ϕ1 ϕ2 ϕ1 : X 99K X 121 and ϕ2 ϕ1 ϕ2 : X 99K X 212 both satisfy the conditions
+of the flop of the contraction f . Hence, they coincide by the uniqueness of
+flops, and we set ϕ := ϕ1 ϕ2 ϕ1 = ϕ2 ϕ1 ϕ2 : X 99K X + . Clearly, ϕ descends
+to OK and coincides with the flop in C established in Proposition 4.2. 
+   We define a generalized (−2)-curve on a smooth and proper surface X
+over a perfect field k to be an integral (but not necessarily geometrically
+integral) curve C ⊂ X such that Ck = C1 ∪ ... ∪ Cm is a disjoint union of
+ADE curves of type A1 or A2 . We note that C 2 = −2m, that is, such curves
+are not necessarily of self-intersection −2. Moreover, we define the reflection
+                    2 (X , Q )(1) to be equal to r · · · r
+rC in NS(X) or Hét      k    ℓ        Pm          1       m as in Lemma 4.3,
+which is equal to the map x 7→ x + i=1 (x · [Ci ])[Ci ]. The following lemma
+is essentially [Hu16, Remark 8.2.13].
+Lemma 4.4. Let X be a smooth and projective surface over a perfect field
+with numerically trivial canonical sheaf, and let x ∈ NS(X) be a nonzero
+effective class with x2 ≥ 0.
+    (1) If x is not nef, then there exists a generalized (−2)-curve C with
+         C · x < 0 and then, rC (x) is nonzero and effective.
+    (2) We define a sequence in NS(X) by setting x0 := x and if xi is not
+         nef, then we choose a generalized (−2)-curve C i with C i · xi < 0 and
+         set xi+1 := rC i (xi ). Then {xi } is a finite sequence of nonzero and
+         effective classes in NS(X) and the last class is nef.
+Proof. Using the Zariski–Fujita decomposition of x (see the proof of
+Proposition 4.2) and Lemma 4.3, we see that if x is not nef, then a general-
+ized (−2)-curve C with C · x < 0 indeed exists. Since Abelian and bielliptic
+surfaces do not admit smooth rational curves, we may assume that X is a
+K3 surface or an Enriques surface. Since rC (x)2 = x2 ≥ 0, it follows from
+Riemann–Roch that either rC (x) or −rC (x) is effective. Let CP
+                                                              1 , ..., Cm be the
+connected components of Ck . Then, we find x · rC (x) = x2 + i (x · Ci )2 > 0,
+from which it follows that x and rC (x) belong to the same component of the
+                      GOOD REDUCTION OF K3 SURFACES                             17
+
+cone {y ∈ NS(X)R : y 2 > 0}, and thus, rC (x) is effective. This establishes
+assertion (1).
+   To show (2), we fix an ample class H of X and let C1 , ..., Cm be the con-
+nected components of Ck . Since Gk acts transitively on these components,
+                 1                      1
+we find x · Ci = m x · C and H · Ci = m   H · C, from which we conclude
+                     m
+                                   !
+                    X                               1
+rC (x) · H = x +        (x · Ci )Ci · H = x · H + (x · C)(H · C) < x · H,
+                                                    m
+                     i=1
+
+since x · C < 0 by assumption and H · C > 0 by ampleness of H. Therefore,
+if {xi } ∈ NS(X) is as in assertion (2), then {xi · H} is a strictly decreasing
+sequence of positive integers. In particular, it must be of finite length, and
+its last class must be nef.                                                   
+  After these preparations, we obtain the following.
+Proposition 4.5 (Termination of flops). Let (X, L) and X → Spec OK be
+as in Proposition 4.2. Then, every sequence of flops as in Proposition 4.2
+is finite. In particular, after a finite sequence
+      (X , L) 99K (X + , L+ ) 99K (X +2 , L+2 ) 99K ... 99K (X +N , L+N )
+of flops we arrive at a smooth model (X +N , L+N ) of X over OK such that
+the specialization L+N
+                    0   is big and nef.
+Proof. Let · · · 99K (X +i , L+i ) 99K · · · be a sequence of flops in generalized
+(−2)-curves C i ⊂ (X +i )0 as asserted by Proposition 4.2 and Lemma 4.3.
+                        +(i+1)
+Moreover, we have [L0          ] = [rC i (L+i
+                                           0 )] by Lemma 4.3. By Lemma 4.4,
+                               +N
+this sequence is finite and L0 is nef.                                           
+
+4.3. Morphism to a projective scheme. In the situation of Proposition
+4.5, we obtain a birational morphism to a projective scheme as follows.
+Proposition 4.6. Let X be a smooth and proper surface over K with nu-
+merically trivial ωX/K that admits a smooth model X → Spec OK . Let L be
+an ample invertible sheaf on X and assume that L0 is big and nef. Then,
+the natural and a priori rational map
+                                        M              
+                   π : X → X ′ := Proj     H 0 X , L⊗n
+                                           n≥0
+
+is a morphism over Spec OK to a projective scheme. More precisely,
+    (1) π is a flopping contraction and induces an isomorphism of generic
+        fibers.
+    (2) The induced morphism on special fibers π0 : X0 → X0′ is birational
+        and contracts precisely those curves that have zero-intersection with
+        L0 . In particular, (X0′ )k is a proper surface with at worst RDP sin-
+        gularities and π0 is the minimal resolution of singularities.
+18               CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+Proof. Note that also ωX0 /k is numerically trivial. Since L0 is big and
+nef, we obtain a proper and birational morphism
+                                        M
+                 ̟ : X0 → W := Proj        H 0 (X0 , L⊗n
+                                                      0 ).
+                                           n≥0
+
+Base-changing to (X0 )k , the induced morphism ̟k contracts an integral
+curve C if and only if it has zero-intersection with L0 . Since the intersec-
+tion matrix formed by contracted curves is negative definite, and since an
+integral curve with negative self-intersection on a surface with numerically
+trivial canonical sheaf over an algebraically closed field is a (−2)-curve, it
+follows from the classification of Cartan matrices, that Wk has at worst RDP
+singularities.
+   Now, L⊗n0 is of degree 0 on contracted curves for all n, and over k, these
+curves are ADE curves. Thus, we find R1 ̟∗ L⊗n   0 = 0 for all n ≥ 0, which
+            1      ⊗n        1
+implies H (X0 , L0 ) = H (W, OW (n)) for all n ≥ 0, and note that the
+latter term is zero for n ≫ 0 by Serre vanishing. Replacing L by some
+sufficiently high tensor power will not change ̟, and then, we may assume
+that H 1 (X0 , L⊗n
+                0 ) = 0 for all n ≥ 1. If f : X → Spec OK denotes the
+structure morphism, then semi-continuity and the previous vanishing result
+imply R1 f∗ L⊗n = 0 for all n ≥ 1. Thus, global sections of L⊗n  0  extend to
+L⊗n , and since the former is globally generated for n ≫ 0, so is the latter.
+Thus, we obtain a morphism of algebraic spaces over Spec OK
+                                          M               
+                    π : X → X ′ := Proj      H 0 X , L⊗n .
+                                          n≥0
+
+Since L is ample on X, π induces an isomorphism of generic fibers. Moreover,
+we can identify the induced map π0 on special fibers with ̟ : X0 → W from
+above.                                                                    
+
+4.4. Birational relations among smooth models. As an application of
+existence and termination of flops, Kollár [Kol89, Theorem 4.9] showed that
+any two birational complex threefolds with Q-factorial terminal singularities
+and nef canonical classes are connected by a finite sequence of flops.
+   We have the following analog in our situation, but since we are dealing
+with algebraic spaces rather than projective schemes (which is analogous to
+the case of analytic threefolds in loc. cit.), the flops as defined above do not
+suffice. We only show that two smooth models are connected by flopping
+contractions and their inverses.
+Proposition 4.7. Let X be a smooth and proper surface over K with nu-
+merically trivial ωX/K that has good reduction. If Xi → Spec OK are two
+smooth models of X, then
+   (1) the special fibers of X1 and X2 are isomorphic, and
+   (2) X1 and X2 are connected by a sequence of birational rational maps
+       that are compositions of flopping contractions and their inverses.
+                       GOOD REDUCTION OF K3 SURFACES                              19
+
+Proof. The special fibers of X1 and X2 are birational by the Matsusaka–
+Mumford theorem [MM64, Theorem 2], and since they are minimal surfaces
+of Kodaira dimension ≥ 0, they are isomorphic. (Note that this statement
+also follows from the much more detailed analysis below.)
+   Now, choose an ample invertible sheaf L on X. By Proposition 4.5, there
+exist finite sequences of flops Xi 99K · · · 99K Yi , i = 1, 2, such that L restricts
+to big and nef invertible sheaves on the special fibers of Yi .
+   Applying Proposition 4.6 to our models Yi , we obtain flopping contrac-
+tions                                       M                  
+                     Yi → Yi′ := Proj           H 0 Yi , L⊗n
+                                           n≥0
+
+Now, L is ample on Yi′ . Moreover, the Yi′ are normal projective schemes and
+birational outside a finite number of curves in their special fibers. In fact,
+there exists a birational and rational map between them that is compatible
+with L. Thus, by [Kov09, Theorem 5.14], this birational map extends to
+an isomorphism, and then, we obtain a birational map Y1 99K Y2 with
+decomposition Y1 → Y1′ ∼  = Y2′ ← Y2 of the required form.
+   Putting all these birational modifications together, we have connected X1
+and X2 by a sequence of birational maps of the required form.               
+
+
+                        5. Group actions on models
+   In this section, we study group actions on models. More precisely, we are
+given a smooth and proper surface X over K with numerically trivial ωX/K ,
+a finite field extension L/K, which is Galois with group G, and a smooth
+proper model X → Spec OL of XL . Then we study the following questions:
+    (1) Does the G-action on XL extend to X ?
+    (2) If so, is the special fiber (X /G)0 of the quotient equal to the quotient
+        X0 /G of the special fiber?
+It turns out, that the answer to question (1) is “yes”, when allowing certain
+birational modifications of the model, and in question (2), it turns out that
+the case where p 6= 0 and p divides the order of G (wild group actions) is
+subtle.
+
+5.1. Extending group actions to a possibly singular model. Given
+a smooth and proper surface X over K with numerically trivial ωX/K that
+admits a model X with good reduction after a finite Galois extension L/K
+with group G, we first show that the G-action extends to a (mild) birational
+modification of X .
+Proposition 5.1. Let X be a smooth and proper surface over K with nu-
+merically trivial ωX/K . Assume that there exist
+    (1) a finite Galois extension L/K with Galois group G, as well as
+    (2) a smooth model X → Spec OL of XL , and
+20               CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+   (3) an ample invertible sheaf L on X, whose pull-back to XL restricts to
+       an invertible sheaf on the special fiber X0 that is big and nef.
+Then, there exists a proper birational morphism π
+                                         π       / X′
+                                X               q
+                                             qqq
+                                        qqqqq
+                                    xqq
+                             Spec OL
+of algebraic spaces over OL , such that
+    (1) The natural G-action on XL extends to X ′ and is compatible with
+        the G-action on OL .
+    (2) X ′ is a projective scheme over Spec OL .
+    (3) The generic fibers of X and X ′ are isomorphic via π, whereas the
+        induced morphism on special fibers π0 : X0 → X0′ is birational and
+        projective, such that the geometric special fiber (X0′ )k has at worst
+        RDP singularities.
+Moreover, if π is not an isomorphism, then X ′ is not regular.
+Proof. Since X is regular, the pull-back of L to XL extends to an invertible
+sheaf on X . By abuse of notation, we shall denote the pull-back to XL and
+its extension to X again by L. By assumption, the restriction L0 of L to the
+special fiber X0 is big and nef. Note that ωX0 /k is numerically trivial. Let
+                                         M
+                    π : X → X ′ := Proj      H 0 (X , L⊗n )
+                                             n≥0
+be the morphism of algebraic spaces over OL given by Proposition 4.6. Then,
+π has all the properties asserted in claim (3) of the proposition. Clearly, X ′
+is a projective scheme over Spec OL , and if π is not an isomorphism, then
+the exceptional locus is non-empty and of codimension 2, which implies that
+X ′ cannot be regular by van der Waerden purity, see, for example, [Liu02,
+Theorem 7.2.22].
+   It remains to establish the G-action on X ′ . Since L is a G-invariant
+invertible sheaf on XL , we have an induced G-action on H 0 (XL , L⊗n ) for
+all n ≥ 0. We will show that this extends to an action on H 0 (X , L⊗n ).
+First, we show that there exists a closed subspace Z ⊂ X of codimension
+≥ 2 that is contained in X0 , such that the G-action on XL extends to
+an action on U := X \ Z. Since every birational rational map between
+two normal algebraic spaces is an isomorphism outside a closed subspace of
+codimension ≥ 2, there exists for every g ∈ G a closed subspace Zg ⊂ X
+of codimension ≥ 2 that is contained in X0 and such that g : XL → XL
+extends to g : X \ Zg → X . Since X0 is a minimal surface, the restriction
+g|X0 \Zg : X0 \ Zg → X0 to the special fiber extends to an automorphism
+                                                                 S
+g : X0 → X0 . This defines a G-action on X0 . Let Z ′ := g∈G Zg and
+       S
+Z := g∈G g(Z ′ ), where g(Z ′ ) is the image by the action just defined. Since
+G is a finite group, Z is closed. This Z satisfies the above condition, for
+                     GOOD REDUCTION OF K3 SURFACES                            21
+
+otherwise there exists a g ∈ G, such that the image of g : X \ Z → X is
+not contained in X \ Z, or, equivalently g−1 (Z) 6⊂ Z. However, since Z is
+G-stable, this cannot happen. Thus we obtain a G-action on U = X \ Z.
+   If s is a global section of L⊗n over X and σ ∈ G, then σ(s|U ) is a well-
+defined global section of L⊗n over U = X \ Z. Since L⊗n is a reflexive sheaf
+on a regular algebraic space, σ(s|U ) extends uniquely to a global section of
+L⊗n over X . Thus, we obtain a G-action on H 0 (X , L⊗n ), which gives rise
+to a G-action on X ′ that is compatible with the G-action on OL , as well as
+with the natural G-action on XL .                                          
+
+Remark 5.2. If all assumptions of Proposition 5.1 except assumption (3)
+are satisfied, then Proposition 4.5 shows that there exists another smooth
+model of X over Spec OL for which all assumptions including (3) hold, and
+to which we can apply Proposition 5.1.
+5.2. Examples where the action does not extend. In general, it is too
+much to ask for an extension of the G-action from XL to X (notation as in
+Proposition 5.1). The following example is typical.
+Example 5.3 (Arithmetic 3-fold flop). Consider Qp with p 6= 2 and set
+L := Qp (̟), where ̟2 = p. Then, L/Qp is Galois with group G = Z/2Z
+and the non-trivial element of G acts as ̟ 7→ −̟. We equip
+            X ′ := Spec OL [[x, y, z]]/(xy + z 2 − ̟ 2 ) → Spec OL
+with the G-action that is the Galois action on OL , and that is trivial on
+x, y, z. It is easy to see that the induced G-action on the special fiber X0′ is
+trivial. Next, we consider the two ideal sheaves I± := (x, y, z ± ̟) of OX ′
+and their blow-ups
+                                 π± : X± −→ X ′
+Then, X± are regular schemes, X ′ is singular at the closed point (x, y, z, ̟),
+π± are both resolutions of singularities, and the exceptional locus is a P1 in
+both cases. The ideals I± are not G-invariant and the G-action on X ′ does
+not extend to that on X+ nor on X− . (Instead, the non-trivial element of
+G induces an isomorphism X+ → X− .) In fact, X ′ is an arithmetic version
+of a 3-fold ordinary double point, and the rational map X+ 99K X− is an
+arithmetic version of the classical Atiyah flop.
+   Even worse, the following example (which is a modification of Example
+7.1 below, and rests on examples from [Mat15, Section 5.3] and [vL07, Sec-
+tion 3]) shows that if we have a G-action on a singular model X ′ as in
+Proposition 5.1, then there may exist resolutions of singularities to which
+the G-action extends, as well as resolutions to which the G-action does not
+extend. Moreover, our examples are models of K3 surfaces, that is, such
+phenomena are highly relevant for our discussion.
+Example 5.4. Before giving explicit examples, let us explain the strategy,
+again, for K = Qp and k = Fp in this example:
+22                CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+   Assume p 6= 2, let k′ /k be the unique extension of degree 2, let K ′ /K be
+the corresponding unramified extension, and let G = {1, σ} be the Galois
+group of both extensions. Next, let X ′ → Spec OK be a proper scheme such
+that the geometric special fiber (X0′ )k has only RDP singularities and at
+least two of them. Set S := Sing X0′ , and assume that all points of S are k′ -
+rational but not all k-rational. Then, G acts non-trivially on S(k ′ ) = S(k).
+Let us finally assume that there exist two different resolutions of singularities
+ψ± : X± → X ′ , both of which are isomorphisms outside S, and both of which
+are obtained by blowing up ideal sheaves I± defined over OK . From this
+setup, we can produce the announced counterexamples:
+     (1) The Galois action on (X ′ )OK ′ extends to (X+ )OK ′ , as well as to
+         (X− )OK ′ . Thus, there do exist resolutions of singularities to which
+         the G-action extends.
+     (2) On the other hand, for each decomposition S(k ′ ) = S1 ⊔ S2 , we
+         define ψS1 ,S2 : XS1 ,S2 → (X ′ )OK ′ to be the morphism that is equal
+         to ψ+ (resp. ψ− ) on (X ′ )OK ′ \ S2 (resp. on (X ′ )OK ′ \ S1 ). We note
+         that ψS1 ,S2 is also a resolution of singularities. But now, if S1 and
+         S2 are not G-stable, then the G-action on (X ′ )OK ′ does not extend
+         to XS1 ,S2 , but induces an isomorphism from XS1 ,S2 to Xσ(S1 ),σ(S2 ) ,
+         where σ ∈ G is the non-trivial element.
+  We now give explicit examples for p ≥ 5 and K = Qp . Fix a prime p ≥ 5
+and choose an integer d such that d is not a quadratic residue modulo p,
+and such that d6 6≡ −2−4 · 3−3 mod p (one easily checks that such d exists).
+We define the polynomial
+     φ := x3 − x2 y − x2 z + x2 w − xy 2 − xyz + 2xyw + xz 2 + 2xzw
+          + y 3 + y 2 z − y 2 w + yz 2 + yzw − yw2 + z 2 w + zw2 + 2w3 .
+Then, we choose a homogeneous polynomial f ∈ Z[x, y, z, w] of degree 3,
+such that the following congruences hold
+                       f   ≡ φ                      mod 2
+                       f   ≡ z(x2 − z 2 ) + w3      mod p.
+Next, we choose homogeneous quadratic polynomials 2g, 2h ∈ Z[x, y, z, w],
+such that the following congruences hold
+              g2 − p2 h2 ≡ (z 2 + xy + yz)(z 2 + xy)         mod 2
+              g2 − p2 h2 ≡ (y 2 − dx2 )2                     mod p.
+Finally, we define the quartic hypersurface
+                                
+              X ′ := X ′ (p) := wf + g 2 − p2 h2 = 0       ⊂ P3Zp ,
+
+and denote by X = X(p) its generic fiber. Then, X is a smooth K3 surface
+over Qp . The subscheme S = Sing X0′ is given by
+                   
+              S = w = y 2 − dx2 = z(x2 − z 2 ) = 0 ⊂ P3Fp .
+                       GOOD REDUCTION OF K3 SURFACES                          23
+
+Thus, we find 6 RDP singularities on (X0′ )Fp , all of which are defined over
+          √                                                              √
+Fp2 = Fp [ d], and G = Gal(Fp2 /Fp ) acts non-trivially on S(k′ ), since d 6∈
+Fp . Finally, the blow-ups ψ± : X± → X ′ of the ideals I± := (w = g ±ph = 0)
+are both resolutions of singularities. As explained in the strategy above, this
+setup yields the desired examples. (We refer to Remark 7.3 for the reason
+why we use this φ.)
+5.3. Extending the inertia action to the smooth model. Despite all
+these discouraging examples, there are situations, in which the G-action on
+XL does extend to X , and not merely to a singular model X ′ (notation as
+in Proposition 5.1). More precisely, we have the following result.
+Proposition 5.5. We keep the notations and assumptions of Proposition
+5.1.
+    (1) If X is an Abelian surface or a hyperelliptic surface, then the G-
+        action on XL extends to X .
+    (2) Let H ⊆ G be a subgroup, whose action on Hét2 (X , Q ) is trivial (for
+                                                         L    ℓ
+                                      2 (X , Q ) is unramified and H ⊆ I ).
+        example, this is the case if Hét L   ℓ                             G
+        Then, the H-action on XL extends to X .
+  We first introduce cycle class maps in the context of algebraic spaces.
+Lemma 5.6. Let X be a proper and smooth algebraic space over the spec-
+trum S = Spec OK of a strictly Henselian DVR OK , and let Z ⊂ X be
+a closed subspace of codimension c that is flat over S. Then, the natural
+isomorphism
+                 2c
+                                         2c
+                                                          
+               Hét (X0 )k , Z/nZ(c) → Hét   XK , Z/nZ(c)
+maps [Z0 ] to [ZK ].
+Proof. This is immediate if we define a cycle class [Z] in Hét 2c (X , Z/nZ(c))
+                                                           ′
+in such a way, that it is compatible with base change S → S of base schemes
+(and thus, in particular, compatible with restrictions to generic and special
+fibers). If X is a scheme, this is defined and shown in [SGA4 12 , Cycle,
+Numéro 2.3], and thus, it remains to treat the case, where X is an algebraic
+space.
+   First, let us recall cohomological descent. Let V → Y be an étale cov-
+ering of schemes. Such a morphism is of cohomological descent by [SGA4,
+Proposition Vbis .4.3.3], and we have a spectral sequence [SGA4, Proposition
+Vbis .2.5.5]
+                    E1p,q := Hét
+                               q                   p+q
+                                  (Vp , a∗p F ) ⇒ Hét (Y, F ),
+where, for each p ≥ 0, Vp is the (p + 1)-fold fibered product of V over Y,
+and where ap : Vp → Y is the structure map. Next, we consider the more
+general case, where V → Y is an étale covering of an algebraic space by a
+scheme. (Note that then, the Vp are schemes.) We observe that V → Y is
+still of cohomological descent (proved in the same way) and we obtain the
+same spectral sequence.
+24                 CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+   After these preliminary remarks, let U → X be an étale covering by a
+scheme U . Applying the previous paragraph to the covering U ×X Z → Z
+and the sheaf R2c i! Z/nZ(c) on Z (where i : Z → X is the closed immersion),
+and using the isomorphism HZ2c (X , Z/nZ(c)) ∼ = H 0 (Z, R2c i! Z/nZ(c)) (this
+isomorphism is also proved by reducing to the scheme case), we obtain an
+isomorphism
+
+
+                                                    
+     Ker HZ2c0 (U0 , Z/nZ(c)) → HZ2c1 (U1 , Z/nZ(c)) ∼= HZ2c (X , Z/nZ(c)),
+
+
+
+where Zp = Up ×X Z (note that this is a scheme). We define [Z] ∈
+HZ2c (X , Z/nZ(c)) to be [Z0 ] ∈ HZ2c0 (U0 , Z/nZ(c)) (this class lies indeed in
+the kernel). Since the cycle map (for schemes) is étale local, this construc-
+tion does not depend on the choice of the étale covering U → X .
+   Compatibility with change of base schemes reduces to the scheme case.
+                                                                              
+
+
+
+Proof of Proposition 5.5.           (1) It follows from the assumptions that
+X0 is a smooth and proper surface with numerically trivial ωX0 /k , and that
+it has the same ℓ-adic Betti numbers as X. Thus, by the classification of
+surfaces (see, for example, [BM2, Theorem 6 and the following Proposition]),
+also X0 is Abelian and (quasi-)hyperelliptic, respectively. As seen in the
+proof of Proposition 5.1, the (geometric) exceptional locus of π is a union of
+P1 ’s with self-intersection number (−2). Now, there are no rational curves
+on Abelian varieties. Also, it follows from the explicit classification and
+description of (quasi-)hyperelliptic surfaces in [BM2, Proposition 5] that
+they do not contain any smooth rational curves. In particular, π must be
+an isomorphism, which implies that the G-action extends to X .
+   (2) After replacing K by an intermediate extension, we may assume H =
+G. To show that the G-action extends, it suffices to show that the σ-action
+extends for every σ ∈ G. Thus, let σ ∈ G, and after replacing G by the
+cyclic subgroup generated by σ, we may assume that G is cyclic, say G =
+Gal(L/K) ∼  = Z/nZ, and generated by σ.
+   Let U ⊂ X be the maximal open subspace to which the G-action on XL
+extends. Then, as in the proof of Proposition 5.1, U contains the generic
+fiber XL , as well as an open dense subscheme of the special fiber X0 . Let
+Γ ⊂ X n be the closure of the set {(x, σ(x), . . . , σ n−1 (x)) | x ∈ U } in X n . The
+group G = Z/nZ acts on X n by permutation of the factors, and this action
+                                                                                    ∼
+restricted to ΓL coincides with the natural G-action on XL via pr1 : ΓL →
+XL .
+                               GOOD REDUCTION OF K3 SURFACES                                  25
+
+  Consider the diagram of G-representations
+                                   ∼
+                                   =
+(3)          H 2 (X0n ) o                   H 2 (XLn )
+                                                              ❘❘❘
+                                                                 ❘❘❘
+                                                                    ❘❘❘
+                                                                       ❘❘❘
+                                                                          ❘(
+                      ·[Γ0 ]                         ·[ΓL ]           H 2 (ΓL ) ∼
+                                                                                = H 2 (XL )
+                                                                         ❧❧❧
+                                                                    ❧❧❧❧❧
+                                                                  ❧❧
+                                  ∼                         v❧❧❧
+                                   =
+           H 4n−2 (X0n ) o                H 4n−2 (XLn ),
+
+where we omit the coefficients (Tate twists of Qℓ ) of the ℓ-adic cohomology
+groups from the notation, and we write Γ0 := (Γ0 )k and so on. The triangle
+on the right is clearly commutative. The commutativity of the square on
+the left follows from the fact that the classes [Γ0 ] and [ΓL ] correspond via
+the isomorphism H 4n−4 (X0n ) ∼  = H 4n−4 (XLn ), as proved in Lemma 5.6. Note
+that all irreducible components of Γ0 are of dimension 2 (by, for example,
+[Liu02, Proposition 4.4.16]).
+    Let π : X → X ′ be as in Proposition 5.1. Let E ⊂ X0 be the exceptional
+locus of π0 : X0 → X0′ and E α be the irreducible components of Ek . Each
+irreducible component E α is isomorphic to P1 . Since π0 is a resolution of
+singularities, the intersection matrix (E α · E β )α,β is negative definite (by
+Hodge index theorem), hence P     invertible. In particular, if we are given cα ∈
+Qℓ for α = 1, ..., m, such that m            α       β
+                                    α=1 cα E · E = 0 for all β, then cα = 0 for
+all α = 1, ..., m.
+    Consider the irreducible components of Γ0 . First, there is the “diagonal”
+component, that is, the closure of the set {(x, σ(x), . . . , σ n−1 (x)) | x ∈ U0 }.
+If Z is a non-diagonal component (assuming there is one), then Z is con-
+tained in E α1 × · · · × E αn for some α1 , . . . , αn . From the Künneth formula
+and the fact that H ∗ (P1 , Qℓ ) ∼
+                                 = Qℓ [P1 ]⊕ Qℓ [pt], it follows that the cycle class
+[Z] ∈ H  4n−4  (X0 ) is a non-zero Z≥0 -combination of [Eiγ × Ejδ × ptn−2 ] with
+                  n
+
+i 6= j, where
+                Eiγ × Ejδ × ptn−2 := · · · × E γ × · · · × E δ × · · ·
+(the i.th component is equal to E γ , the j.th component is equal to E δ ,
+and the remaining components are equal to a point). Hence, if we set
+[Γ0 ]nondiag := [Γ0 ] − [diag], then there exist ci,j,γ,δ ∈ Z≥0 such that
+                           X
+(4)       [Γ0 ]nondiag =        ci,j,γ,δ [Eiγ × Ejδ × ptn−2 ] ∈ H 4n−4 (X0n ).
+                                i,j,γ,δ
+
+We have ci,i,γ,δ = 0 for all i, γ, δ.
+  We want to show [Γ0 ]nondiag = 0. For this, we will use the assumption
+that the G-action on H 2 (XL ) is trivial. Using the commutative diagram (3),
+we see that the map ·[Γ0 ] : H 2 (X0n ) → H 4n−2 (X0n ) factors through H 2 (XL ),
+and thus, every element in its image is G-invariant. In particular, for all α
+26                 CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+and i, the cycle [Eiα × X0n−1 ] · [Γ0 ] ∈ H 4n−2 (X0n ) is G-invariant, where
+
+                          Eiα × X0n−1 := · · · × E α × · · ·
+(the i.th component is equal to E α and the remaining components are equal
+                                                       β
+to X0 ). Now, G acts by σ : [Ejβ × X0n−1 ] 7→ [Ej+1        × X0n−1 ], which implies
+that for all β, the cycle [E α × X n−1 ] · [Γ ] · [E β × X n−1 ] ∈ H 4n (X n ) ∼
+                            i    0        0     j      0                 0
+                                                                               = Qℓ is
+independent of j. Since [Ei × X0 ] · [diag] · [Ejβ × X0n−1 ] is equal to E α · E β ,
+                            α    n−1
+
+it is also independent of j, and thus, [Eiα × X0n−1 ] · [Γ0 ]nondiag · [Ejβ × X0n−1 ]
+is independent of j for all β. In order to compute its value, we use equation
+(4) and find
+                                            X
+[Eiα ×X0n−1 ]·[Γ0 ]nondiag ·[Ejβ ×X0n−1 ] =   (ci,j,γ,δ +cj,i,δ,γ )(E γ ·E α )(E δ ·E β ).
+                                              γ,δ
+
+Since ci,i,γ,δ = 0 for all i, this sum is zero for i = j. Since it is independent
+of j, this sum is zero for all i, j. Using invertibility of the matrix (E α · E β )
+twice, we obtain ci,j,γ,δ + cj,i,δ,γ = 0 for all i, j, γ, δ. Thus, [Γ0 ]nondiag = 0.
+   Now, pri : Γ → X is a proper birational morphism for all i, where X is
+regular, and Γ is integral. Thus, by van der Waerden purity (see, [Liu02,
+Theorem 7.2.22], for example, and note that this result can easily be ex-
+tended to algebraic spaces), the exceptional locus of pri is either empty or
+a divisor. If it was a divisor, it would give rise to a non-diagonal compo-
+nent of Γ0 , which does not exist by the previous computations. Thus, pri is
+an isomorphism for all i, and since the Gal(L/K)-action extends to Γ, this
+shows that the Gal(L/K)-action extends to X , as desired.                            
+
+Remark 5.7. We stress that the reason for the extension of the G-action
+to X rather than X ′ in the case of Abelian and hyperelliptic surfaces is their
+“simple” geometry: they contain no smooth rational curves.
+5.4. The action on the special fiber. In the situation of Proposition 5.5,
+we now want to understand whether the induced G-action on the special
+fiber X0 is trivial. Quite generally, if Y is a smooth and proper variety over
+some field k, then the natural representation
+                                                   m (Y , Q )
+                                                              
+                   ρm : Aut(Y ) −→ Aut Hét            k   ℓ
+
+is usually neither injective nor surjective. We have the following exceptions:
+    (1) If Y is an Abelian variety, then ρ1 is injective. (Here, Aut(Y ) denotes
+        the automorphism group as an Abelian variety – translations may
+        act trivially on cohomology.)
+    (2) If Y is a K3 surface, then ρ2 is injective.
+Using these results (for references, see below), we have the following.
+Proposition 5.8. We keep the notations and assumptions of Proposition
+5.1. Moreover, assume that either
+                        GOOD REDUCTION OF K3 SURFACES                                  27
+
+                                                      1 (X , Q ) is unram-
+    (1) X is an Abelian surface and the G-action on Hét   L   ℓ
+         ified, or
+                                                 2 (X , Q ) is unramified.
+    (2) X is a K3 surface and the G-action on Hét   L   ℓ
+Then, the IG -action on XL extends to X , and the induced IG -action on the
+special fiber X0 is trivial.
+Proof. We have already shown the extension of the IG -action to X in
+Proposition 5.5. Moreover, the IG -action on X0 is k-linear. By assumption,
+the IG -action on Hétm ((X ) , Q ) is trivial for m = 1, 2, respectively.
+                            0 k  ℓ
+   If X is an Abelian surface, then the IG -action on (X0 )k is trivial by the
+injectivity of ρ1 in arbitrary characteristic, see, for example, [Mu70, Theorem
+3 in Section 19]. If X is a K3 surface, then the IG -action on (X0 )k is trivial
+by the injectivity of ρ2 in arbitrary characteristic, see [Og79, Corollary 2.5]
+and [Ke12, Theorem 1.4] (in the case of complex and possibly non-algebraic
+K3 surfaces, see [Be85, Proposition IX.6] and [Hu16, Proposition 15.2.1]).
+In both cases, the IG -action on (X0 )k is trivial, and thus, also the original
+action on X0 is trivial.                                                      
+
+5.5. Tame quotients. Now, in the situation of Proposition 5.5, it is natural
+to study the quotient X /H and its special fiber, where H is a subgroup of
+G. We start with the following easy result.
+Proposition 5.9. Let X be a smooth and proper variety over K. Let L/K
+be a finite Galois extension with group G, such that XL admits a smooth
+model X → Spec OL . Moreover, assume that the natural G-action on XL
+extends to X . Let H be a subgroup of G such that
+    (1) H is contained in the inertia subgroup of G,
+    (2) H is of order prime to p, and
+    (3) H acts trivially on the special fiber X0 .
+Then,
+    (1) the quotient X /H is smooth over Spec OLH , and
+    (2) the special fiber of X /H is isomorphic to X0 .
+Proof. First of all, the quotient X /H exists in the category of algebraic
+spaces [Kn71, Chapter IV.1]. Next, let Xb0 be the formal completion of X
+along the special fiber X0 , which is a formal scheme. If x ∈ X0 is a closed
+point, then OXb0 ,x is étale over the localization A := O           bL hy1 , y2 im of the
+restricted power series ring
+                                                                                     
+                     X                                                               
+   bL hy1 , y2 i :=
+   O                                            bL [[y1 , y2 ]] ordπ (ai1 ,i2 ) → ∞
+                            ai1 ,i2 y1i1 y2i2 ∈ O
+                                                                as i1 + i2 → ∞ 
+                       i1 ,i2 ≥0
+
+at the maximal ideal m = (π, y1 , y2 ). The induced H-action on P   the residue
+            ∼                                                     1
+ring A/(π) = κ(OL )[y1 , y2 ]m is trivial. Thus, replacing yi by |H| σ∈H σ(yi )
+for i = 1, 2 (here, we use that the order of H is prime to p) is simply a
+change of coordinates of A. But then, the H-action on A = O         bL hy1 , y2 im
+28               CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+is trivial on y1 and y2 , and hence O(X
+                                      \ /H) ,x
+                                               ∼
+                                               = OHb         is étale over AH ∼
+                                                                               =
+                                             0       X0 ,x
+ObLH hy1 , y2 im . From this local and formal description, the smoothness of
+X /H follows immediately, and we see that the quotient map X → X /H
+induces an isomorphism of special fibers.                                 
+
+5.6. Wild quotients. Unfortunately, Proposition 5.9 is no longer true if
+p 6= 0 and H is a subgroup of the inertia subgroup, whose order is divisible
+by p. Let us illustrate this with a very instructive example. We refer the
+interested reader to Wewers’ article [We10] for a more thorough treatment
+of wild actions and their quotients.
+Example 5.10. Consider K := Qp [ζp ], where ζp is a primitive p.th root of
+unity. Then, π := 1 − ζp is a uniformizer in OK , and the residue field is Fp ,
+see [Wa82, Lemma
+            √       1.4], for example. Let L be the finite extension K[̟],
+where ̟ := p π. Then, ̟ is a uniformizer in OL , and the residue field is Fp ,
+that is, L/K is totally ramified. By Kummer theory, L/K is Galois with
+group H ∼ = Z/pZ. More precisely, there exists a generator σ ∈ H such that
+σ(̟) = ζp · ̟. We set
+                                 R := OL [x]
+and extend the H-action to R by requiring that σ(x) = ζpp−1 · x. Then, we
+have R/(̟) ∼= Fp [x], and the induced H-action on the quotient is trivial.
+On the other hand, we find that
+               RH ∼ = OK [xp , x · ̟] ∼
+                                      = OK [u, z]/(z p − πu)
+is normal, but not regular – this is an arithmetic version of the RDP singu-
+larity of type Ap−1 . We also find that the special fiber
+                          RH /(π) ∼ = Fp [u, z]/(z p )
+is not reduced. In particular, Proposition 5.9 does not extend to wild actions
+without extra assumptions. However, let us make two observations, whose
+significance will become clear in the proof of Proposition 5.11.
+    (1) The H-action on the special fiber R/(̟) only seems to be trivial,
+         but in fact, it has become infinitesimal. More precisely, if r ∈ R and
+         r denotes its residue class in R/(̟), then the H-action gives rise to
+         a well-defined and non-trivial derivation
+                    θ : R/(̟) →               R/(̟)
+                                                
+                                         σ(r)−r
+                            r     7→        π      mod ̟.
+     (2) The augmentation ideal, that is, the ideal of R generated by all
+         elements of the form σ(r) − r is not principal. In fact, it can be
+         generated by the two elements ̟p x and ̟ p+1 .
+
+   Despite this example, we have the following analog of Proposition 5.9 in
+the wildly ramified case. The main ideas of its proof are due to Király–
+Lütkebohmert [KL13, Theorem 2] and Wewers [We10, Proposition 3.2].
+                      GOOD REDUCTION OF K3 SURFACES                                 29
+
+Proposition 5.11. Let X be a smooth and proper variety over K. Let L/K
+be a finite Galois extension with group G, such that XL admits a smooth
+model X → Spec OL . Moreover, assume that the natural G-action on XL
+extends to X . Let H be a subgroup of G such that
+    (1) H is contained in the inertia subgroup of G,
+    (2) H is cyclic of order p ≥ 2, and
+    (3) H acts trivially on the special fiber X0 .
+Then, the H-action induces a global and non-trivial derivation on X0 or else
+both of the following two statements hold true
+    (1) the quotient X /H is smooth over OLH , and
+    (2) the special fiber of X /H is isomorphic to X0 .
+Proof. First of all, the quotient X /H exists in the category of algebraic
+spaces [Kn71, Chapter IV.1]. Next, we fix once and for all a generator σ ∈ H
+and a uniformizer π ∈ OL . We use these to define the following:
+                       n                                          o
+     N (OL ) := max k | π k divides σ(x) − x for all x ∈ OL
+      JH (OL ) :=     ideal of OL generated by σ(x) − x for all x ∈ OL .
+Since OL is a DVR, the ideal JH (OL ) is principal. More precisely, this ideal
+is generated by y := σ(π) − π, and it is also generated by π N (OL ) . In [KL13],
+ideals generated by elements of the form σ(x) − x are called augmentation
+ideals. Also, it is not difficult to see that they do not depend on the choice
+of generator σ, which justifies the subscript H rather than σ.
+   Next, let Xb0 be the formal completion of X along the special fiber X0 ,
+which is a formal scheme. For every point x ∈ X0 , we define
+                         n                                             o
+   N (OXb0 ,x ) := max k | π k divides σ(r) − r for all r ∈ OXb0 ,x
+ JH (OXb0 ,x ) :=    ideal of OXb0 ,x generated by σ(r) − r for all r ∈ OXb0 ,x .
+If η ∈ X0 denotes the generic point, then we have the following
+(5)                 1 ≤ N (OXb0 ,η ) ≤ N (OXb0 ,x ) ≤ N (OL ),
+where the leftmost inequality follows from the triviality of the H-action on
+X0 . We distinguish two cases:
+  Case (I): N (OXb0 ,η ) < N (OL ).
+  Let x ∈ X0 be an arbitrary point and set R := OXb0 ,x and Nη := N (OXb0 ,η ).
+Then, we define a map
+                      θ : R →        R/πR
+                                       
+                                σ(x)−x
+                          x 7→   π Nη     mod π,
+
+which is easily seen to be a derivation. Since we have Nη < N (OL ), we
+compute θ(π) = 0, and thus, θ induces a derivation θ : R/πR → R/πR.
+This globalizes and gives rise to a derivation on the special fiber X0 . It
+30                 CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+follows from the definition of Nη that this derivation is non-zero at the
+generic point η ∈ X0 , whence non-trivial.
+   Case (II): N (OXb0 ,η ) = N (OL ).
+   Let x ∈ X0 be an arbitrary point and set R := OXb0 ,x . Then, the two
+inequalities at the center and the right of (5) are equalities, which implies
+that all inclusions in
+                π N (OL ) · R = JH (OL ) · R ⊆ JH (R) ⊆ π N (R) · R
+are equalities. In particular, JH (R) is a principal ideal, generated by π N (OL ) .
+But then, [KL13, Proposition 5] implies that there is an isomorphism of RH -
+(resp. OLH -) modules
+
+                     R    ∼
+                          = RH ⊕ RH π ⊕ ... ⊕ RH π p−1 ,
+                    OL    ∼
+                          = OLH ⊕ OLH π ⊕ ... ⊕ OLH π p−1 .
+From this description, we conclude that the natural map
+                                RH ⊗OH OL → R
+                                       L
+
+
+is an isomorphism. Moreover, if π H is a uniformizer of OLH , then the previous
+isomorphism induces an isomorphism
+                              RH /π H RH ∼
+                                         = R/πR.
+This local computation at completions shows that X /H ×OH OL is isomor-
+                                                               L
+phic to X , and that the special fiber X0 of X is isomorphic to the special
+fiber of X /H. Since X is smooth over OL , X0 is smooth over the residue
+field of OL , which implies that also the special fiber of X /H is smooth over
+the residue field of OLH . But this implies that X /H is smooth over OLH . 
+     Combining Propositions 5.9 and 5.11, we obtain the following result.
+Corollary 5.12. Let X be a smooth and proper variety over K. Let L/K
+be a finite Galois extension with group G, such that XL admits a smooth
+model X → Spec OL . Assume that the natural G-action on XL extends to
+X , and that the inertia subgroup IG of G acts trivially on the special fiber
+X0 . Assume also that the special fiber X0 admits no non-trivial global vector
+fields. Then,
+      (1) the quotient X /IG is smooth over OLIG , and
+      (2) the special fiber of X /IG is isomorphic to X0 .
+Proof. We have a short exact sequence
+                           1 → P → IG → T → 1,
+where P is the unique p-Sylow subgroup of IG , and where T is cyclic of order
+prime to p. By definition, P is the wild inertia, and T is the tame inertia.
+                      GOOD REDUCTION OF K3 SURFACES                             31
+
+  Being a p-group, P can be written as a successive extension of cyclic
+groups of order p. Thus, applying Proposition 5.11 inductively, we obtain a
+smooth algebraic space
+                              X /P → Spec OLP
+with special fiber X0 , which is a model of XLP .
+  Finally, applying Proposition 5.9 to the residual T -action on X /P , we
+obtain a smooth algebraic space
+                              X /IG → Spec OLIG
+with special fiber X0 , which is a model of XLIG .                              
+
+Remark 5.13. If X is a K3 surface, then the special fiber X0 is also a K3
+surface and thus, admits no non-zero vector fields by a theorem of Rudakov
+and Shafarevich [RS76].
+
+              6. The Néron–Ogg–Shafarevich criterion
+   We now come to the main result of this article, which is a criterion for good
+reduction of K3 surfaces, similar to the classical Néron–Ogg–Shafarevich
+criterion for elliptic curves and its generalization to Abelian varieties by Serre
+and Tate. Then, we give a couple of corollaries concerning potential good
+reduction, and good reduction after a tame extension. Finally, we relate
+the reduction behavior of a polarized K3 surface to that of its associated
+Kuga–Satake Abelian variety.
+6.1. The criterion. Let us remind the reader of Section 3.1, where we
+introduced Assumption (⋆) and established it in several cases.
+Theorem 6.1. Let X be a K3 surface over K that satisfies (⋆). If the
+GK -representation on Hét2 (X , Q ) is unramified for some ℓ 6= p, then
+                              K   ℓ
+   (1) there exists a model of X that is a projective scheme over OK , whose
+       special fiber is a K3 surface with at worst RDP singularities.
+   (2) There exists an integer N , independent of X and K, and a finite
+       unramified extension L/K of degree ≤ N such that XL has good
+       reduction over L.
+Proof. By Theorem 3.3, there exists a finite Galois extension M/K, say,
+with group G and possibly ramified, such that there exists a smooth model
+of XM
+                               X → Spec OM .
+Choose an ample invertible sheaf L on X. Then, by Proposition 4.5, we can
+replace X by another smooth model of X such that the pull-back of L to
+XM restricts to an invertible sheaf on X0 that is big and nef.
+   Let IG be the inertia subgroup of G. By Proposition 5.5, the IG -action
+extends to X and by Proposition 5.8, the induced IG -action on the special
+fiber X0 is trivial. Thus, by Corollary 5.12 and Remark 5.13, the quotient
+                              X /IG → Spec OL ,
+32               CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+where L := M IG , is a model of XL . Since L is a finite and unramified
+extension of K, this establishes claim (2) except for the universal bound N .
+   The pull-back of L to X /IG is still ample on the generic fiber and big and
+nef when restricted to the special fiber. By Proposition 5.1, there exists a
+birational morphism over Spec OL
+                               π ′ : X /IG → Y,
+that is an isomorphism on generic fibers, such that the geometric special
+fiber Y0 is a K3 surface with at worst RDP singularities, and such that
+the H := Gal(L/K)-action on XL extends to Y. Since L/K is unramified,
+the morphism Spec OL → Spec OK is étale, from which it follows that the
+quotient Y → Y/H is étale. Thus, Y/H is a projective scheme over OK ,
+whose generic fiber is X and whose geometric special fiber is a K3 surface
+with at worst RDP singularities. This establishes claim (1).
+    It remains to prove the existence of a universal bound N in (2). Since the
+Picard rank of a K3 surface is bounded above by 22, there is only a finite list
+L of Dynkin diagrams that is independent of the characteristic and whose
+associated root lattices can be embedded in the Néron–Severi lattice of a K3
+surface. Therefore, a K3 surface over an algebraically closed field has at most
+21 RDP singularities, and all of them are from the list L. By [Ar77], there
+exist only finitely many analytic isomorphism types of RDP singularities
+with fixed dual resolution graph over algebraically closed fields. For every
+k′ -rational singularity over some perfect field k′ that becomes analytically
+                                            ′
+isomorphic to a RDP singularity over k , we have a versal deformation space
+Def over k′ or W (k′ ) (if char(k′ ) = 0 or > 0, respectively) and a simultaneous
+resolution algebraic space Res, which is finite over Def by [Ar74, Theorem
+3]. Since deformation and resolution spaces solve universal problems, the
+degree of Res → Def depends only on the analytic isomorphism type of
+                         ′
+the singularity over k . In particular, there exists an integer N ′ such that
+every deformation of a k′ -rational singularity over k′ that becomes a RDP
+                    ′
+singularity over k from the list L can be resolved after an extension of
+degree at most N ′ . For each Dynkin diagram in L and for almost every
+characteristic (in fact, it suffices to exclude 2 ≤ p ≤ 19), there is only
+one analytic isomorphism type of RDP singularities and the corresponding
+degree of Res → Def is independent of the characteristic. Therefore, the
+bound N ′ can be taken to be independent of the characteristic.
+    Now, let Y0 be the special fiber of Y. Since (Y0 )k has at most 21 non-
+smooth points, all non-smooth points of Y0 become k′ -rational after some
+finite extension k′ of k of degree ≤ 21!. Let K ′ /K be the corresponding
+unramified extension of K. From the previous discussion, it follows that
+after a (possibly ramified) extension L/K ′ of degree ≤ N ′21 , the surface XL
+has good reduction. By the above arguments, we can descend a smooth
+model of XL over OL to the the maximal unramified subextension M of
+L/K ′ . Thus, XM has good reduction, and M/K is an unramified extension
+of degree ≤ N := 21! · N ′21 . This establishes the bound claimed in (2). 
+                     GOOD REDUCTION OF K3 SURFACES                          33
+
+Remark 6.2. In the statement (2) of Theorem 6.1, we cannot avoid field
+extensions in general: in the next section, we will give examples of K3
+                                                             2 (X , Q )
+surfaces X over Qp with unramified GQp -representations on Hét  Qp   ℓ
+that do not admit smooth models over Zp .
+Remark 6.3. Unlike curves and Abelian varieties, even if a K3 surface has
+good reduction over L, then a smooth model of XL over OL need not be
+unique. However, by Proposition 4.7, the special fibers of all smooth models
+are isomorphic and the models are connected by finite sequences of flopping
+contractions and their inverses (similar to the classical Atiyah flop).
+   If a smooth variety over K has good reduction over an unramified exten-
+                                       m (X , Q ) are unramified for all m
+sion, then the GK -representations on Hét  K    ℓ
+and for all ℓ 6= p by Theorem 2.4. Thus, as in the case of Abelian varieties
+in [ST68, Corollary 1 of Theorem 1], we obtain the following independence
+of the auxiliary prime ℓ.
+Corollary 6.4. Let X be a K3 surface over K that satisfies (⋆). Then, the
+GK -representation on Hét 2 (X , Q ) is unramified for one ℓ 6= p if and only
+                                 K  ℓ
+if it is unramified for all ℓ 6= p.
+   We remark that this independence of ℓ can be also derived from the weaker
+criterion of [Mat15] (Theorem 3.3), combined with Ochiai’s independence of
+traces [Oc99, Theorem B].
+   We leave the following easy consequence of Theorem 6.1 to the reader
+(this also can be derived from the criterion of [Mat15]).
+Corollary 6.5. Let X be a K3 surface over K such that the image of inertia
+                                         2
+                                                      
+                   ρℓ : IK → GL Hét       (XK , Qℓ )
+is finite. If X satisfies (⋆), then X has potential good reduction.         
+   If a g-dimensional Abelian variety over K with p > 2g + 1 has potential
+good reduction, then good reduction can be achieved over a tame extension
+of K by [ST68, Corollary 2 of Theorem 2]. We have the following analog for
+K3 surfaces:
+Corollary 6.6. Let X be a K3 surface over K with potential good reduction.
+If p ≥ 23, then good reduction can be achieved after a tame extension.
+Proof. The idea of proof is the same as for Abelian varieties in [ST68],
+we only adjust the arguments to our situation: since X is projective, there
+exists an ample invertible sheaf L defined over K, and then, its Chern class
+                                               2 (X , Z )(1). Let T 2 be the
+c1 (L) gives rise to a GK -invariant class in Hét  K   ℓ            ℓ
+orthogonal complement of c1 (L) with respect to the Poincaré duality pairing.
+For ℓ 6= p, we let                                
+                             ρℓ : GK → GL Tℓ2
+be the induced ℓ-adic Galois representation, and denote by
+                                                     
+                       redℓ : GL Tℓ2 → GL Tℓ2 /ℓTℓ2
+34                CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+its reduction modulo ℓ. As usual, we denote by IK (resp., PK ) the inertia
+(resp., wild inertia) subgroup of GK . Since X has potential good reduction,
+ρℓ (IK ) is a finite group. Moreover, if ℓ is odd, since ker redℓ has no non-trivial
+element of finite order (as can be seen by taking the logarithm), ρℓ (IK ) is
+isomorphic to redℓ ◦ ρℓ (IK ) via redℓ .
+    Now, suppose that ρℓ (PK ) is non-trivial. Then, the order of redℓ ◦ ρℓ (IK )
+is divisible by p for all odd ℓ. In particular, if we set n := rank Tℓ2 = 21,
+then p divides the order
+                                                    n
+                                                    Y
+                       |GLn (Fℓ )| = ℓ   n(n−1)/2
+                                                        (ℓs − 1)
+                                                    s=1
+for all odd ℓ. By Dirichlet’s theorem on arithmetic progressions, there exist
+infinitely many primes ℓ such that the residue class of ℓ modulo p generates
+the group F×  p , which is of order p − 1. Choosing such an ℓ, we obtain the
+estimate p − 1 ≤ n = 21. (When working directly with H 2 (XK , Zℓ )(1)
+instead of the primitive cohomology group Tℓ2 , we only get the estimate
+p − 1 ≤ 22, which includes the prime p = 23.)
+   Thus, if p ≥ 23, then ρℓ (PK ) is trivial. But then, also the PK -action on
+  2 (X , Z )(1) is trivial. Thus, there exists a tame extension L/K such
+Hét    K   ℓ
+that the GL -action on Hét2 (X , Q )(1) is unramified. By Theorem 6.1, there
+                                L   ℓ
+exists an unramified extension of L′ /L such that XL′ has good reduction.
+In particular, X has good reduction after a tame extension of K.             
+
+6.2. Kuga–Satake varieties. Given a polarized K3 surface (X, L) over C,
+Kuga and Satake [KS67] associated to it a polarized Abelian variety, the
+Kuga–Satake Abelian variety A := KS(X, L), which is of dimension 219 .
+Although their construction is transcendental, it is shown in work of Rizov
+[Ri10] and Madapusi Pera [Mad15], building on previous results of Deligne
+[De72] and André [An96], that the Kuga–Satake construction exists over
+arbitrary fields: namely, if (X, L) is a polarized K3 surface over some field
+k, then KS(X, L) exists over some finite extension of k. Then, we have the
+following relation between good reduction of (X, L) and KS(X, L).
+Theorem 6.7. Assume p 6= 2. Let (X, L) be a polarized K3 surface over
+K.
+   (1) If X has good reduction, then KS(X, L) can be defined over an un-
+       ramified extension L/K, and it has good reduction over L.
+   (2) Assume that X satisfies (⋆). Let L/K be a field extension such
+       that both KS(X, L) and the Kuga–Satake correspondence (described
+       below) can be defined over L. If KS(X, L) has good reduction over
+       L, then X has good reduction over an unramified extension of L.
+Proof. We will use the notations and definitions of [Mad15].
+  (1) The pair (X, L) gives rise to a morphism Spec K → M◦2d , where
+ ◦
+M2d denotes the moduli space of primitively polarized K3 surfaces of degree
+                     GOOD REDUCTION OF K3 SURFACES                            35
+
+2d := L2 . By assumption, there exists a smooth model of X over OK , and
+by Proposition 4.5, there even exists a smooth model X of X over OK , such
+that the restriction of L to the special fiber is big and nef. Thus, the mor-
+phism Spec K → M◦2d extends to a morphism Spec OK → M2d , where M2d
+denotes the moduli space of primitively quasi-polarized K3 surfaces of de-
+gree 2d. Passing to an unramified extension L/K of degree ≤ 2 if necessary,
+the previous classifying morphism extends to a morphism Spec OL → M       e 2d ,
+see [Mad15, Section 5]. Composing with the morphism e       M2d → S(Λd ) from
+[Mad15, Proposition 5.7], we obtain a morphism Spec OL → S(Λd ). We
+recall from [Mad15, Section 4] that there exists a finite and étale cover
+ e
+S(Λd ) → S(Λd ), such that the Kuga–Satake Abelian scheme is a relative
+Abelian scheme over S(Λ  e d ). Thus, after replacing L by a finite and un-
+ramified extension if necessary, we can lift the latter morphism to a mor-
+phism Spec OL → S(Λ   e d ). Thus, we obtain a Kuga–Satake Abelian variety
+KS(X, L) over L that has good reduction, and where L is an unramified
+extension of K.
+   (2) By assumption, KS(X, L) is defined over L and has good reduction
+over L. Thus, the GL -action on Hét  1 (KS(X, L) , Q ) is unramified. By the
+                                                  L   ℓ
+usual properties of the Kuga–Satake construction, there exists a embedding
+                  2                         1
+                                                               
+                Pét (XK , Qℓ )(1) → End Hét (KS(X, L)L , Qℓ ) ,
+where Pét 2 (X , Q )(1) denotes the orthogonal complement of c (L) inside
+               K    ℓ                                              1
+  2
+Hét (XK , Qℓ )(1), and this embedding is GL -equivariant by assumption. This
+                                       2 (X , Q )(1) is unramified. Since L is
+implies that also the GL -action on Pét   K    ℓ
+defined over K, the GL -action on the Qℓ -subvector space generated by c1 (L)
+          2 (X , Q )(1) is trivial. From this, we conclude that the G -action
+inside Hét    K    ℓ                                                 L
+on Hét2 (X , Q )(1) is unramified. By Theorem 6.1, X has good reduction
+            K    ℓ
+over an unramified extension of L.                                          
+
+Remark 6.8. Let us make two comments:
+  (1) If (X, L) is a polarized K3 surface with good reduction, then the
+      previous theorem asserts that KS(X, L) can be defined over an un-
+      ramified extension L of K. Thus, if KS(X, L) can be descended to
+      some field K ′ with K ⊆ K ′ ⊆ L (so far, not much is known about
+      fields of definition of Kuga–Satake Abelian varieties), then, since
+      L/K ′ is unramified and since KS(X, L) has good reduction over L
+      by the previous theorem, the descended Abelian variety will have
+      good reduction over K ′ by [ST68].
+  (2) We can almost remove the p 6= 2 hypothesis in Theorem 6.7: by
+      [KM16, Proposition A.12] (see also the proof of [KM16, Theorem
+      A.1]), there exists a Kuga–Satake morphism with the properties
+      needed to make the proof of Theorem 6.7 work also in residue char-
+      acteristic 2, but so far only outside the locus of superspecial K3
+      surfaces.
+36               CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+                           7. counterexamples
+   In this final section we give examples of K3 surfaces X over Qp for all p ≥ 5
+with unramified GQp -representation on Hét  2 (X , Q ) that do not have good
+                                                 Qp   ℓ
+reduction over Qp . In particular, the unramified extension from Theorem
+6.1 needed to obtain good reduction may be non-trivial. The examples in
+question already appeared in [Mat15, Section 5.3] and rest on examples due
+to van Luijk [vL07, Section 3].
+                                                                          27
+Example 7.1. Fix a prime p ≥ 5. We choose integers a, c such that a 6≡ 0, 16
+mod p, such that c ≡ 1 mod 8, and such that c is not a quadratic residue
+modulo p. Then, we choose a homogeneous polynomial f ∈ Z[x, y, z, w] of
+degree 3, such that the following congruences hold
+                   f   ≡ φ                          mod 2
+                   f   ≡ x3 + y 3 + z 3 + aw3       mod p,
+where φ is as in Example 5.4. Finally, we define the quartic hypersurface
+                                                            
+                              2         p 2 cp2 2 2
+   X := X (p) := wf + pz + xy + yz −                 y z = 0 ⊂ P3Zp ,
+                                        2         4
+and denote by X = X(p) its generic fiber.
+Theorem 7.2. Let p ≥ 5 and let X and X be as in Example 7.1. Then, X
+is a smooth K3 surface over Qp , such that
+                                    2 (X , Q ) is unramified for all ℓ 6= p,
+    (1) the GQp -representation on Hét Qp    ℓ
+    (2) X is a projective model of X over Zp , whose geometric special fiber
+        is a K3 surface with RDP singularities of type A1 ,    √
+    (3) X has good reduction over the unramified extension Qp [ c],
+    (4) X does not have good reduction over Qp .
+Proof. Smoothness of X follows from considering the equations over Z,
+reducing modulo 2 and checking smoothness there. Claims (2) and (3) are
+straightforward computations (for (3), blow up the ideal I+ or I− defined
+below), and since X has good reduction after an unramified extension, also
+claim (1) follows. We refer to [Mat15, Section 5.3] for computations and
+details.
+   To show claim (4), we argue by contradiction, and assume that there
+exists a smooth and proper algebraic space Z → Spec Zp with generic fiber
+X. Since the generic fibers of X and Z are isomorphic, such an isomorphism
+extends to a birational, but possibly rational map
+                                α : Z 99K X .
+Next, let L be an ample invertible sheaf on X , for example, the restriction of
+O(1) from the ambient P3Zp . Restricting L to the generic fiber Xη , and pulling
+it back via α, we obtain an ample invertible sheaf α∗η (Lη ) on Zη . Since Z
+is smooth over Spec OK , this invertible sheaf on Zη extends uniquely to an
+invertible sheaf on Z that we denote by M.
+                        GOOD REDUCTION OF K3 SURFACES                                      37
+
+  By Proposition 4.5, there exists a rational and birational map
+                                    ϕ : Z 99K Z + ,
+where Z + is another model of X with good reduction, and such that the
+transform M+ of M on Z + is ample on the generic fiber, and big and nef
+on the special fiber. We denote by α+ : Z + 99K X the composition α ◦ ϕ−1 .
+Then,                                 M                     
+                Z + → (Z + )′ := Proj     H 0 Z + , (M+ )⊗n
+                                              n≥0
+is a birational morphism that contracts precisely those curves on the spe-
+cial fiber Z0+ that have zero-intersection with M+       0 , and nothing else. By
+construction, we have (α+    )∗ L ∼ M+ and thus, by [Kov09, Theorem 5.14],
+                           η      =
+                                         ∼
+there exists an isomorphism (Z + )′ → X over Spec Zp .
+   Thus, we have shown that the model X admits a simultaneous resolution
+α : Z + → X of singularities over Zp . But then, let x ∈ X0 be an Fp -rational
+  +
+
+singular point, for example, the point x = w = y + z = 0. Then, let OX ,x
+be the strict local ring, and denote by Cl(OX ,x ) its Picard group. Then, α+
+induces a GQp -equivariant surjection (R1 α+       ∗
+                                                ∗ OZ + )x̄ → Cl(OX ,x ). However,
+this is impossible for the following reason:
+    (1) The group (R1 α+      ∗
+                          ∗ OZ + )x̄ is generated by the class of the exceptional
+         curve, which is Fp -rational, and thus the GQp -action on it is trivial.
+    (2) The GQp -action on Cl(OX ,x ) is non-trivial. More precisely, if we
+         define the following ideals of OX ,x
+                                                    √        
+                                              p          c
+                   I± := w, pz 2 + xy + yz ±                pyz ,
+                                              2         2
+        then their classes√in Cl(O
+                                 √X ,x ) satisfy
+                                           √ [I+ ] = −[I− ] 6= [I− ], and since
+        GQp acts on Qp [ c] as c 7→ − c, the GQp -action on Cl(OX ,x ) is
+        non-trivial.
+This contradiction shows that X does not have good reduction over Qp , and
+establishes claim (4).                                                       
+
+Remark 7.3. This example is the one the second named author gave in
+[Mat15, Section 5.3]. There, the choice of φ ensured that X was a smooth
+K3 surface, as well of Picard number one. In the present paper, we only
+need smoothness, and therefore, could have used a simpler polynomial. The
+same remark holds for Example 5.4.
+
+                                     References
+[An96]   Y. André, On the Shafarevich and Tate conjectures for hyperkähler varieties,
+         Math. Ann. 305 (1996), no. 2, 205–248.
+[Ar70]   M. Artin, Algebraization of Formal Moduli: II. Existence of Modifications, An-
+         nals of Math. 91, 88–135 (1970).
+[Ar73]   M. Artin, Théorèmes de représentabilité pour les espaces algébriques, Séminaire
+         de Mathématiques Supérieures 44, Les Presses de l’Université de Montréal
+         (1973).
+38                  CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+[Ar74]     M. Artin, Algebraic construction of Brieskorn’s resolutions, J. Algebra 29, 330–
+           348 (1974).
+[Ar77]     M. Artin, Coverings of the rational double points in characteristic p, Complex
+           analysis and algebraic geometry, 11-22, Iwanami Shoten (1977).
+[Ba01]     L. Bădescu, Algebraic Surfaces, Springer Universitext (2001).
+[Be85]     A. Beauville et al., Géométrie des surfaces K3: modules et périodes, Séminaire
+           Palaiseau, Astérisque No. 126, Société Mathématique de France (1985).
+[BM2]      E. Bombieri, D. Mumford, Enriques’ classification of surfaces in char. p. II,
+           Complex analysis and algebraic geometry, 23–42, Iwanami Shoten (1977).
+[BLR90] S. Bosch, W. Lütkebohmert, M. Raynaud, Néron Models, Ergebnisse der Math-
+           ematik und ihrer Grenzgebiete 21, Springer (1990).
+[CJS13] V. Cossart, U. Jannsen, S. Saito, Canonical embedded and non-embedded reso-
+           lution of singularities for excellent two-dimensional schemes, arXiv:0905.2191v2
+           (2013).
+[CP14] V. Cossart, O. Piltant, Resolution of Singularities of Arithmetical Threefolds II,
+           arXiv:1412.0868 (2014).
+[CS09] S. Cynk, D. van Straten, Small resolutions and non-liftable Calabi–Yau three-
+           folds, Manuscripta Math. 130, 233–249 (2009).
+[De72]     P. Deligne, La conjecture de Weil pour les surfaces K3, Invent. Math. 15 (1972),
+           206–226.
+[SGA4] A. Grothendieck et al., Théorie des topos et cohomologie étale des schémas.
+           (SGA 4), Lecture Notes in Mathematics 269, 270, 305, Springer (1973).
+[SGA4 21 ] P. Deligne, Cohomologie étale. (SGA 4 12 ), Lecture Notes in Mathematics 569,
+           Springer (1977).
+[HT14] B. Hassett, Y. Tschinkel, Rational points on K3 surfaces and derived equivalence,
+           arXiv:1411.6259v2 (2014).
+[Hu16] D. Huybrechts, Lectures on K3 Surfaces, Cambridge Studies in Advanced Math-
+           ematics 158, Cambridge University Press (2016).
+[Ka94] Y. Kawamata, Semistable minimal models of threefolds in positive or mixed char-
+           acteristic, J. Algebraic Geom. 3, 463–491 (1994).
+[KKMS73] G. Kempf, F. Knudsen, D. Mumford, B. Saint-Donat, Toroidal embeddings I,
+           Lecture Notes in Mathematics 339, Springer (1973).
+[Ke12] J. Keum, Orders of automorphisms of K3 surfaces, Adv. Math. 303, 39–87
+           (2016).
+[KM16] W. Kim, K. Madapusi Pera, 2-adic integral canonical models and the Tate con-
+           jecture in characteristic 2, Forum Math. Sigma 4 (2016), e28, 34pp.
+[KL13] F. Király, W. Lütkebohmert, Group actions of prime order on local normal rings,
+           Algebra and Number Theory 7, 63–74 (2013).
+[Kn71] D. Knutson, Algebraic Spaces, Lecture Notes in Mathematics 203, Springer
+           (1971).
+[Kol89] J. Kollár, Flops, Nagoya Math. J. 113, 15–36 (1989).
+[KM98] J. Kollár, S. Mori, Birational Geometry of Algebraic Varieties, Cambridge Tracts
+           in Mathematics 134, Cambridge University Press (1998).
+[Kov09] S. Kovacs, Young person’s guide to moduli of higher dimensional varieties, Al-
+           gebraic geometry – Seattle 2005. Part 2, 711–743, Proc. Sympos. Pure Math.,
+           AMS (2009).
+[KS67] M. Kuga, I. Satake, Abelian varieties attached to polarized K3-surfaces, Math.
+           Ann. 169, 239–242 (1967).
+[Ku77] V. Kulikov, Degenerations of K3 surfaces and Enriques surfaces, Izv. Akad.
+           Nauk. SSSR Ser. Mat. 41 no.5, 1008–1042 (1977).
+[KK98] V. Kulikov, P. Kurchanov, Complex algebraic varieties: periods of integrals and
+           Hodge structures, Algebraic geometry III, 1-217, Encyclopaedia Math. Sci. 36,
+           Springer (1998).
+                        GOOD REDUCTION OF K3 SURFACES                                39
+
+[Lip69]  J. Lipman, Rational singularities, with applications to algebraic surfaces and
+         unique factorization, Inst. Hautes Études Sci. Publ. Math. No. 36, 195–279
+         (1969).
+[Liu02] Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford University Press
+         (2002).
+[LZ14] Y. Liu, W. Zheng, Enhanced six operations and base change theorem for Artin
+         stacks, arXiv:1211.5948v2 (2014).
+[vL07]   R. van Luijk, K3 surfaces with Picard number one and infinitely many rational
+         points, Algebra Number Theory 1, 1–15 (2007).
+[Mad15] K. Madapusi Pera, The Tate conjecture for K3 surfaces in odd characteristic,
+         Invent. Math. 201, 625–668 (2015).
+[Mat15] Y. Matsumoto, Good reduction criterion for K3 surfaces, Math. Z. 279, 241–266
+         (2015).
+[MM64] T. Matsusaka, D. Mumford, Two fundamental theorems on deformations of po-
+         larized varieties, Amer. J. Math. 86, 668–684 (1964).
+[Mau14] D. Maulik, Supersingular K3 surfaces for large primes, Duke Math. J. 163, 2357–
+         2425 (2014).
+[Mo81] D. R. Morrison, Semistable Degenerations of Enriques’ and Hyperelliptic Sur-
+         faces, Duke Math. J. 48, 197–249 (1981).
+[Mu70] D. Mumford, Abelian Varieties, Tata Institute of Fundamental Research Studies
+         in Mathematics, Oxford University Press (1970).
+[Naka00] C. Nakayama, Degeneration of ℓ-adic weight spectral sequences, Amer. J. Math.
+         122, 721–733 (2000).
+[Nakk00] Y. Nakkajima, Liftings of simple normal crossing log K3 and log Enriques sur-
+         faces in mixed characteristics, J. Algebraic Geom. 9, 355–393 (2000).
+[Oc99] T. Ochiai, l-independence of the trace of monodromy, Math. Ann. 315, 321–340
+         (1999).
+[Od95] T. Oda, A note on ramification of the Galois representation on the fundamental
+         group of an algebraic curve. II, J. Number Theory 53, 342–355 (1995).
+[Og79] A. Ogus, Supersingular K3 crystals, Journées de Géometrie Algébrique de
+         Rennes, Astérisque 64, 3–86 (1979).
+[Pe77]   U. Persson, On degenerations of algebraic surfaces, Mem. Amer. Math. Soc. 11,
+         no. 189 (1977).
+[PP81] U. Persson, H. Pinkham, Degeneration of surfaces with trivial canonical bundle,
+         Ann. of Math. (2) 113, 45–66 (1981).
+[RZ82] M. Rapoport, T. Zink, Über die lokale Zetafunktion von Shimuravarietäten.
+         Monodromiefiltration und verschwindende Zyklen in ungleicher Charakteristik,
+         Invent. Math. 68, 21–101 (1982).
+[Ri10]   J. Rizov, Kuga–Satake abelian varieties of K3 surfaces in mixed characteristic,
+         J. Reine Angew. Math. 648, 13–67 (2010).
+[RS76] A. N. Rudakov, I. R. Shafarevich, Inseparable morphisms of algebraic surfaces,
+         Izv. Akad. Nauk SSSR 40, 1269–1307 (1976).
+[ST68] J.-P. Serre, J. Tate, Good reduction of abelian varieties, Ann. of Math. (2) 88,
+         492–517 (1968).
+[St76]   J. H. M. Steenbrink, Limits of Hodge structures, Invent. Math. 31, 229–257
+         (1976).
+[Wa82] L. C. Washington, Introduction to Cyclotomic Fields, Second Edition, GTM 83,
+         Springer (1982).
+[We10] S. Wewers, Regularity of quotients by an automorphism of order p,
+         arXiv:1001.0607 (2010).
+40              CHRISTIAN LIEDTKE AND YUYA MATSUMOTO
+
+   TU München, Zentrum Mathematik - M11, Boltzmannstr. 3, D-85748 Garch-
+ing bei München, Germany
+   E-mail address: liedtke@ma.tum.de
+
+  Graduate School of Mathematics, Nagoya University, Furocho, Chikusaku,
+Nagoya, 464-8602, Japan
+  E-mail address: matsumoto.yuya@math.nagoya-u.ac.jp
+

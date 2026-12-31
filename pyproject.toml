@@ -68,6 +68,13 @@ addopts = """
   --junit-xml=tests/.report/junit.xml
   --report-log=tests/.report/run.jsonl
 """
+# A test marked hard_computation is a long computation, not a push check.  It runs
+# every night in .github/workflows/expectation-suite.yml, which selects the mark;
+# the push checks leave it out (justfile, _ci-tooling-suite).  push_case names the
+# test that decides the same claim on every push, on the smallest nontrivial case.
+markers = [
+    "hard_computation(push_case): a long computation, run every night in expectation-suite.yml; push_case names the push test that decides the same claim on a small case",
+]
 log_cli = false
 log_file = "tests/.report/pytest.log"
 log_file_level = "DEBUG"

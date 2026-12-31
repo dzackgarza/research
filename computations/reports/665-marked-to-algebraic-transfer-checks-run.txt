@@ -1,0 +1,234 @@
+research#665 -- verification record for prop:marked-tuple-algebraizes
+
+Revision checked: the commit that determines the marked-to-algebraic transfer: the relative Isom
+functor restricted to class-preserving isomorphisms and its analytification comparison;
+the contraction constructed before the ample class, and quasi-finiteness from it with c^* injective via c_*O_X = O_X^sharp and the projection formula; the clopen-section argument making the
+analytic j algebraic; the relative contraction of the (-2)-curve with j descending through it; the
+fixed locus as a relative effective Cartier divisor; and finite-etale descent using uniqueness of
+fully marked tuples.
+Work unit: research-665-marked-to-algebraic-transfer, native run c449e772.
+Git author configured for this worktree before the commit:
+  user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
+  user.email = noreply@openmathmodel.org
+
+=====================================================================
+Bibliographies, and why this is stated
+---------------------------------------------------------------------
+writing/.assets/references.bib is not tracked. Both runs below used the shared bibliography, copied
+from ~/.pandoc/bib/references.bib into the worktrees. The repository root checkout carries a stale
+copy; against it docs_check reports 101 findings, which is the bibliography difference and not this
+change.
+
+=====================================================================
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical to the base c695b50698 after sorting (diffed, not counted).
+Nothing on either touched page.
+=====================================================================
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> \
+    --to html --output-dir .tmp/lintLL
+---------------------------------------------------------------------
+direct-moduli-functors-arithmetic-groups-and-period-spaces.md: Output created
+direct-coble-geometry.md: Output created
+---------------------------------------------------------------------
+Exit status 0 for both; no Pandoc diagnostic, no undefined macro.
+
+=====================================================================
+Structural checks
+---------------------------------------------------------------------
+direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 553 lines, 68 block delimiters,
+  23 block ids, none duplicated
+direct-coble-geometry.md: 471 lines, 54 block delimiters, 15 block ids, none duplicated
+=====================================================================
+
+=====================================================================
+Repair round: the separated-unramified route, per adjudication 7404566239
+---------------------------------------------------------------------
+Base: 21cb43e3f1 on main (report-only commit; the proposition unchanged from a0612b7595).
+Edited: direct-moduli-functors-arithmetic-groups-and-period-spaces.md only, 11 sites inside
+prop:marked-tuple-algebraizes and its proof. Stacks tags 0DPP, 0DPN, 02GF and 024T are now cited by
+key; Nitsure, "Construction of Hilbert and Quot Schemes", Theorem 5.23 and SGA 1, Expose XII,
+Propositions 2.4 and 3.1(ii), (viii), (ix) and Corollaires 2.3, 2.6 are cited in words; SGA 3 XII 9.8
+is as before. The quasi-finite / Zariski step is gone.
+
+Sources read before their numbers were used:
+  Stacks 024T, read directly: Proposition 41.6.1, "Sections of unramified morphisms" -- (1) any
+    section of an unramified morphism is an open immersion, (2) any section of a separated morphism
+    is a closed immersion, (3) any section of an unramified separated morphism is open and closed.
+  Stacks 02GF, read directly: Lemma 29.36.14 -- f is unramified at x iff Omega_{X_s/s,x} (x)
+    kappa(x) = 0, i.e. iff the fibre is unramified over kappa(s) at x.
+  Stacks 0DPN, read directly: Lemma 108.10.2 -- Mor_B(Y,X) -> B is separated and locally of finite
+    presentation. Stacks 0DPP: Lemma 108.10.3 -- Isom_B(Y,X) is an open subspace of Mor_B(Y,X)
+    (X proper over B).
+  SGA 1, Expose XII, "Geometrie algebrique et geometrie analytique" (Mme M. Raynaud), read in the
+    LaTeX re-edition of SGA 1: Proposition 2.4 (X connected, resp. irreducible, iff X^an is),
+    Corollaire 2.6 (pi_0(X^an) -> pi_0(X) bijective), Corollaire 2.3 (a locally constructible part
+    of X is open, closed resp. dense iff its inverse image in X^an is), Proposition 3.1 (the
+    properties (i)-(xi), among them (ii) unramified, (viii) separated and (ix) an isomorphism, hold
+    for f iff they hold for f^an).
+  Nitsure, Theorem 5.23: the Hom scheme exists for X projective and flat over a noetherian base S.
+    The corpus has no bibliography key for the volume, so it is cited in words, as the other volumes
+    without keys are. The base B' here is of finite type over C, hence noetherian, and X -> B' is
+    projective, so the hypothesis is checked in the text.
+
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 21cb43e3f1
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --to html \
+    --output-dir .tmp/lint665c
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro and no math input error. Each of the
+four [@stacks-TAG] keys resolves to stacks.math.columbia.edu/tag/... in the output, and the string
+"@stacks-" does not occur in it; the SGA 1 citations render with their accents.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 555 lines, 68 block delimiters,
+  23 block ids, none duplicated.
+=====================================================================
+
+=====================================================================
+Repair round 2: algebraic-space representability, and the named contraction inputs
+---------------------------------------------------------------------
+Per adjudication 7405194407. Base 755d6818; edited the moduli-functors page only.
+
+What changed, and why:
+  (i) The families are algebraic spaces. def:coble-surface-family gives smooth proper
+      finitely presented algebraic spaces; def:involution-stack allows projective-scheme
+      presentations only fppf locally. Nitsure Theorem 5.23 is therefore dropped entirely
+      (it needs projective flat schemes), and replaced by the algebraic-space statements of
+      section 108.10 of the Stacks project, read directly:
+        [@stacks-0DPL]  Section 108.10 introduction: B an algebraic space, X and Y algebraic
+                        spaces over B with Y -> B flat, proper and of finite presentation and
+                        X -> B separated and of finite presentation; then Mor_B(Y,X) is an
+                        algebraic space locally of finite presentation over B.
+        [@stacks-0DPM]  Lemma 108.10.1: the diagonal of Mor_B(Y,X) -> B is a closed immersion
+                        of finite presentation.
+        [@stacks-0DPN]  Lemma 108.10.2: Mor_B(Y,X) -> B is separated and locally of finite
+                        presentation.
+        [@stacks-0DPP]  Lemma 108.10.3: with X -> B proper in addition, Isom_B(Y,X) is an
+                        open subspace of Mor_B(Y,X).
+      The extra hypotheses are checked in the text: B' is a scheme of finite type over C and
+      hence an algebraic space, and X -> B', S -> B' are flat, proper and of finite
+      presentation by the definitions of the two moduli problems.
+  (ii) The analytic step is done on an fppf chart where the families are projective schemes,
+      so SGA 1, Expose XII applies in the category of schemes (Propositions 2.4, 3.1(ii),
+      (viii), (ix), Corollaires 2.3, 2.6) together with [@stacks-024T]. The chart exists by
+      def:involution-stack; that a finite etale cover does not projectivize a proper
+      algebraic space is stated rather than glossed.
+  (iii) The descent of the algebraic automorphism is by a rigidity lemma proved in the text:
+      two sections of a separated morphism with Omega^1 = 0 that agree at every C-point agree.
+      This is where the discarded finite-fibre claim is replaced; no finiteness is used.
+  (iv) The line bundle is now the canonical representative of thm:coble-branch-normalized-picard
+      (D2b:117-127), used both for the closedness of g_S^* h_S = h_S and to define the section
+      ring. The contraction is the one of the first step of the proof of
+      thm:coble-relative-degree-two-contraction (DM:315-343), applied to the K3 family X with
+      its Kawamata-Viehweg and basepoint-free inputs, with the null locus proved to be exactly
+      E; the text distinguishes this E-only contraction from the branch-side S -> Z contraction
+      of that theorem. Universal property, fibrewise A_1, isomorphism off E, both equivariances,
+      h = c^* A and uniqueness are each stated and proved in place.
+
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 755d6818
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --to html \
+    --output-dir .tmp/lint665e
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error. The four
+new [@stacks-...] keys resolve to stacks.math.columbia.edu/tag/... and the string "@stacks-"
+does not occur in the output. The proposition renders as one ordered list of six items; the
+proof as six paragraphs.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 556 lines, 68 block delimiters,
+  23 block ids, none duplicated.
+=====================================================================
+
+=====================================================================
+Repair round 3: scheme representability on the chart, Picard-space equalizer,
+rigidity premise, and the derived analytic contraction
+---------------------------------------------------------------------
+Per adjudication 7405845369. Base 106561fc; edited the moduli-functors page only.
+
+The four repairs, each with the sources read before use:
+  (1) Nitsure Theorem 5.23 is restored *on the fppf chart* only, where the base is a locally
+      Noetherian scheme and the families are projective flat of finite presentation, so the Hom
+      scheme exists and Isom is an open subscheme of it by [@stacks-0DPP]. The chart's Isom
+      schemes are used for j and for the comparison Isom. SGA 3 XII 9.8 (fixed locus) is applied
+      on the chart and then descended: Fix commutes with base change as the equalizer, its ideal
+      is invertible after the fppf base change and invertibility descends [@stacks-04W8], and
+      flatness over the base is fpqc local [@stacks-02L2] (Lemma 35.23.17, read: "the property
+      f is flat is fpqc local on the base").
+  (2) The h^0-semicontinuity argument is deleted. g_S^* h_S = h_S, equivalently g_X^* h = h, is
+      now the preimage of the zero section under g -> g^*h - h into Pic_{X/B'}: that space is an
+      algebraic space by [@stacks-0D2C] (Proposition 99.11.8, read: f flat, f.p., proper and
+      O_T -> f_{T,*}O_{X_T} an isomorphism for all T over B), separated over B' by [@stacks-0DNJ]
+      (Lemma 108.9.4, read: integral geometric fibres imply Pic_{X/B} -> B separated), and its
+      zero section is a closed immersion by [@stacks-03KP] (Lemma 67.4.7, read: a section of a
+      separated morphism is a closed immersion). So the condition is a closed subfunctor stable
+      under arbitrary base change. The normalized L_{h_S} and L = q^* L_{h_S} are retained and
+      used where an actual line bundle is needed.
+  (3) The rigidity lemma is kept, and its geometric-point premise is now proved: phi descends to
+      B'^an by the uniqueness in the fine-moduli property of thm:B24, so over B'^an the analytic
+      tuple is identified with the analytification of the algebraic one; pulling back to
+      V = B~ x_B' B~, the two automorphisms (g_1)_v, (g_2)_v at a C-point v have equal
+      analytifications and hence are equal by SGA 1, Expose XII, Corollaire 2.3 on the fibre
+      scheme X_v. The same conversion supplies the analytic-cocycle comparison for the comparison
+      Isom before its algebraic descent.
+  (4) The contraction comparison is no longer merely fibrewise: Rc^an_* O = O is proved
+      universally by the argument of step 4 of the proof of thm:coble-relative-degree-two-
+      contraction (Tor-independent derived base change over flat families, bounded coherent cone
+      of the unit, derived Nakayama on its highest nonzero cohomology, and the same after base
+      change), the only positive-dimensional fibre being E_b = P^1 with H^1(O) = 0. Only then are
+      the two contractions identified, by the categorical universal property. The algebraic Proj
+      is stated to be the Proj of a quasi-coherent graded O_{B'}-algebra, hence a scheme, and the
+      ordinary scheme Proj on the chart.
+
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 106561fc
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --to html \
+    --output-dir .tmp/lint665g
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error. The six new
+[@stacks-...] keys (0D24, 0D2C, 0DNJ, 03KP, 04W8, 02L2) resolve to stacks.math.columbia.edu/tag/...
+and "@stacks-" does not occur in the output. The proposition renders as one ordered list of six
+items; the proof as six paragraphs.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 555 lines, 68 block delimiters,
+  23 block ids, none duplicated.
+=====================================================================
+
+=====================================================================
+Repair round 4: the rigidity lemma restored, and the citation corrected
+---------------------------------------------------------------------
+Per adjudication 7406176711, which accepted the chart-transfer repairs and returned NOT MET only on
+the deleted rigidity lemma. Diff confined to that restoration and the citation.
+
+  * The lemma and its proof are back in item 3: for T locally of finite type over C and p: J -> T
+    separated with Omega^1_{J/T} = 0, two sections agreeing at every C-point agree; the equalizer
+    is closed because p is separated, is all of T_red because C-points are dense and a reduced
+    scheme has no nilpotents, and the unramified lifting property gives uniqueness across each
+    nilpotent thickening, so it is all of T.
+  * Applied explicitly on V = B~ x_B' B~ after the fine-moduli descent of phi, and on the triple
+    product W = B~ x_B' B~ x_B' B~ for the algebraic comparison cocycle.
+  * The wrong citation is removed: SGA 1, Expose XII, Corollaire 2.3 is about locally constructible
+    subsets, not about faithfulness of morphisms, and no longer appears anywhere in the page. On a
+    reduced K3 fibre the equality of the two automorphisms at a C-point is now the closed
+    equalizer containing every C-point, followed by the rigidity lemma.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 8d84ce25
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --output-dir .tmp/lint665i
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error; the string
+"Corollaire 2.3" does not occur in the output. The proposition renders as ONE ordered list of six
+items (the lemma is a run-in head inside item 3, so the list is not interrupted) and the proof as
+six paragraphs.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 559 lines, 68 block delimiters,
+  23 block ids, none duplicated.
+=====================================================================

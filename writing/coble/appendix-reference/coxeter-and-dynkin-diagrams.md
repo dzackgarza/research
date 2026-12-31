@@ -2,13 +2,11 @@
 
 Conventions:
 
-1. White vertices: $v^2 = -2$.
+1. @{term:def:coxeter-vinberg-diagram/initial-white} vertices: $v^2 = -2$.
 
-2. Black vertices: $v^2 = -4$.
+2. @{term:def:coxeter-vinberg-diagram/initial-black} vertices: $v^2 = -4$.
 
 ## Classical and affine Dynkin diagrams
-
-The table below lists the labelled classical and affine Dynkin diagrams.
 
 {{< include ../tables/dynkin-diagrams.md >}}
 
@@ -19,7 +17,7 @@ The table below lists the labelled classical and affine Dynkin diagrams.
 ::: {#fig-appendix-1 .figure}
 \input{tikz/fig_Coxeter_Diagram_L_Co_1.tex}
 
-@{term:def:coxeter-diagram/coxeter-diagrams} for $T_\Co$ and $\ten$ parabolics.
+@{term:def:coxeter-diagram/coxeter-diagrams} for $T_\Co$ and $\ten$ @{term:def:elliptic-subdiagram/parabolics}.
 :::
 
 * * *

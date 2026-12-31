@@ -1,0 +1,933 @@
+                                                         COMPACT MODULI OF K3 SURFACES
+                                                      WITH A NONSYMPLECTIC AUTOMORPHISM
+
+
+                                                         VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+
+
+arXiv:2110.13834v2 [math.AG] 16 Feb 2022
+                                                   Abstract. We construct a modular compactification via stable slc pairs for
+                                                   the moduli spaces of K3 surfaces with a nonsymplectic group of automor-
+                                                   phisms under the assumption that some combination of the fixed loci of auto-
+                                                   morphisms defines an effective big divisor, and prove that it is semitoroidal.
+
+
+
+
+                                                                                   Contents
+                                             1. Introduction                                                                         1
+                                             2. Moduli of K3s with a nonsymplectic automorphism                                      3
+                                             3. Stable pair compactifications                                                        7
+                                             4. Moduli of quotient surfaces                                                         15
+                                             5. Extensions                                                                          16
+                                             References                                                                             17
+
+
+
+                                                                               1. Introduction
+                                              Let X be a smooth K3 surface over the complex numbers. An automorphism
+                                           σ of X is called non-symplectic if it has finite order n > 1 and σ ∗ (ωX ) = ζn ωX ,
+                                           where ωX ∈ H 2,0 (X) is a nonzero 2-form and ζn is a primitive nth root of identity.
+                                           By changing the generator of the cyclic group µn we can and will assume that ζn =
+                                           exp(2πi/n). It is well known that a K3 surface admitting such an automorphism is
+                                           projective. The possibilities for the order are the numbers n whose Euler function
+                                           satisfies ϕ(n) ≤ 20 with the single exception n 6= 60, see [MO98, Thm. 3].
+                                              In this paper we study compactification of moduli spaces of pairs (X, σ). But
+                                           to begin with, the automorphism group Aut(X, σ), i.e. those automorphisms of X
+                                           commuting with σ, may be infinite. To fix this, we will usually additionally assume:
+                                           (∃g ≥ 2)         The fixed locus Fix(σ) contains a curve C1 of genus g ≥ 2.
+                                              By looking at the µn -action on the tangent space of any fixed point, it is easy to
+                                           see that Fix(σ) is a disjoint union of several smooth curves and points. The Hodge
+                                           index theorem implies at most one of the fixed curves has genus g ≥ 2. One could
+                                           instead have one or two fixed curves of genus g = 1. All other fixed curves are
+                                           isomorphic to P1 .
+                                              Under the (∃g ≥ 2) assumption, the group Aut(X, σ) is finite. The opposite
+                                           is almost true. For example let n = 2, i.e. σ is an involution. Then σ ∗ fixes the
+
+                                             Date: February 15, 2022.
+                                                                                         1
+2               VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+Neron-Severi lattice SX ⊂ H 2 (X, Z) and acts as multiplication by (−1) on the
+                ⊥
+lattice TX = SX     of transcendental cycles. In this case Aut(X, σ) = Aut(X).
+   Deformation classes of such K3 surfaces (X, σ) are classified by the primitive
+2-elementary hyperbolic sublattices S ⊂ LK3 . By Nikulin [Nik79b] there are 75
+cases, uniquely determined by certain invariants (g, k, δ). Among them 51 satisfy
+(∃g ≥ 2). The only case when | Aut(X)| < ∞ but (∃g ≥ 2) is not satisfied is
+(g, k, δ) = (1, 9, 1) which is the one-dimensional mirror family to K3 surfaces of
+degree 2. In the case (g, k, δ) = (2, 1, 0) one has | Aut(X)| = ∞ but the set Fix(σ)
+consists of two elliptic curves, so (∃g ≥ 2) does not hold.
+   Since the moduli stack of smooth quasipolarized K3 surfaces is notoriously non-
+separated, so is usually the moduli stack of smooth K3s with a nonsymplectic
+automorphism. For a fixed isometry ρ ∈ O(LK3 ) of order n, there exists the
+moduli stack and moduli space of smooth K3 surfaces “of type ρ”: those pairs
+(X, σ) where the action of σ ∗ on H 2 (X, Z) can be modeled by ρ. We construct
+them in Section 2. The maximal separated quotient of Fρ is (Dρ \ ∆ρ )/Γρ , where
+Dρ is a symmetric Hermitian domain of type IV if n = 2 or a complex ball if n > 2,
+Γρ is an arithmetic group, and ∆ρ ⊂ Dρ is the discriminant locus.
+   Under the assumption (∃g ≥ 2), the space Fρade := (Dρ \ ∆ρ )/Γρ is the coarse
+moduli space for the K3 surfaces X with ADE singularities, obtained from the
+smooth K3 surfaces X by contracting the (−2)-curves perpendicular to the com-
+ponent C1 with g ≥ 2 in Fix(σ). The stack of such ADE K3 surfaces is separated.
+
+   The main goal of this paper is to construct a functorial, geometrically meaningful
+compactification of the moduli space Fρade , under the assumption (∃g ≥ 2). Let
+R = C1 , ϕ|mR| : X → X be the contraction as above and R be the image of R.
+Then for any 0 <   1 the pair (X, R) is a stable pair with semi log canonical
+singularities. Then the theory of KSBA moduli spaces (see [Kol21] for the general
+case or [AET19, ABE20] for the much easier special case needed here) gives a
+                           slc
+moduli compactification F ρ to a space of stable pairs with automorphism.
+                                           slc
+   Our main Theorem 3.24 says that F ρ is a semitoroidal compactification of
+Dρ /Γρ . This class of compactifications was introduced by Looijenga [Loo03b] as a
+common generalization of Baily-Borel and toroidal compactifications. As a corol-
+lary, the family of ADE K3 surfaces with an automorphism extends along the
+inclusion (Dρ \ ∆ρ )/Γρ ,→ Dρ /Γρ .
+   The proof applies a modified form of one of the main theorems of [AE21] about
+so-called recognizable divisors. The g ≥ 2 component of the fixed locus is a canonical
+choice of a polarizing divisor. We prove that this divisor is recognizable.
+   As we point out in Section 5, the results also extend to the more general situation
+of a symmetry group G ⊂ Aut X which is not purely symplectic.
+    The cases n = 2, 3, 4, 6 are of the most interest for compactifications. If n 6=
+2, 3, 4, 6 then the space Dρ /Γρ is already compact, see [Mat16] or Corollary 3.14.
+    K3 surfaces with an involution were classified by Nikulin in [Nik79b]. K3s with
+a non-symplectic automorphism of prime order p ≥ 3 we classified by Artebani,
+Sarti, and Taki in [AS08, AST11]. The case n = 4 was treated by Artebani-Sarti
+in [AS15] and the case n = 6 by Dillies in [Dil09, Dil12].
+                                                                          slc
+    We note two cases where our KSBA, semitoroidal compactification F ρ is com-
+puted in complete detail: Alexeev-Engel-Thompson [AET19] for the case of K3
+             COMPACT MODULI OF K3 SURFACES WITH AUTOMORPHISM                         3
+
+
+surfaces of degree 2, generically double covers of P2 , and a forthcoming work
+Deopurkar-Han [DH22] which treats a 9-dimensional component in the moduli for
+n = 3.
+   The paper is organized as follows. In Section 2 we set up the general theory of the
+moduli of K3 surfaces with a non-symplectic automorphisms. In Section 3 we define
+the stable pair compactifications and prove the main Theorem 3.24. In Section 4
+we relate K3 surfaces with nonsymplectic automorphisms with their quotients Y =
+                                   slc
+X/µn , and the compactification F ρ with the KSBA compactification of the moduli
+spaces of log del Pezzo pairs (Y, n−1+
+                                     n  B).
+   In Section 5 we extend the results in two different ways: to K3 surfaces with a
+finite group of symmetries G ⊂ Aut X which is not purely symplectic, and to more
+general polarizing divisors associated with such a group action.
+   Throughout, we work over the field of complex numbers.
+Acknowledgements. The first author was partially supported by NSF under
+DMS-1902157.
+
+         2. Moduli of K3s with a nonsymplectic automorphism
+2A. Notations. A lattice is a free abelian group with an integral-valued symmetric
+bilinear form. Let L = H ⊕3 ⊕ E8⊕2 be a fixed copy of the even unimodular lattice
+of signature (3, 19), where H = II1,1 corresponds to the bilinear form b(x, y) = xy
+and E8 is the standard negative definite even lattice of rank 8. For any smooth K3
+surface X the cohomology lattice H 2 (X, Z) is isometric to L.
+   Denote by S = SX the Neron-Severi lattice Pic(X) = NS(X). By the Lefschetz
+(1, 1)-theorem, it equals (H 2,0 (X))⊥ ∩ H 2 (X, Z) ⊂ H 2 (X, C). We have H 2,0 (X) =
+CωX for some nowhere vanishing holomorphic two-form ωX . If X is projective,
+then SX is nondegenerate of signature (1, rX − 1). In this case, its orthogonal
+complement TX = (SX )⊥ ⊂ H 2 (X, Z) is the transcendental lattice, of signature
+(2, 20 − rX ). The Kähler cone KX ⊂ H 1,1 (X, R) is the set of classes of Kähler
+forms on X; it is an open convex cone.
+Theorem 2.1 (Torelli Theorem for K3 surfaces, [PSS71]). The isomorphisms
+σ : X 0 → X are in bijection with the isometries σ ∗ : H 2 (X, Z) → H 2 (X 0 , Z) sat-
+isfying the conditions σ ∗ (H 2,0 (X)) = H 2,0 (X 0 ) and σ ∗ (KX ) = KX 0 .
+   For any lattice H, a root is a vector δ ∈ H with δ 2 = −2. The set of all roots
+is denoted by H−2 . The Weyl group W (H) is the group generated by reflections
+v 7→ v + (v, δ)δ for δ ∈ H−2 . It is a normal subgroup of the isometry group O(H).
+2B. Moduli of marked unpolarized K3s. The basic reference here is [ast85].
+Let X be a K3 surface. A marking is an isometry φ : H 2 (X, Z) → L. Let
+                D = P{x ∈ LC | x · x = 0, x · x̄ > 0},   dim D = 20.
+There exists a fine moduli space M of marked K3 surfaces and a period map
+π : M → D, (X, φ) 7→ φ(H 2,0 (X)) ∈ P(LC ). M is a non-Hausdorff 20-dimensional
+complex manifold with two isomorphic connected components interchanged by
+negating φ. The period map is étale and surjective.
+    For a period point x ∈ D, the vector space (Cx ⊕ Cx̄) ∩ LR ⊂ LC is positive
+definite of rank 2 and its orthogonal complement x⊥ ∩ LR has signature (1, 19). Let
+                       {v ∈ x⊥ ∩ LR | v 2 > 0} = Px t (−Px )
+4               VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+be the two connected components of the set of positive square vectors. Then the
+fiber π −1 (x) is identified with the set of connected components C of
+                         Px t (−Px ) \ ∪δ δ ⊥ for δ ∈ (x⊥ ∩ L)−2 .
+                                    
+(1)
+   Namely, an open chamber C is identified with the Kähler cone KX of the cor-
+responding marked K3 surface X via the marking φ. The connected components
+are permuted by the reflections and ± id, and π −1 (x) is a torsor under the group
+Z2 × Wx , where Wx = W (x⊥ ∩ L). Since x⊥ ∩ LR is hyperbolic, the group and the
+fiber π −1 (x) may be infinite. For a general point x ∈ D, the lattice x⊥ ∩ L has no
+roots and the fiber π −1 (x) consists of two points, one in each connected component
+of M.
+2C. Moduli of ρ-marked and ρ-markable K3 surfaces with automorphisms.
+Fix ρ ∈ O(L) an isometry of order n > 1 and consider a K3 surface X with a non-
+symplectic automorphism σ of order n.
+Definition 2.2. A ρ-marking of (X, σ) is an isometry φ : H 2 (X, Z) → L such that
+σ ∗ = φ−1 ◦ ρ ◦ φ. We say that (X, σ) is ρ-markable if it admits a ρ-marking.
+    A family of ρ-marked surfaces is a smooth morphism f : (X , σB ) → B with an
+automorphism σB : X → X over B, together with an isomorphism of local systems
+φS : R2 f∗ Z → L ⊗ ZB such that every fiber is a K3 surface with a ρ-marking.
+A family f : (X , σB ) → B is ρ-markable if such an isomorphism exists locally in
+complex-analytic topology on B.
+    We define the moduli stacks Mρ of ρ-marked, resp. Fρ of ρ-markable K3 by
+taking Mρ (B), resp. Fρ (B) to be the groupoids of such families over base B.
+Definition 2.3. Define LζCn to be the eigenspace x ∈ LC such that ρ(x) = ζn x,
+and the subdomain Dρ = P(LζCn ) ∩ D ⊂ D. Define Γρ ⊂ O(L) as the group of
+changes-of-marking: Γρ := {γ ∈ O(L) | γ ◦ ρ = ρ ◦ γ}.
+Definition 2.4. Let the generic transcendental lattice Tρ := Lprim  C    ∩ L be the
+intersection of L with the sum of all primitive eigenspaces of ρ, and let the generic
+Picard lattice be Sρ = (Tρ )⊥ . Let LG = Fix(ρ) ⊂ Sρ be classes in L fixed by ρ.
+(Here, we use G = hρi ≃ Zn to avoid confusing notation, as LG would be.)
+                                              ζn
+   Note that the ζn -eigenspaces LζCn and Tρ,   C coincide, and that for any K3 sur-
+                                                         G                 ∼
+face with a ρ-marking the two fixed sublattices φ : SX      = H 2 (X, Z)G −→ LG are
+identified.
+   For there to exist a ρ-markable algebraic K3 surface, the signature of Tρ must
+be (2, `) for some `, as there is necessarily a vector of positive norm fixed by σ ∗
+(the sum of a σ ∗ -orbit of an ample class). The converse is also true.
+   When n = 2, we have that Dρ ⊂ P(Tρ,C ) is (two copies of) the Type IV domain
+associated to the lattice Tρ . When n ≥ 3, the condition that x · x = 0 is vacuous on
+Dρ because x · y = 0 for eigenvectors x, y of ρ with non-conjugate eigenvalue. Thus,
+                                       ζn
+                           Dρ = P{x ∈ Tρ, C | x · x̄ > 0}
+                                                                     ζn
+is a complex ball, a Type I domain. The Hermitian form x · ȳ on Tρ,   C necessarily
+has signature (1, `) for some ` for there to exist a ρ-markable K3 surface.
+Definition 2.5. The discriminant locus is ∆ρ := (∪δ δ ⊥ ) ∩ Dρ ranging over all
+roots δ in (LG )⊥ .
+             COMPACT MODULI OF K3 SURFACES WITH AUTOMORPHISM                           5
+
+
+Lemma 2.6. Let ρ ∈ O(L) be an isometry of order n > 1. Then
+   (1) A marking φ : H 2 (X, Z) → L defines a ρ-marking, i.e. defines an automor-
+       phism σ such that σ ∗ = φ−1 ◦ρ◦φ iff the period x = π((X, φ)) lies in Dρ \∆ρ
+       and there exists an ample line bundle Lh on X with h = φ(Lh ) ∈ LG .
+   (2) For a point x ∈ Dρ \ ∆ρ the set of ρ-marked K3s with this period is a torsor
+       over the group Γρ ∩ (Z2 × Wx ).
+Proof. Because the action is nonsymplectic, ρ(x) = ζn x 6= x. For any h ∈ LG one
+has ρ(h) = h, which implies that hx = 0. Thus, LG ⊥ x and SX     G
+                                                                    ≃ LG .
+    Clearly, one must have x ∈ Dρ . By the Torelli theorem, automorphism a =
+φ−1 ◦ ρ ◦ φ of H 2 (X, Z) is induced by an automorphism σ of X iff it sends the
+Kähler cone KX to itself. By averaging, this is equivalent to having an a-invariant
+Kähler class Lh ∈ KX ∩ H 2 (X, Z). And since LG ⊥ x, one has Lh ⊥ ωX , so
+Lh ∈ SX and Lh is an ample line bundle. This proves (1).
+    If x ⊥ δ for some root δ ∈ (LG )⊥ then Lδ = φ−1 (δ) ∈ Pic(X) and either Lδ or
+  −1
+Lδ is effective. Then for Lh as in part (1) one has both Lh · Lδ = 0 because h ⊥ δ
+and Lh · Lδ 6= 0 because Lh is ample. Contradiction.
+    On the other hand, let x ∈ Dρ \ ∆ρ . Then LG 6⊂ ∪δ δ ⊥ for δ ∈ (x⊥ ∩ L)−2 . Thus,
+there exists a chamber C in Px \ ∪δ δ ⊥ such that C ∩ LG 6= ∅. Let (X, φ) be the
+K3 surface corresponding to this chamber. Then there exists h ∈ C ∩ LG and by
+part (1) the marking φ is a ρ-marking.
+    Any surface with the same period x is isomorphic to X, but with a marking
+φ0 = g ◦ φ for some g ∈ Z2 × Wx . Then one has both σ ∗ = φ−1 ◦ ρ ◦ φ and
+σ ∗ = (φ0 )−1 ◦ ρ ◦ φ0 iff g ∈ Γρ . This proves (2).                               
+Lemma 2.7. There exists a fine moduli space Mρ of ρ-marked K3 surfaces with a
+non-symplectic automorphism. Mρ an open subset of π −1 (Dρ \ ∆ρ ).
+Proof. The points of M are chambers C in Equation (1) over x ∈ Dρ \∆ρ . As in the
+proof of Lemma 2.6, one has C ∈ Mρ iff C ∩ LG 6= ∅. This is an open condition. 
+    The restriction of π : M → D gives the period map πρ : Mρ → Dρ \ ∆ρ . The
+general fiber of πρ is a torsor over Γρ ∩ (Z2 × W (Sρ )). Thus, Mρ is not separated
+iff there exists x ∈ Dρ \ ∆ρ such that Γρ ∩ Wx ) Γρ ∩ W (Sρ ). This indeed happens:
+Example 2.8. Consider the 9-dimensional family of µ3 -covers of P1 × P1 branched
+in a curve B of bidegree (3, 3), studied by Kondō [Kon02]. In this case,
+   Sρ = LG = Pic(P1 × P1 ) (3) = H(3) and Tρ = (LG )⊥ = H ⊕ H(3) ⊕ E82 .
+                             
+
+Let Y be a degeneration of the quadric P1 × P1 ⊂ P3 to a quadratic cone and
+X → Y be the µ3 -cover branched in a curve B ∈ |OY (3)| not passing through the
+apex. Let Y = F2 and X be the minimal resolutions of Y and X. The P1 -fibration
+on Y gives an elliptic fibration on X, and the preimage of the (−2)-section of Y
+is a union of three disjoint (−2)-sections e, σe, σ 2 e on X, interchanged by the
+                                              σ
+automorphism σ. The invariant sublattice SX       = Pic(F2 ) (3) = H(3) is generated
+            0
+                     P 2    i
+by f and f = f + i=0 σ e.
+                                                                       σ ⊥
+   The only (−2)-curves on X are σ i e and they do not lie in (SX        ) . Thus, once
+we fix a marking φ, the period x of X will be in Dρ \ ∆ρ . The reflections wi in the
+roots ρi φ(e) commute. Their product w = w0 w1 w2 is non-trivial: on LG it acts as
+the reflection that interchanges φ(f ) and φ(f 0 ). It is easy to check that w ∈ Γρ . So
+Γρ ∩ Wx 6= 1 and W (LG ) = 1.
+6               VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+   Thus, the map Mρ → Dρ \ ∆ρ is not separated in this case. Locally it looks like
+the “double-headed snake” A1 ∪A1 \0 A1 → A1 times A8 . Here is another way to see
+the same. The positive cone P in H(3)R is the unique Weyl chamber for the Weyl
+group W H(3) = 1; its rays are φ(f ) and φ(f 0 ). The hyperplane φ(e)⊥ cuts it in
+half. The intersections of the Weyl chambers C ⊂ Px \ ∪δ ⊥ of Equation 1 with P
+are either halves of P .
+Theorem 2.9. The moduli stack Fρ of ρ-markable K3 surfaces with a non-symplectic
+automorphism is the quotient Fρ = Mρ /Γρ . Its coarse moduli space admits a bi-
+jective period map to (Dρ \ ∆ρ )/Γρ , and the coarse moduli space of the separated
+quotient Fρsep is (Dρ \ ∆ρ )/Γρ . The generic stabilizer is the group
+                  Kρ := ker(Γρ → Aut(Dρ ))/Γρ ∩ (Z2 × W (Sρ ))
+Proof. The statement is immediate from the definitions and the above two Lemmas
+by quotienting the period map πρ . The points of πρ−1 (x) are permuted by Γρ , thus
+they are identified in the Γρ -quotient. They are also identified in the separated
+quotient.
+   For ρ to correspond to any K3 surface with a nonsymplectic automorphism, Sρ
+must have signature (1, r − 1) for some r, and for Tρ to have signature (2, 20 − r).
+The action of Γρ on the Type IV domain D(Tρ ) factors through O(Tρ ) and is
+therefore properly discontinuous. Thus, the action of Γρ on Dρ is properly discon-
+tinuous, and so (Dρ \ ∆ρ )/Γρ is makes sense as a complex-analytic space. (It is also
+quasiprojective by Baily-Borel.)
+   The last statement follows from Lemma 2.6(2) by noting that for a generic x ∈
+Dρ \ ∆ρ one has x⊥ ∩ L = Sρ .                                                      
+
+Remark 2.10. The proof of part (1) of Lemma 2.6 and of Theorem 2.9 follow
+the arguments of Dolgachev-Kondo [DK07, Thms. 11.2, 11.3]. Sections 10 and 11
+of [DK07] contain a construction of the moduli space of K3 surfaces with a non-
+symplectic automorphism that is based on moduli of lattice polarized K3s. But it
+uses [Dol96, Thm. 3.1] which unfortunately is false, as was noted in [AE21] and
+as Example 2.8 also shows. For this reason, we decided to give an alternative
+construction.
+Remark 2.11. Even though the map to (Dρ \ ∆ρ )/Γρ in Theorem 2.9 is bijective,
+the coarse moduli space of Fρ is a non-separated algebraic space when Mρ is not
+separated. This is very similar to the algebraic space obtained by dividing a “two-
+headed snake” A1 ∪A1 \0 A1 by the involution z → −z exchanging the heads. The
+quotient is a non-separated algebraic space with a bijection to A1 = A1 /±.
+   We note that the separated quotient Fρsep is a stack [Dρ \ ∆ρ :W Γρ ] which can
+be locally constructed near x ∈ Dρ \ ∆ρ by first taking a coarse quotient by the
+normal subgroup Γρ ∩ (Z2 × Wx ) E Stabx (Γρ ) and then taking the stack quotient
+by Stabx (Γρ )/Γρ ∩ (Z2 × Wx ). See [AE21, Rem. 2.36].
+Proposition 2.12. Suppose σ ∈ Aut(X) fixes a curve R of genus at least 2, i.e.
+the assumption (∃g ≥ 2) holds. Then Aut(X, σ) is finite.
+Proof. Let h ∈ Aut(X, σ) be an automorphism of X satisfying h ◦ σ = σ ◦ h. Then
+h permutes the fixed components of σ. Since there is at most one component R of
+genus g ≥ 2, we conclude h(R) = R. Hence h ∈ Aut(X, O(R)), a finite group. 
+             COMPACT MODULI OF K3 SURFACES WITH AUTOMORPHISM                          7
+
+
+   Note that generic stabilizer Kρ from Theorem 2.9 is never the trivial group, as
+ρ ∈ Kρ is a nontrivial element. As this is the automorphism group of a generic
+element (X, σ) ∈ Fρ , if (∃g ≥ 2) holds then Kρ is finite by Proposition 2.12.
+Example 2.13. Consider the double cover π : X → P2 branched over a smooth
+sextic B. There is a non-symplectic involution σ switching the two sheets of X,
+acting on H 2 (X, Z) by fixing h = c1 (π ∗ O(1)) and negating h⊥ . Choosing a model ρ
+for the action of σ ∗ on cohomology, we have that Sρ = h2i and Tρ = h−2i ⊕ H ⊕2 ⊕
+E8⊕2 are the (+1)- and (−1)-eigenspaces, respectively.
+    The divisor ∆ρ /Γρ ⊂ Dρ /Γρ = F2 has two irreducible components corresponding
+to Γρ -orbits of roots δ ∈ (Tρ )−2 . Such an orbit is uniquely determined by the
+divisibility (1 or 2) of δ ∈ Tρ∗ . The case where the divisibility is 2 corresponds to
+when B acquires a node. Then there is an involution σ on the minimal resolution
+of the double cover X → X → P2 , but σ ∗ (δ) = δ, σ ∗ (h) = h and the (+1, −1)-
+eigenspaces of σ ∗ have dimensions (2, 20). Thus, no ρ-marking can be extended
+over a family X → C with central fiber X and general fiber as above.
+    When the divisibility of δ is 1, P2 degenerates to F04 = P(1, 1, 4) and the minimal
+resolution of the double cover X → X → F04 is an elliptic K3 surface with σ the
+elliptic involution. Again the eigenspaces have dimension profile (2, 20) and so
+(X, σ) is not ρ-markable for the ρ as above.
+
+                       3. Stable pair compactifications
+3A. Complete moduli of stable slc pairs. We refer the reader to [ABE20,
+Sec. 2B] and [AE21, Sec. 7D] for a detailed discussion of stable K3 surface pairs
+and their compactified moduli. Briefly:
+Definition 3.1. In our context, a stable slc surface pair is a pair (S, D), where
+   (1) S is a connected, reduced, projective Gorenstein surface S with ωS ≃ OS
+       which has semi log canonical singularities.
+   (2) D is an effective ample Cartier divisor on S that does not contain any log
+       canonical centers of S.
+   Then for sufficiently small rational number  > 0 the pair (S, D) is stable,
+meaning:
+    (1) it has semi log canonical singularities, and
+    (2) the Q-Cartier divisor KS + D is ample.
+“Sufficiently small” works in families: for a fixed D2 there exists 0 so that if a
+pair (S, D) is stable in the above definition for some  then it is stable for any
+0 <  ≤ 0 .
+   The main application to K3 surfaces is an observation that for any K3 surface X
+with ADE singularities and an effective ample divisor R, the pair (X, R) is stable.
+Indeed, ωX ≃ OX , the surface X has canonical singularities—which is much better
+than semi log canonical—and there are no log centers.
+   As usual, let F2d denote the moduli space of polarized K3 surfaces (X, L) with
+                                                                      2
+ADE singularities and ample primitive line bundle L of degree L = 2d, and
+P2d,m → F2d denote the moduli space of pairs (X, R) with an effective divisor
+R ∈ |mL|. Then the main result for K3 surfaces is the following:
+Theorem 3.2.    (1) For the stable pairs as above there exists an algebraic Deligne-
+      Mumford moduli stack Mslc , with a coarse moduli space M slc .
+8               VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+                        slc
+    (2) The closure P 2d,m of P2d,m in M slc is projective and provides a compacti-
+        fication of P2d,m to a moduli space of stable slc pairs.
+  To apply this result to a compactification of Fρsep one needs to choose, in a
+canonical manner, a big and nef divisor on the generic (X, σ) ∈ Fρ .
+Definition 3.3. A canonical choice of polarizing divisor is an algebraically varying
+big and nef divisor R defined over a Zariski dense subset U ⊂ Fρ of the moduli
+space of ρ-markable K3 surfaces.
+3B. Stable pair compactification of Fρsep . We apply Theorem 3.2 to construct
+a stable pair compactification in the present context as follows.
+   Suppose that for each surface (X, σ) ∈ Fρ assumption (∃g ≥ 2) holds, i.e. the
+fixed locus Fix(σ) contains a component C1 of genus g ≥ 2, as well as possibly
+several smooth rational curves Ci and some isolated points. In fact, it suffices
+that a single (X, σ) ∈ Fρ satisfies assumption (∃g ≥ 2) because the genus of C1 is
+constant in a family of smooth K3 surfaces with non-symplectic automorphism. So
+R = C1 gives a canonical choice of polarizing divisor for all of U = Fρ .
+   Let π : X → X be the contraction to an ADE K3 surface such that the divisor
+                                        2
+R := π(C1 ) is ample; it has degree R = 2g(C1 ) − 2 > 0. It provides us with an
+                                   m
+ample divisor on X. If O(R) = L for a primitive L then the pair (X, O(R)) is a
+point of F2d,m and the pair (X, R) is a point of P2d,m .
+Definition 3.4. We define the map ψ : Fρ → P2d,m as follows. Pointwise, it sends
+(X, σ) to (X, R). In every flat family f : X → S of K3 surfaces with automorphism,
+the sheaf OX (R) is relatively big and nef. Since Ri Ld = 0 for i > 0, d > 0, it gives
+a contraction to a flat family f¯: (X , R) → S. This induces the map on moduli.
+Lemma 3.5. The map ψ : Fρ → P2d,m defined above induces an injective map
+Fρsep → im(ψ).
+Proof. The map ψ factors through the separated quotient of Fρ because P2d,m is
+separated. Now suppose there is an isomorphism of pairs f : (X 1 , R1 ) → (X 2 , R2 )
+inducing an isomorphism of the minimal resolutions f : (X1 , R1 ) → (X2 , R2 ). Con-
+sider the morphism ϕ = σ1−1 f −1 σ2 f . Then ϕ is a symplectic automorphism of X1
+fixing the curve R1 pointwise. Since ϕ preserves OX1 (R1 ), it has finite order. By
+[Nik79a] the fixed set of a finite order symplectic K3 automorphism is finite. Thus,
+ϕ = id and f preserves the group action. So, (X, σ) is uniquely determined by
+(X, R).                                                                           
+Remark 3.6. Fρsep itself has a moduli interpretation: It is the moduli space Fρade
+of ADE K3 surfaces (X, σ) with automorphism, for which Fix(σ) is ample, and for
+which the minimal resolution (X, σ) → (X, σ) is ρ-markable.
+                                                                  slc
+Definition 3.7. Let Z = im(ψ) and let Z be its closure in P 2d,m , with reduced
+scheme structure. The stable pair compactification
+                                                   slc
+                                Fρsep = Fρade ,→ F ρ
+is defined as the normalization of Z.
+                  slc
+  In particular, F ρ is normal by definition. Points correspond to the pairs (X, R),
+possibly degenerate, with some finite data.
+             COMPACT MODULI OF K3 SURFACES WITH AUTOMORPHISM                        9
+
+
+3C. Kulikov degenerations of K3 surfaces. A basic tool in the study of de-
+generations of K3 surfaces is Kulikov models. We use them in the argument below,
+so we briefly recall the definition.
+   Let (C, 0) denote the germ of a smooth curve at a point 0 ∈ C and let C ∗ = C \0.
+Let X ∗ → C ∗ be a family of algebraic K3 surfaces.
+Definition 3.8. A Kulikov model X → (C, 0) is an extension of X ∗ → C ∗ for which
+X is a smooth algebraic space, KX ∼C 0, and X0 has reduced normal crossings.
+We say the X is Type I, II, or III, respectively, depending on whether X0 is smooth,
+has double curves but no triple points, or has triple points, respectively. We call
+the central fiber X0 of such a family a Kulikov surface.
+  A key result on the degenerations of K3 surfaces is the theorem of Kulikov [Kul77]
+and Persson-Pinkham [PP81]:
+Theorem 3.9. Let Y ∗ → C ∗ be a family of algebraic K3 surfaces. Then there is
+a finite base change (C 0 , 0) → (C, 0) and a sequence of birational modifications of
+the pull back Y 0 99K X such that X has smooth total space, KX ∼C 0 0, and X0 has
+reduced normal crossings.
+   We recall some fundamental results about Kulikov models. The primary ref-
+erence is [FS86]. Let T : H 2 (Xt , Z) → H 2 (Xt , Z) denote the Picard-Lefschetz
+transformation associated to an oriented simple loop in C ∗ enclosing 0. Since X0
+is reduced normal crossings, T is unipotent. Let
+                     N := log T = (T − I) − 21 (T − I)2 + · · ·
+be the logarithm of the monodromy.
+Theorem 3.10. [FS86][Fri84] Let X → (C, 0) be a Kulikov model. We have that
+        if X is Type I, then N = 0,
+        if X is Type II, then N 2 = 0 but N 6= 0,
+        if X is Type III, then N 3 = 0 but N 2 6= 0.
+The logarithm of monodromy is integral, and of the form N x = (x · λ)δ − (x · δ)λ
+for δ ∈ H 2 (Xt , Z) a primitive isotropic vector, and λ ∈ δ ⊥ /δ satisfying
+                           λ2 = #{triple points of X0 }.
+When λ2 = 0, its imprimitivity is the number of double curves of X0 .
+   Thus, the Types I, II, III of Kulikov model are distinguished by the behavior of
+the monodromy invariant λ: either λ = 0, λ2 = 0 but λ 6= 0, or λ2 6= 0 respectively.
+Definition 3.11. Let J ⊂ H 2 (Xt , Z) denote the primitive isotropic lattice Zδ in
+Type III or the saturation of Zδ ⊕ Zλ in Type II.
+3D. Baily-Borel compactification. Let N be a lattice of signature (2, `), to-
+gether with an isometry ρ ∈ O(N ) of finite order n, such that all eigenvalues of
+ρ on NC are primitive nth roots of unity, and NCζn contains a vector x of positive
+Hermitian norm x · x̄. This is the situation which arises for a non-symplectic au-
+tomorphism of an algebraic K3 surface, with N = Tρ . Then we have a Type IV
+domain
+                      DN = P{x ∈ NC | x · x = 0, x · x̄ > 0}
+For n = 2 one has Dρ = DN . For n > 2 one has a Type I subdomain of DN
+                            Dρ = P{x ∈ NCζn | x · x̄ > 0}
+10               VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+                                             e ρ := {γ ∈ O(N ) | γ ◦ ρ = ρ ◦ γ}. Fix
+Dρ admits the action of the arithmetic group Γ
+a finite index subgroup Γ ⊂ Γeρ .
+   Recall that DN and Dρ embed into their compact duals DcN , Dcρ , which are
+defined by dropping the condition that x · x̄ > 0. Define DN ⊂ DcN , Dρ ⊂ Dcρ
+as their topological closures. One has a well known description of the rational
+boundary components of DN , see e.g. see [Loo03b].
+Definition 3.12. A rational boundary component of DN is an analytic subset
+BJ ⊂ DN of the form:
+   (1) (PJC \ PJR ) ∩ DN for rk J = 2 a primitive isotropic sublattice of N ,
+   (2) PJC ∩ DN for rk J = 1 a primitive isotropic sublattice of N .
+  The rational boundary components of Dρ are intersections of BJ0 = BJ ∩ Dρ .
+                                                       bb
+  One defines the rational closure of Dρ to be Dρ := Dρ ∪J BJ0 ,, topologized via a
+horoball topology at the boundary. Then the Baily-Borel compactification of Dρ /Γ
+                                bb        bb
+is (at least topologically) Dρ /Γ    := Dρ /Γ.
+                     bb
+   The space Dρ /Γ was shown to have the structure of a projective variety by
+Baily-Borel [BB66]. For Type IV domains DN and Dρ if n = 2, the boundary
+components (1) are isomorphic to H t (−H) and the boundary components (2) are
+points. For n > 2, the boundary components of the Type I domain Dρ are points. If
+rk J = 2 then a point [x] ∈ BJ corresponds to the elliptic curve Ex = JC /(J + Cx).
+Lemma 3.13. In the case n > 2, for each boundary component BJ0 we necessarily
+have rk J = 2 and n ∈ {3, 4, 6}, and x ∈ BJ0 corresponds to the elliptic curve with
+j(Ex ) = 0 if n = 3 or 6, and with j(Ex ) = 1728 if n = 4.
+Proof. If BJ0 is boundary component of Dρ then NCζn ∩ JC 6= 0. Since J is defined
+                            ζ
+over Z and ζn ∈
+              / R, then NCn ∩ JC 6= 0 as well. This implies that rk J = 2 and
+                                                   ζ
+                                     JC = JCζn ⊕ JCn .
+Thus, ρ(JC ) = JC , implying that ρ(J) = J. Therefore ρ J ∈ GL(J) ∼      = GL2 (Z)
+necessarily has order n. Thus, n ∈ {3, 4, 6}. For a point [x] ∈ BJ one has x ∈ NCζn
+                                                                 0
+
+and µn ⊂ Aut(Ex ). This determines Ex .                                          
+Corollary 3.14. If n 6= 2, 3, 4, 6 then the rational closure of Dρ is simply Dρ itself.
+So Dρ /Γ is already compact.
+     The following is a well-known consequence of Schmid’s nilpotent orbit theorem:
+Proposition 3.15. Let X ∗ → C ∗ be a degeneration of a ρ-markable K3 surfaces
+                                                                  f∗ ∼
+over a punctured analytic disk C ∗ . A lift of the period mapping C  = H → Dρ
+approaches the Baily-Borel cusp BJ as Im(τ ) → ∞, where J is the monodromy
+lattice in H 2 (Xt , Z), cf. Definition 3.11. When rk(J) = 2, the limiting point
+x ∈ BJ corresponds to an elliptic curve Ex isomorphic to any double curve of the
+central fiber X0 of a Kulikov model X → C.
+Corollary 3.16. If n 6= 2, 3, 4, 6, any degeneration of (X, σ) ∈ Fρ has Type I. If
+n ∈ {3, 4, 6}, any degeneration of (X, σ) ∈ Fρ has Type I or II.
+   The last statement was also proved by Matsumoto [Mat16] using different tech-
+niques. His proof also holds in some prime characteristics.
+             COMPACT MODULI OF K3 SURFACES WITH AUTOMORPHISM                          11
+
+
+3E. Semitoroidal compactifications. Semitoroidal compactifications of arith-
+metic quotients D/Γ for type IV Hermitian symmetric domains D were defined by
+Looijenga [Loo03b] (where they were called “semitoric”). They simultaneously gen-
+eralize toroidal and Baily-Borel compactifications of D/Γ. The case of the complex
+ball D (a type I symmetric Hermitian domain) is comparatively trivial. The semi-
+toroidal compactifications in this case are implicit in [Loo03a, Loo03b]. We quickly
+overview the construction in both cases now.
+
+Definition 3.17. A Γ-admissible semifan F consists of the following data:
+   When n = 2, it is a convex, rational, locally polyhedral decomposition FJ of
+the rational closure C + (J ⊥ /J) of the positive norm vectors, for all rank 1 primitive
+isotropic sublattices J ⊂ N , such that:
+    (1) {FJ }J⊂N is Γ-invariant. In particular, a fixed FJ is invariant under the
+        natural action of StabJ (Γ) on C + (J ⊥ /J).
+    (2) A compatibility condition of the {FJ }J⊂N along any primitive isotropic
+        lattice J 0 ⊂ N of rank 2 holds, see Definition 3.18.
+   When n > 2, the data is much simpler: It consists, for each primitive isotropic
+sublattice J ⊂ N satisfying JC ∩ NCζn 6= ∅, of a primitive sublattice FJ ⊂ J ⊥ /J
+such that the collection {FJ } is Γ-invariant.
+
+Definition 3.18. Let J 0 ⊂ N be primitive isotropic of rank 2. We say that the
+collection {FJ }J⊂N is compatible along J 0 if, given any primitive sublattice J ⊂ J 0
+of rank 1, the kernel of the hyperplanes of FJ containing J 0 /J, when intersected
+with (J 0 )⊥ /J ⊂ J ⊥ /J and then descended to (J 0 )⊥ /J 0 , cut out a fixed sublattice
+FJ 0 ⊂ (J 0 )⊥ /J 0 which is independent of J.
+
+   In both the n = 2 and n > 2 cases, we use the same notation F := {FJ }J⊂N
+even though J ranges over rank 1 isotropic sublattices when n = 2 and ranges over
+rank 2 isotropic sublattices when n > 2.
+                                                                            F
+   In the Type IV case, Looijenga constructs a compactification D/Γ ,→ D/Γ for
+any Γ-admissible semifan F, so consider the Type I case. By Lemma 3.13 we may
+restrict to n ∈ {3, 4, 6}. There is a Z[ζn ]-lattice
+
+                         Q := (N ⊗Z Z[ζn ])ζn ⊂ NCζn = QC
+
+on which Hermitian form x · y defines a Z[ζn ]-valued Hermitian pairing of signature
+(1, `) for some `. Any element of Γ  e ρ (in particular, any element of Γ) preserves Q
+and the Hermitian form on it. The converse also holds. Thus Γ ⊂ U (Q) is a finite
+index subgroup of the group of unitary isometries of Q and ΓR = U (QC ) = U (1, `).
+The boundary components BJ = P(JCζn ) are then projectivizations of the isotropic
+Z[ζn ]-lines K ⊂ Q. Here KC = JCζn .
+    Choose a generator k ∈ K. Then any [x] ∈ Dρ ⊂ PQC has a unique representative
+x ∈ QC for which k · x = 1. This realizes Dρ as a generalized tube domain in the
+affine hyperplane Vk := {k · x = 1} ⊂ QC .
+    Let UK ⊂ StabK (Γ) be the unipotent subgroup (i.e. UK acts on K, K ⊥ /K,
+and Q/K ⊥ by the identity). Then UK acts on Vk by translations. Choosing some
+isotropic k 0 ∈ QC for which k 0 · k = 1, any element x ∈ Vk can be written uniquely
+as x = k 0 + x0 + ck for some x0 ∈ {k, k 0 }⊥ and c ∈ C. The image of Dρ is exactly
+those x satisfying 2Re(c) > −x0 · x̄0 .
+12               VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+   The fibration Dρ → KC⊥ /KC sending x 7→ x0 mod KC is a fibration of right
+half-planes. The action of UK fibers over the action of a translation subgroup
+U K ⊂ K ⊥ /K on KC⊥ /KC and thus, there is a fibration
+                           Dρ /UK → (KC⊥ /KC )/U K =: AK
+over an abelian variety. The fibers are quotients of the right half-planes with coor-
+dinate c by a discrete, purely imaginary, translation group isomorphic to Z. This
+realizes Dρ /UK is a punctured holomorphic disc bundle over AK .
+Definition 3.19. Dρ /UK is the first partial quotient associated to the Baily-Borel
+                                                                             can
+cusp K. The extension of this punctured disc bundle to a disc bundle Dρ /UK      →
+AK for a given K is called the toroidal extension at the cusp K.
+   We will identify the divisor at infinity, i.e. the zero section of the disc bundle,
+with AK itself.
+Construction 3.20. The toroidal compactification of Dρ /Γ is constructed as fol-
+lows: Let ΓK be the finite group defined by the exact sequence
+                          0 → UK → StabK (Γ) → ΓK → 0.
+For each cusp K, quotient the toroidal extension
+                                         can
+                        VK := Dρ /UK           /ΓK ⊃ Dρ /StabK (Γ).
+A well-known theorem states that there exists a horoball neighborhood PKC ∈
+NK ⊂ Dbbρ such that (NK \ PKC )/StabK (Γ) ,→ Dρ /Γ injects. Thus, we can glue a
+neighborhood of the boundary AK /ΓK ⊂ VK to Dρ /Γ, ranging over all Γ-orbits of
+                                                                  tor
+cusps K. The result is the toroidal compactification Dρ /Γ              .
+                                   tor
+   The boundary divisors of Dρ /Γ are in bijection with Γ-orbits of isotropic Z[ζn ]-
+lines K ⊂ Q and the boundary divisor is isomorphic to AK /ΓK , where ΓK acts by
+a subgroup of the finite group U (K ⊥ /K). There is a morphism
+                                          tor          bb
+                                 Dρ /Γ          → Dρ /Γ
+which contracts each boundary divisor to a point. As such, the normal bundle of
+the boundary divisor is anti-ample. Passing to a finite index subgroup Γ0 ⊂ Γ, we
+can assume that ΓK is trivial for all cusps K and the anti-ampleness still holds.
+                                                     can
+This proves that the normal bundle to AK ⊂ Dρ /UK         in the first partial quotient
+is anti-ample.
+   Using [Gra62] one shows that a divisor in a smooth analytic space, isomorphic
+to an abelian variety and with anti-ample normal bundle, can be contracted along
+any abelian subvariety. In particular, for any sub-Z[ζn ]-lattice FK ⊂ K ⊥ /K, there
+is a contraction
+                                      can          FK
+                              Dρ /UK      → Dρ /UK
+which is an isomorphism away from the boundary divisor and contracts exactly the
+translates of the abelian subvariety im(FK )C ⊂ AK .
+                                                              F
+     To construct the semitoroidal compactification Dρ /Γ , we wish to glue, at each
+                                                                               FK
+cusp K, a punctured analytic open neighborhood of the boundary of Dρ /UK /ΓK
+                                                              can
+to Dρ /Γ. This is only possible if the action of ΓK on Dρ /UK     descends along the
+above contraction. The condition in Definition 3.17 ensures that the collection
+             COMPACT MODULI OF K3 SURFACES WITH AUTOMORPHISM                          13
+
+
+F = {FK } is Γ-invariant. So an individual FK is ΓK -invariant and the ΓK action
+descends. Thus, we have constructed the semitoroidal compactification.
+Remark 3.21. A feature of the construction is that one can pull back a semifan
+F for a Type IV domain to any Type I subdomain, and there will be a morphism
+between the corresponding semitoric compactifications.
+3F. Recognizable divisors. We recall the main new concept “recognizability”
+introduced in [AE21]. We slightly modify the definition as necessary for moduli
+spaces of K3 surfaces with ρ-markable automorphism:
+Definition 3.22. A canonical choice of polarizing divisor R for U ⊂ Fρ is recog-
+nizable if for every Kulikov surface X0 of Type I, II, or III which smooths to some
+ρ-markable K3 surface, there is a divisor R0 ⊂ X0 such that on any smoothing
+into ρ-markable K3 surfaces X → (C, 0) with C ∗ ⊂ U , the divisor R0 is, up to the
+action of Aut0 (X0 ), the flat limit of Rt for t 6= 0 ∈ C ∗ .
+  We use the term “smoothing” to mean specifically a Kulikov model X → (C, 0).
+Roughly, Definition 3.22 amounts to saying that the canonical choice R can also be
+made on any Kulikov surface, including smooth K3s.
+                                                slc
+Theorem 3.23. If R is recognizable, then F ρ is semitoroidal compactification of
+Fρ for a unique semifan FR .
+Proof. The proof when n = 2 is essentially the same as [AE21, Thm. 1.2]. So we
+restrict our attention to the Type I case n > 2, which is ultimately much simpler
+                                    slc
+anyways. First, we show that F ρ contains Dρ /Γρ .
+    Let M∗ρ be the closure of the moduli space of ρ-marked K3 surfaces Mρ in
+the space of all marked K3 surfaces M and let Fρ∗ = M∗ρ /Γρ be the quotient.
+Given any smooth K3 surface X0 ∈ Fρ∗ \ U , the recognizability implies that the
+universal family (X ∗ , R∗ ) → U extends over Fρ∗ by the same argument as [AE21,
+Prop. 6.3]. Thus, the argument of Lemma 3.5 shows that there is a morphism
+                                                                           slc
+(Fρ∗ )sep = Dρ /Γρ → P2d,m and so we may as well have constructed F ρ by taking
+the normalization of the closure of the image of Dρ /Γρ , which is notably already
+normal. This completes the proof when n 6= 3, 4, 6.
+    So let PKC be a Baily-Borel cusp of Dρ when n ∈ {3, 4, 6}. We observe that the
+closure of Dρ /UK in the toroidal extension D(J) ⊂ D(J)λ of the “universal” first
+partial quotient for unpolarized K3 surfaces, cf. [AE21, Def. 4.18], is simply the
+                               can
+first partial quotient Dρ /UK . [AE21, Prop. 4.16] shows that D(J) embeds into
+a family of affine lines over J ⊥ /J ⊗Z Ee where Ee is the universal elliptic curve over
+H t (−H) and D(J)λ is its closure in a projective line bundle. The space Dρ /UK
+sits inside this affine line bundle as the inverse image of
+                           K ⊥ in Q /K ⊗Z[ζ ] E ⊂ J ⊥ /J ⊗Z Ee
+                                          n
+
+where E is the elliptic curve admitting an action of ζn (note that K = J but with
+the additional structure of a Z[ζn ]-lattice).
+   Thus we may restrict a Type II λ-family, cf. [AE21, Def. 5.34], to a family
+                                                 can
+                                   X → Dρ /UK
+of Kulikov surfaces of Types I + II. We call X a K-family. Note that any K-family
+admits a birational automorphism which is the action of the automorphism σ on
+the restriction of X to (Dρ \ ∆ρ )/UK .
+14              VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+   The arguments in [AE21, Secs. 6, 8], leading up to the proof of Theorem 1.2 of
+loc. cit. now all apply to K-families X , showing that there is a sandwich of normal
+compactifications
+                                     tor      slc             bb
+                            Dρ /Γρ         → F ρ → Dρ /Γρ .
+Using that the normal image of an abelian variety is an abelian variety (a similar
+argument is used in [AE21, Thm. 7.18]), we conclude that there must exist a Γρ -
+                                       slc           FR
+admissible semifan FR for which F ρ = Dρ /Γρ              .                          
+3G. The main theorem.
+Theorem 3.24. Under the assumption (∃g ≥ 2), R = C1 is recognizable for Fρ .
+                                      slc
+The stable pair compactification F ρ is a semitoroidal compactification of Dρ /Γρ .
+Proof. By Theorem 3.23, the second statement follows from the first. Let (X, R) →
+(C, 0) be a Kulikov model with a flat family of divisors R ⊂ X for which
+     (1) there is an automorphism σ on X ∗ → C ∗ making (Xt , σt ) ∈ Fρ for t 6= 0,
+     (2) Rt ⊂ Fix(σt ) is the fixed component of genus at least 2 for t 6= 0, and
+     (3) R0 = limt→0 Rt .
+   By [AE21, Prop. 6.12], it suffices to show that if we make a one-parameter
+deformation the smoothing of X0 into Fρ that keeps X0 constant, the limiting
+curve R0 does not deform, up to Aut0 (X0 ).
+   The automorphism σ on the generic fiber of any smoothing defines a birational
+automorphism of X. Any two Kulikov models are related by an automorphism
+followed by a sequence of Atiyah flops of types 0, I, II along curves in X0 which
+are either (−2)-curves or (−1)-curves on component(s) of X0 . As such, there are
+only countably many curves in X0 along which it is possible to make an Atiyah
+flop, and this continues to be the case after a flop is made. Thus, up to conju-
+gation by Aut0 (X0 ), there are only countably many possibilities for the birational
+automorphism σ0 := σ|X0 : X0 99K X0 .
+   Hence if X0 ,→ X and X0 ,→ X        e are smoothings into Fρ as above, we have
+e0 = ψ ◦ σ0 ◦ ψ −1 for some ψ ∈ Aut0 (X0 ).
+σ
+   Let {Aj } be the countable set of curves in X0 along which σ0 can be indeter-
+minate. Any such curve Aj is Aut0 (X0 )-invariant. Let A = ∪j Aj be their union.
+Clearly, the limit divisor R0 is contained in the union of A∪S where S is the closure
+of the fixed locus of σ0 in its locus of determinacy. Similarly, R  e0 is contained in
+A ∪ S and σ0 (P ) = P if and only if σ
+      e                                e0 (ψ(P )) = ψ(P ). Since the smoothing X e is a
+deformation of the smoothing X and the limiting divisor of R varies continuously,
+we conclude that R  e0 = ψ(R0 ) and therefore R is recognizable.                     
+                                                    slc
+Proposition 3.25. Any element (X, R) ∈ F ρ has an automorphism σ ∈ Aut(X).
+Furthermore, R = Fix(σ) and σ ∗ acts on H 0 (X, ωX ) ∼
+                                                     = C by multiplication by ζn .
+Proof. As noted in Remark 3.6, any point in Fρsep = (Dρ \ ∆ρ )/Γρ corresponds to
+a pair (X, σ) of an ADE K3 surface with automorphism, for which R = Fix(σ)
+is ample and the minimal resolution is ρ-markable. Then any boundary point
+                 slc
+(X 0 , R0 ) ∈ F ρ is a stable limit of such ADE K3 surface pairs f : (X, R) → C.
+   Since Rt is σ t -invariant and the canonical model is unique, X admits an auto-
+morphism σ whose fixed locus contains R0 . In fact, Fix(σ 0 ) = R0 : Fix(σ) is a
+             COMPACT MODULI OF K3 SURFACES WITH AUTOMORPHISM                        15
+
+
+Cartier divisor, and thus forms a flat family of divisors containing R. But Fix(σ 0 )
+already contains the flat limit R0 . The statement about ωX 0 follows from the fact
+that f∗ ωX/C is invertible (by Base Change and Cohomology, since R1 f∗ ωX/C = 0)
+and σ ∗t acts by ζn on the generic fiber of this line bundle.                     
+
+                       4. Moduli of quotient surfaces
+   We refer the reader to [Kol13] for the notions appearing in the following defi-
+nitions. The pair (Y, ∆) is called demi-normal if X satisfies Serre’s S
+                                                                      P2 condition,
+has double normal crossing singularities in codimension 1, and ∆ =       di Di is an
+effective Weil Q-divisor with 0 < di ≤ 1 not containing any components of the
+double crossing locus of Y .
+   The following is [Kol13, Prop. 2.50(4)], using our adopted notations.
+Proposition 4.1. Étale locally, there is a one-to-one correspondence between
+   (a) Local demi-normal pairs (y ∈ Y, n−1 n B) of index n, i.e. such that the divisor
+       nKY + (n − 1)B is Cartier.
+   (b) Local demi-normal pairs (e y ∈ Ye ) such that KYe is Cartier, with a µn -action
+       that is free on a dense open subset, and such that the induced action on
+       ωYe ⊗ C(ey ) is faithful.
+Moreover, the pair (Y, n−1 B) is slc iff so is Ye .
+                         n
+
+  The variety Ye is called the local index-1 cover of the pair (Y, n−1
+                                                                    n B). [Kol13,
+Sec. 2] also gives a global construction.
+                                 slc
+Theorem 4.2. Let (X, R) ∈ F ρ and let π : X → Y = X/µn be the quotient map
+with the branch divisor B = f (R). Then
+    (1) nKY + (n − 1)B ∼ 0,
+    (2) B and −KY are ample Q-Cartier divisors,
+    (3) the pair (Y, n−1+
+                       n   B) is stable for any rational 0 <   1, i.e. it has slc
+        singularities and the Q-divisor KY + n−1+
+                                                 n   B is ample.
+Vice versa, for a pair (Y, B) satisfying the above conditions, its index-1 cover X
+with the ramification divisor R satisfies:
+    (1) KX ∼ 0 and the µn -action on X is non-symplectic,
+    (2) R is Q-Cartier,
+    (3) the pair (X, R) is stable for any rational 0 <   1.
+Proof. Follows from the above Proposition 4.1 and the formulas
+                                                   
+               ∗               ∗         n−1+
+             π (B) = nR,      π KY +               B = KX + R.
+                                             n
+                                                                                    
+                                           slc
+Corollary 4.3.   The coarse moduli space F ρ coincides with the normalization of
+the KSBA compactification of the irreducible component in the moduli space of the
+log canonical pairs (Y, n−1+
+                          n   B) of log del Pezzo surfaces Y with (n−1)B ∈ |−nKY |
+in which a generic surface is a quotient of a K3 surface with a non-symplectic
+automorphism of type ρ. The stack for the former is a µn -gerbe over the stack for
+the latter.
+  For the proof, we note that a small deformation of a K3 surface is a K3 surface.
+16               VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+Example 4.4. The KSBA compactification moduli of K3 surfaces of degree 2 for
+the ramification divisor R constructed in [AET19] is equivalent to the Hacking’s
+compactification [Hac04] of the moduli space of pairs (P2 , 1+
+                                                             2 B6 ) of plane sextic
+curves.
+
+                                   5. Extensions
+   The results of this paper are easily extended to the case of a nonsymplectic
+action by an arbitrary finite group G and to more general divisors defined by group
+actions. Most of the changes amount to introducing more cumbersome notations.
+5A. A general nonsymplectic group of automorphisms.
+Definition 5.1. Let X be a smooth K3 surface and σ : G ⊂ Aut X be a finite
+symmetry group. The action of G on H 2,0 (X) = CωX gives the exact sequence
+                                      α
+                        0 → G0 → G −
+                                   → µn → 1,          µn ⊂ C∗ .
+One says that G is nonsymplectic (or not purely symplectic) if G 6= G0 , i.e. α 6= 1.
+     We now extend the results of Section 2 directly to this more general setting.
+Definition 5.2. Fix a finite subgroup ρ : G → O(L) and a nontrivial character
+χ : G → C∗ . Let (X, σ : G → Aut X) be a K3 surface with a non-symplectic
+automorphism group.
+   A (ρ, χ)-marking of (X, σ) is an isometry φ : H 2 (X, Z) → L such that for any
+g ∈ G one has φ ◦ σ(g)∗ = ρ(g) ◦ φ and such that the character α : G → C∗ induced
+by σ coincides with χ. We say that (X, σ) is ρ-markable if it admits a ρ-marking.
+   A family of (ρ, χ)-marked K3 surfaces is a smooth family f : (X , σB , φB ) →
+B with a group of automorphisms σB : G → Aut(X /B) and with a marking
+φB : R2 f∗ Z → L ⊗ ZB such that every fiber is a (ρ, χ)-marked K3 surface.
+   A family of smooth ρ-markable K3 surfaces is a family f : (X , σB ) → B of K3
+surfaces with a group of automorphisms over base B which admits a ρ-marking
+locally on B.
+   We define the moduli stacks Mρ,χ of (ρ, χ)-marked, resp. Fρ,χ of (ρ, χ)-markable
+K3 by taking Mρ,χ (B), resp. Fρ,χ (B) to be the groupoids of such families over B.
+Definition 5.3. Define the vector space
+                          Lρ,χ
+                           C = {x ∈ LC | ρ(g)(x) = χ(g)x}
+to be the intersection of the eigenspaces for the individual g ∈ G, and the period
+domain as
+                           Dρ,χ = P{x ∈ Lρ,χ
+                                           C | x · x̄ > 0}
+The second condition is redundant if there exists g ∈ G with χ(g) > 2. Thus, Dρ is
+a type IV domain if |χ(G)| = 2 and a complex ball, a type I domain if |χ(G)| > 2.
+   The discriminant locus is ∆ρ := ∪δ δ ⊥ ∩ ∆ρ ranging over all roots δ in (LG )⊥ ,
+where LG = {a ∈ L | ρ(g)(a) = a} is the sublattice of L fixed by G.
+Definition 5.4. The group of changes-of-marking is
+                           Γρ := {γ ∈ O(L) | γ ◦ ρ = ρ ◦ γ}.
+     Then the direct analogue of Lemma 2.6 and Theorem 2.9 is
+Theorem 5.5. For a fixed finite group ρ : G → O(L) with a nontrivial character
+χ : G → C∗ :
+              COMPACT MODULI OF K3 SURFACES WITH AUTOMORPHISM                                17
+
+
+    (1) There exists a fine moduli space Mρ,χ of (ρ, χ)-marked K3 surfaces (X, σ, φ).
+        It admits an étale period map πρ : Mρ,χ → Dρ,χ \∆ρ . The fiber πρ−1 (x) over
+        a point x ∈ Dρ,χ \ ∆ρ is a torsor over Γρ ∩ (Z2 ∩ Wx ).
+    (2) The moduli stack of ρ-markable K3 surfaces (X, σ) is obtained as a quotient
+        of Fρ,χ by Γρ . On the level of coarse moduli spaces it admits a bijective map
+        to (Dρ,χ \ ∆ρ )/Γρ .
+Proof. If the group G does not act purely symplectically, i.e. there exists g ∈ G
+with ρ(g)(x) 6= x then LG ⊥ x and SXG
+                                      ≃ LG . The rest of the proof of Lemma 2.6
+works the same for any finite group. And the proof of Theorem 2.9 goes through
+verbatim.                                                                       
+5B. More general polarizing divisors. With a more general group action, there
+are more choices for the polarizing divisors. For a generic
+                                                         P K3 surface X with a
+period x ∈ Dρ,χ \ ∆ρ we can consider any combination        bi Bi of curves Bi which
+are either fixed by some element g ∈ G or are some of the (−2)-curves corresponding
+to the roots in the generic Picard lattice (Lρ,χ ⊥
+                                              C ) ∩ L that generically gives a big
+and nef divisor on X. Theorem 3.24 extends immediately to this situation with the
+same proof.
+
+                                        References
+[ABE20] Valery Alexeev, Adrian Brunyate, and Philip Engel, Compactifications of moduli of
+        elliptic K3 surfaces: stable pair and toroidal, Geom. and Topology, to appear (2020),
+        arXiv:2002.07127.
+[AE21] Valery Alexeev and Philip Engel, Compact moduli of K3 surfaces, Submitted (2021),
+        arXiv:2101.12186.
+[AET19] Valery Alexeev, Philip Engel, and Alan Thompson, Stable pair compactification of mod-
+        uli of K3 surfaces of degree 2, arXiv:1903.09742.
+[AS08] Michela Artebani and Alessandra Sarti, Non-symplectic automorphisms of order 3 on
+        K3 surfaces, Math. Ann. 342 (2008), no. 4, 903–921.
+[AS15]          , Symmetries of order four on K3 surfaces, J. Math. Soc. Japan 67 (2015), no. 2,
+        503–533.
+[ast85] Géométrie des surfaces K3: modules et périodes, Société Mathématique de France,
+        Paris, 1985, Papers from the seminar held in Palaiseau, October 1981–January 1982,
+        Astérisque No. 126 (1985).
+[AST11] Michela Artebani, Alessandra Sarti, and Shingo Taki, K3 surfaces with non-symplectic
+        automorphisms of prime order, Math. Z. 268 (2011), no. 1-2, 507–533, With an appendix
+        by Shigeyuki Kondō.
+[BB66] W. L. Baily, Jr. and A. Borel, Compactification of arithmetic quotients of bounded
+        symmetric domains, Ann. of Math. (2) 84 (1966), 442–528.
+[DH22] Anand Deopurkar and Changho Han, Stable quadrics, admissible covers, and Kondō’s
+        sextic K3 surfaces, In preparation, 2022.
+[Dil09] Jimmy Dillies, Order 6 non-symplectic automorphisms of K3 surfaces, arXiv:0912.5228
+        (2009).
+[Dil12]         , On some order 6 non-symplectic automorphisms of elliptic K3 surfaces, Alba-
+        nian J. Math. 6 (2012), no. 2, 103–114.
+[DK07] Igor V. Dolgachev and Shigeyuki Kondō, Moduli of K3 surfaces and complex ball quo-
+        tients, Arithmetic and geometry around hypergeometric functions, Progr. Math., vol.
+        260, Birkhäuser, Basel, 2007, pp. 43–100.
+[Dol96] I. V. Dolgachev, Mirror symmetry for lattice polarized K3 surfaces, J. Math. Sci. 81
+        (1996), no. 3, 2599–2630, Algebraic geometry, 4.
+[Fri84] Robert Friedman, A new proof of the global Torelli theorem for K3 surfaces, Ann. of
+        Math. (2) 120 (1984), no. 2, 237–269.
+[FS86]  Robert Friedman and Francesco Scattone, Type III degenerations of K3 surfaces, Invent.
+        Math. 83 (1986), no. 1, 1–39.
+18                VALERY ALEXEEV, PHILIP ENGEL, AND CHANGHO HAN
+
+
+[Gra62]  Hans Grauert, Über Modifikationen und exzeptionelle analytische Mengen, Math. Ann.
+         146 (1962), 331–368.
+[Hac04] P. Hacking, Compact moduli of plane curves, Duke Math. J. 124 (2004), no. 2, 213–257.
+[Kol13] János Kollár, Singularities of the minimal model program, Cambridge Tracts in Math-
+         ematics, vol. 200, Cambridge University Press, Cambridge, 2013, With a collaboration
+         of Sándor Kovács.
+[Kol21]          , Families of varieties of general type, To appear, 2021, availabe at
+         https://web.math.princeton.edu/∼kollar/.
+[Kon02] Shigeyuki Kondō, The moduli space of curves of genus 4 and Deligne-Mostow’s complex
+         reflection groups, Algebraic geometry 2000, Azumino (Hotaka), Adv. Stud. Pure Math.,
+         vol. 36, Math. Soc. Japan, Tokyo, 2002, pp. 383–400.
+[Kon20] Shigeyuki Kondō, K3 surfaces, vol. 32, EMS Tracts in Mathematics, 2020.
+[Kul77] Vik. S. Kulikov, Degenerations of K3 surfaces and Enriques surfaces, Izv. Akad. Nauk
+         SSSR Ser. Mat. 41 (1977), no. 5, 1008–1042, 1199.
+[Loo03a] Eduard Looijenga, Compactifications defined by arrangements. I. The ball quotient case,
+         Duke Math. J. 118 (2003), no. 1, 151–187.
+[Loo03b]         , Compactifications defined by arrangements. II. Locally symmetric varieties of
+         type IV, Duke Math. J. 119 (2003), no. 3, 527–588.
+[Mat16] Yuya Matsumoto, Degeneration of K3 surfaces with non-symplectic automorphisms,
+         arXiv:1612.07569 (2016).
+[MO98] Natsumi Machida and Keiji Oguiso, On K3 surfaces admitting finite non-symplectic
+         group actions, J. Math. Sci. Univ. Tokyo 5 (1998), no. 2, 273–297.
+[Nik79a] V. V. Nikulin, Finite groups of automorphisms of Kählerian K3 surfaces, Trudy
+         Moskov. Mat. Obshch. 38 (1979), 75–137.
+[Nik79b]         , Integer symmetric bilinear forms and some of their geometric applications, Izv.
+         Akad. Nauk SSSR Ser. Mat. 43 (1979), no. 1, 111–177, 238.
+[PP81] Ulf Persson and Henry Pinkham, Degeneration of surfaces with trivial canonical bundle,
+         Ann. of Math. (2) 113 (1981), no. 1, 45–66.
+[PSS71] I. I. Pjateckiı̆-Shapiro and I. R. Shafarevič, Torelli’s theorem for algebraic surfaces of
+         type K3, Izv. Akad. Nauk SSSR Ser. Mat. 35 (1971), 530–572.
+   Email address: valery@uga.edu
+
+     Email address: philip.engel@uga.edu
+
+     Email address: changho.han@uga.edu
+
+     Department of Mathematics, University of Georgia, Athens GA 30602, USA
+

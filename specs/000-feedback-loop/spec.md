@@ -27,7 +27,14 @@ write `tests/.report/junit.xml` and `tests/.report/run.jsonl`, which the next
 run overwrites (`tests/.report/` is ignored).
 
 Workflows: `development.yml` runs the central `test-ci` tier on every push with
-`enforcement: correctness`; `ambient.yml` runs the scheduled audit;
+`enforcement: correctness`, over the tests of this repository's tooling
+(`tests/engineering`, `tests/utilities`), except those marked `hard_computation`:
+whole records recomputed from their scripts, which `expectation-suite.yml` runs every
+night, each naming the push test that decides the same claim on a small case;
+`expectation-suite.yml` also runs the
+expectation subtrees (`tests/constructions`, `tests/user_simulations`) with the
+same tier and enforcement every night and on dispatch, because they need hours of
+machine time and measure the preamble; `ambient.yml` runs the scheduled audit;
 `docs.yml`, `readme-example.yml` and `research-statement.yml` cover the
 documentation; the `coble-*`, `cat-runtime-acceptance` and
 `construction-closure-source` workflows run long computations outside the
@@ -69,8 +76,10 @@ runs one file or case within the 60 s bound.
   outgoing files and MUST NOT install tools, run a suite, scan the tree or
   deploy documentation. *Current state: met.*
 - **FR-003**: The complete suite MUST run at a declared CI boundary for every
-  change to `main` and a regression MUST fail that run. *Current state: met
-  (`development.yml`, `enforcement: correctness`).*
+  change to `main` and a regression MUST fail that run. *Current state: met for
+  the tooling tests (`development.yml`, `enforcement: correctness`); the
+  expectation subtrees run every night (`expectation-suite.yml`, same
+  enforcement).*
 - **FR-004**: Long computations and experiments MUST stay out of the focused,
   hook and push tiers. *Current state: met.*
 - **FR-005**: Each run's timing record MUST outlive the run. *Current state:

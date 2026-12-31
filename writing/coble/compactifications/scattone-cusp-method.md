@@ -4,27 +4,36 @@
 
 ::: {.theorem #thm:baily-borel-isotropic-boundary title="Boundary components of the Baily–Borel compactification"}
 
-Let $d\geq 1$, let $\lkttd\cong\langle -2d\rangle\oplus U^2\oplus E_8^2$ be the lattice of @{term:def:signature} $(2,19)$ of @def:degree-2d-k3-period-data, let $D$ be a connected component of the type IV domain $\Omega_{\lkttd}$, and let $\Gamma\leq\Orth(\lkttd)$ be an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} that preserves $D$.
+Let $d\geq 1$, let $\lkttd\cong\langle -2d\rangle\oplus U^2\oplus E_8^2$ be the @{term:def:lattice/lattice} of @{term:def:signature} $(2,19)$ of @def:degree-2d-k3-period-data, let $D$ be a connected component of the type IV @{term:def:hsd-period-domain/domain} $\Omega_{\lkttd}$, and let $\Gamma\leq\Orth(\lkttd)$ be an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} that @{term:def:group-orbit/preserves} $D$.
 Then the boundary of the Baily--Borel compactification $\bbcpt{D/\Gamma}$ is the disjoint union of
 
-1. one point $p_v$, a **$0$-cusp** (Type III boundary component (@rmk:hsd-boundary-components)), for each $\Gamma$-orbit of @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} lines $\ZZ v\iscontainedin\lkttd$, and
+1. one point $p_v$, a $0$-cusp (Type III @{term:def:hsd-boundary-component} (@rmk:hsd-boundary-components)), for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines $\ZZ v\iscontainedin\lkttd$, and
 
-2. one curve $C_E$, a **$1$-cusp** (Type II boundary component), for each $\Gamma$-orbit of primitive totally isotropic planes $E\iscontainedin\lkttd$
+2. one curve $C_E$, a $1$-cusp (Type II @{term:def:hsd-boundary-component}), for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} planes $E\iscontainedin\lkttd$
 
 [@Sca87, §2.1, (2.1.7)–(2.1.8)].
 :::
 
+::: {.proof proves="thm:baily-borel-isotropic-boundary"}
+The @{term:def:hsd-boundary-component/rational-boundary-components} in the type IV realization are indexed by nonzero rational @{term:def:isotropic-subspace/totally-isotropic-subspaces} (see [@Sca87, §2.1, equations (2.1.7)–(2.1.8)]).
+Their dimensions as vector spaces can only be one and two, since the real @{term:def:maximal-positive-definite-subspace/positive-index} is two.
+Intersection with $\lkttd$ gives the unique @{term:def:saturation/primitive} @{term:def:lattice/lattice} on each such subspace, equivariantly for $\Gamma$.
+A line gives its single @{term:def:projective-morphism-of-schemes/projective} point.
+For a plane, the positive @{term:def:orientation-classes/orientation} selects a half-plane of nonreal lines in its complexification, whose @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient is a curve.
+Passing to $\Gamma$-orbits now gives the disjoint strata of @thm:baily-borel-compactification.
+:::
+
 ## Divisibility and the discriminant group
 
-::: {.proposition #prop:coble-divisibility-discriminant}
+::: {.proposition #prop:coble-divisibility-discriminant title="Divisibility and discriminant classes"}
 
-Let $L$ be an integral @{term:def:polarization/nondegenerate} lattice and $v\in L$ a nonzero @{term:def:primitive-embedding/primitive} vector, not necessarily @{term:def:orthogonal-complement/isotropic}, with divisibility $\divisibility_L(v)$ of @def:lattice-divisibility and @{term:def:lattice-discriminant-class} $v^*$ of @def:lattice-discriminant-class.
-Then $v^*$ is primitive in $L^\#$, and its image $[v^*]$ in the discriminant group (@def:discriminant) $A_L = L^\#/L$ has order $\divisibility_L(v)$.
+Let $L$ be an integral @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} and $v\in L$ a nonzero @{term:def:saturation/primitive} vector, not necessarily @{term:def:orthogonal-complement/isotropic}, with @{term:def:lattice-divisibility/divisibility} $\divisibility_L(v)$ of @def:lattice-divisibility and @{term:def:lattice-discriminant-class} $v^*$ of @def:lattice-discriminant-class.
+Then $v^*$ is @{term:def:saturation/primitive} in $L^\#$, and its @{term:def:codomain-of-a-map/image} $[v^*]$ in the @{term:def:metric-dual/discriminant-group} (@def:discriminant) $A_L = L^\#/L$ has order $\divisibility_L(v)$.
 
 In particular $\divisibility_L(v)$ divides $\abs{A_L} = \abs{\disc{L}}$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:coble-divisibility-discriminant"}
 
 Write $d = \divisibility_L(v)$.
 By @def:lattice-discriminant-class, $v^*\in L^\#$.
@@ -35,7 +44,7 @@ For $n\in\ZZ$, $nv^* = (n/d)v$.
 Write $n/d = a/b$ with $\gcd(a,b) = 1$ and $b\geq 1$.
 If $av\in bL$, choose $s,t\in\ZZ$ with $sa + tb = 1$; then $v = s(av) + tbv\in bL$, so $b = 1$ by primitivity of $v$.
 Hence $nv^*\in L$ if and only if $d$ divides $n$, and $[v^*]$ has order $d$.
-The order of an element of the finite group $A_L$, of order $\abs{\disc L}$, divides $\abs{A_L}$, which is the last clause.
+The order of an element of the finite @{term:def:group/group} $A_L$, of order $\abs{\disc L}$, divides $\abs{A_L}$, which is the last clause.
 :::
 
 ## Eichler's criterion
@@ -43,11 +52,11 @@ The order of an element of the finite group $A_L$, of order $\abs{\disc L}$, div
 ::: {.theorem #thm:eichler-transvection title="Scattone’s condition for Eichler transvection orbits"}
 
 Let $L$ be an @{term:def:even-lattice} admitting a splitting $L \isoto U^{2}\oplus M$, and let $E_{\mathrm{iso}}(L)\leq\Orth(L)$ be the subgroup generated by the transvections $E_{e,a}$ of @def:eichler-siegel with $e, a\in L$, $e^2 = 0$ and $ea = 0$.
-It contains the Eichler transvection @{term:def:group/group} $E(L)$ of @def:eichler-group, whose generating transvections $E_{e,a}$ require in addition that $e$ be @{term:def:primitive-embedding/primitive} with $\divisibility_L(e) = 1$.
-Every $a\in L$ of an @{term:def:even-lattice} has even square, so each of these transvections is integral by @prop:eichler-integrality-criterion and $E_{\mathrm{iso}}(L)\leq\Orth(L)$ needs no further hypothesis; this is where the evenness of $L$ is used.
+It contains the Eichler transvection @{term:def:group/group} $E(L)$ of @def:eichler-group, whose generating transvections $E_{e,a}$ require in addition that $e$ be @{term:def:saturation/primitive} with $\divisibility_L(e) = 1$.
+Every $a\in L$ of an @{term:def:even-lattice} has [even]{.other-sense} square, so each of these transvections is integral by @prop:eichler-integrality-criterion and $E_{\mathrm{iso}}(L)\leq\Orth(L)$ needs no further hypothesis; this is where the evenness of $L$ is used.
 Then $E_{\mathrm{iso}}(L)\leq\discriminantkernel{L}$.
 Fix $k\in\ZZ$ and write $L[k] \definedas \theset{ x\in L \mid x^2 = k }$.
-For primitive $v, w\in L[k]$,
+For @{term:def:saturation/primitive} $v, w\in L[k]$,
 $$
 v \sim_{E_{\mathrm{iso}}(L)} w
 \iff
@@ -57,15 +66,15 @@ $$
 where $\sim_{E_{\mathrm{iso}}(L)}$ denotes $E_{\mathrm{iso}}(L)$-equivalence.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:eichler-transvection"}
 
 This is [@Sca87, Prop. 3.7.3], and $E_{\mathrm{iso}}(L)\leq\discriminantkernel{L}$ is [@Sca87, §3.7].
-The elementary transformation $E_{f,x}$ of [@Sca87, §3.7] is the transvection $E_{f,-x}$ of @def:eichler-siegel, so $E_{\mathrm{iso}}(L)$ is the group $E(L)$ of [@Sca87, §3.7], generated by the $E_{f,x}$ for all $f, x\in L$ with $f^2 = fx = 0$.
+The elementary transformation $E_{f,x}$ of [@Sca87, §3.7] is the transvection $E_{f,-x}$ of @def:eichler-siegel, so $E_{\mathrm{iso}}(L)$ is the @{term:def:group/group} $E(L)$ of [@Sca87, §3.7], generated by the $E_{f,x}$ for all $f, x\in L$ with $f^2 = fx = 0$.
 :::
 
 ::: {.theorem #thm:scattone-eichler-criterion title="Eichler’s criterion"}
 
-Let $L \isoto U^{2}\oplus M$ be an @{term:def:even-lattice} containing two orthogonal copies of the @{term:def:hyperbolic-plane} $U$, and let $v, w\in L$ be @{term:def:primitive-embedding/primitive} vectors.
+Let $L \isoto U^{2}\oplus M$ be an @{term:def:even-lattice} containing two @{term:def:orthogonal-complement/orthogonal} copies of the @{term:def:hyperbolic-plane} $U$, and let $v, w\in L$ be @{term:def:saturation/primitive} vectors.
 Then $v$ and $w$ lie in the same $\discriminantkernel{L}$-orbit (where $\discriminantkernel{L}$ acts trivially on $A_L$) if and only if
 $$
 v^2 = w^2
@@ -73,23 +82,23 @@ v^2 = w^2
 [v^*] = [w^*]\in A_L
 .
 $$
-Equivalently, the $\discriminantkernel{L}$-orbit of a primitive vector is determined by its length together with the pair $\bigl(\divisibility_L(v),\ v/\divisibility_L(v)\bmod L\bigr)$ in the discriminant group (@def:discriminant).
+Equivalently, the $\discriminantkernel{L}$-orbit of a @{term:def:saturation/primitive-vector} is determined by its [length]{.other-sense} together with the pair $\qty{\divisibility_L(v),\ v/\divisibility_L(v)\bmod L}$ in the @{term:def:metric-dual/discriminant-group} (@def:discriminant).
 :::
 
-::: {.proof}
+::: {.proof proves="thm:scattone-eichler-criterion"}
 
 If $v^2 = w^2$ and $[v^*] = [w^*]$, then @thm:eichler-transvection gives $\phi\in E_{\mathrm{iso}}(L)$ with $\phi(v) = w$, and $E_{\mathrm{iso}}(L)\leq\discriminantkernel{L}$.
 Conversely, let $\phi\in\discriminantkernel{L}$ with $\phi(v) = w$.
 By @prop:orbit-necessary-conditions, $v^2 = w^2$ and the isometry induced by $\phi$ on $A_L$ sends $[v^*]$ to $[w^*]$; this isometry is the identity, so $[v^*] = [w^*]$.
-By @prop:coble-divisibility-discriminant, $\divisibility_L(v)$ is the order of $[v^*]$, and $v/\divisibility_L(v)\bmod L$ is $[v^*]$, so the pair $\bigl(\divisibility_L(v),\ v/\divisibility_L(v)\bmod L\bigr)$ and the class $[v^*]$ determine each other.
+By @prop:coble-divisibility-discriminant, $\divisibility_L(v)$ is the order of $[v^*]$, and $v/\divisibility_L(v)\bmod L$ is $[v^*]$, so the pair $\qty{\divisibility_L(v),\ v/\divisibility_L(v)\bmod L}$ and the class $[v^*]$ determine each other.
 :::
 
 ## Sterk's orbit criterion
 
 ::: {.theorem #thm:sterk-orbit title="Sterk's orbit criterion"}
 
-Let $P$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} lattice and let $T = U\oplus U(2)\oplus P$.
-Let $\eta_1, \eta_2\in T$ be @{term:def:primitive-embedding/primitive} vectors satisfying
+Let $P$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} and let $T = U\oplus U(2)\oplus P$.
+Let $\eta_1, \eta_2\in T$ be @{term:def:saturation/primitive} vectors satisfying
 
 1. $\eta_1^2 = \eta_2^2$,
 
@@ -100,19 +109,19 @@ Let $\eta_1, \eta_2\in T$ be @{term:def:primitive-embedding/primitive} vectors s
 Then there exists an isometry $\phi\in\discriminantkernel{T}$ with $\phi(\eta_1) = \eta_2$ [@Ste91, Cor. 3.3].
 :::
 
-::: {.proof}
+::: {.proof proves="thm:sterk-orbit"}
 
 This is [@Ste91, Cor. 3.3], where $\Lambda = U\oplus U(2)$, $N = \Lambda\oplus P$, and $O^*(N)$ is the subgroup of $\Orth(N)$ acting as the identity on $N^*/N$, that is $\discriminantkernel{N}$.
 :::
 
 ::: {.corollary #cor:enriques-divisibility-one-orbit title="Divisibility-one vectors of $\ten$"}
 
-Let $v, w\in\ten$ be @{term:def:primitive-embedding/primitive} with $v^2 = w^2$ and $\divisibility_{\ten}(v) = \divisibility_{\ten}(w) = 1$.
+Let $v, w\in\ten$ be @{term:def:saturation/primitive} with $v^2 = w^2$ and $\divisibility_{\ten}(v) = \divisibility_{\ten}(w) = 1$.
 Then $w = \phi(v)$ for some $\phi\in\discriminantkernel{\ten}$.
-In particular the primitive @{term:def:orthogonal-complement/isotropic} vectors of $\ten$ of @{term:def:lattice-divisibility/divisibility} $1$ form a single $\discriminantkernel{\ten}$-orbit.
+In particular the @{term:def:saturation/primitive} @{term:def:orthogonal-complement/isotropic} vectors of $\ten$ of @{term:def:lattice-divisibility/divisibility} $1$ form a single $\discriminantkernel{\ten}$-orbit.
 :::
 
-::: {.proof}
+::: {.proof proves="cor:enriques-divisibility-one-orbit"}
 
 By @prop:enriques-cover-eigenlattices, $\ten\cong U\oplus U(2)\oplus E_8(2)$, and $E_8(2)$ is @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate}.
 For $p = 1$ the congruence $v\equiv w\pmod{\ten}$ holds for all $v, w\in\ten$, so @thm:sterk-orbit with $P = E_8(2)$ applies.
@@ -122,14 +131,28 @@ For $p = 1$ the congruence $v\equiv w\pmod{\ten}$ holds for all $v, w\in\ten$, s
 
 ::: {.proposition #prop:scattone-niemeier-complements title="Boundary lattices as complements in Niemeier lattices"}
 
-Let $d\geq 1$ and let $\mathcal G(d)$ be the genus of $\langle -2d\rangle\oplus E_8^{\oplus 2}$, a genus of even (@def:even-bilinear-form) @{term:def:definiteness/negative-definite} lattices of rank $17$.
+Let $d\geq 1$ and let $\mathcal G(d)$ be the genus of $\langle -2d\rangle\oplus E_8^{\oplus 2}$, a genus of @{term:def:even-bilinear-form/even} @{term:def:definiteness/negative-definite} @{term:def:lattice/lattices} of @{term:def:rank-of-free-module/rank} $17$.
 
-1. For every @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} plane $E\iscontainedin\lkttd$ that is primitive in $\lkttd^\#$, the lattice $E^{\perp}/E$ lies in $\mathcal G(d)$, and every lattice in $\mathcal G(d)$ is isometric to $E^{\perp}/E$ for such a plane $E$ [@Sca87, §5, (5.0.1)].
+1. For every @{term:def:saturation/primitive} totally @{term:def:orthogonal-complement/isotropic} plane $E\iscontainedin\lkttd$ that is @{term:def:saturation/primitive} in $\lkttd^\#$, the @{term:def:lattice/lattice} $E^{\perp}/E$ lies in $\mathcal G(d)$, and every @{term:def:lattice/lattice} in $\mathcal G(d)$ is isometric to $E^{\perp}/E$ for such a plane $E$ [@Sca87, §5, (5.0.1)].
 
-2. There are exactly $24$ even unimodular @{term:def:definiteness/negative-definite} lattices of rank $24$ up to isometry, and each is determined up to isometry by its sublattice spanned by the vectors of @{term:not:lattice-basic-invariants} $-2$ [@Sca87, Thm. 3.5.1].
+2. There are exactly $24$ @{term:def:even-lattice/even} unimodular @{term:def:definiteness/negative-definite} @{term:def:lattice/lattices} of @{term:def:rank-of-free-module/rank} $24$ up to isometry, and each is determined up to isometry by its sublattice spanned by the vectors of @{term:not:lattice-basic-invariants} $-2$ [@Sca87, Thm. 3.5.1].
 
-3. Let $v\in E_8$ be primitive with $v^2 = -2d$ and let $N\definedas v^{\perp E_8}$.
-   Every lattice in $\mathcal G(d)$ is isometric to the orthogonal complement $N^{\perp M}$ of some @{term:def:primitive-embedding/primitive-embedding} $N\injects M$ into a lattice $M$ of (2) [@Sca87, Prop. 6.1.2].
+3. Let $v\in E_8$ be @{term:def:saturation/primitive} with $v^2 = -2d$ and let $N\definedas v^{\perp E_8}$.
+   Every @{term:def:lattice/lattice} in $\mathcal G(d)$ is isometric to the @{term:def:orthogonal-complement/orthogonal-complement} $N^{\perp M}$ of some @{term:def:primitive-embedding/primitive-embedding} $N\injects M$ into a @{term:def:lattice/lattice} $M$ of (2) [@Sca87, Prop. 6.1.2].
+:::
+
+::: {.proof proves="prop:scattone-niemeier-complements"}
+Primitivity in the @{term:def:dualizable-object/dual} says that the pairing map $\lkttd\to E^*$ is onto.
+Choose @{term:def:lattice-discriminant-class/dual-vectors} and subtract integral combinations of a @{term:def:based-module} of $E$ to kill their Gram matrix, using evenness on the diagonal.
+This @{term:def:lattice-split/splits} off $U^2$ with residual @{term:def:lattice/lattice} $E^\perp/E$.
+The genus and the converse realization are [@Sca87, equation (5.0.1)].
+The rank-twenty-four assertion is the Niemeier classification in [@Sca87, Theorem 3.5.1], including the rootless case.
+
+Since $v$ is @{term:def:saturation/primitive} in a unimodular $E_8$, its complement $N$ has discriminant form opposite to that of $\langle-2d\rangle$.
+Every $A\in\mathcal G(d)$ has the discriminant form of $\langle-2d\rangle$.
+Glue $A\perp N$ along the graph of an anti-isometry of their discriminant forms.
+The graph is @{term:def:isotropic-subspace/maximal} @{term:def:isotropic-subspace/isotropic} and meets neither factor nontrivially, so the resulting @{term:def:lattice/lattice} is @{term:def:even-lattice/even} unimodular and the two summands are @{term:def:saturation/primitive} mutual @{term:def:orthogonal-complement/orthogonal-complements}.
+It is @{term:def:definiteness/negative-definite} of @{term:def:rank-of-free-module/rank} $17+7=24$, as required [@Sca87, Proposition 6.1.2].
 :::
 
 ## Example: the cusp diagram of $F_2$
@@ -137,10 +160,10 @@ Let $d\geq 1$ and let $\mathcal G(d)$ be the genus of $\langle -2d\rangle\oplus 
 ::: {.example #ex:scattone-f2-diagram title="Scattone cusp diagram"}
 
 Let $d = 1$ and $\Gamma = \discriminantkernel{L_{\mathrm{K3},2}}\cap\Orth^+(L_{\mathrm{K3},2})$, so that $F_2 = D/\Gamma$ for a connected component $D$ of $\Omega_{L_{\mathrm{K3},2}}$ [@Sca87, §1.1], with boundary described by @thm:baily-borel-isotropic-boundary.
-There is exactly one $\Gamma$-orbit of primitive isotropic lines in $L_{\mathrm{K3},2}$, so $\bbcpt{F_2}$ has a unique $0$-cusp [@Sca87, Thm. 4.0.1].
+There is exactly one $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines in $L_{\mathrm{K3},2}$, so $\bbcpt{F_2}$ has a unique $0$-cusp [@Sca87, Thm. 4.0.1].
 
 The genus $\mathcal G(1)$ of @prop:scattone-niemeier-complements consists of four isometry classes, and $\bbcpt{F_2}$ has four $1$-cusps, one for each class [@Sca87, §6.2].
-Here $N\cong E_7$, its primitive embeddings into the lattices of @prop:scattone-niemeier-complements (2) are
+Here $N\cong E_7$, its @{term:def:primitive-embedding/primitive-embeddings} into the @{term:def:lattice/lattices} of @prop:scattone-niemeier-complements (2) are
 $$
 E_7\iscontainedin E_8^{3},
 \qquad
@@ -150,7 +173,7 @@ E_7\iscontainedin E_7^{2}\oplus D_{10},
 \qquad
 E_7\iscontainedin E_7\oplus A_{17},
 $$
-each unique up to equivalence, and the four complements are distinguished by their root sublattices
+each unique up to [equivalence]{.other-sense}, and the four complements are distinguished by their root sublattices
 $$
 A_1\oplus E_8^{\oplus 2},
 \qquad
@@ -167,14 +190,17 @@ $$
 
 ::: {.question #qst:isotropic-reduction-fibres title="When does reduction to the discriminant group compute integral isotropic orbits?"}
 
-Let $L$ be an even nondegenerate integral lattice of signature $(2,n)$, and let $\Gamma\leq\Orth^+(L)$ be an arithmetic subgroup. For a primitive totally isotropic sublattice $I\subset L$, put
+
+Research: [research#667](https://github.com/dzackgarza/research/issues/667), [research#836](https://github.com/dzackgarza/research/issues/836).
+
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, and let $\Gamma\leq\Orth^+(L)$ be an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup}. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} sublattice $I\subset L$, put
 $$
-H_I=\big((I\otimes\QQ)\cap L^\#\big)/I\ \hookrightarrow\ A_L=L^\#/L .
+H_I=\qty{(I\otimes\QQ)\cap L^\#}/I\ \hookrightarrow\ A_L=L^\#/L .
 $$
-The inclusion uses $(I\otimes\QQ)\cap L=I$. For an isotropic line $\ZZ v$, @prop:coble-divisibility-discriminant gives the generator $[v/\divisibility_L(v)]$ up to sign. For each rank, which orbits of isotropic subgroups of $A_L$ under the image of $\Gamma$ lift, and how many $\Gamma$-orbits lie over each? For a plane $I$, which complement classes $I^\perp/I$ and integral @{term:cons:embedding-gluing-data} distinguish its lifts? For a flag $\ell\subset I$, which orbits of lines under $\operatorname{Stab}_\Gamma(I)$ induce the prescribed inclusion $H_\ell\subseteq H_I$?
+The inclusion uses $(I\otimes\QQ)\cap L=I$. For an @{term:def:isotropic-subspace/isotropic} line $\ZZ v$, @prop:coble-divisibility-discriminant gives the generator $[v/\divisibility_L(v)]$ up to sign. For each @{term:def:rank-of-free-module/rank}, which @{term:def:group-orbit/orbits} of @{term:def:discriminant/isotropic-subgroups} of $A_L$ under the @{term:def:codomain-of-a-map/image} of $\Gamma$ lift, and how many $\Gamma$-orbits lie over each? For a plane $I$, which complement classes $I^\perp/I$ and integral @{term:cons:embedding-gluing-data} distinguish its lifts? For a flag $\ell\subset I$, which @{term:def:group-orbit/orbits} of lines under $\operatorname{Stab}_\Gamma(I)$ induce the prescribed inclusion $H_\ell\subseteq H_I$?
 :::
 
-For $L_k=\langle -2k\rangle\oplus U^2\oplus E_8^2$, let $E\subset L_k$ be a primitive totally isotropic plane of divisibility $e$ and suppose $\gcd(e,2k/e^2)=1$. Scattone identifies the image of its stabilizer in $\SL_2(\ZZ)$ for the stable orthogonal group with $\Gamma^1(e)$, so the open one-cusp $C_E$ is $Y_1(e)=\mathbb H/\Gamma^1(e)$ [@Sca87, Prop. 5.5.3]. The compact modular curve $X_1(e)$ has the following invariants in the cases recorded there:
+For $L_k=\langle -2k\rangle\oplus U^2\oplus E_8^2$, let $E\subset L_k$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} plane of @{term:def:lattice-divisibility/divisibility} $e$ and suppose $\gcd(e,2k/e^2)=1$. Scattone identifies the @{term:def:codomain-of-a-map/image} of its @{term:def:group-orbit/stabilizer} in $\SL_2(\ZZ)$ for the @{term:conv:stable-subgroup/stable} @{term:def:lattice-isometries} with $\Gamma^1(e)$, so the open one-cusp $C_E$ is $Y_1(e)=\mathbb H/\Gamma^1(e)$ [@Sca87, Prop. 5.5.3]. The compact modular curve $X_1(e)$ has the following invariants in the cases recorded there:
 
 | $e$ | $1$ | $3$ | $5$ | $7$ | $9$ | $11$ | $13$ | $15$ | prime $q>3$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -184,13 +210,13 @@ For $L_k=\langle -2k\rangle\oplus U^2\oplus E_8^2$, let $E\subset L_k$ be a prim
 The closure $\overline{C_E}$ in the Baily–Borel compactification need not be $X_1(e)$: the extension $X_1(e)\to\overline{C_E}$ can identify several of the modular cusps at one boundary point [@Sca87, §5.5]. Thus the table counts cusps on the normalization; it does not by itself give the number of distinct zero-cusps incident to $C_E$.
 
 ::: {.question #qst:scattone-prime-boundary-curves title="How many boundary curves of each type occur when $N=q$ is an odd prime?"}
-Let $2k$ be cubefree, write $k=\widetilde k N^2$ with $\widetilde k$ squarefree, and suppose $N=q$ is an odd prime. Let $D_k$ be a component of the degree-$2k$ K3 period domain and $\Gamma_k$ the subgroup of $\Orth(L_k)$ preserving $D_k$ and acting trivially on $A_{L_k}$. In the Baily–Borel boundary of $D_k/\Gamma_k$, how many distinct $1$-cusps are isomorphic to $Y_1(1)$, how many to $Y_1(q)$, and what is their total for the given $k$?
+Let $2k$ be cubefree, write $k=\widetilde k N^2$ with $\widetilde k$ squarefree, and suppose $N=q$ is an [odd]{.other-sense} prime. Let $D_k$ be a component of the degree-$2k$ K3 @{term:def:hsd-period-domain/period-domain} and $\Gamma_k$ the subgroup of $\Orth(L_k)$ preserving $D_k$ and acting trivially on $A_{L_k}$. In the Baily–Borel boundary of $D_k/\Gamma_k$, how many distinct $1$-cusps are isomorphic to $Y_1(1)$, how many to $Y_1(q)$, and what is their total for the given $k$?
 
-The $\frac{q+1}{2}$ points of [@Sca87, Desc. 5.5.5 and Ex. 5.5.6] are $0$-cusps. By @thm:baily-borel-isotropic-boundary each $1$-cusp is an orbit of a plane $E$. Its imprimitivity index $e=|H_E|$, with $H_E$ as in @qst:isotropic-reduction-fibres, determines its modular curve $Y_1(e)$ [@Sca87, Thm. 5.0.3]. Here $e=1$ or $q$.
+The $\frac{q+1}{2}$ points of [@Sca87, Desc. 5.5.5 and Ex. 5.5.6] are $0$-cusps. By @thm:baily-borel-isotropic-boundary each $1$-cusp is an @{term:def:group-orbit/orbit} of a plane $E$. Its imprimitivity [index]{.other-sense} $e=|H_E|$, with $H_E$ as in @qst:isotropic-reduction-fibres, determines its modular curve $Y_1(e)$ [@Sca87, Thm. 5.0.3]. Here $e=1$ or $q$.
 :::
 
 ::: {.proposition #prop:scattone-prime-boundary-count title="Multiplicity of each modular-curve type"}
-For $e\in\{1,q\}$, let $\mathcal E_e$ be the set of primitive isotropic planes $E\subset L_k$ with $|H_E|=e$. For each such plane put $M_E=E^\perp/E$ and let $\rho_E\colon\Orth(M_E)\to\Orth(A_{M_E})$ be the action on its discriminant form. The number of $1$-cusps of type $Y_1(e)$ in @qst:scattone-prime-boundary-curves is
+For $e\in\{1,q\}$, let $\mathcal E_e$ be the set of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes $E\subset L_k$ with $|H_E|=e$. For each such plane put $M_E=E^\perp/E$ and let $\rho_E\colon\Orth(M_E)\to\Orth(A_{M_E})$ be the action on its discriminant form. The number of $1$-cusps of type $Y_1(e)$ in @qst:scattone-prime-boundary-curves is
 $$
 c_e(k)=\sum_{[E]\in\Orth^+(L_k)\backslash\mathcal E_e}
   [\Orth(A_{M_E}):\rho_E(\Orth(M_E))].
@@ -198,23 +224,23 @@ $$
 The total is $c_1(k)+c_q(k)$.
 :::
 
-::: {.proof}
-For each $\Orth^+(L_k)$-orbit the summand counts the $\Gamma_k$-orbits above it by [@Sca87, Prop. 5.6.8]. Its hypothesis $\gcd(e,2k/e^2)=1$ holds because $2k$ is cubefree. The two values of $e$ exhaust the plane orbits by [@Sca87, (5.1.1)]. Under the same hypothesis the $\Orth^+(L_k)$-orbits coincide with the $\Orth(L_k)$-orbits [@Sca87, §5.3].
+::: {.proof proves="prop:scattone-prime-boundary-count"}
+For each $\Orth^+(L_k)$-orbit the summand counts the $\Gamma_k$-orbits above it by [@Sca87, Prop. 5.6.8]. Its hypothesis $\gcd(e,2k/e^2)=1$ holds because $2k$ is cubefree. The two values of $e$ exhaust the plane @{term:def:group-orbit/orbits} by [@Sca87, (5.1.1)]. Under the same hypothesis the $\Orth^+(L_k)$-orbits coincide with the $\Orth(L_k)$-orbits [@Sca87, §5.3].
 
-For $e=1$ the complements $M_E$ run once over $\mathcal G(k)$ of @prop:scattone-niemeier-complements [@Sca87, Prop. 5.4.7]. For $e=q$ one takes pairs $(t,[M])$ with $[M]\in\mathcal G(\widetilde k)$ and $1\le t<q$ such that $t/\widetilde k$ is a square in $\mathbb F_q^\times$ [@Sca87, Cor. 5.4.6]. These pairs map onto the plane orbits [@Sca87, Lem. 5.4.2]. To evaluate the sum using the pairs one must determine when they give the same orbit [@Sca87, Rem. 5.4.3].
+For $e=1$ the complements $M_E$ run once over $\mathcal G(k)$ of @prop:scattone-niemeier-complements [@Sca87, Prop. 5.4.7]. For $e=q$ one takes pairs $(t,[M])$ with $[M]\in\mathcal G(\widetilde k)$ and $1\le t<q$ such that $t/\widetilde k$ is a square in $\mathbb F_q^\times$ [@Sca87, Cor. 5.4.6]. These pairs map onto the plane @{term:def:group-orbit/orbits} (see [@Sca87, Lem. 5.4.2]). To evaluate the sum using the pairs one must determine when they give the same @{term:def:group-orbit/orbit} (see [@Sca87, Rem. 5.4.3]).
 :::
 
 ::: {.example #ex:scattone-nine-curve-count title="The two multiplicities for $k=9$"}
-Here $q=3$ and $\widetilde k=1$. For $e=3$ the only possible value is $t=1$, so the complements run once over $\mathcal G(1)$ [@Sca87, Rem. 5.4.3]. Since $9$ is the square of an odd prime, every summand in @prop:scattone-prime-boundary-count is one [@Sca87, Cor. 5.6.10]. Thus there are $|\mathcal G(9)|$ curves isomorphic to $Y_1(1)$ and $|\mathcal G(1)|=4$ curves isomorphic to $Y_1(3)$, using @ex:scattone-f2-diagram for the last equality.
+Here $q=3$ and $\widetilde k=1$. For $e=3$ the only possible value is $t=1$, so the complements run once over $\mathcal G(1)$ [@Sca87, Rem. 5.4.3]. Since $9$ is the square of an [odd]{.other-sense} prime, every summand in @prop:scattone-prime-boundary-count is one [@Sca87, Cor. 5.6.10]. Thus there are $|\mathcal G(9)|$ curves isomorphic to $Y_1(1)$ and $|\mathcal G(1)|=4$ curves isomorphic to $Y_1(3)$, using @ex:scattone-f2-diagram for the last equality.
 :::
 
-Scattone's oriented incidence graph has one vertex for each $\Gamma$-orbit of primitive isotropic lines or planes. For a line $\ell$ and a plane $E$, an edge $[\ell]\to[E]$ means that a representative of $[\ell]$ lies in a representative of $[E]$. Its multiplicity is
+Scattone's oriented incidence graph has one vertex for each $\Gamma$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines or planes. For a line $\ell$ and a plane $E$, an @{term:def:signature-two-tits-building/edge} $[\ell]\to[E]$ means that a representative of $[\ell]$ lies in a representative of $[E]$. Its multiplicity is
 $$
 \mu([\ell],[E])
-=\#\left(N_\Gamma(E)\backslash
-\left\{\ell'\subset E:\ell'\text{ primitive},\ [\ell']=[\ell]\text{ under }\Gamma\right\}\right),
+=\#\qty{N_\Gamma(E)\backslash
+\Bqty{\ell'\subset E:\ell'\text{ primitive},\ [\ell']=[\ell]\text{ under }\Gamma}},
 \qquad
-N_\Gamma(E)=\operatorname{im}\left(\operatorname{Stab}_\Gamma(E)\to\SL(E)\right).
+N_\Gamma(E)=\operatorname{im}\qty{\operatorname{Stab}_\Gamma(E)\to\SL(E)}.
 $$
 If $\mu>1$, the normalization of $\overline{C_E}$ has distinct cusps identified at the same zero-cusp, producing a self-intersection there [@Sca87, (2.1.9)–(2.1.10)].
 
@@ -226,9 +252,9 @@ An incidence graph with two zero-cusps and two one-cusps. Both $p_1$ and $p_2$ l
 
 ## The degree-four K3 example
 
-For $k=2$, the complement $N$ of a primitive vector of square $-4$ in $E_8$ has type $D_7$. Scattone obtains nine classes in $\mathcal G(2)$ from primitive embeddings of $D_7$ into eight Niemeier lattices. The row with $E_8\oplus D_{16}$ admits two inequivalent embeddings; all other rows admit one [@Sca87, §6.3]. The resulting generalized types of the complements are:
+For $k=2$, the complement $N$ of a @{term:def:saturation/primitive-vector} of square $-4$ in $E_8$ has type $D_7$. Scattone obtains nine classes in $\mathcal G(2)$ from @{term:def:primitive-embedding/primitive-embeddings} of $D_7$ into eight Niemeier @{term:def:lattice/lattices}. The row with $E_8\oplus D_{16}$ admits two inequivalent embeddings; all other rows admit one [@Sca87, §6.3]. The resulting generalized types of the complements are:
 
-| Niemeier root system containing $D_7$ | Generalized type of $D_7^\perp$ |
+| Niemeier @{term:def:root-system-base/root-system} containing $D_7$ | Generalized type of $D_7^\perp$ |
 | --- | --- |
 | $E_8^3$ | $\langle-4\rangle\oplus E_8^2$ |
 | $E_8\oplus D_{16}$ | $\langle-4\rangle\oplus D_{16}$; $E_8\oplus D_9$ |
@@ -239,7 +265,23 @@ For $k=2$, the complement $N$ of a primitive vector of square $-4$ in $E_8$ has 
 | $D_9\oplus A_{15}$ | $A_1^2\oplus A_{15}$ |
 | $E_6\oplus D_7\oplus A_{11}$ | $E_6\oplus A_{11}$ |
 
-The direct Vinberg calculation starts from $\langle-4\rangle\oplus U\oplus E_8^2$. Its first $24$ wall diagram, redrawn in the native notes from [@Sca87, Fig. 6.3.1], is the diagram below. This *preliminary* @{term:def:reflection-group} has infinite index; Scattone adds six further roots to obtain a finite-volume chamber. The degree-four diagram is therefore not the degree-two $(19,1,1)$ diagram of @fig-k3-coxeter-19-1-1 [@Sca87, §6.3].
+The direct Vinberg calculation here concerns
+$L_4=\langle-4\rangle\oplus U\oplus E_8^2$, of @{term:def:signature} $(1,18)$.
+Scattone distinguishes
+$$
+W_{-2}(L_4)=\langle s_v:v^2=-2\rangle,\qquad
+W_{\mathrm{int}}(L_4)=
+\langle s_v:v\in L_4\text{ primitive},\ v^2<0,\ s_v(L_4)=L_4\rangle,
+$$
+where $s_v(x)=x-2(x,v)v/v^2$. His notation is respectively
+$O_r(L_4)$ and $\widehat O_r(L_4)$; $O'(L_4)$ @{term:def:group-orbit/preserves} the chosen positive-cone component [@Sca87, §2.2, Remark 2.2.9 and §3.5]. Both @{term:def:reflection/reflection-groups} are integral. The distinction is the allowed root @{term:not:lattice-basic-invariants/norms}.
+
+In the 1985 dissertation microfilm attached to the Sca87 record, §6.3, printed p. 101 (PDF p. 116), Figure 6.3.1 gives the $24$-vertex diagram for $W_{-2}(L_4)$, and the text asserts its infinite @{term:def:index}. The following Figure 6.3.2 adds six vertices $v_1,\ldots,v_4,w_1,w_2$. Scattone asserts that the resulting chamber for $W_{\mathrm{int}}(L_4)$ has finite volume and
+$O'(L_4)=W_{\mathrm{int}}(L_4)\rtimes D_4$.
+
+By contrast, [@AEGS25, Remark 3.15, p. 598] calls the quartic cusp @{term:def:lattice/lattice} nonreflective, without explicitly naming the @{term:def:group/group} in that sentence. Definition 3.6 of that paper uses @{term:def:reflection-in-a-vector/reflection} subgroups of actual cusp-stabilizer @{term:def:codomain-of-a-map/images}. Consequently the [comparison]{.other-sense} must first determine whether the remark concerns the full integral @{term:def:lattice-isometries}, a @{term:def:discriminant-rep/discriminant-kernel}, or the effective action of the chosen @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group-orbit/stabilizer}. Those choices need not have the same @{term:def:reflection-in-a-vector/reflections}. The [source]{.other-sense} figure also omits the six vectors' integral coordinates, @{term:not:lattice-basic-invariants/norms}, divisibilities and some numerical Gram weights. Neither an asserted contradiction between the [sources]{.other-sense} nor an asserted reconciliation follows from their @{term:def:lattice/lattice} name alone.
+
+The degree-four @{term:def:lattice/lattice} is also distinct from both the degree-two $(19,1,1)$ cusp @{term:def:lattice/lattice} and the hyperelliptic $(18,2,0)$ cusp @{term:def:lattice/lattice}; see the @{term:def:coxeter-subdiagram/rank} and discriminant [comparison]{.other-sense} following @prop:eighteen-two-zero-vinberg-diagram. That distinction resolves their proposed identification, while the following question retains the [source]{.other-sense} conflict.
 
 ::: {#fig-scattone-degree-four-preliminary .figure}
 \begin{tikzpicture}[scale=0.65,every node/.style={transform shape}]
@@ -271,5 +313,40 @@ The direct Vinberg calculation starts from $\langle-4\rangle\oplus U\oplus E_8^2
 \end{pgfonlayer}
 \end{tikzpicture}
 
-The $24$-wall diagram before Vinberg completion, from the native appendix drawing.
+The $24$-vertex diagram of Scattone Figure 6.3.1 for the square-$-2$ @{term:def:reflection/reflection-group} of $L_4$. The asserted six-root completion uses the larger integral-reflection @{term:def:group/group}.
+:::
+
+
+::: {.lemma #lem:quartic-stable-reflections title="Stable and full integral reflections of the quartic cusp lattice"}
+Write $L_4=M\perp\ZZ h$, where $M=U\perp E_8^2$ is @{term:def:even-lattice/even} unimodular and $h^2=-4$. A @{term:def:saturation/primitive} negative vector whose @{term:def:reflection-in-a-vector/reflection} @{term:def:group-orbit/preserves} $L_4$ has square $-2$ or $-4$. A square-$-2$ @{term:def:reflection-in-a-vector/reflection} acts trivially on $A_{L_4}=\ZZ[h/4]\cong\ZZ/4$, whereas every square-$-4$ @{term:def:reflection-in-a-vector/reflection} acts by $-1$. Thus
+$$
+W\qty{\widetilde O^+(L_4)}=W_{-2}(L_4)
+\quad\text{and}\quad
+W_{-2}(L_4)\subsetneq W_{\mathrm{int}}(L_4).
+$$
+Here $W(\Gamma)$ means the subgroup generated by the @{term:def:reflection-in-a-vector/reflections} belonging to $\Gamma$; it is not defined as $W_{\mathrm{int}}(L_4)\cap\Gamma$.
+:::
+
+::: {.proof proves="lem:quartic-stable-reflections"}
+For a @{term:def:saturation/primitive} $r$, put $d=\operatorname{div}(r)$. The class of $r/d$ in $A_{L_4}$ has order $d$, so $d\mid4$. Integrality of its @{term:def:reflection-in-a-vector/reflection} requires $r^2\mid2d$. Since $L_4$ is @{term:def:even-lattice/even}, the only possible negative squares are $-2,-4,-8$. The last would force $d=4$, hence $r=4m+ah$ with $a$ [odd]{.other-sense} by primitivity and unimodularity of $M$. But $r^2=16m^2-4a^2\equiv4\pmod8$, a contradiction.
+
+For $r^2=-2$, the formula $s_r(x)=x+(x,r)r$ fixes every class of $L_4^\vee/L_4$. For $r^2=-4$, one has $d\ge2$, so $r=2m+ah$ with $a$ [odd]{.other-sense}, and
+$$
+s_r(h/4)=h/4-ar/2\equiv(1-2a^2)h/4\equiv-h/4\pmod{L_4}.
+$$
+Negative-root @{term:def:reflection-in-a-vector/reflections} preserve the chosen positive component. This proves the reflection-subgroup equality; $s_h$ proves strictness of the second inclusion.
+:::
+
+::: {.question #qst:scattone-quartic-reflection-comparison title="The quartic reflection groups and source comparison"}
+Research: [research#657](https://github.com/dzackgarza/research/issues/657).
+
+For the fixed @{term:def:lattice/lattice} $L_4=\langle-4\rangle\oplus U\oplus E_8^2$, reconcile Scattone §6.3, Figures 6.3.1–6.3.2 with AEGS Remark 3.15. First identify the actual @{term:def:group/group} intended in the latter remark, including its @{term:def:period-map/period} denominator, the @{term:def:group-orbit/stabilizer} of an oriented @{term:def:saturation/primitive-vector} versus an unoriented @{term:def:isotropic-subspace/isotropic} line, and its effective @{term:def:projective-action}. In particular $-1$ acts nontrivially on $A_{L_4}$, so passing to an effective action cannot silently retain the same discriminant-kernel convention. By @lem:quartic-stable-reflections, nonreflectivity for the @{term:conv:stable-subgroup/stable} @{term:def:reflection-in-a-vector/reflection} subgroup would be compatible with finite-volume reflectivity for the full integral-reflection @{term:def:group/group}; this does not establish that either is the intended interpretation of the remark. Then decide whether Scattone's claimed six-root completion is an integral fundamental chamber of finite volume for $W_{\mathrm{int}}(L_4)$.
+
+Give the actual proposed root vectors in one integral @{term:def:based-module}, their @{term:not:lattice-basic-invariants/norms} and divisibilities, their full weighted Gram matrix and the inequalities defining the chamber. For a @{term:def:saturation/primitive-vector} the necessary and sufficient integrality test is
+$$
+v^2\mid 2\operatorname{div}(v):
+$$
+indeed $s_v(x)\in L_4$ for all $x\in L_4$ exactly when the coefficient of the @{term:def:saturation/primitive} $v$ is integral for every $x$. Then establish completeness and finite volume, or exhibit the precise obstruction. Explain the differing @{term:def:group/group} conventions if they reconcile the [sources]{.other-sense}; otherwise identify and correct the applicable assertion. A graph without its integral realization or a citation to one of the assertions does not decide the question.
+
+Retain the [comparison]{.other-sense} with the actual $(18,2,0)$ chamber and with the degree-two AET diagram: identify each @{term:def:lattice/lattice}, @{term:def:group/group}, @{term:not:coxeter-polytope-faces} family and [source]{.other-sense} figure before comparing them. The proved $22$-root chamber in @prop:eighteen-two-zero-vinberg-diagram can be used independently; it does not settle the quartic question.
 :::

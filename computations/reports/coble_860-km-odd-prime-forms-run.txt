@@ -1,0 +1,275 @@
+# run of computations/reports/coble_860-km-odd-prime-forms.py
+# interpreter: sage 10.8
+# host: ubuntu; nproc 4; date 2026-12-01T05:03:53Z
+# revision: 434a72e9ca (accepted) + the two corrections of review 84db6f38
+
+[  0.00s] A. canonical Hensel lift (Definition 4.18), calibrated on 4.18's example
+  OK  T^2+3T+1 in F_7[T] has order 8 (4.18)
+  OK  the canonical Hensel lift of T^2+3T+1 over Z/(7^3) is T^2+108T+1
+  OK  T^2+108T+1 divides T^8-1 over Z/(7^3)
+  OK  T^2+3T+1 itself does not divide T^8-1 over Z/(7^3) (as 4.18 states)
+  OK  canonical Hensel lifts exist and reduce correctly for p in {3,5,7}, l in {1,2}, deg <= 3
+[  0.30s] B. Example 4.31: the three self-reciprocal quadratics over F_7
+  OK  F_7 has 21 monic irreducible quadratics with nonzero constant term
+  OK  exactly three of them are self-reciprocal
+  OK  the self-reciprocal irreducible quadratics are 1+T^2, 1+3T+T^2, 1+4T+T^2 as printed
+  OK  their orders are 4, 8, 8 as printed
+[  0.31s]   P = T^2 + 1  (order 4)
+  OK  lambda_{E/A} of 4.1 in the basis (1,t) equals the printed matrix [(2, 0), (0, 2)]
+  OK  the polar form of q is 2*lambda_{E/A}, so the refinement q loses nothing (2 a unit)
+  OK  q(0) = 0
+  OK  q(av) = a^2 q(v) for all a in F_7 and all v (Definition 2.9)
+  OK  P(C(P)) = 0 for the companion matrix of the paper's display
+  OK  C(P) preserves lambda, i.e. q(Cx) = q(x) for all x
+  OK  q(C(P)x) = q(x) exhaustively on the 49 vectors
+  OK  C(P) has exact order 4
+      printed C(P) = [(0, 6), (1, 4)], companion of P = [(0, 6), (1, 0)]
+      printed entry: P(C) = 0 ? False ; C^T lambda C = lambda ? False
+  OK  printed C(1+T^2) = [[0,6],[1,4]] is neither a root of 1+T^2 nor an isometry of the printed lambda: it is the companion matrix of 1+3T+T^2
+[  0.34s]   P = T^2 + 3*T + 1  (order 8)
+  OK  lambda_{E/A} of 4.1 in the basis (1,t) equals the printed matrix [(2, 4), (4, 2)]
+  OK  the polar form of q is 2*lambda_{E/A}, so the refinement q loses nothing (2 a unit)
+  OK  q(0) = 0
+  OK  q(av) = a^2 q(v) for all a in F_7 and all v (Definition 2.9)
+  OK  P(C(P)) = 0 for the companion matrix of the paper's display
+  OK  C(P) preserves lambda, i.e. q(Cx) = q(x) for all x
+  OK  q(C(P)x) = q(x) exhaustively on the 49 vectors
+  OK  C(P) has exact order 8
+      printed C(P) = [(0, 6), (1, 3)], companion of P = [(0, 6), (1, 4)]
+      printed entry: P(C) = 0 ? False ; C^T lambda C = lambda ? False
+  OK  printed C(1+3T+T^2) = [[0,6],[1,3]] is neither a root of 1+3T+T^2 nor an isometry of the printed lambda: it is the companion matrix of 1+4T+T^2
+[  0.34s]   P = T^2 + 4*T + 1  (order 8)
+  OK  lambda_{E/A} of 4.1 in the basis (1,t) equals the printed matrix [(2, 3), (3, 2)]
+  OK  the polar form of q is 2*lambda_{E/A}, so the refinement q loses nothing (2 a unit)
+  OK  q(0) = 0
+  OK  q(av) = a^2 q(v) for all a in F_7 and all v (Definition 2.9)
+  OK  P(C(P)) = 0 for the companion matrix of the paper's display
+  OK  C(P) preserves lambda, i.e. q(Cx) = q(x) for all x
+  OK  q(C(P)x) = q(x) exhaustively on the 49 vectors
+  OK  C(P) has exact order 8
+      printed C(P) = [(0, 6), (1, 3)], companion of P = [(0, 6), (1, 3)]
+      printed entry: P(C) = 0 ? True ; C^T lambda C = lambda ? True
+  OK  printed C(1+4T+T^2) is correct
+      diagonalisation [2, 2]  ->  Wq class (0,-1)
+      diagonalisation [2, 1]  ->  Wq class (0,-1)
+      diagonalisation [2, 1]  ->  Wq class (0,-1)
+  OK  every model has Witt class (0,-1) = Lambda: trivial discriminant and Arf invariant -1, as A.6 predicts for rank_E M = 1
+  OK  there is an explicit isometry M_0 -> M_1, X^T L_1 X = L_0
+  OK  that isometry carries q_0 to q_1 (refinement, not only the polar form)
+  OK  there is an explicit isometry M_0 -> M_2, X^T L_2 X = L_0
+  OK  that isometry carries q_0 to q_2 (refinement, not only the polar form)
+  OK  there is an explicit isometry M_1 -> M_2, X^T L_2 X = L_1
+  OK  that isometry carries q_1 to q_2 (refinement, not only the polar form)
+[  0.36s] C. Example 4.33: the five rows of the table
+[  0.36s]   row: (3)^{-2}, order 4, T^2 + 1, type I
+  OK  T^2 + 1 is the canonical Hensel lift of T^2 + 1
+  OK  T^2 + 1 is self-reciprocal, as a type I polynomial must be
+  OK  the type I model's q is literally tr_{E/A}(x sigma(x)) on every vector, not merely a form of the same class
+  OK  the constructed isometry has exact order 4
+  OK  the constructed isometry preserves q (phi^T Lambda phi = Lambda)
+  OK  its characteristic polynomial is T^2 + 1, so its minimal polynomial is T^2 + 1
+  OK  every nontrivial power of phi is fixed-point free (h_+ = 0: 5.1 and the remark before 5.9)
+      symbol of the model: rank 2, Arf class (0,-1), eps = -1
+[  0.37s]   row: (3)^{-4}, order 5, T^4 + T^3 + T^2 + T + 1, type I
+  OK  T^4 + T^3 + T^2 + T + 1 is the canonical Hensel lift of T^4 + T^3 + T^2 + T + 1
+  OK  T^4 + T^3 + T^2 + T + 1 is self-reciprocal, as a type I polynomial must be
+  OK  the type I model's q is literally tr_{E/A}(x sigma(x)) on every vector, not merely a form of the same class
+  OK  the constructed isometry has exact order 5
+  OK  the constructed isometry preserves q (phi^T Lambda phi = Lambda)
+  OK  its characteristic polynomial is T^4 + T^3 + T^2 + T + 1, so its minimal polynomial is T^4 + T^3 + T^2 + T + 1
+  OK  every nontrivial power of phi is fixed-point free (h_+ = 0: 5.1 and the remark before 5.9)
+      symbol of the model: rank 4, Arf class (0,-1), eps = -1
+[  0.39s]   row: (3)^{-4}, order 10, T^4 + 2*T^3 + T^2 + 2*T + 1, type I
+  OK  T^4 + 2*T^3 + T^2 + 2*T + 1 is the canonical Hensel lift of T^4 + 2*T^3 + T^2 + 2*T + 1
+  OK  T^4 + 2*T^3 + T^2 + 2*T + 1 is self-reciprocal, as a type I polynomial must be
+  OK  the type I model's q is literally tr_{E/A}(x sigma(x)) on every vector, not merely a form of the same class
+  OK  the constructed isometry has exact order 10
+  OK  the constructed isometry preserves q (phi^T Lambda phi = Lambda)
+  OK  its characteristic polynomial is T^4 + 2*T^3 + T^2 + 2*T + 1, so its minimal polynomial is T^4 + 2*T^3 + T^2 + 2*T + 1
+  OK  every nontrivial power of phi is fixed-point free (h_+ = 0: 5.1 and the remark before 5.9)
+      symbol of the model: rank 4, Arf class (0,-1), eps = -1
+[  0.41s]   row: (7^2)^{+2}, order 3, T + 31, type II
+  OK  T + 31 is the canonical Hensel lift of T + 3
+  OK  T + 31 is not self-reciprocal, as type II requires
+  OK  the reciprocal T + 19 is the canonical Hensel lift of T + 5
+  OK  the reciprocal of T + 31 in the sense of Definition 4.3 is T + 19
+  OK  the type II model's q is literally q_U(x + phi) = phi(x) of the source hyperbolic module on every vector -- the entry 1/2 of Lambda, so qhat = q_U and not 2 q_U
+  OK  and that agrees with sum_i x_i phi_i(v) in dual bases
+  OK  phi preserves that q as a function of the vector (all vectors), not only the matrix identity
+  OK  the constructed isometry has exact order 3
+  OK  the constructed isometry preserves q (phi^T Lambda phi = Lambda)
+  OK  its characteristic polynomial is T^2 + T + 1, so its minimal polynomial is T^2 + T + 1
+  OK  every nontrivial power of phi is fixed-point free (h_+ = 0: 5.1 and the remark before 5.9)
+      symbol of the model: rank 2, Arf class (0,+1), eps = +1
+[  0.59s]   row: (7^2)^{+2}, order 6, T + 30, type II
+  OK  T + 30 is the canonical Hensel lift of T + 2
+  OK  T + 30 is not self-reciprocal, as type II requires
+  OK  the reciprocal T + 18 is the canonical Hensel lift of T + 4
+  OK  the reciprocal of T + 30 in the sense of Definition 4.3 is T + 18
+  OK  the type II model's q is literally q_U(x + phi) = phi(x) of the source hyperbolic module on every vector -- the entry 1/2 of Lambda, so qhat = q_U and not 2 q_U
+  OK  and that agrees with sum_i x_i phi_i(v) in dual bases
+  OK  phi preserves that q as a function of the vector (all vectors), not only the matrix identity
+  OK  the constructed isometry has exact order 6
+  OK  the constructed isometry preserves q (phi^T Lambda phi = Lambda)
+  OK  its characteristic polynomial is T^2 + 48*T + 1, so its minimal polynomial is T^2 + 48*T + 1
+  OK  every nontrivial power of phi is fixed-point free (h_+ = 0: 5.1 and the remark before 5.9)
+      symbol of the model: rank 2, Arf class (0,+1), eps = +1
+  OK  (3)^{-2} (row order 4) has a model with rank 2 and eps = -1, the printed label
+  OK  (3)^{-4} (row order 5) has a model with rank 4 and eps = -1, the printed label
+  OK  (3)^{-4} (row order 10) has a model with rank 4 and eps = -1, the printed label
+  OK  (7^2)^{+2} (row order 3) has a model with rank 2 and eps = +1, the printed label
+  OK  (7^2)^{+2} (row order 6) has a model with rank 2 and eps = +1, the printed label
+[  0.76s] D. Example 2.26: orthogonal decompositions of (3)^{-4} and (7^2)^{+2}
+  OK  the module diag(2,2,2,1) of the discriminant form (3)^{-4} has Witt class (0,-1), i.e. the printed symbol (3)^{-4}
+  OK  explicit isometry diag(2,2,2,1) -> the trace module of Phi_5 over Z/3
+[  7.14s]   (3)^{-4}: 8 orthogonal decompositions into two or more pieces
+      (3)^{-1} (3)^{-1} (3)^{-1} (3)^{+1}
+      (3)^{-1} (3)^{-1} (3)^{+2}
+      (3)^{-1} (3)^{+1} (3)^{+1} (3)^{+1}
+      (3)^{-1} (3)^{+1} (3)^{-2}
+      (3)^{-1} (3)^{-3}
+      (3)^{+1} (3)^{+1} (3)^{+2}
+      (3)^{+1} (3)^{+3}
+      (3)^{-2} (3)^{+2}
+      enumerated: [((1, -1), (1, -1), (1, -1), (1, 1)), ((1, -1), (1, -1), (2, 1)), ((1, -1), (1, 1), (1, 1), (1, 1)), ((1, -1), (1, 1), (2, -1)), ((1, -1), (3, -1)), ((1, 1), (1, 1), (2, 1)), ((1, 1), (3, 1)), ((2, -1), (2, 1))]
+      printed:    [((1, -1), (1, -1), (1, -1), (1, 1)), ((1, -1), (1, -1), (2, 1)), ((1, -1), (1, 1), (1, 1), (1, 1)), ((1, -1), (1, 1), (2, -1)), ((1, -1), (3, -1)), ((1, 1), (1, 1), (2, 1)), ((1, 1), (3, 1)), ((2, -1), (2, 1))]
+  OK  the eight decompositions enumerated over the actual form are exactly the eight printed
+  OK  the list printed for (3)^{-4} has 8 entries, and 8 is exactly what the form has; the text's word 'nine' reads as the total over both prime parts, 8 + 1 = 9, so it records no third source error (independent review 16eca4e4)
+[  7.22s]   (7^2)^{+2} = Hyp(Z/49): 1 orthogonal decompositions into two rank-one pieces
+      (7^2)^{-1}(7^2)^{+1}
+  OK  the only decomposition of (7^2)^{+2} is (7^2)^{+1}(7^2)^{-1}; the paper's 'the two decompositions' counts one, and this is it
+      the displayed diagonal form diag(2/7^2, 2/7^2) has Wq class (0,-1), i.e. the symbol (7^2)^{-2}
+      its rank-one decompositions: [(-1, -1), (1, 1)]
+  OK  that module is (7^2)^{-2}, not the (7^2)^{+2} the text attaches to it: its two decompositions both sum to (7^2)^{-2} by the addition rule of 2.25, and (7^2)^{+1}(7^2)^{-1} is not one of them
+[  7.33s] E. complete prime-to-p classification of the two modules of Example 4.33 (Theorem 4.29 data, every model built and read back)
+  OK  (3)^{-4} is diag(2,2,2,1) over Z/3, class (0,-1)
+  OK  (7^2)^{+2} is the hyperbolic module Hyp(Z/49), class 0
+[  7.33s]   (3)^{-4}: rank 4 over Z/3, Wq class (0,-1)
+[  7.42s]   14 classes of isometries of order prime to 3:
+      order  1 : h+:4/(0,-1) + h-:0/(0,+1)  <- order coprime to 3
+      order  2 : h+:0/(0,+1) + h-:4/(0,-1)  <- order coprime to 3
+      order  2 : h+:1/(1,+1) + h-:3/(1,+1)  <- order coprime to 3
+      order  2 : h+:1/(1,-1) + h-:3/(1,-1)  <- order coprime to 3
+      order  2 : h+:2/(0,+1) + h-:2/(0,-1)  <- order coprime to 3
+      order  2 : h+:2/(0,-1) + h-:2/(0,+1)  <- order coprime to 3
+      order  2 : h+:3/(1,+1) + h-:1/(1,+1)  <- order coprime to 3
+      order  2 : h+:3/(1,-1) + h-:1/(1,-1)  <- order coprime to 3
+      order  4 : (T^2 + 1)^{1} + h+:0/(0,+1) + h-:2/(0,+1)  <- order coprime to 3
+      order  4 : (T^2 + 1)^{1} + h+:1/(1,+1) + h-:1/(1,-1)  <- order coprime to 3
+      order  4 : (T^2 + 1)^{1} + h+:1/(1,-1) + h-:1/(1,+1)  <- order coprime to 3
+      order  4 : (T^2 + 1)^{1} + h+:2/(0,+1) + h-:0/(0,+1)  <- order coprime to 3
+      order  5 : (T^4 + T^3 + T^2 + T + 1)^{1} + h+:0/(0,+1) + h-:0/(0,+1)  <- order coprime to 3
+      order 10 : (T^4 + 2*T^3 + T^2 + 2*T + 1)^{1} + h+:0/(0,+1) + h-:0/(0,+1)  <- order coprime to 3
+[  7.42s]   (7^2)^{+2}: rank 2 over Z/49, Wq class (0,+1)
+[  7.82s]   6 classes of isometries of order prime to 7:
+      order  1 : h+:2/(0,+1) + h-:0/(0,+1)  <- order coprime to 7
+      order  2 : h+:0/(0,+1) + h-:2/(0,+1)  <- order coprime to 7
+      order  2 : h+:1/(1,+1) + h-:1/(1,-1)  <- order coprime to 7
+      order  2 : h+:1/(1,-1) + h-:1/(1,+1)  <- order coprime to 7
+      order  3 : ({T + 31|T + 19})^{1} + h+:0/(0,+1) + h-:0/(0,+1)  <- order coprime to 7
+      order  6 : ({T + 30|T + 18})^{1} + h+:0/(0,+1) + h-:0/(0,+1)  <- order coprime to 7
+  OK  N = 3 is not coprime to |Gamma| = 3^4 7^4 = 194481, so Construction 4.32 is outside its hypotheses for an action of order N on this composite form
+  OK  N = 15 is not coprime to |Gamma| = 3^4 7^4 = 194481, so Construction 4.32 is outside its hypotheses for an action of order N on this composite form
+  OK  N = 5 IS coprime to |Gamma^{(3)}| = 81, so Construction 4.32 and Theorem 4.29 apply to the primary part (3)^{-4} with this order
+  OK  N = 3 IS coprime to |Gamma^{(7)}| = 2401, so Construction 4.32 and Theorem 4.29 apply to the primary part (7^2)^{+2} with this order
+  OK  Gamma_3 has order 3^4 = 81 and Gamma_7 has order 7^4 = 2401
+  OK  3 kills all of Gamma_3, and 2 is a unit mod 49
+  OK  3 is a unit mod 49 and 7 a unit mod 3, so an element of Gamma is killed by a power of 3 exactly when its Gamma_7 coordinate is 0, and by a power of 7 exactly when its Gamma_3 coordinate is 0: Gamma_3 = Gamma[3^inf] and Gamma_7 = Gamma[7^inf] are cut out by power maps on Gamma alone, hence characteristic, hence preserved by every isometry
+[  7.82s]   hence O(q) = O(q_3) x O(q_7): the odd-order classes of the composite are exactly the products of odd-order classes of the two primary parts, each classified by 4.29, with no invocation of 4.32 on Gamma
+[  7.82s]   odd orders on the primary parts: 3-part [1, 5], 7-part [1, 3]
+[  7.82s]   odd-order classes of (3)^{-4}(7^2)^{+2}, primary data multiplied componentwise:
+      order  1 : h+:4/(0,-1) + h-:0/(0,+1)  (x)  h+:2/(0,+1) + h-:0/(0,+1)
+      order  3 : h+:4/(0,-1) + h-:0/(0,+1)  (x)  ({T + 31|T + 19})^{1} + h+:0/(0,+1) + h-:0/(0,+1)
+      order  5 : (T^4 + T^3 + T^2 + T + 1)^{1} + h+:0/(0,+1) + h-:0/(0,+1)  (x)  h+:2/(0,+1) + h-:0/(0,+1)
+      order 15 : (T^4 + T^3 + T^2 + T + 1)^{1} + h+:0/(0,+1) + h-:0/(0,+1)  (x)  ({T + 31|T + 19})^{1} + h+:0/(0,+1) + h-:0/(0,+1)
+  OK  the composite discriminant form has exactly four classes of odd order, one of each of 1, 3, 5 and 15
+  OK  there is exactly one class of order 5 on (3)^{-4} and one of order 3 on (7^2)^{+2}
+  OK  unique data of orders 5 and 3
+[  7.83s]   the order-5 datum on (3)^{-4}: (T^4 + T^3 + T^2 + T + 1)^{1} + h+:0/(0,+1) + h-:0/(0,+1)
+[  7.83s]   the order-3 datum on (7^2)^{+2}: ({T + 31|T + 19})^{1} + h+:0/(0,+1) + h-:0/(0,+1)
+  OK  the displayed entries 2/3,2/3,2/3,1/3 and 2/49,2/49 lie in (1/3)Z/Z and (1/49)Z/Z, as the note after 2.24 requires of any discriminant form on a group of exponent 3 and 49
+  OK  reading them as lambda_q would give q = lambda_q(x,x)/2 = 1/6 for the fourth 3-primary generator, which is outside (1/3)Z/Z: so the displayed entries are q
+  OK  so qhat = kappa(2q) is diag(1,1,1,2) over Z/3 and diag(4,4) over Z/49
+  OK  the 3-primary module diag(1,1,1,2) has symbol (3)^{-4}, the printed one
+  OK  and it is isometric to diag(2,2,2,1), the module M3 used above, by an explicit isometry
+  OK  the 7-primary module diag(4,4) has symbol (7^2)^{-2}
+  OK  and so does diag(2,2), the other admissible reading of that block: under both the displayed matrix's 7-primary symbol is (7^2)^{-2}, not the (7^2)^{+2} the text attaches to it
+  OK  while the hyperbolic module Hyp(Z/49), which is what Remark 4.30 and the Example 4.33 rows use, has symbol (7^2)^{+2}: the rows and the symbol agree, and only the displayed matrix is mislabelled
+  OK  q_3 takes values in (1/3)Z/Z, the containment of the sentence after 2.24
+  OK  and it inverts 2.24 exactly: qhat(x) = kappa_{p^l}(2 q(x)) on every class
+      the integer quotient qhat/(2p^l) leaves (1/3)Z/Z on 30 of 81 classes, e.g. (0, 0, 0, 1)
+  OK  q_3(nx) = n^2 q_3(x) for all classes and n = 0..4 (Definition 2.1(1))
+  OK  q_3(x+y) - q_3(x) - q_3(y) = lambda_q(x,y) = Lambda(x,y)/3, exhaustively in x and on a basis in y (Definition 2.1(2))
+  OK  lambda_q is regular on the 3-primary part: the pairing with the basis detects every nonzero class
+  OK  q_7 takes values in (1/49)Z/Z, the containment of the sentence after 2.24
+  OK  and it inverts 2.24 exactly: qhat(x) = kappa_{p^l}(2 q(x)) on every class
+      the integer quotient qhat/(2p^l) leaves (1/49)Z/Z on 1134 of 2401 classes, e.g. (1, 1)
+  OK  q_7(nx) = n^2 q_7(x) for all classes and n = 0..4 (Definition 2.1(1))
+  OK  q_7(x+y) - q_7(x) - q_7(y) = lambda_q(x,y) = Lambda(x,y)/49, exhaustively in x and on a basis in y (Definition 2.1(2))
+  OK  lambda_q is regular on the 7-primary part: the pairing with the basis detects every nonzero class
+  OK  the two primary isometries have exact orders 5 and 3, coprime to 3 and 7 respectively
+  OK  the product isometry has exact order lcm(5,3) = 15: it fixes the six basis elements at the 15th power, and neither primary factor is trivial
+  OK  each primary isometry preserves its own refinement qhat, hence the product preserves q(x + y) = q_3(x) + q_7(y) on the orthogonal sum
+  OK  ker(phi - 1) = ker(phi_3 - 1) (+) ker(phi_7 - 1) has order 1 * 1 = 1 and ker(phi + 1) likewise: the eigenspace forms and the fixed-point-free property multiply componentwise (h_+ = h_- = 0), as does every multiplicity
+[  9.21s] F. the Coble discriminant form A_{T_Co} and the transport obstruction
+  OK  2 E_8(-) is negative definite (Sylvester on the leading principal minors): the E_8 Dynkin form is negative definite, so its double is
+  OK  <2> is positive definite of rank 1
+  OK  U(2) has determinant -4, so it is the hyperbolic plane: signature (1,1)
+  OK  U(2) is indefinite
+  OK  signature T_Co = (2,9), computed exactly by a congruence over Q, not by eigenvalues: (1,0) from <2>, (1,1) from U(2), (0,8) from 2 E_8(-)
+  OK  while inserting the POSITIVE-definite E_8 gives (10,1): that is the lattice this script built before independent review 16eca4e4, and it is not T_Co
+  OK  negating E_8 leaves q_{T_Co} unchanged on all 2048 classes, as it must: the E_8(2) block takes values in (1/2)Z/Z, where -1/2 = 1/2, so the computed finite refinement and the rank obstruction are untouched by the signature correction
+  OK  and the values are those recorded above, unchanged
+  OK  T_Co = <2> + U(2) + E_8(2) is an even lattice
+  OK  |det T_Co| = 2^11, so |A_{T_Co}| = 2^11
+  OK  T_Co is 2-elementary: 2 G^{-1} is integral, so the dual is (1/2)Z^11
+  OK  q_{T_Co} takes values in (1/4)Z/Z: [Fraction(0, 1), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4)]
+  OK  q(2g) = 0: A_{T_Co} has exponent 2
+  OK  lambda_q is regular: the pairing with the basis detects every nonzero class
+  OK  q(x+y) - q(x) - q(y) = lambda_q(x,y) for every class x and every element y of a basis (hence, by bilinearity, for all y)
+  OK  q(k) = 1/4
+  OK  b(k,k) = 1/2, as lem:coble-discriminant-blocks records
+  OK  b(x,x) = b(x,k) for every class x
+  OK  k itself satisfies b(x,x) = b(x,k) for all x; with b nondegenerate this characterises k, so every isometry of A_{T_Co} fixes k
+  OK  A^0 = k^perp has order 1024
+  OK  on A^0 there are 528 classes with q = 0 and 496 with q = 1/2
+  OK  528 = 2^9 + 2^4, so A^0 has Arf invariant 0: O(A^0,q) = O^+(10,2)
+  OK  |O^+(10,2)| = 46998591897600 by the standard order formula (not by enumeration)
+[ 12.98s]   the transport obstruction
+  OK  A_{T_Co} has exponent 2: every class has order 1 or 2, so the only class of odd order is 0
+  OK  |(3)^{-4}(7^2)^{+2}| = 3^4 7^4 is coprime to |A_{T_Co}| = 2^11, so the only homomorphism from the former to the latter is 0
+  OK  the 3- and 7-primary forms of Examples 4.31 and 4.33 live over residue fields of odd characteristic, as 4.29 and 4.32 require, while A_{T_Co} is 2-primary
+[ 12.99s]   therefore Examples 4.31 and 4.33 have no nonzero refinement-preserving transport into A_{T_Co}, and no Coble order-15 class comes from any odd-prime construction of the paper
+[ 12.99s]   contrast: an explicit order-15 isometry of A^0, from the binary factor X^4+X+1
+  OK  X^4+X+1 is irreducible over F_2 of order 15
+  OK  alpha has order 15
+  OK  alpha is a root of X^4+X+1
+  OK  multiplication by alpha has order 15 on F_16
+  OK  the block isometry preserves q(w,lam) = lam(w)
+  OK  it has order 15
+  OK  g preserves the polar form of V
+  OK  g preserves the quadratic refinement q on V (all 1024 vectors)
+  OK  g has order 15
+  OK  V has 528 = 2^9 + 2^4 zeros, so it is plus type, like A^0
+  OK  ker(g-1) on V is 2-dimensional
+  OK  the fixed plane is hyperbolic: q = 0 on two of its three nonzero vectors and q = 1 on the third, so it has Arf invariant 0
+  OK  the whole space V has Arf invariant 0, the plus type of A^0
+  OK  A^0 is 10-dimensional over F_2
+  OK  both hyperbolic bases are bases
+  OK  the transported map preserves q on all 1024 vectors of V
+  OK  the order-15 isometry of A^0 obtained this way has order 15
+  OK  it preserves q_{T_Co} on A^0 (all 1024 classes)
+  OK  the minimal polynomial of this order-15 model is x^9 + x^7 + x^6 + x^3 + x^2 + 1 = (X+1)(X^4+X+1)(X^4+X^3+1): the dual block contributes both quartics and the fixed hyperbolic plane the factor X+1
+  OK  its characteristic polynomial is (X+1)^2 (X^4+X+1)(X^4+X^3+1), so the plane has multiplicity 2 there and 1 in the minimal polynomial
+  OK  negative check: X^4+X+1 does NOT annihilate the full model, so the claim that its minimal polynomial was X^4+X+1 is false
+  OK  nor does (X^4+X+1)(X^4+X^3+1): the fixed plane is not killed by the block's minimal polynomial either
+  OK  so A_{T_Co} does carry an order-15 isometry whose minimal polynomial is (X+1)(X^4+X+1)(X^4+X^3+1), a characteristic-two construction and not a class from any odd-prime construction
+[ 13.69s]   rank obstruction for finite-order isometries of T_Co
+  OK  over Z, T^p - 1 = (T-1) Phi_p for every prime p listed
+  OK  and Phi_p is irreducible over Q for p > 2, so the only monic divisors of T^p - 1 are 1, T-1, Phi_p and (T-1)Phi_p: the minimal polynomial of an element of order p is divisible by Phi_p
+  OK  for p = 13 both admissible minimal polynomials, Phi_13 of degree 12 and (T-1)Phi_13 of degree 13, exceed rank T_Co = 11
+  OK  so no finite-order isometry of T_Co has order divisible by 13, 17, 19, 23, 29 or 31: [13, 17, 19, 23, 29, 31]
+  OK  for p = 11 both Phi_11 (degree 10) and (T-1)Phi_11 (degree 11) fit inside rank 11, so this argument does not exclude 11 and no claim is made about it
+  OK  the correct criterion is p - 1 > rank, the same set as before: the falsified part was the reasoning, not the conclusion
+  OK  no lifting conclusion is drawn for the primes that survive this test: ranks and characters do not decide the order-15, order-5 or order-3 cases, and none is claimed
+# wall 14.21 s, max rss 244644 KiB

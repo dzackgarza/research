@@ -1,13 +1,29 @@
 # Root systems and root lattices {#sec-root-systems}
 
-::: {.convention #conv:root-sign title="Root-lattice sign convention" defines="$A_n$; $D_n$; $E_n$; d-n|$D_n$; e-n|$E_n$"}
-The symbols @{term:conv:root-sign}, @{term:conv:root-sign/d-n}, and @{term:conv:root-sign/e-n} denote negative-definite root lattices. Coordinate realizations below use the negative standard form $\beta(e_i,e_j)=-\delta_{ij}$ on $\bZ^n$ and $\bQ^n$. Their positive-definite Euclidean realizations are obtained by the twist $(-)(-1)$ of @def:form-twist. This twist preserves the underlying module, so $L[k]=L(-1)[-k]$ as sets of vectors and $\Orth(L)=\Orth(L(-1))$ as subgroups of $\Aut_\bZ(L)$.
+::: {.convention #conv:root-sign title="Root-lattice sign convention" defines="$A_n$; d-n|$D_n$; e-n|$E_n$"}
+The symbols @{term:conv:root-sign}, @{term:conv:root-sign/d-n} and @{term:conv:root-sign/e-n} denote negative-definite root @{term:def:lattice/lattices}. Coordinate realizations below use the negative standard form $\beta(e_i,e_j)=-\delta_{ij}$ on $\bZ^n$ and $\bQ^n$. Their positive-definite @{term:def:euclidean-structure/euclidean} realizations are obtained by the @{term:def:form-twist} $(-)(-1)$ of @def:form-twist. This @{term:def:form-twist} @{term:def:group-orbit/preserves} the underlying module, so $L[k]=L(-1)[-k]$ as sets of vectors and $\Orth(L)=\Orth(L(-1))$ as subgroups of $\Aut_\bZ(L)$.
 :::
 
 ## General root lattices
 
-::: {.definition #def:root-lattice title="Simply-laced root lattices" defines="norm-$(-2)$ root; $R(L)$; simple system of a definite root lattice; $\Phi(L)$; root-span morphism; $\sigma_L$; simply-laced root lattice; r-l|$R(L)$; phi-l|$\Phi(L)$; simply-laced-root-lattices|simply-laced root lattices"}
-Let $L$ be a negative-definite integral lattice. Its *norm-$(-2)$ roots* are $R(L)\definedas L[-2]$ in the norm-shell notation of @not:lattice-basic-invariants. A *simple system* $\Phi(L)$ of $L$ is a @{term:def:based-module} of the rational span of $R(L)$ consisting of roots such that every root is an integral combination of $\Phi(L)$ with coefficients either all nonnegative or all nonpositive. The @{term:def:root-lattice/root-span-morphism} is
+::: {.definition #def:root-system-base title="Root systems and their bases" defines="$\sigma_\alpha$; langle-x-alpha-rangle|$\langle x,\alpha\rangle$; root system; base of a root system; base|base; root-systems|root systems; bases|bases; initial-root-system|Root system; irreducible; crystallographic"}
+
+Let $E$ be a finite-dimensional real vector space with a positive-definite inner product $(-\mid-)$, and for $\alpha\neq0$ let $\sigma_\alpha(x)\definedas x-\langle x,\alpha\rangle\alpha$ with $\langle x,\alpha\rangle\definedas 2(x\mid\alpha)/(\alpha\mid\alpha)$. A @{term:def:root-system-base/root-system} in $E$ is a subset $\Phi\subseteq E$ such that
+
+1. $\Phi$ is finite, spans $E$, and does not contain $0$;
+2. for $\alpha\in\Phi$, the only multiples of $\alpha$ in $\Phi$ are $\pm\alpha$;
+3. for $\alpha\in\Phi$, the @{term:def:reflection-in-a-vector/reflection} $\sigma_\alpha$ leaves $\Phi$ invariant;
+4. for $\alpha,\beta\in\Phi$, $\langle\beta,\alpha\rangle\in\ZZ$.
+
+A @{term:def:root-system-base/base} of $\Phi$ is a subset $\Delta\subseteq\Phi$ that is a @{term:def:based-module} of $E$ and such that each root is an integral combination of $\Delta$ with coefficients all nonnegative or all nonpositive. Its elements are the simple roots relative to $\Delta$ [@Hum72, §9.2 and §10.1].
+
+For the simple roots, the entries of the @{term:def:cartan-matrix} are the @{term:def:cartan-matrix/cartan-integers} $\langle\alpha_i,\alpha_j\rangle$ [@Hum72, §11.1].
+
+Condition 4 is the @{term:def:root-system-base/crystallographic} condition. The system is @{term:def:root-system-base/irreducible} if it admits no partition into two nonempty mutually @{term:def:orthogonal-complement/orthogonal} subsets.
+:::
+
+::: {.definition #def:root-lattice title="Simply-laced root lattices" defines="norm-$(-2)$ root; simple system of a definite root lattice; root-span morphism; sigma-l|$\sigma_L$; simply-laced root lattice; r-l|$R(L)$; phi-l|$\Phi(L)$; simply-laced-root-lattices|simply-laced root lattices; norm-2-roots|norm-$(-2)$ roots; simple system"}
+Let $L$ be a negative-definite integral @{term:def:lattice/lattice}. Its @{term:def:root-lattice/norm-2-roots} are $R(L)\definedas L[-2]$ in the norm-shell notation of @not:lattice-basic-invariants. A @{term:def:root-lattice/simple-system} $\Phi(L)$ of $L$ is a @{term:def:based-module} of the rational span of $R(L)$ consisting of roots such that every root is an integral combination of $\Phi(L)$ with coefficients either all nonnegative or all nonpositive. The @{term:def:root-lattice/root-span-morphism} is
 $$
 \begin{aligned}
 \sigma_L\colon\bZ^{(R(L))}&\longrightarrow L,\\
@@ -17,31 +33,33 @@ $$
 A @{term:def:root-lattice/simply-laced-root-lattice} is one for which $\sigma_L$ is epic, equivalently its module @{term:def:kernel-cokernel/cokernel} vanishes.
 :::
 
-::: {.definition #def:weyl-group title="The Weyl group" defines="Weyl group; $W(L)$; weyl-groups|Weyl groups"}
-For a chosen simple system @{term:def:root-lattice/phi-l}, the @{term:def:weyl-group} is the subgroup
+::: {.definition #def:weyl-group title="The Weyl group" defines="Weyl group; w-l|$W(L)$; weyl-groups|Weyl groups"}
+For a chosen @{term:def:root-lattice/simple-system} $\Phi(L)$ (@def:root-lattice), the @{term:def:weyl-group} is the subgroup
 $$
 W(L)\definedas\generators{s_\alpha\mid\alpha\in\Phi(L)}
 \injects\Orth(L),
 $$
-generated by the integral reflections of @prop:integrality-root-reflections.
+generated by the integral @{term:def:reflection-in-a-vector/reflections} of @prop:integrality-root-reflections.
 :::
 
 ::: {.proposition #prop:integrality-root-reflections title="Integral root reflections"}
-If $\alpha\in L$ has @{term:not:lattice-basic-invariants} $\alpha^2=\pm2$ in an integral lattice, its rational reflection preserves $L$ and is an involution in $\Orth(L)$. For a negative norm-$2$ root the formula is
+If $\alpha\in L$ has @{term:not:lattice-basic-invariants} $\alpha^2=\pm2$ in a @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice}, its rational @{term:def:reflection-in-a-vector/reflection} @{term:def:group-orbit/preserves} $L$ and is an @{term:def:endomorphism-monoid/involution} in $\Orth(L)$. For a negative norm-$2$ root the formula is
 $$
 s_\alpha(x)=x+\beta_L(x,\alpha)\alpha
 \qquad(x\in L).
 $$
 :::
 
-::: {.proof}
-The reflection of @def:reflection-in-a-vector is $s_\alpha(x)=x-\frac{2\beta_L(x,\alpha)}{\alpha^2}\alpha$, which has integral coefficients for $\alpha^2=\pm2$. It is an involutive isometry over $\bQ$ by @prop:reflection-rational-isometry, hence an integral one.
+::: {.proof proves="prop:integrality-root-reflections"}
+The @{term:def:reflection-in-a-vector/reflection} of @def:reflection-in-a-vector is $s_\alpha(x)=x-\frac{2\beta_L(x,\alpha)}{\alpha^2}\alpha$, which has integral coefficients for $\alpha^2=\pm2$. It is an involutive isometry over $\bQ$ by @prop:reflection-rational-isometry, hence an integral one.
 :::
+
+In the root-lattice convention, the @{term:def:weyl-group} generated by norm-minus-two roots is $W^{(2)}(L)$ (@def:weyl-group). When the @{term:def:reflection} and the norm-minus-two @{term:def:group/group} coincide, the notation $W(L)$ can be used for either.
 
 ## Cartan matrices of root data {#sec-cartan-matrices}
 
 ::: {.proposition #prop:cartan-symmetrization title="Cartan–Gram relations for root systems"}
-For crystallographic simple roots $(\alpha_i)$, let $A$ be their @{term:def:cartan-matrix} of @def:cartan-matrix and let $G_{ij}\definedas\beta(\alpha_i,\alpha_j)$. With $d_j\definedas\alpha_j^2/2$, one has
+For @{term:def:root-system-base/crystallographic} simple roots $(\alpha_i)$, let $A$ be their @{term:def:cartan-matrix} of @def:cartan-matrix and let $G_{ij}\definedas\beta(\alpha_i,\alpha_j)$. With $d_j\definedas\alpha_j^2/2$, one has
 $$
 G=A\diag(d_1,\ldots,d_\ell),
 \qquad d_jA_{ij}=d_iA_{ji}.
@@ -49,64 +67,48 @@ $$
 If every simple root has @{term:not:lattice-basic-invariants} $-2$, then $A=-G$.
 :::
 
-::: {.proof}
+::: {.proof proves="prop:cartan-symmetrization"}
 The defining Cartan identity $A_{ij}\alpha_j^2=2G_{ij}$ and the symmetry of $G$ give the assertions.
 :::
 
-::: {.definition #def:root-system-base title="Root systems and their bases" defines="$\sigma_\alpha$; $\langle x,\alpha\rangle$; root system; base of a root system; base|base; root-systems|root systems; bases|bases"}
+## Coroots and the weight space
 
-Let $E$ be a finite-dimensional real vector space with a positive-definite inner product $(-\mid-)$, and for $\alpha\neq0$ let $\sigma_\alpha(x)\definedas x-\langle x,\alpha\rangle\alpha$ with $\langle x,\alpha\rangle\definedas 2(x\mid\alpha)/(\alpha\mid\alpha)$. A @{term:def:root-system-base/root-system} in $E$ is a subset $\Phi\subseteq E$ such that
+::: {.definition #def:coroot-weight defines="$R$; coroot lattice; alpha-i-vee|$\alpha_i^\vee$; r-vee|$R^\vee$; weight lattice; p-r|$P(R)$; fundamental weight; omega-i|$\omega_i$; fundamental-weights|fundamental weights" title="Coroots and weights"}
 
-1. $\Phi$ is finite, spans $E$, and does not contain $0$;
-2. for $\alpha\in\Phi$, the only multiples of $\alpha$ in $\Phi$ are $\pm\alpha$;
-3. for $\alpha\in\Phi$, the reflection $\sigma_\alpha$ leaves $\Phi$ invariant;
-4. for $\alpha,\beta\in\Phi$, $\langle\beta,\alpha\rangle\in\ZZ$.
+Let $R \definedas \generators{\Phi}_\ZZ$ be a root @{term:def:lattice/lattice} generated by a @{term:def:root-system-base/base} $\Phi = \theset{\alpha_1,\dots,\alpha_n}$ (@def:root-system-base) of a @{term:def:root-system-base/root-system}, with @{term:def:coroot-weight/coroot-lattice}
+$$
+R^\vee \definedas \generators{\, \alpha_i^\vee = 2\alpha_i/(\alpha_i,\alpha_i) \,}_\ZZ
+.
+$$
+The @{term:def:coroot-weight/weight-lattice} is the @{term:def:metric-dual/dual-lattice} $P(R) \definedas \dualof{(R^\vee)}$, and the @{term:def:coroot-weight/fundamental-weights} are the dual-basis elements $\omega_i$ determined by $(\omega_i, \alpha_j^\vee) = \delta_{ij}$, the pairing being against the coroots.
+For a simply-laced system, normalize the common squared root [length]{.other-sense} to $2$ (or $-2$ with the negative form of @def:root-lattice). Then $R^\vee=R$ and $P(R)=\dualof{R}$.
+:::
 
-A @{term:def:root-system-base/base} of $\Phi$ is a subset $\Delta\subseteq\Phi$ that is a @{term:def:based-module} of $E$ and such that each root is an integral combination of $\Delta$ with coefficients all nonnegative or all nonpositive. Its elements are the simple roots relative to $\Delta$ [@Hum72, §9.2 and §10.1].
+::: {.definition #def:connection-index title="Connection index of a root system" defines="connection index; connection index of a root lattice"}
+
+Let $R$ be a @{term:def:root-system-base/root-system} in a real vector space $V$, let $Q(R)\subseteq V$ be the subgroup generated by $R$ (the root @{term:def:lattice/lattice}), and let $P(R)$ be its @{term:def:coroot-weight/weight-lattice}.
+The quotient $P(R)/Q(R)$ is finite, and its order is the @{term:def:connection-index} of $R$ [@Bou08, Ch. VI, §1, no. 9].
+For a root @{term:def:lattice/lattice} $L$ it is the @{term:def:connection-index} of the @{term:def:root-system-base/root-system} $R(L)$ (@def:root-lattice).
 :::
 
 ::: {.lemma #lem:norm-two-root-system title="Norm-$(-2)$ vectors form a root system"}
-Let $L$ be a negative-definite @{term:def:even-lattice} with $R(L)\neq\emptyset$, and let $V\subseteq L\tensor\bR$ be the real span of $R(L)$. Give $V$ the inner product $(x\mid y)\definedas-\beta_L(x,y)$ and put $\alpha^\vee\definedas(-\mid\alpha)$ for $\alpha\in R(L)$. Then $R(L)$ is a @{term:def:root-system-base/root-system} in $V$, reduced in the sense of [@Bou08, Ch. VI §1 no. 1, Def. 1], with $(\alpha\mid\alpha)=2$ for every root, and its reflections are the integral reflections $s_\alpha$ of @prop:integrality-root-reflections. Its @{term:def:group/group} of @{term:def:two-witnesses} weights is $Q(R(L))=\bZ R(L)$, and its group of weights [@Bou08, Ch. VI §1 no. 9] is the dual lattice
+Let $L$ be a negative-definite @{term:def:even-lattice} with $R(L)\neq\emptyset$, and let $V\subseteq L\tensor\bR$ be the real span of $R(L)$. Give $V$ the inner product $(x\mid y)\definedas-\beta_L(x,y)$ and put $\alpha^\vee\definedas(-\mid\alpha)$ for $\alpha\in R(L)$. Then $R(L)$ is a @{term:def:root-system-base/root-system} in $V$, reduced in the sense of [@Bou08, Ch. VI §1 no. 1, Def. 1], with $(\alpha\mid\alpha)=2$ for every root, and its @{term:def:reflection-in-a-vector/reflections} are the integral @{term:def:reflection-in-a-vector/reflections} $s_\alpha$ of @prop:integrality-root-reflections. Its @{term:def:group/group} of @{term:def:two-witnesses} weights is $Q(R(L))=\bZ R(L)$, and its @{term:def:group/group} of weights [@Bou08, Ch. VI §1 no. 9] is the @{term:def:metric-dual/dual-lattice}
 $$
 P(R(L))=\theset{x\in V\st (x\mid\alpha)\in\bZ\ \text{for all }\alpha\in R(L)}
 $$
-of $\bZ R(L)$ in $V$. So the @{term:def:connection-index} (@def:index) of $R(L)$ is $[P(R(L)):\bZ R(L)]$. A simple system of $L$ (@def:root-lattice) is a base of $R(L)$.
+of $\bZ R(L)$ in $V$. So the @{term:def:connection-index} (@def:index) of $R(L)$ is $[P(R(L)):\bZ R(L)]$. A @{term:def:root-lattice/simple-system} of $L$ (@def:root-lattice) is a @{term:def:root-system-base/base} of $R(L)$.
 :::
 
-::: {.proof}
-The set $R(L)$ is finite, because the vectors of one norm in a @{term:def:definiteness/definite} lattice form a bounded discrete set. It does not contain $0$, and it spans $V$ by the definition of $V$. For $\alpha\in R(L)$ one has $\langle\alpha,\alpha^\vee\rangle=2$, and the map $x\mapsto x-\langle x,\alpha^\vee\rangle\alpha=x+\beta_L(x,\alpha)\alpha$ is the integral reflection $s_\alpha$ of @prop:integrality-root-reflections. It is an isometry of $L$, so it maps $R(L)$ onto itself. The values $\langle\beta,\alpha^\vee\rangle=-\beta_L(\beta,\alpha)$ are integers because $L$ is integral. These are the axioms $(\mathrm{RS_I})$–$(\mathrm{RS_{III}})$. If $k\alpha\in R(L)$ for a real $k$, then $2k^2=2$ and $k=\pm1$, so $R(L)$ is reduced. The group of weights is the set of $x\in V$ with $\langle x,\alpha^\vee\rangle\in\bZ$ for all roots [@Bou08, Ch. VI §1 no. 9, Prop. 26]. Here $\langle x,\alpha^\vee\rangle=(x\mid\alpha)$, which gives the displayed formula, and the @{term:def:connection-index} is the order of $P(R)/Q(R)$ by its definition in the same no. 9.
-:::
-
-::: {.theorem #thm:ADE-root-lattice-classification title="Classification of negative-definite simply-laced root lattices"}
-Every nonzero negative-definite @{term:def:root-lattice/simply-laced-root-lattice} of @def:root-lattice is an @{term:def:orthogonal-sum} of indecomposable root lattices, uniquely determined up to permutation of summands. The indecomposable factors are precisely
-$$
-A_n\quad(n\ge1),\qquad
-D_n\quad(n\ge4),\qquad
-E_6,\ E_7,\ E_8.
-$$
-In a simple-root @{term:def:based-module} the matrix of the restricted form is the negative of its simply-laced @{term:def:cartan-matrix}; the connected components of the Dynkin diagram determine the orthogonal decomposition. Each indecomposable factor is uniquely determined up to isometry by its connected Dynkin diagram.
-:::
-
-::: {.proof}
-Let $L$ be such a lattice. It is generated by vectors of norm $-2$ and is integral, so it is even.
-
-*Root system.* By @lem:norm-two-root-system, $R=R(L)$ is a reduced @{term:def:root-system-base/root-system} in $V=L\tensor\bR$ with all roots of square length (@not:lattice-basic-invariants) $2$, and $\bZ R=L$ because $\sigma_L$ is epic.
-
-*Decomposition.* An orthogonal decomposition $L=L_1\perp L_2$ with both summands nonzero gives $R=R(L_1)\sqcup R(L_2)$: a root $\alpha=\alpha_1+\alpha_2$ with $\alpha_i\in L_i$ has $\alpha_1^2+\alpha_2^2=-2$ with both terms even and nonpositive, so one of them is $0$. Since $L$ is generated by $R(L_1)\sqcup R(L_2)$, each $L_i=\bZ R(L_i)$, so each $R(L_i)$ is nonempty and $R$ is reducible. Conversely, $R$ is the disjoint union of its irreducible components, which span pairwise orthogonal subspaces $V_i$ [@Bou08, Ch. VI §1 no. 2, Props. 6 and 7], and $L=\bZ R$ is the @{term:def:orthogonal-sum} of the lattices $\bZ R_i$. So $L$ is indecomposable exactly when $R$ is irreducible. The decomposition of $R$ into irreducible components is unique [@Bou08, Ch. VI §1 no. 2, Prop. 6]. So the decomposition of $L$ into indecomposable root lattices is unique up to permutation, and it suffices to treat irreducible $R$.
-
-*Simple roots.* The @{term:def:root-system-base/root-system} $R$ has a basis $B$ [@Bou08, Ch. VI §1 no. 5, Th. 2]. Every root is an integral combination of $B$ with coefficients all of one sign [@Bou08, Ch. VI §1 no. 6, Th. 3], so $B$ is a simple system $\Phi(L)$ in the sense of @def:root-lattice, and it is a $\bZ$-basis of $Q(R)=L$ [@Bou08, Ch. VI §1 no. 9]. The @{term:def:cartan-matrix} of $B$ is $A_{\alpha\gamma}=2(\alpha\mid\gamma)/(\gamma\mid\gamma)=(\alpha\mid\gamma)$ [@Bou08, Ch. VI §1 no. 5, Def. 3], so the Gram matrix of $\beta_L$ in the basis $B$ is $-A$, as in @prop:cartan-symmetrization. For distinct $\alpha,\gamma\in B$ one has $(\alpha\mid\gamma)\le0$ [@Bou08, Ch. VI §1 no. 5, Remarks after Th. 2] and $A_{\alpha\gamma}A_{\gamma\alpha}=(\alpha\mid\gamma)^2\in\theset{0,1,2,3}$ [@Bou08, Ch. VI §1 no. 3, formula (10)]. As $(\alpha\mid\gamma)^2$ is a square, $A_{\alpha\gamma}\in\theset{0,-1}$, so the Dynkin diagram of $R$ is simply laced.
-
-*Classification.* The connected Dynkin diagrams of irreducible reduced @{term:def:root-system-base/root-systems} are listed in [@Bou08, Ch. VI §4 no. 2, Th. 3]. Its simply-laced members are $A_n$ $(n\ge1)$, $D_n$ $(n\ge4)$, $E_6$, $E_7$ and $E_8$. The diagram fixes the @{term:def:cartan-matrix} $A$, hence the Gram matrix $-A$ of $L$ in the $\bZ$-basis $B$, hence the isometry class of $L$. The components of the diagram of a reducible $R$ are the diagrams of its irreducible components, which gives the stated orthogonal decomposition.
-
-*Realization.* It remains to identify the lattices of @def:lattice-An, @def:lattice-Dn and @def:lattice-En with these isometry classes. For $A_n$ the vectors $\alpha_i=e_i-e_{i+1}$ form a $\bZ$-basis of the lattice, since $x=\sum_k(x_1+\dots+x_k)\alpha_k$ for every $x$ with $\sum_ix_i=0$, and their Gram matrix is the negative of the @{term:def:cartan-matrix} of $A_n$. For $D_n$ and $E_8$, the twisted lattices $D_n(-1)$ and $E_8(-1)$ are the @{term:def:group/groups} of @{term:def:two-witnesses} weights of the @{term:def:root-system-base/root-systems} of types $D_n$ and $E_8$ in [@Bou08, Ch. VI §4 no. 8; @Bou08, Ch. VI §4 no. 10], where each @{term:def:root-system-base/root-system} is the set of norm-$2$ vectors of that lattice. For $E_7$ and $E_6$ this is @prop:E7-E6-complements.
+::: {.proof proves="lem:norm-two-root-system"}
+The set $R(L)$ is finite, because the vectors of one @{term:not:lattice-basic-invariants} in a @{term:def:definiteness/definite} @{term:def:lattice/lattice} form a bounded discrete set. It does not contain $0$, and it spans $V$ by the definition of $V$. For $\alpha\in R(L)$ one has $\langle\alpha,\alpha^\vee\rangle=2$, and the map $x\mapsto x-\langle x,\alpha^\vee\rangle\alpha=x+\beta_L(x,\alpha)\alpha$ is the integral @{term:def:reflection-in-a-vector/reflection} $s_\alpha$ of @prop:integrality-root-reflections. It is an isometry of $L$, so it maps $R(L)$ onto itself. The values $\langle\beta,\alpha^\vee\rangle=-\beta_L(\beta,\alpha)$ are integers because $L$ is integral. These are the axioms $(\mathrm{RS_I})$–$(\mathrm{RS_{III}})$. If $k\alpha\in R(L)$ for a real $k$, then $2k^2=2$ and $k=\pm1$, so $R(L)$ is reduced. The @{term:def:group/group} of weights is the set of $x\in V$ with $\langle x,\alpha^\vee\rangle\in\bZ$ for all roots [@Bou08, Ch. VI §1 no. 9, Prop. 26]. Here $\langle x,\alpha^\vee\rangle=(x\mid\alpha)$, which gives the displayed formula, and the @{term:def:connection-index} is the order of $P(R)/Q(R)$ by its definition in the same no. 9.
 :::
 
 ## The $ADE$ lattices
 
-The @{term:def:root-lattice/simply-laced-root-lattices} $A_n$, $D_n$, $E_n$ have a single root length.
+The @{term:def:root-lattice/simply-laced-root-lattices} $A_n$, $D_n$, $E_n$ have a single root [length]{.other-sense}.
 
-::: {.definition #def:lattice-An title="The root lattice $A_n$" defines="negative standard diagonal lattice; $v_{n+1}$; root lattice $A_n$; $\alpha_i$"}
-For $n\ge1$ let $\ZZ^{n+1}\isoto\generators{-1}^{\perp(n+1)}$ denote the @{term:def:lattice-An} with orthogonal @{term:def:based-module} $e_1,\ldots,e_{n+1}$ of square $-1$, and put $v_{n+1}\definedas\sum_{i=1}^{n+1}e_i$. The root lattice $A_n$ is the @{term:def:primitive-embedding/primitive} orthogonal-complement sublattice
+::: {.definition #def:lattice-An title="The root lattice $A_n$" defines="negative standard diagonal lattice; v-n-plus-1|$v_{n+1}$; root-lattice-a-n|root lattice $A_n$; alpha-i|$\alpha_i$"}
+For $n\ge1$ let $\ZZ^{n+1}\isoto\generators{-1}^{\perp(n+1)}$ denote the @{term:def:lattice-An} with @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} $e_1,\ldots,e_{n+1}$ of square $-1$, and put $v_{n+1}\definedas\sum_{i=1}^{n+1}e_i$. The root @{term:def:lattice/lattice} $A_n$ is the @{term:def:saturation/primitive} orthogonal-complement sublattice
 $$
 A_n\definedas v_{n+1}^{\perp\,\ZZ^{n+1}}
 =\theset{x\in\ZZ^{n+1}\st \sum_{i=1}^{n+1}x_i=0}.
@@ -115,12 +117,12 @@ Its $n(n+1)$ norm-$(-2)$ roots are
 $$
 R(A_n)=\theset{e_i-e_j\st1\le i\ne j\le n+1},
 $$
-with simple system (@def:root-lattice) $\alpha_i\definedas e_i-e_{i+1}$ for $1\le i\le n$.
+with @{term:def:root-lattice/simple-system} $\alpha_i\definedas e_i-e_{i+1}$ for $1\le i\le n$.
 :::
 
-::: {.definition #def:lattice-Dn defines="$\varepsilon_2$; root lattice $D_n$; $\alpha_i$; root-lattice-d-n|root lattice $D_n$"}
+::: {.definition #def:lattice-Dn defines="$\varepsilon_2$; alpha-i|$\alpha_i$; root-lattice-d-n|root lattice $D_n$" title="The root lattice $D_n$"}
 
-The @{term:def:lattice-Dn/root-lattice-d-n} is the sublattice of the negative standard lattice $\ZZ^n$ cut out by the even-coordinate-sum condition, i.e. the @{term:def:kernel-cokernel} of the reduction $\varepsilon_2: \ZZ^n \to \ZZ/2\ZZ$, $x\mapsto \Sum_i x_i \bmod 2$:
+The @{term:def:lattice-Dn/root-lattice-d-n} is the sublattice of the negative standard @{term:def:lattice/lattice} $\ZZ^n$ cut out by the even-coordinate-sum condition, i.e. the @{term:def:kernel-cokernel} of the reduction $\varepsilon_2: \ZZ^n \to \ZZ/2\ZZ$, $x\mapsto \Sum_i x_i \bmod 2$:
 $$
 D_n \definedas \ZZ^n_{\mathrm{ev}}
 = \theset{ x = (x_1,\dots,x_n)\in \ZZ^n \mid \textstyle\Sum_{i=1}^n x_i \equiv 0 \pmod{2} }
@@ -133,7 +135,7 @@ R(D_n) = \theset{ \pm e_i \pm e_j \mid 1\leq i < j\leq n }
 ,
 $$
 of which there are $2n(n-1)$.
-A simple system (@def:root-lattice) is given by
+A @{term:def:root-lattice/simple-system} is given by
 $$
 \alpha_i \definedas e_i - e_{i+1} \ \ (1\leq i\leq n-1),
 \qquad
@@ -145,7 +147,7 @@ $$
 ::: {.example #ex:D16-discriminant-form title="The discriminant form of $D_{16}$"}
 Number the simple roots $\alpha_1,\ldots,\alpha_{16}$ of $D_{16}$ so that
 $\alpha_1-\cdots-\alpha_{14}$ is the long chain and $\alpha_{15}$ and
-$\alpha_{16}$ are its two terminal branches at $\alpha_{14}$.
+$\alpha_{16}$ are its two [terminal]{.other-sense} branches at $\alpha_{14}$.
 
 :::: {#fig-D16-simple-roots .figure}
 \input{tikz/fig_D16_simple_roots.tex}
@@ -159,7 +161,10 @@ x=\frac12(\alpha_1+\alpha_3+\cdots+\alpha_{13}+\alpha_{15}),
 \qquad
 y=\frac12(\alpha_1+\alpha_3+\cdots+\alpha_{13}+\alpha_{16}).
 $$
-Each vector pairs integrally with every simple root. Their classes generate
+:::
+
+::: {.lemma #lem:D16-discriminant-generators title="Generators and pairings of the discriminant group of $D_{16}$"}
+The vectors $x,y$ of @ex:D16-discriminant-form each pair integrally with every simple root. Their classes generate
 $D_{16}^{\#}/D_{16}\cong(\ZZ/2\ZZ)^2$, and their Gram matrix is
 $$
 \begin{pmatrix}
@@ -172,13 +177,13 @@ $b_{D_{16}}([x],[y])=1/2$ in $\bQ/\ZZ$. In particular,
 $$
 A_{D_{16},q}\cong A_{U(2),q},
 $$
-with the hyperbolic discriminant form computed in @prop:U2-discriminant.
+with the @{term:def:hyperbolic-model/hyperbolic} discriminant form computed in @prop:U2-discriminant.
 :::
 
-::: {.proof}
-The eight simple roots in each half-sum are pairwise orthogonal, so
+::: {.proof proves="lem:D16-discriminant-generators"}
+The eight simple roots in each half-sum are pairwise @{term:def:orthogonal-complement/orthogonal}, so
 $x^2=y^2=8(-2)/4=-4$. The two sums have seven roots in common; their
-distinct branch roots are orthogonal, giving $x\cdot y=7(-2)/4=-7/2$.
+distinct branch roots are @{term:def:orthogonal-complement/orthogonal}, giving $x\cdot y=7(-2)/4=-7/2$.
 The pairings with simple roots are integral by the $D_{16}$ diagram.
 Also $2x,2y\in D_{16}$, while $x,y,x+y\notin D_{16}$ by their
 simple-root coordinates. Since $\lvert\det D_{16}\rvert=4$, these are
@@ -187,7 +192,7 @@ $2\ZZ$ on the diagonal and modulo $\ZZ$ off the diagonal gives the
 claimed form.
 :::
 
-::: {.definition #def:lattice-En defines="root lattice $E_8$; $v_8$; root lattice $E_7$; root lattice $E_6$"}
+::: {.definition #def:lattice-En defines="root lattice $E_8$; v-8|$v_8$; root-lattice-e-7|root lattice $E_7$; root-lattice-e-6|root lattice $E_6$" title="The exceptional root lattices"}
 
 The @{term:def:lattice-En} is realized inside $\QQ^8$ with the negative standard pairing as
 $$
@@ -196,8 +201,8 @@ E_8 \definedas \theset{ x\in \ZZ^8 \union (\ZZ^8 + \tfrac12 v_8) \mid
 \qquad v_8 = (1,\dots,1)
 ,
 $$
-Thus $E_8$ consists of the integer vectors of even coordinate sum together with the half-integer vectors of even coordinate sum.
-The lattices $E_7$ and $E_6$ are obtained as orthogonal complements inside $E_8$:
+Thus $E_8$ consists of the integer vectors of [even]{.other-sense} coordinate sum together with the half-integer vectors of [even]{.other-sense} coordinate sum.
+The @{term:def:lattice/lattices} $E_7$ and $E_6$ are obtained as @{term:def:orthogonal-complement/orthogonal-complements} inside $E_8$:
 $$
 E_7 \definedas L_1^{\perp\, E_8}
 \quad\text{for any } L_1\leq E_8 \text{ isometric to } A_1,
@@ -210,68 +215,119 @@ Here $A_1 = \generators{-2}$ is generated by a single root and $A_2$ by two root
 :::
 
 ::: {.proposition #prop:E7-E6-complements title="Complements of $A_1$ and $A_2$ in $E_8$"}
-Let $k\in\theset{1,2}$, let $P\leq E_8$ be a sublattice isometric to $A_k$, and let $M=P^{\perp\,E_8}$. Then $M$ is a @{term:def:root-lattice/simply-laced-root-lattice} of rank $8-k$, and its @{term:def:root-system-base/root-system} $R(M)$ (@def:root-system-base) is irreducible of type $E_{8-k}$.
+Let $k\in\theset{1,2}$, let $P\leq E_8$ be a sublattice isometric to $A_k$, and let $M=P^{\perp\,E_8}$. Then $M$ is a @{term:def:root-lattice/simply-laced-root-lattice} of @{term:def:rank-of-free-module/rank} $8-k$, and its @{term:def:root-system-base/root-system} $R(M)$ (@def:root-system-base) is @{term:def:root-system-base/irreducible} of type $E_{8-k}$.
 :::
 
-::: {.proof}
-Work in the @{term:def:form-twist} $E_8(-1)$ with $(x\mid y)=-\beta(x,y)$, as in @lem:norm-two-root-system. The roots of $E_8(-1)$ form the @{term:def:root-system-base/root-system} $R_8$ of type $E_8$ [@Bou08, Ch. VI §4 no. 10]. The lattice $M$ is even and @{term:def:definiteness/negative-definite}, and $R(M)=R_8\cap P^\perp$. For a reduced irreducible @{term:def:root-system-base/root-system} of rank $l$ with $N$ roots, the @{term:def:coxeter-exponent/coxeter-number} is $h=N/l$, and its values are $l+1$ for $A_l$, $2l-2$ for $D_l$, and $12$, $18$, $30$ for $E_6$, $E_7$, $E_8$ [@Bou08, Ch. VI §4 no. 7; @Bou08, Ch. VI §4 no. 8; @Bou08, Ch. VI §4 no. 10; @Bou08, Ch. VI §4 no. 11; @Bou08, Ch. VI §4 no. 12, item (III)]. A simply-laced @{term:def:root-system-base/root-system} whose irreducible components have ranks $l_i$ and @{term:def:coxeter-exponent/coxeter-numbers} $h_i$ therefore has $\sum_il_ih_i$ roots.
+::: {.proof proves="prop:E7-E6-complements"}
+Work in the @{term:def:form-twist} $E_8(-1)$ with $(x\mid y)=-\beta(x,y)$, as in @lem:norm-two-root-system. The roots of $E_8(-1)$ form the @{term:def:root-system-base/root-system} $R_8$ of type $E_8$ [@Bou08, Ch. VI §4 no. 10]. The @{term:def:lattice/lattice} $M$ is @{term:def:even-lattice/even} and @{term:def:definiteness/negative-definite}, and $R(M)=R_8\cap P^\perp$. For a reduced @{term:def:root-system-base/irreducible} @{term:def:root-system-base/root-system} of @{term:def:rank-of-free-module/rank} $l$ with $N$ roots, the @{term:def:coxeter-exponent/coxeter-number} is $h=N/l$, and its values are $l+1$ for $A_l$, $2l-2$ for $D_l$, and $12$, $18$, $30$ for $E_6$, $E_7$, $E_8$ [@Bou08, Ch. VI §4 no. 7; @Bou08, Ch. VI §4 no. 8; @Bou08, Ch. VI §4 no. 10; @Bou08, Ch. VI §4 no. 11; @Bou08, Ch. VI §4 no. 12, item (III)]. A simply-laced @{term:def:root-system-base/root-system} whose @{term:def:root-system-base/irreducible} components have @{term:def:rank-of-free-module/ranks} $l_i$ and @{term:def:coxeter-exponent/coxeter-numbers} $h_i$ therefore has $\sum_il_ih_i$ roots.
 
-*The case $k=1$.* Let $P=\bZ a$. The @{term:def:root-system-base/root-system} $R_8$ is irreducible with all roots of the same length (@not:lattice-basic-invariants), so exactly $4\cdot30-6=114$ roots are not orthogonal to $a$ [@Bou08, Ch. VI §1 no. 11, Prop. 32]. So $R(M)$ has $240-114=126$ roots and rank at most $7$. Among the simply-laced types of rank at most $7$, the largest @{term:def:coxeter-exponent/coxeter-number} is $18$, attained only by $E_7$, so $\sum_il_ih_i\le18\cdot7=126$ with equality only when $R(M)$ is irreducible of type $E_7$.
+*The case $k=1$.* Let $P=\bZ a$. The @{term:def:root-system-base/root-system} $R_8$ is @{term:def:root-system-base/irreducible} with all roots of the same [length]{.other-sense} (@not:lattice-basic-invariants), so exactly $4\cdot30-6=114$ roots are not @{term:def:orthogonal-complement/orthogonal} to $a$ [@Bou08, Ch. VI §1 no. 11, Prop. 32]. So $R(M)$ has $240-114=126$ roots and @{term:def:rank-of-free-module/rank} at most $7$. Among the simply-laced types of @{term:def:rank-of-free-module/rank} at most $7$, the largest @{term:def:coxeter-exponent/coxeter-number} is $18$, attained only by $E_7$, so $\sum_il_ih_i\le18\cdot7=126$ with equality only when $R(M)$ is @{term:def:root-system-base/irreducible} of type $E_7$.
 
-*The case $k=2$.* Let $P=\bZ a\oplus\bZ b$ with roots $a,b$ and $(a\mid b)=-1$. By the case $k=1$, $R_a\definedas R_8\cap a^\perp$ is irreducible of type $E_7$ and spans $V_a\definedas a^\perp$. For an irreducible finite @{term:def:reflection-group} (@def:group) with @{term:def:coxeter-exponent/coxeter-number} $h$, the unit normals $u$ of its reflecting hyperplanes satisfy $\sum_u(x\mid u)^2=h(x\mid x)$ [@Bou08, Ch. V §6 no. 2, Cor. of Th. 1]. For $R_a$ the unit normals are the $c/\sqrt2$ with $c\in R_a$, and $h=18$, so
+*The case $k=2$.* Let $P=\bZ a\oplus\bZ b$ with roots $a,b$ and $(a\mid b)=-1$. By the case $k=1$, $R_a\definedas R_8\cap a^\perp$ is @{term:def:root-system-base/irreducible} of type $E_7$ and spans $V_a\definedas a^\perp$. For an @{term:def:root-system-base/irreducible} finite @{term:def:reflection-group} (@def:group) with @{term:def:coxeter-exponent/coxeter-number} $h$, the unit normals $u$ of its reflecting hyperplanes satisfy $\sum_u(x\mid u)^2=h(x\mid x)$ [@Bou08, Ch. V §6 no. 2, Cor. of Th. 1]. For $R_a$ the unit normals are the $c/\sqrt2$ with $c\in R_a$, and $h=18$, so
 $$
 \sum_{c\in R_a}(x\mid c)^2=36\,(x\mid x)\qquad(x\in V_a).
 $$
-The vector $x=b+\tfrac12a$ lies in $V_a$ and has $(x\mid x)=\tfrac32$, so the sum is $54$. For $c\in R_a$ one has $(x\mid c)=(b\mid c)$. This is an integer with $\abs{(b\mid c)}\le1$, because $c\neq\pm b$ (as $(b\mid a)\neq0$) and $\abs{(b\mid c)}<2$ for non-proportional roots of square length $2$. So exactly $54$ roots of $R_a$ are not orthogonal to $b$, and $R(M)=R_a\cap b^\perp$ has $126-54=72$ roots and rank at most $6$. Among the simply-laced types of rank at most $6$, the largest @{term:def:coxeter-exponent/coxeter-number} is $12$, attained only by $E_6$, so $\sum_il_ih_i\le12\cdot6=72$ with equality only when $R(M)$ is irreducible of type $E_6$.
+The vector $x=b+\tfrac12a$ lies in $V_a$ and has $(x\mid x)=\tfrac32$, so the sum is $54$. For $c\in R_a$ one has $(x\mid c)=(b\mid c)$. This is an integer with $\abs{(b\mid c)}\le1$, because $c\neq\pm b$ (as $(b\mid a)\neq0$) and $\abs{(b\mid c)}<2$ for non-proportional roots of square [length]{.other-sense} $2$. So exactly $54$ roots of $R_a$ are not @{term:def:orthogonal-complement/orthogonal} to $b$, and $R(M)=R_a\cap b^\perp$ has $126-54=72$ roots and @{term:def:rank-of-free-module/rank} at most $6$. Among the simply-laced types of @{term:def:rank-of-free-module/rank} at most $6$, the largest @{term:def:coxeter-exponent/coxeter-number} is $12$, attained only by $E_6$, so $\sum_il_ih_i\le12\cdot6=72$ with equality only when $R(M)$ is @{term:def:root-system-base/irreducible} of type $E_6$.
 
-*The lattice.* In both cases $R(M)$ has rank $8-k=\rank M$, so $Q\definedas\bZ R(M)$ has finite @{term:def:index} in $M$. Let $Q^\#$ and $M^\#$ be the dual lattices in $M\tensor\bQ$. Then $Q\subseteq M\subseteq M^\#\subseteq Q^\#$, and $Q^\#=P(R(M))$ by @lem:norm-two-root-system. So $[Q^\#:Q]$ is the @{term:def:connection-index} of $R(M)$, which is $2$ for $E_7$ and $3$ for $E_6$ [@Bou08, Ch. VI §4 no. 11; @Bou08, Ch. VI §4 no. 12, item (VIII)]. This index is prime. If $Q\neq M$, then $M=Q^\#$, so $M^\#=Q^{\#\#}=Q\subsetneq M$, which contradicts $M\subseteq M^\#$. So $M=Q$ is generated by its roots, and it is a @{term:def:root-lattice/simply-laced-root-lattice} with @{term:def:root-system-base/root-system} of type $E_{8-k}$.
+The @{term:def:lattice/lattice}. In both cases $R(M)$ has @{term:def:rank-of-free-module/rank} $8-k=\rank M$, so $Q\definedas\bZ R(M)$ has finite @{term:def:index} in $M$. Let $Q^\#$ and $M^\#$ be the @{term:def:metric-dual/dual-lattices} in $M\tensor\bQ$. Then $Q\subseteq M\subseteq M^\#\subseteq Q^\#$, and $Q^\#=P(R(M))$ by @lem:norm-two-root-system. So $[Q^\#:Q]$ is the @{term:def:connection-index} of $R(M)$, which is $2$ for $E_7$ and $3$ for $E_6$ [@Bou08, Ch. VI §4 no. 11; @Bou08, Ch. VI §4 no. 12, item (VIII)]. This @{term:def:index} is prime. If $Q\neq M$, then $M=Q^\#$, so $M^\#=Q^{\#\#}=Q\subsetneq M$, which contradicts $M\subseteq M^\#$. So $M=Q$ is generated by its roots, and it is a @{term:def:root-lattice/simply-laced-root-lattice} with @{term:def:root-system-base/root-system} of type $E_{8-k}$.
 :::
 
-::: {.example #ex:E8-roots}
+::: {.example #ex:E8-roots title="Roots of $E_8$"}
 
-The lattice $E_8$ contains exactly $2^4\cdot 3\cdot 5 = 240$ roots, of two kinds:
+The @{term:def:lattice/lattice} $E_8$ contains exactly $2^4\cdot 3\cdot 5 = 240$ roots, of two kinds:
 
 1. the $112$ signed-pair vectors $\pm e_i \pm e_j$ for $1\leq i < j\leq 8$ (these are the roots of the $D_8$ sublattice), and
 
-2. the $128$ half-sum vectors $\tfrac12(\pm e_1 \pm \cdots \pm e_8)$ with an even number of minus signs.
+2. the $128$ half-sum vectors $\tfrac12(\pm e_1 \pm \cdots \pm e_8)$ with an [even]{.other-sense} number of minus signs.
 
 Indeed $\binom{8}{2}\cdot 4 = 112$ and $2^{8-1} = 128$, giving $240$ in total.
 There are $8$ simple roots comprising $\Phi(E_8)$, and the @{term:def:weyl-group} $W(E_8)$ acts transitively on the root set $R(E_8)$.
 :::
 
-::: {.theorem #thm:E8-characterization title="$E_8$ in the house sign convention"}
+::: {.example #ex:e8-fundamental-weights title="Coroots and fundamental weights of $E_8$"}
 
-$E_8$ is the unique even unimodular negative-definite lattice of rank $8$.
-Equivalently, $E_8(-1)$ is the unique even unimodular positive-definite lattice of rank $8$.
+Let $\alpha_1,\dots,\alpha_8$ be the simple roots of $E_8$ and $G = (\alpha_i\cdot\alpha_j)$ their Gram matrix, so that $\alpha_i^2 = -2$ (@def:root-lattice).
+The coroots of @def:coroot-weight are $\alpha_i^\vee = 2\alpha_i/(\alpha_i,\alpha_i) = -\alpha_i$, so $R^\vee = E_8$.
+As $E_8$ is unimodular (@thm:E8-characterization), $P(E_8) = \dualof{E_8} = E_8$.
+The @{term:def:coroot-weight/fundamental-weights} are
+$$
+\omega_i = -\Sum_{j=1}^{8} (G^{-1})_{ij}\,\alpha_j
+,
+$$
+since then $(\omega_i, \alpha_k^\vee) = \Sum_{j} (G^{-1})_{ij}\,G_{jk} = \delta_{ik}$.
+:::
+
+::: {.theorem #thm:ADE-root-lattice-classification title="Classification of negative-definite simply-laced root lattices"}
+Every nonzero negative-definite @{term:def:root-lattice/simply-laced-root-lattice} of @def:root-lattice is an @{term:def:orthogonal-sum} of indecomposable root @{term:def:lattice/lattices}, uniquely determined up to permutation of summands. The indecomposable factors are precisely
+$$
+A_n\quad(n\ge1),\qquad
+D_n\quad(n\ge4),\qquad
+E_6,\ E_7,\ E_8.
+$$
+In a simple-root @{term:def:based-module} the matrix of the restricted form is the negative of its simply-laced @{term:def:cartan-matrix}; the connected components of the Dynkin diagram determine the @{term:def:orthogonal-sum/orthogonal} decomposition. Each indecomposable factor is uniquely determined up to isometry by its connected Dynkin diagram.
+:::
+
+::: {.proof proves="thm:ADE-root-lattice-classification"}
+Let $L$ be such a @{term:def:lattice/lattice}. It is generated by vectors of @{term:not:lattice-basic-invariants} $-2$ and is integral, so it is @{term:def:even-lattice/even}.
+
+@{term:def:root-system-base/initial-root-system}. By @lem:norm-two-root-system, $R=R(L)$ is a reduced @{term:def:root-system-base/root-system} in $V=L\tensor\bR$ with all roots of square [length]{.other-sense} (@not:lattice-basic-invariants) $2$, and $\bZ R=L$ because $\sigma_L$ is epic.
+
+*Decomposition.* An @{term:def:orthogonal-sum/orthogonal} decomposition $L=L_1\perp L_2$ with both summands nonzero gives $R=R(L_1)\sqcup R(L_2)$: a root $\alpha=\alpha_1+\alpha_2$ with $\alpha_i\in L_i$ has $\alpha_1^2+\alpha_2^2=-2$ with both terms [even]{.other-sense} and nonpositive, so one of them is $0$. Since $L$ is generated by $R(L_1)\sqcup R(L_2)$, each $L_i=\bZ R(L_i)$, so each $R(L_i)$ is nonempty and $R$ is reducible. Conversely, $R$ is the disjoint union of its @{term:def:root-system-base/irreducible} components, which span pairwise @{term:def:orthogonal-complement/orthogonal} subspaces $V_i$ [@Bou08, Ch. VI §1 no. 2, Props. 6 and 7], and $L=\bZ R$ is the @{term:def:orthogonal-sum} of the @{term:def:lattice/lattices} $\bZ R_i$. So $L$ is indecomposable exactly when $R$ is @{term:def:root-system-base/irreducible}. The decomposition of $R$ into @{term:def:root-system-base/irreducible} components is unique [@Bou08, Ch. VI §1 no. 2, Prop. 6]. So the decomposition of $L$ into indecomposable root @{term:def:lattice/lattices} is unique up to permutation, and it suffices to treat @{term:def:root-system-base/irreducible} $R$.
+
+*Simple roots.* The @{term:def:root-system-base/root-system} $R$ has a @{term:def:based-module} $B$ [@Bou08, Ch. VI §1 no. 5, Th. 2]. Every root is an integral combination of $B$ with coefficients all of one sign [@Bou08, Ch. VI §1 no. 6, Th. 3], so $B$ is a @{term:def:root-lattice/simple-system} $\Phi(L)$ in the sense of @def:root-lattice, and it is a $\bZ$-basis of $Q(R)=L$ [@Bou08, Ch. VI §1 no. 9]. The @{term:def:cartan-matrix} of $B$ is $A_{\alpha\gamma}=2(\alpha\mid\gamma)/(\gamma\mid\gamma)=(\alpha\mid\gamma)$ [@Bou08, Ch. VI §1 no. 5, Def. 3], so the Gram matrix of $\beta_L$ in the @{term:def:based-module} $B$ is $-A$, as in @prop:cartan-symmetrization. For distinct $\alpha,\gamma\in B$ one has $(\alpha\mid\gamma)\le0$ [@Bou08, Ch. VI §1 no. 5, Remarks after Th. 2] and $A_{\alpha\gamma}A_{\gamma\alpha}=(\alpha\mid\gamma)^2\in\theset{0,1,2,3}$ [@Bou08, Ch. VI §1 no. 3, formula (10)]. As $(\alpha\mid\gamma)^2$ is a square, $A_{\alpha\gamma}\in\theset{0,-1}$, so the Dynkin diagram of $R$ is simply laced.
+
+*Classification.* The connected Dynkin diagrams of @{term:def:root-system-base/irreducible} reduced @{term:def:root-system-base/root-systems} are listed in [@Bou08, Ch. VI §4 no. 2, Th. 3]. Its simply-laced members are $A_n$ $(n\ge1)$, $D_n$ $(n\ge4)$, $E_6$, $E_7$ and $E_8$. The diagram fixes the @{term:def:cartan-matrix} $A$, hence the Gram matrix $-A$ of $L$ in the $\bZ$-basis $B$, hence the isometry class of $L$. The components of the diagram of a reducible $R$ are the diagrams of its @{term:def:root-system-base/irreducible} components, which gives the stated @{term:def:orthogonal-sum/orthogonal} decomposition.
+
+*Realization.* It remains to identify the @{term:def:lattice/lattices} of @def:lattice-An, @def:lattice-Dn and @def:lattice-En with these isometry classes. For $A_n$ the vectors $\alpha_i=e_i-e_{i+1}$ form a $\bZ$-basis of the @{term:def:lattice/lattice}, since $x=\sum_k(x_1+\dots+x_k)\alpha_k$ for every $x$ with $\sum_ix_i=0$, and their Gram matrix is the negative of the @{term:def:cartan-matrix} of $A_n$. For $D_n$ and $E_8$, the twisted @{term:def:lattice/lattices} $D_n(-1)$ and $E_8(-1)$ are the @{term:def:group/groups} of @{term:def:two-witnesses} weights of the @{term:def:root-system-base/root-systems} of types $D_n$ and $E_8$ in [@Bou08, Ch. VI §4 no. 8; @Bou08, Ch. VI §4 no. 10], where each @{term:def:root-system-base/root-system} is the set of norm-$2$ vectors of that @{term:def:lattice/lattice}. For $E_7$ and $E_6$ this is @prop:E7-E6-complements.
+:::
+
+## The plus construction and $D_8^+ \cong E_8$
+
+The realization of $E_8$ in the $E_n$ @{term:def:lattice/lattice} definition (@def:lattice-En) is an instance of a general @{term:def:overlattice} construction for the $D_n$ family.
+
+::: {.definition #def:plus-construction title="The plus construction" defines="plus construction; v-2|$v_-$; d-n-plus|$D_n^+$; d-n|$D_n^-$; v|$v_+$"}
+For the negative standard @{term:def:lattice/lattice} $D_n$ of @def:lattice-Dn, put
+$$
+v_+\definedas\tfrac12(1,\ldots,1),
+\qquad v_-\definedas\tfrac12(-1,1,\ldots,1)
+$$
+inside $\bQ^n$. The @{term:def:plus-construction} defines the subsets
+$$
+D_n^+\definedas D_n\union(v_++D_n),
+\qquad D_n^-\definedas D_n\union(v_-+D_n).
+$$
+:::
+
+::: {.theorem #thm:plus-construction title="Integral and even plus lattices"}
+For $n\ge2$, the set $D_n^+$ is an additive subgroup if and only if $n$ is [even]{.other-sense}. For [even]{.other-sense} $n$ its @{term:def:index} over $D_n$ is $2$ and its rational Gram determinant is $1$. It is an integral @{term:def:unimodular/unimodular-lattice} if and only if $4\mid n$, and [even]{.other-sense} if and only if $8\mid n$. In the negative-definite convention, $D_8^+\isoto E_8$.
+:::
+
+::: {.proof proves="thm:plus-construction"}
+Closure is equivalent to $2v_+=(1,\ldots,1)\in D_n$, hence to [even]{.other-sense} $n$. Its @{term:def:index} is then $2$ and the determinant-index formula of @prop:embedding-index gives determinant $1$. The pairing $\beta(x,v_+)=-\tfrac12\sum_i x_i$ is integral for every $x\in D_n$, while $v_+^2=-n/4$. Thus the integral and @{term:def:even-lattice/even} conditions are $4\mid n$ and $8\mid n$, respectively. The $n=8$ coordinate model equals @def:lattice-En.
+:::
+
+::: {.theorem #thm:E8-characterization title="The negative-definite lattice $E_8$"}
+
+$E_8$ is the unique @{term:def:even-lattice/even} unimodular negative-definite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $8$.
+Equivalently, $E_8(-1)$ is the unique @{term:def:even-lattice/even} unimodular positive-definite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $8$.
 In particular $E_8\isoto E_8^\#$.
 :::
 
-::: {.proof}
+::: {.proof proves="thm:E8-characterization"}
 
 The positive-definite classification is classical [@CS10, Table 2.2].
-Applying the twist involution of @conv:root-sign gives the negative-definite statement.
+Applying the @{term:def:form-twist} @{term:def:endomorphism-monoid/involution} of @conv:root-sign gives the negative-definite statement.
 The construction of @def:lattice-En gives $E_8\isoto D_8^+$ via @def:plus-construction and @thm:plus-construction.
 :::
 
 ## Non-simply-laced root systems
 
-Each of the following @{term:def:root-system-base/root-systems} has roots of two lengths. The lattice of each one is generated by the short roots specified below, and its reflection root set contains roots of both lengths.
+The @{term:def:root-system-base/root-systems} $B_n,C_n,F_4,G_2$ have roots of two [lengths]{.other-sense}. The @{term:def:lattice/lattice} of each one is generated by the @{term:def:root-system-Bn-Cn/short-roots} specified below, and its @{term:def:reflection-in-a-vector/reflection} root set contains roots of both [lengths]{.other-sense}.
 
-::: {.proposition #prop:finite-crystallographic-coxeter-classification title="Crystallographic finite Coxeter systems"}
+::: {.definition #def:root-system-Bn-Cn defines="$\iota_{B_n}$; short roots; long roots; alpha-i|$\alpha_i$" title="The root systems $B_n$ and $C_n$"}
 
-A finite @{term:def:coxeter-group/coxeter-system} is crystallographic in the sense of @def:crystallographic-coxeter if and only if every @{term:def:coxeter-exponent/coxeter-exponent} satisfies $m_{ij}\in\theset{2,3,4,6}$.
-The remaining finite @{term:def:reflection-group/reflection-groups} (@def:group) $H_3$, $H_4$ and $I_2(p)$ for $p\notin\theset{2,3,4,6}$ preserve no lattice of full rank (@thm:crystallographic-lattice), and so are finite @{term:def:coxeter-group/coxeter-systems} that are the @{term:def:weyl-group} of no @{term:def:root-system-base/root-system} in a lattice; their @{term:def:coxeter-gram-form/gram-forms} are defined over the real number fields of @ex:noncrystallographic-base-rings rather than over $\ZZ$.
-:::
-
-::: {.proof}
-
-The finite crystallographic @{term:def:coxeter-group/coxeter-systems} are the spherical ones whose orders lie in {2,3,4,6}, so the statement is the intersection of @thm:ADE-root-lattice-classification with @def:crystallographic-coxeter; the proof is that intersection, performed on the list.
-:::
-
-::: {.definition #def:root-system-Bn-Cn defines="$\iota_{B_n}$; short roots; long roots; $\alpha_i$"}
-
-The root set $R(B_n)$ is equipped with the monomorphism $\iota_{B_n}\colon R(B_n)\injects U(\ZZ^n)$ in $\mathbf{Set}$ whose image consists of the @{term:def:root-system-Bn-Cn/short-roots} $\pm e_i$ for $1\leq i\leq n$ together with the @{term:def:root-system-Bn-Cn/long-roots} $\pm e_i\pm e_j$ for $1\leq i<j\leq n$.
-Thus $\cardinality{R(B_n)}=2n^2$, with $2n$ short and $2n(n-1)$ long roots.
+The root set $R(B_n)$ is equipped with the monomorphism $\iota_{B_n}\colon R(B_n)\injects U(\ZZ^n)$ in $\mathbf{Set}$ whose @{term:def:codomain-of-a-map/image} consists of the @{term:def:root-system-Bn-Cn/short-roots} $\pm e_i$ for $1\leq i\leq n$ together with the @{term:def:root-system-Bn-Cn/long-roots} $\pm e_i\pm e_j$ for $1\leq i<j\leq n$.
+Thus $\cardinality{R(B_n)}=2n^2$, with $2n$ short and $2n(n-1)$ @{term:def:root-system-Bn-Cn/long-roots}.
 A @{term:def:root-system-base/base} is
 $$
 \alpha_i \definedas e_i - e_{i+1} \ \ (1\leq i\leq n-1),
@@ -279,7 +335,7 @@ $$
 .
 $$
 
-The @{term:def:root-system-base/root-system} $R(C_n)$ is dual to $B_n$: it consists of the @{term:def:root-system-Bn-Cn/long-roots} $2r_i = \pm 2e_i$ together with the @{term:def:root-system-Bn-Cn/short-roots} $r_{ij} = \pm e_i \pm e_j$, again $2n^2$ roots in total ($2n$ long, $2n(n-1)$ short).
+The @{term:def:root-system-base/root-system} $R(C_n)$ is @{term:def:metric-dual/dual} to $B_n$: it consists of the @{term:def:root-system-Bn-Cn/long-roots} $2r_i = \pm 2e_i$ together with the @{term:def:root-system-Bn-Cn/short-roots} $r_{ij} = \pm e_i \pm e_j$, again $2n^2$ roots in total ($2n$ long, $2n(n-1)$ short).
 A @{term:def:root-system-base/base} is
 $$
 \alpha_i \definedas e_i - e_{i+1} \ \ (1\leq i\leq n-1),
@@ -299,7 +355,7 @@ $$
 \cup
 \theset{\tfrac12(\pm e_1\pm e_2\pm e_3\pm e_4)}
 $$
-of square $-1$, with all $16$ sign choices in the latter set. The base with vectors @{term:def:root-system-F4} is
+of square $-1$, with all $16$ sign choices in the latter set. The roots @{term:def:root-system-F4} of the following list form a @{term:def:root-system-base/base}.
 $$
 \alpha_1=e_2-e_3,\quad
 \alpha_2=e_3-e_4,\quad
@@ -308,8 +364,8 @@ $$
 $$
 :::
 
-::: {.definition #def:root-system-G2 title="The root system $G_2$" defines="$\Sigma$; trace-zero lattice; $\bZ^3_\Delta$; $\alpha_i$"}
-Equip $\bZ^3$ with the negative standard form and let $\Sigma\colon\bZ^3\too\bZ$ be the coordinate-sum morphism. Its @{term:def:kernel-cokernel} is the @{term:def:root-system-G2/trace-zero-lattice} in the @{term:def:exact-complex/exact} sequence
+::: {.definition #def:root-system-G2 title="The root system $G_2$" defines="$\Sigma$; trace-zero lattice; b-z-3-delta|$\bZ^3_\Delta$; alpha-i|$\alpha_i$"}
+Equip $\bZ^3$ with the negative standard form and let $\Sigma\colon\bZ^3\too\bZ$ be the coordinate-sum @{term:def:cells/morphism}. Its @{term:def:kernel-cokernel} is the @{term:def:root-system-G2/trace-zero-lattice} in the @{term:def:exact-complex/exact} sequence
 $$
 0\too\bZ^3_\Delta\too\bZ^3\xrightarrow{\Sigma}\bZ\too0.
 $$
@@ -320,29 +376,14 @@ $$
 $$
 :::
 
-## The plus construction and $D_8^+ \cong E_8$
+## Root-system conventions
 
-The realization of $E_8$ in the $E_n$ lattice definition (@def:lattice-En) is an instance of a general overlattice construction for the $D_n$ family.
+::: {#not:bourbaki-labelling-and-twists .notation title="Bourbaki labelling and twists" defines="Bourbaki labelling; negative-definite twist; a-n-1|$A_n(-1)$; b-n-2|$B_n(-2)$; c-n-1|$C_n(-1)$; d-n-1|$D_n(-1)$; e-n-1|$E_n(-1)$; f-4-2|$F_4(-2)$; g-2-1|$G_2(-1)$; negative-definite twists"}
 
-::: {.definition #def:plus-construction title="The plus construction" defines="plus construction; $v_+$; $v_-$; $D_n^+$; $D_n^-$; v|$v_+$"}
-For the negative standard lattice $D_n$ of @def:lattice-Dn, put @{term:def:plus-construction/v} as follows:
+The classical @{term:def:root-system-base/root-systems} are taken with the @{term:not:bourbaki-labelling-and-twists}, in the @{term:not:bourbaki-labelling-and-twists/negative-definite-twists}
 $$
-v_+\definedas\tfrac12(1,\ldots,1),
-\qquad v_-\definedas\tfrac12(-1,1,\ldots,1)
+A_n(-1),\quad B_n(-2),\quad C_n(-1),\quad D_n(-1),\quad
+E_n(-1)\ (n\in\theset{6,7,8}),\quad F_4(-2),\quad G_2(-1)
+.
 $$
-inside $\bQ^n$. Define the subsets
-$$
-D_n^+\definedas D_n\union(v_++D_n),
-\qquad D_n^-\definedas D_n\union(v_-+D_n).
-$$
-Their closure under addition and their @{term:def:induced-integral-lattice-structure/induced-integral-lattice-structures} are addressed by @thm:plus-construction.
 :::
-
-::: {.theorem #thm:plus-construction title="Integral and even plus lattices"}
-For $n\ge2$, the set $D_n^+$ is an additive subgroup if and only if $n$ is even. For even $n$ its index over $D_n$ is $2$ and its rational Gram determinant is $1$. It is an integral @{term:def:unimodular/unimodular-lattice} if and only if $4\mid n$, and even if and only if $8\mid n$. In the negative-definite convention, $D_8^+\isoto E_8$.
-:::
-
-::: {.proof}
-Closure is equivalent to $2v_+=(1,\ldots,1)\in D_n$, hence to even $n$. Its index is then $2$ and the determinant-index formula of @prop:embedding-index gives determinant $1$. The pairing $\beta(x,v_+)=-\tfrac12\sum_i x_i$ is integral for every $x\in D_n$, while $v_+^2=-n/4$. Thus the integral and even conditions are $4\mid n$ and $8\mid n$, respectively. The $n=8$ coordinate model equals @def:lattice-En.
-:::
-

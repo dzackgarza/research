@@ -1,0 +1,834 @@
+                                                    EXCEPTIONAL BUNDLES ASSOCIATED TO
+                                                        DEGENERATIONS OF SURFACES
+
+
+
+
+arXiv:1107.2644v1 [math.AG] 13 Jul 2011
+                                                                            PAUL HACKING
+
+
+
+
+                                                                          1. Introduction
+                                             In 1981 J. Wahl described smoothings of surface quotient singularities
+                                          with no vanishing cycles [W81, 5.9.1]. Given a smoothing of a projective
+                                          surface X of this type, we construct an associated exceptional vector bundle
+                                          on the nearby fiber Y in the case H 2,0 (Y ) = H 1 (Y ) = 0. If Y = P2 we
+                                          show that our construction establishes a bijective correspondence between
+                                          the possible degenerate surfaces X and exceptional bundles on Y modulo a
+                                          natural equivalence relation. If Y is of general type then our construction
+                                          establishes a connection between components of the boundary of the moduli
+                                          space of surfaces deformation equivalent to Y and exceptional bundles on
+                                          Y.
+                                             Let n, a be positive integers such that a < n and (a, n) = 1. Consider the
+                                          cyclic quotient singularity
+
+                                                                        (0 ∈ C2 /(Z/n2 Z)),
+                                          (1.1)
+                                                    Z/n2 Z ∋ 1 : (u, v) 7→ (ξu, ξ na−1 v),    ξ = exp(2πi/n2 ).
+
+                                          We refer to (1.1) as a Wahl singularity of type n12 (1, na−1). A Wahl singular-
+                                          ity admits a Q-Gorenstein smoothing, that is, a one parameter deformation
+                                          such that the general fiber is smooth and the canonical divisor of the total
+                                          space is Q-Cartier. The Milnor fiber of such a smoothing is a rational ho-
+                                          mology ball. So, if Y is the general fiber of a Q-Gorenstein smoothing of a
+                                          surface X with Wahl singularities, then the specialization map
+                                                                        H∗ (Y, Q) → H∗ (X, Q)
+                                          is an isomorphism. For this reason, it is difficult to predict the existence of
+                                          the degeneration Y       X given the surface Y .
+                                             An exceptional bundle F on a surface Y is a holomorphic vector bundle
+                                          such that Hom(F, F ) = C and Ext1 (F, F ) = Ext2 (F, F ) = 0. In particular F
+                                          is indecomposable, rigid (no infinitesimal deformations), and unobstructed
+                                          in families. So, if Y/(0 ∈ S) is a deformation of Y over a germ (0 ∈ S), then
+
+                                             Date: September 21, 2018.
+                                             The author was partially supported by NSF grant DMS-0968824. I would like to thank
+                                          T. Bridgeland, I. Dolgachev, D. Huybrechts, A. King, J. Kollár, J. Tevelev, R. Thomas,
+                                          and G. Urzúa for helpful discussions and correspondence.
+                                                                                    1
+2                                  PAUL HACKING
+
+F deforms in a unique way to a family of exceptional bundles on the fibers
+of Y/(0 ∈ S).
+Theorem 1.1. Let X be a projective normal surface with a unique singu-
+larity P ∈ X of Wahl type n12 (1, na − 1). Let X /(0 ∈ T ) be a one parameter
+deformation of X such that the general fiber Y is smooth and the canonical
+divisor KX of the total space is Q-Cartier.
+    (1) Assume that H1 (Y, Z) is finite of order coprime to n. Then the
+        specialization map
+                          sp : H2 (Y, Z) → H2 (X, Z)
+        is injective with cokernel isomorphic to Z/nZ.
+    (2) Assume in addition that H 2,0 (Y ) = 0. Then, after a base change
+        T ′ → T of degree a, there exists a reflexive sheaf E on X ′ := X ×T T ′
+        such that
+         (a) F := E|Y is an exceptional bundle of rank n on Y , and
+         (b) E := E|X is a torsion-free sheaf on X such that its reflexive
+              hull E ∨∨ is isomorphic to the direct sum of n copies of a reflex-
+              ive rank 1 sheaf A, and the quotient E ∨∨ /E is a torsion sheaf
+              supported at P ∈ X.
+        If H is a line bundle on X /T which is ample on the fibers, then F
+        is slope stable with respect to the the ample line bundle H := H|Y .
+        Moreover, we have
+                   c1 (F ) = nc1 (A) ∈ H2 (Y, Z) ⊂ H2 (X, Z),
+                                  n−1
+                       c2 (F ) =       (c1 (F )2 + n + 1),
+                                    2n
+                          c1 (F ) · KY = ±a mod n,
+        and
+                    H2 (X, Z) = H2 (Y, Z) + Z · (c1 (F )/n).
+Remark 1.2. The torsion-free sheaf E on X is a Gieseker semistable limit
+of the family of stable exceptional bundles F on the fibers of X ′ /T ′ over
+T ′ \ {0}. If E is Gieseker stable, then it is uniquely determined by this
+property. See [HL97, 2.B.1].
+Remark 1.3. The exceptional bundles on Y obtained from F by dualizing
+or tensoring by a line bundle arise from the degeneration X /(0 ∈ T ) in the
+same way. Indeed, the dual E ∨ of E satisfies the properties 1.1(2). Similarly,
+if L is a line bundle on Y , then L extends to a reflexive rank 1 sheaf L on
+X ′ , and the reflexive hull of the tensor product E ⊗ L satisfies the properties
+1.1(2).
+Remark 1.4. The formula for c2 (F ) is valid for any exceptional bundle and
+is given by the Riemann-Roch formula:
+     1 = χ(End F ) = rk(F )2 χ(OY ) + (rk F − 1)c1 (F )2 − 2 rk(F )c2 (F ).
+    EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES                         3
+
+   Recent work of Y. Lee and J. Park constructs new surfaces of general
+type with H 2,0 = H 1 = 0 as Q-Gorenstein smoothings of rational surfaces
+with Wahl singularities, see e.g. [LP07]. In these cases our construction
+produces examples of exceptional bundles on surfaces of general type. As
+far as I know these are the first such examples. In general little is known
+about moduli spaces of stable bundles on surfaces of general type unless the
+expected dimension is large.
+
+Notation. We work over the complex numbers. In what follows we use the
+shorthand Cd / 1r (a1 , . . . , ad ) or just 1r (a1 , . . . , ad ) for the cyclic quotient
+
+                                        Cd /(Z/rZ),
+     Z/rZ ∋ 1 : (x1 , . . . , xd ) 7→ (ζ a1 x1 , . . . , ζ ad xd ),   ζ = exp(2πi/r).
+
+Some background on reflexive sheaves and toric geometry is reviewed in §7.
+
+                                  2. Wahl singularities
+  Let (P ∈ X) denote the Wahl singularity (0 ∈ C2u,v / n12 (1, na − 1)). The
+canonical divisor KX is Q-Cartier of index n, that is, nKX is Cartier and
+n ∈ Z>0 is minimal with this property. Thus KX defines a cyclic covering
+                                   π : (Q ∈ Z) → (P ∈ X)
+of degree n, which is unramified over X \ {P }, such that KZ = π ∗ KX is
+Cartier. The covering π is called the index one cover. Explicitly, we have
+                       Z = C2u,v / n1 (1, −1) = (xy = z n ) ⊂ C3x,y,z
+where x = un , y = v n , z = uv. Thus
+                        X = (xy = z n ) ⊂ C3x,y,z / n1 (1, −1, a) .
+                                                                 
+
+A smoothing of P ∈ X is given by
+                  X = (xy = z n + t) ⊂ C3x,y,z / n1 (1, −1, a) × C1t .
+                                                              
+(2.1)
+
+   The link L of the singularity P ∈ X is the lens space S 3 / n12 (1, na − 1). Let
+M denote the Milnor fiber of the smoothing (2.1), a smooth 4-manifold with
+boundary L. Wahl observed that M is a rational homology ball. More pre-
+cisely, π1 (M ) = Z/nZ, Hi (M, Z) = 0 for i > 1, and the map π1 (L) → π1 (M )
+is the surjection Z/n2 Z → Z/nZ. To see this, note that by construction M
+is the quotient of the Milnor fiber MZ of a smoothing of Q ∈ Z, a Du Val
+singularity of type An−1 , by a free action of Z/nZ. The Milnor fiber MZ
+has the homotopy type of a bouquet of n − 1 copies of S 2 . So in particular
+MZ is simply connected and π1 (M ) = Z/nZ. Since M is Stein of complex
+dimension 2 it has the homotopy type of a cell complex of real dimension 2.
+Finally the Euler number e(M ) = e(MZ )/n = 1, so b2 (M ) = 0.
+4                               PAUL HACKING
+
+Remark 2.1. A more explicit analysis yields the following topological de-
+scription of M , see [K92, 2.1]. Let NZ be the topological space obtained
+from n copies ∆j of the closed disc ∆ := (|z| ≤ 1) ⊂ C by identifying their
+boundaries. Define a free action of Z/nZ on NZ by
+                  ∆j → ∆j+1 ,    z 7→ ζz,   ζ = exp(2πi/n),
+where the indices j are understood modulo n. Let N denote the quotient
+NZ /(Z/nZ). Then M is homotopy equivalent to N .
+    The Q-Gorenstein deformations of a quotient singularity are by definition
+those deformations induced by an equivariant deformation of the index one
+cover. The deformation (2.1) is a versal Q-Gorenstein deformation, that is,
+every Q-Gorenstein deformation of (P ∈ X) is obtained from (2.1) by pull-
+back. A one parameter smoothing of a quotient singularity is Q-Gorenstein
+iff the canonical divisor of the total space is Q-Cartier [H04, 3.4].
+    The Q-Gorenstein condition is natural from the point of view of Mori
+theory and is used in the definition of the compactification M of the moduli
+space of surfaces of general type analogous to the Deligne–Mumford com-
+pactification of the moduli space of curves [KSB88]. In particular, since the
+versal Q-Gorenstein deformation space of a Wahl singularity is a smooth
+curve germ, if X is a normal projective surface such that KX is ample, X
+has a unique singularity of Wahl type, and H 2 (TX ) = 0 (so that there are
+no local-to-global obstructions for deformations of X), then M is smooth
+near [X] and locally trivial deformations of X determine a codimension one
+component of the boundary of M.
+
+                        3. Blowup construction
+Proposition 3.1. Let n and a be positive integers such that a < n and
+(a, n) = 1. Let (P ∈ X )/T be a one parameter Q-Gorenstein smoothing of
+a Wahl singularity (P ∈ X) ≃ (0 ∈ C2u,v / n12 (1, na − 1)). Then, after a base
+change T ′ → T of degree a, there exists a birational morphism π : X̃ → X ′
+satisfying the following properties.
+    (1) The locus W := π −1 (P ) ⊂ X̃ is a normal surface isomorphic to the
+        weighted projective hypersurface
+                    (XY = Z n + T a ) ⊂ P(1, na − 1, a, n).
+    (2) The morphism π restricts to an isomorphism X̃ \ W → X \ {P }.
+    (3) The special fiber X̃ := X̃0 is reduced and is the union of two com-
+        ponents X̃1 and X̃2 meeting along a smooth rational curve C, where
+        X̃1 is the strict transform of X and X̃2 = W is the exceptional di-
+        visor. The curve C ⊂ X̃1 is the exceptional curve of the restriction
+        p : X̃1 → X of π, and C = (T = 0) ⊂ W .
+    (4) Let Q ∈ C ⊂ X̃ denote the point with homogeneous coordinates
+        (0 : 1 : 0 : 0). The reducible surface X̃ has normal crossing singular-
+        ities (xy = 0) ⊂ C3x,y,z along C \ {Q}, an orbifold normal crossing
+   EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES                  5
+
+                                         1
+      singularity (xy = 0) ⊂ C3x,y,z / na−1 (1, −1, a2 ) at Q, and is smooth
+      elsewhere.
+Moreover, the birational morphism p : X̃1 → X is the weighted blowup of
+P ∈ X with weights n12 (1, na − 1) with respect to the orbifold coordinates
+u, v.
+Proof. Recall from §2 that the versal Q-Gorenstein deformation of (P ∈ X)
+is given by
+              X = (xy = z n + t) ⊂ C3x,y,z / n1 (1, −1, a) × C1t .
+                                                          
+
+We describe the construction of π for the versal deformation. In general we
+obtain the morphism by pullback from the versal case.
+   We make the base change t 7→ ta and blowup (x, y, z, t) with weights
+w = n1 (1, na − 1, a, n) to obtain the desired birational morphism. (See §7.2.2
+for background on weighted blowups.) Let f : Ã → A denote the blowup of
+the ambient space A := n1 (1, −1, a) × C1t . Then f has exceptional divisor
+E = P(1, na − 1, a, n) with weighted homogeneous coordinates X, Y, Z, T
+corresponding to the orbifold coordinates x, y, z, t at 0 ∈ A. The 3-fold X̃ is
+by definition the strict transform of X ⊂ A under the map f . Observe that
+the equation (xy = z n + ta ) ⊂ A of X is homogeneous with respect to the
+weight vector w. It follows that the exceptional locus
+                            W := π −1 (P ) = E ∩ X̃
+of π is given by the same equation in the weighted projective space E. Now
+consider the fiber X̃ = X̃0 of X̃ over 0 ∈ T = C1t . Observe that the weight
+of t is equal to 1 (we made the base change above to ensure this). It follows
+that the Cartier divisor X̃ = (t = 0) ⊂ X̃ is reduced, equal to the sum
+X ′ + W of the strict transform of X and the exceptional divisor W . It is
+easy to check in the charts for Ã that the singularities of X̃ are as described
+in the statement.
+    Finally, since X = (t = 0) ⊂ A is identified with C2u,v / n12 (1, na − 1) by
+(u, v) 7→ (x, y, z) = (un , v n , uv), we see that the induced birational morphism
+p : X̃1 → X is the blowup with weights n12 (1, na − 1) with respect to u, v.
+We remark that, since P ∈ X is a cyclic quotient singularity, its minimal
+resolution X̂ → X has exceptional locus a nodal chain F = F1 + . . . + Fr of
+smooth rational curves, such that the strict transforms (u = 0)′ and (v = 0)′
+of the coordinate axes intersect the end components F1 and Fr respectively.
+Then X̃1 is obtained from X̂ by contracting the chain F1 + · · · + Fr−1 of
+exceptional curves disjoint from (v = 0)′ to a cyclic quotient singularity of
+         1
+type na−1   (a2 , −1).                                                           
+
+                                  4. Glueing
+   Let X /(0 ∈ T ) be a one parameter deformation of a projective normal
+surface X with quotient singularities. Let P ∈ X be a Wahl singularity
+of type n12 (1, na − 1) such that the germ (P ∈ X )/T is a Q-Gorenstein
+6                               PAUL HACKING
+
+smoothing of (P ∈ X). Let P1 = P, P2 , . . . , Pr be the singularities of X and
+Li the link of the singularity Pi ∈ X. Let Y denote a general fiber of X /T .
+In this section we make the following assumptions:
+    (1) The map
+                               M
+(4.1)            H2 (X, Z) →       H1 (Li , Z), α 7→ (α ∩ Li )
+        is surjective.
+    (2) We have H 2,0 (Y ) = 0 and H 1 (Y, Z) = 0.
+   Let (0 ∈ T ′ ) → (0 ∈ T ) and π : X̃ → X ′ be the base change and blowup
+of Proposition 3.1.
+Lemma 4.1. There exists a line bundle Ã on the strict transform X̃1 ⊂ X̃
+of X such that the restriction of Ã to the exceptional curve C of p : X̃1 → X
+has degree 1.
+Proof. By our assumptions H i (OY ) = 0 for i > 0. Since X has quotient
+singularities, it follows that H i (OX̃1 ) = H i (OX ) = 0 for i > 0 [DB81,
+4.6,5.3]. Hence c1 : Pic X̃1 → H 2 (X̃1 , Z) is an isomorphism, and we must
+show that the restriction map H 2 (X̃1 , Z) → H 2 (C, Z) is surjective.
+   Let Bi denote the intersection of X with a small ball about Pi in some
+embedding. Then Bi is topologically the cone over     S the link Li of Pi ∈ X, in
+particular Bi is contractible. Write X o = X \ Bi . Define N := p−1 B1 ⊂
+X̃1 . Then C ⊂ N is a deformation retract. The Mayer-Vietoris sequence for
+X̃1 = X o ∪ (N ∪ B2 ∪ · · · ∪ Br ) gives an exact sequence
+                                                         M
+            H 2 (X̃1 , Z) → H 2 (X o , Z) ⊕ H 2 (C, Z) →     H 2 (Li , Z)
+The restriction map H 2 (X o , Z) →
+                                         L 2
+                                            H (Li , Z) is identified with the map
+(4.1) by Poincaré duality (cf. §7.1), and (4.1) is surjective by assumption.
+It follows that the restriction map H 2 (X̃1 , Z) → H 2 (C, Z) is surjective as
+required.                                                                       
+Proposition 4.2. Suppose G is an exceptional bundle of rank n on the
+π-exceptional divisor W such that G|C ≃ OC (1)⊕n . Let Ẽ be the vector
+bundle on the reducible surface X̃ obtained by glueing Ã⊕n on X̃1 and G on
+X̃2 = W along OC (1)⊕n on C. Then Ẽ is an exceptional vector bundle on
+X̃.
+   Let E˜ denote the vector bundle on X̃ obtained by deforming Ẽ. Let E :=
+(π∗ ˜
+    E)∨∨ be the reflexive hull of the pushforward of Ẽ to X ′ . Then E|Xt′ is
+an exceptional vector bundle on Xt′ for t 6= 0 and E := E|X is a torsion-free
+sheaf on X.
+   Let A := (p∗ Ã)∨∨ be the reflexive hull of the pushforward of Ã to X.
+Then the reflexive hull E ∨∨ of E equals A⊕n and E ∨∨ /E is a torsion sheaf
+supported at P ∈ X.
+Remark 4.3. We show in Proposition 5.1 that such bundles G exist by in-
+duction on a. The induction step uses Proposition 4.2.
+   EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES                  7
+
+
+Proof. Since X̃ = X̃1 ∪ X̃2 has orbifold normal crossing singularities, we
+have an exact sequence of sheaves on X̃
+                     0 → OX̃ → OX̃1 ⊕ OX̃2 → OC → 0.
+The sheaf Ẽ on X̃ is defined as the cokernel of the map
+                             Ã⊕n ⊕ G → OC (1)⊕n
+where we fix isomorphisms Ã⊕n |C ≃ OC (1)⊕n ≃ G|C . (Note that the iso-
+morphism type of Ẽ does not depend on the choice of these isomorphisms
+because Aut(Ã⊕n ) = Aut(OC (1)⊕n ) = GL(n, C).) Then Ẽ is a vector bun-
+dle on X̃ such that Ẽ|X̃1 ≃ Ã⊕n and Ẽ|X̃2 ≃ G.
+   We show that Ẽ is exceptional. Consider the exact sequence
+           0 → End Ẽ → End Ẽ|X̃1 ⊕ End Ẽ|X̃2 → End Ẽ|C → 0,
+which is equal to
+                               n×n            n×n
+                 0 → End Ẽ → OX̃  ⊕ End G → OC   → 0.
+                                      1
+
+The curve C is smooth and rational, so H 1 (OC ) = 0, and H i (OX̃1 ) = 0
+for i > 0 as noted in the proof of Lemma 4.1 above. We deduce that
+H i (End Ẽ) = H i (End G). Hence Ẽ is exceptional because G is exceptional.
+   The vector bundle Ẽ deforms uniquely to a vector bundle E˜ over X̃ be-
+cause Ẽ is exceptional. The restrictions of E˜ to the fibers of X̃ /T are excep-
+tional by upper semicontinuity of cohomology.
+   Note that E := E|X is torsion-free because E is reflexive. Indeed, E
+satisfies Serre’s condition S2 and X = (t = 0) ⊂ X is a Cartier divisor. So
+the restriction E = E|X satisfies S1 , that is, E is torsion-free.
+   By construction E|X\{P } = A⊕n |X\{P } , so E ∨∨ = A⊕n and E ∨∨ /E is
+supported at P .                                                               
+Proposition 4.4. Suppose H is a line bundle on X /T which is ample on
+fibers. Then for t 6= 0 the exceptional vector bundle Ẽ|Xt′ on Xt′ constructed
+in Proposition 4.2 is slope stable with respect to H|Xt′ .
+Proof. Let H′ be the pullback of H to X ′ , and define
+                                     ⊗N
+                      H̃ := π ∗ H′        ⊗ OX˜ (−(na − 1)W )
+for N ≫ 0, where W = X̃2 is the exceptional divisor of π. Then H̃ is a line
+bundle on X̃ /T ′ which is ample on fibers, and its restriction to Xt′ for t 6= 0
+coincides with the restriction of H⊗N . In what follows we write µ(F ) for
+the slope of a sheaf F on a surface S ⊂ X̃ defined using the polarization on
+S given by the restriction of H̃, that is,
+                 µ(F ) = deg F/ rk F := (c1 (F ) · H̃|S )/ rk(F )
+  Suppose Ẽ|Xt′ is not slope stable with respect to H|Xt′ for t 6= 0. Then, by
+the argument for openness of stability [HL97, 2.3.1], after a finite surjective
+basechange (which we suppress in our notation), there is a surjection Ẽ → C
+8                                 PAUL HACKING
+
+                                              ˜ and µ(C|X ′ ) ≤ µ(E|
+such that C is flat over T ′ , 0 < rk(C) < rk(E),                    ˜ X ′ ) for all
+                                                             t          t
+t ∈ T ′ . (Note that, by flatness of C over T , C|X̃ is a sheaf of constant rank
+on the reducible surface X̃. Thus µ(C|X̃ ) is well-defined.)
+   Let Ẽ → C and Ẽi → Ci denote the restrictions of E˜ → C to X̃ and
+X̃i for i = 1, 2. Recall that Ẽ1 is the direct sum of n copies of the line
+bundle Ã and Ẽ2 is the exceptional vector bundle G on W . In particular Ẽ1
+is slope semistable, and Ẽ2 is slope stable by Proposition 5.5 below.
+                                                                     P        Thus
+µ(C1 ) ≥ µ(Ẽ1 ) and µ(C2 ) > µ(Ẽ2 ). We deduce that µ(C) =             µ(Ci ) >
+          P
+µ(Ẽ) =     µ(Ẽi ), a contradiction.                                             
+
+                    5. Localized exceptional bundles
+Proposition 5.1. Let n, a be positive integers such that a < n and (a, n) =
+1. Write
+             W = Wn,a := (XY = Z n + T a ) ⊂ P(1, na − 1, a, n)
+Let C1 and C2 be the smooth rational curves on W defined by C1 = (Z = 0)
+and C2 = (T = 0). Then there exist exceptional vector bundles F1 and F2
+on W of ranks a and n such that for each j = 1, 2 we have
+    (1) H i (Fj∨ ) = 0 for all i,
+    (2) H i (Fj ) = 0 for i > 0,
+    (3) Fj is generated by global sections, and
+    (4) Fj |Cj ≃ OCj (1)⊕ rk Fj .
+(Here OCj (1) denotes the line bundle of degree 1 on the smooth rational
+curve Cj .)
+Construction 5.2. The proof of Proposition 5.1 uses the following degener-
+ation of W . Consider the one parameter family of normal surfaces
+              X = (XY = tZ n + T a ) ⊂ P(1, na − 1, a, n) × C1t .
+Note that Xt ≃ W for t 6= 0. The special fiber X := X0 is isomorphic to the
+weighted projective plane P(1, na − 1, a2 ) via the morphism
+           P(1, na − 1, a2 ) → X = (XY = T a ) ⊂ P(1, na − 1, a, n),
+                 (U, V, W ) 7→ (X, Y, Z, T ) = (U a , V a , W, U V ).
+The surface X has two singular points P = (0 : 0 : 1) and Q = (0 : 1 : 0).
+The point P is a Wahl singularity of type a12 (1, ab − 1) where b = n mod a,
+and the germ (P ∈ X )/(0 ∈ C1t ) is a Q-Gorenstein smoothing of (P ∈ X).
+                                                           1
+The point Q is a cyclic quotient singularity of type na−1    (1, a2 ) and the
+deformation X /(0 ∈ C1t ) is locally trivial near Q.
+Proof of Proposition 5.1. We first construct F2 given F1 . The vector bundle
+F1 is globally generated, that is, the natural morphism
+(5.1)                          H 0 (F1 ) ⊗ OW → F1
+   EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES                  9
+
+is surjective. We define F2 as the dual of the kernel of (5.1). Thus F2 is a
+vector bundle such that rk(F2 ) = h0 (F1 ) − rk(F1 ) and c1 (F2 ) = c1 (F1 ). The
+bundle F2 is exceptional and H i (F2∨ ) = 0 for all i by [G90, §2.4]. Indeed,
+in the terminology of op. cit., the pair (OW , F1 ) is an exceptional pair, and
+(F2∨ , OW ) is its left mutation. Moreover, the exact sequence
+                    0 → F1∨ → H 0 (F1 )∗ ⊗ OW → F2 → 0
+shows that F2 is globally generated and H i (F2 ) = 0 for i > 0.
+    By Lemma 5.3 the homology group H2 (W, Z) is isomorphic to Z, gen-
+erated by the restriction H of the positive generator A := c1 (OP (1)) of
+H4 (P, Z), where P = P(1, na − 1, a, n) denotes the ambient weighted pro-
+jective space. (See §7.2.1 for background on weighted projective spaces.)
+Note that H 2 = 1/(na − 1) (because H 2 = A2 · W = (na)A3 and A3 =
+1/((na − 1)an)). Now C1 = (Z = 0) ∼ aH and F1 |C1 ≃ OC1 (1)⊕a , thus
+c1 (F1 ) · aH = a and so c1 (F1 ) = (na − 1)H. Since F1 is an exceptional
+bundle of rank a we have
+                                   a−1
+                        c2 (F1 ) =     (c1 (F1 )2 + a + 1),
+                                    2a
+see Remark 1.4. The canonical class KW of W is given by the adjunction
+formula
+                       KW = (KP + W )|W = −(a + n)H.
+Now the Riemann–Roch formula gives
+                                    1
+    h0 (F1 ) = χ(F1 ) = aχ(OW ) + c1 (F1 )(c1 (F1 ) − KW ) − c2 (F1 ) = a + n.
+                                    2
+Thus F2 is a vector bundle of rank n.
+    It remains to show that F2 |C2 ≃ OC2 (1)⊕n . The bundle F2 |C2 on C2 ≃ P1
+has rank n and degree
+               c1 (F2 ) · C2 = c1 (F1 ) · nH = (na − 1)nH 2 = n.
+So it suffices to show that F2 |C2 is rigid, that is, H 1 (End F2 |C2 ) = 0. Con-
+sider the exact sequence
+               0 → End F2 (−C2 ) → End F2 → End F2 |C2 → 0.
+We have H 1 (End F2 ) = 0 and
+ H 2 (End F2 (−C2 )) = H 0 (End F2 (KW + C2 ))∗ = H 0 (End F2 (−aH))∗ = 0
+because KW + C2 ∼ −aH < 0 and End F2 = C. So H 1 (End F2 |C2 ) = 0 as
+required.
+  We now prove the existence of F1 by induction on a. If a = 1 then
+W = P(1, n − 1, 1) and we can take F1 = OW (n − 1). Now suppose a > 1.
+Consider the degeneration X /T of W described in Construction 5.2. Write
+n = ka + b, 0 < b < a. The point P = (0 : 0 : 1) ∈ X = P(1, na − 1, a2 ) is
+a Wahl singularity of type a12 (1, ab − 1), and the germ (P ∈ X )/T is a Q-
+Gorenstein smoothing of (P ∈ X). Let (0 ∈ T ′ ) → (0 ∈ T ) and π : X̃ → X ′
+be the basechange and blowup of Proposition 3.1. The exceptional divisor
+10                               PAUL HACKING
+
+
+of π is X̃2 = Wa,b . By induction and the construction of F2 from F1 above,
+there exists a vector bundle G on X̃2 of rank a such that H i (G∨ ) = 0 for all
+i, H i (G) = 0 for i > 0, G is globally generated, and G|C ≃ OC (1)⊕a , where
+C = X̃1 ∩ X̃2 is the double curve of X̃ = X̃0 .
+   The surface X = P(1, na − 1, a2 ) is the toric variety associated to a free
+abelian group N and a fan Σ in N ⊗Z R as follows. The group N ≃ Z2 is
+generated by vectors v0 , v1 , v2 satisfying the relation
+                          v0 + (na − 1)v1 + a2 v2 = 0.
+The fan Σ is the complete fan with rays generated by v0 , v1 , v2 . The bi-
+rational morphism p : X̃1 → X is the weighted blowup of the point P =
+(0 : 0 : 1) ∈ X with weights a12 (1, ab − 1) with respect to the orbifold coordi-
+nates u = U/W, v = V /W . The morphism p corresponds to the refinement
+Σ̃ of the fan Σ obtained by adding the ray generated by
+                        w := a12 (v0 + (ab − 1)v1 ) ∈ N.
+   Let D be the divisor (V = 0) ⊂ X = P(1, na−1, a2 ) and D ′ ⊂ X̃1 its strict
+transform. Note that D ′ ⊂ X̃1 is the toric boundary divisor corresponding
+to the ray R≥0 · v1 of Σ̃. The divisor D ′ is Cartier and D ′ · C = 1. By
+Proposition 4.2 there is an exceptional vector bundle Ẽ on X̃ obtained by
+glueing OX̃1 (D ′ )⊕n on X̃1 and G on X̃2 along OC (1)⊕a on C, and Ẽ deforms
+to an exceptional bundle F1 on the general fiber W of X̃ /T . It remains to
+show that F1 satisfies the properties (1)–(4) in the statement.
+   (1,2) It suffices to verify the corresponding vanishings for Ẽ. We have the
+exact sequence of sheaves on X̃
+              0 → Ẽ ∨ → OX̃1 (−D ′ )⊕a ⊕ G∨ → OC (−1)⊕a → 0.
+Now H i (G∨ ) = 0 for all i by assumption, H i (OC (−1)) = 0 for all i, and we
+find H i (OX˜1 (−D ′ )) = 0 for all i using the exact sequence
+                     0 → OX˜1 (−D ′ ) → OX̃1 → OD′ → 0.
+Hence H i (Ẽ ∨ ) = 0 for all i. Similarly, for (2) we consider the exact sequence
+(5.2)            0 → Ẽ → OX̃1 (D ′ )⊕a ⊕ G → OC (1)⊕a → 0.
+A toric calculation shows that (D ′ )2 = k > 0, where n = ka + b as above.
+(Indeed, with notation as above, we compute v2 + w = −kv1 , so (D ′ )2 = k
+by [F93], p. 44.) The exact sequence
+                     0 → OX̃1 → OX̃1 (D ′ ) → OD′ (k) → 0
+shows H i (OX̃1 (D ′ )) = 0 for i > 0. The exact sequences
+             0 → OX̃1 (−C) → OX̃1 (D ′ − C) → OD′ (k − 1) → 0
+and
+                      0 → OX̃1 (−C) → OX̃1 → OC → 0
+   EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES 11
+
+show that H 1 (OX̃1 (D ′ −C)) = 0, hence the restriction map H 0 (OX̃1 (D ′ )) →
+H 0 (OC (1)) is surjective. We deduce that H i (Ẽ) = 0 for i > 0.
+   (3) Since H 1 (Ẽ) = 0 it suffices to prove that Ẽ is globally generated.
+The bundle G is globally generated by assumption and the restriction map
+H 0 (OX̃1 (D ′ )) → H 0 (OC (1)) is surjective as proved above. It follows that Ẽ
+is globally generated along X̃2 .
+   Let S denote the cokernel of the natural map
+                            H 0 (Ẽ) ⊗ OX̃1 → Ẽ|X̃1 .
+Thus Ẽ is globally generated iff S = ∅. We first show that S is a union of
+toric strata of the toric surface X̃1 . The action σ of the big torus T ≃ (C∗ )2
+on X̃1 restricts to an action on C given by
+         C = (T = 0) ⊂ X̃2 = (XY = Z a + T b ) ⊂ P(1, ab − 1, b, a)
+                    T ∋ t : (X, Y, Z) 7→ (X, χ(t)a Y, χ(t)Z)
+for some character χ of T . Consider the action σ ′ of T on X̃1 given by
+σ ′ (t, x) = σ(tb , x). Then σ ′ extends to an action of T on X̃ defined on X̃2
+by
+                   t : (X, Y, Z, T ) 7→ (X, χ(t)ab Y, χ(t)b Z, χ(t)a T ).
+Since Ẽ is exceptional, it has no nontrivial deformations, so t∗ Ẽ is isomorphic
+to Ẽ for all t ∈ T . It follows that S ⊂ X̃1 is a union of toric strata. Now
+Ẽ is globally generated along C, so it suffices to show that Ẽ is globally
+generated along the toric boundary divisor B ⊂ X̃1 disjoint form C. Note
+that B maps isomorphically to (W = 0) ⊂ X under p.
+   The divisor D ′ intersects each of B and C transversely in a smooth
+point of X̃1 . In particular, Ẽ|B ≃ OB (1)⊕a . Let f : X̃1′ → X̃1 be the
+blowup of k distinct interior points of D ′ so that the strict transform D ′′
+satisfies D ′′ = f ∗ D ′ − ki=1 Ei where the Ei are the exceptional curves.
+                             P
+
+Then (D ′′ )2 = 0 and so D ′′ defines a ruling of X̃1′ with sections B and C.
+So H 0 (OX̃ ′ (D ′′ )) ⊂ H 0 (OX̃1 (D ′ )) maps isomorphically to H 0 (OB (1)) and
+           1
+H 0 (OC (1)). Since G = Ẽ|X̃2 is globally generated along C we deduce that
+Ẽ is globally generated along B.
+   (4) The divisor B := (Z = 0) ⊂ X /C1t is a P1 -bundle over the base with
+fiber C2 ⊂ W = Xt for t 6= 0 and B = (W = 0) ⊂ X for t = 0. As noted
+above we have Ẽ|B ≃ OB (1)⊕a , so also F1 |C2 ≃ OC2 (1)⊕a .             
+Lemma 5.3. Let W = (XY = Z n +T a ) ⊂ P(1, na−1, a, n). Then H2 (W, Z)
+is isomorphic to Z, generated by the restriction of the positive generator A :=
+c1 (OP (1)) ∈ H4 (P, Z) of the homology of the ambient weighted projective
+space P = P(1, na − 1, a, n).
+Proof. By Construction 5.2 the surface W is obtained from the weighted
+projective plane X = P(1, na−1, a2 ) ⊂ P by smoothing the Wahl singularity
+P ∈ X of type a12 (1, ab−1). We have A|X = aL, where L denotes the positive
+12                              PAUL HACKING
+
+generator of H2 (X, Z). Now by Lemma 5.4 below we deduce that H2 (W, Z)
+is generated by A|W as required.                                     
+Lemma 5.4. Let X be a compact normal surface and P ∈ X a Wahl sin-
+gularity of type n12 (1, na − 1). Let L denote the link of P ∈ X. Assume that
+H2 (X, Z) → H1 (L, Z) is surjective. Let X /(0 ∈ T ) be a deformation of X
+over a smooth curve germ (0 ∈ T ) such that the germ (P ∈ X )/(0 ∈ T ) is a
+Q-Gorenstein smoothing of P ∈ X and the deformation X /T is locally triv-
+ial elsewhere. Let Y denote a general fiber of X /T . Then the specialization
+map
+                            sp : H2 (Y, Z) → H2 (X, Z)
+is injective with cokernel isomorphic to Z/nZ.
+Proof. Let B ⊂ X be the intersection of X with a small ball about P in
+some embedding, and X o the complement of B. Then B is contractible and
+has boundary L, the link of P ∈ X. Let M ⊂ Y be the Milnor fiber of the
+smoothing of P ∈ X. Then the Mayer–Vietoris sequences for Y = X o ∪ M
+and X = X o ∪ B give a commutative diagram with exact rows
+0 −−−−→ H2 (X o ) −−−−→ H2 (Y ) −−−−→ H1 (L) −−−−→ H1 (X o ) ⊕ H1 (M )
+                                                            
+                                                            
+                          y                                  y
+0 −−−−→ H2 (X o ) −−−−→ H2 (X) −−−−→ H1 (L) −−−−→                 H1 (X o )
+using H2 (L) = H2 (M ) = 0 and contractibility of B. Now H2 (X) → H1 (L)
+is surjective by assumption and H1 (L) → H1 (M ) is a surjection of the form
+Z/n2 Z → Z/nZ. It follows that H2 (Y ) → H2 (X) is injective with cokernel
+H1 (M ) isomorphic to Z/nZ as claimed.                                     
+Proposition 5.5. Let W be the surface of Proposition 5.1 and G an excep-
+tional vector bundle on W . Then G is slope stable.
+Proof. Note first that the choice of polarization is irrelevant because b2 (W ) =
+1, see Lemma 5.3. Let D ∈ |−KW | be a general member of the anticanonical
+linear system on W . Then D is a rational nodal curve of arithmetic genus
+one. Consider the exact sequence
+                 0 → End G(−D) → End G → End G|D → 0.
+We have H i (End G) = 0 for i 6= 0 because G is exceptional, and
+         H i (End G(−D)) = H i (End G(KW )) = H 2−i (End G)∗ = 0
+for i 6= 2 by Serre duality. Thus H 0 (End G|D ) = H 0 (End G) = C, that is,
+G|D is simple. Now by [BK06, 4.13] G|D is slope stable. It follows that G
+is slope stable.                                                          
+Proof of Theorem 1.1. By Propositions 4.2 and 5.1, to establish the exis-
+tence of the sheaf E satisfying 1.1(2)(a,b) it suffices to show that the hy-
+potheses of Theorem 1.1 imply the hypothesis (1) of §4, namely, that the
+   EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES 13
+
+map
+(5.3)                       H2 (X, Z) → H1 (L, Z)
+is surjective, where L is the link of the singularity.
+   Let B denote the intersection of X with a small ball centered at the
+singularity P ∈ X in some embedding, M the Milnor fiber of the smoothing,
+and write X o := X \ B. As in the proof of Lemma 5.4, consider the Mayer-
+Vietoris sequences for Y = X o ∪ M and X = X o ∪ B. Let IX and IY
+denote the image of H2 (X) and H2 (Y ) in H1 (L). We obtain a commutative
+diagram with exact rows
+  0 −−−−→ H1 (L)/IY −−−−→ H1 (X o ) ⊕ H1 (M ) −−−−→ H1 (Y ) −−−−→ 0
+                                                    
+                                                    
+              y                     y                 y
+  0 −−−−→ H1 (L)/IX −−−−→             H1 (X o )     −−−−→ H1 (X) −−−−→ 0
+By the snake lemma we obtain an exact sequence
+              0 → IX /IY → H1 (M ) → H1 (Y ) → H1 (X) → 0.
+Now H1 (M ) ≃ Z/nZ and H1 (Y ) is finite of order coprime to n by assump-
+tion. Hence IX /IY = H1 (M ) and H1 (Y ) = H1 (X). Now consider the p-part
+of the exact sequence
+                 H1 (L) → H1 (X o ) ⊕ H1 (M ) → H1 (Y ) → 0
+for p a prime. If p divides n, then since H1 (L) ≃ Z/n2 Z, H1 (M ) ≃ Z/nZ,
+and H1 (Y )(p) = 0 we find that H1 (X o )(p) = 0. If p does not divide n, then
+H1 (X o )(p) = H1 (Y )(p) . Thus H1 (X o ) = H1 (Y ). Combining, H1 (X o ) =
+H1 (X). Now the Mayer–Vietoris sequence for X = X o ∪ B shows that
+H2 (X) → H1 (L) is surjective as required.
+    The statement 1.1(1) holds by Lemma 5.4 and the surjectivity of (5.3)
+proved above. The stability statement is given by Proposition 4.4.
+    It remains to establish the stated properties of the Chern classes of F . We
+have c1 (E) = nc1 (A) ∈ H2 (X, Z) because E ∨∨ = A⊕n and E is torsion-free,
+and c1 (F ) = c1 (E) ∈ H2 (Y, Z) ⊂ H2 (X, Z) by flatness of E. The formula for
+c2 (F ) holds because F is exceptional, see Remark 1.4. Since c1 (F ) = nc1 (A)
+and KY = KX in H2 (Y, Z) ⊂ H2 (X, Z) we can compute c1 (F ) · KY modulo
+n by a local computation at the singular point P ∈ X. Identify (P ∈ X)
+with (0 ∈ C2u,v / n12 (1, na − 1)). By construction c1 (A) is locally represented
+by the class of the Weil divisor D := (v = 0) (because the strict transform
+D ′ of this divisor in X̃1 is Cartier and satisfies D ′ · C = 1). The canonical
+divisor KX is locally represented by −(uv = 0) ∼ −na(u = 0). Thus the
+local intersection number (nc1 (A) · KX )P is given by
+    (nc1 (A) · KX )P = n(v = 0) · (−na(u = 0)) = −n2 a/n2 = −a mod n.
+It follows that c1 (A) = c1 (F )/n generates H2 (X, Z)/H2 (Y, Z) ≃ Z/nZ be-
+cause (a, n) = 1.                                                        
+14                                PAUL HACKING
+
+                    6. Example: The projective plane
+  We analyze our construction in the case Y = P2 . We use the classifi-
+cation of exceptional bundles on Y [DLP85],[R89] and the classification of
+degenerations Y      X [HP10] to establish a bijective correspondence, see
+Theorem 6.4.
+Theorem 6.1. [HP10, 1.2] Let X be a normal surface with quotient singu-
+larities which admits a smoothing to the projective plane. Then X is one of
+the following:
+    (1) A weighted projective plane P(a2 , b2 , c2 ), where (a, b, c) is a solution
+         of the Markov equation
+                               a2 + b2 + c2 = 3abc.
+     (2) A Q-Gorenstein deformation of one of the toric surfaces in (1), de-
+         termined by specifying a subset of the singularities to be smoothed.
+  The solutions of the Markov equation are easily described: (1, 1, 1) is
+a solution, and all solutions are obtained from (1, 1, 1) by a sequence of
+mutations of the form
+(6.1)                     (a, b, c) 7→ (a, b, c′ = 3ab − c).
+We can define a graph G with vertices labelled by solutions of the Markov
+equation and edges corresponding to pairs of solutions related by a single
+mutation. Then G is an infinite tree such that every vertex has degree 3.
+See [C57, II.3].
+   The surface P = P(a2 , b2 , c2 ) has cyclic quotient singularities of types
+ 1
+a2
+   (b2 , c2 ), b12 (c2 , a2 ), c12 (a2 , b2 ). Using the Markov equation one sees that
+these are Wahl singularities (note that a, b, c are coprime and not divisible
+by 3 by the inductive description of the solutions of the Markov equation
+above). Moreover there are no locally trivial deformations and no local-
+to-global obstructions because H 1 (TP ) = H 2 (TP ) = 0. Thus the versal
+Q-Gorenstein deformation space of P maps isomorphically to the product
+of the versal Q-Gorenstein deformation spaces of its singularities, which are
+smooth of dimension 1 (see §2).
+Proposition 6.2. Let X be a normal surface with quotient singularities
+which admits a smoothing to the projective plane. Then X is uniquely de-
+termined by its singularities.
+Proof. If X is smooth then necessarily X is isomorphic to P2 . Now sup-
+pose X has r singularities with indices a1 , . . . , ar . By Theorem 6.1 we
+have r ≤ 3 and the surface X is obtained from a weighted projective plane
+P = P(a21 , a22 , a23 ) by smoothing the singularity of index ai for each i > r,
+where (a1 , a2 , a3 ) is a solution of the Markov equation. If r = 3 then X = P
+and clearly X is determined by its singularities. If r = 2 then there are
+exactly two possibilities for a3 , related by the mutation a′3 = 3a1 a2 − a3 . By
+Example 6.3 below these two choices yield isomorphic surfaces.
+   EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES 15
+
+   Finally suppose r = 1. Let n12 (1, na − 1) be the isomorphism type of the
+singularity P ∈ X. Thus n = a1 and n12 (1, na−1) ≃ a12 (a22 , a23 ). Equivalently,
+                                                       1
+using the Markov equation,
+(6.2) ± a = ((a22 + a23 )/a1 ) · (a22 )−1 = (3a2 a3 − a1 ) · (a22 )−1 = 3a−1
+                                                                          2 a3 mod n
+(the sign ambiguity comes from interchanging the orbifold coordinates). By
+inductively replacing (a1 , a2 , a3 ) by a mutation at a2 or a3 (and appeal-
+ing to Example 6.3 again), we may assume that a1 = max(a1 , a2 , a3 ), cf.
+[C57, p. 27]. Now by [R89, 3.2] (a1 , a2 , a3 ) is uniquely determined by n and
+±a mod n.                                                                     
+Example 6.3. Here we describe a two parameter family of surfaces which
+“connects” the weighted projective planes P := P(a2 , b2 , c2 ), P′ := P(a2 , b2 , c′ 2 )
+associated to two solutions of the Markov equation related by a single mu-
+tation. The family is given by
+                                   ′
+                X = (XY = sZ c + tT c ) ⊂ P(a2 , b2 , c, c′ ) × C2s,t .
+The special fibre X := X0 is the union of two weighted projective planes
+P(a2 , c, c′ ), P(b2 , c, c′ ) glued along the coordinate lines of degree a2 and b2 .
+It has two Wahl singularities of indices a and b and two orbifold normal
+crossing singularities of indices c and c′ . The fibers Xs,t for s = 0, t 6= 0
+are isomorphic to P = P(a2 , b2 , c2 ), with the embedding being the c-uple
+embedding
+                      P(a2 , b2 , c2 ) → (XY = T c ) ⊂ P(a2 , b2 , c, c′ )
+                    (U, V, W ) 7→ (X, Y, Z, T ) = (U c , V c , W, U V ).
+Similarly, the fibers Xs,t for s 6= 0, t = 0 are isomorphic to P′ = P(a2 , b2 , c′ 2 ).
+The fibers Xs,t for s 6= 0, t 6= 0 are obtained from P or P′ by smoothing the
+singularity of index c or c′ respectively.
+Theorem 6.4. Let S denote the set of isomorphism classes of normal sur-
+faces X such that X has a unique singular point P ∈ X which is a quotient
+singularity and X admits a smoothing to P2 . (Then P ∈ X is a Wahl
+singularity and the smoothing is necessarily Q-Gorenstein.)
+   Let T denote the set of isomorphism classes of exceptional vector bundles
+F on P2 of rank greater than 1 modulo the operations F 7→ F ∨ and F 7→
+F ⊗ L for L a line bundle on P2 .
+   Then Theorem 1.1 defines a bijection of sets
+                             Φ : S → T,      [X] 7→ [F ].
+Proof. Let X be a surface as in the statement. The singularity P ∈ X is a
+Wahl singularity by Theorem 6.1. Let P ∈ X be of type n12 (1, na − 1).
+   The smoothing of X to P2 is automatically Q-Gorenstein by [M91], §1,
+Corollary 5. Let F denote an associated exceptional bundle F on Y = P2
+given by Theorem 1.1. Then rk(F ) = n and c1 (F ) · KY = ±a mod n. Let
+H denote the hyperplane class on P2 . Then
+(6.3)                       3(c1 (F ) · H) = ±a mod n,
+16                              PAUL HACKING
+
+and the slope µ(F ) := (c1 (F )·H)/ rk(F ) ∈ Q is uniquely determined modulo
+translation by Z and multiplication by ±1. An exceptional vector bundle
+on P2 is uniquely determined by its slope [DLP85, 4.3]. It follows that F is
+uniquely determined up to F 7→ F ⊗ L and F 7→ F ∨ . Thus the map Φ is
+well defined.
+   By Proposition 6.2 the surface X is uniquely determined by the isomor-
+phism type of its singularity, which is given by n and ±a mod n. This
+data is determined by [F ] ∈ T as above, so Φ is injective. If F is an ex-
+ceptional vector bundle on P2 , then there exists a Markov triple (a1 , a2 , a3 )
+such that rk(F ) = a1 and (c1 (F ) · H) = ±a−1  2 a3 mod a1 [R89, 3.2]. Let X
+                                   2  2   2
+be the surface obtained from P(a1 , a2 , a3 ) by smoothing the singularities of
+index a2 and a3 . Then by (6.3) and (6.2) we have [F ] = Φ([X]). So Φ is
+surjective.                                                                   
+Remark 6.5. An sequence of exceptional bundles F1 , . . . , FN on a surface Y
+is called an exceptional collection if for all j > k we have Exti (Fj , Fk ) = 0
+for each i. Under certain hypotheses, given a degeneration Y             X of a
+smooth surface Y to a normal surface X with several Wahl singularities, we
+can construct an exceptional bundle Fi on Y associated to each singularity
+Pi ∈ X such that the Fi form an exceptional collection. (Roughly speaking,
+we require H 2,0 (Y ) = H 1 (Y ) = 0, (4.1) holds, and the singularities Pi ∈ X
+are connected by a nodal chain of smooth rational curves.) In the case
+Y = P2 this yields a bijective correspondence between degenerations X
+with several Wahl singularities and exceptional collections modulo a natural
+equivalence relation. We will give more details in a sequel to this paper.
+Remark 6.6. If Y is a del Pezzo surface, we can show the following weaker
+result: every exceptional bundle F on Y is obtained by the construction of
+Theorem 1.1. The proof uses the classification of exceptional bundles on del
+Pezzo surfaces [KO95].
+
+                               7. Background
+7.1. Reflexive sheaves. Let X be a normal variety. For E a coherent sheaf
+on X we write E ∨ := Hom(E, OX ) for the dual of E. We say E is reflexive
+if the natural map E → E ∨∨ is an isomorphism. Equivalently, E is reflexive
+if E is torsion-free and for any inclusion i : U ⊂ X of an open subset with
+complement of codimension at least 2 we have i∗ (E|U ) = E. For a coherent
+sheaf E we call E ∨∨ the reflexive hull of E.
+    Let X be a normal projective variety of dimension d. The first Chern
+class defines a map
+                           c1 : Pic X → H 2 (X, Z).
+It is an isomorphism if H 1 (OX ) = H 2 (OX ) = 0 (by the exponential se-
+quence). Let Cl X denote the class group of reflexive rank 1 sheaves on X
+modulo isomorphism. Equivalently, Cl X is the group of Weil divisors on X
+modulo linear equivalence. We write OX (D) for the sheaf associated to a
+   EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES 17
+
+Weil divisor D. Then Pic X ⊂ Cl X and we have the map
+
+                 c1 : Cl X → H2d−2 (X, Z),              OX (D) 7→ [D].
+
+which is compatible with c1 : Pic X → H 2 (X, Z) via
+
+                  H 2 (X, Z) → H2d−2 (X, Z),              α 7→ [X] ∩ α.
+
+   Finally suppose X is a normal projective surface with quotient singular-
+ities and H 1 (OX ) = H 2 (OX ) = 0. Let X o ⊂ X denote the smooth locus.
+Then
+            Pic X = H 2 (X, Z) ⊂ Cl X = H 2 (X o , Z) = H2 (X, Z),
+see [K05], Proposition 38.
+
+7.2. Toric geometry. We use various constructions from toric geometry
+which we review briefly here. We refer to [F93] for the basic definitions of
+toric geometry.
+
+7.2.1. Weighted projective space. The weighted projective space P(w0 , . . . , wr )
+is defined as the quotient
+
+                       P(w0 , . . . , wr ) := (Cr+1 \ {0})/C×
+
+where the action is given by
+
+                 C× ∋ λ : (x0 , . . . , xr ) 7→ (λw0 x0 , . . . , λwr xr ).
+
+Then P = P(w0 , . . . , wr ) is a normal projective variety of dimension r. We
+may assume that any r of the wi have no common factors. We have weighted
+homogeneous coordinates X0 , . . . , Xr . The variety P is covered by affine
+patches
+                    (Xi 6= 0) = Cr / w1i (w0 , . . . , ŵi , . . . , wr ).
+   The variety P is the toric variety associated to the free abelian group
+N = Zr+1 /Z · (w0 , . . . , wr ) and the fan Σ in N ⊗ R of cones generated by
+proper subsets of the standard basis of Zr+1 .
+   The variety P carries a rank 1 reflexive sheaf OP (1) such that the global
+sections of its nth reflexive tensor power OP (n) := (OP (1)⊗n )∨∨ are the
+weighted homogeneous polynomials of degree n. The class group Cl(P) of
+rank 1 reflexive sheaves modulo isomorphism is isomorphic to Z, generated
+by OP (1). The canonical sheaf ωP (the pushforwardPof the canonical line
+bundle from the smooth locus) is isomorphic to OP (− wi ). The first Chern
+class c1 : Cl(P) → H2r−2 (P, Z) is an isomorphism. Write A := c1 (OP (1)) for
+the positive generator of H2r−2 (P, Z). Then the intersection product is given
+by Ar = 1/(w0 · · · wr ).
+18                                         PAUL HACKING
+
+7.2.2. Weighted blowups. Consider the cyclic quotient
+                                 X = Cdx1 ,...,xd / 1r (a1 , . . . , ad ).
+The variety X is the affine toric variety associated to the free abelian group
+                                  N = Zd + Z · 1r (a1 , . . . , ad )
+and the cone σ ⊂ N ⊗ R generated by the standard basis of Zd . (That is,
+writing M = Hom(N, Z) and σ ∗ ⊂ M ⊗ R for the dual cone, the semigroup
+ring C[σ ∗ ∩ M ] is the invariant ring for the action of Z/rZ on C[x1 , . . . , xd ].)
+   Let w = 1r (w1 , . . . , wd ) ∈ N be a primitive vector contained in the interior
+of the cone σ. Let Σ̃ be the fan with support σ obtained by adding the ray
+R≥0 · w and subdividing σ into the cones spanned by w and the codimension
+1 faces of σ. Then the fan Σ̃ determines a proper birational toric morphism
+                                             π : X̃ → X
+called the weighted blowup of P ∈ X with weights 1r (w1 , . . . , wd ) with re-
+spect to the orbifold coordinates x1 , . . . , xd . The morphism π restricts to an
+isomorphism over X \ {P }, and the exceptional locus E = π −1 (P ) is a quo-
+tient of the weighted projective space P(w1 , . . . , wd ) by the action of a finite
+abelian group. The toric variety X̃ is covered by affine charts U1 , . . . , Ud
+corresponding to the maximal cones of Σ.
+   Assume for simplicity that w generates N/Zd . Then E = P(w1 , . . . , wd ),
+and the restriction of π to the chart U1 is given by
+            Cdu,x′ ,...,x′ / w11 (−r, w2 , . . . , wd ) → Cdx1 ,...,xd / 1r (a1 , . . . , ad ),
+                  2      d
+
+        (u, x′2 , . . . , x′d ) 7→ (x1 , . . . , xd ) = (uw1 /r , uw2 /r x′2 , . . . , uwd /r x′d ).
+The other charts are described similarly.
+
+                                           References
+[BK06] I. Burban, B. Kreussler, Derived categories of irreducible projective curves of
+    arithmetic genus one, Compos. Math. 142 (2006), no. 5, 1231-1262.
+[C57] J. Cassels, An introduction to Diophantine approximation, Cambridge Tracts in
+    Mathematics and Mathematical Physics 45, C.U.P., 1957.
+[DLP85] J-M. Drezet, J. Le Potier, Fibrés stables et fibrés exceptionnels sur P2 , Ann. Sci.
+    École Norm. Sup. (4) 18 (1985), no. 2, 193–243.
+[DB81] P. Du Bois, Complexe de de Rham filtré d’une variété singulière, Bull. Soc. Math.
+    France 109 (1981), no. 1, 41–81.
+[F93] W. Fulton, Introduction to toric varieties, Ann. of Math. Stud. 131, P.U.P., 1993.
+[G90] A. Gorodentsev, Exceptional objects and mutations in derived categories, in Helices
+    and vector bundles, 57–73, London Math. Soc. Lecture Note Ser. 148, C.U.P., 1990.
+[HL97] D. Huybrechts, M. Lehn, The geometry of moduli spaces of sheaves, Aspects
+    Math. E31, 1997.
+[H04] P. Hacking, Compact moduli of plane curves, Duke Math. J. 124 (2004), 213–257.
+[HP10] P. Hacking, Y. Prokhorov, Smoothable del Pezzo surfaces with quotient singular-
+    ities, Compos. Math. 146 (2010), no. 1, 169–192.
+[K92] Y. Kawamata, Moderate degenerations of algebraic surfaces, in Complex algebraic
+    varieties (Bayreuth, 1990), 113-132, Lecture Notes in Math. 1507, Springer, Berlin,
+    1992.
+   EXCEPTIONAL BUNDLES ASSOCIATED TO DEGENERATIONS OF SURFACES 19
+
+[K05] J. Kollár, Einstein metrics on 5-dimensional Seifert bundles, J. Geom. Anal. 15
+    (2005), no. 3, 445–476.
+[KSB88] J. Kollár, N. Shepherd-Barron, Threefolds and deformations of surface singular-
+    ities, Inv. Math. 91 (1988), 299–338.
+[KO95] S. Kuleshov, D. Orlov, Exceptional sheaves on Del Pezzo surfaces, Russian Acad.
+    Sci. Izv. Math. 44 (1995), no. 3, 479–513.
+[LP07] Y. Lee, J. Park, A simply connected surface of general type with pg = 0 and
+    K 2 = 2, Invent. Math. 170 (2007), no. 3, 483-505.
+[M91] M. Manetti, Normal degenerations of the complex projective plane, J. Reine Angew.
+    Math. 419 (1991), 89–118.
+[R89] A. Rudakov, Markov numbers and exceptional bundles on P2 , Math. USSR-Izv. 32
+    (1989), no. 1, 99–112.
+[W81] J. Wahl, Smoothings of normal surface singularities, Topology 20 (1981), no. 3,
+    219–246.
+
+  Department of Mathematics and Statistics, Lederle Graduate Research
+Tower, University of Massachusetts, Amherst, MA 01003-9305
+  E-mail address: hacking@math.umass.edu
+

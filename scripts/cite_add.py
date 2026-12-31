@@ -9,13 +9,14 @@ Citations can't be hallucinated: the BibTeX comes from the publisher's own
 
 nLab: scrapes <page>/cite, extracts the canonical `@misc{nlab:...}` entry, and
 appends it to writing/.assets/refs-web.bib (deduped). Cite it as [@nlab:<slug>].
-Stacks: one global entry (The25); this only verifies the tag resolves. Cite it
+Stacks: one global entry in the shared citation catalog; this only verifies the tag resolves. Cite it
 as [@stacks-<tag>] — the stacks-tags.lua filter links it to the tag page.
 """
 import re
 import sys
 import urllib.request
 from pathlib import Path
+from pandoc_authoring import authored_key, resolve
 
 BIB = Path("writing/.assets/refs-web.bib")
 UA = {"User-Agent": "Mozilla/5.0 (docs cite_add)"}
@@ -56,11 +57,16 @@ def add_nlab(arg: str) -> None:
 def check_stacks(tag: str) -> None:
     tag = tag.strip().upper()
     try:
+        key = authored_key("stacks", tag)
+    except ValueError as error:
+        sys.exit(f"cite_add: {error}")
+    form = resolve(key)
+    try:
         urllib.request.urlopen(urllib.request.Request(
-            f"https://stacks.math.columbia.edu/tag/{tag}", headers=UA), timeout=30).read(1)
+            form.url, headers=UA), timeout=30).read(1)
     except Exception as e:
         sys.exit(f"cite_add: Stacks tag {tag} does not resolve ({e})")
-    print(f"Stacks tag {tag} verified. Cite as [@stacks-{tag}] (links via The25).")
+    print(f"Stacks tag {tag} verified. Cite as [@{key}] (links via {form.work}).")
 
 
 if __name__ == "__main__":

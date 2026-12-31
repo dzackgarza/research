@@ -89,10 +89,20 @@ def test_the_page_keeps_the_three_objects_apart():
     assert r"\Sigma_\psi\definedas\theset{p+dK_v" in text
 
 
-def test_the_page_marks_the_anisotropic_half_as_research_783():
+def test_the_isotropic_theorems_do_not_use_the_anisotropic_ones():
+    """The two halves of the question are separate theorems, and the isotropic half stands alone.
+
+    The page states the anisotropic case after the isotropic one.  A citation of an anisotropic
+    theorem before that point would make the isotropic results depend on the later half.
+    """
     text = PAGE.read_text(encoding="utf-8")
-    assert "research#783" in text
-    assert "research#856" in text
+    for label in ("thm:isotropic-stabilizer-kernel", "prop:isotropic-stabilizer-image",
+                  "thm:isotropic-stabilizer-generators", "thm:anisotropic-stabilizer-image",
+                  "thm:anisotropic-stabilizer-generators"):
+        assert "#" + label + " " in text, label
+    before, _, _ = text.partition("#thm:anisotropic-stabilizer-image ")
+    assert "#thm:isotropic-stabilizer-generators " in before
+    assert "@thm:anisotropic-stabilizer" not in before
 
 
 # --------------------------------------------------------- the exact computation
